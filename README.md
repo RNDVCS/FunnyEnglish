@@ -14,6 +14,8 @@ Game bắn cá để học tiếng Anh. Chạy hoàn toàn trên trình duyệt 
 | 🎧 **Nghe điền từ** | Máy đọc bài nghe theo **dạng bài của đề Cambridge/IELTS**: bản tin, thông báo, tin nhắn thoại, bài nói, radio, podcast, câu chuyện, hướng dẫn viên, quảng cáo, dự báo thời tiết, bài nhận xét, bài phát biểu; riêng IELTS có bài giảng, giới thiệu địa điểm, bài luận mẫu và bài nói mẫu. Bắn con cá mang từ đúng để điền vào ô trống đang sáng; điền đúng thì **thẻ xanh** hiện nghĩa của từ. Có nút nghe lại câu, nghe cả bài, đổi tốc độ. |
 | 🎙️ **Giọng thật** | Như Nghe điền từ, nhưng là **bản ghi âm thật**: bản tin VOA, phát biểu tại Hội nghị Thượng đỉnh về Khí hậu 2021 và Đại hội đồng Liên Hợp Quốc 2015. Chữ đang được nói sẽ sáng lên theo giọng đọc. Có ghi nguồn và giấy phép của từng bài. |
 
+**Tự phát bài nghe:** vào bài nghe, game đếm ngược 3 giây rồi tự bắt đầu và đọc bài; bấm *Bài tiếp theo* thì cũng đếm 3 giây rồi tự phát. Trình duyệt chỉ cho phát tiếng khi bạn đã bấm vào trang, nên nếu mở thẳng đường dẫn (không qua trang chủ) game sẽ chờ bạn bấm **Bắt đầu** một lần.
+
 **Màn tổng kết** của hai chế độ nghe: mỗi từ đã điền có nghĩa tiếng Việt màu xanh ngay bên cạnh (bấm vào từ để nghe), kéo xuống có danh sách **📝 Từ trong bài** (phiên âm, loại từ, nghĩa, nút 🔊), rồi đến bản dịch cả bài.
 
 Giao diện **dùng tốt trên điện thoại**: trang chủ gọn (mỗi chế độ một hàng, tự cuộn sang bước tiếp theo), thẻ nghĩa không che ô gõ, nút *Bài tiếp theo / Menu* ở màn tổng kết luôn nằm ở đáy màn hình.
@@ -37,6 +39,7 @@ Giao diện **dùng tốt trên điện thoại**: trang chủ gọn (mỗi ch�
 * **Điểm:** điểm theo cấp độ, nhân thêm theo combo (tối đa ×3). Cá vàng 🟡 được ×2. Bắn sai bị trừ điểm.
   * **Tổng điểm**, kỷ lục của từng tổ hợp, số từ đã bắn được và lịch sử chơi được lưu trong trình duyệt (localStorage), không cần tài khoản.
   * Từ nào bạn hay bắn trượt sẽ được ưu tiên xuất hiện lại ở lượt sau.
+* **Số từ mỗi lượt** (Cài đặt ở trang chủ): 10, 15, 20, 30, 50 hoặc **Tất cả** (chơi hết kho của chủ đề). Màn *Bắt đầu* ghi rõ lượt này lấy bao nhiêu từ trong tổng số từ của chủ đề. Trang chủ hiện tổng số từ/bài trong kho và số từ của từng cấp.
 
 ## Nội dung có sẵn
 

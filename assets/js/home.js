@@ -65,6 +65,8 @@
     var ielts = CAT.mixes.filter(function (t) { return t.group === 'ielts'; }).concat(CAT.topics.filter(function (t) { return t.group === 'ielts'; }));
     $('#topics').innerHTML = general.map(topicBtn).join('');
     $('#topicsIelts').innerHTML = ielts.map(topicBtn).join('');
+    var lvAll = count(sel.level, 'mixed');   // "Hỗn hợp" = mọi chủ đề của cấp, gồm cả IELTS
+    $('#topicSum').innerHTML = lvAll ? '(' + sel.level.toUpperCase() + ': ' + U.fmtNum(lvAll) + ' ' + unit() + ' trong kho)' : '';
     $('#ieltsNote').textContent = CAT.groups.ielts.note;
     var topics = general.concat(ielts);
 
@@ -83,9 +85,19 @@
     Store.set('last', sel);
   }
 
+  // Tổng số từ / bài trong kho (đếm từ counts.js)
+  function sumAll(src) {
+    var n = 0;
+    for (var lv in src || {}) for (var t in src[lv]) n += src[lv][t] || 0;
+    return n;
+  }
+  var TOTAL = { vocab: sumAll(COUNTS.vocab), listen: sumAll(COUNTS.listen), news: sumAll(COUNTS.news) };
   function renderStats() {
     $('#stTotal').innerHTML = '<i class="coin"></i>' + U.fmtNum(Progress.d.total);
-    $('#stWords').textContent = U.fmtNum(Progress.learnedCount());
+    $('#stWords').innerHTML = U.fmtNum(Progress.learnedCount()) + '<span class="of">/' + U.fmtNum(TOTAL.vocab) + '</span>';
+    var bank = $('#bank');
+    if (bank) bank.innerHTML = '📚 Kho hiện có <b>' + U.fmtNum(TOTAL.vocab) + '</b> từ vựng · <b>' + U.fmtNum(TOTAL.listen) +
+      '</b> bài nghe · <b>' + U.fmtNum(TOTAL.news) + '</b> bài giọng thật';
     $('#stSessions').textContent = U.fmtNum(Progress.d.sessions);
     var h = Progress.d.history.slice(0, 6);
     var box = $('#history');
@@ -114,7 +126,7 @@
     };
   }
   function renderSettings() {
-    seg('#setCount', [10, 15, 20, 30, 50], ['10', '15', '20', '30', '50'], 'count');
+    seg('#setCount', [10, 15, 20, 30, 50, 999], ['10', '15', '20', '30', '50', 'Tất cả'], 'count');
     seg('#setSpeed', [0.75, 1, 1.3], ['🐢 Chậm', 'Vừa', '🐬 Nhanh'], 'speed');
     seg('#setAccent', ['en-US', 'en-GB'], ['🇺🇸 Anh-Mỹ', '🇬🇧 Anh-Anh'], 'accent', function () { Speech.voice = Speech.pick(Settings.accent); });
     seg('#setRate', [0.7, 0.85, 0.9, 1], ['0,7×', '0,85×', '0,9×', '1×'], 'rate');

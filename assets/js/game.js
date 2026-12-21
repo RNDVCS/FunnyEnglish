@@ -380,6 +380,9 @@
     return arr.slice(0, n);
   }
 
+  // "của chủ đề" / "của cấp B1" / "của IELTS tổng hợp" — dùng ở màn Bắt đầu
+  var SCOPE = G.topic === 'mixed' ? 'cấp ' + LEVEL.name : G.topic === 'ielts' ? 'IELTS tổng hợp' : 'chủ đề';
+
   /* ---------- 1 & 2. Gõ theo từ / Đoán từ ẩn ---------- */
   function VocabMode(recall) {
     var N = Math.min(Settings.count, G.items.length);
@@ -398,6 +401,10 @@
       gap: recall ? [2.6, 3.8] : [1.2, 2.2],
       crossTime: function (f) { return recall ? 25 + f.word.length * 0.45 : 13 + f.word.length * 0.55; },
       placeholder: recall ? 'Gõ từ tiếng Anh rồi Enter…' : 'Gõ chữ dưới con cá…',
+      roundInfo: function () {
+        return '🎲 Lượt này: <b>' + N + '</b> từ ngẫu nhiên trong <b>' + G.items.length + '</b> từ của ' + SCOPE +
+          (N < G.items.length ? ' <small>(đổi số từ mỗi lượt ở <b>Cài đặt</b> trang chủ — có mục <b>Tất cả</b>)</small>' : '');
+      },
       tips: recall ? [
         'Đọc <b>chữ cái đầu + loại từ + nghĩa</b>, gõ cả từ rồi nhấn <kbd>Enter</kbd>.',
         '<kbd>Tab</kbd> hoặc 💡: hiện thêm 1 chữ cái cho con cá sắp bơi mất (giảm điểm từ đó).',
@@ -573,8 +580,9 @@
   }
 
   function SentenceMode() {
-    var nS = U.clamp(Math.round(Settings.count / 3), 4, 12);
-    var list = pickItems(G.items.filter(function (it) { return it.e; }), nS).map(function (it) {
+    var withE = G.items.filter(function (it) { return it.e; });
+    var nS = Settings.count >= 999 ? withE.length : U.clamp(Math.round(Settings.count / 3), 4, 12);
+    var list = pickItems(withE, nS).map(function (it) {
       return { it: it, tokens: tokenize(it.e), idx: 0, got: {}, q: {}, mistakes: 0, hinted: false };
     });
     var extra = {};
@@ -716,6 +724,10 @@
         '🔊 nghe câu mẫu · 💡 chỉ ra con cá đúng (thưởng câu giảm một nửa).'
       ],
       progressText: function () { return Math.min(si + 1, list.length) + '/' + list.length + ' câu'; },
+      roundInfo: function () {
+        return '🎲 Lượt này: <b>' + list.length + '</b> câu ngẫu nhiên trong <b>' + withE.length + '</b> câu của ' + SCOPE +
+          (list.length < withE.length ? ' <small>(chọn <b>Tất cả</b> ở Cài đặt để ghép hết)</small>' : '');
+      },
       update: runQueue,
       init: function () {
         showPanel('<div class="s-vi"><span class="flag">VI</span><span id="sVi"></span></div>' +
@@ -958,6 +970,30 @@
       }
     }
 
+    var cdOn = false;
+    function countdown(sec) {
+      var ctl = elPanel.querySelector('.l-ctl');
+      if (!ctl) { playUpTo(blanks[0].sent); return; }
+      var chip = U.el('button', 'sbtn cd');
+      chip.title = 'Phát ngay';
+      ctl.insertBefore(chip, ctl.firstChild);
+      cdOn = true;
+      var go = function () { if (!cdOn) return; cdOn = false; chip.remove(); playUpTo(blanks[0].sent); };
+      chip.onclick = go;
+      var tick = function (n) {
+        if (!cdOn) return;
+        if (n <= 0) { go(); return; }
+        chip.innerHTML = '🔊 Tự phát sau <b>' + n + '</b>s';
+        later(1, function () { tick(n - 1); });
+      };
+      tick(sec);
+    }
+    function cancelCountdown() {
+      if (!cdOn) return;
+      cdOn = false;
+      var c = elPanel.querySelector('.sbtn.cd'); if (c) c.remove();
+    }
+
     function setCurrent() {
       var els = elPanel.querySelectorAll('.blank');
       for (var k = 0; k < els.length; k++) els[k].classList.toggle('cur', +els[k].getAttribute('data-b') === bi);
@@ -987,12 +1023,16 @@
       placeholder: IS_TOUCH ? 'Chạm vào cá… (hoặc gõ từ)' : 'Bấm vào cá — hoặc gõ từ rồi Enter',
       tips: [
         au ? 'Nghe <b>bản ghi âm thật</b> (' + U.esc((P.src && P.src.name) || '') + ') và <b>bắn con cá mang từ của ô trống đang sáng</b>.'
-          : 'Nghe ' + (GENRE ? '<b>' + U.esc(GENRE[1].toLowerCase()) + '</b>' : 'bài') + ' và <b>bắn con cá mang từ của ô trống đang sáng</b>.',
+          : 'Nghe ' + (GENRE ? '<b>' + U.esc(GENRE[1].charAt(0).toLowerCase() + GENRE[1].slice(1)) + '</b>' : 'bài') + ' và <b>bắn con cá mang từ của ô trống đang sáng</b>.',
         '🔁 nghe lại câu hiện tại · ▶ nghe cả bài · ' + (au ? 'nghe chậm lại ở nút <b>1×</b> (0,7× – 1×).' : 'đổi tốc độ đọc ở nút <b>1×</b>.'),
         'Điền đúng sẽ hiện <b style="color:var(--green)">nghĩa của từ</b> (thẻ xanh). Hết bài có danh sách từ kèm nghĩa và bản dịch.',
         IS_TOUCH ? 'Chạm vào cá để bắn — hoặc gõ từ rồi bấm 🎯.' : 'Có thể gõ từ rồi <kbd>Enter</kbd> thay cho bấm chuột.'
       ],
       progressText: function () { return Math.min(bi, blanks.length) + '/' + blanks.length + ' ô'; },
+      roundInfo: function () {
+        return '📄 Bài <b>' + (pi + 1) + '/' + passages.length + '</b> của ' + SCOPE +
+          ' · <b>' + blanks.length + '</b> ô trống · bấm <b>Bài tiếp theo</b> ở cuối để sang bài khác';
+      },
       init: function () {
         showPanel('<div class="l-head"><div class="l-title"><b>' + U.esc(P.title) + '</b><small>' +
           (GENRE ? '<span class="l-genre">' + GENRE[0] + ' ' + U.esc(GENRE[1]) + '</span>' : '') + U.esc(P.vi) + '</small></div>' +
@@ -1010,8 +1050,9 @@
           Settings.rate = steps[(steps.indexOf(Settings.rate) + 1) % steps.length] || 0.85;
           Settings.save(); showRate(); auRate();
         };
-        document.getElementById('lAll').onclick = function () { stopAudio(); played = -1; playRange(0, plain.length - 1); };
+        document.getElementById('lAll').onclick = function () { cancelCountdown(); stopAudio(); played = -1; playRange(0, plain.length - 1); };
         document.getElementById('lSent').onclick = function () {
+          cancelCountdown();
           var s = blanks[Math.min(bi, blanks.length - 1)].sent;
           stopAudio(); playRange(s, s);
           if (P.yt && !au) ytPlay(s);
@@ -1020,7 +1061,7 @@
         setCurrent();
         if (!Speech.supported && !P.yt && !au) toast('⚠️ Trình duyệt không hỗ trợ đọc tiếng Anh — hãy dùng Chrome, Edge hoặc Safari.', 6000);
       },
-      start: function () {
+      start: function (how) {
         // iOS/Safari: "mở khóa" phần tử audio ngay trong cú bấm Bắt đầu
         if (au) {
           au.muted = true;
@@ -1028,8 +1069,12 @@
           var un = function () { if (!chainOn) au.pause(); au.muted = false; };
           if (pr && pr.then) pr.then(un, function () { au.muted = false; }); else un();
         }
-        later(0.6, function () { playUpTo(blanks[0].sent); });
+        // Đã đếm ngược ở màn Bắt đầu → phát luôn; vào bài mới (Bài tiếp theo / Chơi lại) → đếm 3 giây rồi tự phát
+        if (how === 'auto') later(0.4, function () { playUpTo(blanks[0].sent); });
+        else if (how === 'restart') countdown(3);
+        else later(0.6, function () { playUpTo(blanks[0].sent); });
       },
+      autoStart: true,
       update: function () {
         auTick();
         if (yt && ytStop != null && yt.getCurrentTime && yt.getCurrentTime() >= ytStop) { yt.pauseVideo(); ytStop = null; }
@@ -1232,20 +1277,58 @@
       '<div class="st-icon">' + MODE.icon + '</div><h2>' + MODE.name + '</h2>' +
       '<div class="st-meta"><span class="tag lv">' + LEVEL.name + ' · ' + LEVEL.desc + '</span><span class="tag">' + TOPIC.icon + ' ' + TOPIC.name + '</span></div>' +
       '<ul class="st-tips">' + tips + '</ul>' +
+      (mode.roundInfo ? '<div class="st-round">' + mode.roundInfo() + '</div>' : '') +
       '<button class="btn primary big" id="oStart">▶ Bắt đầu</button>' +
+      (mode.autoStart ? '<div class="st-auto" id="oAuto"></div>' : '') +
       '<div class="st-best">🏆 Kỷ lục: <b>' + U.fmtNum(Progress.best(PATH)) + '</b> · 🪙 Tổng điểm: <b>' + U.fmtNum(Progress.d.total) + '</b></div>' +
       '</div>');
-    document.getElementById('oStart').onclick = startGame;
+    document.getElementById('oStart').onclick = function () { startGame(); };
+    if (mode.autoStart) autoCountdown(3);
   }
 
-  function startGame() {
+  /* Bài nghe: đếm ngược rồi tự bắt đầu và phát. Trình duyệt chỉ cho phát tiếng khi người dùng
+     đã bấm vào trang (hoặc vừa bấm link từ trang chủ) — nếu bị chặn thì chờ người dùng bấm. */
+  var SILENT_WAV = 'data:audio/wav;base64,UklGRigAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQQAAACAgICA';
+  function canAutoplay(cb) {
+    try {
+      if (navigator.getAutoplayPolicy) {
+        var pol = navigator.getAutoplayPolicy('mediaelement');
+        if (pol === 'allowed') return cb(true);
+        if (pol === 'disallowed' || pol === 'allowed-muted') return cb(false);
+      }
+    } catch (e) { }
+    var a, pr;
+    try { a = new Audio(SILENT_WAV); a.volume = 0.01; pr = a.play(); } catch (e) { return cb(false); }
+    if (!pr || !pr.then) return cb(true);
+    pr.then(function () { a.pause(); cb(true); }, function (e) { cb(!(e && e.name === 'NotAllowedError')); });
+  }
+  function autoCountdown(sec) {
+    var btn = document.getElementById('oStart'), note = document.getElementById('oAuto');
+    if (!btn || !note) return;
+    var n = sec;
+    var show = function () { note.innerHTML = '⏳ Tự bắt đầu và phát bài nghe sau <b>' + n + '</b> giây…'; };
+    show();
+    var t = setInterval(function () {
+      if (S.state !== 'ready' || !document.body.contains(note)) { clearInterval(t); return; }
+      if (--n > 0) { show(); return; }
+      clearInterval(t);
+      canAutoplay(function (ok) {
+        if (S.state !== 'ready') return;
+        if (ok) { startGame('auto'); return; }
+        note.innerHTML = '🔇 Trình duyệt chặn tự phát âm thanh khi mở thẳng đường dẫn — bấm <b>Bắt đầu</b> một lần là được.';
+        btn.classList.add('pulse');
+      });
+    }, 1000);
+  }
+
+  function startGame(how) {
     if (S.state !== 'ready') return;
     Sfx.unlock();
     Sfx.play('start');
     hideOverlay();
     S.state = 'playing';
     S.spawnCD = 0.3;
-    if (mode.start) mode.start();
+    if (mode.start) mode.start(how);
     if (mode.kind === 'char' || G.mode === 'recall' || !IS_TOUCH) typer.focus();
   }
 
@@ -1304,7 +1387,7 @@
     if (mode.init) mode.init();
     layout();
     hud(true);
-    if (autoStart) { S.state = 'ready'; startGame(); }
+    if (autoStart) { S.state = 'ready'; startGame('restart'); }
   }
 
   function setupDock() {
