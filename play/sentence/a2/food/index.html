@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1">
+<title>Ghép câu · A2 · Ẩm thực — Bắn Cá Tiếng Anh</title>
+<meta name="description" content="Cho nghĩa tiếng Việt — bắn các con cá theo đúng thứ tự từ để ghép thành câu tiếng Anh. Cấp A2 (Sơ cấp), chủ đề Ẩm thực.">
+<meta name="theme-color" content="#063a6b">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🐠%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../../../assets/css/style.css">
+</head>
+<body class="game-page">
+<canvas id="scene"></canvas>
+<div id="ui"></div>
+<noscript><p style="color:#fff;padding:20px">Cần bật JavaScript để chơi.</p></noscript>
+<script>window.GAME={"mode":"sentence","level":"a2","topic":"food","base":"../../../../","items":[{"w":"oven","p":"n","i":"/ˈʌvən/","m":"lò nướng","e":"Put the chicken in the oven for an hour.","t":"Cho gà vào lò nướng trong một tiếng."},{"w":"recipe","p":"n","i":"/ˈresəpi/","m":"công thức nấu ăn","e":"My grandmother gave me her soup recipe.","t":"Bà tôi đã cho tôi công thức nấu món súp của bà."},{"w":"sauce","p":"n","i":"/sɔːs/","m":"nước sốt","e":"Would you like some tomato sauce?","t":"Bạn có muốn một ít sốt cà chua không?"},{"w":"boil","p":"v","i":"/bɔɪl/","m":"đun sôi, luộc","e":"Boil the eggs for ten minutes.","t":"Luộc trứng trong mười phút."},{"w":"fry","p":"v","i":"/fraɪ/","m":"rán, chiên","e":"My father fried some fish for dinner.","t":"Bố tôi đã rán ít cá cho bữa tối."},{"w":"bake","p":"v","i":"/beɪk/","m":"nướng (bánh)","e":"We baked a cake for her birthday.","t":"Chúng tôi đã nướng một chiếc bánh cho sinh nhật cô ấy."},{"w":"bowl","p":"n","i":"/boʊl/","m":"cái bát, cái tô","e":"He ate a big bowl of noodles.","t":"Anh ấy đã ăn một tô mì lớn."},{"w":"plate","p":"n","i":"/pleɪt/","m":"cái đĩa","e":"There is too much rice on my plate.","t":"Có quá nhiều cơm trên đĩa của tôi."},{"w":"fork","p":"n","i":"/fɔːrk/","m":"cái nĩa","e":"I always eat salad with a fork.","t":"Tôi luôn ăn salad bằng nĩa."},{"w":"spoon","p":"n","i":"/spuːn/","m":"cái thìa, cái muỗng","e":"You need a spoon to eat this soup.","t":"Bạn cần một cái thìa để ăn món súp này."},{"w":"knife","p":"n","i":"/naɪf/","m":"con dao","e":"Be careful, this knife is very sharp.","t":"Cẩn thận, con dao này rất sắc."},{"w":"chef","p":"n","i":"/ʃef/","m":"đầu bếp","e":"The chef at this restaurant is from Hue.","t":"Đầu bếp của nhà hàng này đến từ Huế."},{"w":"bean","p":"n","i":"/biːn/","m":"hạt đậu, quả đậu","e":"I usually buy green beans at the market.","t":"Tôi thường mua đậu que ở chợ."},{"w":"beef","p":"n","i":"/biːf/","m":"thịt bò","e":"I often eat beef noodle soup for breakfast.","t":"Tôi thường ăn phở bò vào bữa sáng."},{"w":"lemon","p":"n","i":"/ˈlemən/","m":"quả chanh","e":"Add a little lemon juice to the fish.","t":"Thêm một chút nước cốt chanh vào cá."},{"w":"nut","p":"n","i":"/nʌt/","m":"quả hạch, hạt (lạc, điều)","e":"This cake has nuts and chocolate in it.","t":"Chiếc bánh này có các loại hạt và sô-cô-la."},{"w":"snack","p":"n","i":"/snæk/","m":"đồ ăn vặt, bữa ăn nhẹ","e":"We had a quick snack after school.","t":"Chúng tôi ăn nhẹ một chút sau giờ học."},{"w":"fresh","p":"adj","i":"/freʃ/","m":"tươi","e":"We buy fresh vegetables every morning.","t":"Chúng tôi mua rau tươi mỗi sáng."},{"w":"spicy","p":"adj","i":"/ˈspaɪsi/","m":"cay","e":"This soup is too spicy for me.","t":"Món súp này quá cay đối với tôi."},{"w":"taste","p":"v","i":"/teɪst/","m":"có vị, nếm","e":"This coffee tastes a bit sweet.","t":"Cà phê này có vị hơi ngọt."},{"w":"smell","p":"v","i":"/smel/","m":"có mùi, ngửi","e":"Something smells really good in the kitchen!","t":"Có món gì đó thơm quá trong bếp!"},{"w":"dessert","p":"n","i":"/dɪˈzɜːrt/","m":"món tráng miệng","e":"We had ice cream for dessert.","t":"Chúng tôi ăn kem để tráng miệng."},{"w":"pepper","p":"n","i":"/ˈpepər/","m":"hạt tiêu, ớt chuông","e":"Add some salt and pepper to the soup.","t":"Thêm chút muối và hạt tiêu vào súp."},{"w":"bill","p":"n","i":"/bɪl/","m":"hóa đơn (thanh toán)","e":"Can we have the bill, please?","t":"Cho chúng tôi xin hóa đơn được không?"}]};</script>
+<script src="../../../../assets/js/catalog.js"></script>
+<script src="../../../../assets/js/common.js"></script>
+<script src="../../../../assets/js/ocean.js"></script>
+<script src="../../../../assets/js/fish.js"></script>
+<script src="../../../../assets/js/game.js"></script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1">
+<title>Đoán từ ẩn · A1 · Nghệ thuật &amp; Giải trí — Bắn Cá Tiếng Anh</title>
+<meta name="description" content="Chỉ hiện chữ cái đầu + nghĩa + loại từ. Nhớ ra từ, gõ rồi Enter để bắn. Cấp A1 (Mới bắt đầu), chủ đề Nghệ thuật &amp; Giải trí.">
+<meta name="theme-color" content="#063a6b">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🐠%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../../../assets/css/style.css">
+</head>
+<body class="game-page">
+<canvas id="scene"></canvas>
+<div id="ui"></div>
+<noscript><p style="color:#fff;padding:20px">Cần bật JavaScript để chơi.</p></noscript>
+<script>window.GAME={"mode":"recall","level":"a1","topic":"arts","base":"../../../../","items":[{"w":"movie","p":"n","i":"/ˈmuːvi/","m":"bộ phim","e":"Let's watch a movie tonight.","t":"Tối nay chúng ta xem phim nhé."},{"w":"cinema","p":"n","i":"/ˈsɪnəmə/","m":"rạp chiếu phim","e":"We go to the cinema on Friday.","t":"Chúng tôi đi xem phim ở rạp vào thứ Sáu."},{"w":"theater","p":"n","i":"/ˈθiːətər/","m":"nhà hát","e":"The theater is in the city center.","t":"Nhà hát ở trung tâm thành phố."},{"w":"actor","p":"n","i":"/ˈæktər/","m":"nam diễn viên","e":"He is a famous actor.","t":"Anh ấy là một diễn viên nổi tiếng."},{"w":"actress","p":"n","i":"/ˈæktrəs/","m":"nữ diễn viên","e":"The young actress sings very well.","t":"Nữ diễn viên trẻ hát rất hay."},{"w":"singer","p":"n","i":"/ˈsɪŋər/","m":"ca sĩ","e":"My favorite singer is from Korea.","t":"Ca sĩ tôi thích nhất đến từ Hàn Quốc."},{"w":"dancer","p":"n","i":"/ˈdænsər/","m":"vũ công, diễn viên múa","e":"She wants to be a dancer.","t":"Cô ấy muốn trở thành vũ công."},{"w":"artist","p":"n","i":"/ˈɑːrtɪst/","m":"họa sĩ, nghệ sĩ","e":"The artist paints the sea.","t":"Người họa sĩ vẽ biển."},{"w":"painting","p":"n","i":"/ˈpeɪntɪŋ/","m":"bức tranh (vẽ màu)","e":"This painting is very old.","t":"Bức tranh này rất cổ."},{"w":"picture","p":"n","i":"/ˈpɪktʃər/","m":"bức tranh, bức ảnh","e":"I like this picture of the sea.","t":"Tôi thích bức tranh về biển này."},{"w":"draw","p":"v","i":"/drɔː/","m":"vẽ (bằng bút chì, bút)","e":"My son likes to draw animals.","t":"Con trai tôi thích vẽ các con vật."},{"w":"paint","p":"v","i":"/peɪnt/","m":"vẽ (bằng màu); sơn","e":"We paint flowers in art class.","t":"Chúng tôi vẽ hoa trong giờ mỹ thuật."},{"w":"guitar","p":"n","i":"/ɡɪˈtɑːr/","m":"đàn ghi-ta","e":"He plays the guitar every evening.","t":"Anh ấy chơi đàn ghi-ta mỗi tối."},{"w":"piano","p":"n","i":"/piˈænoʊ/","m":"đàn piano, dương cầm","e":"My sister can play the piano.","t":"Chị tôi biết chơi đàn piano."},{"w":"concert","p":"n","i":"/ˈkɑːnsərt/","m":"buổi hòa nhạc","e":"The concert starts at eight.","t":"Buổi hòa nhạc bắt đầu lúc tám giờ."},{"w":"band","p":"n","i":"/bænd/","m":"ban nhạc","e":"My brother is in a rock band.","t":"Anh tôi chơi trong một ban nhạc rock."},{"w":"famous","p":"adj","i":"/ˈfeɪməs/","m":"nổi tiếng","e":"This is a famous song.","t":"Đây là một bài hát nổi tiếng."},{"w":"writer","p":"n","i":"/ˈraɪtər/","m":"nhà văn, tác giả","e":"My favorite writer lives in Hanoi.","t":"Nhà văn tôi thích nhất sống ở Hà Nội."},{"w":"interesting","p":"adj","i":"/ˈɪntrəstɪŋ/","m":"thú vị","e":"This book is very interesting.","t":"Cuốn sách này rất thú vị."},{"w":"exciting","p":"adj","i":"/ɪkˈsaɪtɪŋ/","m":"hấp dẫn, sôi động","e":"The film is very exciting.","t":"Bộ phim rất hấp dẫn."},{"w":"boring","p":"adj","i":"/ˈbɔːrɪŋ/","m":"nhàm chán, tẻ nhạt","e":"The show is long and boring.","t":"Chương trình vừa dài vừa nhàm chán."},{"w":"laugh","p":"v","i":"/læf/","m":"cười (thành tiếng)","e":"Everyone laughs at the funny film.","t":"Mọi người cười vì bộ phim hài hước."},{"w":"popular","p":"adj","i":"/ˈpɑːpjələr/","m":"được ưa chuộng, phổ biến","e":"This song is very popular.","t":"Bài hát này rất được ưa chuộng."},{"w":"poem","p":"n","i":"/ˈpoʊəm/","m":"bài thơ","e":"We read a short poem in class.","t":"Chúng tôi đọc một bài thơ ngắn trong lớp."}]};</script>
+<script src="../../../../assets/js/catalog.js"></script>
+<script src="../../../../assets/js/common.js"></script>
+<script src="../../../../assets/js/ocean.js"></script>
+<script src="../../../../assets/js/fish.js"></script>
+<script src="../../../../assets/js/game.js"></script>
+</body>
+</html>

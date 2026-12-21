@@ -1,0 +1,3316 @@
+[
+ {
+  "id": "voa-george-washington-a1",
+  "level": "a1",
+  "topic": "politics",
+  "kind": "news",
+  "title": "George Washington – the First President",
+  "vi": "George Washington – Vị tổng thống đầu tiên",
+  "sents": [
+   "George Washington was the first president of the United States.",
+   "He [served] from 1789 to 1797.",
+   "He was a famous general who led the American colonists to freedom from British [rule] and he presided over the convention that created the U.S. Constitution.",
+   "He wanted to retire from public service and return [home].",
+   "But the country’s founders wanted him to [move] to New York and serve as the American president.",
+   "Washington accepted the [job] as his duty.",
+   "Washington was sworn in as [president] in 1789.",
+   "He had to invent the job of being president for all [future] presidents.",
+   "He established a [group] of advisors — called the cabinet—as well as the nation’s official money."
+  ],
+  "times": [
+   [
+    0.18,
+    4.63
+   ],
+   [
+    5.24,
+    9.89
+   ],
+   [
+    10.88,
+    22.08
+   ],
+   [
+    21.98,
+    28.19
+   ],
+   [
+    29.34,
+    36.05
+   ],
+   [
+    37.22,
+    40.71
+   ],
+   [
+    41.64,
+    45.79
+   ],
+   [
+    46.54,
+    51.83
+   ],
+   [
+    52.62,
+    59.93
+   ]
+  ],
+  "tr": "George Washington là tổng thống đầu tiên của Hoa Kỳ. Ông tại vị từ năm 1789 đến năm 1797. Ông là một vị tướng nổi tiếng đã lãnh đạo những người dân thuộc địa Mỹ giành tự do khỏi sự cai trị của Anh, và ông đã chủ trì hội nghị soạn thảo Hiến pháp Hoa Kỳ. Ông muốn rút khỏi công việc nhà nước và trở về nhà. Nhưng các nhà lập quốc muốn ông chuyển đến New York và làm tổng thống Mỹ. Washington nhận công việc này như một nghĩa vụ của mình. Washington tuyên thệ nhậm chức tổng thống vào năm 1789. Ông phải tự định hình vai trò tổng thống cho tất cả các tổng thống tương lai. Ông đã thành lập một nhóm cố vấn, gọi là nội các, cũng như đồng tiền chính thức của quốc gia.",
+  "audio": "audio/voa-george-washington.mp3",
+  "dur": 60.16,
+  "src": {
+   "name": "VOA Learning English",
+   "url": "https://learningenglish.voanews.com/a/george-washington-first-president/7972056.html",
+   "date": "2025-02-12",
+   "credit": "Kelly Jean Kelly and Steve Ember reported this story for VOA Learning English. Jill Robbins adapted it for Learning English.",
+   "license": "Phạm vi công cộng (VOA)"
+  }
+ },
+ {
+  "id": "voa-robert-goddard-a1",
+  "level": "a1",
+  "topic": "science",
+  "kind": "news",
+  "title": "American Inventors: Rocket Scientist Robert Goddard",
+  "vi": "Các nhà phát minh Mỹ: Nhà khoa học tên lửa Robert Goddard",
+  "sents": [
+   "Today rocket launches and [space] missions are common.",
+   "But in the [early] 1900s, space travel seemed like a dream.",
+   "One of the most influential people in the field of rocket [science] was American Robert Goddard.",
+   "The American space agency NASA describes Goddard as “the father of [modern] rocket propulsion.”",
+   "Robert Goddard once said that \"the dream of yesterday is the [hope] of today and the reality of tomorrow.\"",
+   "His scientific work gave hope to many dreams about space [travel].",
+   "He [turned] some of those dreams into reality.",
+   "More than one hundred years ago, Goddard carried out [studies] and tests of rocket engines.",
+   "He developed and flew many rockets that got their power from solid fuels: chemicals that formed a hard substance."
+  ],
+  "times": [
+   [
+    0,
+    5.51
+   ],
+   [
+    5.78,
+    12.61
+   ],
+   [
+    13.54,
+    21.76
+   ],
+   [
+    21.66,
+    33.03
+   ],
+   [
+    34.14,
+    44.16
+   ],
+   [
+    44.06,
+    52.25
+   ],
+   [
+    52.92,
+    57.27
+   ],
+   [
+    57.88,
+    65.94
+   ],
+   [
+    65.84,
+    77.93
+   ]
+  ],
+  "tr": "Ngày nay, các vụ phóng tên lửa và sứ mệnh không gian đã trở nên phổ biến. Nhưng vào đầu những năm 1900, du hành vũ trụ dường như chỉ là một giấc mơ. Một trong những người có ảnh hưởng lớn nhất trong lĩnh vực khoa học tên lửa là Robert Goddard, người Mỹ. Cơ quan vũ trụ Hoa Kỳ NASA mô tả Goddard là “cha đẻ của động cơ đẩy tên lửa hiện đại”. Robert Goddard từng nói rằng “giấc mơ của hôm qua là hy vọng của hôm nay và là hiện thực của ngày mai”. Công trình khoa học của ông đã mang lại hy vọng cho nhiều giấc mơ về du hành vũ trụ. Ông đã biến một số giấc mơ đó thành hiện thực. Hơn một trăm năm trước, Goddard đã tiến hành các nghiên cứu và thử nghiệm động cơ tên lửa. Ông đã phát triển và phóng nhiều tên lửa lấy năng lượng từ nhiên liệu rắn: những hóa chất tạo thành một chất cứng.",
+  "audio": "audio/voa-robert-goddard.mp3",
+  "dur": 78.16,
+  "src": {
+   "name": "VOA Learning English",
+   "url": "https://learningenglish.voanews.com/a/american-inventors-rocket-scientist-robert-goddard/7979682.html",
+   "date": "2025-02-24",
+   "credit": "Shirley Griffith reported on this story for VOA Learning English. Bryan Lynn adapted it.",
+   "license": "Phạm vi công cộng (VOA)"
+  }
+ },
+ {
+  "id": "voa-thanksgiving-a1",
+  "level": "a1",
+  "topic": "history",
+  "kind": "news",
+  "title": "Thanksgiving: An American Tradition",
+  "vi": "Lễ Tạ ơn: Một truyền thống của nước Mỹ",
+  "sents": [
+   "The American [holiday] of Thanksgiving is celebrated every year on the fourth Thursday in November.",
+   "The holiday is during autumn -- the main [season] for harvesting crops.",
+   "Thanksgiving is an autumn harvest festival like those found in many cultures around the [world].",
+   "On this day, most Americans gather with [friends] and [family].",
+   "Many take time to think about what they are thankful for, cook up a storm, and [eat].",
+   "A lot.",
+   "The [star] of most Thanksgiving dinners is a roasted turkey."
+  ],
+  "times": [
+   [
+    0,
+    9.79
+   ],
+   [
+    11.46,
+    18.59
+   ],
+   [
+    19.7,
+    28.51
+   ],
+   [
+    29.14,
+    35.15
+   ],
+   [
+    35.86,
+    44.17
+   ],
+   [
+    45.2,
+    45.93
+   ],
+   [
+    47.16,
+    52.39
+   ]
+  ],
+  "tr": "Lễ Tạ ơn của Mỹ được tổ chức hằng năm vào ngày thứ Năm thứ tư của tháng 11. Ngày lễ này diễn ra vào mùa thu – mùa thu hoạch chính trong năm. Lễ Tạ ơn là một lễ hội mùa màng vào mùa thu, giống như những lễ hội có ở nhiều nền văn hóa trên khắp thế giới. Vào ngày này, hầu hết người Mỹ quây quần bên bạn bè và gia đình. Nhiều người dành thời gian nghĩ về những điều mà họ biết ơn, nấu nướng thật nhiều món và ăn uống. Rất nhiều. Ngôi sao của hầu hết các bữa tối Lễ Tạ ơn là món gà tây nướng.",
+  "audio": "audio/voa-thanksgiving.mp3",
+  "dur": 52.64,
+  "src": {
+   "name": "VOA Learning English",
+   "url": "https://learningenglish.voanews.com/a/thanksgiving-american-tradition-2017/4117570.html",
+   "date": "2024-11-27",
+   "credit": "Ashley Thompson wrote this story for Learning English. It was first published in 2017.",
+   "license": "Phạm vi công cộng (VOA)"
+  }
+ },
+ {
+  "id": "voa-thomas-edison-a1",
+  "level": "a1",
+  "topic": "tech",
+  "kind": "news",
+  "title": "Thomas Edison: Inventor and Busy Team Leader",
+  "vi": "Thomas Edison: Nhà phát minh và người trưởng nhóm bận rộn",
+  "sents": [
+   "The inventor Thomas Alva Edison had a major effect on the [lives] of people around the world.",
+   "Thomas Edison is remembered most for the electric [light], his phonograph, and his work with motion pictures.",
+   "Edison was [born] on February 11, 1847, in Milan, Ohio.",
+   "He was [mostly] self-taught.",
+   "His mother taught him reading, [writing], and mathematics.",
+   "He learned from [books], and he experimented.",
+   "At the [age] of 10, he experimented with chemicals and electricity.",
+   "He built a telegraph [machine] and, at the age of 16, he went to work as a telegraph operator.",
+   "He continued his work with electricity, making improved telegraph machines, and he invented an electrical voting machine."
+  ],
+  "times": [
+   [
+    0,
+    9.29
+   ],
+   [
+    9.68,
+    19.15
+   ],
+   [
+    19.9,
+    27.47
+   ],
+   [
+    27.92,
+    30.83
+   ],
+   [
+    31.36,
+    35.61
+   ],
+   [
+    36.52,
+    39.75
+   ],
+   [
+    40.62,
+    46.29
+   ],
+   [
+    47.22,
+    55.85
+   ],
+   [
+    56.9,
+    67.23
+   ]
+  ],
+  "tr": "Nhà phát minh Thomas Alva Edison đã có ảnh hưởng lớn đến cuộc sống của con người trên khắp thế giới. Thomas Edison được nhớ đến nhiều nhất với đèn điện, máy hát và công trình về điện ảnh. Edison sinh ngày 11 tháng 2 năm 1847 tại Milan, bang Ohio. Ông chủ yếu tự học. Mẹ ông dạy ông đọc, viết và toán. Ông học từ sách vở và tự làm thí nghiệm. Năm 10 tuổi, ông đã làm thí nghiệm với hóa chất và điện. Ông tự chế tạo một chiếc máy điện báo và năm 16 tuổi, ông đi làm nhân viên điện báo. Ông tiếp tục công việc với điện, chế tạo những chiếc máy điện báo cải tiến, và ông đã phát minh ra máy bỏ phiếu chạy bằng điện.",
+  "audio": "audio/voa-thomas-edison.mp3",
+  "dur": 67.47,
+  "src": {
+   "name": "VOA Learning English",
+   "url": "https://learningenglish.voanews.com/a/thomas-edison-inventor-and-busy-team-leader/7974949.html",
+   "date": "2025-02-17",
+   "credit": "Paul Thompson reported this story for VOA’s People in America program. Jill Robbins adapted it for Learning English.",
+   "license": "Phạm vi công cộng (VOA)"
+  }
+ },
+ {
+  "id": "voa-world-series-a1",
+  "level": "a1",
+  "topic": "sports",
+  "kind": "news",
+  "title": "Finally, a World Series for Baseball",
+  "vi": "Cuối cùng cũng có một World Series đúng nghĩa cho bóng chày",
+  "sents": [
+   "Baseball has long called its championship the World Series although it only involves teams [playing] in the United States and Canada.",
+   "It [started] in 1903 when the Pittsburgh Pirates of the National League beat the Boston Americans of the American League for the championship.",
+   "But the first [official] World Series, as it is known today, was in 1905 between the New York Giants and the Philadelphia Athletics.",
+   "Since then, the New York Yankees have won 27 World Series titles, more than any other [team].",
+   "This year, the Yankees will face the Los Angeles Dodgers for what sports fans believe will be a World Series seen around the [world].",
+   "The [competition] is a best-of-seven-game championship.",
+   "That means four wins in the series are [needed] to become the champion.",
+   "This year’s [series] might have everything that sports fans could want."
+  ],
+  "times": [
+   [
+    0,
+    14.25
+   ],
+   [
+    15.0,
+    26.33
+   ],
+   [
+    27.1,
+    39.33
+   ],
+   [
+    40.68,
+    49.35
+   ],
+   [
+    49.94,
+    61.97
+   ],
+   [
+    62.84,
+    67.61
+   ],
+   [
+    68.36,
+    74.63
+   ],
+   [
+    75.66,
+    81.91
+   ]
+  ],
+  "tr": "Từ lâu, bóng chày đã gọi giải vô địch của mình là World Series (Giải Thế giới), dù giải này chỉ gồm các đội thi đấu ở Hoa Kỳ và Canada. Giải bắt đầu vào năm 1903 khi đội Pittsburgh Pirates của National League đánh bại đội Boston Americans của American League để giành chức vô địch. Nhưng World Series chính thức đầu tiên, theo cách hiểu ngày nay, diễn ra vào năm 1905 giữa New York Giants và Philadelphia Athletics. Kể từ đó, New York Yankees đã giành 27 danh hiệu World Series, nhiều hơn bất kỳ đội nào khác. Năm nay, Yankees sẽ đối đầu với Los Angeles Dodgers trong một kỳ World Series mà người hâm mộ thể thao tin rằng sẽ được cả thế giới theo dõi. Cuộc tranh tài là giải vô địch theo thể thức tối đa bảy trận. Điều đó có nghĩa là một đội cần thắng bốn trận trong loạt đấu để trở thành nhà vô địch. Loạt đấu năm nay có thể có mọi thứ mà người hâm mộ thể thao mong muốn.",
+  "audio": "audio/voa-world-series.mp3",
+  "dur": 82.16,
+  "src": {
+   "name": "VOA Learning English",
+   "url": "https://learningenglish.voanews.com/a/finally-a-world-series-for-baseball/7837531.html",
+   "date": "2024-10-24",
+   "credit": "Hai Do wrote this report for VOA Learning English.",
+   "license": "Phạm vi công cộng (VOA)"
+  }
+ },
+ {
+  "id": "voa-wright-brothers-a1",
+  "level": "a1",
+  "topic": "travel",
+  "kind": "news",
+  "title": "Wilbur and Orville Wright: The First Airplane",
+  "vi": "Wilbur và Orville Wright: Chiếc máy bay đầu tiên",
+  "sents": [
+   "Wilbur and Orville Wright are the American inventors who made a small engine-powered flying [machine].",
+   "They proved that flight without the aid of gas-filled balloons was [possible].",
+   "Wilbur Wright was [born] in 1867 near Melville, Indiana.",
+   "His [brother] Orville was born four years later in Dayton, Ohio.",
+   "As they grew up, the Wright brothers experimented with mechanical things.",
+   "Later, the Wright brothers began to [design] their own flying machine.",
+   "They used [ideas] they had developed from earlier experiments with a toy helicopter, kites, the printing machine and bicycles.",
+   "Soon, they [needed] a place to test their ideas about flight.",
+   "The best place with the best wind conditions seemed to be a piece of sandy [land] in North Carolina along the coast of the Atlantic Ocean."
+  ],
+  "times": [
+   [
+    0.18,
+    9.53
+   ],
+   [
+    10.4,
+    16.97
+   ],
+   [
+    17.8,
+    24.05
+   ],
+   [
+    24.9,
+    30.77
+   ],
+   [
+    31.56,
+    37.87
+   ],
+   [
+    38.42,
+    44.47
+   ],
+   [
+    44.9,
+    56.44
+   ],
+   [
+    56.34,
+    62.79
+   ],
+   [
+    63.4,
+    76.39
+   ]
+  ],
+  "tr": "Wilbur và Orville Wright là những nhà phát minh người Mỹ đã chế tạo một cỗ máy bay nhỏ chạy bằng động cơ. Họ đã chứng minh rằng con người có thể bay mà không cần đến sự trợ giúp của khinh khí cầu. Wilbur Wright sinh năm 1867 gần Melville, bang Indiana. Em trai ông, Orville, sinh ra bốn năm sau đó tại Dayton, bang Ohio. Khi lớn lên, anh em nhà Wright đã mày mò thử nghiệm với các thiết bị cơ khí. Về sau, anh em nhà Wright bắt đầu thiết kế cỗ máy bay của riêng mình. Họ sử dụng những ý tưởng đã phát triển từ các thí nghiệm trước đó với một chiếc trực thăng đồ chơi, những con diều, máy in và xe đạp. Chẳng bao lâu sau, họ cần một nơi để thử nghiệm những ý tưởng về việc bay. Nơi tốt nhất với điều kiện gió thuận lợi nhất dường như là một dải đất cát ở Bắc Carolina, dọc theo bờ biển Đại Tây Dương.",
+  "audio": "audio/voa-wright-brothers.mp3",
+  "dur": 76.62,
+  "src": {
+   "name": "VOA Learning English",
+   "url": "https://learningenglish.voanews.com/a/wilbur-and-orville-wright-the-first-airplane/7998765.html",
+   "date": "2025-03-17",
+   "credit": "Marilyn Rice Christiano wrote this story for VOA Learning English. John Russell adapted it.",
+   "license": "Phạm vi công cộng (VOA)"
+  }
+ },
+ {
+  "id": "voa-george-washington-a2",
+  "level": "a2",
+  "topic": "politics",
+  "kind": "news",
+  "title": "George Washington – the First President",
+  "vi": "George Washington – Vị tổng thống đầu tiên",
+  "sents": [
+   "George Washington was the first president of the United States.",
+   "He [served] from 1789 to 1797.",
+   "He was a famous general who led the American colonists to [freedom] from British rule and he presided over the convention that created the U.S. Constitution.",
+   "He wanted to retire from public [service] and [return] home.",
+   "But the country’s founders wanted him to move to New York and serve as the American [president].",
+   "Washington [accepted] the job as his duty.",
+   "Washington was sworn in as president in 1789.",
+   "He had to invent the job of being president for all [future] presidents.",
+   "He established a group of advisors — called the cabinet—as well as the nation’s [official] money."
+  ],
+  "times": [
+   [
+    0.18,
+    4.63
+   ],
+   [
+    5.24,
+    9.89
+   ],
+   [
+    10.88,
+    22.08
+   ],
+   [
+    21.98,
+    28.19
+   ],
+   [
+    29.34,
+    36.05
+   ],
+   [
+    37.22,
+    40.71
+   ],
+   [
+    41.64,
+    45.79
+   ],
+   [
+    46.54,
+    51.83
+   ],
+   [
+    52.62,
+    59.93
+   ]
+  ],
+  "tr": "George Washington là tổng thống đầu tiên của Hoa Kỳ. Ông tại vị từ năm 1789 đến năm 1797. Ông là một vị tướng nổi tiếng đã lãnh đạo những người dân thuộc địa Mỹ giành tự do khỏi sự cai trị của Anh, và ông đã chủ trì hội nghị soạn thảo Hiến pháp Hoa Kỳ. Ông muốn rút khỏi công việc nhà nước và trở về nhà. Nhưng các nhà lập quốc muốn ông chuyển đến New York và làm tổng thống Mỹ. Washington nhận công việc này như một nghĩa vụ của mình. Washington tuyên thệ nhậm chức tổng thống vào năm 1789. Ông phải tự định hình vai trò tổng thống cho tất cả các tổng thống tương lai. Ông đã thành lập một nhóm cố vấn, gọi là nội các, cũng như đồng tiền chính thức của quốc gia.",
+  "audio": "audio/voa-george-washington.mp3",
+  "dur": 60.16,
+  "src": {
+   "name": "VOA Learning English",
+   "url": "https://learningenglish.voanews.com/a/george-washington-first-president/7972056.html",
+   "date": "2025-02-12",
+   "credit": "Kelly Jean Kelly and Steve Ember reported this story for VOA Learning English. Jill Robbins adapted it for Learning English.",
+   "license": "Phạm vi công cộng (VOA)"
+  }
+ },
+ {
+  "id": "voa-halloween-a2",
+  "level": "a2",
+  "topic": "shopping",
+  "kind": "news",
+  "title": "Halloween in America: Costumes, Candy, Costs for Night of Fright",
+  "vi": "Halloween ở Mỹ: Trang phục, kẹo và chi phí cho đêm kinh hoàng",
+  "sents": [
+   "But many Americans have been preparing for the [holiday] for weeks.",
+   "And [businesses] are hoping for good profits from Halloween purchases.",
+   "The National Retail Federation (N.R.F.) is the largest U.S. [trade] group representing sellers of material goods.",
+   "It expects total Halloween spending in 2024 to reach about $11.6 [billion].",
+   "That [sounds] like a healthy amount, but it would be a drop from the year before.",
+   "The N.R.F. says total Halloween [spending] in 2023 was a record-setting $12.2 billion.",
+   "So, you might wonder: What are Americans [buying] for Halloween and how do they celebrate the holiday?",
+   "Halloween traditions in America are linked to Celtic beliefs in [ancient] Britain."
+  ],
+  "times": [
+   [
+    0.18,
+    6.63
+   ],
+   [
+    6.88,
+    14.13
+   ],
+   [
+    14.25,
+    27.27
+   ],
+   [
+    27.98,
+    38.67
+   ],
+   [
+    39.74,
+    48.47
+   ],
+   [
+    49.58,
+    61.43
+   ],
+   [
+    62.48,
+    73.65
+   ],
+   [
+    74.64,
+    82.27
+   ]
+  ],
+  "tr": "Nhưng nhiều người Mỹ đã chuẩn bị cho ngày lễ này từ nhiều tuần trước. Và các doanh nghiệp đang hy vọng thu được lợi nhuận tốt từ hoạt động mua sắm dịp Halloween. Liên đoàn Bán lẻ Quốc gia (N.R.F.) là hiệp hội thương mại lớn nhất Hoa Kỳ đại diện cho những người bán hàng hóa vật chất. Liên đoàn dự kiến tổng chi tiêu cho Halloween năm 2024 sẽ đạt khoảng 11,6 tỷ đô la. Nghe có vẻ là một con số khả quan, nhưng đó sẽ là mức giảm so với năm trước. N.R.F. cho biết tổng chi tiêu cho Halloween năm 2023 đạt mức kỷ lục 12,2 tỷ đô la. Vậy có thể bạn sẽ thắc mắc: Người Mỹ mua gì cho Halloween và họ đón ngày lễ này như thế nào? Các truyền thống Halloween ở Mỹ có liên hệ với tín ngưỡng của người Celt ở nước Anh cổ đại.",
+  "audio": "audio/voa-halloween.mp3",
+  "dur": 82.52,
+  "src": {
+   "name": "VOA Learning English",
+   "url": "https://learningenglish.voanews.com/a/halloween-in-america-costumes-candy-costs-for-night-of-fright-/7837907.html",
+   "date": "2024-10-25",
+   "credit": "Caty Weaver wrote this story for VOA Learning English.",
+   "license": "Phạm vi công cộng (VOA)"
+  }
+ },
+ {
+  "id": "voa-pearl-buck-a2",
+  "level": "a2",
+  "topic": "arts",
+  "kind": "news",
+  "title": "Pearl S. Buck: The First American Woman to Win a Nobel Prize in Literature",
+  "vi": "Pearl S. Buck: Người phụ nữ Mỹ đầu tiên đoạt giải Nobel Văn học",
+  "sents": [
+   "The following year, Buck won the Pulitzer Prize for the best [novel] by an American writer.",
+   "In 1938, Buck became the first American [woman] to be awarded the Nobel Prize in Literature.",
+   "She wrote more than one hundred [books].",
+   "She also wrote [short] stories, poetry, plays, essays, and children’s books.",
+   "But most people [remember] Pearl Buck for her novels about China.",
+   "She knew the [country] and its people very well.",
+   "For [nearly] 40 years, China was her home."
+  ],
+  "times": [
+   [
+    0.18,
+    9.11
+   ],
+   [
+    9.92,
+    19.29
+   ],
+   [
+    20.16,
+    23.23
+   ],
+   [
+    23.9,
+    31.97
+   ],
+   [
+    32.8,
+    38.51
+   ],
+   [
+    39.36,
+    43.09
+   ],
+   [
+    43.64,
+    47.77
+   ]
+  ],
+  "tr": "Năm sau đó, Buck giành giải Pulitzer cho cuốn tiểu thuyết hay nhất của một nhà văn Mỹ. Năm 1938, Buck trở thành người phụ nữ Mỹ đầu tiên được trao giải Nobel Văn học. Bà đã viết hơn một trăm cuốn sách. Bà cũng viết truyện ngắn, thơ, kịch, tiểu luận và sách thiếu nhi. Nhưng hầu hết mọi người nhớ đến Pearl Buck qua những cuốn tiểu thuyết về Trung Quốc của bà. Bà hiểu rất rõ đất nước và con người nơi đây. Trong gần 40 năm, Trung Quốc là quê nhà của bà.",
+  "audio": "audio/voa-pearl-buck.mp3",
+  "dur": 48.01,
+  "src": {
+   "name": "VOA Learning English",
+   "url": "https://learningenglish.voanews.com/a/pearl-s-buck-the-first-american-woman-to-win-a-nobel-prize-in-literature-/7980858.html",
+   "date": "2025-02-25",
+   "credit": "Jim Tedder wrote this story for VOA Learning English. John Russell adapted it.",
+   "license": "Phạm vi công cộng (VOA)"
+  }
+ },
+ {
+  "id": "voa-robert-goddard-a2",
+  "level": "a2",
+  "topic": "science",
+  "kind": "news",
+  "title": "American Inventors: Rocket Scientist Robert Goddard",
+  "vi": "Các nhà phát minh Mỹ: Nhà khoa học tên lửa Robert Goddard",
+  "sents": [
+   "Today rocket launches and [space] missions are common.",
+   "But in the [early] 1900s, space travel seemed like a dream.",
+   "One of the most influential people in the field of rocket [science] was American Robert Goddard.",
+   "The American space agency NASA describes Goddard as “the father of [modern] rocket propulsion.”",
+   "Robert Goddard once said that \"the dream of yesterday is the [hope] of today and the reality of tomorrow.\"",
+   "His [scientific] work gave hope to many dreams about space travel.",
+   "He turned some of those dreams into [reality].",
+   "More than one hundred years ago, Goddard carried out [studies] and tests of rocket engines.",
+   "He developed and flew many rockets that got their power from solid fuels: chemicals that formed a hard substance."
+  ],
+  "times": [
+   [
+    0,
+    5.51
+   ],
+   [
+    5.78,
+    12.61
+   ],
+   [
+    13.54,
+    21.76
+   ],
+   [
+    21.66,
+    33.03
+   ],
+   [
+    34.14,
+    44.16
+   ],
+   [
+    44.06,
+    52.25
+   ],
+   [
+    52.92,
+    57.27
+   ],
+   [
+    57.88,
+    65.94
+   ],
+   [
+    65.84,
+    77.93
+   ]
+  ],
+  "tr": "Ngày nay, các vụ phóng tên lửa và sứ mệnh không gian đã trở nên phổ biến. Nhưng vào đầu những năm 1900, du hành vũ trụ dường như chỉ là một giấc mơ. Một trong những người có ảnh hưởng lớn nhất trong lĩnh vực khoa học tên lửa là Robert Goddard, người Mỹ. Cơ quan vũ trụ Hoa Kỳ NASA mô tả Goddard là “cha đẻ của động cơ đẩy tên lửa hiện đại”. Robert Goddard từng nói rằng “giấc mơ của hôm qua là hy vọng của hôm nay và là hiện thực của ngày mai”. Công trình khoa học của ông đã mang lại hy vọng cho nhiều giấc mơ về du hành vũ trụ. Ông đã biến một số giấc mơ đó thành hiện thực. Hơn một trăm năm trước, Goddard đã tiến hành các nghiên cứu và thử nghiệm động cơ tên lửa. Ông đã phát triển và phóng nhiều tên lửa lấy năng lượng từ nhiên liệu rắn: những hóa chất tạo thành một chất cứng.",
+  "audio": "audio/voa-robert-goddard.mp3",
+  "dur": 78.16,
+  "src": {
+   "name": "VOA Learning English",
+   "url": "https://learningenglish.voanews.com/a/american-inventors-rocket-scientist-robert-goddard/7979682.html",
+   "date": "2025-02-24",
+   "credit": "Shirley Griffith reported on this story for VOA Learning English. Bryan Lynn adapted it.",
+   "license": "Phạm vi công cộng (VOA)"
+  }
+ },
+ {
+  "id": "voa-television-a2",
+  "level": "a2",
+  "topic": "tech",
+  "kind": "news",
+  "title": "American Inventions: The Television",
+  "vi": "Những phát minh của Mỹ: Truyền hình",
+  "sents": [
+   "Television has made it possible for people around the world to share in many [different] experiences – sports, music shows, films, and more.",
+   "Yet many people would find it [difficult] to name the inventor of the [television].",
+   "They might also be [surprised] to learn that the inventor came up with the idea when he was just fourteen years old.",
+   "Today, we explore the life of one of the great inventors of 20th [century] America: Philo Taylor Farnsworth."
+  ],
+  "times": [
+   [
+    0,
+    13.89
+   ],
+   [
+    14.62,
+    20.57
+   ],
+   [
+    21.32,
+    31.77
+   ],
+   [
+    32.28,
+    43.11
+   ]
+  ],
+  "tr": "Truyền hình đã giúp mọi người trên khắp thế giới có thể cùng chia sẻ nhiều trải nghiệm khác nhau – thể thao, chương trình ca nhạc, phim ảnh và nhiều hơn nữa. Thế nhưng nhiều người sẽ khó có thể kể tên người phát minh ra truyền hình. Họ cũng có thể ngạc nhiên khi biết rằng nhà phát minh này nảy ra ý tưởng khi mới mười bốn tuổi. Hôm nay, chúng ta cùng tìm hiểu cuộc đời của một trong những nhà phát minh vĩ đại của nước Mỹ thế kỷ 20: Philo Taylor Farnsworth.",
+  "audio": "audio/voa-television.mp3",
+  "dur": 43.34,
+  "src": {
+   "name": "VOA Learning English",
+   "url": "https://learningenglish.voanews.com/a/american-inventions-the-television-/7966519.html",
+   "date": "2025-02-11",
+   "credit": "Paul Thompson wrote this story for VOA Learning English. John Russell adapted it.",
+   "license": "Phạm vi công cộng (VOA)"
+  }
+ },
+ {
+  "id": "voa-thanksgiving-a2",
+  "level": "a2",
+  "topic": "history",
+  "kind": "news",
+  "title": "Thanksgiving: An American Tradition",
+  "vi": "Lễ Tạ ơn: Một truyền thống của nước Mỹ",
+  "sents": [
+   "The American [holiday] of Thanksgiving is celebrated every year on the fourth Thursday in November.",
+   "The holiday is during autumn -- the main [season] for harvesting crops.",
+   "Thanksgiving is an autumn harvest [festival] like those found in many cultures around the world.",
+   "On this day, most Americans gather with [friends] and [family].",
+   "Many take time to think about what they are thankful for, cook up a [storm], and eat.",
+   "A lot.",
+   "The [star] of most Thanksgiving dinners is a roasted turkey."
+  ],
+  "times": [
+   [
+    0,
+    9.79
+   ],
+   [
+    11.46,
+    18.59
+   ],
+   [
+    19.7,
+    28.51
+   ],
+   [
+    29.14,
+    35.15
+   ],
+   [
+    35.86,
+    44.17
+   ],
+   [
+    45.2,
+    45.93
+   ],
+   [
+    47.16,
+    52.39
+   ]
+  ],
+  "tr": "Lễ Tạ ơn của Mỹ được tổ chức hằng năm vào ngày thứ Năm thứ tư của tháng 11. Ngày lễ này diễn ra vào mùa thu – mùa thu hoạch chính trong năm. Lễ Tạ ơn là một lễ hội mùa màng vào mùa thu, giống như những lễ hội có ở nhiều nền văn hóa trên khắp thế giới. Vào ngày này, hầu hết người Mỹ quây quần bên bạn bè và gia đình. Nhiều người dành thời gian nghĩ về những điều mà họ biết ơn, nấu nướng thật nhiều món và ăn uống. Rất nhiều. Ngôi sao của hầu hết các bữa tối Lễ Tạ ơn là món gà tây nướng.",
+  "audio": "audio/voa-thanksgiving.mp3",
+  "dur": 52.64,
+  "src": {
+   "name": "VOA Learning English",
+   "url": "https://learningenglish.voanews.com/a/thanksgiving-american-tradition-2017/4117570.html",
+   "date": "2024-11-27",
+   "credit": "Ashley Thompson wrote this story for Learning English. It was first published in 2017.",
+   "license": "Phạm vi công cộng (VOA)"
+  }
+ },
+ {
+  "id": "voa-thomas-edison-a2",
+  "level": "a2",
+  "topic": "tech",
+  "kind": "news",
+  "title": "Thomas Edison: Inventor and Busy Team Leader",
+  "vi": "Thomas Edison: Nhà phát minh và người trưởng nhóm bận rộn",
+  "sents": [
+   "The inventor Thomas Alva Edison had a major effect on the [lives] of people around the world.",
+   "Thomas Edison is remembered most for the electric light, his phonograph, and his work with motion [pictures].",
+   "Edison was [born] on February 11, 1847, in Milan, Ohio.",
+   "He was [mostly] self-taught.",
+   "His mother taught him reading, [writing], and mathematics.",
+   "He [learned] from books, and he experimented.",
+   "At the age of 10, he experimented with chemicals and [electricity].",
+   "He built a telegraph [machine] and, at the age of 16, he went to work as a telegraph operator.",
+   "He continued his work with electricity, making improved telegraph machines, and he invented an electrical voting machine."
+  ],
+  "times": [
+   [
+    0,
+    9.29
+   ],
+   [
+    9.68,
+    19.15
+   ],
+   [
+    19.9,
+    27.47
+   ],
+   [
+    27.92,
+    30.83
+   ],
+   [
+    31.36,
+    35.61
+   ],
+   [
+    36.52,
+    39.75
+   ],
+   [
+    40.62,
+    46.29
+   ],
+   [
+    47.22,
+    55.85
+   ],
+   [
+    56.9,
+    67.23
+   ]
+  ],
+  "tr": "Nhà phát minh Thomas Alva Edison đã có ảnh hưởng lớn đến cuộc sống của con người trên khắp thế giới. Thomas Edison được nhớ đến nhiều nhất với đèn điện, máy hát và công trình về điện ảnh. Edison sinh ngày 11 tháng 2 năm 1847 tại Milan, bang Ohio. Ông chủ yếu tự học. Mẹ ông dạy ông đọc, viết và toán. Ông học từ sách vở và tự làm thí nghiệm. Năm 10 tuổi, ông đã làm thí nghiệm với hóa chất và điện. Ông tự chế tạo một chiếc máy điện báo và năm 16 tuổi, ông đi làm nhân viên điện báo. Ông tiếp tục công việc với điện, chế tạo những chiếc máy điện báo cải tiến, và ông đã phát minh ra máy bỏ phiếu chạy bằng điện.",
+  "audio": "audio/voa-thomas-edison.mp3",
+  "dur": 67.47,
+  "src": {
+   "name": "VOA Learning English",
+   "url": "https://learningenglish.voanews.com/a/thomas-edison-inventor-and-busy-team-leader/7974949.html",
+   "date": "2025-02-17",
+   "credit": "Paul Thompson reported this story for VOA’s People in America program. Jill Robbins adapted it for Learning English.",
+   "license": "Phạm vi công cộng (VOA)"
+  }
+ },
+ {
+  "id": "voa-world-series-a2",
+  "level": "a2",
+  "topic": "sports",
+  "kind": "news",
+  "title": "Finally, a World Series for Baseball",
+  "vi": "Cuối cùng cũng có một World Series đúng nghĩa cho bóng chày",
+  "sents": [
+   "Baseball has long called its championship the World Series although it only involves teams [playing] in the United States and Canada.",
+   "It started in 1903 when the Pittsburgh Pirates of the National League [beat] the Boston Americans of the American League for the championship.",
+   "But the first [official] World Series, as it is known today, was in 1905 between the New York Giants and the Philadelphia Athletics.",
+   "Since then, the New York Yankees have won 27 World Series titles, more than any other [team].",
+   "This year, the Yankees will face the Los Angeles Dodgers for what sports [fans] believe will be a World Series seen around the world.",
+   "The [competition] is a best-of-seven-game championship.",
+   "That means four wins in the [series] are needed to become the champion.",
+   "This year’s series might have everything that [sports] fans could want."
+  ],
+  "times": [
+   [
+    0,
+    14.25
+   ],
+   [
+    15.0,
+    26.33
+   ],
+   [
+    27.1,
+    39.33
+   ],
+   [
+    40.68,
+    49.35
+   ],
+   [
+    49.94,
+    61.97
+   ],
+   [
+    62.84,
+    67.61
+   ],
+   [
+    68.36,
+    74.63
+   ],
+   [
+    75.66,
+    81.91
+   ]
+  ],
+  "tr": "Từ lâu, bóng chày đã gọi giải vô địch của mình là World Series (Giải Thế giới), dù giải này chỉ gồm các đội thi đấu ở Hoa Kỳ và Canada. Giải bắt đầu vào năm 1903 khi đội Pittsburgh Pirates của National League đánh bại đội Boston Americans của American League để giành chức vô địch. Nhưng World Series chính thức đầu tiên, theo cách hiểu ngày nay, diễn ra vào năm 1905 giữa New York Giants và Philadelphia Athletics. Kể từ đó, New York Yankees đã giành 27 danh hiệu World Series, nhiều hơn bất kỳ đội nào khác. Năm nay, Yankees sẽ đối đầu với Los Angeles Dodgers trong một kỳ World Series mà người hâm mộ thể thao tin rằng sẽ được cả thế giới theo dõi. Cuộc tranh tài là giải vô địch theo thể thức tối đa bảy trận. Điều đó có nghĩa là một đội cần thắng bốn trận trong loạt đấu để trở thành nhà vô địch. Loạt đấu năm nay có thể có mọi thứ mà người hâm mộ thể thao mong muốn.",
+  "audio": "audio/voa-world-series.mp3",
+  "dur": 82.16,
+  "src": {
+   "name": "VOA Learning English",
+   "url": "https://learningenglish.voanews.com/a/finally-a-world-series-for-baseball/7837531.html",
+   "date": "2024-10-24",
+   "credit": "Hai Do wrote this report for VOA Learning English.",
+   "license": "Phạm vi công cộng (VOA)"
+  }
+ },
+ {
+  "id": "voa-wright-brothers-a2",
+  "level": "a2",
+  "topic": "travel",
+  "kind": "news",
+  "title": "Wilbur and Orville Wright: The First Airplane",
+  "vi": "Wilbur và Orville Wright: Chiếc máy bay đầu tiên",
+  "sents": [
+   "Wilbur and Orville Wright are the American inventors who made a small engine-powered flying [machine].",
+   "They proved that flight without the aid of gas-filled balloons was [possible].",
+   "Wilbur Wright was [born] in 1867 near Melville, Indiana.",
+   "His [brother] Orville was born four years later in Dayton, Ohio.",
+   "As they [grew] up, the Wright brothers experimented with mechanical things.",
+   "Later, the Wright brothers began to [design] their own flying machine.",
+   "They used ideas they had [developed] from earlier experiments with a toy helicopter, kites, the printing machine and bicycles.",
+   "Soon, they [needed] a place to test their ideas about flight.",
+   "The best place with the best wind conditions seemed to be a piece of sandy land in North Carolina along the coast of the Atlantic Ocean."
+  ],
+  "times": [
+   [
+    0.18,
+    9.53
+   ],
+   [
+    10.4,
+    16.97
+   ],
+   [
+    17.8,
+    24.05
+   ],
+   [
+    24.9,
+    30.77
+   ],
+   [
+    31.56,
+    37.87
+   ],
+   [
+    38.42,
+    44.47
+   ],
+   [
+    44.9,
+    56.44
+   ],
+   [
+    56.34,
+    62.79
+   ],
+   [
+    63.4,
+    76.39
+   ]
+  ],
+  "tr": "Wilbur và Orville Wright là những nhà phát minh người Mỹ đã chế tạo một cỗ máy bay nhỏ chạy bằng động cơ. Họ đã chứng minh rằng con người có thể bay mà không cần đến sự trợ giúp của khinh khí cầu. Wilbur Wright sinh năm 1867 gần Melville, bang Indiana. Em trai ông, Orville, sinh ra bốn năm sau đó tại Dayton, bang Ohio. Khi lớn lên, anh em nhà Wright đã mày mò thử nghiệm với các thiết bị cơ khí. Về sau, anh em nhà Wright bắt đầu thiết kế cỗ máy bay của riêng mình. Họ sử dụng những ý tưởng đã phát triển từ các thí nghiệm trước đó với một chiếc trực thăng đồ chơi, những con diều, máy in và xe đạp. Chẳng bao lâu sau, họ cần một nơi để thử nghiệm những ý tưởng về việc bay. Nơi tốt nhất với điều kiện gió thuận lợi nhất dường như là một dải đất cát ở Bắc Carolina, dọc theo bờ biển Đại Tây Dương.",
+  "audio": "audio/voa-wright-brothers.mp3",
+  "dur": 76.62,
+  "src": {
+   "name": "VOA Learning English",
+   "url": "https://learningenglish.voanews.com/a/wilbur-and-orville-wright-the-first-airplane/7998765.html",
+   "date": "2025-03-17",
+   "credit": "Marilyn Rice Christiano wrote this story for VOA Learning English. John Russell adapted it.",
+   "license": "Phạm vi công cộng (VOA)"
+  }
+ },
+ {
+  "id": "conf-climate-thanks-b1",
+  "level": "b1",
+  "topic": "diplomacy",
+  "kind": "conf",
+  "title": "Leaders Summit on Climate: Closing Thanks",
+  "vi": "Hội nghị Thượng đỉnh các nhà lãnh đạo về Khí hậu: Lời cảm ơn khi bế mạc",
+  "sents": [
+   "I hope your [countries] feel the same way.",
+   "I know we can do this.",
+   "I know we can do this.",
+   "Thank you for your [commitment].",
+   "Thank you for joining the [summit].",
+   "And thank you for stepping up to confront this [crisis] before it’s too late.",
+   "I know we can seize the opportunities of a cleaner, stronger, and more resilient [economy] and deliver the benefits to people in each — each of our [nations].",
+   "So I look forward — I look forward to working alongside you to confront the [climate] crisis, to build a better world for all of our children and grandchildren.",
+   "We’re going to do this [together]."
+  ],
+  "times": [
+   [
+    0.18,
+    2.67
+   ],
+   [
+    3.18,
+    4.93
+   ],
+   [
+    5.16,
+    6.93
+   ],
+   [
+    7.44,
+    8.99
+   ],
+   [
+    9.44,
+    11.03
+   ],
+   [
+    11.36,
+    15.57
+   ],
+   [
+    16.22,
+    25.84
+   ],
+   [
+    25.74,
+    37.17
+   ],
+   [
+    37.64,
+    39.35
+   ]
+  ],
+  "tr": "Tôi hy vọng đất nước của quý vị cũng có chung cảm nhận như vậy. Tôi biết chúng ta có thể làm được điều này. Tôi biết chúng ta có thể làm được. Xin cảm ơn quý vị vì sự cam kết. Xin cảm ơn quý vị đã tham dự hội nghị thượng đỉnh. Và xin cảm ơn quý vị đã đứng lên đối mặt với cuộc khủng hoảng này trước khi quá muộn. Tôi biết chúng ta có thể nắm bắt những cơ hội của một nền kinh tế sạch hơn, mạnh mẽ hơn và có khả năng chống chịu tốt hơn, đồng thời mang lại lợi ích cho người dân ở mỗi — mỗi quốc gia của chúng ta. Vì vậy, tôi mong — tôi mong được sát cánh cùng quý vị để đối phó với cuộc khủng hoảng khí hậu, để xây dựng một thế giới tốt đẹp hơn cho tất cả con cháu của chúng ta. Chúng ta sẽ cùng nhau làm được điều này.",
+  "audio": "audio/conf-climate-thanks.mp3",
+  "dur": 39.6,
+  "src": {
+   "name": "Nhà Trắng · Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:President_Biden_Delivers_Closing_Remarks_at_the_Leaders_Summit_on_Climate.webm",
+   "date": "2021-04-23",
+   "credit": "Tổng thống Hoa Kỳ Joe Biden — Phát biểu bế mạc Hội nghị Thượng đỉnh các nhà lãnh đạo về Khí hậu, 23/4/2021. Lời văn theo bản ghi chính thức của Nhà Trắng.",
+   "license": "Phạm vi công cộng (tác phẩm của Chính phủ Hoa Kỳ)"
+  }
+ },
+ {
+  "id": "voa-bees-cancer-b1",
+  "level": "b1",
+  "topic": "health",
+  "kind": "news",
+  "title": "Can Bees, Dogs Identify Cancer Earlier Than Machines?",
+  "vi": "Ong và chó có thể phát hiện ung thư sớm hơn máy móc?",
+  "sents": [
+   "Debajit Saha is an assistant professor of biomedical [engineering] at Michigan State University.",
+   "He was part of a team that [published] the research.",
+   "“Our world is visual. The insects’ world is all based on [smell], so their sense of smell is very, very good,” Saha said.",
+   "“There is quite a bit of [research] that shows that when some cancer grows inside our body, our breath actually changes.",
+   "Our research does show that honeybees can detect lung cancer and possibly other [diseases] based on the smell of those cells.”",
+   "Saha and his team placed [bees] in small harnesses and attached small wires to their brains.",
+   "The insects were then placed near [chemicals] that are like the breath of a person with lung cancer.",
+   "The scientists said that the bees could tell the difference between the cancer breath and the [laboratory] copy of the healthy human breath 93 percent of the time."
+  ],
+  "times": [
+   [
+    0.18,
+    7.93
+   ],
+   [
+    9.0,
+    12.65
+   ],
+   [
+    13.58,
+    26.13
+   ],
+   [
+    27.52,
+    36.53
+   ],
+   [
+    37.16,
+    48.87
+   ],
+   [
+    49.76,
+    58.13
+   ],
+   [
+    58.76,
+    66.05
+   ],
+   [
+    67.2,
+    79.43
+   ]
+  ],
+  "tr": "Debajit Saha là phó giáo sư ngành kỹ thuật y sinh tại Đại học Bang Michigan. Ông là thành viên của nhóm đã công bố nghiên cứu này. “Thế giới của chúng ta là thế giới thị giác. Thế giới của loài côn trùng hoàn toàn dựa vào khứu giác, vì vậy khứu giác của chúng rất, rất tốt,” Saha nói. “Có khá nhiều nghiên cứu cho thấy khi một số loại ung thư phát triển bên trong cơ thể, hơi thở của chúng ta thực sự thay đổi. Nghiên cứu của chúng tôi cho thấy ong mật có thể phát hiện ung thư phổi và có thể cả các bệnh khác dựa trên mùi của những tế bào đó.” Saha và nhóm của ông đặt những con ong vào các bộ dây đai nhỏ và gắn những sợi dây điện nhỏ vào não của chúng. Sau đó, những con côn trùng này được đặt gần các hóa chất giống với hơi thở của người mắc ung thư phổi. Các nhà khoa học cho biết những con ong có thể phân biệt hơi thở của người bị ung thư với bản sao trong phòng thí nghiệm của hơi thở người khỏe mạnh trong 93 phần trăm số lần thử.",
+  "audio": "audio/voa-bees-cancer.mp3",
+  "dur": 79.67,
+  "src": {
+   "name": "VOA Learning English",
+   "url": "https://learningenglish.voanews.com/a/can-bees-dogs-identify-cancer-earlier-than-machines-/7861654.html",
+   "date": "2024-11-19",
+   "credit": "Dora Mekouar reported this story for VOA News. Jill Robbins adapted it for Learning English.",
+   "license": "Phạm vi công cộng (VOA)"
+  }
+ },
+ {
+  "id": "voa-gettysburg-b1",
+  "level": "b1",
+  "topic": "history",
+  "kind": "news",
+  "title": "American Places – Gettysburg, Pennsylvania",
+  "vi": "Những địa danh nước Mỹ – Gettysburg, Pennsylvania",
+  "sents": [
+   "Lee’s [troops] had moved north into Pennsylvania from Virginia.",
+   "Lee believed that a Southern win of a battle on Northern land would force a negotiated settlement of the Civil War and mean [independence] for the Confederate States.",
+   "The [battle] of Gettysburg began on July 1, 1863.",
+   "About 170,000 [soldiers] fought for three days.",
+   "When it ended on July 3, more than 50,000 soldiers were dead, [wounded] or missing.",
+   "Lee’s [army] lost the battle.",
+   "Many [visitors] start their visit to Gettysburg at the Gettysburg Museum of the Civil War.",
+   "The museum has a large [collection] of Civil War objects.",
+   "The museum has more than 1 million artifacts, from soldiers’ private notebooks and clothing to maps of the battlefield."
+  ],
+  "times": [
+   [
+    0.18,
+    6.19
+   ],
+   [
+    7.3,
+    21.93
+   ],
+   [
+    22.76,
+    28.47
+   ],
+   [
+    28.98,
+    34.57
+   ],
+   [
+    35.38,
+    43.68
+   ],
+   [
+    43.58,
+    47.67
+   ],
+   [
+    48.38,
+    56.19
+   ],
+   [
+    56.5,
+    62.15
+   ],
+   [
+    63.12,
+    73.15
+   ]
+  ],
+  "tr": "Quân đội của Lee đã tiến lên phía bắc, từ Virginia vào Pennsylvania. Lee tin rằng một chiến thắng của miền Nam trong một trận đánh trên đất miền Bắc sẽ buộc phải đi đến một thỏa thuận thông qua đàm phán để chấm dứt Nội chiến, đồng nghĩa với nền độc lập cho các Tiểu bang Liên minh miền Nam. Trận Gettysburg bắt đầu vào ngày 1 tháng 7 năm 1863. Khoảng 170.000 binh sĩ đã chiến đấu trong ba ngày. Khi trận đánh kết thúc vào ngày 3 tháng 7, hơn 50.000 binh sĩ đã thiệt mạng, bị thương hoặc mất tích. Quân đội của Lee đã thua trận. Nhiều du khách bắt đầu chuyến tham quan Gettysburg tại Bảo tàng Nội chiến Gettysburg. Bảo tàng có một bộ sưu tập lớn các hiện vật thời Nội chiến. Bảo tàng có hơn 1 triệu hiện vật, từ sổ tay cá nhân và quần áo của binh lính đến bản đồ chiến trường.",
+  "audio": "audio/voa-gettysburg.mp3",
+  "dur": 73.38,
+  "src": {
+   "name": "VOA Learning English",
+   "url": "https://learningenglish.voanews.com/a/american-places-gettysburg-pennsylvania/7965779.html",
+   "date": "2025-02-09",
+   "credit": "Nancy Steinbach and Ashley Thompson with additional material from the National Park Service for VOA Learning English. Mario Ritter, Jr. adapted it for the VOA Learning English podcast.",
+   "license": "Phạm vi công cộng (VOA)"
+  }
+ },
+ {
+  "id": "voa-halloween-b1",
+  "level": "b1",
+  "topic": "shopping",
+  "kind": "news",
+  "title": "Halloween in America: Costumes, Candy, Costs for Night of Fright",
+  "vi": "Halloween ở Mỹ: Trang phục, kẹo và chi phí cho đêm kinh hoàng",
+  "sents": [
+   "But many Americans have been [preparing] for the holiday for weeks.",
+   "And businesses are hoping for good [profits] from Halloween purchases.",
+   "The National Retail Federation (N.R.F.) is the largest U.S. trade group representing sellers of material [goods].",
+   "It expects total Halloween spending in 2024 to reach about $11.6 [billion].",
+   "That sounds like a healthy [amount], but it would be a drop from the year before.",
+   "The N.R.F. says total Halloween [spending] in 2023 was a record-setting $12.2 billion.",
+   "So, you might wonder: What are Americans buying for Halloween and how do they [celebrate] the holiday?",
+   "Halloween traditions in America are linked to Celtic [beliefs] in ancient Britain."
+  ],
+  "times": [
+   [
+    0.18,
+    6.63
+   ],
+   [
+    6.88,
+    14.13
+   ],
+   [
+    14.25,
+    27.27
+   ],
+   [
+    27.98,
+    38.67
+   ],
+   [
+    39.74,
+    48.47
+   ],
+   [
+    49.58,
+    61.43
+   ],
+   [
+    62.48,
+    73.65
+   ],
+   [
+    74.64,
+    82.27
+   ]
+  ],
+  "tr": "Nhưng nhiều người Mỹ đã chuẩn bị cho ngày lễ này từ nhiều tuần trước. Và các doanh nghiệp đang hy vọng thu được lợi nhuận tốt từ hoạt động mua sắm dịp Halloween. Liên đoàn Bán lẻ Quốc gia (N.R.F.) là hiệp hội thương mại lớn nhất Hoa Kỳ đại diện cho những người bán hàng hóa vật chất. Liên đoàn dự kiến tổng chi tiêu cho Halloween năm 2024 sẽ đạt khoảng 11,6 tỷ đô la. Nghe có vẻ là một con số khả quan, nhưng đó sẽ là mức giảm so với năm trước. N.R.F. cho biết tổng chi tiêu cho Halloween năm 2023 đạt mức kỷ lục 12,2 tỷ đô la. Vậy có thể bạn sẽ thắc mắc: Người Mỹ mua gì cho Halloween và họ đón ngày lễ này như thế nào? Các truyền thống Halloween ở Mỹ có liên hệ với tín ngưỡng của người Celt ở nước Anh cổ đại.",
+  "audio": "audio/voa-halloween.mp3",
+  "dur": 82.52,
+  "src": {
+   "name": "VOA Learning English",
+   "url": "https://learningenglish.voanews.com/a/halloween-in-america-costumes-candy-costs-for-night-of-fright-/7837907.html",
+   "date": "2024-10-25",
+   "credit": "Caty Weaver wrote this story for VOA Learning English.",
+   "license": "Phạm vi công cộng (VOA)"
+  }
+ },
+ {
+  "id": "voa-jimmy-carter-b1",
+  "level": "b1",
+  "topic": "politics",
+  "kind": "news",
+  "title": "Former US President Jimmy Carter Dies at the Age of 100",
+  "vi": "Cựu Tổng thống Mỹ Jimmy Carter qua đời ở tuổi 100",
+  "sents": [
+   "Former U.S. President Jimmy Carter has [died] at the age of 100.",
+   "His presidency was marked by rising inflation and [unemployment].",
+   "He helped negotiate a peace [agreement] between Egypt and Israel.",
+   "He [returned] the Panama Canal to the Central American country, recognized mainland China, and signed an arms limitation agreement with the former Soviet Union.",
+   "However, in 1979, Iran took U.S. embassy [workers] hostage in Tehran.",
+   "The Iran hostage crisis dominated his final years in the White House and contributed to his defeat by Ronald Reagan in the 1980 [election].",
+   "Carter liked to say the end of his presidency in 1981 was the [beginning] of a new life.",
+   "He traveled around the world \"[fighting] disease, building hope, and waging peace,\" he said.",
+   "In 2002, the former president received the Nobel Peace Prize."
+  ],
+  "times": [
+   [
+    0,
+    6.39
+   ],
+   [
+    7.22,
+    12.15
+   ],
+   [
+    13.08,
+    18.01
+   ],
+   [
+    18.56,
+    32.79
+   ],
+   [
+    33.64,
+    41.91
+   ],
+   [
+    42.98,
+    56.45
+   ],
+   [
+    57.2,
+    66.59
+   ],
+   [
+    67.2,
+    75.76
+   ],
+   [
+    75.66,
+    82.99
+   ]
+  ],
+  "tr": "Cựu Tổng thống Hoa Kỳ Jimmy Carter đã qua đời ở tuổi 100. Nhiệm kỳ tổng thống của ông được đánh dấu bởi lạm phát và thất nghiệp gia tăng. Ông đã giúp đàm phán một hiệp định hòa bình giữa Ai Cập và Israel. Ông trao trả Kênh đào Panama cho quốc gia Trung Mỹ này, công nhận Trung Quốc đại lục và ký một hiệp định hạn chế vũ khí với Liên Xô cũ. Tuy nhiên, vào năm 1979, Iran đã bắt giữ các nhân viên Đại sứ quán Hoa Kỳ làm con tin tại Tehran. Cuộc khủng hoảng con tin Iran đã chi phối những năm cuối cùng của ông tại Nhà Trắng và góp phần khiến ông thất bại trước Ronald Reagan trong cuộc bầu cử năm 1980. Carter thích nói rằng việc kết thúc nhiệm kỳ tổng thống vào năm 1981 là khởi đầu của một cuộc sống mới. Ông đã đi khắp thế giới để “chống lại bệnh tật, xây dựng hy vọng và kiến tạo hòa bình”, như lời ông nói. Năm 2002, vị cựu tổng thống được trao giải Nobel Hòa bình.",
+  "audio": "audio/voa-jimmy-carter.mp3",
+  "dur": 83.23,
+  "src": {
+   "name": "VOA Learning English",
+   "url": "https://learningenglish.voanews.com/a/former-us-president-jimmy-carter-dies-at-the-age-of-100/7918704.html",
+   "date": "2024-12-30",
+   "credit": "Kane Farabaugh reported this story for VOA. Mario Ritter, Jr. adapted it for VOA Learning English.",
+   "license": "Phạm vi công cộng (VOA)"
+  }
+ },
+ {
+  "id": "voa-mary-kay-b1",
+  "level": "b1",
+  "topic": "work",
+  "kind": "news",
+  "title": "Mary Kay: A Leader in the Beauty Product Industry",
+  "vi": "Mary Kay: Người tiên phong trong ngành mỹ phẩm",
+  "sents": [
+   "She bought the rights to Heath’s skin care [products] and started her own company.",
+   "She paid $500 for the [legal] rights to the products.",
+   "And in 1963, The Mary Kay Cosmetics company began [operating] in Dallas, Texas.",
+   "The idea was to sell skin care products through demonstrations in homes and [offices].",
+   "Independent sales [representatives] bought beauty products from the company and sold them at higher prices.",
+   "Mary Kay decided that each [representative] who brought other saleswomen into the company would receive part of the new person’s earnings."
+  ],
+  "times": [
+   [
+    0.18,
+    6.51
+   ],
+   [
+    7.16,
+    12.09
+   ],
+   [
+    12.78,
+    21.15
+   ],
+   [
+    22.5,
+    30.35
+   ],
+   [
+    30.98,
+    39.83
+   ],
+   [
+    40.56,
+    51.04
+   ]
+  ],
+  "tr": "Bà đã mua bản quyền các sản phẩm chăm sóc da của Heath và thành lập công ty riêng. Bà đã trả 500 đô la để có quyền hợp pháp đối với các sản phẩm này. Và vào năm 1963, công ty Mary Kay Cosmetics bắt đầu hoạt động tại Dallas, bang Texas. Ý tưởng là bán các sản phẩm chăm sóc da thông qua các buổi giới thiệu sản phẩm tại nhà riêng và văn phòng. Các đại diện bán hàng độc lập mua sản phẩm làm đẹp từ công ty và bán lại với giá cao hơn. Mary Kay quyết định rằng mỗi đại diện đưa được những nữ nhân viên bán hàng khác vào công ty sẽ được nhận một phần thu nhập của người mới.",
+  "audio": "audio/voa-mary-kay.mp3",
+  "dur": 51.04,
+  "src": {
+   "name": "VOA Learning English",
+   "url": "https://learningenglish.voanews.com/a/mary-kay-a-leader-in-the-beauty-product-industry/7972740.html",
+   "date": "2025-02-18",
+   "credit": "Nancy Steinbach wrote this story for VOA Special English. Anna Matteo adapted it for VOA Learning English.",
+   "license": "Phạm vi công cộng (VOA)"
+  }
+ },
+ {
+  "id": "voa-pearl-buck-b1",
+  "level": "b1",
+  "topic": "arts",
+  "kind": "news",
+  "title": "Pearl S. Buck: The First American Woman to Win a Nobel Prize in Literature",
+  "vi": "Pearl S. Buck: Người phụ nữ Mỹ đầu tiên đoạt giải Nobel Văn học",
+  "sents": [
+   "The following year, Buck won the Pulitzer Prize for the best [novel] by an American writer.",
+   "In 1938, Buck became the first American woman to be [awarded] the Nobel Prize in Literature.",
+   "She wrote more than one hundred [books].",
+   "She also wrote short stories, [poetry], plays, essays, and children’s books.",
+   "But most people [remember] Pearl Buck for her novels about China.",
+   "She [knew] the country and its people very well.",
+   "For [nearly] 40 years, China was her home."
+  ],
+  "times": [
+   [
+    0.18,
+    9.11
+   ],
+   [
+    9.92,
+    19.29
+   ],
+   [
+    20.16,
+    23.23
+   ],
+   [
+    23.9,
+    31.97
+   ],
+   [
+    32.8,
+    38.51
+   ],
+   [
+    39.36,
+    43.09
+   ],
+   [
+    43.64,
+    47.77
+   ]
+  ],
+  "tr": "Năm sau đó, Buck giành giải Pulitzer cho cuốn tiểu thuyết hay nhất của một nhà văn Mỹ. Năm 1938, Buck trở thành người phụ nữ Mỹ đầu tiên được trao giải Nobel Văn học. Bà đã viết hơn một trăm cuốn sách. Bà cũng viết truyện ngắn, thơ, kịch, tiểu luận và sách thiếu nhi. Nhưng hầu hết mọi người nhớ đến Pearl Buck qua những cuốn tiểu thuyết về Trung Quốc của bà. Bà hiểu rất rõ đất nước và con người nơi đây. Trong gần 40 năm, Trung Quốc là quê nhà của bà.",
+  "audio": "audio/voa-pearl-buck.mp3",
+  "dur": 48.01,
+  "src": {
+   "name": "VOA Learning English",
+   "url": "https://learningenglish.voanews.com/a/pearl-s-buck-the-first-american-woman-to-win-a-nobel-prize-in-literature-/7980858.html",
+   "date": "2025-02-25",
+   "credit": "Jim Tedder wrote this story for VOA Learning English. John Russell adapted it.",
+   "license": "Phạm vi công cộng (VOA)"
+  }
+ },
+ {
+  "id": "voa-pet-cemetery-b1",
+  "level": "b1",
+  "topic": "people",
+  "kind": "news",
+  "title": "Oldest Pet Burial Ground in America Is Final Resting Place for Thousands",
+  "vi": "Nghĩa trang thú cưng lâu đời nhất nước Mỹ – nơi an nghỉ của hàng nghìn con vật",
+  "sents": [
+   "On most days, Mark Lindenberg either [drives] or walks over to visit with Boots, his beloved cat who died in 2020 at 17 years old.",
+   "The New York man had the [animal] buried at the Hartsdale Pet Cemetery, a burial place on small grassy [hills] near the main road.",
+   "The words on Boots’ tombstone read, “You [taught] me how to love and be loved.”",
+   "Other tombstones [include] phrases such as “A truer friend we never had” and “Our beloved queen.”"
+  ],
+  "times": [
+   [
+    0,
+    16.67
+   ],
+   [
+    17.48,
+    30.59
+   ],
+   [
+    31.7,
+    39.87
+   ],
+   [
+    40.94,
+    51.73
+   ]
+  ],
+  "tr": "Hầu như ngày nào Mark Lindenberg cũng lái xe hoặc đi bộ đến thăm Boots, chú mèo yêu quý của ông đã chết vào năm 2020 khi được 17 tuổi. Người đàn ông ở New York này đã cho chôn cất con vật tại Nghĩa trang Thú cưng Hartsdale, một khu chôn cất nằm trên những ngọn đồi nhỏ phủ cỏ gần con đường chính. Dòng chữ trên bia mộ của Boots viết: “Bạn đã dạy tôi cách yêu thương và được yêu thương.” Những bia mộ khác có những câu như “Chúng tôi chưa từng có người bạn nào chân thành hơn” và “Nữ hoàng yêu dấu của chúng tôi”.",
+  "audio": "audio/voa-pet-cemetery.mp3",
+  "dur": 51.96,
+  "src": {
+   "name": "VOA Learning English",
+   "url": "https://learningenglish.voanews.com/a/oldest-pet-burial-ground-in-america-is-final-resting-place-for-thousands/7897363.html",
+   "date": "2024-12-15",
+   "credit": "Dora Mekouar reported this story for VOA News. Caty Weaver adapted the story for Learning English.",
+   "license": "Phạm vi công cộng (VOA)"
+  }
+ },
+ {
+  "id": "voa-robert-goddard-b1",
+  "level": "b1",
+  "topic": "science",
+  "kind": "news",
+  "title": "American Inventors: Rocket Scientist Robert Goddard",
+  "vi": "Các nhà phát minh Mỹ: Nhà khoa học tên lửa Robert Goddard",
+  "sents": [
+   "Today rocket launches and space [missions] are common.",
+   "But in the early 1900s, space travel [seemed] like a dream.",
+   "One of the most influential people in the field of rocket [science] was American Robert Goddard.",
+   "The American space agency NASA [describes] Goddard as “the father of modern rocket propulsion.”",
+   "Robert Goddard once said that \"the dream of yesterday is the hope of today and the [reality] of tomorrow.\"",
+   "His [scientific] work gave hope to many dreams about space travel.",
+   "He [turned] some of those dreams into reality.",
+   "More than one hundred years ago, Goddard carried out studies and tests of rocket [engines].",
+   "He developed and flew many rockets that got their power from solid fuels: chemicals that formed a hard substance."
+  ],
+  "times": [
+   [
+    0,
+    5.51
+   ],
+   [
+    5.78,
+    12.61
+   ],
+   [
+    13.54,
+    21.76
+   ],
+   [
+    21.66,
+    33.03
+   ],
+   [
+    34.14,
+    44.16
+   ],
+   [
+    44.06,
+    52.25
+   ],
+   [
+    52.92,
+    57.27
+   ],
+   [
+    57.88,
+    65.94
+   ],
+   [
+    65.84,
+    77.93
+   ]
+  ],
+  "tr": "Ngày nay, các vụ phóng tên lửa và sứ mệnh không gian đã trở nên phổ biến. Nhưng vào đầu những năm 1900, du hành vũ trụ dường như chỉ là một giấc mơ. Một trong những người có ảnh hưởng lớn nhất trong lĩnh vực khoa học tên lửa là Robert Goddard, người Mỹ. Cơ quan vũ trụ Hoa Kỳ NASA mô tả Goddard là “cha đẻ của động cơ đẩy tên lửa hiện đại”. Robert Goddard từng nói rằng “giấc mơ của hôm qua là hy vọng của hôm nay và là hiện thực của ngày mai”. Công trình khoa học của ông đã mang lại hy vọng cho nhiều giấc mơ về du hành vũ trụ. Ông đã biến một số giấc mơ đó thành hiện thực. Hơn một trăm năm trước, Goddard đã tiến hành các nghiên cứu và thử nghiệm động cơ tên lửa. Ông đã phát triển và phóng nhiều tên lửa lấy năng lượng từ nhiên liệu rắn: những hóa chất tạo thành một chất cứng.",
+  "audio": "audio/voa-robert-goddard.mp3",
+  "dur": 78.16,
+  "src": {
+   "name": "VOA Learning English",
+   "url": "https://learningenglish.voanews.com/a/american-inventors-rocket-scientist-robert-goddard/7979682.html",
+   "date": "2025-02-24",
+   "credit": "Shirley Griffith reported on this story for VOA Learning English. Bryan Lynn adapted it.",
+   "license": "Phạm vi công cộng (VOA)"
+  }
+ },
+ {
+  "id": "voa-space-2024-b1",
+  "level": "b1",
+  "topic": "science",
+  "kind": "news",
+  "title": "2024 Another Big Year for Space Exploration",
+  "vi": "2024 – Thêm một năm sôi động của ngành thám hiểm không gian",
+  "sents": [
+   "Japan’s space agency JAXA [announced] in January 2024 that its SLIM spacecraft had successfully landed on the moon.",
+   "But the lander touched down the wrong way up, causing some [communication] and power problems.",
+   "Japanese space [officials] reported that they stayed in communication with SLIM through late April.",
+   "They said the spacecraft was able to collect [valuable] data about the touchdown and surrounding area.",
+   "One purpose of the mission was to demonstrate new precision landing [technology].",
+   "JAXA said the [experiment] was successful because SLIM was able to land within 10 meters of its planned target."
+  ],
+  "times": [
+   [
+    0.18,
+    13.65
+   ],
+   [
+    14.14,
+    23.19
+   ],
+   [
+    23.82,
+    33.55
+   ],
+   [
+    34.12,
+    43.63
+   ],
+   [
+    44.18,
+    51.91
+   ],
+   [
+    52.44,
+    64.01
+   ]
+  ],
+  "tr": "Cơ quan vũ trụ Nhật Bản JAXA thông báo vào tháng 1 năm 2024 rằng tàu vũ trụ SLIM của họ đã hạ cánh thành công xuống Mặt Trăng. Nhưng tàu đổ bộ đã chạm đất trong tư thế lộn ngược, gây ra một số vấn đề về liên lạc và nguồn điện. Các quan chức không gian Nhật Bản cho biết họ đã duy trì liên lạc với SLIM cho đến cuối tháng 4. Họ nói rằng tàu vũ trụ đã thu thập được những dữ liệu quý giá về quá trình hạ cánh và khu vực xung quanh. Một mục đích của sứ mệnh là trình diễn công nghệ hạ cánh chính xác mới. JAXA cho biết thí nghiệm đã thành công vì SLIM đã hạ cánh trong phạm vi 10 mét so với mục tiêu dự kiến.",
+  "audio": "audio/voa-space-2024.mp3",
+  "dur": 64.26,
+  "src": {
+   "name": "VOA Learning English",
+   "url": "https://learningenglish.voanews.com/a/another-big-year-for-space-exploration/7922471.html",
+   "date": "2025-01-05",
+   "credit": "Bryan Lynn wrote this story for VOA Learning English.",
+   "license": "Phạm vi công cộng (VOA)"
+  }
+ },
+ {
+  "id": "voa-television-b1",
+  "level": "b1",
+  "topic": "tech",
+  "kind": "news",
+  "title": "American Inventions: The Television",
+  "vi": "Những phát minh của Mỹ: Truyền hình",
+  "sents": [
+   "Television has made it possible for people around the world to share in many different [experiences] – sports, music shows, films, and more.",
+   "Yet many people would find it [difficult] to name the inventor of the [television].",
+   "They might also be [surprised] to learn that the inventor came up with the idea when he was just fourteen years old.",
+   "Today, we [explore] the life of one of the great inventors of 20th century America: Philo Taylor Farnsworth."
+  ],
+  "times": [
+   [
+    0,
+    13.89
+   ],
+   [
+    14.62,
+    20.57
+   ],
+   [
+    21.32,
+    31.77
+   ],
+   [
+    32.28,
+    43.11
+   ]
+  ],
+  "tr": "Truyền hình đã giúp mọi người trên khắp thế giới có thể cùng chia sẻ nhiều trải nghiệm khác nhau – thể thao, chương trình ca nhạc, phim ảnh và nhiều hơn nữa. Thế nhưng nhiều người sẽ khó có thể kể tên người phát minh ra truyền hình. Họ cũng có thể ngạc nhiên khi biết rằng nhà phát minh này nảy ra ý tưởng khi mới mười bốn tuổi. Hôm nay, chúng ta cùng tìm hiểu cuộc đời của một trong những nhà phát minh vĩ đại của nước Mỹ thế kỷ 20: Philo Taylor Farnsworth.",
+  "audio": "audio/voa-television.mp3",
+  "dur": 43.34,
+  "src": {
+   "name": "VOA Learning English",
+   "url": "https://learningenglish.voanews.com/a/american-inventions-the-television-/7966519.html",
+   "date": "2025-02-11",
+   "credit": "Paul Thompson wrote this story for VOA Learning English. John Russell adapted it.",
+   "license": "Phạm vi công cộng (VOA)"
+  }
+ },
+ {
+  "id": "voa-veterans-day-b1",
+  "level": "b1",
+  "topic": "history",
+  "kind": "news",
+  "title": "What Is Veterans Day in the US?",
+  "vi": "Ngày Cựu chiến binh ở Mỹ là gì?",
+  "sents": [
+   "World War I [officially] ended with the signing of the Treaty of Versailles in France on June 28, 1919.",
+   "However, fighting had stopped seven months earlier with an armistice, or an [agreement] to stop fighting, between the Allied [nations] and Germany on the eleventh hour of the eleventh day of the eleventh month.",
+   "The date, November 11, is now remembered as Veterans Day, a holiday to thank and honor all who [served] in the United States military.",
+   "The [celebration] first started on November 11, 1919, as Armistice Day."
+  ],
+  "times": [
+   [
+    0,
+    10.69
+   ],
+   [
+    11.4,
+    31.41
+   ],
+   [
+    32.46,
+    45.69
+   ],
+   [
+    46.92,
+    54.83
+   ]
+  ],
+  "tr": "Chiến tranh thế giới thứ nhất chính thức kết thúc với việc ký kết Hiệp ước Versailles tại Pháp vào ngày 28 tháng 6 năm 1919. Tuy nhiên, giao tranh đã dừng lại bảy tháng trước đó nhờ một hiệp định đình chiến, tức một thỏa thuận ngừng chiến đấu, giữa các nước Đồng minh và Đức vào giờ thứ mười một của ngày thứ mười một của tháng thứ mười một. Ngày đó, 11 tháng 11, nay được tưởng nhớ là Ngày Cựu chiến binh, ngày lễ để cảm ơn và tôn vinh tất cả những người đã phục vụ trong quân đội Hoa Kỳ. Lễ kỷ niệm này lần đầu được tổ chức vào ngày 11 tháng 11 năm 1919 với tên gọi Ngày Đình chiến.",
+  "audio": "audio/voa-veterans-day.mp3",
+  "dur": 55.07,
+  "src": {
+   "name": "VOA Learning English",
+   "url": "https://learningenglish.voanews.com/a/what-is-veterans-day-in-the-us-/7852306.html",
+   "date": "2024-11-10",
+   "credit": "Hai Do wrote this report for VOA Learning English.",
+   "license": "Phạm vi công cộng (VOA)"
+  }
+ },
+ {
+  "id": "voa-world-series-b1",
+  "level": "b1",
+  "topic": "sports",
+  "kind": "news",
+  "title": "Finally, a World Series for Baseball",
+  "vi": "Cuối cùng cũng có một World Series đúng nghĩa cho bóng chày",
+  "sents": [
+   "Baseball has long called its [championship] the World Series although it only involves teams playing in the United States and Canada.",
+   "It started in 1903 when the Pittsburgh Pirates of the National League [beat] the Boston Americans of the American League for the championship.",
+   "But the first [official] World Series, as it is known today, was in 1905 between the New York Giants and the Philadelphia Athletics.",
+   "Since then, the New York Yankees have won 27 World Series [titles], more than any other team.",
+   "This year, the Yankees will face the Los Angeles Dodgers for what sports [fans] believe will be a World Series seen around the world.",
+   "The [competition] is a best-of-seven-game championship.",
+   "That means four wins in the series are needed to become the [champion].",
+   "This year’s series might have everything that [sports] fans could want."
+  ],
+  "times": [
+   [
+    0,
+    14.25
+   ],
+   [
+    15.0,
+    26.33
+   ],
+   [
+    27.1,
+    39.33
+   ],
+   [
+    40.68,
+    49.35
+   ],
+   [
+    49.94,
+    61.97
+   ],
+   [
+    62.84,
+    67.61
+   ],
+   [
+    68.36,
+    74.63
+   ],
+   [
+    75.66,
+    81.91
+   ]
+  ],
+  "tr": "Từ lâu, bóng chày đã gọi giải vô địch của mình là World Series (Giải Thế giới), dù giải này chỉ gồm các đội thi đấu ở Hoa Kỳ và Canada. Giải bắt đầu vào năm 1903 khi đội Pittsburgh Pirates của National League đánh bại đội Boston Americans của American League để giành chức vô địch. Nhưng World Series chính thức đầu tiên, theo cách hiểu ngày nay, diễn ra vào năm 1905 giữa New York Giants và Philadelphia Athletics. Kể từ đó, New York Yankees đã giành 27 danh hiệu World Series, nhiều hơn bất kỳ đội nào khác. Năm nay, Yankees sẽ đối đầu với Los Angeles Dodgers trong một kỳ World Series mà người hâm mộ thể thao tin rằng sẽ được cả thế giới theo dõi. Cuộc tranh tài là giải vô địch theo thể thức tối đa bảy trận. Điều đó có nghĩa là một đội cần thắng bốn trận trong loạt đấu để trở thành nhà vô địch. Loạt đấu năm nay có thể có mọi thứ mà người hâm mộ thể thao mong muốn.",
+  "audio": "audio/voa-world-series.mp3",
+  "dur": 82.16,
+  "src": {
+   "name": "VOA Learning English",
+   "url": "https://learningenglish.voanews.com/a/finally-a-world-series-for-baseball/7837531.html",
+   "date": "2024-10-24",
+   "credit": "Hai Do wrote this report for VOA Learning English.",
+   "license": "Phạm vi công cộng (VOA)"
+  }
+ },
+ {
+  "id": "conf-climate-act-together-b2",
+  "level": "b2",
+  "topic": "climate",
+  "kind": "conf",
+  "title": "Leaders Summit on Climate: Acting Together",
+  "vi": "Hội nghị Thượng đỉnh các nhà lãnh đạo về Khí hậu: Cùng nhau hành động",
+  "sents": [
+   "As a global community, it is imperative that we act quickly and together to confront this [crisis].",
+   "And this will require [innovation] and collaboration around the world.",
+   "It will require the use of [renewable] energy and new technologies.",
+   "And it will give each of our [nations] the opportunity to build healthier communities and stronger economies.",
+   "Here, we believe [tackling] climate change, improving communities, and creating jobs can occur simultaneously.",
+   "And we must recognize the importance, of course, of [justice] in the work that we do.",
+   "The communities hardest hit by climate change are the same communities harmed by wealth and gender [inequality], toxic air pollution, and so much more.",
+   "This truth [holds] around the world.",
+   "So I urge all of us to focus on these communities, including indigenous communities, and consider their insight and experience in our efforts moving forward.",
+   "They are critical leaders in this fight."
+  ],
+  "times": [
+   [
+    0.18,
+    10.43
+   ],
+   [
+    10.94,
+    16.21
+   ],
+   [
+    16.44,
+    21.59
+   ],
+   [
+    21.98,
+    29.95
+   ],
+   [
+    30.78,
+    38.51
+   ],
+   [
+    39.24,
+    45.19
+   ],
+   [
+    45.68,
+    56.19
+   ],
+   [
+    56.64,
+    59.07
+   ],
+   [
+    59.62,
+    70.77
+   ],
+   [
+    71.04,
+    73.63
+   ]
+  ],
+  "tr": "Là một cộng đồng toàn cầu, chúng ta nhất thiết phải hành động nhanh chóng và cùng nhau để đối phó với cuộc khủng hoảng này. Và điều này sẽ đòi hỏi sự đổi mới sáng tạo và hợp tác trên toàn thế giới. Nó sẽ đòi hỏi việc sử dụng năng lượng tái tạo và các công nghệ mới. Và nó sẽ mang lại cho mỗi quốc gia chúng ta cơ hội xây dựng những cộng đồng lành mạnh hơn và những nền kinh tế vững mạnh hơn. Tại đây, chúng tôi tin rằng việc ứng phó với biến đổi khí hậu, cải thiện các cộng đồng và tạo việc làm có thể diễn ra đồng thời. Và tất nhiên, chúng ta phải nhận thức được tầm quan trọng của công lý trong công việc mà chúng ta thực hiện. Những cộng đồng chịu ảnh hưởng nặng nề nhất bởi biến đổi khí hậu cũng chính là những cộng đồng bị tổn hại bởi bất bình đẳng về của cải và giới, ô nhiễm không khí độc hại và còn nhiều điều khác nữa. Sự thật này đúng ở khắp nơi trên thế giới. Vì vậy, tôi kêu gọi tất cả chúng ta tập trung vào những cộng đồng này, bao gồm cả các cộng đồng bản địa, và cân nhắc hiểu biết cũng như kinh nghiệm của họ trong những nỗ lực sắp tới của chúng ta. Họ là những người lãnh đạo then chốt trong cuộc chiến này.",
+  "audio": "audio/conf-climate-act-together.mp3",
+  "dur": 73.87,
+  "src": {
+   "name": "Nhà Trắng · Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:President_Biden_%26_Vice_President_Harris_Deliver_Remarks_at_the_Leaders_Summit_on_Climate_Session_1.webm",
+   "date": "2021-04-22",
+   "credit": "Phó Tổng thống Hoa Kỳ Kamala Harris — Hội nghị Thượng đỉnh các nhà lãnh đạo về Khí hậu, 22/4/2021. Lời văn theo bản ghi chính thức của Nhà Trắng.",
+   "license": "Phạm vi công cộng (tác phẩm của Chính phủ Hoa Kỳ)"
+  }
+ },
+ {
+  "id": "conf-climate-closing-b2",
+  "level": "b2",
+  "topic": "diplomacy",
+  "kind": "conf",
+  "title": "Closing the Leaders Summit on Climate",
+  "vi": "Bế mạc Hội nghị Thượng đỉnh các nhà lãnh đạo về Khí hậu",
+  "sents": [
+   "As we close this historic [summit], I want to take a moment to thank the world leaders and all the participants from around the globe who have joined together to confront the existential threat of climate change.",
+   "There’s no [threat] like it.",
+   "Over the last two days, I think we made some important [progress].",
+   "In the spirit of increasing efforts to address climate change globally, we’re [launching] an [initiative] to help developing countries strengthen their climate efforts while achieving their development goals."
+  ],
+  "times": [
+   [
+    0,
+    14.2
+   ],
+   [
+    14.1,
+    15.63
+   ],
+   [
+    16.22,
+    20.01
+   ],
+   [
+    20.58,
+    32.59
+   ]
+  ],
+  "tr": "Khi chúng ta khép lại hội nghị thượng đỉnh mang tính lịch sử này, tôi muốn dành chút thời gian để cảm ơn các nhà lãnh đạo thế giới và tất cả những người tham dự từ khắp nơi trên thế giới đã cùng nhau đối mặt với mối đe dọa sống còn của biến đổi khí hậu. Không có mối đe dọa nào sánh được với nó. Trong hai ngày qua, tôi cho rằng chúng ta đã đạt được một số tiến bộ quan trọng. Với tinh thần tăng cường các nỗ lực ứng phó với biến đổi khí hậu trên toàn cầu, chúng tôi sẽ khởi động một sáng kiến nhằm giúp các nước đang phát triển củng cố các nỗ lực về khí hậu, đồng thời đạt được các mục tiêu phát triển của họ.",
+  "audio": "audio/conf-climate-closing.mp3",
+  "dur": 32.84,
+  "src": {
+   "name": "Nhà Trắng · Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:President_Biden_Delivers_Closing_Remarks_at_the_Leaders_Summit_on_Climate.webm",
+   "date": "2021-04-23",
+   "credit": "Tổng thống Hoa Kỳ Joe Biden — Phát biểu bế mạc Hội nghị Thượng đỉnh các nhà lãnh đạo về Khí hậu, 23/4/2021. Lời văn theo bản ghi chính thức của Nhà Trắng.",
+   "license": "Phạm vi công cộng (tác phẩm của Chính phủ Hoa Kỳ)"
+  }
+ },
+ {
+  "id": "conf-climate-thanks-b2",
+  "level": "b2",
+  "topic": "diplomacy",
+  "kind": "conf",
+  "title": "Leaders Summit on Climate: Closing Thanks",
+  "vi": "Hội nghị Thượng đỉnh các nhà lãnh đạo về Khí hậu: Lời cảm ơn khi bế mạc",
+  "sents": [
+   "I hope your [countries] feel the same way.",
+   "I know we can do this.",
+   "I know we can do this.",
+   "Thank you for your [commitment].",
+   "Thank you for joining the [summit].",
+   "And thank you for stepping up to [confront] this [crisis] before it’s too late.",
+   "I know we can seize the [opportunities] of a cleaner, stronger, and more resilient economy and deliver the benefits to people in each — each of our [nations].",
+   "So I look forward — I look forward to working [alongside] you to confront the climate crisis, to build a better world for all of our children and grandchildren.",
+   "We’re going to do this together."
+  ],
+  "times": [
+   [
+    0.18,
+    2.67
+   ],
+   [
+    3.18,
+    4.93
+   ],
+   [
+    5.16,
+    6.93
+   ],
+   [
+    7.44,
+    8.99
+   ],
+   [
+    9.44,
+    11.03
+   ],
+   [
+    11.36,
+    15.57
+   ],
+   [
+    16.22,
+    25.84
+   ],
+   [
+    25.74,
+    37.17
+   ],
+   [
+    37.64,
+    39.35
+   ]
+  ],
+  "tr": "Tôi hy vọng đất nước của quý vị cũng có chung cảm nhận như vậy. Tôi biết chúng ta có thể làm được điều này. Tôi biết chúng ta có thể làm được. Xin cảm ơn quý vị vì sự cam kết. Xin cảm ơn quý vị đã tham dự hội nghị thượng đỉnh. Và xin cảm ơn quý vị đã đứng lên đối mặt với cuộc khủng hoảng này trước khi quá muộn. Tôi biết chúng ta có thể nắm bắt những cơ hội của một nền kinh tế sạch hơn, mạnh mẽ hơn và có khả năng chống chịu tốt hơn, đồng thời mang lại lợi ích cho người dân ở mỗi — mỗi quốc gia của chúng ta. Vì vậy, tôi mong — tôi mong được sát cánh cùng quý vị để đối phó với cuộc khủng hoảng khí hậu, để xây dựng một thế giới tốt đẹp hơn cho tất cả con cháu của chúng ta. Chúng ta sẽ cùng nhau làm được điều này.",
+  "audio": "audio/conf-climate-thanks.mp3",
+  "dur": 39.6,
+  "src": {
+   "name": "Nhà Trắng · Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:President_Biden_Delivers_Closing_Remarks_at_the_Leaders_Summit_on_Climate.webm",
+   "date": "2021-04-23",
+   "credit": "Tổng thống Hoa Kỳ Joe Biden — Phát biểu bế mạc Hội nghị Thượng đỉnh các nhà lãnh đạo về Khí hậu, 23/4/2021. Lời văn theo bản ghi chính thức của Nhà Trắng.",
+   "license": "Phạm vi công cộng (tác phẩm của Chính phủ Hoa Kỳ)"
+  }
+ },
+ {
+  "id": "conf-climate-welcome-b2",
+  "level": "b2",
+  "topic": "diplomacy",
+  "kind": "conf",
+  "title": "Leaders Summit on Climate: Welcome Remarks",
+  "vi": "Hội nghị Thượng đỉnh các nhà lãnh đạo về Khí hậu: Lời chào mừng",
+  "sents": [
+   "Your Excellencies, [distinguished] leaders, and esteemed colleagues from around the world: Welcome to this historic Leaders Summit on Climate.",
+   "I want to thank you for being here and for your [leadership].",
+   "I have spoken with a number of you about the climate [crisis].",
+   "We have talked about the scarcity of water, we have talked about the need to build resilience, and we have talked about the importance of [investing] in clean technologies.",
+   "Together, of course, we come from very different places, but we share this common [concern] and this common threat."
+  ],
+  "times": [
+   [
+    0,
+    11.69
+   ],
+   [
+    12.36,
+    15.87
+   ],
+   [
+    16.28,
+    19.85
+   ],
+   [
+    20.34,
+    32.81
+   ],
+   [
+    33.58,
+    42.71
+   ]
+  ],
+  "tr": "Kính thưa các Ngài, thưa các vị lãnh đạo khả kính, thưa các đồng nghiệp đáng kính đến từ khắp nơi trên thế giới: Chào mừng quý vị đến với Hội nghị Thượng đỉnh các nhà lãnh đạo về Khí hậu mang tính lịch sử này. Tôi xin cảm ơn quý vị đã có mặt tại đây và vì vai trò lãnh đạo của quý vị. Tôi đã trao đổi với một số vị về cuộc khủng hoảng khí hậu. Chúng ta đã bàn về tình trạng khan hiếm nước, chúng ta đã bàn về sự cần thiết phải xây dựng khả năng chống chịu, và chúng ta đã bàn về tầm quan trọng của việc đầu tư vào các công nghệ sạch. Tất nhiên, chúng ta đến từ những nơi rất khác nhau, nhưng chúng ta cùng chung mối quan ngại này và cùng đối mặt với mối đe dọa chung này.",
+  "audio": "audio/conf-climate-welcome.mp3",
+  "dur": 42.95,
+  "src": {
+   "name": "Nhà Trắng · Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:President_Biden_%26_Vice_President_Harris_Deliver_Remarks_at_the_Leaders_Summit_on_Climate_Session_1.webm",
+   "date": "2021-04-22",
+   "credit": "Phó Tổng thống Hoa Kỳ Kamala Harris — Hội nghị Thượng đỉnh các nhà lãnh đạo về Khí hậu, 22/4/2021. Lời văn theo bản ghi chính thức của Nhà Trắng.",
+   "license": "Phạm vi công cộng (tác phẩm của Chính phủ Hoa Kỳ)"
+  }
+ },
+ {
+  "id": "voa-bees-cancer-b2",
+  "level": "b2",
+  "topic": "health",
+  "kind": "news",
+  "title": "Can Bees, Dogs Identify Cancer Earlier Than Machines?",
+  "vi": "Ong và chó có thể phát hiện ung thư sớm hơn máy móc?",
+  "sents": [
+   "Debajit Saha is an assistant professor of biomedical [engineering] at Michigan State University.",
+   "He was part of a team that [published] the research.",
+   "“Our world is [visual]. The insects’ world is all based on smell, so their sense of smell is very, very good,” Saha said.",
+   "“There is quite a bit of research that shows that when some cancer grows inside our body, our [breath] actually changes.",
+   "Our research does show that honeybees can detect lung cancer and possibly other diseases based on the smell of those [cells].”",
+   "Saha and his team placed [bees] in small harnesses and attached small wires to their brains.",
+   "The insects were then placed near [chemicals] that are like the breath of a person with lung cancer.",
+   "The scientists said that the bees could tell the difference between the cancer breath and the [laboratory] copy of the healthy human breath 93 percent of the time."
+  ],
+  "times": [
+   [
+    0.18,
+    7.93
+   ],
+   [
+    9.0,
+    12.65
+   ],
+   [
+    13.58,
+    26.13
+   ],
+   [
+    27.52,
+    36.53
+   ],
+   [
+    37.16,
+    48.87
+   ],
+   [
+    49.76,
+    58.13
+   ],
+   [
+    58.76,
+    66.05
+   ],
+   [
+    67.2,
+    79.43
+   ]
+  ],
+  "tr": "Debajit Saha là phó giáo sư ngành kỹ thuật y sinh tại Đại học Bang Michigan. Ông là thành viên của nhóm đã công bố nghiên cứu này. “Thế giới của chúng ta là thế giới thị giác. Thế giới của loài côn trùng hoàn toàn dựa vào khứu giác, vì vậy khứu giác của chúng rất, rất tốt,” Saha nói. “Có khá nhiều nghiên cứu cho thấy khi một số loại ung thư phát triển bên trong cơ thể, hơi thở của chúng ta thực sự thay đổi. Nghiên cứu của chúng tôi cho thấy ong mật có thể phát hiện ung thư phổi và có thể cả các bệnh khác dựa trên mùi của những tế bào đó.” Saha và nhóm của ông đặt những con ong vào các bộ dây đai nhỏ và gắn những sợi dây điện nhỏ vào não của chúng. Sau đó, những con côn trùng này được đặt gần các hóa chất giống với hơi thở của người mắc ung thư phổi. Các nhà khoa học cho biết những con ong có thể phân biệt hơi thở của người bị ung thư với bản sao trong phòng thí nghiệm của hơi thở người khỏe mạnh trong 93 phần trăm số lần thử.",
+  "audio": "audio/voa-bees-cancer.mp3",
+  "dur": 79.67,
+  "src": {
+   "name": "VOA Learning English",
+   "url": "https://learningenglish.voanews.com/a/can-bees-dogs-identify-cancer-earlier-than-machines-/7861654.html",
+   "date": "2024-11-19",
+   "credit": "Dora Mekouar reported this story for VOA News. Jill Robbins adapted it for Learning English.",
+   "license": "Phạm vi công cộng (VOA)"
+  }
+ },
+ {
+  "id": "voa-gettysburg-b2",
+  "level": "b2",
+  "topic": "history",
+  "kind": "news",
+  "title": "American Places – Gettysburg, Pennsylvania",
+  "vi": "Những địa danh nước Mỹ – Gettysburg, Pennsylvania",
+  "sents": [
+   "Lee’s [troops] had moved north into Pennsylvania from Virginia.",
+   "Lee believed that a Southern win of a battle on Northern land would force a negotiated settlement of the Civil War and mean [independence] for the Confederate States.",
+   "The [battle] of Gettysburg began on July 1, 1863.",
+   "About 170,000 [soldiers] fought for three days.",
+   "When it ended on July 3, more than 50,000 soldiers were dead, [wounded] or missing.",
+   "Lee’s army lost the battle.",
+   "Many [visitors] start their visit to Gettysburg at the Gettysburg Museum of the Civil War.",
+   "The museum has a large collection of Civil War [objects].",
+   "The museum has more than 1 million [artifacts], from soldiers’ private notebooks and clothing to maps of the battlefield."
+  ],
+  "times": [
+   [
+    0.18,
+    6.19
+   ],
+   [
+    7.3,
+    21.93
+   ],
+   [
+    22.76,
+    28.47
+   ],
+   [
+    28.98,
+    34.57
+   ],
+   [
+    35.38,
+    43.68
+   ],
+   [
+    43.58,
+    47.67
+   ],
+   [
+    48.38,
+    56.19
+   ],
+   [
+    56.5,
+    62.15
+   ],
+   [
+    63.12,
+    73.15
+   ]
+  ],
+  "tr": "Quân đội của Lee đã tiến lên phía bắc, từ Virginia vào Pennsylvania. Lee tin rằng một chiến thắng của miền Nam trong một trận đánh trên đất miền Bắc sẽ buộc phải đi đến một thỏa thuận thông qua đàm phán để chấm dứt Nội chiến, đồng nghĩa với nền độc lập cho các Tiểu bang Liên minh miền Nam. Trận Gettysburg bắt đầu vào ngày 1 tháng 7 năm 1863. Khoảng 170.000 binh sĩ đã chiến đấu trong ba ngày. Khi trận đánh kết thúc vào ngày 3 tháng 7, hơn 50.000 binh sĩ đã thiệt mạng, bị thương hoặc mất tích. Quân đội của Lee đã thua trận. Nhiều du khách bắt đầu chuyến tham quan Gettysburg tại Bảo tàng Nội chiến Gettysburg. Bảo tàng có một bộ sưu tập lớn các hiện vật thời Nội chiến. Bảo tàng có hơn 1 triệu hiện vật, từ sổ tay cá nhân và quần áo của binh lính đến bản đồ chiến trường.",
+  "audio": "audio/voa-gettysburg.mp3",
+  "dur": 73.38,
+  "src": {
+   "name": "VOA Learning English",
+   "url": "https://learningenglish.voanews.com/a/american-places-gettysburg-pennsylvania/7965779.html",
+   "date": "2025-02-09",
+   "credit": "Nancy Steinbach and Ashley Thompson with additional material from the National Park Service for VOA Learning English. Mario Ritter, Jr. adapted it for the VOA Learning English podcast.",
+   "license": "Phạm vi công cộng (VOA)"
+  }
+ },
+ {
+  "id": "voa-jimmy-carter-b2",
+  "level": "b2",
+  "topic": "politics",
+  "kind": "news",
+  "title": "Former US President Jimmy Carter Dies at the Age of 100",
+  "vi": "Cựu Tổng thống Mỹ Jimmy Carter qua đời ở tuổi 100",
+  "sents": [
+   "Former U.S. President Jimmy Carter has died at the age of 100.",
+   "His presidency was marked by rising inflation and [unemployment].",
+   "He helped [negotiate] a peace agreement between Egypt and Israel.",
+   "He returned the Panama Canal to the Central American country, recognized mainland China, and signed an arms limitation [agreement] with the former Soviet Union.",
+   "However, in 1979, Iran took U.S. embassy workers [hostage] in Tehran.",
+   "The Iran hostage [crisis] dominated his final years in the White House and contributed to his defeat by Ronald Reagan in the 1980 election.",
+   "Carter liked to say the end of his [presidency] in 1981 was the beginning of a new life.",
+   "He traveled around the world \"fighting [disease], building hope, and waging peace,\" he said.",
+   "In 2002, the former president [received] the Nobel Peace Prize."
+  ],
+  "times": [
+   [
+    0,
+    6.39
+   ],
+   [
+    7.22,
+    12.15
+   ],
+   [
+    13.08,
+    18.01
+   ],
+   [
+    18.56,
+    32.79
+   ],
+   [
+    33.64,
+    41.91
+   ],
+   [
+    42.98,
+    56.45
+   ],
+   [
+    57.2,
+    66.59
+   ],
+   [
+    67.2,
+    75.76
+   ],
+   [
+    75.66,
+    82.99
+   ]
+  ],
+  "tr": "Cựu Tổng thống Hoa Kỳ Jimmy Carter đã qua đời ở tuổi 100. Nhiệm kỳ tổng thống của ông được đánh dấu bởi lạm phát và thất nghiệp gia tăng. Ông đã giúp đàm phán một hiệp định hòa bình giữa Ai Cập và Israel. Ông trao trả Kênh đào Panama cho quốc gia Trung Mỹ này, công nhận Trung Quốc đại lục và ký một hiệp định hạn chế vũ khí với Liên Xô cũ. Tuy nhiên, vào năm 1979, Iran đã bắt giữ các nhân viên Đại sứ quán Hoa Kỳ làm con tin tại Tehran. Cuộc khủng hoảng con tin Iran đã chi phối những năm cuối cùng của ông tại Nhà Trắng và góp phần khiến ông thất bại trước Ronald Reagan trong cuộc bầu cử năm 1980. Carter thích nói rằng việc kết thúc nhiệm kỳ tổng thống vào năm 1981 là khởi đầu của một cuộc sống mới. Ông đã đi khắp thế giới để “chống lại bệnh tật, xây dựng hy vọng và kiến tạo hòa bình”, như lời ông nói. Năm 2002, vị cựu tổng thống được trao giải Nobel Hòa bình.",
+  "audio": "audio/voa-jimmy-carter.mp3",
+  "dur": 83.23,
+  "src": {
+   "name": "VOA Learning English",
+   "url": "https://learningenglish.voanews.com/a/former-us-president-jimmy-carter-dies-at-the-age-of-100/7918704.html",
+   "date": "2024-12-30",
+   "credit": "Kane Farabaugh reported this story for VOA. Mario Ritter, Jr. adapted it for VOA Learning English.",
+   "license": "Phạm vi công cộng (VOA)"
+  }
+ },
+ {
+  "id": "voa-mars-helicopter-b2",
+  "level": "b2",
+  "topic": "science",
+  "kind": "news",
+  "title": "NASA Identifies Cause of Mars Helicopter’s Final Crash",
+  "vi": "NASA xác định nguyên nhân vụ rơi cuối cùng của trực thăng trên Sao Hỏa",
+  "sents": [
+   "The finding comes after NASA said it had carried out the “first aircraft accident [investigation] on another world.”",
+   "Ingenuity arrived on Mars along with NASA’s Perseverance [explorer], or rover, in February 2021.",
+   "The experimental [helicopter] took its last flight, number 72, in January.",
+   "That flight ended in a hard [landing] on the Martian surface.",
+   "In April 2021, Ingenuity became the first aircraft to complete a powered, [controlled] flight on another planet.",
+   "The aircraft was built to test take-off, short flight and landing [operations].",
+   "The flights on Mars [aimed] to support NASA’s efforts to build new aircraft that can fly in the atmospheres of other planets.",
+   "Engineers from NASA’s Jet Propulsion Laboratory in California fully [investigated] Ingenuity’s last flight on Mars."
+  ],
+  "times": [
+   [
+    0.18,
+    11.63
+   ],
+   [
+    12.26,
+    23.45
+   ],
+   [
+    24.28,
+    31.93
+   ],
+   [
+    32.76,
+    37.89
+   ],
+   [
+    38.52,
+    50.53
+   ],
+   [
+    51.28,
+    58.57
+   ],
+   [
+    59.2,
+    71.55
+   ],
+   [
+    72.4,
+    83.95
+   ]
+  ],
+  "tr": "Phát hiện này được đưa ra sau khi NASA cho biết họ đã tiến hành “cuộc điều tra tai nạn máy bay đầu tiên trên một thế giới khác”. Ingenuity đến Sao Hỏa cùng với xe tự hành thám hiểm Perseverance của NASA vào tháng 2 năm 2021. Chiếc trực thăng thử nghiệm này đã thực hiện chuyến bay cuối cùng, chuyến bay thứ 72, vào tháng 1. Chuyến bay đó kết thúc bằng một cú hạ cánh mạnh xuống bề mặt Sao Hỏa. Vào tháng 4 năm 2021, Ingenuity trở thành máy bay đầu tiên hoàn thành một chuyến bay có động cơ và có điều khiển trên một hành tinh khác. Chiếc máy bay được chế tạo để thử nghiệm các thao tác cất cánh, bay ngắn và hạ cánh. Các chuyến bay trên Sao Hỏa nhằm hỗ trợ những nỗ lực của NASA trong việc chế tạo các loại máy bay mới có thể bay trong bầu khí quyển của các hành tinh khác. Các kỹ sư từ Phòng thí nghiệm Sức đẩy Phản lực của NASA ở California đã điều tra toàn diện chuyến bay cuối cùng của Ingenuity trên Sao Hỏa.",
+  "audio": "audio/voa-mars-helicopter.mp3",
+  "dur": 84.19,
+  "src": {
+   "name": "VOA Learning English",
+   "url": "https://learningenglish.voanews.com/a/nasa-identifies-cause-of-mars-helicopter-s-final-crash/7905637.html",
+   "date": "2024-12-22",
+   "credit": "Bryan Lynn wrote this story for VOA Learning English based on reports from NASA.",
+   "license": "Phạm vi công cộng (VOA)"
+  }
+ },
+ {
+  "id": "voa-mary-kay-b2",
+  "level": "b2",
+  "topic": "work",
+  "kind": "news",
+  "title": "Mary Kay: A Leader in the Beauty Product Industry",
+  "vi": "Mary Kay: Người tiên phong trong ngành mỹ phẩm",
+  "sents": [
+   "She [bought] the rights to Heath’s skin care products and started her own company.",
+   "She paid $500 for the [legal] rights to the products.",
+   "And in 1963, The Mary Kay Cosmetics company began [operating] in Dallas, Texas.",
+   "The idea was to sell skin care products through demonstrations in homes and [offices].",
+   "Independent sales [representatives] bought beauty products from the company and sold them at higher prices.",
+   "Mary Kay decided that each representative who brought other saleswomen into the company would receive part of the new person’s [earnings]."
+  ],
+  "times": [
+   [
+    0.18,
+    6.51
+   ],
+   [
+    7.16,
+    12.09
+   ],
+   [
+    12.78,
+    21.15
+   ],
+   [
+    22.5,
+    30.35
+   ],
+   [
+    30.98,
+    39.83
+   ],
+   [
+    40.56,
+    51.04
+   ]
+  ],
+  "tr": "Bà đã mua bản quyền các sản phẩm chăm sóc da của Heath và thành lập công ty riêng. Bà đã trả 500 đô la để có quyền hợp pháp đối với các sản phẩm này. Và vào năm 1963, công ty Mary Kay Cosmetics bắt đầu hoạt động tại Dallas, bang Texas. Ý tưởng là bán các sản phẩm chăm sóc da thông qua các buổi giới thiệu sản phẩm tại nhà riêng và văn phòng. Các đại diện bán hàng độc lập mua sản phẩm làm đẹp từ công ty và bán lại với giá cao hơn. Mary Kay quyết định rằng mỗi đại diện đưa được những nữ nhân viên bán hàng khác vào công ty sẽ được nhận một phần thu nhập của người mới.",
+  "audio": "audio/voa-mary-kay.mp3",
+  "dur": 51.04,
+  "src": {
+   "name": "VOA Learning English",
+   "url": "https://learningenglish.voanews.com/a/mary-kay-a-leader-in-the-beauty-product-industry/7972740.html",
+   "date": "2025-02-18",
+   "credit": "Nancy Steinbach wrote this story for VOA Special English. Anna Matteo adapted it for VOA Learning English.",
+   "license": "Phạm vi công cộng (VOA)"
+  }
+ },
+ {
+  "id": "voa-pet-cemetery-b2",
+  "level": "b2",
+  "topic": "people",
+  "kind": "news",
+  "title": "Oldest Pet Burial Ground in America Is Final Resting Place for Thousands",
+  "vi": "Nghĩa trang thú cưng lâu đời nhất nước Mỹ – nơi an nghỉ của hàng nghìn con vật",
+  "sents": [
+   "On most days, Mark Lindenberg either drives or walks over to visit with Boots, his [beloved] cat who died in 2020 at 17 years old.",
+   "The New York man had the [animal] buried at the Hartsdale Pet Cemetery, a [burial] place on small grassy hills near the main road.",
+   "The words on Boots’ tombstone read, “You [taught] me how to love and be loved.”",
+   "Other tombstones include [phrases] such as “A truer friend we never had” and “Our beloved queen.”"
+  ],
+  "times": [
+   [
+    0,
+    16.67
+   ],
+   [
+    17.48,
+    30.59
+   ],
+   [
+    31.7,
+    39.87
+   ],
+   [
+    40.94,
+    51.73
+   ]
+  ],
+  "tr": "Hầu như ngày nào Mark Lindenberg cũng lái xe hoặc đi bộ đến thăm Boots, chú mèo yêu quý của ông đã chết vào năm 2020 khi được 17 tuổi. Người đàn ông ở New York này đã cho chôn cất con vật tại Nghĩa trang Thú cưng Hartsdale, một khu chôn cất nằm trên những ngọn đồi nhỏ phủ cỏ gần con đường chính. Dòng chữ trên bia mộ của Boots viết: “Bạn đã dạy tôi cách yêu thương và được yêu thương.” Những bia mộ khác có những câu như “Chúng tôi chưa từng có người bạn nào chân thành hơn” và “Nữ hoàng yêu dấu của chúng tôi”.",
+  "audio": "audio/voa-pet-cemetery.mp3",
+  "dur": 51.96,
+  "src": {
+   "name": "VOA Learning English",
+   "url": "https://learningenglish.voanews.com/a/oldest-pet-burial-ground-in-america-is-final-resting-place-for-thousands/7897363.html",
+   "date": "2024-12-15",
+   "credit": "Dora Mekouar reported this story for VOA News. Caty Weaver adapted the story for Learning English.",
+   "license": "Phạm vi công cộng (VOA)"
+  }
+ },
+ {
+  "id": "voa-space-2024-b2",
+  "level": "b2",
+  "topic": "science",
+  "kind": "news",
+  "title": "2024 Another Big Year for Space Exploration",
+  "vi": "2024 – Thêm một năm sôi động của ngành thám hiểm không gian",
+  "sents": [
+   "Japan’s space agency JAXA announced in January 2024 that its SLIM [spacecraft] had successfully landed on the moon.",
+   "But the lander touched down the wrong way up, causing some [communication] and power problems.",
+   "Japanese space [officials] reported that they stayed in communication with SLIM through late April.",
+   "They said the spacecraft was able to collect [valuable] data about the touchdown and surrounding area.",
+   "One purpose of the mission was to [demonstrate] new precision landing technology.",
+   "JAXA said the [experiment] was successful because SLIM was able to land within 10 meters of its planned target."
+  ],
+  "times": [
+   [
+    0.18,
+    13.65
+   ],
+   [
+    14.14,
+    23.19
+   ],
+   [
+    23.82,
+    33.55
+   ],
+   [
+    34.12,
+    43.63
+   ],
+   [
+    44.18,
+    51.91
+   ],
+   [
+    52.44,
+    64.01
+   ]
+  ],
+  "tr": "Cơ quan vũ trụ Nhật Bản JAXA thông báo vào tháng 1 năm 2024 rằng tàu vũ trụ SLIM của họ đã hạ cánh thành công xuống Mặt Trăng. Nhưng tàu đổ bộ đã chạm đất trong tư thế lộn ngược, gây ra một số vấn đề về liên lạc và nguồn điện. Các quan chức không gian Nhật Bản cho biết họ đã duy trì liên lạc với SLIM cho đến cuối tháng 4. Họ nói rằng tàu vũ trụ đã thu thập được những dữ liệu quý giá về quá trình hạ cánh và khu vực xung quanh. Một mục đích của sứ mệnh là trình diễn công nghệ hạ cánh chính xác mới. JAXA cho biết thí nghiệm đã thành công vì SLIM đã hạ cánh trong phạm vi 10 mét so với mục tiêu dự kiến.",
+  "audio": "audio/voa-space-2024.mp3",
+  "dur": 64.26,
+  "src": {
+   "name": "VOA Learning English",
+   "url": "https://learningenglish.voanews.com/a/another-big-year-for-space-exploration/7922471.html",
+   "date": "2025-01-05",
+   "credit": "Bryan Lynn wrote this story for VOA Learning English.",
+   "license": "Phạm vi công cộng (VOA)"
+  }
+ },
+ {
+  "id": "voa-tech-2024-b2",
+  "level": "b2",
+  "topic": "tech",
+  "kind": "news",
+  "title": "Top Technology Stories of 2024",
+  "vi": "Những tin công nghệ nổi bật nhất năm 2024",
+  "sents": [
+   "During the year, companies continued [developing] and deploying new AI tools.",
+   "Among these were a new set of AI offerings announced by American [software] company Microsoft.",
+   "Officials explained the new tools included “personal agents” designed to help users complete business activities with little or no human [involvement].",
+   "Microsoft says it designed the agents to [expand] on so-called chatbots – AI tools that work by themselves to produce human-level writing or discussions.",
+   "The company said it expects a full release of the agents [sometime] in 2025.",
+   "In September, technology company Apple announced it was [launching] several new iPhones equipped with special chips to support AI operations.",
+   "Apple chief Tim Cook said the new [models] had been “designed for Apple Intelligence from the ground up.”"
+  ],
+  "times": [
+   [
+    0.18,
+    8.03
+   ],
+   [
+    8.7,
+    17.27
+   ],
+   [
+    18.28,
+    33.03
+   ],
+   [
+    33.8,
+    50.15
+   ],
+   [
+    51.02,
+    59.31
+   ],
+   [
+    60.04,
+    74.35
+   ],
+   [
+    75.22,
+    85.51
+   ]
+  ],
+  "tr": "Trong năm qua, các công ty tiếp tục phát triển và triển khai các công cụ AI mới. Trong số đó có một loạt sản phẩm AI mới do công ty phần mềm Mỹ Microsoft công bố. Các lãnh đạo công ty giải thích rằng những công cụ mới này bao gồm các “tác nhân cá nhân” được thiết kế để giúp người dùng hoàn thành các hoạt động kinh doanh mà không cần hoặc chỉ cần rất ít sự can thiệp của con người. Microsoft cho biết họ thiết kế các tác nhân này để mở rộng từ cái gọi là chatbot – những công cụ AI tự hoạt động để tạo ra văn bản hoặc các cuộc trò chuyện ở trình độ như con người. Công ty cho biết họ dự kiến sẽ phát hành đầy đủ các tác nhân này vào khoảng năm 2025. Vào tháng 9, công ty công nghệ Apple thông báo ra mắt một số mẫu iPhone mới được trang bị chip đặc biệt để hỗ trợ các hoạt động AI. Giám đốc điều hành Apple Tim Cook cho biết các mẫu mới đã được “thiết kế cho Apple Intelligence ngay từ nền tảng”.",
+  "audio": "audio/voa-tech-2024.mp3",
+  "dur": 85.76,
+  "src": {
+   "name": "VOA Learning English",
+   "url": "https://learningenglish.voanews.com/a/top-technology-stories-of-2024/7907257.html",
+   "date": "2024-12-29",
+   "credit": "Bryan Lynn wrote this story for VOA Learning English.",
+   "license": "Phạm vi công cộng (VOA)"
+  }
+ },
+ {
+  "id": "voa-veterans-day-b2",
+  "level": "b2",
+  "topic": "history",
+  "kind": "news",
+  "title": "What Is Veterans Day in the US?",
+  "vi": "Ngày Cựu chiến binh ở Mỹ là gì?",
+  "sents": [
+   "World War I [officially] ended with the signing of the Treaty of Versailles in France on June 28, 1919.",
+   "However, fighting had stopped seven months earlier with an armistice, or an [agreement] to stop fighting, between the Allied [nations] and Germany on the eleventh hour of the eleventh day of the eleventh month.",
+   "The date, November 11, is now remembered as Veterans Day, a holiday to thank and honor all who [served] in the United States military.",
+   "The [celebration] first started on November 11, 1919, as Armistice Day."
+  ],
+  "times": [
+   [
+    0,
+    10.69
+   ],
+   [
+    11.4,
+    31.41
+   ],
+   [
+    32.46,
+    45.69
+   ],
+   [
+    46.92,
+    54.83
+   ]
+  ],
+  "tr": "Chiến tranh thế giới thứ nhất chính thức kết thúc với việc ký kết Hiệp ước Versailles tại Pháp vào ngày 28 tháng 6 năm 1919. Tuy nhiên, giao tranh đã dừng lại bảy tháng trước đó nhờ một hiệp định đình chiến, tức một thỏa thuận ngừng chiến đấu, giữa các nước Đồng minh và Đức vào giờ thứ mười một của ngày thứ mười một của tháng thứ mười một. Ngày đó, 11 tháng 11, nay được tưởng nhớ là Ngày Cựu chiến binh, ngày lễ để cảm ơn và tôn vinh tất cả những người đã phục vụ trong quân đội Hoa Kỳ. Lễ kỷ niệm này lần đầu được tổ chức vào ngày 11 tháng 11 năm 1919 với tên gọi Ngày Đình chiến.",
+  "audio": "audio/voa-veterans-day.mp3",
+  "dur": 55.07,
+  "src": {
+   "name": "VOA Learning English",
+   "url": "https://learningenglish.voanews.com/a/what-is-veterans-day-in-the-us-/7852306.html",
+   "date": "2024-11-10",
+   "credit": "Hai Do wrote this report for VOA Learning English.",
+   "license": "Phạm vi công cộng (VOA)"
+  }
+ },
+ {
+  "id": "conf-climate-act-together-c1",
+  "level": "c1",
+  "topic": "climate",
+  "kind": "conf",
+  "title": "Leaders Summit on Climate: Acting Together",
+  "vi": "Hội nghị Thượng đỉnh các nhà lãnh đạo về Khí hậu: Cùng nhau hành động",
+  "sents": [
+   "As a global community, it is [imperative] that we act quickly and together to confront this crisis.",
+   "And this will require [innovation] and collaboration around the world.",
+   "It will require the use of [renewable] energy and new technologies.",
+   "And it will give each of our nations the opportunity to build healthier communities and stronger [economies].",
+   "Here, we believe [tackling] climate change, improving communities, and creating jobs can occur simultaneously.",
+   "And we must recognize the importance, of course, of [justice] in the work that we do.",
+   "The communities hardest hit by climate change are the same communities harmed by wealth and gender [inequality], toxic air pollution, and so much more.",
+   "This truth [holds] around the world.",
+   "So I urge all of us to focus on these communities, including indigenous communities, and consider their insight and experience in our efforts moving forward.",
+   "They are critical leaders in this fight."
+  ],
+  "times": [
+   [
+    0.18,
+    10.43
+   ],
+   [
+    10.94,
+    16.21
+   ],
+   [
+    16.44,
+    21.59
+   ],
+   [
+    21.98,
+    29.95
+   ],
+   [
+    30.78,
+    38.51
+   ],
+   [
+    39.24,
+    45.19
+   ],
+   [
+    45.68,
+    56.19
+   ],
+   [
+    56.64,
+    59.07
+   ],
+   [
+    59.62,
+    70.77
+   ],
+   [
+    71.04,
+    73.63
+   ]
+  ],
+  "tr": "Là một cộng đồng toàn cầu, chúng ta nhất thiết phải hành động nhanh chóng và cùng nhau để đối phó với cuộc khủng hoảng này. Và điều này sẽ đòi hỏi sự đổi mới sáng tạo và hợp tác trên toàn thế giới. Nó sẽ đòi hỏi việc sử dụng năng lượng tái tạo và các công nghệ mới. Và nó sẽ mang lại cho mỗi quốc gia chúng ta cơ hội xây dựng những cộng đồng lành mạnh hơn và những nền kinh tế vững mạnh hơn. Tại đây, chúng tôi tin rằng việc ứng phó với biến đổi khí hậu, cải thiện các cộng đồng và tạo việc làm có thể diễn ra đồng thời. Và tất nhiên, chúng ta phải nhận thức được tầm quan trọng của công lý trong công việc mà chúng ta thực hiện. Những cộng đồng chịu ảnh hưởng nặng nề nhất bởi biến đổi khí hậu cũng chính là những cộng đồng bị tổn hại bởi bất bình đẳng về của cải và giới, ô nhiễm không khí độc hại và còn nhiều điều khác nữa. Sự thật này đúng ở khắp nơi trên thế giới. Vì vậy, tôi kêu gọi tất cả chúng ta tập trung vào những cộng đồng này, bao gồm cả các cộng đồng bản địa, và cân nhắc hiểu biết cũng như kinh nghiệm của họ trong những nỗ lực sắp tới của chúng ta. Họ là những người lãnh đạo then chốt trong cuộc chiến này.",
+  "audio": "audio/conf-climate-act-together.mp3",
+  "dur": 73.87,
+  "src": {
+   "name": "Nhà Trắng · Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:President_Biden_%26_Vice_President_Harris_Deliver_Remarks_at_the_Leaders_Summit_on_Climate_Session_1.webm",
+   "date": "2021-04-22",
+   "credit": "Phó Tổng thống Hoa Kỳ Kamala Harris — Hội nghị Thượng đỉnh các nhà lãnh đạo về Khí hậu, 22/4/2021. Lời văn theo bản ghi chính thức của Nhà Trắng.",
+   "license": "Phạm vi công cộng (tác phẩm của Chính phủ Hoa Kỳ)"
+  }
+ },
+ {
+  "id": "conf-climate-closing-c1",
+  "level": "c1",
+  "topic": "diplomacy",
+  "kind": "conf",
+  "title": "Closing the Leaders Summit on Climate",
+  "vi": "Bế mạc Hội nghị Thượng đỉnh các nhà lãnh đạo về Khí hậu",
+  "sents": [
+   "As we close this historic [summit], I want to take a moment to thank the world leaders and all the participants from around the globe who have joined together to confront the existential threat of climate change.",
+   "There’s no [threat] like it.",
+   "Over the last two days, I think we made some important [progress].",
+   "In the spirit of increasing efforts to address climate change globally, we’re [launching] an [initiative] to help developing countries strengthen their climate efforts while achieving their development goals."
+  ],
+  "times": [
+   [
+    0,
+    14.2
+   ],
+   [
+    14.1,
+    15.63
+   ],
+   [
+    16.22,
+    20.01
+   ],
+   [
+    20.58,
+    32.59
+   ]
+  ],
+  "tr": "Khi chúng ta khép lại hội nghị thượng đỉnh mang tính lịch sử này, tôi muốn dành chút thời gian để cảm ơn các nhà lãnh đạo thế giới và tất cả những người tham dự từ khắp nơi trên thế giới đã cùng nhau đối mặt với mối đe dọa sống còn của biến đổi khí hậu. Không có mối đe dọa nào sánh được với nó. Trong hai ngày qua, tôi cho rằng chúng ta đã đạt được một số tiến bộ quan trọng. Với tinh thần tăng cường các nỗ lực ứng phó với biến đổi khí hậu trên toàn cầu, chúng tôi sẽ khởi động một sáng kiến nhằm giúp các nước đang phát triển củng cố các nỗ lực về khí hậu, đồng thời đạt được các mục tiêu phát triển của họ.",
+  "audio": "audio/conf-climate-closing.mp3",
+  "dur": 32.84,
+  "src": {
+   "name": "Nhà Trắng · Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:President_Biden_Delivers_Closing_Remarks_at_the_Leaders_Summit_on_Climate.webm",
+   "date": "2021-04-23",
+   "credit": "Tổng thống Hoa Kỳ Joe Biden — Phát biểu bế mạc Hội nghị Thượng đỉnh các nhà lãnh đạo về Khí hậu, 23/4/2021. Lời văn theo bản ghi chính thức của Nhà Trắng.",
+   "license": "Phạm vi công cộng (tác phẩm của Chính phủ Hoa Kỳ)"
+  }
+ },
+ {
+  "id": "conf-climate-commitments-c1",
+  "level": "c1",
+  "topic": "diplomacy",
+  "kind": "conf",
+  "title": "Leaders Summit on Climate: Making Commitments Real",
+  "vi": "Hội nghị Thượng đỉnh các nhà lãnh đạo về Khí hậu: Biến cam kết thành hiện thực",
+  "sents": [
+   "And the [commitments] we’ve made must become real.",
+   "Commitment without us doing it — it’s just a lot of hot air.",
+   "No [pun] intended.",
+   "You know, we must [implement] these commitments, [accelerate] them, and innovate and invest in order to reach them.",
+   "And we need to work together, once again, to build a clean energy future that delivers good jobs and overcomes the threat of climate change — investing in [innovation] and in our people, raising our ambitions, ensuring every nation does its part.",
+   "And we’ll meet again in Glasgow in November for the U.N. Climate Conference.",
+   "I believe we’re going to meet those [moments].",
+   "I think we’re going to meet the moment that we’ve all been talking about to make this commitment and to keep the commitment.",
+   "It’s an economic [imperative].",
+   "I think it’s a moral imperative to future [generations]."
+  ],
+  "times": [
+   [
+    0.18,
+    4.45
+   ],
+   [
+    4.8,
+    8.59
+   ],
+   [
+    8.98,
+    10.21
+   ],
+   [
+    10.6,
+    18.17
+   ],
+   [
+    18.58,
+    35.11
+   ],
+   [
+    35.76,
+    41.11
+   ],
+   [
+    41.64,
+    43.77
+   ],
+   [
+    44.18,
+    49.63
+   ],
+   [
+    50.0,
+    51.79
+   ],
+   [
+    52.36,
+    55.25
+   ]
+  ],
+  "tr": "Và những cam kết mà chúng ta đã đưa ra phải trở thành hiện thực. Cam kết mà chúng ta không thực hiện thì chỉ là lời nói suông, chỉ là “hơi nóng” mà thôi. Tôi không có ý chơi chữ đâu. Quý vị biết đấy, chúng ta phải thực hiện những cam kết này, đẩy nhanh việc thực hiện, đồng thời đổi mới sáng tạo và đầu tư để đạt được chúng. Và chúng ta cần một lần nữa cùng nhau hợp tác để xây dựng một tương lai năng lượng sạch, mang lại những việc làm tốt và vượt qua mối đe dọa của biến đổi khí hậu, bằng cách đầu tư vào đổi mới sáng tạo và vào con người, nâng cao tham vọng của chúng ta, và bảo đảm mọi quốc gia đều làm tròn phần việc của mình. Và chúng ta sẽ gặp lại nhau tại Glasgow vào tháng 11 trong khuôn khổ Hội nghị Khí hậu của Liên Hợp Quốc. Tôi tin rằng chúng ta sẽ đáp ứng được những thời khắc đó. Tôi nghĩ chúng ta sẽ đáp ứng được thời khắc mà tất cả chúng ta vẫn nói đến, để đưa ra cam kết này và giữ vững cam kết đó. Đó là một yêu cầu cấp thiết về kinh tế. Tôi cho rằng đó là một mệnh lệnh đạo đức đối với các thế hệ tương lai.",
+  "audio": "audio/conf-climate-commitments.mp3",
+  "dur": 55.48,
+  "src": {
+   "name": "Nhà Trắng · Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:President_Biden_Delivers_Closing_Remarks_at_the_Leaders_Summit_on_Climate.webm",
+   "date": "2021-04-23",
+   "credit": "Tổng thống Hoa Kỳ Joe Biden — Phát biểu bế mạc Hội nghị Thượng đỉnh các nhà lãnh đạo về Khí hậu, 23/4/2021. Lời văn theo bản ghi chính thức của Nhà Trắng.",
+   "license": "Phạm vi công cộng (tác phẩm của Chính phủ Hoa Kỳ)"
+  }
+ },
+ {
+  "id": "conf-climate-decade-c1",
+  "level": "c1",
+  "topic": "climate",
+  "kind": "conf",
+  "title": "Leaders Summit on Climate: The Decisive Decade",
+  "vi": "Hội nghị Thượng đỉnh các nhà lãnh đạo về Khí hậu: Thập kỷ quyết định",
+  "sents": [
+   "We can’t [resign] ourselves to that future.",
+   "We have to take action, all of us.",
+   "And this [summit] is our first step on the road we’ll travel together — God willing, all of us — to and through Glasgow this November and the U.N. Climate Conference — the Climate Change Conf- — Conference, you know, to set our world on a path to a secure, prosperous, and [sustainable] future.",
+   "The health of communities throughout the world [depends] on it.",
+   "The wellbeing of our workers depends on it.",
+   "The strength of our [economies] depends on it.",
+   "The countries that take decisive action now to create the [industries] of the future will be the ones that reap the economic benefits of the clean energy [boom] that’s coming."
+  ],
+  "times": [
+   [
+    0.18,
+    2.97
+   ],
+   [
+    3.5,
+    6.11
+   ],
+   [
+    6.42,
+    25.69
+   ],
+   [
+    26.12,
+    29.17
+   ],
+   [
+    29.42,
+    32.83
+   ],
+   [
+    32.78,
+    35.99
+   ],
+   [
+    36.68,
+    46.76
+   ]
+  ],
+  "tr": "Chúng ta không thể cam chịu tương lai đó. Chúng ta phải hành động, tất cả chúng ta. Và hội nghị thượng đỉnh này là bước đầu tiên của chúng ta trên con đường mà chúng ta sẽ cùng nhau đi, nếu Chúa phù hộ, tất cả chúng ta, hướng tới và vượt qua Glasgow vào tháng 11 này cùng Hội nghị Khí hậu của Liên Hợp Quốc — Hội nghị về Biến đổi Khí hậu, quý vị biết đấy — nhằm đưa thế giới của chúng ta vào con đường hướng tới một tương lai an toàn, thịnh vượng và bền vững. Sức khỏe của các cộng đồng trên khắp thế giới phụ thuộc vào điều đó. Đời sống của người lao động phụ thuộc vào điều đó. Sức mạnh của các nền kinh tế phụ thuộc vào điều đó. Những quốc gia hành động quyết liệt ngay từ bây giờ để tạo dựng các ngành công nghiệp của tương lai sẽ là những quốc gia gặt hái được lợi ích kinh tế từ sự bùng nổ năng lượng sạch sắp tới.",
+  "audio": "audio/conf-climate-decade.mp3",
+  "dur": 46.76,
+  "src": {
+   "name": "Nhà Trắng · Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:President_Biden_%26_Vice_President_Harris_Deliver_Remarks_at_the_Leaders_Summit_on_Climate_Session_1.webm",
+   "date": "2021-04-22",
+   "credit": "Tổng thống Hoa Kỳ Joe Biden — Hội nghị Thượng đỉnh các nhà lãnh đạo về Khí hậu, phiên khai mạc 22/4/2021. Lời văn theo bản ghi chính thức của Nhà Trắng.",
+   "license": "Phạm vi công cộng (tác phẩm của Chính phủ Hoa Kỳ)"
+  }
+ },
+ {
+  "id": "conf-climate-jobs-c1",
+  "level": "c1",
+  "topic": "climate",
+  "kind": "conf",
+  "title": "Leaders Summit on Climate: Climate Means Jobs",
+  "vi": "Hội nghị Thượng đỉnh các nhà lãnh đạo về Khí hậu: Khí hậu đồng nghĩa với việc làm",
+  "sents": [
+   "Thank you, Madam Vice President.",
+   "Good morning to all of our [colleagues] around the world — the world leaders who are taking part in this [summit].",
+   "I thank you.",
+   "You know, your [leadership] on this issue is a statement to the people of your nation and to the people of every nation, especially our young people, that we’re ready to meet this moment.",
+   "And meeting this moment is about more than [preserving] our planet; it’s also about providing a better future for all of us.",
+   "That’s why, when people talk about [climate], I think jobs.",
+   "Within our climate response lies an [extraordinary] engine of job [creation] and economic opportunity ready to be fired up."
+  ],
+  "times": [
+   [
+    0.18,
+    1.61
+   ],
+   [
+    1.9,
+    7.42
+   ],
+   [
+    7.32,
+    7.92
+   ],
+   [
+    7.82,
+    20.33
+   ],
+   [
+    20.78,
+    28.07
+   ],
+   [
+    28.42,
+    32.99
+   ],
+   [
+    33.18,
+    42.03
+   ]
+  ],
+  "tr": "Xin cảm ơn bà Phó Tổng thống. Xin chào buổi sáng tất cả các đồng nghiệp trên khắp thế giới, những nhà lãnh đạo thế giới đang tham dự hội nghị thượng đỉnh này. Tôi xin cảm ơn quý vị. Quý vị biết đấy, vai trò lãnh đạo của quý vị trong vấn đề này là một lời tuyên bố với người dân nước mình và với người dân của mọi quốc gia, đặc biệt là những người trẻ tuổi của chúng ta, rằng chúng ta đã sẵn sàng đáp ứng yêu cầu của thời khắc này. Và đáp ứng yêu cầu của thời khắc này không chỉ là bảo vệ hành tinh của chúng ta; mà còn là mang lại một tương lai tốt đẹp hơn cho tất cả chúng ta. Đó là lý do vì sao, khi mọi người nói về khí hậu, tôi nghĩ đến việc làm. Bên trong công cuộc ứng phó với khí hậu của chúng ta là một động cơ phi thường để tạo ra việc làm và cơ hội kinh tế, đang sẵn sàng được khởi động.",
+  "audio": "audio/conf-climate-jobs.mp3",
+  "dur": 42.27,
+  "src": {
+   "name": "Nhà Trắng · Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:President_Biden_%26_Vice_President_Harris_Deliver_Remarks_at_the_Leaders_Summit_on_Climate_Session_1.webm",
+   "date": "2021-04-22",
+   "credit": "Tổng thống Hoa Kỳ Joe Biden — Hội nghị Thượng đỉnh các nhà lãnh đạo về Khí hậu, phiên khai mạc 22/4/2021. Lời văn theo bản ghi chính thức của Nhà Trắng.",
+   "license": "Phạm vi công cộng (tác phẩm của Chính phủ Hoa Kỳ)"
+  }
+ },
+ {
+  "id": "conf-climate-welcome-c1",
+  "level": "c1",
+  "topic": "diplomacy",
+  "kind": "conf",
+  "title": "Leaders Summit on Climate: Welcome Remarks",
+  "vi": "Hội nghị Thượng đỉnh các nhà lãnh đạo về Khí hậu: Lời chào mừng",
+  "sents": [
+   "Your Excellencies, [distinguished] leaders, and esteemed colleagues from around the world: Welcome to this historic Leaders Summit on Climate.",
+   "I want to thank you for being here and for your [leadership].",
+   "I have [spoken] with a number of you about the climate crisis.",
+   "We have talked about the scarcity of water, we have talked about the need to build [resilience], and we have talked about the importance of investing in clean technologies.",
+   "Together, of course, we come from very different places, but we share this common concern and this common [threat]."
+  ],
+  "times": [
+   [
+    0,
+    11.69
+   ],
+   [
+    12.36,
+    15.87
+   ],
+   [
+    16.28,
+    19.85
+   ],
+   [
+    20.34,
+    32.81
+   ],
+   [
+    33.58,
+    42.71
+   ]
+  ],
+  "tr": "Kính thưa các Ngài, thưa các vị lãnh đạo khả kính, thưa các đồng nghiệp đáng kính đến từ khắp nơi trên thế giới: Chào mừng quý vị đến với Hội nghị Thượng đỉnh các nhà lãnh đạo về Khí hậu mang tính lịch sử này. Tôi xin cảm ơn quý vị đã có mặt tại đây và vì vai trò lãnh đạo của quý vị. Tôi đã trao đổi với một số vị về cuộc khủng hoảng khí hậu. Chúng ta đã bàn về tình trạng khan hiếm nước, chúng ta đã bàn về sự cần thiết phải xây dựng khả năng chống chịu, và chúng ta đã bàn về tầm quan trọng của việc đầu tư vào các công nghệ sạch. Tất nhiên, chúng ta đến từ những nơi rất khác nhau, nhưng chúng ta cùng chung mối quan ngại này và cùng đối mặt với mối đe dọa chung này.",
+  "audio": "audio/conf-climate-welcome.mp3",
+  "dur": 42.95,
+  "src": {
+   "name": "Nhà Trắng · Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:President_Biden_%26_Vice_President_Harris_Deliver_Remarks_at_the_Leaders_Summit_on_Climate_Session_1.webm",
+   "date": "2021-04-22",
+   "credit": "Phó Tổng thống Hoa Kỳ Kamala Harris — Hội nghị Thượng đỉnh các nhà lãnh đạo về Khí hậu, 22/4/2021. Lời văn theo bản ghi chính thức của Nhà Trắng.",
+   "license": "Phạm vi công cộng (tác phẩm của Chính phủ Hoa Kỳ)"
+  }
+ },
+ {
+  "id": "conf-unga-integrated-c1",
+  "level": "c1",
+  "topic": "diplomacy",
+  "kind": "conf",
+  "title": "70th UN General Assembly: An Integrated World",
+  "vi": "Khóa họp thứ 70 Đại hội đồng Liên Hợp Quốc: Một thế giới hội nhập",
+  "sents": [
+   "But I stand before you today believing in my core that we, the nations of the world, cannot return to the old ways of conflict and [coercion].",
+   "We cannot look [backwards].",
+   "We live in an [integrated] world -- one in which we all have a stake in each other’s success.",
+   "We cannot turn back those forces of [integration].",
+   "No nation in this Assembly can insulate itself from the threat of [terrorism], or the risk of financial contagion; the flow of migrants, or the danger of a warming planet.",
+   "The [disorder] we see is not driven solely by competition between nations or any single ideology.",
+   "And if we cannot work together more effectively, we will all suffer the [consequences]."
+  ],
+  "times": [
+   [
+    0.18,
+    10.99
+   ],
+   [
+    12.9,
+    14.43
+   ],
+   [
+    15.3,
+    23.03
+   ],
+   [
+    25.02,
+    28.99
+   ],
+   [
+    31.75,
+    44.78
+   ],
+   [
+    47.27,
+    57.91
+   ],
+   [
+    57.81,
+    65.94
+   ]
+  ],
+  "tr": "Nhưng hôm nay tôi đứng trước quý vị với niềm tin sâu sắc từ tận đáy lòng rằng chúng ta, các quốc gia trên thế giới, không thể quay trở lại những lối cũ của xung đột và cưỡng ép. Chúng ta không thể nhìn về phía sau. Chúng ta đang sống trong một thế giới hội nhập, một thế giới mà trong đó tất cả chúng ta đều có lợi ích gắn liền với thành công của nhau. Chúng ta không thể đảo ngược những động lực hội nhập đó. Không quốc gia nào trong Đại hội đồng này có thể tự tách mình khỏi mối đe dọa khủng bố hay nguy cơ lây lan khủng hoảng tài chính, khỏi dòng người di cư hay hiểm họa của một hành tinh đang nóng lên. Tình trạng hỗn loạn mà chúng ta đang chứng kiến không chỉ bắt nguồn từ sự cạnh tranh giữa các quốc gia hay từ bất kỳ một hệ tư tưởng đơn lẻ nào. Và nếu chúng ta không thể hợp tác với nhau hiệu quả hơn, tất cả chúng ta sẽ phải gánh chịu hậu quả.",
+  "audio": "audio/conf-unga-integrated.mp3",
+  "dur": 66.17,
+  "src": {
+   "name": "Nhà Trắng · Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:The_President_Addresses_the_70th_United_Nations_General_Assembly.webm",
+   "date": "2015-09-28",
+   "credit": "Tổng thống Hoa Kỳ Barack Obama — Khóa họp thứ 70 Đại hội đồng Liên Hợp Quốc, New York, 28/9/2015. Lời văn theo bản ghi chính thức của Nhà Trắng.",
+   "license": "Phạm vi công cộng (tác phẩm của Chính phủ Hoa Kỳ)"
+  }
+ },
+ {
+  "id": "conf-unga-seven-decades-c1",
+  "level": "c1",
+  "topic": "diplomacy",
+  "kind": "conf",
+  "title": "70th UN General Assembly: Seven Decades",
+  "vi": "Khóa họp thứ 70 Đại hội đồng Liên Hợp Quốc: Bảy thập kỷ",
+  "sents": [
+   "That is the work of seven [decades].",
+   "That is the ideal that this body, at its best, has [pursued].",
+   "Of course, there have been too many times when, [collectively], we have fallen short of these ideals.",
+   "Over seven decades, terrible [conflicts] have claimed untold victims.",
+   "But we have [pressed] forward, slowly, steadily, to make a system of international rules and norms that are better and stronger and more consistent."
+  ],
+  "times": [
+   [
+    0.18,
+    2.93
+   ],
+   [
+    4.82,
+    8.83
+   ],
+   [
+    11.22,
+    17.49
+   ],
+   [
+    19.4,
+    24.41
+   ],
+   [
+    25.5,
+    43.17
+   ]
+  ],
+  "tr": "Đó là thành quả của bảy thập kỷ. Đó là lý tưởng mà cơ quan này, vào những lúc tốt đẹp nhất, đã theo đuổi. Tất nhiên, đã có quá nhiều lần chúng ta, với tư cách một tập thể, chưa đạt tới những lý tưởng này. Trong bảy thập kỷ qua, những cuộc xung đột khủng khiếp đã cướp đi sinh mạng của vô số nạn nhân. Nhưng chúng ta đã kiên trì tiến lên, chậm rãi và vững vàng, để xây dựng một hệ thống các quy tắc và chuẩn mực quốc tế tốt hơn, mạnh mẽ hơn và nhất quán hơn.",
+  "audio": "audio/conf-unga-seven-decades.mp3",
+  "dur": 43.42,
+  "src": {
+   "name": "Nhà Trắng · Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:The_President_Addresses_the_70th_United_Nations_General_Assembly.webm",
+   "date": "2015-09-28",
+   "credit": "Tổng thống Hoa Kỳ Barack Obama — Khóa họp thứ 70 Đại hội đồng Liên Hợp Quốc, New York, 28/9/2015. Lời văn theo bản ghi chính thức của Nhà Trắng.",
+   "license": "Phạm vi công cộng (tác phẩm của Chính phủ Hoa Kỳ)"
+  }
+ },
+ {
+  "id": "voa-mars-helicopter-c1",
+  "level": "c1",
+  "topic": "science",
+  "kind": "news",
+  "title": "NASA Identifies Cause of Mars Helicopter’s Final Crash",
+  "vi": "NASA xác định nguyên nhân vụ rơi cuối cùng của trực thăng trên Sao Hỏa",
+  "sents": [
+   "The finding comes after NASA said it had carried out the “first [aircraft] accident investigation on another world.”",
+   "Ingenuity arrived on Mars along with NASA’s Perseverance [explorer], or rover, in February 2021.",
+   "The experimental [helicopter] took its last flight, number 72, in January.",
+   "That flight ended in a hard [landing] on the Martian surface.",
+   "In April 2021, Ingenuity became the first aircraft to complete a [powered], controlled flight on another planet.",
+   "The aircraft was built to test take-off, short flight and landing [operations].",
+   "The flights on Mars aimed to support NASA’s efforts to build new aircraft that can fly in the atmospheres of other [planets].",
+   "Engineers from NASA’s Jet Propulsion Laboratory in California fully [investigated] Ingenuity’s last flight on Mars."
+  ],
+  "times": [
+   [
+    0.18,
+    11.63
+   ],
+   [
+    12.26,
+    23.45
+   ],
+   [
+    24.28,
+    31.93
+   ],
+   [
+    32.76,
+    37.89
+   ],
+   [
+    38.52,
+    50.53
+   ],
+   [
+    51.28,
+    58.57
+   ],
+   [
+    59.2,
+    71.55
+   ],
+   [
+    72.4,
+    83.95
+   ]
+  ],
+  "tr": "Phát hiện này được đưa ra sau khi NASA cho biết họ đã tiến hành “cuộc điều tra tai nạn máy bay đầu tiên trên một thế giới khác”. Ingenuity đến Sao Hỏa cùng với xe tự hành thám hiểm Perseverance của NASA vào tháng 2 năm 2021. Chiếc trực thăng thử nghiệm này đã thực hiện chuyến bay cuối cùng, chuyến bay thứ 72, vào tháng 1. Chuyến bay đó kết thúc bằng một cú hạ cánh mạnh xuống bề mặt Sao Hỏa. Vào tháng 4 năm 2021, Ingenuity trở thành máy bay đầu tiên hoàn thành một chuyến bay có động cơ và có điều khiển trên một hành tinh khác. Chiếc máy bay được chế tạo để thử nghiệm các thao tác cất cánh, bay ngắn và hạ cánh. Các chuyến bay trên Sao Hỏa nhằm hỗ trợ những nỗ lực của NASA trong việc chế tạo các loại máy bay mới có thể bay trong bầu khí quyển của các hành tinh khác. Các kỹ sư từ Phòng thí nghiệm Sức đẩy Phản lực của NASA ở California đã điều tra toàn diện chuyến bay cuối cùng của Ingenuity trên Sao Hỏa.",
+  "audio": "audio/voa-mars-helicopter.mp3",
+  "dur": 84.19,
+  "src": {
+   "name": "VOA Learning English",
+   "url": "https://learningenglish.voanews.com/a/nasa-identifies-cause-of-mars-helicopter-s-final-crash/7905637.html",
+   "date": "2024-12-22",
+   "credit": "Bryan Lynn wrote this story for VOA Learning English based on reports from NASA.",
+   "license": "Phạm vi công cộng (VOA)"
+  }
+ },
+ {
+  "id": "voa-tech-2024-c1",
+  "level": "c1",
+  "topic": "tech",
+  "kind": "news",
+  "title": "Top Technology Stories of 2024",
+  "vi": "Những tin công nghệ nổi bật nhất năm 2024",
+  "sents": [
+   "During the year, companies continued developing and [deploying] new AI tools.",
+   "Among these were a new set of AI [offerings] announced by American software company Microsoft.",
+   "Officials explained the new tools included “personal agents” designed to help users complete business activities with little or no human [involvement].",
+   "Microsoft says it designed the agents to expand on so-called chatbots – AI tools that work by themselves to produce human-level writing or [discussions].",
+   "The company said it [expects] a full release of the agents [sometime] in 2025.",
+   "In September, technology company Apple announced it was [launching] several new iPhones equipped with special chips to support AI operations.",
+   "Apple chief Tim Cook said the new models had been “designed for Apple Intelligence from the ground up.”"
+  ],
+  "times": [
+   [
+    0.18,
+    8.03
+   ],
+   [
+    8.7,
+    17.27
+   ],
+   [
+    18.28,
+    33.03
+   ],
+   [
+    33.8,
+    50.15
+   ],
+   [
+    51.02,
+    59.31
+   ],
+   [
+    60.04,
+    74.35
+   ],
+   [
+    75.22,
+    85.51
+   ]
+  ],
+  "tr": "Trong năm qua, các công ty tiếp tục phát triển và triển khai các công cụ AI mới. Trong số đó có một loạt sản phẩm AI mới do công ty phần mềm Mỹ Microsoft công bố. Các lãnh đạo công ty giải thích rằng những công cụ mới này bao gồm các “tác nhân cá nhân” được thiết kế để giúp người dùng hoàn thành các hoạt động kinh doanh mà không cần hoặc chỉ cần rất ít sự can thiệp của con người. Microsoft cho biết họ thiết kế các tác nhân này để mở rộng từ cái gọi là chatbot – những công cụ AI tự hoạt động để tạo ra văn bản hoặc các cuộc trò chuyện ở trình độ như con người. Công ty cho biết họ dự kiến sẽ phát hành đầy đủ các tác nhân này vào khoảng năm 2025. Vào tháng 9, công ty công nghệ Apple thông báo ra mắt một số mẫu iPhone mới được trang bị chip đặc biệt để hỗ trợ các hoạt động AI. Giám đốc điều hành Apple Tim Cook cho biết các mẫu mới đã được “thiết kế cho Apple Intelligence ngay từ nền tảng”.",
+  "audio": "audio/voa-tech-2024.mp3",
+  "dur": 85.76,
+  "src": {
+   "name": "VOA Learning English",
+   "url": "https://learningenglish.voanews.com/a/top-technology-stories-of-2024/7907257.html",
+   "date": "2024-12-29",
+   "credit": "Bryan Lynn wrote this story for VOA Learning English.",
+   "license": "Phạm vi công cộng (VOA)"
+  }
+ },
+ {
+  "id": "conf-climate-commitments-c2",
+  "level": "c2",
+  "topic": "diplomacy",
+  "kind": "conf",
+  "title": "Leaders Summit on Climate: Making Commitments Real",
+  "vi": "Hội nghị Thượng đỉnh các nhà lãnh đạo về Khí hậu: Biến cam kết thành hiện thực",
+  "sents": [
+   "And the [commitments] we’ve made must become real.",
+   "Commitment without us doing it — it’s just a lot of hot air.",
+   "No [pun] intended.",
+   "You know, we must implement these commitments, [accelerate] them, and [innovate] and invest in order to reach them.",
+   "And we need to work together, once again, to build a clean energy future that delivers good jobs and [overcomes] the threat of climate change — investing in innovation and in our people, raising our [ambitions], ensuring every nation does its part.",
+   "And we’ll meet again in Glasgow in November for the U.N. Climate Conference.",
+   "I believe we’re going to meet those moments.",
+   "I think we’re going to meet the moment that we’ve all been talking about to make this commitment and to keep the commitment.",
+   "It’s an economic [imperative].",
+   "I think it’s a moral imperative to future [generations]."
+  ],
+  "times": [
+   [
+    0.18,
+    4.45
+   ],
+   [
+    4.8,
+    8.59
+   ],
+   [
+    8.98,
+    10.21
+   ],
+   [
+    10.6,
+    18.17
+   ],
+   [
+    18.58,
+    35.11
+   ],
+   [
+    35.76,
+    41.11
+   ],
+   [
+    41.64,
+    43.77
+   ],
+   [
+    44.18,
+    49.63
+   ],
+   [
+    50.0,
+    51.79
+   ],
+   [
+    52.36,
+    55.25
+   ]
+  ],
+  "tr": "Và những cam kết mà chúng ta đã đưa ra phải trở thành hiện thực. Cam kết mà chúng ta không thực hiện thì chỉ là lời nói suông, chỉ là “hơi nóng” mà thôi. Tôi không có ý chơi chữ đâu. Quý vị biết đấy, chúng ta phải thực hiện những cam kết này, đẩy nhanh việc thực hiện, đồng thời đổi mới sáng tạo và đầu tư để đạt được chúng. Và chúng ta cần một lần nữa cùng nhau hợp tác để xây dựng một tương lai năng lượng sạch, mang lại những việc làm tốt và vượt qua mối đe dọa của biến đổi khí hậu, bằng cách đầu tư vào đổi mới sáng tạo và vào con người, nâng cao tham vọng của chúng ta, và bảo đảm mọi quốc gia đều làm tròn phần việc của mình. Và chúng ta sẽ gặp lại nhau tại Glasgow vào tháng 11 trong khuôn khổ Hội nghị Khí hậu của Liên Hợp Quốc. Tôi tin rằng chúng ta sẽ đáp ứng được những thời khắc đó. Tôi nghĩ chúng ta sẽ đáp ứng được thời khắc mà tất cả chúng ta vẫn nói đến, để đưa ra cam kết này và giữ vững cam kết đó. Đó là một yêu cầu cấp thiết về kinh tế. Tôi cho rằng đó là một mệnh lệnh đạo đức đối với các thế hệ tương lai.",
+  "audio": "audio/conf-climate-commitments.mp3",
+  "dur": 55.48,
+  "src": {
+   "name": "Nhà Trắng · Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:President_Biden_Delivers_Closing_Remarks_at_the_Leaders_Summit_on_Climate.webm",
+   "date": "2021-04-23",
+   "credit": "Tổng thống Hoa Kỳ Joe Biden — Phát biểu bế mạc Hội nghị Thượng đỉnh các nhà lãnh đạo về Khí hậu, 23/4/2021. Lời văn theo bản ghi chính thức của Nhà Trắng.",
+   "license": "Phạm vi công cộng (tác phẩm của Chính phủ Hoa Kỳ)"
+  }
+ },
+ {
+  "id": "conf-climate-decade-c2",
+  "level": "c2",
+  "topic": "climate",
+  "kind": "conf",
+  "title": "Leaders Summit on Climate: The Decisive Decade",
+  "vi": "Hội nghị Thượng đỉnh các nhà lãnh đạo về Khí hậu: Thập kỷ quyết định",
+  "sents": [
+   "We can’t [resign] ourselves to that future.",
+   "We have to take action, all of us.",
+   "And this summit is our first step on the road we’ll travel together — God willing, all of us — to and through Glasgow this November and the U.N. Climate Conference — the Climate Change Conf- — Conference, you know, to set our world on a path to a secure, [prosperous], and [sustainable] future.",
+   "The health of communities throughout the world depends on it.",
+   "The wellbeing of our workers depends on it.",
+   "The strength of our [economies] depends on it.",
+   "The countries that take [decisive] action now to create the industries of the future will be the ones that [reap] the economic benefits of the clean energy boom that’s coming."
+  ],
+  "times": [
+   [
+    0.18,
+    2.97
+   ],
+   [
+    3.5,
+    6.11
+   ],
+   [
+    6.42,
+    25.69
+   ],
+   [
+    26.12,
+    29.17
+   ],
+   [
+    29.42,
+    32.83
+   ],
+   [
+    32.78,
+    35.99
+   ],
+   [
+    36.68,
+    46.76
+   ]
+  ],
+  "tr": "Chúng ta không thể cam chịu tương lai đó. Chúng ta phải hành động, tất cả chúng ta. Và hội nghị thượng đỉnh này là bước đầu tiên của chúng ta trên con đường mà chúng ta sẽ cùng nhau đi, nếu Chúa phù hộ, tất cả chúng ta, hướng tới và vượt qua Glasgow vào tháng 11 này cùng Hội nghị Khí hậu của Liên Hợp Quốc — Hội nghị về Biến đổi Khí hậu, quý vị biết đấy — nhằm đưa thế giới của chúng ta vào con đường hướng tới một tương lai an toàn, thịnh vượng và bền vững. Sức khỏe của các cộng đồng trên khắp thế giới phụ thuộc vào điều đó. Đời sống của người lao động phụ thuộc vào điều đó. Sức mạnh của các nền kinh tế phụ thuộc vào điều đó. Những quốc gia hành động quyết liệt ngay từ bây giờ để tạo dựng các ngành công nghiệp của tương lai sẽ là những quốc gia gặt hái được lợi ích kinh tế từ sự bùng nổ năng lượng sạch sắp tới.",
+  "audio": "audio/conf-climate-decade.mp3",
+  "dur": 46.76,
+  "src": {
+   "name": "Nhà Trắng · Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:President_Biden_%26_Vice_President_Harris_Deliver_Remarks_at_the_Leaders_Summit_on_Climate_Session_1.webm",
+   "date": "2021-04-22",
+   "credit": "Tổng thống Hoa Kỳ Joe Biden — Hội nghị Thượng đỉnh các nhà lãnh đạo về Khí hậu, phiên khai mạc 22/4/2021. Lời văn theo bản ghi chính thức của Nhà Trắng.",
+   "license": "Phạm vi công cộng (tác phẩm của Chính phủ Hoa Kỳ)"
+  }
+ },
+ {
+  "id": "conf-climate-jobs-c2",
+  "level": "c2",
+  "topic": "climate",
+  "kind": "conf",
+  "title": "Leaders Summit on Climate: Climate Means Jobs",
+  "vi": "Hội nghị Thượng đỉnh các nhà lãnh đạo về Khí hậu: Khí hậu đồng nghĩa với việc làm",
+  "sents": [
+   "Thank you, Madam Vice President.",
+   "Good morning to all of our [colleagues] around the world — the world leaders who are taking part in this summit.",
+   "I thank you.",
+   "You know, your leadership on this issue is a [statement] to the people of your nation and to the people of every nation, especially our young people, that we’re ready to meet this moment.",
+   "And meeting this moment is about more than [preserving] our planet; it’s also about providing a better future for all of us.",
+   "That’s why, when people talk about climate, I think jobs.",
+   "Within our climate response lies an [extraordinary] engine of job creation and economic [opportunity] ready to be fired up."
+  ],
+  "times": [
+   [
+    0.18,
+    1.61
+   ],
+   [
+    1.9,
+    7.42
+   ],
+   [
+    7.32,
+    7.92
+   ],
+   [
+    7.82,
+    20.33
+   ],
+   [
+    20.78,
+    28.07
+   ],
+   [
+    28.42,
+    32.99
+   ],
+   [
+    33.18,
+    42.03
+   ]
+  ],
+  "tr": "Xin cảm ơn bà Phó Tổng thống. Xin chào buổi sáng tất cả các đồng nghiệp trên khắp thế giới, những nhà lãnh đạo thế giới đang tham dự hội nghị thượng đỉnh này. Tôi xin cảm ơn quý vị. Quý vị biết đấy, vai trò lãnh đạo của quý vị trong vấn đề này là một lời tuyên bố với người dân nước mình và với người dân của mọi quốc gia, đặc biệt là những người trẻ tuổi của chúng ta, rằng chúng ta đã sẵn sàng đáp ứng yêu cầu của thời khắc này. Và đáp ứng yêu cầu của thời khắc này không chỉ là bảo vệ hành tinh của chúng ta; mà còn là mang lại một tương lai tốt đẹp hơn cho tất cả chúng ta. Đó là lý do vì sao, khi mọi người nói về khí hậu, tôi nghĩ đến việc làm. Bên trong công cuộc ứng phó với khí hậu của chúng ta là một động cơ phi thường để tạo ra việc làm và cơ hội kinh tế, đang sẵn sàng được khởi động.",
+  "audio": "audio/conf-climate-jobs.mp3",
+  "dur": 42.27,
+  "src": {
+   "name": "Nhà Trắng · Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:President_Biden_%26_Vice_President_Harris_Deliver_Remarks_at_the_Leaders_Summit_on_Climate_Session_1.webm",
+   "date": "2021-04-22",
+   "credit": "Tổng thống Hoa Kỳ Joe Biden — Hội nghị Thượng đỉnh các nhà lãnh đạo về Khí hậu, phiên khai mạc 22/4/2021. Lời văn theo bản ghi chính thức của Nhà Trắng.",
+   "license": "Phạm vi công cộng (tác phẩm của Chính phủ Hoa Kỳ)"
+  }
+ },
+ {
+  "id": "conf-unga-integrated-c2",
+  "level": "c2",
+  "topic": "diplomacy",
+  "kind": "conf",
+  "title": "70th UN General Assembly: An Integrated World",
+  "vi": "Khóa họp thứ 70 Đại hội đồng Liên Hợp Quốc: Một thế giới hội nhập",
+  "sents": [
+   "But I stand before you today believing in my core that we, the nations of the world, cannot return to the old ways of conflict and [coercion].",
+   "We cannot look [backwards].",
+   "We live in an [integrated] world -- one in which we all have a stake in each other’s success.",
+   "We cannot turn back those forces of [integration].",
+   "No nation in this Assembly can insulate itself from the threat of terrorism, or the risk of financial [contagion]; the flow of migrants, or the danger of a warming planet.",
+   "The disorder we see is not driven solely by competition between nations or any single [ideology].",
+   "And if we cannot work together more effectively, we will all suffer the [consequences]."
+  ],
+  "times": [
+   [
+    0.18,
+    10.99
+   ],
+   [
+    12.9,
+    14.43
+   ],
+   [
+    15.3,
+    23.03
+   ],
+   [
+    25.02,
+    28.99
+   ],
+   [
+    31.75,
+    44.78
+   ],
+   [
+    47.27,
+    57.91
+   ],
+   [
+    57.81,
+    65.94
+   ]
+  ],
+  "tr": "Nhưng hôm nay tôi đứng trước quý vị với niềm tin sâu sắc từ tận đáy lòng rằng chúng ta, các quốc gia trên thế giới, không thể quay trở lại những lối cũ của xung đột và cưỡng ép. Chúng ta không thể nhìn về phía sau. Chúng ta đang sống trong một thế giới hội nhập, một thế giới mà trong đó tất cả chúng ta đều có lợi ích gắn liền với thành công của nhau. Chúng ta không thể đảo ngược những động lực hội nhập đó. Không quốc gia nào trong Đại hội đồng này có thể tự tách mình khỏi mối đe dọa khủng bố hay nguy cơ lây lan khủng hoảng tài chính, khỏi dòng người di cư hay hiểm họa của một hành tinh đang nóng lên. Tình trạng hỗn loạn mà chúng ta đang chứng kiến không chỉ bắt nguồn từ sự cạnh tranh giữa các quốc gia hay từ bất kỳ một hệ tư tưởng đơn lẻ nào. Và nếu chúng ta không thể hợp tác với nhau hiệu quả hơn, tất cả chúng ta sẽ phải gánh chịu hậu quả.",
+  "audio": "audio/conf-unga-integrated.mp3",
+  "dur": 66.17,
+  "src": {
+   "name": "Nhà Trắng · Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:The_President_Addresses_the_70th_United_Nations_General_Assembly.webm",
+   "date": "2015-09-28",
+   "credit": "Tổng thống Hoa Kỳ Barack Obama — Khóa họp thứ 70 Đại hội đồng Liên Hợp Quốc, New York, 28/9/2015. Lời văn theo bản ghi chính thức của Nhà Trắng.",
+   "license": "Phạm vi công cộng (tác phẩm của Chính phủ Hoa Kỳ)"
+  }
+ },
+ {
+  "id": "conf-unga-progress",
+  "level": "c2",
+  "topic": "diplomacy",
+  "kind": "conf",
+  "title": "70th UN General Assembly: This Progress Is Real",
+  "vi": "Khóa họp thứ 70 Đại hội đồng Liên Hợp Quốc: Tiến bộ này là có thật",
+  "sents": [
+   "It is this international order that has [underwritten] unparalleled advances in human liberty and [prosperity].",
+   "It is this collective endeavor that’s brought about diplomatic cooperation between the world’s major powers, and [buttressed] a global economy that has lifted more than a billion people from poverty.",
+   "It is these international principles that helped constrain bigger countries from imposing our will on smaller ones, and advanced the [emergence] of democracy and development and individual liberty on every continent.",
+   "This progress is real.",
+   "It can be [documented] in lives saved, and agreements forged, and diseases conquered, and in mouths fed."
+  ],
+  "times": [
+   [
+    0.18,
+    8.41
+   ],
+   [
+    10.4,
+    23.09
+   ],
+   [
+    25.3,
+    41.63
+   ],
+   [
+    44.86,
+    46.63
+   ],
+   [
+    48.06,
+    55.79
+   ]
+  ],
+  "tr": "Chính trật tự quốc tế này đã bảo đảm cho những bước tiến chưa từng có về tự do và thịnh vượng của nhân loại. Chính nỗ lực tập thể này đã mang lại sự hợp tác ngoại giao giữa các cường quốc trên thế giới, và củng cố một nền kinh tế toàn cầu đã giúp hơn một tỷ người thoát nghèo. Chính những nguyên tắc quốc tế này đã góp phần kiềm chế các nước lớn hơn áp đặt ý chí của chúng tôi lên các nước nhỏ hơn, và thúc đẩy sự hình thành của dân chủ, phát triển và tự do cá nhân trên mọi châu lục. Tiến bộ này là có thật. Điều đó có thể được chứng minh qua những sinh mạng được cứu sống, những thỏa thuận được ký kết, những dịch bệnh bị đẩy lùi và những miệng ăn được no đủ.",
+  "audio": "audio/conf-unga-progress.mp3",
+  "dur": 56.03,
+  "src": {
+   "name": "Nhà Trắng · Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:The_President_Addresses_the_70th_United_Nations_General_Assembly.webm",
+   "date": "2015-09-28",
+   "credit": "Tổng thống Hoa Kỳ Barack Obama — Khóa họp thứ 70 Đại hội đồng Liên Hợp Quốc, New York, 28/9/2015. Lời văn theo bản ghi chính thức của Nhà Trắng.",
+   "license": "Phạm vi công cộng (tác phẩm của Chính phủ Hoa Kỳ)"
+  }
+ },
+ {
+  "id": "conf-unga-seven-decades-c2",
+  "level": "c2",
+  "topic": "diplomacy",
+  "kind": "conf",
+  "title": "70th UN General Assembly: Seven Decades",
+  "vi": "Khóa họp thứ 70 Đại hội đồng Liên Hợp Quốc: Bảy thập kỷ",
+  "sents": [
+   "That is the work of seven decades.",
+   "That is the ideal that this body, at its best, has [pursued].",
+   "Of course, there have been too many times when, [collectively], we have fallen short of these ideals.",
+   "Over seven decades, terrible [conflicts] have claimed [untold] victims.",
+   "But we have pressed forward, slowly, [steadily], to make a system of international rules and norms that are better and stronger and more consistent."
+  ],
+  "times": [
+   [
+    0.18,
+    2.93
+   ],
+   [
+    4.82,
+    8.83
+   ],
+   [
+    11.22,
+    17.49
+   ],
+   [
+    19.4,
+    24.41
+   ],
+   [
+    25.5,
+    43.17
+   ]
+  ],
+  "tr": "Đó là thành quả của bảy thập kỷ. Đó là lý tưởng mà cơ quan này, vào những lúc tốt đẹp nhất, đã theo đuổi. Tất nhiên, đã có quá nhiều lần chúng ta, với tư cách một tập thể, chưa đạt tới những lý tưởng này. Trong bảy thập kỷ qua, những cuộc xung đột khủng khiếp đã cướp đi sinh mạng của vô số nạn nhân. Nhưng chúng ta đã kiên trì tiến lên, chậm rãi và vững vàng, để xây dựng một hệ thống các quy tắc và chuẩn mực quốc tế tốt hơn, mạnh mẽ hơn và nhất quán hơn.",
+  "audio": "audio/conf-unga-seven-decades.mp3",
+  "dur": 43.42,
+  "src": {
+   "name": "Nhà Trắng · Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:The_President_Addresses_the_70th_United_Nations_General_Assembly.webm",
+   "date": "2015-09-28",
+   "credit": "Tổng thống Hoa Kỳ Barack Obama — Khóa họp thứ 70 Đại hội đồng Liên Hợp Quốc, New York, 28/9/2015. Lời văn theo bản ghi chính thức của Nhà Trắng.",
+   "license": "Phạm vi công cộng (tác phẩm của Chính phủ Hoa Kỳ)"
+  }
+ }
+]

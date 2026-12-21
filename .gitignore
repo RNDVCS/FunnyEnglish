@@ -1,0 +1,5 @@
+# Thư mục làm việc của công cụ âm thanh (file tải về, file tạm)
+tools/audio/work/
+__pycache__/
+*.pyc
+.venv/

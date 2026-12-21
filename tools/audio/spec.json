@@ -1,0 +1,604 @@
+[
+ {
+  "id": "voa-robert-goddard",
+  "kind": "news",
+  "src_id": "voa-american-inventors-rocket-scientist-robert-godda",
+  "i0": 0,
+  "i1": 8,
+  "levels": [
+   "a1",
+   "a2",
+   "b1"
+  ],
+  "topic": "science",
+  "title": "American Inventors: Rocket Scientist Robert Goddard",
+  "fix": {},
+  "src": {
+   "name": "VOA Learning English",
+   "url": "https://learningenglish.voanews.com/a/american-inventors-rocket-scientist-robert-goddard/7979682.html",
+   "date": "2025-02-24",
+   "credit": "Shirley Griffith reported on this story for VOA Learning English. Bryan Lynn adapted it.",
+   "license": "Phạm vi công cộng (VOA)"
+  }
+ },
+ {
+  "id": "voa-space-2024",
+  "kind": "news",
+  "src_id": "voa-another-big-year-for-space-exploration",
+  "i0": 8,
+  "i1": 13,
+  "levels": [
+   "b1",
+   "b2"
+  ],
+  "topic": "science",
+  "title": "2024 Another Big Year for Space Exploration",
+  "fix": {},
+  "src": {
+   "name": "VOA Learning English",
+   "url": "https://learningenglish.voanews.com/a/another-big-year-for-space-exploration/7922471.html",
+   "date": "2025-01-05",
+   "credit": "Bryan Lynn wrote this story for VOA Learning English.",
+   "license": "Phạm vi công cộng (VOA)"
+  }
+ },
+ {
+  "id": "voa-bees-cancer",
+  "kind": "news",
+  "src_id": "voa-can-bees-dogs-identify-cancer-earlier-than-machi",
+  "i0": 3,
+  "i1": 10,
+  "levels": [
+   "b1",
+   "b2"
+  ],
+  "topic": "health",
+  "title": "Can Bees, Dogs Identify Cancer Earlier Than Machines?",
+  "fix": {
+   "2": "“Our world is visual. The insects’ world is all based on smell, so their sense of smell is very, very good,” Saha said."
+  },
+  "src": {
+   "name": "VOA Learning English",
+   "url": "https://learningenglish.voanews.com/a/can-bees-dogs-identify-cancer-earlier-than-machines-/7861654.html",
+   "date": "2024-11-19",
+   "credit": "Dora Mekouar reported this story for VOA News. Jill Robbins adapted it for Learning English.",
+   "license": "Phạm vi công cộng (VOA)"
+  }
+ },
+ {
+  "id": "voa-world-series",
+  "kind": "news",
+  "src_id": "voa-finally-a-world-series-for-baseball",
+  "i0": 0,
+  "i1": 7,
+  "levels": [
+   "a1",
+   "a2",
+   "b1"
+  ],
+  "topic": "sports",
+  "title": "Finally, a World Series for Baseball",
+  "fix": {},
+  "src": {
+   "name": "VOA Learning English",
+   "url": "https://learningenglish.voanews.com/a/finally-a-world-series-for-baseball/7837531.html",
+   "date": "2024-10-24",
+   "credit": "Hai Do wrote this report for VOA Learning English.",
+   "license": "Phạm vi công cộng (VOA)"
+  }
+ },
+ {
+  "id": "voa-jimmy-carter",
+  "kind": "news",
+  "src_id": "voa-former-us-president-jimmy-carter-dies-at-the-age",
+  "i0": 0,
+  "i1": 8,
+  "levels": [
+   "b1",
+   "b2"
+  ],
+  "topic": "politics",
+  "title": "Former US President Jimmy Carter Dies at the Age of 100",
+  "fix": {},
+  "src": {
+   "name": "VOA Learning English",
+   "url": "https://learningenglish.voanews.com/a/former-us-president-jimmy-carter-dies-at-the-age-of-100/7918704.html",
+   "date": "2024-12-30",
+   "credit": "Kane Farabaugh reported this story for VOA. Mario Ritter, Jr. adapted it for VOA Learning English.",
+   "license": "Phạm vi công cộng (VOA)"
+  }
+ },
+ {
+  "id": "voa-halloween",
+  "kind": "news",
+  "src_id": "voa-halloween-in-america-costumes-candy-costs-for-ni",
+  "i0": 1,
+  "i1": 8,
+  "levels": [
+   "a2",
+   "b1"
+  ],
+  "topic": "shopping",
+  "title": "Halloween in America: Costumes, Candy, Costs for Night of Fright",
+  "fix": {},
+  "src": {
+   "name": "VOA Learning English",
+   "url": "https://learningenglish.voanews.com/a/halloween-in-america-costumes-candy-costs-for-night-of-fright-/7837907.html",
+   "date": "2024-10-25",
+   "credit": "Caty Weaver wrote this story for VOA Learning English.",
+   "license": "Phạm vi công cộng (VOA)"
+  }
+ },
+ {
+  "id": "voa-mary-kay",
+  "kind": "news",
+  "src_id": "voa-mary-kay-a-leader-in-the-beauty-product-industry",
+  "i0": 14,
+  "i1": 19,
+  "levels": [
+   "b1",
+   "b2"
+  ],
+  "topic": "work",
+  "title": "Mary Kay: A Leader in the Beauty Product Industry",
+  "fix": {},
+  "src": {
+   "name": "VOA Learning English",
+   "url": "https://learningenglish.voanews.com/a/mary-kay-a-leader-in-the-beauty-product-industry/7972740.html",
+   "date": "2025-02-18",
+   "credit": "Nancy Steinbach wrote this story for VOA Special English. Anna Matteo adapted it for VOA Learning English.",
+   "license": "Phạm vi công cộng (VOA)"
+  }
+ },
+ {
+  "id": "voa-mars-helicopter",
+  "kind": "news",
+  "src_id": "voa-nasa-identifies-cause-of-mars-helicopter-s-final",
+  "i0": 1,
+  "i1": 8,
+  "levels": [
+   "b2",
+   "c1"
+  ],
+  "topic": "science",
+  "title": "NASA Identifies Cause of Mars Helicopter’s Final Crash",
+  "fix": {},
+  "src": {
+   "name": "VOA Learning English",
+   "url": "https://learningenglish.voanews.com/a/nasa-identifies-cause-of-mars-helicopter-s-final-crash/7905637.html",
+   "date": "2024-12-22",
+   "credit": "Bryan Lynn wrote this story for VOA Learning English based on reports from NASA.",
+   "license": "Phạm vi công cộng (VOA)"
+  }
+ },
+ {
+  "id": "voa-pet-cemetery",
+  "kind": "news",
+  "src_id": "voa-oldest-pet-burial-ground-in-america-is-final-res",
+  "i0": 0,
+  "i1": 3,
+  "levels": [
+   "b1",
+   "b2"
+  ],
+  "topic": "people",
+  "title": "Oldest Pet Burial Ground in America Is Final Resting Place for Thousands",
+  "fix": {},
+  "src": {
+   "name": "VOA Learning English",
+   "url": "https://learningenglish.voanews.com/a/oldest-pet-burial-ground-in-america-is-final-resting-place-for-thousands/7897363.html",
+   "date": "2024-12-15",
+   "credit": "Dora Mekouar reported this story for VOA News. Caty Weaver adapted the story for Learning English.",
+   "license": "Phạm vi công cộng (VOA)"
+  }
+ },
+ {
+  "id": "voa-pearl-buck",
+  "kind": "news",
+  "src_id": "voa-pearl-s-buck-the-first-american-woman-to-win-a-n",
+  "i0": 3,
+  "i1": 9,
+  "levels": [
+   "a2",
+   "b1"
+  ],
+  "topic": "arts",
+  "title": "Pearl S. Buck: The First American Woman to Win a Nobel Prize in Literature",
+  "fix": {},
+  "src": {
+   "name": "VOA Learning English",
+   "url": "https://learningenglish.voanews.com/a/pearl-s-buck-the-first-american-woman-to-win-a-nobel-prize-in-literature-/7980858.html",
+   "date": "2025-02-25",
+   "credit": "Jim Tedder wrote this story for VOA Learning English. John Russell adapted it.",
+   "license": "Phạm vi công cộng (VOA)"
+  }
+ },
+ {
+  "id": "voa-thanksgiving",
+  "kind": "news",
+  "src_id": "voa-thanksgiving-american-tradition-2017",
+  "i0": 0,
+  "i1": 6,
+  "levels": [
+   "a1",
+   "a2"
+  ],
+  "topic": "history",
+  "title": "Thanksgiving: An American Tradition",
+  "fix": {},
+  "src": {
+   "name": "VOA Learning English",
+   "url": "https://learningenglish.voanews.com/a/thanksgiving-american-tradition-2017/4117570.html",
+   "date": "2024-11-27",
+   "credit": "Ashley Thompson wrote this story for Learning English. It was first published in 2017.",
+   "license": "Phạm vi công cộng (VOA)"
+  }
+ },
+ {
+  "id": "voa-thomas-edison",
+  "kind": "news",
+  "src_id": "voa-thomas-edison-inventor-and-busy-team-leader",
+  "i0": 0,
+  "i1": 8,
+  "levels": [
+   "a1",
+   "a2"
+  ],
+  "topic": "tech",
+  "title": "Thomas Edison: Inventor and Busy Team Leader",
+  "fix": {},
+  "src": {
+   "name": "VOA Learning English",
+   "url": "https://learningenglish.voanews.com/a/thomas-edison-inventor-and-busy-team-leader/7974949.html",
+   "date": "2025-02-17",
+   "credit": "Paul Thompson reported this story for VOA’s People in America program. Jill Robbins adapted it for Learning English.",
+   "license": "Phạm vi công cộng (VOA)"
+  }
+ },
+ {
+  "id": "voa-tech-2024",
+  "kind": "news",
+  "src_id": "voa-top-technology-stories-of-2024",
+  "i0": 3,
+  "i1": 9,
+  "levels": [
+   "b2",
+   "c1"
+  ],
+  "topic": "tech",
+  "title": "Top Technology Stories of 2024",
+  "fix": {},
+  "src": {
+   "name": "VOA Learning English",
+   "url": "https://learningenglish.voanews.com/a/top-technology-stories-of-2024/7907257.html",
+   "date": "2024-12-29",
+   "credit": "Bryan Lynn wrote this story for VOA Learning English.",
+   "license": "Phạm vi công cộng (VOA)"
+  }
+ },
+ {
+  "id": "voa-veterans-day",
+  "kind": "news",
+  "src_id": "voa-what-is-veterans-day-in-the-us",
+  "i0": 0,
+  "i1": 3,
+  "levels": [
+   "b1",
+   "b2"
+  ],
+  "topic": "history",
+  "title": "What Is Veterans Day in the US?",
+  "fix": {},
+  "src": {
+   "name": "VOA Learning English",
+   "url": "https://learningenglish.voanews.com/a/what-is-veterans-day-in-the-us-/7852306.html",
+   "date": "2024-11-10",
+   "credit": "Hai Do wrote this report for VOA Learning English.",
+   "license": "Phạm vi công cộng (VOA)"
+  }
+ },
+ {
+  "id": "voa-wright-brothers",
+  "kind": "news",
+  "src_id": "voa-wilbur-and-orville-wright-the-first-airplane",
+  "i0": 0,
+  "i1": 8,
+  "levels": [
+   "a1",
+   "a2"
+  ],
+  "topic": "travel",
+  "title": "Wilbur and Orville Wright: The First Airplane",
+  "fix": {},
+  "src": {
+   "name": "VOA Learning English",
+   "url": "https://learningenglish.voanews.com/a/wilbur-and-orville-wright-the-first-airplane/7998765.html",
+   "date": "2025-03-17",
+   "credit": "Marilyn Rice Christiano wrote this story for VOA Learning English. John Russell adapted it.",
+   "license": "Phạm vi công cộng (VOA)"
+  }
+ },
+ {
+  "id": "voa-george-washington",
+  "kind": "news",
+  "src_id": "voa-george-washington-first-president",
+  "i0": 0,
+  "i1": 8,
+  "levels": [
+   "a1",
+   "a2"
+  ],
+  "topic": "politics",
+  "title": "George Washington – the First President",
+  "fix": {},
+  "src": {
+   "name": "VOA Learning English",
+   "url": "https://learningenglish.voanews.com/a/george-washington-first-president/7972056.html",
+   "date": "2025-02-12",
+   "credit": "Kelly Jean Kelly and Steve Ember reported this story for VOA Learning English. Jill Robbins adapted it for Learning English.",
+   "license": "Phạm vi công cộng (VOA)"
+  }
+ },
+ {
+  "id": "voa-gettysburg",
+  "kind": "news",
+  "src_id": "voa-american-places-gettysburg-pennsylvania",
+  "i0": 8,
+  "i1": 16,
+  "levels": [
+   "b1",
+   "b2"
+  ],
+  "topic": "history",
+  "title": "American Places – Gettysburg, Pennsylvania",
+  "fix": {},
+  "src": {
+   "name": "VOA Learning English",
+   "url": "https://learningenglish.voanews.com/a/american-places-gettysburg-pennsylvania/7965779.html",
+   "date": "2025-02-09",
+   "credit": "Nancy Steinbach and Ashley Thompson with additional material from the National Park Service for VOA Learning English. Mario Ritter, Jr. adapted it for the VOA Learning English podcast.",
+   "license": "Phạm vi công cộng (VOA)"
+  }
+ },
+ {
+  "id": "voa-television",
+  "kind": "news",
+  "src_id": "voa-american-inventions-the-television",
+  "i0": 0,
+  "i1": 3,
+  "levels": [
+   "a2",
+   "b1"
+  ],
+  "topic": "tech",
+  "title": "American Inventions: The Television",
+  "fix": {},
+  "src": {
+   "name": "VOA Learning English",
+   "url": "https://learningenglish.voanews.com/a/american-inventions-the-television-/7966519.html",
+   "date": "2025-02-11",
+   "credit": "Paul Thompson wrote this story for VOA Learning English. John Russell adapted it.",
+   "license": "Phạm vi công cộng (VOA)"
+  }
+ },
+ {
+  "id": "conf-climate-welcome",
+  "kind": "conf",
+  "src_id": "conf-climate-summit-open",
+  "i0": 0,
+  "i1": 4,
+  "levels": [
+   "b2",
+   "c1"
+  ],
+  "topic": "diplomacy",
+  "title": "Leaders Summit on Climate: Welcome Remarks",
+  "fix": {},
+  "src": {
+   "name": "Nhà Trắng · Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:President_Biden_%26_Vice_President_Harris_Deliver_Remarks_at_the_Leaders_Summit_on_Climate_Session_1.webm",
+   "date": "2021-04-22",
+   "credit": "Phó Tổng thống Hoa Kỳ Kamala Harris — Hội nghị Thượng đỉnh các nhà lãnh đạo về Khí hậu, 22/4/2021. Lời văn theo bản ghi chính thức của Nhà Trắng.",
+   "license": "Phạm vi công cộng (tác phẩm của Chính phủ Hoa Kỳ)"
+  }
+ },
+ {
+  "id": "conf-climate-act-together",
+  "kind": "conf",
+  "src_id": "conf-climate-summit-open",
+  "i0": 8,
+  "i1": 17,
+  "levels": [
+   "b2",
+   "c1"
+  ],
+  "topic": "climate",
+  "title": "Leaders Summit on Climate: Acting Together",
+  "fix": {},
+  "src": {
+   "name": "Nhà Trắng · Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:President_Biden_%26_Vice_President_Harris_Deliver_Remarks_at_the_Leaders_Summit_on_Climate_Session_1.webm",
+   "date": "2021-04-22",
+   "credit": "Phó Tổng thống Hoa Kỳ Kamala Harris — Hội nghị Thượng đỉnh các nhà lãnh đạo về Khí hậu, 22/4/2021. Lời văn theo bản ghi chính thức của Nhà Trắng.",
+   "license": "Phạm vi công cộng (tác phẩm của Chính phủ Hoa Kỳ)"
+  }
+ },
+ {
+  "id": "conf-climate-jobs",
+  "kind": "conf",
+  "src_id": "conf-climate-summit-open",
+  "i0": 25,
+  "i1": 31,
+  "levels": [
+   "c1",
+   "c2"
+  ],
+  "topic": "climate",
+  "title": "Leaders Summit on Climate: Climate Means Jobs",
+  "fix": {},
+  "src": {
+   "name": "Nhà Trắng · Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:President_Biden_%26_Vice_President_Harris_Deliver_Remarks_at_the_Leaders_Summit_on_Climate_Session_1.webm",
+   "date": "2021-04-22",
+   "credit": "Tổng thống Hoa Kỳ Joe Biden — Hội nghị Thượng đỉnh các nhà lãnh đạo về Khí hậu, phiên khai mạc 22/4/2021. Lời văn theo bản ghi chính thức của Nhà Trắng.",
+   "license": "Phạm vi công cộng (tác phẩm của Chính phủ Hoa Kỳ)"
+  },
+  "blanks": {
+   "c2": [
+    "colleagues",
+    "statement",
+    "preserving",
+    "extraordinary",
+    "opportunity"
+   ]
+  }
+ },
+ {
+  "id": "conf-climate-decade",
+  "kind": "conf",
+  "src_id": "conf-climate-summit-open",
+  "i0": 59,
+  "i1": 65,
+  "levels": [
+   "c1",
+   "c2"
+  ],
+  "topic": "climate",
+  "title": "Leaders Summit on Climate: The Decisive Decade",
+  "fix": {},
+  "src": {
+   "name": "Nhà Trắng · Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:President_Biden_%26_Vice_President_Harris_Deliver_Remarks_at_the_Leaders_Summit_on_Climate_Session_1.webm",
+   "date": "2021-04-22",
+   "credit": "Tổng thống Hoa Kỳ Joe Biden — Hội nghị Thượng đỉnh các nhà lãnh đạo về Khí hậu, phiên khai mạc 22/4/2021. Lời văn theo bản ghi chính thức của Nhà Trắng.",
+   "license": "Phạm vi công cộng (tác phẩm của Chính phủ Hoa Kỳ)"
+  }
+ },
+ {
+  "id": "conf-climate-closing",
+  "kind": "conf",
+  "src_id": "conf-climate-summit-close",
+  "i0": 1,
+  "i1": 4,
+  "levels": [
+   "b2",
+   "c1"
+  ],
+  "topic": "diplomacy",
+  "title": "Closing the Leaders Summit on Climate",
+  "fix": {},
+  "src": {
+   "name": "Nhà Trắng · Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:President_Biden_Delivers_Closing_Remarks_at_the_Leaders_Summit_on_Climate.webm",
+   "date": "2021-04-23",
+   "credit": "Tổng thống Hoa Kỳ Joe Biden — Phát biểu bế mạc Hội nghị Thượng đỉnh các nhà lãnh đạo về Khí hậu, 23/4/2021. Lời văn theo bản ghi chính thức của Nhà Trắng.",
+   "license": "Phạm vi công cộng (tác phẩm của Chính phủ Hoa Kỳ)"
+  }
+ },
+ {
+  "id": "conf-climate-commitments",
+  "kind": "conf",
+  "src_id": "conf-climate-summit-close",
+  "i0": 15,
+  "i1": 24,
+  "levels": [
+   "c1",
+   "c2"
+  ],
+  "topic": "diplomacy",
+  "title": "Leaders Summit on Climate: Making Commitments Real",
+  "fix": {},
+  "src": {
+   "name": "Nhà Trắng · Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:President_Biden_Delivers_Closing_Remarks_at_the_Leaders_Summit_on_Climate.webm",
+   "date": "2021-04-23",
+   "credit": "Tổng thống Hoa Kỳ Joe Biden — Phát biểu bế mạc Hội nghị Thượng đỉnh các nhà lãnh đạo về Khí hậu, 23/4/2021. Lời văn theo bản ghi chính thức của Nhà Trắng.",
+   "license": "Phạm vi công cộng (tác phẩm của Chính phủ Hoa Kỳ)"
+  }
+ },
+ {
+  "id": "conf-climate-thanks",
+  "kind": "conf",
+  "src_id": "conf-climate-summit-close",
+  "i0": 26,
+  "i1": 34,
+  "levels": [
+   "b1",
+   "b2"
+  ],
+  "topic": "diplomacy",
+  "title": "Leaders Summit on Climate: Closing Thanks",
+  "fix": {},
+  "src": {
+   "name": "Nhà Trắng · Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:President_Biden_Delivers_Closing_Remarks_at_the_Leaders_Summit_on_Climate.webm",
+   "date": "2021-04-23",
+   "credit": "Tổng thống Hoa Kỳ Joe Biden — Phát biểu bế mạc Hội nghị Thượng đỉnh các nhà lãnh đạo về Khí hậu, 23/4/2021. Lời văn theo bản ghi chính thức của Nhà Trắng.",
+   "license": "Phạm vi công cộng (tác phẩm của Chính phủ Hoa Kỳ)"
+  }
+ },
+ {
+  "id": "conf-unga-seven-decades",
+  "kind": "conf",
+  "src_id": "conf-unga-70",
+  "i0": 3,
+  "i1": 7,
+  "levels": [
+   "c1",
+   "c2"
+  ],
+  "topic": "diplomacy",
+  "title": "70th UN General Assembly: Seven Decades",
+  "fix": {},
+  "src": {
+   "name": "Nhà Trắng · Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:The_President_Addresses_the_70th_United_Nations_General_Assembly.webm",
+   "date": "2015-09-28",
+   "credit": "Tổng thống Hoa Kỳ Barack Obama — Khóa họp thứ 70 Đại hội đồng Liên Hợp Quốc, New York, 28/9/2015. Lời văn theo bản ghi chính thức của Nhà Trắng.",
+   "license": "Phạm vi công cộng (tác phẩm của Chính phủ Hoa Kỳ)"
+  }
+ },
+ {
+  "id": "conf-unga-progress",
+  "kind": "conf",
+  "src_id": "conf-unga-70",
+  "i0": 8,
+  "i1": 12,
+  "levels": [
+   "c2"
+  ],
+  "topic": "diplomacy",
+  "title": "70th UN General Assembly: This Progress Is Real",
+  "fix": {},
+  "src": {
+   "name": "Nhà Trắng · Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:The_President_Addresses_the_70th_United_Nations_General_Assembly.webm",
+   "date": "2015-09-28",
+   "credit": "Tổng thống Hoa Kỳ Barack Obama — Khóa họp thứ 70 Đại hội đồng Liên Hợp Quốc, New York, 28/9/2015. Lời văn theo bản ghi chính thức của Nhà Trắng.",
+   "license": "Phạm vi công cộng (tác phẩm của Chính phủ Hoa Kỳ)"
+  }
+ },
+ {
+  "id": "conf-unga-integrated",
+  "kind": "conf",
+  "src_id": "conf-unga-70",
+  "i0": 33,
+  "i1": 39,
+  "levels": [
+   "c1",
+   "c2"
+  ],
+  "topic": "diplomacy",
+  "title": "70th UN General Assembly: An Integrated World",
+  "fix": {
+   "3": "We cannot turn back those forces of integration."
+  },
+  "src": {
+   "name": "Nhà Trắng · Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:The_President_Addresses_the_70th_United_Nations_General_Assembly.webm",
+   "date": "2015-09-28",
+   "credit": "Tổng thống Hoa Kỳ Barack Obama — Khóa họp thứ 70 Đại hội đồng Liên Hợp Quốc, New York, 28/9/2015. Lời văn theo bản ghi chính thức của Nhà Trắng.",
+   "license": "Phạm vi công cộng (tác phẩm của Chính phủ Hoa Kỳ)"
+  }
+ }
+]
