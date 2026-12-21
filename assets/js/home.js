@@ -51,7 +51,9 @@
     $('#levels').innerHTML = CAT.levels.map(function (l) {
       var n = isNews ? count(l.id, 'mixed') : 1;
       return '<button class="choice lvl' + (l.id === sel.level ? ' active' : '') + (n ? '' : ' off') + '" data-level="' + l.id + '">' +
-        '<b>' + l.name + '</b><small>' + (isNews ? (n ? n + ' bài' : 'chưa có') : l.desc) + '</small></button>';
+        '<b>' + l.name + '</b><small>' + (isNews ? (n ? n + ' bài' : 'chưa có') : l.desc) + '</small>' +
+        (l.exam ? '<small class="exam">' + l.exam + '</small>' : '') +
+        (l.ielts ? '<small class="band">IELTS ' + l.ielts + '</small>' : '') + '</button>';
     }).join('');
     var topicBtn = function (t) {
       var n = count(sel.level, t.id);
@@ -125,8 +127,16 @@
     if (b.dataset.mode) sel.mode = b.dataset.mode;
     if (b.dataset.level) sel.level = b.dataset.level;
     if (b.dataset.topic) sel.topic = b.dataset.topic;
-    fixSel(b.dataset.topic ? 'topic' : b.dataset.level ? 'level' : 'mode');
+    var what = b.dataset.topic ? 'topic' : b.dataset.level ? 'level' : 'mode';
+    fixSel(what);
     render();
+    // Điện thoại: chọn xong một bước thì cuộn tới bước kế tiếp
+    if (window.innerWidth <= 700 && what !== 'topic') {
+      var next = document.getElementById(what === 'mode' ? 'stepLevel' : 'stepTopic');
+      if (next && next.getBoundingClientRect().top > 80) {
+        setTimeout(function () { next.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 120);
+      }
+    }
   });
   $('#testVoice').onclick = function () {
     Speech.voice = Speech.pick(Settings.accent);

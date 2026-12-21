@@ -1,4 +1,188 @@
 [
-{"title": "Growth slows as global demand for exports weakens", "vi": "Tăng trưởng chậm lại khi nhu cầu hàng xuất khẩu toàn cầu suy yếu", "text": "The country's economy grew at its slowest pace in three years in the last quarter, as weak global demand hit exports of electronics, textiles and seafood. Government figures show that factory orders [plummeted] in several industrial provinces, while the property market remains in a deep [slump]. Economists blame rising [protectionism] in major markets, where new import [quotas] and taxes have made locally produced goods less competitive. At home, consumer spending has also been [sluggish], as households worry about job security. However, there are some bright spots. Money sent home by workers abroad, known as [remittances], reached a record high, and foreign investment in renewable energy continues to grow. Analysts say the government has room to introduce a [stimulus] package, but warn that [fiscal] support must be carefully targeted to avoid fueling inflation.", "tr": "Nền kinh tế đất nước tăng trưởng với tốc độ chậm nhất trong ba năm vào quý vừa qua, khi nhu cầu toàn cầu yếu ớt ảnh hưởng đến xuất khẩu hàng điện tử, dệt may và thủy sản. Số liệu của chính phủ cho thấy đơn hàng của các nhà máy giảm mạnh ở nhiều tỉnh công nghiệp, trong khi thị trường bất động sản vẫn đình đốn nghiêm trọng. Các nhà kinh tế cho rằng nguyên nhân là chủ nghĩa bảo hộ gia tăng tại các thị trường lớn, nơi những hạn ngạch nhập khẩu và mức thuế mới khiến hàng sản xuất trong nước kém cạnh tranh hơn. Trong nước, chi tiêu tiêu dùng cũng trì trệ do các hộ gia đình lo lắng về việc làm. Tuy nhiên, vẫn có một số điểm sáng. Lượng tiền người lao động ở nước ngoài gửi về, hay còn gọi là kiều hối, đã đạt mức cao kỷ lục, và đầu tư nước ngoài vào năng lượng tái tạo tiếp tục tăng. Các nhà phân tích cho rằng chính phủ vẫn còn dư địa để đưa ra gói kích thích kinh tế, nhưng cảnh báo rằng hỗ trợ tài khóa phải được nhắm mục tiêu cẩn thận để tránh thúc đẩy lạm phát."},
-{"title": "Central bank governor explains decision to hold interest rates", "vi": "Thống đốc ngân hàng trung ương giải thích quyết định giữ nguyên lãi suất", "text": "Good afternoon, and thank you for coming. Earlier today, the board decided to keep interest rates unchanged for a third consecutive month. Let me explain our reasoning. Global markets remain highly [volatile], and energy prices continue to [fluctuate] from week to week. At the same time, [inflationary] pressure at home has eased slightly, thanks to lower food prices. We believe that our current [monetary] policy strikes the right balance between controlling prices and supporting growth. I want to reassure the public that our banking system is sound. We do not expect any major lender to [default], and no [bailout] is being considered. We are, however, monitoring property [speculation] very closely, as rapid price rises could pose risks to financial stability. Finally, I would remind everyone that protecting the [purchasing] power of ordinary families remains our top priority. I am now happy to take your questions.", "tr": "Xin chào quý vị, và cảm ơn quý vị đã đến dự. Sáng nay, hội đồng đã quyết định giữ nguyên lãi suất trong tháng thứ ba liên tiếp. Tôi xin giải thích lý do. Thị trường toàn cầu vẫn biến động rất mạnh, và giá năng lượng tiếp tục lên xuống thất thường từ tuần này sang tuần khác. Đồng thời, áp lực lạm phát trong nước đã giảm nhẹ nhờ giá lương thực hạ. Chúng tôi tin rằng chính sách tiền tệ hiện nay đang tạo được sự cân bằng hợp lý giữa kiểm soát giá cả và hỗ trợ tăng trưởng. Tôi muốn trấn an người dân rằng hệ thống ngân hàng của chúng ta vẫn vững mạnh. Chúng tôi không dự báo bất kỳ ngân hàng lớn nào sẽ vỡ nợ, và không có gói giải cứu nào đang được xem xét. Tuy nhiên, chúng tôi đang theo dõi rất sát tình trạng đầu cơ bất động sản, vì giá tăng nhanh có thể gây rủi ro cho sự ổn định tài chính. Cuối cùng, tôi xin nhắc rằng bảo vệ sức mua của các gia đình bình thường vẫn là ưu tiên hàng đầu của chúng tôi. Bây giờ tôi xin sẵn lòng trả lời câu hỏi của quý vị."}
+ {
+  "title": "Growth slows as global demand for exports weakens",
+  "vi": "Tăng trưởng chậm lại khi nhu cầu hàng xuất khẩu toàn cầu suy yếu",
+  "type": "news",
+  "text": "The country's economy grew at its slowest pace in three years in the last quarter, as weak global demand hit exports of electronics, textiles and seafood. Government figures show that factory orders [plummeted] in several industrial provinces, while the property market remains in a deep [slump]. Economists blame rising [protectionism] in major markets, where new import [quotas] and taxes have made locally produced goods less competitive. At home, consumer spending has also been [sluggish], as households worry about job security. However, there are some bright spots. Money sent home by workers abroad, known as [remittances], reached a record high, and foreign investment in renewable energy continues to grow. Analysts say the government has room to introduce a [stimulus] package, but warn that [fiscal] support must be carefully targeted to avoid fueling inflation.",
+  "tr": "Nền kinh tế đất nước tăng trưởng với tốc độ chậm nhất trong ba năm vào quý vừa qua, khi nhu cầu toàn cầu yếu ớt ảnh hưởng đến xuất khẩu hàng điện tử, dệt may và thủy sản. Số liệu của chính phủ cho thấy đơn hàng của các nhà máy giảm mạnh ở nhiều tỉnh công nghiệp, trong khi thị trường bất động sản vẫn đình đốn nghiêm trọng. Các nhà kinh tế cho rằng nguyên nhân là chủ nghĩa bảo hộ gia tăng tại các thị trường lớn, nơi những hạn ngạch nhập khẩu và mức thuế mới khiến hàng sản xuất trong nước kém cạnh tranh hơn. Trong nước, chi tiêu tiêu dùng cũng trì trệ do các hộ gia đình lo lắng về việc làm. Tuy nhiên, vẫn có một số điểm sáng. Lượng tiền người lao động ở nước ngoài gửi về, hay còn gọi là kiều hối, đã đạt mức cao kỷ lục, và đầu tư nước ngoài vào năng lượng tái tạo tiếp tục tăng. Các nhà phân tích cho rằng chính phủ vẫn còn dư địa để đưa ra gói kích thích kinh tế, nhưng cảnh báo rằng hỗ trợ tài khóa phải được nhắm mục tiêu cẩn thận để tránh thúc đẩy lạm phát.",
+  "g": [
+   {
+    "p": "v",
+    "i": "/ˈplʌmɪtɪd/",
+    "m": "lao dốc, giảm mạnh"
+   },
+   {
+    "p": "n",
+    "i": "/slʌmp/",
+    "m": "sự suy thoái, đình trệ"
+   },
+   {
+    "p": "n",
+    "i": "/prəˈtekʃənɪzəm/",
+    "m": "chủ nghĩa bảo hộ"
+   },
+   {
+    "p": "n",
+    "i": "/ˈkwoʊtəz/",
+    "m": "hạn ngạch"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈslʌɡɪʃ/",
+    "m": "trì trệ, chậm chạp"
+   },
+   {
+    "p": "n",
+    "i": "/rɪˈmɪtənsɪz/",
+    "m": "kiều hối"
+   },
+   {
+    "p": "n",
+    "i": "/ˈstɪmjələs/",
+    "m": "(gói) kích thích kinh tế"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈfɪskəl/",
+    "m": "thuộc tài khóa"
+   }
+  ]
+ },
+ {
+  "title": "Central bank governor explains decision to hold interest rates",
+  "vi": "Thống đốc ngân hàng trung ương giải thích quyết định giữ nguyên lãi suất",
+  "type": "speech",
+  "text": "Good afternoon, and thank you for coming. Earlier today, the board decided to keep interest rates unchanged for a third consecutive month. Let me explain our reasoning. Global markets remain highly [volatile], and energy prices continue to [fluctuate] from week to week. At the same time, [inflationary] pressure at home has eased slightly, thanks to lower food prices. We believe that our current [monetary] policy strikes the right balance between controlling prices and supporting growth. I want to reassure the public that our banking system is sound. We do not expect any major lender to [default], and no [bailout] is being considered. We are, however, monitoring property [speculation] very closely, as rapid price rises could pose risks to financial stability. Finally, I would remind everyone that protecting the [purchasing] power of ordinary families remains our top priority. I am now happy to take your questions.",
+  "tr": "Xin chào quý vị, và cảm ơn quý vị đã đến dự. Sáng nay, hội đồng đã quyết định giữ nguyên lãi suất trong tháng thứ ba liên tiếp. Tôi xin giải thích lý do. Thị trường toàn cầu vẫn biến động rất mạnh, và giá năng lượng tiếp tục lên xuống thất thường từ tuần này sang tuần khác. Đồng thời, áp lực lạm phát trong nước đã giảm nhẹ nhờ giá lương thực hạ. Chúng tôi tin rằng chính sách tiền tệ hiện nay đang tạo được sự cân bằng hợp lý giữa kiểm soát giá cả và hỗ trợ tăng trưởng. Tôi muốn trấn an người dân rằng hệ thống ngân hàng của chúng ta vẫn vững mạnh. Chúng tôi không dự báo bất kỳ ngân hàng lớn nào sẽ vỡ nợ, và không có gói giải cứu nào đang được xem xét. Tuy nhiên, chúng tôi đang theo dõi rất sát tình trạng đầu cơ bất động sản, vì giá tăng nhanh có thể gây rủi ro cho sự ổn định tài chính. Cuối cùng, tôi xin nhắc rằng bảo vệ sức mua của các gia đình bình thường vẫn là ưu tiên hàng đầu của chúng tôi. Bây giờ tôi xin sẵn lòng trả lời câu hỏi của quý vị.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˈvɑːlətl/",
+    "m": "biến động mạnh"
+   },
+   {
+    "p": "v",
+    "i": "/ˈflʌktʃueɪt/",
+    "m": "dao động, lên xuống"
+   },
+   {
+    "p": "adj",
+    "i": "/ɪnˈfleɪʃəneri/",
+    "m": "gây lạm phát"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈmɑːnɪteri/",
+    "m": "thuộc tiền tệ"
+   },
+   {
+    "p": "v",
+    "i": "/dɪˈfɔːlt/",
+    "m": "vỡ nợ"
+   },
+   {
+    "p": "n",
+    "i": "/ˈbeɪlaʊt/",
+    "m": "gói cứu trợ tài chính"
+   },
+   {
+    "p": "n",
+    "i": "/ˌspekjəˈleɪʃən/",
+    "m": "sự đầu cơ"
+   },
+   {
+    "p": "n",
+    "i": "/ˈpɜːrtʃəsɪŋ/",
+    "m": "(sức) mua"
+   }
+  ]
+ },
+ {
+  "title": "Money Matters Podcast: Why Falling Prices Can Be Bad News",
+  "vi": "Podcast Chuyện tiền bạc: Vì sao giá giảm có thể là tin xấu",
+  "type": "podcast",
+  "text": "Welcome to Money Matters, the podcast that explains the economy in plain language. I'm your host, Quang. This week a listener sent me a great question. If rising prices are bad, why are economists so afraid of falling prices? It's a fair point, because cheaper goods sound like good news. But a long period of [deflation] can be dangerous. When people expect prices to keep falling, they [postpone] big purchases and wait for a better deal. Companies then sell less, cut wages and lay off staff, and the [downturn] gets deeper. Debts also become heavier in real terms, which is bad news for every [borrower]. Japan struggled with exactly this problem for much of the nineties. So what can be done? Usually, central banks cut interest rates, and governments increase spending rather than impose [austerity]. The aim is to restore [confidence] so that families and firms start spending again. Next week, we'll discuss whether to invest in property or other [assets] when the economy is uncertain.",
+  "tr": "Chào mừng bạn đến với Chuyện tiền bạc, podcast giải thích kinh tế bằng ngôn ngữ dễ hiểu. Tôi là Quang, người dẫn chương trình. Tuần này một thính giả đã gửi cho tôi một câu hỏi rất hay. Nếu giá tăng là xấu, tại sao các nhà kinh tế lại sợ giá giảm đến thế? Đó là thắc mắc hợp lý, vì hàng hóa rẻ hơn nghe có vẻ là tin tốt. Nhưng một thời kỳ giảm phát kéo dài có thể rất nguy hiểm. Khi mọi người cho rằng giá sẽ tiếp tục giảm, họ hoãn những khoản mua sắm lớn để chờ giá hời hơn. Các công ty khi đó bán được ít hơn, cắt giảm lương và sa thải nhân viên, và suy thoái càng trầm trọng hơn. Các khoản nợ cũng trở nên nặng hơn tính theo giá trị thực, đó là tin xấu cho mọi người đi vay. Nhật Bản đã vật lộn với chính vấn đề này trong phần lớn thập niên chín mươi. Vậy có thể làm gì? Thông thường, ngân hàng trung ương cắt giảm lãi suất, và chính phủ tăng chi tiêu thay vì áp đặt chính sách thắt lưng buộc bụng. Mục tiêu là khôi phục niềm tin để các gia đình và doanh nghiệp bắt đầu chi tiêu trở lại. Tuần tới, chúng ta sẽ bàn về việc có nên đầu tư vào bất động sản hay các loại tài sản khác khi nền kinh tế bất ổn.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/diːˈfleɪʃən/",
+    "m": "giảm phát"
+   },
+   {
+    "p": "v",
+    "i": "/poʊstˈpoʊn/",
+    "m": "hoãn lại"
+   },
+   {
+    "p": "n",
+    "i": "/ˈdaʊntɜːrn/",
+    "m": "sự suy thoái"
+   },
+   {
+    "p": "n",
+    "i": "/ˈbɑːroʊər/",
+    "m": "người đi vay"
+   },
+   {
+    "p": "n",
+    "i": "/ɔːˈsterəti/",
+    "m": "chính sách thắt lưng buộc bụng"
+   },
+   {
+    "p": "n",
+    "i": "/ˈkɑːnfɪdəns/",
+    "m": "niềm tin"
+   },
+   {
+    "p": "n",
+    "i": "/ˈæsets/",
+    "m": "tài sản"
+   }
+  ]
+ },
+ {
+  "title": "Lecture: What GDP Does Not Tell Us",
+  "vi": "Bài giảng: Những điều GDP không cho ta biết",
+  "type": "lecture",
+  "text": "Good morning. Today I want to discuss the figure that dominates almost every economic headline, namely gross domestic product. In simple terms, it measures the total value of goods and services that a country produces in a year. It is a useful [indicator] of economic activity, but it has serious limitations. First, it says nothing about how income is [distributed]. A country can grow rapidly while most of the gains go to a small, [affluent] minority. Second, it ignores unpaid work, such as caring for children or elderly relatives. Third, and perhaps most importantly, it treats the [depletion] of natural resources as income. If a forest is cut down and sold, output rises, even though the country is arguably poorer. For these reasons, some governments now publish alternative measures that include health, education and environmental [sustainability]. Critics argue that such indexes are too [subjective]. Nevertheless, the debate has encouraged policymakers to think more [broadly] about what progress really means.",
+  "tr": "Chào buổi sáng. Hôm nay tôi muốn bàn về con số chi phối hầu hết các tiêu đề tin kinh tế, đó là tổng sản phẩm quốc nội. Nói đơn giản, nó đo tổng giá trị hàng hóa và dịch vụ mà một quốc gia sản xuất trong một năm. Đây là một chỉ báo hữu ích về hoạt động kinh tế, nhưng nó có những hạn chế nghiêm trọng. Thứ nhất, nó không cho biết thu nhập được phân phối như thế nào. Một quốc gia có thể tăng trưởng nhanh trong khi phần lớn lợi ích rơi vào tay một thiểu số nhỏ giàu có. Thứ hai, nó bỏ qua lao động không được trả công, như chăm sóc trẻ nhỏ hay người thân cao tuổi. Thứ ba, và có lẽ quan trọng nhất, nó coi sự cạn kiệt tài nguyên thiên nhiên là thu nhập. Nếu một khu rừng bị chặt và bán đi, sản lượng tăng lên, dù có thể nói quốc gia đó đã nghèo đi. Vì những lý do này, một số chính phủ hiện công bố các thước đo thay thế bao gồm y tế, giáo dục và tính bền vững môi trường. Những người phản đối cho rằng các chỉ số như vậy quá chủ quan. Dù vậy, cuộc tranh luận đã khuyến khích các nhà hoạch định chính sách suy nghĩ rộng hơn về ý nghĩa thực sự của sự tiến bộ.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈɪndɪkeɪtər/",
+    "m": "chỉ báo, chỉ số"
+   },
+   {
+    "p": "v",
+    "i": "/dɪˈstrɪbjətɪd/",
+    "m": "phân phối"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈæfluənt/",
+    "m": "giàu có"
+   },
+   {
+    "p": "n",
+    "i": "/dɪˈpliʃən/",
+    "m": "sự cạn kiệt"
+   },
+   {
+    "p": "n",
+    "i": "/səˌsteɪnəˈbɪləti/",
+    "m": "tính bền vững"
+   },
+   {
+    "p": "adj",
+    "i": "/səbˈdʒektɪv/",
+    "m": "chủ quan"
+   },
+   {
+    "p": "adv",
+    "i": "/ˈbrɔːdli/",
+    "m": "một cách rộng hơn"
+   }
+  ]
+ }
 ]

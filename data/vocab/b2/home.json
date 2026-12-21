@@ -1,26 +1,370 @@
 [
-{"w": "domestic", "p": "adj", "i": "/dəˈmestɪk/", "m": "trong nhà, thuộc gia đình", "e": "Sharing domestic tasks can reduce stress in a family.", "t": "Chia sẻ việc nhà có thể giảm căng thẳng trong gia đình."},
-{"w": "pantry", "p": "n", "i": "/ˈpæntri/", "m": "phòng (tủ) chứa thức ăn", "e": "We keep rice, oil and canned food in the pantry.", "t": "Chúng tôi cất gạo, dầu ăn và đồ hộp trong phòng chứa thức ăn."},
-{"w": "attic", "p": "n", "i": "/ˈætɪk/", "m": "gác mái", "e": "She found her grandmother's letters in a box in the attic.", "t": "Cô ấy tìm thấy những lá thư của bà trong một chiếc hộp trên gác mái."},
-{"w": "hallway", "p": "n", "i": "/ˈhɔːlweɪ/", "m": "hành lang, lối vào nhà", "e": "Please leave your wet shoes in the hallway.", "t": "Vui lòng để giày ướt ở lối vào nhà."},
-{"w": "porch", "p": "n", "i": "/pɔːrtʃ/", "m": "hiên nhà", "e": "My grandparents like to sit on the porch after dinner.", "t": "Ông bà tôi thích ngồi ngoài hiên sau bữa tối."},
-{"w": "chimney", "p": "n", "i": "/ˈtʃɪmni/", "m": "ống khói", "e": "Smoke was rising from the chimney of the old farmhouse.", "t": "Khói đang bốc lên từ ống khói của ngôi nhà nông trại cũ."},
-{"w": "mattress", "p": "n", "i": "/ˈmætrəs/", "m": "nệm, đệm (giường)", "e": "This mattress is too soft, so my back hurts.", "t": "Cái nệm này quá mềm nên tôi bị đau lưng."},
-{"w": "bunk bed", "p": "n", "i": "/ˈbʌŋk bed/", "m": "giường tầng", "e": "The two brothers share a bunk bed in their small room.", "t": "Hai anh em ngủ chung một chiếc giường tầng trong căn phòng nhỏ."},
-{"w": "windowsill", "p": "n", "i": "/ˈwɪndoʊsɪl/", "m": "bậu cửa sổ", "e": "My mother grows herbs in pots on the kitchen windowsill.", "t": "Mẹ tôi trồng rau thơm trong chậu trên bậu cửa sổ nhà bếp."},
-{"w": "staircase", "p": "n", "i": "/ˈsterkeɪs/", "m": "cầu thang", "e": "A narrow staircase leads up to the bedrooms.", "t": "Một chiếc cầu thang hẹp dẫn lên các phòng ngủ."},
-{"w": "faucet", "p": "n", "i": "/ˈfɔːsɪt/", "m": "vòi nước", "e": "Turn off the faucet while you brush your teeth.", "t": "Hãy khóa vòi nước khi bạn đánh răng."},
-{"w": "mop", "p": "v", "i": "/mɑːp/", "m": "lau (sàn nhà)", "e": "My brother mops the kitchen floor every Sunday.", "t": "Anh trai tôi lau sàn bếp vào mỗi Chủ nhật."},
-{"w": "polish", "p": "v", "i": "/ˈpɑːlɪʃ/", "m": "đánh bóng", "e": "Dad polishes his shoes before every important meeting.", "t": "Bố đánh bóng giày trước mỗi cuộc họp quan trọng."},
-{"w": "homeowner", "p": "n", "i": "/ˈhoʊmoʊnər/", "m": "chủ nhà, người sở hữu nhà", "e": "Many homeowners are putting solar panels on their roofs.", "t": "Nhiều chủ nhà đang lắp tấm pin mặt trời trên mái nhà."},
-{"w": "parenting", "p": "n", "i": "/ˈperəntɪŋ/", "m": "việc nuôi dạy con cái", "e": "Good parenting requires patience, time and a lot of love.", "t": "Nuôi dạy con tốt đòi hỏi sự kiên nhẫn, thời gian và rất nhiều tình yêu thương."},
-{"w": "toddler", "p": "n", "i": "/ˈtɑːdlər/", "m": "trẻ mới biết đi", "e": "Our toddler has just started to walk and talk.", "t": "Bé nhà chúng tôi vừa mới bắt đầu biết đi và biết nói."},
-{"w": "adopt", "p": "v", "i": "/əˈdɑːpt/", "m": "nhận nuôi", "e": "The couple decided to adopt a baby girl last year.", "t": "Cặp vợ chồng đã quyết định nhận nuôi một bé gái vào năm ngoái."},
-{"w": "inherit", "p": "v", "i": "/ɪnˈherɪt/", "m": "thừa kế", "e": "She inherited the old house from her aunt.", "t": "Cô ấy được thừa kế ngôi nhà cũ từ người dì."},
-{"w": "nursery", "p": "n", "i": "/ˈnɜːrsəri/", "m": "nhà trẻ", "e": "They take their son to a nursery near the office.", "t": "Họ đưa con trai đến một nhà trẻ gần văn phòng."},
-{"w": "orphan", "p": "n", "i": "/ˈɔːrfn/", "m": "trẻ mồ côi", "e": "He became an orphan when he was only six.", "t": "Cậu ấy trở thành trẻ mồ côi khi mới sáu tuổi."},
-{"w": "widow", "p": "n", "i": "/ˈwɪdoʊ/", "m": "góa phụ, bà góa", "e": "The widow lives alone in a small apartment downtown.", "t": "Bà góa sống một mình trong một căn hộ nhỏ ở trung tâm."},
-{"w": "spotless", "p": "adj", "i": "/ˈspɑːtləs/", "m": "sạch bong, sạch không tì vết", "e": "Her kitchen is always spotless, even after big family meals.", "t": "Căn bếp của cô ấy lúc nào cũng sạch bong, kể cả sau những bữa cơm gia đình đông người."},
-{"w": "extended family", "p": "n", "i": "/ɪkˌstendɪd ˈfæməli/", "m": "đại gia đình (nhiều thế hệ, họ hàng)", "e": "We spend Tet with our extended family in the countryside.", "t": "Chúng tôi đón Tết cùng đại gia đình ở quê."},
-{"w": "settle down", "p": "phr", "i": "/ˌsetl ˈdaʊn/", "m": "ổn định cuộc sống, an cư", "e": "After years abroad, he finally wants to settle down.", "t": "Sau nhiều năm ở nước ngoài, cuối cùng anh ấy cũng muốn ổn định cuộc sống."}
+ {
+  "w": "radiator",
+  "p": "n",
+  "i": "/ˈreɪdieɪtər/",
+  "m": "lò sưởi (bộ tản nhiệt)",
+  "e": "Hang your wet socks on the radiator to dry.",
+  "t": "Hãy phơi đôi tất ướt lên lò sưởi cho khô."
+ },
+ {
+  "w": "lawn",
+  "p": "n",
+  "i": "/lɔːn/",
+  "m": "bãi cỏ, thảm cỏ",
+  "e": "My brother mows the lawn every Saturday.",
+  "t": "Anh trai tôi cắt cỏ mỗi thứ Bảy."
+ },
+ {
+  "w": "suburb",
+  "p": "n",
+  "i": "/ˈsʌbɜːrb/",
+  "m": "vùng ngoại ô",
+  "e": "They moved to a quiet suburb outside the city.",
+  "t": "Họ đã chuyển đến một vùng ngoại ô yên tĩnh bên ngoài thành phố."
+ },
+ {
+  "w": "doorbell",
+  "p": "n",
+  "i": "/ˈdɔːrbel/",
+  "m": "chuông cửa",
+  "e": "The doorbell rang while I was cooking.",
+  "t": "Chuông cửa reo khi tôi đang nấu ăn."
+ },
+ {
+  "w": "domestic",
+  "p": "adj",
+  "i": "/dəˈmestɪk/",
+  "m": "trong nhà, thuộc gia đình",
+  "e": "Sharing domestic tasks can reduce stress in a family.",
+  "t": "Chia sẻ việc nhà có thể giảm căng thẳng trong gia đình."
+ },
+ {
+  "w": "pantry",
+  "p": "n",
+  "i": "/ˈpæntri/",
+  "m": "phòng (tủ) chứa thức ăn",
+  "e": "We keep rice, oil and canned food in the pantry.",
+  "t": "Chúng tôi cất gạo, dầu ăn và đồ hộp trong phòng chứa thức ăn."
+ },
+ {
+  "w": "attic",
+  "p": "n",
+  "i": "/ˈætɪk/",
+  "m": "gác mái",
+  "e": "She found her grandmother's letters in a box in the attic.",
+  "t": "Cô ấy tìm thấy những lá thư của bà trong một chiếc hộp trên gác mái."
+ },
+ {
+  "w": "hallway",
+  "p": "n",
+  "i": "/ˈhɔːlweɪ/",
+  "m": "hành lang, lối vào nhà",
+  "e": "Please leave your wet shoes in the hallway.",
+  "t": "Vui lòng để giày ướt ở lối vào nhà."
+ },
+ {
+  "w": "porch",
+  "p": "n",
+  "i": "/pɔːrtʃ/",
+  "m": "hiên nhà",
+  "e": "My grandparents like to sit on the porch after dinner.",
+  "t": "Ông bà tôi thích ngồi ngoài hiên sau bữa tối."
+ },
+ {
+  "w": "chimney",
+  "p": "n",
+  "i": "/ˈtʃɪmni/",
+  "m": "ống khói",
+  "e": "Smoke was rising from the chimney of the old farmhouse.",
+  "t": "Khói đang bốc lên từ ống khói của ngôi nhà nông trại cũ."
+ },
+ {
+  "w": "mattress",
+  "p": "n",
+  "i": "/ˈmætrəs/",
+  "m": "nệm, đệm (giường)",
+  "e": "This mattress is too soft, so my back hurts.",
+  "t": "Cái nệm này quá mềm nên tôi bị đau lưng."
+ },
+ {
+  "w": "bunk bed",
+  "p": "n",
+  "i": "/ˈbʌŋk bed/",
+  "m": "giường tầng",
+  "e": "The two brothers share a bunk bed in their small room.",
+  "t": "Hai anh em ngủ chung một chiếc giường tầng trong căn phòng nhỏ."
+ },
+ {
+  "w": "windowsill",
+  "p": "n",
+  "i": "/ˈwɪndoʊsɪl/",
+  "m": "bậu cửa sổ",
+  "e": "My mother grows herbs in pots on the kitchen windowsill.",
+  "t": "Mẹ tôi trồng rau thơm trong chậu trên bậu cửa sổ nhà bếp."
+ },
+ {
+  "w": "staircase",
+  "p": "n",
+  "i": "/ˈsterkeɪs/",
+  "m": "cầu thang",
+  "e": "A narrow staircase leads up to the bedrooms.",
+  "t": "Một chiếc cầu thang hẹp dẫn lên các phòng ngủ."
+ },
+ {
+  "w": "faucet",
+  "p": "n",
+  "i": "/ˈfɔːsɪt/",
+  "m": "vòi nước",
+  "e": "Turn off the faucet while you brush your teeth.",
+  "t": "Hãy khóa vòi nước khi bạn đánh răng."
+ },
+ {
+  "w": "mop",
+  "p": "v",
+  "i": "/mɑːp/",
+  "m": "lau (sàn nhà)",
+  "e": "My brother mops the kitchen floor every Sunday.",
+  "t": "Anh trai tôi lau sàn bếp vào mỗi Chủ nhật."
+ },
+ {
+  "w": "polish",
+  "p": "v",
+  "i": "/ˈpɑːlɪʃ/",
+  "m": "đánh bóng",
+  "e": "Dad polishes his shoes before every important meeting.",
+  "t": "Bố đánh bóng giày trước mỗi cuộc họp quan trọng."
+ },
+ {
+  "w": "homeowner",
+  "p": "n",
+  "i": "/ˈhoʊmoʊnər/",
+  "m": "chủ nhà, người sở hữu nhà",
+  "e": "Many homeowners are putting solar panels on their roofs.",
+  "t": "Nhiều chủ nhà đang lắp tấm pin mặt trời trên mái nhà."
+ },
+ {
+  "w": "parenting",
+  "p": "n",
+  "i": "/ˈperəntɪŋ/",
+  "m": "việc nuôi dạy con cái",
+  "e": "Good parenting requires patience, time and a lot of love.",
+  "t": "Nuôi dạy con tốt đòi hỏi sự kiên nhẫn, thời gian và rất nhiều tình yêu thương."
+ },
+ {
+  "w": "toddler",
+  "p": "n",
+  "i": "/ˈtɑːdlər/",
+  "m": "trẻ mới biết đi",
+  "e": "Our toddler has just started to walk and talk.",
+  "t": "Bé nhà chúng tôi vừa mới bắt đầu biết đi và biết nói."
+ },
+ {
+  "w": "adopt",
+  "p": "v",
+  "i": "/əˈdɑːpt/",
+  "m": "nhận nuôi",
+  "e": "The couple decided to adopt a baby girl last year.",
+  "t": "Cặp vợ chồng đã quyết định nhận nuôi một bé gái vào năm ngoái."
+ },
+ {
+  "w": "inherit",
+  "p": "v",
+  "i": "/ɪnˈherɪt/",
+  "m": "thừa kế",
+  "e": "She inherited the old house from her aunt.",
+  "t": "Cô ấy được thừa kế ngôi nhà cũ từ người dì."
+ },
+ {
+  "w": "nursery",
+  "p": "n",
+  "i": "/ˈnɜːrsəri/",
+  "m": "nhà trẻ",
+  "e": "They take their son to a nursery near the office.",
+  "t": "Họ đưa con trai đến một nhà trẻ gần văn phòng."
+ },
+ {
+  "w": "orphan",
+  "p": "n",
+  "i": "/ˈɔːrfn/",
+  "m": "trẻ mồ côi",
+  "e": "He became an orphan when he was only six.",
+  "t": "Cậu ấy trở thành trẻ mồ côi khi mới sáu tuổi."
+ },
+ {
+  "w": "widow",
+  "p": "n",
+  "i": "/ˈwɪdoʊ/",
+  "m": "góa phụ, bà góa",
+  "e": "The widow lives alone in a small apartment downtown.",
+  "t": "Bà góa sống một mình trong một căn hộ nhỏ ở trung tâm."
+ },
+ {
+  "w": "spotless",
+  "p": "adj",
+  "i": "/ˈspɑːtləs/",
+  "m": "sạch bong, sạch không tì vết",
+  "e": "Her kitchen is always spotless, even after big family meals.",
+  "t": "Căn bếp của cô ấy lúc nào cũng sạch bong, kể cả sau những bữa cơm gia đình đông người."
+ },
+ {
+  "w": "extended family",
+  "p": "n",
+  "i": "/ɪkˌstendɪd ˈfæməli/",
+  "m": "đại gia đình (nhiều thế hệ, họ hàng)",
+  "e": "We spend Tet with our extended family in the countryside.",
+  "t": "Chúng tôi đón Tết cùng đại gia đình ở quê."
+ },
+ {
+  "w": "settle down",
+  "p": "phr",
+  "i": "/ˌsetl ˈdaʊn/",
+  "m": "ổn định cuộc sống, an cư",
+  "e": "After years abroad, he finally wants to settle down.",
+  "t": "Sau nhiều năm ở nước ngoài, cuối cùng anh ấy cũng muốn ổn định cuộc sống."
+ },
+ {
+  "w": "driveway",
+  "p": "n",
+  "i": "/ˈdraɪvweɪ/",
+  "m": "lối xe chạy vào nhà",
+  "e": "He parked the car in the driveway.",
+  "t": "Anh ấy đỗ xe ở lối vào nhà."
+ },
+ {
+  "w": "shed",
+  "p": "n",
+  "i": "/ʃed/",
+  "m": "nhà kho nhỏ (trong vườn)",
+  "e": "We keep our bikes and tools in the garden shed.",
+  "t": "Chúng tôi để xe đạp và dụng cụ trong nhà kho ngoài vườn."
+ },
+ {
+  "w": "patio",
+  "p": "n",
+  "i": "/ˈpætioʊ/",
+  "m": "sân hiên lát gạch",
+  "e": "We often have dinner on the patio in summer.",
+  "t": "Mùa hè chúng tôi thường ăn tối ngoài sân hiên."
+ },
+ {
+  "w": "blinds",
+  "p": "n",
+  "i": "/blaɪndz/",
+  "m": "rèm sáo, mành",
+  "e": "Please close the blinds to keep the sun out.",
+  "t": "Làm ơn kéo rèm sáo xuống để chắn nắng."
+ },
+ {
+  "w": "pillowcase",
+  "p": "n",
+  "i": "/ˈpɪloʊkeɪs/",
+  "m": "áo gối, vỏ gối",
+  "e": "I wash the sheets and pillowcases every week.",
+  "t": "Tôi giặt ga trải giường và vỏ gối mỗi tuần."
+ },
+ {
+  "w": "socket",
+  "p": "n",
+  "i": "/ˈsɑːkɪt/",
+  "m": "ổ cắm điện",
+  "e": "There is no socket near the bed to charge my phone.",
+  "t": "Không có ổ cắm nào gần giường để sạc điện thoại."
+ },
+ {
+  "w": "detached",
+  "p": "adj",
+  "i": "/dɪˈtætʃt/",
+  "m": "(nhà) riêng biệt, không chung tường",
+  "e": "They bought a detached house with a big garden.",
+  "t": "Họ đã mua một ngôi nhà riêng biệt có khu vườn lớn."
+ },
+ {
+  "w": "redecorate",
+  "p": "v",
+  "i": "/riːˈdekəreɪt/",
+  "m": "trang trí lại",
+  "e": "We are redecorating the living room this month.",
+  "t": "Tháng này chúng tôi đang trang trí lại phòng khách."
+ },
+ {
+  "w": "newborn",
+  "p": "n",
+  "i": "/ˈnuːbɔːrn/",
+  "m": "trẻ sơ sinh",
+  "e": "Newborns sleep for most of the day.",
+  "t": "Trẻ sơ sinh ngủ gần như cả ngày."
+ },
+ {
+  "w": "fireplace",
+  "p": "n",
+  "i": "/ˈfaɪərpleɪs/",
+  "m": "lò sưởi (âm tường)",
+  "e": "The family sat around the fireplace on cold evenings.",
+  "t": "Cả gia đình ngồi quanh lò sưởi vào những tối lạnh giá."
+ },
+ {
+  "w": "reunion",
+  "p": "n",
+  "i": "/riˈjuːnjən/",
+  "m": "cuộc đoàn tụ, buổi họp mặt",
+  "e": "Our relatives gather for a family reunion every New Year.",
+  "t": "Họ hàng chúng tôi tụ họp đoàn tụ gia đình mỗi dịp năm mới."
+ },
+ {
+  "w": "wallpaper",
+  "p": "n",
+  "i": "/ˈwɔːlpeɪpər/",
+  "m": "giấy dán tường",
+  "e": "We chose a light green wallpaper for the bedroom.",
+  "t": "Chúng tôi chọn giấy dán tường màu xanh lá nhạt cho phòng ngủ."
+ },
+ {
+  "w": "hand down",
+  "p": "phr",
+  "i": "/ˌhænd ˈdaʊn/",
+  "m": "truyền lại (cho đời sau)",
+  "e": "This ring was handed down from my great-grandmother.",
+  "t": "Chiếc nhẫn này được truyền lại từ bà cố của tôi."
+ },
+ {
+  "w": "spoiled",
+  "p": "adj",
+  "i": "/spɔɪld/",
+  "m": "hư (vì được nuông chiều)",
+  "e": "The spoiled boy cried whenever he did not get his way.",
+  "t": "Cậu bé hư khóc mỗi khi không được theo ý mình."
+ },
+ {
+  "w": "tantrum",
+  "p": "n",
+  "i": "/ˈtæntrəm/",
+  "m": "cơn ăn vạ, cơn giận dỗi",
+  "e": "The toddler threw a tantrum in the middle of the store.",
+  "t": "Đứa bé ăn vạ ngay giữa cửa hàng."
+ },
+ {
+  "w": "hedge",
+  "p": "n",
+  "i": "/hedʒ/",
+  "m": "hàng rào cây xanh",
+  "e": "My father trims the hedge in front of our house.",
+  "t": "Bố tôi tỉa hàng rào cây trước nhà."
+ },
+ {
+  "w": "doormat",
+  "p": "n",
+  "i": "/ˈdɔːrmæt/",
+  "m": "thảm chùi chân",
+  "e": "Please wipe your feet on the doormat.",
+  "t": "Vui lòng chùi chân lên thảm trước cửa."
+ },
+ {
+  "w": "smoke alarm",
+  "p": "n",
+  "i": "/ˈsmoʊk əlɑːrm/",
+  "m": "thiết bị báo khói",
+  "e": "The smoke alarm went off when I burned the toast.",
+  "t": "Chuông báo khói kêu khi tôi làm cháy bánh mì nướng."
+ }
 ]

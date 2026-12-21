@@ -1,26 +1,258 @@
 [
-{"w": "musician", "p": "n", "i": "/mjuˈzɪʃən/", "m": "nhạc sĩ, nhạc công", "e": "The musicians played until midnight.", "t": "Các nhạc công đã chơi đến tận nửa đêm."},
-{"w": "drum", "p": "n", "i": "/drʌm/", "m": "cái trống", "e": "The children loved playing the drums.", "t": "Bọn trẻ rất thích chơi trống."},
-{"w": "painter", "p": "n", "i": "/ˈpeɪntər/", "m": "họa sĩ", "e": "The painter lives in a small house by the sea.", "t": "Người họa sĩ sống trong một ngôi nhà nhỏ bên bờ biển."},
-{"w": "drawing", "p": "n", "i": "/ˈdrɔːɪŋ/", "m": "bức vẽ; việc vẽ", "e": "My son gave me a drawing of our cat.", "t": "Con trai tôi tặng tôi một bức vẽ con mèo nhà mình."},
-{"w": "novel", "p": "n", "i": "/ˈnɑːvəl/", "m": "tiểu thuyết", "e": "I am reading a novel about a young doctor.", "t": "Tôi đang đọc một cuốn tiểu thuyết về một bác sĩ trẻ."},
-{"w": "comedy", "p": "n", "i": "/ˈkɑːmədi/", "m": "phim hài, hài kịch", "e": "Let's watch a comedy tonight.", "t": "Tối nay mình xem phim hài đi."},
-{"w": "cartoon", "p": "n", "i": "/kɑːrˈtuːn/", "m": "phim hoạt hình", "e": "Children love watching cartoons on Sunday mornings.", "t": "Trẻ con rất thích xem phim hoạt hình vào sáng Chủ nhật."},
-{"w": "fan", "p": "n", "i": "/fæn/", "m": "người hâm mộ", "e": "She is a big fan of Korean music.", "t": "Cô ấy rất hâm mộ nhạc Hàn Quốc."},
-{"w": "gallery", "p": "n", "i": "/ˈɡæləri/", "m": "phòng trưng bày tranh", "e": "The gallery is free on Sunday afternoons.", "t": "Phòng tranh mở cửa miễn phí vào chiều Chủ nhật."},
-{"w": "classical", "p": "adj", "i": "/ˈklæsɪkəl/", "m": "cổ điển", "e": "My father listens to classical music.", "t": "Bố tôi nghe nhạc cổ điển."},
-{"w": "exhibition", "p": "n", "i": "/ˌeksɪˈbɪʃən/", "m": "cuộc triển lãm", "e": "There is a photo exhibition at the museum.", "t": "Có một cuộc triển lãm ảnh ở bảo tàng."},
-{"w": "violin", "p": "n", "i": "/ˌvaɪəˈlɪn/", "m": "đàn vi-ô-lông, vĩ cầm", "e": "She has played the violin since she was six.", "t": "Cô ấy chơi vĩ cầm từ năm sáu tuổi."},
-{"w": "instrument", "p": "n", "i": "/ˈɪnstrəmənt/", "m": "nhạc cụ", "e": "Can you play a musical instrument?", "t": "Bạn có chơi được nhạc cụ nào không?"},
-{"w": "rock", "p": "n", "i": "/rɑːk/", "m": "nhạc rock; đá", "e": "My brother listens to loud rock music.", "t": "Anh trai tôi nghe nhạc rock ầm ĩ."},
-{"w": "jazz", "p": "n", "i": "/dʒæz/", "m": "nhạc jazz", "e": "We listened to jazz in a small cafe.", "t": "Chúng tôi nghe nhạc jazz trong một quán cà phê nhỏ."},
-{"w": "adventure", "p": "n", "i": "/ədˈventʃər/", "m": "cuộc phiêu lưu", "e": "The film is an exciting adventure story.", "t": "Bộ phim là một câu chuyện phiêu lưu hấp dẫn."},
-{"w": "comic", "p": "n", "i": "/ˈkɑːmɪk/", "m": "truyện tranh", "e": "Children love reading comics about superheroes.", "t": "Trẻ em rất thích đọc truyện tranh về siêu anh hùng."},
-{"w": "ballet", "p": "n", "i": "/bæˈleɪ/", "m": "múa ba lê", "e": "My little sister goes to ballet classes.", "t": "Em gái tôi đi học múa ba lê."},
-{"w": "voice", "p": "n", "i": "/vɔɪs/", "m": "giọng (nói, hát)", "e": "The young singer has a beautiful voice.", "t": "Ca sĩ trẻ có một giọng hát tuyệt đẹp."},
-{"w": "record", "p": "v", "i": "/rɪˈkɔːrd/", "m": "thu âm, ghi lại", "e": "The band recorded a new song last month.", "t": "Ban nhạc đã thu âm một bài hát mới vào tháng trước."},
-{"w": "magic", "p": "n", "i": "/ˈmædʒɪk/", "m": "ảo thuật, phép thuật", "e": "The children watched a magic show at the party.", "t": "Bọn trẻ xem một màn ảo thuật ở bữa tiệc."},
-{"w": "circus", "p": "n", "i": "/ˈsɜːrkəs/", "m": "rạp xiếc, gánh xiếc", "e": "We took the kids to the circus on Sunday.", "t": "Chúng tôi đưa bọn trẻ đi xem xiếc vào Chủ nhật."},
-{"w": "author", "p": "n", "i": "/ˈɔːθər/", "m": "tác giả", "e": "Who is the author of this book?", "t": "Ai là tác giả của cuốn sách này?"},
-{"w": "fairy tale", "p": "n", "i": "/ˈferi ˌteɪl/", "m": "truyện cổ tích", "e": "My mother told me a fairy tale every night.", "t": "Mẹ kể cho tôi nghe một câu chuyện cổ tích mỗi tối."}
+ {
+  "w": "theater",
+  "p": "n",
+  "i": "/ˈθiːətər/",
+  "m": "nhà hát",
+  "e": "The theater is in the city center.",
+  "t": "Nhà hát ở trung tâm thành phố."
+ },
+ {
+  "w": "actor",
+  "p": "n",
+  "i": "/ˈæktər/",
+  "m": "nam diễn viên",
+  "e": "He is a famous actor.",
+  "t": "Anh ấy là một diễn viên nổi tiếng."
+ },
+ {
+  "w": "singer",
+  "p": "n",
+  "i": "/ˈsɪŋər/",
+  "m": "ca sĩ",
+  "e": "My favorite singer is from Korea.",
+  "t": "Ca sĩ tôi thích nhất đến từ Hàn Quốc."
+ },
+ {
+  "w": "dancer",
+  "p": "n",
+  "i": "/ˈdænsər/",
+  "m": "vũ công, diễn viên múa",
+  "e": "She wants to be a dancer.",
+  "t": "Cô ấy muốn trở thành vũ công."
+ },
+ {
+  "w": "concert",
+  "p": "n",
+  "i": "/ˈkɑːnsərt/",
+  "m": "buổi hòa nhạc",
+  "e": "The concert starts at eight.",
+  "t": "Buổi hòa nhạc bắt đầu lúc tám giờ."
+ },
+ {
+  "w": "writer",
+  "p": "n",
+  "i": "/ˈraɪtər/",
+  "m": "nhà văn, tác giả",
+  "e": "My favorite writer lives in Hanoi.",
+  "t": "Nhà văn tôi thích nhất sống ở Hà Nội."
+ },
+ {
+  "w": "musician",
+  "p": "n",
+  "i": "/mjuˈzɪʃən/",
+  "m": "nhạc sĩ, nhạc công",
+  "e": "The musicians played until midnight.",
+  "t": "Các nhạc công đã chơi đến tận nửa đêm."
+ },
+ {
+  "w": "drum",
+  "p": "n",
+  "i": "/drʌm/",
+  "m": "cái trống",
+  "e": "The children loved playing the drums.",
+  "t": "Bọn trẻ rất thích chơi trống."
+ },
+ {
+  "w": "painter",
+  "p": "n",
+  "i": "/ˈpeɪntər/",
+  "m": "họa sĩ",
+  "e": "The painter lives in a small house by the sea.",
+  "t": "Người họa sĩ sống trong một ngôi nhà nhỏ bên bờ biển."
+ },
+ {
+  "w": "comedy",
+  "p": "n",
+  "i": "/ˈkɑːmədi/",
+  "m": "phim hài, hài kịch",
+  "e": "Let's watch a comedy tonight.",
+  "t": "Tối nay mình xem phim hài đi."
+ },
+ {
+  "w": "cartoon",
+  "p": "n",
+  "i": "/kɑːrˈtuːn/",
+  "m": "phim hoạt hình",
+  "e": "Children love watching cartoons on Sunday mornings.",
+  "t": "Trẻ con rất thích xem phim hoạt hình vào sáng Chủ nhật."
+ },
+ {
+  "w": "fan",
+  "p": "n",
+  "i": "/fæn/",
+  "m": "người hâm mộ",
+  "e": "She is a big fan of Korean music.",
+  "t": "Cô ấy rất hâm mộ nhạc Hàn Quốc."
+ },
+ {
+  "w": "gallery",
+  "p": "n",
+  "i": "/ˈɡæləri/",
+  "m": "phòng trưng bày tranh",
+  "e": "The gallery is free on Sunday afternoons.",
+  "t": "Phòng tranh mở cửa miễn phí vào chiều Chủ nhật."
+ },
+ {
+  "w": "classical",
+  "p": "adj",
+  "i": "/ˈklæsɪkəl/",
+  "m": "cổ điển",
+  "e": "My father listens to classical music.",
+  "t": "Bố tôi nghe nhạc cổ điển."
+ },
+ {
+  "w": "exhibition",
+  "p": "n",
+  "i": "/ˌeksɪˈbɪʃən/",
+  "m": "cuộc triển lãm",
+  "e": "There is a photo exhibition at the museum.",
+  "t": "Có một cuộc triển lãm ảnh ở bảo tàng."
+ },
+ {
+  "w": "violin",
+  "p": "n",
+  "i": "/ˌvaɪəˈlɪn/",
+  "m": "đàn vi-ô-lông, vĩ cầm",
+  "e": "She has played the violin since she was six.",
+  "t": "Cô ấy chơi vĩ cầm từ năm sáu tuổi."
+ },
+ {
+  "w": "instrument",
+  "p": "n",
+  "i": "/ˈɪnstrəmənt/",
+  "m": "nhạc cụ",
+  "e": "Can you play a musical instrument?",
+  "t": "Bạn có chơi được nhạc cụ nào không?"
+ },
+ {
+  "w": "jazz",
+  "p": "n",
+  "i": "/dʒæz/",
+  "m": "nhạc jazz",
+  "e": "We listened to jazz in a small cafe.",
+  "t": "Chúng tôi nghe nhạc jazz trong một quán cà phê nhỏ."
+ },
+ {
+  "w": "adventure",
+  "p": "n",
+  "i": "/ədˈventʃər/",
+  "m": "cuộc phiêu lưu",
+  "e": "The film is an exciting adventure story.",
+  "t": "Bộ phim là một câu chuyện phiêu lưu hấp dẫn."
+ },
+ {
+  "w": "record",
+  "p": "v",
+  "i": "/rɪˈkɔːrd/",
+  "m": "thu âm, ghi lại",
+  "e": "The band recorded a new song last month.",
+  "t": "Ban nhạc đã thu âm một bài hát mới vào tháng trước."
+ },
+ {
+  "w": "album",
+  "p": "n",
+  "i": "/ˈælbəm/",
+  "m": "album (nhạc, ảnh)",
+  "e": "My favorite band has a new album.",
+  "t": "Ban nhạc tôi yêu thích có album mới."
+ },
+ {
+  "w": "stage",
+  "p": "n",
+  "i": "/steɪdʒ/",
+  "m": "sân khấu",
+  "e": "The singer walked onto the stage and smiled.",
+  "t": "Ca sĩ bước lên sân khấu và mỉm cười."
+ },
+ {
+  "w": "character",
+  "p": "n",
+  "i": "/ˈkærəktər/",
+  "m": "nhân vật",
+  "e": "The main character in the story is a young doctor.",
+  "t": "Nhân vật chính trong câu chuyện là một bác sĩ trẻ."
+ },
+ {
+  "w": "celebrity",
+  "p": "n",
+  "i": "/səˈlebrəti/",
+  "m": "người nổi tiếng",
+  "e": "Many celebrities came to the opening night of the film.",
+  "t": "Nhiều người nổi tiếng đã đến dự đêm công chiếu bộ phim."
+ },
+ {
+  "w": "opera",
+  "p": "n",
+  "i": "/ˈɑːprə/",
+  "m": "nhạc kịch opera",
+  "e": "She has sung at the opera house many times.",
+  "t": "Cô ấy đã nhiều lần hát ở nhà hát opera."
+ },
+ {
+  "w": "pop music",
+  "p": "n",
+  "i": "/ˈpɑːp ˌmjuːzɪk/",
+  "m": "nhạc pop",
+  "e": "Many teenagers like listening to pop music.",
+  "t": "Nhiều thanh thiếu niên thích nghe nhạc pop."
+ },
+ {
+  "w": "hip hop",
+  "p": "n",
+  "i": "/ˈhɪp hɑːp/",
+  "m": "nhạc hip hop",
+  "e": "He dances to hip hop music every evening.",
+  "t": "Cậu ấy nhảy theo nhạc hip hop mỗi tối."
+ },
+ {
+  "w": "singing",
+  "p": "n",
+  "i": "/ˈsɪŋɪŋ/",
+  "m": "việc ca hát, tiếng hát",
+  "e": "Her singing made everyone in the room happy.",
+  "t": "Tiếng hát của cô ấy làm mọi người trong phòng vui vẻ."
+ },
+ {
+  "w": "tune",
+  "p": "n",
+  "i": "/tuːn/",
+  "m": "giai điệu",
+  "e": "He whistled a happy tune on the way home.",
+  "t": "Anh ấy huýt sáo một giai điệu vui tươi trên đường về nhà."
+ },
+ {
+  "w": "artwork",
+  "p": "n",
+  "i": "/ˈɑːrtwɜːrk/",
+  "m": "tác phẩm nghệ thuật",
+  "e": "The children's artwork is on the classroom wall.",
+  "t": "Tác phẩm của bọn trẻ được treo trên tường lớp học."
+ },
+ {
+  "w": "spotlight",
+  "p": "n",
+  "i": "/ˈspɑːtlaɪt/",
+  "m": "đèn sân khấu, ánh đèn rọi",
+  "e": "The spotlight was on the singer.",
+  "t": "Ánh đèn sân khấu chiếu vào ca sĩ."
+ },
+ {
+  "w": "rap",
+  "p": "n",
+  "i": "/ræp/",
+  "m": "nhạc rap, bài rap",
+  "e": "He writes rap songs about his life.",
+  "t": "Anh ấy viết những bài rap về cuộc sống của mình."
+ }
 ]

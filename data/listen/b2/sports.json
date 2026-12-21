@@ -1,4 +1,193 @@
 [
-{"title": "Village team wins national football tournament", "vi": "Đội bóng làng vô địch giải bóng đá toàn quốc", "text": "In one of the biggest surprises of the year, a small amateur club from a mountain village has won the national football [tournament]. Few people expected the [underdogs] to get past the first round. In the final on Sunday, they faced their old [rivals] from the capital in front of twenty thousand [spectators]. The score was level until the last minute, when the young striker was fouled and the [referee] gave a [penalty]. He scored calmly, and the stadium exploded with joy. After the match, the captain lifted the [trophy] and thanked the villagers who had raised money for the team's travel. The coach said the [victory] proved that hard work matters more than money. The players will return home on Tuesday to a huge celebration.", "tr": "Trong một trong những bất ngờ lớn nhất năm, một câu lạc bộ nghiệp dư nhỏ đến từ một ngôi làng miền núi đã vô địch giải bóng đá toàn quốc. Ít ai ngờ đội bóng cửa dưới này có thể vượt qua vòng đầu tiên. Trong trận chung kết hôm Chủ nhật, họ đối đầu với kình địch lâu năm đến từ thủ đô trước hai mươi nghìn khán giả. Tỷ số hòa cho đến phút cuối cùng, khi tiền đạo trẻ bị phạm lỗi và trọng tài cho hưởng một quả phạt đền. Anh bình tĩnh ghi bàn, và cả sân vận động vỡ òa trong niềm vui. Sau trận đấu, đội trưởng nâng cao chiếc cúp và cảm ơn dân làng đã quyên góp tiền cho đội đi thi đấu. Huấn luyện viên cho biết chiến thắng này chứng minh rằng sự chăm chỉ quan trọng hơn tiền bạc. Các cầu thủ sẽ trở về quê nhà vào thứ Ba trong một lễ ăn mừng lớn."},
-{"title": "Running clubs attract thousands of young people", "vi": "Các câu lạc bộ chạy bộ thu hút hàng nghìn bạn trẻ", "text": "Early morning running clubs have become one of the fastest growing hobbies among young office workers. Every day at dawn, groups of runners meet in city parks to [stretch] and [warm] up together before setting off. Many members say they decided to take up running after spending too much time sitting at a desk. One organizer said the atmosphere is friendly, and beginners can run with more experienced [teammates]. Some members are now training for their first [marathon], while others simply enjoy the fresh air. Doctors say regular exercise improves both physical and mental health. However, they warn new runners not to [sprint] too fast at the start. One runner admitted that she was [hooked] after her first week. She says that [sweating] in the morning makes her feel calm for the rest of the day.", "tr": "Các câu lạc bộ chạy bộ buổi sáng sớm đã trở thành một trong những sở thích phát triển nhanh nhất trong giới nhân viên văn phòng trẻ. Mỗi ngày vào lúc bình minh, các nhóm người chạy gặp nhau ở công viên thành phố để giãn cơ và khởi động cùng nhau trước khi xuất phát. Nhiều thành viên cho biết họ quyết định bắt đầu chạy bộ sau thời gian dài ngồi quá nhiều bên bàn làm việc. Một người tổ chức cho biết bầu không khí rất thân thiện, và người mới có thể chạy cùng những đồng đội giàu kinh nghiệm hơn. Một số thành viên đang tập luyện cho cuộc chạy marathon đầu tiên, trong khi những người khác chỉ đơn giản là tận hưởng không khí trong lành. Các bác sĩ cho biết tập thể dục đều đặn giúp cải thiện cả sức khỏe thể chất lẫn tinh thần. Tuy nhiên, họ cảnh báo người mới chạy không nên chạy nước rút quá nhanh ngay từ đầu. Một người chạy thừa nhận cô đã mê chạy bộ chỉ sau tuần đầu tiên. Cô nói rằng đổ mồ hôi vào buổi sáng giúp cô cảm thấy bình tĩnh suốt cả ngày."}
+ {
+  "title": "Village team wins national football tournament",
+  "vi": "Đội bóng làng vô địch giải bóng đá toàn quốc",
+  "type": "news",
+  "text": "In one of the biggest surprises of the year, a small amateur club from a mountain village has won the national football [tournament]. Few people expected the [underdogs] to get past the first round. In the final on Sunday, they faced their old [rivals] from the capital in front of twenty thousand [spectators]. The score was level until the last minute, when the young striker was fouled and the [referee] gave a [penalty]. He scored calmly, and the stadium exploded with joy. After the match, the captain lifted the [trophy] and thanked the villagers who had raised money for the team's travel. The coach said the [victory] proved that hard work matters more than money. The players will return home on Tuesday to a huge celebration.",
+  "tr": "Trong một trong những bất ngờ lớn nhất năm, một câu lạc bộ nghiệp dư nhỏ đến từ một ngôi làng miền núi đã vô địch giải bóng đá toàn quốc. Ít ai ngờ đội bóng cửa dưới này có thể vượt qua vòng đầu tiên. Trong trận chung kết hôm Chủ nhật, họ đối đầu với kình địch lâu năm đến từ thủ đô trước hai mươi nghìn khán giả. Tỷ số hòa cho đến phút cuối cùng, khi tiền đạo trẻ bị phạm lỗi và trọng tài cho hưởng một quả phạt đền. Anh bình tĩnh ghi bàn, và cả sân vận động vỡ òa trong niềm vui. Sau trận đấu, đội trưởng nâng cao chiếc cúp và cảm ơn dân làng đã quyên góp tiền cho đội đi thi đấu. Huấn luyện viên cho biết chiến thắng này chứng minh rằng sự chăm chỉ quan trọng hơn tiền bạc. Các cầu thủ sẽ trở về quê nhà vào thứ Ba trong một lễ ăn mừng lớn.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈtʊrnəmənt/",
+    "m": "giải đấu"
+   },
+   {
+    "p": "n",
+    "i": "/ˈʌndɚˌdɔɡz/",
+    "m": "đội cửa dưới"
+   },
+   {
+    "p": "n",
+    "i": "/ˈraɪvəlz/",
+    "m": "kình địch"
+   },
+   {
+    "p": "n",
+    "i": "/ˈspɛkˌteɪtɚz/",
+    "m": "khán giả"
+   },
+   {
+    "p": "n",
+    "i": "/ˌrɛfəˈri/",
+    "m": "trọng tài"
+   },
+   {
+    "p": "n",
+    "i": "/ˈpɛnəlti/",
+    "m": "quả phạt đền"
+   },
+   {
+    "p": "n",
+    "i": "/ˈtroʊfi/",
+    "m": "chiếc cúp"
+   },
+   {
+    "p": "n",
+    "i": "/ˈvɪktəri/",
+    "m": "chiến thắng"
+   }
+  ]
+ },
+ {
+  "title": "Running clubs attract thousands of young people",
+  "vi": "Các câu lạc bộ chạy bộ thu hút hàng nghìn bạn trẻ",
+  "type": "news",
+  "text": "Early morning running clubs have become one of the fastest growing hobbies among young office workers. Every day at dawn, groups of runners meet in city parks to [stretch] and [warm] up together before setting off. Many members say they decided to take up running after spending too much time sitting at a desk. One organizer said the atmosphere is friendly, and beginners can run with more experienced [teammates]. Some members are now training for their first [marathon], while others simply enjoy the fresh air. Doctors say regular exercise improves both physical and mental health. However, they warn new runners not to [sprint] too fast at the start. One runner admitted that she was [hooked] after her first week. She says that [sweating] in the morning makes her feel calm for the rest of the day.",
+  "tr": "Các câu lạc bộ chạy bộ buổi sáng sớm đã trở thành một trong những sở thích phát triển nhanh nhất trong giới nhân viên văn phòng trẻ. Mỗi ngày vào lúc bình minh, các nhóm người chạy gặp nhau ở công viên thành phố để giãn cơ và khởi động cùng nhau trước khi xuất phát. Nhiều thành viên cho biết họ quyết định bắt đầu chạy bộ sau thời gian dài ngồi quá nhiều bên bàn làm việc. Một người tổ chức cho biết bầu không khí rất thân thiện, và người mới có thể chạy cùng những đồng đội giàu kinh nghiệm hơn. Một số thành viên đang tập luyện cho cuộc chạy marathon đầu tiên, trong khi những người khác chỉ đơn giản là tận hưởng không khí trong lành. Các bác sĩ cho biết tập thể dục đều đặn giúp cải thiện cả sức khỏe thể chất lẫn tinh thần. Tuy nhiên, họ cảnh báo người mới chạy không nên chạy nước rút quá nhanh ngay từ đầu. Một người chạy thừa nhận cô đã mê chạy bộ chỉ sau tuần đầu tiên. Cô nói rằng đổ mồ hôi vào buổi sáng giúp cô cảm thấy bình tĩnh suốt cả ngày.",
+  "g": [
+   {
+    "p": "v",
+    "i": "/strɛtʃ/",
+    "m": "giãn cơ"
+   },
+   {
+    "p": "v",
+    "i": "/wɔrm/",
+    "m": "khởi động (warm up)"
+   },
+   {
+    "p": "n",
+    "i": "/ˈtimˌmeɪts/",
+    "m": "đồng đội"
+   },
+   {
+    "p": "n",
+    "i": "/ˈmɛrəˌθɑn/",
+    "m": "cuộc chạy marathon"
+   },
+   {
+    "p": "v",
+    "i": "/sprɪnt/",
+    "m": "chạy nước rút"
+   },
+   {
+    "p": "adj",
+    "i": "/hʊkt/",
+    "m": "mê, nghiện"
+   },
+   {
+    "p": "n",
+    "i": "/ˈswɛtɪŋ/",
+    "m": "việc đổ mồ hôi"
+   }
+  ]
+ },
+ {
+  "title": "The weekend sports round-up",
+  "vi": "Điểm tin thể thao cuối tuần",
+  "type": "radio",
+  "text": "Good evening and welcome to the Sports Hour on City FM. I'm Hung, and it's been a busy weekend. Let's start with badminton. Nineteen-year-old Pham Linh played brilliantly in yesterday's [semifinal], beating her [opponent] from Thailand in straight games. She'll face the world number six in Sunday's final, and even if she finishes as [runner-up], it'll be her best result so far. Next, swimming. At the national championships, Tran Minh led for most of the race but was caught on the final [lap]. He'll need to swim faster in March to [qualify] for the Asian Games. In football, Hai Phong fans had a night to forget. When the [scoreboard] showed three nil at half-time, many of them went home early. Finally, a message for all you sports [enthusiasts] out there. Registration is now open for the city's [amateur] martial arts competition, which takes place next month. That's all from me tonight.",
+  "tr": "Chào buổi tối và chào mừng quý vị đến với chương trình Giờ thể thao trên kênh City FM. Tôi là Hùng, và đây quả là một cuối tuần sôi động. Hãy bắt đầu với cầu lông. Phạm Linh, mười chín tuổi, đã thi đấu xuất sắc trong trận bán kết hôm qua, đánh bại đối thủ người Thái Lan sau hai ván liên tiếp. Cô sẽ gặp tay vợt số sáu thế giới trong trận chung kết ngày Chủ nhật, và ngay cả khi chỉ giành ngôi á quân, đó vẫn sẽ là thành tích tốt nhất của cô từ trước đến nay. Tiếp theo là bơi lội. Tại giải vô địch quốc gia, Trần Minh dẫn đầu gần như suốt cuộc đua nhưng bị vượt qua ở vòng bơi cuối. Anh sẽ cần bơi nhanh hơn vào tháng Ba để giành vé dự Đại hội Thể thao châu Á. Ở môn bóng đá, các cổ động viên Hải Phòng đã có một đêm đáng quên. Khi bảng tỷ số hiện ba không vào giờ nghỉ giữa hiệp, nhiều người đã ra về sớm. Cuối cùng, một thông điệp dành cho tất cả những người đam mê thể thao. Việc đăng ký cho giải võ thuật nghiệp dư của thành phố, diễn ra vào tháng tới, hiện đã mở. Chương trình tối nay của tôi đến đây là hết.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈsɛmiˌfaɪnəl/",
+    "m": "trận bán kết"
+   },
+   {
+    "p": "n",
+    "i": "/əˈpoʊnənt/",
+    "m": "đối thủ"
+   },
+   {
+    "p": "n",
+    "i": "/ˌrʌnɚˈʌp/",
+    "m": "người về nhì, á quân"
+   },
+   {
+    "p": "n",
+    "i": "/læp/",
+    "m": "vòng (bơi, chạy)"
+   },
+   {
+    "p": "v",
+    "i": "/ˈkwɑləˌfaɪ/",
+    "m": "giành quyền tham dự"
+   },
+   {
+    "p": "n",
+    "i": "/ˈskɔrˌbɔrd/",
+    "m": "bảng tỷ số"
+   },
+   {
+    "p": "n",
+    "i": "/ɪnˈθuziˌæsts/",
+    "m": "người đam mê"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈæmətʃɚ/",
+    "m": "nghiệp dư"
+   }
+  ]
+ },
+ {
+  "title": "Opening the National Student Games",
+  "vi": "Khai mạc Hội khỏe học sinh sinh viên toàn quốc",
+  "type": "speech",
+  "text": "Good morning, athletes, coaches, parents and honored guests. It is my great pleasure to welcome you to the opening ceremony of the twelfth National Student Games. Over the next five days, more than three thousand young [athletes] from every province will [compete] in twenty-five different sports. Many of you trained for months to [earn] a place here, and that is already a great achievement. I know that some of you will meet old [rivals] this week. That's good, because strong opponents make us better. But please remember that true [sportsmanship] matters more than any medal. Shake hands after every match, whether you win or lose, and respect the [referee] even when you disagree with a decision. To the coaches, thank you for your patience and [commitment]. And to the [spectators], please cheer loudly for every team, not just your own. I hope you all leave with new friends and wonderful memories. I now declare the games open.",
+  "tr": "Chào buổi sáng các vận động viên, huấn luyện viên, quý phụ huynh và quý vị khách quý. Tôi rất vinh dự được chào đón quý vị đến với lễ khai mạc Hội khỏe học sinh sinh viên toàn quốc lần thứ mười hai. Trong năm ngày tới, hơn ba nghìn vận động viên trẻ đến từ mọi tỉnh thành sẽ thi đấu ở hai mươi lăm môn thể thao khác nhau. Nhiều em đã tập luyện hàng tháng trời để giành được một suất tham dự, và đó đã là một thành tích lớn. Tôi biết rằng một số em sẽ gặp lại những đối thủ cũ trong tuần này. Điều đó thật tốt, vì đối thủ mạnh giúp chúng ta tiến bộ hơn. Nhưng xin hãy nhớ rằng tinh thần thể thao chân chính quan trọng hơn bất kỳ tấm huy chương nào. Hãy bắt tay nhau sau mỗi trận đấu, dù thắng hay thua, và hãy tôn trọng trọng tài ngay cả khi các em không đồng ý với một quyết định. Gửi tới các huấn luyện viên, cảm ơn sự kiên nhẫn và tận tâm của quý vị. Và gửi tới các khán giả, xin hãy cổ vũ thật to cho mọi đội, không chỉ đội của mình. Tôi mong tất cả các em sẽ ra về với những người bạn mới và những kỷ niệm tuyệt vời. Tôi xin tuyên bố khai mạc đại hội.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈæθlits/",
+    "m": "vận động viên"
+   },
+   {
+    "p": "v",
+    "i": "/kəmˈpit/",
+    "m": "thi đấu"
+   },
+   {
+    "p": "v",
+    "i": "/ɝn/",
+    "m": "giành được"
+   },
+   {
+    "p": "n",
+    "i": "/ˈraɪvəlz/",
+    "m": "đối thủ"
+   },
+   {
+    "p": "n",
+    "i": "/ˈspɔrtsmənˌʃɪp/",
+    "m": "tinh thần thể thao"
+   },
+   {
+    "p": "n",
+    "i": "/ˌrɛfəˈri/",
+    "m": "trọng tài"
+   },
+   {
+    "p": "n",
+    "i": "/kəˈmɪtmənt/",
+    "m": "sự tận tâm"
+   },
+   {
+    "p": "n",
+    "i": "/ˈspɛkˌteɪtɚz/",
+    "m": "khán giả"
+   }
+  ]
+ }
 ]

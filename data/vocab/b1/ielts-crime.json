@@ -1,26 +1,258 @@
 [
-{"w": "security camera", "p": "n", "i": "/sɪˈkjʊrəti ˈkæmərə/", "m": "camera an ninh", "e": "Security cameras help the police catch criminals.", "t": "Camera an ninh giúp cảnh sát bắt tội phạm."},
-{"w": "peer pressure", "p": "n", "i": "/ˈpɪr ˌpreʃər/", "m": "áp lực từ bạn bè", "e": "Peer pressure can lead teenagers into crime.", "t": "Áp lực từ bạn bè có thể đẩy thanh thiếu niên vào con đường phạm tội."},
-{"w": "prison officer", "p": "n", "i": "/ˈprɪzən ˌɔːfɪsər/", "m": "quản giáo, cán bộ trại giam", "e": "A prison officer has a difficult and dangerous job.", "t": "Quản giáo là một công việc khó khăn và nguy hiểm."},
-{"w": "street lighting", "p": "n", "i": "/ˈstriːt ˌlaɪtɪŋ/", "m": "hệ thống đèn đường", "e": "Better street lighting can make people feel safer at night.", "t": "Đèn đường tốt hơn có thể giúp mọi người cảm thấy an toàn hơn vào ban đêm."},
-{"w": "drug dealer", "p": "n", "i": "/ˈdrʌɡ ˌdiːlər/", "m": "kẻ buôn bán ma túy", "e": "The police arrested two drug dealers near the school.", "t": "Cảnh sát đã bắt giữ hai kẻ buôn bán ma túy gần trường học."},
-{"w": "burglar alarm", "p": "n", "i": "/ˈbɝːɡlər əˌlɑːrm/", "m": "chuông báo trộm", "e": "Installing a burglar alarm can protect your home.", "t": "Lắp đặt chuông báo trộm có thể giúp bảo vệ ngôi nhà của bạn."},
-{"w": "neighbourhood watch", "p": "n", "i": "/ˈneɪbərhʊd ˌwɑːtʃ/", "m": "nhóm canh gác khu phố", "e": "Our street has a neighbourhood watch group to report crime.", "t": "Con phố của chúng tôi có một nhóm canh gác khu phố để báo cáo tội phạm."},
-{"w": "lock up", "p": "phr", "i": "/lɑːk ʌp/", "m": "bỏ tù, giam giữ", "e": "Simply locking up criminals does not solve the problem.", "t": "Chỉ đơn thuần bỏ tù tội phạm thì không giải quyết được vấn đề."},
-{"w": "theft", "p": "n", "i": "/θeft/", "m": "sự trộm cắp", "e": "Car theft is common in some large cities.", "t": "Trộm cắp ô tô khá phổ biến ở một số thành phố lớn."},
-{"w": "innocent", "p": "adj", "i": "/ˈɪnəsənt/", "m": "vô tội", "e": "The court decided that the man was innocent.", "t": "Tòa án đã phán quyết rằng người đàn ông đó vô tội."},
-{"w": "policing", "p": "n", "i": "/pəˈliːsɪŋ/", "m": "công tác cảnh sát, giữ gìn trật tự", "e": "Better policing can make neighbourhoods safer.", "t": "Công tác cảnh sát tốt hơn có thể giúp các khu dân cư an toàn hơn."},
-{"w": "bribe", "p": "n", "i": "/braɪb/", "m": "tiền hối lộ", "e": "The official was arrested for accepting a bribe.", "t": "Viên chức đó đã bị bắt vì nhận hối lộ."},
-{"w": "troublemaker", "p": "n", "i": "/ˈtrʌbəlˌmeɪkər/", "m": "kẻ gây rối", "e": "Schools should help troublemakers instead of just punishing them.", "t": "Nhà trường nên giúp đỡ những học sinh hay gây rối thay vì chỉ trừng phạt các em."},
-{"w": "illegally", "p": "adv", "i": "/ɪˈliːɡəli/", "m": "một cách bất hợp pháp", "e": "Some people download films illegally.", "t": "Một số người tải phim một cách bất hợp pháp."},
-{"w": "misbehave", "p": "v", "i": "/ˌmɪsbɪˈheɪv/", "m": "cư xử sai trái, quậy phá", "e": "Children who misbehave at school may need extra support.", "t": "Những trẻ hay quậy phá ở trường có thể cần được hỗ trợ thêm."},
-{"w": "break-in", "p": "n", "i": "/ˈbreɪk ɪn/", "m": "vụ đột nhập", "e": "There was a break-in at my neighbour's house last night.", "t": "Đêm qua có một vụ đột nhập vào nhà hàng xóm của tôi."},
-{"w": "punishable", "p": "adj", "i": "/ˈpʌnɪʃəbəl/", "m": "có thể bị trừng phạt", "e": "Drink driving is punishable by a heavy fine.", "t": "Lái xe khi say rượu có thể bị phạt tiền nặng."},
-{"w": "addict", "p": "n", "i": "/ˈædɪkt/", "m": "người nghiện", "e": "Many drug addicts commit crimes to pay for drugs.", "t": "Nhiều người nghiện ma túy phạm tội để có tiền mua ma túy."},
-{"w": "armed", "p": "adj", "i": "/ɑːrmd/", "m": "có vũ trang, mang vũ khí", "e": "In some countries, police officers are not armed.", "t": "Ở một số nước, cảnh sát không mang vũ khí."},
-{"w": "unsafe", "p": "adj", "i": "/ʌnˈseɪf/", "m": "không an toàn", "e": "Many women feel unsafe walking home alone at night.", "t": "Nhiều phụ nữ cảm thấy không an toàn khi đi bộ về nhà một mình vào ban đêm."},
-{"w": "crime-free", "p": "adj", "i": "/ˌkraɪm ˈfriː/", "m": "không có tội phạm", "e": "No city in the world is completely crime-free.", "t": "Không thành phố nào trên thế giới hoàn toàn không có tội phạm."},
-{"w": "shoplifter", "p": "n", "i": "/ˈʃɑːpˌlɪftər/", "m": "kẻ trộm đồ trong cửa hàng", "e": "The shoplifter was caught by a security guard.", "t": "Kẻ trộm đồ trong cửa hàng đã bị nhân viên bảo vệ bắt được."},
-{"w": "drunk", "p": "adj", "i": "/drʌŋk/", "m": "say rượu", "e": "Drunk people sometimes start fights in the street.", "t": "Những người say rượu đôi khi gây ẩu đả trên đường phố."},
-{"w": "smuggling", "p": "n", "i": "/ˈsmʌɡlɪŋ/", "m": "sự buôn lậu", "e": "Drug smuggling is a serious crime in most countries.", "t": "Buôn lậu ma túy là một tội nghiêm trọng ở hầu hết các quốc gia."}
+ {
+  "w": "security camera",
+  "p": "n",
+  "i": "/sɪˈkjʊrəti ˈkæmərə/",
+  "m": "camera an ninh",
+  "e": "Security cameras help the police catch criminals.",
+  "t": "Camera an ninh giúp cảnh sát bắt tội phạm."
+ },
+ {
+  "w": "peer pressure",
+  "p": "n",
+  "i": "/ˈpɪr ˌpreʃər/",
+  "m": "áp lực từ bạn bè",
+  "e": "Peer pressure can lead teenagers into crime.",
+  "t": "Áp lực từ bạn bè có thể đẩy thanh thiếu niên vào con đường phạm tội."
+ },
+ {
+  "w": "prison officer",
+  "p": "n",
+  "i": "/ˈprɪzən ˌɔːfɪsər/",
+  "m": "quản giáo, cán bộ trại giam",
+  "e": "A prison officer has a difficult and dangerous job.",
+  "t": "Quản giáo là một công việc khó khăn và nguy hiểm."
+ },
+ {
+  "w": "street lighting",
+  "p": "n",
+  "i": "/ˈstriːt ˌlaɪtɪŋ/",
+  "m": "hệ thống đèn đường",
+  "e": "Better street lighting can make people feel safer at night.",
+  "t": "Đèn đường tốt hơn có thể giúp mọi người cảm thấy an toàn hơn vào ban đêm."
+ },
+ {
+  "w": "drug dealer",
+  "p": "n",
+  "i": "/ˈdrʌɡ ˌdiːlər/",
+  "m": "kẻ buôn bán ma túy",
+  "e": "The police arrested two drug dealers near the school.",
+  "t": "Cảnh sát đã bắt giữ hai kẻ buôn bán ma túy gần trường học."
+ },
+ {
+  "w": "burglar alarm",
+  "p": "n",
+  "i": "/ˈbɝːɡlər əˌlɑːrm/",
+  "m": "chuông báo trộm",
+  "e": "Installing a burglar alarm can protect your home.",
+  "t": "Lắp đặt chuông báo trộm có thể giúp bảo vệ ngôi nhà của bạn."
+ },
+ {
+  "w": "neighbourhood watch",
+  "p": "n",
+  "i": "/ˈneɪbərhʊd ˌwɑːtʃ/",
+  "m": "nhóm canh gác khu phố",
+  "e": "Our street has a neighbourhood watch group to report crime.",
+  "t": "Con phố của chúng tôi có một nhóm canh gác khu phố để báo cáo tội phạm."
+ },
+ {
+  "w": "lock up",
+  "p": "phr",
+  "i": "/lɑːk ʌp/",
+  "m": "bỏ tù, giam giữ",
+  "e": "Simply locking up criminals does not solve the problem.",
+  "t": "Chỉ đơn thuần bỏ tù tội phạm thì không giải quyết được vấn đề."
+ },
+ {
+  "w": "theft",
+  "p": "n",
+  "i": "/θeft/",
+  "m": "sự trộm cắp",
+  "e": "Car theft is common in some large cities.",
+  "t": "Trộm cắp ô tô khá phổ biến ở một số thành phố lớn."
+ },
+ {
+  "w": "innocent",
+  "p": "adj",
+  "i": "/ˈɪnəsənt/",
+  "m": "vô tội",
+  "e": "The court decided that the man was innocent.",
+  "t": "Tòa án đã phán quyết rằng người đàn ông đó vô tội."
+ },
+ {
+  "w": "policing",
+  "p": "n",
+  "i": "/pəˈliːsɪŋ/",
+  "m": "công tác cảnh sát, giữ gìn trật tự",
+  "e": "Better policing can make neighbourhoods safer.",
+  "t": "Công tác cảnh sát tốt hơn có thể giúp các khu dân cư an toàn hơn."
+ },
+ {
+  "w": "bribe",
+  "p": "n",
+  "i": "/braɪb/",
+  "m": "tiền hối lộ",
+  "e": "The official was arrested for accepting a bribe.",
+  "t": "Viên chức đó đã bị bắt vì nhận hối lộ."
+ },
+ {
+  "w": "troublemaker",
+  "p": "n",
+  "i": "/ˈtrʌbəlˌmeɪkər/",
+  "m": "kẻ gây rối",
+  "e": "Schools should help troublemakers instead of just punishing them.",
+  "t": "Nhà trường nên giúp đỡ những học sinh hay gây rối thay vì chỉ trừng phạt các em."
+ },
+ {
+  "w": "illegally",
+  "p": "adv",
+  "i": "/ɪˈliːɡəli/",
+  "m": "một cách bất hợp pháp",
+  "e": "Some people download films illegally.",
+  "t": "Một số người tải phim một cách bất hợp pháp."
+ },
+ {
+  "w": "misbehave",
+  "p": "v",
+  "i": "/ˌmɪsbɪˈheɪv/",
+  "m": "cư xử sai trái, quậy phá",
+  "e": "Children who misbehave at school may need extra support.",
+  "t": "Những trẻ hay quậy phá ở trường có thể cần được hỗ trợ thêm."
+ },
+ {
+  "w": "break-in",
+  "p": "n",
+  "i": "/ˈbreɪk ɪn/",
+  "m": "vụ đột nhập",
+  "e": "There was a break-in at my neighbour's house last night.",
+  "t": "Đêm qua có một vụ đột nhập vào nhà hàng xóm của tôi."
+ },
+ {
+  "w": "punishable",
+  "p": "adj",
+  "i": "/ˈpʌnɪʃəbəl/",
+  "m": "có thể bị trừng phạt",
+  "e": "Drink driving is punishable by a heavy fine.",
+  "t": "Lái xe khi say rượu có thể bị phạt tiền nặng."
+ },
+ {
+  "w": "addict",
+  "p": "n",
+  "i": "/ˈædɪkt/",
+  "m": "người nghiện",
+  "e": "Many drug addicts commit crimes to pay for drugs.",
+  "t": "Nhiều người nghiện ma túy phạm tội để có tiền mua ma túy."
+ },
+ {
+  "w": "armed",
+  "p": "adj",
+  "i": "/ɑːrmd/",
+  "m": "có vũ trang, mang vũ khí",
+  "e": "In some countries, police officers are not armed.",
+  "t": "Ở một số nước, cảnh sát không mang vũ khí."
+ },
+ {
+  "w": "unsafe",
+  "p": "adj",
+  "i": "/ʌnˈseɪf/",
+  "m": "không an toàn",
+  "e": "Many women feel unsafe walking home alone at night.",
+  "t": "Nhiều phụ nữ cảm thấy không an toàn khi đi bộ về nhà một mình vào ban đêm."
+ },
+ {
+  "w": "crime-free",
+  "p": "adj",
+  "i": "/ˌkraɪm ˈfriː/",
+  "m": "không có tội phạm",
+  "e": "No city in the world is completely crime-free.",
+  "t": "Không thành phố nào trên thế giới hoàn toàn không có tội phạm."
+ },
+ {
+  "w": "shoplifter",
+  "p": "n",
+  "i": "/ˈʃɑːpˌlɪftər/",
+  "m": "kẻ trộm đồ trong cửa hàng",
+  "e": "The shoplifter was caught by a security guard.",
+  "t": "Kẻ trộm đồ trong cửa hàng đã bị nhân viên bảo vệ bắt được."
+ },
+ {
+  "w": "drunk",
+  "p": "adj",
+  "i": "/drʌŋk/",
+  "m": "say rượu",
+  "e": "Drunk people sometimes start fights in the street.",
+  "t": "Những người say rượu đôi khi gây ẩu đả trên đường phố."
+ },
+ {
+  "w": "smuggling",
+  "p": "n",
+  "i": "/ˈsmʌɡlɪŋ/",
+  "m": "sự buôn lậu",
+  "e": "Drug smuggling is a serious crime in most countries.",
+  "t": "Buôn lậu ma túy là một tội nghiêm trọng ở hầu hết các quốc gia."
+ },
+ {
+  "w": "vandalize",
+  "p": "v",
+  "i": "/ˈvændəlaɪz/",
+  "m": "phá hoại (tài sản công)",
+  "e": "Some teenagers vandalized the bus stop last night.",
+  "t": "Vài thiếu niên đã phá hoại trạm xe buýt tối qua."
+ },
+ {
+  "w": "murderer",
+  "p": "n",
+  "i": "/ˈmɜːrdərər/",
+  "m": "kẻ giết người",
+  "e": "The murderer was sent to prison for life.",
+  "t": "Kẻ giết người đã bị kết án tù chung thân."
+ },
+ {
+  "w": "speeding",
+  "p": "n",
+  "i": "/ˈspiːdɪŋ/",
+  "m": "việc chạy quá tốc độ",
+  "e": "He had to pay a fine for speeding.",
+  "t": "Anh ấy phải nộp phạt vì chạy quá tốc độ."
+ },
+ {
+  "w": "scammer",
+  "p": "n",
+  "i": "/ˈskæmər/",
+  "m": "kẻ lừa đảo",
+  "e": "Scammers often target elderly people by phone.",
+  "t": "Những kẻ lừa đảo thường nhắm vào người già qua điện thoại."
+ },
+ {
+  "w": "fingerprint",
+  "p": "n",
+  "i": "/ˈfɪŋɡərprɪnt/",
+  "m": "dấu vân tay",
+  "e": "The police found his fingerprints on the window.",
+  "t": "Cảnh sát tìm thấy dấu vân tay của anh ta trên cửa sổ."
+ },
+ {
+  "w": "unarmed",
+  "p": "adj",
+  "i": "/ʌnˈɑːrmd/",
+  "m": "không mang vũ khí",
+  "e": "In Britain, most police officers are unarmed.",
+  "t": "Ở Anh, hầu hết cảnh sát không mang vũ khí."
+ },
+ {
+  "w": "break into",
+  "p": "phr",
+  "i": "/ˌbreɪk ˈɪntuː/",
+  "m": "đột nhập",
+  "e": "Thieves often break into houses when the owners are away.",
+  "t": "Kẻ trộm thường đột nhập vào nhà khi chủ nhà đi vắng."
+ },
+ {
+  "w": "criminal record",
+  "p": "n",
+  "i": "/ˌkrɪmɪnəl ˈrekərd/",
+  "m": "tiền án tiền sự",
+  "e": "It is hard to find a job with a criminal record.",
+  "t": "Rất khó tìm việc khi đã có tiền án."
+ }
 ]

@@ -1,26 +1,362 @@
 [
-{"w": "commute", "p": "v", "i": "/kəˈmjuːt/", "m": "đi lại (giữa nhà và nơi làm)", "e": "Many people commute to the city by train every day.", "t": "Nhiều người đi tàu vào thành phố làm việc mỗi ngày."},
-{"w": "itinerary", "p": "n", "i": "/aɪˈtɪnəreri/", "m": "lịch trình (chuyến đi)", "e": "Our itinerary includes three days in the mountains.", "t": "Lịch trình của chúng tôi bao gồm ba ngày ở vùng núi."},
-{"w": "congestion", "p": "n", "i": "/kənˈdʒestʃən/", "m": "sự tắc nghẽn (giao thông)", "e": "Traffic congestion gets worse during the holiday season.", "t": "Tình trạng tắc nghẽn giao thông trở nên tồi tệ hơn vào mùa lễ."},
-{"w": "visa", "p": "n", "i": "/ˈviːzə/", "m": "thị thực, visa", "e": "You need a visa to visit that country.", "t": "Bạn cần có thị thực để đến thăm đất nước đó."},
-{"w": "layover", "p": "n", "i": "/ˈleɪoʊvər/", "m": "chặng dừng chờ nối chuyến", "e": "We had a long layover in Singapore before flying home.", "t": "Chúng tôi phải chờ nối chuyến khá lâu ở Singapore trước khi bay về nhà."},
-{"w": "jet lag", "p": "n", "i": "/ˈdʒet læɡ/", "m": "mệt mỏi do lệch múi giờ", "e": "I suffered from terrible jet lag after the long flight.", "t": "Tôi bị mệt mỏi do lệch múi giờ rất nặng sau chuyến bay dài."},
-{"w": "landmark", "p": "n", "i": "/ˈlændmɑːrk/", "m": "địa danh, công trình nổi bật", "e": "The old bridge is the most famous landmark in town.", "t": "Cây cầu cổ là địa danh nổi tiếng nhất trong thị trấn."},
-{"w": "scenery", "p": "n", "i": "/ˈsiːnəri/", "m": "phong cảnh", "e": "We stopped the car to admire the beautiful scenery.", "t": "Chúng tôi dừng xe để ngắm phong cảnh tuyệt đẹp."},
-{"w": "remote", "p": "adj", "i": "/rɪˈmoʊt/", "m": "xa xôi, hẻo lánh", "e": "They traveled to a remote village in the north.", "t": "Họ đã đến một ngôi làng hẻo lánh ở phía bắc."},
-{"w": "overtake", "p": "v", "i": "/ˌoʊvərˈteɪk/", "m": "vượt (xe khác)", "e": "Never overtake another vehicle on a sharp bend.", "t": "Đừng bao giờ vượt xe khác ở khúc cua gấp."},
-{"w": "intersection", "p": "n", "i": "/ˌɪntərˈsekʃn/", "m": "giao lộ, ngã tư", "e": "Turn left at the next intersection and keep going straight.", "t": "Rẽ trái ở ngã tư tiếp theo rồi cứ đi thẳng."},
-{"w": "board", "p": "v", "i": "/bɔːrd/", "m": "lên (tàu, xe, máy bay)", "e": "Passengers may now board the plane through gate six.", "t": "Hành khách bây giờ có thể lên máy bay qua cổng số sáu."},
-{"w": "depart", "p": "v", "i": "/dɪˈpɑːrt/", "m": "khởi hành, rời đi", "e": "The last train departs at midnight, so do not be late.", "t": "Chuyến tàu cuối cùng khởi hành lúc nửa đêm, nên đừng đến muộn."},
-{"w": "cancellation", "p": "n", "i": "/ˌkænsəˈleɪʃn/", "m": "sự hủy bỏ", "e": "The storm caused the cancellation of dozens of flights.", "t": "Cơn bão đã khiến hàng chục chuyến bay bị hủy."},
-{"w": "get around", "p": "phr", "i": "/ˌɡet əˈraʊnd/", "m": "đi lại, di chuyển (trong một nơi)", "e": "It is easy to get around the city by bus.", "t": "Đi lại trong thành phố bằng xe buýt rất dễ dàng."},
-{"w": "voyage", "p": "n", "i": "/ˈvɔɪɪdʒ/", "m": "chuyến đi biển dài, hành trình", "e": "The voyage across the ocean took several weeks.", "t": "Chuyến hải trình băng qua đại dương kéo dài vài tuần."},
-{"w": "harbor", "p": "n", "i": "/ˈhɑːrbər/", "m": "bến cảng", "e": "Fishing boats were resting in the harbor after the storm.", "t": "Những chiếc thuyền đánh cá neo đậu trong bến cảng sau cơn bão."},
-{"w": "customs", "p": "n", "i": "/ˈkʌstəmz/", "m": "hải quan", "e": "It took an hour to get through customs at the airport.", "t": "Mất một tiếng đồng hồ để làm thủ tục hải quan ở sân bay."},
-{"w": "navigate", "p": "v", "i": "/ˈnævɪɡeɪt/", "m": "định hướng, tìm đường", "e": "She used her phone to navigate the narrow streets.", "t": "Cô ấy dùng điện thoại để tìm đường qua những con phố hẹp."},
-{"w": "shortcut", "p": "n", "i": "/ˈʃɔːrtkʌt/", "m": "đường tắt", "e": "The taxi driver took a shortcut through the park.", "t": "Tài xế taxi đã đi đường tắt qua công viên."},
-{"w": "lane", "p": "n", "i": "/leɪn/", "m": "làn đường", "e": "Motorbikes must stay in the right lane on this road.", "t": "Xe máy phải đi trong làn bên phải trên con đường này."},
-{"w": "terminal", "p": "n", "i": "/ˈtɜːrmɪnl/", "m": "nhà ga (sân bay, bến xe)", "e": "International flights leave from the new terminal.", "t": "Các chuyến bay quốc tế khởi hành từ nhà ga mới."},
-{"w": "exotic", "p": "adj", "i": "/ɪɡˈzɑːtɪk/", "m": "lạ, mang nét xứ lạ", "e": "She dreams of visiting exotic islands in the Pacific.", "t": "Cô ấy mơ được đến thăm những hòn đảo xứ lạ ở Thái Bình Dương."},
-{"w": "breathtaking", "p": "adj", "i": "/ˈbreθteɪkɪŋ/", "m": "đẹp ngoạn mục", "e": "The view from the top of the mountain was breathtaking.", "t": "Quang cảnh từ đỉnh núi đẹp ngoạn mục."}
+ {
+  "w": "commute",
+  "p": "v",
+  "i": "/kəˈmjuːt/",
+  "m": "đi lại (giữa nhà và nơi làm)",
+  "e": "Many people commute to the city by train every day.",
+  "t": "Nhiều người đi tàu vào thành phố làm việc mỗi ngày."
+ },
+ {
+  "w": "itinerary",
+  "p": "n",
+  "i": "/aɪˈtɪnəreri/",
+  "m": "lịch trình (chuyến đi)",
+  "e": "Our itinerary includes three days in the mountains.",
+  "t": "Lịch trình của chúng tôi bao gồm ba ngày ở vùng núi."
+ },
+ {
+  "w": "congestion",
+  "p": "n",
+  "i": "/kənˈdʒestʃən/",
+  "m": "sự tắc nghẽn (giao thông)",
+  "e": "Traffic congestion gets worse during the holiday season.",
+  "t": "Tình trạng tắc nghẽn giao thông trở nên tồi tệ hơn vào mùa lễ."
+ },
+ {
+  "w": "layover",
+  "p": "n",
+  "i": "/ˈleɪoʊvər/",
+  "m": "chặng dừng chờ nối chuyến",
+  "e": "We had a long layover in Singapore before flying home.",
+  "t": "Chúng tôi phải chờ nối chuyến khá lâu ở Singapore trước khi bay về nhà."
+ },
+ {
+  "w": "jet lag",
+  "p": "n",
+  "i": "/ˈdʒet læɡ/",
+  "m": "mệt mỏi do lệch múi giờ",
+  "e": "I suffered from terrible jet lag after the long flight.",
+  "t": "Tôi bị mệt mỏi do lệch múi giờ rất nặng sau chuyến bay dài."
+ },
+ {
+  "w": "landmark",
+  "p": "n",
+  "i": "/ˈlændmɑːrk/",
+  "m": "địa danh, công trình nổi bật",
+  "e": "The old bridge is the most famous landmark in town.",
+  "t": "Cây cầu cổ là địa danh nổi tiếng nhất trong thị trấn."
+ },
+ {
+  "w": "remote",
+  "p": "adj",
+  "i": "/rɪˈmoʊt/",
+  "m": "xa xôi, hẻo lánh",
+  "e": "They traveled to a remote village in the north.",
+  "t": "Họ đã đến một ngôi làng hẻo lánh ở phía bắc."
+ },
+ {
+  "w": "overtake",
+  "p": "v",
+  "i": "/ˌoʊvərˈteɪk/",
+  "m": "vượt (xe khác)",
+  "e": "Never overtake another vehicle on a sharp bend.",
+  "t": "Đừng bao giờ vượt xe khác ở khúc cua gấp."
+ },
+ {
+  "w": "intersection",
+  "p": "n",
+  "i": "/ˌɪntərˈsekʃn/",
+  "m": "giao lộ, ngã tư",
+  "e": "Turn left at the next intersection and keep going straight.",
+  "t": "Rẽ trái ở ngã tư tiếp theo rồi cứ đi thẳng."
+ },
+ {
+  "w": "cancellation",
+  "p": "n",
+  "i": "/ˌkænsəˈleɪʃn/",
+  "m": "sự hủy bỏ",
+  "e": "The storm caused the cancellation of dozens of flights.",
+  "t": "Cơn bão đã khiến hàng chục chuyến bay bị hủy."
+ },
+ {
+  "w": "get around",
+  "p": "phr",
+  "i": "/ˌɡet əˈraʊnd/",
+  "m": "đi lại, di chuyển (trong một nơi)",
+  "e": "It is easy to get around the city by bus.",
+  "t": "Đi lại trong thành phố bằng xe buýt rất dễ dàng."
+ },
+ {
+  "w": "voyage",
+  "p": "n",
+  "i": "/ˈvɔɪɪdʒ/",
+  "m": "chuyến đi biển dài, hành trình",
+  "e": "The voyage across the ocean took several weeks.",
+  "t": "Chuyến hải trình băng qua đại dương kéo dài vài tuần."
+ },
+ {
+  "w": "navigate",
+  "p": "v",
+  "i": "/ˈnævɪɡeɪt/",
+  "m": "định hướng, tìm đường",
+  "e": "She used her phone to navigate the narrow streets.",
+  "t": "Cô ấy dùng điện thoại để tìm đường qua những con phố hẹp."
+ },
+ {
+  "w": "shortcut",
+  "p": "n",
+  "i": "/ˈʃɔːrtkʌt/",
+  "m": "đường tắt",
+  "e": "The taxi driver took a shortcut through the park.",
+  "t": "Tài xế taxi đã đi đường tắt qua công viên."
+ },
+ {
+  "w": "lane",
+  "p": "n",
+  "i": "/leɪn/",
+  "m": "làn đường",
+  "e": "Motorbikes must stay in the right lane on this road.",
+  "t": "Xe máy phải đi trong làn bên phải trên con đường này."
+ },
+ {
+  "w": "terminal",
+  "p": "n",
+  "i": "/ˈtɜːrmɪnl/",
+  "m": "nhà ga (sân bay, bến xe)",
+  "e": "International flights leave from the new terminal.",
+  "t": "Các chuyến bay quốc tế khởi hành từ nhà ga mới."
+ },
+ {
+  "w": "exotic",
+  "p": "adj",
+  "i": "/ɪɡˈzɑːtɪk/",
+  "m": "lạ, mang nét xứ lạ",
+  "e": "She dreams of visiting exotic islands in the Pacific.",
+  "t": "Cô ấy mơ được đến thăm những hòn đảo xứ lạ ở Thái Bình Dương."
+ },
+ {
+  "w": "breathtaking",
+  "p": "adj",
+  "i": "/ˈbreθteɪkɪŋ/",
+  "m": "đẹp ngoạn mục",
+  "e": "The view from the top of the mountain was breathtaking.",
+  "t": "Quang cảnh từ đỉnh núi đẹp ngoạn mục."
+ },
+ {
+  "w": "round-trip",
+  "p": "adj",
+  "i": "/ˌraʊnd ˈtrɪp/",
+  "m": "khứ hồi",
+  "e": "A round-trip ticket is cheaper than two one-way tickets.",
+  "t": "Vé khứ hồi rẻ hơn hai vé một chiều."
+ },
+ {
+  "w": "wander",
+  "p": "v",
+  "i": "/ˈwɑːndər/",
+  "m": "đi lang thang, dạo quanh",
+  "e": "We wandered around the old town all afternoon.",
+  "t": "Chúng tôi lang thang quanh phố cổ cả buổi chiều."
+ },
+ {
+  "w": "motel",
+  "p": "n",
+  "i": "/moʊˈtel/",
+  "m": "nhà nghỉ ven đường",
+  "e": "We stopped at a cheap motel by the highway.",
+  "t": "Chúng tôi dừng chân ở một nhà nghỉ rẻ tiền cạnh đường cao tốc."
+ },
+ {
+  "w": "homesick",
+  "p": "adj",
+  "i": "/ˈhoʊmsɪk/",
+  "m": "nhớ nhà",
+  "e": "She felt homesick during her first month abroad.",
+  "t": "Cô ấy thấy nhớ nhà trong tháng đầu tiên ở nước ngoài."
+ },
+ {
+  "w": "adventurous",
+  "p": "adj",
+  "i": "/ədˈventʃərəs/",
+  "m": "thích phiêu lưu, mạo hiểm",
+  "e": "Adventurous travelers love exploring remote places.",
+  "t": "Những du khách ưa phiêu lưu thích khám phá những nơi xa xôi."
+ },
+ {
+  "w": "overpass",
+  "p": "n",
+  "i": "/ˈoʊvərpæs/",
+  "m": "cầu vượt",
+  "e": "A new overpass has reduced traffic in the city center.",
+  "t": "Cây cầu vượt mới đã giảm ùn tắc ở trung tâm thành phố."
+ },
+ {
+  "w": "seasick",
+  "p": "adj",
+  "i": "/ˈsiːsɪk/",
+  "m": "say sóng",
+  "e": "I always feel seasick on small boats.",
+  "t": "Tôi luôn bị say sóng khi đi thuyền nhỏ."
+ },
+ {
+  "w": "lobby",
+  "p": "n",
+  "i": "/ˈlɑːbi/",
+  "m": "sảnh (khách sạn)",
+  "e": "Let's meet in the hotel lobby at seven.",
+  "t": "Chúng ta gặp nhau ở sảnh khách sạn lúc bảy giờ."
+ },
+ {
+  "w": "suite",
+  "p": "n",
+  "i": "/swiːt/",
+  "m": "phòng hạng sang (nhiều gian)",
+  "e": "They booked a suite with a view of the sea.",
+  "t": "Họ đặt một phòng hạng sang nhìn ra biển."
+ },
+ {
+  "w": "breakdown",
+  "p": "n",
+  "i": "/ˈbreɪkdaʊn/",
+  "m": "sự hỏng xe (giữa đường)",
+  "e": "We had a breakdown on the way to the airport.",
+  "t": "Xe chúng tôi bị hỏng trên đường ra sân bay."
+ },
+ {
+  "w": "honk",
+  "p": "v",
+  "i": "/hɑːŋk/",
+  "m": "bóp còi",
+  "e": "Drivers honked angrily in the traffic jam.",
+  "t": "Các tài xế bóp còi giận dữ trong lúc kẹt xe."
+ },
+ {
+  "w": "sunburn",
+  "p": "n",
+  "i": "/ˈsʌnbɜːrn/",
+  "m": "sự cháy nắng",
+  "e": "He got a bad sunburn after a day at the beach.",
+  "t": "Anh ấy bị cháy nắng nặng sau một ngày ở bãi biển."
+ },
+ {
+  "w": "flight attendant",
+  "p": "n",
+  "i": "/ˈflaɪt ətendənt/",
+  "m": "tiếp viên hàng không",
+  "e": "The flight attendant showed us how to use the life jacket.",
+  "t": "Tiếp viên hàng không chỉ cho chúng tôi cách dùng áo phao."
+ },
+ {
+  "w": "travel insurance",
+  "p": "n",
+  "i": "/ˈtrævəl ɪnʃʊrəns/",
+  "m": "bảo hiểm du lịch",
+  "e": "Always buy travel insurance before a long trip.",
+  "t": "Luôn mua bảo hiểm du lịch trước một chuyến đi dài."
+ },
+ {
+  "w": "see off",
+  "p": "phr",
+  "i": "/ˌsiː ˈɔːf/",
+  "m": "tiễn (ai đó)",
+  "e": "My family came to the airport to see me off.",
+  "t": "Gia đình tôi ra sân bay để tiễn tôi."
+ },
+ {
+  "w": "pull over",
+  "p": "phr",
+  "i": "/ˌpʊl ˈoʊvər/",
+  "m": "tấp xe vào lề",
+  "e": "The police officer asked the driver to pull over.",
+  "t": "Cảnh sát yêu cầu tài xế tấp xe vào lề."
+ },
+ {
+  "w": "time zone",
+  "p": "n",
+  "i": "/ˈtaɪm zoʊn/",
+  "m": "múi giờ",
+  "e": "London and Hanoi are in different time zones.",
+  "t": "Luân Đôn và Hà Nội ở hai múi giờ khác nhau."
+ },
+ {
+  "w": "stroll",
+  "p": "v",
+  "i": "/stroʊl/",
+  "m": "đi dạo, tản bộ",
+  "e": "We strolled along the beach after dinner.",
+  "t": "Chúng tôi tản bộ dọc bãi biển sau bữa tối."
+ },
+ {
+  "w": "sightseer",
+  "p": "n",
+  "i": "/ˈsaɪtsiːər/",
+  "m": "người đi tham quan",
+  "e": "The old bridge is always crowded with sightseers.",
+  "t": "Cây cầu cổ lúc nào cũng đông người tham quan."
+ },
+ {
+  "w": "freeway",
+  "p": "n",
+  "i": "/ˈfriːweɪ/",
+  "m": "đường cao tốc",
+  "e": "We drove along the freeway for three hours.",
+  "t": "Chúng tôi lái xe trên đường cao tốc suốt ba tiếng."
+ },
+ {
+  "w": "carsick",
+  "p": "adj",
+  "i": "/ˈkɑːrsɪk/",
+  "m": "say xe",
+  "e": "My little brother gets carsick on long journeys.",
+  "t": "Em trai tôi hay bị say xe khi đi đường dài."
+ },
+ {
+  "w": "refuel",
+  "p": "v",
+  "i": "/riːˈfjuːəl/",
+  "m": "đổ thêm nhiên liệu",
+  "e": "We stopped at a gas station to refuel.",
+  "t": "Chúng tôi dừng ở trạm xăng để đổ thêm xăng."
+ },
+ {
+  "w": "u-turn",
+  "p": "n",
+  "i": "/ˈjuː tɜːrn/",
+  "m": "sự quay đầu xe",
+  "e": "The driver made a U-turn when he missed the exit.",
+  "t": "Tài xế quay đầu xe khi lỡ mất lối ra."
+ },
+ {
+  "w": "tipping",
+  "p": "n",
+  "i": "/ˈtɪpɪŋ/",
+  "m": "việc cho tiền boa",
+  "e": "Tipping is not expected in many Asian countries.",
+  "t": "Ở nhiều nước châu Á, người ta không trông đợi tiền boa."
+ },
+ {
+  "w": "lodge",
+  "p": "n",
+  "i": "/lɑːdʒ/",
+  "m": "nhà nghỉ (vùng núi, rừng)",
+  "e": "We stayed in a wooden lodge in the mountains.",
+  "t": "Chúng tôi ở trong một nhà nghỉ bằng gỗ trên núi."
+ },
+ {
+  "w": "campervan",
+  "p": "n",
+  "i": "/ˈkæmpərvæn/",
+  "m": "xe nhà di động",
+  "e": "They traveled around Australia in a campervan.",
+  "t": "Họ du lịch vòng quanh nước Úc bằng xe nhà di động."
+ },
+ {
+  "w": "sunscreen",
+  "p": "n",
+  "i": "/ˈsʌnskriːn/",
+  "m": "kem chống nắng",
+  "e": "Put on sunscreen before you go to the beach.",
+  "t": "Hãy thoa kem chống nắng trước khi ra biển."
+ }
 ]

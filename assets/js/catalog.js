@@ -5,7 +5,7 @@
     modes: [
       {
         id: 'type', name: 'Gõ theo từ', icon: '⌨️', source: 'vocab',
-        desc: 'Chữ hiện dưới cá — gõ đúng để bắn. Bắn trúng sẽ hiện nghĩa, phiên âm và đọc to từ.'
+        desc: 'Chữ hiện dưới cá — gõ đúng để bắn. Bắn trúng sẽ hiện nghĩa (thẻ xanh), phiên âm và đọc to từ.'
       },
       {
         id: 'recall', name: 'Đoán từ ẩn', icon: '🔍', source: 'vocab',
@@ -16,8 +16,8 @@
         desc: 'Cho nghĩa tiếng Việt — bắn các con cá theo đúng thứ tự từ để ghép thành câu tiếng Anh.'
       },
       {
-        id: 'listen', name: 'Nghe bản tin', icon: '🎧', source: 'listen',
-        desc: 'Máy đọc bản tin, bài phát biểu — bắn con cá mang từ đúng để điền vào chỗ trống. Có đủ mọi cấp độ và chủ đề.'
+        id: 'listen', name: 'Nghe điền từ', icon: '🎧', source: 'listen',
+        desc: 'Máy đọc bản tin, thông báo, tin nhắn, bài nói, bài giảng… theo dạng bài nghe của đề Cambridge — bắn cá mang từ đúng để điền chỗ trống.'
       },
       {
         id: 'news', name: 'Giọng thật', icon: '🎙️', source: 'news',
@@ -25,12 +25,13 @@
       }
     ],
     levels: [
-      { id: 'a1', name: 'A1', desc: 'Mới bắt đầu', points: 10 },
-      { id: 'a2', name: 'A2', desc: 'Sơ cấp', points: 15 },
-      { id: 'b1', name: 'B1', desc: 'Trung cấp', points: 20 },
-      { id: 'b2', name: 'B2', desc: 'Trung cao cấp', points: 25 },
-      { id: 'c1', name: 'C1', desc: 'Cao cấp', points: 30 },
-      { id: 'c2', name: 'C2', desc: 'Thành thạo', points: 40 }
+      // ielts: điểm IELTS tương đương (B1–C2 theo bảng CEFR của IELTS; A1–A2 là ước tính, có dấu ≈)
+      { id: 'a1', name: 'A1', desc: 'Mới bắt đầu', exam: 'Starters · Movers', ielts: '≈ 2.0–2.5', points: 10 },
+      { id: 'a2', name: 'A2', desc: 'Sơ cấp', exam: 'Flyers · A2 Key', ielts: '≈ 3.0–3.5', points: 15 },
+      { id: 'b1', name: 'B1', desc: 'Trung cấp', exam: 'B1 Preliminary', ielts: '4.0–5.0', points: 20 },
+      { id: 'b2', name: 'B2', desc: 'Trung cao cấp', exam: 'B2 First', ielts: '5.5–6.5', points: 25 },
+      { id: 'c1', name: 'C1', desc: 'Cao cấp', exam: 'C1 Advanced', ielts: '7.0–8.0', points: 30 },
+      { id: 'c2', name: 'C2', desc: 'Thành thạo', exam: 'C2 Proficiency', ielts: '8.5–9.0', points: 40 }
     ],
     topics: [
       { id: 'daily', name: 'Đời sống hằng ngày', icon: '☕' },
@@ -76,7 +77,16 @@
       { id: 'ielts', name: 'IELTS tổng hợp', icon: '🎓', group: 'ielts', levels: IELTS_LV }
     ],
     groups: {
-      ielts: { name: 'Chuyên sâu IELTS', icon: '🎓', note: 'Từ vựng học thuật, collocation và bài nghe kiểu bài giảng (Listening Section 4). Có ở B1–C2: B1 ≈ band 4.5–5.5 · B2 ≈ 6–6.5 · C1 ≈ 7–8 · C2 ≈ 8.5–9.' }
+      ielts: { name: 'Chuyên sâu IELTS', icon: '🎓', note: 'Từ vựng học thuật, collocation; bài nghe kiểu bài giảng (Listening 4), giới thiệu địa điểm (Listening 2), bài luận mẫu (Writing 2) và bài nói mẫu (Speaking 2). Có ở B1–C2: B1 = band 4.0–5.0 · B2 = 5.5–6.5 · C1 = 7.0–8.0 · C2 = 8.5–9.0.' }
+    },
+    // Dạng bài nghe (trường "type" của bài) — mô phỏng các phần thi Listening của Cambridge/IELTS
+    genres: {
+      news: ['📰', 'Bản tin'], announce: ['📢', 'Thông báo'], message: ['📞', 'Tin nhắn thoại'],
+      talk: ['🗣️', 'Bài nói'], radio: ['📻', 'Chương trình radio'], podcast: ['🎧', 'Podcast'],
+      story: ['📖', 'Câu chuyện'], guide: ['🧭', 'Hướng dẫn viên'], ad: ['🛍️', 'Quảng cáo'],
+      weather: ['🌦️', 'Dự báo thời tiết'], review: ['⭐', 'Bài nhận xét'], speech: ['🎤', 'Bài phát biểu'],
+      lecture: ['🎓', 'Bài giảng (IELTS Listening 4)'], essay: ['✍️', 'Bài luận mẫu (IELTS Writing 2)'],
+      longturn: ['🗨️', 'Bài nói mẫu (IELTS Speaking 2)'], tour: ['🏛️', 'Giới thiệu địa điểm (IELTS Listening 2)']
     },
     pos: {
       n: 'danh từ', v: 'động từ', adj: 'tính từ', adv: 'trạng từ',

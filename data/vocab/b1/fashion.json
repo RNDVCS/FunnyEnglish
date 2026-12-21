@@ -1,26 +1,354 @@
 [
-{"w": "designer", "p": "n", "i": "/dɪˈzaɪnər/", "m": "nhà thiết kế", "e": "She wants to become a fashion designer in Paris.", "t": "Cô ấy muốn trở thành nhà thiết kế thời trang ở Paris."},
-{"w": "outfit", "p": "n", "i": "/ˈaʊtfɪt/", "m": "bộ trang phục", "e": "She wore a beautiful outfit to the wedding.", "t": "Cô ấy mặc một bộ trang phục rất đẹp đến đám cưới."},
-{"w": "pajamas", "p": "n", "i": "/pəˈdʒɑːməz/", "m": "bộ đồ ngủ", "e": "The children were already in their pajamas.", "t": "Bọn trẻ đã mặc đồ ngủ rồi."},
-{"w": "sneakers", "p": "n", "i": "/ˈsniːkərz/", "m": "giày thể thao", "e": "I always wear sneakers when I walk to work.", "t": "Tôi luôn đi giày thể thao khi đi bộ đi làm."},
-{"w": "high heels", "p": "n", "i": "/ˌhaɪ ˈhiːlz/", "m": "giày cao gót", "e": "Her feet hurt after dancing in high heels all night.", "t": "Chân cô ấy đau nhức sau khi đi giày cao gót nhảy suốt đêm."},
-{"w": "bracelet", "p": "n", "i": "/ˈbreɪslət/", "m": "vòng tay", "e": "She is wearing a silver bracelet on her wrist.", "t": "Cô ấy đang đeo một chiếc vòng bạc ở cổ tay."},
-{"w": "sleeve", "p": "n", "i": "/sliːv/", "m": "tay áo", "e": "I prefer shirts with long sleeves in winter.", "t": "Vào mùa đông tôi thích mặc áo sơ mi dài tay hơn."},
-{"w": "plain", "p": "adj", "i": "/pleɪn/", "m": "trơn, không có họa tiết", "e": "He usually wears a plain white shirt to work.", "t": "Anh ấy thường mặc áo sơ mi trắng trơn đi làm."},
-{"w": "checked", "p": "adj", "i": "/tʃekt/", "m": "kẻ ca-rô", "e": "She bought a red and black checked skirt.", "t": "Cô ấy đã mua một chiếc chân váy kẻ ca-rô đỏ đen."},
-{"w": "hairstyle", "p": "n", "i": "/ˈherstaɪl/", "m": "kiểu tóc", "e": "Do you like my new hairstyle?", "t": "Bạn có thích kiểu tóc mới của tôi không?"},
-{"w": "silk", "p": "n", "i": "/sɪlk/", "m": "lụa", "e": "Vietnamese silk is famous for its soft and smooth feel.", "t": "Lụa Việt Nam nổi tiếng vì mềm và mịn."},
-{"w": "mustache", "p": "n", "i": "/ˈmʌstæʃ/", "m": "ria mép", "e": "My grandfather has a thick white mustache.", "t": "Ông tôi có bộ ria mép dày màu trắng."},
-{"w": "pattern", "p": "n", "i": "/ˈpætərn/", "m": "họa tiết, hoa văn", "e": "I like the flower pattern on your dress.", "t": "Tôi thích họa tiết hoa trên chiếc váy của bạn."},
-{"w": "loose", "p": "adj", "i": "/luːs/", "m": "rộng, lỏng", "e": "These jeans are too loose, so I need a belt.", "t": "Chiếc quần bò này rộng quá nên tôi cần một cái thắt lưng."},
-{"w": "tight", "p": "adj", "i": "/taɪt/", "m": "chật, bó sát", "e": "My old jacket is too tight for me now.", "t": "Chiếc áo khoác cũ giờ đã quá chật với tôi."},
-{"w": "blond", "p": "adj", "i": "/blɑːnd/", "m": "(tóc) vàng hoe", "e": "The girl with long blond hair is my cousin.", "t": "Cô gái có mái tóc dài vàng hoe là em họ tôi."},
-{"w": "appearance", "p": "n", "i": "/əˈpɪrəns/", "m": "vẻ ngoài, ngoại hình", "e": "He cares a lot about his appearance.", "t": "Anh ấy rất quan tâm đến vẻ ngoài của mình."},
-{"w": "attractive", "p": "adj", "i": "/əˈtræktɪv/", "m": "hấp dẫn, ưa nhìn", "e": "She looks very attractive in that blue dress.", "t": "Cô ấy trông rất cuốn hút trong chiếc váy xanh đó."},
-{"w": "good-looking", "p": "adj", "i": "/ˌɡʊd ˈlʊkɪŋ/", "m": "ưa nhìn, đẹp trai, xinh đẹp", "e": "The actor is tall and very good-looking.", "t": "Nam diễn viên cao và rất điển trai."},
-{"w": "bald", "p": "adj", "i": "/bɔːld/", "m": "hói (đầu)", "e": "My father started going bald in his thirties.", "t": "Bố tôi bắt đầu bị hói từ khi ngoài ba mươi tuổi."},
-{"w": "makeup", "p": "n", "i": "/ˈmeɪkʌp/", "m": "đồ trang điểm, sự trang điểm", "e": "She doesn't wear much makeup to work.", "t": "Cô ấy không trang điểm nhiều khi đi làm."},
-{"w": "perfume", "p": "n", "i": "/pərˈfjuːm/", "m": "nước hoa", "e": "This perfume has a light smell of roses.", "t": "Loại nước hoa này có mùi hoa hồng nhẹ nhàng."},
-{"w": "casual", "p": "adj", "i": "/ˈkæʒuəl/", "m": "thường ngày, giản dị", "e": "You can wear casual clothes to the party.", "t": "Bạn có thể mặc quần áo thường ngày đến bữa tiệc."},
-{"w": "dress up", "p": "phr", "i": "/dres ˈʌp/", "m": "ăn diện, mặc đẹp; hóa trang", "e": "Everyone dressed up for the end-of-year party.", "t": "Mọi người đều ăn diện cho bữa tiệc cuối năm."}
+ {
+  "w": "cotton",
+  "p": "n",
+  "i": "/ˈkɑːtən/",
+  "m": "vải bông, vải cotton",
+  "e": "This shirt is made of cotton.",
+  "t": "Chiếc áo sơ mi này được làm bằng vải cotton."
+ },
+ {
+  "w": "fashionable",
+  "p": "adj",
+  "i": "/ˈfæʃənəbəl/",
+  "m": "hợp thời trang, mốt",
+  "e": "Big jackets are fashionable this year.",
+  "t": "Năm nay áo khoác rộng đang là mốt."
+ },
+ {
+  "w": "handsome",
+  "p": "adj",
+  "i": "/ˈhænsəm/",
+  "m": "đẹp trai",
+  "e": "Her brother is tall and handsome.",
+  "t": "Anh trai cô ấy cao và đẹp trai."
+ },
+ {
+  "w": "haircut",
+  "p": "n",
+  "i": "/ˈherkʌt/",
+  "m": "việc cắt tóc, kiểu tóc",
+  "e": "I need a haircut before the party.",
+  "t": "Tôi cần đi cắt tóc trước bữa tiệc."
+ },
+ {
+  "w": "style",
+  "p": "n",
+  "i": "/staɪl/",
+  "m": "phong cách, kiểu dáng",
+  "e": "I love the style of this dress.",
+  "t": "Tôi rất thích kiểu dáng của chiếc váy này."
+ },
+ {
+  "w": "sandal",
+  "p": "n",
+  "i": "/ˈsændəl/",
+  "m": "dép xăng-đan",
+  "e": "I always wear sandals in the summer.",
+  "t": "Tôi luôn đi dép xăng-đan vào mùa hè."
+ },
+ {
+  "w": "outfit",
+  "p": "n",
+  "i": "/ˈaʊtfɪt/",
+  "m": "bộ trang phục",
+  "e": "She wore a beautiful outfit to the wedding.",
+  "t": "Cô ấy mặc một bộ trang phục rất đẹp đến đám cưới."
+ },
+ {
+  "w": "high heels",
+  "p": "n",
+  "i": "/ˌhaɪ ˈhiːlz/",
+  "m": "giày cao gót",
+  "e": "Her feet hurt after dancing in high heels all night.",
+  "t": "Chân cô ấy đau nhức sau khi đi giày cao gót nhảy suốt đêm."
+ },
+ {
+  "w": "sleeve",
+  "p": "n",
+  "i": "/sliːv/",
+  "m": "tay áo",
+  "e": "I prefer shirts with long sleeves in winter.",
+  "t": "Vào mùa đông tôi thích mặc áo sơ mi dài tay hơn."
+ },
+ {
+  "w": "plain",
+  "p": "adj",
+  "i": "/pleɪn/",
+  "m": "trơn, không có họa tiết",
+  "e": "He usually wears a plain white shirt to work.",
+  "t": "Anh ấy thường mặc áo sơ mi trắng trơn đi làm."
+ },
+ {
+  "w": "checked",
+  "p": "adj",
+  "i": "/tʃekt/",
+  "m": "kẻ ca-rô",
+  "e": "She bought a red and black checked skirt.",
+  "t": "Cô ấy đã mua một chiếc chân váy kẻ ca-rô đỏ đen."
+ },
+ {
+  "w": "silk",
+  "p": "n",
+  "i": "/sɪlk/",
+  "m": "lụa",
+  "e": "Vietnamese silk is famous for its soft and smooth feel.",
+  "t": "Lụa Việt Nam nổi tiếng vì mềm và mịn."
+ },
+ {
+  "w": "pattern",
+  "p": "n",
+  "i": "/ˈpætərn/",
+  "m": "họa tiết, hoa văn",
+  "e": "I like the flower pattern on your dress.",
+  "t": "Tôi thích họa tiết hoa trên chiếc váy của bạn."
+ },
+ {
+  "w": "loose",
+  "p": "adj",
+  "i": "/luːs/",
+  "m": "rộng, lỏng",
+  "e": "These jeans are too loose, so I need a belt.",
+  "t": "Chiếc quần bò này rộng quá nên tôi cần một cái thắt lưng."
+ },
+ {
+  "w": "tight",
+  "p": "adj",
+  "i": "/taɪt/",
+  "m": "chật, bó sát",
+  "e": "My old jacket is too tight for me now.",
+  "t": "Chiếc áo khoác cũ giờ đã quá chật với tôi."
+ },
+ {
+  "w": "appearance",
+  "p": "n",
+  "i": "/əˈpɪrəns/",
+  "m": "vẻ ngoài, ngoại hình",
+  "e": "He cares a lot about his appearance.",
+  "t": "Anh ấy rất quan tâm đến vẻ ngoài của mình."
+ },
+ {
+  "w": "bald",
+  "p": "adj",
+  "i": "/bɔːld/",
+  "m": "hói (đầu)",
+  "e": "My father started going bald in his thirties.",
+  "t": "Bố tôi bắt đầu bị hói từ khi ngoài ba mươi tuổi."
+ },
+ {
+  "w": "makeup",
+  "p": "n",
+  "i": "/ˈmeɪkʌp/",
+  "m": "đồ trang điểm, sự trang điểm",
+  "e": "She doesn't wear much makeup to work.",
+  "t": "Cô ấy không trang điểm nhiều khi đi làm."
+ },
+ {
+  "w": "casual",
+  "p": "adj",
+  "i": "/ˈkæʒuəl/",
+  "m": "thường ngày, giản dị",
+  "e": "You can wear casual clothes to the party.",
+  "t": "Bạn có thể mặc quần áo thường ngày đến bữa tiệc."
+ },
+ {
+  "w": "collar",
+  "p": "n",
+  "i": "/ˈkɑːlər/",
+  "m": "cổ áo",
+  "e": "There is a coffee stain on the collar of your shirt.",
+  "t": "Có một vết cà phê trên cổ áo sơ mi của bạn."
+ },
+ {
+  "w": "gorgeous",
+  "p": "adj",
+  "i": "/ˈɡɔːrdʒəs/",
+  "m": "lộng lẫy, rất đẹp",
+  "e": "You look gorgeous in that red dress!",
+  "t": "Bạn trông thật lộng lẫy trong chiếc váy đỏ đó!"
+ },
+ {
+  "w": "sew",
+  "p": "v",
+  "i": "/soʊ/",
+  "m": "may, khâu",
+  "e": "My grandmother taught me how to sew buttons.",
+  "t": "Bà dạy tôi cách khâu cúc áo."
+ },
+ {
+  "w": "knit",
+  "p": "v",
+  "i": "/nɪt/",
+  "m": "đan (len)",
+  "e": "She knitted a warm scarf for her son.",
+  "t": "Bà ấy đã đan một chiếc khăn ấm cho con trai."
+ },
+ {
+  "w": "well-dressed",
+  "p": "adj",
+  "i": "/ˌwel ˈdrest/",
+  "m": "ăn mặc chỉn chu, ăn mặc đẹp",
+  "e": "The manager is always well-dressed and polite.",
+  "t": "Người quản lý luôn ăn mặc chỉn chu và lịch sự."
+ },
+ {
+  "w": "clothing",
+  "p": "n",
+  "i": "/ˈkloʊðɪŋ/",
+  "m": "quần áo, trang phục",
+  "e": "This store sells women's clothing and shoes.",
+  "t": "Cửa hàng này bán quần áo và giày dép nữ."
+ },
+ {
+  "w": "stylish",
+  "p": "adj",
+  "i": "/ˈstaɪlɪʃ/",
+  "m": "sành điệu, hợp thời trang",
+  "e": "She always wears stylish clothes to work.",
+  "t": "Cô ấy luôn mặc quần áo sành điệu khi đi làm."
+ },
+ {
+  "w": "sleeveless",
+  "p": "adj",
+  "i": "/ˈsliːvləs/",
+  "m": "không tay (áo, váy)",
+  "e": "It is too cold for a sleeveless dress.",
+  "t": "Trời quá lạnh để mặc váy không tay."
+ },
+ {
+  "w": "sweatshirt",
+  "p": "n",
+  "i": "/ˈswetʃɜːrt/",
+  "m": "áo nỉ",
+  "e": "He put on a sweatshirt because it was cold.",
+  "t": "Anh ấy mặc áo nỉ vào vì trời lạnh."
+ },
+ {
+  "w": "tracksuit",
+  "p": "n",
+  "i": "/ˈtræksuːt/",
+  "m": "bộ đồ thể thao",
+  "e": "He wears a tracksuit when he goes running.",
+  "t": "Anh ấy mặc bộ đồ thể thao khi đi chạy bộ."
+ },
+ {
+  "w": "underwear",
+  "p": "n",
+  "i": "/ˈʌndərwer/",
+  "m": "đồ lót",
+  "e": "Pack enough underwear for a week.",
+  "t": "Hãy mang đủ đồ lót cho một tuần."
+ },
+ {
+  "w": "handkerchief",
+  "p": "n",
+  "i": "/ˈhæŋkərtʃɪf/",
+  "m": "khăn tay, khăn mùi soa",
+  "e": "My grandfather always carries a handkerchief in his pocket.",
+  "t": "Ông tôi luôn mang theo một chiếc khăn tay trong túi."
+ },
+ {
+  "w": "hairdresser",
+  "p": "n",
+  "i": "/ˈherdresər/",
+  "m": "thợ làm tóc",
+  "e": "My hairdresser suggested a shorter style.",
+  "t": "Thợ làm tóc gợi ý cho tôi một kiểu tóc ngắn hơn."
+ },
+ {
+  "w": "barber",
+  "p": "n",
+  "i": "/ˈbɑːrbər/",
+  "m": "thợ cắt tóc nam",
+  "e": "He goes to the barber once a month.",
+  "t": "Anh ấy đi cắt tóc ở tiệm mỗi tháng một lần."
+ },
+ {
+  "w": "beauty",
+  "p": "n",
+  "i": "/ˈbjuːti/",
+  "m": "sắc đẹp, việc làm đẹp",
+  "e": "She spends a lot of money on beauty products.",
+  "t": "Cô ấy chi nhiều tiền cho các sản phẩm làm đẹp."
+ },
+ {
+  "w": "colorful",
+  "p": "adj",
+  "i": "/ˈkʌlərfəl/",
+  "m": "nhiều màu sắc, sặc sỡ",
+  "e": "Children love wearing colorful clothes.",
+  "t": "Trẻ em thích mặc quần áo sặc sỡ."
+ },
+ {
+  "w": "shiny",
+  "p": "adj",
+  "i": "/ˈʃaɪni/",
+  "m": "sáng bóng, bóng loáng",
+  "e": "He cleaned his shoes until they were shiny.",
+  "t": "Anh ấy đánh giày cho đến khi chúng sáng bóng."
+ },
+ {
+  "w": "logo",
+  "p": "n",
+  "i": "/ˈloʊɡoʊ/",
+  "m": "biểu tượng, logo",
+  "e": "Her T-shirt has a big logo on the front.",
+  "t": "Áo phông của cô ấy có một logo lớn ở mặt trước."
+ },
+ {
+  "w": "hood",
+  "p": "n",
+  "i": "/hʊd/",
+  "m": "mũ trùm đầu (của áo)",
+  "e": "She pulled up her hood when it started to rain.",
+  "t": "Cô ấy kéo mũ trùm đầu lên khi trời bắt đầu mưa."
+ },
+ {
+  "w": "thick",
+  "p": "adj",
+  "i": "/θɪk/",
+  "m": "dày",
+  "e": "I need a thick coat for the winter.",
+  "t": "Tôi cần một chiếc áo khoác dày cho mùa đông."
+ },
+ {
+  "w": "smooth",
+  "p": "adj",
+  "i": "/smuːð/",
+  "m": "mịn, mượt",
+  "e": "This silk scarf feels soft and smooth.",
+  "t": "Chiếc khăn lụa này sờ vào thấy mềm và mịn."
+ },
+ {
+  "w": "navy blue",
+  "p": "adj",
+  "i": "/ˌneɪvi ˈbluː/",
+  "m": "xanh tím than, xanh hải quân",
+  "e": "He wore a navy blue suit to the wedding.",
+  "t": "Anh ấy mặc bộ vest màu xanh tím than đến đám cưới."
+ },
+ {
+  "w": "wear out",
+  "p": "phr",
+  "i": "/ˌwer ˈaʊt/",
+  "m": "mòn, cũ rách (vì dùng nhiều)",
+  "e": "Cheap shoes wear out very quickly.",
+  "t": "Giày rẻ tiền rất nhanh bị mòn hỏng."
+ },
+ {
+  "w": "go with",
+  "p": "phr",
+  "i": "/ˈɡoʊ wɪð/",
+  "m": "hợp với, ăn nhập với",
+  "e": "Does this tie go with my shirt?",
+  "t": "Chiếc cà vạt này có hợp với áo sơ mi của tôi không?"
+ },
+ {
+  "w": "wrap up",
+  "p": "phr",
+  "i": "/ˌræp ˈʌp/",
+  "m": "mặc thật ấm",
+  "e": "Wrap up warm because it is snowing outside.",
+  "t": "Hãy mặc thật ấm vì bên ngoài đang có tuyết."
+ }
 ]

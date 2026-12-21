@@ -1,4 +1,203 @@
 [
-{"title": "Saltwater Intrusion Threatens Mekong Delta Harvests", "vi": "Xâm nhập mặn đe dọa mùa màng ở đồng bằng sông Cửu Long", "text": "Farmers in the Mekong Delta are bracing for another difficult season as saltwater pushes further inland than at any time in [recent] memory. Hydrologists say the intrusion is the result of a [combination] of factors, including low river flows, rising sea levels and the extraction of groundwater, which is causing the land itself to [subside]. In some provinces, the salt has already [contaminated] irrigation canals, leaving rice seedlings withered and brown. Local authorities have [distributed] fresh water to thousands of households and are building sluice gates to keep seawater at bay. Many farmers, however, are no longer waiting for help. Some have switched from rice to shrimp, which [thrives] in brackish water, while others have [abandoned] agriculture altogether and migrated to industrial zones in the south. Scientists warn that without a coordinated regional approach to managing the river, the delta, home to some seventeen million people, faces an [uncertain] future. Adaptation, they say, can only [mitigate] the damage, not prevent it.", "tr": "Nông dân ở đồng bằng sông Cửu Long đang chuẩn bị cho một mùa vụ khó khăn nữa khi nước mặn lấn sâu vào đất liền hơn bất cứ thời điểm nào trong ký ức gần đây. Các nhà thủy văn học cho biết xâm nhập mặn là kết quả của nhiều yếu tố kết hợp, bao gồm dòng chảy sông thấp, mực nước biển dâng và việc khai thác nước ngầm khiến chính mặt đất bị sụt lún. Ở một số tỉnh, nước mặn đã làm ô nhiễm kênh thủy lợi, khiến mạ lúa héo úa và chuyển màu nâu. Chính quyền địa phương đã phân phát nước ngọt cho hàng nghìn hộ dân và đang xây cống ngăn mặn để chặn nước biển. Tuy nhiên, nhiều nông dân không còn chờ đợi sự trợ giúp. Một số đã chuyển từ trồng lúa sang nuôi tôm, loài phát triển mạnh trong nước lợ, trong khi những người khác bỏ hẳn nông nghiệp và di cư đến các khu công nghiệp ở phía nam. Các nhà khoa học cảnh báo rằng nếu không có cách tiếp cận phối hợp trong khu vực để quản lý dòng sông, vùng châu thổ, nơi sinh sống của khoảng mười bảy triệu người, sẽ đối mặt với một tương lai bất định. Họ cho rằng thích ứng chỉ có thể giảm nhẹ thiệt hại chứ không thể ngăn chặn nó."},
-{"title": "Rewilding Scheme Brings Rare Birds Back to Former Farmland", "vi": "Dự án tái hoang dã đưa các loài chim quý hiếm trở lại vùng đất nông nghiệp cũ", "text": "A decade ago, these flat fields in eastern England were [intensively] farmed for wheat and sugar beet. Today they are a patchwork of reed beds, wet meadows and shallow pools, and the change has been [remarkable]. Conservationists say several bird species that had [vanished] from the area, including bitterns and marsh harriers, have returned to breed. The project is part of a [broader] movement known as rewilding, which seeks to restore natural processes rather than [manage] landscapes in minute detail. Supporters argue that it offers a [cost-effective] way to tackle both biodiversity loss and climate change, since wetlands lock away large amounts of carbon. Not everyone is [enthusiastic], however. Some local farmers fear that productive land is being taken out of use at a time when food security is a growing [concern], and that grants for nature schemes are [distorting] land prices. Officials say they hope to strike a balance between food production and [conservation] in the years ahead.", "tr": "Một thập kỷ trước, những cánh đồng bằng phẳng ở miền đông nước Anh này được canh tác thâm canh lúa mì và củ cải đường. Ngày nay, chúng là một bức tranh đan xen của bãi lau sậy, đồng cỏ ngập nước và những vũng nước nông, và sự thay đổi thật đáng kinh ngạc. Các nhà bảo tồn cho biết một số loài chim từng biến mất khỏi khu vực, bao gồm diệc lùn và diều đầm lầy, đã quay lại sinh sản. Dự án là một phần của phong trào rộng lớn hơn mang tên tái hoang dã, vốn tìm cách khôi phục các quá trình tự nhiên thay vì quản lý cảnh quan đến từng chi tiết nhỏ. Những người ủng hộ cho rằng đây là cách hiệu quả về chi phí để giải quyết cả tình trạng suy giảm đa dạng sinh học lẫn biến đổi khí hậu, vì vùng đất ngập nước lưu giữ lượng lớn các-bon. Tuy nhiên, không phải ai cũng hào hứng. Một số nông dân địa phương lo rằng đất canh tác màu mỡ đang bị bỏ phí vào lúc an ninh lương thực là mối lo ngày càng lớn, và rằng các khoản trợ cấp cho dự án thiên nhiên đang làm méo mó giá đất. Giới chức cho biết họ hy vọng sẽ cân bằng được giữa sản xuất lương thực và bảo tồn trong những năm tới."}
+ {
+  "title": "Saltwater Intrusion Threatens Mekong Delta Harvests",
+  "vi": "Xâm nhập mặn đe dọa mùa màng ở đồng bằng sông Cửu Long",
+  "type": "news",
+  "text": "Farmers in the Mekong Delta are bracing for another difficult season as saltwater pushes further inland than at any time in [recent] memory. Hydrologists say the intrusion is the result of a [combination] of factors, including low river flows, rising sea levels and the extraction of groundwater, which is causing the land itself to [subside]. In some provinces, the salt has already [contaminated] irrigation canals, leaving rice seedlings withered and brown. Local authorities have [distributed] fresh water to thousands of households and are building sluice gates to keep seawater at bay. Many farmers, however, are no longer waiting for help. Some have switched from rice to shrimp, which [thrives] in brackish water, while others have [abandoned] agriculture altogether and migrated to industrial zones in the south. Scientists warn that without a coordinated regional approach to managing the river, the delta, home to some seventeen million people, faces an [uncertain] future. Adaptation, they say, can only [mitigate] the damage, not prevent it.",
+  "tr": "Nông dân ở đồng bằng sông Cửu Long đang chuẩn bị cho một mùa vụ khó khăn nữa khi nước mặn lấn sâu vào đất liền hơn bất cứ thời điểm nào trong ký ức gần đây. Các nhà thủy văn học cho biết xâm nhập mặn là kết quả của nhiều yếu tố kết hợp, bao gồm dòng chảy sông thấp, mực nước biển dâng và việc khai thác nước ngầm khiến chính mặt đất bị sụt lún. Ở một số tỉnh, nước mặn đã làm ô nhiễm kênh thủy lợi, khiến mạ lúa héo úa và chuyển màu nâu. Chính quyền địa phương đã phân phát nước ngọt cho hàng nghìn hộ dân và đang xây cống ngăn mặn để chặn nước biển. Tuy nhiên, nhiều nông dân không còn chờ đợi sự trợ giúp. Một số đã chuyển từ trồng lúa sang nuôi tôm, loài phát triển mạnh trong nước lợ, trong khi những người khác bỏ hẳn nông nghiệp và di cư đến các khu công nghiệp ở phía nam. Các nhà khoa học cảnh báo rằng nếu không có cách tiếp cận phối hợp trong khu vực để quản lý dòng sông, vùng châu thổ, nơi sinh sống của khoảng mười bảy triệu người, sẽ đối mặt với một tương lai bất định. Họ cho rằng thích ứng chỉ có thể giảm nhẹ thiệt hại chứ không thể ngăn chặn nó.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˈrisənt/",
+    "m": "gần đây"
+   },
+   {
+    "p": "n",
+    "i": "/ˌkɑmbəˈneɪʃən/",
+    "m": "sự kết hợp"
+   },
+   {
+    "p": "v",
+    "i": "/səbˈsaɪd/",
+    "m": "sụt lún"
+   },
+   {
+    "p": "v",
+    "i": "/kənˈtæməˌneɪtɪd/",
+    "m": "làm ô nhiễm"
+   },
+   {
+    "p": "v",
+    "i": "/dɪˈstrɪbjətɪd/",
+    "m": "phân phát"
+   },
+   {
+    "p": "v",
+    "i": "/θraɪvz/",
+    "m": "phát triển mạnh"
+   },
+   {
+    "p": "v",
+    "i": "/əˈbændənd/",
+    "m": "từ bỏ"
+   },
+   {
+    "p": "adj",
+    "i": "/ʌnˈsɜrtən/",
+    "m": "bấp bênh, không chắc chắn"
+   },
+   {
+    "p": "v",
+    "i": "/ˈmɪtəˌɡeɪt/",
+    "m": "giảm nhẹ"
+   }
+  ]
+ },
+ {
+  "title": "Rewilding Scheme Brings Rare Birds Back to Former Farmland",
+  "vi": "Dự án tái hoang dã đưa các loài chim quý hiếm trở lại vùng đất nông nghiệp cũ",
+  "type": "news",
+  "text": "A decade ago, these flat fields in eastern England were [intensively] farmed for wheat and sugar beet. Today they are a patchwork of reed beds, wet meadows and shallow pools, and the change has been [remarkable]. Conservationists say several bird species that had [vanished] from the area, including bitterns and marsh harriers, have returned to breed. The project is part of a [broader] movement known as rewilding, which seeks to restore natural processes rather than [manage] landscapes in minute detail. Supporters argue that it offers a [cost-effective] way to tackle both biodiversity loss and climate change, since wetlands lock away large amounts of carbon. Not everyone is [enthusiastic], however. Some local farmers fear that productive land is being taken out of use at a time when food security is a growing [concern], and that grants for nature schemes are [distorting] land prices. Officials say they hope to strike a balance between food production and [conservation] in the years ahead.",
+  "tr": "Một thập kỷ trước, những cánh đồng bằng phẳng ở miền đông nước Anh này được canh tác thâm canh lúa mì và củ cải đường. Ngày nay, chúng là một bức tranh đan xen của bãi lau sậy, đồng cỏ ngập nước và những vũng nước nông, và sự thay đổi thật đáng kinh ngạc. Các nhà bảo tồn cho biết một số loài chim từng biến mất khỏi khu vực, bao gồm diệc lùn và diều đầm lầy, đã quay lại sinh sản. Dự án là một phần của phong trào rộng lớn hơn mang tên tái hoang dã, vốn tìm cách khôi phục các quá trình tự nhiên thay vì quản lý cảnh quan đến từng chi tiết nhỏ. Những người ủng hộ cho rằng đây là cách hiệu quả về chi phí để giải quyết cả tình trạng suy giảm đa dạng sinh học lẫn biến đổi khí hậu, vì vùng đất ngập nước lưu giữ lượng lớn các-bon. Tuy nhiên, không phải ai cũng hào hứng. Một số nông dân địa phương lo rằng đất canh tác màu mỡ đang bị bỏ phí vào lúc an ninh lương thực là mối lo ngày càng lớn, và rằng các khoản trợ cấp cho dự án thiên nhiên đang làm méo mó giá đất. Giới chức cho biết họ hy vọng sẽ cân bằng được giữa sản xuất lương thực và bảo tồn trong những năm tới.",
+  "g": [
+   {
+    "p": "adv",
+    "i": "/ɪnˈtɛnsɪvli/",
+    "m": "một cách thâm canh"
+   },
+   {
+    "p": "adj",
+    "i": "/rɪˈmɑrkəbəl/",
+    "m": "đáng kinh ngạc"
+   },
+   {
+    "p": "v",
+    "i": "/ˈvænɪʃt/",
+    "m": "biến mất"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈbrɔdər/",
+    "m": "rộng lớn hơn"
+   },
+   {
+    "p": "v",
+    "i": "/ˈmænɪdʒ/",
+    "m": "quản lý"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌkɔst ɪˈfɛktɪv/",
+    "m": "hiệu quả về chi phí"
+   },
+   {
+    "p": "adj",
+    "i": "/ɪnˌθuziˈæstɪk/",
+    "m": "hào hứng, nhiệt tình"
+   },
+   {
+    "p": "n",
+    "i": "/kənˈsɜrn/",
+    "m": "mối lo ngại"
+   },
+   {
+    "p": "v",
+    "i": "/dɪˈstɔrtɪŋ/",
+    "m": "làm méo mó, bóp méo"
+   },
+   {
+    "p": "n",
+    "i": "/ˌkɑnsərˈveɪʃən/",
+    "m": "sự bảo tồn"
+   }
+  ]
+ },
+ {
+  "title": "A Ranger's Talk on Restoring the Mangroves",
+  "vi": "Bài nói của kiểm lâm về phục hồi rừng ngập mặn",
+  "type": "talk",
+  "text": "Good morning, everyone, and welcome to the visitor center. My name is Linh, and I've been a ranger in this reserve for eleven years. Before you set off along the boardwalk, I'd like to tell you a little about what you're going to see. The forest in front of you grows in [brackish] water, where the river meets the sea, so very few trees can tolerate the [salinity]. Mangroves are the exception. Their tangled roots shelter crabs, mudskippers and young fish, and at low tide the mud [teems] with life. Now, twenty years ago this whole area was [denuded] to make way for shrimp ponds. When the ponds failed, local volunteers began replanting by hand, and today the canopy is [verdant] once again. So why does this matter beyond the reserve? First, mangroves act as a powerful carbon [sink], storing far more carbon per hectare than most inland forests. Second, they protect nearby villages from storm surges. Finally, please keep to the path, because several of the plants here are [endemic] and grow nowhere else on earth. Enjoy your walk.",
+  "tr": "Chào buổi sáng mọi người, và chào mừng các bạn đến với trung tâm du khách. Tôi tên là Linh, tôi đã làm kiểm lâm ở khu bảo tồn này được mười một năm. Trước khi các bạn bắt đầu đi dọc lối đi bằng gỗ, tôi muốn giới thiệu đôi chút về những gì các bạn sắp thấy. Khu rừng trước mặt các bạn mọc trong nước lợ, nơi sông gặp biển, vì vậy rất ít loài cây chịu được độ mặn ở đây. Cây ngập mặn là ngoại lệ. Bộ rễ chằng chịt của chúng là nơi trú ẩn cho cua, cá thòi lòi và cá con, và khi thủy triều xuống, bãi bùn nhung nhúc sự sống. Hai mươi năm trước, toàn bộ khu vực này đã bị phát quang trơ trụi để làm đầm nuôi tôm. Khi các đầm tôm thất bại, tình nguyện viên địa phương bắt đầu trồng lại cây bằng tay, và ngày nay tán rừng đã xanh tươi trở lại. Vậy vì sao điều này lại quan trọng vượt ra ngoài khu bảo tồn? Thứ nhất, rừng ngập mặn đóng vai trò như một bể hấp thụ các-bon rất mạnh, lưu trữ lượng các-bon trên mỗi héc-ta nhiều hơn hẳn phần lớn các khu rừng trong đất liền. Thứ hai, chúng bảo vệ các làng lân cận khỏi nước dâng do bão. Cuối cùng, xin hãy đi đúng lối đi, vì một số loài thực vật ở đây là loài đặc hữu và không mọc ở bất kỳ nơi nào khác trên trái đất. Chúc các bạn có một chuyến đi vui vẻ.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˈbrækɪʃ/",
+    "m": "lợ (nước)"
+   },
+   {
+    "p": "n",
+    "i": "/səˈlɪnəti/",
+    "m": "độ mặn"
+   },
+   {
+    "p": "v",
+    "i": "/timz/",
+    "m": "đầy ắp, nhung nhúc"
+   },
+   {
+    "p": "v",
+    "i": "/dɪˈnudɪd/",
+    "m": "bị phát quang trơ trụi"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈvɜrdənt/",
+    "m": "xanh tươi"
+   },
+   {
+    "p": "n",
+    "i": "/sɪŋk/",
+    "m": "bể hấp thụ (các-bon)"
+   },
+   {
+    "p": "adj",
+    "i": "/ɛnˈdɛmɪk/",
+    "m": "đặc hữu"
+   }
+  ]
+ },
+ {
+  "title": "Radio Nature Diary: A River in Recovery",
+  "vi": "Nhật ký thiên nhiên trên radio: Dòng sông hồi sinh",
+  "type": "radio",
+  "text": "Good evening, and welcome to this week's Nature Diary. I'm coming to you from the banks of a river in the industrial north of England, on what has turned out to be a rather [inclement] evening, with a sharp [squall] blowing in from the west. Thirty years ago, this stretch of water was notorious. Industrial [effluent] and raw sewage poured into it, and anglers joked that the only living things here were the rats. Tonight, the picture could hardly be more different. As I stand on the bank, a pair of otters are [frolicking] in the shallows, apparently oblivious to my microphone. Ecologists credit tighter regulation and a decade of patient work by local volunteers. But they caution that the recovery is fragile. During last summer's [sweltering] heat, the water level dropped so low that oxygen levels fell dangerously, and runoff from farmland upstream remains a serious threat. As one researcher put it to me, the damage here was largely [anthropogenic], so the solution must be too. Next week, we'll be heading up onto the moors in search of the [elusive] hen harrier. Until then, goodnight.",
+  "tr": "Chào buổi tối, và chào mừng các bạn đến với Nhật ký thiên nhiên tuần này. Tôi đang nói chuyện với các bạn từ bờ một con sông ở vùng công nghiệp phía bắc nước Anh, vào một buổi tối hóa ra thời tiết khá khắc nghiệt, với một cơn gió giật mạnh thổi tới từ phía tây. Ba mươi năm trước, khúc sông này khét tiếng. Nước thải công nghiệp và nước cống chưa qua xử lý đổ thẳng xuống sông, và những người câu cá còn đùa rằng sinh vật sống duy nhất ở đây là lũ chuột. Tối nay, bức tranh không thể khác hơn được nữa. Khi tôi đứng trên bờ, một cặp rái cá đang nô đùa ở chỗ nước nông, dường như chẳng hề để ý đến chiếc micro của tôi. Các nhà sinh thái học cho rằng có được điều này là nhờ quy định chặt chẽ hơn và một thập kỷ làm việc bền bỉ của các tình nguyện viên địa phương. Nhưng họ cảnh báo rằng sự phục hồi này còn mong manh. Trong đợt nóng oi bức mùa hè năm ngoái, mực nước xuống thấp đến mức lượng oxy giảm tới mức nguy hiểm, và nước chảy tràn từ đồng ruộng ở thượng nguồn vẫn là một mối đe dọa nghiêm trọng. Như một nhà nghiên cứu đã nói với tôi, thiệt hại ở đây phần lớn do con người gây ra, nên giải pháp cũng phải đến từ con người. Tuần sau, chúng ta sẽ lên vùng đồng hoang để tìm loài diều đồng khó thấy. Cho đến lúc đó, chúc các bạn ngủ ngon.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ɪnˈklɛmənt/",
+    "m": "khắc nghiệt (thời tiết)"
+   },
+   {
+    "p": "n",
+    "i": "/skwɔl/",
+    "m": "cơn gió giật"
+   },
+   {
+    "p": "n",
+    "i": "/ˈɛfluənt/",
+    "m": "nước thải"
+   },
+   {
+    "p": "v",
+    "i": "/ˈfrɑlɪkɪŋ/",
+    "m": "nô đùa"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈswɛltərɪŋ/",
+    "m": "oi bức, nóng ngột ngạt"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌænθrəpəˈdʒɛnɪk/",
+    "m": "do con người gây ra"
+   },
+   {
+    "p": "adj",
+    "i": "/ɪˈlusɪv/",
+    "m": "khó tìm thấy"
+   }
+  ]
+ }
 ]

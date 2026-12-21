@@ -1,4 +1,193 @@
 [
-{"title": "Floods force thousands from their homes in the Mekong Delta", "vi": "Lũ lụt buộc hàng nghìn người rời bỏ nhà cửa ở đồng bằng sông Cửu Long", "text": "Heavy rain has caused serious flooding in several provinces of the Mekong Delta, forcing thousands of families to leave their homes. Rescue teams used boats to [evacuate] residents from villages where the water had reached the rooftops. Officials say rice fields and fish farms have been badly [damaged], and many farmers fear they have lost their entire harvest. The weather service has [warned] that more rain is expected over the weekend. Volunteers are delivering food, clean water and [medicine] to temporary shelters. Scientists say climate change is making extreme weather events more [common] in the region. They are calling for greater [investment] in flood defenses. Local leaders hope the government will [provide] emergency funding to help communities [rebuild].", "tr": "Mưa lớn đã gây ngập lụt nghiêm trọng ở nhiều tỉnh thuộc đồng bằng sông Cửu Long, buộc hàng nghìn gia đình phải rời bỏ nhà cửa. Các đội cứu hộ đã dùng thuyền để sơ tán người dân khỏi những ngôi làng nơi nước đã ngập đến mái nhà. Các quan chức cho biết ruộng lúa và ao nuôi cá bị thiệt hại nặng, và nhiều nông dân lo rằng họ đã mất trắng cả vụ mùa. Cơ quan khí tượng đã cảnh báo sẽ có thêm mưa vào cuối tuần. Các tình nguyện viên đang chuyển thực phẩm, nước sạch và thuốc men đến các nơi trú ẩn tạm thời. Các nhà khoa học cho rằng biến đổi khí hậu đang khiến các hiện tượng thời tiết cực đoan trở nên phổ biến hơn trong khu vực. Họ kêu gọi đầu tư nhiều hơn vào hệ thống phòng chống lũ. Lãnh đạo địa phương hy vọng chính phủ sẽ cấp kinh phí khẩn cấp để giúp các cộng đồng xây dựng lại."},
-{"title": "Sea turtles return in record numbers to protected beach", "vi": "Rùa biển quay về bãi biển được bảo vệ với số lượng kỷ lục", "text": "Conservation workers on a small island in southern Vietnam are celebrating after a record number of sea turtles returned to lay their eggs. The beach has been [protected] for ten years, and visitors are not allowed there at night. Rangers say more than two hundred nests were [recorded] this season, almost double the number from five years ago. The turtles are an endangered species, and their numbers fell sharply because of [hunting] and plastic pollution. Volunteers [patrol] the beach every evening and move eggs to safe areas when necessary. When the baby turtles [hatch], they are released into the sea. Experts say the project shows that local communities can play a key [role] in protecting wildlife. However, they warn that rising sea levels could soon [threaten] the nesting beaches. The team hopes to [expand] the program to other islands next year.", "tr": "Các nhân viên bảo tồn trên một hòn đảo nhỏ ở miền Nam Việt Nam đang vui mừng sau khi số lượng rùa biển quay về đẻ trứng đạt mức kỷ lục. Bãi biển này đã được bảo vệ suốt mười năm, và du khách không được phép đến đó vào ban đêm. Các kiểm lâm cho biết mùa này đã ghi nhận hơn hai trăm tổ trứng, gần gấp đôi so với năm năm trước. Rùa biển là loài có nguy cơ tuyệt chủng, và số lượng của chúng đã giảm mạnh do nạn săn bắt và ô nhiễm nhựa. Các tình nguyện viên tuần tra bãi biển mỗi tối và di chuyển trứng đến nơi an toàn khi cần thiết. Khi rùa con nở, chúng được thả về biển. Các chuyên gia cho rằng dự án cho thấy cộng đồng địa phương có thể đóng vai trò then chốt trong việc bảo vệ động vật hoang dã. Tuy nhiên, họ cảnh báo rằng mực nước biển dâng có thể sớm đe dọa các bãi làm tổ. Nhóm hy vọng sẽ mở rộng chương trình sang các hòn đảo khác vào năm tới."}
+ {
+  "title": "Floods force thousands from their homes in the Mekong Delta",
+  "vi": "Lũ lụt buộc hàng nghìn người rời bỏ nhà cửa ở đồng bằng sông Cửu Long",
+  "type": "news",
+  "text": "Heavy rain has caused serious flooding in several provinces of the Mekong Delta, forcing thousands of families to leave their homes. Rescue teams used boats to [evacuate] residents from villages where the water had reached the rooftops. Officials say rice fields and fish farms have been badly [damaged], and many farmers fear they have lost their entire harvest. The weather service has [warned] that more rain is expected over the weekend. Volunteers are delivering food, clean water and [medicine] to temporary shelters. Scientists say climate change is making extreme weather events more [common] in the region. They are calling for greater [investment] in flood defenses. Local leaders hope the government will [provide] emergency funding to help communities [rebuild].",
+  "tr": "Mưa lớn đã gây ngập lụt nghiêm trọng ở nhiều tỉnh thuộc đồng bằng sông Cửu Long, buộc hàng nghìn gia đình phải rời bỏ nhà cửa. Các đội cứu hộ đã dùng thuyền để sơ tán người dân khỏi những ngôi làng nơi nước đã ngập đến mái nhà. Các quan chức cho biết ruộng lúa và ao nuôi cá bị thiệt hại nặng, và nhiều nông dân lo rằng họ đã mất trắng cả vụ mùa. Cơ quan khí tượng đã cảnh báo sẽ có thêm mưa vào cuối tuần. Các tình nguyện viên đang chuyển thực phẩm, nước sạch và thuốc men đến các nơi trú ẩn tạm thời. Các nhà khoa học cho rằng biến đổi khí hậu đang khiến các hiện tượng thời tiết cực đoan trở nên phổ biến hơn trong khu vực. Họ kêu gọi đầu tư nhiều hơn vào hệ thống phòng chống lũ. Lãnh đạo địa phương hy vọng chính phủ sẽ cấp kinh phí khẩn cấp để giúp các cộng đồng xây dựng lại.",
+  "g": [
+   {
+    "p": "v",
+    "i": "/ɪˈvækjuˌeɪt/",
+    "m": "sơ tán"
+   },
+   {
+    "p": "v",
+    "i": "/ˈdæmɪdʒd/",
+    "m": "bị thiệt hại"
+   },
+   {
+    "p": "v",
+    "i": "/wɔrnd/",
+    "m": "cảnh báo"
+   },
+   {
+    "p": "n",
+    "i": "/ˈmɛdəsən/",
+    "m": "thuốc men"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈkɑmən/",
+    "m": "phổ biến"
+   },
+   {
+    "p": "n",
+    "i": "/ɪnˈvɛstmənt/",
+    "m": "sự đầu tư"
+   },
+   {
+    "p": "v",
+    "i": "/prəˈvaɪd/",
+    "m": "cấp, cung cấp"
+   },
+   {
+    "p": "v",
+    "i": "/riˈbɪld/",
+    "m": "xây dựng lại"
+   }
+  ]
+ },
+ {
+  "title": "Sea turtles return in record numbers to protected beach",
+  "vi": "Rùa biển quay về bãi biển được bảo vệ với số lượng kỷ lục",
+  "type": "news",
+  "text": "Conservation workers on a small island in southern Vietnam are celebrating after a record number of sea turtles returned to lay their eggs. The beach has been [protected] for ten years, and visitors are not allowed there at night. Rangers say more than two hundred nests were [recorded] this season, almost double the number from five years ago. The turtles are an endangered species, and their numbers fell sharply because of [hunting] and plastic pollution. Volunteers [patrol] the beach every evening and move eggs to safe areas when necessary. When the baby turtles [hatch], they are released into the sea. Experts say the project shows that local communities can play a key [role] in protecting wildlife. However, they warn that rising sea levels could soon [threaten] the nesting beaches. The team hopes to [expand] the program to other islands next year.",
+  "tr": "Các nhân viên bảo tồn trên một hòn đảo nhỏ ở miền Nam Việt Nam đang vui mừng sau khi số lượng rùa biển quay về đẻ trứng đạt mức kỷ lục. Bãi biển này đã được bảo vệ suốt mười năm, và du khách không được phép đến đó vào ban đêm. Các kiểm lâm cho biết mùa này đã ghi nhận hơn hai trăm tổ trứng, gần gấp đôi so với năm năm trước. Rùa biển là loài có nguy cơ tuyệt chủng, và số lượng của chúng đã giảm mạnh do nạn săn bắt và ô nhiễm nhựa. Các tình nguyện viên tuần tra bãi biển mỗi tối và di chuyển trứng đến nơi an toàn khi cần thiết. Khi rùa con nở, chúng được thả về biển. Các chuyên gia cho rằng dự án cho thấy cộng đồng địa phương có thể đóng vai trò then chốt trong việc bảo vệ động vật hoang dã. Tuy nhiên, họ cảnh báo rằng mực nước biển dâng có thể sớm đe dọa các bãi làm tổ. Nhóm hy vọng sẽ mở rộng chương trình sang các hòn đảo khác vào năm tới.",
+  "g": [
+   {
+    "p": "v",
+    "i": "/prəˈtɛktɪd/",
+    "m": "được bảo vệ"
+   },
+   {
+    "p": "v",
+    "i": "/rɪˈkɔrdɪd/",
+    "m": "được ghi nhận"
+   },
+   {
+    "p": "n",
+    "i": "/ˈhʌntɪŋ/",
+    "m": "nạn săn bắt"
+   },
+   {
+    "p": "v",
+    "i": "/pəˈtroʊl/",
+    "m": "tuần tra"
+   },
+   {
+    "p": "v",
+    "i": "/hætʃ/",
+    "m": "nở"
+   },
+   {
+    "p": "n",
+    "i": "/roʊl/",
+    "m": "vai trò"
+   },
+   {
+    "p": "v",
+    "i": "/ˈθrɛtən/",
+    "m": "đe dọa"
+   },
+   {
+    "p": "v",
+    "i": "/ɪkˈspænd/",
+    "m": "mở rộng"
+   }
+  ]
+ },
+ {
+  "title": "A walk through the national park",
+  "vi": "Đi bộ khám phá vườn quốc gia",
+  "type": "guide",
+  "text": "Good morning, everyone, and welcome to Cat Tien National Park. My name is Hoa, and I'll be your guide for the next three hours. Before we start, here are a few rules. Please stay on the path, because this forest is a fragile [ecosystem] and even small changes can harm it. First, we'll walk to Crocodile Lake, which is the natural [habitat] of a very rare crocodile. Then we'll look for gibbons, which are small [mammals] that live high in the trees. They're [endangered] because of hunting, so please keep your voices down. On the way back, you'll see an area that suffered from [deforestation] in the past and is now being replanted as part of our [conservation] program. Finally, please don't feed the monkeys. If they depend on humans, they forget how to find food and how to escape from a [predator]. Also, take all your trash home, because plastic can be [toxic] to wildlife. Right, let's go.",
+  "tr": "Chào buổi sáng mọi người, chào mừng các bạn đến với Vườn quốc gia Cát Tiên. Tôi tên là Hoa, và tôi sẽ là hướng dẫn viên của các bạn trong ba giờ tới. Trước khi bắt đầu, đây là một vài quy định. Xin hãy đi đúng lối mòn, vì khu rừng này là một hệ sinh thái mong manh và ngay cả những thay đổi nhỏ cũng có thể gây hại cho nó. Đầu tiên, chúng ta sẽ đi bộ đến Bàu Sấu, môi trường sống tự nhiên của một loài cá sấu rất hiếm. Sau đó, chúng ta sẽ tìm loài vượn, những loài động vật có vú nhỏ sống trên ngọn cây cao. Chúng đang có nguy cơ tuyệt chủng vì nạn săn bắt, nên xin mọi người hãy nói nhỏ. Trên đường về, các bạn sẽ thấy một khu vực từng bị phá rừng trong quá khứ và hiện đang được trồng lại như một phần của chương trình bảo tồn. Cuối cùng, xin đừng cho khỉ ăn. Nếu chúng phụ thuộc vào con người, chúng sẽ quên cách tự kiếm thức ăn và cách trốn thoát khỏi kẻ săn mồi. Ngoài ra, hãy mang hết rác về nhà, vì nhựa có thể gây độc cho động vật hoang dã. Được rồi, chúng ta đi thôi.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈikoʊˌsɪstəm/",
+    "m": "hệ sinh thái"
+   },
+   {
+    "p": "n",
+    "i": "/ˈhæbəˌtæt/",
+    "m": "môi trường sống"
+   },
+   {
+    "p": "n",
+    "i": "/ˈmæməlz/",
+    "m": "động vật có vú"
+   },
+   {
+    "p": "adj",
+    "i": "/ɪnˈdeɪndʒɚd/",
+    "m": "có nguy cơ tuyệt chủng"
+   },
+   {
+    "p": "n",
+    "i": "/diˌfɔrəˈsteɪʃən/",
+    "m": "nạn phá rừng"
+   },
+   {
+    "p": "n",
+    "i": "/ˌkɑnsɚˈveɪʃən/",
+    "m": "sự bảo tồn"
+   },
+   {
+    "p": "n",
+    "i": "/ˈprɛdətɚ/",
+    "m": "kẻ săn mồi"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈtɑksɪk/",
+    "m": "độc hại"
+   }
+  ]
+ },
+ {
+  "title": "Where have the cranes gone?",
+  "vi": "Những chú sếu đã đi đâu?",
+  "type": "radio",
+  "text": "Good afternoon and welcome to Wild World on City FM. Today I'm reporting from Tram Chim National Park, one of the most important wetlands in Vietnam. Every winter, rare sarus cranes [migrate] here from Cambodia to feed in the shallow water. Sadly, their numbers have fallen sharply. Twenty years ago, there were hundreds of these elegant birds here, but this year only a handful arrived. According to the park's chief scientist, the main cause is a series of long [droughts], which have dried out much of the wetland. Rising temperatures, caused partly by carbon [emissions], are making things worse. Farms around the park have also taken over land where the cranes used to find [prey] such as frogs and insects. The good news is that rangers are now pumping water back into the dry areas to [restore] the birds' natural home. They are also helping local farmers switch to more [sustainable] methods. Without this work, the scientist warns, the cranes could [vanish] from Vietnam within a decade.",
+  "tr": "Chào buổi chiều và chào mừng quý vị đến với chương trình Thế giới hoang dã trên kênh City FM. Hôm nay tôi đưa tin từ Vườn quốc gia Tràm Chim, một trong những vùng đất ngập nước quan trọng nhất Việt Nam. Mỗi mùa đông, những con sếu đầu đỏ quý hiếm lại di cư từ Campuchia đến đây để kiếm ăn ở vùng nước nông. Đáng buồn là số lượng của chúng đã giảm mạnh. Hai mươi năm trước, nơi đây có hàng trăm con chim duyên dáng này, nhưng năm nay chỉ có một vài con bay về. Theo nhà khoa học trưởng của vườn, nguyên nhân chính là hàng loạt đợt hạn hán kéo dài đã làm khô cạn phần lớn vùng đất ngập nước. Nhiệt độ tăng, một phần do khí thải carbon, đang khiến tình hình tồi tệ hơn. Các trang trại quanh vườn cũng đã lấn chiếm vùng đất nơi sếu từng tìm kiếm con mồi như ếch và côn trùng. Tin tốt là các kiểm lâm hiện đang bơm nước trở lại những khu vực khô hạn để khôi phục môi trường sống tự nhiên của loài chim. Họ cũng đang giúp nông dân địa phương chuyển sang những phương pháp canh tác bền vững hơn. Nhà khoa học cảnh báo rằng nếu không có những nỗ lực này, sếu có thể biến mất khỏi Việt Nam trong vòng một thập kỷ.",
+  "g": [
+   {
+    "p": "v",
+    "i": "/ˈmaɪɡreɪt/",
+    "m": "di cư"
+   },
+   {
+    "p": "n",
+    "i": "/draʊts/",
+    "m": "đợt hạn hán"
+   },
+   {
+    "p": "n",
+    "i": "/ɪˈmɪʃənz/",
+    "m": "khí thải"
+   },
+   {
+    "p": "n",
+    "i": "/preɪ/",
+    "m": "con mồi"
+   },
+   {
+    "p": "v",
+    "i": "/rɪˈstɔr/",
+    "m": "khôi phục"
+   },
+   {
+    "p": "adj",
+    "i": "/səˈsteɪnəbəl/",
+    "m": "bền vững"
+   },
+   {
+    "p": "v",
+    "i": "/ˈvænɪʃ/",
+    "m": "biến mất"
+   }
+  ]
+ }
 ]

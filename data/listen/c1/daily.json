@@ -1,4 +1,188 @@
 [
-{"title": "Rising rents push young families out of city centers", "vi": "Giá thuê nhà tăng cao đẩy các gia đình trẻ rời khỏi trung tâm thành phố", "text": "Young families in Vietnam's largest cities are being [squeezed] by soaring rents, according to a new housing report released this week. The study found that the average couple now spends almost half of their income on accommodation, leaving little for food, transport or savings. Many are [relocating] to the outskirts, where apartments are cheaper but daily commutes can stretch beyond two hours. Our correspondent spoke to one mother in Ho Chi Minh City who wakes at five every morning to get her children to school on time. She described her routine as [exhausting] but said the family simply had no [alternative]. Housing experts argue that a chronic [shortage] of affordable homes lies at the root of the problem. They are urging local authorities to [prioritize] social housing and to offer [incentives] to developers who build smaller, cheaper units. Officials insist that several new projects are already under way, although critics remain [skeptical] that they will be completed soon enough to make a real difference.", "tr": "Các gia đình trẻ tại những thành phố lớn nhất Việt Nam đang bị giá thuê nhà tăng vọt bóp nghẹt, theo một báo cáo mới về nhà ở được công bố trong tuần này. Nghiên cứu cho thấy một cặp vợ chồng trung bình hiện chi gần một nửa thu nhập cho chỗ ở, chỉ còn lại rất ít cho ăn uống, đi lại hay tiết kiệm. Nhiều người đang chuyển ra vùng ven, nơi căn hộ rẻ hơn nhưng quãng đường đi làm mỗi ngày có thể kéo dài hơn hai tiếng. Phóng viên của chúng tôi đã trò chuyện với một người mẹ ở Thành phố Hồ Chí Minh, người thức dậy lúc năm giờ sáng mỗi ngày để kịp đưa con đến trường. Chị mô tả nếp sinh hoạt của mình là kiệt sức, nhưng nói rằng gia đình đơn giản là không còn lựa chọn nào khác. Các chuyên gia nhà ở cho rằng tình trạng thiếu hụt kéo dài nhà ở giá phải chăng chính là gốc rễ của vấn đề. Họ đang kêu gọi chính quyền địa phương ưu tiên nhà ở xã hội và đưa ra ưu đãi cho các chủ đầu tư xây những căn hộ nhỏ hơn, rẻ hơn. Giới chức khẳng định một số dự án mới đã được triển khai, dù những người chỉ trích vẫn hoài nghi rằng chúng sẽ được hoàn thành đủ sớm để tạo ra khác biệt thực sự."},
-{"title": "Power cuts disrupt daily life as heatwave drags on", "vi": "Mất điện làm đảo lộn sinh hoạt khi nắng nóng kéo dài", "text": "A prolonged heatwave across the north has led to a series of power cuts, [disrupting] daily life for millions of households. Demand for electricity reached record levels this week as residents ran air conditioners and fans around the clock. The national grid operator has introduced [scheduled] outages in several provinces in an effort to prevent a complete [collapse] of the network. Families in Hanoi say they have had to [adapt] their routines, cooking early in the morning and taking their children to shopping centers during the hottest hours. Small businesses have been hit particularly hard. One coffee shop owner told us she had been forced to throw away [perishable] stock worth several million dong. Energy officials have [urged] the public to use electricity more [sparingly], especially between noon and late afternoon. Forecasters warn that temperatures are likely to remain [extreme] until at least the end of the month.", "tr": "Đợt nắng nóng kéo dài trên khắp miền Bắc đã dẫn đến hàng loạt vụ cắt điện, làm đảo lộn sinh hoạt hằng ngày của hàng triệu hộ gia đình. Nhu cầu điện đã đạt mức kỷ lục trong tuần này khi người dân bật điều hòa và quạt suốt ngày đêm. Đơn vị vận hành lưới điện quốc gia đã áp dụng lịch cắt điện luân phiên ở một số tỉnh nhằm ngăn hệ thống sụp đổ hoàn toàn. Các gia đình ở Hà Nội cho biết họ phải thay đổi nếp sinh hoạt, nấu ăn từ sáng sớm và đưa con đến các trung tâm mua sắm trong những giờ nóng nhất. Các doanh nghiệp nhỏ bị ảnh hưởng đặc biệt nặng nề. Một chủ quán cà phê cho chúng tôi biết chị đã buộc phải vứt bỏ lượng hàng dễ hỏng trị giá vài triệu đồng. Giới chức ngành năng lượng kêu gọi người dân sử dụng điện tiết kiệm hơn, đặc biệt từ trưa đến chiều muộn. Các nhà dự báo cảnh báo nhiệt độ nhiều khả năng sẽ vẫn ở mức khắc nghiệt ít nhất cho đến cuối tháng."}
+ {
+  "title": "Rising rents push young families out of city centers",
+  "vi": "Giá thuê nhà tăng cao đẩy các gia đình trẻ rời khỏi trung tâm thành phố",
+  "type": "news",
+  "text": "Young families in Vietnam's largest cities are being [squeezed] by soaring rents, according to a new housing report released this week. The study found that the average couple now spends almost half of their income on accommodation, leaving little for food, transport or savings. Many are [relocating] to the outskirts, where apartments are cheaper but daily commutes can stretch beyond two hours. Our correspondent spoke to one mother in Ho Chi Minh City who wakes at five every morning to get her children to school on time. She described her routine as [exhausting] but said the family simply had no [alternative]. Housing experts argue that a chronic [shortage] of affordable homes lies at the root of the problem. They are urging local authorities to [prioritize] social housing and to offer [incentives] to developers who build smaller, cheaper units. Officials insist that several new projects are already under way, although critics remain [skeptical] that they will be completed soon enough to make a real difference.",
+  "tr": "Các gia đình trẻ tại những thành phố lớn nhất Việt Nam đang bị giá thuê nhà tăng vọt bóp nghẹt, theo một báo cáo mới về nhà ở được công bố trong tuần này. Nghiên cứu cho thấy một cặp vợ chồng trung bình hiện chi gần một nửa thu nhập cho chỗ ở, chỉ còn lại rất ít cho ăn uống, đi lại hay tiết kiệm. Nhiều người đang chuyển ra vùng ven, nơi căn hộ rẻ hơn nhưng quãng đường đi làm mỗi ngày có thể kéo dài hơn hai tiếng. Phóng viên của chúng tôi đã trò chuyện với một người mẹ ở Thành phố Hồ Chí Minh, người thức dậy lúc năm giờ sáng mỗi ngày để kịp đưa con đến trường. Chị mô tả nếp sinh hoạt của mình là kiệt sức, nhưng nói rằng gia đình đơn giản là không còn lựa chọn nào khác. Các chuyên gia nhà ở cho rằng tình trạng thiếu hụt kéo dài nhà ở giá phải chăng chính là gốc rễ của vấn đề. Họ đang kêu gọi chính quyền địa phương ưu tiên nhà ở xã hội và đưa ra ưu đãi cho các chủ đầu tư xây những căn hộ nhỏ hơn, rẻ hơn. Giới chức khẳng định một số dự án mới đã được triển khai, dù những người chỉ trích vẫn hoài nghi rằng chúng sẽ được hoàn thành đủ sớm để tạo ra khác biệt thực sự.",
+  "g": [
+   {
+    "p": "v",
+    "i": "/skwiːzd/",
+    "m": "bị chèn ép, bị bóp nghẹt"
+   },
+   {
+    "p": "v",
+    "i": "/ˌriːˈloʊkeɪtɪŋ/",
+    "m": "chuyển đến nơi ở mới"
+   },
+   {
+    "p": "adj",
+    "i": "/ɪɡˈzɔːstɪŋ/",
+    "m": "mệt mỏi rã rời"
+   },
+   {
+    "p": "n",
+    "i": "/ɔːlˈtɜːrnətɪv/",
+    "m": "lựa chọn khác"
+   },
+   {
+    "p": "n",
+    "i": "/ˈʃɔːrtɪdʒ/",
+    "m": "sự thiếu hụt"
+   },
+   {
+    "p": "v",
+    "i": "/praɪˈɔːrətaɪz/",
+    "m": "ưu tiên"
+   },
+   {
+    "p": "n",
+    "i": "/ɪnˈsentɪvz/",
+    "m": "ưu đãi, khuyến khích"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈskeptɪkəl/",
+    "m": "hoài nghi"
+   }
+  ]
+ },
+ {
+  "title": "Power cuts disrupt daily life as heatwave drags on",
+  "vi": "Mất điện làm đảo lộn sinh hoạt khi nắng nóng kéo dài",
+  "type": "news",
+  "text": "A prolonged heatwave across the north has led to a series of power cuts, [disrupting] daily life for millions of households. Demand for electricity reached record levels this week as residents ran air conditioners and fans around the clock. The national grid operator has introduced [scheduled] outages in several provinces in an effort to prevent a complete [collapse] of the network. Families in Hanoi say they have had to [adapt] their routines, cooking early in the morning and taking their children to shopping centers during the hottest hours. Small businesses have been hit particularly hard. One coffee shop owner told us she had been forced to throw away [perishable] stock worth several million dong. Energy officials have [urged] the public to use electricity more [sparingly], especially between noon and late afternoon. Forecasters warn that temperatures are likely to remain [extreme] until at least the end of the month.",
+  "tr": "Đợt nắng nóng kéo dài trên khắp miền Bắc đã dẫn đến hàng loạt vụ cắt điện, làm đảo lộn sinh hoạt hằng ngày của hàng triệu hộ gia đình. Nhu cầu điện đã đạt mức kỷ lục trong tuần này khi người dân bật điều hòa và quạt suốt ngày đêm. Đơn vị vận hành lưới điện quốc gia đã áp dụng lịch cắt điện luân phiên ở một số tỉnh nhằm ngăn hệ thống sụp đổ hoàn toàn. Các gia đình ở Hà Nội cho biết họ phải thay đổi nếp sinh hoạt, nấu ăn từ sáng sớm và đưa con đến các trung tâm mua sắm trong những giờ nóng nhất. Các doanh nghiệp nhỏ bị ảnh hưởng đặc biệt nặng nề. Một chủ quán cà phê cho chúng tôi biết chị đã buộc phải vứt bỏ lượng hàng dễ hỏng trị giá vài triệu đồng. Giới chức ngành năng lượng kêu gọi người dân sử dụng điện tiết kiệm hơn, đặc biệt từ trưa đến chiều muộn. Các nhà dự báo cảnh báo nhiệt độ nhiều khả năng sẽ vẫn ở mức khắc nghiệt ít nhất cho đến cuối tháng.",
+  "g": [
+   {
+    "p": "v",
+    "i": "/dɪsˈrʌptɪŋ/",
+    "m": "làm gián đoạn"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈskedʒuːld/",
+    "m": "theo lịch định trước"
+   },
+   {
+    "p": "n",
+    "i": "/kəˈlæps/",
+    "m": "sự sụp đổ"
+   },
+   {
+    "p": "v",
+    "i": "/əˈdæpt/",
+    "m": "điều chỉnh, thích nghi"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈperɪʃəbəl/",
+    "m": "dễ hỏng, mau hư"
+   },
+   {
+    "p": "v",
+    "i": "/ɜːrdʒd/",
+    "m": "kêu gọi, hối thúc"
+   },
+   {
+    "p": "adv",
+    "i": "/ˈsperɪŋli/",
+    "m": "một cách tiết kiệm"
+   },
+   {
+    "p": "adj",
+    "i": "/ɪkˈstriːm/",
+    "m": "khắc nghiệt, cực độ"
+   }
+  ]
+ },
+ {
+  "title": "Slow Mornings Podcast: Making Ordinary Days Better",
+  "vi": "Podcast Buổi sáng chậm: Làm ngày thường tốt đẹp hơn",
+  "type": "podcast",
+  "text": "Hi everyone, and welcome to Slow Mornings, the podcast about making ordinary days a little better. I'm Thu, and this week we're talking about routines. Lots of listeners have written in to say that their days feel [mundane], with the same commute, the same lunch and the same evening in front of the TV. So here's my first suggestion. Instead of trying to change everything at once, pick one [habitual] task and find a way to enjoy it. I've started making coffee by hand every morning, and those five quiet minutes have become my favorite part of the day. My second tip is about weekends. Rather than filling every hour, plan one [leisurely] activity, like a long walk or a slow breakfast at the market, and allow yourself to [linger]. And finally, a word about money. Being [frugal] doesn't have to mean being miserable. Cooking at home with friends can be a wonderful [pastime] in itself. Next week, my guest will explain how she spends less than fifty dollars a month on [entertainment]. Until then, take it slowly.",
+  "tr": "Chào mọi người, và chào mừng các bạn đến với Buổi sáng chậm, podcast về việc làm cho những ngày bình thường tốt đẹp hơn một chút. Mình là Thu, và tuần này chúng ta sẽ nói về thói quen hằng ngày. Rất nhiều thính giả đã viết thư nói rằng ngày của họ thật nhàm chán, vẫn quãng đường đi làm ấy, bữa trưa ấy và buổi tối ngồi trước TV ấy. Vậy đây là gợi ý đầu tiên của mình. Thay vì cố thay đổi mọi thứ cùng lúc, hãy chọn một việc quen thuộc và tìm cách tận hưởng nó. Mình đã bắt đầu tự tay pha cà phê mỗi sáng, và năm phút yên tĩnh ấy đã trở thành khoảng thời gian mình thích nhất trong ngày. Mẹo thứ hai là về cuối tuần. Thay vì lấp kín mọi giờ, hãy lên kế hoạch cho một hoạt động thong thả, như đi bộ thật lâu hay ăn sáng chậm rãi ở chợ, và cho phép bản thân nán lại. Và cuối cùng, đôi lời về tiền bạc. Sống tiết kiệm không có nghĩa là phải sống khổ sở. Nấu ăn ở nhà cùng bạn bè tự nó đã là một thú tiêu khiển tuyệt vời. Tuần tới, khách mời của mình sẽ chia sẻ cách cô ấy chỉ chi chưa đến năm mươi đô la mỗi tháng cho giải trí. Cho đến lúc đó, hãy cứ thong thả nhé.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/mʌnˈdeɪn/",
+    "m": "nhàm chán, tẻ nhạt"
+   },
+   {
+    "p": "adj",
+    "i": "/həˈbɪtʃuəl/",
+    "m": "thường lệ, theo thói quen"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈliːʒərli/",
+    "m": "thong thả, nhàn nhã"
+   },
+   {
+    "p": "v",
+    "i": "/ˈlɪŋɡər/",
+    "m": "nán lại, chần chừ"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈfruːɡəl/",
+    "m": "tiết kiệm, căn cơ"
+   },
+   {
+    "p": "n",
+    "i": "/ˈpæstaɪm/",
+    "m": "thú tiêu khiển"
+   },
+   {
+    "p": "n",
+    "i": "/ˌentərˈteɪnmənt/",
+    "m": "giải trí"
+   }
+  ]
+ },
+ {
+  "title": "Building Manager's Talk to Residents",
+  "vi": "Bài nói của quản lý tòa nhà với cư dân",
+  "type": "talk",
+  "text": "Good evening, everyone, and thank you for coming to this residents' meeting. I'm Hoa, the new building manager, and I'd like to explain a few changes that will affect every [occupant] of this block. First, the good news. The rooftop garden and the gym, two of our most popular [amenities], will reopen next Monday after renovation. Second, we're introducing a new system for [maintenance] requests. Instead of phoning the office, you can now report a problem through the building app, and a technician will respond within a day. This is especially important for [plumbing] problems, since a small leak can quickly damage the apartments below. Third, many of you have asked about [utility] bills. From next month, water and electricity will be measured separately for each apartment, so you'll only pay for what you actually use. Finally, a reminder for tenants. If you plan to renew your [lease], please contact the office at least two months before it [expires]. Thank you, and I'm happy to take questions.",
+  "tr": "Chào buổi tối mọi người, và cảm ơn các bạn đã đến dự buổi họp cư dân này. Tôi là Hoa, quản lý tòa nhà mới, và tôi muốn giải thích một vài thay đổi sẽ ảnh hưởng đến mọi người đang sống trong tòa nhà này. Trước hết là tin vui. Khu vườn trên sân thượng và phòng gym, hai trong số những tiện ích được yêu thích nhất của chúng ta, sẽ mở cửa trở lại vào thứ Hai tới sau khi cải tạo. Thứ hai, chúng tôi áp dụng hệ thống mới cho các yêu cầu bảo trì. Thay vì gọi điện đến văn phòng, giờ đây bạn có thể báo sự cố qua ứng dụng của tòa nhà, và kỹ thuật viên sẽ phản hồi trong vòng một ngày. Điều này đặc biệt quan trọng với các sự cố đường ống nước, vì một chỗ rò rỉ nhỏ có thể nhanh chóng làm hỏng các căn hộ bên dưới. Thứ ba, nhiều bạn đã hỏi về hóa đơn điện nước. Từ tháng sau, điện và nước sẽ được đo riêng cho từng căn hộ, nên bạn chỉ trả cho phần mình thực sự sử dụng. Cuối cùng, xin nhắc các bạn thuê nhà. Nếu bạn định gia hạn hợp đồng thuê, vui lòng liên hệ văn phòng ít nhất hai tháng trước khi hợp đồng hết hạn. Xin cảm ơn, và tôi sẵn lòng trả lời các câu hỏi.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈɑːkjəpənt/",
+    "m": "người cư ngụ"
+   },
+   {
+    "p": "n",
+    "i": "/əˈmenətiz/",
+    "m": "tiện ích"
+   },
+   {
+    "p": "n",
+    "i": "/ˈmeɪntənəns/",
+    "m": "sự bảo trì"
+   },
+   {
+    "p": "n",
+    "i": "/ˈplʌmɪŋ/",
+    "m": "hệ thống đường ống nước"
+   },
+   {
+    "p": "n",
+    "i": "/juːˈtɪləti/",
+    "m": "(hóa đơn) điện nước"
+   },
+   {
+    "p": "n",
+    "i": "/liːs/",
+    "m": "hợp đồng thuê"
+   },
+   {
+    "p": "v",
+    "i": "/ɪkˈspaɪərz/",
+    "m": "hết hạn"
+   }
+  ]
+ }
 ]

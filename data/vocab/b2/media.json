@@ -1,26 +1,354 @@
 [
-{"w": "journalism", "p": "n", "i": "/ˈdʒɜːrnəlɪzəm/", "m": "nghề báo, ngành báo chí", "e": "She studied journalism at university before joining a newspaper.", "t": "Cô ấy học ngành báo chí ở đại học trước khi về làm cho một tờ báo."},
-{"w": "correspondent", "p": "n", "i": "/ˌkɔːrəˈspɑːndənt/", "m": "phóng viên thường trú", "e": "Our correspondent in Paris sent this report.", "t": "Phóng viên thường trú của chúng tôi tại Paris đã gửi về bản tin này."},
-{"w": "eyewitness", "p": "n", "i": "/ˈaɪwɪtnəs/", "m": "nhân chứng tận mắt", "e": "An eyewitness described the accident to our reporter.", "t": "Một nhân chứng đã mô tả vụ tai nạn cho phóng viên của chúng tôi."},
-{"w": "press", "p": "n", "i": "/pres/", "m": "báo chí, giới báo chí", "e": "The minister refused to speak to the press.", "t": "Vị bộ trưởng từ chối trả lời báo chí."},
-{"w": "broadcaster", "p": "n", "i": "/ˈbrɔːdkæstər/", "m": "đài phát thanh, truyền hình", "e": "The national broadcaster will show the match live.", "t": "Đài truyền hình quốc gia sẽ phát trực tiếp trận đấu."},
-{"w": "coverage", "p": "n", "i": "/ˈkʌvərɪdʒ/", "m": "sự đưa tin, việc tường thuật", "e": "The election received wide coverage on television and online.", "t": "Cuộc bầu cử được đưa tin rộng rãi trên truyền hình và mạng."},
-{"w": "ratings", "p": "n", "i": "/ˈreɪtɪŋz/", "m": "tỷ suất người xem", "e": "The new talk show has very high ratings.", "t": "Chương trình trò chuyện mới có tỷ suất người xem rất cao."},
-{"w": "subscriber", "p": "n", "i": "/səbˈskraɪbər/", "m": "người đăng ký (theo dõi, mua báo)", "e": "The online newspaper now has two million subscribers.", "t": "Tờ báo điện tử hiện có hai triệu người đăng ký."},
-{"w": "anchor", "p": "n", "i": "/ˈæŋkər/", "m": "người dẫn bản tin", "e": "The news anchor read the story in a calm voice.", "t": "Người dẫn bản tin đọc tin bằng giọng điềm tĩnh."},
-{"w": "commercial", "p": "n", "i": "/kəˈmɜːrʃl/", "m": "quảng cáo (trên TV, radio)", "e": "The show was interrupted by too many commercials.", "t": "Chương trình bị gián đoạn bởi quá nhiều quảng cáo."},
-{"w": "slogan", "p": "n", "i": "/ˈsloʊɡən/", "m": "khẩu hiệu", "e": "The company's new slogan is short and easy to remember.", "t": "Khẩu hiệu mới của công ty ngắn gọn và dễ nhớ."},
-{"w": "sponsor", "p": "v", "i": "/ˈspɑːnsər/", "m": "tài trợ", "e": "A bank sponsors the evening news on this channel.", "t": "Một ngân hàng tài trợ cho bản tin buổi tối trên kênh này."},
-{"w": "censorship", "p": "n", "i": "/ˈsensərʃɪp/", "m": "sự kiểm duyệt", "e": "Journalists protested against censorship of the internet.", "t": "Các nhà báo phản đối việc kiểm duyệt internet."},
-{"w": "hashtag", "p": "n", "i": "/ˈhæʃtæɡ/", "m": "hashtag, từ khóa gắn dấu thăng", "e": "The campaign hashtag was shared millions of times online.", "t": "Hashtag của chiến dịch đã được chia sẻ hàng triệu lần trên mạng."},
-{"w": "tabloid", "p": "n", "i": "/ˈtæblɔɪd/", "m": "báo lá cải", "e": "The tabloids published photos of the singer on vacation.", "t": "Các tờ báo lá cải đăng ảnh nữ ca sĩ đi nghỉ mát."},
-{"w": "rumor", "p": "n", "i": "/ˈruːmər/", "m": "tin đồn", "e": "There is a rumor that the station will close.", "t": "Có tin đồn rằng đài sẽ đóng cửa."},
-{"w": "misleading", "p": "adj", "i": "/ˌmɪsˈliːdɪŋ/", "m": "gây hiểu lầm, sai lệch", "e": "The advertisement was banned for being misleading.", "t": "Quảng cáo đó đã bị cấm vì gây hiểu lầm."},
-{"w": "biased", "p": "adj", "i": "/ˈbaɪəst/", "m": "thiên vị, thiên lệch", "e": "Some viewers think the report was biased against the government.", "t": "Một số khán giả cho rằng bản tin có cái nhìn thiên lệch, bất lợi cho chính phủ."},
-{"w": "viral", "p": "adj", "i": "/ˈvaɪrəl/", "m": "lan truyền nhanh (trên mạng)", "e": "Her funny video went viral within a few hours.", "t": "Đoạn video hài hước của cô ấy lan truyền chóng mặt chỉ trong vài giờ."},
-{"w": "influencer", "p": "n", "i": "/ˈɪnfluənsər/", "m": "người có ảnh hưởng (trên mạng)", "e": "Many brands pay influencers to promote their products.", "t": "Nhiều thương hiệu trả tiền cho người có ảnh hưởng để quảng bá sản phẩm."},
-{"w": "quote", "p": "v", "i": "/kwoʊt/", "m": "trích dẫn, trích lời", "e": "The newspaper quoted the mayor without asking her permission.", "t": "Tờ báo đã trích lời bà thị trưởng mà không xin phép."},
-{"w": "exclusive", "p": "adj", "i": "/ɪkˈskluːsɪv/", "m": "độc quyền, riêng", "e": "The magazine has an exclusive interview with the famous actor.", "t": "Tạp chí có một cuộc phỏng vấn độc quyền với nam diễn viên nổi tiếng."},
-{"w": "breaking news", "p": "n", "i": "/ˌbreɪkɪŋ ˈnuːz/", "m": "tin nóng, tin khẩn", "e": "We interrupt this program to bring you breaking news.", "t": "Chúng tôi xin tạm ngắt chương trình để gửi đến quý vị tin nóng."},
-{"w": "fake news", "p": "n", "i": "/ˌfeɪk ˈnuːz/", "m": "tin giả", "e": "Fake news spreads much faster than the truth online.", "t": "Tin giả lan truyền trên mạng nhanh hơn nhiều so với sự thật."}
+ {
+  "w": "newsreader",
+  "p": "n",
+  "i": "/ˈnuːzriːdər/",
+  "m": "phát thanh viên, người đọc bản tin",
+  "e": "The newsreader announced the election results on the evening news.",
+  "t": "Phát thanh viên công bố kết quả bầu cử trên bản tin buổi tối."
+ },
+ {
+  "w": "journalism",
+  "p": "n",
+  "i": "/ˈdʒɜːrnəlɪzəm/",
+  "m": "nghề báo, ngành báo chí",
+  "e": "She studied journalism at university before joining a newspaper.",
+  "t": "Cô ấy học ngành báo chí ở đại học trước khi về làm cho một tờ báo."
+ },
+ {
+  "w": "correspondent",
+  "p": "n",
+  "i": "/ˌkɔːrəˈspɑːndənt/",
+  "m": "phóng viên thường trú",
+  "e": "Our correspondent in Paris sent this report.",
+  "t": "Phóng viên thường trú của chúng tôi tại Paris đã gửi về bản tin này."
+ },
+ {
+  "w": "eyewitness",
+  "p": "n",
+  "i": "/ˈaɪwɪtnəs/",
+  "m": "nhân chứng tận mắt",
+  "e": "An eyewitness described the accident to our reporter.",
+  "t": "Một nhân chứng đã mô tả vụ tai nạn cho phóng viên của chúng tôi."
+ },
+ {
+  "w": "press",
+  "p": "n",
+  "i": "/pres/",
+  "m": "báo chí, giới báo chí",
+  "e": "The minister refused to speak to the press.",
+  "t": "Vị bộ trưởng từ chối trả lời báo chí."
+ },
+ {
+  "w": "broadcaster",
+  "p": "n",
+  "i": "/ˈbrɔːdkæstər/",
+  "m": "đài phát thanh, truyền hình",
+  "e": "The national broadcaster will show the match live.",
+  "t": "Đài truyền hình quốc gia sẽ phát trực tiếp trận đấu."
+ },
+ {
+  "w": "coverage",
+  "p": "n",
+  "i": "/ˈkʌvərɪdʒ/",
+  "m": "sự đưa tin, việc tường thuật",
+  "e": "The election received wide coverage on television and online.",
+  "t": "Cuộc bầu cử được đưa tin rộng rãi trên truyền hình và mạng."
+ },
+ {
+  "w": "ratings",
+  "p": "n",
+  "i": "/ˈreɪtɪŋz/",
+  "m": "tỷ suất người xem",
+  "e": "The new talk show has very high ratings.",
+  "t": "Chương trình trò chuyện mới có tỷ suất người xem rất cao."
+ },
+ {
+  "w": "subscriber",
+  "p": "n",
+  "i": "/səbˈskraɪbər/",
+  "m": "người đăng ký (theo dõi, mua báo)",
+  "e": "The online newspaper now has two million subscribers.",
+  "t": "Tờ báo điện tử hiện có hai triệu người đăng ký."
+ },
+ {
+  "w": "anchor",
+  "p": "n",
+  "i": "/ˈæŋkər/",
+  "m": "người dẫn bản tin",
+  "e": "The news anchor read the story in a calm voice.",
+  "t": "Người dẫn bản tin đọc tin bằng giọng điềm tĩnh."
+ },
+ {
+  "w": "commercial",
+  "p": "n",
+  "i": "/kəˈmɜːrʃl/",
+  "m": "quảng cáo (trên TV, radio)",
+  "e": "The show was interrupted by too many commercials.",
+  "t": "Chương trình bị gián đoạn bởi quá nhiều quảng cáo."
+ },
+ {
+  "w": "slogan",
+  "p": "n",
+  "i": "/ˈsloʊɡən/",
+  "m": "khẩu hiệu",
+  "e": "The company's new slogan is short and easy to remember.",
+  "t": "Khẩu hiệu mới của công ty ngắn gọn và dễ nhớ."
+ },
+ {
+  "w": "sponsor",
+  "p": "v",
+  "i": "/ˈspɑːnsər/",
+  "m": "tài trợ",
+  "e": "A bank sponsors the evening news on this channel.",
+  "t": "Một ngân hàng tài trợ cho bản tin buổi tối trên kênh này."
+ },
+ {
+  "w": "censorship",
+  "p": "n",
+  "i": "/ˈsensərʃɪp/",
+  "m": "sự kiểm duyệt",
+  "e": "Journalists protested against censorship of the internet.",
+  "t": "Các nhà báo phản đối việc kiểm duyệt internet."
+ },
+ {
+  "w": "hashtag",
+  "p": "n",
+  "i": "/ˈhæʃtæɡ/",
+  "m": "hashtag, từ khóa gắn dấu thăng",
+  "e": "The campaign hashtag was shared millions of times online.",
+  "t": "Hashtag của chiến dịch đã được chia sẻ hàng triệu lần trên mạng."
+ },
+ {
+  "w": "tabloid",
+  "p": "n",
+  "i": "/ˈtæblɔɪd/",
+  "m": "báo lá cải",
+  "e": "The tabloids published photos of the singer on vacation.",
+  "t": "Các tờ báo lá cải đăng ảnh nữ ca sĩ đi nghỉ mát."
+ },
+ {
+  "w": "rumor",
+  "p": "n",
+  "i": "/ˈruːmər/",
+  "m": "tin đồn",
+  "e": "There is a rumor that the station will close.",
+  "t": "Có tin đồn rằng đài sẽ đóng cửa."
+ },
+ {
+  "w": "misleading",
+  "p": "adj",
+  "i": "/ˌmɪsˈliːdɪŋ/",
+  "m": "gây hiểu lầm, sai lệch",
+  "e": "The advertisement was banned for being misleading.",
+  "t": "Quảng cáo đó đã bị cấm vì gây hiểu lầm."
+ },
+ {
+  "w": "biased",
+  "p": "adj",
+  "i": "/ˈbaɪəst/",
+  "m": "thiên vị, thiên lệch",
+  "e": "Some viewers think the report was biased against the government.",
+  "t": "Một số khán giả cho rằng bản tin có cái nhìn thiên lệch, bất lợi cho chính phủ."
+ },
+ {
+  "w": "viral",
+  "p": "adj",
+  "i": "/ˈvaɪrəl/",
+  "m": "lan truyền nhanh (trên mạng)",
+  "e": "Her funny video went viral within a few hours.",
+  "t": "Đoạn video hài hước của cô ấy lan truyền chóng mặt chỉ trong vài giờ."
+ },
+ {
+  "w": "influencer",
+  "p": "n",
+  "i": "/ˈɪnfluənsər/",
+  "m": "người có ảnh hưởng (trên mạng)",
+  "e": "Many brands pay influencers to promote their products.",
+  "t": "Nhiều thương hiệu trả tiền cho người có ảnh hưởng để quảng bá sản phẩm."
+ },
+ {
+  "w": "quote",
+  "p": "v",
+  "i": "/kwoʊt/",
+  "m": "trích dẫn, trích lời",
+  "e": "The newspaper quoted the mayor without asking her permission.",
+  "t": "Tờ báo đã trích lời bà thị trưởng mà không xin phép."
+ },
+ {
+  "w": "exclusive",
+  "p": "adj",
+  "i": "/ɪkˈskluːsɪv/",
+  "m": "độc quyền, riêng",
+  "e": "The magazine has an exclusive interview with the famous actor.",
+  "t": "Tạp chí có một cuộc phỏng vấn độc quyền với nam diễn viên nổi tiếng."
+ },
+ {
+  "w": "breaking news",
+  "p": "n",
+  "i": "/ˌbreɪkɪŋ ˈnuːz/",
+  "m": "tin nóng, tin khẩn",
+  "e": "We interrupt this program to bring you breaking news.",
+  "t": "Chúng tôi xin tạm ngắt chương trình để gửi đến quý vị tin nóng."
+ },
+ {
+  "w": "fake news",
+  "p": "n",
+  "i": "/ˌfeɪk ˈnuːz/",
+  "m": "tin giả",
+  "e": "Fake news spreads much faster than the truth online.",
+  "t": "Tin giả lan truyền trên mạng nhanh hơn nhiều so với sự thật."
+ },
+ {
+  "w": "publication",
+  "p": "n",
+  "i": "/ˌpʌblɪˈkeɪʃn/",
+  "m": "ấn phẩm; sự xuất bản",
+  "e": "The magazine is the most popular publication for young readers.",
+  "t": "Tạp chí này là ấn phẩm được độc giả trẻ yêu thích nhất."
+ },
+ {
+  "w": "vlogger",
+  "p": "n",
+  "i": "/ˈvlɑːɡər/",
+  "m": "người làm vlog",
+  "e": "The travel vlogger posts a new video every Sunday.",
+  "t": "Người làm vlog du lịch đó đăng một video mới vào mỗi Chủ nhật."
+ },
+ {
+  "w": "newsletter",
+  "p": "n",
+  "i": "/ˈnuːzletər/",
+  "m": "bản tin (định kỳ)",
+  "e": "Sign up for our weekly newsletter to get the latest updates.",
+  "t": "Hãy đăng ký nhận bản tin hằng tuần để cập nhật thông tin mới nhất."
+ },
+ {
+  "w": "anonymous",
+  "p": "adj",
+  "i": "/əˈnɑːnɪməs/",
+  "m": "nặc danh, giấu tên",
+  "e": "The reporter received an anonymous letter about the scandal.",
+  "t": "Phóng viên nhận được một lá thư nặc danh về vụ bê bối."
+ },
+ {
+  "w": "reveal",
+  "p": "v",
+  "i": "/rɪˈviːl/",
+  "m": "tiết lộ",
+  "e": "The newspaper revealed that the minister had lied.",
+  "t": "Tờ báo tiết lộ rằng vị bộ trưởng đã nói dối."
+ },
+ {
+  "w": "controversy",
+  "p": "n",
+  "i": "/ˈkɑːntrəvɜːrsi/",
+  "m": "cuộc tranh cãi, sự tranh cãi",
+  "e": "The advertisement caused a lot of controversy online.",
+  "t": "Mẩu quảng cáo gây ra nhiều tranh cãi trên mạng."
+ },
+ {
+  "w": "caption",
+  "p": "n",
+  "i": "/ˈkæpʃn/",
+  "m": "lời chú thích (ảnh)",
+  "e": "The caption under the photo gave the wrong name.",
+  "t": "Lời chú thích dưới bức ảnh ghi sai tên."
+ },
+ {
+  "w": "news agency",
+  "p": "n",
+  "i": "/ˈnuːz ˌeɪdʒənsi/",
+  "m": "hãng thông tấn",
+  "e": "The story was first reported by an international news agency.",
+  "t": "Câu chuyện được một hãng thông tấn quốc tế đưa tin đầu tiên."
+ },
+ {
+  "w": "editor-in-chief",
+  "p": "n",
+  "i": "/ˌedɪtər ɪn ˈtʃiːf/",
+  "m": "tổng biên tập",
+  "e": "The editor-in-chief decides what goes on the front page.",
+  "t": "Tổng biên tập quyết định nội dung nào được đưa lên trang nhất."
+ },
+ {
+  "w": "criticize",
+  "p": "v",
+  "i": "/ˈkrɪtɪsaɪz/",
+  "m": "chỉ trích, phê bình",
+  "e": "Many viewers criticized the channel for showing violent images.",
+  "t": "Nhiều khán giả chỉ trích kênh truyền hình vì chiếu hình ảnh bạo lực."
+ },
+ {
+  "w": "tune in",
+  "p": "phr",
+  "i": "/ˌtuːn ˈɪn/",
+  "m": "bật kênh (để xem, nghe)",
+  "e": "Millions of fans tuned in to watch the final match.",
+  "t": "Hàng triệu người hâm mộ đã bật tivi để xem trận chung kết."
+ },
+ {
+  "w": "up-to-date",
+  "p": "adj",
+  "i": "/ˌʌp tə ˈdeɪt/",
+  "m": "cập nhật, mới nhất",
+  "e": "The app gives you up-to-date information about traffic.",
+  "t": "Ứng dụng cung cấp cho bạn thông tin cập nhật về giao thông."
+ },
+ {
+  "w": "podcaster",
+  "p": "n",
+  "i": "/ˈpɑːdkæstər/",
+  "m": "người làm podcast",
+  "e": "The podcaster interviews a different guest every week.",
+  "t": "Người làm podcast phỏng vấn một khách mời khác nhau mỗi tuần."
+ },
+ {
+  "w": "cover story",
+  "p": "n",
+  "i": "/ˈkʌvər ˌstɔːri/",
+  "m": "bài viết trang bìa",
+  "e": "This month's cover story is about young entrepreneurs.",
+  "t": "Bài viết trang bìa tháng này nói về các doanh nhân trẻ."
+ },
+ {
+  "w": "interviewee",
+  "p": "n",
+  "i": "/ˌɪntərvjuːˈiː/",
+  "m": "người được phỏng vấn",
+  "e": "The reporter asked each interviewee the same three questions.",
+  "t": "Phóng viên hỏi mỗi người được phỏng vấn ba câu hỏi giống nhau."
+ },
+ {
+  "w": "investigation",
+  "p": "n",
+  "i": "/ɪnˌvestɪˈɡeɪʃn/",
+  "m": "cuộc điều tra",
+  "e": "The newspaper's investigation revealed a huge corruption scandal.",
+  "t": "Cuộc điều tra của tờ báo đã phanh phui một vụ bê bối tham nhũng lớn."
+ },
+ {
+  "w": "cartoonist",
+  "p": "n",
+  "i": "/kɑːrˈtuːnɪst/",
+  "m": "họa sĩ biếm họa",
+  "e": "The cartoonist draws funny pictures about politics for the newspaper.",
+  "t": "Họa sĩ biếm họa vẽ những bức tranh hài hước về chính trị cho tờ báo."
+ },
+ {
+  "w": "well-informed",
+  "p": "adj",
+  "i": "/ˌwel ɪnˈfɔːrmd/",
+  "m": "am hiểu, nắm thông tin tốt",
+  "e": "She reads three newspapers a day to stay well-informed.",
+  "t": "Cô ấy đọc ba tờ báo mỗi ngày để luôn nắm bắt thông tin."
+ },
+ {
+  "w": "publicize",
+  "p": "v",
+  "i": "/ˈpʌblɪsaɪz/",
+  "m": "quảng bá, công khai",
+  "e": "The band used social media to publicize their new album.",
+  "t": "Ban nhạc dùng mạng xã hội để quảng bá album mới."
+ }
 ]

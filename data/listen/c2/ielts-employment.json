@@ -1,4 +1,129 @@
 [
-{"title": "Lecture: The Decline of the Job for Life", "vi": "Bài giảng: Sự suy tàn của công việc trọn đời", "text": "Good morning. In today's lecture I'd like to look at how the traditional model of lifelong employment has been eroded over the past few decades. For much of the last century, workers in industrialized economies could expect a stable job, a regular salary and a pension at the end of it. Today, by contrast, a growing share of the workforce experiences what sociologists call [precarity]. The spread of temporary contracts, agency work and platform-based gig work has led to the [casualization] of entire sectors, from hospitality to logistics. Let's turn now to the causes. Economists usually point to [offshoring], technological change and falling trade union membership, which has weakened [collective] bargaining. Another factor is [underemployment], where people work fewer hours than they would like or in jobs beneath their qualifications. Finally, we'll consider the human cost. Studies link job insecurity to stress, [absenteeism] and, paradoxically, to [presenteeism], as anxious employees feel unable to take sick leave.", "tr": "Chào buổi sáng. Trong bài giảng hôm nay, tôi muốn xem xét mô hình việc làm trọn đời truyền thống đã bị bào mòn như thế nào trong vài thập kỷ qua. Trong phần lớn thế kỷ trước, người lao động ở các nền kinh tế công nghiệp hóa có thể kỳ vọng một công việc ổn định, mức lương đều đặn và lương hưu khi về già. Ngày nay, ngược lại, ngày càng nhiều người lao động trải qua điều mà các nhà xã hội học gọi là sự bấp bênh. Sự lan rộng của hợp đồng tạm thời, lao động qua công ty môi giới và việc làm tự do trên các nền tảng đã dẫn đến sự thời vụ hóa của cả những ngành nghề, từ dịch vụ lưu trú đến hậu cần. Giờ chúng ta hãy chuyển sang các nguyên nhân. Các nhà kinh tế thường chỉ ra việc chuyển công việc ra nước ngoài, thay đổi công nghệ và số thành viên công đoàn giảm sút, điều đã làm suy yếu thương lượng tập thể. Một yếu tố khác là tình trạng làm việc dưới năng lực, khi người ta làm ít giờ hơn mong muốn hoặc làm những công việc thấp hơn trình độ của mình. Cuối cùng, chúng ta sẽ xem xét cái giá về mặt con người. Các nghiên cứu liên hệ sự bất an trong việc làm với căng thẳng, tình trạng nghỉ làm và, nghịch lý thay, cả hiện tượng đi làm dù ốm, vì những nhân viên lo lắng cảm thấy không thể xin nghỉ ốm."},
-{"title": "Does Remote Work Improve Work-Life Balance?", "vi": "Làm việc từ xa có cải thiện cân bằng công việc và cuộc sống?", "text": "Some people argue that working from home is the most effective way to achieve a healthy work-life balance. However, I believe that remote work brings lasting benefits only when clear boundaries are maintained. On the positive side, eliminating the daily commute frees up time and reduces stress, which can boost morale and lower staff [attrition]. Yet without a physical separation between office and home, many employees find themselves answering emails late at night, and a culture of [workaholism] can quietly take hold. For example, surveys suggest that remote staff often work longer hours than their office-based colleagues, partly because they fear being seen as less [committed]. This pressure is especially acute for those on insecure [zero-hours] contracts, who cannot afford to appear unavailable. Employers should therefore establish a right to disconnect and judge staff on results rather than visibility. In conclusion, remote work can enhance job [satisfaction] and reduce [burnout], but only if it is underpinned by policies that respect private life.", "tr": "Một số người cho rằng làm việc tại nhà là cách hiệu quả nhất để đạt được sự cân bằng lành mạnh giữa công việc và cuộc sống. Tuy nhiên, tôi tin rằng làm việc từ xa chỉ mang lại lợi ích lâu dài khi ranh giới rõ ràng được duy trì. Về mặt tích cực, việc không phải đi lại hằng ngày giúp tiết kiệm thời gian và giảm căng thẳng, điều này có thể nâng cao tinh thần và giảm tỷ lệ nhân viên nghỉ việc. Thế nhưng, khi không có sự tách biệt về không gian giữa văn phòng và nhà ở, nhiều nhân viên thấy mình trả lời email đến tận khuya, và văn hóa nghiện làm việc có thể âm thầm bén rễ. Ví dụ, các cuộc khảo sát cho thấy nhân viên làm việc từ xa thường làm nhiều giờ hơn đồng nghiệp ở văn phòng, một phần vì họ sợ bị xem là kém tận tâm. Áp lực này đặc biệt gay gắt với những người làm theo hợp đồng không cam kết giờ làm bấp bênh, những người không thể để mình tỏ ra không sẵn sàng. Vì vậy, người sử dụng lao động nên thiết lập quyền được ngắt kết nối và đánh giá nhân viên dựa trên kết quả chứ không phải sự hiện diện. Tóm lại, làm việc từ xa có thể nâng cao sự hài lòng trong công việc và giảm tình trạng kiệt sức, nhưng chỉ khi nó được hỗ trợ bởi những chính sách tôn trọng đời sống riêng tư."}
+ {
+  "title": "Lecture: The Decline of the Job for Life",
+  "vi": "Bài giảng: Sự suy tàn của công việc trọn đời",
+  "type": "lecture",
+  "text": "Good morning. In today's lecture I'd like to look at how the traditional model of lifelong employment has been eroded over the past few decades. For much of the last century, workers in industrialized economies could expect a stable job, a regular salary and a pension at the end of it. Today, by contrast, a growing share of the workforce experiences what sociologists call [precarity]. The spread of temporary contracts, agency work and platform-based gig work has led to the [casualization] of entire sectors, from hospitality to logistics. Let's turn now to the causes. Economists usually point to [offshoring], technological change and falling trade union membership, which has weakened [collective] bargaining. Another factor is [underemployment], where people work fewer hours than they would like or in jobs beneath their qualifications. Finally, we'll consider the human cost. Studies link job insecurity to stress, [absenteeism] and, paradoxically, to [presenteeism], as anxious employees feel unable to take sick leave.",
+  "tr": "Chào buổi sáng. Trong bài giảng hôm nay, tôi muốn xem xét mô hình việc làm trọn đời truyền thống đã bị bào mòn như thế nào trong vài thập kỷ qua. Trong phần lớn thế kỷ trước, người lao động ở các nền kinh tế công nghiệp hóa có thể kỳ vọng một công việc ổn định, mức lương đều đặn và lương hưu khi về già. Ngày nay, ngược lại, ngày càng nhiều người lao động trải qua điều mà các nhà xã hội học gọi là sự bấp bênh. Sự lan rộng của hợp đồng tạm thời, lao động qua công ty môi giới và việc làm tự do trên các nền tảng đã dẫn đến sự thời vụ hóa của cả những ngành nghề, từ dịch vụ lưu trú đến hậu cần. Giờ chúng ta hãy chuyển sang các nguyên nhân. Các nhà kinh tế thường chỉ ra việc chuyển công việc ra nước ngoài, thay đổi công nghệ và số thành viên công đoàn giảm sút, điều đã làm suy yếu thương lượng tập thể. Một yếu tố khác là tình trạng làm việc dưới năng lực, khi người ta làm ít giờ hơn mong muốn hoặc làm những công việc thấp hơn trình độ của mình. Cuối cùng, chúng ta sẽ xem xét cái giá về mặt con người. Các nghiên cứu liên hệ sự bất an trong việc làm với căng thẳng, tình trạng nghỉ làm và, nghịch lý thay, cả hiện tượng đi làm dù ốm, vì những nhân viên lo lắng cảm thấy không thể xin nghỉ ốm.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/prɪˈkɛrəti/",
+    "m": "sự bấp bênh (việc làm)"
+   },
+   {
+    "p": "n",
+    "i": "/ˌkæʒuələˈzeɪʃən/",
+    "m": "sự thời vụ hóa lao động"
+   },
+   {
+    "p": "n",
+    "i": "/ˈɔfˌʃɔrɪŋ/",
+    "m": "việc chuyển sản xuất ra nước ngoài"
+   },
+   {
+    "p": "adj",
+    "i": "/kəˈlɛktɪv/",
+    "m": "tập thể (thương lượng)"
+   },
+   {
+    "p": "n",
+    "i": "/ˌʌndərɪmˈplɔɪmənt/",
+    "m": "tình trạng thiếu việc làm"
+   },
+   {
+    "p": "n",
+    "i": "/ˌæbsənˈtiˌɪzəm/",
+    "m": "tình trạng nghỉ làm"
+   },
+   {
+    "p": "n",
+    "i": "/ˌprɛzənˈtiˌɪzəm/",
+    "m": "việc cố đi làm dù ốm"
+   }
+  ]
+ },
+ {
+  "title": "Does Remote Work Improve Work-Life Balance?",
+  "vi": "Làm việc từ xa có cải thiện cân bằng công việc và cuộc sống?",
+  "type": "essay",
+  "text": "Some people argue that working from home is the most effective way to achieve a healthy work-life balance. However, I believe that remote work brings lasting benefits only when clear boundaries are maintained. On the positive side, eliminating the daily commute frees up time and reduces stress, which can boost morale and lower staff [attrition]. Yet without a physical separation between office and home, many employees find themselves answering emails late at night, and a culture of [workaholism] can quietly take hold. For example, surveys suggest that remote staff often work longer hours than their office-based colleagues, partly because they fear being seen as less [committed]. This pressure is especially acute for those on insecure [zero-hours] contracts, who cannot afford to appear unavailable. Employers should therefore establish a right to disconnect and judge staff on results rather than visibility. In conclusion, remote work can enhance job [satisfaction] and reduce [burnout], but only if it is underpinned by policies that respect private life.",
+  "tr": "Một số người cho rằng làm việc tại nhà là cách hiệu quả nhất để đạt được sự cân bằng lành mạnh giữa công việc và cuộc sống. Tuy nhiên, tôi tin rằng làm việc từ xa chỉ mang lại lợi ích lâu dài khi ranh giới rõ ràng được duy trì. Về mặt tích cực, việc không phải đi lại hằng ngày giúp tiết kiệm thời gian và giảm căng thẳng, điều này có thể nâng cao tinh thần và giảm tỷ lệ nhân viên nghỉ việc. Thế nhưng, khi không có sự tách biệt về không gian giữa văn phòng và nhà ở, nhiều nhân viên thấy mình trả lời email đến tận khuya, và văn hóa nghiện làm việc có thể âm thầm bén rễ. Ví dụ, các cuộc khảo sát cho thấy nhân viên làm việc từ xa thường làm nhiều giờ hơn đồng nghiệp ở văn phòng, một phần vì họ sợ bị xem là kém tận tâm. Áp lực này đặc biệt gay gắt với những người làm theo hợp đồng không cam kết giờ làm bấp bênh, những người không thể để mình tỏ ra không sẵn sàng. Vì vậy, người sử dụng lao động nên thiết lập quyền được ngắt kết nối và đánh giá nhân viên dựa trên kết quả chứ không phải sự hiện diện. Tóm lại, làm việc từ xa có thể nâng cao sự hài lòng trong công việc và giảm tình trạng kiệt sức, nhưng chỉ khi nó được hỗ trợ bởi những chính sách tôn trọng đời sống riêng tư.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/əˈtrɪʃən/",
+    "m": "tỷ lệ nghỉ việc"
+   },
+   {
+    "p": "n",
+    "i": "/ˌwɝkəˈhɔˌlɪzəm/",
+    "m": "chứng nghiện công việc"
+   },
+   {
+    "p": "adj",
+    "i": "/kəˈmɪtɪd/",
+    "m": "tận tâm, gắn bó"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌzɪroʊˈaʊərz/",
+    "m": "(hợp đồng) không đảm bảo giờ làm"
+   },
+   {
+    "p": "n",
+    "i": "/ˌsætɪsˈfækʃən/",
+    "m": "sự hài lòng"
+   },
+   {
+    "p": "n",
+    "i": "/ˈbɝnˌaʊt/",
+    "m": "sự kiệt sức"
+   }
+  ]
+ },
+ {
+  "title": "Speaking Part 2: Describe a Job You Have Done",
+  "vi": "Bài nói mẫu: Mô tả một công việc bạn từng làm",
+  "type": "longturn",
+  "text": "I'd like to talk about the first proper job I ever had, a summer internship at a marketing agency in Ho Chi Minh City after my second year at university. I'd imagined I'd be brainstorming campaigns, but for the first month the work was almost entirely [menial], things like photocopying, fetching coffee and updating spreadsheets. On top of that, the position was [unremunerated], so I had to take evening shifts at a cafe just to cover my rent. I'll admit I grew rather [disgruntled], and at one point I was on the verge of quitting. Things changed when a senior copywriter noticed I'd been reworking some clumsy slogans in my spare time. She took me under her wing and let me [shadow] her at client meetings, which was a real eye-opener. By the end of the summer, I'd drafted part of a campaign that actually went live. Looking back, the experience was invaluable, if [grueling]. It taught me that [perseverance] often counts for more than raw talent. That said, it also left me convinced that unpaid internships are inherently [exploitative] and ought to be phased out.",
+  "tr": "Tôi muốn kể về công việc thực sự đầu tiên mà tôi từng làm, một kỳ thực tập mùa hè tại một công ty tiếp thị ở Thành phố Hồ Chí Minh sau năm thứ hai đại học. Tôi đã tưởng tượng mình sẽ được lên ý tưởng cho các chiến dịch, nhưng trong tháng đầu tiên, công việc gần như toàn là việc vặt, kiểu như photo tài liệu, đi mua cà phê và cập nhật bảng tính. Thêm vào đó, vị trí này không được trả lương, nên tôi phải nhận thêm ca tối ở một quán cà phê chỉ để đủ tiền thuê nhà. Phải thừa nhận là tôi đã khá bất mãn, và có lúc tôi suýt bỏ việc. Mọi chuyện thay đổi khi một chuyên viên viết quảng cáo cấp cao để ý thấy tôi tranh thủ lúc rảnh sửa lại vài khẩu hiệu vụng về. Chị ấy đã dìu dắt tôi và cho tôi đi theo quan sát chị trong các buổi gặp khách hàng, một trải nghiệm thực sự mở mang tầm mắt. Đến cuối mùa hè, tôi đã soạn thảo một phần của một chiến dịch thực sự được triển khai. Nhìn lại, trải nghiệm ấy vô cùng quý giá, dù khá vất vả. Nó dạy tôi rằng sự kiên trì thường quan trọng hơn tài năng thiên bẩm. Dù vậy, nó cũng khiến tôi tin chắc rằng thực tập không lương về bản chất là bóc lột và nên được loại bỏ dần.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˈminiəl/",
+    "m": "tầm thường, chân tay (việc vặt)"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌʌnrɪˈmjunəˌreɪtɪd/",
+    "m": "không được trả lương"
+   },
+   {
+    "p": "adj",
+    "i": "/dɪsˈɡrʌntəld/",
+    "m": "bất mãn"
+   },
+   {
+    "p": "v",
+    "i": "/ˈʃædoʊ/",
+    "m": "đi theo quan sát để học việc"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈɡruəlɪŋ/",
+    "m": "vất vả, mệt nhoài"
+   },
+   {
+    "p": "n",
+    "i": "/ˌpɝsəˈvɪrəns/",
+    "m": "sự kiên trì"
+   },
+   {
+    "p": "adj",
+    "i": "/ɪkˈsplɔɪtətɪv/",
+    "m": "mang tính bóc lột"
+   }
+  ]
+ }
 ]

@@ -1,4 +1,178 @@
 [
-{"title": "Volunteers Clean Up Beach After Storm", "vi": "Tình nguyện viên dọn sạch bãi biển sau bão", "text": "Hundreds of volunteers gathered on a beach in Quang Ngai this weekend to clean up after last week's storm. Strong winds and high waves had [washed] huge amounts of plastic and wood onto the sand. Students, fishermen and local families worked side by side for [hours]. They collected more than two thousand bags of [waste]. Organizers said most of it was plastic bottles and old fishing nets. Environmental groups warn that plastic in the ocean can [harm] fish, turtles and seabirds. They are asking people to [avoid] single-use plastic products. Local officials thanked the volunteers for their hard work. They plan to [organize] similar events every month during the storm [season].", "tr": "Cuối tuần này, hàng trăm tình nguyện viên đã tập trung tại một bãi biển ở Quảng Ngãi để dọn dẹp sau cơn bão tuần trước. Gió mạnh và sóng lớn đã cuốn một lượng lớn rác nhựa và gỗ lên bờ cát. Học sinh, ngư dân và các gia đình địa phương đã cùng nhau làm việc trong nhiều giờ. Họ đã thu gom hơn hai nghìn bao rác. Ban tổ chức cho biết phần lớn trong số đó là chai nhựa và lưới đánh cá cũ. Các nhóm bảo vệ môi trường cảnh báo rằng rác nhựa trong đại dương có thể gây hại cho cá, rùa và chim biển. Họ kêu gọi mọi người tránh dùng các sản phẩm nhựa dùng một lần. Chính quyền địa phương đã cảm ơn các tình nguyện viên vì sự chăm chỉ của họ. Họ dự định tổ chức các hoạt động tương tự hằng tháng trong mùa mưa bão."},
-{"title": "Heat Wave Hits Northern Provinces", "vi": "Nắng nóng gay gắt bao trùm các tỉnh phía Bắc", "text": "Northern provinces are facing one of the [hottest] summers on record. Temperatures in some areas reached forty-one degrees Celsius yesterday afternoon. Weather experts say the heat wave is likely to [continue] until the end of the week. Many people are staying [indoors] during the middle of the day. Farmers are worried because their fields are becoming dry and their animals are [suffering] in the heat. Hospitals have reported more cases of people feeling [weak] and dizzy. Doctors advise everyone to drink plenty of water and avoid [outdoor] work at noon. Scientists say heat waves like this will become more [common] as the climate changes.", "tr": "Các tỉnh phía Bắc đang trải qua một trong những mùa hè nóng nhất từng được ghi nhận. Chiều hôm qua, nhiệt độ ở một số khu vực đã lên tới bốn mươi mốt độ C. Các chuyên gia thời tiết cho biết đợt nắng nóng có khả năng kéo dài đến cuối tuần. Nhiều người ở trong nhà vào giữa trưa. Nông dân lo lắng vì đồng ruộng đang khô hạn và vật nuôi đang khổ sở vì nắng nóng. Các bệnh viện ghi nhận thêm nhiều trường hợp người dân cảm thấy mệt lả và chóng mặt. Các bác sĩ khuyên mọi người uống nhiều nước và tránh làm việc ngoài trời vào buổi trưa. Các nhà khoa học cho rằng những đợt nắng nóng như thế này sẽ ngày càng phổ biến khi khí hậu thay đổi."}
+ {
+  "title": "Volunteers Clean Up Beach After Storm",
+  "vi": "Tình nguyện viên dọn sạch bãi biển sau bão",
+  "type": "news",
+  "text": "Hundreds of volunteers gathered on a beach in Quang Ngai this weekend to clean up after last week's storm. Strong winds and high waves had [washed] huge amounts of plastic and wood onto the sand. Students, fishermen and local families worked side by side for [hours]. They collected more than two thousand bags of [waste]. Organizers said most of it was plastic bottles and old fishing nets. Environmental groups warn that plastic in the ocean can [harm] fish, turtles and seabirds. They are asking people to [avoid] single-use plastic products. Local officials thanked the volunteers for their hard work. They plan to [organize] similar events every month during the storm [season].",
+  "tr": "Cuối tuần này, hàng trăm tình nguyện viên đã tập trung tại một bãi biển ở Quảng Ngãi để dọn dẹp sau cơn bão tuần trước. Gió mạnh và sóng lớn đã cuốn một lượng lớn rác nhựa và gỗ lên bờ cát. Học sinh, ngư dân và các gia đình địa phương đã cùng nhau làm việc trong nhiều giờ. Họ đã thu gom hơn hai nghìn bao rác. Ban tổ chức cho biết phần lớn trong số đó là chai nhựa và lưới đánh cá cũ. Các nhóm bảo vệ môi trường cảnh báo rằng rác nhựa trong đại dương có thể gây hại cho cá, rùa và chim biển. Họ kêu gọi mọi người tránh dùng các sản phẩm nhựa dùng một lần. Chính quyền địa phương đã cảm ơn các tình nguyện viên vì sự chăm chỉ của họ. Họ dự định tổ chức các hoạt động tương tự hằng tháng trong mùa mưa bão.",
+  "g": [
+   {
+    "p": "v",
+    "i": "/wɑʃt/",
+    "m": "cuốn, đánh dạt (vào bờ)"
+   },
+   {
+    "p": "n",
+    "i": "/ˈaʊɚz/",
+    "m": "giờ (hàng giờ liền)"
+   },
+   {
+    "p": "n",
+    "i": "/weɪst/",
+    "m": "rác thải"
+   },
+   {
+    "p": "v",
+    "i": "/hɑrm/",
+    "m": "gây hại"
+   },
+   {
+    "p": "v",
+    "i": "/əˈvɔɪd/",
+    "m": "tránh"
+   },
+   {
+    "p": "v",
+    "i": "/ˈɔrɡəˌnaɪz/",
+    "m": "tổ chức"
+   },
+   {
+    "p": "n",
+    "i": "/ˈsizən/",
+    "m": "mùa (mùa bão)"
+   }
+  ]
+ },
+ {
+  "title": "Heat Wave Hits Northern Provinces",
+  "vi": "Nắng nóng gay gắt bao trùm các tỉnh phía Bắc",
+  "type": "news",
+  "text": "Northern provinces are facing one of the [hottest] summers on record. Temperatures in some areas reached forty-one degrees Celsius yesterday afternoon. Weather experts say the heat wave is likely to [continue] until the end of the week. Many people are staying [indoors] during the middle of the day. Farmers are worried because their fields are becoming dry and their animals are [suffering] in the heat. Hospitals have reported more cases of people feeling [weak] and dizzy. Doctors advise everyone to drink plenty of water and avoid [outdoor] work at noon. Scientists say heat waves like this will become more [common] as the climate changes.",
+  "tr": "Các tỉnh phía Bắc đang trải qua một trong những mùa hè nóng nhất từng được ghi nhận. Chiều hôm qua, nhiệt độ ở một số khu vực đã lên tới bốn mươi mốt độ C. Các chuyên gia thời tiết cho biết đợt nắng nóng có khả năng kéo dài đến cuối tuần. Nhiều người ở trong nhà vào giữa trưa. Nông dân lo lắng vì đồng ruộng đang khô hạn và vật nuôi đang khổ sở vì nắng nóng. Các bệnh viện ghi nhận thêm nhiều trường hợp người dân cảm thấy mệt lả và chóng mặt. Các bác sĩ khuyên mọi người uống nhiều nước và tránh làm việc ngoài trời vào buổi trưa. Các nhà khoa học cho rằng những đợt nắng nóng như thế này sẽ ngày càng phổ biến khi khí hậu thay đổi.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˈhɑtəst/",
+    "m": "nóng nhất"
+   },
+   {
+    "p": "v",
+    "i": "/kənˈtɪnju/",
+    "m": "tiếp tục, kéo dài"
+   },
+   {
+    "p": "adv",
+    "i": "/ˌɪnˈdɔrz/",
+    "m": "ở trong nhà"
+   },
+   {
+    "p": "v",
+    "i": "/ˈsʌfərɪŋ/",
+    "m": "chịu khổ, khổ sở"
+   },
+   {
+    "p": "adj",
+    "i": "/wik/",
+    "m": "yếu, mệt lả"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈaʊtˌdɔr/",
+    "m": "ngoài trời"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈkɑmən/",
+    "m": "phổ biến, thường gặp"
+   }
+  ]
+ },
+ {
+  "title": "A Morning Walk in Cuc Phuong National Park",
+  "vi": "Buổi đi bộ buổi sáng ở Vườn quốc gia Cúc Phương",
+  "type": "guide",
+  "text": "Good morning, everyone, and welcome to Cuc Phuong National Park. My name is Hoa and I'll be your guide today. Our walk will take about three hours. First, we'll follow the river down into the [valley], where you can see trees that are over a thousand years old. Please stay on the path, because the [soil] here is soft and easy to damage. Then we'll visit the animal rescue center. The park is home to many rare [species] of monkeys and turtles, and the center works hard to [protect] them. Please don't break any [branches] or pick any flowers. There are no bins on the trail, so take all your [litter] back with you. Finally, we'll stop for lunch near a beautiful [waterfall]. Are you ready? Let's go.",
+  "tr": "Chào buổi sáng mọi người, chào mừng các bạn đến với Vườn quốc gia Cúc Phương. Tôi tên là Hoa và hôm nay tôi sẽ là hướng dẫn viên của các bạn. Chuyến đi bộ của chúng ta sẽ mất khoảng ba tiếng. Đầu tiên, chúng ta sẽ đi theo dòng sông xuống thung lũng, nơi các bạn có thể thấy những cây đã hơn một nghìn năm tuổi. Xin hãy đi đúng lối mòn, vì đất ở đây mềm và dễ bị hư hại. Sau đó chúng ta sẽ ghé thăm trung tâm cứu hộ động vật. Vườn quốc gia là nơi sinh sống của nhiều loài khỉ và rùa quý hiếm, và trung tâm đang nỗ lực hết mình để bảo vệ chúng. Xin đừng bẻ cành cây hay hái hoa. Trên đường mòn không có thùng rác, vì vậy hãy mang hết rác của mình về. Cuối cùng, chúng ta sẽ dừng lại ăn trưa gần một thác nước tuyệt đẹp. Các bạn sẵn sàng chưa? Chúng ta đi thôi.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈvæli/",
+    "m": "thung lũng"
+   },
+   {
+    "p": "n",
+    "i": "/sɔɪl/",
+    "m": "đất"
+   },
+   {
+    "p": "n",
+    "i": "/ˈspiʃiz/",
+    "m": "loài"
+   },
+   {
+    "p": "v",
+    "i": "/prəˈtɛkt/",
+    "m": "bảo vệ"
+   },
+   {
+    "p": "n",
+    "i": "/ˈbræntʃəz/",
+    "m": "cành cây"
+   },
+   {
+    "p": "n",
+    "i": "/ˈlɪtɚ/",
+    "m": "rác (vứt bừa bãi)"
+   },
+   {
+    "p": "n",
+    "i": "/ˈwɔtɚˌfɔl/",
+    "m": "thác nước"
+   }
+  ]
+ },
+ {
+  "title": "Nature Hour: The Fisherman Who Plants Forests",
+  "vi": "Giờ Thiên Nhiên: Người ngư dân trồng rừng",
+  "type": "radio",
+  "text": "You're listening to Nature Hour on Coast FM. Today's story is about Minh, a fisherman from Ca Mau who has planted ten thousand mangrove trees. Ten years ago, a big [flood] destroyed his village and his family lost their house. Minh learned that mangrove forests can stop strong [waves] and keep the land safe. So every weekend, he and his neighbors plant young trees along the [coast]. Minh also teaches children how to [recycle] plastic and keep the beach clean, because [pollution] kills the young trees. Scientists say projects like this are important as the [climate] changes and sea levels rise. Minh says the work is hard in the hot, [humid] weather, but he feels proud when he looks at his green forest. That's all for today. Join us again next Saturday.",
+  "tr": "Bạn đang nghe chương trình Giờ Thiên Nhiên trên sóng Coast FM. Câu chuyện hôm nay kể về anh Minh, một ngư dân ở Cà Mau đã trồng mười nghìn cây đước. Mười năm trước, một trận lũ lớn đã phá hủy ngôi làng của anh và gia đình anh mất nhà. Anh Minh biết được rằng rừng ngập mặn có thể chắn những con sóng lớn và giữ cho đất liền an toàn. Vì vậy, mỗi cuối tuần, anh cùng hàng xóm trồng cây non dọc bờ biển. Anh Minh còn dạy trẻ em cách tái chế nhựa và giữ bãi biển sạch sẽ, vì ô nhiễm làm chết những cây non. Các nhà khoa học cho rằng những dự án như thế này rất quan trọng khi khí hậu thay đổi và mực nước biển dâng cao. Anh Minh nói công việc rất vất vả dưới thời tiết nóng và oi ẩm, nhưng anh thấy tự hào mỗi khi nhìn khu rừng xanh của mình. Chương trình hôm nay đến đây là hết. Mời các bạn đón nghe vào thứ Bảy tuần sau.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/flʌd/",
+    "m": "trận lũ"
+   },
+   {
+    "p": "n",
+    "i": "/weɪvz/",
+    "m": "những con sóng"
+   },
+   {
+    "p": "n",
+    "i": "/koʊst/",
+    "m": "bờ biển"
+   },
+   {
+    "p": "v",
+    "i": "/riˈsaɪkəl/",
+    "m": "tái chế"
+   },
+   {
+    "p": "n",
+    "i": "/pəˈluʃən/",
+    "m": "sự ô nhiễm"
+   },
+   {
+    "p": "n",
+    "i": "/ˈklaɪmət/",
+    "m": "khí hậu"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈhjumɪd/",
+    "m": "ẩm ướt, oi ẩm"
+   }
+  ]
+ }
 ]

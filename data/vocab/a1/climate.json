@@ -1,194 +1,226 @@
 [
-  {
-    "w": "rainy",
-    "p": "adj",
-    "i": "/ˈreɪni/",
-    "m": "có mưa, nhiều mưa",
-    "e": "Tomorrow will be rainy.",
-    "t": "Ngày mai trời sẽ mưa."
-  },
-  {
-    "w": "windy",
-    "p": "adj",
-    "i": "/ˈwɪndi/",
-    "m": "có gió, nhiều gió",
-    "e": "It is very windy by the sea.",
-    "t": "Ngoài biển gió rất to."
-  },
-  {
-    "w": "cloudy",
-    "p": "adj",
-    "i": "/ˈklaʊdi/",
-    "m": "nhiều mây, u ám",
-    "e": "The sky is cloudy this morning.",
-    "t": "Sáng nay trời nhiều mây."
-  },
-  {
-    "w": "warm",
-    "p": "adj",
-    "i": "/wɔːrm/",
-    "m": "ấm, ấm áp",
-    "e": "Spring is warm in Hanoi.",
-    "t": "Mùa xuân ở Hà Nội ấm áp."
-  },
-  {
-    "w": "cool",
-    "p": "adj",
-    "i": "/kuːl/",
-    "m": "mát, mát mẻ",
-    "e": "The evening is cool and nice.",
-    "t": "Buổi tối mát mẻ và dễ chịu."
-  },
-  {
-    "w": "dry",
-    "p": "adj",
-    "i": "/draɪ/",
-    "m": "khô, khô hạn",
-    "e": "The land is very dry this summer.",
-    "t": "Mùa hè này đất đai rất khô hạn."
-  },
-  {
-    "w": "summer",
-    "p": "n",
-    "i": "/ˈsʌmər/",
-    "m": "mùa hè",
-    "e": "Summer is very hot here.",
-    "t": "Mùa hè ở đây rất nóng."
-  },
-  {
-    "w": "winter",
-    "p": "n",
-    "i": "/ˈwɪntər/",
-    "m": "mùa đông",
-    "e": "Winter in the north is cold.",
-    "t": "Mùa đông ở miền Bắc rất lạnh."
-  },
-  {
-    "w": "spring",
-    "p": "n",
-    "i": "/sprɪŋ/",
-    "m": "mùa xuân",
-    "e": "Flowers open in spring.",
-    "t": "Hoa nở vào mùa xuân."
-  },
-  {
-    "w": "autumn",
-    "p": "n",
-    "i": "/ˈɔːtəm/",
-    "m": "mùa thu",
-    "e": "Hanoi is beautiful in autumn.",
-    "t": "Hà Nội rất đẹp vào mùa thu."
-  },
-  {
-    "w": "ice",
-    "p": "n",
-    "i": "/aɪs/",
-    "m": "băng, nước đá",
-    "e": "There is ice on the road.",
-    "t": "Có băng trên mặt đường."
-  },
-  {
-    "w": "shade",
-    "p": "n",
-    "i": "/ʃeɪd/",
-    "m": "bóng râm",
-    "e": "We sit in the shade on hot days.",
-    "t": "Chúng tôi ngồi dưới bóng râm vào những ngày nóng."
-  },
-  {
-    "w": "dangerous",
-    "p": "adj",
-    "i": "/ˈdeɪndʒərəs/",
-    "m": "nguy hiểm",
-    "e": "The storm is very dangerous.",
-    "t": "Cơn bão rất nguy hiểm."
-  },
-  {
-    "w": "terrible",
-    "p": "adj",
-    "i": "/ˈterəbəl/",
-    "m": "khủng khiếp, tồi tệ",
-    "e": "The weather is terrible today.",
-    "t": "Thời tiết hôm nay thật tồi tệ."
-  },
-  {
-    "w": "dark",
-    "p": "adj",
-    "i": "/dɑːrk/",
-    "m": "tối, tối tăm",
-    "e": "The sky is dark before the rain.",
-    "t": "Bầu trời tối sầm trước cơn mưa."
-  },
-  {
-    "w": "safe",
-    "p": "adj",
-    "i": "/seɪf/",
-    "m": "an toàn",
-    "e": "Everyone is safe now.",
-    "t": "Giờ mọi người đều an toàn."
-  },
-  {
-    "w": "outside",
-    "p": "adv",
-    "i": "/ˌaʊtˈsaɪd/",
-    "m": "ở ngoài, ra ngoài",
-    "e": "Don't go outside in the storm.",
-    "t": "Đừng ra ngoài khi có bão."
-  },
-  {
-    "w": "inside",
-    "p": "adv",
-    "i": "/ˌɪnˈsaɪd/",
-    "m": "ở trong, vào trong",
-    "e": "Come inside, it is raining.",
-    "t": "Vào trong nhà đi, trời đang mưa."
-  },
-  {
-    "w": "umbrella",
-    "p": "n",
-    "i": "/ʌmˈbrelə/",
-    "m": "cái ô, cái dù",
-    "e": "Take an umbrella with you.",
-    "t": "Hãy mang theo ô nhé."
-  },
-  {
-    "w": "stay",
-    "p": "v",
-    "i": "/steɪ/",
-    "m": "ở lại, ở yên",
-    "e": "Please stay at home tonight.",
-    "t": "Tối nay hãy ở nhà nhé."
-  },
-  {
-    "w": "boat",
-    "p": "n",
-    "i": "/boʊt/",
-    "m": "con thuyền",
-    "e": "They help people by boat.",
-    "t": "Họ giúp người dân bằng thuyền."
-  },
-  {
-    "w": "heavy",
-    "p": "adj",
-    "i": "/ˈhevi/",
-    "m": "nặng; (mưa) to",
-    "e": "There is heavy rain tonight.",
-    "t": "Tối nay có mưa to."
-  },
-  {
-    "w": "strong",
-    "p": "adj",
-    "i": "/strɔːŋ/",
-    "m": "mạnh",
-    "e": "The wind is very strong.",
-    "t": "Gió rất mạnh."
-  },
-  {
-    "w": "move",
-    "p": "v",
-    "i": "/muːv/",
-    "m": "di chuyển, chuyển đi",
-    "e": "People move to a safe place.",
-    "t": "Người dân di chuyển đến nơi an toàn."
-  }
+ {
+  "w": "windy",
+  "p": "adj",
+  "i": "/ˈwɪndi/",
+  "m": "có gió, nhiều gió",
+  "e": "It is very windy by the sea.",
+  "t": "Ngoài biển gió rất to."
+ },
+ {
+  "w": "cloudy",
+  "p": "adj",
+  "i": "/ˈklaʊdi/",
+  "m": "nhiều mây, u ám",
+  "e": "The sky is cloudy this morning.",
+  "t": "Sáng nay trời nhiều mây."
+ },
+ {
+  "w": "cool",
+  "p": "adj",
+  "i": "/kuːl/",
+  "m": "mát, mát mẻ",
+  "e": "The evening is cool and nice.",
+  "t": "Buổi tối mát mẻ và dễ chịu."
+ },
+ {
+  "w": "dry",
+  "p": "adj",
+  "i": "/draɪ/",
+  "m": "khô, khô hạn",
+  "e": "The land is very dry this summer.",
+  "t": "Mùa hè này đất đai rất khô hạn."
+ },
+ {
+  "w": "summer",
+  "p": "n",
+  "i": "/ˈsʌmər/",
+  "m": "mùa hè",
+  "e": "Summer is very hot here.",
+  "t": "Mùa hè ở đây rất nóng."
+ },
+ {
+  "w": "winter",
+  "p": "n",
+  "i": "/ˈwɪntər/",
+  "m": "mùa đông",
+  "e": "Winter in the north is cold.",
+  "t": "Mùa đông ở miền Bắc rất lạnh."
+ },
+ {
+  "w": "spring",
+  "p": "n",
+  "i": "/sprɪŋ/",
+  "m": "mùa xuân",
+  "e": "Flowers open in spring.",
+  "t": "Hoa nở vào mùa xuân."
+ },
+ {
+  "w": "ice",
+  "p": "n",
+  "i": "/aɪs/",
+  "m": "băng, nước đá",
+  "e": "There is ice on the road.",
+  "t": "Có băng trên mặt đường."
+ },
+ {
+  "w": "dangerous",
+  "p": "adj",
+  "i": "/ˈdeɪndʒərəs/",
+  "m": "nguy hiểm",
+  "e": "The storm is very dangerous.",
+  "t": "Cơn bão rất nguy hiểm."
+ },
+ {
+  "w": "terrible",
+  "p": "adj",
+  "i": "/ˈterəbəl/",
+  "m": "khủng khiếp, tồi tệ",
+  "e": "The weather is terrible today.",
+  "t": "Thời tiết hôm nay thật tồi tệ."
+ },
+ {
+  "w": "dark",
+  "p": "adj",
+  "i": "/dɑːrk/",
+  "m": "tối, tối tăm",
+  "e": "The sky is dark before the rain.",
+  "t": "Bầu trời tối sầm trước cơn mưa."
+ },
+ {
+  "w": "safe",
+  "p": "adj",
+  "i": "/seɪf/",
+  "m": "an toàn",
+  "e": "Everyone is safe now.",
+  "t": "Giờ mọi người đều an toàn."
+ },
+ {
+  "w": "outside",
+  "p": "adv",
+  "i": "/ˌaʊtˈsaɪd/",
+  "m": "ở ngoài, ra ngoài",
+  "e": "Don't go outside in the storm.",
+  "t": "Đừng ra ngoài khi có bão."
+ },
+ {
+  "w": "inside",
+  "p": "adv",
+  "i": "/ˌɪnˈsaɪd/",
+  "m": "ở trong, vào trong",
+  "e": "Come inside, it is raining.",
+  "t": "Vào trong nhà đi, trời đang mưa."
+ },
+ {
+  "w": "stay",
+  "p": "v",
+  "i": "/steɪ/",
+  "m": "ở lại, ở yên",
+  "e": "Please stay at home tonight.",
+  "t": "Tối nay hãy ở nhà nhé."
+ },
+ {
+  "w": "boat",
+  "p": "n",
+  "i": "/boʊt/",
+  "m": "con thuyền",
+  "e": "They help people by boat.",
+  "t": "Họ giúp người dân bằng thuyền."
+ },
+ {
+  "w": "heavy",
+  "p": "adj",
+  "i": "/ˈhevi/",
+  "m": "nặng; (mưa) to",
+  "e": "There is heavy rain tonight.",
+  "t": "Tối nay có mưa to."
+ },
+ {
+  "w": "strong",
+  "p": "adj",
+  "i": "/strɔːŋ/",
+  "m": "mạnh",
+  "e": "The wind is very strong.",
+  "t": "Gió rất mạnh."
+ },
+ {
+  "w": "move",
+  "p": "v",
+  "i": "/muːv/",
+  "m": "di chuyển, chuyển đi",
+  "e": "People move to a safe place.",
+  "t": "Người dân di chuyển đến nơi an toàn."
+ },
+ {
+  "w": "helicopter",
+  "p": "n",
+  "i": "/ˈhelɪkɑːptər/",
+  "m": "trực thăng",
+  "e": "A helicopter carried food to the village.",
+  "t": "Một chiếc trực thăng đã chở lương thực đến ngôi làng."
+ },
+ {
+  "w": "ground",
+  "p": "n",
+  "i": "/ɡraʊnd/",
+  "m": "mặt đất",
+  "e": "The ground is still wet after the rain.",
+  "t": "Mặt đất vẫn còn ướt sau cơn mưa."
+ },
+ {
+  "w": "north",
+  "p": "n",
+  "i": "/nɔːrθ/",
+  "m": "phía bắc, miền bắc",
+  "e": "It is cold in the north in winter.",
+  "t": "Miền bắc trời lạnh vào mùa đông."
+ },
+ {
+  "w": "south",
+  "p": "n",
+  "i": "/saʊθ/",
+  "m": "phía nam, miền nam",
+  "e": "The south is hot all year.",
+  "t": "Miền nam nóng quanh năm."
+ },
+ {
+  "w": "night",
+  "p": "n",
+  "i": "/naɪt/",
+  "m": "ban đêm",
+  "e": "It is very cold at night.",
+  "t": "Ban đêm trời rất lạnh."
+ },
+ {
+  "w": "afternoon",
+  "p": "n",
+  "i": "/ˌæftərˈnuːn/",
+  "m": "buổi chiều",
+  "e": "It will rain this afternoon.",
+  "t": "Chiều nay trời sẽ mưa."
+ },
+ {
+  "w": "leaf",
+  "p": "n",
+  "i": "/liːf/",
+  "m": "chiếc lá",
+  "e": "In the fall, the leaves turn yellow.",
+  "t": "Vào mùa thu, lá cây chuyển sang màu vàng."
+ },
+ {
+  "w": "sand",
+  "p": "n",
+  "i": "/sænd/",
+  "m": "cát",
+  "e": "The sand is very hot in summer.",
+  "t": "Vào mùa hè cát rất nóng."
+ },
+ {
+  "w": "jungle",
+  "p": "n",
+  "i": "/ˈdʒʌŋɡəl/",
+  "m": "rừng rậm",
+  "e": "It is hot and wet in the jungle.",
+  "t": "Trong rừng rậm trời nóng và ẩm ướt."
+ }
 ]

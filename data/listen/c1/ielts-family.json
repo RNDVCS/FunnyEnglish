@@ -1,4 +1,144 @@
 [
-{"title": "Lecture: The changing shape of the family", "vi": "Bài giảng: Diện mạo thay đổi của gia đình", "text": "Good morning. Today's lecture looks at how family structures have changed over the past half century. In many societies, the [extended] family, in which several generations lived under one roof, has gradually given way to the smaller nuclear family. One major cause is [urbanization], as young adults leave their villages to find work in cities. Another is the steady fall in [fertility] rates, driven by the rising cost of raising children and greater access to education for women. Let's turn now to the consequences. With fewer children and longer life [expectancy], many countries are facing an aging population. This creates a so-called sandwich generation of adults who must care for their own children and their elderly parents at the same time. Governments are responding in different ways, from offering tax [incentives] to larger families to investing in [residential] care. However, in cultures where [filial] duty is highly valued, placing parents in care homes can still carry a strong social [stigma].", "tr": "Chào buổi sáng. Bài giảng hôm nay xem xét cấu trúc gia đình đã thay đổi như thế nào trong nửa thế kỷ qua. Ở nhiều xã hội, gia đình nhiều thế hệ, nơi vài thế hệ cùng chung sống dưới một mái nhà, đã dần nhường chỗ cho gia đình hạt nhân nhỏ hơn. Một nguyên nhân chính là đô thị hóa, khi người trẻ rời làng quê lên thành phố tìm việc. Nguyên nhân khác là tỷ suất sinh giảm đều, do chi phí nuôi con ngày càng tăng và phụ nữ được tiếp cận giáo dục nhiều hơn. Giờ chúng ta chuyển sang các hệ quả. Với ít con hơn và tuổi thọ dài hơn, nhiều quốc gia đang đối mặt với tình trạng dân số già hóa. Điều này tạo ra cái gọi là thế hệ bánh kẹp, gồm những người trưởng thành phải cùng lúc chăm sóc con cái và cha mẹ già. Các chính phủ đang ứng phó theo những cách khác nhau, từ ưu đãi thuế cho các gia đình đông con đến đầu tư vào dịch vụ chăm sóc nội trú. Tuy nhiên, ở những nền văn hóa coi trọng đạo hiếu, việc đưa cha mẹ vào viện dưỡng lão vẫn có thể bị xã hội kỳ thị nặng nề."},
-{"title": "Essay: Should one parent stay at home?", "vi": "Bài luận: Có nên để một người ở nhà chăm con?", "text": "Some people believe that one parent should stay at home to raise young children, while others think both parents should continue working. In my view, there is no single [correct] arrangement, but families benefit when childcare [responsibilities] are shared fairly. On the one hand, a parent at home can give infants constant attention and a stable [routine], which is important for their emotional development. On the other hand, two incomes provide greater financial [security], and children who see both parents working may develop more [balanced] views of gender roles. For example, in many Scandinavian countries generous parental leave allows mothers and fathers to take turns caring for a newborn without [sacrificing] their careers. Therefore, I believe governments should make such [flexible] policies more widely available, so that each family can choose what [suits] it best.", "tr": "Một số người cho rằng một trong hai cha mẹ nên ở nhà nuôi con nhỏ, trong khi những người khác nghĩ cả hai nên tiếp tục đi làm. Theo tôi, không có cách sắp xếp nào là đúng duy nhất, nhưng gia đình sẽ được lợi khi trách nhiệm chăm con được chia sẻ công bằng. Một mặt, cha hoặc mẹ ở nhà có thể dành cho trẻ sơ sinh sự quan tâm liên tục và một nếp sinh hoạt ổn định, điều quan trọng cho sự phát triển cảm xúc của trẻ. Mặt khác, hai nguồn thu nhập mang lại sự an toàn tài chính lớn hơn, và những đứa trẻ thấy cả bố lẫn mẹ đều đi làm có thể hình thành quan điểm cân bằng hơn về vai trò giới. Chẳng hạn, ở nhiều nước Bắc Âu, chế độ nghỉ phép chăm con hào phóng cho phép cả bố và mẹ thay phiên chăm sóc em bé mà không phải hy sinh sự nghiệp. Vì vậy, tôi cho rằng chính phủ nên áp dụng rộng rãi hơn những chính sách linh hoạt như vậy, để mỗi gia đình có thể chọn điều phù hợp nhất với mình."}
+ {
+  "title": "Lecture: The changing shape of the family",
+  "vi": "Bài giảng: Diện mạo thay đổi của gia đình",
+  "type": "lecture",
+  "text": "Good morning. Today's lecture looks at how family structures have changed over the past half century. In many societies, the [extended] family, in which several generations lived under one roof, has gradually given way to the smaller nuclear family. One major cause is [urbanization], as young adults leave their villages to find work in cities. Another is the steady fall in [fertility] rates, driven by the rising cost of raising children and greater access to education for women. Let's turn now to the consequences. With fewer children and longer life [expectancy], many countries are facing an aging population. This creates a so-called sandwich generation of adults who must care for their own children and their elderly parents at the same time. Governments are responding in different ways, from offering tax [incentives] to larger families to investing in [residential] care. However, in cultures where [filial] duty is highly valued, placing parents in care homes can still carry a strong social [stigma].",
+  "tr": "Chào buổi sáng. Bài giảng hôm nay xem xét cấu trúc gia đình đã thay đổi như thế nào trong nửa thế kỷ qua. Ở nhiều xã hội, gia đình nhiều thế hệ, nơi vài thế hệ cùng chung sống dưới một mái nhà, đã dần nhường chỗ cho gia đình hạt nhân nhỏ hơn. Một nguyên nhân chính là đô thị hóa, khi người trẻ rời làng quê lên thành phố tìm việc. Nguyên nhân khác là tỷ suất sinh giảm đều, do chi phí nuôi con ngày càng tăng và phụ nữ được tiếp cận giáo dục nhiều hơn. Giờ chúng ta chuyển sang các hệ quả. Với ít con hơn và tuổi thọ dài hơn, nhiều quốc gia đang đối mặt với tình trạng dân số già hóa. Điều này tạo ra cái gọi là thế hệ bánh kẹp, gồm những người trưởng thành phải cùng lúc chăm sóc con cái và cha mẹ già. Các chính phủ đang ứng phó theo những cách khác nhau, từ ưu đãi thuế cho các gia đình đông con đến đầu tư vào dịch vụ chăm sóc nội trú. Tuy nhiên, ở những nền văn hóa coi trọng đạo hiếu, việc đưa cha mẹ vào viện dưỡng lão vẫn có thể bị xã hội kỳ thị nặng nề.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ɪkˈstendɪd/",
+    "m": "(gia đình) nhiều thế hệ"
+   },
+   {
+    "p": "n",
+    "i": "/ˌɜːrbənəˈzeɪʃən/",
+    "m": "sự đô thị hóa"
+   },
+   {
+    "p": "n",
+    "i": "/fərˈtɪləti/",
+    "m": "(tỷ lệ) sinh"
+   },
+   {
+    "p": "n",
+    "i": "/ɪkˈspektənsi/",
+    "m": "(tuổi thọ) trung bình"
+   },
+   {
+    "p": "n",
+    "i": "/ɪnˈsentɪvz/",
+    "m": "ưu đãi, khuyến khích"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌrezɪˈdenʃəl/",
+    "m": "(chăm sóc) nội trú"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈfɪliəl/",
+    "m": "(đạo) hiếu"
+   },
+   {
+    "p": "n",
+    "i": "/ˈstɪɡmə/",
+    "m": "sự kỳ thị"
+   }
+  ]
+ },
+ {
+  "title": "Essay: Should one parent stay at home?",
+  "vi": "Bài luận: Có nên để một người ở nhà chăm con?",
+  "type": "essay",
+  "text": "Some people believe that one parent should stay at home to raise young children, while others think both parents should continue working. In my view, there is no single [correct] arrangement, but families benefit when childcare [responsibilities] are shared fairly. On the one hand, a parent at home can give infants constant attention and a stable [routine], which is important for their emotional development. On the other hand, two incomes provide greater financial [security], and children who see both parents working may develop more [balanced] views of gender roles. For example, in many Scandinavian countries generous parental leave allows mothers and fathers to take turns caring for a newborn without [sacrificing] their careers. Therefore, I believe governments should make such [flexible] policies more widely available, so that each family can choose what [suits] it best.",
+  "tr": "Một số người cho rằng một trong hai cha mẹ nên ở nhà nuôi con nhỏ, trong khi những người khác nghĩ cả hai nên tiếp tục đi làm. Theo tôi, không có cách sắp xếp nào là đúng duy nhất, nhưng gia đình sẽ được lợi khi trách nhiệm chăm con được chia sẻ công bằng. Một mặt, cha hoặc mẹ ở nhà có thể dành cho trẻ sơ sinh sự quan tâm liên tục và một nếp sinh hoạt ổn định, điều quan trọng cho sự phát triển cảm xúc của trẻ. Mặt khác, hai nguồn thu nhập mang lại sự an toàn tài chính lớn hơn, và những đứa trẻ thấy cả bố lẫn mẹ đều đi làm có thể hình thành quan điểm cân bằng hơn về vai trò giới. Chẳng hạn, ở nhiều nước Bắc Âu, chế độ nghỉ phép chăm con hào phóng cho phép cả bố và mẹ thay phiên chăm sóc em bé mà không phải hy sinh sự nghiệp. Vì vậy, tôi cho rằng chính phủ nên áp dụng rộng rãi hơn những chính sách linh hoạt như vậy, để mỗi gia đình có thể chọn điều phù hợp nhất với mình.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/kəˈrekt/",
+    "m": "đúng đắn"
+   },
+   {
+    "p": "n",
+    "i": "/rɪˌspɑːnsəˈbɪlətiz/",
+    "m": "trách nhiệm"
+   },
+   {
+    "p": "n",
+    "i": "/ruːˈtiːn/",
+    "m": "nếp sinh hoạt"
+   },
+   {
+    "p": "n",
+    "i": "/sɪˈkjʊrəti/",
+    "m": "sự ổn định, an toàn"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈbælənst/",
+    "m": "cân bằng"
+   },
+   {
+    "p": "v",
+    "i": "/ˈsækrɪfaɪsɪŋ/",
+    "m": "hy sinh"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈfleksəbəl/",
+    "m": "linh hoạt"
+   },
+   {
+    "p": "v",
+    "i": "/suːts/",
+    "m": "phù hợp với"
+   }
+  ]
+ },
+ {
+  "title": "Speaking Part 2: A Family Member I Admire",
+  "vi": "Nói phần 2: Một người thân tôi ngưỡng mộ",
+  "type": "longturn",
+  "text": "I'd like to talk about my grandmother, who is the person in my family I admire most. She's eighty-two now and lives with my parents and me in Hanoi, so we're a typical [multigenerational] household. When she was young, she lost her husband during the war and had to [raise] four children on her own while working as a seamstress. I find it incredible that she managed to [juggle] all of that with almost no support. What I admire most is her [resilience]. Despite all the hardships she went through, she never complains, and she has a wonderful sense of humor. She's also the glue that holds our family together. Whenever there's a [disagreement] between relatives, she's the one who brings everyone back to the table. Since I was little, she has taught me the importance of family [ties] and respect for elders. Nowadays, many young people move away from their parents, and I understand why. But living with her has shown me how much we can learn from older generations, and I feel very [privileged] to have her in my life.",
+  "tr": "Tôi muốn kể về bà tôi, người mà tôi ngưỡng mộ nhất trong gia đình. Năm nay bà tám mươi hai tuổi và sống cùng bố mẹ và tôi ở Hà Nội, nên nhà tôi là một gia đình nhiều thế hệ điển hình. Khi còn trẻ, bà mất chồng trong chiến tranh và phải một mình nuôi bốn người con trong khi làm thợ may. Tôi thấy thật phi thường khi bà xoay xở được tất cả những việc đó mà gần như không có sự hỗ trợ nào. Điều tôi ngưỡng mộ nhất ở bà là sự kiên cường. Dù đã trải qua bao gian khổ, bà không bao giờ than phiền, và bà có khiếu hài hước tuyệt vời. Bà cũng là chất keo gắn kết cả gia đình. Mỗi khi họ hàng có bất đồng, bà là người đưa mọi người trở lại bàn nói chuyện. Từ khi tôi còn nhỏ, bà đã dạy tôi tầm quan trọng của tình thân gia đình và sự kính trọng người lớn tuổi. Ngày nay, nhiều người trẻ dọn ra sống xa bố mẹ, và tôi hiểu lý do. Nhưng sống cùng bà đã cho tôi thấy chúng ta có thể học hỏi được bao nhiêu từ thế hệ đi trước, và tôi cảm thấy rất may mắn khi có bà trong đời.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˌmʌltiˌdʒenəˈreɪʃənəl/",
+    "m": "nhiều thế hệ"
+   },
+   {
+    "p": "v",
+    "i": "/reɪz/",
+    "m": "nuôi nấng"
+   },
+   {
+    "p": "v",
+    "i": "/ˈdʒʌɡəl/",
+    "m": "xoay xở (nhiều việc cùng lúc)"
+   },
+   {
+    "p": "n",
+    "i": "/rɪˈzɪliəns/",
+    "m": "sự kiên cường"
+   },
+   {
+    "p": "n",
+    "i": "/ˌdɪsəˈɡriːmənt/",
+    "m": "sự bất đồng"
+   },
+   {
+    "p": "n",
+    "i": "/taɪz/",
+    "m": "(tình) thân, mối gắn kết"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈprɪvəlɪdʒd/",
+    "m": "may mắn, có đặc ân"
+   }
+  ]
+ }
 ]

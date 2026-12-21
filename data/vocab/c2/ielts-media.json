@@ -1,26 +1,258 @@
 [
-{"w": "product placement", "p": "n", "i": "/ˈprɑːdʌkt ˈpleɪsmənt/", "m": "quảng cáo lồng ghép sản phẩm", "e": "Product placement blurs the line between entertainment and advertising.", "t": "Quảng cáo lồng ghép sản phẩm làm mờ ranh giới giữa giải trí và quảng cáo."},
-{"w": "filter bubble", "p": "n", "i": "/ˈfɪltər ˈbʌbəl/", "m": "bong bóng lọc thông tin", "e": "Personalized feeds trap users in a filter bubble of agreeable opinions.", "t": "Các bảng tin cá nhân hóa giam người dùng trong một bong bóng lọc chỉ toàn những quan điểm dễ nghe."},
-{"w": "media literacy", "p": "n", "i": "/ˈmiːdiə ˈlɪtərəsi/", "m": "năng lực hiểu biết truyền thông", "e": "Schools should teach media literacy so that pupils can spot manipulation.", "t": "Trường học nên dạy năng lực hiểu biết truyền thông để học sinh có thể nhận ra sự thao túng."},
-{"w": "fourth estate", "p": "n", "i": "/fɔːrθ ɪˈsteɪt/", "m": "báo chí, quyền lực thứ tư", "e": "A free fourth estate is essential for holding the powerful to account.", "t": "Một nền báo chí tự do là điều thiết yếu để buộc giới quyền lực phải chịu trách nhiệm."},
-{"w": "pester power", "p": "n", "i": "/ˈpestər ˈpaʊər/", "m": "sức ép nằn nì của trẻ lên cha mẹ", "e": "Advertisers deliberately exploit pester power by targeting young children.", "t": "Các nhà quảng cáo cố tình khai thác sức ép nằn nì của trẻ bằng cách nhắm vào trẻ nhỏ."},
-{"w": "celebrity culture", "p": "n", "i": "/səˈlebrəti ˈkʌltʃər/", "m": "văn hóa sùng bái người nổi tiếng", "e": "Celebrity culture encourages teenagers to value fame above genuine achievement.", "t": "Văn hóa sùng bái người nổi tiếng khiến thanh thiếu niên coi trọng danh tiếng hơn thành tựu thực sự."},
-{"w": "media baron", "p": "n", "i": "/ˈmiːdiə ˈberən/", "m": "trùm truyền thông", "e": "When a single media baron owns several newspapers, diversity of opinion suffers.", "t": "Khi một trùm truyền thông sở hữu nhiều tờ báo, sự đa dạng quan điểm bị tổn hại."},
-{"w": "conspiracy theory", "p": "n", "i": "/kənˈspɪrəsi ˈθɪri/", "m": "thuyết âm mưu", "e": "Social networks allow a baseless conspiracy theory to spread within hours.", "t": "Mạng xã hội cho phép một thuyết âm mưu vô căn cứ lan truyền chỉ trong vài giờ."},
-{"w": "sensationalist", "p": "adj", "i": "/senˈseɪʃənəlɪst/", "m": "giật gân", "e": "Sensationalist headlines distort the public perception of crime.", "t": "Những tiêu đề giật gân làm méo mó nhận thức của công chúng về tội phạm."},
-{"w": "tabloidization", "p": "n", "i": "/ˌtæblɔɪdəˈzeɪʃən/", "m": "sự lá cải hóa", "e": "The tabloidization of serious news has trivialized political debate.", "t": "Sự lá cải hóa tin tức nghiêm túc đã tầm thường hóa cuộc tranh luận chính trị."},
-{"w": "editorialize", "p": "v", "i": "/ˌedəˈtɔːriəlaɪz/", "m": "lồng ý kiến cá nhân vào tin tức", "e": "Reporters should present the facts without editorializing about them.", "t": "Phóng viên nên trình bày sự thật mà không lồng ý kiến cá nhân vào."},
-{"w": "sycophantic", "p": "adj", "i": "/ˌsɪkəˈfæntɪk/", "m": "xu nịnh, bợ đỡ", "e": "State television offered sycophantic coverage of every government announcement.", "t": "Truyền hình nhà nước đưa tin một cách xu nịnh về mọi thông báo của chính phủ."},
-{"w": "vilify", "p": "v", "i": "/ˈvɪləfaɪ/", "m": "phỉ báng, bôi nhọ", "e": "Some newspapers routinely vilify migrants in order to boost their sales.", "t": "Một số tờ báo thường xuyên bôi nhọ người di cư để tăng doanh số."},
-{"w": "salacious", "p": "adj", "i": "/səˈleɪʃəs/", "m": "khiêu gợi, dung tục", "e": "Readers are drawn to salacious gossip about the private lives of stars.", "t": "Độc giả bị thu hút bởi những chuyện tầm phào dung tục về đời tư của các ngôi sao."},
-{"w": "voyeurism", "p": "n", "i": "/vɔɪˈjɝːrɪzəm/", "m": "thói tò mò soi mói đời tư", "e": "Reality television thrives on a kind of collective voyeurism.", "t": "Truyền hình thực tế phát triển nhờ một kiểu tò mò soi mói đời tư tập thể."},
-{"w": "commodification", "p": "n", "i": "/kəˌmɑːdəfəˈkeɪʃən/", "m": "sự hàng hóa hóa", "e": "Critics deplore the commodification of childhood by toy advertisers.", "t": "Giới phê bình lên án việc các nhà quảng cáo đồ chơi biến tuổi thơ thành hàng hóa."},
-{"w": "subliminal", "p": "adj", "i": "/sʌbˈlɪmənəl/", "m": "tác động vào tiềm thức", "e": "Subliminal messages in advertising are banned in many countries.", "t": "Thông điệp tác động vào tiềm thức trong quảng cáo bị cấm ở nhiều quốc gia."},
-{"w": "infotainment", "p": "n", "i": "/ˌɪnfoʊˈteɪnmənt/", "m": "tin tức pha giải trí", "e": "Much of what passes for news today is little more than infotainment.", "t": "Phần lớn những gì được gọi là tin tức ngày nay chẳng khác gì tin pha giải trí."},
-{"w": "unsubstantiated", "p": "adj", "i": "/ˌʌnsəbˈstænʃieɪtɪd/", "m": "không có căn cứ", "e": "The article repeated unsubstantiated claims without checking a single source.", "t": "Bài báo lặp lại những cáo buộc không có căn cứ mà không kiểm tra lấy một nguồn nào."},
-{"w": "insidious", "p": "adj", "i": "/ɪnˈsɪdiəs/", "m": "âm thầm gây hại", "e": "The influence of advertising on children is subtle but insidious.", "t": "Ảnh hưởng của quảng cáo lên trẻ em tuy tinh vi nhưng âm thầm gây hại."},
-{"w": "desensitize", "p": "v", "i": "/diːˈsensətaɪz/", "m": "làm chai sạn, làm giảm nhạy cảm", "e": "Constant exposure to violent images may desensitize young viewers.", "t": "Việc liên tục tiếp xúc với hình ảnh bạo lực có thể khiến khán giả trẻ trở nên chai sạn."},
-{"w": "impressionable", "p": "adj", "i": "/ɪmˈpreʃənəbəl/", "m": "dễ bị ảnh hưởng", "e": "Impressionable teenagers often imitate the behavior of online influencers.", "t": "Thanh thiếu niên dễ bị ảnh hưởng thường bắt chước hành vi của những người có ảnh hưởng trên mạng."},
-{"w": "glamorize", "p": "v", "i": "/ˈɡlæməraɪz/", "m": "tô vẽ hào nhoáng", "e": "Films that glamorize smoking may encourage young people to start.", "t": "Những bộ phim tô vẽ hào nhoáng việc hút thuốc có thể khiến người trẻ bắt đầu hút."},
-{"w": "hagiography", "p": "n", "i": "/ˌhæɡiˈɑːɡrəfi/", "m": "tiểu sử tô hồng", "e": "The documentary was less a balanced portrait than a hagiography.", "t": "Bộ phim tài liệu ấy không phải một bức chân dung cân bằng mà là một bản tô hồng."}
+ {
+  "w": "product placement",
+  "p": "n",
+  "i": "/ˈprɑːdʌkt ˈpleɪsmənt/",
+  "m": "quảng cáo lồng ghép sản phẩm",
+  "e": "Product placement blurs the line between entertainment and advertising.",
+  "t": "Quảng cáo lồng ghép sản phẩm làm mờ ranh giới giữa giải trí và quảng cáo."
+ },
+ {
+  "w": "filter bubble",
+  "p": "n",
+  "i": "/ˈfɪltər ˈbʌbəl/",
+  "m": "bong bóng lọc thông tin",
+  "e": "Personalized feeds trap users in a filter bubble of agreeable opinions.",
+  "t": "Các bảng tin cá nhân hóa giam người dùng trong một bong bóng lọc chỉ toàn những quan điểm dễ nghe."
+ },
+ {
+  "w": "media literacy",
+  "p": "n",
+  "i": "/ˈmiːdiə ˈlɪtərəsi/",
+  "m": "năng lực hiểu biết truyền thông",
+  "e": "Schools should teach media literacy so that pupils can spot manipulation.",
+  "t": "Trường học nên dạy năng lực hiểu biết truyền thông để học sinh có thể nhận ra sự thao túng."
+ },
+ {
+  "w": "fourth estate",
+  "p": "n",
+  "i": "/fɔːrθ ɪˈsteɪt/",
+  "m": "báo chí, quyền lực thứ tư",
+  "e": "A free fourth estate is essential for holding the powerful to account.",
+  "t": "Một nền báo chí tự do là điều thiết yếu để buộc giới quyền lực phải chịu trách nhiệm."
+ },
+ {
+  "w": "pester power",
+  "p": "n",
+  "i": "/ˈpestər ˈpaʊər/",
+  "m": "sức ép nằn nì của trẻ lên cha mẹ",
+  "e": "Advertisers deliberately exploit pester power by targeting young children.",
+  "t": "Các nhà quảng cáo cố tình khai thác sức ép nằn nì của trẻ bằng cách nhắm vào trẻ nhỏ."
+ },
+ {
+  "w": "celebrity culture",
+  "p": "n",
+  "i": "/səˈlebrəti ˈkʌltʃər/",
+  "m": "văn hóa sùng bái người nổi tiếng",
+  "e": "Celebrity culture encourages teenagers to value fame above genuine achievement.",
+  "t": "Văn hóa sùng bái người nổi tiếng khiến thanh thiếu niên coi trọng danh tiếng hơn thành tựu thực sự."
+ },
+ {
+  "w": "media baron",
+  "p": "n",
+  "i": "/ˈmiːdiə ˈberən/",
+  "m": "trùm truyền thông",
+  "e": "When a single media baron owns several newspapers, diversity of opinion suffers.",
+  "t": "Khi một trùm truyền thông sở hữu nhiều tờ báo, sự đa dạng quan điểm bị tổn hại."
+ },
+ {
+  "w": "conspiracy theory",
+  "p": "n",
+  "i": "/kənˈspɪrəsi ˈθɪri/",
+  "m": "thuyết âm mưu",
+  "e": "Social networks allow a baseless conspiracy theory to spread within hours.",
+  "t": "Mạng xã hội cho phép một thuyết âm mưu vô căn cứ lan truyền chỉ trong vài giờ."
+ },
+ {
+  "w": "sensationalist",
+  "p": "adj",
+  "i": "/senˈseɪʃənəlɪst/",
+  "m": "giật gân",
+  "e": "Sensationalist headlines distort the public perception of crime.",
+  "t": "Những tiêu đề giật gân làm méo mó nhận thức của công chúng về tội phạm."
+ },
+ {
+  "w": "tabloidization",
+  "p": "n",
+  "i": "/ˌtæblɔɪdəˈzeɪʃən/",
+  "m": "sự lá cải hóa",
+  "e": "The tabloidization of serious news has trivialized political debate.",
+  "t": "Sự lá cải hóa tin tức nghiêm túc đã tầm thường hóa cuộc tranh luận chính trị."
+ },
+ {
+  "w": "editorialize",
+  "p": "v",
+  "i": "/ˌedəˈtɔːriəlaɪz/",
+  "m": "lồng ý kiến cá nhân vào tin tức",
+  "e": "Reporters should present the facts without editorializing about them.",
+  "t": "Phóng viên nên trình bày sự thật mà không lồng ý kiến cá nhân vào."
+ },
+ {
+  "w": "sycophantic",
+  "p": "adj",
+  "i": "/ˌsɪkəˈfæntɪk/",
+  "m": "xu nịnh, bợ đỡ",
+  "e": "State television offered sycophantic coverage of every government announcement.",
+  "t": "Truyền hình nhà nước đưa tin một cách xu nịnh về mọi thông báo của chính phủ."
+ },
+ {
+  "w": "vilify",
+  "p": "v",
+  "i": "/ˈvɪləfaɪ/",
+  "m": "phỉ báng, bôi nhọ",
+  "e": "Some newspapers routinely vilify migrants in order to boost their sales.",
+  "t": "Một số tờ báo thường xuyên bôi nhọ người di cư để tăng doanh số."
+ },
+ {
+  "w": "salacious",
+  "p": "adj",
+  "i": "/səˈleɪʃəs/",
+  "m": "khiêu gợi, dung tục",
+  "e": "Readers are drawn to salacious gossip about the private lives of stars.",
+  "t": "Độc giả bị thu hút bởi những chuyện tầm phào dung tục về đời tư của các ngôi sao."
+ },
+ {
+  "w": "voyeurism",
+  "p": "n",
+  "i": "/vɔɪˈjɝːrɪzəm/",
+  "m": "thói tò mò soi mói đời tư",
+  "e": "Reality television thrives on a kind of collective voyeurism.",
+  "t": "Truyền hình thực tế phát triển nhờ một kiểu tò mò soi mói đời tư tập thể."
+ },
+ {
+  "w": "commodification",
+  "p": "n",
+  "i": "/kəˌmɑːdəfəˈkeɪʃən/",
+  "m": "sự hàng hóa hóa",
+  "e": "Critics deplore the commodification of childhood by toy advertisers.",
+  "t": "Giới phê bình lên án việc các nhà quảng cáo đồ chơi biến tuổi thơ thành hàng hóa."
+ },
+ {
+  "w": "subliminal",
+  "p": "adj",
+  "i": "/sʌbˈlɪmənəl/",
+  "m": "tác động vào tiềm thức",
+  "e": "Subliminal messages in advertising are banned in many countries.",
+  "t": "Thông điệp tác động vào tiềm thức trong quảng cáo bị cấm ở nhiều quốc gia."
+ },
+ {
+  "w": "infotainment",
+  "p": "n",
+  "i": "/ˌɪnfoʊˈteɪnmənt/",
+  "m": "tin tức pha giải trí",
+  "e": "Much of what passes for news today is little more than infotainment.",
+  "t": "Phần lớn những gì được gọi là tin tức ngày nay chẳng khác gì tin pha giải trí."
+ },
+ {
+  "w": "unsubstantiated",
+  "p": "adj",
+  "i": "/ˌʌnsəbˈstænʃieɪtɪd/",
+  "m": "không có căn cứ",
+  "e": "The article repeated unsubstantiated claims without checking a single source.",
+  "t": "Bài báo lặp lại những cáo buộc không có căn cứ mà không kiểm tra lấy một nguồn nào."
+ },
+ {
+  "w": "insidious",
+  "p": "adj",
+  "i": "/ɪnˈsɪdiəs/",
+  "m": "âm thầm gây hại",
+  "e": "The influence of advertising on children is subtle but insidious.",
+  "t": "Ảnh hưởng của quảng cáo lên trẻ em tuy tinh vi nhưng âm thầm gây hại."
+ },
+ {
+  "w": "desensitize",
+  "p": "v",
+  "i": "/diːˈsensətaɪz/",
+  "m": "làm chai sạn, làm giảm nhạy cảm",
+  "e": "Constant exposure to violent images may desensitize young viewers.",
+  "t": "Việc liên tục tiếp xúc với hình ảnh bạo lực có thể khiến khán giả trẻ trở nên chai sạn."
+ },
+ {
+  "w": "impressionable",
+  "p": "adj",
+  "i": "/ɪmˈpreʃənəbəl/",
+  "m": "dễ bị ảnh hưởng",
+  "e": "Impressionable teenagers often imitate the behavior of online influencers.",
+  "t": "Thanh thiếu niên dễ bị ảnh hưởng thường bắt chước hành vi của những người có ảnh hưởng trên mạng."
+ },
+ {
+  "w": "glamorize",
+  "p": "v",
+  "i": "/ˈɡlæməraɪz/",
+  "m": "tô vẽ hào nhoáng",
+  "e": "Films that glamorize smoking may encourage young people to start.",
+  "t": "Những bộ phim tô vẽ hào nhoáng việc hút thuốc có thể khiến người trẻ bắt đầu hút."
+ },
+ {
+  "w": "hagiography",
+  "p": "n",
+  "i": "/ˌhæɡiˈɑːɡrəfi/",
+  "m": "tiểu sử tô hồng",
+  "e": "The documentary was less a balanced portrait than a hagiography.",
+  "t": "Bộ phim tài liệu ấy không phải một bức chân dung cân bằng mà là một bản tô hồng."
+ },
+ {
+  "w": "scaremongering",
+  "p": "n",
+  "i": "/ˈskɛrˌmʌŋɡərɪŋ/",
+  "m": "sự gieo rắc hoang mang",
+  "e": "The minister dismissed the newspaper's warnings as pure scaremongering.",
+  "t": "Bộ trưởng gạt đi những cảnh báo của tờ báo, cho rằng đó chỉ là gieo rắc hoang mang."
+ },
+ {
+  "w": "trivialize",
+  "p": "v",
+  "i": "/ˈtrɪviəˌlaɪz/",
+  "m": "tầm thường hóa, xem nhẹ",
+  "e": "Comedy shows sometimes trivialize serious social problems.",
+  "t": "Các chương trình hài đôi khi tầm thường hóa những vấn đề xã hội nghiêm trọng."
+ },
+ {
+  "w": "partisanship",
+  "p": "n",
+  "i": "/ˈpɑrtəzənˌʃɪp/",
+  "m": "tính đảng phái, thiên vị phe phái",
+  "e": "Growing partisanship has made balanced reporting increasingly rare.",
+  "t": "Tính đảng phái gia tăng khiến việc đưa tin cân bằng ngày càng hiếm hoi."
+ },
+ {
+  "w": "post-truth",
+  "p": "adj",
+  "i": "/ˌpoʊst ˈtruθ/",
+  "m": "hậu sự thật",
+  "e": "In a post-truth era, emotional appeals often outweigh hard evidence.",
+  "t": "Trong kỷ nguyên hậu sự thật, những lời kêu gọi cảm xúc thường lấn át bằng chứng xác thực."
+ },
+ {
+  "w": "mendacious",
+  "p": "adj",
+  "i": "/mɛnˈdeɪʃəs/",
+  "m": "dối trá",
+  "e": "The tabloid was condemned for publishing mendacious stories about public figures.",
+  "t": "Tờ báo lá cải bị lên án vì đăng những câu chuyện dối trá về các nhân vật của công chúng."
+ },
+ {
+  "w": "agenda-setting",
+  "p": "n",
+  "i": "/əˈdʒɛndə ˌsɛtɪŋ/",
+  "m": "sự định hướng dư luận",
+  "e": "Through agenda-setting, the media decide which issues the public considers important.",
+  "t": "Thông qua việc định hướng dư luận, truyền thông quyết định vấn đề nào được công chúng coi là quan trọng."
+ },
+ {
+  "w": "citizen journalism",
+  "p": "n",
+  "i": "/ˈsɪtəzən ˈdʒɝnəˌlɪzəm/",
+  "m": "báo chí công dân",
+  "e": "Smartphones have given rise to a new wave of citizen journalism.",
+  "t": "Điện thoại thông minh đã làm nảy sinh một làn sóng báo chí công dân mới."
+ },
+ {
+  "w": "gutter press",
+  "p": "n",
+  "i": "/ˈɡʌtər ˌprɛs/",
+  "m": "báo lá cải rẻ tiền",
+  "e": "Politicians often blame the gutter press for invading their privacy.",
+  "t": "Các chính trị gia thường đổ lỗi cho báo lá cải rẻ tiền vì xâm phạm đời tư của họ."
+ }
 ]

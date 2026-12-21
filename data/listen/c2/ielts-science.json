@@ -1,4 +1,139 @@
 [
-{"title": "Lecture: Who Should Pay for Science?", "vi": "Bài giảng: Ai nên chi trả cho khoa học?", "text": "Good morning. In today's lecture I'd like to look at the question of how scientific research should be funded. Broadly speaking, there are two traditions. The first holds that governments should support [blue-sky] research, that is, inquiry driven purely by curiosity, with no obvious practical application. Supporters point out that many transformative technologies, from lasers to the internet, grew out of work that seemed useless at the time, and that great discoveries are often [serendipitous]. The second tradition emphasizes applied research with measurable economic returns. Under this model, universities are encouraged to [commercialize] their findings, patent new techniques and create [spin-off] companies. Let's turn now to the risks of this second approach. When funding depends on short-term results, researchers may be tempted to exaggerate their findings, which some argue has contributed to the so-called [reproducibility] crisis. Moreover, [private] sponsors may discourage the publication of [inconvenient] results. Next time, we'll look at how peer review attempts to [safeguard] scientific integrity.", "tr": "Chào buổi sáng. Trong bài giảng hôm nay, tôi muốn xem xét câu hỏi nghiên cứu khoa học nên được tài trợ như thế nào. Nói chung, có hai truyền thống. Truyền thống thứ nhất cho rằng chính phủ nên hỗ trợ nghiên cứu cơ bản thuần túy, tức là những tìm tòi xuất phát hoàn toàn từ trí tò mò, không có ứng dụng thực tiễn rõ ràng. Những người ủng hộ chỉ ra rằng nhiều công nghệ mang tính đột phá, từ tia laser đến internet, đã nảy sinh từ những công trình có vẻ vô ích vào thời điểm đó, và rằng những khám phá vĩ đại thường đến từ sự tình cờ may mắn. Truyền thống thứ hai nhấn mạnh nghiên cứu ứng dụng với lợi ích kinh tế đo lường được. Theo mô hình này, các trường đại học được khuyến khích thương mại hóa phát hiện của mình, đăng ký bằng sáng chế cho kỹ thuật mới và lập ra các công ty tách ra từ nghiên cứu. Giờ chúng ta hãy chuyển sang những rủi ro của cách tiếp cận thứ hai. Khi nguồn tài trợ phụ thuộc vào kết quả ngắn hạn, các nhà nghiên cứu có thể bị cám dỗ phóng đại phát hiện của mình, điều mà một số người cho là đã góp phần gây ra cái gọi là cuộc khủng hoảng về khả năng lặp lại kết quả. Hơn nữa, các nhà tài trợ tư nhân có thể ngăn cản việc công bố những kết quả bất lợi cho họ. Lần tới, chúng ta sẽ xem xét cách bình duyệt đồng cấp cố gắng bảo vệ sự liêm chính khoa học."},
-{"title": "Should Animal Testing Be Banned?", "vi": "Có nên cấm thử nghiệm trên động vật?", "text": "Some people argue that animal testing is morally indefensible and should be banned outright. However, I believe that, in certain circumstances, [animal] experimentation remains a regrettable necessity. It is true that growing evidence of animal [sentience] makes the suffering caused in laboratories difficult to justify, and the history of [vivisection] contains many examples of needless cruelty. Yet a complete ban would seriously hamper medical progress. For example, vaccines and many cancer treatments could not have been developed safely without first being tested on living organisms. That said, researchers have an obligation to minimize harm. Computer models and human tissue grown in [laboratories] can increasingly [replace] animals, and testing for cosmetics is very hard to defend. Strict ethical review should ensure that animals are used only when no [viable] alternative exists. In conclusion, rather than an outright prohibition, governments should impose rigorous [regulation] and invest generously in alternative methods.", "tr": "Một số người cho rằng thử nghiệm trên động vật là không thể biện minh về mặt đạo đức và nên bị cấm hoàn toàn. Tuy nhiên, tôi tin rằng trong một số hoàn cảnh nhất định, thí nghiệm trên động vật vẫn là một sự cần thiết đáng tiếc. Đúng là bằng chứng ngày càng nhiều về khả năng cảm nhận của động vật khiến những đau đớn gây ra trong phòng thí nghiệm khó có thể biện minh, và lịch sử giải phẫu động vật sống chứa đựng nhiều ví dụ về sự tàn nhẫn không cần thiết. Thế nhưng một lệnh cấm hoàn toàn sẽ cản trở nghiêm trọng tiến bộ y học. Ví dụ, vắc xin và nhiều phương pháp điều trị ung thư đã không thể được phát triển an toàn nếu không được thử nghiệm trước trên sinh vật sống. Dù vậy, các nhà nghiên cứu có nghĩa vụ giảm thiểu tổn hại. Mô hình máy tính và mô người được nuôi cấy trong phòng thí nghiệm ngày càng có thể thay thế động vật, còn việc thử nghiệm mỹ phẩm thì rất khó bào chữa. Quy trình thẩm định đạo đức nghiêm ngặt cần đảm bảo động vật chỉ được sử dụng khi không có phương án thay thế khả thi nào. Tóm lại, thay vì cấm hoàn toàn, chính phủ nên áp đặt quy định chặt chẽ và đầu tư mạnh tay vào các phương pháp thay thế."}
+ {
+  "title": "Lecture: Who Should Pay for Science?",
+  "vi": "Bài giảng: Ai nên chi trả cho khoa học?",
+  "type": "lecture",
+  "text": "Good morning. In today's lecture I'd like to look at the question of how scientific research should be funded. Broadly speaking, there are two traditions. The first holds that governments should support [blue-sky] research, that is, inquiry driven purely by curiosity, with no obvious practical application. Supporters point out that many transformative technologies, from lasers to the internet, grew out of work that seemed useless at the time, and that great discoveries are often [serendipitous]. The second tradition emphasizes applied research with measurable economic returns. Under this model, universities are encouraged to [commercialize] their findings, patent new techniques and create [spin-off] companies. Let's turn now to the risks of this second approach. When funding depends on short-term results, researchers may be tempted to exaggerate their findings, which some argue has contributed to the so-called [reproducibility] crisis. Moreover, [private] sponsors may discourage the publication of [inconvenient] results. Next time, we'll look at how peer review attempts to [safeguard] scientific integrity.",
+  "tr": "Chào buổi sáng. Trong bài giảng hôm nay, tôi muốn xem xét câu hỏi nghiên cứu khoa học nên được tài trợ như thế nào. Nói chung, có hai truyền thống. Truyền thống thứ nhất cho rằng chính phủ nên hỗ trợ nghiên cứu cơ bản thuần túy, tức là những tìm tòi xuất phát hoàn toàn từ trí tò mò, không có ứng dụng thực tiễn rõ ràng. Những người ủng hộ chỉ ra rằng nhiều công nghệ mang tính đột phá, từ tia laser đến internet, đã nảy sinh từ những công trình có vẻ vô ích vào thời điểm đó, và rằng những khám phá vĩ đại thường đến từ sự tình cờ may mắn. Truyền thống thứ hai nhấn mạnh nghiên cứu ứng dụng với lợi ích kinh tế đo lường được. Theo mô hình này, các trường đại học được khuyến khích thương mại hóa phát hiện của mình, đăng ký bằng sáng chế cho kỹ thuật mới và lập ra các công ty tách ra từ nghiên cứu. Giờ chúng ta hãy chuyển sang những rủi ro của cách tiếp cận thứ hai. Khi nguồn tài trợ phụ thuộc vào kết quả ngắn hạn, các nhà nghiên cứu có thể bị cám dỗ phóng đại phát hiện của mình, điều mà một số người cho là đã góp phần gây ra cái gọi là cuộc khủng hoảng về khả năng lặp lại kết quả. Hơn nữa, các nhà tài trợ tư nhân có thể ngăn cản việc công bố những kết quả bất lợi cho họ. Lần tới, chúng ta sẽ xem xét cách bình duyệt đồng cấp cố gắng bảo vệ sự liêm chính khoa học.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˈbluˌskaɪ/",
+    "m": "thuần túy, không vì ứng dụng"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌserənˈdɪpɪtəs/",
+    "m": "tình cờ mà may mắn"
+   },
+   {
+    "p": "v",
+    "i": "/kəˈmɜrʃəˌlaɪz/",
+    "m": "thương mại hóa"
+   },
+   {
+    "p": "n",
+    "i": "/ˈspɪnˌɔf/",
+    "m": "công ty tách ra (từ nghiên cứu)"
+   },
+   {
+    "p": "n",
+    "i": "/ˌriprəˌdusəˈbɪləti/",
+    "m": "khả năng tái lập (kết quả)"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈpraɪvət/",
+    "m": "tư nhân"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌɪnkənˈvinjənt/",
+    "m": "bất lợi, không như mong muốn"
+   },
+   {
+    "p": "v",
+    "i": "/ˈseɪfˌɡɑrd/",
+    "m": "bảo vệ"
+   }
+  ]
+ },
+ {
+  "title": "Should Animal Testing Be Banned?",
+  "vi": "Có nên cấm thử nghiệm trên động vật?",
+  "type": "essay",
+  "text": "Some people argue that animal testing is morally indefensible and should be banned outright. However, I believe that, in certain circumstances, [animal] experimentation remains a regrettable necessity. It is true that growing evidence of animal [sentience] makes the suffering caused in laboratories difficult to justify, and the history of [vivisection] contains many examples of needless cruelty. Yet a complete ban would seriously hamper medical progress. For example, vaccines and many cancer treatments could not have been developed safely without first being tested on living organisms. That said, researchers have an obligation to minimize harm. Computer models and human tissue grown in [laboratories] can increasingly [replace] animals, and testing for cosmetics is very hard to defend. Strict ethical review should ensure that animals are used only when no [viable] alternative exists. In conclusion, rather than an outright prohibition, governments should impose rigorous [regulation] and invest generously in alternative methods.",
+  "tr": "Một số người cho rằng thử nghiệm trên động vật là không thể biện minh về mặt đạo đức và nên bị cấm hoàn toàn. Tuy nhiên, tôi tin rằng trong một số hoàn cảnh nhất định, thí nghiệm trên động vật vẫn là một sự cần thiết đáng tiếc. Đúng là bằng chứng ngày càng nhiều về khả năng cảm nhận của động vật khiến những đau đớn gây ra trong phòng thí nghiệm khó có thể biện minh, và lịch sử giải phẫu động vật sống chứa đựng nhiều ví dụ về sự tàn nhẫn không cần thiết. Thế nhưng một lệnh cấm hoàn toàn sẽ cản trở nghiêm trọng tiến bộ y học. Ví dụ, vắc xin và nhiều phương pháp điều trị ung thư đã không thể được phát triển an toàn nếu không được thử nghiệm trước trên sinh vật sống. Dù vậy, các nhà nghiên cứu có nghĩa vụ giảm thiểu tổn hại. Mô hình máy tính và mô người được nuôi cấy trong phòng thí nghiệm ngày càng có thể thay thế động vật, còn việc thử nghiệm mỹ phẩm thì rất khó bào chữa. Quy trình thẩm định đạo đức nghiêm ngặt cần đảm bảo động vật chỉ được sử dụng khi không có phương án thay thế khả thi nào. Tóm lại, thay vì cấm hoàn toàn, chính phủ nên áp đặt quy định chặt chẽ và đầu tư mạnh tay vào các phương pháp thay thế.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈænəməl/",
+    "m": "động vật (thí nghiệm trên động vật)"
+   },
+   {
+    "p": "n",
+    "i": "/ˈsenʃəns/",
+    "m": "khả năng cảm nhận, tri giác"
+   },
+   {
+    "p": "n",
+    "i": "/ˌvɪvəˈsekʃən/",
+    "m": "giải phẫu động vật sống"
+   },
+   {
+    "p": "n",
+    "i": "/ˈlæbrəˌtɔriz/",
+    "m": "phòng thí nghiệm"
+   },
+   {
+    "p": "v",
+    "i": "/rɪˈpleɪs/",
+    "m": "thay thế"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈvaɪəbəl/",
+    "m": "khả thi"
+   },
+   {
+    "p": "n",
+    "i": "/ˌreɡjəˈleɪʃən/",
+    "m": "sự quản lý bằng quy định"
+   }
+  ]
+ },
+ {
+  "title": "Speaking Part 2: Describe a Scientific Development That Fascinates You",
+  "vi": "Bài nói mẫu: Mô tả một thành tựu khoa học khiến bạn say mê",
+  "type": "longturn",
+  "text": "I'd like to talk about gene editing, a scientific breakthrough I first read about as a teenager and have been fascinated by ever since. Essentially, it allows scientists to cut and rewrite sections of DNA with extraordinary precision, rather like using the find and replace function in a word processor. What captivates me is its sheer [versatility]. Researchers have already used it to develop [transgenic] crops that withstand drought, and there have been genuinely moving cases of patients with inherited blood disorders being effectively cured. That said, I have to admit my enthusiasm is tempered by unease. Editing the [germline] means that changes become [heritable], passed down to every future generation, and once that door is open it's hard to see where we'd stop. Critics warn of a [slippery] slope towards designer babies and even a revival of [eugenics], and I think those fears are entirely legitimate. For me, the discovery perfectly captures the double-edged nature of modern science. It offers breathtaking possibilities, but it also demands a measure of humility, because the [hubris] of assuming we fully understand the genome could have consequences we simply cannot undo.",
+  "tr": "Tôi muốn nói về chỉnh sửa gen, một đột phá khoa học mà tôi lần đầu đọc được khi còn là thiếu niên và từ đó đến nay vẫn luôn say mê. Về cơ bản, nó cho phép các nhà khoa học cắt và viết lại các đoạn ADN với độ chính xác phi thường, giống như dùng chức năng tìm và thay thế trong phần mềm soạn thảo văn bản. Điều cuốn hút tôi là tính đa năng tuyệt vời của nó. Các nhà nghiên cứu đã dùng nó để phát triển những giống cây trồng biến đổi gen chịu được hạn hán, và đã có những trường hợp thực sự cảm động khi bệnh nhân mắc các rối loạn máu di truyền gần như được chữa khỏi. Dù vậy, tôi phải thừa nhận rằng sự hào hứng của mình bị kìm lại bởi nỗi bất an. Chỉnh sửa dòng tế bào mầm có nghĩa là những thay đổi sẽ di truyền được, truyền lại cho mọi thế hệ sau, và một khi cánh cửa đó đã mở thì khó biết chúng ta sẽ dừng lại ở đâu. Những người phản đối cảnh báo về một con dốc trơn trượt dẫn đến những đứa trẻ được thiết kế theo ý muốn, thậm chí là sự hồi sinh của thuyết ưu sinh, và tôi nghĩ những nỗi lo ấy hoàn toàn chính đáng. Với tôi, khám phá này phản ánh hoàn hảo bản chất con dao hai lưỡi của khoa học hiện đại. Nó mở ra những khả năng ngoạn mục, nhưng cũng đòi hỏi một sự khiêm tốn nhất định, bởi sự ngạo mạn khi cho rằng chúng ta đã hiểu hết bộ gen có thể dẫn đến những hậu quả mà ta không thể đảo ngược.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˌvɜrsəˈtɪləti/",
+    "m": "tính đa năng"
+   },
+   {
+    "p": "adj",
+    "i": "/trænzˈdʒenɪk/",
+    "m": "biến đổi gen"
+   },
+   {
+    "p": "n",
+    "i": "/ˈdʒɜrmˌlaɪn/",
+    "m": "dòng tế bào mầm"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈherɪtəbəl/",
+    "m": "di truyền được"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈslɪpəri/",
+    "m": "trơn trượt (con dốc nguy hiểm)"
+   },
+   {
+    "p": "n",
+    "i": "/juˈdʒenɪks/",
+    "m": "thuyết ưu sinh"
+   },
+   {
+    "p": "n",
+    "i": "/ˈhjubrɪs/",
+    "m": "sự ngạo mạn"
+   }
+  ]
+ }
 ]

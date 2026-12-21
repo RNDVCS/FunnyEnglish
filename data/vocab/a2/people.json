@@ -1,26 +1,258 @@
 [
-{"w": "clever", "p": "adj", "i": "/ˈklevər/", "m": "thông minh, lanh lợi", "e": "My little sister is very clever.", "t": "Em gái tôi rất thông minh."},
-{"w": "polite", "p": "adj", "i": "/pəˈlaɪt/", "m": "lịch sự, lễ phép", "e": "It is polite to say thank you.", "t": "Nói cảm ơn là lịch sự."},
-{"w": "rude", "p": "adj", "i": "/ruːd/", "m": "thô lỗ, bất lịch sự", "e": "Don't be rude to your grandparents.", "t": "Đừng thô lỗ với ông bà của con."},
-{"w": "lazy", "p": "adj", "i": "/ˈleɪzi/", "m": "lười biếng", "e": "I feel lazy on Sunday mornings.", "t": "Tôi thấy lười vào các buổi sáng Chủ nhật."},
-{"w": "nervous", "p": "adj", "i": "/ˈnɜːrvəs/", "m": "hồi hộp, bồn chồn", "e": "She was nervous before her first date.", "t": "Cô ấy hồi hộp trước buổi hẹn hò đầu tiên."},
-{"w": "worried", "p": "adj", "i": "/ˈwɜːrid/", "m": "lo lắng, lo âu", "e": "My mother gets worried when I come home late.", "t": "Mẹ tôi lo lắng khi tôi về nhà muộn."},
-{"w": "scared", "p": "adj", "i": "/skerd/", "m": "sợ hãi", "e": "The little boy is scared of the dark.", "t": "Cậu bé sợ bóng tối."},
-{"w": "surprised", "p": "adj", "i": "/sərˈpraɪzd/", "m": "ngạc nhiên", "e": "I was surprised to see him at the party.", "t": "Tôi ngạc nhiên khi thấy anh ấy ở bữa tiệc."},
-{"w": "couple", "p": "n", "i": "/ˈkʌpəl/", "m": "cặp đôi, cặp vợ chồng", "e": "A young couple lives next door.", "t": "Một cặp vợ chồng trẻ sống ở nhà bên cạnh."},
-{"w": "twin", "p": "n", "i": "/twɪn/", "m": "anh chị em sinh đôi", "e": "My twin sister and I look very different.", "t": "Tôi và chị em sinh đôi của mình trông rất khác nhau."},
-{"w": "divorced", "p": "adj", "i": "/dɪˈvɔːrst/", "m": "đã ly hôn", "e": "Her parents got divorced last year.", "t": "Bố mẹ cô ấy đã ly hôn năm ngoái."},
-{"w": "marry", "p": "v", "i": "/ˈmæri/", "m": "kết hôn, cưới", "e": "He wants to marry his girlfriend next spring.", "t": "Anh ấy muốn cưới bạn gái vào mùa xuân tới."},
-{"w": "wedding", "p": "n", "i": "/ˈwedɪŋ/", "m": "đám cưới", "e": "We are going to my cousin's wedding on Saturday.", "t": "Thứ Bảy này chúng tôi sẽ đi dự đám cưới của anh họ tôi."},
-{"w": "relationship", "p": "n", "i": "/rɪˈleɪʃənʃɪp/", "m": "mối quan hệ", "e": "I have a good relationship with my parents.", "t": "Tôi có mối quan hệ tốt với bố mẹ."},
-{"w": "adult", "p": "n", "i": "/əˈdʌlt/", "m": "người lớn, người trưởng thành", "e": "Tickets cost more for adults than for children.", "t": "Vé cho người lớn đắt hơn vé cho trẻ em."},
-{"w": "kid", "p": "n", "i": "/kɪd/", "m": "đứa trẻ, con", "e": "They have three kids and a dog.", "t": "Họ có ba đứa con và một con chó."},
-{"w": "personality", "p": "n", "i": "/ˌpɜːrsəˈnæləti/", "m": "tính cách, cá tính", "e": "She has a warm and friendly personality.", "t": "Cô ấy có tính cách ấm áp và thân thiện."},
-{"w": "look after", "p": "phr", "i": "/lʊk ˈæftər/", "m": "chăm sóc, trông nom", "e": "Can you look after my cat this weekend?", "t": "Cuối tuần này bạn trông con mèo giúp tôi được không?"},
-{"w": "fall in love", "p": "phr", "i": "/fɔːl ɪn ˈlʌv/", "m": "phải lòng, yêu", "e": "When did you first fall in love?", "t": "Lần đầu tiên bạn yêu là khi nào?"},
-{"w": "smile", "p": "v", "i": "/smaɪl/", "m": "mỉm cười", "e": "The baby smiled at her mother.", "t": "Em bé mỉm cười với mẹ."},
-{"w": "argue", "p": "v", "i": "/ˈɑːrɡjuː/", "m": "cãi nhau, tranh cãi", "e": "My brother and I often argue about small things.", "t": "Anh trai tôi và tôi thường cãi nhau vì những chuyện nhỏ."},
-{"w": "curly", "p": "adj", "i": "/ˈkɜːrli/", "m": "xoăn", "e": "She has long curly hair.", "t": "Cô ấy có mái tóc dài xoăn."},
-{"w": "invite", "p": "v", "i": "/ɪnˈvaɪt/", "m": "mời", "e": "They invited all their friends to the party.", "t": "Họ đã mời tất cả bạn bè đến bữa tiệc."},
-{"w": "helpful", "p": "adj", "i": "/ˈhelpfəl/", "m": "hay giúp đỡ, hữu ích", "e": "Our neighbors are very kind and helpful.", "t": "Hàng xóm của chúng tôi rất tốt bụng và hay giúp đỡ."}
+ {
+  "w": "polite",
+  "p": "adj",
+  "i": "/pəˈlaɪt/",
+  "m": "lịch sự, lễ phép",
+  "e": "It is polite to say thank you.",
+  "t": "Nói cảm ơn là lịch sự."
+ },
+ {
+  "w": "lazy",
+  "p": "adj",
+  "i": "/ˈleɪzi/",
+  "m": "lười biếng",
+  "e": "I feel lazy on Sunday mornings.",
+  "t": "Tôi thấy lười vào các buổi sáng Chủ nhật."
+ },
+ {
+  "w": "nervous",
+  "p": "adj",
+  "i": "/ˈnɜːrvəs/",
+  "m": "hồi hộp, bồn chồn",
+  "e": "She was nervous before her first date.",
+  "t": "Cô ấy hồi hộp trước buổi hẹn hò đầu tiên."
+ },
+ {
+  "w": "worried",
+  "p": "adj",
+  "i": "/ˈwɜːrid/",
+  "m": "lo lắng, lo âu",
+  "e": "My mother gets worried when I come home late.",
+  "t": "Mẹ tôi lo lắng khi tôi về nhà muộn."
+ },
+ {
+  "w": "scared",
+  "p": "adj",
+  "i": "/skerd/",
+  "m": "sợ hãi",
+  "e": "The little boy is scared of the dark.",
+  "t": "Cậu bé sợ bóng tối."
+ },
+ {
+  "w": "adult",
+  "p": "n",
+  "i": "/əˈdʌlt/",
+  "m": "người lớn, người trưởng thành",
+  "e": "Tickets cost more for adults than for children.",
+  "t": "Vé cho người lớn đắt hơn vé cho trẻ em."
+ },
+ {
+  "w": "look after",
+  "p": "phr",
+  "i": "/lʊk ˈæftər/",
+  "m": "chăm sóc, trông nom",
+  "e": "Can you look after my cat this weekend?",
+  "t": "Cuối tuần này bạn trông con mèo giúp tôi được không?"
+ },
+ {
+  "w": "fall in love",
+  "p": "phr",
+  "i": "/fɔːl ɪn ˈlʌv/",
+  "m": "phải lòng, yêu",
+  "e": "When did you first fall in love?",
+  "t": "Lần đầu tiên bạn yêu là khi nào?"
+ },
+ {
+  "w": "helpful",
+  "p": "adj",
+  "i": "/ˈhelpfəl/",
+  "m": "hay giúp đỡ, hữu ích",
+  "e": "Our neighbors are very kind and helpful.",
+  "t": "Hàng xóm của chúng tôi rất tốt bụng và hay giúp đỡ."
+ },
+ {
+  "w": "shy",
+  "p": "adj",
+  "i": "/ʃaɪ/",
+  "m": "nhút nhát, e thẹn",
+  "e": "He is too shy to talk to new people.",
+  "t": "Cậu ấy quá nhút nhát để nói chuyện với người lạ."
+ },
+ {
+  "w": "amazed",
+  "p": "adj",
+  "i": "/əˈmeɪzd/",
+  "m": "kinh ngạc, sửng sốt",
+  "e": "We were amazed by her beautiful voice.",
+  "t": "Chúng tôi kinh ngạc trước giọng hát tuyệt đẹp của cô ấy."
+ },
+ {
+  "w": "bored",
+  "p": "adj",
+  "i": "/bɔːrd/",
+  "m": "chán, buồn chán",
+  "e": "The kids get bored on long trips.",
+  "t": "Bọn trẻ thấy chán trong những chuyến đi dài."
+ },
+ {
+  "w": "excited",
+  "p": "adj",
+  "i": "/ɪkˈsaɪtɪd/",
+  "m": "háo hức, phấn khích",
+  "e": "She is excited about her new job.",
+  "t": "Cô ấy rất háo hức với công việc mới."
+ },
+ {
+  "w": "interested",
+  "p": "adj",
+  "i": "/ˈɪntrəstɪd/",
+  "m": "quan tâm, thích thú",
+  "e": "He is very interested in music.",
+  "t": "Anh ấy rất quan tâm đến âm nhạc."
+ },
+ {
+  "w": "glad",
+  "p": "adj",
+  "i": "/ɡlæd/",
+  "m": "vui mừng",
+  "e": "I am glad to see you again.",
+  "t": "Tôi rất vui được gặp lại bạn."
+ },
+ {
+  "w": "pleased",
+  "p": "adj",
+  "i": "/pliːzd/",
+  "m": "hài lòng, vui",
+  "e": "My parents were pleased with my grades.",
+  "t": "Bố mẹ tôi hài lòng với điểm số của tôi."
+ },
+ {
+  "w": "upset",
+  "p": "adj",
+  "i": "/ʌpˈset/",
+  "m": "buồn bã, khó chịu",
+  "e": "She was upset because she lost her phone.",
+  "t": "Cô ấy buồn vì làm mất điện thoại."
+ },
+ {
+  "w": "unhappy",
+  "p": "adj",
+  "i": "/ʌnˈhæpi/",
+  "m": "không vui, buồn",
+  "e": "He looks unhappy today.",
+  "t": "Hôm nay trông anh ấy không vui."
+ },
+ {
+  "w": "unkind",
+  "p": "adj",
+  "i": "/ʌnˈkaɪnd/",
+  "m": "không tử tế, ác ý",
+  "e": "It was unkind of you to laugh at him.",
+  "t": "Bạn cười nhạo cậu ấy như vậy là không tử tế."
+ },
+ {
+  "w": "boyfriend",
+  "p": "n",
+  "i": "/ˈbɔɪfrend/",
+  "m": "bạn trai",
+  "e": "Her boyfriend is a doctor.",
+  "t": "Bạn trai của cô ấy là bác sĩ."
+ },
+ {
+  "w": "girlfriend",
+  "p": "n",
+  "i": "/ˈɡɜːrlfrend/",
+  "m": "bạn gái",
+  "e": "He met his girlfriend at university.",
+  "t": "Anh ấy quen bạn gái ở trường đại học."
+ },
+ {
+  "w": "surname",
+  "p": "n",
+  "i": "/ˈsɜːrneɪm/",
+  "m": "họ",
+  "e": "What is your surname, please?",
+  "t": "Xin cho biết họ của bạn là gì?"
+ },
+ {
+  "w": "nationality",
+  "p": "n",
+  "i": "/ˌnæʃəˈnæləti/",
+  "m": "quốc tịch",
+  "e": "What nationality is your new teacher?",
+  "t": "Giáo viên mới của bạn mang quốc tịch gì?"
+ },
+ {
+  "w": "birth",
+  "p": "n",
+  "i": "/bɜːrθ/",
+  "m": "sự ra đời, sự sinh",
+  "e": "Please write your date of birth here.",
+  "t": "Vui lòng ghi ngày sinh của bạn vào đây."
+ },
+ {
+  "w": "get married",
+  "p": "phr",
+  "i": "/ɡet ˈmærid/",
+  "m": "kết hôn, lấy nhau",
+  "e": "They will get married next year.",
+  "t": "Họ sẽ kết hôn vào năm sau."
+ },
+ {
+  "w": "kiss",
+  "p": "v",
+  "i": "/kɪs/",
+  "m": "hôn",
+  "e": "She kissed her baby goodnight.",
+  "t": "Cô ấy hôn chúc em bé ngủ ngon."
+ },
+ {
+  "w": "feelings",
+  "p": "n",
+  "i": "/ˈfiːlɪŋz/",
+  "m": "cảm xúc, tình cảm",
+  "e": "Don't hurt his feelings.",
+  "t": "Đừng làm tổn thương cảm xúc của cậu ấy."
+ },
+ {
+  "w": "smart",
+  "p": "adj",
+  "i": "/smɑːrt/",
+  "m": "thông minh, sáng dạ",
+  "e": "My little brother is very smart.",
+  "t": "Em trai tôi rất thông minh."
+ },
+ {
+  "w": "worry",
+  "p": "v",
+  "i": "/ˈwɜːri/",
+  "m": "lo lắng",
+  "e": "Don't worry, everything will be fine.",
+  "t": "Đừng lo, mọi chuyện sẽ ổn thôi."
+ },
+ {
+  "w": "conversation",
+  "p": "n",
+  "i": "/ˌkɑːnvərˈseɪʃən/",
+  "m": "cuộc trò chuyện",
+  "e": "We had a long conversation about our families.",
+  "t": "Chúng tôi đã có một cuộc trò chuyện dài về gia đình."
+ },
+ {
+  "w": "kind",
+  "p": "adj",
+  "i": "/kaɪnd/",
+  "m": "tử tế, tốt bụng",
+  "e": "Our neighbor is very kind to us.",
+  "t": "Hàng xóm của chúng tôi rất tốt với chúng tôi."
+ },
+ {
+  "w": "seem",
+  "p": "v",
+  "i": "/siːm/",
+  "m": "có vẻ, dường như",
+  "e": "Your new friend seems very nice.",
+  "t": "Người bạn mới của bạn có vẻ rất dễ mến."
+ }
 ]

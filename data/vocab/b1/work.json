@@ -1,26 +1,354 @@
 [
-{"w": "unemployed", "p": "adj", "i": "/ˌʌnɪmˈplɔɪd/", "m": "thất nghiệp", "e": "He has been unemployed since the factory closed last year.", "t": "Anh ấy bị thất nghiệp từ khi nhà máy đóng cửa năm ngoái."},
-{"w": "receipt", "p": "n", "i": "/rɪˈsiːt/", "m": "hóa đơn, biên lai", "e": "Keep the receipt in case you want to return the shirt.", "t": "Hãy giữ hóa đơn phòng khi bạn muốn trả lại chiếc áo."},
-{"w": "employer", "p": "n", "i": "/ɪmˈplɔɪər/", "m": "chủ lao động, người tuyển dụng", "e": "My employer pays for my English lessons.", "t": "Chủ lao động của tôi trả tiền cho các buổi học tiếng Anh của tôi."},
-{"w": "staff", "p": "n", "i": "/stæf/", "m": "nhân viên (nói chung)", "e": "The hotel staff were very helpful and kind.", "t": "Nhân viên khách sạn rất nhiệt tình và tốt bụng."},
-{"w": "profit", "p": "n", "i": "/ˈprɑːfɪt/", "m": "lợi nhuận", "e": "The company made a big profit last year.", "t": "Công ty đã thu được lợi nhuận lớn vào năm ngoái."},
-{"w": "budget", "p": "n", "i": "/ˈbʌdʒɪt/", "m": "ngân sách", "e": "We need to plan our budget for the new project.", "t": "Chúng ta cần lên kế hoạch ngân sách cho dự án mới."},
-{"w": "contract", "p": "n", "i": "/ˈkɑːntrækt/", "m": "hợp đồng", "e": "Read the contract carefully before you sign it.", "t": "Hãy đọc kỹ hợp đồng trước khi bạn ký."},
-{"w": "payment", "p": "n", "i": "/ˈpeɪmənt/", "m": "khoản thanh toán, sự thanh toán", "e": "We accept payment by card or by phone.", "t": "Chúng tôi nhận thanh toán bằng thẻ hoặc qua điện thoại."},
-{"w": "hire", "p": "v", "i": "/ˈhaɪər/", "m": "thuê, tuyển dụng", "e": "The restaurant is hiring two new cooks this month.", "t": "Nhà hàng đang tuyển hai đầu bếp mới trong tháng này."},
-{"w": "retire", "p": "v", "i": "/rɪˈtaɪər/", "m": "nghỉ hưu", "e": "My father plans to retire when he is sixty.", "t": "Bố tôi dự định nghỉ hưu khi ông sáu mươi tuổi."},
-{"w": "promote", "p": "v", "i": "/prəˈmoʊt/", "m": "thăng chức, đề bạt", "e": "After two years, she was promoted to manager.", "t": "Sau hai năm, cô ấy được thăng chức lên quản lý."},
-{"w": "deadline", "p": "n", "i": "/ˈdedlaɪn/", "m": "hạn chót", "e": "The deadline for this report is next Friday.", "t": "Hạn chót cho bản báo cáo này là thứ Sáu tuần sau."},
-{"w": "fire", "p": "v", "i": "/ˈfaɪər/", "m": "sa thải, đuổi việc", "e": "The manager fired him for being late too often.", "t": "Người quản lý đã sa thải anh ta vì đi làm muộn quá nhiều lần."},
-{"w": "application", "p": "n", "i": "/ˌæplɪˈkeɪʃn/", "m": "đơn xin (việc), hồ sơ ứng tuyển", "e": "I sent my job application by email yesterday.", "t": "Tôi đã gửi đơn xin việc qua email hôm qua."},
-{"w": "experienced", "p": "adj", "i": "/ɪkˈspɪriənst/", "m": "có kinh nghiệm, lành nghề", "e": "We are looking for an experienced driver.", "t": "Chúng tôi đang tìm một tài xế có kinh nghiệm."},
-{"w": "responsibility", "p": "n", "i": "/rɪˌspɑːnsəˈbɪləti/", "m": "trách nhiệm", "e": "Taking care of customers is my main responsibility.", "t": "Chăm sóc khách hàng là trách nhiệm chính của tôi."},
-{"w": "tax", "p": "n", "i": "/tæks/", "m": "thuế", "e": "Everyone who works has to pay tax.", "t": "Ai đi làm cũng phải đóng thuế."},
-{"w": "debt", "p": "n", "i": "/det/", "m": "khoản nợ, món nợ", "e": "He worked hard to pay off all his debts.", "t": "Anh ấy làm việc chăm chỉ để trả hết các khoản nợ."},
-{"w": "invest", "p": "v", "i": "/ɪnˈvest/", "m": "đầu tư", "e": "Many young people want to invest in gold.", "t": "Nhiều người trẻ muốn đầu tư vào vàng."},
-{"w": "discount", "p": "n", "i": "/ˈdɪskaʊnt/", "m": "sự giảm giá, chiết khấu", "e": "Students get a ten percent discount at this shop.", "t": "Sinh viên được giảm giá mười phần trăm ở cửa hàng này."},
-{"w": "quit", "p": "v", "i": "/kwɪt/", "m": "bỏ, nghỉ (việc)", "e": "He quit his job to start his own business.", "t": "Anh ấy nghỉ việc để tự kinh doanh."},
-{"w": "brand", "p": "n", "i": "/brænd/", "m": "thương hiệu, nhãn hiệu", "e": "This phone brand is very popular among teenagers.", "t": "Thương hiệu điện thoại này rất được giới trẻ ưa chuộng."},
-{"w": "goods", "p": "n", "i": "/ɡʊdz/", "m": "hàng hóa", "e": "The factory sends its goods to many countries.", "t": "Nhà máy gửi hàng hóa đến nhiều quốc gia."},
-{"w": "day off", "p": "n", "i": "/ˌdeɪ ˈɔːf/", "m": "ngày nghỉ", "e": "I'm taking a day off to visit my parents.", "t": "Tôi xin nghỉ một ngày để về thăm bố mẹ."}
+ {
+  "w": "salary",
+  "p": "n",
+  "i": "/ˈsæləri/",
+  "m": "tiền lương",
+  "e": "She gets a good salary at her new job.",
+  "t": "Cô ấy nhận được mức lương tốt ở công việc mới."
+ },
+ {
+  "w": "employee",
+  "p": "n",
+  "i": "/ɪmˈplɔɪiː/",
+  "m": "nhân viên, người lao động",
+  "e": "The company has about fifty employees.",
+  "t": "Công ty có khoảng năm mươi nhân viên."
+ },
+ {
+  "w": "conference",
+  "p": "n",
+  "i": "/ˈkɑːnfərəns/",
+  "m": "hội nghị",
+  "e": "She is speaking at a big conference today.",
+  "t": "Hôm nay cô ấy phát biểu tại một hội nghị lớn."
+ },
+ {
+  "w": "interview",
+  "p": "n",
+  "i": "/ˈɪntərvjuː/",
+  "m": "cuộc phỏng vấn",
+  "e": "I have a job interview tomorrow morning.",
+  "t": "Sáng mai tôi có một buổi phỏng vấn xin việc."
+ },
+ {
+  "w": "organize",
+  "p": "v",
+  "i": "/ˈɔːrɡənaɪz/",
+  "m": "tổ chức, sắp xếp",
+  "e": "She organized a meeting for the whole team.",
+  "t": "Cô ấy đã tổ chức một cuộc họp cho cả nhóm."
+ },
+ {
+  "w": "task",
+  "p": "n",
+  "i": "/tæsk/",
+  "m": "nhiệm vụ, công việc",
+  "e": "My first task today is to answer emails.",
+  "t": "Việc đầu tiên của tôi hôm nay là trả lời email."
+ },
+ {
+  "w": "schedule",
+  "p": "n",
+  "i": "/ˈskedʒuːl/",
+  "m": "lịch trình, lịch làm việc",
+  "e": "I have a very busy schedule this week.",
+  "t": "Tuần này lịch làm việc của tôi rất bận."
+ },
+ {
+  "w": "owner",
+  "p": "n",
+  "i": "/ˈoʊnər/",
+  "m": "người chủ, chủ sở hữu",
+  "e": "The owner of the restaurant is very friendly.",
+  "t": "Chủ nhà hàng rất thân thiện."
+ },
+ {
+  "w": "unemployed",
+  "p": "adj",
+  "i": "/ˌʌnɪmˈplɔɪd/",
+  "m": "thất nghiệp",
+  "e": "He has been unemployed since the factory closed last year.",
+  "t": "Anh ấy bị thất nghiệp từ khi nhà máy đóng cửa năm ngoái."
+ },
+ {
+  "w": "employer",
+  "p": "n",
+  "i": "/ɪmˈplɔɪər/",
+  "m": "chủ lao động, người tuyển dụng",
+  "e": "My employer pays for my English lessons.",
+  "t": "Chủ lao động của tôi trả tiền cho các buổi học tiếng Anh của tôi."
+ },
+ {
+  "w": "profit",
+  "p": "n",
+  "i": "/ˈprɑːfɪt/",
+  "m": "lợi nhuận",
+  "e": "The company made a big profit last year.",
+  "t": "Công ty đã thu được lợi nhuận lớn vào năm ngoái."
+ },
+ {
+  "w": "budget",
+  "p": "n",
+  "i": "/ˈbʌdʒɪt/",
+  "m": "ngân sách",
+  "e": "We need to plan our budget for the new project.",
+  "t": "Chúng ta cần lên kế hoạch ngân sách cho dự án mới."
+ },
+ {
+  "w": "contract",
+  "p": "n",
+  "i": "/ˈkɑːntrækt/",
+  "m": "hợp đồng",
+  "e": "Read the contract carefully before you sign it.",
+  "t": "Hãy đọc kỹ hợp đồng trước khi bạn ký."
+ },
+ {
+  "w": "payment",
+  "p": "n",
+  "i": "/ˈpeɪmənt/",
+  "m": "khoản thanh toán, sự thanh toán",
+  "e": "We accept payment by card or by phone.",
+  "t": "Chúng tôi nhận thanh toán bằng thẻ hoặc qua điện thoại."
+ },
+ {
+  "w": "hire",
+  "p": "v",
+  "i": "/ˈhaɪər/",
+  "m": "thuê, tuyển dụng",
+  "e": "The restaurant is hiring two new cooks this month.",
+  "t": "Nhà hàng đang tuyển hai đầu bếp mới trong tháng này."
+ },
+ {
+  "w": "retire",
+  "p": "v",
+  "i": "/rɪˈtaɪər/",
+  "m": "nghỉ hưu",
+  "e": "My father plans to retire when he is sixty.",
+  "t": "Bố tôi dự định nghỉ hưu khi ông sáu mươi tuổi."
+ },
+ {
+  "w": "promote",
+  "p": "v",
+  "i": "/prəˈmoʊt/",
+  "m": "thăng chức, đề bạt",
+  "e": "After two years, she was promoted to manager.",
+  "t": "Sau hai năm, cô ấy được thăng chức lên quản lý."
+ },
+ {
+  "w": "deadline",
+  "p": "n",
+  "i": "/ˈdedlaɪn/",
+  "m": "hạn chót",
+  "e": "The deadline for this report is next Friday.",
+  "t": "Hạn chót cho bản báo cáo này là thứ Sáu tuần sau."
+ },
+ {
+  "w": "application",
+  "p": "n",
+  "i": "/ˌæplɪˈkeɪʃn/",
+  "m": "đơn xin (việc), hồ sơ ứng tuyển",
+  "e": "I sent my job application by email yesterday.",
+  "t": "Tôi đã gửi đơn xin việc qua email hôm qua."
+ },
+ {
+  "w": "experienced",
+  "p": "adj",
+  "i": "/ɪkˈspɪriənst/",
+  "m": "có kinh nghiệm, lành nghề",
+  "e": "We are looking for an experienced driver.",
+  "t": "Chúng tôi đang tìm một tài xế có kinh nghiệm."
+ },
+ {
+  "w": "responsibility",
+  "p": "n",
+  "i": "/rɪˌspɑːnsəˈbɪləti/",
+  "m": "trách nhiệm",
+  "e": "Taking care of customers is my main responsibility.",
+  "t": "Chăm sóc khách hàng là trách nhiệm chính của tôi."
+ },
+ {
+  "w": "tax",
+  "p": "n",
+  "i": "/tæks/",
+  "m": "thuế",
+  "e": "Everyone who works has to pay tax.",
+  "t": "Ai đi làm cũng phải đóng thuế."
+ },
+ {
+  "w": "debt",
+  "p": "n",
+  "i": "/det/",
+  "m": "khoản nợ, món nợ",
+  "e": "He worked hard to pay off all his debts.",
+  "t": "Anh ấy làm việc chăm chỉ để trả hết các khoản nợ."
+ },
+ {
+  "w": "invest",
+  "p": "v",
+  "i": "/ɪnˈvest/",
+  "m": "đầu tư",
+  "e": "Many young people want to invest in gold.",
+  "t": "Nhiều người trẻ muốn đầu tư vào vàng."
+ },
+ {
+  "w": "quit",
+  "p": "v",
+  "i": "/kwɪt/",
+  "m": "bỏ, nghỉ (việc)",
+  "e": "He quit his job to start his own business.",
+  "t": "Anh ấy nghỉ việc để tự kinh doanh."
+ },
+ {
+  "w": "brand",
+  "p": "n",
+  "i": "/brænd/",
+  "m": "thương hiệu, nhãn hiệu",
+  "e": "This phone brand is very popular among teenagers.",
+  "t": "Thương hiệu điện thoại này rất được giới trẻ ưa chuộng."
+ },
+ {
+  "w": "goods",
+  "p": "n",
+  "i": "/ɡʊdz/",
+  "m": "hàng hóa",
+  "e": "The factory sends its goods to many countries.",
+  "t": "Nhà máy gửi hàng hóa đến nhiều quốc gia."
+ },
+ {
+  "w": "day off",
+  "p": "n",
+  "i": "/ˌdeɪ ˈɔːf/",
+  "m": "ngày nghỉ",
+  "e": "I'm taking a day off to visit my parents.",
+  "t": "Tôi xin nghỉ một ngày để về thăm bố mẹ."
+ },
+ {
+  "w": "wage",
+  "p": "n",
+  "i": "/weɪdʒ/",
+  "m": "tiền lương (theo giờ, theo tuần)",
+  "e": "Factory workers are demanding higher wages this year.",
+  "t": "Công nhân nhà máy đang đòi tăng lương trong năm nay."
+ },
+ {
+  "w": "loan",
+  "p": "n",
+  "i": "/loʊn/",
+  "m": "khoản vay",
+  "e": "The bank refused to give him a loan.",
+  "t": "Ngân hàng đã từ chối cho anh ấy vay tiền."
+ },
+ {
+  "w": "refund",
+  "p": "n",
+  "i": "/ˈriːfʌnd/",
+  "m": "tiền hoàn lại",
+  "e": "The shop gave me a full refund for the broken phone.",
+  "t": "Cửa hàng đã hoàn lại toàn bộ tiền cho chiếc điện thoại bị hỏng."
+ },
+ {
+  "w": "competitor",
+  "p": "n",
+  "i": "/kəmˈpetɪtər/",
+  "m": "đối thủ cạnh tranh",
+  "e": "Our main competitor has just lowered its prices.",
+  "t": "Đối thủ cạnh tranh chính của chúng tôi vừa giảm giá."
+ },
+ {
+  "w": "accountant",
+  "p": "n",
+  "i": "/əˈkaʊntənt/",
+  "m": "kế toán (người)",
+  "e": "My mother works as an accountant for a bank.",
+  "t": "Mẹ tôi làm kế toán cho một ngân hàng."
+ },
+ {
+  "w": "architect",
+  "p": "n",
+  "i": "/ˈɑːrkɪtekt/",
+  "m": "kiến trúc sư",
+  "e": "The architect designed a modern office building.",
+  "t": "Kiến trúc sư đã thiết kế một tòa nhà văn phòng hiện đại."
+ },
+ {
+  "w": "employ",
+  "p": "v",
+  "i": "/ɪmˈplɔɪ/",
+  "m": "thuê, tuyển dụng (người làm)",
+  "e": "The factory employs more than two hundred workers.",
+  "t": "Nhà máy tuyển dụng hơn hai trăm công nhân."
+ },
+ {
+  "w": "apply",
+  "p": "v",
+  "i": "/əˈplaɪ/",
+  "m": "nộp đơn, ứng tuyển",
+  "e": "I applied for a job at a hotel.",
+  "t": "Tôi đã nộp đơn xin việc tại một khách sạn."
+ },
+ {
+  "w": "profession",
+  "p": "n",
+  "i": "/prəˈfeʃən/",
+  "m": "nghề nghiệp (chuyên môn)",
+  "e": "Nursing is a profession that needs a lot of patience.",
+  "t": "Điều dưỡng là một nghề đòi hỏi rất nhiều sự kiên nhẫn."
+ },
+ {
+  "w": "full-time",
+  "p": "adj",
+  "i": "/ˌfʊl ˈtaɪm/",
+  "m": "toàn thời gian",
+  "e": "She has a full-time job at the hospital.",
+  "t": "Cô ấy có một công việc toàn thời gian ở bệnh viện."
+ },
+ {
+  "w": "strike",
+  "p": "n",
+  "i": "/straɪk/",
+  "m": "cuộc đình công",
+  "e": "The bus drivers are on strike today.",
+  "t": "Hôm nay các tài xế xe buýt đình công."
+ },
+ {
+  "w": "ambition",
+  "p": "n",
+  "i": "/æmˈbɪʃən/",
+  "m": "hoài bão, tham vọng",
+  "e": "Her ambition is to start her own company.",
+  "t": "Hoài bão của cô ấy là thành lập công ty riêng."
+ },
+ {
+  "w": "responsible",
+  "p": "adj",
+  "i": "/rɪˈspɑːnsəbəl/",
+  "m": "chịu trách nhiệm",
+  "e": "He is responsible for training new staff.",
+  "t": "Anh ấy chịu trách nhiệm đào tạo nhân viên mới."
+ },
+ {
+  "w": "presentation",
+  "p": "n",
+  "i": "/ˌpriːzenˈteɪʃən/",
+  "m": "bài thuyết trình",
+  "e": "I have to give a presentation to my boss tomorrow.",
+  "t": "Ngày mai tôi phải thuyết trình trước sếp."
+ },
+ {
+  "w": "security guard",
+  "p": "n",
+  "i": "/sɪˈkjʊrəti ˌɡɑːrd/",
+  "m": "nhân viên bảo vệ",
+  "e": "The security guard checks everyone's bag at the door.",
+  "t": "Nhân viên bảo vệ kiểm tra túi của mọi người ở cửa."
+ },
+ {
+  "w": "on business",
+  "p": "phr",
+  "i": "/ɑːn ˈbɪznəs/",
+  "m": "đi công tác",
+  "e": "My father often travels abroad on business.",
+  "t": "Bố tôi thường đi công tác nước ngoài."
+ }
 ]

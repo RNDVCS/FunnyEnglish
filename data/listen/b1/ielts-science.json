@@ -1,4 +1,139 @@
 [
-{"title": "The Debate over Animal Testing", "vi": "Cuộc tranh luận về thử nghiệm trên động vật", "text": "Good afternoon. In today's lecture I'd like to look at animal testing, one of the most [controversial] issues in modern science. Every year, millions of animals are used in laboratories to test new [drugs] and medicines. Supporters say that this kind of medical [research] has saved countless human lives. They argue that it is not [ethical] to give untested medicine to patients. Let's turn now to the other side of the debate. Opponents believe that animal testing is [cruel] and often unnecessary. They also point out that animals and humans do not always react to drugs in the same way. Finally, we will look at new [alternatives], such as testing on human cells grown in the lab, which may one day [replace] animals completely.", "tr": "Xin chào buổi chiều. Trong bài giảng hôm nay, tôi muốn tìm hiểu về thử nghiệm trên động vật, một trong những vấn đề gây tranh cãi nhất của khoa học hiện đại. Mỗi năm, hàng triệu con vật được sử dụng trong các phòng thí nghiệm để thử nghiệm thuốc mới. Những người ủng hộ cho rằng loại nghiên cứu y học này đã cứu sống vô số người. Họ lập luận rằng đưa thuốc chưa qua thử nghiệm cho bệnh nhân là trái đạo đức. Bây giờ chúng ta hãy chuyển sang phía bên kia của cuộc tranh luận. Những người phản đối tin rằng thử nghiệm trên động vật là tàn nhẫn và thường không cần thiết. Họ cũng chỉ ra rằng động vật và con người không phải lúc nào cũng phản ứng với thuốc theo cùng một cách. Cuối cùng, chúng ta sẽ xem xét những phương pháp thay thế mới, chẳng hạn như thử nghiệm trên tế bào người được nuôi cấy trong phòng thí nghiệm, phương pháp mà một ngày nào đó có thể thay thế hoàn toàn động vật."},
-{"title": "Is Space Exploration Worth the Cost?", "vi": "Thám hiểm không gian có đáng với chi phí bỏ ra?", "text": "Some people argue that space exploration is a [waste] of money. They believe that governments should spend this money on problems here on Earth, such as poverty and disease. However, I believe that space research is [worthwhile]. Firstly, many everyday products were first developed for space [missions]. For example, the technology used in phone cameras and water filters came from space programs. Secondly, exploring outer [space] satisfies human [curiosity] and inspires young people to study science. Of course, governments must [justify] such large costs to taxpayers. In my opinion, they should continue to [fund] space projects, but at the same time make sure that the research is [beneficial] to humanity.", "tr": "Một số người cho rằng thám hiểm không gian là lãng phí tiền bạc. Họ tin rằng chính phủ nên dùng số tiền này để giải quyết những vấn đề ngay trên Trái Đất, chẳng hạn như nghèo đói và bệnh tật. Tuy nhiên, tôi tin rằng nghiên cứu vũ trụ là xứng đáng. Thứ nhất, nhiều sản phẩm thường ngày ban đầu được phát triển cho các sứ mệnh không gian. Ví dụ, công nghệ dùng trong camera điện thoại và máy lọc nước bắt nguồn từ các chương trình vũ trụ. Thứ hai, khám phá ngoài vũ trụ thỏa mãn sự tò mò của con người và truyền cảm hứng cho người trẻ học khoa học. Tất nhiên, chính phủ phải giải trình được những khoản chi lớn như vậy với người nộp thuế. Theo tôi, họ nên tiếp tục tài trợ cho các dự án không gian, nhưng đồng thời phải đảm bảo rằng nghiên cứu đó mang lại lợi ích cho nhân loại."}
+ {
+  "title": "The Debate over Animal Testing",
+  "vi": "Cuộc tranh luận về thử nghiệm trên động vật",
+  "type": "lecture",
+  "text": "Good afternoon. In today's lecture I'd like to look at animal testing, one of the most [controversial] issues in modern science. Every year, millions of animals are used in laboratories to test new [drugs] and medicines. Supporters say that this kind of medical [research] has saved countless human lives. They argue that it is not [ethical] to give untested medicine to patients. Let's turn now to the other side of the debate. Opponents believe that animal testing is [cruel] and often unnecessary. They also point out that animals and humans do not always react to drugs in the same way. Finally, we will look at new [alternatives], such as testing on human cells grown in the lab, which may one day [replace] animals completely.",
+  "tr": "Xin chào buổi chiều. Trong bài giảng hôm nay, tôi muốn tìm hiểu về thử nghiệm trên động vật, một trong những vấn đề gây tranh cãi nhất của khoa học hiện đại. Mỗi năm, hàng triệu con vật được sử dụng trong các phòng thí nghiệm để thử nghiệm thuốc mới. Những người ủng hộ cho rằng loại nghiên cứu y học này đã cứu sống vô số người. Họ lập luận rằng đưa thuốc chưa qua thử nghiệm cho bệnh nhân là trái đạo đức. Bây giờ chúng ta hãy chuyển sang phía bên kia của cuộc tranh luận. Những người phản đối tin rằng thử nghiệm trên động vật là tàn nhẫn và thường không cần thiết. Họ cũng chỉ ra rằng động vật và con người không phải lúc nào cũng phản ứng với thuốc theo cùng một cách. Cuối cùng, chúng ta sẽ xem xét những phương pháp thay thế mới, chẳng hạn như thử nghiệm trên tế bào người được nuôi cấy trong phòng thí nghiệm, phương pháp mà một ngày nào đó có thể thay thế hoàn toàn động vật.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˌkɑntrəˈvɝʃəl/",
+    "m": "gây tranh cãi"
+   },
+   {
+    "p": "n",
+    "i": "/drʌɡz/",
+    "m": "thuốc, dược phẩm"
+   },
+   {
+    "p": "n",
+    "i": "/ˈrisɝtʃ/",
+    "m": "nghiên cứu"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈɛθɪkəl/",
+    "m": "hợp đạo đức"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈkruəl/",
+    "m": "tàn nhẫn"
+   },
+   {
+    "p": "n",
+    "i": "/ɔlˈtɝnətɪvz/",
+    "m": "giải pháp thay thế"
+   },
+   {
+    "p": "v",
+    "i": "/rɪˈpleɪs/",
+    "m": "thay thế"
+   }
+  ]
+ },
+ {
+  "title": "Is Space Exploration Worth the Cost?",
+  "vi": "Thám hiểm không gian có đáng với chi phí bỏ ra?",
+  "type": "essay",
+  "text": "Some people argue that space exploration is a [waste] of money. They believe that governments should spend this money on problems here on Earth, such as poverty and disease. However, I believe that space research is [worthwhile]. Firstly, many everyday products were first developed for space [missions]. For example, the technology used in phone cameras and water filters came from space programs. Secondly, exploring outer [space] satisfies human [curiosity] and inspires young people to study science. Of course, governments must [justify] such large costs to taxpayers. In my opinion, they should continue to [fund] space projects, but at the same time make sure that the research is [beneficial] to humanity.",
+  "tr": "Một số người cho rằng thám hiểm không gian là lãng phí tiền bạc. Họ tin rằng chính phủ nên dùng số tiền này để giải quyết những vấn đề ngay trên Trái Đất, chẳng hạn như nghèo đói và bệnh tật. Tuy nhiên, tôi tin rằng nghiên cứu vũ trụ là xứng đáng. Thứ nhất, nhiều sản phẩm thường ngày ban đầu được phát triển cho các sứ mệnh không gian. Ví dụ, công nghệ dùng trong camera điện thoại và máy lọc nước bắt nguồn từ các chương trình vũ trụ. Thứ hai, khám phá ngoài vũ trụ thỏa mãn sự tò mò của con người và truyền cảm hứng cho người trẻ học khoa học. Tất nhiên, chính phủ phải giải trình được những khoản chi lớn như vậy với người nộp thuế. Theo tôi, họ nên tiếp tục tài trợ cho các dự án không gian, nhưng đồng thời phải đảm bảo rằng nghiên cứu đó mang lại lợi ích cho nhân loại.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/weɪst/",
+    "m": "sự lãng phí"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌwɝθˈwaɪl/",
+    "m": "đáng giá, đáng làm"
+   },
+   {
+    "p": "n",
+    "i": "/ˈmɪʃənz/",
+    "m": "sứ mệnh (chuyến bay)"
+   },
+   {
+    "p": "n",
+    "i": "/speɪs/",
+    "m": "không gian, vũ trụ"
+   },
+   {
+    "p": "n",
+    "i": "/ˌkjʊriˈɑsəti/",
+    "m": "sự tò mò"
+   },
+   {
+    "p": "v",
+    "i": "/ˈdʒʌstəˌfaɪ/",
+    "m": "chứng minh là hợp lý"
+   },
+   {
+    "p": "v",
+    "i": "/fʌnd/",
+    "m": "tài trợ"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌbɛnəˈfɪʃəl/",
+    "m": "có lợi"
+   }
+  ]
+ },
+ {
+  "title": "Inside the Discovery Science Centre",
+  "vi": "Bên trong Trung tâm Khoa học Discovery",
+  "type": "tour",
+  "text": "Hello, everyone, and welcome to the Discovery Science Centre. My name is Jack, and I'm one of the guides here. Before we start, let me tell you about the four main areas. On the ground floor is the Space Zone, where you can see a real rocket [engine] and learn how [astronauts] live and sleep in space. Next to it is the Human Body area. Here, you can test your memory and find out how your [brain] works. On the first floor, there's a working [laboratory]. Our scientists do simple [experiments] there every hour, and children can help them. The last area is about [inventions] that changed the world, from the telephone to the internet. Please note that you can touch most of the [exhibits], but not the ones behind glass. Enjoy your visit.",
+  "tr": "Xin chào mọi người, và chào mừng đến với Trung tâm Khoa học Discovery. Tôi tên là Jack, và tôi là một trong những hướng dẫn viên ở đây. Trước khi bắt đầu, hãy để tôi giới thiệu về bốn khu vực chính. Ở tầng trệt là Khu Vũ trụ, nơi bạn có thể xem một động cơ tên lửa thật và tìm hiểu cách các phi hành gia sống và ngủ trong không gian. Bên cạnh là khu Cơ thể Người. Ở đây, bạn có thể kiểm tra trí nhớ của mình và tìm hiểu bộ não hoạt động như thế nào. Ở tầng một có một phòng thí nghiệm đang hoạt động. Các nhà khoa học của chúng tôi làm những thí nghiệm đơn giản ở đó mỗi giờ, và trẻ em có thể giúp họ. Khu vực cuối cùng nói về những phát minh đã thay đổi thế giới, từ điện thoại đến internet. Xin lưu ý rằng bạn có thể chạm vào hầu hết các hiện vật trưng bày, trừ những hiện vật đặt sau kính. Chúc các bạn tham quan vui vẻ.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈɛndʒən/",
+    "m": "động cơ"
+   },
+   {
+    "p": "n",
+    "i": "/ˈæstrəˌnɔts/",
+    "m": "phi hành gia"
+   },
+   {
+    "p": "n",
+    "i": "/breɪn/",
+    "m": "bộ não"
+   },
+   {
+    "p": "n",
+    "i": "/ˈlæbrəˌtɔri/",
+    "m": "phòng thí nghiệm"
+   },
+   {
+    "p": "n",
+    "i": "/ɪkˈspɛrəmənts/",
+    "m": "thí nghiệm"
+   },
+   {
+    "p": "n",
+    "i": "/ɪnˈvɛnʃənz/",
+    "m": "phát minh"
+   },
+   {
+    "p": "n",
+    "i": "/ɪɡˈzɪbɪts/",
+    "m": "hiện vật trưng bày"
+   }
+  ]
+ }
 ]

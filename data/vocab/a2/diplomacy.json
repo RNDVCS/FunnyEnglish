@@ -1,26 +1,242 @@
 [
-{"w": "speech", "p": "n", "i": "/spiːtʃ/", "m": "bài phát biểu", "e": "The president gave a speech at the conference.", "t": "Tổng thống đã có bài phát biểu tại hội nghị."},
-{"w": "disagree", "p": "v", "i": "/ˌdɪsəˈɡriː/", "m": "không đồng ý, bất đồng", "e": "Some countries disagree about the new plan.", "t": "Một số quốc gia không đồng ý với kế hoạch mới."},
-{"w": "discussion", "p": "n", "i": "/dɪˈskʌʃən/", "m": "cuộc thảo luận", "e": "After a long discussion, they signed the paper.", "t": "Sau một cuộc thảo luận dài, họ đã ký văn bản."},
-{"w": "foreign", "p": "adj", "i": "/ˈfɔːrən/", "m": "(thuộc) nước ngoài", "e": "Many foreign visitors came to the festival.", "t": "Nhiều du khách nước ngoài đã đến dự lễ hội."},
-{"w": "embassy", "p": "n", "i": "/ˈembəsi/", "m": "đại sứ quán", "e": "You can get a visa at the embassy.", "t": "Bạn có thể xin thị thực tại đại sứ quán."},
-{"w": "friendship", "p": "n", "i": "/ˈfrendʃɪp/", "m": "tình hữu nghị, tình bạn", "e": "This visit shows the friendship between our countries.", "t": "Chuyến thăm này thể hiện tình hữu nghị giữa hai nước chúng ta."},
-{"w": "invitation", "p": "n", "i": "/ˌɪnvɪˈteɪʃən/", "m": "lời mời", "e": "The president accepted the invitation to visit Japan.", "t": "Tổng thống đã nhận lời mời sang thăm Nhật Bản."},
-{"w": "gift", "p": "n", "i": "/ɡɪft/", "m": "món quà", "e": "The visitors gave the president a beautiful gift.", "t": "Các vị khách đã tặng tổng thống một món quà đẹp."},
-{"w": "translate", "p": "v", "i": "/trænsˈleɪt/", "m": "dịch", "e": "A young woman translated the speech into English.", "t": "Một cô gái trẻ đã dịch bài phát biểu sang tiếng Anh."},
-{"w": "minister", "p": "n", "i": "/ˈmɪnɪstər/", "m": "bộ trưởng", "e": "The minister answered questions from journalists.", "t": "Vị bộ trưởng đã trả lời câu hỏi của các nhà báo."},
-{"w": "friendly", "p": "adj", "i": "/ˈfrendli/", "m": "thân thiện, hữu nghị", "e": "The two countries have friendly relations.", "t": "Hai nước có quan hệ hữu nghị."},
-{"w": "topic", "p": "n", "i": "/ˈtɑːpɪk/", "m": "chủ đề", "e": "Climate change is the main topic of the meeting.", "t": "Biến đổi khí hậu là chủ đề chính của cuộc họp."},
-{"w": "hold", "p": "v", "i": "/hoʊld/", "m": "tổ chức (cuộc họp, sự kiện)", "e": "Vietnam will hold the meeting next year.", "t": "Việt Nam sẽ tổ chức cuộc họp vào năm tới."},
-{"w": "trip", "p": "n", "i": "/trɪp/", "m": "chuyến đi", "e": "The president is on a three-day trip to Japan.", "t": "Tổng thống đang có chuyến thăm Nhật Bản ba ngày."},
-{"w": "translator", "p": "n", "i": "/trænsˈleɪtər/", "m": "người dịch, phiên dịch viên", "e": "The leaders spoke through a translator.", "t": "Các nhà lãnh đạo trò chuyện qua phiên dịch viên."},
-{"w": "continent", "p": "n", "i": "/ˈkɑːntɪnənt/", "m": "châu lục", "e": "Leaders from every continent came to the meeting.", "t": "Các nhà lãnh đạo từ khắp các châu lục đã đến dự cuộc họp."},
-{"w": "accept", "p": "v", "i": "/əkˈsept/", "m": "chấp nhận, nhận lời", "e": "Both countries accepted the new agreement.", "t": "Cả hai nước đã chấp nhận hiệp định mới."},
-{"w": "suggest", "p": "v", "i": "/səɡˈdʒest/", "m": "đề nghị, gợi ý", "e": "The minister suggested a meeting in May.", "t": "Vị bộ trưởng đã đề nghị một cuộc họp vào tháng Năm."},
-{"w": "decision", "p": "n", "i": "/dɪˈsɪʒən/", "m": "quyết định", "e": "The leaders will make a decision tomorrow.", "t": "Các nhà lãnh đạo sẽ đưa ra quyết định vào ngày mai."},
-{"w": "congratulations", "p": "int", "i": "/kənˌɡrætʃəˈleɪʃənz/", "m": "xin chúc mừng", "e": "Congratulations to the new president!", "t": "Xin chúc mừng tân tổng thống!"},
-{"w": "pleasure", "p": "n", "i": "/ˈpleʒər/", "m": "niềm vinh hạnh, niềm vui", "e": "It is a pleasure to be here today.", "t": "Tôi rất vinh hạnh được có mặt ở đây hôm nay."},
-{"w": "ladies and gentlemen", "p": "phr", "i": "/ˌleɪdiz ən ˈdʒentəlmən/", "m": "thưa quý vị", "e": "Good evening, ladies and gentlemen.", "t": "Chào buổi tối, thưa quý vị."},
-{"w": "handshake", "p": "n", "i": "/ˈhændʃeɪk/", "m": "cái bắt tay", "e": "The meeting ended with a friendly handshake.", "t": "Cuộc gặp kết thúc bằng một cái bắt tay thân thiện."},
-{"w": "passport", "p": "n", "i": "/ˈpæspɔːrt/", "m": "hộ chiếu", "e": "You need a passport to travel abroad.", "t": "Bạn cần hộ chiếu để ra nước ngoài."}
+ {
+  "w": "flag",
+  "p": "n",
+  "i": "/flæɡ/",
+  "m": "lá cờ",
+  "e": "Every country has a flag.",
+  "t": "Mỗi quốc gia đều có một lá cờ."
+ },
+ {
+  "w": "guest",
+  "p": "n",
+  "i": "/ɡest/",
+  "m": "khách, khách mời",
+  "e": "The guests sit at a long table.",
+  "t": "Các vị khách ngồi quanh một chiếc bàn dài."
+ },
+ {
+  "w": "discuss",
+  "p": "v",
+  "i": "/dɪˈskʌs/",
+  "m": "thảo luận, bàn bạc",
+  "e": "We discuss many problems at the meeting.",
+  "t": "Chúng tôi thảo luận nhiều vấn đề trong cuộc họp."
+ },
+ {
+  "w": "decide",
+  "p": "v",
+  "i": "/dɪˈsaɪd/",
+  "m": "quyết định",
+  "e": "They decide to help poor countries.",
+  "t": "Họ quyết định giúp đỡ các nước nghèo."
+ },
+ {
+  "w": "visitor",
+  "p": "n",
+  "i": "/ˈvɪzɪtər/",
+  "m": "khách đến thăm",
+  "e": "The visitors from France love Vietnamese food.",
+  "t": "Các vị khách từ Pháp rất thích món ăn Việt Nam."
+ },
+ {
+  "w": "arrive",
+  "p": "v",
+  "i": "/əˈraɪv/",
+  "m": "đến, đến nơi",
+  "e": "The president arrives at the airport.",
+  "t": "Tổng thống đến sân bay."
+ },
+ {
+  "w": "foreign",
+  "p": "adj",
+  "i": "/ˈfɔːrən/",
+  "m": "(thuộc) nước ngoài",
+  "e": "Many foreign visitors came to the festival.",
+  "t": "Nhiều du khách nước ngoài đã đến dự lễ hội."
+ },
+ {
+  "w": "invitation",
+  "p": "n",
+  "i": "/ˌɪnvɪˈteɪʃən/",
+  "m": "lời mời",
+  "e": "The president accepted the invitation to visit Japan.",
+  "t": "Tổng thống đã nhận lời mời sang thăm Nhật Bản."
+ },
+ {
+  "w": "gift",
+  "p": "n",
+  "i": "/ɡɪft/",
+  "m": "món quà",
+  "e": "The visitors gave the president a beautiful gift.",
+  "t": "Các vị khách đã tặng tổng thống một món quà đẹp."
+ },
+ {
+  "w": "friendly",
+  "p": "adj",
+  "i": "/ˈfrendli/",
+  "m": "thân thiện, hữu nghị",
+  "e": "The two countries have friendly relations.",
+  "t": "Hai nước có quan hệ hữu nghị."
+ },
+ {
+  "w": "topic",
+  "p": "n",
+  "i": "/ˈtɑːpɪk/",
+  "m": "chủ đề",
+  "e": "Climate change is the main topic of the meeting.",
+  "t": "Biến đổi khí hậu là chủ đề chính của cuộc họp."
+ },
+ {
+  "w": "passport",
+  "p": "n",
+  "i": "/ˈpæspɔːrt/",
+  "m": "hộ chiếu",
+  "e": "You need a passport to travel abroad.",
+  "t": "Bạn cần hộ chiếu để ra nước ngoài."
+ },
+ {
+  "w": "receive",
+  "p": "v",
+  "i": "/rɪˈsiːv/",
+  "m": "tiếp đón; nhận",
+  "e": "The president received the visitors at the palace.",
+  "t": "Tổng thống đã tiếp các vị khách tại dinh."
+ },
+ {
+  "w": "dear",
+  "p": "adj",
+  "i": "/dɪr/",
+  "m": "thân mến, kính gửi",
+  "e": "Dear friends, welcome to our school.",
+  "t": "Các bạn thân mến, chào mừng đến với trường chúng tôi."
+ },
+ {
+  "w": "penfriend",
+  "p": "n",
+  "i": "/ˈpenfrend/",
+  "m": "bạn qua thư",
+  "e": "I have a penfriend in Japan.",
+  "t": "Tôi có một người bạn qua thư ở Nhật Bản."
+ },
+ {
+  "w": "homeland",
+  "p": "n",
+  "i": "/ˈhoʊmlænd/",
+  "m": "quê hương, tổ quốc",
+  "e": "He returned to his homeland after twenty years.",
+  "t": "Ông ấy trở về quê hương sau hai mươi năm."
+ },
+ {
+  "w": "thankful",
+  "p": "adj",
+  "i": "/ˈθæŋkfl/",
+  "m": "biết ơn",
+  "e": "We are thankful for your kind help.",
+  "t": "Chúng tôi biết ơn sự giúp đỡ tận tình của bạn."
+ },
+ {
+  "w": "welcoming",
+  "p": "adj",
+  "i": "/ˈwelkəmɪŋ/",
+  "m": "hiếu khách, niềm nở",
+  "e": "The Vietnamese people are very welcoming.",
+  "t": "Người Việt Nam rất hiếu khách."
+ },
+ {
+  "w": "telephone",
+  "p": "n",
+  "i": "/ˈtelɪfoʊn/",
+  "m": "điện thoại",
+  "e": "The ministers talked on the telephone yesterday.",
+  "t": "Các bộ trưởng đã nói chuyện qua điện thoại hôm qua."
+ },
+ {
+  "w": "excuse",
+  "p": "v",
+  "i": "/ɪkˈskjuːz/",
+  "m": "thứ lỗi, tha lỗi",
+  "e": "Please excuse me for being late.",
+  "t": "Xin thứ lỗi cho tôi vì đến muộn."
+ },
+ {
+  "w": "thanks",
+  "p": "n",
+  "i": "/θæŋks/",
+  "m": "lời cảm ơn",
+  "e": "We sent a letter of thanks to our hosts.",
+  "t": "Chúng tôi đã gửi thư cảm ơn đến chủ nhà."
+ },
+ {
+  "w": "foreign language",
+  "p": "n",
+  "i": "/ˌfɔːrən ˈlæŋɡwɪdʒ/",
+  "m": "ngoại ngữ",
+  "e": "Learning a foreign language helps you make friends.",
+  "t": "Học ngoại ngữ giúp bạn kết bạn."
+ },
+ {
+  "w": "home country",
+  "p": "n",
+  "i": "/ˌhoʊm ˈkʌntri/",
+  "m": "quê nhà, đất nước của mình",
+  "e": "She misses her home country very much.",
+  "t": "Cô ấy rất nhớ quê nhà."
+ },
+ {
+  "w": "sister city",
+  "p": "n",
+  "i": "/ˌsɪstər ˈsɪti/",
+  "m": "thành phố kết nghĩa",
+  "e": "Our town has a sister city in Japan.",
+  "t": "Thị trấn chúng tôi có một thành phố kết nghĩa ở Nhật Bản."
+ },
+ {
+  "w": "welcome party",
+  "p": "n",
+  "i": "/ˈwelkəm ˌpɑːrti/",
+  "m": "tiệc chào mừng",
+  "e": "There was a welcome party for the foreign guests.",
+  "t": "Có một bữa tiệc chào mừng các vị khách nước ngoài."
+ },
+ {
+  "w": "pleasant",
+  "p": "adj",
+  "i": "/ˈpleznt/",
+  "m": "dễ chịu, thân mật",
+  "e": "We had a pleasant meeting with the visitors.",
+  "t": "Chúng tôi đã có một cuộc gặp thân mật với các vị khách."
+ },
+ {
+  "w": "wonderful",
+  "p": "adj",
+  "i": "/ˈwʌndərfl/",
+  "m": "tuyệt vời",
+  "e": "Thank you for a wonderful visit.",
+  "t": "Cảm ơn vì chuyến thăm tuyệt vời."
+ },
+ {
+  "w": "certainly",
+  "p": "adv",
+  "i": "/ˈsɜːrtnli/",
+  "m": "chắc chắn",
+  "e": "We will certainly visit your country again.",
+  "t": "Chúng tôi chắc chắn sẽ đến thăm đất nước bạn lần nữa."
+ },
+ {
+  "w": "everywhere",
+  "p": "adv",
+  "i": "/ˈevriwer/",
+  "m": "khắp nơi",
+  "e": "People everywhere want peace.",
+  "t": "Mọi người ở khắp nơi đều mong muốn hòa bình."
+ },
+ {
+  "w": "good evening",
+  "p": "int",
+  "i": "/ɡʊd ˈiːvnɪŋ/",
+  "m": "chào buổi tối",
+  "e": "Good evening, ladies and gentlemen.",
+  "t": "Chào buổi tối, thưa quý vị."
+ }
 ]

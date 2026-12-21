@@ -1,4 +1,178 @@
 [
-{"title": "Police Warn of Phone Scams Targeting Older People", "vi": "Cảnh sát cảnh báo lừa đảo qua điện thoại nhắm vào người cao tuổi", "text": "Police are warning the public about a new wave of phone scams [aimed] at older people. Criminals call their victims and pretend to be bank staff or police officers. They say that the victim's bank [account] has a problem and ask for a password or a code. In the past month, dozens of people have [lost] their savings this way. Experts say that real banks will never ask customers to share their [passwords] by phone. They advise families to talk to older relatives about these [tricks]. If you receive a [strange] call, hang up and contact your bank directly. Police say they are working with phone companies to [block] the numbers used by the criminals.", "tr": "Cảnh sát đang cảnh báo người dân về một làn sóng lừa đảo qua điện thoại mới nhắm vào người cao tuổi. Kẻ gian gọi điện cho nạn nhân và giả làm nhân viên ngân hàng hoặc cảnh sát. Chúng nói rằng tài khoản ngân hàng của nạn nhân đang gặp sự cố và yêu cầu cung cấp mật khẩu hoặc mã số. Trong tháng qua, hàng chục người đã mất tiền tiết kiệm theo cách này. Các chuyên gia cho biết ngân hàng thật sẽ không bao giờ yêu cầu khách hàng cung cấp mật khẩu qua điện thoại. Họ khuyên các gia đình nên nói chuyện với người thân lớn tuổi về những chiêu trò này. Nếu bạn nhận được một cuộc gọi lạ, hãy cúp máy và liên hệ trực tiếp với ngân hàng. Cảnh sát cho biết họ đang phối hợp với các công ty viễn thông để chặn những số điện thoại mà kẻ gian sử dụng."},
-{"title": "Students Build Robot to Help Rice Farmers", "vi": "Sinh viên chế tạo rô-bốt hỗ trợ nông dân trồng lúa", "text": "A group of university students in Can Tho has built a small robot that can help farmers check their rice fields. The robot moves along the fields and takes [photos] of the plants. It then uses special software to find signs of [disease] or insects. The students say their robot is much [cheaper] than similar machines from abroad. During a test on a local farm, it [discovered] problems two weeks earlier than farmers usually do. One farmer said the robot could help him [save] time and money. The team won first prize at a national science competition last month. They now hope to [improve] the design and build more robots for farmers across the [region].", "tr": "Một nhóm sinh viên đại học ở Cần Thơ đã chế tạo một rô-bốt nhỏ có thể giúp nông dân kiểm tra ruộng lúa. Rô-bốt di chuyển dọc theo cánh đồng và chụp ảnh cây lúa. Sau đó, nó dùng phần mềm đặc biệt để tìm dấu hiệu bệnh hoặc sâu bọ. Các sinh viên cho biết rô-bốt của họ rẻ hơn nhiều so với các máy tương tự nhập từ nước ngoài. Trong một lần thử nghiệm tại một trang trại địa phương, nó đã phát hiện vấn đề sớm hơn hai tuần so với nông dân thường làm. Một nông dân cho biết rô-bốt có thể giúp ông tiết kiệm thời gian và tiền bạc. Nhóm đã giành giải nhất tại một cuộc thi khoa học quốc gia vào tháng trước. Giờ đây họ hy vọng cải tiến thiết kế và chế tạo thêm nhiều rô-bốt cho nông dân trong khu vực."}
+ {
+  "title": "Police Warn of Phone Scams Targeting Older People",
+  "vi": "Cảnh sát cảnh báo lừa đảo qua điện thoại nhắm vào người cao tuổi",
+  "type": "news",
+  "text": "Police are warning the public about a new wave of phone scams [aimed] at older people. Criminals call their victims and pretend to be bank staff or police officers. They say that the victim's bank [account] has a problem and ask for a password or a code. In the past month, dozens of people have [lost] their savings this way. Experts say that real banks will never ask customers to share their [passwords] by phone. They advise families to talk to older relatives about these [tricks]. If you receive a [strange] call, hang up and contact your bank directly. Police say they are working with phone companies to [block] the numbers used by the criminals.",
+  "tr": "Cảnh sát đang cảnh báo người dân về một làn sóng lừa đảo qua điện thoại mới nhắm vào người cao tuổi. Kẻ gian gọi điện cho nạn nhân và giả làm nhân viên ngân hàng hoặc cảnh sát. Chúng nói rằng tài khoản ngân hàng của nạn nhân đang gặp sự cố và yêu cầu cung cấp mật khẩu hoặc mã số. Trong tháng qua, hàng chục người đã mất tiền tiết kiệm theo cách này. Các chuyên gia cho biết ngân hàng thật sẽ không bao giờ yêu cầu khách hàng cung cấp mật khẩu qua điện thoại. Họ khuyên các gia đình nên nói chuyện với người thân lớn tuổi về những chiêu trò này. Nếu bạn nhận được một cuộc gọi lạ, hãy cúp máy và liên hệ trực tiếp với ngân hàng. Cảnh sát cho biết họ đang phối hợp với các công ty viễn thông để chặn những số điện thoại mà kẻ gian sử dụng.",
+  "g": [
+   {
+    "p": "v",
+    "i": "/eɪmd/",
+    "m": "nhắm vào"
+   },
+   {
+    "p": "n",
+    "i": "/əˈkaʊnt/",
+    "m": "tài khoản"
+   },
+   {
+    "p": "v",
+    "i": "/lɔst/",
+    "m": "mất"
+   },
+   {
+    "p": "n",
+    "i": "/ˈpæsˌwɝdz/",
+    "m": "mật khẩu"
+   },
+   {
+    "p": "n",
+    "i": "/trɪks/",
+    "m": "mánh khóe, chiêu lừa"
+   },
+   {
+    "p": "adj",
+    "i": "/streɪndʒ/",
+    "m": "lạ, đáng ngờ"
+   },
+   {
+    "p": "v",
+    "i": "/blɑk/",
+    "m": "chặn"
+   }
+  ]
+ },
+ {
+  "title": "Students Build Robot to Help Rice Farmers",
+  "vi": "Sinh viên chế tạo rô-bốt hỗ trợ nông dân trồng lúa",
+  "type": "news",
+  "text": "A group of university students in Can Tho has built a small robot that can help farmers check their rice fields. The robot moves along the fields and takes [photos] of the plants. It then uses special software to find signs of [disease] or insects. The students say their robot is much [cheaper] than similar machines from abroad. During a test on a local farm, it [discovered] problems two weeks earlier than farmers usually do. One farmer said the robot could help him [save] time and money. The team won first prize at a national science competition last month. They now hope to [improve] the design and build more robots for farmers across the [region].",
+  "tr": "Một nhóm sinh viên đại học ở Cần Thơ đã chế tạo một rô-bốt nhỏ có thể giúp nông dân kiểm tra ruộng lúa. Rô-bốt di chuyển dọc theo cánh đồng và chụp ảnh cây lúa. Sau đó, nó dùng phần mềm đặc biệt để tìm dấu hiệu bệnh hoặc sâu bọ. Các sinh viên cho biết rô-bốt của họ rẻ hơn nhiều so với các máy tương tự nhập từ nước ngoài. Trong một lần thử nghiệm tại một trang trại địa phương, nó đã phát hiện vấn đề sớm hơn hai tuần so với nông dân thường làm. Một nông dân cho biết rô-bốt có thể giúp ông tiết kiệm thời gian và tiền bạc. Nhóm đã giành giải nhất tại một cuộc thi khoa học quốc gia vào tháng trước. Giờ đây họ hy vọng cải tiến thiết kế và chế tạo thêm nhiều rô-bốt cho nông dân trong khu vực.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈfoʊtoʊz/",
+    "m": "ảnh"
+   },
+   {
+    "p": "n",
+    "i": "/dɪˈziz/",
+    "m": "bệnh"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈtʃipɚ/",
+    "m": "rẻ hơn"
+   },
+   {
+    "p": "v",
+    "i": "/dɪˈskʌvɚd/",
+    "m": "phát hiện"
+   },
+   {
+    "p": "v",
+    "i": "/seɪv/",
+    "m": "tiết kiệm"
+   },
+   {
+    "p": "v",
+    "i": "/ɪmˈpruv/",
+    "m": "cải tiến"
+   },
+   {
+    "p": "n",
+    "i": "/ˈridʒən/",
+    "m": "vùng, khu vực"
+   }
+  ]
+ },
+ {
+  "title": "Khoa's Message About Mom's New Phone",
+  "vi": "Tin nhắn của Khoa về chiếc điện thoại mới của mẹ",
+  "type": "message",
+  "text": "Hi Mom, it's Khoa. I got your message about your new [smartphone]. Don't worry, it's easy to set up. First, plug it in and [charge] it for at least two hours. Then [connect] it to the home Wi-Fi. The name of our [network] is HappyHome, and the code is on the back of the router. After that, open the app store and [install] the video call app I told you about. If the phone asks you to [update] the system, just press yes and wait. It might take a while. Please don't [delete] any of the apps that are already on the phone. I'll come over on Sunday afternoon to check everything. Love you, bye!",
+  "tr": "Con chào mẹ, Khoa đây ạ. Con nhận được tin nhắn của mẹ về chiếc điện thoại thông minh mới rồi. Mẹ đừng lo, cài đặt nó dễ lắm. Đầu tiên, mẹ cắm điện và sạc pin ít nhất hai tiếng. Sau đó mẹ kết nối nó với Wi-Fi ở nhà. Tên mạng nhà mình là HappyHome, còn mật mã thì ở mặt sau của cục phát Wi-Fi. Sau đó, mẹ mở kho ứng dụng và cài ứng dụng gọi video mà con đã nói với mẹ. Nếu điện thoại yêu cầu cập nhật hệ thống, mẹ cứ bấm đồng ý rồi đợi. Có thể sẽ hơi lâu một chút. Mẹ đừng xóa ứng dụng nào có sẵn trên máy nhé. Chiều Chủ nhật con sẽ qua để kiểm tra lại mọi thứ. Con yêu mẹ, con chào mẹ ạ!",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈsmɑrtˌfoʊn/",
+    "m": "điện thoại thông minh"
+   },
+   {
+    "p": "v",
+    "i": "/tʃɑrdʒ/",
+    "m": "sạc pin"
+   },
+   {
+    "p": "v",
+    "i": "/kəˈnɛkt/",
+    "m": "kết nối"
+   },
+   {
+    "p": "n",
+    "i": "/ˈnɛtˌwɝk/",
+    "m": "mạng"
+   },
+   {
+    "p": "v",
+    "i": "/ɪnˈstɔl/",
+    "m": "cài đặt"
+   },
+   {
+    "p": "v",
+    "i": "/ˌʌpˈdeɪt/",
+    "m": "cập nhật"
+   },
+   {
+    "p": "v",
+    "i": "/dɪˈlit/",
+    "m": "xóa"
+   }
+  ]
+ },
+ {
+  "title": "My Honest Review of the Volt X Smartwatch",
+  "vi": "Nhận xét thật lòng về đồng hồ thông minh Volt X",
+  "type": "review",
+  "text": "I've been using the new Volt X smartwatch for a month now, so here's my honest review. First, the design. The watch is light and comfortable, and the screen is bright and easy to read, even in the sun. The [battery] lasts about five days, which is better than most other watches. The [device] works well with both Android phones and iPhones. I really like the health features. The watch [measures] my heart rate and counts my steps, and the [data] is shown in clear charts on the app. However, there are some problems. The [buttons] on the side are very small, and the watch sometimes [crashes] when I open too many apps. I also worry about the [security] of my health information. Overall, it's good value for the price, and I'd give it three and a half stars.",
+  "tr": "Tôi đã dùng chiếc đồng hồ thông minh Volt X mới được một tháng, nên đây là nhận xét thật lòng của tôi. Trước tiên là thiết kế. Chiếc đồng hồ nhẹ và đeo thoải mái, màn hình sáng và dễ đọc, kể cả dưới trời nắng. Pin dùng được khoảng năm ngày, tốt hơn hầu hết các loại đồng hồ khác. Thiết bị này hoạt động tốt với cả điện thoại Android lẫn iPhone. Tôi rất thích các tính năng sức khỏe. Đồng hồ đo nhịp tim và đếm số bước chân của tôi, và dữ liệu được hiển thị bằng các biểu đồ rõ ràng trên ứng dụng. Tuy nhiên, vẫn có một số vấn đề. Các nút bấm ở bên cạnh rất nhỏ, và đồng hồ đôi khi bị treo khi tôi mở quá nhiều ứng dụng. Tôi cũng lo về tính bảo mật của thông tin sức khỏe của mình. Nhìn chung, nó rất đáng tiền, và tôi chấm nó ba sao rưỡi.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈbætəri/",
+    "m": "pin"
+   },
+   {
+    "p": "n",
+    "i": "/dɪˈvaɪs/",
+    "m": "thiết bị"
+   },
+   {
+    "p": "v",
+    "i": "/ˈmɛʒɚz/",
+    "m": "đo"
+   },
+   {
+    "p": "n",
+    "i": "/ˈdeɪtə/",
+    "m": "dữ liệu"
+   },
+   {
+    "p": "n",
+    "i": "/ˈbʌtənz/",
+    "m": "nút bấm"
+   },
+   {
+    "p": "v",
+    "i": "/ˈkræʃɪz/",
+    "m": "bị treo, bị sập"
+   },
+   {
+    "p": "n",
+    "i": "/sɪˈkjʊrəti/",
+    "m": "sự bảo mật"
+   }
+  ]
+ }
 ]

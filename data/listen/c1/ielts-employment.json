@@ -1,4 +1,144 @@
 [
-{"title": "Lecture: The end of the job for life", "vi": "Bài giảng: Hồi kết của công việc suốt đời", "text": "Good afternoon. In today's talk I'd like to explore how the traditional career is being reshaped. For most of the last century, workers expected to stay with one employer for decades and enjoy a high degree of job [security]. That model is now disappearing. Let's turn first to the rise of the gig [economy], in which people take on short-term tasks through digital platforms. Supporters praise its [flexibility], yet critics point out that gig workers rarely receive holiday pay or [pensions]. The second trend is remote work. Since many offices adopted it, employees have reported a better work-life [balance], although some admit they feel isolated and find it harder to switch off. Finally, rapid automation means that [retraining] will become a lifelong necessity rather than a one-off event. Workers who fail to [upskill] may find themselves increasingly [vulnerable] to redundancy.", "tr": "Chào buổi chiều. Trong buổi nói chuyện hôm nay, tôi muốn tìm hiểu xem con đường sự nghiệp truyền thống đang được định hình lại như thế nào. Trong phần lớn thế kỷ trước, người lao động kỳ vọng sẽ gắn bó với một chủ lao động trong nhiều thập kỷ và được hưởng mức độ ổn định việc làm cao. Mô hình đó giờ đang dần biến mất. Trước tiên, hãy nói về sự trỗi dậy của nền kinh tế việc làm tự do, trong đó mọi người nhận các nhiệm vụ ngắn hạn thông qua các nền tảng số. Những người ủng hộ ca ngợi sự linh hoạt của nó, nhưng những người chỉ trích chỉ ra rằng lao động tự do hiếm khi được hưởng lương ngày nghỉ hay lương hưu. Xu hướng thứ hai là làm việc từ xa. Kể từ khi nhiều văn phòng áp dụng hình thức này, nhân viên cho biết họ cân bằng giữa công việc và cuộc sống tốt hơn, dù một số người thừa nhận họ cảm thấy cô lập và khó ngắt kết nối với công việc hơn. Cuối cùng, tự động hóa nhanh chóng đồng nghĩa với việc đào tạo lại sẽ trở thành nhu cầu suốt đời chứ không phải chuyện chỉ xảy ra một lần. Những người lao động không nâng cao kỹ năng có thể ngày càng dễ bị mất việc do cắt giảm biên chế."},
-{"title": "Essay: Is salary the most important factor in a job?", "vi": "Bài luận: Lương có phải yếu tố quan trọng nhất khi chọn việc?", "text": "Some people argue that salary is the most important consideration when choosing a career. While I accept that a decent income is [essential] for a comfortable life, I believe that job [satisfaction] matters far more in the long run. Employees who find their work meaningful tend to be more [motivated] and productive, and they are less likely to suffer from stress or [burnout]. For example, a nurse may earn less than a banker, yet the sense of [fulfillment] she gains from helping patients can outweigh any financial reward. By contrast, people who stay in [monotonous] jobs purely for the money often become [disillusioned] and eventually resign. Therefore, I would advise young people to prioritize work that genuinely [interests] them, provided that it offers a reasonable standard of living.", "tr": "Một số người cho rằng mức lương là yếu tố quan trọng nhất khi chọn nghề. Dù tôi đồng ý rằng thu nhập khá là điều thiết yếu cho một cuộc sống thoải mái, tôi tin rằng sự hài lòng trong công việc quan trọng hơn nhiều về lâu dài. Những nhân viên thấy công việc của mình có ý nghĩa thường có động lực và năng suất cao hơn, đồng thời ít bị căng thẳng hay kiệt sức hơn. Ví dụ, một y tá có thể kiếm được ít tiền hơn một nhân viên ngân hàng, nhưng cảm giác mãn nguyện mà cô ấy có được khi giúp đỡ bệnh nhân có thể lớn hơn bất kỳ phần thưởng tài chính nào. Ngược lại, những người làm các công việc đơn điệu chỉ vì tiền thường trở nên vỡ mộng và cuối cùng xin nghỉ việc. Vì vậy, tôi khuyên người trẻ nên ưu tiên công việc thực sự khiến họ hứng thú, miễn là nó mang lại mức sống hợp lý."}
+ {
+  "title": "Lecture: The end of the job for life",
+  "vi": "Bài giảng: Hồi kết của công việc suốt đời",
+  "type": "lecture",
+  "text": "Good afternoon. In today's talk I'd like to explore how the traditional career is being reshaped. For most of the last century, workers expected to stay with one employer for decades and enjoy a high degree of job [security]. That model is now disappearing. Let's turn first to the rise of the gig [economy], in which people take on short-term tasks through digital platforms. Supporters praise its [flexibility], yet critics point out that gig workers rarely receive holiday pay or [pensions]. The second trend is remote work. Since many offices adopted it, employees have reported a better work-life [balance], although some admit they feel isolated and find it harder to switch off. Finally, rapid automation means that [retraining] will become a lifelong necessity rather than a one-off event. Workers who fail to [upskill] may find themselves increasingly [vulnerable] to redundancy.",
+  "tr": "Chào buổi chiều. Trong buổi nói chuyện hôm nay, tôi muốn tìm hiểu xem con đường sự nghiệp truyền thống đang được định hình lại như thế nào. Trong phần lớn thế kỷ trước, người lao động kỳ vọng sẽ gắn bó với một chủ lao động trong nhiều thập kỷ và được hưởng mức độ ổn định việc làm cao. Mô hình đó giờ đang dần biến mất. Trước tiên, hãy nói về sự trỗi dậy của nền kinh tế việc làm tự do, trong đó mọi người nhận các nhiệm vụ ngắn hạn thông qua các nền tảng số. Những người ủng hộ ca ngợi sự linh hoạt của nó, nhưng những người chỉ trích chỉ ra rằng lao động tự do hiếm khi được hưởng lương ngày nghỉ hay lương hưu. Xu hướng thứ hai là làm việc từ xa. Kể từ khi nhiều văn phòng áp dụng hình thức này, nhân viên cho biết họ cân bằng giữa công việc và cuộc sống tốt hơn, dù một số người thừa nhận họ cảm thấy cô lập và khó ngắt kết nối với công việc hơn. Cuối cùng, tự động hóa nhanh chóng đồng nghĩa với việc đào tạo lại sẽ trở thành nhu cầu suốt đời chứ không phải chuyện chỉ xảy ra một lần. Những người lao động không nâng cao kỹ năng có thể ngày càng dễ bị mất việc do cắt giảm biên chế.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/sɪˈkjʊrəti/",
+    "m": "sự ổn định (việc làm)"
+   },
+   {
+    "p": "n",
+    "i": "/ɪˈkɑːnəmi/",
+    "m": "nền kinh tế (gig economy)"
+   },
+   {
+    "p": "n",
+    "i": "/ˌfleksəˈbɪləti/",
+    "m": "sự linh hoạt"
+   },
+   {
+    "p": "n",
+    "i": "/ˈpenʃənz/",
+    "m": "lương hưu"
+   },
+   {
+    "p": "n",
+    "i": "/ˈbæləns/",
+    "m": "sự cân bằng"
+   },
+   {
+    "p": "n",
+    "i": "/ˌriːˈtreɪnɪŋ/",
+    "m": "sự đào tạo lại"
+   },
+   {
+    "p": "v",
+    "i": "/ˈʌpˌskɪl/",
+    "m": "nâng cao kỹ năng"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈvʌlnərəbəl/",
+    "m": "dễ bị ảnh hưởng"
+   }
+  ]
+ },
+ {
+  "title": "Essay: Is salary the most important factor in a job?",
+  "vi": "Bài luận: Lương có phải yếu tố quan trọng nhất khi chọn việc?",
+  "type": "essay",
+  "text": "Some people argue that salary is the most important consideration when choosing a career. While I accept that a decent income is [essential] for a comfortable life, I believe that job [satisfaction] matters far more in the long run. Employees who find their work meaningful tend to be more [motivated] and productive, and they are less likely to suffer from stress or [burnout]. For example, a nurse may earn less than a banker, yet the sense of [fulfillment] she gains from helping patients can outweigh any financial reward. By contrast, people who stay in [monotonous] jobs purely for the money often become [disillusioned] and eventually resign. Therefore, I would advise young people to prioritize work that genuinely [interests] them, provided that it offers a reasonable standard of living.",
+  "tr": "Một số người cho rằng mức lương là yếu tố quan trọng nhất khi chọn nghề. Dù tôi đồng ý rằng thu nhập khá là điều thiết yếu cho một cuộc sống thoải mái, tôi tin rằng sự hài lòng trong công việc quan trọng hơn nhiều về lâu dài. Những nhân viên thấy công việc của mình có ý nghĩa thường có động lực và năng suất cao hơn, đồng thời ít bị căng thẳng hay kiệt sức hơn. Ví dụ, một y tá có thể kiếm được ít tiền hơn một nhân viên ngân hàng, nhưng cảm giác mãn nguyện mà cô ấy có được khi giúp đỡ bệnh nhân có thể lớn hơn bất kỳ phần thưởng tài chính nào. Ngược lại, những người làm các công việc đơn điệu chỉ vì tiền thường trở nên vỡ mộng và cuối cùng xin nghỉ việc. Vì vậy, tôi khuyên người trẻ nên ưu tiên công việc thực sự khiến họ hứng thú, miễn là nó mang lại mức sống hợp lý.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ɪˈsenʃəl/",
+    "m": "thiết yếu"
+   },
+   {
+    "p": "n",
+    "i": "/ˌsætɪsˈfækʃən/",
+    "m": "sự hài lòng"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈmoʊtɪveɪtɪd/",
+    "m": "có động lực"
+   },
+   {
+    "p": "n",
+    "i": "/ˈbɜːrnaʊt/",
+    "m": "sự kiệt sức vì công việc"
+   },
+   {
+    "p": "n",
+    "i": "/fʊlˈfɪlmənt/",
+    "m": "sự mãn nguyện"
+   },
+   {
+    "p": "adj",
+    "i": "/məˈnɑːtənəs/",
+    "m": "đơn điệu, nhàm chán"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌdɪsɪˈluːʒənd/",
+    "m": "vỡ mộng"
+   },
+   {
+    "p": "v",
+    "i": "/ˈɪntrəsts/",
+    "m": "làm (ai) hứng thú"
+   }
+  ]
+ },
+ {
+  "title": "Speaking Part 2: A Part-Time Job I Have Done",
+  "vi": "Nói phần 2: Một công việc bán thời gian tôi từng làm",
+  "type": "longturn",
+  "text": "I'd like to talk about a part-time job I had during my second year at university, working as a barista in a small coffee shop near my campus. I worked there three evenings a week for about eight months, mainly because I wanted to earn some pocket money and gain a bit of work experience. To be honest, the job was far more [demanding] than I'd expected. During the evening rush, I sometimes had to prepare thirty drinks in half an hour while dealing with [impatient] customers. The pay wasn't great either, just slightly above the minimum [wage]. However, I gained a lot from the experience. First, it taught me how to stay calm under [pressure] and [prioritize] tasks quickly. Second, my manager was a really supportive person who never tried to [micromanage] us, so I learned to take responsibility for my own work. And finally, I made some lifelong friends among my colleagues. Looking back, I think that job gave me a strong work [ethic], and it's something I'd definitely mention in a job interview.",
+  "tr": "Tôi muốn kể về một công việc bán thời gian tôi đã làm vào năm hai đại học, làm nhân viên pha chế trong một quán cà phê nhỏ gần trường. Tôi làm ở đó ba buổi tối mỗi tuần trong khoảng tám tháng, chủ yếu vì muốn kiếm chút tiền tiêu vặt và tích lũy một ít kinh nghiệm làm việc. Thành thật mà nói, công việc đòi hỏi khắt khe hơn nhiều so với tôi nghĩ. Vào giờ cao điểm buổi tối, đôi khi tôi phải pha ba mươi ly đồ uống trong nửa tiếng trong khi phải đối phó với những vị khách thiếu kiên nhẫn. Lương cũng chẳng cao, chỉ nhỉnh hơn mức lương tối thiểu một chút. Tuy nhiên, tôi đã học được rất nhiều từ trải nghiệm đó. Thứ nhất, nó dạy tôi cách giữ bình tĩnh dưới áp lực và sắp xếp thứ tự ưu tiên công việc thật nhanh. Thứ hai, quản lý của tôi là một người rất biết hỗ trợ và không bao giờ quản lý chúng tôi một cách vụn vặt, nên tôi học được cách tự chịu trách nhiệm với công việc của mình. Và cuối cùng, tôi đã có được những người bạn gắn bó lâu dài trong số các đồng nghiệp. Nhìn lại, tôi nghĩ công việc đó đã cho tôi tinh thần làm việc nghiêm túc, và đó là điều tôi chắc chắn sẽ nhắc đến trong một buổi phỏng vấn xin việc.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/dɪˈmændɪŋ/",
+    "m": "đòi hỏi khắt khe"
+   },
+   {
+    "p": "adj",
+    "i": "/ɪmˈpeɪʃənt/",
+    "m": "thiếu kiên nhẫn"
+   },
+   {
+    "p": "n",
+    "i": "/weɪdʒ/",
+    "m": "tiền lương"
+   },
+   {
+    "p": "n",
+    "i": "/ˈpreʃər/",
+    "m": "áp lực"
+   },
+   {
+    "p": "v",
+    "i": "/praɪˈɔːrətaɪz/",
+    "m": "sắp xếp thứ tự ưu tiên"
+   },
+   {
+    "p": "v",
+    "i": "/ˌmaɪkroʊˈmænɪdʒ/",
+    "m": "quản lý vụn vặt, quá chi li"
+   },
+   {
+    "p": "n",
+    "i": "/ˈeθɪk/",
+    "m": "đạo đức, tinh thần (làm việc)"
+   }
+  ]
+ }
 ]

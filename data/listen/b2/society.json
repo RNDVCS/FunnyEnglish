@@ -1,4 +1,193 @@
 [
-{"title": "Students teach older residents digital skills", "vi": "Sinh viên dạy kỹ năng số cho người cao tuổi", "text": "In a community center in Hanoi, a group of university students spends every Saturday morning teaching elderly residents how to use smartphones. The program was [launched] last year by a local charity, and it has already helped more than five hundred people. Many older people feel [isolated] because services such as banking and health care have moved online. One seventy-year-old man said he can now make video calls to his grandchildren who live [abroad]. Organizers say the students are patient and [respectful], and both generations learn from each other. The city government has praised the project and plans to [fund] similar classes in other districts. However, volunteers say there is still a [shortage] of devices for people who cannot afford them. They are asking companies to [donate] old phones and tablets. Our reporter says the waiting list keeps getting [longer].", "tr": "Tại một trung tâm cộng đồng ở Hà Nội, một nhóm sinh viên đại học dành mỗi sáng thứ Bảy để dạy người cao tuổi cách sử dụng điện thoại thông minh. Chương trình được một tổ chức từ thiện địa phương khởi động từ năm ngoái và đã giúp đỡ hơn năm trăm người. Nhiều người lớn tuổi cảm thấy bị cô lập vì các dịch vụ như ngân hàng và chăm sóc sức khỏe đã chuyển lên mạng. Một cụ ông bảy mươi tuổi cho biết giờ đây ông có thể gọi video cho các cháu đang sống ở nước ngoài. Ban tổ chức cho biết các sinh viên rất kiên nhẫn và lễ phép, và cả hai thế hệ đều học hỏi lẫn nhau. Chính quyền thành phố đã khen ngợi dự án và dự định tài trợ cho các lớp học tương tự ở những quận khác. Tuy nhiên, các tình nguyện viên cho biết vẫn còn thiếu thiết bị cho những người không đủ tiền mua. Họ đang kêu gọi các công ty quyên góp điện thoại và máy tính bảng cũ. Phóng viên của chúng tôi cho biết danh sách chờ ngày càng dài thêm."},
-{"title": "Tough new drink driving law comes into force", "vi": "Luật mới xử phạt nghiêm lái xe sau khi uống rượu bia có hiệu lực", "text": "A new law that sharply increases [penalties] for drunk driving came into effect this week. Under the rules, drivers caught with any alcohol in their blood can lose their license for up to two years. Police have set up [checkpoints] on major roads, especially near restaurants and bars at night. The transport ministry says the number of road [accidents] fell noticeably in the first few days. Supporters believe the law will [save] many lives and change attitudes toward drinking. However, some restaurant owners [complain] that their customers are staying at home. Critics also argue that the fines are too [severe] for people who have only had one drink. Officials [insist] that there is no safe amount of alcohol for drivers. They plan to [publish] a full report on the results in six months.", "tr": "Một đạo luật mới tăng mạnh mức phạt đối với hành vi lái xe khi say rượu đã có hiệu lực trong tuần này. Theo quy định, tài xế bị phát hiện có bất kỳ lượng cồn nào trong máu có thể bị tước bằng lái tới hai năm. Cảnh sát đã lập các chốt kiểm tra trên những tuyến đường lớn, đặc biệt là gần các nhà hàng và quán bar vào ban đêm. Bộ Giao thông cho biết số vụ tai nạn giao thông đã giảm rõ rệt trong vài ngày đầu. Những người ủng hộ tin rằng luật này sẽ cứu được nhiều mạng sống và thay đổi thái độ đối với việc uống rượu bia. Tuy nhiên, một số chủ nhà hàng phàn nàn rằng khách hàng của họ đang ở nhà nhiều hơn. Những người chỉ trích cũng cho rằng mức phạt quá nặng đối với những người chỉ uống một ly. Các quan chức khẳng định rằng không có lượng cồn nào là an toàn cho người lái xe. Họ dự định công bố báo cáo đầy đủ về kết quả sau sáu tháng."}
+ {
+  "title": "Students teach older residents digital skills",
+  "vi": "Sinh viên dạy kỹ năng số cho người cao tuổi",
+  "type": "news",
+  "text": "In a community center in Hanoi, a group of university students spends every Saturday morning teaching elderly residents how to use smartphones. The program was [launched] last year by a local charity, and it has already helped more than five hundred people. Many older people feel [isolated] because services such as banking and health care have moved online. One seventy-year-old man said he can now make video calls to his grandchildren who live [abroad]. Organizers say the students are patient and [respectful], and both generations learn from each other. The city government has praised the project and plans to [fund] similar classes in other districts. However, volunteers say there is still a [shortage] of devices for people who cannot afford them. They are asking companies to [donate] old phones and tablets. Our reporter says the waiting list keeps getting [longer].",
+  "tr": "Tại một trung tâm cộng đồng ở Hà Nội, một nhóm sinh viên đại học dành mỗi sáng thứ Bảy để dạy người cao tuổi cách sử dụng điện thoại thông minh. Chương trình được một tổ chức từ thiện địa phương khởi động từ năm ngoái và đã giúp đỡ hơn năm trăm người. Nhiều người lớn tuổi cảm thấy bị cô lập vì các dịch vụ như ngân hàng và chăm sóc sức khỏe đã chuyển lên mạng. Một cụ ông bảy mươi tuổi cho biết giờ đây ông có thể gọi video cho các cháu đang sống ở nước ngoài. Ban tổ chức cho biết các sinh viên rất kiên nhẫn và lễ phép, và cả hai thế hệ đều học hỏi lẫn nhau. Chính quyền thành phố đã khen ngợi dự án và dự định tài trợ cho các lớp học tương tự ở những quận khác. Tuy nhiên, các tình nguyện viên cho biết vẫn còn thiếu thiết bị cho những người không đủ tiền mua. Họ đang kêu gọi các công ty quyên góp điện thoại và máy tính bảng cũ. Phóng viên của chúng tôi cho biết danh sách chờ ngày càng dài thêm.",
+  "g": [
+   {
+    "p": "v",
+    "i": "/lɔntʃt/",
+    "m": "khởi động, ra mắt"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈaɪsəˌleɪtɪd/",
+    "m": "bị cô lập"
+   },
+   {
+    "p": "adv",
+    "i": "/əˈbrɔd/",
+    "m": "ở nước ngoài"
+   },
+   {
+    "p": "adj",
+    "i": "/rɪˈspɛktfəl/",
+    "m": "lễ phép, tôn trọng"
+   },
+   {
+    "p": "v",
+    "i": "/fʌnd/",
+    "m": "tài trợ"
+   },
+   {
+    "p": "n",
+    "i": "/ˈʃɔrtɪdʒ/",
+    "m": "sự thiếu hụt"
+   },
+   {
+    "p": "v",
+    "i": "/ˈdoʊneɪt/",
+    "m": "quyên góp"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈlɔŋɡɚ/",
+    "m": "dài hơn"
+   }
+  ]
+ },
+ {
+  "title": "Tough new drink driving law comes into force",
+  "vi": "Luật mới xử phạt nghiêm lái xe sau khi uống rượu bia có hiệu lực",
+  "type": "news",
+  "text": "A new law that sharply increases [penalties] for drunk driving came into effect this week. Under the rules, drivers caught with any alcohol in their blood can lose their license for up to two years. Police have set up [checkpoints] on major roads, especially near restaurants and bars at night. The transport ministry says the number of road [accidents] fell noticeably in the first few days. Supporters believe the law will [save] many lives and change attitudes toward drinking. However, some restaurant owners [complain] that their customers are staying at home. Critics also argue that the fines are too [severe] for people who have only had one drink. Officials [insist] that there is no safe amount of alcohol for drivers. They plan to [publish] a full report on the results in six months.",
+  "tr": "Một đạo luật mới tăng mạnh mức phạt đối với hành vi lái xe khi say rượu đã có hiệu lực trong tuần này. Theo quy định, tài xế bị phát hiện có bất kỳ lượng cồn nào trong máu có thể bị tước bằng lái tới hai năm. Cảnh sát đã lập các chốt kiểm tra trên những tuyến đường lớn, đặc biệt là gần các nhà hàng và quán bar vào ban đêm. Bộ Giao thông cho biết số vụ tai nạn giao thông đã giảm rõ rệt trong vài ngày đầu. Những người ủng hộ tin rằng luật này sẽ cứu được nhiều mạng sống và thay đổi thái độ đối với việc uống rượu bia. Tuy nhiên, một số chủ nhà hàng phàn nàn rằng khách hàng của họ đang ở nhà nhiều hơn. Những người chỉ trích cũng cho rằng mức phạt quá nặng đối với những người chỉ uống một ly. Các quan chức khẳng định rằng không có lượng cồn nào là an toàn cho người lái xe. Họ dự định công bố báo cáo đầy đủ về kết quả sau sáu tháng.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈpɛnəltiz/",
+    "m": "mức phạt"
+   },
+   {
+    "p": "n",
+    "i": "/ˈtʃɛkˌpɔɪnts/",
+    "m": "chốt kiểm tra"
+   },
+   {
+    "p": "n",
+    "i": "/ˈæksədənts/",
+    "m": "tai nạn"
+   },
+   {
+    "p": "v",
+    "i": "/seɪv/",
+    "m": "cứu"
+   },
+   {
+    "p": "v",
+    "i": "/kəmˈpleɪn/",
+    "m": "phàn nàn"
+   },
+   {
+    "p": "adj",
+    "i": "/səˈvɪr/",
+    "m": "nặng, khắt khe"
+   },
+   {
+    "p": "v",
+    "i": "/ɪnˈsɪst/",
+    "m": "khẳng định"
+   },
+   {
+    "p": "v",
+    "i": "/ˈpʌblɪʃ/",
+    "m": "công bố"
+   }
+  ]
+ },
+ {
+  "title": "Launching the Fair Start campaign",
+  "vi": "Phát động chiến dịch Khởi đầu công bằng",
+  "type": "speech",
+  "text": "Good morning, ladies and gentlemen. As chair of the city [council], I am proud to launch Fair Start, our new [campaign] for equal opportunities in education. Let me begin with some facts. Children from [rural] areas are still three times less likely to go to university than children who grow up in the city. Young people from [minority] communities often face the same barriers, and some also experience [discrimination] when they apply for jobs. This kind of [inequality] is not only unfair. It also wastes talent that our country badly needs. So, what will we do? First, we will offer two thousand scholarships over the next five years. Second, we will open free study centers in every district. Third, we will work with lawmakers on new [legislation] to stop unfair hiring practices. A healthy [democracy] depends on giving every citizen a real voice and a real chance. Thank you.",
+  "tr": "Xin chào quý vị. Với tư cách là chủ tịch hội đồng thành phố, tôi tự hào phát động Khởi đầu công bằng, chiến dịch mới của chúng ta vì cơ hội bình đẳng trong giáo dục. Tôi xin bắt đầu bằng một vài sự thật. Trẻ em ở vùng nông thôn vẫn có khả năng vào đại học thấp hơn ba lần so với trẻ em lớn lên ở thành phố. Những người trẻ thuộc các cộng đồng dân tộc thiểu số thường gặp những rào cản tương tự, và một số còn bị phân biệt đối xử khi xin việc. Sự bất bình đẳng như vậy không chỉ là bất công. Nó còn lãng phí những tài năng mà đất nước chúng ta rất cần. Vậy chúng ta sẽ làm gì? Thứ nhất, chúng ta sẽ cấp hai nghìn suất học bổng trong năm năm tới. Thứ hai, chúng ta sẽ mở các trung tâm tự học miễn phí ở mọi quận. Thứ ba, chúng ta sẽ làm việc với các nhà lập pháp để xây dựng đạo luật mới nhằm chấm dứt các hành vi tuyển dụng bất công. Một nền dân chủ lành mạnh phụ thuộc vào việc trao cho mỗi công dân tiếng nói thực sự và cơ hội thực sự. Xin cảm ơn.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈkaʊnsəl/",
+    "m": "hội đồng"
+   },
+   {
+    "p": "n",
+    "i": "/kæmˈpeɪn/",
+    "m": "chiến dịch"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈrʊrəl/",
+    "m": "nông thôn"
+   },
+   {
+    "p": "n",
+    "i": "/maɪˈnɔrəti/",
+    "m": "dân tộc thiểu số"
+   },
+   {
+    "p": "n",
+    "i": "/dɪˌskrɪməˈneɪʃən/",
+    "m": "sự phân biệt đối xử"
+   },
+   {
+    "p": "n",
+    "i": "/ˌɪnɪˈkwɑləti/",
+    "m": "sự bất bình đẳng"
+   },
+   {
+    "p": "n",
+    "i": "/ˌlɛdʒɪˈsleɪʃən/",
+    "m": "đạo luật, luật pháp"
+   },
+   {
+    "p": "n",
+    "i": "/dɪˈmɑkrəsi/",
+    "m": "nền dân chủ"
+   }
+  ]
+ },
+ {
+  "title": "Saving the old villas",
+  "vi": "Cứu lấy những biệt thự cổ",
+  "type": "podcast",
+  "text": "Hi everyone, and welcome back to City Stories, the podcast about our changing cities. I'm your host, Nam. Today's topic is the old villas in the center of town. Twenty years ago, there were more than a thousand of them. Now, around a third have been knocked down to make room for offices and shopping malls. One listener told me that her grandmother's house was a [victim] of this rapid development. Many of you are worried about losing our [heritage], so I spoke to an architect who advises the local [authorities]. She explained that a new [regulation] requires owners to get permission before they change the front of any building over eighty years old. Some people want a total [ban] on knocking down old buildings. Others argue that [urban] areas must keep growing to provide homes and jobs. Personally, I think there's a middle way. Old villas can become cafes, libraries or small museums. Next week, I'll visit a [rural] village that turned its old houses into homestays.",
+  "tr": "Xin chào mọi người, chào mừng các bạn quay lại với City Stories, podcast về những thành phố đang thay đổi của chúng ta. Mình là Nam, người dẫn chương trình. Chủ đề hôm nay là những căn biệt thự cổ ở trung tâm thành phố. Hai mươi năm trước, có hơn một nghìn căn như vậy. Giờ đây, khoảng một phần ba đã bị phá bỏ để nhường chỗ cho các tòa văn phòng và trung tâm thương mại. Một thính giả kể với mình rằng ngôi nhà của bà cô ấy là nạn nhân của quá trình phát triển chóng mặt này. Nhiều bạn lo lắng về việc mất đi di sản của chúng ta, vì vậy mình đã trò chuyện với một kiến trúc sư làm cố vấn cho chính quyền địa phương. Chị giải thích rằng một quy định mới yêu cầu chủ sở hữu phải xin phép trước khi thay đổi mặt tiền của bất kỳ tòa nhà nào trên tám mươi năm tuổi. Một số người muốn có lệnh cấm hoàn toàn việc phá bỏ các công trình cũ. Những người khác lại cho rằng các khu đô thị phải tiếp tục phát triển để tạo ra nhà ở và việc làm. Cá nhân mình nghĩ có một giải pháp dung hòa. Những căn biệt thự cổ có thể trở thành quán cà phê, thư viện hay bảo tàng nhỏ. Tuần sau, mình sẽ đến thăm một ngôi làng ở nông thôn đã biến những ngôi nhà cổ thành nhà nghỉ homestay.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈvɪktəm/",
+    "m": "nạn nhân"
+   },
+   {
+    "p": "n",
+    "i": "/ˈhɛrɪtɪdʒ/",
+    "m": "di sản"
+   },
+   {
+    "p": "n",
+    "i": "/əˈθɔrətiz/",
+    "m": "chính quyền"
+   },
+   {
+    "p": "n",
+    "i": "/ˌrɛɡjəˈleɪʃən/",
+    "m": "quy định"
+   },
+   {
+    "p": "n",
+    "i": "/bæn/",
+    "m": "lệnh cấm"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈɝbən/",
+    "m": "đô thị"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈrʊrəl/",
+    "m": "nông thôn"
+   }
+  ]
+ }
 ]

@@ -1,4 +1,134 @@
 [
-{"title": "Lecture: The rise of lifestyle diseases", "vi": "Bài giảng: Sự gia tăng của các bệnh do lối sống", "text": "Good morning. In today's lecture I'd like to look at one of the biggest challenges facing modern healthcare systems, namely the rise of [lifestyle] diseases. A century ago, most deaths were caused by infections, and improvements in [sanitation] and vaccination were the key to longer lives. Today, by contrast, the main threats are heart disease, diabetes and certain cancers, many of which are [preventable]. Let's consider the main causes. Diets high in [processed] food, combined with physical [inactivity], have led to a sharp increase in the number of people who are overweight. At the same time, [life] expectancy continues to rise, which means that more people are living for many years with long-term conditions. This places enormous pressure on hospitals. Let's turn now to possible solutions. Many experts argue that governments should invest far more in [primary] care, so that problems are detected early rather than treated late and expensively. Others favor measures such as a [sugar] tax, although the evidence on its effectiveness is still mixed.", "tr": "Chào buổi sáng. Trong bài giảng hôm nay, tôi muốn xem xét một trong những thách thức lớn nhất mà các hệ thống y tế hiện đại đang đối mặt, đó là sự gia tăng của các bệnh do lối sống. Một thế kỷ trước, phần lớn ca tử vong là do nhiễm trùng, và việc cải thiện điều kiện vệ sinh cùng tiêm chủng là chìa khóa giúp con người sống lâu hơn. Ngược lại, ngày nay các mối đe dọa chính là bệnh tim, tiểu đường và một số loại ung thư, nhiều trong số đó có thể phòng ngừa được. Hãy xem xét các nguyên nhân chính. Chế độ ăn nhiều thực phẩm chế biến sẵn, cộng với việc ít vận động thể chất, đã khiến số người thừa cân tăng mạnh. Đồng thời, tuổi thọ trung bình tiếp tục tăng, nghĩa là ngày càng nhiều người sống nhiều năm với các bệnh mãn tính. Điều này gây áp lực khổng lồ lên các bệnh viện. Bây giờ chúng ta chuyển sang các giải pháp khả thi. Nhiều chuyên gia cho rằng chính phủ nên đầu tư nhiều hơn hẳn vào chăm sóc sức khỏe ban đầu, để các vấn đề được phát hiện sớm thay vì điều trị muộn và tốn kém. Những người khác ủng hộ các biện pháp như thuế đường, dù bằng chứng về hiệu quả của nó vẫn còn trái chiều."},
-{"title": "Essay: Prevention or treatment?", "vi": "Bài luận: Phòng bệnh hay chữa bệnh?", "text": "Some people believe that governments should spend more money on preventing illness, while others think treating sick people should remain the priority. Although both are important, I would argue that prevention offers far greater long-term benefits. Firstly, many serious conditions, such as [cardiovascular] disease, are closely linked to diet and exercise. Public campaigns that encourage people to become more [health-conscious] can reduce the number of patients who need costly treatment later. For example, programs that teach children to cook simple, healthy meals may prevent them from becoming [obese] adults. Secondly, prevention helps to tackle the [stigma] around mental illness, because open discussion encourages people to seek help before a crisis. That said, those who are already ill must not be neglected. Elderly and [frail] patients in particular depend on hospitals and specialist care. In conclusion, a sensible health budget should [prioritize] prevention while still guaranteeing high-quality treatment for everyone.", "tr": "Một số người tin rằng chính phủ nên chi nhiều tiền hơn cho việc phòng bệnh, trong khi những người khác cho rằng điều trị người bệnh vẫn nên là ưu tiên hàng đầu. Mặc dù cả hai đều quan trọng, tôi cho rằng phòng bệnh mang lại lợi ích lâu dài lớn hơn nhiều. Thứ nhất, nhiều bệnh nghiêm trọng, chẳng hạn như bệnh tim mạch, có liên hệ chặt chẽ với chế độ ăn uống và tập luyện. Các chiến dịch cộng đồng khuyến khích mọi người quan tâm hơn đến sức khỏe có thể giảm số bệnh nhân cần điều trị tốn kém về sau. Ví dụ, những chương trình dạy trẻ em nấu các bữa ăn đơn giản, lành mạnh có thể giúp các em không trở thành người lớn béo phì. Thứ hai, phòng bệnh giúp giải quyết sự kỳ thị đối với bệnh tâm thần, vì thảo luận cởi mở khuyến khích mọi người tìm kiếm sự giúp đỡ trước khi khủng hoảng xảy ra. Dù vậy, những người đã mắc bệnh không được phép bị bỏ mặc. Đặc biệt, những bệnh nhân cao tuổi và yếu ớt phụ thuộc vào bệnh viện và dịch vụ chăm sóc chuyên khoa. Tóm lại, một ngân sách y tế hợp lý nên ưu tiên phòng bệnh trong khi vẫn bảo đảm điều trị chất lượng cao cho tất cả mọi người."}
+ {
+  "title": "Lecture: The rise of lifestyle diseases",
+  "vi": "Bài giảng: Sự gia tăng của các bệnh do lối sống",
+  "type": "lecture",
+  "text": "Good morning. In today's lecture I'd like to look at one of the biggest challenges facing modern healthcare systems, namely the rise of [lifestyle] diseases. A century ago, most deaths were caused by infections, and improvements in [sanitation] and vaccination were the key to longer lives. Today, by contrast, the main threats are heart disease, diabetes and certain cancers, many of which are [preventable]. Let's consider the main causes. Diets high in [processed] food, combined with physical [inactivity], have led to a sharp increase in the number of people who are overweight. At the same time, [life] expectancy continues to rise, which means that more people are living for many years with long-term conditions. This places enormous pressure on hospitals. Let's turn now to possible solutions. Many experts argue that governments should invest far more in [primary] care, so that problems are detected early rather than treated late and expensively. Others favor measures such as a [sugar] tax, although the evidence on its effectiveness is still mixed.",
+  "tr": "Chào buổi sáng. Trong bài giảng hôm nay, tôi muốn xem xét một trong những thách thức lớn nhất mà các hệ thống y tế hiện đại đang đối mặt, đó là sự gia tăng của các bệnh do lối sống. Một thế kỷ trước, phần lớn ca tử vong là do nhiễm trùng, và việc cải thiện điều kiện vệ sinh cùng tiêm chủng là chìa khóa giúp con người sống lâu hơn. Ngược lại, ngày nay các mối đe dọa chính là bệnh tim, tiểu đường và một số loại ung thư, nhiều trong số đó có thể phòng ngừa được. Hãy xem xét các nguyên nhân chính. Chế độ ăn nhiều thực phẩm chế biến sẵn, cộng với việc ít vận động thể chất, đã khiến số người thừa cân tăng mạnh. Đồng thời, tuổi thọ trung bình tiếp tục tăng, nghĩa là ngày càng nhiều người sống nhiều năm với các bệnh mãn tính. Điều này gây áp lực khổng lồ lên các bệnh viện. Bây giờ chúng ta chuyển sang các giải pháp khả thi. Nhiều chuyên gia cho rằng chính phủ nên đầu tư nhiều hơn hẳn vào chăm sóc sức khỏe ban đầu, để các vấn đề được phát hiện sớm thay vì điều trị muộn và tốn kém. Những người khác ủng hộ các biện pháp như thuế đường, dù bằng chứng về hiệu quả của nó vẫn còn trái chiều.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈlaɪfstaɪl/",
+    "m": "lối sống"
+   },
+   {
+    "p": "n",
+    "i": "/ˌsænɪˈteɪʃən/",
+    "m": "vệ sinh môi trường"
+   },
+   {
+    "p": "adj",
+    "i": "/prɪˈvɛntəbəl/",
+    "m": "có thể phòng ngừa"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈprɑːsest/",
+    "m": "chế biến sẵn"
+   },
+   {
+    "p": "n",
+    "i": "/ˌɪnækˈtɪvəti/",
+    "m": "sự lười vận động"
+   },
+   {
+    "p": "n",
+    "i": "/laɪf/",
+    "m": "(tuổi) thọ (life expectancy)"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈpraɪmeri/",
+    "m": "(chăm sóc) ban đầu"
+   },
+   {
+    "p": "n",
+    "i": "/ˈʃʊɡər/",
+    "m": "(thuế) đường"
+   }
+  ]
+ },
+ {
+  "title": "Essay: Prevention or treatment?",
+  "vi": "Bài luận: Phòng bệnh hay chữa bệnh?",
+  "type": "essay",
+  "text": "Some people believe that governments should spend more money on preventing illness, while others think treating sick people should remain the priority. Although both are important, I would argue that prevention offers far greater long-term benefits. Firstly, many serious conditions, such as [cardiovascular] disease, are closely linked to diet and exercise. Public campaigns that encourage people to become more [health-conscious] can reduce the number of patients who need costly treatment later. For example, programs that teach children to cook simple, healthy meals may prevent them from becoming [obese] adults. Secondly, prevention helps to tackle the [stigma] around mental illness, because open discussion encourages people to seek help before a crisis. That said, those who are already ill must not be neglected. Elderly and [frail] patients in particular depend on hospitals and specialist care. In conclusion, a sensible health budget should [prioritize] prevention while still guaranteeing high-quality treatment for everyone.",
+  "tr": "Một số người tin rằng chính phủ nên chi nhiều tiền hơn cho việc phòng bệnh, trong khi những người khác cho rằng điều trị người bệnh vẫn nên là ưu tiên hàng đầu. Mặc dù cả hai đều quan trọng, tôi cho rằng phòng bệnh mang lại lợi ích lâu dài lớn hơn nhiều. Thứ nhất, nhiều bệnh nghiêm trọng, chẳng hạn như bệnh tim mạch, có liên hệ chặt chẽ với chế độ ăn uống và tập luyện. Các chiến dịch cộng đồng khuyến khích mọi người quan tâm hơn đến sức khỏe có thể giảm số bệnh nhân cần điều trị tốn kém về sau. Ví dụ, những chương trình dạy trẻ em nấu các bữa ăn đơn giản, lành mạnh có thể giúp các em không trở thành người lớn béo phì. Thứ hai, phòng bệnh giúp giải quyết sự kỳ thị đối với bệnh tâm thần, vì thảo luận cởi mở khuyến khích mọi người tìm kiếm sự giúp đỡ trước khi khủng hoảng xảy ra. Dù vậy, những người đã mắc bệnh không được phép bị bỏ mặc. Đặc biệt, những bệnh nhân cao tuổi và yếu ớt phụ thuộc vào bệnh viện và dịch vụ chăm sóc chuyên khoa. Tóm lại, một ngân sách y tế hợp lý nên ưu tiên phòng bệnh trong khi vẫn bảo đảm điều trị chất lượng cao cho tất cả mọi người.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˌkɑːrdioʊˈvæskjələr/",
+    "m": "thuộc tim mạch"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈhɛlθˌkɑnʃəs/",
+    "m": "quan tâm đến sức khỏe"
+   },
+   {
+    "p": "adj",
+    "i": "/oʊˈbis/",
+    "m": "béo phì"
+   },
+   {
+    "p": "n",
+    "i": "/ˈstɪɡmə/",
+    "m": "sự kỳ thị"
+   },
+   {
+    "p": "adj",
+    "i": "/freɪl/",
+    "m": "yếu ớt, sức khỏe yếu"
+   },
+   {
+    "p": "v",
+    "i": "/praɪˈɔːrətaɪz/",
+    "m": "ưu tiên"
+   }
+  ]
+ },
+ {
+  "title": "Speaking Part 2: A Healthy Habit I Have",
+  "vi": "Nói phần 2: Một thói quen lành mạnh của tôi",
+  "type": "longturn",
+  "text": "I'd like to talk about a healthy habit I picked up about two years ago, which is going for a run three mornings a week. Before that, I had a very [sedentary] lifestyle. I spent most of the day sitting at my desk, and I'd often [snack] on chips and instant noodles late at night. Eventually, I noticed I was constantly tired and putting on weight, so I decided something had to change. At first, it was a real struggle. I could barely run for ten minutes without stopping, and my legs ached for days afterwards. But I set myself small, [achievable] goals, and gradually my [stamina] improved. Now I can comfortably run ten kilometers. The benefits have been enormous. Physically, I've lost about six kilos and I sleep much better. What surprised me most, though, was the effect on my mental health, because running helps me clear my head and cope with [stress]. I've also cut down on sugary drinks and [processed] food. I'd [wholeheartedly] recommend running to anyone, because it's free and you can do it almost anywhere.",
+  "tr": "Tôi muốn kể về một thói quen lành mạnh tôi bắt đầu khoảng hai năm trước, đó là chạy bộ ba buổi sáng mỗi tuần. Trước đó, tôi có lối sống rất ít vận động. Tôi ngồi bàn gần như cả ngày, và thường ăn vặt khoai tây chiên với mì gói vào đêm khuya. Rồi tôi nhận ra mình lúc nào cũng mệt mỏi và tăng cân, nên tôi quyết định phải thay đổi. Lúc đầu, đó thực sự là một cuộc vật lộn. Tôi gần như không thể chạy mười phút mà không dừng lại, và chân tôi đau nhức suốt mấy ngày sau đó. Nhưng tôi tự đặt ra những mục tiêu nhỏ, có thể đạt được, và dần dần sức bền của tôi được cải thiện. Giờ tôi có thể chạy mười ki-lô-mét một cách thoải mái. Lợi ích thật to lớn. Về thể chất, tôi đã giảm khoảng sáu cân và ngủ ngon hơn nhiều. Tuy nhiên, điều khiến tôi bất ngờ nhất là tác động đến sức khỏe tinh thần, vì chạy bộ giúp tôi đầu óc thông thoáng và đối phó với căng thẳng. Tôi cũng đã cắt giảm đồ uống có đường và thực phẩm chế biến sẵn. Tôi hết lòng khuyên mọi người nên chạy bộ, vì nó miễn phí và bạn có thể chạy ở hầu như bất cứ đâu.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˈsedənteri/",
+    "m": "ít vận động"
+   },
+   {
+    "p": "v",
+    "i": "/snæk/",
+    "m": "ăn vặt"
+   },
+   {
+    "p": "adj",
+    "i": "/əˈtʃiːvəbəl/",
+    "m": "có thể đạt được"
+   },
+   {
+    "p": "n",
+    "i": "/ˈsteɪmɪnə/",
+    "m": "sức bền"
+   },
+   {
+    "p": "n",
+    "i": "/stres/",
+    "m": "sự căng thẳng"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈprɑːsest/",
+    "m": "chế biến sẵn"
+   },
+   {
+    "p": "adv",
+    "i": "/ˌhoʊlˈhɑːrtɪdli/",
+    "m": "một cách hết lòng"
+   }
+  ]
+ }
 ]

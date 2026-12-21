@@ -1,26 +1,354 @@
 [
-{"w": "accommodation", "p": "n", "i": "/əˌkɑːməˈdeɪʃn/", "m": "chỗ ở", "e": "The price includes flights and accommodation for five nights.", "t": "Giá đã bao gồm vé máy bay và chỗ ở trong năm đêm."},
-{"w": "destination", "p": "n", "i": "/ˌdestɪˈneɪʃn/", "m": "điểm đến, nơi đến", "e": "This beach is a popular destination for foreign tourists.", "t": "Bãi biển này là một điểm đến được du khách nước ngoài ưa chuộng."},
-{"w": "departure", "p": "n", "i": "/dɪˈpɑːrtʃər/", "m": "sự khởi hành, giờ đi", "e": "Please arrive at the airport two hours before departure.", "t": "Vui lòng có mặt ở sân bay hai tiếng trước giờ khởi hành."},
-{"w": "arrival", "p": "n", "i": "/əˈraɪvl/", "m": "sự đến nơi", "e": "On arrival, we went straight to the hotel.", "t": "Khi đến nơi, chúng tôi đi thẳng về khách sạn."},
-{"w": "cruise", "p": "n", "i": "/kruːz/", "m": "chuyến du ngoạn bằng tàu thủy", "e": "They went on a cruise around Ha Long Bay.", "t": "Họ đã đi du thuyền quanh vịnh Hạ Long."},
-{"w": "tourism", "p": "n", "i": "/ˈtʊrɪzəm/", "m": "ngành du lịch", "e": "Tourism brings a lot of money to the island.", "t": "Du lịch mang lại rất nhiều tiền cho hòn đảo."},
-{"w": "sightseeing", "p": "n", "i": "/ˈsaɪtsiːɪŋ/", "m": "việc tham quan, ngắm cảnh", "e": "There is not much time for sightseeing on this business trip.", "t": "Chuyến công tác này không có nhiều thời gian để tham quan."},
-{"w": "souvenir", "p": "n", "i": "/ˌsuːvəˈnɪr/", "m": "quà lưu niệm", "e": "I bought a small souvenir for each of my friends.", "t": "Tôi đã mua một món quà lưu niệm nhỏ cho mỗi người bạn."},
-{"w": "delay", "p": "v", "i": "/dɪˈleɪ/", "m": "làm chậm trễ, hoãn lại", "e": "Our flight was delayed because of the heavy rain.", "t": "Chuyến bay của chúng tôi bị hoãn vì mưa lớn."},
-{"w": "cancel", "p": "v", "i": "/ˈkænsl/", "m": "hủy, hủy bỏ", "e": "We had to cancel our trip because of the storm.", "t": "Chúng tôi phải hủy chuyến đi vì cơn bão."},
-{"w": "highway", "p": "n", "i": "/ˈhaɪweɪ/", "m": "đường cao tốc, quốc lộ", "e": "The new highway makes the trip to the coast much shorter.", "t": "Đường cao tốc mới giúp chuyến đi ra biển ngắn hơn nhiều."},
-{"w": "fare", "p": "n", "i": "/fer/", "m": "giá vé, tiền vé (xe, tàu)", "e": "The bus fare went up again this year.", "t": "Giá vé xe buýt lại tăng trong năm nay."},
-{"w": "attraction", "p": "n", "i": "/əˈtrækʃn/", "m": "điểm tham quan, sức hút", "e": "The old bridge is the main tourist attraction in the town.", "t": "Cây cầu cổ là điểm tham quan chính của thị trấn."},
-{"w": "fasten", "p": "v", "i": "/ˈfæsn/", "m": "thắt, cài (dây an toàn)", "e": "Please fasten your seat belt during the whole flight.", "t": "Vui lòng thắt dây an toàn trong suốt chuyến bay."},
-{"w": "border", "p": "n", "i": "/ˈbɔːrdər/", "m": "biên giới", "e": "We crossed the border into Laos by bus.", "t": "Chúng tôi qua biên giới sang Lào bằng xe buýt."},
-{"w": "explore", "p": "v", "i": "/ɪkˈsplɔːr/", "m": "khám phá, thám hiểm", "e": "We spent two days exploring the old city on foot.", "t": "Chúng tôi dành hai ngày đi bộ khám phá khu phố cổ."},
-{"w": "tent", "p": "n", "i": "/tent/", "m": "cái lều", "e": "We slept in a tent near the lake.", "t": "Chúng tôi ngủ trong lều gần hồ."},
-{"w": "resort", "p": "n", "i": "/rɪˈzɔːrt/", "m": "khu nghỉ dưỡng", "e": "We stayed at a beach resort with three swimming pools.", "t": "Chúng tôi ở tại một khu nghỉ dưỡng ven biển có ba hồ bơi."},
-{"w": "ferry", "p": "n", "i": "/ˈferi/", "m": "phà", "e": "We took the ferry to the island early in the morning.", "t": "Chúng tôi đi phà ra đảo vào sáng sớm."},
-{"w": "pedestrian", "p": "n", "i": "/pəˈdestriən/", "m": "người đi bộ", "e": "Drivers must stop to let pedestrians cross the road.", "t": "Tài xế phải dừng lại để người đi bộ qua đường."},
-{"w": "currency", "p": "n", "i": "/ˈkɜːrənsi/", "m": "tiền tệ", "e": "You can change foreign currency at the airport.", "t": "Bạn có thể đổi ngoại tệ ở sân bay."},
-{"w": "one-way", "p": "adj", "i": "/ˌwʌnˈweɪ/", "m": "một chiều", "e": "I bought a one-way ticket because my plans might change.", "t": "Tôi mua vé một chiều vì kế hoạch của tôi có thể thay đổi."},
-{"w": "set off", "p": "phr", "i": "/set ˈɔːf/", "m": "khởi hành, lên đường", "e": "We set off early to avoid the traffic.", "t": "Chúng tôi khởi hành sớm để tránh kẹt xe."},
-{"w": "brochure", "p": "n", "i": "/broʊˈʃʊr/", "m": "tờ giới thiệu, sách quảng cáo", "e": "The hotel brochure shows beautiful photos of the beach.", "t": "Tờ giới thiệu của khách sạn có những bức ảnh bãi biển rất đẹp."}
+ {
+  "w": "abroad",
+  "p": "adv",
+  "i": "/əˈbrɔːd/",
+  "m": "ở nước ngoài, ra nước ngoài",
+  "e": "She wants to study abroad next year.",
+  "t": "Cô ấy muốn đi du học vào năm sau."
+ },
+ {
+  "w": "airline",
+  "p": "n",
+  "i": "/ˈerlaɪn/",
+  "m": "hãng hàng không",
+  "e": "Which airline are you flying with?",
+  "t": "Bạn bay với hãng hàng không nào?"
+ },
+ {
+  "w": "route",
+  "p": "n",
+  "i": "/ruːt/",
+  "m": "tuyến đường, lộ trình",
+  "e": "This is the fastest route to the airport.",
+  "t": "Đây là đường nhanh nhất đến sân bay."
+ },
+ {
+  "w": "vehicle",
+  "p": "n",
+  "i": "/ˈviːəkəl/",
+  "m": "phương tiện, xe cộ",
+  "e": "No vehicles are allowed in this street.",
+  "t": "Không phương tiện nào được phép đi vào con phố này."
+ },
+ {
+  "w": "motorcycle",
+  "p": "n",
+  "i": "/ˈmoʊtərsaɪkəl/",
+  "m": "xe máy",
+  "e": "Many people go to work by motorcycle.",
+  "t": "Nhiều người đi làm bằng xe máy."
+ },
+ {
+  "w": "direction",
+  "p": "n",
+  "i": "/dəˈrekʃən/",
+  "m": "hướng, phương hướng",
+  "e": "We walked in the wrong direction for an hour.",
+  "t": "Chúng tôi đã đi sai hướng suốt một tiếng."
+ },
+ {
+  "w": "check in",
+  "p": "phr",
+  "i": "/tʃek ˈɪn/",
+  "m": "làm thủ tục (lên máy bay, nhận phòng)",
+  "e": "You must check in two hours before your flight.",
+  "t": "Bạn phải làm thủ tục hai tiếng trước chuyến bay."
+ },
+ {
+  "w": "destination",
+  "p": "n",
+  "i": "/ˌdestɪˈneɪʃn/",
+  "m": "điểm đến, nơi đến",
+  "e": "This beach is a popular destination for foreign tourists.",
+  "t": "Bãi biển này là một điểm đến được du khách nước ngoài ưa chuộng."
+ },
+ {
+  "w": "departure",
+  "p": "n",
+  "i": "/dɪˈpɑːrtʃər/",
+  "m": "sự khởi hành, giờ đi",
+  "e": "Please arrive at the airport two hours before departure.",
+  "t": "Vui lòng có mặt ở sân bay hai tiếng trước giờ khởi hành."
+ },
+ {
+  "w": "arrival",
+  "p": "n",
+  "i": "/əˈraɪvl/",
+  "m": "sự đến nơi",
+  "e": "On arrival, we went straight to the hotel.",
+  "t": "Khi đến nơi, chúng tôi đi thẳng về khách sạn."
+ },
+ {
+  "w": "cruise",
+  "p": "n",
+  "i": "/kruːz/",
+  "m": "chuyến du ngoạn bằng tàu thủy",
+  "e": "They went on a cruise around Ha Long Bay.",
+  "t": "Họ đã đi du thuyền quanh vịnh Hạ Long."
+ },
+ {
+  "w": "tourism",
+  "p": "n",
+  "i": "/ˈtʊrɪzəm/",
+  "m": "ngành du lịch",
+  "e": "Tourism brings a lot of money to the island.",
+  "t": "Du lịch mang lại rất nhiều tiền cho hòn đảo."
+ },
+ {
+  "w": "souvenir",
+  "p": "n",
+  "i": "/ˌsuːvəˈnɪr/",
+  "m": "quà lưu niệm",
+  "e": "I bought a small souvenir for each of my friends.",
+  "t": "Tôi đã mua một món quà lưu niệm nhỏ cho mỗi người bạn."
+ },
+ {
+  "w": "cancel",
+  "p": "v",
+  "i": "/ˈkænsl/",
+  "m": "hủy, hủy bỏ",
+  "e": "We had to cancel our trip because of the storm.",
+  "t": "Chúng tôi phải hủy chuyến đi vì cơn bão."
+ },
+ {
+  "w": "highway",
+  "p": "n",
+  "i": "/ˈhaɪweɪ/",
+  "m": "đường cao tốc, quốc lộ",
+  "e": "The new highway makes the trip to the coast much shorter.",
+  "t": "Đường cao tốc mới giúp chuyến đi ra biển ngắn hơn nhiều."
+ },
+ {
+  "w": "fare",
+  "p": "n",
+  "i": "/fer/",
+  "m": "giá vé, tiền vé (xe, tàu)",
+  "e": "The bus fare went up again this year.",
+  "t": "Giá vé xe buýt lại tăng trong năm nay."
+ },
+ {
+  "w": "attraction",
+  "p": "n",
+  "i": "/əˈtrækʃn/",
+  "m": "điểm tham quan, sức hút",
+  "e": "The old bridge is the main tourist attraction in the town.",
+  "t": "Cây cầu cổ là điểm tham quan chính của thị trấn."
+ },
+ {
+  "w": "fasten",
+  "p": "v",
+  "i": "/ˈfæsn/",
+  "m": "thắt, cài (dây an toàn)",
+  "e": "Please fasten your seat belt during the whole flight.",
+  "t": "Vui lòng thắt dây an toàn trong suốt chuyến bay."
+ },
+ {
+  "w": "border",
+  "p": "n",
+  "i": "/ˈbɔːrdər/",
+  "m": "biên giới",
+  "e": "We crossed the border into Laos by bus.",
+  "t": "Chúng tôi qua biên giới sang Lào bằng xe buýt."
+ },
+ {
+  "w": "resort",
+  "p": "n",
+  "i": "/rɪˈzɔːrt/",
+  "m": "khu nghỉ dưỡng",
+  "e": "We stayed at a beach resort with three swimming pools.",
+  "t": "Chúng tôi ở tại một khu nghỉ dưỡng ven biển có ba hồ bơi."
+ },
+ {
+  "w": "ferry",
+  "p": "n",
+  "i": "/ˈferi/",
+  "m": "phà",
+  "e": "We took the ferry to the island early in the morning.",
+  "t": "Chúng tôi đi phà ra đảo vào sáng sớm."
+ },
+ {
+  "w": "pedestrian",
+  "p": "n",
+  "i": "/pəˈdestriən/",
+  "m": "người đi bộ",
+  "e": "Drivers must stop to let pedestrians cross the road.",
+  "t": "Tài xế phải dừng lại để người đi bộ qua đường."
+ },
+ {
+  "w": "currency",
+  "p": "n",
+  "i": "/ˈkɜːrənsi/",
+  "m": "tiền tệ",
+  "e": "You can change foreign currency at the airport.",
+  "t": "Bạn có thể đổi ngoại tệ ở sân bay."
+ },
+ {
+  "w": "one-way",
+  "p": "adj",
+  "i": "/ˌwʌnˈweɪ/",
+  "m": "một chiều",
+  "e": "I bought a one-way ticket because my plans might change.",
+  "t": "Tôi mua vé một chiều vì kế hoạch của tôi có thể thay đổi."
+ },
+ {
+  "w": "set off",
+  "p": "phr",
+  "i": "/set ˈɔːf/",
+  "m": "khởi hành, lên đường",
+  "e": "We set off early to avoid the traffic.",
+  "t": "Chúng tôi khởi hành sớm để tránh kẹt xe."
+ },
+ {
+  "w": "brochure",
+  "p": "n",
+  "i": "/broʊˈʃʊr/",
+  "m": "tờ giới thiệu, sách quảng cáo",
+  "e": "The hotel brochure shows beautiful photos of the beach.",
+  "t": "Tờ giới thiệu của khách sạn có những bức ảnh bãi biển rất đẹp."
+ },
+ {
+  "w": "visa",
+  "p": "n",
+  "i": "/ˈviːzə/",
+  "m": "thị thực, visa",
+  "e": "You need a visa to visit that country.",
+  "t": "Bạn cần có thị thực để đến thăm đất nước đó."
+ },
+ {
+  "w": "scenery",
+  "p": "n",
+  "i": "/ˈsiːnəri/",
+  "m": "phong cảnh",
+  "e": "We stopped the car to admire the beautiful scenery.",
+  "t": "Chúng tôi dừng xe để ngắm phong cảnh tuyệt đẹp."
+ },
+ {
+  "w": "depart",
+  "p": "v",
+  "i": "/dɪˈpɑːrt/",
+  "m": "khởi hành, rời đi",
+  "e": "The last train departs at midnight, so do not be late.",
+  "t": "Chuyến tàu cuối cùng khởi hành lúc nửa đêm, nên đừng đến muộn."
+ },
+ {
+  "w": "customs",
+  "p": "n",
+  "i": "/ˈkʌstəmz/",
+  "m": "hải quan",
+  "e": "It took an hour to get through customs at the airport.",
+  "t": "Mất một tiếng đồng hồ để làm thủ tục hải quan ở sân bay."
+ },
+ {
+  "w": "hitchhike",
+  "p": "v",
+  "i": "/ˈhɪtʃhaɪk/",
+  "m": "đi nhờ xe",
+  "e": "They hitchhiked across the country with almost no money.",
+  "t": "Họ đi nhờ xe khắp đất nước mà gần như không có tiền."
+ },
+ {
+  "w": "backpacker",
+  "p": "n",
+  "i": "/ˈbækpækər/",
+  "m": "khách du lịch ba lô",
+  "e": "The old town is full of young backpackers.",
+  "t": "Khu phố cổ đầy những khách du lịch ba lô trẻ tuổi."
+ },
+ {
+  "w": "baggage",
+  "p": "n",
+  "i": "/ˈbæɡɪdʒ/",
+  "m": "hành lý",
+  "e": "Where can I collect my baggage?",
+  "t": "Tôi có thể lấy hành lý ở đâu?"
+ },
+ {
+  "w": "hostel",
+  "p": "n",
+  "i": "/ˈhɑːstəl/",
+  "m": "nhà trọ giá rẻ cho khách du lịch",
+  "e": "We stayed in a cheap hostel near the beach.",
+  "t": "Chúng tôi ở một nhà trọ giá rẻ gần bãi biển."
+ },
+ {
+  "w": "overnight",
+  "p": "adj",
+  "i": "/ˌoʊvərˈnaɪt/",
+  "m": "qua đêm, chạy đêm",
+  "e": "We took an overnight bus to the mountains.",
+  "t": "Chúng tôi đi chuyến xe buýt đêm lên vùng núi."
+ },
+ {
+  "w": "tunnel",
+  "p": "n",
+  "i": "/ˈtʌnəl/",
+  "m": "đường hầm",
+  "e": "The train went through a long tunnel.",
+  "t": "Đoàn tàu đi qua một đường hầm dài."
+ },
+ {
+  "w": "crew",
+  "p": "n",
+  "i": "/kruː/",
+  "m": "phi hành đoàn, thủy thủ đoàn",
+  "e": "The cabin crew served drinks during the flight.",
+  "t": "Tiếp viên phục vụ đồ uống trong suốt chuyến bay."
+ },
+ {
+  "w": "reserve",
+  "p": "v",
+  "i": "/rɪˈzɜːrv/",
+  "m": "đặt trước (phòng, chỗ)",
+  "e": "I reserved a room with a sea view.",
+  "t": "Tôi đã đặt trước một phòng nhìn ra biển."
+ },
+ {
+  "w": "sunbathe",
+  "p": "v",
+  "i": "/ˈsʌnbeɪð/",
+  "m": "tắm nắng",
+  "e": "Tourists love to sunbathe on the white sand.",
+  "t": "Khách du lịch thích tắm nắng trên bãi cát trắng."
+ },
+ {
+  "w": "boarding pass",
+  "p": "n",
+  "i": "/ˈbɔːrdɪŋ ˌpæs/",
+  "m": "thẻ lên máy bay",
+  "e": "Please show your boarding pass at the gate.",
+  "t": "Vui lòng xuất trình thẻ lên máy bay tại cửa khởi hành."
+ },
+ {
+  "w": "traffic jam",
+  "p": "n",
+  "i": "/ˈtræfɪk ˌdʒæm/",
+  "m": "tắc đường, kẹt xe",
+  "e": "We were stuck in a traffic jam for two hours.",
+  "t": "Chúng tôi bị kẹt xe suốt hai tiếng."
+ },
+ {
+  "w": "travel agent",
+  "p": "n",
+  "i": "/ˈtrævəl ˌeɪdʒənt/",
+  "m": "nhân viên đại lý du lịch",
+  "e": "The travel agent helped us plan our trip to Japan.",
+  "t": "Nhân viên đại lý du lịch đã giúp chúng tôi lên kế hoạch cho chuyến đi Nhật Bản."
+ },
+ {
+  "w": "in advance",
+  "p": "phr",
+  "i": "/ɪn ədˈvæns/",
+  "m": "trước, sớm (trước thời điểm)",
+  "e": "It is cheaper to buy train tickets in advance.",
+  "t": "Mua vé tàu trước sẽ rẻ hơn."
+ },
+ {
+  "w": "check out",
+  "p": "phr",
+  "i": "/ˌtʃek ˈaʊt/",
+  "m": "trả phòng (khách sạn)",
+  "e": "We have to check out of the hotel by noon.",
+  "t": "Chúng tôi phải trả phòng khách sạn trước buổi trưa."
+ }
 ]

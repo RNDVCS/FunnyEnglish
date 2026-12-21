@@ -1,0 +1,2086 @@
+{
+ "voa-george-washington-a1": [
+  {
+   "p": "v",
+   "i": "/sɝvd/",
+   "m": "giữ chức, tại vị"
+  },
+  {
+   "p": "n",
+   "i": "/rul/",
+   "m": "sự cai trị"
+  },
+  {
+   "p": "adv",
+   "i": "/hoʊm/",
+   "m": "về nhà"
+  },
+  {
+   "p": "v",
+   "i": "/muv/",
+   "m": "chuyển (đến)"
+  },
+  {
+   "p": "n",
+   "i": "/dʒɑb/",
+   "m": "công việc"
+  },
+  {
+   "p": "n",
+   "i": "/ˈprɛzədənt/",
+   "m": "tổng thống"
+  },
+  {
+   "p": "adj",
+   "i": "/ˈfjutʃɚ/",
+   "m": "(thuộc) tương lai"
+  },
+  {
+   "p": "n",
+   "i": "/ɡrup/",
+   "m": "nhóm"
+  }
+ ],
+ "voa-robert-goddard-a1": [
+  {
+   "p": "n",
+   "i": "/speɪs/",
+   "m": "không gian, vũ trụ"
+  },
+  {
+   "p": "adj",
+   "i": "/ˈɝli/",
+   "m": "đầu (thời kỳ)"
+  },
+  {
+   "p": "n",
+   "i": "/ˈsaɪəns/",
+   "m": "khoa học"
+  },
+  {
+   "p": "adj",
+   "i": "/ˈmɑdɚn/",
+   "m": "hiện đại"
+  },
+  {
+   "p": "n",
+   "i": "/hoʊp/",
+   "m": "hy vọng"
+  },
+  {
+   "p": "n",
+   "i": "/ˈtrævəl/",
+   "m": "sự du hành"
+  },
+  {
+   "p": "v",
+   "i": "/tɝnd/",
+   "m": "(turn into) đã biến thành"
+  },
+  {
+   "p": "n",
+   "i": "/ˈstʌdiz/",
+   "m": "nghiên cứu"
+  }
+ ],
+ "voa-thanksgiving-a1": [
+  {
+   "p": "n",
+   "i": "/ˈhɑləˌdeɪ/",
+   "m": "ngày lễ"
+  },
+  {
+   "p": "n",
+   "i": "/ˈsizən/",
+   "m": "mùa"
+  },
+  {
+   "p": "n",
+   "i": "/wɝld/",
+   "m": "thế giới"
+  },
+  {
+   "p": "n",
+   "i": "/frɛndz/",
+   "m": "bạn bè"
+  },
+  {
+   "p": "n",
+   "i": "/ˈfæməli/",
+   "m": "gia đình"
+  },
+  {
+   "p": "v",
+   "i": "/it/",
+   "m": "ăn"
+  },
+  {
+   "p": "n",
+   "i": "/stɑr/",
+   "m": "ngôi sao, nhân vật chính"
+  }
+ ],
+ "voa-thomas-edison-a1": [
+  {
+   "p": "n",
+   "i": "/laɪvz/",
+   "m": "cuộc sống"
+  },
+  {
+   "p": "n",
+   "i": "/laɪt/",
+   "m": "đèn"
+  },
+  {
+   "p": "v",
+   "i": "/bɔrn/",
+   "m": "(be born) được sinh ra"
+  },
+  {
+   "p": "adv",
+   "i": "/ˈmoʊstli/",
+   "m": "chủ yếu"
+  },
+  {
+   "p": "n",
+   "i": "/ˈraɪtɪŋ/",
+   "m": "môn viết, việc viết"
+  },
+  {
+   "p": "n",
+   "i": "/bʊks/",
+   "m": "sách"
+  },
+  {
+   "p": "n",
+   "i": "/eɪdʒ/",
+   "m": "tuổi"
+  },
+  {
+   "p": "n",
+   "i": "/məˈʃin/",
+   "m": "máy, cỗ máy"
+  }
+ ],
+ "voa-world-series-a1": [
+  {
+   "p": "v",
+   "i": "/ˈpleɪɪŋ/",
+   "m": "thi đấu"
+  },
+  {
+   "p": "v",
+   "i": "/ˈstɑrtɪd/",
+   "m": "đã bắt đầu"
+  },
+  {
+   "p": "adj",
+   "i": "/əˈfɪʃəl/",
+   "m": "chính thức"
+  },
+  {
+   "p": "n",
+   "i": "/tim/",
+   "m": "đội"
+  },
+  {
+   "p": "n",
+   "i": "/wɝld/",
+   "m": "thế giới"
+  },
+  {
+   "p": "n",
+   "i": "/ˌkɑmpəˈtɪʃən/",
+   "m": "cuộc tranh tài, thi đấu"
+  },
+  {
+   "p": "v",
+   "i": "/ˈnidɪd/",
+   "m": "cần"
+  },
+  {
+   "p": "n",
+   "i": "/ˈsɪriz/",
+   "m": "loạt trận đấu"
+  }
+ ],
+ "voa-wright-brothers-a1": [
+  {
+   "p": "n",
+   "i": "/məˈʃin/",
+   "m": "máy, cỗ máy"
+  },
+  {
+   "p": "adj",
+   "i": "/ˈpɑsəbəl/",
+   "m": "có thể (thực hiện được)"
+  },
+  {
+   "p": "v",
+   "i": "/bɔrn/",
+   "m": "(be born) được sinh ra"
+  },
+  {
+   "p": "n",
+   "i": "/ˈbrʌðɚ/",
+   "m": "em trai, anh trai"
+  },
+  {
+   "p": "v",
+   "i": "/dɪˈzaɪn/",
+   "m": "thiết kế"
+  },
+  {
+   "p": "n",
+   "i": "/aɪˈdiəz/",
+   "m": "ý tưởng"
+  },
+  {
+   "p": "v",
+   "i": "/ˈnidɪd/",
+   "m": "cần"
+  },
+  {
+   "p": "n",
+   "i": "/lænd/",
+   "m": "đất, vùng đất"
+  }
+ ],
+ "voa-george-washington-a2": [
+  {
+   "p": "v",
+   "i": "/sɝvd/",
+   "m": "giữ chức, tại vị"
+  },
+  {
+   "p": "n",
+   "i": "/ˈfridəm/",
+   "m": "sự tự do"
+  },
+  {
+   "p": "n",
+   "i": "/ˈsɝvɪs/",
+   "m": "(public service) việc công"
+  },
+  {
+   "p": "v",
+   "i": "/rɪˈtɝn/",
+   "m": "trở về"
+  },
+  {
+   "p": "n",
+   "i": "/ˈprɛzədənt/",
+   "m": "tổng thống"
+  },
+  {
+   "p": "v",
+   "i": "/əkˈsɛptɪd/",
+   "m": "đã nhận, chấp nhận"
+  },
+  {
+   "p": "adj",
+   "i": "/ˈfjutʃɚ/",
+   "m": "(thuộc) tương lai"
+  },
+  {
+   "p": "adj",
+   "i": "/əˈfɪʃəl/",
+   "m": "chính thức"
+  }
+ ],
+ "voa-halloween-a2": [
+  {
+   "p": "n",
+   "i": "/ˈhɑləˌdeɪ/",
+   "m": "ngày lễ"
+  },
+  {
+   "p": "n",
+   "i": "/ˈbɪznəsɪz/",
+   "m": "các doanh nghiệp"
+  },
+  {
+   "p": "n",
+   "i": "/treɪd/",
+   "m": "thương mại"
+  },
+  {
+   "p": "num",
+   "i": "/ˈbɪljən/",
+   "m": "tỷ"
+  },
+  {
+   "p": "v",
+   "i": "/saʊndz/",
+   "m": "nghe có vẻ"
+  },
+  {
+   "p": "n",
+   "i": "/ˈspɛndɪŋ/",
+   "m": "khoản chi tiêu"
+  },
+  {
+   "p": "v",
+   "i": "/ˈbaɪɪŋ/",
+   "m": "mua"
+  },
+  {
+   "p": "adj",
+   "i": "/ˈeɪnʃənt/",
+   "m": "cổ đại"
+  }
+ ],
+ "voa-pearl-buck-a2": [
+  {
+   "p": "n",
+   "i": "/ˈnɑvəl/",
+   "m": "tiểu thuyết"
+  },
+  {
+   "p": "n",
+   "i": "/ˈwʊmən/",
+   "m": "người phụ nữ"
+  },
+  {
+   "p": "n",
+   "i": "/bʊks/",
+   "m": "sách"
+  },
+  {
+   "p": "adj",
+   "i": "/ʃɔrt/",
+   "m": "ngắn"
+  },
+  {
+   "p": "v",
+   "i": "/rɪˈmɛmbɚ/",
+   "m": "nhớ đến"
+  },
+  {
+   "p": "n",
+   "i": "/ˈkʌntri/",
+   "m": "đất nước"
+  },
+  {
+   "p": "adv",
+   "i": "/ˈnɪrli/",
+   "m": "gần, gần như"
+  }
+ ],
+ "voa-robert-goddard-a2": [
+  {
+   "p": "n",
+   "i": "/speɪs/",
+   "m": "không gian, vũ trụ"
+  },
+  {
+   "p": "adj",
+   "i": "/ˈɝli/",
+   "m": "đầu (thời kỳ)"
+  },
+  {
+   "p": "n",
+   "i": "/ˈsaɪəns/",
+   "m": "khoa học"
+  },
+  {
+   "p": "adj",
+   "i": "/ˈmɑdɚn/",
+   "m": "hiện đại"
+  },
+  {
+   "p": "n",
+   "i": "/hoʊp/",
+   "m": "hy vọng"
+  },
+  {
+   "p": "adj",
+   "i": "/ˌsaɪənˈtɪfɪk/",
+   "m": "(thuộc) khoa học"
+  },
+  {
+   "p": "n",
+   "i": "/riˈæləti/",
+   "m": "hiện thực"
+  },
+  {
+   "p": "n",
+   "i": "/ˈstʌdiz/",
+   "m": "nghiên cứu"
+  }
+ ],
+ "voa-television-a2": [
+  {
+   "p": "adj",
+   "i": "/ˈdɪfrənt/",
+   "m": "khác nhau"
+  },
+  {
+   "p": "adj",
+   "i": "/ˈdɪfəkəlt/",
+   "m": "khó"
+  },
+  {
+   "p": "n",
+   "i": "/ˈtɛləˌvɪʒən/",
+   "m": "truyền hình, tivi"
+  },
+  {
+   "p": "adj",
+   "i": "/sɚˈpraɪzd/",
+   "m": "ngạc nhiên"
+  },
+  {
+   "p": "n",
+   "i": "/ˈsɛntʃəri/",
+   "m": "thế kỷ"
+  }
+ ],
+ "voa-thanksgiving-a2": [
+  {
+   "p": "n",
+   "i": "/ˈhɑləˌdeɪ/",
+   "m": "ngày lễ"
+  },
+  {
+   "p": "n",
+   "i": "/ˈsizən/",
+   "m": "mùa"
+  },
+  {
+   "p": "n",
+   "i": "/ˈfɛstəvəl/",
+   "m": "lễ hội"
+  },
+  {
+   "p": "n",
+   "i": "/frɛndz/",
+   "m": "bạn bè"
+  },
+  {
+   "p": "n",
+   "i": "/ˈfæməli/",
+   "m": "gia đình"
+  },
+  {
+   "p": "n",
+   "i": "/stɔrm/",
+   "m": "(cook up a storm) nấu thật nhiều"
+  },
+  {
+   "p": "n",
+   "i": "/stɑr/",
+   "m": "ngôi sao, nhân vật chính"
+  }
+ ],
+ "voa-thomas-edison-a2": [
+  {
+   "p": "n",
+   "i": "/laɪvz/",
+   "m": "cuộc sống"
+  },
+  {
+   "p": "n",
+   "i": "/ˈpɪktʃɚz/",
+   "m": "(motion pictures) phim ảnh"
+  },
+  {
+   "p": "v",
+   "i": "/bɔrn/",
+   "m": "(be born) được sinh ra"
+  },
+  {
+   "p": "adv",
+   "i": "/ˈmoʊstli/",
+   "m": "chủ yếu"
+  },
+  {
+   "p": "n",
+   "i": "/ˈraɪtɪŋ/",
+   "m": "môn viết, việc viết"
+  },
+  {
+   "p": "v",
+   "i": "/lɝnd/",
+   "m": "đã học"
+  },
+  {
+   "p": "n",
+   "i": "/ɪˌlɛkˈtrɪsəti/",
+   "m": "điện"
+  },
+  {
+   "p": "n",
+   "i": "/məˈʃin/",
+   "m": "máy, cỗ máy"
+  }
+ ],
+ "voa-world-series-a2": [
+  {
+   "p": "v",
+   "i": "/ˈpleɪɪŋ/",
+   "m": "thi đấu"
+  },
+  {
+   "p": "v",
+   "i": "/bit/",
+   "m": "đã đánh bại"
+  },
+  {
+   "p": "adj",
+   "i": "/əˈfɪʃəl/",
+   "m": "chính thức"
+  },
+  {
+   "p": "n",
+   "i": "/tim/",
+   "m": "đội"
+  },
+  {
+   "p": "n",
+   "i": "/fænz/",
+   "m": "người hâm mộ"
+  },
+  {
+   "p": "n",
+   "i": "/ˌkɑmpəˈtɪʃən/",
+   "m": "cuộc tranh tài, thi đấu"
+  },
+  {
+   "p": "n",
+   "i": "/ˈsɪriz/",
+   "m": "loạt trận đấu"
+  },
+  {
+   "p": "n",
+   "i": "/spɔrts/",
+   "m": "thể thao"
+  }
+ ],
+ "voa-wright-brothers-a2": [
+  {
+   "p": "n",
+   "i": "/məˈʃin/",
+   "m": "máy, cỗ máy"
+  },
+  {
+   "p": "adj",
+   "i": "/ˈpɑsəbəl/",
+   "m": "có thể (thực hiện được)"
+  },
+  {
+   "p": "v",
+   "i": "/bɔrn/",
+   "m": "(be born) được sinh ra"
+  },
+  {
+   "p": "n",
+   "i": "/ˈbrʌðɚ/",
+   "m": "em trai, anh trai"
+  },
+  {
+   "p": "v",
+   "i": "/ɡru/",
+   "m": "(grow up) lớn lên"
+  },
+  {
+   "p": "v",
+   "i": "/dɪˈzaɪn/",
+   "m": "thiết kế"
+  },
+  {
+   "p": "v",
+   "i": "/dɪˈvɛləpt/",
+   "m": "đã phát triển"
+  },
+  {
+   "p": "v",
+   "i": "/ˈnidɪd/",
+   "m": "cần"
+  }
+ ],
+ "conf-climate-thanks-b1": [
+  {
+   "p": "n",
+   "i": "/ˈkʌntriz/",
+   "m": "đất nước, quốc gia"
+  },
+  {
+   "p": "n",
+   "i": "/kəˈmɪtmənt/",
+   "m": "sự cam kết"
+  },
+  {
+   "p": "n",
+   "i": "/ˈsʌmɪt/",
+   "m": "hội nghị thượng đỉnh"
+  },
+  {
+   "p": "n",
+   "i": "/ˈkraɪsɪs/",
+   "m": "cuộc khủng hoảng"
+  },
+  {
+   "p": "n",
+   "i": "/ɪˈkɑnəmi/",
+   "m": "nền kinh tế"
+  },
+  {
+   "p": "n",
+   "i": "/ˈneɪʃənz/",
+   "m": "các quốc gia"
+  },
+  {
+   "p": "n",
+   "i": "/ˈklaɪmət/",
+   "m": "khí hậu"
+  },
+  {
+   "p": "adv",
+   "i": "/təˈɡɛðɚ/",
+   "m": "cùng nhau"
+  }
+ ],
+ "voa-bees-cancer-b1": [
+  {
+   "p": "n",
+   "i": "/ˌɛndʒəˈnɪrɪŋ/",
+   "m": "ngành kỹ thuật"
+  },
+  {
+   "p": "v",
+   "i": "/ˈpʌblɪʃt/",
+   "m": "đã công bố"
+  },
+  {
+   "p": "n",
+   "i": "/smɛl/",
+   "m": "khứu giác, mùi"
+  },
+  {
+   "p": "n",
+   "i": "/ˈrisɝtʃ/",
+   "m": "nghiên cứu"
+  },
+  {
+   "p": "n",
+   "i": "/dɪˈzizɪz/",
+   "m": "các bệnh"
+  },
+  {
+   "p": "n",
+   "i": "/biz/",
+   "m": "những con ong"
+  },
+  {
+   "p": "n",
+   "i": "/ˈkɛmɪkəlz/",
+   "m": "hóa chất"
+  },
+  {
+   "p": "n",
+   "i": "/ˈlæbrəˌtɔri/",
+   "m": "phòng thí nghiệm"
+  }
+ ],
+ "voa-gettysburg-b1": [
+  {
+   "p": "n",
+   "i": "/trups/",
+   "m": "quân lính, quân đội"
+  },
+  {
+   "p": "n",
+   "i": "/ˌɪndɪˈpɛndəns/",
+   "m": "nền độc lập"
+  },
+  {
+   "p": "n",
+   "i": "/ˈbætəl/",
+   "m": "trận đánh"
+  },
+  {
+   "p": "n",
+   "i": "/ˈsoʊldʒɚz/",
+   "m": "binh sĩ"
+  },
+  {
+   "p": "adj",
+   "i": "/ˈwundɪd/",
+   "m": "bị thương"
+  },
+  {
+   "p": "n",
+   "i": "/ˈɑrmi/",
+   "m": "quân đội"
+  },
+  {
+   "p": "n",
+   "i": "/ˈvɪzɪtɚz/",
+   "m": "du khách"
+  },
+  {
+   "p": "n",
+   "i": "/kəˈlɛkʃən/",
+   "m": "bộ sưu tập"
+  }
+ ],
+ "voa-halloween-b1": [
+  {
+   "p": "v",
+   "i": "/prɪˈpɛrɪŋ/",
+   "m": "chuẩn bị"
+  },
+  {
+   "p": "n",
+   "i": "/ˈprɑfɪts/",
+   "m": "lợi nhuận"
+  },
+  {
+   "p": "n",
+   "i": "/ɡʊdz/",
+   "m": "hàng hóa"
+  },
+  {
+   "p": "num",
+   "i": "/ˈbɪljən/",
+   "m": "tỷ"
+  },
+  {
+   "p": "n",
+   "i": "/əˈmaʊnt/",
+   "m": "số tiền, khoản"
+  },
+  {
+   "p": "n",
+   "i": "/ˈspɛndɪŋ/",
+   "m": "khoản chi tiêu"
+  },
+  {
+   "p": "v",
+   "i": "/ˈsɛləˌbreɪt/",
+   "m": "tổ chức, đón (lễ)"
+  },
+  {
+   "p": "n",
+   "i": "/bɪˈlifs/",
+   "m": "tín ngưỡng, niềm tin"
+  }
+ ],
+ "voa-jimmy-carter-b1": [
+  {
+   "p": "v",
+   "i": "/daɪd/",
+   "m": "đã qua đời"
+  },
+  {
+   "p": "n",
+   "i": "/ˌʌnɪmˈplɔɪmənt/",
+   "m": "tình trạng thất nghiệp"
+  },
+  {
+   "p": "n",
+   "i": "/əˈɡrimənt/",
+   "m": "thỏa thuận, hiệp định"
+  },
+  {
+   "p": "v",
+   "i": "/rɪˈtɝnd/",
+   "m": "đã trao trả"
+  },
+  {
+   "p": "n",
+   "i": "/ˈwɝkɚz/",
+   "m": "nhân viên"
+  },
+  {
+   "p": "n",
+   "i": "/ɪˈlɛkʃən/",
+   "m": "cuộc bầu cử"
+  },
+  {
+   "p": "n",
+   "i": "/bɪˈɡɪnɪŋ/",
+   "m": "sự khởi đầu"
+  },
+  {
+   "p": "v",
+   "i": "/ˈfaɪtɪŋ/",
+   "m": "chống lại, đấu tranh"
+  }
+ ],
+ "voa-mary-kay-b1": [
+  {
+   "p": "n",
+   "i": "/ˈprɑdʌkts/",
+   "m": "sản phẩm"
+  },
+  {
+   "p": "adj",
+   "i": "/ˈliɡəl/",
+   "m": "hợp pháp, pháp lý"
+  },
+  {
+   "p": "v",
+   "i": "/ˈɑpəˌreɪtɪŋ/",
+   "m": "hoạt động"
+  },
+  {
+   "p": "n",
+   "i": "/ˈɔfɪsɪz/",
+   "m": "văn phòng"
+  },
+  {
+   "p": "n",
+   "i": "/ˌrɛprɪˈzɛntətɪvz/",
+   "m": "người đại diện (bán hàng)"
+  },
+  {
+   "p": "n",
+   "i": "/ˌrɛprɪˈzɛntətɪv/",
+   "m": "người đại diện"
+  }
+ ],
+ "voa-pearl-buck-b1": [
+  {
+   "p": "n",
+   "i": "/ˈnɑvəl/",
+   "m": "tiểu thuyết"
+  },
+  {
+   "p": "v",
+   "i": "/əˈwɔrdɪd/",
+   "m": "được trao (giải)"
+  },
+  {
+   "p": "n",
+   "i": "/bʊks/",
+   "m": "sách"
+  },
+  {
+   "p": "n",
+   "i": "/ˈpoʊətri/",
+   "m": "thơ ca"
+  },
+  {
+   "p": "v",
+   "i": "/rɪˈmɛmbɚ/",
+   "m": "nhớ đến"
+  },
+  {
+   "p": "v",
+   "i": "/nu/",
+   "m": "đã biết rõ, hiểu"
+  },
+  {
+   "p": "adv",
+   "i": "/ˈnɪrli/",
+   "m": "gần, gần như"
+  }
+ ],
+ "voa-pet-cemetery-b1": [
+  {
+   "p": "v",
+   "i": "/draɪvz/",
+   "m": "lái xe (đi)"
+  },
+  {
+   "p": "n",
+   "i": "/ˈænəməl/",
+   "m": "con vật"
+  },
+  {
+   "p": "n",
+   "i": "/hɪlz/",
+   "m": "những ngọn đồi"
+  },
+  {
+   "p": "v",
+   "i": "/tɔt/",
+   "m": "đã dạy"
+  },
+  {
+   "p": "v",
+   "i": "/ɪnˈklud/",
+   "m": "có, bao gồm"
+  }
+ ],
+ "voa-robert-goddard-b1": [
+  {
+   "p": "n",
+   "i": "/ˈmɪʃənz/",
+   "m": "sứ mệnh"
+  },
+  {
+   "p": "v",
+   "i": "/simd/",
+   "m": "dường như, có vẻ"
+  },
+  {
+   "p": "n",
+   "i": "/ˈsaɪəns/",
+   "m": "khoa học"
+  },
+  {
+   "p": "v",
+   "i": "/dɪˈskraɪbz/",
+   "m": "mô tả"
+  },
+  {
+   "p": "n",
+   "i": "/riˈæləti/",
+   "m": "hiện thực"
+  },
+  {
+   "p": "adj",
+   "i": "/ˌsaɪənˈtɪfɪk/",
+   "m": "(thuộc) khoa học"
+  },
+  {
+   "p": "v",
+   "i": "/tɝnd/",
+   "m": "(turn into) đã biến thành"
+  },
+  {
+   "p": "n",
+   "i": "/ˈɛndʒənz/",
+   "m": "động cơ"
+  }
+ ],
+ "voa-space-2024-b1": [
+  {
+   "p": "v",
+   "i": "/əˈnaʊnst/",
+   "m": "đã thông báo, công bố"
+  },
+  {
+   "p": "n",
+   "i": "/kəˌmjunəˈkeɪʃən/",
+   "m": "sự liên lạc"
+  },
+  {
+   "p": "n",
+   "i": "/əˈfɪʃəlz/",
+   "m": "quan chức"
+  },
+  {
+   "p": "adj",
+   "i": "/ˈvæljəbəl/",
+   "m": "quý giá"
+  },
+  {
+   "p": "n",
+   "i": "/tɛkˈnɑlədʒi/",
+   "m": "công nghệ"
+  },
+  {
+   "p": "n",
+   "i": "/ɪkˈspɛrəmənt/",
+   "m": "thí nghiệm"
+  }
+ ],
+ "voa-television-b1": [
+  {
+   "p": "n",
+   "i": "/ɪkˈspɪriənsɪz/",
+   "m": "trải nghiệm"
+  },
+  {
+   "p": "adj",
+   "i": "/ˈdɪfəkəlt/",
+   "m": "khó"
+  },
+  {
+   "p": "n",
+   "i": "/ˈtɛləˌvɪʒən/",
+   "m": "truyền hình, tivi"
+  },
+  {
+   "p": "adj",
+   "i": "/sɚˈpraɪzd/",
+   "m": "ngạc nhiên"
+  },
+  {
+   "p": "v",
+   "i": "/ɪkˈsplɔr/",
+   "m": "tìm hiểu, khám phá"
+  }
+ ],
+ "voa-veterans-day-b1": [
+  {
+   "p": "adv",
+   "i": "/əˈfɪʃəli/",
+   "m": "một cách chính thức"
+  },
+  {
+   "p": "n",
+   "i": "/əˈɡrimənt/",
+   "m": "thỏa thuận, hiệp định"
+  },
+  {
+   "p": "n",
+   "i": "/ˈneɪʃənz/",
+   "m": "các quốc gia"
+  },
+  {
+   "p": "v",
+   "i": "/sɝvd/",
+   "m": "phục vụ (trong quân đội)"
+  },
+  {
+   "p": "n",
+   "i": "/ˌsɛləˈbreɪʃən/",
+   "m": "lễ kỷ niệm"
+  }
+ ],
+ "voa-world-series-b1": [
+  {
+   "p": "n",
+   "i": "/ˈtʃæmpiənˌʃɪp/",
+   "m": "giải vô địch"
+  },
+  {
+   "p": "v",
+   "i": "/bit/",
+   "m": "đã đánh bại"
+  },
+  {
+   "p": "adj",
+   "i": "/əˈfɪʃəl/",
+   "m": "chính thức"
+  },
+  {
+   "p": "n",
+   "i": "/ˈtaɪtəlz/",
+   "m": "danh hiệu"
+  },
+  {
+   "p": "n",
+   "i": "/fænz/",
+   "m": "người hâm mộ"
+  },
+  {
+   "p": "n",
+   "i": "/ˌkɑmpəˈtɪʃən/",
+   "m": "cuộc tranh tài, thi đấu"
+  },
+  {
+   "p": "n",
+   "i": "/ˈtʃæmpiən/",
+   "m": "nhà vô địch"
+  },
+  {
+   "p": "n",
+   "i": "/spɔrts/",
+   "m": "thể thao"
+  }
+ ],
+ "conf-climate-act-together-b2": [
+  {
+   "p": "n",
+   "i": "/ˈkraɪsɪs/",
+   "m": "cuộc khủng hoảng"
+  },
+  {
+   "p": "n",
+   "i": "/ˌɪnəˈveɪʃən/",
+   "m": "sự đổi mới sáng tạo"
+  },
+  {
+   "p": "adj",
+   "i": "/rɪˈnuəbəl/",
+   "m": "tái tạo"
+  },
+  {
+   "p": "n",
+   "i": "/ˈneɪʃənz/",
+   "m": "các quốc gia"
+  },
+  {
+   "p": "v",
+   "i": "/ˈtæklɪŋ/",
+   "m": "giải quyết, ứng phó"
+  },
+  {
+   "p": "n",
+   "i": "/ˈdʒʌstɪs/",
+   "m": "công lý"
+  },
+  {
+   "p": "n",
+   "i": "/ˌɪnɪˈkwɑləti/",
+   "m": "sự bất bình đẳng"
+  },
+  {
+   "p": "v",
+   "i": "/hoʊldz/",
+   "m": "vẫn đúng"
+  }
+ ],
+ "conf-climate-closing-b2": [
+  {
+   "p": "n",
+   "i": "/ˈsʌmɪt/",
+   "m": "hội nghị thượng đỉnh"
+  },
+  {
+   "p": "n",
+   "i": "/θrɛt/",
+   "m": "mối đe dọa"
+  },
+  {
+   "p": "n",
+   "i": "/ˈprɑɡrɛs/",
+   "m": "sự tiến bộ"
+  },
+  {
+   "p": "v",
+   "i": "/ˈlɔntʃɪŋ/",
+   "m": "khởi động, phát động"
+  },
+  {
+   "p": "n",
+   "i": "/ɪˈnɪʃətɪv/",
+   "m": "sáng kiến"
+  }
+ ],
+ "conf-climate-thanks-b2": [
+  {
+   "p": "n",
+   "i": "/ˈkʌntriz/",
+   "m": "đất nước, quốc gia"
+  },
+  {
+   "p": "n",
+   "i": "/kəˈmɪtmənt/",
+   "m": "sự cam kết"
+  },
+  {
+   "p": "n",
+   "i": "/ˈsʌmɪt/",
+   "m": "hội nghị thượng đỉnh"
+  },
+  {
+   "p": "v",
+   "i": "/kənˈfrʌnt/",
+   "m": "đối mặt, đương đầu"
+  },
+  {
+   "p": "n",
+   "i": "/ˈkraɪsɪs/",
+   "m": "cuộc khủng hoảng"
+  },
+  {
+   "p": "n",
+   "i": "/ˌɑpɚˈtunətiz/",
+   "m": "cơ hội"
+  },
+  {
+   "p": "n",
+   "i": "/ˈneɪʃənz/",
+   "m": "các quốc gia"
+  },
+  {
+   "p": "prep",
+   "i": "/əˌlɔŋˈsaɪd/",
+   "m": "sát cánh cùng, bên cạnh"
+  }
+ ],
+ "conf-climate-welcome-b2": [
+  {
+   "p": "adj",
+   "i": "/dɪˈstɪŋɡwɪʃt/",
+   "m": "khả kính, lỗi lạc"
+  },
+  {
+   "p": "n",
+   "i": "/ˈlidɚˌʃɪp/",
+   "m": "vai trò lãnh đạo"
+  },
+  {
+   "p": "n",
+   "i": "/ˈkraɪsɪs/",
+   "m": "cuộc khủng hoảng"
+  },
+  {
+   "p": "v",
+   "i": "/ɪnˈvɛstɪŋ/",
+   "m": "đầu tư"
+  },
+  {
+   "p": "n",
+   "i": "/kənˈsɝn/",
+   "m": "mối quan ngại"
+  }
+ ],
+ "voa-bees-cancer-b2": [
+  {
+   "p": "n",
+   "i": "/ˌɛndʒəˈnɪrɪŋ/",
+   "m": "ngành kỹ thuật"
+  },
+  {
+   "p": "v",
+   "i": "/ˈpʌblɪʃt/",
+   "m": "đã công bố"
+  },
+  {
+   "p": "adj",
+   "i": "/ˈvɪʒuəl/",
+   "m": "(thuộc) thị giác"
+  },
+  {
+   "p": "n",
+   "i": "/brɛθ/",
+   "m": "hơi thở"
+  },
+  {
+   "p": "n",
+   "i": "/sɛlz/",
+   "m": "tế bào"
+  },
+  {
+   "p": "n",
+   "i": "/biz/",
+   "m": "những con ong"
+  },
+  {
+   "p": "n",
+   "i": "/ˈkɛmɪkəlz/",
+   "m": "hóa chất"
+  },
+  {
+   "p": "n",
+   "i": "/ˈlæbrəˌtɔri/",
+   "m": "phòng thí nghiệm"
+  }
+ ],
+ "voa-gettysburg-b2": [
+  {
+   "p": "n",
+   "i": "/trups/",
+   "m": "quân lính, quân đội"
+  },
+  {
+   "p": "n",
+   "i": "/ˌɪndɪˈpɛndəns/",
+   "m": "nền độc lập"
+  },
+  {
+   "p": "n",
+   "i": "/ˈbætəl/",
+   "m": "trận đánh"
+  },
+  {
+   "p": "n",
+   "i": "/ˈsoʊldʒɚz/",
+   "m": "binh sĩ"
+  },
+  {
+   "p": "adj",
+   "i": "/ˈwundɪd/",
+   "m": "bị thương"
+  },
+  {
+   "p": "n",
+   "i": "/ˈvɪzɪtɚz/",
+   "m": "du khách"
+  },
+  {
+   "p": "n",
+   "i": "/ˈɑbdʒɪkts/",
+   "m": "đồ vật, hiện vật"
+  },
+  {
+   "p": "n",
+   "i": "/ˈɑrtəˌfækts/",
+   "m": "hiện vật"
+  }
+ ],
+ "voa-jimmy-carter-b2": [
+  {
+   "p": "n",
+   "i": "/ˌʌnɪmˈplɔɪmənt/",
+   "m": "tình trạng thất nghiệp"
+  },
+  {
+   "p": "v",
+   "i": "/nɪˈɡoʊʃiˌeɪt/",
+   "m": "đàm phán"
+  },
+  {
+   "p": "n",
+   "i": "/əˈɡrimənt/",
+   "m": "thỏa thuận, hiệp định"
+  },
+  {
+   "p": "n",
+   "i": "/ˈhɑstɪdʒ/",
+   "m": "con tin"
+  },
+  {
+   "p": "n",
+   "i": "/ˈkraɪsɪs/",
+   "m": "cuộc khủng hoảng"
+  },
+  {
+   "p": "n",
+   "i": "/ˈprɛzədənsi/",
+   "m": "nhiệm kỳ tổng thống"
+  },
+  {
+   "p": "n",
+   "i": "/dɪˈziz/",
+   "m": "bệnh tật"
+  },
+  {
+   "p": "v",
+   "i": "/rɪˈsivd/",
+   "m": "đã nhận được"
+  }
+ ],
+ "voa-mars-helicopter-b2": [
+  {
+   "p": "n",
+   "i": "/ɪnˌvɛstəˈɡeɪʃən/",
+   "m": "cuộc điều tra"
+  },
+  {
+   "p": "n",
+   "i": "/ɪkˈsplɔrɚ/",
+   "m": "xe/tàu thám hiểm"
+  },
+  {
+   "p": "n",
+   "i": "/ˈhɛləˌkɑptɚ/",
+   "m": "trực thăng"
+  },
+  {
+   "p": "n",
+   "i": "/ˈlændɪŋ/",
+   "m": "sự hạ cánh"
+  },
+  {
+   "p": "adj",
+   "i": "/kənˈtroʊld/",
+   "m": "có điều khiển"
+  },
+  {
+   "p": "n",
+   "i": "/ˌɑpəˈreɪʃənz/",
+   "m": "thao tác, hoạt động"
+  },
+  {
+   "p": "v",
+   "i": "/eɪmd/",
+   "m": "nhằm (mục đích)"
+  },
+  {
+   "p": "v",
+   "i": "/ɪnˈvɛstəˌɡeɪtɪd/",
+   "m": "đã điều tra"
+  }
+ ],
+ "voa-mary-kay-b2": [
+  {
+   "p": "v",
+   "i": "/bɔt/",
+   "m": "đã mua"
+  },
+  {
+   "p": "adj",
+   "i": "/ˈliɡəl/",
+   "m": "hợp pháp, pháp lý"
+  },
+  {
+   "p": "v",
+   "i": "/ˈɑpəˌreɪtɪŋ/",
+   "m": "hoạt động"
+  },
+  {
+   "p": "n",
+   "i": "/ˈɔfɪsɪz/",
+   "m": "văn phòng"
+  },
+  {
+   "p": "n",
+   "i": "/ˌrɛprɪˈzɛntətɪvz/",
+   "m": "người đại diện (bán hàng)"
+  },
+  {
+   "p": "n",
+   "i": "/ˈɝnɪŋz/",
+   "m": "thu nhập"
+  }
+ ],
+ "voa-pet-cemetery-b2": [
+  {
+   "p": "adj",
+   "i": "/bɪˈlʌvɪd/",
+   "m": "yêu quý, yêu dấu"
+  },
+  {
+   "p": "n",
+   "i": "/ˈænəməl/",
+   "m": "con vật"
+  },
+  {
+   "p": "n",
+   "i": "/ˈbɛriəl/",
+   "m": "sự chôn cất, mai táng"
+  },
+  {
+   "p": "v",
+   "i": "/tɔt/",
+   "m": "đã dạy"
+  },
+  {
+   "p": "n",
+   "i": "/ˈfreɪzɪz/",
+   "m": "câu, cụm từ"
+  }
+ ],
+ "voa-space-2024-b2": [
+  {
+   "p": "n",
+   "i": "/ˈspeɪsˌkræft/",
+   "m": "tàu vũ trụ"
+  },
+  {
+   "p": "n",
+   "i": "/kəˌmjunəˈkeɪʃən/",
+   "m": "sự liên lạc"
+  },
+  {
+   "p": "n",
+   "i": "/əˈfɪʃəlz/",
+   "m": "quan chức"
+  },
+  {
+   "p": "adj",
+   "i": "/ˈvæljəbəl/",
+   "m": "quý giá"
+  },
+  {
+   "p": "v",
+   "i": "/ˈdɛmənˌstreɪt/",
+   "m": "trình diễn, chứng minh"
+  },
+  {
+   "p": "n",
+   "i": "/ɪkˈspɛrəmənt/",
+   "m": "thí nghiệm"
+  }
+ ],
+ "voa-tech-2024-b2": [
+  {
+   "p": "v",
+   "i": "/dɪˈvɛləpɪŋ/",
+   "m": "phát triển"
+  },
+  {
+   "p": "n",
+   "i": "/ˈsɔftˌwɛr/",
+   "m": "phần mềm"
+  },
+  {
+   "p": "n",
+   "i": "/ɪnˈvɑlvmənt/",
+   "m": "sự can thiệp, tham gia"
+  },
+  {
+   "p": "v",
+   "i": "/ɪkˈspænd/",
+   "m": "mở rộng, phát triển thêm"
+  },
+  {
+   "p": "adv",
+   "i": "/ˈsʌmˌtaɪm/",
+   "m": "vào lúc nào đó"
+  },
+  {
+   "p": "v",
+   "i": "/ˈlɔntʃɪŋ/",
+   "m": "ra mắt (sản phẩm)"
+  },
+  {
+   "p": "n",
+   "i": "/ˈmɑdəlz/",
+   "m": "mẫu (sản phẩm)"
+  }
+ ],
+ "voa-veterans-day-b2": [
+  {
+   "p": "adv",
+   "i": "/əˈfɪʃəli/",
+   "m": "một cách chính thức"
+  },
+  {
+   "p": "n",
+   "i": "/əˈɡrimənt/",
+   "m": "thỏa thuận, hiệp định"
+  },
+  {
+   "p": "n",
+   "i": "/ˈneɪʃənz/",
+   "m": "các quốc gia"
+  },
+  {
+   "p": "v",
+   "i": "/sɝvd/",
+   "m": "phục vụ (trong quân đội)"
+  },
+  {
+   "p": "n",
+   "i": "/ˌsɛləˈbreɪʃən/",
+   "m": "lễ kỷ niệm"
+  }
+ ],
+ "conf-climate-act-together-c1": [
+  {
+   "p": "adj",
+   "i": "/ɪmˈpɛrətɪv/",
+   "m": "cấp thiết, bắt buộc"
+  },
+  {
+   "p": "n",
+   "i": "/ˌɪnəˈveɪʃən/",
+   "m": "sự đổi mới sáng tạo"
+  },
+  {
+   "p": "adj",
+   "i": "/rɪˈnuəbəl/",
+   "m": "tái tạo"
+  },
+  {
+   "p": "n",
+   "i": "/ɪˈkɑnəmiz/",
+   "m": "các nền kinh tế"
+  },
+  {
+   "p": "v",
+   "i": "/ˈtæklɪŋ/",
+   "m": "giải quyết, ứng phó"
+  },
+  {
+   "p": "n",
+   "i": "/ˈdʒʌstɪs/",
+   "m": "công lý"
+  },
+  {
+   "p": "n",
+   "i": "/ˌɪnɪˈkwɑləti/",
+   "m": "sự bất bình đẳng"
+  },
+  {
+   "p": "v",
+   "i": "/hoʊldz/",
+   "m": "vẫn đúng"
+  }
+ ],
+ "conf-climate-closing-c1": [
+  {
+   "p": "n",
+   "i": "/ˈsʌmɪt/",
+   "m": "hội nghị thượng đỉnh"
+  },
+  {
+   "p": "n",
+   "i": "/θrɛt/",
+   "m": "mối đe dọa"
+  },
+  {
+   "p": "n",
+   "i": "/ˈprɑɡrɛs/",
+   "m": "sự tiến bộ"
+  },
+  {
+   "p": "v",
+   "i": "/ˈlɔntʃɪŋ/",
+   "m": "khởi động, phát động"
+  },
+  {
+   "p": "n",
+   "i": "/ɪˈnɪʃətɪv/",
+   "m": "sáng kiến"
+  }
+ ],
+ "conf-climate-commitments-c1": [
+  {
+   "p": "n",
+   "i": "/kəˈmɪtmənts/",
+   "m": "những cam kết"
+  },
+  {
+   "p": "n",
+   "i": "/pʌn/",
+   "m": "lối chơi chữ"
+  },
+  {
+   "p": "v",
+   "i": "/ˈɪmpləˌmɛnt/",
+   "m": "thực hiện, thi hành"
+  },
+  {
+   "p": "v",
+   "i": "/əkˈsɛləˌreɪt/",
+   "m": "đẩy nhanh"
+  },
+  {
+   "p": "n",
+   "i": "/ˌɪnəˈveɪʃən/",
+   "m": "sự đổi mới sáng tạo"
+  },
+  {
+   "p": "n",
+   "i": "/ˈmoʊmənts/",
+   "m": "thời khắc"
+  },
+  {
+   "p": "n",
+   "i": "/ɪmˈpɛrətɪv/",
+   "m": "yêu cầu cấp thiết, mệnh lệnh"
+  },
+  {
+   "p": "n",
+   "i": "/ˌdʒɛnəˈreɪʃənz/",
+   "m": "các thế hệ"
+  }
+ ],
+ "conf-climate-decade-c1": [
+  {
+   "p": "v",
+   "i": "/rɪˈzaɪn/",
+   "m": "(resign oneself to) cam chịu"
+  },
+  {
+   "p": "n",
+   "i": "/ˈsʌmɪt/",
+   "m": "hội nghị thượng đỉnh"
+  },
+  {
+   "p": "adj",
+   "i": "/səˈsteɪnəbəl/",
+   "m": "bền vững"
+  },
+  {
+   "p": "v",
+   "i": "/dɪˈpɛndz/",
+   "m": "phụ thuộc (vào)"
+  },
+  {
+   "p": "n",
+   "i": "/ɪˈkɑnəmiz/",
+   "m": "các nền kinh tế"
+  },
+  {
+   "p": "n",
+   "i": "/ˈɪndəstriz/",
+   "m": "các ngành công nghiệp"
+  },
+  {
+   "p": "n",
+   "i": "/bum/",
+   "m": "sự bùng nổ"
+  }
+ ],
+ "conf-climate-jobs-c1": [
+  {
+   "p": "n",
+   "i": "/ˈkɑliɡz/",
+   "m": "đồng nghiệp"
+  },
+  {
+   "p": "n",
+   "i": "/ˈsʌmɪt/",
+   "m": "hội nghị thượng đỉnh"
+  },
+  {
+   "p": "n",
+   "i": "/ˈlidɚˌʃɪp/",
+   "m": "vai trò lãnh đạo"
+  },
+  {
+   "p": "v",
+   "i": "/prɪˈzɝvɪŋ/",
+   "m": "bảo vệ, gìn giữ"
+  },
+  {
+   "p": "n",
+   "i": "/ˈklaɪmət/",
+   "m": "khí hậu"
+  },
+  {
+   "p": "adj",
+   "i": "/ɪkˈstrɔrdəˌnɛri/",
+   "m": "phi thường"
+  },
+  {
+   "p": "n",
+   "i": "/kriˈeɪʃən/",
+   "m": "sự tạo ra"
+  }
+ ],
+ "conf-climate-welcome-c1": [
+  {
+   "p": "adj",
+   "i": "/dɪˈstɪŋɡwɪʃt/",
+   "m": "khả kính, lỗi lạc"
+  },
+  {
+   "p": "n",
+   "i": "/ˈlidɚˌʃɪp/",
+   "m": "vai trò lãnh đạo"
+  },
+  {
+   "p": "v",
+   "i": "/ˈspoʊkən/",
+   "m": "đã nói chuyện, trao đổi"
+  },
+  {
+   "p": "n",
+   "i": "/rɪˈzɪljəns/",
+   "m": "khả năng chống chịu"
+  },
+  {
+   "p": "n",
+   "i": "/θrɛt/",
+   "m": "mối đe dọa"
+  }
+ ],
+ "conf-unga-integrated-c1": [
+  {
+   "p": "n",
+   "i": "/koʊˈɝʃən/",
+   "m": "sự cưỡng ép"
+  },
+  {
+   "p": "adv",
+   "i": "/ˈbækwɚdz/",
+   "m": "về phía sau"
+  },
+  {
+   "p": "adj",
+   "i": "/ˈɪntəˌɡreɪtɪd/",
+   "m": "hội nhập, gắn kết"
+  },
+  {
+   "p": "n",
+   "i": "/ˌɪntəˈɡreɪʃən/",
+   "m": "sự hội nhập"
+  },
+  {
+   "p": "n",
+   "i": "/ˈtɛrəˌrɪzəm/",
+   "m": "chủ nghĩa khủng bố"
+  },
+  {
+   "p": "n",
+   "i": "/dɪsˈɔrdɚ/",
+   "m": "tình trạng hỗn loạn"
+  },
+  {
+   "p": "n",
+   "i": "/ˈkɑnsəˌkwɛnsɪz/",
+   "m": "hậu quả"
+  }
+ ],
+ "conf-unga-seven-decades-c1": [
+  {
+   "p": "n",
+   "i": "/ˈdɛkeɪdz/",
+   "m": "thập kỷ"
+  },
+  {
+   "p": "v",
+   "i": "/pɚˈsud/",
+   "m": "đã theo đuổi"
+  },
+  {
+   "p": "adv",
+   "i": "/kəˈlɛktɪvli/",
+   "m": "với tư cách tập thể"
+  },
+  {
+   "p": "n",
+   "i": "/ˈkɑnflɪkts/",
+   "m": "các cuộc xung đột"
+  },
+  {
+   "p": "v",
+   "i": "/prɛst/",
+   "m": "(press forward) kiên trì tiến lên"
+  }
+ ],
+ "voa-mars-helicopter-c1": [
+  {
+   "p": "n",
+   "i": "/ˈɛrˌkræft/",
+   "m": "máy bay"
+  },
+  {
+   "p": "n",
+   "i": "/ɪkˈsplɔrɚ/",
+   "m": "xe/tàu thám hiểm"
+  },
+  {
+   "p": "n",
+   "i": "/ˈhɛləˌkɑptɚ/",
+   "m": "trực thăng"
+  },
+  {
+   "p": "n",
+   "i": "/ˈlændɪŋ/",
+   "m": "sự hạ cánh"
+  },
+  {
+   "p": "adj",
+   "i": "/ˈpaʊɚd/",
+   "m": "có động cơ"
+  },
+  {
+   "p": "n",
+   "i": "/ˌɑpəˈreɪʃənz/",
+   "m": "thao tác, hoạt động"
+  },
+  {
+   "p": "n",
+   "i": "/ˈplænɪts/",
+   "m": "hành tinh"
+  },
+  {
+   "p": "v",
+   "i": "/ɪnˈvɛstəˌɡeɪtɪd/",
+   "m": "đã điều tra"
+  }
+ ],
+ "voa-tech-2024-c1": [
+  {
+   "p": "v",
+   "i": "/dɪˈplɔɪɪŋ/",
+   "m": "triển khai"
+  },
+  {
+   "p": "n",
+   "i": "/ˈɔfərɪŋz/",
+   "m": "sản phẩm (được cung cấp)"
+  },
+  {
+   "p": "n",
+   "i": "/ɪnˈvɑlvmənt/",
+   "m": "sự can thiệp, tham gia"
+  },
+  {
+   "p": "n",
+   "i": "/dɪˈskʌʃənz/",
+   "m": "cuộc trò chuyện, thảo luận"
+  },
+  {
+   "p": "v",
+   "i": "/ɪkˈspɛkts/",
+   "m": "dự kiến"
+  },
+  {
+   "p": "adv",
+   "i": "/ˈsʌmˌtaɪm/",
+   "m": "vào lúc nào đó"
+  },
+  {
+   "p": "v",
+   "i": "/ˈlɔntʃɪŋ/",
+   "m": "ra mắt (sản phẩm)"
+  }
+ ],
+ "conf-climate-commitments-c2": [
+  {
+   "p": "n",
+   "i": "/kəˈmɪtmənts/",
+   "m": "những cam kết"
+  },
+  {
+   "p": "n",
+   "i": "/pʌn/",
+   "m": "lối chơi chữ"
+  },
+  {
+   "p": "v",
+   "i": "/əkˈsɛləˌreɪt/",
+   "m": "đẩy nhanh"
+  },
+  {
+   "p": "v",
+   "i": "/ˈɪnəˌveɪt/",
+   "m": "đổi mới sáng tạo"
+  },
+  {
+   "p": "v",
+   "i": "/ˌoʊvɚˈkʌmz/",
+   "m": "vượt qua"
+  },
+  {
+   "p": "n",
+   "i": "/æmˈbɪʃənz/",
+   "m": "tham vọng, hoài bão"
+  },
+  {
+   "p": "n",
+   "i": "/ɪmˈpɛrətɪv/",
+   "m": "yêu cầu cấp thiết, mệnh lệnh"
+  },
+  {
+   "p": "n",
+   "i": "/ˌdʒɛnəˈreɪʃənz/",
+   "m": "các thế hệ"
+  }
+ ],
+ "conf-climate-decade-c2": [
+  {
+   "p": "v",
+   "i": "/rɪˈzaɪn/",
+   "m": "(resign oneself to) cam chịu"
+  },
+  {
+   "p": "adj",
+   "i": "/ˈprɑspərəs/",
+   "m": "thịnh vượng"
+  },
+  {
+   "p": "adj",
+   "i": "/səˈsteɪnəbəl/",
+   "m": "bền vững"
+  },
+  {
+   "p": "n",
+   "i": "/ɪˈkɑnəmiz/",
+   "m": "các nền kinh tế"
+  },
+  {
+   "p": "adj",
+   "i": "/dɪˈsaɪsɪv/",
+   "m": "quyết liệt, dứt khoát"
+  },
+  {
+   "p": "v",
+   "i": "/rip/",
+   "m": "gặt hái"
+  }
+ ],
+ "conf-climate-jobs-c2": [
+  {
+   "p": "n",
+   "i": "/ˈkɑliɡz/",
+   "m": "đồng nghiệp"
+  },
+  {
+   "p": "n",
+   "i": "/ˈsteɪtmənt/",
+   "m": "lời tuyên bố"
+  },
+  {
+   "p": "v",
+   "i": "/prɪˈzɝvɪŋ/",
+   "m": "bảo vệ, gìn giữ"
+  },
+  {
+   "p": "adj",
+   "i": "/ɪkˈstrɔrdəˌnɛri/",
+   "m": "phi thường"
+  },
+  {
+   "p": "n",
+   "i": "/ˌɑpɚˈtunəti/",
+   "m": "cơ hội"
+  }
+ ],
+ "conf-unga-integrated-c2": [
+  {
+   "p": "n",
+   "i": "/koʊˈɝʃən/",
+   "m": "sự cưỡng ép"
+  },
+  {
+   "p": "adv",
+   "i": "/ˈbækwɚdz/",
+   "m": "về phía sau"
+  },
+  {
+   "p": "adj",
+   "i": "/ˈɪntəˌɡreɪtɪd/",
+   "m": "hội nhập, gắn kết"
+  },
+  {
+   "p": "n",
+   "i": "/ˌɪntəˈɡreɪʃən/",
+   "m": "sự hội nhập"
+  },
+  {
+   "p": "n",
+   "i": "/kənˈteɪdʒən/",
+   "m": "sự lây lan (khủng hoảng)"
+  },
+  {
+   "p": "n",
+   "i": "/ˌaɪdiˈɑlədʒi/",
+   "m": "hệ tư tưởng"
+  },
+  {
+   "p": "n",
+   "i": "/ˈkɑnsəˌkwɛnsɪz/",
+   "m": "hậu quả"
+  }
+ ],
+ "conf-unga-progress": [
+  {
+   "p": "v",
+   "i": "/ˌʌndɚˈrɪtən/",
+   "m": "bảo đảm, bảo trợ"
+  },
+  {
+   "p": "n",
+   "i": "/prɑˈspɛrəti/",
+   "m": "sự thịnh vượng"
+  },
+  {
+   "p": "v",
+   "i": "/ˈbʌtrəst/",
+   "m": "đã củng cố, chống đỡ"
+  },
+  {
+   "p": "n",
+   "i": "/ɪˈmɝdʒəns/",
+   "m": "sự hình thành, nổi lên"
+  },
+  {
+   "p": "v",
+   "i": "/ˈdɑkjəˌmɛntɪd/",
+   "m": "được ghi nhận, chứng minh"
+  }
+ ],
+ "conf-unga-seven-decades-c2": [
+  {
+   "p": "v",
+   "i": "/pɚˈsud/",
+   "m": "đã theo đuổi"
+  },
+  {
+   "p": "adv",
+   "i": "/kəˈlɛktɪvli/",
+   "m": "với tư cách tập thể"
+  },
+  {
+   "p": "n",
+   "i": "/ˈkɑnflɪkts/",
+   "m": "các cuộc xung đột"
+  },
+  {
+   "p": "adj",
+   "i": "/ʌnˈtoʊld/",
+   "m": "vô số, không kể xiết"
+  },
+  {
+   "p": "adv",
+   "i": "/ˈstɛdəli/",
+   "m": "vững vàng, đều đặn"
+  }
+ ]
+}

@@ -1,26 +1,354 @@
 [
-{"w": "ailment", "p": "n", "i": "/ˈeɪlmənt/", "m": "bệnh vặt, chứng bệnh", "e": "Pharmacists can give advice on minor ailments such as coughs and colds.", "t": "Dược sĩ có thể tư vấn về các bệnh vặt như ho và cảm lạnh."},
-{"w": "diagnosis", "p": "n", "i": "/ˌdaɪəɡˈnoʊsɪs/", "m": "sự chẩn đoán", "e": "Early diagnosis greatly increases the chances of successful treatment.", "t": "Chẩn đoán sớm làm tăng đáng kể cơ hội điều trị thành công."},
-{"w": "relapse", "p": "n", "i": "/ˈriːlæps/", "m": "sự tái phát bệnh", "e": "Patients who stop the treatment too early risk a relapse.", "t": "Bệnh nhân ngừng điều trị quá sớm có nguy cơ tái phát."},
-{"w": "dose", "p": "n", "i": "/doʊs/", "m": "liều, liều lượng", "e": "Never take more than the recommended dose of painkillers.", "t": "Không bao giờ uống quá liều thuốc giảm đau được khuyến nghị."},
-{"w": "syndrome", "p": "n", "i": "/ˈsɪndroʊm/", "m": "hội chứng", "e": "Doctors are still studying the causes of the rare syndrome.", "t": "Các bác sĩ vẫn đang nghiên cứu nguyên nhân của hội chứng hiếm gặp này."},
-{"w": "epidemic", "p": "n", "i": "/ˌepɪˈdemɪk/", "m": "dịch bệnh, nạn dịch", "e": "The cholera epidemic spread quickly through the crowded refugee camps.", "t": "Dịch tả lây lan nhanh chóng qua các trại tị nạn đông đúc."},
-{"w": "physician", "p": "n", "i": "/fɪˈzɪʃən/", "m": "bác sĩ", "e": "Consult your physician before starting any new exercise program.", "t": "Hãy tham khảo ý kiến bác sĩ trước khi bắt đầu bất kỳ chương trình tập luyện mới nào."},
-{"w": "rehabilitation", "p": "n", "i": "/ˌriːəˌbɪlɪˈteɪʃən/", "m": "sự phục hồi chức năng", "e": "After the accident, she spent months in rehabilitation learning to walk again.", "t": "Sau tai nạn, cô ấy đã trải qua nhiều tháng phục hồi chức năng để tập đi lại."},
-{"w": "kidney", "p": "n", "i": "/ˈkɪdni/", "m": "quả thận", "e": "He has been waiting for a kidney transplant for three years.", "t": "Anh ấy đã chờ ghép thận suốt ba năm."},
-{"w": "limb", "p": "n", "i": "/lɪm/", "m": "chân tay, chi", "e": "The soldier lost a limb in the explosion but survived.", "t": "Người lính bị mất một chi trong vụ nổ nhưng vẫn sống sót."},
-{"w": "spine", "p": "n", "i": "/spaɪn/", "m": "cột sống", "e": "Sitting badly for hours can put pressure on your spine.", "t": "Ngồi sai tư thế hàng giờ liền có thể gây áp lực lên cột sống."},
-{"w": "inflammation", "p": "n", "i": "/ˌɪnfləˈmeɪʃən/", "m": "chứng viêm, sự sưng tấy", "e": "Ice can help to reduce inflammation around the injured knee.", "t": "Chườm đá có thể giúp giảm viêm quanh đầu gối bị thương."},
-{"w": "contagious", "p": "adj", "i": "/kənˈteɪdʒəs/", "m": "dễ lây, truyền nhiễm", "e": "The virus is highly contagious, so patients are kept in isolation.", "t": "Vi-rút này rất dễ lây, vì vậy bệnh nhân được cách ly."},
-{"w": "sedentary", "p": "adj", "i": "/ˈsedənteri/", "m": "ít vận động, ngồi nhiều", "e": "A sedentary lifestyle increases the risk of heart disease.", "t": "Lối sống ít vận động làm tăng nguy cơ mắc bệnh tim."},
-{"w": "fatigue", "p": "n", "i": "/fəˈtiːɡ/", "m": "sự mệt mỏi, kiệt sức", "e": "Patients often complain of fatigue during the first weeks of treatment.", "t": "Bệnh nhân thường than mệt mỏi trong những tuần đầu điều trị."},
-{"w": "well-being", "p": "n", "i": "/ˌwelˈbiːɪŋ/", "m": "sự khỏe mạnh, hạnh phúc", "e": "Regular exercise is good for both physical and mental well-being.", "t": "Tập thể dục đều đặn tốt cho cả sức khỏe thể chất lẫn tinh thần."},
-{"w": "alleviate", "p": "v", "i": "/əˈliːvieɪt/", "m": "làm dịu, làm giảm nhẹ", "e": "This cream should alleviate the itching within a few hours.", "t": "Loại kem này sẽ làm dịu cơn ngứa trong vòng vài giờ."},
-{"w": "clinical", "p": "adj", "i": "/ˈklɪnɪkəl/", "m": "lâm sàng", "e": "The new drug is still undergoing clinical trials.", "t": "Loại thuốc mới vẫn đang trải qua các thử nghiệm lâm sàng."},
-{"w": "trauma", "p": "n", "i": "/ˈtraʊmə/", "m": "chấn thương, sang chấn tâm lý", "e": "Many survivors suffered emotional trauma long after the earthquake.", "t": "Nhiều người sống sót bị sang chấn tâm lý rất lâu sau trận động đất."},
-{"w": "pulse", "p": "n", "i": "/pʌls/", "m": "mạch đập, nhịp tim", "e": "The nurse checked his pulse and blood pressure every hour.", "t": "Y tá kiểm tra mạch và huyết áp của anh ấy mỗi giờ."},
-{"w": "hereditary", "p": "adj", "i": "/həˈredɪteri/", "m": "di truyền", "e": "Some forms of heart disease are hereditary, so doctors ask about family history.", "t": "Một số dạng bệnh tim có tính di truyền, nên bác sĩ thường hỏi về tiền sử gia đình."},
-{"w": "remedy", "p": "n", "i": "/ˈremədi/", "m": "phương thuốc, cách chữa", "e": "Ginger tea is a popular home remedy for colds.", "t": "Trà gừng là một phương thuốc dân gian phổ biến để trị cảm lạnh."},
-{"w": "ward", "p": "n", "i": "/wɔːrd/", "m": "khu bệnh, phòng bệnh", "e": "Visitors are not allowed in the children's ward after eight.", "t": "Khách thăm không được vào khu điều trị nhi sau tám giờ."},
-{"w": "stamina", "p": "n", "i": "/ˈstæmɪnə/", "m": "sức bền, thể lực", "e": "Swimming is an excellent way to build stamina and strength.", "t": "Bơi lội là cách tuyệt vời để tăng sức bền và sức mạnh."}
+ {
+  "w": "ailment",
+  "p": "n",
+  "i": "/ˈeɪlmənt/",
+  "m": "bệnh vặt, chứng bệnh",
+  "e": "Pharmacists can give advice on minor ailments such as coughs and colds.",
+  "t": "Dược sĩ có thể tư vấn về các bệnh vặt như ho và cảm lạnh."
+ },
+ {
+  "w": "diagnosis",
+  "p": "n",
+  "i": "/ˌdaɪəɡˈnoʊsɪs/",
+  "m": "sự chẩn đoán",
+  "e": "Early diagnosis greatly increases the chances of successful treatment.",
+  "t": "Chẩn đoán sớm làm tăng đáng kể cơ hội điều trị thành công."
+ },
+ {
+  "w": "relapse",
+  "p": "n",
+  "i": "/ˈriːlæps/",
+  "m": "sự tái phát bệnh",
+  "e": "Patients who stop the treatment too early risk a relapse.",
+  "t": "Bệnh nhân ngừng điều trị quá sớm có nguy cơ tái phát."
+ },
+ {
+  "w": "dose",
+  "p": "n",
+  "i": "/doʊs/",
+  "m": "liều, liều lượng",
+  "e": "Never take more than the recommended dose of painkillers.",
+  "t": "Không bao giờ uống quá liều thuốc giảm đau được khuyến nghị."
+ },
+ {
+  "w": "syndrome",
+  "p": "n",
+  "i": "/ˈsɪndroʊm/",
+  "m": "hội chứng",
+  "e": "Doctors are still studying the causes of the rare syndrome.",
+  "t": "Các bác sĩ vẫn đang nghiên cứu nguyên nhân của hội chứng hiếm gặp này."
+ },
+ {
+  "w": "epidemic",
+  "p": "n",
+  "i": "/ˌepɪˈdemɪk/",
+  "m": "dịch bệnh, nạn dịch",
+  "e": "The cholera epidemic spread quickly through the crowded refugee camps.",
+  "t": "Dịch tả lây lan nhanh chóng qua các trại tị nạn đông đúc."
+ },
+ {
+  "w": "physician",
+  "p": "n",
+  "i": "/fɪˈzɪʃən/",
+  "m": "bác sĩ",
+  "e": "Consult your physician before starting any new exercise program.",
+  "t": "Hãy tham khảo ý kiến bác sĩ trước khi bắt đầu bất kỳ chương trình tập luyện mới nào."
+ },
+ {
+  "w": "rehabilitation",
+  "p": "n",
+  "i": "/ˌriːəˌbɪlɪˈteɪʃən/",
+  "m": "sự phục hồi chức năng",
+  "e": "After the accident, she spent months in rehabilitation learning to walk again.",
+  "t": "Sau tai nạn, cô ấy đã trải qua nhiều tháng phục hồi chức năng để tập đi lại."
+ },
+ {
+  "w": "kidney",
+  "p": "n",
+  "i": "/ˈkɪdni/",
+  "m": "quả thận",
+  "e": "He has been waiting for a kidney transplant for three years.",
+  "t": "Anh ấy đã chờ ghép thận suốt ba năm."
+ },
+ {
+  "w": "limb",
+  "p": "n",
+  "i": "/lɪm/",
+  "m": "chân tay, chi",
+  "e": "The soldier lost a limb in the explosion but survived.",
+  "t": "Người lính bị mất một chi trong vụ nổ nhưng vẫn sống sót."
+ },
+ {
+  "w": "spine",
+  "p": "n",
+  "i": "/spaɪn/",
+  "m": "cột sống",
+  "e": "Sitting badly for hours can put pressure on your spine.",
+  "t": "Ngồi sai tư thế hàng giờ liền có thể gây áp lực lên cột sống."
+ },
+ {
+  "w": "inflammation",
+  "p": "n",
+  "i": "/ˌɪnfləˈmeɪʃən/",
+  "m": "chứng viêm, sự sưng tấy",
+  "e": "Ice can help to reduce inflammation around the injured knee.",
+  "t": "Chườm đá có thể giúp giảm viêm quanh đầu gối bị thương."
+ },
+ {
+  "w": "contagious",
+  "p": "adj",
+  "i": "/kənˈteɪdʒəs/",
+  "m": "dễ lây, truyền nhiễm",
+  "e": "The virus is highly contagious, so patients are kept in isolation.",
+  "t": "Vi-rút này rất dễ lây, vì vậy bệnh nhân được cách ly."
+ },
+ {
+  "w": "sedentary",
+  "p": "adj",
+  "i": "/ˈsedənteri/",
+  "m": "ít vận động, ngồi nhiều",
+  "e": "A sedentary lifestyle increases the risk of heart disease.",
+  "t": "Lối sống ít vận động làm tăng nguy cơ mắc bệnh tim."
+ },
+ {
+  "w": "fatigue",
+  "p": "n",
+  "i": "/fəˈtiːɡ/",
+  "m": "sự mệt mỏi, kiệt sức",
+  "e": "Patients often complain of fatigue during the first weeks of treatment.",
+  "t": "Bệnh nhân thường than mệt mỏi trong những tuần đầu điều trị."
+ },
+ {
+  "w": "well-being",
+  "p": "n",
+  "i": "/ˌwelˈbiːɪŋ/",
+  "m": "sự khỏe mạnh, hạnh phúc",
+  "e": "Regular exercise is good for both physical and mental well-being.",
+  "t": "Tập thể dục đều đặn tốt cho cả sức khỏe thể chất lẫn tinh thần."
+ },
+ {
+  "w": "alleviate",
+  "p": "v",
+  "i": "/əˈliːvieɪt/",
+  "m": "làm dịu, làm giảm nhẹ",
+  "e": "This cream should alleviate the itching within a few hours.",
+  "t": "Loại kem này sẽ làm dịu cơn ngứa trong vòng vài giờ."
+ },
+ {
+  "w": "clinical",
+  "p": "adj",
+  "i": "/ˈklɪnɪkəl/",
+  "m": "lâm sàng",
+  "e": "The new drug is still undergoing clinical trials.",
+  "t": "Loại thuốc mới vẫn đang trải qua các thử nghiệm lâm sàng."
+ },
+ {
+  "w": "trauma",
+  "p": "n",
+  "i": "/ˈtraʊmə/",
+  "m": "chấn thương, sang chấn tâm lý",
+  "e": "Many survivors suffered emotional trauma long after the earthquake.",
+  "t": "Nhiều người sống sót bị sang chấn tâm lý rất lâu sau trận động đất."
+ },
+ {
+  "w": "pulse",
+  "p": "n",
+  "i": "/pʌls/",
+  "m": "mạch đập, nhịp tim",
+  "e": "The nurse checked his pulse and blood pressure every hour.",
+  "t": "Y tá kiểm tra mạch và huyết áp của anh ấy mỗi giờ."
+ },
+ {
+  "w": "hereditary",
+  "p": "adj",
+  "i": "/həˈredɪteri/",
+  "m": "di truyền",
+  "e": "Some forms of heart disease are hereditary, so doctors ask about family history.",
+  "t": "Một số dạng bệnh tim có tính di truyền, nên bác sĩ thường hỏi về tiền sử gia đình."
+ },
+ {
+  "w": "remedy",
+  "p": "n",
+  "i": "/ˈremədi/",
+  "m": "phương thuốc, cách chữa",
+  "e": "Ginger tea is a popular home remedy for colds.",
+  "t": "Trà gừng là một phương thuốc dân gian phổ biến để trị cảm lạnh."
+ },
+ {
+  "w": "ward",
+  "p": "n",
+  "i": "/wɔːrd/",
+  "m": "khu bệnh, phòng bệnh",
+  "e": "Visitors are not allowed in the children's ward after eight.",
+  "t": "Khách thăm không được vào khu điều trị nhi sau tám giờ."
+ },
+ {
+  "w": "stamina",
+  "p": "n",
+  "i": "/ˈstæmɪnə/",
+  "m": "sức bền, thể lực",
+  "e": "Swimming is an excellent way to build stamina and strength.",
+  "t": "Bơi lội là cách tuyệt vời để tăng sức bền và sức mạnh."
+ },
+ {
+  "w": "acute",
+  "p": "adj",
+  "i": "/əˈkjuːt/",
+  "m": "cấp tính, dữ dội",
+  "e": "He was rushed to the hospital with acute stomach pain.",
+  "t": "Anh ấy được đưa gấp đến bệnh viện vì đau bụng cấp."
+ },
+ {
+  "w": "vaccinate",
+  "p": "v",
+  "i": "/ˈvæksɪneɪt/",
+  "m": "tiêm chủng, tiêm phòng",
+  "e": "Parents are advised to vaccinate their children against measles.",
+  "t": "Phụ huynh được khuyên nên tiêm phòng sởi cho con."
+ },
+ {
+  "w": "antibiotic",
+  "p": "n",
+  "i": "/ˌæntibaɪˈɑːtɪk/",
+  "m": "thuốc kháng sinh",
+  "e": "The doctor gave her an antibiotic to treat the infection.",
+  "t": "Bác sĩ cho cô ấy thuốc kháng sinh để điều trị nhiễm trùng."
+ },
+ {
+  "w": "prescribe",
+  "p": "v",
+  "i": "/prɪˈskraɪb/",
+  "m": "kê đơn thuốc",
+  "e": "The doctor prescribed painkillers for my sore back.",
+  "t": "Bác sĩ kê thuốc giảm đau cho cái lưng đau của tôi."
+ },
+ {
+  "w": "overdose",
+  "p": "n",
+  "i": "/ˈoʊvərdoʊs/",
+  "m": "sự dùng quá liều",
+  "e": "Taking too many pills at once can cause an overdose.",
+  "t": "Uống quá nhiều thuốc cùng lúc có thể gây quá liều."
+ },
+ {
+  "w": "fracture",
+  "p": "n",
+  "i": "/ˈfræktʃər/",
+  "m": "chỗ gãy, rạn xương",
+  "e": "The scan showed a small fracture in his left wrist.",
+  "t": "Kết quả chụp cho thấy một vết rạn nhỏ ở cổ tay trái của anh ấy."
+ },
+ {
+  "w": "swelling",
+  "p": "n",
+  "i": "/ˈswelɪŋ/",
+  "m": "chỗ sưng, sự sưng tấy",
+  "e": "Put some ice on your ankle to reduce the swelling.",
+  "t": "Hãy chườm đá lên mắt cá chân để giảm sưng."
+ },
+ {
+  "w": "nausea",
+  "p": "n",
+  "i": "/ˈnɔːziə/",
+  "m": "cảm giác buồn nôn",
+  "e": "The medicine can cause nausea if you take it without food.",
+  "t": "Thuốc này có thể gây buồn nôn nếu uống lúc bụng đói."
+ },
+ {
+  "w": "migraine",
+  "p": "n",
+  "i": "/ˈmaɪɡreɪn/",
+  "m": "chứng đau nửa đầu",
+  "e": "Bright lights and loud noise often give me a migraine.",
+  "t": "Ánh sáng chói và tiếng ồn lớn thường khiến tôi bị đau nửa đầu."
+ },
+ {
+  "w": "insomnia",
+  "p": "n",
+  "i": "/ɪnˈsɑːmniə/",
+  "m": "chứng mất ngủ",
+  "e": "Stress at work has been causing her insomnia for months.",
+  "t": "Áp lực công việc đã khiến cô ấy mất ngủ nhiều tháng nay."
+ },
+ {
+  "w": "paramedic",
+  "p": "n",
+  "i": "/ˌpærəˈmedɪk/",
+  "m": "nhân viên cấp cứu",
+  "e": "A paramedic gave him first aid at the scene of the accident.",
+  "t": "Một nhân viên cấp cứu đã sơ cứu cho anh ấy tại hiện trường vụ tai nạn."
+ },
+ {
+  "w": "quarantine",
+  "p": "n",
+  "i": "/ˈkwɔːrəntiːn/",
+  "m": "sự cách ly",
+  "e": "Travelers from the affected area had to stay in quarantine.",
+  "t": "Du khách đến từ vùng bị ảnh hưởng phải ở trong khu cách ly."
+ },
+ {
+  "w": "frail",
+  "p": "adj",
+  "i": "/freɪl/",
+  "m": "yếu ớt, mỏng manh",
+  "e": "My grandmother has become too frail to walk without help.",
+  "t": "Bà tôi đã trở nên quá yếu để tự đi lại."
+ },
+ {
+  "w": "immunity",
+  "p": "n",
+  "i": "/ɪˈmjuːnəti/",
+  "m": "khả năng miễn dịch",
+  "e": "A healthy diet can help boost your immunity to colds.",
+  "t": "Chế độ ăn lành mạnh giúp tăng khả năng miễn dịch chống cảm lạnh."
+ },
+ {
+  "w": "dosage",
+  "p": "n",
+  "i": "/ˈdoʊsɪdʒ/",
+  "m": "liều lượng",
+  "e": "Never take more than the recommended dosage on the label.",
+  "t": "Đừng bao giờ dùng quá liều lượng khuyến nghị trên nhãn."
+ },
+ {
+  "w": "outpatient",
+  "p": "n",
+  "i": "/ˈaʊtpeɪʃənt/",
+  "m": "bệnh nhân ngoại trú",
+  "e": "He was treated as an outpatient and went home the same day.",
+  "t": "Anh ấy được điều trị ngoại trú và về nhà ngay trong ngày."
+ },
+ {
+  "w": "lethal",
+  "p": "adj",
+  "i": "/ˈliːθəl/",
+  "m": "gây chết người",
+  "e": "Some wild mushrooms contain a lethal poison.",
+  "t": "Một số loại nấm dại chứa chất độc gây chết người."
+ },
+ {
+  "w": "transplant",
+  "p": "n",
+  "i": "/ˈtrænsplænt/",
+  "m": "sự cấy ghép nội tạng",
+  "e": "She is waiting for a kidney transplant at the city hospital.",
+  "t": "Cô ấy đang chờ ghép thận tại bệnh viện thành phố."
+ },
+ {
+  "w": "sterile",
+  "p": "adj",
+  "i": "/ˈsterəl/",
+  "m": "vô trùng",
+  "e": "Nurses must use sterile gloves when they clean a wound.",
+  "t": "Y tá phải dùng găng tay vô trùng khi làm sạch vết thương."
+ },
+ {
+  "w": "soothe",
+  "p": "v",
+  "i": "/suːð/",
+  "m": "làm dịu, xoa dịu",
+  "e": "Warm honey and lemon can soothe a sore throat.",
+  "t": "Mật ong ấm pha chanh có thể làm dịu cơn đau họng."
+ }
 ]

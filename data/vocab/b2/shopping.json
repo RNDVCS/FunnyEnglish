@@ -1,26 +1,370 @@
 [
-{"w": "economical", "p": "adj", "i": "/ˌiːkəˈnɑːmɪkl/", "m": "tiết kiệm, đỡ tốn kém", "e": "Buying a large bag of rice is more economical.", "t": "Mua một bao gạo lớn sẽ tiết kiệm hơn."},
-{"w": "haggle", "p": "v", "i": "/ˈhæɡl/", "m": "mặc cả, trả giá", "e": "Tourists often haggle over prices at the night market.", "t": "Khách du lịch thường mặc cả giá ở chợ đêm."},
-{"w": "barcode", "p": "n", "i": "/ˈbɑːrkoʊd/", "m": "mã vạch", "e": "The cashier scanned the barcode on each item.", "t": "Nhân viên thu ngân quét mã vạch trên từng món hàng."},
-{"w": "voucher", "p": "n", "i": "/ˈvaʊtʃər/", "m": "phiếu mua hàng, phiếu quà tặng", "e": "I got a gift voucher for my birthday.", "t": "Tôi được tặng một phiếu quà tặng nhân dịp sinh nhật."},
-{"w": "guarantee", "p": "n", "i": "/ˌɡærənˈtiː/", "m": "sự bảo hành, giấy bảo hành", "e": "The laptop comes with a two-year guarantee.", "t": "Chiếc máy tính xách tay được bảo hành hai năm."},
-{"w": "overpriced", "p": "adj", "i": "/ˌoʊvərˈpraɪst/", "m": "đắt quá mức, bị hét giá", "e": "The drinks at the airport are terribly overpriced.", "t": "Đồ uống ở sân bay đắt một cách quá đáng."},
-{"w": "affordable", "p": "adj", "i": "/əˈfɔːrdəbl/", "m": "giá cả phải chăng", "e": "Young couples are struggling to find affordable housing.", "t": "Các cặp vợ chồng trẻ đang chật vật tìm nhà ở với giá phải chăng."},
-{"w": "overcharge", "p": "v", "i": "/ˌoʊvərˈtʃɑːrdʒ/", "m": "tính giá quá cao, chặt chém", "e": "The taxi driver overcharged us for a short ride.", "t": "Tài xế taxi đã tính giá quá cao cho một chuyến đi ngắn."},
-{"w": "faulty", "p": "adj", "i": "/ˈfɔːlti/", "m": "bị lỗi, hỏng", "e": "You can return faulty goods within thirty days.", "t": "Bạn có thể trả lại hàng bị lỗi trong vòng ba mươi ngày."},
-{"w": "withdraw", "p": "v", "i": "/wɪðˈdrɔː/", "m": "rút (tiền)", "e": "I need to withdraw some cash before we go.", "t": "Tôi cần rút một ít tiền mặt trước khi chúng ta đi."},
-{"w": "deposit", "p": "n", "i": "/dɪˈpɑːzɪt/", "m": "tiền đặt cọc, tiền gửi", "e": "We paid a small deposit to reserve the sofa.", "t": "Chúng tôi đã đặt cọc một khoản nhỏ để giữ chiếc ghế sofa."},
-{"w": "refundable", "p": "adj", "i": "/rɪˈfʌndəbl/", "m": "có thể hoàn tiền", "e": "These concert tickets are not refundable, so choose carefully.", "t": "Vé xem hòa nhạc này không được hoàn tiền, nên hãy chọn kỹ."},
-{"w": "installment", "p": "n", "i": "/ɪnˈstɔːlmənt/", "m": "khoản trả góp", "e": "We are paying for the fridge in monthly installments.", "t": "Chúng tôi đang trả góp hằng tháng cho chiếc tủ lạnh."},
-{"w": "transaction", "p": "n", "i": "/trænˈzækʃn/", "m": "giao dịch", "e": "The bank charges a small fee for each transaction.", "t": "Ngân hàng thu một khoản phí nhỏ cho mỗi giao dịch."},
-{"w": "retailer", "p": "n", "i": "/ˈriːteɪlər/", "m": "nhà bán lẻ, cửa hàng bán lẻ", "e": "Online retailers offer big discounts during the holidays.", "t": "Các nhà bán lẻ trực tuyến giảm giá mạnh trong mùa lễ."},
-{"w": "out of stock", "p": "phr", "i": "/ˌaʊt əv ˈstɑːk/", "m": "hết hàng", "e": "Sorry, that size is out of stock at the moment.", "t": "Xin lỗi, cỡ đó hiện đang hết hàng."},
-{"w": "price tag", "p": "n", "i": "/ˈpraɪs tæɡ/", "m": "nhãn giá, thẻ ghi giá", "e": "She cut the price tag off before wearing the dress.", "t": "Cô ấy cắt nhãn giá ra trước khi mặc chiếc váy."},
-{"w": "entitled", "p": "adj", "i": "/ɪnˈtaɪtld/", "m": "có quyền (được hưởng)", "e": "Customers are entitled to a full refund within two weeks.", "t": "Khách hàng có quyền được hoàn tiền toàn bộ trong vòng hai tuần."},
-{"w": "compensation", "p": "n", "i": "/ˌkɑːmpenˈseɪʃn/", "m": "tiền bồi thường", "e": "The airline paid compensation for our lost luggage.", "t": "Hãng hàng không đã bồi thường cho hành lý bị thất lạc của chúng tôi."},
-{"w": "shopaholic", "p": "n", "i": "/ˌʃɑːpəˈhɔːlɪk/", "m": "người nghiện mua sắm", "e": "My sister is a shopaholic who buys clothes every week.", "t": "Chị tôi là người nghiện mua sắm, tuần nào cũng mua quần áo."},
-{"w": "stingy", "p": "adj", "i": "/ˈstɪndʒi/", "m": "keo kiệt, bủn xỉn", "e": "He is too stingy to buy anyone a coffee.", "t": "Anh ta keo kiệt đến mức không mời ai nổi một ly cà phê."},
-{"w": "shoplifting", "p": "n", "i": "/ˈʃɑːplɪftɪŋ/", "m": "tội ăn cắp hàng trong cửa hàng", "e": "The store installed cameras to prevent shoplifting.", "t": "Cửa hàng đã lắp camera để ngăn chặn nạn trộm cắp hàng hóa."},
-{"w": "loyalty card", "p": "n", "i": "/ˈlɔɪəlti kɑːrd/", "m": "thẻ khách hàng thân thiết", "e": "Use your loyalty card to collect points every time you shop.", "t": "Hãy dùng thẻ khách hàng thân thiết để tích điểm mỗi lần mua sắm."},
-{"w": "window-shopping", "p": "n", "i": "/ˈwɪndoʊ ʃɑːpɪŋ/", "m": "đi ngắm hàng (không mua)", "e": "We had no money, so we just went window-shopping.", "t": "Chúng tôi không có tiền nên chỉ đi ngắm hàng thôi."}
+ {
+  "w": "shopkeeper",
+  "p": "n",
+  "i": "/ˈʃɑːpkiːpər/",
+  "m": "chủ cửa hàng",
+  "e": "The shopkeeper gave me a free bag.",
+  "t": "Chủ cửa hàng đã cho tôi một chiếc túi miễn phí."
+ },
+ {
+  "w": "cart",
+  "p": "n",
+  "i": "/kɑːrt/",
+  "m": "xe đẩy (mua hàng)",
+  "e": "The cart was so full that it was hard to push.",
+  "t": "Chiếc xe đẩy đầy đến mức khó mà đẩy đi được."
+ },
+ {
+  "w": "shopping cart",
+  "p": "n",
+  "i": "/ˈʃɑːpɪŋ kɑːrt/",
+  "m": "xe đẩy mua hàng",
+  "e": "She pushed a full shopping cart to the checkout.",
+  "t": "Cô ấy đẩy một xe hàng đầy tới quầy thanh toán."
+ },
+ {
+  "w": "cashier",
+  "p": "n",
+  "i": "/kæˈʃɪr/",
+  "m": "nhân viên thu ngân",
+  "e": "The cashier gave me the wrong change.",
+  "t": "Nhân viên thu ngân đã trả lại tôi sai tiền thừa."
+ },
+ {
+  "w": "economical",
+  "p": "adj",
+  "i": "/ˌiːkəˈnɑːmɪkl/",
+  "m": "tiết kiệm, đỡ tốn kém",
+  "e": "Buying a large bag of rice is more economical.",
+  "t": "Mua một bao gạo lớn sẽ tiết kiệm hơn."
+ },
+ {
+  "w": "haggle",
+  "p": "v",
+  "i": "/ˈhæɡl/",
+  "m": "mặc cả, trả giá",
+  "e": "Tourists often haggle over prices at the night market.",
+  "t": "Khách du lịch thường mặc cả giá ở chợ đêm."
+ },
+ {
+  "w": "barcode",
+  "p": "n",
+  "i": "/ˈbɑːrkoʊd/",
+  "m": "mã vạch",
+  "e": "The cashier scanned the barcode on each item.",
+  "t": "Nhân viên thu ngân quét mã vạch trên từng món hàng."
+ },
+ {
+  "w": "voucher",
+  "p": "n",
+  "i": "/ˈvaʊtʃər/",
+  "m": "phiếu mua hàng, phiếu quà tặng",
+  "e": "I got a gift voucher for my birthday.",
+  "t": "Tôi được tặng một phiếu quà tặng nhân dịp sinh nhật."
+ },
+ {
+  "w": "guarantee",
+  "p": "n",
+  "i": "/ˌɡærənˈtiː/",
+  "m": "sự bảo hành, giấy bảo hành",
+  "e": "The laptop comes with a two-year guarantee.",
+  "t": "Chiếc máy tính xách tay được bảo hành hai năm."
+ },
+ {
+  "w": "overpriced",
+  "p": "adj",
+  "i": "/ˌoʊvərˈpraɪst/",
+  "m": "đắt quá mức, bị hét giá",
+  "e": "The drinks at the airport are terribly overpriced.",
+  "t": "Đồ uống ở sân bay đắt một cách quá đáng."
+ },
+ {
+  "w": "affordable",
+  "p": "adj",
+  "i": "/əˈfɔːrdəbl/",
+  "m": "giá cả phải chăng",
+  "e": "Young couples are struggling to find affordable housing.",
+  "t": "Các cặp vợ chồng trẻ đang chật vật tìm nhà ở với giá phải chăng."
+ },
+ {
+  "w": "overcharge",
+  "p": "v",
+  "i": "/ˌoʊvərˈtʃɑːrdʒ/",
+  "m": "tính giá quá cao, chặt chém",
+  "e": "The taxi driver overcharged us for a short ride.",
+  "t": "Tài xế taxi đã tính giá quá cao cho một chuyến đi ngắn."
+ },
+ {
+  "w": "faulty",
+  "p": "adj",
+  "i": "/ˈfɔːlti/",
+  "m": "bị lỗi, hỏng",
+  "e": "You can return faulty goods within thirty days.",
+  "t": "Bạn có thể trả lại hàng bị lỗi trong vòng ba mươi ngày."
+ },
+ {
+  "w": "withdraw",
+  "p": "v",
+  "i": "/wɪðˈdrɔː/",
+  "m": "rút (tiền)",
+  "e": "I need to withdraw some cash before we go.",
+  "t": "Tôi cần rút một ít tiền mặt trước khi chúng ta đi."
+ },
+ {
+  "w": "refundable",
+  "p": "adj",
+  "i": "/rɪˈfʌndəbl/",
+  "m": "có thể hoàn tiền",
+  "e": "These concert tickets are not refundable, so choose carefully.",
+  "t": "Vé xem hòa nhạc này không được hoàn tiền, nên hãy chọn kỹ."
+ },
+ {
+  "w": "installment",
+  "p": "n",
+  "i": "/ɪnˈstɔːlmənt/",
+  "m": "khoản trả góp",
+  "e": "We are paying for the fridge in monthly installments.",
+  "t": "Chúng tôi đang trả góp hằng tháng cho chiếc tủ lạnh."
+ },
+ {
+  "w": "transaction",
+  "p": "n",
+  "i": "/trænˈzækʃn/",
+  "m": "giao dịch",
+  "e": "The bank charges a small fee for each transaction.",
+  "t": "Ngân hàng thu một khoản phí nhỏ cho mỗi giao dịch."
+ },
+ {
+  "w": "retailer",
+  "p": "n",
+  "i": "/ˈriːteɪlər/",
+  "m": "nhà bán lẻ, cửa hàng bán lẻ",
+  "e": "Online retailers offer big discounts during the holidays.",
+  "t": "Các nhà bán lẻ trực tuyến giảm giá mạnh trong mùa lễ."
+ },
+ {
+  "w": "out of stock",
+  "p": "phr",
+  "i": "/ˌaʊt əv ˈstɑːk/",
+  "m": "hết hàng",
+  "e": "Sorry, that size is out of stock at the moment.",
+  "t": "Xin lỗi, cỡ đó hiện đang hết hàng."
+ },
+ {
+  "w": "price tag",
+  "p": "n",
+  "i": "/ˈpraɪs tæɡ/",
+  "m": "nhãn giá, thẻ ghi giá",
+  "e": "She cut the price tag off before wearing the dress.",
+  "t": "Cô ấy cắt nhãn giá ra trước khi mặc chiếc váy."
+ },
+ {
+  "w": "entitled",
+  "p": "adj",
+  "i": "/ɪnˈtaɪtld/",
+  "m": "có quyền (được hưởng)",
+  "e": "Customers are entitled to a full refund within two weeks.",
+  "t": "Khách hàng có quyền được hoàn tiền toàn bộ trong vòng hai tuần."
+ },
+ {
+  "w": "compensation",
+  "p": "n",
+  "i": "/ˌkɑːmpenˈseɪʃn/",
+  "m": "tiền bồi thường",
+  "e": "The airline paid compensation for our lost luggage.",
+  "t": "Hãng hàng không đã bồi thường cho hành lý bị thất lạc của chúng tôi."
+ },
+ {
+  "w": "shopaholic",
+  "p": "n",
+  "i": "/ˌʃɑːpəˈhɔːlɪk/",
+  "m": "người nghiện mua sắm",
+  "e": "My sister is a shopaholic who buys clothes every week.",
+  "t": "Chị tôi là người nghiện mua sắm, tuần nào cũng mua quần áo."
+ },
+ {
+  "w": "stingy",
+  "p": "adj",
+  "i": "/ˈstɪndʒi/",
+  "m": "keo kiệt, bủn xỉn",
+  "e": "He is too stingy to buy anyone a coffee.",
+  "t": "Anh ta keo kiệt đến mức không mời ai nổi một ly cà phê."
+ },
+ {
+  "w": "shoplifting",
+  "p": "n",
+  "i": "/ˈʃɑːplɪftɪŋ/",
+  "m": "tội ăn cắp hàng trong cửa hàng",
+  "e": "The store installed cameras to prevent shoplifting.",
+  "t": "Cửa hàng đã lắp camera để ngăn chặn nạn trộm cắp hàng hóa."
+ },
+ {
+  "w": "loyalty card",
+  "p": "n",
+  "i": "/ˈlɔɪəlti kɑːrd/",
+  "m": "thẻ khách hàng thân thiết",
+  "e": "Use your loyalty card to collect points every time you shop.",
+  "t": "Hãy dùng thẻ khách hàng thân thiết để tích điểm mỗi lần mua sắm."
+ },
+ {
+  "w": "window-shopping",
+  "p": "n",
+  "i": "/ˈwɪndoʊ ʃɑːpɪŋ/",
+  "m": "đi ngắm hàng (không mua)",
+  "e": "We had no money, so we just went window-shopping.",
+  "t": "Chúng tôi không có tiền nên chỉ đi ngắm hàng thôi."
+ },
+ {
+  "w": "impulse",
+  "p": "n",
+  "i": "/ˈɪmpʌls/",
+  "m": "sự bốc đồng, ý muốn bất chợt",
+  "e": "I bought these shoes on impulse and now I regret it.",
+  "t": "Tôi đã mua đôi giày này vì bốc đồng và giờ thấy hối hận."
+ },
+ {
+  "w": "secondhand",
+  "p": "adj",
+  "i": "/ˌsekəndˈhænd/",
+  "m": "đã qua sử dụng, cũ",
+  "e": "She bought a secondhand bike for half the price.",
+  "t": "Cô ấy mua một chiếc xe đạp cũ với nửa giá."
+ },
+ {
+  "w": "discounted",
+  "p": "adj",
+  "i": "/ˈdɪskaʊntɪd/",
+  "m": "được giảm giá",
+  "e": "Discounted items cannot be returned or exchanged.",
+  "t": "Hàng giảm giá không được trả lại hoặc đổi."
+ },
+ {
+  "w": "luxurious",
+  "p": "adj",
+  "i": "/lʌɡˈʒʊriəs/",
+  "m": "sang trọng, xa hoa",
+  "e": "The hotel shop sells luxurious leather bags.",
+  "t": "Cửa hàng của khách sạn bán túi da sang trọng."
+ },
+ {
+  "w": "durable",
+  "p": "adj",
+  "i": "/ˈdʊrəbəl/",
+  "m": "bền",
+  "e": "These boots are expensive but very durable.",
+  "t": "Đôi bốt này đắt nhưng rất bền."
+ },
+ {
+  "w": "salesperson",
+  "p": "n",
+  "i": "/ˈseɪlzpɜːrsən/",
+  "m": "nhân viên bán hàng",
+  "e": "The salesperson helped me choose a new laptop.",
+  "t": "Nhân viên bán hàng đã giúp tôi chọn một chiếc máy tính xách tay mới."
+ },
+ {
+  "w": "florist",
+  "p": "n",
+  "i": "/ˈflɔːrɪst/",
+  "m": "người bán hoa, tiệm hoa",
+  "e": "I ordered a bunch of roses from the florist.",
+  "t": "Tôi đã đặt một bó hoa hồng ở tiệm hoa."
+ },
+ {
+  "w": "shop around",
+  "p": "phr",
+  "i": "/ˌʃɑːp əˈraʊnd/",
+  "m": "so sánh giá ở nhiều nơi",
+  "e": "It pays to shop around before buying a new phone.",
+  "t": "Nên so sánh giá nhiều nơi trước khi mua điện thoại mới."
+ },
+ {
+  "w": "flea market",
+  "p": "n",
+  "i": "/ˈfliː mɑːrkɪt/",
+  "m": "chợ trời, chợ đồ cũ",
+  "e": "I found this old lamp at a flea market.",
+  "t": "Tôi tìm được chiếc đèn cũ này ở chợ đồ cũ."
+ },
+ {
+  "w": "debit card",
+  "p": "n",
+  "i": "/ˈdebɪt kɑːrd/",
+  "m": "thẻ ghi nợ",
+  "e": "You can pay by cash or debit card.",
+  "t": "Bạn có thể trả bằng tiền mặt hoặc thẻ ghi nợ."
+ },
+ {
+  "w": "contactless",
+  "p": "adj",
+  "i": "/ˈkɑːntæktləs/",
+  "m": "không tiếp xúc (thanh toán chạm)",
+  "e": "Contactless payment is quick and easy at the checkout.",
+  "t": "Thanh toán không tiếp xúc rất nhanh và tiện ở quầy thu ngân."
+ },
+ {
+  "w": "best-seller",
+  "p": "n",
+  "i": "/ˌbest ˈselər/",
+  "m": "sản phẩm bán chạy nhất",
+  "e": "This blue backpack is our best-seller this season.",
+  "t": "Chiếc ba lô xanh này là sản phẩm bán chạy nhất của chúng tôi mùa này."
+ },
+ {
+  "w": "jeweler",
+  "p": "n",
+  "i": "/ˈdʒuːələr/",
+  "m": "thợ kim hoàn, tiệm trang sức",
+  "e": "He took the broken necklace to a jeweler for repair.",
+  "t": "Anh ấy mang sợi dây chuyền bị đứt đến tiệm kim hoàn để sửa."
+ },
+ {
+  "w": "priceless",
+  "p": "adj",
+  "i": "/ˈpraɪsləs/",
+  "m": "vô giá",
+  "e": "The museum shop sells copies of priceless paintings.",
+  "t": "Cửa hàng của bảo tàng bán bản sao của những bức tranh vô giá."
+ },
+ {
+  "w": "overpay",
+  "p": "v",
+  "i": "/ˌoʊvərˈpeɪ/",
+  "m": "trả giá quá cao",
+  "e": "Compare prices online so you don't overpay.",
+  "t": "Hãy so sánh giá trên mạng để không bị trả giá quá cao."
+ },
+ {
+  "w": "scan",
+  "p": "v",
+  "i": "/skæn/",
+  "m": "quét (mã vạch)",
+  "e": "The cashier scanned each item very quickly.",
+  "t": "Nhân viên thu ngân quét từng món hàng rất nhanh."
+ },
+ {
+  "w": "gift-wrap",
+  "p": "v",
+  "i": "/ˈɡɪft ræp/",
+  "m": "gói quà",
+  "e": "Could you gift-wrap this scarf for my mother?",
+  "t": "Bạn có thể gói quà chiếc khăn này cho mẹ tôi không?"
+ },
+ {
+  "w": "high-end",
+  "p": "adj",
+  "i": "/ˌhaɪ ˈend/",
+  "m": "cao cấp",
+  "e": "This street is full of high-end fashion stores.",
+  "t": "Con phố này đầy các cửa hàng thời trang cao cấp."
+ },
+ {
+  "w": "spending",
+  "p": "n",
+  "i": "/ˈspendɪŋ/",
+  "m": "sự chi tiêu",
+  "e": "Consumer spending usually rises before the holidays.",
+  "t": "Chi tiêu của người tiêu dùng thường tăng trước các dịp lễ."
+ }
 ]

@@ -37,6 +37,7 @@
     '<div id="combo" class="combo"></div>' +
     '<section id="panel" class="panel hidden"></section>' +
     '<div id="cards" class="cards"></div>' +
+    '<div id="cardsOk" class="cards ok"></div>' +
     '<div id="dock" class="dock">' +
       '<button class="dbtn" id="bHint" title="Gợi ý (Tab)" aria-label="Gợi ý">💡</button>' +
       '<input id="typer" type="text" autocomplete="off" autocorrect="off" autocapitalize="none" spellcheck="false" enterkeyhint="send" aria-label="Ô gõ chữ">' +
@@ -47,7 +48,7 @@
 
   var $ = function (s) { return document.querySelector(s); };
   var elScore = $('#score'), elTotal = $('#total'), elProg = $('#prog'), elTimer = $('#timer'), elCombo = $('#combo');
-  var elPanel = $('#panel'), elCards = $('#cards'), elDock = $('#dock'), typer = $('#typer');
+  var elPanel = $('#panel'), elCards = $('#cards'), elCardsOk = $('#cardsOk'), elDock = $('#dock'), typer = $('#typer');
   var elOverlay = $('#overlay'), elToast = $('#toast'), bSound = $('#bSound'), bPause = $('#bPause'), bHint = $('#bHint'), bFire = $('#bFire');
 
   /* =====================================================================
@@ -350,11 +351,16 @@
       (it.e ? '<div class="c-ex"><span data-say="' + U.esc(it.e) + '" class="c-sent">' + hiWord(it.e, it.w) + ' <small>🔊</small></span><i>' + U.esc(it.t || '') + '</i></div>' : '') +
       (opts.note ? '<div class="c-note">' + opts.note + '</div>' : '');
   }
+  /* Thẻ từ: bắn trúng -> thẻ xanh bên phải; lỡ mất -> thẻ đỏ bên trái; câu ghép xong -> thẻ vàng bên trái.
+     Màn hình hẹp chỉ có chỗ cho một chồng thẻ nên thẻ mới sẽ dọn chồng bên kia. */
   function showCard(it, opts) {
     opts = opts || {};
-    var c = U.el('div', 'card' + (opts.missed ? ' missed' : '') + (opts.cls ? ' ' + opts.cls : ''), cardHTML(it, opts));
-    elCards.insertBefore(c, elCards.firstChild);
-    while (elCards.children.length > 3) elCards.removeChild(elCards.lastChild);
+    var ok = !opts.missed && !opts.cls;
+    var box = ok ? elCardsOk : elCards, other = ok ? elCards : elCardsOk;
+    if (W < 760) while (other.firstChild) other.removeChild(other.firstChild);
+    var c = U.el('div', 'card' + (ok ? ' ok' : '') + (opts.missed ? ' missed' : '') + (opts.cls ? ' ' + opts.cls : ''), cardHTML(it, opts));
+    box.insertBefore(c, box.firstChild);
+    while (box.children.length > 3) box.removeChild(box.lastChild);
     var ttl = opts.ttl || (opts.missed ? 6500 : 5200);
     setTimeout(function () { c.classList.add('out'); setTimeout(function () { if (c.parentNode) c.parentNode.removeChild(c); }, 450); }, ttl);
   }
@@ -398,7 +404,7 @@
         'Cá bơi mất thì từ sẽ hiện ra và quay lại sau để bạn ôn.'
       ] : [
         'Gõ chữ cái đầu để <b>khóa mục tiêu</b>, gõ tiếp để bắn từng phát.',
-        'Bắn trúng: hiện <b>nghĩa + phiên âm</b> và đọc to từ. Combo càng dài điểm càng cao.',
+        'Bắn trúng: hiện <b style="color:var(--green)">nghĩa + phiên âm</b> (thẻ xanh) và đọc to từ. Combo càng dài điểm càng cao.',
         '<kbd>Esc</kbd>: bỏ mục tiêu · bấm vào cá để chọn mục tiêu khác.'
       ],
       progressText: function () { return caught.length + '/' + N; },
@@ -569,7 +575,7 @@
   function SentenceMode() {
     var nS = U.clamp(Math.round(Settings.count / 3), 4, 12);
     var list = pickItems(G.items.filter(function (it) { return it.e; }), nS).map(function (it) {
-      return { it: it, tokens: tokenize(it.e), idx: 0, mistakes: 0, hinted: false };
+      return { it: it, tokens: tokenize(it.e), idx: 0, got: {}, q: {}, mistakes: 0, hinted: false };
     });
     var extra = {};
     G.items.forEach(function (it) { if (it.e) tokenize(it.e).forEach(function (t) { if (t.clean.length > 1) extra[t.clean.toLowerCase()] = t.clean; }); });
@@ -582,8 +588,11 @@
       if (!c) return;
       document.getElementById('sVi').textContent = c.it.t;
       document.getElementById('sCount').textContent = 'Câu ' + (si + 1) + '/' + list.length;
+      var fly = {};
+      S.fish.forEach(function (f) { if (f.pending && f.seqIdx != null) fly[f.seqIdx] = 1; });
       var html = c.tokens.map(function (t, i) {
-        if (i < c.idx) return '<span class="slot done">' + U.esc(t.raw) + '</span>';
+        if (i < c.idx || c.got[i]) return '<span class="slot done">' + U.esc(t.raw) + '</span>';
+        if (c.q[i] || fly[i]) return '<span class="slot q" title="Sẽ tự bắn khi cá mang từ này bơi ra">' + U.esc(t.raw) + '</span>';
         var wch = Math.max(2, t.clean.length) * 0.62 + 0.6;
         return '<span class="slot' + (i === c.idx ? ' cur' : '') + '" style="min-width:' + wch.toFixed(1) + 'em"></span>';
       }).join(' ');
@@ -596,22 +605,118 @@
       alive().forEach(function (f) { if (!f.distractor) { var k = f.word.toLowerCase(); counts[k] = (counts[k] || 0) + 1; } });
       var need = [];
       for (var i = c.idx; i < c.tokens.length; i++) {
+        if (c.got[i]) continue;
         var k = c.tokens[i].clean.toLowerCase();
         if (counts[k] > 0) counts[k]--; else need.push(i);
       }
       return need;
     }
+    /* Vị trí từ kế tiếp chưa có ai "nhận": bỏ qua ô đã điền, ô đang có đạn bay tới
+       (bắn theo chuỗi) và ô khớp với con cá vừa bấm mà đạn chưa tới. */
+    function nextFree(c) {
+      var p = c.idx;
+      var flying = alive().filter(function (f) { return f.pending && f.seqIdx == null; }).map(function (f) { return U.norm(f.word); });
+      while (p < c.tokens.length) {
+        if (c.got[p] || c.q[p] || S.fish.some(function (f) { return f.pending && f.seqIdx === p; })) { p++; continue; }
+        var j = flying.indexOf(U.norm(c.tokens[p].clean));
+        if (j < 0) break;
+        flying.splice(j, 1); p++;
+      }
+      return p;
+    }
+    function advance(c) {
+      while (c.got[c.idx]) c.idx++;
+      render();
+      if (c.idx >= c.tokens.length) complete();
+    }
+    function skipTaken(c, p) {
+      while (p < c.tokens.length && (c.got[p] || c.q[p])) p++;
+      return p;
+    }
+    function shoot(f, p, delay) {
+      f.pending = true; f.seqIdx = p;
+      if (!delay) { fire(f, 'big'); return; }
+      later(delay, function () { if (f.state === 'swim') fire(f, 'big'); else { f.pending = false; f.seqIdx = null; } });
+    }
+    function fishFor(w, visible) {
+      return alive().filter(function (x) { return !x.pending && U.norm(x.word) === w && (!visible || x.x > 24 && x.x < W - 24); })
+        .sort(function (a, b) { return (a.distractor ? 1 : 0) - (b.distractor ? 1 : 0); })[0];
+    }
+    /* Gõ nhiều từ cách nhau bằng dấu cách: kiểm tra lần lượt từng từ theo thứ tự câu.
+       Từ đúng có cá trên màn hình → bắn ngay; chưa có cá → xếp hàng, tự bắn khi cá bơi ra.
+       Gặp từ sai → dừng lại, giữ phần từ sai trở đi trong ô gõ để sửa. */
+    var queuedTip = false;
+    function submitMany(words, tail) {
+      tail = tail || '';
+      var c = cur();
+      if (!c || between) return;
+      var p = nextFree(c), fired = 0, queued = 0, k = 0, stop = '';
+      for (; k < words.length; k++) {
+        var w = U.norm(words[k]);
+        if (p >= c.tokens.length) { stop = 'full'; break; }
+        if (w !== U.norm(c.tokens[p].clean)) { stop = 'wrong'; break; }
+        var f = fishFor(w);
+        if (f) { shoot(f, p, fired * 0.09); fired++; }
+        else { c.q[p] = w; queued++; }
+        p = skipTaken(c, p + 1);
+      }
+      var ok = fired + queued;
+      if (ok) render();
+      if (stop === 'wrong') {
+        // Từ sai có cá mang nó → tính là bắn nhầm (trừ điểm, mất combo), mỗi lỗi chỉ phạt một lần.
+        // Không có cá nào mang từ đó (thường là gõ nhầm chính tả) → chỉ nhắc, không trừ điểm.
+        var wf = fishFor(U.norm(words[k])), key = p + '|' + U.norm(words[k]);
+        if (wf && c.lastWrong !== key) { c.mistakes++; wrong(wf, Math.round(LP * 0.3)); }
+        else Sfx.play('wrong');
+        c.lastWrong = key;
+        toast('✗ <b>' + U.esc(words[k]) + '</b> chưa đúng' + (wf ? '' : ' (không có cá nào mang từ này)') +
+          (ok ? ' — đã nhận ' + ok + ' từ đúng trước đó' : '') + '. Sửa rồi gõ tiếp.', 3400);
+      } else if (stop === 'full') {
+        toast('Câu đã đủ từ — phần thừa đã bỏ qua.');
+      } else if (queued && !queuedTip) {
+        queuedTip = true;
+        toast('Từ đúng nhưng chưa có cá sẽ <b>tự bắn khi cá bơi ra</b> (ô chữ nghiêng).', 3000);
+      }
+      if (stop === 'wrong') {
+        typer.value = words.slice(k).join(' ') + (tail ? ' ' + tail : '');
+        if (!IS_TOUCH) { typer.focus(); typer.setSelectionRange(0, words[k].length); }
+      } else typer.value = stop === 'full' ? '' : tail;
+      buf = '';
+    }
+    /* Gõ dấu cách sau một từ = bắn từ đó (gõ liền cả câu cũng được). */
+    function spaceFire(v) {
+      var mm = /^\s*(.*\S)\s+(\S*)$/.exec(v);
+      if (!mm) return;
+      var words = mm[1].split(/\s+/).filter(function (w) { return U.norm(w); });
+      if (words.length) submitMany(words, mm[2]);
+    }
+    var qT = 0;
+    function runQueue(dt) {
+      var c = cur();
+      if (!c || between) return;
+      if ((qT -= dt) > 0) return;
+      qT = 0.12;
+      var keys = Object.keys(c.q).map(Number).sort(function (a, b) { return a - b; });
+      for (var i = 0; i < keys.length; i++) {
+        var p = keys[i];
+        if (p < c.idx || c.got[p]) { delete c.q[p]; continue; }
+        var f = fishFor(c.q[p], true);
+        if (f) { delete c.q[p]; shoot(f, p, 0); return; }   // mỗi nhịp bắn một con cho đẹp
+      }
+    }
 
     var m = {
       kind: 'word', laneH: 84, labelH: 29, maxFish: 6, gap: [0.55, 1.1],
       crossTime: function () { return 17; },
-      placeholder: IS_TOUCH ? 'Chạm vào cá… (hoặc gõ từ)' : 'Bấm vào cá — hoặc gõ từ rồi Enter',
+      placeholder: IS_TOUCH ? 'Chạm vào cá… hoặc gõ từ + dấu cách' : 'Bấm vào cá — hoặc gõ từ rồi Dấu cách / Enter',
       tips: [
         'Đọc câu tiếng Việt, <b>bắn các con cá theo đúng thứ tự từ</b> để ghép câu tiếng Anh.',
-        'Bấm/chạm vào cá để bắn — hoặc gõ từ rồi <kbd>Enter</kbd>.',
+        'Bấm/chạm vào cá để bắn — hoặc gõ từ rồi <kbd>Dấu cách</kbd> / <kbd>Enter</kbd>.',
+        'Gõ <b>liền cả câu</b> cũng được: mỗi từ đúng được bắn ngay, <b>dừng ở từ sai</b> để bạn sửa. Từ chưa có cá sẽ tự bắn khi cá bơi ra.',
         '🔊 nghe câu mẫu · 💡 chỉ ra con cá đúng (thưởng câu giảm một nửa).'
       ],
       progressText: function () { return Math.min(si + 1, list.length) + '/' + list.length + ' câu'; },
+      update: runQueue,
       init: function () {
         showPanel('<div class="s-vi"><span class="flag">VI</span><span id="sVi"></span></div>' +
           '<div class="s-slots" id="sSlots"></div>' +
@@ -646,33 +751,37 @@
         f.pending = true; fire(f, 'big');
       },
       onSubmit: function (text) {
-        var n = U.norm(text);
-        if (!n) return;
-        var c = alive().filter(function (f) { return !f.pending && U.norm(f.word) === n; });
-        if (!c.length) { toast('Không có con cá nào mang từ <b>' + U.esc(text) + '</b>'); return; }
-        c.sort(function (a, b) { return (a.distractor ? 1 : 0) - (b.distractor ? 1 : 0); });
-        c[0].pending = true; fire(c[0], 'big');
-        clearTyper();
+        var words = String(text).trim().split(/\s+/).filter(function (w) { return U.norm(w); });
+        if (words.length) submitMany(words, '');
       },
+      spaceFire: spaceFire,
       hint: function () {
         var c = cur();
         if (!c || between) return;
+        var p = nextFree(c);
+        if (p >= c.tokens.length) return;
         c.hinted = true;
-        var want = c.tokens[c.idx].clean.toLowerCase();
+        var want = c.tokens[p].clean.toLowerCase();
         var f = alive().find(function (x) { return x.word.toLowerCase() === want; });
         if (f) f.hl = 3;
         Sfx.play('hint');
       },
       onHit: function (f) {
         f.pending = false;
+        var seq = f.seqIdx; f.seqIdx = null;
         var c = cur();
         if (!c || between || f.state !== 'swim') return;
+        if (seq != null) {          // đạn của chuỗi gõ: thứ tự đã được kiểm tra lúc gõ
+          catchFish(f, LP * 0.4);
+          c.got[seq] = true;
+          advance(c);
+          return;
+        }
         var t = c.tokens[c.idx];
         if (U.norm(f.word) === U.norm(t.clean)) {
           catchFish(f, LP * 0.4);
           c.idx++;
-          render();
-          if (c.idx >= c.tokens.length) complete();
+          advance(c);
         } else {
           c.mistakes++;
           wrong(f, Math.round(LP * 0.3));
@@ -733,6 +842,12 @@
     var pool = {};
     (G.extra || []).forEach(function (w) { pool[w.toLowerCase()] = w; });
     var answers = blanks.map(function (b) { return b.ans; });
+    // nghĩa theo ngữ cảnh của chỗ trống thứ k (trường "g" của bài)
+    function gloss(k) {
+      var g = P.g && P.g[k];
+      return g && g.m ? { w: blanks[k].ans, p: g.p, i: g.i, m: g.m } : null;
+    }
+    var GENRE = P.type && CAT.genres && CAT.genres[P.type];
 
     // ----- phát âm thanh: file ghi âm thật ("audio" + "times"), clip YouTube ("yt") hoặc giọng đọc máy (TTS)
     var playTok = 0, played = -1, chainTo = -1, chainOn = false, yt = null, ytStop = null;
@@ -872,13 +987,15 @@
       placeholder: IS_TOUCH ? 'Chạm vào cá… (hoặc gõ từ)' : 'Bấm vào cá — hoặc gõ từ rồi Enter',
       tips: [
         au ? 'Nghe <b>bản ghi âm thật</b> (' + U.esc((P.src && P.src.name) || '') + ') và <b>bắn con cá mang từ của ô trống đang sáng</b>.'
-          : 'Nghe bản tin và <b>bắn con cá mang từ của ô trống đang sáng</b>.',
+          : 'Nghe ' + (GENRE ? '<b>' + U.esc(GENRE[1].toLowerCase()) + '</b>' : 'bài') + ' và <b>bắn con cá mang từ của ô trống đang sáng</b>.',
         '🔁 nghe lại câu hiện tại · ▶ nghe cả bài · ' + (au ? 'nghe chậm lại ở nút <b>1×</b> (0,7× – 1×).' : 'đổi tốc độ đọc ở nút <b>1×</b>.'),
-        'Có thể gõ từ rồi <kbd>Enter</kbd> thay cho bấm chuột.'
+        'Điền đúng sẽ hiện <b style="color:var(--green)">nghĩa của từ</b> (thẻ xanh). Hết bài có danh sách từ kèm nghĩa và bản dịch.',
+        IS_TOUCH ? 'Chạm vào cá để bắn — hoặc gõ từ rồi bấm 🎯.' : 'Có thể gõ từ rồi <kbd>Enter</kbd> thay cho bấm chuột.'
       ],
       progressText: function () { return Math.min(bi, blanks.length) + '/' + blanks.length + ' ô'; },
       init: function () {
-        showPanel('<div class="l-head"><div class="l-title"><b>' + U.esc(P.title) + '</b><small>' + U.esc(P.vi) + '</small></div>' +
+        showPanel('<div class="l-head"><div class="l-title"><b>' + U.esc(P.title) + '</b><small>' +
+          (GENRE ? '<span class="l-genre">' + GENRE[0] + ' ' + U.esc(GENRE[1]) + '</span>' : '') + U.esc(P.vi) + '</small></div>' +
           '<div class="l-ctl"><button class="sbtn" id="lAll" title="Nghe cả bài">▶ Cả bài</button>' +
           '<button class="sbtn" id="lSent" title="Nghe lại câu chứa ô trống">🔁 Câu này</button>' +
           '<button class="sbtn" id="lRate" title="Tốc độ đọc"></button></div></div>' +
@@ -955,6 +1072,11 @@
           catchFish(f, LP * 1.5);
           var el = elPanel.querySelector('.blank[data-b="' + bi + '"]');
           if (el) { el.textContent = b.ans; el.classList.add('filled'); el.classList.remove('cur'); }
+          var gl = gloss(bi);
+          if (gl) {
+            showCard(gl, { ttl: 4800 });
+            if (el) el.title = gl.m;
+          }
           bi++;
           if (bi >= blanks.length) {
             finished = true;
@@ -978,13 +1100,26 @@
       pauseAudio: function () { stopAudio(); },
       onResume: function () { if (bi < blanks.length) later(0.3, function () { var s = blanks[bi].sent; playRange(s, s); }); },
       summary: function () {
-        var full = U.esc(fullText).replace(/\[([^\]]+)\]/g, '<mark>$1</mark>');
+        // đoạn văn: từ đã điền được tô sáng, bấm để nghe, kèm nghĩa nhỏ màu xanh ngay sau
+        var k = 0;
+        var full = U.esc(fullText).replace(/\[([^\]]+)\]/g, function (m0, w) {
+          var gl = gloss(k++);
+          return '<mark data-say="' + w + '"' + (gl ? ' title="' + U.esc(gl.m) + '"' : '') + '>' + w + '</mark>' +
+            (gl ? '<span class="gl">' + U.esc(gl.m) + '</span>' : '');
+        });
         var c = P.src;
-        return '<h4>' + (P.kind === 'conf' ? '🎤 ' : '📰 ') + U.esc(P.title) + '</h4><p class="sum-passage">' + full + '</p>' +
-          '<p class="sum-tr"><b>Dịch:</b> ' + U.esc(P.tr || '') + '</p>' +
+        var words = blanks.map(function (b, i) { return gloss(i); }).filter(Boolean);
+        var wl = words.length ? '<h4>📝 Từ trong bài (' + words.length + ')</h4><ul class="wlist">' + words.map(function (it) {
+          return '<li class="ok"><button class="mini-say" data-say="' + U.esc(it.w) + '">🔊</button><b>' + U.esc(it.w) + '</b> <span class="ipa">' + U.esc(it.i) + '</span> ' +
+            '<span class="pos" style="background:' + (POS_COLORS[it.p] || '#9fb4c8') + '">' + posName(it.p) + '</span> <span class="wm">' + U.esc(it.m) + '</span></li>';
+        }).join('') + '</ul>' : '';
+        return '<h4>' + (P.kind === 'conf' ? '🎤 ' : GENRE ? GENRE[0] + ' ' : '📰 ') + U.esc(P.title) + '</h4>' +
+          (GENRE ? '<p class="sum-genre">' + U.esc(GENRE[1]) + ' · ' + U.esc(P.vi || '') + '</p>' : '') +
+          '<p class="sum-passage">' + full + '</p>' +
+          '<p><button class="btn small" id="oReplay">▶ Nghe lại cả bài</button></p>' + wl +
+          (P.tr ? '<details class="sum-tr"' + (W > 760 ? ' open' : '') + '><summary>🇻🇳 Bản dịch</summary><p>' + U.esc(P.tr) + '</p></details>' : '') +
           (c ? '<p class="sum-src">Nguồn: ' + (c.url ? '<a href="' + U.esc(c.url) + '" target="_blank" rel="noopener">' + U.esc(c.name) + '</a>' : U.esc(c.name)) +
-            (c.credit ? ' — ' + U.esc(c.credit) : '') + (c.license ? ' · ' + U.esc(c.license) : '') + '</p>' : '') +
-          '<p><button class="btn small" id="oReplay">▶ Nghe lại cả bài</button></p>';
+            (c.credit ? ' — ' + U.esc(c.credit) : '') + (c.license ? ' · ' + U.esc(c.license) : '') + '</p>' : '');
       },
       replayAll: function () { stopAudio(); played = -1; playRange(0, plain.length - 1); }
     };
@@ -1033,7 +1168,10 @@
       added = U.stripVi(added);
       for (k = 0; k < added.length; k++) mode.onChar(added[k]);
       syncTyper();
-    } else if (U.hasVi(v)) warnIME();
+    } else {
+      if (U.hasVi(v)) warnIME();
+      if (mode.spaceFire && /\S\s/.test(v)) mode.spaceFire(v);
+    }
   });
   typer.addEventListener('keydown', function (e) {
     if (e.key === 'Enter') {
@@ -1145,7 +1283,7 @@
         '<div><b>' + U.fmtNum(Progress.d.total) + '</b><small>Tổng điểm</small></div>' +
       '</div>' +
       '<div class="sum-list">' + mode.summary() + '</div>' +
-      '<div class="row"><button class="btn primary" id="oAgain">' + (MODE.source !== 'vocab' ? '➡ Bài tiếp theo' : '🔁 Lượt mới') + '</button>' +
+      '<div class="row sum-actions"><button class="btn primary" id="oAgain">' + (MODE.source !== 'vocab' ? '➡ Bài tiếp theo' : '🔁 Lượt mới') + '</button>' +
       '<a class="btn" href="' + HOME + '">🏠 Menu</a></div>' +
       '</div>');
     document.getElementById('oAgain').onclick = function () { restart(true); };
@@ -1158,7 +1296,7 @@
     Speech.stop();
     S.fish = []; S.bullets = []; S.parts = []; S.timers = []; S.target = null;
     S.score = 0; S.combo = 0; S.maxCombo = 0; S.right = 0; S.wrong = 0; S.time = 0; S.spawnCD = 0.3; S.finishing = false;
-    elCards.innerHTML = '';
+    elCards.innerHTML = ''; elCardsOk.innerHTML = '';
     elPanel.className = 'panel hidden'; elPanel.innerHTML = '';
     clearTyper();
     mode = createMode();

@@ -1,4 +1,188 @@
 [
-{"title": "Exam pressure takes a heavy toll on teenagers", "vi": "Áp lực thi cử gây ảnh hưởng nặng nề đến thanh thiếu niên", "text": "As the national university entrance exam approaches, teachers and parents are being warned about the [intense] pressure many teenagers face. A survey by a team of psychologists found that more than half of final-year students suffer from [anxiety], and many sleep fewer than six hours a night. Some attend extra classes from early morning until late evening, leaving almost no time for rest or [recreation]. Experts say the problem is made worse by the belief that a single exam can [determine] a young person's entire future. Our education correspondent spoke to one student in Hue who said she was afraid she would [disappoint] her whole family if she failed. The education ministry has [acknowledged] the issue and says it is considering reforms that would place less [emphasis] on one high-stakes test. Psychologists are also urging schools to provide better [counseling] services and to teach students practical ways to manage stress.", "tr": "Khi kỳ thi tuyển sinh đại học quốc gia đến gần, giáo viên và phụ huynh đang được cảnh báo về áp lực nặng nề mà nhiều thanh thiếu niên phải đối mặt. Một khảo sát của nhóm các nhà tâm lý học cho thấy hơn một nửa số học sinh cuối cấp bị lo âu, và nhiều em ngủ chưa đến sáu tiếng mỗi đêm. Một số em đi học thêm từ sáng sớm đến tối muộn, hầu như không còn thời gian để nghỉ ngơi hay giải trí. Các chuyên gia cho rằng vấn đề càng trầm trọng hơn bởi quan niệm rằng chỉ một kỳ thi có thể quyết định cả tương lai của một người trẻ. Phóng viên giáo dục của chúng tôi đã trò chuyện với một nữ sinh ở Huế, em nói mình sợ sẽ làm cả gia đình thất vọng nếu thi trượt. Bộ Giáo dục đã thừa nhận vấn đề này và cho biết đang cân nhắc những cải cách nhằm giảm bớt sự chú trọng vào một kỳ thi mang tính quyết định. Các nhà tâm lý học cũng kêu gọi các trường cung cấp dịch vụ tư vấn tâm lý tốt hơn và dạy học sinh những cách thực tế để kiểm soát căng thẳng."},
-{"title": "Schools wrestle with artificial intelligence in the classroom", "vi": "Các trường học loay hoay với trí tuệ nhân tạo trong lớp học", "text": "Schools around the world are [grappling] with how to respond to artificial intelligence tools that can write essays and solve math problems in seconds. Some teachers fear the technology will encourage [cheating] and weaken students' ability to think for themselves. Others see it as a powerful learning aid that could [revolutionize] education. At a secondary school in Singapore, our reporter watched pupils use a chatbot to [brainstorm] ideas before writing their own stories by hand. The principal said the key was to teach young people to use such tools [critically] rather than ban them outright. Universities are also [revising] their rules, and many now require students to declare when they have used such software. Education researchers caution that the long-term [impact] on learning is still unclear. They argue that more evidence is needed before governments make [sweeping] changes to the curriculum.", "tr": "Các trường học trên khắp thế giới đang loay hoay tìm cách ứng phó với những công cụ trí tuệ nhân tạo có thể viết bài luận và giải toán chỉ trong vài giây. Một số giáo viên lo ngại công nghệ này sẽ khuyến khích gian lận và làm suy yếu khả năng tư duy độc lập của học sinh. Những người khác lại coi đó là một công cụ hỗ trợ học tập mạnh mẽ có thể cách mạng hóa giáo dục. Tại một trường trung học ở Singapore, phóng viên của chúng tôi đã chứng kiến học sinh dùng chatbot để động não tìm ý tưởng trước khi tự tay viết câu chuyện của mình. Hiệu trưởng cho biết điều then chốt là dạy người trẻ sử dụng những công cụ này một cách có tư duy phản biện thay vì cấm hoàn toàn. Các trường đại học cũng đang sửa đổi quy định, và nhiều trường hiện yêu cầu sinh viên khai báo khi đã sử dụng loại phần mềm này. Các nhà nghiên cứu giáo dục lưu ý rằng tác động lâu dài đối với việc học vẫn chưa rõ ràng. Họ cho rằng cần thêm bằng chứng trước khi các chính phủ thực hiện những thay đổi sâu rộng đối với chương trình giảng dạy."}
+ {
+  "title": "Exam pressure takes a heavy toll on teenagers",
+  "vi": "Áp lực thi cử gây ảnh hưởng nặng nề đến thanh thiếu niên",
+  "type": "news",
+  "text": "As the national university entrance exam approaches, teachers and parents are being warned about the [intense] pressure many teenagers face. A survey by a team of psychologists found that more than half of final-year students suffer from [anxiety], and many sleep fewer than six hours a night. Some attend extra classes from early morning until late evening, leaving almost no time for rest or [recreation]. Experts say the problem is made worse by the belief that a single exam can [determine] a young person's entire future. Our education correspondent spoke to one student in Hue who said she was afraid she would [disappoint] her whole family if she failed. The education ministry has [acknowledged] the issue and says it is considering reforms that would place less [emphasis] on one high-stakes test. Psychologists are also urging schools to provide better [counseling] services and to teach students practical ways to manage stress.",
+  "tr": "Khi kỳ thi tuyển sinh đại học quốc gia đến gần, giáo viên và phụ huynh đang được cảnh báo về áp lực nặng nề mà nhiều thanh thiếu niên phải đối mặt. Một khảo sát của nhóm các nhà tâm lý học cho thấy hơn một nửa số học sinh cuối cấp bị lo âu, và nhiều em ngủ chưa đến sáu tiếng mỗi đêm. Một số em đi học thêm từ sáng sớm đến tối muộn, hầu như không còn thời gian để nghỉ ngơi hay giải trí. Các chuyên gia cho rằng vấn đề càng trầm trọng hơn bởi quan niệm rằng chỉ một kỳ thi có thể quyết định cả tương lai của một người trẻ. Phóng viên giáo dục của chúng tôi đã trò chuyện với một nữ sinh ở Huế, em nói mình sợ sẽ làm cả gia đình thất vọng nếu thi trượt. Bộ Giáo dục đã thừa nhận vấn đề này và cho biết đang cân nhắc những cải cách nhằm giảm bớt sự chú trọng vào một kỳ thi mang tính quyết định. Các nhà tâm lý học cũng kêu gọi các trường cung cấp dịch vụ tư vấn tâm lý tốt hơn và dạy học sinh những cách thực tế để kiểm soát căng thẳng.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ɪnˈtens/",
+    "m": "dữ dội, nặng nề"
+   },
+   {
+    "p": "n",
+    "i": "/æŋˈzaɪəti/",
+    "m": "chứng lo âu"
+   },
+   {
+    "p": "n",
+    "i": "/ˌrekriˈeɪʃən/",
+    "m": "sự giải trí, nghỉ ngơi"
+   },
+   {
+    "p": "v",
+    "i": "/dɪˈtɜːrmɪn/",
+    "m": "quyết định"
+   },
+   {
+    "p": "v",
+    "i": "/ˌdɪsəˈpɔɪnt/",
+    "m": "làm thất vọng"
+   },
+   {
+    "p": "v",
+    "i": "/əkˈnɑːlɪdʒd/",
+    "m": "thừa nhận"
+   },
+   {
+    "p": "n",
+    "i": "/ˈemfəsɪs/",
+    "m": "sự chú trọng"
+   },
+   {
+    "p": "n",
+    "i": "/ˈkaʊnsəlɪŋ/",
+    "m": "tư vấn tâm lý"
+   }
+  ]
+ },
+ {
+  "title": "Schools wrestle with artificial intelligence in the classroom",
+  "vi": "Các trường học loay hoay với trí tuệ nhân tạo trong lớp học",
+  "type": "news",
+  "text": "Schools around the world are [grappling] with how to respond to artificial intelligence tools that can write essays and solve math problems in seconds. Some teachers fear the technology will encourage [cheating] and weaken students' ability to think for themselves. Others see it as a powerful learning aid that could [revolutionize] education. At a secondary school in Singapore, our reporter watched pupils use a chatbot to [brainstorm] ideas before writing their own stories by hand. The principal said the key was to teach young people to use such tools [critically] rather than ban them outright. Universities are also [revising] their rules, and many now require students to declare when they have used such software. Education researchers caution that the long-term [impact] on learning is still unclear. They argue that more evidence is needed before governments make [sweeping] changes to the curriculum.",
+  "tr": "Các trường học trên khắp thế giới đang loay hoay tìm cách ứng phó với những công cụ trí tuệ nhân tạo có thể viết bài luận và giải toán chỉ trong vài giây. Một số giáo viên lo ngại công nghệ này sẽ khuyến khích gian lận và làm suy yếu khả năng tư duy độc lập của học sinh. Những người khác lại coi đó là một công cụ hỗ trợ học tập mạnh mẽ có thể cách mạng hóa giáo dục. Tại một trường trung học ở Singapore, phóng viên của chúng tôi đã chứng kiến học sinh dùng chatbot để động não tìm ý tưởng trước khi tự tay viết câu chuyện của mình. Hiệu trưởng cho biết điều then chốt là dạy người trẻ sử dụng những công cụ này một cách có tư duy phản biện thay vì cấm hoàn toàn. Các trường đại học cũng đang sửa đổi quy định, và nhiều trường hiện yêu cầu sinh viên khai báo khi đã sử dụng loại phần mềm này. Các nhà nghiên cứu giáo dục lưu ý rằng tác động lâu dài đối với việc học vẫn chưa rõ ràng. Họ cho rằng cần thêm bằng chứng trước khi các chính phủ thực hiện những thay đổi sâu rộng đối với chương trình giảng dạy.",
+  "g": [
+   {
+    "p": "v",
+    "i": "/ˈɡræplɪŋ/",
+    "m": "vật lộn, loay hoay xử lý"
+   },
+   {
+    "p": "n",
+    "i": "/ˈtʃiːtɪŋ/",
+    "m": "sự gian lận"
+   },
+   {
+    "p": "v",
+    "i": "/ˌrevəˈluːʃənaɪz/",
+    "m": "cách mạng hóa"
+   },
+   {
+    "p": "v",
+    "i": "/ˈbreɪnstɔːrm/",
+    "m": "động não tìm ý tưởng"
+   },
+   {
+    "p": "adv",
+    "i": "/ˈkrɪtɪkli/",
+    "m": "một cách có phản biện"
+   },
+   {
+    "p": "v",
+    "i": "/rɪˈvaɪzɪŋ/",
+    "m": "sửa đổi"
+   },
+   {
+    "p": "n",
+    "i": "/ˈɪmpækt/",
+    "m": "tác động"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈswiːpɪŋ/",
+    "m": "sâu rộng, toàn diện"
+   }
+  ]
+ },
+ {
+  "title": "Principal's Address to the Graduating Class",
+  "vi": "Bài phát biểu của hiệu trưởng gửi khóa tốt nghiệp",
+  "type": "speech",
+  "text": "Good morning, graduates, parents, teachers and honored guests. It is a great privilege to stand before you on this special day. Four years ago, many of you arrived here nervous and unsure of yourselves. Today you leave as confident, [articulate] young adults, ready for whatever comes next. I know how hard you have worked. I have seen you [cram] for exams late into the night, and I have watched you take on [extracurricular] projects, from the robotics club to the charity concert. But grades are not the only measure of success. What matters most is that you remain [inquisitive]. Keep asking questions, even when the answers are uncomfortable. Some of you will go on to [undergraduate] study, while others will choose [vocational] training or start work straight away. Every one of these paths deserves respect. Finally, please take a moment to thank the teachers and [mentors] who believed in you. Congratulations to every one of you. We are so proud of you.",
+  "tr": "Chào buổi sáng các em tốt nghiệp, quý phụ huynh, quý thầy cô và quý khách mời. Thật vinh dự khi được đứng trước các bạn trong ngày đặc biệt này. Bốn năm trước, nhiều em đến đây với tâm trạng lo lắng và thiếu tự tin. Hôm nay các em ra đi như những người trẻ tự tin, ăn nói lưu loát, sẵn sàng cho bất cứ điều gì sắp tới. Tôi biết các em đã nỗ lực vất vả thế nào. Tôi đã thấy các em học dồn cho kỳ thi đến khuya, và tôi đã chứng kiến các em nhận các dự án ngoại khóa, từ câu lạc bộ người máy đến buổi hòa nhạc từ thiện. Nhưng điểm số không phải thước đo duy nhất của thành công. Điều quan trọng nhất là các em luôn giữ được tính ham hiểu biết. Hãy tiếp tục đặt câu hỏi, kể cả khi câu trả lời khiến mình không thoải mái. Một số em sẽ học tiếp đại học, trong khi những em khác sẽ chọn học nghề hoặc đi làm ngay. Mỗi con đường ấy đều đáng được tôn trọng. Cuối cùng, xin các em dành một chút thời gian cảm ơn các thầy cô và những người dìu dắt đã luôn tin tưởng các em. Xin chúc mừng từng em. Chúng tôi vô cùng tự hào về các em.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ɑːrˈtɪkjələt/",
+    "m": "ăn nói lưu loát, mạch lạc"
+   },
+   {
+    "p": "v",
+    "i": "/kræm/",
+    "m": "học nhồi, học dồn"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌekstrəkəˈrɪkjələr/",
+    "m": "ngoại khóa"
+   },
+   {
+    "p": "adj",
+    "i": "/ɪnˈkwɪzətɪv/",
+    "m": "ham hiểu biết, tò mò"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌʌndərˈɡrædʒuət/",
+    "m": "(bậc) đại học"
+   },
+   {
+    "p": "adj",
+    "i": "/voʊˈkeɪʃənəl/",
+    "m": "thuộc học nghề"
+   },
+   {
+    "p": "n",
+    "i": "/ˈmentɔːrz/",
+    "m": "người dìu dắt, cố vấn"
+   }
+  ]
+ },
+ {
+  "title": "Review: An Online Course in Academic Writing",
+  "vi": "Nhận xét: Khóa học trực tuyến về viết học thuật",
+  "type": "review",
+  "text": "I've just finished a twelve-week online course in academic writing, and I thought I'd share my honest opinion. I signed up because my [dissertation] was due in the spring, and my supervisor kept telling me my arguments were hard to follow. The course is run by a university in Melbourne and costs ninety dollars, which I think is excellent value. The [syllabus] is clear and well organized, moving from paragraph structure to referencing and finally to research [methodology]. Each week there's a short video lecture, a reading and a writing task. What I liked most was the feedback. Tutors comment on every assignment in detail, and they're very strict about [plagiarism], which is a good thing. My only complaint is that the discussion forum was rather quiet, so I rarely felt part of a community. If you're a [postgraduate] student or simply want to improve your [proficiency] in academic English, I'd definitely recommend it. Just be prepared, because it's far more [demanding] than it looks.",
+  "tr": "Tôi vừa hoàn thành một khóa học trực tuyến mười hai tuần về viết học thuật, và tôi muốn chia sẻ nhận xét thật lòng. Tôi đăng ký vì luận văn của tôi phải nộp vào mùa xuân, và người hướng dẫn liên tục nói rằng lập luận của tôi khó theo dõi. Khóa học do một trường đại học ở Melbourne tổ chức với học phí chín mươi đô la, tôi nghĩ là rất đáng tiền. Đề cương môn học rõ ràng và được sắp xếp tốt, đi từ cấu trúc đoạn văn đến trích dẫn tài liệu và cuối cùng là phương pháp nghiên cứu. Mỗi tuần có một bài giảng video ngắn, một bài đọc và một bài viết. Điều tôi thích nhất là phần nhận xét. Các trợ giảng góp ý chi tiết cho từng bài tập, và họ rất nghiêm khắc về đạo văn, đó là điều tốt. Phàn nàn duy nhất của tôi là diễn đàn thảo luận khá vắng vẻ, nên tôi hiếm khi cảm thấy mình thuộc về một cộng đồng. Nếu bạn là học viên sau đại học hoặc đơn giản muốn nâng cao trình độ tiếng Anh học thuật, tôi chắc chắn sẽ giới thiệu khóa này. Chỉ cần chuẩn bị tinh thần, vì nó đòi hỏi khắt khe hơn nhiều so với vẻ ngoài.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˌdɪsərˈteɪʃən/",
+    "m": "luận văn, luận án"
+   },
+   {
+    "p": "n",
+    "i": "/ˈsɪləbəs/",
+    "m": "đề cương môn học"
+   },
+   {
+    "p": "n",
+    "i": "/ˌmeθəˈdɑːlədʒi/",
+    "m": "phương pháp luận"
+   },
+   {
+    "p": "n",
+    "i": "/ˈpleɪdʒərɪzəm/",
+    "m": "đạo văn"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌpoʊstˈɡrædʒuət/",
+    "m": "sau đại học"
+   },
+   {
+    "p": "n",
+    "i": "/prəˈfɪʃənsi/",
+    "m": "sự thành thạo, trình độ"
+   },
+   {
+    "p": "adj",
+    "i": "/dɪˈmændɪŋ/",
+    "m": "đòi hỏi khắt khe"
+   }
+  ]
+ }
 ]

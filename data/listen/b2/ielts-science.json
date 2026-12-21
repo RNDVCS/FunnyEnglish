@@ -1,4 +1,134 @@
 [
-{"title": "The debate over animal testing", "vi": "Cuộc tranh luận về thử nghiệm trên động vật", "text": "Good afternoon. In today's lecture I'd like to examine one of the most controversial areas of modern science, the use of animals in research. Let's start with the arguments in favor. Supporters point out that many [life-saving] medicines, including vaccines, were first tested on animals. They argue that these tests are necessary to identify dangerous side [effects] before a drug is given to humans. Let's turn now to the opposing view. Groups that campaign for animal rights believe that such experiments are a form of [cruelty], especially when animals are kept in [inhumane] conditions. Many also question the science itself, since animal bodies do not always react in the same way as human ones. Finally, researchers are now growing human cells in laboratories, and this [expertise] may one day make animal testing [unnecessary].", "tr": "Chào buổi chiều. Trong bài giảng hôm nay, tôi muốn xem xét một trong những lĩnh vực gây tranh cãi nhất của khoa học hiện đại, đó là việc sử dụng động vật trong nghiên cứu. Hãy bắt đầu với các lập luận ủng hộ. Những người ủng hộ chỉ ra rằng nhiều loại thuốc cứu sống con người, bao gồm cả vắc-xin, lần đầu được thử nghiệm trên động vật. Họ lập luận rằng các thử nghiệm này là cần thiết để phát hiện những tác dụng phụ nguy hiểm trước khi thuốc được dùng cho con người. Bây giờ chúng ta hãy chuyển sang quan điểm đối lập. Các nhóm vận động vì quyền động vật tin rằng những thí nghiệm như vậy là một hình thức tàn ác, đặc biệt khi động vật bị nuôi nhốt trong điều kiện vô nhân đạo. Nhiều người cũng đặt câu hỏi về chính tính khoa học của chúng, vì cơ thể động vật không phải lúc nào cũng phản ứng giống cơ thể người. Cuối cùng, các nhà nghiên cứu hiện đang nuôi cấy tế bào người trong phòng thí nghiệm, và chuyên môn này một ngày nào đó có thể khiến thử nghiệm trên động vật trở nên không cần thiết."},
-{"title": "Is space exploration a waste of money?", "vi": "Khám phá vũ trụ có phải là sự lãng phí tiền bạc?", "text": "Some people argue that governments should stop spending money on space programs and focus on problems here on Earth. They point out that millions of people still lack clean water and basic healthcare. However, I believe that space research brings important benefits to everyone. Firstly, many everyday products were developed by space scientists, which shows that human [ingenuity] often produces unexpected results. For example, technology designed for satellites is now used to predict storms and improve [crop] yields. Secondly, studying the [cosmos] inspires young people to become engineers and [innovators]. Of course, [government-funded] programs must be managed carefully, and private companies offering space [tourism] should pay for their own projects. Nevertheless, in my view, the [long-term] rewards of space research justify its cost.", "tr": "Một số người cho rằng chính phủ nên ngừng chi tiền cho các chương trình vũ trụ và tập trung vào những vấn đề ngay trên Trái Đất. Họ chỉ ra rằng hàng triệu người vẫn thiếu nước sạch và dịch vụ y tế cơ bản. Tuy nhiên, tôi tin rằng nghiên cứu vũ trụ mang lại những lợi ích quan trọng cho tất cả mọi người. Thứ nhất, nhiều sản phẩm thường ngày được các nhà khoa học vũ trụ phát triển, điều này cho thấy óc sáng tạo của con người thường tạo ra những kết quả bất ngờ. Ví dụ, công nghệ được thiết kế cho vệ tinh hiện được dùng để dự báo bão và nâng cao năng suất cây trồng. Thứ hai, việc nghiên cứu vũ trụ truyền cảm hứng cho người trẻ trở thành kỹ sư và nhà cách tân. Tất nhiên, các chương trình do chính phủ tài trợ phải được quản lý cẩn thận, và các công ty tư nhân kinh doanh du lịch vũ trụ nên tự chi trả cho dự án của mình. Tuy vậy, theo tôi, những lợi ích lâu dài của nghiên cứu vũ trụ xứng đáng với chi phí bỏ ra."}
+ {
+  "title": "The debate over animal testing",
+  "vi": "Cuộc tranh luận về thử nghiệm trên động vật",
+  "type": "lecture",
+  "text": "Good afternoon. In today's lecture I'd like to examine one of the most controversial areas of modern science, the use of animals in research. Let's start with the arguments in favor. Supporters point out that many [life-saving] medicines, including vaccines, were first tested on animals. They argue that these tests are necessary to identify dangerous side [effects] before a drug is given to humans. Let's turn now to the opposing view. Groups that campaign for animal rights believe that such experiments are a form of [cruelty], especially when animals are kept in [inhumane] conditions. Many also question the science itself, since animal bodies do not always react in the same way as human ones. Finally, researchers are now growing human cells in laboratories, and this [expertise] may one day make animal testing [unnecessary].",
+  "tr": "Chào buổi chiều. Trong bài giảng hôm nay, tôi muốn xem xét một trong những lĩnh vực gây tranh cãi nhất của khoa học hiện đại, đó là việc sử dụng động vật trong nghiên cứu. Hãy bắt đầu với các lập luận ủng hộ. Những người ủng hộ chỉ ra rằng nhiều loại thuốc cứu sống con người, bao gồm cả vắc-xin, lần đầu được thử nghiệm trên động vật. Họ lập luận rằng các thử nghiệm này là cần thiết để phát hiện những tác dụng phụ nguy hiểm trước khi thuốc được dùng cho con người. Bây giờ chúng ta hãy chuyển sang quan điểm đối lập. Các nhóm vận động vì quyền động vật tin rằng những thí nghiệm như vậy là một hình thức tàn ác, đặc biệt khi động vật bị nuôi nhốt trong điều kiện vô nhân đạo. Nhiều người cũng đặt câu hỏi về chính tính khoa học của chúng, vì cơ thể động vật không phải lúc nào cũng phản ứng giống cơ thể người. Cuối cùng, các nhà nghiên cứu hiện đang nuôi cấy tế bào người trong phòng thí nghiệm, và chuyên môn này một ngày nào đó có thể khiến thử nghiệm trên động vật trở nên không cần thiết.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˈlaɪfˌseɪvɪŋ/",
+    "m": "cứu sống người"
+   },
+   {
+    "p": "n",
+    "i": "/ɪˈfɛkts/",
+    "m": "tác dụng (tác dụng phụ)"
+   },
+   {
+    "p": "n",
+    "i": "/ˈkruəlti/",
+    "m": "sự tàn ác"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌɪnhjuˈmeɪn/",
+    "m": "vô nhân đạo"
+   },
+   {
+    "p": "n",
+    "i": "/ˌɛkspɚˈtiz/",
+    "m": "chuyên môn"
+   },
+   {
+    "p": "adj",
+    "i": "/ʌnˈnɛsəˌsɛri/",
+    "m": "không cần thiết"
+   }
+  ]
+ },
+ {
+  "title": "Is space exploration a waste of money?",
+  "vi": "Khám phá vũ trụ có phải là sự lãng phí tiền bạc?",
+  "type": "essay",
+  "text": "Some people argue that governments should stop spending money on space programs and focus on problems here on Earth. They point out that millions of people still lack clean water and basic healthcare. However, I believe that space research brings important benefits to everyone. Firstly, many everyday products were developed by space scientists, which shows that human [ingenuity] often produces unexpected results. For example, technology designed for satellites is now used to predict storms and improve [crop] yields. Secondly, studying the [cosmos] inspires young people to become engineers and [innovators]. Of course, [government-funded] programs must be managed carefully, and private companies offering space [tourism] should pay for their own projects. Nevertheless, in my view, the [long-term] rewards of space research justify its cost.",
+  "tr": "Một số người cho rằng chính phủ nên ngừng chi tiền cho các chương trình vũ trụ và tập trung vào những vấn đề ngay trên Trái Đất. Họ chỉ ra rằng hàng triệu người vẫn thiếu nước sạch và dịch vụ y tế cơ bản. Tuy nhiên, tôi tin rằng nghiên cứu vũ trụ mang lại những lợi ích quan trọng cho tất cả mọi người. Thứ nhất, nhiều sản phẩm thường ngày được các nhà khoa học vũ trụ phát triển, điều này cho thấy óc sáng tạo của con người thường tạo ra những kết quả bất ngờ. Ví dụ, công nghệ được thiết kế cho vệ tinh hiện được dùng để dự báo bão và nâng cao năng suất cây trồng. Thứ hai, việc nghiên cứu vũ trụ truyền cảm hứng cho người trẻ trở thành kỹ sư và nhà cách tân. Tất nhiên, các chương trình do chính phủ tài trợ phải được quản lý cẩn thận, và các công ty tư nhân kinh doanh du lịch vũ trụ nên tự chi trả cho dự án của mình. Tuy vậy, theo tôi, những lợi ích lâu dài của nghiên cứu vũ trụ xứng đáng với chi phí bỏ ra.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˌɪndʒəˈnuəti/",
+    "m": "óc sáng tạo, sự khéo léo"
+   },
+   {
+    "p": "n",
+    "i": "/krɑp/",
+    "m": "cây trồng (năng suất cây trồng)"
+   },
+   {
+    "p": "n",
+    "i": "/ˈkɑzmoʊs/",
+    "m": "vũ trụ"
+   },
+   {
+    "p": "n",
+    "i": "/ˈɪnəˌveɪtɚz/",
+    "m": "nhà đổi mới, sáng tạo"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈɡʌvɚnməntˌfʌndɪd/",
+    "m": "do chính phủ tài trợ"
+   },
+   {
+    "p": "n",
+    "i": "/ˈtʊrɪzəm/",
+    "m": "du lịch (du lịch vũ trụ)"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌlɔŋˈtɝm/",
+    "m": "lâu dài"
+   }
+  ]
+ },
+ {
+  "title": "Tour: A new gallery at the science museum",
+  "vi": "Tham quan: Phòng trưng bày mới ở bảo tàng khoa học",
+  "type": "tour",
+  "text": "Hello, everyone, and welcome to the National Science Museum. I'm Ben, and I'll be guiding you around our new gallery, Medicine and the Future. The tour takes about fifty minutes. First, in this room, you can see how scientists made some of the greatest [breakthroughs] in medical history, from the first [vaccine] to modern heart surgery. Many of these discoveries came about through trial and [error] rather than careful planning. Next, we move into the genetics room. Here, an [interactive] screen lets you explore how genes are passed from parents to children, and a short film explains how [cloning] works. There's also a display about the [ethical] questions this research raises. Now, follow me upstairs to the laboratory, where real researchers carry out [experiments] every weekday. You can watch them through the glass, but please don't knock on it. Finally, before you leave, visit our shop, where all the profits go towards research [grants] for young scientists.",
+  "tr": "Xin chào mọi người, và chào mừng đến với Bảo tàng Khoa học Quốc gia. Tôi là Ben, và tôi sẽ hướng dẫn các bạn tham quan phòng trưng bày mới của chúng tôi, mang tên Y học và Tương lai. Chuyến tham quan kéo dài khoảng năm mươi phút. Trước tiên, trong phòng này, các bạn có thể thấy các nhà khoa học đã tạo ra một số bước đột phá vĩ đại nhất trong lịch sử y học như thế nào, từ loại vắc-xin đầu tiên đến phẫu thuật tim hiện đại. Nhiều khám phá trong số này ra đời nhờ thử và sai chứ không phải nhờ lên kế hoạch cẩn thận. Tiếp theo, chúng ta chuyển sang phòng di truyền học. Ở đây, một màn hình tương tác cho phép các bạn khám phá cách gen được truyền từ cha mẹ sang con cái, và một đoạn phim ngắn giải thích cách nhân bản vô tính diễn ra. Ngoài ra còn có khu trưng bày về những câu hỏi đạo đức mà nghiên cứu này đặt ra. Bây giờ, mời các bạn theo tôi lên lầu đến phòng thí nghiệm, nơi các nhà nghiên cứu thực thụ tiến hành thí nghiệm vào mỗi ngày trong tuần. Các bạn có thể quan sát họ qua tấm kính, nhưng xin đừng gõ vào kính. Cuối cùng, trước khi ra về, hãy ghé cửa hàng của chúng tôi, nơi toàn bộ lợi nhuận được dùng làm quỹ tài trợ nghiên cứu cho các nhà khoa học trẻ.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈbreɪkˌθruz/",
+    "m": "bước đột phá"
+   },
+   {
+    "p": "n",
+    "i": "/vækˈsin/",
+    "m": "vắc-xin"
+   },
+   {
+    "p": "n",
+    "i": "/ˈɛrɚ/",
+    "m": "sai (thử và sai)"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌɪntɚˈæktɪv/",
+    "m": "tương tác"
+   },
+   {
+    "p": "n",
+    "i": "/ˈkloʊnɪŋ/",
+    "m": "nhân bản vô tính"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈɛθɪkəl/",
+    "m": "thuộc đạo đức"
+   },
+   {
+    "p": "n",
+    "i": "/ɪkˈspɛrəmənts/",
+    "m": "thí nghiệm"
+   },
+   {
+    "p": "n",
+    "i": "/ɡrænts/",
+    "m": "khoản tài trợ (nghiên cứu)"
+   }
+  ]
+ }
 ]

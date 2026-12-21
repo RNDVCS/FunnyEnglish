@@ -3,3 +3,7 @@ tools/audio/work/
 __pycache__/
 *.pyc
 .venv/
+
+# Danh sách từ của Cambridge (bản quyền Cambridge) — tải lại bằng tools/cambridge/fetch.py
+tools/cambridge/pdf/
+tools/cambridge/levels.json

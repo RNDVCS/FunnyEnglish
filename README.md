@@ -8,16 +8,31 @@ Game bắn cá để học tiếng Anh. Chạy hoàn toàn trên trình duyệt 
 
 | Chế độ | Cách chơi |
 |---|---|
-| ⌨️ **Gõ theo từ** | Chữ hiện dưới con cá. Gõ đúng chữ thì súng bắn từng phát. Gõ hết từ thì bắt được cá, hiện **nghĩa, phiên âm IPA, loại từ, câu ví dụ** và đọc to từ đó. |
+| ⌨️ **Gõ theo từ** | Chữ hiện dưới con cá. Gõ đúng chữ thì súng bắn từng phát. Gõ hết từ thì bắt được cá: **thẻ xanh bên phải** hiện **nghĩa, phiên âm IPA, loại từ, câu ví dụ** và đọc to từ đó. Cá bơi mất thì **thẻ đỏ bên trái** nhắc lại từ bị lỡ. |
 | 🔍 **Đoán từ ẩn** | Dưới cá chỉ có **chữ cái đầu + loại từ (danh từ / động từ / tính từ…) + nghĩa tiếng Việt**. Nhớ ra từ thì gõ rồi nhấn Enter. Phím `Tab` hoặc 💡 hiện thêm một chữ cái (điểm của từ đó bị giảm). |
-| 🧩 **Ghép câu** | Cho câu tiếng Việt. Bắn các con cá theo đúng thứ tự từ để ghép thành câu tiếng Anh. Có nút 🔊 nghe câu mẫu và 💡 chỉ ra con cá đúng. |
-| 🎧 **Nghe bản tin** | Máy đọc một bản tin hoặc bài giảng. Bắn con cá mang từ đúng để điền vào ô trống đang sáng. Có nút nghe lại câu, nghe cả bài, đổi tốc độ. Học xong có bản dịch. |
-| 🎙️ **Giọng thật** | Như Nghe bản tin, nhưng là **bản ghi âm thật**: bản tin VOA, phát biểu tại Hội nghị Thượng đỉnh về Khí hậu 2021 và Đại hội đồng Liên Hợp Quốc 2015. Chữ đang được nói sẽ sáng lên theo giọng đọc. Có ghi nguồn và giấy phép của từng bài. |
+| 🧩 **Ghép câu** | Cho câu tiếng Việt. Bắn các con cá theo đúng thứ tự từ để ghép thành câu tiếng Anh: bấm vào cá, hoặc gõ từ rồi **Dấu cách / Enter**. Gõ **liền cả câu** cũng được: từng từ đúng được bắn ngay, **dừng ở từ sai** (từ sai được bôi đen để sửa), từ đúng mà chưa có cá thì **tự bắn khi cá bơi ra**. Có nút 🔊 nghe câu mẫu và 💡 chỉ ra con cá đúng. |
+| 🎧 **Nghe điền từ** | Máy đọc bài nghe theo **dạng bài của đề Cambridge/IELTS**: bản tin, thông báo, tin nhắn thoại, bài nói, radio, podcast, câu chuyện, hướng dẫn viên, quảng cáo, dự báo thời tiết, bài nhận xét, bài phát biểu; riêng IELTS có bài giảng, giới thiệu địa điểm, bài luận mẫu và bài nói mẫu. Bắn con cá mang từ đúng để điền vào ô trống đang sáng; điền đúng thì **thẻ xanh** hiện nghĩa của từ. Có nút nghe lại câu, nghe cả bài, đổi tốc độ. |
+| 🎙️ **Giọng thật** | Như Nghe điền từ, nhưng là **bản ghi âm thật**: bản tin VOA, phát biểu tại Hội nghị Thượng đỉnh về Khí hậu 2021 và Đại hội đồng Liên Hợp Quốc 2015. Chữ đang được nói sẽ sáng lên theo giọng đọc. Có ghi nguồn và giấy phép của từng bài. |
 
-* **Cấp độ:** A1, A2, B1, B2, C1, C2 (khung CEFR).
+**Màn tổng kết** của hai chế độ nghe: mỗi từ đã điền có nghĩa tiếng Việt màu xanh ngay bên cạnh (bấm vào từ để nghe), kéo xuống có danh sách **📝 Từ trong bài** (phiên âm, loại từ, nghĩa, nút 🔊), rồi đến bản dịch cả bài.
+
+Giao diện **dùng tốt trên điện thoại**: trang chủ gọn (mỗi chế độ một hàng, tự cuộn sang bước tiếp theo), thẻ nghĩa không che ô gõ, nút *Bài tiếp theo / Menu* ở màn tổng kết luôn nằm ở đáy màn hình.
+
+* **Cấp độ:** A1, A2, B1, B2, C1, C2 (khung CEFR). Mỗi nút cấp ghi kèm kỳ thi Cambridge tương ứng và **điểm IELTS quy đổi**:
+
+  | Cấp | Kỳ thi Cambridge | IELTS |
+  |---|---|---|
+  | A1 | Starters · Movers | ≈ 2.0–2.5 (ước tính) |
+  | A2 | Flyers · A2 Key | ≈ 3.0–3.5 (ước tính) |
+  | B1 | B1 Preliminary | 4.0–5.0 |
+  | B2 | B2 First | 5.5–6.5 |
+  | C1 | C1 Advanced | 7.0–8.0 |
+  | C2 | C2 Proficiency | 8.5–9.0 |
+
+  B1–C2 theo bảng [IELTS and the CEFR](https://ielts.org/about-ielts/ielts-in-cefr-scale). IELTS không công bố mức cho A1–A2, nên hai mức này chỉ là ước tính.
 * **Chủ đề:**
   * 22 chủ đề chung, có ở mọi cấp: Đời sống hằng ngày, Nhà cửa & Gia đình, Con người & Cảm xúc, Ẩm thực, Mua sắm & Tiền bạc, Thời trang & Ngoại hình, Sức khỏe, Thể thao & Sở thích, Giáo dục, Công việc & Kinh doanh, Du lịch & Giao thông, Thiên nhiên & Môi trường, Khí hậu & Thiên tai, Khoa học & Vũ trụ, Công nghệ, Nghệ thuật & Giải trí, Lịch sử & Văn hóa, Báo chí & Truyền thông, Xã hội & Thời sự, Kinh tế & Tài chính, Chính trị & Pháp luật, Hội nghị & Ngoại giao.
-  * 🎓 **Chuyên sâu IELTS**, 12 chủ đề hay gặp trong đề thi, chỉ có từ **B1 đến C2**: Môi trường & Năng lượng, Giáo dục & Học thuật, Công nghệ & Đời sống số, Sức khỏe cộng đồng, Tội phạm & Hình phạt, Toàn cầu hóa & Văn hóa, Đô thị hóa & Nhà ở, Việc làm & Kinh tế, Chính phủ & Chi tiêu công, Truyền thông & Quảng cáo, Gia đình & Thế hệ, Khoa học & Nghiên cứu. Từ vựng là từ học thuật và collocation, bài nghe theo kiểu bài giảng (Listening Section 4) và đoạn lập luận Writing Task 2. Mức cấp tương ứng: B1 ≈ band 4.5–5.5, B2 ≈ 6–6.5, C1 ≈ 7–8, C2 ≈ 8.5–9.
+  * 🎓 **Chuyên sâu IELTS**, 12 chủ đề hay gặp trong đề thi, chỉ có từ **B1 đến C2**: Môi trường & Năng lượng, Giáo dục & Học thuật, Công nghệ & Đời sống số, Sức khỏe cộng đồng, Tội phạm & Hình phạt, Toàn cầu hóa & Văn hóa, Đô thị hóa & Nhà ở, Việc làm & Kinh tế, Chính phủ & Chi tiêu công, Truyền thông & Quảng cáo, Gia đình & Thế hệ, Khoa học & Nghiên cứu. Từ vựng là từ học thuật và collocation. Bài nghe gồm bài giảng (Listening Section 4), bài luận mẫu (Writing Task 2), và giới thiệu địa điểm (Listening Section 2, ở B1–B2) hoặc bài nói mẫu (Speaking Part 2, ở C1–C2).
   * Hoặc chơi trộn: 🎲 **Hỗn hợp** (mọi chủ đề có ở cấp đó) hay 🎓 **IELTS tổng hợp** (12 chủ đề IELTS).
 * **Điểm:** điểm theo cấp độ, nhân thêm theo combo (tối đa ×3). Cá vàng 🟡 được ×2. Bắn sai bị trừ điểm.
   * **Tổng điểm**, kỷ lục của từng tổ hợp, số từ đã bắn được và lịch sử chơi được lưu trong trình duyệt (localStorage), không cần tài khoản.
@@ -25,15 +40,39 @@ Game bắn cá để học tiếng Anh. Chạy hoàn toàn trên trình duyệt 
 
 ## Nội dung có sẵn
 
-* **4.320 từ vựng**, không trùng giữa các cấp và các chủ đề:
-  * 3.168 từ chung: 6 cấp × 22 chủ đề × 24 từ;
-  * 1.152 từ IELTS: 4 cấp × 12 chủ đề × 24 từ.
+* **6.777 từ vựng**, không trùng giữa các cấp và các chủ đề:
+  * 5.241 từ chung (22 chủ đề ở mỗi cấp): A1 657, A2 695, B1 968, B2 985, C1 968, C2 968;
+  * 1.536 từ IELTS: 4 cấp × 12 chủ đề × 32 từ.
 
-  Mỗi từ có phiên âm IPA (Anh-Mỹ), loại từ, nghĩa tiếng Việt, câu ví dụ và bản dịch. Câu ví dụ cũng là đề của chế độ Ghép câu.
-* **360 bài nghe đọc bằng giọng máy**: 2 bài cho mỗi cấp × chủ đề. Mỗi bài có 5–10 chỗ trống và bản dịch đầy đủ.
+  Mỗi từ có phiên âm IPA (Anh-Mỹ), loại từ, nghĩa tiếng Việt, câu ví dụ và bản dịch. Câu ví dụ cũng là đề của chế độ Ghép câu. Mỗi lượt chơi bốc ngẫu nhiên từ kho của tổ hợp đó, ưu tiên từ bạn hay bắn trượt.
+* **672 bài nghe đọc bằng giọng máy**, 4.803 chỗ trống, chỗ trống nào cũng có nghĩa tiếng Việt:
+  * mỗi chủ đề chung có 4 bài ở mỗi cấp, mỗi chủ đề IELTS có 3 bài;
+  * theo dạng bài: bản tin 233, thông báo 21, tin nhắn thoại 23, bài nói 39, chương trình radio 36, podcast 33, câu chuyện 16, hướng dẫn viên 17, quảng cáo 16, dự báo thời tiết 3, bài nhận xét 31, bài phát biểu 44, bài giảng 64, bài luận mẫu 48, bài nói mẫu 24, giới thiệu địa điểm 24.
 * **57 bài Giọng thật** từ 28 đoạn ghi âm (khoảng 10 MB). Cùng một đoạn ghi âm được dùng ở 2–3 cấp, mỗi cấp có bộ chỗ trống riêng theo độ khó. Số bài theo cấp: A1 6, A2 9, B1 13, B2 13, C1 10, C2 6.
 
-> Các bài nghe bằng giọng máy là **bài mới viết theo văn phong thời sự hoặc bài giảng**, không chép lời của kênh nào. Bài Giọng thật chỉ dùng nguồn được phép phát lại (xem [Nguồn ghi âm thật](#nguồn-ghi-âm-thật-và-bản-quyền)).
+> Các bài nghe bằng giọng máy là **bài mới viết theo dạng bài của đề thi**, không chép lời của kênh nào. Bài Giọng thật chỉ dùng nguồn được phép phát lại (xem [Nguồn ghi âm thật](#nguồn-ghi-âm-thật-và-bản-quyền)).
+
+### Đối chiếu với danh sách từ của Cambridge
+
+Từ vựng A1–B1 được kiểm tra với **danh sách từ vựng chính thức của Cambridge English**:
+* A1 = [Pre A1 Starters + A1 Movers](https://www.cambridgeenglish.org/pl/Images/149681-yle-flyers-word-list.pdf),
+* A2 = A2 Flyers + [A2 Key](https://www.cambridgeenglish.org/Images/506886-a2-key-2020-vocabulary-list.pdf),
+* B1 = [B1 Preliminary](https://www.cambridgeenglish.org/Images/506887-b1-preliminary-vocabulary-list.pdf).
+
+Quy tắc (trong `tools/cambridge.js`, xét theo cả loại từ):
+* Một từ không được nằm ở cấp **thấp hơn** cấp của nó trong danh sách. Ngoại lệ: từ A2 rất thông dụng (tần suất Zipf ≥ 4,8 theo `wordfreq`) được dùng ở A1.
+* Từ B1–C2 không được nằm trong danh sách của cấp thấp hơn (tránh từ quá dễ).
+* Từ không có trong danh sách: từ phái sinh/ghép từ từ có trong danh sách được xếp cao hơn từ gốc một cấp; từ thông dụng (Zipf ≥ 4,0) được dùng từ B1; còn lại từ B2 trở lên.
+
+B2–C2 **không có danh sách chính thức** nên được ước lượng theo English Vocabulary Profile. Trò chơi không liên kết với Cambridge English.
+
+Danh sách của Cambridge **không đưa lên GitHub** (đã có trong `.gitignore`). Muốn chạy phần kiểm tra này trên máy mình:
+```bash
+pip install wordfreq                       # cần thêm lệnh pdftotext (gói poppler-utils)
+python3 tools/cambridge/fetch.py           # tải 3 file PDF, sinh tools/cambridge/levels.json
+node tools/vocab-check.js b1 n:harbor v:negotiate   # tra nhanh: từ có hợp cấp B1 không, đã dùng ở đâu
+```
+Không có `levels.json` thì `validate.js` bỏ qua phần kiểm tra Cambridge (có in ghi chú).
 
 ## Mỗi tổ hợp là một đường dẫn riêng
 
@@ -51,14 +90,14 @@ Game bắn cá để học tiếng Anh. Chạy hoàn toàn trên trình duyệt 
 
 Ví dụ:
 * `/play/type/b1/travel/` là Gõ theo từ, cấp B1, chủ đề Du lịch.
-* `/play/listen/c1/ielts/` là Nghe bản tin, cấp C1, IELTS tổng hợp.
+* `/play/listen/c1/ielts/` là Nghe điền từ, cấp C1, IELTS tổng hợp.
 * `/play/news/b2/climate/` là Giọng thật, cấp B2, chủ đề Khí hậu.
 
 Có tổng cộng **806 trang**:
 * 4 chế độ chơi × 190 tổ hợp cấp–chủ đề = 760 trang;
 * 46 trang Giọng thật, chỉ tạo cho những tổ hợp có bài ghi âm.
 
-Mỗi trang đã **nhúng sẵn đúng phần dữ liệu nó cần** (trung bình khoảng 12 KB), không phải tải thêm file JSON. Phần JS/CSS dùng chung chỉ tải một lần rồi được trình duyệt cache, nên mở trang rất nhanh. Trang chủ làm mờ các tổ hợp chưa có dữ liệu, ví dụ IELTS ở A1 hoặc Giọng thật ở chủ đề chưa có bài.
+Mỗi trang đã **nhúng sẵn đúng phần dữ liệu nó cần** (trung bình khoảng 19 KB), không phải tải thêm file JSON. Phần JS/CSS dùng chung chỉ tải một lần rồi được trình duyệt cache, nên mở trang rất nhanh. Trang chủ làm mờ các tổ hợp chưa có dữ liệu, ví dụ IELTS ở A1 hoặc Giọng thật ở chủ đề chưa có bài.
 
 ## Đưa lên GitHub Pages (miễn phí)
 
@@ -98,22 +137,28 @@ Dữ liệu gốc nằm trong `data/`. Các trang trong `play/` là **file sinh 
    "e": "We arrived at the airport early.", "t": "Chúng tôi đến sân bay sớm."}
 ]
 ```
-* `w`: từ. Có thể là cụm từ (collocation). Mỗi file chủ đề chung có tối đa 4 cụm, mỗi file IELTS có tối đa 8 cụm.
+* `w`: từ. Có thể là cụm từ (collocation). Số cụm nhiều chữ nên ≤ 15% số từ của file chủ đề chung (ít nhất 4) và ≤ 30% của file IELTS (ít nhất 8).
 * `p`: loại từ. Dùng một trong `n v adj adv prep pron conj det num int phr`.
 * `i`: phiên âm IPA.
 * `m`: nghĩa tiếng Việt.
 * `e`: câu ví dụ. Câu này cũng được dùng cho chế độ Ghép câu nên không được chứa chữ số, dấu ngoặc kép hay dấu chấm phẩy.
 * `t`: bản dịch của câu ví dụ.
 
+Mỗi file có tối thiểu A1 16, A2 24, B1–C2 32 từ (IELTS 28), tối đa 60 từ. Hiện các file chung có 28–35 từ ở A1, 25–34 ở A2 và 44–46 từ B1 trở lên; file IELTS có 32 từ.
+
 **Bài nghe giọng máy**: `data/listen/<cấp>/<chủ-đề>.json`
 ```json
 [
-  {"title": "City Opens New Metro Line", "vi": "Thành phố khai trương tuyến metro mới",
+  {"title": "City Opens New Metro Line", "vi": "Thành phố khai trương tuyến metro mới", "type": "news",
    "text": "The city [opened] its first metro line on Monday. ...",
-   "tr": "Bản dịch tiếng Việt của cả đoạn..."}
+   "tr": "Bản dịch tiếng Việt của cả đoạn...",
+   "g": [{"p": "v", "i": "/ˈoʊpənd/", "m": "khai trương"}, "..."]}
 ]
 ```
-Từ nằm trong `[ngoặc vuông]` sẽ thành chỗ trống. Mỗi bài có 5–10 chỗ trống, mỗi chỗ trống là một từ.
+* Từ nằm trong `[ngoặc vuông]` sẽ thành chỗ trống. Mỗi bài có 5–10 chỗ trống, mỗi chỗ trống là một từ.
+* `type`: dạng bài, một trong `news announce message talk radio podcast story guide ad weather review speech lecture essay longturn tour` (nhãn và biểu tượng nằm ở `genres` trong `assets/js/catalog.js`).
+* `g`: nghĩa của từng chỗ trống, **đúng thứ tự** chỗ trống trong bài: `p` loại từ, `i` IPA của đúng dạng từ trong ô (ví dụ *opened*, *cities*), `m` nghĩa tiếng Việt ngắn (nên ≤ 40 ký tự). Dùng cho thẻ xanh khi điền đúng và danh sách từ ở màn tổng kết.
+* Mỗi file chủ đề chung cần ít nhất 4 bài, file IELTS ít nhất 3 bài; tên bài không trùng trong một file.
 
 **Bài Giọng thật**: `data/news/clips.json`, kèm file âm thanh trong `audio/`
 ```json
@@ -130,12 +175,13 @@ Từ nằm trong `[ngoặc vuông]` sẽ thành chỗ trống. Mỗi bài có 5�
 * `sents`: từng câu của đoạn ghi âm, chỗ trống đặt trong `[ngoặc vuông]`.
 * `times`: giây bắt đầu và giây kết thúc của từng câu trong file mp3. Số phần tử phải bằng số câu trong `sents`.
 * `kind`: `news` cho bản tin, `conf` cho phát biểu hoặc hội nghị.
+* `g`: nghĩa của từng chỗ trống, cùng định dạng như bài nghe giọng máy. `tools/audio/finalize.py` lấy từ `tools/audio/gloss.json`.
 
 Đừng tự gõ tay mục này. Dùng bộ công cụ trong [`tools/audio/`](tools/audio/README.md): nó căn thời gian từng câu bằng nhận dạng giọng nói (faster-whisper), cắt đoạn mp3 và chọn chỗ trống theo độ khó của từng cấp.
 
 Sau khi sửa dữ liệu, chạy:
 ```bash
-node tools/validate.js   # kiểm tra định dạng, độ dài câu, trùng từ giữa các cấp/chủ đề, thời gian bài Giọng thật...
+node tools/validate.js   # kiểm tra định dạng, độ dài câu, trùng từ, cấp Cambridge, dạng bài, nghĩa chỗ trống, thời gian bài Giọng thật...
 node tools/build.js      # sinh lại các trang trong play/ và assets/js/counts.js
 ```
 Sau đó commit và push cả thư mục `play/`. Bạn chỉ cần Node.js trên máy mình. GitHub Pages không cần build gì thêm.
@@ -177,7 +223,7 @@ index.html              Trang chủ: chọn chế độ, cấp độ, chủ đ�
 play/…/index.html       806 trang chơi (sinh tự động)
 audio/                  28 đoạn ghi âm thật (mp3 mono 48 kbps, khoảng 10 MB)
 assets/css/style.css    Giao diện
-assets/js/catalog.js    Danh sách chế độ, cấp độ, chủ đề, nhóm IELTS (dùng chung cho web và script)
+assets/js/catalog.js    Danh sách chế độ, cấp độ (kèm kỳ thi Cambridge, điểm IELTS), chủ đề, dạng bài nghe, nhóm IELTS
 assets/js/common.js     Lưu điểm, cài đặt, giọng đọc, âm thanh
 assets/js/ocean.js      Nền đại dương
 assets/js/fish.js       Vẽ 11 loài cá
@@ -189,5 +235,8 @@ data/listen/            Bài nghe giọng máy (JSON)
 data/news/clips.json    Bài Giọng thật
 tools/validate.js       Kiểm tra dữ liệu
 tools/build.js          Sinh các trang trong play/
+tools/cambridge.js      Xếp cấp từ theo danh sách Cambridge A1–B1 + tần suất wordfreq
+tools/cambridge/        fetch.py tải và đọc danh sách Cambridge (PDF và levels.json không đưa lên git)
+tools/vocab-check.js    Tra nhanh một từ có hợp cấp không, đã dùng ở đâu
 tools/audio/            Công cụ Python làm bài Giọng thật (căn thời gian, cắt mp3, chọn chỗ trống)
 ```

@@ -1,4 +1,188 @@
 [
-{"title": "Archaeologists uncover ancient palace beneath city center", "vi": "Các nhà khảo cổ phát hiện cung điện cổ bên dưới trung tâm thành phố", "text": "Archaeologists working beneath the city center have uncovered the remains of a royal palace that may be more than a thousand years old. The [excavation] began last spring after construction workers found fragments of pottery while digging foundations for a new office tower. Since then, the team has recovered thousands of objects, including roof tiles decorated with dragons, bronze coins and ceramic bowls. Experts believe the palace was built during the [reign] of an early king and later abandoned when the capital moved. An [inscription] carved on a stone pillar is now being studied by specialists in ancient scripts. Historians say the find could fill important gaps in the royal [chronicles], which say little about life before the foreign [conquest]. City officials face a difficult choice, however. Developers want construction to resume, while historians are calling for the site to be protected as part of the nation's [legacy]. A decision is expected after a public consultation later this year.", "tr": "Các nhà khảo cổ làm việc bên dưới trung tâm thành phố đã phát hiện phần còn lại của một cung điện hoàng gia có thể đã hơn một nghìn năm tuổi. Cuộc khai quật bắt đầu từ mùa xuân năm ngoái sau khi công nhân xây dựng tìm thấy các mảnh gốm trong lúc đào móng cho một tòa văn phòng mới. Kể từ đó, nhóm nghiên cứu đã thu được hàng nghìn hiện vật, gồm ngói lợp trang trí hình rồng, tiền đồng và bát gốm. Các chuyên gia cho rằng cung điện được xây dưới thời trị vì của một vị vua thời kỳ đầu và sau đó bị bỏ hoang khi kinh đô dời đi nơi khác. Một dòng chữ khắc trên cột đá hiện đang được các chuyên gia về văn tự cổ nghiên cứu. Các nhà sử học cho rằng phát hiện này có thể lấp những khoảng trống quan trọng trong biên niên sử của triều đình, vốn ghi chép rất ít về đời sống trước cuộc xâm lược của ngoại bang. Tuy nhiên, chính quyền thành phố đang đứng trước một lựa chọn khó khăn. Các chủ đầu tư muốn tiếp tục xây dựng, trong khi các nhà sử học kêu gọi bảo vệ khu di chỉ như một phần di sản của dân tộc. Dự kiến quyết định sẽ được đưa ra sau đợt lấy ý kiến người dân vào cuối năm nay."},
-{"title": "Spring festival draws record crowds of pilgrims", "vi": "Lễ hội mùa xuân thu hút lượng khách hành hương kỷ lục", "text": "More than a million visitors are expected to make the [pilgrimage] to a famous mountain pagoda this spring, according to local authorities. The festival, which lasts for three months, combines Buddhist ceremonies with boat rides, folk songs and stalls run by local [artisans]. Many families travel together across several generations, and elders use the trip to pass on [folklore] to their grandchildren. At a small [shrine] beside the river, worshippers burn incense and pray for good fortune, as is [customary] at the start of the lunar year. Cultural researchers say the festival is a valuable example of [intangible] heritage that has survived wars, [colonial] rule and rapid modernization. But the huge crowds also bring problems, from litter to traffic jams. Organizers have introduced new rules this year, banning loudspeakers near sacred sites. Officials say they want visitors to [commemorate] the past with respect while protecting the landscape for future [descendants].", "tr": "Hơn một triệu du khách dự kiến sẽ hành hương đến một ngôi chùa nổi tiếng trên núi vào mùa xuân này, theo chính quyền địa phương. Lễ hội kéo dài ba tháng, kết hợp các nghi lễ Phật giáo với những chuyến đò, các làn điệu dân ca và gian hàng của các nghệ nhân địa phương. Nhiều gia đình nhiều thế hệ cùng nhau đi lễ, và người lớn tuổi tranh thủ chuyến đi để truyền lại những câu chuyện dân gian cho con cháu. Tại một ngôi miếu nhỏ bên bờ sông, các tín đồ thắp hương cầu may mắn, theo phong tục vào đầu năm âm lịch. Các nhà nghiên cứu văn hóa cho rằng lễ hội là một ví dụ quý giá về di sản phi vật thể đã tồn tại qua chiến tranh, thời kỳ thuộc địa và quá trình hiện đại hóa nhanh chóng. Nhưng lượng khách khổng lồ cũng kéo theo nhiều vấn đề, từ rác thải đến ùn tắc giao thông. Năm nay ban tổ chức đã ban hành quy định mới, cấm dùng loa phóng thanh gần các khu vực linh thiêng. Giới chức cho biết họ muốn du khách tưởng nhớ quá khứ một cách thành kính, đồng thời bảo vệ cảnh quan cho các thế hệ con cháu mai sau."}
+ {
+  "title": "Archaeologists uncover ancient palace beneath city center",
+  "vi": "Các nhà khảo cổ phát hiện cung điện cổ bên dưới trung tâm thành phố",
+  "type": "news",
+  "text": "Archaeologists working beneath the city center have uncovered the remains of a royal palace that may be more than a thousand years old. The [excavation] began last spring after construction workers found fragments of pottery while digging foundations for a new office tower. Since then, the team has recovered thousands of objects, including roof tiles decorated with dragons, bronze coins and ceramic bowls. Experts believe the palace was built during the [reign] of an early king and later abandoned when the capital moved. An [inscription] carved on a stone pillar is now being studied by specialists in ancient scripts. Historians say the find could fill important gaps in the royal [chronicles], which say little about life before the foreign [conquest]. City officials face a difficult choice, however. Developers want construction to resume, while historians are calling for the site to be protected as part of the nation's [legacy]. A decision is expected after a public consultation later this year.",
+  "tr": "Các nhà khảo cổ làm việc bên dưới trung tâm thành phố đã phát hiện phần còn lại của một cung điện hoàng gia có thể đã hơn một nghìn năm tuổi. Cuộc khai quật bắt đầu từ mùa xuân năm ngoái sau khi công nhân xây dựng tìm thấy các mảnh gốm trong lúc đào móng cho một tòa văn phòng mới. Kể từ đó, nhóm nghiên cứu đã thu được hàng nghìn hiện vật, gồm ngói lợp trang trí hình rồng, tiền đồng và bát gốm. Các chuyên gia cho rằng cung điện được xây dưới thời trị vì của một vị vua thời kỳ đầu và sau đó bị bỏ hoang khi kinh đô dời đi nơi khác. Một dòng chữ khắc trên cột đá hiện đang được các chuyên gia về văn tự cổ nghiên cứu. Các nhà sử học cho rằng phát hiện này có thể lấp những khoảng trống quan trọng trong biên niên sử của triều đình, vốn ghi chép rất ít về đời sống trước cuộc xâm lược của ngoại bang. Tuy nhiên, chính quyền thành phố đang đứng trước một lựa chọn khó khăn. Các chủ đầu tư muốn tiếp tục xây dựng, trong khi các nhà sử học kêu gọi bảo vệ khu di chỉ như một phần di sản của dân tộc. Dự kiến quyết định sẽ được đưa ra sau đợt lấy ý kiến người dân vào cuối năm nay.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˌekskəˈveɪʃən/",
+    "m": "cuộc khai quật"
+   },
+   {
+    "p": "n",
+    "i": "/reɪn/",
+    "m": "triều đại, thời trị vì"
+   },
+   {
+    "p": "n",
+    "i": "/ɪnˈskrɪpʃən/",
+    "m": "văn khắc, bia ký"
+   },
+   {
+    "p": "n",
+    "i": "/ˈkrɑːnɪkəlz/",
+    "m": "biên niên sử"
+   },
+   {
+    "p": "n",
+    "i": "/ˈkɑːŋkwest/",
+    "m": "cuộc xâm chiếm"
+   },
+   {
+    "p": "n",
+    "i": "/ˈleɡəsi/",
+    "m": "di sản"
+   }
+  ]
+ },
+ {
+  "title": "Spring festival draws record crowds of pilgrims",
+  "vi": "Lễ hội mùa xuân thu hút lượng khách hành hương kỷ lục",
+  "type": "news",
+  "text": "More than a million visitors are expected to make the [pilgrimage] to a famous mountain pagoda this spring, according to local authorities. The festival, which lasts for three months, combines Buddhist ceremonies with boat rides, folk songs and stalls run by local [artisans]. Many families travel together across several generations, and elders use the trip to pass on [folklore] to their grandchildren. At a small [shrine] beside the river, worshippers burn incense and pray for good fortune, as is [customary] at the start of the lunar year. Cultural researchers say the festival is a valuable example of [intangible] heritage that has survived wars, [colonial] rule and rapid modernization. But the huge crowds also bring problems, from litter to traffic jams. Organizers have introduced new rules this year, banning loudspeakers near sacred sites. Officials say they want visitors to [commemorate] the past with respect while protecting the landscape for future [descendants].",
+  "tr": "Hơn một triệu du khách dự kiến sẽ hành hương đến một ngôi chùa nổi tiếng trên núi vào mùa xuân này, theo chính quyền địa phương. Lễ hội kéo dài ba tháng, kết hợp các nghi lễ Phật giáo với những chuyến đò, các làn điệu dân ca và gian hàng của các nghệ nhân địa phương. Nhiều gia đình nhiều thế hệ cùng nhau đi lễ, và người lớn tuổi tranh thủ chuyến đi để truyền lại những câu chuyện dân gian cho con cháu. Tại một ngôi miếu nhỏ bên bờ sông, các tín đồ thắp hương cầu may mắn, theo phong tục vào đầu năm âm lịch. Các nhà nghiên cứu văn hóa cho rằng lễ hội là một ví dụ quý giá về di sản phi vật thể đã tồn tại qua chiến tranh, thời kỳ thuộc địa và quá trình hiện đại hóa nhanh chóng. Nhưng lượng khách khổng lồ cũng kéo theo nhiều vấn đề, từ rác thải đến ùn tắc giao thông. Năm nay ban tổ chức đã ban hành quy định mới, cấm dùng loa phóng thanh gần các khu vực linh thiêng. Giới chức cho biết họ muốn du khách tưởng nhớ quá khứ một cách thành kính, đồng thời bảo vệ cảnh quan cho các thế hệ con cháu mai sau.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈpɪlɡrɪmɪdʒ/",
+    "m": "cuộc hành hương"
+   },
+   {
+    "p": "n",
+    "i": "/ˈɑːrtəzənz/",
+    "m": "nghệ nhân, thợ thủ công"
+   },
+   {
+    "p": "n",
+    "i": "/ˈfoʊklɔːr/",
+    "m": "văn hóa dân gian, truyền thuyết"
+   },
+   {
+    "p": "n",
+    "i": "/ʃraɪn/",
+    "m": "đền, miếu thờ"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈkʌstəmeri/",
+    "m": "theo phong tục"
+   },
+   {
+    "p": "adj",
+    "i": "/ɪnˈtændʒəbəl/",
+    "m": "phi vật thể"
+   },
+   {
+    "p": "adj",
+    "i": "/kəˈloʊniəl/",
+    "m": "thuộc địa"
+   },
+   {
+    "p": "v",
+    "i": "/kəˈmeməreɪt/",
+    "m": "tưởng niệm"
+   },
+   {
+    "p": "n",
+    "i": "/dɪˈsendənts/",
+    "m": "con cháu, hậu duệ"
+   }
+  ]
+ },
+ {
+  "title": "Lecture: Why Do Dynasties Fall?",
+  "vi": "Bài giảng: Vì sao các triều đại sụp đổ?",
+  "type": "lecture",
+  "text": "Good afternoon. In today's lecture I'd like to ask why powerful dynasties eventually collapse. Historians have offered many explanations, but three factors appear again and again. The first is money. When a [monarchy] spends too much on palaces and wars, it must raise taxes, and peasants who are already struggling may rise in revolt. Many a [feudal] state was weakened not by foreign armies but by a hungry countryside. The second factor is [succession]. If a king dies without a clear heir, rival princes and generals compete for the throne, and the court becomes bitterly divided. The third factor is natural disaster. Floods, droughts and epidemics were often seen as signs that the ruler had lost the favor of heaven, which gave rebels a powerful [justification]. A good example is the Tay Son [uprising] of the late eighteenth century, which began among poor farmers and went on to [topple] several ruling houses. For next week, please read the chapter on [imperial] courts, and consider which of these factors was most [decisive].",
+  "tr": "Chào buổi chiều. Trong bài giảng hôm nay, tôi muốn đặt câu hỏi vì sao những triều đại hùng mạnh cuối cùng lại sụp đổ. Các nhà sử học đã đưa ra nhiều cách giải thích, nhưng có ba yếu tố xuất hiện lặp đi lặp lại. Yếu tố đầu tiên là tiền bạc. Khi một chế độ quân chủ chi tiêu quá nhiều cho cung điện và chiến tranh, nó buộc phải tăng thuế, và những người nông dân vốn đã khốn khó có thể nổi dậy. Không ít nhà nước phong kiến bị suy yếu không phải bởi quân đội nước ngoài mà bởi một vùng nông thôn đói kém. Yếu tố thứ hai là việc kế vị. Nếu nhà vua băng hà mà không có người nối ngôi rõ ràng, các hoàng tử và tướng lĩnh đối địch sẽ tranh giành ngai vàng, và triều đình bị chia rẽ sâu sắc. Yếu tố thứ ba là thiên tai. Lũ lụt, hạn hán và dịch bệnh thường được coi là dấu hiệu cho thấy nhà vua đã mất thiên mệnh, điều này cho quân nổi dậy một lý lẽ chính đáng đầy sức mạnh. Một ví dụ điển hình là cuộc khởi nghĩa Tây Sơn cuối thế kỷ mười tám, bắt đầu từ những người nông dân nghèo và rồi lật đổ nhiều thế lực cầm quyền. Cho tuần tới, các bạn hãy đọc chương về các triều đình phong kiến, và suy nghĩ xem yếu tố nào mang tính quyết định nhất.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈmɑːnərki/",
+    "m": "chế độ quân chủ"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈfjuːdəl/",
+    "m": "thuộc phong kiến"
+   },
+   {
+    "p": "n",
+    "i": "/səkˈseʃən/",
+    "m": "sự kế vị, nối ngôi"
+   },
+   {
+    "p": "n",
+    "i": "/ˌdʒʌstɪfɪˈkeɪʃən/",
+    "m": "lý lẽ biện minh"
+   },
+   {
+    "p": "n",
+    "i": "/ˈʌpraɪzɪŋ/",
+    "m": "cuộc khởi nghĩa, nổi dậy"
+   },
+   {
+    "p": "v",
+    "i": "/ˈtɑːpəl/",
+    "m": "lật đổ"
+   },
+   {
+    "p": "adj",
+    "i": "/ɪmˈpɪriəl/",
+    "m": "thuộc hoàng gia, đế chế"
+   },
+   {
+    "p": "adj",
+    "i": "/dɪˈsaɪsɪv/",
+    "m": "mang tính quyết định"
+   }
+  ]
+ },
+ {
+  "title": "Heritage Hour: Racing to Save Ancient Manuscripts",
+  "vi": "Giờ Di sản: Chạy đua cứu những bản thảo cổ",
+  "type": "radio",
+  "text": "Welcome to Heritage Hour. This week we go behind the scenes at the national library, where a small team is racing to save thousands of ancient [manuscripts]. Many of these documents, written on mulberry paper in classical Chinese characters, are more than three hundred years old. Humidity, insects and simple old age have left some of them so [fragile] that they crumble at the slightest touch. The head of the project, Professor Hanh, told me that her team photographs each page at very high resolution before carefully repairing it with special paper and glue. So far, they have managed to [digitize] about twelve thousand pages. The collection includes royal [decrees], village records and even recipes for traditional medicine. Professor Hanh believes these texts offer a rare [glimpse] into everyday life under the old [dynasties]. Once the work is finished, the images will be freely available online, so scholars around the world can study them without traveling to Hanoi. It's slow, painstaking work, but she says every page they [rescue] is a small piece of the nation's memory.",
+  "tr": "Chào mừng quý vị đến với Giờ Di sản. Tuần này chúng tôi vào hậu trường của thư viện quốc gia, nơi một nhóm nhỏ đang chạy đua để cứu hàng nghìn bản thảo cổ. Nhiều tài liệu trong số này được viết bằng chữ Hán trên giấy dó, đã hơn ba trăm năm tuổi. Độ ẩm, côn trùng và đơn giản là tuổi tác đã khiến một số bản trở nên mong manh đến mức vụn ra chỉ khi chạm nhẹ. Người phụ trách dự án, giáo sư Hạnh, cho tôi biết nhóm của bà chụp ảnh từng trang với độ phân giải rất cao trước khi cẩn thận tu bổ bằng giấy và keo đặc biệt. Đến nay, họ đã số hóa được khoảng mười hai nghìn trang. Bộ sưu tập gồm các sắc chỉ của triều đình, sổ sách làng xã và thậm chí cả các bài thuốc cổ truyền. Giáo sư Hạnh tin rằng những văn bản này mang đến cái nhìn hiếm hoi về đời sống thường ngày dưới các triều đại xưa. Khi công việc hoàn tất, các hình ảnh sẽ được cung cấp miễn phí trên mạng, để các học giả trên khắp thế giới có thể nghiên cứu mà không cần đến Hà Nội. Đó là một công việc chậm rãi và tỉ mỉ, nhưng bà nói mỗi trang họ cứu được là một mảnh nhỏ trong ký ức của dân tộc.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈmænjəskrɪpts/",
+    "m": "bản thảo, bản viết tay"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈfrædʒəl/",
+    "m": "mỏng manh, dễ vỡ"
+   },
+   {
+    "p": "v",
+    "i": "/ˈdɪdʒɪtaɪz/",
+    "m": "số hóa"
+   },
+   {
+    "p": "n",
+    "i": "/dɪˈkriːz/",
+    "m": "sắc chỉ, chiếu chỉ"
+   },
+   {
+    "p": "n",
+    "i": "/ɡlɪmps/",
+    "m": "cái nhìn thoáng qua"
+   },
+   {
+    "p": "n",
+    "i": "/ˈdaɪnəstiz/",
+    "m": "các triều đại"
+   },
+   {
+    "p": "v",
+    "i": "/ˈreskjuː/",
+    "m": "cứu, giải cứu"
+   }
+  ]
+ }
 ]

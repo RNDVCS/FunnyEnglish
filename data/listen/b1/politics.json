@@ -1,4 +1,183 @@
 [
-{"title": "Police Arrest Gang After Wave of Burglaries", "vi": "Cảnh sát bắt băng trộm sau hàng loạt vụ đột nhập", "text": "Police in the capital have [arrested] four men after a series of burglaries in the city center. Over the past three months, the [burglars] broke into more than twenty homes and shops while the owners were away. They stole jewelry, laptops and cash. After studying videos from security cameras, [detectives] found the gang. One of the men is a former [prisoner] who left jail last year. The four men will appear in [court] next week. If they are found [guilty], they could face up to ten years in prison. Police have asked residents to lock their doors and [windows] when they go away on holiday.", "tr": "Cảnh sát thủ đô đã bắt giữ bốn người đàn ông sau hàng loạt vụ trộm đột nhập ở trung tâm thành phố. Trong ba tháng qua, nhóm trộm đã đột nhập vào hơn hai mươi ngôi nhà và cửa hàng khi chủ vắng nhà. Chúng đã lấy cắp đồ trang sức, máy tính xách tay và tiền mặt. Sau khi xem xét video từ các camera an ninh, các điều tra viên đã tìm ra băng nhóm này. Một trong số đó là người từng ngồi tù và mới ra tù năm ngoái. Bốn người đàn ông sẽ ra hầu tòa vào tuần tới. Nếu bị kết tội, họ có thể phải đối mặt với mức án lên tới mười năm tù. Cảnh sát khuyên người dân khóa kỹ cửa ra vào và cửa sổ khi đi nghỉ xa nhà."},
-{"title": "New Mayor Thanks Voters in First Speech", "vi": "Tân thị trưởng cảm ơn cử tri trong bài phát biểu đầu tiên", "text": "Good evening, everyone. Thank you for coming tonight, and thank you to all the [citizens] who voted in this [election]. I am proud and honored to be your new [mayor]. During the campaign, I listened to many of you. You told me that you want cleaner air, safer streets and better public [transport]. Tonight I [promise] to work for every person in this city, whether you voted for me or not. In my first hundred days, we will plant ten thousand trees and open two new [bus] routes. We will also work closely with the [police] to make our neighborhoods safer. This is not my victory. It is a [victory] for everyone who believes in a better future. Thank you.", "tr": "Xin chào buổi tối tất cả mọi người. Cảm ơn quý vị đã đến đây tối nay, và cảm ơn tất cả những người dân đã đi bỏ phiếu trong cuộc bầu cử này. Tôi rất tự hào và vinh dự được trở thành thị trưởng mới của quý vị. Trong suốt chiến dịch tranh cử, tôi đã lắng nghe rất nhiều người trong số quý vị. Quý vị nói với tôi rằng quý vị muốn không khí trong lành hơn, đường phố an toàn hơn và giao thông công cộng tốt hơn. Tối nay, tôi hứa sẽ làm việc vì mỗi người dân của thành phố này, dù quý vị có bỏ phiếu cho tôi hay không. Trong một trăm ngày đầu tiên, chúng tôi sẽ trồng mười nghìn cây xanh và mở hai tuyến xe buýt mới. Chúng tôi cũng sẽ phối hợp chặt chẽ với cảnh sát để các khu phố của chúng ta an toàn hơn. Đây không phải là chiến thắng của riêng tôi. Đây là chiến thắng của tất cả những ai tin vào một tương lai tốt đẹp hơn. Xin cảm ơn."}
+ {
+  "title": "Police Arrest Gang After Wave of Burglaries",
+  "vi": "Cảnh sát bắt băng trộm sau hàng loạt vụ đột nhập",
+  "type": "news",
+  "text": "Police in the capital have [arrested] four men after a series of burglaries in the city center. Over the past three months, the [burglars] broke into more than twenty homes and shops while the owners were away. They stole jewelry, laptops and cash. After studying videos from security cameras, [detectives] found the gang. One of the men is a former [prisoner] who left jail last year. The four men will appear in [court] next week. If they are found [guilty], they could face up to ten years in prison. Police have asked residents to lock their doors and [windows] when they go away on holiday.",
+  "tr": "Cảnh sát thủ đô đã bắt giữ bốn người đàn ông sau hàng loạt vụ trộm đột nhập ở trung tâm thành phố. Trong ba tháng qua, nhóm trộm đã đột nhập vào hơn hai mươi ngôi nhà và cửa hàng khi chủ vắng nhà. Chúng đã lấy cắp đồ trang sức, máy tính xách tay và tiền mặt. Sau khi xem xét video từ các camera an ninh, các điều tra viên đã tìm ra băng nhóm này. Một trong số đó là người từng ngồi tù và mới ra tù năm ngoái. Bốn người đàn ông sẽ ra hầu tòa vào tuần tới. Nếu bị kết tội, họ có thể phải đối mặt với mức án lên tới mười năm tù. Cảnh sát khuyên người dân khóa kỹ cửa ra vào và cửa sổ khi đi nghỉ xa nhà.",
+  "g": [
+   {
+    "p": "v",
+    "i": "/əˈrɛstɪd/",
+    "m": "bắt giữ"
+   },
+   {
+    "p": "n",
+    "i": "/ˈbɝɡlɚz/",
+    "m": "kẻ trộm đột nhập"
+   },
+   {
+    "p": "n",
+    "i": "/dɪˈtɛktɪvz/",
+    "m": "thám tử, điều tra viên"
+   },
+   {
+    "p": "n",
+    "i": "/ˈprɪzənɚ/",
+    "m": "tù nhân"
+   },
+   {
+    "p": "n",
+    "i": "/kɔrt/",
+    "m": "tòa án"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈɡɪlti/",
+    "m": "có tội"
+   },
+   {
+    "p": "n",
+    "i": "/ˈwɪndoʊz/",
+    "m": "cửa sổ"
+   }
+  ]
+ },
+ {
+  "title": "New Mayor Thanks Voters in First Speech",
+  "vi": "Tân thị trưởng cảm ơn cử tri trong bài phát biểu đầu tiên",
+  "type": "speech",
+  "text": "Good evening, everyone. Thank you for coming tonight, and thank you to all the [citizens] who voted in this [election]. I am proud and honored to be your new [mayor]. During the campaign, I listened to many of you. You told me that you want cleaner air, safer streets and better public [transport]. Tonight I [promise] to work for every person in this city, whether you voted for me or not. In my first hundred days, we will plant ten thousand trees and open two new [bus] routes. We will also work closely with the [police] to make our neighborhoods safer. This is not my victory. It is a [victory] for everyone who believes in a better future. Thank you.",
+  "tr": "Xin chào buổi tối tất cả mọi người. Cảm ơn quý vị đã đến đây tối nay, và cảm ơn tất cả những người dân đã đi bỏ phiếu trong cuộc bầu cử này. Tôi rất tự hào và vinh dự được trở thành thị trưởng mới của quý vị. Trong suốt chiến dịch tranh cử, tôi đã lắng nghe rất nhiều người trong số quý vị. Quý vị nói với tôi rằng quý vị muốn không khí trong lành hơn, đường phố an toàn hơn và giao thông công cộng tốt hơn. Tối nay, tôi hứa sẽ làm việc vì mỗi người dân của thành phố này, dù quý vị có bỏ phiếu cho tôi hay không. Trong một trăm ngày đầu tiên, chúng tôi sẽ trồng mười nghìn cây xanh và mở hai tuyến xe buýt mới. Chúng tôi cũng sẽ phối hợp chặt chẽ với cảnh sát để các khu phố của chúng ta an toàn hơn. Đây không phải là chiến thắng của riêng tôi. Đây là chiến thắng của tất cả những ai tin vào một tương lai tốt đẹp hơn. Xin cảm ơn.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈsɪtəzənz/",
+    "m": "công dân, người dân"
+   },
+   {
+    "p": "n",
+    "i": "/ɪˈlɛkʃən/",
+    "m": "cuộc bầu cử"
+   },
+   {
+    "p": "n",
+    "i": "/ˈmeɪɚ/",
+    "m": "thị trưởng"
+   },
+   {
+    "p": "n",
+    "i": "/ˈtrænspɔrt/",
+    "m": "giao thông (công cộng)"
+   },
+   {
+    "p": "v",
+    "i": "/ˈprɑməs/",
+    "m": "hứa"
+   },
+   {
+    "p": "n",
+    "i": "/bʌs/",
+    "m": "xe buýt"
+   },
+   {
+    "p": "n",
+    "i": "/pəˈlis/",
+    "m": "cảnh sát"
+   },
+   {
+    "p": "n",
+    "i": "/ˈvɪktəri/",
+    "m": "chiến thắng"
+   }
+  ]
+ },
+ {
+  "title": "Young Voices: Students and Politics",
+  "vi": "Tiếng Nói Trẻ: Sinh viên và chính trị",
+  "type": "radio",
+  "text": "Good evening, and welcome to Young Voices on City Radio. Next month, thousands of students will be able to [vote] for the first time. So this week we asked young people what they think about [politics]. Many told us they feel that leaders don't listen to them. However, a group of students at the city university is trying to change that. Every Friday, they hold a [debate] where students discuss problems like housing, jobs and [safety] on the roads. Last week, two [candidates] for the city council came to answer questions. One student said that young people must use their [freedom] to speak and to choose. Another said she would only [support] someone with a clear plan for the environment. We'll hear more from them after the music.",
+  "tr": "Chào buổi tối và chào mừng quý vị đến với chương trình Tiếng Nói Trẻ trên Đài Phát thanh Thành phố. Tháng tới, hàng nghìn sinh viên sẽ được đi bỏ phiếu lần đầu tiên. Vì vậy, tuần này chúng tôi đã hỏi những người trẻ xem họ nghĩ gì về chính trị. Nhiều bạn nói rằng họ cảm thấy các nhà lãnh đạo không lắng nghe họ. Tuy nhiên, một nhóm sinh viên ở trường đại học của thành phố đang cố gắng thay đổi điều đó. Thứ Sáu hằng tuần, họ tổ chức một buổi tranh luận để sinh viên thảo luận các vấn đề như nhà ở, việc làm và an toàn giao thông. Tuần trước, hai ứng cử viên hội đồng thành phố đã đến để trả lời câu hỏi. Một sinh viên nói rằng người trẻ phải sử dụng quyền tự do của mình để lên tiếng và lựa chọn. Một bạn khác cho biết cô ấy chỉ ủng hộ người có kế hoạch rõ ràng cho môi trường. Chúng ta sẽ nghe thêm từ các bạn ấy sau phần âm nhạc.",
+  "g": [
+   {
+    "p": "v",
+    "i": "/voʊt/",
+    "m": "bỏ phiếu"
+   },
+   {
+    "p": "n",
+    "i": "/ˈpɑləˌtɪks/",
+    "m": "chính trị"
+   },
+   {
+    "p": "n",
+    "i": "/dɪˈbeɪt/",
+    "m": "cuộc tranh luận"
+   },
+   {
+    "p": "n",
+    "i": "/ˈseɪfti/",
+    "m": "sự an toàn"
+   },
+   {
+    "p": "n",
+    "i": "/ˈkændɪˌdeɪts/",
+    "m": "ứng cử viên"
+   },
+   {
+    "p": "n",
+    "i": "/ˈfridəm/",
+    "m": "quyền tự do"
+   },
+   {
+    "p": "v",
+    "i": "/səˈpɔrt/",
+    "m": "ủng hộ"
+   }
+  ]
+ },
+ {
+  "title": "New Traffic Rules for the City Center",
+  "vi": "Quy định giao thông mới cho trung tâm thành phố",
+  "type": "announce",
+  "text": "Attention, please. This is an announcement from the city police. From the first of next month, there will be new [rules] for drivers in the city center. The speed [limit] near schools will be thirty kilometers an hour. All passengers in cars must wear a seat [belt], including those in the back seats. Motorbike riders who do not wear a helmet will have to pay a [fine]. It will also be [illegal] to use a mobile phone while riding. Police officers and traffic [guards] will be on duty outside every school in the morning and afternoon. Drivers who [break] these rules more than twice may lose their license. Thank you for your attention.",
+  "tr": "Xin chú ý. Đây là thông báo của công an thành phố. Từ ngày một tháng tới, sẽ có những quy định mới dành cho người lái xe ở trung tâm thành phố. Giới hạn tốc độ gần trường học sẽ là ba mươi ki-lô-mét một giờ. Tất cả hành khách trên ô tô đều phải thắt dây an toàn, kể cả những người ngồi ở ghế sau. Người đi xe máy không đội mũ bảo hiểm sẽ phải nộp phạt. Việc sử dụng điện thoại di động khi đang lái xe cũng sẽ là bất hợp pháp. Cảnh sát và nhân viên điều tiết giao thông sẽ làm nhiệm vụ trước cổng mọi trường học vào buổi sáng và buổi chiều. Những người lái xe vi phạm các quy định này quá hai lần có thể bị tước giấy phép lái xe. Cảm ơn quý vị đã chú ý lắng nghe.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/rulz/",
+    "m": "quy định, luật lệ"
+   },
+   {
+    "p": "n",
+    "i": "/ˈlɪmɪt/",
+    "m": "giới hạn (tốc độ)"
+   },
+   {
+    "p": "n",
+    "i": "/bɛlt/",
+    "m": "dây (dây an toàn)"
+   },
+   {
+    "p": "n",
+    "i": "/faɪn/",
+    "m": "tiền phạt"
+   },
+   {
+    "p": "adj",
+    "i": "/ɪˈliɡəl/",
+    "m": "bất hợp pháp"
+   },
+   {
+    "p": "n",
+    "i": "/ɡɑrdz/",
+    "m": "người bảo vệ, người trông coi"
+   },
+   {
+    "p": "v",
+    "i": "/breɪk/",
+    "m": "vi phạm (luật)"
+   }
+  ]
+ }
 ]

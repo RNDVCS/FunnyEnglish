@@ -1,4 +1,193 @@
 [
-{"title": "Vietnamese film breaks box office records", "vi": "Phim Việt phá kỷ lục phòng vé", "text": "A new Vietnamese comedy has become the most successful film in the country's history, earning more than any foreign [blockbuster] this year. The film tells the story of a poor family who open a small restaurant in the city. Film [critics] have praised the clever story and the talented young [cast]. Many viewers say they laughed and cried at the same time. The director, who was once a stand-up [comedian], said she never expected such success. At the [premiere] last month, fans waited for hours outside the cinema to get autographs from the stars. The film's [soundtrack] has also become a hit on music apps. Producers have already announced that a [sequel] will be released next year.", "tr": "Một bộ phim hài mới của Việt Nam đã trở thành bộ phim thành công nhất trong lịch sử nước này, thu về nhiều tiền hơn bất kỳ bộ phim bom tấn nước ngoài nào trong năm nay. Bộ phim kể câu chuyện về một gia đình nghèo mở một nhà hàng nhỏ trong thành phố. Các nhà phê bình điện ảnh đã khen ngợi cốt truyện thông minh và dàn diễn viên trẻ tài năng. Nhiều khán giả cho biết họ vừa cười vừa khóc. Nữ đạo diễn, người từng là một diễn viên hài độc thoại, cho biết cô chưa bao giờ nghĩ sẽ thành công đến vậy. Tại buổi công chiếu vào tháng trước, người hâm mộ đã chờ hàng giờ bên ngoài rạp để xin chữ ký của các ngôi sao. Nhạc phim cũng đã trở thành bản hit trên các ứng dụng nghe nhạc. Các nhà sản xuất đã thông báo phần tiếp theo sẽ ra mắt vào năm sau."},
-{"title": "Historic theater reopens with a new play", "vi": "Nhà hát lâu đời mở cửa trở lại với vở kịch mới", "text": "After three years of repairs, the city's oldest theater reopened last night with a new play by a young local [playwright]. The building now has modern lights and sound, but its beautiful ceiling and [sculptures] have been carefully kept. The actors had only two weeks of [rehearsals], yet the performance was a great success. When the curtain fell, the audience stood up and gave the cast five minutes of [applause]. The theater will also host concerts by the city [orchestra] and evenings of poetry and [folk] music. Its director hopes to attract young people who usually spend their free time watching films online. Tickets are cheap for students, and some shows will have English [subtitles] for foreign visitors. A [portrait] gallery on the second floor will open next month.", "tr": "Sau ba năm tu sửa, nhà hát lâu đời nhất thành phố đã mở cửa trở lại vào tối qua với vở kịch mới của một nhà viết kịch trẻ địa phương. Tòa nhà giờ có hệ thống ánh sáng và âm thanh hiện đại, nhưng trần nhà tuyệt đẹp và các tác phẩm điêu khắc vẫn được giữ gìn cẩn thận. Các diễn viên chỉ có hai tuần tập luyện, nhưng buổi diễn đã thành công rực rỡ. Khi màn hạ xuống, khán giả đứng dậy và vỗ tay suốt năm phút dành cho dàn diễn viên. Nhà hát cũng sẽ tổ chức các buổi hòa nhạc của dàn nhạc thành phố và những đêm thơ ca, nhạc dân gian. Giám đốc nhà hát hy vọng sẽ thu hút những người trẻ thường dành thời gian rảnh để xem phim trên mạng. Vé dành cho sinh viên có giá rẻ, và một số buổi diễn sẽ có phụ đề tiếng Anh cho khách nước ngoài. Một phòng trưng bày tranh chân dung ở tầng hai sẽ mở cửa vào tháng tới."}
+ {
+  "title": "Vietnamese film breaks box office records",
+  "vi": "Phim Việt phá kỷ lục phòng vé",
+  "type": "news",
+  "text": "A new Vietnamese comedy has become the most successful film in the country's history, earning more than any foreign [blockbuster] this year. The film tells the story of a poor family who open a small restaurant in the city. Film [critics] have praised the clever story and the talented young [cast]. Many viewers say they laughed and cried at the same time. The director, who was once a stand-up [comedian], said she never expected such success. At the [premiere] last month, fans waited for hours outside the cinema to get autographs from the stars. The film's [soundtrack] has also become a hit on music apps. Producers have already announced that a [sequel] will be released next year.",
+  "tr": "Một bộ phim hài mới của Việt Nam đã trở thành bộ phim thành công nhất trong lịch sử nước này, thu về nhiều tiền hơn bất kỳ bộ phim bom tấn nước ngoài nào trong năm nay. Bộ phim kể câu chuyện về một gia đình nghèo mở một nhà hàng nhỏ trong thành phố. Các nhà phê bình điện ảnh đã khen ngợi cốt truyện thông minh và dàn diễn viên trẻ tài năng. Nhiều khán giả cho biết họ vừa cười vừa khóc. Nữ đạo diễn, người từng là một diễn viên hài độc thoại, cho biết cô chưa bao giờ nghĩ sẽ thành công đến vậy. Tại buổi công chiếu vào tháng trước, người hâm mộ đã chờ hàng giờ bên ngoài rạp để xin chữ ký của các ngôi sao. Nhạc phim cũng đã trở thành bản hit trên các ứng dụng nghe nhạc. Các nhà sản xuất đã thông báo phần tiếp theo sẽ ra mắt vào năm sau.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈblɑkˌbʌstɚ/",
+    "m": "phim bom tấn"
+   },
+   {
+    "p": "n",
+    "i": "/ˈkrɪtɪks/",
+    "m": "nhà phê bình"
+   },
+   {
+    "p": "n",
+    "i": "/kæst/",
+    "m": "dàn diễn viên"
+   },
+   {
+    "p": "n",
+    "i": "/kəˈmidiən/",
+    "m": "diễn viên hài"
+   },
+   {
+    "p": "n",
+    "i": "/prɪˈmɪr/",
+    "m": "buổi công chiếu"
+   },
+   {
+    "p": "n",
+    "i": "/ˈsaʊndˌtræk/",
+    "m": "nhạc phim"
+   },
+   {
+    "p": "n",
+    "i": "/ˈsikwəl/",
+    "m": "phần tiếp theo"
+   }
+  ]
+ },
+ {
+  "title": "Historic theater reopens with a new play",
+  "vi": "Nhà hát lâu đời mở cửa trở lại với vở kịch mới",
+  "type": "news",
+  "text": "After three years of repairs, the city's oldest theater reopened last night with a new play by a young local [playwright]. The building now has modern lights and sound, but its beautiful ceiling and [sculptures] have been carefully kept. The actors had only two weeks of [rehearsals], yet the performance was a great success. When the curtain fell, the audience stood up and gave the cast five minutes of [applause]. The theater will also host concerts by the city [orchestra] and evenings of poetry and [folk] music. Its director hopes to attract young people who usually spend their free time watching films online. Tickets are cheap for students, and some shows will have English [subtitles] for foreign visitors. A [portrait] gallery on the second floor will open next month.",
+  "tr": "Sau ba năm tu sửa, nhà hát lâu đời nhất thành phố đã mở cửa trở lại vào tối qua với vở kịch mới của một nhà viết kịch trẻ địa phương. Tòa nhà giờ có hệ thống ánh sáng và âm thanh hiện đại, nhưng trần nhà tuyệt đẹp và các tác phẩm điêu khắc vẫn được giữ gìn cẩn thận. Các diễn viên chỉ có hai tuần tập luyện, nhưng buổi diễn đã thành công rực rỡ. Khi màn hạ xuống, khán giả đứng dậy và vỗ tay suốt năm phút dành cho dàn diễn viên. Nhà hát cũng sẽ tổ chức các buổi hòa nhạc của dàn nhạc thành phố và những đêm thơ ca, nhạc dân gian. Giám đốc nhà hát hy vọng sẽ thu hút những người trẻ thường dành thời gian rảnh để xem phim trên mạng. Vé dành cho sinh viên có giá rẻ, và một số buổi diễn sẽ có phụ đề tiếng Anh cho khách nước ngoài. Một phòng trưng bày tranh chân dung ở tầng hai sẽ mở cửa vào tháng tới.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈpleɪˌraɪt/",
+    "m": "nhà viết kịch"
+   },
+   {
+    "p": "n",
+    "i": "/ˈskʌlptʃɚz/",
+    "m": "tác phẩm điêu khắc"
+   },
+   {
+    "p": "n",
+    "i": "/rɪˈhɝsəlz/",
+    "m": "buổi tập dượt"
+   },
+   {
+    "p": "n",
+    "i": "/əˈplɔz/",
+    "m": "tràng vỗ tay"
+   },
+   {
+    "p": "n",
+    "i": "/ˈɔrkɪstrə/",
+    "m": "dàn nhạc"
+   },
+   {
+    "p": "adj",
+    "i": "/foʊk/",
+    "m": "dân gian"
+   },
+   {
+    "p": "n",
+    "i": "/ˈsʌbˌtaɪtəlz/",
+    "m": "phụ đề"
+   },
+   {
+    "p": "n",
+    "i": "/ˈpɔrtrɪt/",
+    "m": "chân dung"
+   }
+  ]
+ },
+ {
+  "title": "Review: Moonlight Harbor, a new musical",
+  "vi": "Nhận xét: vở nhạc kịch mới Moonlight Harbor",
+  "type": "review",
+  "text": "I went to see Moonlight Harbor at the City Opera House on Saturday night, and honestly, it's the best musical I've seen in years. The story follows a young fisherman who dreams of becoming a singer. First of all, the [script] is witty and surprisingly moving. The lead actress has a wonderful voice, and the [choir] of twenty local teenagers adds real energy to the big numbers. My favorite song has a simple [melody] that I was still humming on the bus home. The [composer], who is only twenty-six, clearly knows how to mix pop with traditional music. The [costumes] are colorful too. If I had one criticism, it would be that the second half drags a little, and some scenes could easily be cut. Still, this is a real [masterpiece] of the [genre]. When it finished, the [applause] lasted almost ten minutes. Tickets start at two hundred thousand dong, and the show runs until the end of March. Don't miss it.",
+  "tr": "Tôi đã đi xem vở Moonlight Harbor tại Nhà hát Lớn Thành phố vào tối thứ Bảy, và thành thật mà nói, đây là vở nhạc kịch hay nhất tôi được xem trong nhiều năm qua. Câu chuyện kể về một chàng ngư dân trẻ mơ ước trở thành ca sĩ. Trước hết, kịch bản dí dỏm và cảm động đến bất ngờ. Nữ diễn viên chính có giọng hát tuyệt vời, và dàn hợp xướng gồm hai mươi thiếu niên địa phương mang lại nguồn năng lượng thực sự cho những tiết mục lớn. Bài hát tôi thích nhất có giai điệu đơn giản mà tôi vẫn còn ngân nga trên xe buýt về nhà. Nhà soạn nhạc, mới chỉ hai mươi sáu tuổi, rõ ràng biết cách kết hợp nhạc pop với âm nhạc truyền thống. Trang phục biểu diễn cũng rất rực rỡ. Nếu phải chê một điều, thì đó là nửa sau hơi lê thê, và một số cảnh hoàn toàn có thể cắt bỏ. Dù vậy, đây thực sự là một kiệt tác của thể loại này. Khi vở diễn kết thúc, tràng pháo tay kéo dài gần mười phút. Vé có giá từ hai trăm nghìn đồng, và vở diễn kéo dài đến cuối tháng Ba. Đừng bỏ lỡ nhé.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/skrɪpt/",
+    "m": "kịch bản"
+   },
+   {
+    "p": "n",
+    "i": "/ˈkwaɪɚ/",
+    "m": "dàn hợp xướng"
+   },
+   {
+    "p": "n",
+    "i": "/ˈmɛlədi/",
+    "m": "giai điệu"
+   },
+   {
+    "p": "n",
+    "i": "/kəmˈpoʊzɚ/",
+    "m": "nhà soạn nhạc"
+   },
+   {
+    "p": "n",
+    "i": "/ˈkɑstumz/",
+    "m": "trang phục biểu diễn"
+   },
+   {
+    "p": "n",
+    "i": "/ˈmæstɚˌpis/",
+    "m": "kiệt tác"
+   },
+   {
+    "p": "n",
+    "i": "/ˈʒɑnrə/",
+    "m": "thể loại"
+   },
+   {
+    "p": "n",
+    "i": "/əˈplɔz/",
+    "m": "tràng pháo tay"
+   }
+  ]
+ },
+ {
+  "title": "How a TV sitcom is made",
+  "vi": "Một bộ phim hài tình huống được làm ra như thế nào",
+  "type": "podcast",
+  "text": "Hi everyone, and welcome back to Culture Corner, the podcast about the films, shows and books we love. I'm your host, Linh. Today I'm answering a question that lots of you have sent in. How is a [sitcom] actually made? Well, first, a team of six or seven writers spends about a week on each [episode], and they rewrite the [jokes] again and again. Then, on Thursday, the actors do a full [rehearsal] with cameras. Here's the part that surprised me. On Friday evening, the show is filmed in front of a live [audience] of around two hundred people, so the laughter you hear at home is real. Afterwards, the stars often stay to sign [autographs]. Of course, not every show becomes a hit, and many young actors find that [fame] doesn't last. Next week, I'll be chatting with a comedian who has written for three different [series]. So send in your questions by Wednesday. See you then!",
+  "tr": "Chào mọi người, chào mừng các bạn quay lại với Culture Corner, podcast về những bộ phim, chương trình và cuốn sách mà chúng ta yêu thích. Tôi là Linh, người dẫn chương trình. Hôm nay tôi sẽ trả lời một câu hỏi mà rất nhiều bạn đã gửi đến. Một bộ phim hài tình huống thực ra được làm như thế nào? À, đầu tiên, một nhóm sáu hoặc bảy biên kịch dành khoảng một tuần cho mỗi tập phim, và họ viết đi viết lại các câu đùa nhiều lần. Sau đó, vào thứ Năm, các diễn viên tổng duyệt toàn bộ với máy quay. Đây là phần khiến tôi bất ngờ. Vào tối thứ Sáu, chương trình được quay trước khoảng hai trăm khán giả trực tiếp, nên tiếng cười bạn nghe thấy ở nhà là thật. Sau đó, các ngôi sao thường nán lại để ký tặng. Tất nhiên, không phải chương trình nào cũng thành công, và nhiều diễn viên trẻ nhận ra rằng danh tiếng không kéo dài mãi. Tuần tới, tôi sẽ trò chuyện với một diễn viên hài từng viết kịch bản cho ba bộ phim truyền hình khác nhau. Vì vậy hãy gửi câu hỏi của bạn trước thứ Tư nhé. Hẹn gặp lại!",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈsɪtˌkɑm/",
+    "m": "phim hài tình huống"
+   },
+   {
+    "p": "n",
+    "i": "/ˈɛpəˌsoʊd/",
+    "m": "tập phim"
+   },
+   {
+    "p": "n",
+    "i": "/dʒoʊks/",
+    "m": "câu đùa"
+   },
+   {
+    "p": "n",
+    "i": "/rɪˈhɝsəl/",
+    "m": "buổi tổng duyệt"
+   },
+   {
+    "p": "n",
+    "i": "/ˈɔdiəns/",
+    "m": "khán giả"
+   },
+   {
+    "p": "n",
+    "i": "/ˈɔtəˌɡræfs/",
+    "m": "chữ ký tặng"
+   },
+   {
+    "p": "n",
+    "i": "/feɪm/",
+    "m": "danh tiếng"
+   },
+   {
+    "p": "n",
+    "i": "/ˈsɪriz/",
+    "m": "phim truyền hình dài tập"
+   }
+  ]
+ }
 ]

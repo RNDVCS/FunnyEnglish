@@ -1,4 +1,198 @@
 [
-{"title": "New metro line expected to ease traffic jams", "vi": "Tuyến tàu điện mới được kỳ vọng giảm ùn tắc giao thông", "text": "The city's first metro line will open to passengers next week, officials announced on Monday. The line connects the central station with suburbs in the east, and the journey will take less than thirty minutes. Transport planners hope it will [reduce] traffic congestion, which has become a serious problem during rush hour. Tickets will be [cheap] for students and elderly passengers, and travel will be free for the first two weeks. Some residents are [excited] about the new service, while others are more doubtful. A taxi driver told our reporter that he expects to [lose] customers. Engineers say the project faced many [delays] because of heavy rain and rising costs. Critics also [argue] that some stations are too far from busy neighborhoods. Still, officials insist the line is only the [beginning] of a much larger [network].", "tr": "Tuyến tàu điện đầu tiên của thành phố sẽ bắt đầu đón hành khách từ tuần tới, các quan chức thông báo hôm thứ Hai. Tuyến nối nhà ga trung tâm với các vùng ngoại ô phía đông, và hành trình sẽ mất chưa đến ba mươi phút. Các nhà quy hoạch giao thông hy vọng tuyến tàu sẽ giảm ùn tắc, vốn đã trở thành vấn đề nghiêm trọng vào giờ cao điểm. Giá vé sẽ rẻ cho học sinh, sinh viên và hành khách cao tuổi, và việc đi lại sẽ miễn phí trong hai tuần đầu. Một số người dân rất hào hứng với dịch vụ mới, trong khi những người khác còn hoài nghi. Một tài xế taxi nói với phóng viên của chúng tôi rằng anh dự đoán sẽ mất khách. Các kỹ sư cho biết dự án đã nhiều lần bị chậm trễ do mưa lớn và chi phí tăng cao. Những người chỉ trích cũng cho rằng một số nhà ga nằm quá xa các khu dân cư đông đúc. Tuy vậy, các quan chức khẳng định tuyến tàu này mới chỉ là khởi đầu của một mạng lưới lớn hơn nhiều."},
-{"title": "Hoi An struggles with record tourist numbers", "vi": "Hội An chật vật với lượng du khách kỷ lục", "text": "Tourist numbers in the old town of Hoi An have returned to record levels, but not everyone is celebrating. Local residents say the narrow streets are becoming too [crowded], especially in the evening when lantern boats fill the river. Some families have [moved] out of the center because of noise and rising rents. Authorities are now [considering] a limit on the number of visitors allowed into the old quarter each day. Tour operators fear that such a rule could [damage] businesses that depend on tourism. However, conservation groups argue that the town's [heritage] must be protected for future generations. Our correspondent reports that many visitors are also [disappointed] by the long lines at popular sites. One traveler from Australia said she would [prefer] to come back during the quieter rainy [season].", "tr": "Lượng du khách đến phố cổ Hội An đã trở lại mức kỷ lục, nhưng không phải ai cũng vui mừng. Người dân địa phương cho biết những con phố hẹp đang trở nên quá đông đúc, đặc biệt là vào buổi tối khi những chiếc thuyền thả đèn lồng phủ kín dòng sông. Một số gia đình đã chuyển ra khỏi trung tâm vì tiếng ồn và giá thuê nhà tăng. Chính quyền hiện đang cân nhắc giới hạn số lượng du khách được vào khu phố cổ mỗi ngày. Các công ty lữ hành lo ngại rằng quy định như vậy có thể gây thiệt hại cho những doanh nghiệp sống nhờ du lịch. Tuy nhiên, các nhóm bảo tồn cho rằng di sản của thị trấn phải được bảo vệ cho các thế hệ tương lai. Phóng viên của chúng tôi cho biết nhiều du khách cũng thất vọng vì phải xếp hàng dài ở các điểm tham quan nổi tiếng. Một du khách đến từ Úc nói rằng cô muốn quay lại vào mùa mưa, khi nơi đây yên tĩnh hơn."}
+ {
+  "title": "New metro line expected to ease traffic jams",
+  "vi": "Tuyến tàu điện mới được kỳ vọng giảm ùn tắc giao thông",
+  "type": "news",
+  "text": "The city's first metro line will open to passengers next week, officials announced on Monday. The line connects the central station with suburbs in the east, and the journey will take less than thirty minutes. Transport planners hope it will [reduce] traffic congestion, which has become a serious problem during rush hour. Tickets will be [cheap] for students and elderly passengers, and travel will be free for the first two weeks. Some residents are [excited] about the new service, while others are more doubtful. A taxi driver told our reporter that he expects to [lose] customers. Engineers say the project faced many [delays] because of heavy rain and rising costs. Critics also [argue] that some stations are too far from busy neighborhoods. Still, officials insist the line is only the [beginning] of a much larger [network].",
+  "tr": "Tuyến tàu điện đầu tiên của thành phố sẽ bắt đầu đón hành khách từ tuần tới, các quan chức thông báo hôm thứ Hai. Tuyến nối nhà ga trung tâm với các vùng ngoại ô phía đông, và hành trình sẽ mất chưa đến ba mươi phút. Các nhà quy hoạch giao thông hy vọng tuyến tàu sẽ giảm ùn tắc, vốn đã trở thành vấn đề nghiêm trọng vào giờ cao điểm. Giá vé sẽ rẻ cho học sinh, sinh viên và hành khách cao tuổi, và việc đi lại sẽ miễn phí trong hai tuần đầu. Một số người dân rất hào hứng với dịch vụ mới, trong khi những người khác còn hoài nghi. Một tài xế taxi nói với phóng viên của chúng tôi rằng anh dự đoán sẽ mất khách. Các kỹ sư cho biết dự án đã nhiều lần bị chậm trễ do mưa lớn và chi phí tăng cao. Những người chỉ trích cũng cho rằng một số nhà ga nằm quá xa các khu dân cư đông đúc. Tuy vậy, các quan chức khẳng định tuyến tàu này mới chỉ là khởi đầu của một mạng lưới lớn hơn nhiều.",
+  "g": [
+   {
+    "p": "v",
+    "i": "/rɪˈdus/",
+    "m": "giảm"
+   },
+   {
+    "p": "adj",
+    "i": "/tʃip/",
+    "m": "rẻ"
+   },
+   {
+    "p": "adj",
+    "i": "/ɪkˈsaɪtɪd/",
+    "m": "hào hứng"
+   },
+   {
+    "p": "v",
+    "i": "/luz/",
+    "m": "mất"
+   },
+   {
+    "p": "n",
+    "i": "/dɪˈleɪz/",
+    "m": "sự chậm trễ"
+   },
+   {
+    "p": "v",
+    "i": "/ˈɑrɡju/",
+    "m": "cho rằng"
+   },
+   {
+    "p": "n",
+    "i": "/bɪˈɡɪnɪŋ/",
+    "m": "sự khởi đầu"
+   },
+   {
+    "p": "n",
+    "i": "/ˈnɛtˌwɝk/",
+    "m": "mạng lưới"
+   }
+  ]
+ },
+ {
+  "title": "Hoi An struggles with record tourist numbers",
+  "vi": "Hội An chật vật với lượng du khách kỷ lục",
+  "type": "news",
+  "text": "Tourist numbers in the old town of Hoi An have returned to record levels, but not everyone is celebrating. Local residents say the narrow streets are becoming too [crowded], especially in the evening when lantern boats fill the river. Some families have [moved] out of the center because of noise and rising rents. Authorities are now [considering] a limit on the number of visitors allowed into the old quarter each day. Tour operators fear that such a rule could [damage] businesses that depend on tourism. However, conservation groups argue that the town's [heritage] must be protected for future generations. Our correspondent reports that many visitors are also [disappointed] by the long lines at popular sites. One traveler from Australia said she would [prefer] to come back during the quieter rainy [season].",
+  "tr": "Lượng du khách đến phố cổ Hội An đã trở lại mức kỷ lục, nhưng không phải ai cũng vui mừng. Người dân địa phương cho biết những con phố hẹp đang trở nên quá đông đúc, đặc biệt là vào buổi tối khi những chiếc thuyền thả đèn lồng phủ kín dòng sông. Một số gia đình đã chuyển ra khỏi trung tâm vì tiếng ồn và giá thuê nhà tăng. Chính quyền hiện đang cân nhắc giới hạn số lượng du khách được vào khu phố cổ mỗi ngày. Các công ty lữ hành lo ngại rằng quy định như vậy có thể gây thiệt hại cho những doanh nghiệp sống nhờ du lịch. Tuy nhiên, các nhóm bảo tồn cho rằng di sản của thị trấn phải được bảo vệ cho các thế hệ tương lai. Phóng viên của chúng tôi cho biết nhiều du khách cũng thất vọng vì phải xếp hàng dài ở các điểm tham quan nổi tiếng. Một du khách đến từ Úc nói rằng cô muốn quay lại vào mùa mưa, khi nơi đây yên tĩnh hơn.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˈkraʊdɪd/",
+    "m": "đông đúc"
+   },
+   {
+    "p": "v",
+    "i": "/muvd/",
+    "m": "chuyển đi"
+   },
+   {
+    "p": "v",
+    "i": "/kənˈsɪdərɪŋ/",
+    "m": "cân nhắc"
+   },
+   {
+    "p": "v",
+    "i": "/ˈdæmɪdʒ/",
+    "m": "gây thiệt hại"
+   },
+   {
+    "p": "n",
+    "i": "/ˈhɛrɪtɪdʒ/",
+    "m": "di sản"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌdɪsəˈpɔɪntɪd/",
+    "m": "thất vọng"
+   },
+   {
+    "p": "v",
+    "i": "/prɪˈfɝ/",
+    "m": "thích hơn"
+   },
+   {
+    "p": "n",
+    "i": "/ˈsizən/",
+    "m": "mùa"
+   }
+  ]
+ },
+ {
+  "title": "Welcome to Singapore: your tour briefing",
+  "vi": "Chào mừng đến Singapore: phổ biến lịch trình",
+  "type": "guide",
+  "text": "Good evening, everyone, and welcome to Singapore. My name is Ken, and I'll be your tour leader for the next five days. Before we get on the coach, let me quickly go through the [itinerary]. Tonight is free, so get some rest. Tomorrow morning, we'll walk along the river to see the city's most famous [landmark], the Merlion statue. In the afternoon, we'll explore the gardens, where the view from the treetop walk is absolutely [breathtaking]. On day three, we'll take a boat to a quiet, [remote] island where people still live in wooden houses. In the evening, you can try some [exotic] fruit at the night market. If you'd like to [navigate] the city on your own, download the metro app, because it's the easiest way to get around. On our last day, the coach leaves at six in the morning, because the airport [terminal] gets very busy. And if you have a [layover] in Bangkok, please keep your boarding pass somewhere safe.",
+  "tr": "Chào buổi tối mọi người, chào mừng các bạn đến Singapore. Tôi tên là Ken, và tôi sẽ là trưởng đoàn của các bạn trong năm ngày tới. Trước khi lên xe, tôi xin điểm qua lịch trình. Tối nay là thời gian tự do, nên các bạn hãy nghỉ ngơi nhé. Sáng mai, chúng ta sẽ đi bộ dọc bờ sông để ngắm địa danh nổi tiếng nhất thành phố, tượng Sư tử biển. Buổi chiều, chúng ta sẽ khám phá các khu vườn, nơi quang cảnh từ lối đi trên ngọn cây đẹp ngoạn mục. Vào ngày thứ ba, chúng ta sẽ đi thuyền đến một hòn đảo yên bình, hẻo lánh, nơi người dân vẫn sống trong những ngôi nhà gỗ. Buổi tối, các bạn có thể nếm thử trái cây lạ ở chợ đêm. Nếu bạn muốn tự tìm đường khám phá thành phố, hãy tải ứng dụng tàu điện ngầm, vì đó là cách dễ nhất để đi lại. Vào ngày cuối, xe sẽ khởi hành lúc sáu giờ sáng, vì nhà ga sân bay rất đông đúc. Và nếu bạn có chặng quá cảnh ở Bangkok, xin hãy giữ thẻ lên máy bay ở nơi an toàn.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/aɪˈtɪnəˌrɛri/",
+    "m": "lịch trình"
+   },
+   {
+    "p": "n",
+    "i": "/ˈlændˌmɑrk/",
+    "m": "địa danh nổi tiếng"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈbrɛθˌteɪkɪŋ/",
+    "m": "đẹp ngoạn mục"
+   },
+   {
+    "p": "adj",
+    "i": "/rɪˈmoʊt/",
+    "m": "hẻo lánh"
+   },
+   {
+    "p": "adj",
+    "i": "/ɪɡˈzɑtɪk/",
+    "m": "lạ, ngoại lai"
+   },
+   {
+    "p": "v",
+    "i": "/ˈnævəˌɡeɪt/",
+    "m": "tìm đường"
+   },
+   {
+    "p": "n",
+    "i": "/ˈtɝmənəl/",
+    "m": "nhà ga sân bay"
+   },
+   {
+    "p": "n",
+    "i": "/ˈleɪˌoʊvɚ/",
+    "m": "chặng quá cảnh"
+   }
+  ]
+ },
+ {
+  "title": "Review: two days on a bay cruise",
+  "vi": "Nhận xét: hai ngày du thuyền trên vịnh",
+  "type": "review",
+  "text": "Last month my husband and I booked a two-day cruise around Lan Ha Bay, and I'd like to share our experience. Overall, it was a wonderful [voyage], though not everything was perfect. Let's start with the positives. The [scenery] was stunning, with hundreds of limestone islands rising out of calm green water. Our [cabin] was clean and surprisingly [spacious], with a large window facing the sea. The [crew] were friendly and always ready to help, and the seafood dinner was delicious. On the second morning, we went kayaking through caves, which was the highlight of the trip. Now for the negatives. The bus from Hanoi was two hours late because of heavy [congestion] on the highway. Also, our first booking was cancelled because of a storm warning, and the company charged us a fee to rebook, even though the [cancellation] wasn't our fault. Even so, I'd definitely [recommend] this cruise, and I'd give it four stars out of five.",
+  "tr": "Tháng trước, tôi và chồng đã đặt một chuyến du thuyền hai ngày quanh vịnh Lan Hạ, và tôi muốn chia sẻ trải nghiệm của chúng tôi. Nhìn chung, đó là một chuyến hải trình tuyệt vời, dù không phải mọi thứ đều hoàn hảo. Hãy bắt đầu với những điểm tích cực. Phong cảnh đẹp đến choáng ngợp, với hàng trăm hòn đảo đá vôi nhô lên khỏi mặt nước xanh lặng sóng. Cabin của chúng tôi sạch sẽ và rộng rãi đến bất ngờ, với một ô cửa sổ lớn nhìn ra biển. Thủy thủ đoàn thân thiện và luôn sẵn lòng giúp đỡ, còn bữa tối hải sản thì rất ngon. Sáng ngày thứ hai, chúng tôi chèo thuyền kayak qua các hang động, đó là điểm nhấn của chuyến đi. Giờ đến những điểm tiêu cực. Xe buýt từ Hà Nội đến muộn hai tiếng vì đường cao tốc ùn tắc nặng. Ngoài ra, lần đặt chỗ đầu tiên của chúng tôi bị hủy vì cảnh báo bão, và công ty còn thu phí đặt lại, dù việc hủy chuyến không phải lỗi của chúng tôi. Dù vậy, tôi chắc chắn sẽ giới thiệu chuyến du thuyền này, và tôi chấm bốn trên năm sao.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈvɔɪɪdʒ/",
+    "m": "chuyến hải trình"
+   },
+   {
+    "p": "n",
+    "i": "/ˈsinəri/",
+    "m": "phong cảnh"
+   },
+   {
+    "p": "n",
+    "i": "/ˈkæbɪn/",
+    "m": "buồng ngủ trên tàu"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈspeɪʃəs/",
+    "m": "rộng rãi"
+   },
+   {
+    "p": "n",
+    "i": "/kru/",
+    "m": "thủy thủ đoàn"
+   },
+   {
+    "p": "n",
+    "i": "/kənˈdʒɛstʃən/",
+    "m": "sự ùn tắc"
+   },
+   {
+    "p": "n",
+    "i": "/ˌkænsəˈleɪʃən/",
+    "m": "việc hủy chuyến"
+   },
+   {
+    "p": "v",
+    "i": "/ˌrɛkəˈmɛnd/",
+    "m": "giới thiệu"
+   }
+  ]
+ }
 ]

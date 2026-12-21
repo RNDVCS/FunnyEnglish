@@ -3,12 +3,14 @@
  * Kiểm tra dữ liệu trong data/.
  *   node tools/validate.js          -> kiểm tra mọi cấp độ
  *   node tools/validate.js b1       -> chỉ kiểm tra cấp B1
+ * Có tools/cambridge/levels.json (tạo bằng tools/cambridge/fetch.py) thì kiểm tra thêm cấp độ theo Cambridge.
  * Thoát với mã 1 nếu có lỗi (ERROR). Cảnh báo (WARN) không làm hỏng build.
  */
 'use strict';
 const fs = require('fs');
 const path = require('path');
 const CATALOG = require('../assets/js/catalog.js');
+const CAM = require('./cambridge.js');
 
 const ROOT = path.join(__dirname, '..');
 const only = process.argv[2] ? process.argv[2].toLowerCase() : null;
@@ -20,7 +22,11 @@ const WORD_RE = /^[A-Za-z](?:[A-Za-z'\- ]*[A-Za-z])?$/;
 const TOKEN_RE = /^[A-Za-z](?:[A-Za-z'\-]*[A-Za-z])?$/;
 const EX_LIMITS = { a1: [3, 9], a2: [4, 10], b1: [5, 12], b2: [5, 12], c1: [6, 14], c2: [6, 14] };
 const PASSAGE_WORDS = { a1: [40, 100], a2: [50, 120], b1: [70, 150], b2: [90, 170], c1: [100, 190], c2: [110, 200] };
-const MIN_WORDS_PER_TOPIC = 20;
+// Số từ mỗi file chủ đề: tối thiểu (mục tiêu: A1 28, A2 32, B1–C2 44, IELTS 32)
+const MIN_WORDS = { a1: 16, a2: 24, b1: 32, b2: 32, c1: 32, c2: 32 };
+const MIN_WORDS_IELTS = 28, MAX_WORDS = 60;
+const MIN_PASSAGES = 4, MIN_PASSAGES_IELTS = 3;
+const GENRES = Object.keys(CATALOG.genres);
 
 let errors = 0, warnings = 0;
 const err = (f, m) => { errors++; console.log('ERROR ' + f + ': ' + m); };
@@ -47,6 +53,22 @@ function checkExample(f, label, text, lv, isTranslation) {
   if ((text.match(/[.?!]/g) || []).length > 1) err(f, label + ': chỉ được 1 câu: ' + text);
 }
 
+// "g": nghĩa theo ngữ cảnh của từng chỗ trống, đúng thứ tự: [{"p": "v", "i": "/ˈoʊpənd/", "m": "khai trương"}, ...]
+function checkGloss(f, L, g, blanks) {
+  if (!Array.isArray(g)) { err(f, L + ': thiếu "g" (nghĩa của ' + blanks.length + ' chỗ trống)'); return; }
+  if (g.length !== blanks.length) { err(f, L + ': "g" có ' + g.length + ' mục nhưng có ' + blanks.length + ' chỗ trống'); return; }
+  g.forEach((x, i) => {
+    const B = L + ' g[' + i + '] (' + blanks[i] + ')';
+    if (!x || typeof x !== 'object') { err(f, B + ': phải là {p, i, m}'); return; }
+    const keys = Object.keys(x).sort().join(',');
+    if (keys !== 'i,m,p') err(f, B + ': khóa phải đúng là p,i,m (đang có ' + keys + ')');
+    if (!POS.includes(x.p)) err(f, B + ': "p" phải là một trong ' + POS.join(', '));
+    if (typeof x.i !== 'string' || !/^\/[^/]+\/$/.test(x.i)) err(f, B + ': "i" phải là IPA trong dấu /.../');
+    if (typeof x.m !== 'string' || !x.m.trim()) err(f, B + ': thiếu nghĩa "m"');
+    else if (x.m.length > 40) warn(f, B + ': nghĩa hơi dài (' + x.m.length + ' ký tự), nên ≤ 40');
+  });
+}
+
 const allWordsByLevel = {};
 
 for (const lv of levels) {
@@ -54,7 +76,7 @@ for (const lv of levels) {
   allWordsByLevel[lv] = seen;
   for (const tp of CATALOG.topics) {
     if (!CATALOG.hasLevel(tp, lv)) continue;
-    const maxPhr = tp.group === 'ielts' ? 8 : 4;
+    const ielts = tp.group === 'ielts';
     // ---------- Từ vựng ----------
     const vf = path.join(ROOT, 'data', 'vocab', lv, tp.id + '.json');
     const vocab = readJSON(vf);
@@ -62,7 +84,10 @@ for (const lv of levels) {
       const f = rel(vf);
       if (!Array.isArray(vocab)) err(f, 'phải là một mảng');
       else {
-        if (vocab.length < MIN_WORDS_PER_TOPIC) err(f, 'cần ít nhất ' + MIN_WORDS_PER_TOPIC + ' từ, hiện có ' + vocab.length);
+        const minW = ielts ? MIN_WORDS_IELTS : MIN_WORDS[lv];
+        if (vocab.length < minW) err(f, 'cần ít nhất ' + minW + ' từ, hiện có ' + vocab.length);
+        if (vocab.length > MAX_WORDS) err(f, 'tối đa ' + MAX_WORDS + ' từ, hiện có ' + vocab.length);
+        const maxPhr = ielts ? Math.max(8, Math.ceil(vocab.length * 0.3)) : Math.max(4, Math.ceil(vocab.length * 0.15));
         let phrCount = 0;
         vocab.forEach((it, idx) => {
           const L = '#' + idx + ' ' + (it && it.w);
@@ -79,6 +104,10 @@ for (const lv of levels) {
             else seen.set(key, tp.id);
           }
           if (!POS.includes(it.p)) err(f, L + ': "p" phải là một trong ' + POS.join(', '));
+          else if (CAM.available && typeof it.w === 'string') {
+            const c = CAM.check(it.w, it.p, lv, ielts);
+            if (!c.ok) err(f, L + ': ' + c.why + (c.to ? ' → chuyển sang data/vocab/' + c.to + '/' + tp.id + '.json hoặc thay từ khác' : ' → thay từ khác'));
+          }
           if (typeof it.i !== 'string' || !/^\/[^/]+\/$/.test(it.i)) err(f, L + ': "i" phải là IPA trong dấu /.../');
           if (typeof it.m !== 'string' || !it.m.trim()) err(f, L + ': thiếu nghĩa "m"');
           else if (it.m.length > 45) warn(f, L + ': nghĩa hơi dài (' + it.m.length + ' ký tự), nên ≤ 45');
@@ -100,11 +129,15 @@ for (const lv of levels) {
       const f = rel(lf);
       if (!Array.isArray(listen)) err(f, 'phải là một mảng');
       else {
-        if (listen.length < 2) err(f, 'cần ít nhất 2 bài nghe');
+        const minP = ielts ? MIN_PASSAGES_IELTS : MIN_PASSAGES;
+        if (listen.length < minP) err(f, 'cần ít nhất ' + minP + ' bài nghe, hiện có ' + listen.length);
+        const titles = new Set();
         listen.forEach((p, idx) => {
           const L = '#' + idx;
           if (!p || typeof p !== 'object') { err(f, L + ': phần tử không hợp lệ'); return; }
           for (const k of ['title', 'vi', 'text', 'tr']) if (typeof p[k] !== 'string' || !p[k].trim()) err(f, L + ': thiếu "' + k + '"');
+          if (!GENRES.includes(p.type)) err(f, L + ': "type" (dạng bài) phải là một trong ' + GENRES.join(', '));
+          if (titles.has(p.title)) err(f, L + ': trùng tiêu đề "' + p.title + '"'); titles.add(p.title);
           if (p.yt != null) {
             if (typeof p.yt !== 'object' || typeof p.yt.id !== 'string') err(f, L + ': "yt" phải dạng {"id": "...", "start": giây, "end": giây}');
           }
@@ -112,6 +145,7 @@ for (const lv of levels) {
           const blanks = [...p.text.matchAll(/\[([^\]]*)\]/g)].map(m => m[1]);
           if (blanks.length < 5 || blanks.length > 10) err(f, L + ': cần 5–10 chỗ trống [..], đang có ' + blanks.length);
           for (const b of blanks) if (!TOKEN_RE.test(b)) err(f, L + ': chỗ trống phải là MỘT từ: [' + b + ']');
+          checkGloss(f, L, p.g, blanks);
           if (/\]\s*\[/.test(p.text)) err(f, L + ': hai chỗ trống không được đứng liền nhau');
           if (/[\[\]]/.test(p.text.replace(/\[[^\]]*\]/g, ''))) err(f, L + ': ngoặc vuông không cân');
           if (/[;"“”()…]/.test(p.text)) err(f, L + ': không dùng ; " ( ) …');
@@ -160,6 +194,7 @@ if (fs.existsSync(NEWS_FILE)) {
     const blanks = [...text.matchAll(/\[([^\]]*)\]/g)].map(m => m[1]);
     if (blanks.length < 5 || blanks.length > 10) err(f, L + ': cần 5–10 chỗ trống, đang có ' + blanks.length);
     for (const b of blanks) if (!TOKEN_RE.test(b)) err(f, L + ': chỗ trống phải là MỘT từ: [' + b + ']');
+    checkGloss(f, L, c.g, blanks);
     if (/\]\s*\[/.test(text)) err(f, L + ': hai chỗ trống không được đứng liền nhau');
     if (c.sents.some(s => (s.match(/\[/g) || []).length > 2)) err(f, L + ': mỗi câu tối đa 2 chỗ trống');
   });
@@ -179,5 +214,6 @@ if (!only) {
   }
 }
 
+if (!CAM.available) console.log('(Chưa có tools/cambridge/levels.json — bỏ qua kiểm tra cấp độ Cambridge. Tạo bằng: python3 tools/cambridge/fetch.py)');
 console.log('\n' + (errors ? '✗' : '✓') + ' ' + errors + ' lỗi, ' + warnings + ' cảnh báo' + (only ? ' (cấp ' + only.toUpperCase() + ')' : ''));
 process.exit(errors ? 1 : 0);

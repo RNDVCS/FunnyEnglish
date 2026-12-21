@@ -1,4 +1,183 @@
 [
-{"title": "Second-Hand Clothes Become a Fashion Trend", "vi": "Quần áo cũ trở thành xu hướng thời trang", "text": "Second-hand clothes are becoming more [fashionable] among young people in big cities. At a weekend market in the city center, hundreds of students searched for old [jackets], jeans and [leather] bags. Most items cost less than a meal in a restaurant. One shop owner said customers like finding [unique] outfits that nobody else is wearing. Others buy used clothes because they want to protect the [environment]. Making a new cotton shirt uses a lot of water and energy. Experts say buying fewer clothes and wearing them for longer is the best [choice] for the planet. Some schools are now holding clothes [exchange] days so students can swap items with friends.", "tr": "Quần áo cũ đang ngày càng trở nên thời thượng với giới trẻ ở các thành phố lớn. Tại một khu chợ cuối tuần ở trung tâm thành phố, hàng trăm sinh viên đã đi tìm những chiếc áo khoác cũ, quần bò và túi da. Hầu hết các món đồ có giá rẻ hơn một bữa ăn ở nhà hàng. Một chủ cửa hàng cho biết khách hàng thích tìm được những bộ trang phục độc đáo không đụng hàng với ai. Những người khác mua quần áo cũ vì muốn bảo vệ môi trường. Làm ra một chiếc áo sơ mi cotton mới tốn rất nhiều nước và năng lượng. Các chuyên gia cho rằng mua ít quần áo hơn và mặc lâu hơn là lựa chọn tốt nhất cho hành tinh. Một số trường học hiện tổ chức những ngày hội đổi quần áo để học sinh có thể trao đổi đồ với bạn bè."},
-{"title": "Silk Village Prepares for Its First Fashion Show", "vi": "Làng lụa chuẩn bị cho buổi trình diễn thời trang đầu tiên", "text": "A traditional silk village near the capital is preparing for its first [fashion] show next month. Local designers will show thirty outfits made from hand-woven [silk] and cotton. The clothes mix modern [styles] with old patterns that have been used in the village for centuries. Young models from the village will walk on a stage built beside the river. One designer said she wanted to [prove] that traditional cloth can look modern and [attractive]. Visitors will also be able to buy [scarves], bags and [jewelry] made by local craftspeople. Organizers hope the show will bring more tourists and help young people keep the village's [craft] alive.", "tr": "Một làng lụa truyền thống gần thủ đô đang chuẩn bị cho buổi trình diễn thời trang đầu tiên vào tháng tới. Các nhà thiết kế địa phương sẽ giới thiệu ba mươi bộ trang phục làm từ lụa và vải bông dệt tay. Những bộ trang phục này kết hợp phong cách hiện đại với những hoa văn cổ đã được dùng trong làng qua nhiều thế kỷ. Những người mẫu trẻ của làng sẽ trình diễn trên một sân khấu dựng bên bờ sông. Một nhà thiết kế cho biết chị muốn chứng minh rằng vải truyền thống cũng có thể trông hiện đại và cuốn hút. Du khách cũng có thể mua khăn, túi xách và đồ trang sức do các nghệ nhân địa phương làm ra. Ban tổ chức hy vọng buổi trình diễn sẽ thu hút thêm khách du lịch và giúp người trẻ giữ gìn nghề truyền thống của làng."}
+ {
+  "title": "Second-Hand Clothes Become a Fashion Trend",
+  "vi": "Quần áo cũ trở thành xu hướng thời trang",
+  "type": "news",
+  "text": "Second-hand clothes are becoming more [fashionable] among young people in big cities. At a weekend market in the city center, hundreds of students searched for old [jackets], jeans and [leather] bags. Most items cost less than a meal in a restaurant. One shop owner said customers like finding [unique] outfits that nobody else is wearing. Others buy used clothes because they want to protect the [environment]. Making a new cotton shirt uses a lot of water and energy. Experts say buying fewer clothes and wearing them for longer is the best [choice] for the planet. Some schools are now holding clothes [exchange] days so students can swap items with friends.",
+  "tr": "Quần áo cũ đang ngày càng trở nên thời thượng với giới trẻ ở các thành phố lớn. Tại một khu chợ cuối tuần ở trung tâm thành phố, hàng trăm sinh viên đã đi tìm những chiếc áo khoác cũ, quần bò và túi da. Hầu hết các món đồ có giá rẻ hơn một bữa ăn ở nhà hàng. Một chủ cửa hàng cho biết khách hàng thích tìm được những bộ trang phục độc đáo không đụng hàng với ai. Những người khác mua quần áo cũ vì muốn bảo vệ môi trường. Làm ra một chiếc áo sơ mi cotton mới tốn rất nhiều nước và năng lượng. Các chuyên gia cho rằng mua ít quần áo hơn và mặc lâu hơn là lựa chọn tốt nhất cho hành tinh. Một số trường học hiện tổ chức những ngày hội đổi quần áo để học sinh có thể trao đổi đồ với bạn bè.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˈfæʃənəbəl/",
+    "m": "hợp thời trang"
+   },
+   {
+    "p": "n",
+    "i": "/ˈdʒækɪts/",
+    "m": "áo khoác"
+   },
+   {
+    "p": "n",
+    "i": "/ˈlɛðər/",
+    "m": "da thuộc"
+   },
+   {
+    "p": "adj",
+    "i": "/juˈnik/",
+    "m": "độc đáo, có một không hai"
+   },
+   {
+    "p": "n",
+    "i": "/ɪnˈvaɪrənmənt/",
+    "m": "môi trường"
+   },
+   {
+    "p": "n",
+    "i": "/tʃɔɪs/",
+    "m": "lựa chọn"
+   },
+   {
+    "p": "n",
+    "i": "/ɪksˈtʃeɪndʒ/",
+    "m": "sự trao đổi"
+   }
+  ]
+ },
+ {
+  "title": "Silk Village Prepares for Its First Fashion Show",
+  "vi": "Làng lụa chuẩn bị cho buổi trình diễn thời trang đầu tiên",
+  "type": "news",
+  "text": "A traditional silk village near the capital is preparing for its first [fashion] show next month. Local designers will show thirty outfits made from hand-woven [silk] and cotton. The clothes mix modern [styles] with old patterns that have been used in the village for centuries. Young models from the village will walk on a stage built beside the river. One designer said she wanted to [prove] that traditional cloth can look modern and [attractive]. Visitors will also be able to buy [scarves], bags and [jewelry] made by local craftspeople. Organizers hope the show will bring more tourists and help young people keep the village's [craft] alive.",
+  "tr": "Một làng lụa truyền thống gần thủ đô đang chuẩn bị cho buổi trình diễn thời trang đầu tiên vào tháng tới. Các nhà thiết kế địa phương sẽ giới thiệu ba mươi bộ trang phục làm từ lụa và vải bông dệt tay. Những bộ trang phục này kết hợp phong cách hiện đại với những hoa văn cổ đã được dùng trong làng qua nhiều thế kỷ. Những người mẫu trẻ của làng sẽ trình diễn trên một sân khấu dựng bên bờ sông. Một nhà thiết kế cho biết chị muốn chứng minh rằng vải truyền thống cũng có thể trông hiện đại và cuốn hút. Du khách cũng có thể mua khăn, túi xách và đồ trang sức do các nghệ nhân địa phương làm ra. Ban tổ chức hy vọng buổi trình diễn sẽ thu hút thêm khách du lịch và giúp người trẻ giữ gìn nghề truyền thống của làng.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈfæʃən/",
+    "m": "thời trang"
+   },
+   {
+    "p": "n",
+    "i": "/sɪlk/",
+    "m": "lụa"
+   },
+   {
+    "p": "n",
+    "i": "/staɪlz/",
+    "m": "kiểu dáng, phong cách"
+   },
+   {
+    "p": "v",
+    "i": "/pruv/",
+    "m": "chứng minh"
+   },
+   {
+    "p": "adj",
+    "i": "/əˈtræktɪv/",
+    "m": "hấp dẫn, đẹp mắt"
+   },
+   {
+    "p": "n",
+    "i": "/skɑrvz/",
+    "m": "khăn quàng"
+   },
+   {
+    "p": "n",
+    "i": "/ˈdʒuəlri/",
+    "m": "đồ trang sức"
+   },
+   {
+    "p": "n",
+    "i": "/kræft/",
+    "m": "nghề thủ công"
+   }
+  ]
+ },
+ {
+  "title": "Review: My New Denim Jacket",
+  "vi": "Nhận xét: Chiếc áo khoác bò mới của tôi",
+  "type": "review",
+  "text": "I bought this denim jacket online last month, and I'd like to share my opinion. First, the good points. The [material] is soft but strong, and the [collar] keeps my neck warm on windy days. I chose the dark blue color because it goes well with almost everything, from [casual] jeans to a smart skirt. However, there are a few problems. The [sleeves] are a little too long, so I have to fold them up. Also, the jacket is quite [tight] around the shoulders, so I suggest ordering one size bigger. The price was reasonable, and delivery only took two days. Overall, it's a [stylish] jacket, and I'd [recommend] it to my friends.",
+  "tr": "Tháng trước tôi đã mua chiếc áo khoác bò này trên mạng, và tôi muốn chia sẻ ý kiến của mình. Trước hết là những điểm tốt. Chất liệu mềm nhưng bền, và cổ áo giữ ấm cổ cho tôi vào những ngày nhiều gió. Tôi chọn màu xanh đậm vì nó hợp với gần như mọi thứ, từ quần jean thường ngày đến một chiếc chân váy lịch sự. Tuy nhiên, vẫn có vài vấn đề. Tay áo hơi dài một chút, nên tôi phải xắn lên. Ngoài ra, áo khá chật ở phần vai, nên tôi khuyên bạn nên đặt lớn hơn một cỡ. Giá cả hợp lý, và giao hàng chỉ mất hai ngày. Nhìn chung, đây là một chiếc áo khoác sành điệu, và tôi sẽ giới thiệu nó cho bạn bè.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/məˈtɪriəl/",
+    "m": "chất liệu"
+   },
+   {
+    "p": "n",
+    "i": "/ˈkɑlər/",
+    "m": "cổ áo"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈkæʒuəl/",
+    "m": "thường ngày"
+   },
+   {
+    "p": "n",
+    "i": "/slivz/",
+    "m": "tay áo"
+   },
+   {
+    "p": "adj",
+    "i": "/taɪt/",
+    "m": "chật, bó"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈstaɪlɪʃ/",
+    "m": "sành điệu, hợp mốt"
+   },
+   {
+    "p": "v",
+    "i": "/ˌrɛkəˈmɛnd/",
+    "m": "giới thiệu, khuyên dùng"
+   }
+  ]
+ },
+ {
+  "title": "The Ao Dai: A Short Presentation",
+  "vi": "Áo dài: Bài thuyết trình ngắn",
+  "type": "talk",
+  "text": "Good morning, everyone. My presentation today is about the ao dai, the traditional dress of Vietnam. The ao dai is a long [silk] dress that is worn over [loose] trousers. In the past, both men and women wore it every day. Today, many girls wear a white ao dai as their school [uniform], and women often wear one for [special] occasions like weddings and Tet. There are many different [patterns], from simple flowers to golden dragons. Some designers now make modern versions with short sleeves or bright colors. My grandmother taught me how to [sew] a small one for my doll. In my opinion, the ao dai is beautiful because it is [elegant] and comfortable at the same time. Thank you.",
+  "tr": "Chào buổi sáng mọi người. Bài thuyết trình hôm nay của mình nói về áo dài, trang phục truyền thống của Việt Nam. Áo dài là một chiếc áo lụa dài được mặc bên ngoài một chiếc quần rộng. Ngày xưa, cả nam và nữ đều mặc áo dài hằng ngày. Ngày nay, nhiều nữ sinh mặc áo dài trắng làm đồng phục đi học, và phụ nữ thường mặc áo dài vào những dịp đặc biệt như đám cưới và Tết. Có rất nhiều họa tiết khác nhau, từ những bông hoa đơn giản đến những con rồng vàng. Một số nhà thiết kế ngày nay làm ra các phiên bản hiện đại với tay ngắn hoặc màu sắc tươi sáng. Bà mình đã dạy mình cách may một chiếc áo dài nhỏ cho búp bê. Theo mình, áo dài đẹp vì nó vừa thanh lịch vừa thoải mái. Cảm ơn các bạn.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/sɪlk/",
+    "m": "lụa"
+   },
+   {
+    "p": "adj",
+    "i": "/lus/",
+    "m": "rộng, thụng"
+   },
+   {
+    "p": "n",
+    "i": "/ˈjunəˌfɔrm/",
+    "m": "đồng phục"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈspɛʃəl/",
+    "m": "đặc biệt"
+   },
+   {
+    "p": "n",
+    "i": "/ˈpætərnz/",
+    "m": "họa tiết"
+   },
+   {
+    "p": "v",
+    "i": "/soʊ/",
+    "m": "may (quần áo)"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈɛləɡənt/",
+    "m": "thanh lịch"
+   }
+  ]
+ }
 ]

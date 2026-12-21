@@ -1,4 +1,144 @@
 [
-{"title": "Lecture: How governments set funding priorities", "vi": "Bài giảng: Chính phủ quyết định ưu tiên chi tiêu như thế nào", "text": "Good morning. Today's lecture focuses on a question that every government must answer, namely how to [allocate] a limited budget. Public money comes mainly from [taxation], and citizens naturally expect value in return. Let's begin with healthcare and education, which together account for the largest share of public [expenditure] in most developed countries. Economists generally regard these as investments rather than costs, since a healthy, educated workforce raises long-term [productivity]. Let's turn now to welfare. Supporters argue that a strong safety [net] reduces poverty and crime, while critics claim that overly generous benefits create [dependency]. A third area is infrastructure, such as roads and broadband, which private firms rarely fund on their own. Finally, I want to stress the importance of [transparency]. When spending decisions are made openly, [corruption] becomes far harder to hide and public trust tends to rise.", "tr": "Chào buổi sáng. Bài giảng hôm nay tập trung vào một câu hỏi mà mọi chính phủ đều phải trả lời, đó là làm thế nào để phân bổ một ngân sách có hạn. Tiền công chủ yếu đến từ thuế, và người dân đương nhiên mong nhận lại giá trị tương xứng. Hãy bắt đầu với y tế và giáo dục, hai lĩnh vực cộng lại chiếm phần lớn nhất trong chi tiêu công ở hầu hết các nước phát triển. Các nhà kinh tế học thường coi đây là khoản đầu tư hơn là chi phí, vì một lực lượng lao động khỏe mạnh và có học vấn sẽ nâng cao năng suất lâu dài. Giờ chúng ta chuyển sang phúc lợi. Những người ủng hộ cho rằng một tấm lưới an sinh vững chắc giúp giảm nghèo đói và tội phạm, trong khi những người chỉ trích cho rằng trợ cấp quá hào phóng tạo ra tâm lý ỷ lại. Lĩnh vực thứ ba là cơ sở hạ tầng, như đường sá và mạng băng thông rộng, những thứ mà các công ty tư nhân hiếm khi tự đầu tư. Cuối cùng, tôi muốn nhấn mạnh tầm quan trọng của sự minh bạch. Khi các quyết định chi tiêu được đưa ra công khai, tham nhũng sẽ khó che giấu hơn nhiều và lòng tin của công chúng thường tăng lên."},
-{"title": "Essay: Should governments fund the arts?", "vi": "Bài luận: Chính phủ có nên tài trợ cho nghệ thuật?", "text": "Some people argue that governments should not spend public money on the arts when hospitals and schools are [underfunded]. Although this view is understandable, I believe that a modest arts budget is fully [justified]. Firstly, museums, theaters and festivals attract tourists, generating [revenue] that far exceeds the original investment. Secondly, culture plays a vital role in preserving national [identity] and bringing communities together. For instance, a small grant to a local theater can [revitalize] a struggling town center and create jobs for young people. Of course, essential services must remain the top [priority], and arts funding should be monitored carefully to ensure [accountability]. Nevertheless, I am convinced that a society which neglects its culture becomes poorer in ways that cannot easily be [measured].", "tr": "Một số người cho rằng chính phủ không nên chi tiền công cho nghệ thuật khi bệnh viện và trường học còn thiếu kinh phí. Dù quan điểm này dễ hiểu, tôi tin rằng một khoản ngân sách khiêm tốn cho nghệ thuật là hoàn toàn chính đáng. Thứ nhất, bảo tàng, nhà hát và lễ hội thu hút khách du lịch, tạo ra nguồn thu vượt xa khoản đầu tư ban đầu. Thứ hai, văn hóa đóng vai trò thiết yếu trong việc gìn giữ bản sắc dân tộc và gắn kết cộng đồng. Chẳng hạn, một khoản tài trợ nhỏ cho nhà hát địa phương có thể hồi sinh khu trung tâm của một thị trấn đang khó khăn và tạo việc làm cho người trẻ. Tất nhiên, các dịch vụ thiết yếu phải luôn là ưu tiên hàng đầu, và nguồn tài trợ cho nghệ thuật cần được giám sát cẩn thận để bảo đảm trách nhiệm giải trình. Tuy vậy, tôi tin chắc rằng một xã hội xem nhẹ văn hóa của mình sẽ trở nên nghèo nàn theo những cách không dễ gì đo đếm được."}
+ {
+  "title": "Lecture: How governments set funding priorities",
+  "vi": "Bài giảng: Chính phủ quyết định ưu tiên chi tiêu như thế nào",
+  "type": "lecture",
+  "text": "Good morning. Today's lecture focuses on a question that every government must answer, namely how to [allocate] a limited budget. Public money comes mainly from [taxation], and citizens naturally expect value in return. Let's begin with healthcare and education, which together account for the largest share of public [expenditure] in most developed countries. Economists generally regard these as investments rather than costs, since a healthy, educated workforce raises long-term [productivity]. Let's turn now to welfare. Supporters argue that a strong safety [net] reduces poverty and crime, while critics claim that overly generous benefits create [dependency]. A third area is infrastructure, such as roads and broadband, which private firms rarely fund on their own. Finally, I want to stress the importance of [transparency]. When spending decisions are made openly, [corruption] becomes far harder to hide and public trust tends to rise.",
+  "tr": "Chào buổi sáng. Bài giảng hôm nay tập trung vào một câu hỏi mà mọi chính phủ đều phải trả lời, đó là làm thế nào để phân bổ một ngân sách có hạn. Tiền công chủ yếu đến từ thuế, và người dân đương nhiên mong nhận lại giá trị tương xứng. Hãy bắt đầu với y tế và giáo dục, hai lĩnh vực cộng lại chiếm phần lớn nhất trong chi tiêu công ở hầu hết các nước phát triển. Các nhà kinh tế học thường coi đây là khoản đầu tư hơn là chi phí, vì một lực lượng lao động khỏe mạnh và có học vấn sẽ nâng cao năng suất lâu dài. Giờ chúng ta chuyển sang phúc lợi. Những người ủng hộ cho rằng một tấm lưới an sinh vững chắc giúp giảm nghèo đói và tội phạm, trong khi những người chỉ trích cho rằng trợ cấp quá hào phóng tạo ra tâm lý ỷ lại. Lĩnh vực thứ ba là cơ sở hạ tầng, như đường sá và mạng băng thông rộng, những thứ mà các công ty tư nhân hiếm khi tự đầu tư. Cuối cùng, tôi muốn nhấn mạnh tầm quan trọng của sự minh bạch. Khi các quyết định chi tiêu được đưa ra công khai, tham nhũng sẽ khó che giấu hơn nhiều và lòng tin của công chúng thường tăng lên.",
+  "g": [
+   {
+    "p": "v",
+    "i": "/ˈæləkeɪt/",
+    "m": "phân bổ"
+   },
+   {
+    "p": "n",
+    "i": "/tækˈseɪʃən/",
+    "m": "thuế, việc đánh thuế"
+   },
+   {
+    "p": "n",
+    "i": "/ɪkˈspendɪtʃər/",
+    "m": "chi tiêu"
+   },
+   {
+    "p": "n",
+    "i": "/ˌproʊdʌkˈtɪvəti/",
+    "m": "năng suất"
+   },
+   {
+    "p": "n",
+    "i": "/net/",
+    "m": "lưới (safety net: lưới an sinh)"
+   },
+   {
+    "p": "n",
+    "i": "/dɪˈpendənsi/",
+    "m": "sự phụ thuộc, ỷ lại"
+   },
+   {
+    "p": "n",
+    "i": "/trænsˈpærənsi/",
+    "m": "sự minh bạch"
+   },
+   {
+    "p": "n",
+    "i": "/kəˈrʌpʃən/",
+    "m": "tham nhũng"
+   }
+  ]
+ },
+ {
+  "title": "Essay: Should governments fund the arts?",
+  "vi": "Bài luận: Chính phủ có nên tài trợ cho nghệ thuật?",
+  "type": "essay",
+  "text": "Some people argue that governments should not spend public money on the arts when hospitals and schools are [underfunded]. Although this view is understandable, I believe that a modest arts budget is fully [justified]. Firstly, museums, theaters and festivals attract tourists, generating [revenue] that far exceeds the original investment. Secondly, culture plays a vital role in preserving national [identity] and bringing communities together. For instance, a small grant to a local theater can [revitalize] a struggling town center and create jobs for young people. Of course, essential services must remain the top [priority], and arts funding should be monitored carefully to ensure [accountability]. Nevertheless, I am convinced that a society which neglects its culture becomes poorer in ways that cannot easily be [measured].",
+  "tr": "Một số người cho rằng chính phủ không nên chi tiền công cho nghệ thuật khi bệnh viện và trường học còn thiếu kinh phí. Dù quan điểm này dễ hiểu, tôi tin rằng một khoản ngân sách khiêm tốn cho nghệ thuật là hoàn toàn chính đáng. Thứ nhất, bảo tàng, nhà hát và lễ hội thu hút khách du lịch, tạo ra nguồn thu vượt xa khoản đầu tư ban đầu. Thứ hai, văn hóa đóng vai trò thiết yếu trong việc gìn giữ bản sắc dân tộc và gắn kết cộng đồng. Chẳng hạn, một khoản tài trợ nhỏ cho nhà hát địa phương có thể hồi sinh khu trung tâm của một thị trấn đang khó khăn và tạo việc làm cho người trẻ. Tất nhiên, các dịch vụ thiết yếu phải luôn là ưu tiên hàng đầu, và nguồn tài trợ cho nghệ thuật cần được giám sát cẩn thận để bảo đảm trách nhiệm giải trình. Tuy vậy, tôi tin chắc rằng một xã hội xem nhẹ văn hóa của mình sẽ trở nên nghèo nàn theo những cách không dễ gì đo đếm được.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˌʌndərˈfʌndɪd/",
+    "m": "thiếu kinh phí"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈdʒʌstɪfaɪd/",
+    "m": "chính đáng, hợp lý"
+   },
+   {
+    "p": "n",
+    "i": "/ˈrevənuː/",
+    "m": "nguồn thu"
+   },
+   {
+    "p": "n",
+    "i": "/aɪˈdentəti/",
+    "m": "bản sắc"
+   },
+   {
+    "p": "v",
+    "i": "/riːˈvaɪtəlaɪz/",
+    "m": "hồi sinh, làm sống lại"
+   },
+   {
+    "p": "n",
+    "i": "/praɪˈɔːrəti/",
+    "m": "ưu tiên"
+   },
+   {
+    "p": "n",
+    "i": "/əˌkaʊntəˈbɪləti/",
+    "m": "trách nhiệm giải trình"
+   },
+   {
+    "p": "v",
+    "i": "/ˈmeʒərd/",
+    "m": "đo lường"
+   }
+  ]
+ },
+ {
+  "title": "Speaking Part 2: A Law That Made a Difference",
+  "vi": "Nói phần 2: Một đạo luật đã tạo nên khác biệt",
+  "type": "longturn",
+  "text": "I'd like to talk about a law that I think has made a real difference in my country, which is the rule that everyone riding a motorbike must wear a helmet. It was introduced back in two thousand and seven, when I was still a child, so I don't remember life before it, but my parents say it was quite [controversial] at first. Many people complained that helmets were hot and uncomfortable, especially in summer. However, the government ran a huge public [awareness] campaign, and the police were very strict about [enforcing] the rule, with fines for anyone caught without one. Within a few months, almost everyone had [complied]. What I find impressive is the impact. Deaths and serious head injuries from road accidents fell significantly in the first year. I think the law worked because it was simple, cheap to follow and clearly in the public [interest]. Of course, there are still some [loopholes], and many parents still don't put helmets on young children. But overall, it's a great example of how a [well-designed] policy can save lives.",
+  "tr": "Tôi muốn nói về một đạo luật mà tôi nghĩ đã tạo ra khác biệt thật sự ở đất nước tôi, đó là quy định bắt buộc mọi người đi xe máy phải đội mũ bảo hiểm. Quy định này được ban hành từ năm hai nghìn lẻ bảy, khi tôi còn nhỏ, nên tôi không nhớ cuộc sống trước đó ra sao, nhưng bố mẹ tôi nói ban đầu nó gây khá nhiều tranh cãi. Nhiều người phàn nàn rằng mũ bảo hiểm nóng và khó chịu, nhất là vào mùa hè. Tuy nhiên, chính phủ đã tổ chức một chiến dịch nâng cao nhận thức cộng đồng quy mô lớn, và cảnh sát rất nghiêm khắc trong việc thực thi quy định, phạt tiền bất kỳ ai không đội mũ. Chỉ trong vài tháng, gần như mọi người đều đã tuân thủ. Điều tôi thấy ấn tượng là tác động của nó. Số ca tử vong và chấn thương đầu nghiêm trọng do tai nạn giao thông đã giảm đáng kể ngay trong năm đầu tiên. Tôi nghĩ đạo luật thành công vì nó đơn giản, dễ thực hiện với chi phí thấp và rõ ràng vì lợi ích chung. Tất nhiên vẫn còn một số kẽ hở, và nhiều phụ huynh vẫn không cho trẻ nhỏ đội mũ. Nhưng nhìn chung, đó là một ví dụ tuyệt vời về việc một chính sách được thiết kế tốt có thể cứu sống nhiều người.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˌkɑːntrəˈvɜːrʃəl/",
+    "m": "gây tranh cãi"
+   },
+   {
+    "p": "n",
+    "i": "/əˈwernəs/",
+    "m": "(nâng cao) nhận thức"
+   },
+   {
+    "p": "v",
+    "i": "/ɪnˈfɔːrsɪŋ/",
+    "m": "thực thi"
+   },
+   {
+    "p": "v",
+    "i": "/kəmˈplaɪd/",
+    "m": "tuân thủ"
+   },
+   {
+    "p": "n",
+    "i": "/ˈɪntrəst/",
+    "m": "lợi ích (public interest)"
+   },
+   {
+    "p": "n",
+    "i": "/ˈluːphoʊlz/",
+    "m": "kẽ hở (luật)"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌwel dɪˈzaɪnd/",
+    "m": "được thiết kế tốt"
+   }
+  ]
+ }
 ]

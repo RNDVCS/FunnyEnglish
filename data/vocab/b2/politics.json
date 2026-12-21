@@ -1,26 +1,354 @@
 [
-{"w": "lawmaker", "p": "n", "i": "/ˈlɔːmeɪkər/", "m": "nhà lập pháp, nghị sĩ", "e": "Lawmakers voted to raise the minimum wage.", "t": "Các nhà lập pháp đã bỏ phiếu tăng mức lương tối thiểu."},
-{"w": "ministry", "p": "n", "i": "/ˈmɪnɪstri/", "m": "bộ (cơ quan chính phủ)", "e": "The Ministry of Education plans to change the exam system.", "t": "Bộ Giáo dục dự định thay đổi hệ thống thi cử."},
-{"w": "cabinet", "p": "n", "i": "/ˈkæbɪnət/", "m": "nội các", "e": "The prime minister will meet the cabinet on Monday.", "t": "Thủ tướng sẽ họp với nội các vào thứ Hai."},
-{"w": "opposition", "p": "n", "i": "/ˌɑːpəˈzɪʃn/", "m": "phe đối lập", "e": "The opposition voted against the new budget.", "t": "Phe đối lập đã bỏ phiếu chống lại ngân sách mới."},
-{"w": "constitution", "p": "n", "i": "/ˌkɑːnstəˈtuːʃn/", "m": "hiến pháp", "e": "The constitution protects freedom of speech.", "t": "Hiến pháp bảo vệ quyền tự do ngôn luận."},
-{"w": "majority", "p": "n", "i": "/məˈdʒɔːrəti/", "m": "đa số", "e": "The party won a clear majority in the election.", "t": "Đảng này đã giành đa số rõ ràng trong cuộc bầu cử."},
-{"w": "re-election", "p": "n", "i": "/ˌriːɪˈlekʃn/", "m": "sự tái đắc cử, tái tranh cử", "e": "The governor is hoping to win re-election next year.", "t": "Thống đốc đang hy vọng tái đắc cử vào năm tới."},
-{"w": "governor", "p": "n", "i": "/ˈɡʌvərnər/", "m": "thống đốc, tỉnh trưởng", "e": "The governor visited the areas hit by the floods.", "t": "Thống đốc đã đến thăm các khu vực bị lũ lụt."},
-{"w": "reform", "p": "n", "i": "/rɪˈfɔːrm/", "m": "cuộc cải cách, sự cải cách", "e": "The government promised major reforms to the tax system.", "t": "Chính phủ hứa sẽ cải cách lớn hệ thống thuế."},
-{"w": "inquiry", "p": "n", "i": "/ˈɪŋkwəri/", "m": "cuộc điều tra (chính thức)", "e": "The government has ordered an inquiry into the accident.", "t": "Chính phủ đã ra lệnh mở một cuộc điều tra về vụ tai nạn."},
-{"w": "vandalism", "p": "n", "i": "/ˈvændəlɪzəm/", "m": "hành vi phá hoại tài sản", "e": "The park benches were damaged by vandalism last weekend.", "t": "Những chiếc ghế đá trong công viên đã bị phá hoại vào cuối tuần trước."},
-{"w": "justice", "p": "n", "i": "/ˈdʒʌstɪs/", "m": "công lý", "e": "The families of the victims are still waiting for justice.", "t": "Gia đình các nạn nhân vẫn đang chờ đợi công lý."},
-{"w": "jury", "p": "n", "i": "/ˈdʒʊri/", "m": "bồi thẩm đoàn", "e": "The jury found the man not guilty.", "t": "Bồi thẩm đoàn tuyên người đàn ông vô tội."},
-{"w": "sentence", "p": "v", "i": "/ˈsentəns/", "m": "tuyên án, kết án", "e": "The judge sentenced him to five years in prison.", "t": "Thẩm phán đã tuyên phạt anh ta năm năm tù."},
-{"w": "accuse", "p": "v", "i": "/əˈkjuːz/", "m": "buộc tội, cáo buộc", "e": "The police accused him of stealing a car.", "t": "Cảnh sát cáo buộc anh ta tội trộm xe ô tô."},
-{"w": "smuggle", "p": "v", "i": "/ˈsmʌɡl/", "m": "buôn lậu", "e": "Police caught two men trying to smuggle drugs across the border.", "t": "Cảnh sát đã bắt hai người đàn ông đang tìm cách buôn lậu ma túy qua biên giới."},
-{"w": "kidnap", "p": "v", "i": "/ˈkɪdnæp/", "m": "bắt cóc", "e": "The criminals kidnapped a businessman and asked for money.", "t": "Bọn tội phạm đã bắt cóc một doanh nhân và đòi tiền chuộc."},
-{"w": "robbery", "p": "n", "i": "/ˈrɑːbəri/", "m": "vụ cướp", "e": "Two men were arrested after the bank robbery.", "t": "Hai người đàn ông đã bị bắt sau vụ cướp ngân hàng."},
-{"w": "burglary", "p": "n", "i": "/ˈbɜːrɡləri/", "m": "vụ trộm đột nhập (nhà)", "e": "There has been a rise in burglary in our neighborhood.", "t": "Các vụ trộm đột nhập ở khu phố chúng tôi đã gia tăng."},
-{"w": "fraud", "p": "n", "i": "/frɔːd/", "m": "sự gian lận, lừa đảo", "e": "The manager was jailed for tax fraud.", "t": "Người quản lý bị bỏ tù vì tội gian lận thuế."},
-{"w": "voter", "p": "n", "i": "/ˈvoʊtər/", "m": "cử tri", "e": "Young voters care most about jobs and housing.", "t": "Cử tri trẻ quan tâm nhất đến việc làm và nhà ở."},
-{"w": "poll", "p": "n", "i": "/poʊl/", "m": "cuộc thăm dò dư luận", "e": "A recent poll shows that the president is losing support.", "t": "Một cuộc thăm dò gần đây cho thấy tổng thống đang mất dần sự ủng hộ."},
-{"w": "political party", "p": "n", "i": "/pəˌlɪtɪkl ˈpɑːrti/", "m": "đảng chính trị, chính đảng", "e": "She joined a political party when she was a student.", "t": "Cô ấy gia nhập một đảng chính trị khi còn là sinh viên."},
-{"w": "appeal", "p": "v", "i": "/əˈpiːl/", "m": "kháng cáo", "e": "His lawyers plan to appeal against the decision.", "t": "Các luật sư của anh ta dự định kháng cáo quyết định này."}
+ {
+  "w": "robber",
+  "p": "n",
+  "i": "/ˈrɑːbər/",
+  "m": "tên cướp",
+  "e": "Police are still searching for the armed robbers.",
+  "t": "Cảnh sát vẫn đang truy lùng những tên cướp có vũ trang."
+ },
+ {
+  "w": "pickpocket",
+  "p": "n",
+  "i": "/ˈpɪkpɑːkɪt/",
+  "m": "kẻ móc túi",
+  "e": "Watch your bag because there are pickpockets on the bus.",
+  "t": "Hãy để ý túi xách vì trên xe buýt có kẻ móc túi."
+ },
+ {
+  "w": "burglar",
+  "p": "n",
+  "i": "/ˈbɜːrɡlər/",
+  "m": "kẻ trộm đột nhập",
+  "e": "A burglar broke into our house through the kitchen window.",
+  "t": "Một tên trộm đã đột nhập vào nhà chúng tôi qua cửa sổ bếp."
+ },
+ {
+  "w": "lawmaker",
+  "p": "n",
+  "i": "/ˈlɔːmeɪkər/",
+  "m": "nhà lập pháp, nghị sĩ",
+  "e": "Lawmakers voted to raise the minimum wage.",
+  "t": "Các nhà lập pháp đã bỏ phiếu tăng mức lương tối thiểu."
+ },
+ {
+  "w": "ministry",
+  "p": "n",
+  "i": "/ˈmɪnɪstri/",
+  "m": "bộ (cơ quan chính phủ)",
+  "e": "The Ministry of Education plans to change the exam system.",
+  "t": "Bộ Giáo dục dự định thay đổi hệ thống thi cử."
+ },
+ {
+  "w": "opposition",
+  "p": "n",
+  "i": "/ˌɑːpəˈzɪʃn/",
+  "m": "phe đối lập",
+  "e": "The opposition voted against the new budget.",
+  "t": "Phe đối lập đã bỏ phiếu chống lại ngân sách mới."
+ },
+ {
+  "w": "constitution",
+  "p": "n",
+  "i": "/ˌkɑːnstəˈtuːʃn/",
+  "m": "hiến pháp",
+  "e": "The constitution protects freedom of speech.",
+  "t": "Hiến pháp bảo vệ quyền tự do ngôn luận."
+ },
+ {
+  "w": "majority",
+  "p": "n",
+  "i": "/məˈdʒɔːrəti/",
+  "m": "đa số",
+  "e": "The party won a clear majority in the election.",
+  "t": "Đảng này đã giành đa số rõ ràng trong cuộc bầu cử."
+ },
+ {
+  "w": "re-election",
+  "p": "n",
+  "i": "/ˌriːɪˈlekʃn/",
+  "m": "sự tái đắc cử, tái tranh cử",
+  "e": "The governor is hoping to win re-election next year.",
+  "t": "Thống đốc đang hy vọng tái đắc cử vào năm tới."
+ },
+ {
+  "w": "governor",
+  "p": "n",
+  "i": "/ˈɡʌvərnər/",
+  "m": "thống đốc, tỉnh trưởng",
+  "e": "The governor visited the areas hit by the floods.",
+  "t": "Thống đốc đã đến thăm các khu vực bị lũ lụt."
+ },
+ {
+  "w": "reform",
+  "p": "n",
+  "i": "/rɪˈfɔːrm/",
+  "m": "cuộc cải cách, sự cải cách",
+  "e": "The government promised major reforms to the tax system.",
+  "t": "Chính phủ hứa sẽ cải cách lớn hệ thống thuế."
+ },
+ {
+  "w": "vandalism",
+  "p": "n",
+  "i": "/ˈvændəlɪzəm/",
+  "m": "hành vi phá hoại tài sản",
+  "e": "The park benches were damaged by vandalism last weekend.",
+  "t": "Những chiếc ghế đá trong công viên đã bị phá hoại vào cuối tuần trước."
+ },
+ {
+  "w": "justice",
+  "p": "n",
+  "i": "/ˈdʒʌstɪs/",
+  "m": "công lý",
+  "e": "The families of the victims are still waiting for justice.",
+  "t": "Gia đình các nạn nhân vẫn đang chờ đợi công lý."
+ },
+ {
+  "w": "jury",
+  "p": "n",
+  "i": "/ˈdʒʊri/",
+  "m": "bồi thẩm đoàn",
+  "e": "The jury found the man not guilty.",
+  "t": "Bồi thẩm đoàn tuyên người đàn ông vô tội."
+ },
+ {
+  "w": "accuse",
+  "p": "v",
+  "i": "/əˈkjuːz/",
+  "m": "buộc tội, cáo buộc",
+  "e": "The police accused him of stealing a car.",
+  "t": "Cảnh sát cáo buộc anh ta tội trộm xe ô tô."
+ },
+ {
+  "w": "smuggle",
+  "p": "v",
+  "i": "/ˈsmʌɡl/",
+  "m": "buôn lậu",
+  "e": "Police caught two men trying to smuggle drugs across the border.",
+  "t": "Cảnh sát đã bắt hai người đàn ông đang tìm cách buôn lậu ma túy qua biên giới."
+ },
+ {
+  "w": "kidnap",
+  "p": "v",
+  "i": "/ˈkɪdnæp/",
+  "m": "bắt cóc",
+  "e": "The criminals kidnapped a businessman and asked for money.",
+  "t": "Bọn tội phạm đã bắt cóc một doanh nhân và đòi tiền chuộc."
+ },
+ {
+  "w": "robbery",
+  "p": "n",
+  "i": "/ˈrɑːbəri/",
+  "m": "vụ cướp",
+  "e": "Two men were arrested after the bank robbery.",
+  "t": "Hai người đàn ông đã bị bắt sau vụ cướp ngân hàng."
+ },
+ {
+  "w": "burglary",
+  "p": "n",
+  "i": "/ˈbɜːrɡləri/",
+  "m": "vụ trộm đột nhập (nhà)",
+  "e": "There has been a rise in burglary in our neighborhood.",
+  "t": "Các vụ trộm đột nhập ở khu phố chúng tôi đã gia tăng."
+ },
+ {
+  "w": "fraud",
+  "p": "n",
+  "i": "/frɔːd/",
+  "m": "sự gian lận, lừa đảo",
+  "e": "The manager was jailed for tax fraud.",
+  "t": "Người quản lý bị bỏ tù vì tội gian lận thuế."
+ },
+ {
+  "w": "voter",
+  "p": "n",
+  "i": "/ˈvoʊtər/",
+  "m": "cử tri",
+  "e": "Young voters care most about jobs and housing.",
+  "t": "Cử tri trẻ quan tâm nhất đến việc làm và nhà ở."
+ },
+ {
+  "w": "poll",
+  "p": "n",
+  "i": "/poʊl/",
+  "m": "cuộc thăm dò dư luận",
+  "e": "A recent poll shows that the president is losing support.",
+  "t": "Một cuộc thăm dò gần đây cho thấy tổng thống đang mất dần sự ủng hộ."
+ },
+ {
+  "w": "political party",
+  "p": "n",
+  "i": "/pəˌlɪtɪkl ˈpɑːrti/",
+  "m": "đảng chính trị, chính đảng",
+  "e": "She joined a political party when she was a student.",
+  "t": "Cô ấy gia nhập một đảng chính trị khi còn là sinh viên."
+ },
+ {
+  "w": "appeal",
+  "p": "v",
+  "i": "/əˈpiːl/",
+  "m": "kháng cáo",
+  "e": "His lawyers plan to appeal against the decision.",
+  "t": "Các luật sư của anh ta dự định kháng cáo quyết định này."
+ },
+ {
+  "w": "sue",
+  "p": "v",
+  "i": "/suː/",
+  "m": "kiện, khởi kiện",
+  "e": "The singer sued the magazine for printing lies about her.",
+  "t": "Nữ ca sĩ đã kiện tạp chí vì đăng những lời dối trá về cô."
+ },
+ {
+  "w": "republic",
+  "p": "n",
+  "i": "/rɪˈpʌblɪk/",
+  "m": "nước cộng hòa",
+  "e": "France became a republic after the revolution.",
+  "t": "Pháp trở thành một nước cộng hòa sau cuộc cách mạng."
+ },
+ {
+  "w": "democratic",
+  "p": "adj",
+  "i": "/ˌdeməˈkrætɪk/",
+  "m": "dân chủ",
+  "e": "Citizens in a democratic country can choose their leaders.",
+  "t": "Công dân ở một nước dân chủ có thể lựa chọn người lãnh đạo của mình."
+ },
+ {
+  "w": "dictator",
+  "p": "n",
+  "i": "/ˈdɪkteɪtər/",
+  "m": "kẻ độc tài",
+  "e": "The dictator ruled the country for over thirty years.",
+  "t": "Tên độc tài đã cai trị đất nước hơn ba mươi năm."
+ },
+ {
+  "w": "administration",
+  "p": "n",
+  "i": "/ədˌmɪnɪˈstreɪʃn/",
+  "m": "chính quyền, chính phủ",
+  "e": "The new administration promised to create more jobs.",
+  "t": "Chính quyền mới hứa sẽ tạo thêm nhiều việc làm."
+ },
+ {
+  "w": "obey",
+  "p": "v",
+  "i": "/əˈbeɪ/",
+  "m": "tuân theo, tuân thủ",
+  "e": "All citizens must obey the law.",
+  "t": "Mọi công dân đều phải tuân thủ pháp luật."
+ },
+ {
+  "w": "violate",
+  "p": "v",
+  "i": "/ˈvaɪəleɪt/",
+  "m": "vi phạm",
+  "e": "The company violated safety rules and was heavily fined.",
+  "t": "Công ty đã vi phạm quy định an toàn và bị phạt nặng."
+ },
+ {
+  "w": "hostage",
+  "p": "n",
+  "i": "/ˈhɑːstɪdʒ/",
+  "m": "con tin",
+  "e": "The gunmen held ten people hostage inside the bank.",
+  "t": "Những kẻ có súng đã bắt giữ mười người làm con tin trong ngân hàng."
+ },
+ {
+  "w": "terrorism",
+  "p": "n",
+  "i": "/ˈterərɪzəm/",
+  "m": "chủ nghĩa khủng bố, nạn khủng bố",
+  "e": "Countries must work together to fight terrorism.",
+  "t": "Các quốc gia phải hợp tác để chống khủng bố."
+ },
+ {
+  "w": "handcuffs",
+  "p": "n",
+  "i": "/ˈhændkʌfs/",
+  "m": "còng tay",
+  "e": "The suspect was led away in handcuffs.",
+  "t": "Nghi phạm bị còng tay dẫn đi."
+ },
+ {
+  "w": "confess",
+  "p": "v",
+  "i": "/kənˈfes/",
+  "m": "thú nhận, thú tội",
+  "e": "After hours of questioning, he confessed to the robbery.",
+  "t": "Sau nhiều giờ thẩm vấn, hắn đã thú nhận vụ cướp."
+ },
+ {
+  "w": "crime scene",
+  "p": "n",
+  "i": "/ˈkraɪm siːn/",
+  "m": "hiện trường vụ án",
+  "e": "Police officers collected evidence at the crime scene.",
+  "t": "Cảnh sát thu thập chứng cứ tại hiện trường vụ án."
+ },
+ {
+  "w": "general election",
+  "p": "n",
+  "i": "/ˌdʒenrəl ɪˈlekʃn/",
+  "m": "cuộc tổng tuyển cử",
+  "e": "The general election will be held next spring.",
+  "t": "Cuộc tổng tuyển cử sẽ được tổ chức vào mùa xuân tới."
+ },
+ {
+  "w": "polling station",
+  "p": "n",
+  "i": "/ˈpoʊlɪŋ ˌsteɪʃn/",
+  "m": "điểm bỏ phiếu",
+  "e": "Voters lined up outside the polling station early in the morning.",
+  "t": "Cử tri xếp hàng bên ngoài điểm bỏ phiếu từ sáng sớm."
+ },
+ {
+  "w": "plead guilty",
+  "p": "phr",
+  "i": "/ˌpliːd ˈɡɪlti/",
+  "m": "nhận tội",
+  "e": "The driver pleaded guilty to dangerous driving.",
+  "t": "Tài xế đã nhận tội lái xe nguy hiểm."
+ },
+ {
+  "w": "govern",
+  "p": "v",
+  "i": "/ˈɡʌvərn/",
+  "m": "cai trị, điều hành (đất nước)",
+  "e": "The party has governed the country since the last election.",
+  "t": "Đảng này đã điều hành đất nước kể từ cuộc bầu cử vừa qua."
+ },
+ {
+  "w": "courtroom",
+  "p": "n",
+  "i": "/ˈkɔːrtruːm/",
+  "m": "phòng xử án",
+  "e": "The courtroom was silent as the judge entered.",
+  "t": "Phòng xử án im phăng phắc khi thẩm phán bước vào."
+ },
+ {
+  "w": "oath",
+  "p": "n",
+  "i": "/oʊθ/",
+  "m": "lời tuyên thệ",
+  "e": "The new president took an oath to protect the constitution.",
+  "t": "Tân tổng thống tuyên thệ bảo vệ hiến pháp."
+ },
+ {
+  "w": "prohibit",
+  "p": "v",
+  "i": "/proʊˈhɪbɪt/",
+  "m": "cấm",
+  "e": "Smoking is prohibited in all public buildings.",
+  "t": "Hút thuốc bị cấm trong tất cả các tòa nhà công cộng."
+ },
+ {
+  "w": "vice president",
+  "p": "n",
+  "i": "/ˌvaɪs ˈprezɪdənt/",
+  "m": "phó tổng thống, phó chủ tịch nước",
+  "e": "The vice president will lead the delegation to the summit.",
+  "t": "Phó chủ tịch nước sẽ dẫn đầu phái đoàn tới hội nghị thượng đỉnh."
+ }
 ]

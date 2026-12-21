@@ -1,26 +1,266 @@
 [
-{"w": "abroad", "p": "adv", "i": "/əˈbrɔːd/", "m": "ở nước ngoài, ra nước ngoài", "e": "She wants to study abroad next year.", "t": "Cô ấy muốn đi du học vào năm sau."},
-{"w": "airline", "p": "n", "i": "/ˈerlaɪn/", "m": "hãng hàng không", "e": "Which airline are you flying with?", "t": "Bạn bay với hãng hàng không nào?"},
-{"w": "passenger", "p": "n", "i": "/ˈpæsɪndʒər/", "m": "hành khách", "e": "The bus was full of passengers.", "t": "Xe buýt chật kín hành khách."},
-{"w": "luggage", "p": "n", "i": "/ˈlʌɡɪdʒ/", "m": "hành lý", "e": "Don't leave your luggage on the train.", "t": "Đừng để quên hành lý trên tàu."},
-{"w": "platform", "p": "n", "i": "/ˈplætfɔːrm/", "m": "sân ga", "e": "The train to Hanoi leaves from platform three.", "t": "Tàu đi Hà Nội khởi hành từ sân ga số ba."},
-{"w": "route", "p": "n", "i": "/ruːt/", "m": "tuyến đường, lộ trình", "e": "This is the fastest route to the airport.", "t": "Đây là đường nhanh nhất đến sân bay."},
-{"w": "bridge", "p": "n", "i": "/brɪdʒ/", "m": "cây cầu", "e": "We walked across the old bridge.", "t": "Chúng tôi đi bộ qua cây cầu cũ."},
-{"w": "traffic", "p": "n", "i": "/ˈtræfɪk/", "m": "giao thông, xe cộ", "e": "There is a lot of traffic in the city today.", "t": "Hôm nay trong thành phố có rất nhiều xe cộ."},
-{"w": "vehicle", "p": "n", "i": "/ˈviːəkəl/", "m": "phương tiện, xe cộ", "e": "No vehicles are allowed in this street.", "t": "Không phương tiện nào được phép đi vào con phố này."},
-{"w": "motorcycle", "p": "n", "i": "/ˈmoʊtərsaɪkəl/", "m": "xe máy", "e": "Many people go to work by motorcycle.", "t": "Nhiều người đi làm bằng xe máy."},
-{"w": "truck", "p": "n", "i": "/trʌk/", "m": "xe tải", "e": "A big truck stopped in front of our house.", "t": "Một chiếc xe tải lớn dừng trước nhà chúng tôi."},
-{"w": "tour", "p": "n", "i": "/tʊr/", "m": "chuyến tham quan", "e": "We took a boat tour around the bay.", "t": "Chúng tôi đi một chuyến tham quan bằng thuyền quanh vịnh."},
-{"w": "traveler", "p": "n", "i": "/ˈtrævələr/", "m": "du khách, người đi du lịch", "e": "The hotel is popular with young travelers.", "t": "Khách sạn này được nhiều du khách trẻ yêu thích."},
-{"w": "guide", "p": "n", "i": "/ɡaɪd/", "m": "hướng dẫn viên", "e": "Our guide told us about the old city.", "t": "Hướng dẫn viên kể cho chúng tôi về khu phố cổ."},
-{"w": "direction", "p": "n", "i": "/dəˈrekʃən/", "m": "hướng, phương hướng", "e": "We walked in the wrong direction for an hour.", "t": "Chúng tôi đã đi sai hướng suốt một tiếng."},
-{"w": "straight", "p": "adv", "i": "/streɪt/", "m": "thẳng", "e": "Go straight and turn left at the bank.", "t": "Đi thẳng rồi rẽ trái ở ngân hàng."},
-{"w": "corner", "p": "n", "i": "/ˈkɔːrnər/", "m": "góc (phố, phòng)", "e": "The bakery is on the corner of this street.", "t": "Tiệm bánh nằm ở góc con phố này."},
-{"w": "cross", "p": "v", "i": "/krɔːs/", "m": "băng qua, đi qua", "e": "Look both ways before you cross the road.", "t": "Hãy nhìn hai bên trước khi băng qua đường."},
-{"w": "castle", "p": "n", "i": "/ˈkæsəl/", "m": "lâu đài", "e": "We visited an old castle in France.", "t": "Chúng tôi đã tham quan một lâu đài cổ ở Pháp."},
-{"w": "coast", "p": "n", "i": "/koʊst/", "m": "bờ biển", "e": "We drove along the coast for three hours.", "t": "Chúng tôi lái xe dọc bờ biển suốt ba tiếng."},
-{"w": "journey", "p": "n", "i": "/ˈdʒɜːrni/", "m": "chuyến đi, hành trình", "e": "The train journey to Hue takes twelve hours.", "t": "Chuyến đi bằng tàu hỏa đến Huế mất mười hai tiếng."},
-{"w": "check in", "p": "phr", "i": "/tʃek ˈɪn/", "m": "làm thủ tục (lên máy bay, nhận phòng)", "e": "You must check in two hours before your flight.", "t": "Bạn phải làm thủ tục hai tiếng trước chuyến bay."},
-{"w": "get off", "p": "phr", "i": "/ɡet ˈɔːf/", "m": "xuống (xe, tàu)", "e": "You should get off the bus at the next stop.", "t": "Bạn nên xuống xe buýt ở trạm kế tiếp."},
-{"w": "crowded", "p": "adj", "i": "/ˈkraʊdɪd/", "m": "đông đúc", "e": "The beach is very crowded in summer.", "t": "Bãi biển rất đông đúc vào mùa hè."}
+ {
+  "w": "taxi",
+  "p": "n",
+  "i": "/ˈtæksi/",
+  "m": "xe taxi",
+  "e": "Let's take a taxi to the hotel.",
+  "t": "Chúng ta đi taxi đến khách sạn nhé."
+ },
+ {
+  "w": "passenger",
+  "p": "n",
+  "i": "/ˈpæsɪndʒər/",
+  "m": "hành khách",
+  "e": "The bus was full of passengers.",
+  "t": "Xe buýt chật kín hành khách."
+ },
+ {
+  "w": "luggage",
+  "p": "n",
+  "i": "/ˈlʌɡɪdʒ/",
+  "m": "hành lý",
+  "e": "Don't leave your luggage on the train.",
+  "t": "Đừng để quên hành lý trên tàu."
+ },
+ {
+  "w": "platform",
+  "p": "n",
+  "i": "/ˈplætfɔːrm/",
+  "m": "sân ga",
+  "e": "The train to Hanoi leaves from platform three.",
+  "t": "Tàu đi Hà Nội khởi hành từ sân ga số ba."
+ },
+ {
+  "w": "bridge",
+  "p": "n",
+  "i": "/brɪdʒ/",
+  "m": "cây cầu",
+  "e": "We walked across the old bridge.",
+  "t": "Chúng tôi đi bộ qua cây cầu cũ."
+ },
+ {
+  "w": "traffic",
+  "p": "n",
+  "i": "/ˈtræfɪk/",
+  "m": "giao thông, xe cộ",
+  "e": "There is a lot of traffic in the city today.",
+  "t": "Hôm nay trong thành phố có rất nhiều xe cộ."
+ },
+ {
+  "w": "tour",
+  "p": "n",
+  "i": "/tʊr/",
+  "m": "chuyến tham quan",
+  "e": "We took a boat tour around the bay.",
+  "t": "Chúng tôi đi một chuyến tham quan bằng thuyền quanh vịnh."
+ },
+ {
+  "w": "traveler",
+  "p": "n",
+  "i": "/ˈtrævələr/",
+  "m": "du khách, người đi du lịch",
+  "e": "The hotel is popular with young travelers.",
+  "t": "Khách sạn này được nhiều du khách trẻ yêu thích."
+ },
+ {
+  "w": "guide",
+  "p": "n",
+  "i": "/ɡaɪd/",
+  "m": "hướng dẫn viên",
+  "e": "Our guide told us about the old city.",
+  "t": "Hướng dẫn viên kể cho chúng tôi về khu phố cổ."
+ },
+ {
+  "w": "straight",
+  "p": "adv",
+  "i": "/streɪt/",
+  "m": "thẳng",
+  "e": "Go straight and turn left at the bank.",
+  "t": "Đi thẳng rồi rẽ trái ở ngân hàng."
+ },
+ {
+  "w": "corner",
+  "p": "n",
+  "i": "/ˈkɔːrnər/",
+  "m": "góc (phố, phòng)",
+  "e": "The bakery is on the corner of this street.",
+  "t": "Tiệm bánh nằm ở góc con phố này."
+ },
+ {
+  "w": "castle",
+  "p": "n",
+  "i": "/ˈkæsəl/",
+  "m": "lâu đài",
+  "e": "We visited an old castle in France.",
+  "t": "Chúng tôi đã tham quan một lâu đài cổ ở Pháp."
+ },
+ {
+  "w": "coast",
+  "p": "n",
+  "i": "/koʊst/",
+  "m": "bờ biển",
+  "e": "We drove along the coast for three hours.",
+  "t": "Chúng tôi lái xe dọc bờ biển suốt ba tiếng."
+ },
+ {
+  "w": "journey",
+  "p": "n",
+  "i": "/ˈdʒɜːrni/",
+  "m": "chuyến đi, hành trình",
+  "e": "The train journey to Hue takes twelve hours.",
+  "t": "Chuyến đi bằng tàu hỏa đến Huế mất mười hai tiếng."
+ },
+ {
+  "w": "crowded",
+  "p": "adj",
+  "i": "/ˈkraʊdɪd/",
+  "m": "đông đúc",
+  "e": "The beach is very crowded in summer.",
+  "t": "Bãi biển rất đông đúc vào mùa hè."
+ },
+ {
+  "w": "accommodation",
+  "p": "n",
+  "i": "/əˌkɑːməˈdeɪʃn/",
+  "m": "chỗ ở",
+  "e": "The price includes flights and accommodation for five nights.",
+  "t": "Giá đã bao gồm vé máy bay và chỗ ở trong năm đêm."
+ },
+ {
+  "w": "sightseeing",
+  "p": "n",
+  "i": "/ˈsaɪtsiːɪŋ/",
+  "m": "việc tham quan, ngắm cảnh",
+  "e": "We went sightseeing in Hanoi for two days.",
+  "t": "Chúng tôi đi tham quan Hà Nội trong hai ngày."
+ },
+ {
+  "w": "delay",
+  "p": "v",
+  "i": "/dɪˈleɪ/",
+  "m": "làm chậm trễ, hoãn lại",
+  "e": "Our flight was delayed because of the heavy rain.",
+  "t": "Chuyến bay của chúng tôi bị hoãn vì mưa lớn."
+ },
+ {
+  "w": "explore",
+  "p": "v",
+  "i": "/ɪkˈsplɔːr/",
+  "m": "khám phá, thám hiểm",
+  "e": "We spent two days exploring the old city on foot.",
+  "t": "Chúng tôi dành hai ngày đi bộ khám phá khu phố cổ."
+ },
+ {
+  "w": "tent",
+  "p": "n",
+  "i": "/tent/",
+  "m": "cái lều",
+  "e": "We slept in a tent near the lake.",
+  "t": "Chúng tôi ngủ trong lều gần hồ."
+ },
+ {
+  "w": "board",
+  "p": "v",
+  "i": "/bɔːrd/",
+  "m": "lên (tàu, xe, máy bay)",
+  "e": "Passengers may now board the plane through gate six.",
+  "t": "Hành khách bây giờ có thể lên máy bay qua cổng số sáu."
+ },
+ {
+  "w": "harbor",
+  "p": "n",
+  "i": "/ˈhɑːrbər/",
+  "m": "bến cảng",
+  "e": "Fishing boats were resting in the harbor after the storm.",
+  "t": "Những chiếc thuyền đánh cá neo đậu trong bến cảng sau cơn bão."
+ },
+ {
+  "w": "backpack",
+  "p": "n",
+  "i": "/ˈbækpæk/",
+  "m": "ba lô",
+  "e": "I put my water bottle in my backpack.",
+  "t": "Tôi để chai nước vào ba lô."
+ },
+ {
+  "w": "flight",
+  "p": "n",
+  "i": "/flaɪt/",
+  "m": "chuyến bay",
+  "e": "Our flight to Da Nang leaves at noon.",
+  "t": "Chuyến bay đến Đà Nẵng của chúng tôi cất cánh lúc trưa."
+ },
+ {
+  "w": "suitcase",
+  "p": "n",
+  "i": "/ˈsuːtkeɪs/",
+  "m": "va li",
+  "e": "My suitcase is too heavy to carry.",
+  "t": "Va li của tôi nặng quá, không xách nổi."
+ },
+ {
+  "w": "directions",
+  "p": "n",
+  "i": "/dəˈrekʃənz/",
+  "m": "sự chỉ đường",
+  "e": "Can you give me directions to the station?",
+  "t": "Bạn có thể chỉ đường cho tôi đến nhà ga không?"
+ },
+ {
+  "w": "entrance",
+  "p": "n",
+  "i": "/ˈentrəns/",
+  "m": "lối vào",
+  "e": "Meet me at the main entrance of the museum.",
+  "t": "Hãy gặp tôi ở lối vào chính của bảo tàng."
+ },
+ {
+  "w": "exit",
+  "p": "n",
+  "i": "/ˈeɡzɪt/",
+  "m": "lối ra",
+  "e": "Where is the nearest exit?",
+  "t": "Lối ra gần nhất ở đâu?"
+ },
+ {
+  "w": "guidebook",
+  "p": "n",
+  "i": "/ˈɡaɪdbʊk/",
+  "m": "sách hướng dẫn du lịch",
+  "e": "The guidebook says this temple is very old.",
+  "t": "Sách hướng dẫn nói ngôi đền này rất cổ."
+ },
+ {
+  "w": "traffic light",
+  "p": "n",
+  "i": "/ˈtræfɪk ˌlaɪt/",
+  "m": "đèn giao thông",
+  "e": "Turn left at the traffic lights.",
+  "t": "Rẽ trái ở chỗ đèn giao thông."
+ },
+ {
+  "w": "transport",
+  "p": "n",
+  "i": "/ˈtrænspɔːrt/",
+  "m": "phương tiện đi lại, giao thông",
+  "e": "Buses are the cheapest transport in my town.",
+  "t": "Xe buýt là phương tiện đi lại rẻ nhất ở thị trấn tôi."
+ },
+ {
+  "w": "scooter",
+  "p": "n",
+  "i": "/ˈskuːtər/",
+  "m": "xe tay ga",
+  "e": "Many people in Vietnam ride scooters to work.",
+  "t": "Nhiều người ở Việt Nam đi xe tay ga đến chỗ làm."
+ },
+ {
+  "w": "pack",
+  "p": "v",
+  "i": "/pæk/",
+  "m": "xếp, đóng gói (hành lý)",
+  "e": "Have you packed your bags yet?",
+  "t": "Bạn đã xếp hành lý chưa?"
+ }
 ]

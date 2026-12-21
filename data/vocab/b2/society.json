@@ -1,26 +1,354 @@
 [
-{"w": "parliament", "p": "n", "i": "/ˈpɑːrləmənt/", "m": "quốc hội, nghị viện", "e": "The new law was approved by parliament last week.", "t": "Đạo luật mới đã được quốc hội thông qua vào tuần trước."},
-{"w": "legislation", "p": "n", "i": "/ˌledʒɪsˈleɪʃn/", "m": "luật pháp, đạo luật", "e": "The government introduced new legislation to protect workers.", "t": "Chính phủ đã ban hành luật mới để bảo vệ người lao động."},
-{"w": "regulation", "p": "n", "i": "/ˌreɡjuˈleɪʃn/", "m": "quy định, điều lệ", "e": "Restaurants must follow strict safety regulations.", "t": "Các nhà hàng phải tuân thủ những quy định an toàn nghiêm ngặt."},
-{"w": "democracy", "p": "n", "i": "/dɪˈmɑːkrəsi/", "m": "nền dân chủ", "e": "Free elections are an essential part of democracy.", "t": "Bầu cử tự do là một phần thiết yếu của nền dân chủ."},
-{"w": "ban", "p": "v", "i": "/bæn/", "m": "cấm", "e": "The city plans to ban motorbikes from the old quarter.", "t": "Thành phố dự định cấm xe máy đi vào khu phố cổ."},
-{"w": "campaign", "p": "n", "i": "/kæmˈpeɪn/", "m": "chiến dịch", "e": "The city launched a campaign to reduce plastic waste.", "t": "Thành phố đã phát động một chiến dịch giảm rác thải nhựa."},
-{"w": "unemployment", "p": "n", "i": "/ˌʌnɪmˈplɔɪmənt/", "m": "tình trạng thất nghiệp", "e": "Unemployment among young people has fallen this year.", "t": "Tỷ lệ thất nghiệp ở người trẻ đã giảm trong năm nay."},
-{"w": "inequality", "p": "n", "i": "/ˌɪnɪˈkwɑːləti/", "m": "sự bất bình đẳng", "e": "The report shows growing inequality between rich and poor.", "t": "Báo cáo cho thấy sự bất bình đẳng ngày càng tăng giữa người giàu và người nghèo."},
-{"w": "discrimination", "p": "n", "i": "/dɪˌskrɪmɪˈneɪʃn/", "m": "sự phân biệt đối xử", "e": "The law protects workers from discrimination based on age.", "t": "Luật bảo vệ người lao động khỏi sự phân biệt đối xử vì tuổi tác."},
-{"w": "urban", "p": "adj", "i": "/ˈɜːrbən/", "m": "thuộc đô thị, thành thị", "e": "Air pollution is a serious problem in urban areas.", "t": "Ô nhiễm không khí là vấn đề nghiêm trọng ở các khu đô thị."},
-{"w": "victim", "p": "n", "i": "/ˈvɪktɪm/", "m": "nạn nhân", "e": "Volunteers are helping the victims of the flood.", "t": "Các tình nguyện viên đang giúp đỡ các nạn nhân của trận lũ."},
-{"w": "suspect", "p": "n", "i": "/ˈsʌspekt/", "m": "nghi phạm", "e": "Police arrested the suspect near the train station.", "t": "Cảnh sát đã bắt giữ nghi phạm gần nhà ga."},
-{"w": "witness", "p": "n", "i": "/ˈwɪtnəs/", "m": "nhân chứng", "e": "A witness saw the driver run a red light.", "t": "Một nhân chứng đã thấy tài xế vượt đèn đỏ."},
-{"w": "trial", "p": "n", "i": "/ˈtraɪəl/", "m": "phiên tòa, vụ xét xử", "e": "The trial is expected to last several weeks.", "t": "Phiên tòa dự kiến sẽ kéo dài vài tuần."},
-{"w": "heritage", "p": "n", "i": "/ˈherɪtɪdʒ/", "m": "di sản", "e": "The old town is protected as a cultural heritage site.", "t": "Khu phố cổ được bảo vệ như một di sản văn hóa."},
-{"w": "ceremony", "p": "n", "i": "/ˈserəmoʊni/", "m": "nghi lễ, buổi lễ", "e": "The wedding ceremony took place in a small temple.", "t": "Lễ cưới được tổ chức tại một ngôi chùa nhỏ."},
-{"w": "minority", "p": "n", "i": "/maɪˈnɔːrəti/", "m": "thiểu số, nhóm thiểu số", "e": "The festival celebrates the culture of ethnic minorities.", "t": "Lễ hội tôn vinh văn hóa của các dân tộc thiểu số."},
-{"w": "authority", "p": "n", "i": "/əˈθɔːrəti/", "m": "nhà chức trách, chính quyền", "e": "Local authorities closed the beach after the storm.", "t": "Chính quyền địa phương đã đóng cửa bãi biển sau cơn bão."},
-{"w": "council", "p": "n", "i": "/ˈkaʊnsl/", "m": "hội đồng (thành phố, địa phương)", "e": "The city council voted to build a new library.", "t": "Hội đồng thành phố đã bỏ phiếu xây một thư viện mới."},
-{"w": "candidate", "p": "n", "i": "/ˈkændɪdət/", "m": "ứng cử viên", "e": "Three candidates are competing in the local election.", "t": "Ba ứng cử viên đang tranh cử trong cuộc bầu cử địa phương."},
-{"w": "violence", "p": "n", "i": "/ˈvaɪələns/", "m": "bạo lực", "e": "The film contains scenes of violence that may upset children.", "t": "Bộ phim có những cảnh bạo lực có thể khiến trẻ em sợ hãi."},
-{"w": "refugee", "p": "n", "i": "/ˌrefjuˈdʒiː/", "m": "người tị nạn", "e": "The war forced thousands of refugees to leave their homes.", "t": "Chiến tranh buộc hàng nghìn người tị nạn phải rời bỏ nhà cửa."},
-{"w": "corruption", "p": "n", "i": "/kəˈrʌpʃn/", "m": "sự tham nhũng", "e": "Several officials were arrested on charges of corruption.", "t": "Một số quan chức đã bị bắt vì tội tham nhũng."},
-{"w": "rural", "p": "adj", "i": "/ˈrʊrəl/", "m": "thuộc nông thôn", "e": "Young people are leaving rural areas to find work.", "t": "Người trẻ đang rời khỏi vùng nông thôn để tìm việc."}
+ {
+  "w": "parliament",
+  "p": "n",
+  "i": "/ˈpɑːrləmənt/",
+  "m": "quốc hội, nghị viện",
+  "e": "The new law was approved by parliament last week.",
+  "t": "Đạo luật mới đã được quốc hội thông qua vào tuần trước."
+ },
+ {
+  "w": "legislation",
+  "p": "n",
+  "i": "/ˌledʒɪsˈleɪʃn/",
+  "m": "luật pháp, đạo luật",
+  "e": "The government introduced new legislation to protect workers.",
+  "t": "Chính phủ đã ban hành luật mới để bảo vệ người lao động."
+ },
+ {
+  "w": "regulation",
+  "p": "n",
+  "i": "/ˌreɡjuˈleɪʃn/",
+  "m": "quy định, điều lệ",
+  "e": "Restaurants must follow strict safety regulations.",
+  "t": "Các nhà hàng phải tuân thủ những quy định an toàn nghiêm ngặt."
+ },
+ {
+  "w": "democracy",
+  "p": "n",
+  "i": "/dɪˈmɑːkrəsi/",
+  "m": "nền dân chủ",
+  "e": "Free elections are an essential part of democracy.",
+  "t": "Bầu cử tự do là một phần thiết yếu của nền dân chủ."
+ },
+ {
+  "w": "ban",
+  "p": "v",
+  "i": "/bæn/",
+  "m": "cấm",
+  "e": "The city plans to ban motorbikes from the old quarter.",
+  "t": "Thành phố dự định cấm xe máy đi vào khu phố cổ."
+ },
+ {
+  "w": "campaign",
+  "p": "n",
+  "i": "/kæmˈpeɪn/",
+  "m": "chiến dịch",
+  "e": "The city launched a campaign to reduce plastic waste.",
+  "t": "Thành phố đã phát động một chiến dịch giảm rác thải nhựa."
+ },
+ {
+  "w": "inequality",
+  "p": "n",
+  "i": "/ˌɪnɪˈkwɑːləti/",
+  "m": "sự bất bình đẳng",
+  "e": "The report shows growing inequality between rich and poor.",
+  "t": "Báo cáo cho thấy sự bất bình đẳng ngày càng tăng giữa người giàu và người nghèo."
+ },
+ {
+  "w": "discrimination",
+  "p": "n",
+  "i": "/dɪˌskrɪmɪˈneɪʃn/",
+  "m": "sự phân biệt đối xử",
+  "e": "The law protects workers from discrimination based on age.",
+  "t": "Luật bảo vệ người lao động khỏi sự phân biệt đối xử vì tuổi tác."
+ },
+ {
+  "w": "urban",
+  "p": "adj",
+  "i": "/ˈɜːrbən/",
+  "m": "thuộc đô thị, thành thị",
+  "e": "Air pollution is a serious problem in urban areas.",
+  "t": "Ô nhiễm không khí là vấn đề nghiêm trọng ở các khu đô thị."
+ },
+ {
+  "w": "victim",
+  "p": "n",
+  "i": "/ˈvɪktɪm/",
+  "m": "nạn nhân",
+  "e": "Volunteers are helping the victims of the flood.",
+  "t": "Các tình nguyện viên đang giúp đỡ các nạn nhân của trận lũ."
+ },
+ {
+  "w": "suspect",
+  "p": "n",
+  "i": "/ˈsʌspekt/",
+  "m": "nghi phạm",
+  "e": "Police arrested the suspect near the train station.",
+  "t": "Cảnh sát đã bắt giữ nghi phạm gần nhà ga."
+ },
+ {
+  "w": "witness",
+  "p": "n",
+  "i": "/ˈwɪtnəs/",
+  "m": "nhân chứng",
+  "e": "A witness saw the driver run a red light.",
+  "t": "Một nhân chứng đã thấy tài xế vượt đèn đỏ."
+ },
+ {
+  "w": "trial",
+  "p": "n",
+  "i": "/ˈtraɪəl/",
+  "m": "phiên tòa, vụ xét xử",
+  "e": "The trial is expected to last several weeks.",
+  "t": "Phiên tòa dự kiến sẽ kéo dài vài tuần."
+ },
+ {
+  "w": "heritage",
+  "p": "n",
+  "i": "/ˈherɪtɪdʒ/",
+  "m": "di sản",
+  "e": "The old town is protected as a cultural heritage site.",
+  "t": "Khu phố cổ được bảo vệ như một di sản văn hóa."
+ },
+ {
+  "w": "minority",
+  "p": "n",
+  "i": "/maɪˈnɔːrəti/",
+  "m": "thiểu số, nhóm thiểu số",
+  "e": "The festival celebrates the culture of ethnic minorities.",
+  "t": "Lễ hội tôn vinh văn hóa của các dân tộc thiểu số."
+ },
+ {
+  "w": "authority",
+  "p": "n",
+  "i": "/əˈθɔːrəti/",
+  "m": "nhà chức trách, chính quyền",
+  "e": "Local authorities closed the beach after the storm.",
+  "t": "Chính quyền địa phương đã đóng cửa bãi biển sau cơn bão."
+ },
+ {
+  "w": "council",
+  "p": "n",
+  "i": "/ˈkaʊnsl/",
+  "m": "hội đồng (thành phố, địa phương)",
+  "e": "The city council voted to build a new library.",
+  "t": "Hội đồng thành phố đã bỏ phiếu xây một thư viện mới."
+ },
+ {
+  "w": "violence",
+  "p": "n",
+  "i": "/ˈvaɪələns/",
+  "m": "bạo lực",
+  "e": "The film contains scenes of violence that may upset children.",
+  "t": "Bộ phim có những cảnh bạo lực có thể khiến trẻ em sợ hãi."
+ },
+ {
+  "w": "refugee",
+  "p": "n",
+  "i": "/ˌrefjuˈdʒiː/",
+  "m": "người tị nạn",
+  "e": "The war forced thousands of refugees to leave their homes.",
+  "t": "Chiến tranh buộc hàng nghìn người tị nạn phải rời bỏ nhà cửa."
+ },
+ {
+  "w": "corruption",
+  "p": "n",
+  "i": "/kəˈrʌpʃn/",
+  "m": "sự tham nhũng",
+  "e": "Several officials were arrested on charges of corruption.",
+  "t": "Một số quan chức đã bị bắt vì tội tham nhũng."
+ },
+ {
+  "w": "rural",
+  "p": "adj",
+  "i": "/ˈrʊrəl/",
+  "m": "thuộc nông thôn",
+  "e": "Young people are leaving rural areas to find work.",
+  "t": "Người trẻ đang rời khỏi vùng nông thôn để tìm việc."
+ },
+ {
+  "w": "citizenship",
+  "p": "n",
+  "i": "/ˈsɪtɪzənʃɪp/",
+  "m": "quốc tịch, quyền công dân",
+  "e": "She applied for citizenship after living there for ten years.",
+  "t": "Cô ấy nộp đơn xin nhập quốc tịch sau mười năm sống ở đó."
+ },
+ {
+  "w": "gender",
+  "p": "n",
+  "i": "/ˈdʒendər/",
+  "m": "giới tính",
+  "e": "Everyone should get equal pay, whatever their gender.",
+  "t": "Mọi người đều nên được trả lương ngang nhau, bất kể giới tính."
+ },
+ {
+  "w": "racism",
+  "p": "n",
+  "i": "/ˈreɪsɪzəm/",
+  "m": "nạn phân biệt chủng tộc",
+  "e": "The footballers spoke out against racism in sport.",
+  "t": "Các cầu thủ lên tiếng chống lại nạn phân biệt chủng tộc trong thể thao."
+ },
+ {
+  "w": "activist",
+  "p": "n",
+  "i": "/ˈæktɪvɪst/",
+  "m": "nhà hoạt động (xã hội)",
+  "e": "Young activists are calling for stronger action on pollution.",
+  "t": "Các nhà hoạt động trẻ đang kêu gọi hành động mạnh mẽ hơn để chống ô nhiễm."
+ },
+ {
+  "w": "abuse",
+  "p": "n",
+  "i": "/əˈbjuːs/",
+  "m": "sự ngược đãi, sự lạm dụng",
+  "e": "The charity helps children who have suffered abuse at home.",
+  "t": "Tổ chức từ thiện giúp đỡ những trẻ em bị ngược đãi ở nhà."
+ },
+ {
+  "w": "beggar",
+  "p": "n",
+  "i": "/ˈbeɡər/",
+  "m": "người ăn xin",
+  "e": "An old beggar sat outside the market asking for money.",
+  "t": "Một người ăn xin già ngồi ngoài chợ xin tiền."
+ },
+ {
+  "w": "social worker",
+  "p": "n",
+  "i": "/ˈsoʊʃl ˌwɜːrkər/",
+  "m": "nhân viên công tác xã hội",
+  "e": "A social worker visits the family every week to help.",
+  "t": "Một nhân viên công tác xã hội đến thăm gia đình mỗi tuần để giúp đỡ."
+ },
+ {
+  "w": "statistics",
+  "p": "n",
+  "i": "/stəˈtɪstɪks/",
+  "m": "số liệu thống kê",
+  "e": "Official statistics show that crime has fallen this year.",
+  "t": "Số liệu thống kê chính thức cho thấy tội phạm đã giảm trong năm nay."
+ },
+ {
+  "w": "domestic violence",
+  "p": "n",
+  "i": "/dəˌmestɪk ˈvaɪələns/",
+  "m": "bạo lực gia đình",
+  "e": "The new law aims to protect victims of domestic violence.",
+  "t": "Luật mới nhằm bảo vệ nạn nhân của bạo lực gia đình."
+ },
+ {
+  "w": "child labor",
+  "p": "n",
+  "i": "/ˌtʃaɪld ˈleɪbər/",
+  "m": "lao động trẻ em",
+  "e": "The company was accused of using child labor in its factories.",
+  "t": "Công ty bị cáo buộc sử dụng lao động trẻ em trong các nhà máy."
+ },
+ {
+  "w": "charitable",
+  "p": "adj",
+  "i": "/ˈtʃærətəbl/",
+  "m": "(thuộc) từ thiện",
+  "e": "The singer gives most of her income to charitable causes.",
+  "t": "Nữ ca sĩ dành phần lớn thu nhập cho các hoạt động từ thiện."
+ },
+ {
+  "w": "fundraising",
+  "p": "n",
+  "i": "/ˈfʌndreɪzɪŋ/",
+  "m": "việc gây quỹ",
+  "e": "The school held a fundraising event for flood victims.",
+  "t": "Trường tổ chức một sự kiện gây quỹ cho nạn nhân lũ lụt."
+ },
+ {
+  "w": "donor",
+  "p": "n",
+  "i": "/ˈdoʊnər/",
+  "m": "nhà tài trợ, nhà hảo tâm",
+  "e": "An anonymous donor gave a million dollars to the hospital.",
+  "t": "Một nhà hảo tâm giấu tên đã tặng bệnh viện một triệu đô la."
+ },
+ {
+  "w": "discriminate",
+  "p": "v",
+  "i": "/dɪˈskrɪmɪneɪt/",
+  "m": "phân biệt đối xử",
+  "e": "Employers must not discriminate against older workers.",
+  "t": "Nhà tuyển dụng không được phân biệt đối xử với người lao động lớn tuổi."
+ },
+ {
+  "w": "struggle",
+  "p": "v",
+  "i": "/ˈstrʌɡl/",
+  "m": "vật lộn, chật vật",
+  "e": "Many families struggle to pay rising rents in the city.",
+  "t": "Nhiều gia đình chật vật để trả tiền thuê nhà ngày càng tăng ở thành phố."
+ },
+ {
+  "w": "overcome",
+  "p": "v",
+  "i": "/ˌoʊvərˈkʌm/",
+  "m": "vượt qua",
+  "e": "She overcame poverty and became a successful lawyer.",
+  "t": "Cô ấy đã vượt qua nghèo khó và trở thành một luật sư thành đạt."
+ },
+ {
+  "w": "cope",
+  "p": "v",
+  "i": "/koʊp/",
+  "m": "đối phó, xoay xở",
+  "e": "Many elderly people find it hard to cope on their own.",
+  "t": "Nhiều người cao tuổi thấy khó xoay xở khi sống một mình."
+ },
+ {
+  "w": "middle class",
+  "p": "n",
+  "i": "/ˌmɪdl ˈklæs/",
+  "m": "tầng lớp trung lưu",
+  "e": "The middle class in Vietnam is growing quickly.",
+  "t": "Tầng lớp trung lưu ở Việt Nam đang tăng nhanh."
+ },
+ {
+  "w": "racial",
+  "p": "adj",
+  "i": "/ˈreɪʃl/",
+  "m": "(thuộc) chủng tộc",
+  "e": "The law bans racial discrimination in schools and workplaces.",
+  "t": "Luật cấm phân biệt chủng tộc trong trường học và nơi làm việc."
+ },
+ {
+  "w": "exclude",
+  "p": "v",
+  "i": "/ɪkˈskluːd/",
+  "m": "loại trừ, gạt ra ngoài",
+  "e": "Poor children should not be excluded from good schools.",
+  "t": "Trẻ em nghèo không nên bị gạt ra khỏi các trường học tốt."
+ },
+ {
+  "w": "volunteering",
+  "p": "n",
+  "i": "/ˌvɑːlənˈtɪrɪŋ/",
+  "m": "công tác tình nguyện",
+  "e": "Volunteering in poor villages taught her a lot about life.",
+  "t": "Làm tình nguyện ở những ngôi làng nghèo đã dạy cô ấy nhiều điều về cuộc sống."
+ },
+ {
+  "w": "food bank",
+  "p": "n",
+  "i": "/ˈfuːd bæŋk/",
+  "m": "ngân hàng thực phẩm (từ thiện)",
+  "e": "More families are relying on the local food bank this winter.",
+  "t": "Mùa đông này, ngày càng nhiều gia đình phải nhờ đến ngân hàng thực phẩm địa phương."
+ },
+ {
+  "w": "homeless shelter",
+  "p": "n",
+  "i": "/ˌhoʊmləs ˈʃeltər/",
+  "m": "nhà tạm trú cho người vô gia cư",
+  "e": "The homeless shelter provides hot meals and beds every night.",
+  "t": "Nhà tạm trú cho người vô gia cư cung cấp bữa ăn nóng và giường ngủ mỗi đêm."
+ }
 ]

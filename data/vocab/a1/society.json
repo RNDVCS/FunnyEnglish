@@ -1,26 +1,234 @@
 [
-{"w": "news", "p": "n", "i": "/nuːz/", "m": "tin tức, thời sự", "e": "I watch the news every evening.", "t": "Tôi xem thời sự mỗi tối."},
-{"w": "newspaper", "p": "n", "i": "/ˈnuːzpeɪpər/", "m": "tờ báo", "e": "My father reads the newspaper every morning.", "t": "Bố tôi đọc báo mỗi sáng."},
-{"w": "country", "p": "n", "i": "/ˈkʌntri/", "m": "đất nước, quốc gia", "e": "I love my country.", "t": "Tôi yêu đất nước của tôi."},
-{"w": "town", "p": "n", "i": "/taʊn/", "m": "thị trấn", "e": "I live in a small town.", "t": "Tôi sống ở một thị trấn nhỏ."},
-{"w": "village", "p": "n", "i": "/ˈvɪlɪdʒ/", "m": "ngôi làng", "e": "My grandparents live in a village.", "t": "Ông bà tôi sống ở một ngôi làng."},
-{"w": "world", "p": "n", "i": "/wɜːrld/", "m": "thế giới", "e": "There are many countries in the world.", "t": "Có nhiều quốc gia trên thế giới."},
-{"w": "police", "p": "n", "i": "/pəˈliːs/", "m": "cảnh sát", "e": "Call the police!", "t": "Gọi cảnh sát đi!"},
-{"w": "museum", "p": "n", "i": "/mjuˈziːəm/", "m": "bảo tàng", "e": "The museum is open every day.", "t": "Bảo tàng mở cửa mỗi ngày."},
-{"w": "library", "p": "n", "i": "/ˈlaɪbreri/", "m": "thư viện", "e": "I borrow books from the library.", "t": "Tôi mượn sách từ thư viện."},
-{"w": "market", "p": "n", "i": "/ˈmɑːrkɪt/", "m": "chợ", "e": "My mother buys fish at the market.", "t": "Mẹ tôi mua cá ở chợ."},
-{"w": "park", "p": "n", "i": "/pɑːrk/", "m": "công viên", "e": "There is a new park in our city.", "t": "Thành phố của chúng tôi có một công viên mới."},
-{"w": "music", "p": "n", "i": "/ˈmjuːzɪk/", "m": "âm nhạc", "e": "I listen to music every day.", "t": "Tôi nghe nhạc mỗi ngày."},
-{"w": "film", "p": "n", "i": "/fɪlm/", "m": "bộ phim", "e": "Let's watch a film tonight.", "t": "Tối nay chúng ta xem phim nhé."},
-{"w": "song", "p": "n", "i": "/sɔːŋ/", "m": "bài hát", "e": "Everybody knows this song.", "t": "Ai cũng biết bài hát này."},
-{"w": "dance", "p": "v", "i": "/dæns/", "m": "nhảy, múa", "e": "People dance in the street at the festival.", "t": "Mọi người nhảy múa trên đường phố trong lễ hội."},
-{"w": "sing", "p": "v", "i": "/sɪŋ/", "m": "hát", "e": "We sing songs at the party.", "t": "Chúng tôi hát ở bữa tiệc."},
-{"w": "art", "p": "n", "i": "/ɑːrt/", "m": "nghệ thuật", "e": "I like Vietnamese art.", "t": "Tôi thích nghệ thuật Việt Nam."},
-{"w": "party", "p": "n", "i": "/ˈpɑːrti/", "m": "bữa tiệc", "e": "We are having a party on Saturday.", "t": "Chúng tôi sẽ tổ chức tiệc vào thứ Bảy."},
-{"w": "help", "p": "v", "i": "/help/", "m": "giúp đỡ", "e": "Students help clean the streets.", "t": "Học sinh giúp dọn dẹp đường phố."},
-{"w": "important", "p": "adj", "i": "/ɪmˈpɔːrtənt/", "m": "quan trọng", "e": "Family is very important to me.", "t": "Gia đình rất quan trọng với tôi."},
-{"w": "problem", "p": "n", "i": "/ˈprɑːbləm/", "m": "vấn đề", "e": "Our town has a big problem.", "t": "Thị trấn của chúng tôi có một vấn đề lớn."},
-{"w": "story", "p": "n", "i": "/ˈstɔːri/", "m": "câu chuyện", "e": "There is an interesting story in the news.", "t": "Có một câu chuyện thú vị trên bản tin."},
-{"w": "live", "p": "v", "i": "/lɪv/", "m": "sống", "e": "Many people live in this city.", "t": "Nhiều người sống ở thành phố này."},
-{"w": "free", "p": "adj", "i": "/friː/", "m": "miễn phí, tự do", "e": "The museum is free on Sundays.", "t": "Bảo tàng miễn phí vào các ngày Chủ nhật."}
+ {
+  "w": "news",
+  "p": "n",
+  "i": "/nuːz/",
+  "m": "tin tức, thời sự",
+  "e": "I watch the news every evening.",
+  "t": "Tôi xem thời sự mỗi tối."
+ },
+ {
+  "w": "country",
+  "p": "n",
+  "i": "/ˈkʌntri/",
+  "m": "đất nước, quốc gia",
+  "e": "I love my country.",
+  "t": "Tôi yêu đất nước của tôi."
+ },
+ {
+  "w": "town",
+  "p": "n",
+  "i": "/taʊn/",
+  "m": "thị trấn",
+  "e": "I live in a small town.",
+  "t": "Tôi sống ở một thị trấn nhỏ."
+ },
+ {
+  "w": "village",
+  "p": "n",
+  "i": "/ˈvɪlɪdʒ/",
+  "m": "ngôi làng",
+  "e": "My grandparents live in a village.",
+  "t": "Ông bà tôi sống ở một ngôi làng."
+ },
+ {
+  "w": "world",
+  "p": "n",
+  "i": "/wɜːrld/",
+  "m": "thế giới",
+  "e": "There are many countries in the world.",
+  "t": "Có nhiều quốc gia trên thế giới."
+ },
+ {
+  "w": "police",
+  "p": "n",
+  "i": "/pəˈliːs/",
+  "m": "cảnh sát",
+  "e": "Call the police!",
+  "t": "Gọi cảnh sát đi!"
+ },
+ {
+  "w": "library",
+  "p": "n",
+  "i": "/ˈlaɪbreri/",
+  "m": "thư viện",
+  "e": "I borrow books from the library.",
+  "t": "Tôi mượn sách từ thư viện."
+ },
+ {
+  "w": "market",
+  "p": "n",
+  "i": "/ˈmɑːrkɪt/",
+  "m": "chợ",
+  "e": "My mother buys fish at the market.",
+  "t": "Mẹ tôi mua cá ở chợ."
+ },
+ {
+  "w": "park",
+  "p": "n",
+  "i": "/pɑːrk/",
+  "m": "công viên",
+  "e": "There is a new park in our city.",
+  "t": "Thành phố của chúng tôi có một công viên mới."
+ },
+ {
+  "w": "music",
+  "p": "n",
+  "i": "/ˈmjuːzɪk/",
+  "m": "âm nhạc",
+  "e": "I listen to music every day.",
+  "t": "Tôi nghe nhạc mỗi ngày."
+ },
+ {
+  "w": "film",
+  "p": "n",
+  "i": "/fɪlm/",
+  "m": "bộ phim",
+  "e": "Let's watch a film tonight.",
+  "t": "Tối nay chúng ta xem phim nhé."
+ },
+ {
+  "w": "song",
+  "p": "n",
+  "i": "/sɔːŋ/",
+  "m": "bài hát",
+  "e": "Everybody knows this song.",
+  "t": "Ai cũng biết bài hát này."
+ },
+ {
+  "w": "dance",
+  "p": "v",
+  "i": "/dæns/",
+  "m": "nhảy, múa",
+  "e": "People dance in the street at the festival.",
+  "t": "Mọi người nhảy múa trên đường phố trong lễ hội."
+ },
+ {
+  "w": "sing",
+  "p": "v",
+  "i": "/sɪŋ/",
+  "m": "hát",
+  "e": "We sing songs at the party.",
+  "t": "Chúng tôi hát ở bữa tiệc."
+ },
+ {
+  "w": "art",
+  "p": "n",
+  "i": "/ɑːrt/",
+  "m": "nghệ thuật",
+  "e": "I like Vietnamese art.",
+  "t": "Tôi thích nghệ thuật Việt Nam."
+ },
+ {
+  "w": "party",
+  "p": "n",
+  "i": "/ˈpɑːrti/",
+  "m": "bữa tiệc",
+  "e": "We are having a party on Saturday.",
+  "t": "Chúng tôi sẽ tổ chức tiệc vào thứ Bảy."
+ },
+ {
+  "w": "help",
+  "p": "v",
+  "i": "/help/",
+  "m": "giúp đỡ",
+  "e": "Students help clean the streets.",
+  "t": "Học sinh giúp dọn dẹp đường phố."
+ },
+ {
+  "w": "important",
+  "p": "adj",
+  "i": "/ɪmˈpɔːrtənt/",
+  "m": "quan trọng",
+  "e": "Family is very important to me.",
+  "t": "Gia đình rất quan trọng với tôi."
+ },
+ {
+  "w": "problem",
+  "p": "n",
+  "i": "/ˈprɑːbləm/",
+  "m": "vấn đề",
+  "e": "Our town has a big problem.",
+  "t": "Thị trấn của chúng tôi có một vấn đề lớn."
+ },
+ {
+  "w": "story",
+  "p": "n",
+  "i": "/ˈstɔːri/",
+  "m": "câu chuyện",
+  "e": "There is an interesting story in the news.",
+  "t": "Có một câu chuyện thú vị trên bản tin."
+ },
+ {
+  "w": "live",
+  "p": "v",
+  "i": "/lɪv/",
+  "m": "sống",
+  "e": "Many people live in this city.",
+  "t": "Nhiều người sống ở thành phố này."
+ },
+ {
+  "w": "free",
+  "p": "adj",
+  "i": "/friː/",
+  "m": "miễn phí, tự do",
+  "e": "The museum is free on Sundays.",
+  "t": "Bảo tàng miễn phí vào các ngày Chủ nhật."
+ },
+ {
+  "w": "post office",
+  "p": "n",
+  "i": "/ˈpoʊst ˌɔːfɪs/",
+  "m": "bưu điện",
+  "e": "The post office is next to the bank.",
+  "t": "Bưu điện ở cạnh ngân hàng."
+ },
+ {
+  "w": "zoo",
+  "p": "n",
+  "i": "/zuː/",
+  "m": "sở thú",
+  "e": "Our town has a small zoo.",
+  "t": "Thị trấn của chúng tôi có một sở thú nhỏ."
+ },
+ {
+  "w": "center",
+  "p": "n",
+  "i": "/ˈsentər/",
+  "m": "trung tâm",
+  "e": "The library is in the center of town.",
+  "t": "Thư viện ở trung tâm thị trấn."
+ },
+ {
+  "w": "place",
+  "p": "n",
+  "i": "/pleɪs/",
+  "m": "nơi, chỗ",
+  "e": "The park is a nice place for families.",
+  "t": "Công viên là một nơi thú vị cho các gia đình."
+ },
+ {
+  "w": "man",
+  "p": "n",
+  "i": "/mæn/",
+  "m": "người đàn ông",
+  "e": "A man is selling fruit at the market.",
+  "t": "Một người đàn ông đang bán trái cây ở chợ."
+ },
+ {
+  "w": "boy",
+  "p": "n",
+  "i": "/bɔɪ/",
+  "m": "cậu bé, con trai",
+  "e": "The boys play football in the park.",
+  "t": "Các cậu bé chơi bóng đá trong công viên."
+ },
+ {
+  "w": "girl",
+  "p": "n",
+  "i": "/ɡɜːrl/",
+  "m": "cô bé, con gái",
+  "e": "The girls are singing at the party.",
+  "t": "Các cô bé đang hát ở bữa tiệc."
+ }
 ]

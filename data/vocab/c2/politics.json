@@ -1,26 +1,354 @@
 [
-{"w": "filibuster", "p": "v", "i": "/ˈfɪlɪbʌstər/", "m": "phát biểu kéo dài để cản trở biểu quyết", "e": "Opposition senators threatened to filibuster the controversial bill.", "t": "Các thượng nghị sĩ đối lập đe dọa sẽ phát biểu kéo dài để cản trở dự luật gây tranh cãi."},
-{"w": "bicameral", "p": "adj", "i": "/ˌbaɪˈkæmərəl/", "m": "(thuộc) lưỡng viện", "e": "The country has a bicameral parliament with an elected upper house.", "t": "Đất nước có một quốc hội lưỡng viện với thượng viện do dân bầu."},
-{"w": "promulgate", "p": "v", "i": "/ˈprɑːmlɡeɪt/", "m": "ban hành, công bố (luật)", "e": "The new constitution was promulgated after months of debate.", "t": "Hiến pháp mới đã được ban hành sau nhiều tháng tranh luận."},
-{"w": "habeas corpus", "p": "n", "i": "/ˌheɪbiəs ˈkɔːrpəs/", "m": "quyền yêu cầu tòa xét việc giam giữ", "e": "The lawyers filed a writ of habeas corpus to free their client.", "t": "Các luật sư đã nộp đơn yêu cầu tòa xét tính hợp pháp của việc giam giữ để giải thoát thân chủ."},
-{"w": "due process", "p": "n", "i": "/ˌduː ˈprɑːses/", "m": "thủ tục tố tụng đúng pháp luật", "e": "Detaining suspects without trial violates the principle of due process.", "t": "Giam giữ nghi phạm mà không xét xử là vi phạm nguyên tắc tố tụng đúng pháp luật."},
-{"w": "acquittal", "p": "n", "i": "/əˈkwɪtl/", "m": "sự tuyên trắng án", "e": "The jury's acquittal sparked angry protests outside the courthouse.", "t": "Phán quyết trắng án của bồi thẩm đoàn đã gây ra các cuộc biểu tình giận dữ bên ngoài tòa án."},
-{"w": "indictment", "p": "n", "i": "/ɪnˈdaɪtmənt/", "m": "bản cáo trạng, sự truy tố", "e": "The former mayor faces an indictment on charges of fraud.", "t": "Cựu thị trưởng đối mặt với cáo trạng về tội gian lận."},
-{"w": "perjury", "p": "n", "i": "/ˈpɜːrdʒəri/", "m": "tội khai man trước tòa", "e": "The witness was later convicted of perjury.", "t": "Nhân chứng sau đó bị kết tội khai man."},
-{"w": "litigant", "p": "n", "i": "/ˈlɪtɪɡənt/", "m": "đương sự (trong vụ kiện)", "e": "Litigants without lawyers often struggle to navigate the court system.", "t": "Những đương sự không có luật sư thường chật vật xoay xở trong hệ thống tòa án."},
-{"w": "adjudicate", "p": "v", "i": "/əˈdʒuːdɪkeɪt/", "m": "phân xử, xét xử", "e": "An independent panel will adjudicate the disputed election results.", "t": "Một hội đồng độc lập sẽ phân xử kết quả bầu cử đang bị tranh chấp."},
-{"w": "recuse", "p": "v", "i": "/rɪˈkjuːz/", "m": "tự rút khỏi vụ việc (vì xung đột lợi ích)", "e": "The judge recused herself because her brother worked for the defendant.", "t": "Thẩm phán đã tự rút khỏi vụ án vì anh trai bà làm việc cho bị đơn."},
-{"w": "suffrage", "p": "n", "i": "/ˈsʌfrɪdʒ/", "m": "quyền bầu cử", "e": "Women campaigned for decades before winning universal suffrage.", "t": "Phụ nữ đã đấu tranh hàng chục năm trước khi giành được quyền phổ thông đầu phiếu."},
-{"w": "bipartisan", "p": "adj", "i": "/ˌbaɪˈpɑːrtɪzn/", "m": "(thuộc) lưỡng đảng, của cả hai đảng", "e": "The reform passed with rare bipartisan support.", "t": "Cuộc cải cách được thông qua với sự ủng hộ hiếm hoi của cả hai đảng."},
-{"w": "lame duck", "p": "n", "i": "/ˌleɪm ˈdʌk/", "m": "người sắp mãn nhiệm (ít thực quyền)", "e": "As a lame duck, the president struggled to pass any new laws.", "t": "Khi sắp mãn nhiệm, tổng thống chật vật thông qua bất kỳ đạo luật mới nào."},
-{"w": "plutocracy", "p": "n", "i": "/pluːˈtɑːkrəsi/", "m": "chế độ tài phiệt", "e": "Critics fear that unlimited campaign donations will turn democracy into plutocracy.", "t": "Giới chỉ trích lo ngại rằng việc quyên góp tranh cử không giới hạn sẽ biến nền dân chủ thành chế độ tài phiệt."},
-{"w": "caucus", "p": "n", "i": "/ˈkɔːkəs/", "m": "nhóm nghị sĩ, cuộc họp kín của đảng", "e": "The party caucus met behind closed doors to choose a new leader.", "t": "Nhóm nghị sĩ của đảng đã họp kín để chọn lãnh đạo mới."},
-{"w": "autocracy", "p": "n", "i": "/ɔːˈtɑːkrəsi/", "m": "chế độ chuyên quyền", "e": "Observers fear the country is sliding from democracy into autocracy.", "t": "Giới quan sát lo ngại đất nước đang trượt từ dân chủ sang chuyên quyền."},
-{"w": "despot", "p": "n", "i": "/ˈdespɑːt/", "m": "bạo chúa, kẻ chuyên chế", "e": "The aging despot ruled the island with an iron fist.", "t": "Tên bạo chúa già cai trị hòn đảo bằng bàn tay sắt."},
-{"w": "curtail", "p": "v", "i": "/kɜːrˈteɪl/", "m": "cắt giảm, hạn chế", "e": "Emergency powers were used to curtail the right to protest.", "t": "Quyền hạn khẩn cấp đã được dùng để hạn chế quyền biểu tình."},
-{"w": "encroach", "p": "v", "i": "/ɪnˈkroʊtʃ/", "m": "xâm phạm, lấn dần", "e": "Civil rights groups warn that surveillance laws encroach on privacy.", "t": "Các nhóm dân quyền cảnh báo rằng luật giám sát đang xâm phạm quyền riêng tư."},
-{"w": "ombudsman", "p": "n", "i": "/ˈɑːmbʊdzmən/", "m": "thanh tra viên (giải quyết khiếu nại)", "e": "Citizens can complain to the ombudsman about unfair treatment by officials.", "t": "Công dân có thể khiếu nại với thanh tra viên về sự đối xử bất công của quan chức."},
-{"w": "cronyism", "p": "n", "i": "/ˈkroʊniɪzəm/", "m": "thói ưu ái thân hữu, bè phái", "e": "The appointment of his old friends was condemned as blatant cronyism.", "t": "Việc bổ nhiệm bạn bè cũ của ông bị lên án là thói ưu ái thân hữu trắng trợn."},
-{"w": "censure", "p": "v", "i": "/ˈsenʃər/", "m": "khiển trách chính thức", "e": "The assembly voted to censure the minister for misleading lawmakers.", "t": "Quốc hội bỏ phiếu khiển trách bộ trưởng vì đã đánh lừa các nhà lập pháp."},
-{"w": "electioneering", "p": "n", "i": "/ɪˌlekʃəˈnɪrɪŋ/", "m": "hoạt động vận động tranh cử", "e": "Electioneering is banned within a hundred meters of polling stations.", "t": "Hoạt động vận động tranh cử bị cấm trong phạm vi một trăm mét quanh điểm bỏ phiếu."}
+ {
+  "w": "filibuster",
+  "p": "v",
+  "i": "/ˈfɪlɪbʌstər/",
+  "m": "phát biểu kéo dài để cản trở biểu quyết",
+  "e": "Opposition senators threatened to filibuster the controversial bill.",
+  "t": "Các thượng nghị sĩ đối lập đe dọa sẽ phát biểu kéo dài để cản trở dự luật gây tranh cãi."
+ },
+ {
+  "w": "bicameral",
+  "p": "adj",
+  "i": "/ˌbaɪˈkæmərəl/",
+  "m": "(thuộc) lưỡng viện",
+  "e": "The country has a bicameral parliament with an elected upper house.",
+  "t": "Đất nước có một quốc hội lưỡng viện với thượng viện do dân bầu."
+ },
+ {
+  "w": "promulgate",
+  "p": "v",
+  "i": "/ˈprɑːmlɡeɪt/",
+  "m": "ban hành, công bố (luật)",
+  "e": "The new constitution was promulgated after months of debate.",
+  "t": "Hiến pháp mới đã được ban hành sau nhiều tháng tranh luận."
+ },
+ {
+  "w": "habeas corpus",
+  "p": "n",
+  "i": "/ˌheɪbiəs ˈkɔːrpəs/",
+  "m": "quyền yêu cầu tòa xét việc giam giữ",
+  "e": "The lawyers filed a writ of habeas corpus to free their client.",
+  "t": "Các luật sư đã nộp đơn yêu cầu tòa xét tính hợp pháp của việc giam giữ để giải thoát thân chủ."
+ },
+ {
+  "w": "due process",
+  "p": "n",
+  "i": "/ˌduː ˈprɑːses/",
+  "m": "thủ tục tố tụng đúng pháp luật",
+  "e": "Detaining suspects without trial violates the principle of due process.",
+  "t": "Giam giữ nghi phạm mà không xét xử là vi phạm nguyên tắc tố tụng đúng pháp luật."
+ },
+ {
+  "w": "acquittal",
+  "p": "n",
+  "i": "/əˈkwɪtl/",
+  "m": "sự tuyên trắng án",
+  "e": "The jury's acquittal sparked angry protests outside the courthouse.",
+  "t": "Phán quyết trắng án của bồi thẩm đoàn đã gây ra các cuộc biểu tình giận dữ bên ngoài tòa án."
+ },
+ {
+  "w": "indictment",
+  "p": "n",
+  "i": "/ɪnˈdaɪtmənt/",
+  "m": "bản cáo trạng, sự truy tố",
+  "e": "The former mayor faces an indictment on charges of fraud.",
+  "t": "Cựu thị trưởng đối mặt với cáo trạng về tội gian lận."
+ },
+ {
+  "w": "perjury",
+  "p": "n",
+  "i": "/ˈpɜːrdʒəri/",
+  "m": "tội khai man trước tòa",
+  "e": "The witness was later convicted of perjury.",
+  "t": "Nhân chứng sau đó bị kết tội khai man."
+ },
+ {
+  "w": "litigant",
+  "p": "n",
+  "i": "/ˈlɪtɪɡənt/",
+  "m": "đương sự (trong vụ kiện)",
+  "e": "Litigants without lawyers often struggle to navigate the court system.",
+  "t": "Những đương sự không có luật sư thường chật vật xoay xở trong hệ thống tòa án."
+ },
+ {
+  "w": "adjudicate",
+  "p": "v",
+  "i": "/əˈdʒuːdɪkeɪt/",
+  "m": "phân xử, xét xử",
+  "e": "An independent panel will adjudicate the disputed election results.",
+  "t": "Một hội đồng độc lập sẽ phân xử kết quả bầu cử đang bị tranh chấp."
+ },
+ {
+  "w": "recuse",
+  "p": "v",
+  "i": "/rɪˈkjuːz/",
+  "m": "tự rút khỏi vụ việc (vì xung đột lợi ích)",
+  "e": "The judge recused herself because her brother worked for the defendant.",
+  "t": "Thẩm phán đã tự rút khỏi vụ án vì anh trai bà làm việc cho bị đơn."
+ },
+ {
+  "w": "suffrage",
+  "p": "n",
+  "i": "/ˈsʌfrɪdʒ/",
+  "m": "quyền bầu cử",
+  "e": "Women campaigned for decades before winning universal suffrage.",
+  "t": "Phụ nữ đã đấu tranh hàng chục năm trước khi giành được quyền phổ thông đầu phiếu."
+ },
+ {
+  "w": "bipartisan",
+  "p": "adj",
+  "i": "/ˌbaɪˈpɑːrtɪzn/",
+  "m": "(thuộc) lưỡng đảng, của cả hai đảng",
+  "e": "The reform passed with rare bipartisan support.",
+  "t": "Cuộc cải cách được thông qua với sự ủng hộ hiếm hoi của cả hai đảng."
+ },
+ {
+  "w": "lame duck",
+  "p": "n",
+  "i": "/ˌleɪm ˈdʌk/",
+  "m": "người sắp mãn nhiệm (ít thực quyền)",
+  "e": "As a lame duck, the president struggled to pass any new laws.",
+  "t": "Khi sắp mãn nhiệm, tổng thống chật vật thông qua bất kỳ đạo luật mới nào."
+ },
+ {
+  "w": "plutocracy",
+  "p": "n",
+  "i": "/pluːˈtɑːkrəsi/",
+  "m": "chế độ tài phiệt",
+  "e": "Critics fear that unlimited campaign donations will turn democracy into plutocracy.",
+  "t": "Giới chỉ trích lo ngại rằng việc quyên góp tranh cử không giới hạn sẽ biến nền dân chủ thành chế độ tài phiệt."
+ },
+ {
+  "w": "caucus",
+  "p": "n",
+  "i": "/ˈkɔːkəs/",
+  "m": "nhóm nghị sĩ, cuộc họp kín của đảng",
+  "e": "The party caucus met behind closed doors to choose a new leader.",
+  "t": "Nhóm nghị sĩ của đảng đã họp kín để chọn lãnh đạo mới."
+ },
+ {
+  "w": "autocracy",
+  "p": "n",
+  "i": "/ɔːˈtɑːkrəsi/",
+  "m": "chế độ chuyên quyền",
+  "e": "Observers fear the country is sliding from democracy into autocracy.",
+  "t": "Giới quan sát lo ngại đất nước đang trượt từ dân chủ sang chuyên quyền."
+ },
+ {
+  "w": "despot",
+  "p": "n",
+  "i": "/ˈdespɑːt/",
+  "m": "bạo chúa, kẻ chuyên chế",
+  "e": "The aging despot ruled the island with an iron fist.",
+  "t": "Tên bạo chúa già cai trị hòn đảo bằng bàn tay sắt."
+ },
+ {
+  "w": "curtail",
+  "p": "v",
+  "i": "/kɜːrˈteɪl/",
+  "m": "cắt giảm, hạn chế",
+  "e": "Emergency powers were used to curtail the right to protest.",
+  "t": "Quyền hạn khẩn cấp đã được dùng để hạn chế quyền biểu tình."
+ },
+ {
+  "w": "encroach",
+  "p": "v",
+  "i": "/ɪnˈkroʊtʃ/",
+  "m": "xâm phạm, lấn dần",
+  "e": "Civil rights groups warn that surveillance laws encroach on privacy.",
+  "t": "Các nhóm dân quyền cảnh báo rằng luật giám sát đang xâm phạm quyền riêng tư."
+ },
+ {
+  "w": "ombudsman",
+  "p": "n",
+  "i": "/ˈɑːmbʊdzmən/",
+  "m": "thanh tra viên (giải quyết khiếu nại)",
+  "e": "Citizens can complain to the ombudsman about unfair treatment by officials.",
+  "t": "Công dân có thể khiếu nại với thanh tra viên về sự đối xử bất công của quan chức."
+ },
+ {
+  "w": "cronyism",
+  "p": "n",
+  "i": "/ˈkroʊniɪzəm/",
+  "m": "thói ưu ái thân hữu, bè phái",
+  "e": "The appointment of his old friends was condemned as blatant cronyism.",
+  "t": "Việc bổ nhiệm bạn bè cũ của ông bị lên án là thói ưu ái thân hữu trắng trợn."
+ },
+ {
+  "w": "censure",
+  "p": "v",
+  "i": "/ˈsenʃər/",
+  "m": "khiển trách chính thức",
+  "e": "The assembly voted to censure the minister for misleading lawmakers.",
+  "t": "Quốc hội bỏ phiếu khiển trách bộ trưởng vì đã đánh lừa các nhà lập pháp."
+ },
+ {
+  "w": "electioneering",
+  "p": "n",
+  "i": "/ɪˌlekʃəˈnɪrɪŋ/",
+  "m": "hoạt động vận động tranh cử",
+  "e": "Electioneering is banned within a hundred meters of polling stations.",
+  "t": "Hoạt động vận động tranh cử bị cấm trong phạm vi một trăm mét quanh điểm bỏ phiếu."
+ },
+ {
+  "w": "secede",
+  "p": "v",
+  "i": "/sɪˈsiːd/",
+  "m": "ly khai",
+  "e": "The province voted to secede from the federation.",
+  "t": "Tỉnh này đã bỏ phiếu ly khai khỏi liên bang."
+ },
+ {
+  "w": "rescind",
+  "p": "v",
+  "i": "/rɪˈsɪnd/",
+  "m": "hủy bỏ, bãi bỏ (quyết định)",
+  "e": "The council rescinded the controversial parking ban after protests.",
+  "t": "Hội đồng đã hủy bỏ lệnh cấm đỗ xe gây tranh cãi sau các cuộc biểu tình."
+ },
+ {
+  "w": "abrogate",
+  "p": "v",
+  "i": "/ˈæbrəɡeɪt/",
+  "m": "bãi bỏ (luật, hiệp ước) chính thức",
+  "e": "The new regime abrogated the constitution within a week.",
+  "t": "Chế độ mới đã bãi bỏ hiến pháp chỉ trong vòng một tuần."
+ },
+ {
+  "w": "grandstand",
+  "p": "v",
+  "i": "/ˈɡrændstænd/",
+  "m": "làm màu, phô trương lấy điểm",
+  "e": "Senators grandstanded for the cameras instead of debating the bill.",
+  "t": "Các thượng nghị sĩ làm màu trước ống kính thay vì tranh luận về dự luật."
+ },
+ {
+  "w": "flip-flop",
+  "p": "v",
+  "i": "/ˈflɪp flɑːp/",
+  "m": "thay đổi lập trường xoành xoạch",
+  "e": "Voters dislike candidates who flip-flop on major issues.",
+  "t": "Cử tri không ưa những ứng viên thay đổi lập trường xoành xoạch về các vấn đề lớn."
+ },
+ {
+  "w": "dictatorial",
+  "p": "adj",
+  "i": "/ˌdɪktəˈtɔːriəl/",
+  "m": "độc tài, chuyên quyền",
+  "e": "The president's dictatorial style alienated even his allies.",
+  "t": "Phong cách độc tài của tổng thống khiến ngay cả đồng minh cũng xa lánh."
+ },
+ {
+  "w": "dogmatic",
+  "p": "adj",
+  "i": "/dɔːɡˈmætɪk/",
+  "m": "giáo điều",
+  "e": "His dogmatic refusal to compromise left the party divided.",
+  "t": "Thái độ giáo điều không chịu thỏa hiệp của ông khiến đảng bị chia rẽ."
+ },
+ {
+  "w": "populism",
+  "p": "n",
+  "i": "/ˈpɑːpjəlɪzəm/",
+  "m": "chủ nghĩa dân túy",
+  "e": "The rise of populism has reshaped politics across many countries.",
+  "t": "Sự trỗi dậy của chủ nghĩa dân túy đã định hình lại chính trường ở nhiều quốc gia."
+ },
+ {
+  "w": "theocracy",
+  "p": "n",
+  "i": "/θiˈɑːkrəsi/",
+  "m": "chế độ thần quyền",
+  "e": "In a theocracy, religious leaders hold political power.",
+  "t": "Trong chế độ thần quyền, các lãnh tụ tôn giáo nắm quyền lực chính trị."
+ },
+ {
+  "w": "oligarch",
+  "p": "n",
+  "i": "/ˈɑːlɪɡɑːrk/",
+  "m": "nhà tài phiệt có thế lực chính trị",
+  "e": "A handful of oligarchs control the country's media and energy.",
+  "t": "Một nhóm nhỏ tài phiệt kiểm soát truyền thông và năng lượng của đất nước."
+ },
+ {
+  "w": "junta",
+  "p": "n",
+  "i": "/ˈhʊntə/",
+  "m": "chính quyền quân sự",
+  "e": "The military junta postponed elections indefinitely.",
+  "t": "Chính quyền quân sự đã hoãn bầu cử vô thời hạn."
+ },
+ {
+  "w": "edict",
+  "p": "n",
+  "i": "/ˈiːdɪkt/",
+  "m": "sắc lệnh",
+  "e": "The king issued an edict banning public gatherings.",
+  "t": "Nhà vua ban sắc lệnh cấm tụ tập đông người."
+ },
+ {
+  "w": "kickback",
+  "p": "n",
+  "i": "/ˈkɪkbæk/",
+  "m": "tiền lại quả, hối lộ",
+  "e": "The minister allegedly took kickbacks from construction firms.",
+  "t": "Vị bộ trưởng bị cáo buộc nhận tiền lại quả từ các công ty xây dựng."
+ },
+ {
+  "w": "mudslinging",
+  "p": "n",
+  "i": "/ˈmʌdslɪŋɪŋ/",
+  "m": "trò bôi nhọ lẫn nhau",
+  "e": "The campaign descended into personal attacks and mudslinging.",
+  "t": "Chiến dịch tranh cử sa vào công kích cá nhân và bôi nhọ lẫn nhau."
+ },
+ {
+  "w": "firebrand",
+  "p": "n",
+  "i": "/ˈfaɪərbrænd/",
+  "m": "người hăng hái khích động",
+  "e": "The young firebrand electrified crowds with her fiery speeches.",
+  "t": "Nữ chính khách trẻ hăng hái làm đám đông phấn khích với những bài diễn văn rực lửa."
+ },
+ {
+  "w": "apparatchik",
+  "p": "n",
+  "i": "/ˌɑːpəˈrɑːtʃɪk/",
+  "m": "cán bộ bộ máy đảng (quan liêu)",
+  "e": "Party apparatchiks controlled every appointment in the ministry.",
+  "t": "Các cán bộ bộ máy đảng kiểm soát mọi vị trí bổ nhiệm trong bộ."
+ },
+ {
+  "w": "pork barrel",
+  "p": "n",
+  "i": "/ˈpɔːrk ˌbærəl/",
+  "m": "chi tiêu công để lấy lòng cử tri",
+  "e": "Critics dismissed the new bridge as pork barrel politics.",
+  "t": "Giới phê bình coi cây cầu mới chỉ là trò chi tiền công để lấy lòng cử tri."
+ },
+ {
+  "w": "silent majority",
+  "p": "n",
+  "i": "/ˌsaɪlənt məˈdʒɔːrəti/",
+  "m": "đa số thầm lặng",
+  "e": "The candidate claimed to speak for the silent majority.",
+  "t": "Ứng viên tuyên bố mình lên tiếng thay cho đa số thầm lặng."
+ },
+ {
+  "w": "martial law",
+  "p": "n",
+  "i": "/ˌmɑːrʃl ˈlɔː/",
+  "m": "thiết quân luật",
+  "e": "The president declared martial law after the riots.",
+  "t": "Tổng thống ban bố thiết quân luật sau các cuộc bạo loạn."
+ },
+ {
+  "w": "political football",
+  "p": "n",
+  "i": "/pəˌlɪtɪkl ˈfʊtbɔːl/",
+  "m": "vấn đề bị lợi dụng để tranh giành chính trị",
+  "e": "Health care has become a political football in this election.",
+  "t": "Y tế đã trở thành quả bóng chính trị trong cuộc bầu cử này."
+ }
 ]

@@ -1,26 +1,354 @@
 [
-{"w": "resettle", "p": "v", "i": "/ˌriːˈsetl/", "m": "tái định cư", "e": "Families from the eroded riverbank will be resettled on higher ground.", "t": "Các gia đình ở khu bờ sông bị sạt lở sẽ được tái định cư lên vùng đất cao hơn."},
-{"w": "resilience", "p": "n", "i": "/rɪˈzɪliəns/", "m": "khả năng chống chịu, phục hồi", "e": "The project aims to improve the resilience of coastal communities.", "t": "Dự án nhằm nâng cao khả năng chống chịu của các cộng đồng ven biển."},
-{"w": "mitigate", "p": "v", "i": "/ˈmɪtɪɡeɪt/", "m": "giảm nhẹ, làm dịu bớt", "e": "Planting mangroves can help mitigate the impact of storm surges.", "t": "Trồng rừng ngập mặn có thể giúp giảm nhẹ tác động của nước dâng do bão."},
-{"w": "adaptation", "p": "n", "i": "/ˌædæpˈteɪʃən/", "m": "sự thích ứng", "e": "Farmers in the delta need support for climate adaptation.", "t": "Nông dân vùng đồng bằng cần được hỗ trợ để thích ứng với biến đổi khí hậu."},
-{"w": "inundate", "p": "v", "i": "/ˈɪnʌndeɪt/", "m": "làm ngập lụt, tràn ngập", "e": "Rising seawater has inundated thousands of hectares of rice fields.", "t": "Nước biển dâng đã làm ngập hàng nghìn héc-ta ruộng lúa."},
-{"w": "torrential", "p": "adj", "i": "/təˈrenʃəl/", "m": "(mưa) như trút nước", "e": "Torrential rain forced schools across the province to close.", "t": "Mưa lớn như trút nước buộc các trường học trên toàn tỉnh phải đóng cửa."},
-{"w": "aftermath", "p": "n", "i": "/ˈæftərmæθ/", "m": "hậu quả, giai đoạn sau thảm họa", "e": "In the aftermath of the typhoon, many families had no clean water.", "t": "Sau cơn bão, nhiều gia đình không có nước sạch để dùng."},
-{"w": "devastation", "p": "n", "i": "/ˌdevəˈsteɪʃən/", "m": "sự tàn phá nặng nề", "e": "Aerial photos revealed the full extent of the devastation.", "t": "Những bức ảnh chụp từ trên không cho thấy toàn bộ mức độ tàn phá."},
-{"w": "casualty", "p": "n", "i": "/ˈkæʒuəlti/", "m": "thương vong, người bị thương vong", "e": "Officials fear the number of casualties will rise as rescuers reach remote areas.", "t": "Giới chức lo ngại số thương vong sẽ tăng khi lực lượng cứu hộ tiếp cận các khu vực hẻo lánh."},
-{"w": "flash flood", "p": "phr", "i": "/ˈflæʃ flʌd/", "m": "lũ quét", "e": "A flash flood swept away several houses in the mountain village.", "t": "Một trận lũ quét đã cuốn trôi nhiều ngôi nhà ở bản làng vùng núi."},
-{"w": "net zero", "p": "phr", "i": "/ˌnet ˈzɪroʊ/", "m": "phát thải ròng bằng không", "e": "The government has pledged to reach net zero emissions by mid-century.", "t": "Chính phủ đã cam kết đạt mức phát thải ròng bằng không vào giữa thế kỷ."},
-{"w": "monsoon", "p": "n", "i": "/mɑːnˈsuːn/", "m": "gió mùa, mùa mưa", "e": "The monsoon season usually brings heavy rain from May to October.", "t": "Mùa mưa gió mùa thường mang đến những trận mưa lớn từ tháng Năm đến tháng Mười."},
-{"w": "tremor", "p": "n", "i": "/ˈtremər/", "m": "cơn rung chấn, chấn động", "e": "Residents felt a strong tremor shortly after midnight.", "t": "Người dân cảm nhận được một cơn rung chấn mạnh ngay sau nửa đêm."},
-{"w": "eruption", "p": "n", "i": "/ɪˈrʌpʃən/", "m": "sự phun trào", "e": "The volcanic eruption forced airlines to cancel hundreds of flights.", "t": "Vụ phun trào núi lửa buộc các hãng hàng không hủy hàng trăm chuyến bay."},
-{"w": "precipitation", "p": "n", "i": "/prɪˌsɪpɪˈteɪʃən/", "m": "lượng mưa, giáng thủy", "e": "Annual precipitation in the region has fallen sharply this decade.", "t": "Lượng mưa hằng năm trong khu vực đã giảm mạnh trong thập kỷ này."},
-{"w": "displaced", "p": "adj", "i": "/dɪsˈpleɪst/", "m": "phải rời bỏ nơi ở", "e": "The floods left more than fifty thousand people displaced.", "t": "Lũ lụt khiến hơn năm mươi nghìn người phải rời bỏ nhà cửa."},
-{"w": "reconstruction", "p": "n", "i": "/ˌriːkənˈstrʌkʃən/", "m": "sự tái thiết", "e": "Reconstruction of damaged schools and bridges could take several years.", "t": "Việc tái thiết các trường học và cây cầu bị hư hại có thể mất vài năm."},
-{"w": "embankment", "p": "n", "i": "/ɪmˈbæŋkmənt/", "m": "đê, bờ kè", "e": "Soldiers worked through the night to strengthen the river embankment.", "t": "Bộ đội đã làm việc xuyên đêm để gia cố đê sông."},
-{"w": "meteorologist", "p": "n", "i": "/ˌmiːtiəˈrɑːlədʒɪst/", "m": "nhà khí tượng học", "e": "Meteorologists warn that the storm could intensify over warm waters.", "t": "Các nhà khí tượng cảnh báo cơn bão có thể mạnh lên khi đi qua vùng biển ấm."},
-{"w": "thaw", "p": "v", "i": "/θɔː/", "m": "tan băng, tan chảy", "e": "As the ice sheets thaw, sea levels will continue to rise.", "t": "Khi các dải băng tan chảy, mực nước biển sẽ tiếp tục dâng cao."},
-{"w": "blaze", "p": "n", "i": "/bleɪz/", "m": "đám cháy lớn", "e": "Firefighters battled the forest blaze for three days.", "t": "Lính cứu hỏa đã chiến đấu với đám cháy rừng suốt ba ngày."},
-{"w": "catastrophic", "p": "adj", "i": "/ˌkætəˈstrɑːfɪk/", "m": "thảm khốc", "e": "Scientists warn that further warming could have catastrophic consequences.", "t": "Các nhà khoa học cảnh báo nhiệt độ tiếp tục tăng có thể gây ra hậu quả thảm khốc."},
-{"w": "unprecedented", "p": "adj", "i": "/ʌnˈpresɪdentɪd/", "m": "chưa từng có", "e": "The city recorded an unprecedented amount of rainfall in a single day.", "t": "Thành phố ghi nhận lượng mưa chưa từng có chỉ trong một ngày."},
-{"w": "sandbag", "p": "n", "i": "/ˈsændbæɡ/", "m": "bao cát", "e": "Volunteers piled sandbags along the riverbank to hold back the water.", "t": "Các tình nguyện viên xếp bao cát dọc bờ sông để ngăn nước."}
+ {
+  "w": "resettle",
+  "p": "v",
+  "i": "/ˌriːˈsetl/",
+  "m": "tái định cư",
+  "e": "Families from the eroded riverbank will be resettled on higher ground.",
+  "t": "Các gia đình ở khu bờ sông bị sạt lở sẽ được tái định cư lên vùng đất cao hơn."
+ },
+ {
+  "w": "resilience",
+  "p": "n",
+  "i": "/rɪˈzɪliəns/",
+  "m": "khả năng chống chịu, phục hồi",
+  "e": "The project aims to improve the resilience of coastal communities.",
+  "t": "Dự án nhằm nâng cao khả năng chống chịu của các cộng đồng ven biển."
+ },
+ {
+  "w": "mitigate",
+  "p": "v",
+  "i": "/ˈmɪtɪɡeɪt/",
+  "m": "giảm nhẹ, làm dịu bớt",
+  "e": "Planting mangroves can help mitigate the impact of storm surges.",
+  "t": "Trồng rừng ngập mặn có thể giúp giảm nhẹ tác động của nước dâng do bão."
+ },
+ {
+  "w": "adaptation",
+  "p": "n",
+  "i": "/ˌædæpˈteɪʃən/",
+  "m": "sự thích ứng",
+  "e": "Farmers in the delta need support for climate adaptation.",
+  "t": "Nông dân vùng đồng bằng cần được hỗ trợ để thích ứng với biến đổi khí hậu."
+ },
+ {
+  "w": "inundate",
+  "p": "v",
+  "i": "/ˈɪnʌndeɪt/",
+  "m": "làm ngập lụt, tràn ngập",
+  "e": "Rising seawater has inundated thousands of hectares of rice fields.",
+  "t": "Nước biển dâng đã làm ngập hàng nghìn héc-ta ruộng lúa."
+ },
+ {
+  "w": "torrential",
+  "p": "adj",
+  "i": "/təˈrenʃəl/",
+  "m": "(mưa) như trút nước",
+  "e": "Torrential rain forced schools across the province to close.",
+  "t": "Mưa lớn như trút nước buộc các trường học trên toàn tỉnh phải đóng cửa."
+ },
+ {
+  "w": "aftermath",
+  "p": "n",
+  "i": "/ˈæftərmæθ/",
+  "m": "hậu quả, giai đoạn sau thảm họa",
+  "e": "In the aftermath of the typhoon, many families had no clean water.",
+  "t": "Sau cơn bão, nhiều gia đình không có nước sạch để dùng."
+ },
+ {
+  "w": "devastation",
+  "p": "n",
+  "i": "/ˌdevəˈsteɪʃən/",
+  "m": "sự tàn phá nặng nề",
+  "e": "Aerial photos revealed the full extent of the devastation.",
+  "t": "Những bức ảnh chụp từ trên không cho thấy toàn bộ mức độ tàn phá."
+ },
+ {
+  "w": "casualty",
+  "p": "n",
+  "i": "/ˈkæʒuəlti/",
+  "m": "thương vong, người bị thương vong",
+  "e": "Officials fear the number of casualties will rise as rescuers reach remote areas.",
+  "t": "Giới chức lo ngại số thương vong sẽ tăng khi lực lượng cứu hộ tiếp cận các khu vực hẻo lánh."
+ },
+ {
+  "w": "flash flood",
+  "p": "phr",
+  "i": "/ˈflæʃ flʌd/",
+  "m": "lũ quét",
+  "e": "A flash flood swept away several houses in the mountain village.",
+  "t": "Một trận lũ quét đã cuốn trôi nhiều ngôi nhà ở bản làng vùng núi."
+ },
+ {
+  "w": "net zero",
+  "p": "phr",
+  "i": "/ˌnet ˈzɪroʊ/",
+  "m": "phát thải ròng bằng không",
+  "e": "The government has pledged to reach net zero emissions by mid-century.",
+  "t": "Chính phủ đã cam kết đạt mức phát thải ròng bằng không vào giữa thế kỷ."
+ },
+ {
+  "w": "monsoon",
+  "p": "n",
+  "i": "/mɑːnˈsuːn/",
+  "m": "gió mùa, mùa mưa",
+  "e": "The monsoon season usually brings heavy rain from May to October.",
+  "t": "Mùa mưa gió mùa thường mang đến những trận mưa lớn từ tháng Năm đến tháng Mười."
+ },
+ {
+  "w": "tremor",
+  "p": "n",
+  "i": "/ˈtremər/",
+  "m": "cơn rung chấn, chấn động",
+  "e": "Residents felt a strong tremor shortly after midnight.",
+  "t": "Người dân cảm nhận được một cơn rung chấn mạnh ngay sau nửa đêm."
+ },
+ {
+  "w": "eruption",
+  "p": "n",
+  "i": "/ɪˈrʌpʃən/",
+  "m": "sự phun trào",
+  "e": "The volcanic eruption forced airlines to cancel hundreds of flights.",
+  "t": "Vụ phun trào núi lửa buộc các hãng hàng không hủy hàng trăm chuyến bay."
+ },
+ {
+  "w": "precipitation",
+  "p": "n",
+  "i": "/prɪˌsɪpɪˈteɪʃən/",
+  "m": "lượng mưa, giáng thủy",
+  "e": "Annual precipitation in the region has fallen sharply this decade.",
+  "t": "Lượng mưa hằng năm trong khu vực đã giảm mạnh trong thập kỷ này."
+ },
+ {
+  "w": "displaced",
+  "p": "adj",
+  "i": "/dɪsˈpleɪst/",
+  "m": "phải rời bỏ nơi ở",
+  "e": "The floods left more than fifty thousand people displaced.",
+  "t": "Lũ lụt khiến hơn năm mươi nghìn người phải rời bỏ nhà cửa."
+ },
+ {
+  "w": "reconstruction",
+  "p": "n",
+  "i": "/ˌriːkənˈstrʌkʃən/",
+  "m": "sự tái thiết",
+  "e": "Reconstruction of damaged schools and bridges could take several years.",
+  "t": "Việc tái thiết các trường học và cây cầu bị hư hại có thể mất vài năm."
+ },
+ {
+  "w": "embankment",
+  "p": "n",
+  "i": "/ɪmˈbæŋkmənt/",
+  "m": "đê, bờ kè",
+  "e": "Soldiers worked through the night to strengthen the river embankment.",
+  "t": "Bộ đội đã làm việc xuyên đêm để gia cố đê sông."
+ },
+ {
+  "w": "meteorologist",
+  "p": "n",
+  "i": "/ˌmiːtiəˈrɑːlədʒɪst/",
+  "m": "nhà khí tượng học",
+  "e": "Meteorologists warn that the storm could intensify over warm waters.",
+  "t": "Các nhà khí tượng cảnh báo cơn bão có thể mạnh lên khi đi qua vùng biển ấm."
+ },
+ {
+  "w": "thaw",
+  "p": "v",
+  "i": "/θɔː/",
+  "m": "tan băng, tan chảy",
+  "e": "As the ice sheets thaw, sea levels will continue to rise.",
+  "t": "Khi các dải băng tan chảy, mực nước biển sẽ tiếp tục dâng cao."
+ },
+ {
+  "w": "blaze",
+  "p": "n",
+  "i": "/bleɪz/",
+  "m": "đám cháy lớn",
+  "e": "Firefighters battled the forest blaze for three days.",
+  "t": "Lính cứu hỏa đã chiến đấu với đám cháy rừng suốt ba ngày."
+ },
+ {
+  "w": "catastrophic",
+  "p": "adj",
+  "i": "/ˌkætəˈstrɑːfɪk/",
+  "m": "thảm khốc",
+  "e": "Scientists warn that further warming could have catastrophic consequences.",
+  "t": "Các nhà khoa học cảnh báo nhiệt độ tiếp tục tăng có thể gây ra hậu quả thảm khốc."
+ },
+ {
+  "w": "unprecedented",
+  "p": "adj",
+  "i": "/ʌnˈpresɪdentɪd/",
+  "m": "chưa từng có",
+  "e": "The city recorded an unprecedented amount of rainfall in a single day.",
+  "t": "Thành phố ghi nhận lượng mưa chưa từng có chỉ trong một ngày."
+ },
+ {
+  "w": "sandbag",
+  "p": "n",
+  "i": "/ˈsændbæɡ/",
+  "m": "bao cát",
+  "e": "Volunteers piled sandbags along the riverbank to hold back the water.",
+  "t": "Các tình nguyện viên xếp bao cát dọc bờ sông để ngăn nước."
+ },
+ {
+  "w": "acidification",
+  "p": "n",
+  "i": "/əˌsɪdɪfɪˈkeɪʃən/",
+  "m": "sự axit hóa",
+  "e": "Ocean acidification is killing coral reefs around the world.",
+  "t": "Sự axit hóa đại dương đang giết chết các rạn san hô trên khắp thế giới."
+ },
+ {
+  "w": "evacuation",
+  "p": "n",
+  "i": "/ɪˌvækjuˈeɪʃən/",
+  "m": "cuộc sơ tán",
+  "e": "The authorities ordered the evacuation of all coastal villages.",
+  "t": "Chính quyền đã ra lệnh sơ tán tất cả các làng ven biển."
+ },
+ {
+  "w": "pollutant",
+  "p": "n",
+  "i": "/pəˈluːtənt/",
+  "m": "chất gây ô nhiễm",
+  "e": "Factories release harmful pollutants into the air and water.",
+  "t": "Các nhà máy thải chất gây ô nhiễm độc hại vào không khí và nguồn nước."
+ },
+ {
+  "w": "pledge",
+  "p": "n",
+  "i": "/pledʒ/",
+  "m": "lời cam kết",
+  "e": "Several countries made a pledge to cut emissions by half.",
+  "t": "Một số quốc gia đã cam kết cắt giảm một nửa lượng khí thải."
+ },
+ {
+  "w": "scarcity",
+  "p": "n",
+  "i": "/ˈskersəti/",
+  "m": "sự khan hiếm",
+  "e": "Rising temperatures will worsen water scarcity in dry regions.",
+  "t": "Nhiệt độ tăng sẽ làm tình trạng khan hiếm nước ở các vùng khô hạn thêm trầm trọng."
+ },
+ {
+  "w": "famine",
+  "p": "n",
+  "i": "/ˈfæmɪn/",
+  "m": "nạn đói",
+  "e": "Years of drought led to a terrible famine in the region.",
+  "t": "Nhiều năm hạn hán đã dẫn đến một nạn đói khủng khiếp trong khu vực."
+ },
+ {
+  "w": "aftershock",
+  "p": "n",
+  "i": "/ˈæftərʃɑːk/",
+  "m": "dư chấn",
+  "e": "Strong aftershocks continued to shake the city for days.",
+  "t": "Những đợt dư chấn mạnh tiếp tục làm rung chuyển thành phố trong nhiều ngày."
+ },
+ {
+  "w": "avalanche",
+  "p": "n",
+  "i": "/ˈævəlæntʃ/",
+  "m": "tuyết lở",
+  "e": "Two climbers were buried by an avalanche near the summit.",
+  "t": "Hai nhà leo núi đã bị vùi lấp bởi một trận tuyết lở gần đỉnh núi."
+ },
+ {
+  "w": "preparedness",
+  "p": "n",
+  "i": "/prɪˈperədnəs/",
+  "m": "sự sẵn sàng ứng phó",
+  "e": "Disaster preparedness can save thousands of lives each year.",
+  "t": "Sự sẵn sàng ứng phó thảm họa có thể cứu sống hàng nghìn người mỗi năm."
+ },
+ {
+  "w": "methane",
+  "p": "n",
+  "i": "/ˈmeθeɪn/",
+  "m": "khí mê-tan",
+  "e": "Cattle farming produces large amounts of methane.",
+  "t": "Chăn nuôi gia súc thải ra một lượng lớn khí mê-tan."
+ },
+ {
+  "w": "ice sheet",
+  "p": "n",
+  "i": "/ˈaɪs ʃiːt/",
+  "m": "dải băng lục địa",
+  "e": "The Greenland ice sheet is melting faster than expected.",
+  "t": "Dải băng ở Greenland đang tan nhanh hơn dự kiến."
+ },
+ {
+  "w": "offset",
+  "p": "v",
+  "i": "/ˌɔːfˈset/",
+  "m": "bù đắp, bù trừ",
+  "e": "The company plants trees to offset its carbon emissions.",
+  "t": "Công ty trồng cây để bù đắp lượng khí thải carbon của mình."
+ },
+ {
+  "w": "intensify",
+  "p": "v",
+  "i": "/ɪnˈtensɪfaɪ/",
+  "m": "mạnh lên, tăng cường",
+  "e": "The storm is expected to intensify as it approaches land.",
+  "t": "Cơn bão được dự báo sẽ mạnh lên khi tiến vào đất liền."
+ },
+ {
+  "w": "curb",
+  "p": "v",
+  "i": "/kɜːrb/",
+  "m": "kiềm chế, hạn chế",
+  "e": "Governments must act quickly to curb greenhouse gas emissions.",
+  "t": "Các chính phủ phải hành động nhanh chóng để hạn chế khí thải nhà kính."
+ },
+ {
+  "w": "submerge",
+  "p": "v",
+  "i": "/səbˈmɜːrdʒ/",
+  "m": "nhấn chìm, làm ngập",
+  "e": "Rising seas could submerge many small islands this century.",
+  "t": "Mực nước biển dâng có thể nhấn chìm nhiều hòn đảo nhỏ trong thế kỷ này."
+ },
+ {
+  "w": "subside",
+  "p": "v",
+  "i": "/səbˈsaɪd/",
+  "m": "rút xuống, lắng dịu",
+  "e": "Residents returned home after the floodwaters began to subside.",
+  "t": "Người dân trở về nhà sau khi nước lũ bắt đầu rút."
+ },
+ {
+  "w": "temperate",
+  "p": "adj",
+  "i": "/ˈtempərət/",
+  "m": "ôn hòa (khí hậu)",
+  "e": "The country enjoys a temperate climate with mild winters.",
+  "t": "Đất nước này có khí hậu ôn hòa với mùa đông dịu nhẹ."
+ },
+ {
+  "w": "irreversible",
+  "p": "adj",
+  "i": "/ˌɪrɪˈvɜːrsəbəl/",
+  "m": "không thể đảo ngược",
+  "e": "Scientists warn that some climate damage may be irreversible.",
+  "t": "Các nhà khoa học cảnh báo một số tổn hại về khí hậu có thể không thể đảo ngược."
+ },
+ {
+  "w": "low-lying",
+  "p": "adj",
+  "i": "/ˌloʊˈlaɪɪŋ/",
+  "m": "trũng, thấp",
+  "e": "Low-lying coastal areas face the greatest risk of flooding.",
+  "t": "Các vùng ven biển trũng thấp đối mặt với nguy cơ ngập lụt lớn nhất."
+ },
+ {
+  "w": "erratic",
+  "p": "adj",
+  "i": "/ɪˈrætɪk/",
+  "m": "thất thường",
+  "e": "Farmers are struggling with increasingly erratic rainfall.",
+  "t": "Nông dân đang chật vật với lượng mưa ngày càng thất thường."
+ }
 ]

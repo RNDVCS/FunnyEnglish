@@ -1,4 +1,198 @@
 [
-{"title": "Young Adults Return to the Family Home as Rents Soar", "vi": "Người trẻ quay về sống cùng bố mẹ khi giá thuê nhà tăng vọt", "text": "A growing number of young professionals across Asia are moving back in with their parents, a trend analysts attribute to [soaring] rents and stagnant wages. In Hanoi, real estate agents report that the cost of a modest one-bedroom apartment has risen by nearly a third in just three years. Our correspondent spoke to a graphic designer who [relinquished] her downtown apartment last spring. She admits the [arrangement] has its frustrations, from shared bathrooms to curfews she thought she had long outgrown. Yet she insists the savings are [substantial], allowing her to put aside money for a deposit of her own. Sociologists caution that the shift may be more than a [temporary] response to economic pressure. Multigenerational living, they argue, was the [norm] in the region until relatively recently, and its revival could reshape [household] routines, from who cooks dinner to who cares for elderly relatives. Some families even describe the experience as unexpectedly [rewarding], strengthening bonds that busy lives had [eroded].", "tr": "Ngày càng nhiều người trẻ đi làm ở khắp châu Á chuyển về sống cùng bố mẹ, một xu hướng mà giới phân tích cho là do giá thuê nhà tăng vọt và tiền lương dậm chân tại chỗ. Tại Hà Nội, các môi giới bất động sản cho biết giá thuê một căn hộ một phòng ngủ khiêm tốn đã tăng gần một phần ba chỉ trong ba năm. Phóng viên của chúng tôi đã trò chuyện với một nhà thiết kế đồ họa đã từ bỏ căn hộ ở trung tâm thành phố vào mùa xuân năm ngoái. Cô thừa nhận cách sắp xếp này có những điều phiền toái, từ việc dùng chung phòng tắm đến giờ giới nghiêm mà cô tưởng mình đã thoát khỏi từ lâu. Tuy vậy, cô khẳng định khoản tiết kiệm được là đáng kể, giúp cô dành dụm tiền đặt cọc mua nhà riêng. Các nhà xã hội học lưu ý rằng sự chuyển dịch này có thể không chỉ là phản ứng tạm thời trước áp lực kinh tế. Họ lập luận rằng cuộc sống nhiều thế hệ chung nhà từng là chuẩn mực trong khu vực cho đến cách đây không lâu, và sự hồi sinh của nó có thể định hình lại nếp sinh hoạt gia đình, từ chuyện ai nấu bữa tối đến ai chăm sóc người thân già cả. Một số gia đình thậm chí còn mô tả trải nghiệm này là bổ ích ngoài mong đợi, giúp gắn kết lại những mối quan hệ mà cuộc sống bận rộn đã làm phai nhạt."},
-{"title": "Repair Cafes Breathe New Life into Broken Household Goods", "vi": "Quán cà phê sửa chữa thổi sức sống mới vào đồ gia dụng hỏng", "text": "On a drizzly Saturday morning in a suburb of Melbourne, a line of residents clutching broken toasters, lamps and torn jackets snakes out of a community hall. This is a repair cafe, one of thousands that have [sprung] up worldwide over the past decade. Volunteers, many of them retired engineers and tailors, [diagnose] faults free of charge and teach owners to fix the items themselves. Organizers say the aim is to [challenge] a throwaway culture in which it is often cheaper to replace an appliance than to mend it. Manufacturers, critics [contend], deliberately make products difficult to open, glue batteries in place and [withhold] spare parts. Several governments are now drafting so-called right to repair laws that would oblige companies to make components and manuals [readily] available. For the volunteers, however, the rewards are as much social as environmental. One retired electrician told us that the cafe had become a [lifeline] for lonely neighbors, a place where people linger over tea long after their kettle has been [salvaged]. Demand, he added, now far [outstrips] the number of helpers.", "tr": "Vào một buổi sáng thứ Bảy mưa phùn ở vùng ngoại ô Melbourne, một hàng dài cư dân tay ôm máy nướng bánh mì, đèn hỏng và áo khoác rách nối đuôi nhau uốn lượn từ nhà văn hóa cộng đồng ra ngoài. Đây là một quán cà phê sửa chữa, một trong hàng nghìn quán như vậy đã mọc lên khắp thế giới trong thập kỷ qua. Các tình nguyện viên, nhiều người là kỹ sư và thợ may đã nghỉ hưu, chẩn đoán hỏng hóc miễn phí và hướng dẫn chủ đồ tự sửa. Ban tổ chức cho biết mục đích là thách thức văn hóa dùng rồi vứt, trong đó mua đồ gia dụng mới thường rẻ hơn sửa đồ cũ. Giới chỉ trích cho rằng các nhà sản xuất cố tình làm sản phẩm khó tháo mở, dán chết pin và không cung cấp linh kiện thay thế. Một số chính phủ hiện đang soạn thảo cái gọi là luật quyền sửa chữa, buộc các công ty phải cung cấp sẵn linh kiện và sách hướng dẫn. Tuy nhiên, với các tình nguyện viên, phần thưởng mang ý nghĩa xã hội không kém gì ý nghĩa môi trường. Một thợ điện về hưu kể với chúng tôi rằng quán đã trở thành chỗ dựa cho những người hàng xóm cô đơn, nơi mọi người nán lại uống trà rất lâu sau khi chiếc ấm đun nước của họ đã được cứu. Ông cho biết thêm, nhu cầu giờ đây vượt xa số người giúp sức."}
+ {
+  "title": "Young Adults Return to the Family Home as Rents Soar",
+  "vi": "Người trẻ quay về sống cùng bố mẹ khi giá thuê nhà tăng vọt",
+  "type": "news",
+  "text": "A growing number of young professionals across Asia are moving back in with their parents, a trend analysts attribute to [soaring] rents and stagnant wages. In Hanoi, real estate agents report that the cost of a modest one-bedroom apartment has risen by nearly a third in just three years. Our correspondent spoke to a graphic designer who [relinquished] her downtown apartment last spring. She admits the [arrangement] has its frustrations, from shared bathrooms to curfews she thought she had long outgrown. Yet she insists the savings are [substantial], allowing her to put aside money for a deposit of her own. Sociologists caution that the shift may be more than a [temporary] response to economic pressure. Multigenerational living, they argue, was the [norm] in the region until relatively recently, and its revival could reshape [household] routines, from who cooks dinner to who cares for elderly relatives. Some families even describe the experience as unexpectedly [rewarding], strengthening bonds that busy lives had [eroded].",
+  "tr": "Ngày càng nhiều người trẻ đi làm ở khắp châu Á chuyển về sống cùng bố mẹ, một xu hướng mà giới phân tích cho là do giá thuê nhà tăng vọt và tiền lương dậm chân tại chỗ. Tại Hà Nội, các môi giới bất động sản cho biết giá thuê một căn hộ một phòng ngủ khiêm tốn đã tăng gần một phần ba chỉ trong ba năm. Phóng viên của chúng tôi đã trò chuyện với một nhà thiết kế đồ họa đã từ bỏ căn hộ ở trung tâm thành phố vào mùa xuân năm ngoái. Cô thừa nhận cách sắp xếp này có những điều phiền toái, từ việc dùng chung phòng tắm đến giờ giới nghiêm mà cô tưởng mình đã thoát khỏi từ lâu. Tuy vậy, cô khẳng định khoản tiết kiệm được là đáng kể, giúp cô dành dụm tiền đặt cọc mua nhà riêng. Các nhà xã hội học lưu ý rằng sự chuyển dịch này có thể không chỉ là phản ứng tạm thời trước áp lực kinh tế. Họ lập luận rằng cuộc sống nhiều thế hệ chung nhà từng là chuẩn mực trong khu vực cho đến cách đây không lâu, và sự hồi sinh của nó có thể định hình lại nếp sinh hoạt gia đình, từ chuyện ai nấu bữa tối đến ai chăm sóc người thân già cả. Một số gia đình thậm chí còn mô tả trải nghiệm này là bổ ích ngoài mong đợi, giúp gắn kết lại những mối quan hệ mà cuộc sống bận rộn đã làm phai nhạt.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˈsɔrɪŋ/",
+    "m": "tăng vọt"
+   },
+   {
+    "p": "v",
+    "i": "/rɪˈlɪŋkwɪʃt/",
+    "m": "từ bỏ"
+   },
+   {
+    "p": "n",
+    "i": "/əˈreɪndʒmənt/",
+    "m": "sự sắp xếp (sống chung)"
+   },
+   {
+    "p": "adj",
+    "i": "/səbˈstænʃəl/",
+    "m": "đáng kể"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈtɛmpəˌrɛri/",
+    "m": "tạm thời"
+   },
+   {
+    "p": "n",
+    "i": "/nɔrm/",
+    "m": "chuẩn mực, điều bình thường"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈhaʊsˌhoʊld/",
+    "m": "(thuộc) gia đình, việc nhà"
+   },
+   {
+    "p": "adj",
+    "i": "/rɪˈwɔrdɪŋ/",
+    "m": "đáng giá, mang lại niềm vui"
+   },
+   {
+    "p": "v",
+    "i": "/ɪˈroʊdɪd/",
+    "m": "bào mòn"
+   }
+  ]
+ },
+ {
+  "title": "Repair Cafes Breathe New Life into Broken Household Goods",
+  "vi": "Quán cà phê sửa chữa thổi sức sống mới vào đồ gia dụng hỏng",
+  "type": "news",
+  "text": "On a drizzly Saturday morning in a suburb of Melbourne, a line of residents clutching broken toasters, lamps and torn jackets snakes out of a community hall. This is a repair cafe, one of thousands that have [sprung] up worldwide over the past decade. Volunteers, many of them retired engineers and tailors, [diagnose] faults free of charge and teach owners to fix the items themselves. Organizers say the aim is to [challenge] a throwaway culture in which it is often cheaper to replace an appliance than to mend it. Manufacturers, critics [contend], deliberately make products difficult to open, glue batteries in place and [withhold] spare parts. Several governments are now drafting so-called right to repair laws that would oblige companies to make components and manuals [readily] available. For the volunteers, however, the rewards are as much social as environmental. One retired electrician told us that the cafe had become a [lifeline] for lonely neighbors, a place where people linger over tea long after their kettle has been [salvaged]. Demand, he added, now far [outstrips] the number of helpers.",
+  "tr": "Vào một buổi sáng thứ Bảy mưa phùn ở vùng ngoại ô Melbourne, một hàng dài cư dân tay ôm máy nướng bánh mì, đèn hỏng và áo khoác rách nối đuôi nhau uốn lượn từ nhà văn hóa cộng đồng ra ngoài. Đây là một quán cà phê sửa chữa, một trong hàng nghìn quán như vậy đã mọc lên khắp thế giới trong thập kỷ qua. Các tình nguyện viên, nhiều người là kỹ sư và thợ may đã nghỉ hưu, chẩn đoán hỏng hóc miễn phí và hướng dẫn chủ đồ tự sửa. Ban tổ chức cho biết mục đích là thách thức văn hóa dùng rồi vứt, trong đó mua đồ gia dụng mới thường rẻ hơn sửa đồ cũ. Giới chỉ trích cho rằng các nhà sản xuất cố tình làm sản phẩm khó tháo mở, dán chết pin và không cung cấp linh kiện thay thế. Một số chính phủ hiện đang soạn thảo cái gọi là luật quyền sửa chữa, buộc các công ty phải cung cấp sẵn linh kiện và sách hướng dẫn. Tuy nhiên, với các tình nguyện viên, phần thưởng mang ý nghĩa xã hội không kém gì ý nghĩa môi trường. Một thợ điện về hưu kể với chúng tôi rằng quán đã trở thành chỗ dựa cho những người hàng xóm cô đơn, nơi mọi người nán lại uống trà rất lâu sau khi chiếc ấm đun nước của họ đã được cứu. Ông cho biết thêm, nhu cầu giờ đây vượt xa số người giúp sức.",
+  "g": [
+   {
+    "p": "v",
+    "i": "/sprʌŋ/",
+    "m": "(spring up) mọc lên nhanh"
+   },
+   {
+    "p": "v",
+    "i": "/ˌdaɪəɡˈnoʊs/",
+    "m": "chẩn đoán (lỗi hỏng)"
+   },
+   {
+    "p": "v",
+    "i": "/ˈtʃælɪndʒ/",
+    "m": "thách thức"
+   },
+   {
+    "p": "v",
+    "i": "/kənˈtɛnd/",
+    "m": "cho rằng, lập luận"
+   },
+   {
+    "p": "v",
+    "i": "/wɪθˈhoʊld/",
+    "m": "giữ lại, không cung cấp"
+   },
+   {
+    "p": "adv",
+    "i": "/ˈrɛdəli/",
+    "m": "sẵn có, dễ dàng"
+   },
+   {
+    "p": "n",
+    "i": "/ˈlaɪfˌlaɪn/",
+    "m": "chỗ dựa sống còn"
+   },
+   {
+    "p": "v",
+    "i": "/ˈsælvɪdʒd/",
+    "m": "cứu vãn, sửa lại được"
+   },
+   {
+    "p": "v",
+    "i": "/ˌaʊtˈstrɪps/",
+    "m": "vượt xa"
+   }
+  ]
+ },
+ {
+  "title": "Podcast: In Praise of Doing Nothing Much",
+  "vi": "Podcast: Ca ngợi việc chẳng làm gì nhiều",
+  "type": "podcast",
+  "text": "Hi everyone, and welcome to episode forty of Small Hours, the podcast that takes ordinary life seriously. I'm Jonah, and today's theme is the art of doing nothing much. A listener called Priya wrote in last week to confess that she feels guilty whenever she spends a Sunday just [puttering] around her apartment, watering plants and rearranging books. Priya, you are not alone. We've been told that every spare minute should be optimized, so even rest starts to feel like [drudgery]. But here's the thing. Psychologists increasingly argue that these [humdrum] moments are where our minds do some of their most important work. When we [dawdle] on the way to the shops or stare out of the window, the brain quietly files away memories and solves problems we didn't know we were working on. So my challenge for you this week is simple. Find a [nook] somewhere, a corner of the kitchen or a bench in the park, and give yourself twenty unscheduled minutes. If you're naturally [fastidious], like me, this will be harder than it sounds. Resist the urge to tidy. Embrace the [quotidian]. And write in to tell me how it went.",
+  "tr": "Chào mọi người, chào mừng đến với tập bốn mươi của Small Hours, podcast nhìn cuộc sống thường ngày một cách nghiêm túc. Mình là Jonah, và chủ đề hôm nay là nghệ thuật của việc chẳng làm gì nhiều. Tuần trước, một thính giả tên Priya đã viết thư thú nhận rằng cô cảm thấy tội lỗi mỗi khi dành cả ngày Chủ nhật chỉ để lặt vặt loanh quanh căn hộ, tưới cây và sắp xếp lại sách. Priya ơi, bạn không đơn độc đâu. Chúng ta luôn được dạy rằng mỗi phút rảnh rỗi đều phải được tận dụng tối đa, đến mức ngay cả việc nghỉ ngơi cũng bắt đầu giống như một việc nặng nhọc. Nhưng vấn đề là thế này. Các nhà tâm lý học ngày càng cho rằng chính những khoảnh khắc tẻ nhạt ấy là lúc tâm trí ta làm một số công việc quan trọng nhất. Khi ta thong thả la cà trên đường đi chợ hay nhìn đăm đăm ra cửa sổ, bộ não lặng lẽ sắp xếp ký ức và giải quyết những vấn đề mà ta còn không biết mình đang nghĩ đến. Vì vậy, thử thách của mình dành cho các bạn tuần này rất đơn giản. Hãy tìm một góc nhỏ ở đâu đó, một góc bếp hay một chiếc ghế dài trong công viên, và dành cho bản thân hai mươi phút không lên kế hoạch gì. Nếu bạn vốn kỹ tính như mình, việc này sẽ khó hơn bạn tưởng. Hãy cưỡng lại ý muốn dọn dẹp. Hãy đón nhận những điều bình thường hằng ngày. Và viết thư kể cho mình nghe kết quả nhé.",
+  "g": [
+   {
+    "p": "v",
+    "i": "/ˈpʌtərɪŋ/",
+    "m": "lặt vặt loanh quanh, thong thả"
+   },
+   {
+    "p": "n",
+    "i": "/ˈdrʌdʒəri/",
+    "m": "việc nặng nhọc, nhàm chán"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈhʌmˌdrʌm/",
+    "m": "tẻ nhạt, đơn điệu"
+   },
+   {
+    "p": "v",
+    "i": "/ˈdɔdəl/",
+    "m": "la cà, đi thong thả"
+   },
+   {
+    "p": "n",
+    "i": "/nʊk/",
+    "m": "góc nhỏ, chỗ khuất"
+   },
+   {
+    "p": "adj",
+    "i": "/fæˈstɪdiəs/",
+    "m": "kỹ tính, cầu toàn"
+   },
+   {
+    "p": "n",
+    "i": "/kwoʊˈtɪdiən/",
+    "m": "điều bình thường hằng ngày"
+   }
+  ]
+ },
+ {
+  "title": "Talk: A Day in the Life of a Baker",
+  "vi": "Bài nói: Một ngày của người thợ làm bánh",
+  "type": "talk",
+  "text": "Thanks for having me. I was asked to describe a typical day, so here goes. My alarm goes off at three, and for the first half hour I am, frankly, barely human. I stumble downstairs, [disheveled] and half asleep, and switch on the ovens in the little bakery my grandfather opened in nineteen sixty-two. It's a slightly [ramshackle] building. The floor slopes and the windows rattle, but it has character. By four the first loaves are rising, and the street outside is completely silent apart from the odd [somnolent] cat. That's my favorite hour. At six the doors open and the rush begins, builders, nurses coming off night shifts and students who clearly haven't been to bed. Around noon things calm down, and I deal with [sundry] jobs, ordering flour, fixing the mixer and answering emails. Financially, it's never easy. Many small bakeries can only [eke] out a living these days, and we've had lean winters when we simply had to [hunker] down and wait. But by mid-afternoon, when I hang up my [threadbare] apron and walk home, I honestly wouldn't trade this life for anything.",
+  "tr": "Cảm ơn mọi người đã mời tôi. Tôi được đề nghị mô tả một ngày điển hình của mình, vậy thì xin bắt đầu. Chuông báo thức reo lúc ba giờ sáng, và nói thật, trong nửa tiếng đầu tôi gần như chẳng ra hình người. Tôi lảo đảo bước xuống cầu thang, đầu tóc rối bù và còn ngái ngủ, rồi bật lò nướng trong tiệm bánh nhỏ mà ông tôi mở từ năm một nghìn chín trăm sáu mươi hai. Đó là một tòa nhà hơi xiêu vẹo. Sàn nhà nghiêng và cửa sổ thì kêu lạch cạch, nhưng nó có nét riêng. Đến bốn giờ, những ổ bánh đầu tiên bắt đầu nở, và con phố bên ngoài hoàn toàn im lặng, chỉ thỉnh thoảng có một chú mèo lờ đờ buồn ngủ. Đó là giờ tôi thích nhất. Lúc sáu giờ cửa mở và cảnh đông đúc bắt đầu, nào là thợ xây, y tá vừa hết ca đêm và những sinh viên rõ ràng là chưa hề đi ngủ. Khoảng giữa trưa mọi thứ lắng xuống, và tôi lo đủ thứ việc lặt vặt, đặt bột mì, sửa máy trộn và trả lời email. Về tài chính thì chẳng bao giờ dễ dàng. Ngày nay nhiều tiệm bánh nhỏ chỉ đủ sống chật vật, và đã có những mùa đông khó khăn mà chúng tôi đành phải co mình chờ đợi. Nhưng đến giữa buổi chiều, khi tôi treo chiếc tạp dề sờn cũ lên và đi bộ về nhà, thật lòng tôi không đánh đổi cuộc sống này để lấy bất cứ thứ gì.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/dɪˈʃɛvəld/",
+    "m": "đầu tóc rối bù, xộc xệch"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈræmˌʃækəl/",
+    "m": "xiêu vẹo, ọp ẹp"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈsɑmnələnt/",
+    "m": "lờ đờ, buồn ngủ"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈsʌndri/",
+    "m": "đủ loại, lặt vặt"
+   },
+   {
+    "p": "v",
+    "i": "/ik/",
+    "m": "(eke out) kiếm sống chật vật"
+   },
+   {
+    "p": "v",
+    "i": "/ˈhʌŋkər/",
+    "m": "(hunker down) co mình chờ đợi"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈθrɛdˌbɛr/",
+    "m": "sờn cũ"
+   }
+  ]
+ }
 ]

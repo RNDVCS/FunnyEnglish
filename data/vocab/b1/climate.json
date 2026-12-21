@@ -1,26 +1,354 @@
 [
-{"w": "forecast", "p": "n", "i": "/ˈfɔːrkæst/", "m": "bản dự báo (thời tiết)", "e": "The forecast says it will rain all weekend.", "t": "Dự báo nói rằng trời sẽ mưa suốt cuối tuần."},
-{"w": "thunder", "p": "n", "i": "/ˈθʌndər/", "m": "sấm", "e": "The children were frightened by the loud thunder.", "t": "Bọn trẻ sợ hãi vì tiếng sấm lớn."},
-{"w": "fog", "p": "n", "i": "/fɔːɡ/", "m": "sương mù", "e": "Thick fog closed the airport this morning.", "t": "Sương mù dày đặc khiến sân bay phải đóng cửa sáng nay."},
-{"w": "icy", "p": "adj", "i": "/ˈaɪsi/", "m": "đóng băng, phủ băng", "e": "Drive carefully because the roads are icy.", "t": "Hãy lái xe cẩn thận vì đường đóng băng."},
-{"w": "boiling", "p": "adj", "i": "/ˈbɔɪlɪŋ/", "m": "nóng như thiêu", "e": "It is boiling today, so let's stay inside.", "t": "Hôm nay nóng như thiêu, mình ở trong nhà thôi."},
-{"w": "heatwave", "p": "n", "i": "/ˈhiːtweɪv/", "m": "đợt nắng nóng", "e": "Many old people became ill during the heatwave.", "t": "Nhiều người già bị ốm trong đợt nắng nóng."},
-{"w": "rainfall", "p": "n", "i": "/ˈreɪnfɔːl/", "m": "lượng mưa", "e": "The area had very little rainfall this summer.", "t": "Khu vực này có rất ít mưa trong mùa hè năm nay."},
-{"w": "rainstorm", "p": "n", "i": "/ˈreɪnstɔːrm/", "m": "trận mưa giông, mưa bão", "e": "We got caught in a heavy rainstorm on the way home.", "t": "Chúng tôi bị dính một trận mưa giông lớn trên đường về nhà."},
-{"w": "injured", "p": "adj", "i": "/ˈɪndʒərd/", "m": "bị thương", "e": "Ten people were injured when the roof fell down.", "t": "Mười người bị thương khi mái nhà sập xuống."},
-{"w": "destroy", "p": "v", "i": "/dɪˈstrɔɪ/", "m": "phá hủy, tàn phá", "e": "The fire destroyed hundreds of trees on the hill.", "t": "Đám cháy đã thiêu rụi hàng trăm cây trên đồi."},
-{"w": "trapped", "p": "adj", "i": "/træpt/", "m": "bị mắc kẹt", "e": "Many families were trapped on their roofs by the flood.", "t": "Nhiều gia đình bị mắc kẹt trên mái nhà vì lũ."},
-{"w": "survive", "p": "v", "i": "/sərˈvaɪv/", "m": "sống sót", "e": "Everyone on the boat survived the storm.", "t": "Mọi người trên thuyền đều sống sót qua cơn bão."},
-{"w": "shelter", "p": "n", "i": "/ˈʃeltər/", "m": "nơi trú ẩn", "e": "Hundreds of people stayed in a school used as a shelter.", "t": "Hàng trăm người đã ở trong một ngôi trường được dùng làm nơi trú ẩn."},
-{"w": "warning", "p": "n", "i": "/ˈwɔːrnɪŋ/", "m": "lời cảnh báo", "e": "The government gave a warning about the coming storm.", "t": "Chính phủ đã đưa ra cảnh báo về cơn bão sắp tới."},
-{"w": "extreme", "p": "adj", "i": "/ɪkˈstriːm/", "m": "cực đoan, khắc nghiệt", "e": "Extreme weather is becoming more common around the world.", "t": "Thời tiết cực đoan ngày càng phổ biến trên khắp thế giới."},
-{"w": "drown", "p": "v", "i": "/draʊn/", "m": "chết đuối", "e": "Two fishermen nearly drowned when their boat turned over.", "t": "Hai ngư dân suýt chết đuối khi thuyền của họ bị lật."},
-{"w": "supply", "p": "n", "i": "/səˈplaɪ/", "m": "nguồn cung cấp, hàng tiếp tế", "e": "Helicopters dropped food supplies to the flooded villages.", "t": "Trực thăng đã thả lương thực tiếp tế xuống các ngôi làng bị ngập."},
-{"w": "power cut", "p": "n", "i": "/ˈpaʊər kʌt/", "m": "sự cắt điện, mất điện", "e": "The storm caused a power cut across the city.", "t": "Cơn bão đã gây mất điện trên toàn thành phố."},
-{"w": "climate change", "p": "n", "i": "/ˈklaɪmət tʃeɪndʒ/", "m": "biến đổi khí hậu", "e": "Climate change is making summers hotter every year.", "t": "Biến đổi khí hậu đang khiến mùa hè mỗi năm một nóng hơn."},
-{"w": "sea level", "p": "n", "i": "/ˈsiː ˌlevl/", "m": "mực nước biển", "e": "Rising sea levels are a threat to coastal cities.", "t": "Mực nước biển dâng là mối đe dọa đối với các thành phố ven biển."},
-{"w": "homeless", "p": "adj", "i": "/ˈhoʊmləs/", "m": "mất nhà cửa, vô gia cư", "e": "The earthquake left thousands of people homeless.", "t": "Trận động đất khiến hàng nghìn người mất nhà cửa."},
-{"w": "dry season", "p": "n", "i": "/ˈdraɪ ˌsiːzn/", "m": "mùa khô", "e": "Rivers in the south get very low during the dry season.", "t": "Vào mùa khô, các con sông ở miền Nam xuống rất thấp."},
-{"w": "donate", "p": "v", "i": "/ˈdoʊneɪt/", "m": "quyên góp, ủng hộ", "e": "Many people donated money to the flood victims.", "t": "Nhiều người đã quyên góp tiền cho các nạn nhân lũ lụt."},
-{"w": "relief", "p": "n", "i": "/rɪˈliːf/", "m": "sự cứu trợ", "e": "Relief workers brought clean water and medicine.", "t": "Các nhân viên cứu trợ đã mang nước sạch và thuốc men đến."}
+ {
+  "w": "shade",
+  "p": "n",
+  "i": "/ʃeɪd/",
+  "m": "bóng râm",
+  "e": "On hot afternoons, people rest in the shade of the trees.",
+  "t": "Vào những buổi chiều nóng nực, mọi người nghỉ ngơi dưới bóng cây."
+ },
+ {
+  "w": "weather forecast",
+  "p": "n",
+  "i": "/ˈweðər ˌfɔːrkæst/",
+  "m": "dự báo thời tiết",
+  "e": "The weather forecast says it will rain tomorrow.",
+  "t": "Dự báo thời tiết nói rằng ngày mai trời sẽ mưa."
+ },
+ {
+  "w": "heat",
+  "p": "n",
+  "i": "/hiːt/",
+  "m": "sức nóng, cái nóng",
+  "e": "Old people should stay indoors in this heat.",
+  "t": "Người già nên ở trong nhà khi trời nóng thế này."
+ },
+ {
+  "w": "warn",
+  "p": "v",
+  "i": "/wɔːrn/",
+  "m": "cảnh báo",
+  "e": "The radio warned people about the strong winds.",
+  "t": "Đài phát thanh đã cảnh báo người dân về gió mạnh."
+ },
+ {
+  "w": "smoke",
+  "p": "n",
+  "i": "/smoʊk/",
+  "m": "khói",
+  "e": "Smoke from the fire covered the whole town.",
+  "t": "Khói từ đám cháy bao trùm cả thị trấn."
+ },
+ {
+  "w": "blow",
+  "p": "v",
+  "i": "/bloʊ/",
+  "m": "(gió) thổi",
+  "e": "The wind is blowing very hard today.",
+  "t": "Hôm nay gió thổi rất mạnh."
+ },
+ {
+  "w": "shake",
+  "p": "v",
+  "i": "/ʃeɪk/",
+  "m": "rung, lắc",
+  "e": "The ground began to shake at midnight.",
+  "t": "Mặt đất bắt đầu rung chuyển lúc nửa đêm."
+ },
+ {
+  "w": "sunshine",
+  "p": "n",
+  "i": "/ˈsʌnʃaɪn/",
+  "m": "ánh nắng",
+  "e": "We will have lots of sunshine this weekend.",
+  "t": "Cuối tuần này trời sẽ nắng nhiều."
+ },
+ {
+  "w": "freezing",
+  "p": "adj",
+  "i": "/ˈfriːzɪŋ/",
+  "m": "lạnh cóng, rét buốt",
+  "e": "It is freezing outside, so wear a coat.",
+  "t": "Ngoài trời lạnh cóng, nên hãy mặc áo khoác vào."
+ },
+ {
+  "w": "rescue",
+  "p": "v",
+  "i": "/ˈreskjuː/",
+  "m": "cứu hộ, giải cứu",
+  "e": "Soldiers rescued families from the flood.",
+  "t": "Bộ đội đã giải cứu các gia đình khỏi vùng lũ."
+ },
+ {
+  "w": "damage",
+  "p": "n",
+  "i": "/ˈdæmɪdʒ/",
+  "m": "thiệt hại, sự hư hại",
+  "e": "The storm caused a lot of damage.",
+  "t": "Cơn bão đã gây ra nhiều thiệt hại."
+ },
+ {
+  "w": "stormy",
+  "p": "adj",
+  "i": "/ˈstɔːrmi/",
+  "m": "có bão, dông bão",
+  "e": "Fishing boats stayed home in the stormy weather.",
+  "t": "Tàu cá nằm bờ trong thời tiết dông bão."
+ },
+ {
+  "w": "firefighter",
+  "p": "n",
+  "i": "/ˈfaɪərfaɪtər/",
+  "m": "lính cứu hỏa",
+  "e": "Firefighters worked all night to stop the fire.",
+  "t": "Lính cứu hỏa đã làm việc suốt đêm để dập tắt đám cháy."
+ },
+ {
+  "w": "forecast",
+  "p": "n",
+  "i": "/ˈfɔːrkæst/",
+  "m": "bản dự báo (thời tiết)",
+  "e": "The forecast says it will rain all weekend.",
+  "t": "Dự báo nói rằng trời sẽ mưa suốt cuối tuần."
+ },
+ {
+  "w": "thunder",
+  "p": "n",
+  "i": "/ˈθʌndər/",
+  "m": "sấm",
+  "e": "The children were frightened by the loud thunder.",
+  "t": "Bọn trẻ sợ hãi vì tiếng sấm lớn."
+ },
+ {
+  "w": "icy",
+  "p": "adj",
+  "i": "/ˈaɪsi/",
+  "m": "đóng băng, phủ băng",
+  "e": "Drive carefully because the roads are icy.",
+  "t": "Hãy lái xe cẩn thận vì đường đóng băng."
+ },
+ {
+  "w": "boiling",
+  "p": "adj",
+  "i": "/ˈbɔɪlɪŋ/",
+  "m": "nóng như thiêu",
+  "e": "It is boiling today, so let's stay inside.",
+  "t": "Hôm nay nóng như thiêu, mình ở trong nhà thôi."
+ },
+ {
+  "w": "rainfall",
+  "p": "n",
+  "i": "/ˈreɪnfɔːl/",
+  "m": "lượng mưa",
+  "e": "The area had very little rainfall this summer.",
+  "t": "Khu vực này có rất ít mưa trong mùa hè năm nay."
+ },
+ {
+  "w": "rainstorm",
+  "p": "n",
+  "i": "/ˈreɪnstɔːrm/",
+  "m": "trận mưa giông, mưa bão",
+  "e": "We got caught in a heavy rainstorm on the way home.",
+  "t": "Chúng tôi bị dính một trận mưa giông lớn trên đường về nhà."
+ },
+ {
+  "w": "injured",
+  "p": "adj",
+  "i": "/ˈɪndʒərd/",
+  "m": "bị thương",
+  "e": "Ten people were injured when the roof fell down.",
+  "t": "Mười người bị thương khi mái nhà sập xuống."
+ },
+ {
+  "w": "destroy",
+  "p": "v",
+  "i": "/dɪˈstrɔɪ/",
+  "m": "phá hủy, tàn phá",
+  "e": "The fire destroyed hundreds of trees on the hill.",
+  "t": "Đám cháy đã thiêu rụi hàng trăm cây trên đồi."
+ },
+ {
+  "w": "trapped",
+  "p": "adj",
+  "i": "/træpt/",
+  "m": "bị mắc kẹt",
+  "e": "Many families were trapped on their roofs by the flood.",
+  "t": "Nhiều gia đình bị mắc kẹt trên mái nhà vì lũ."
+ },
+ {
+  "w": "survive",
+  "p": "v",
+  "i": "/sərˈvaɪv/",
+  "m": "sống sót",
+  "e": "Everyone on the boat survived the storm.",
+  "t": "Mọi người trên thuyền đều sống sót qua cơn bão."
+ },
+ {
+  "w": "shelter",
+  "p": "n",
+  "i": "/ˈʃeltər/",
+  "m": "nơi trú ẩn",
+  "e": "Hundreds of people stayed in a school used as a shelter.",
+  "t": "Hàng trăm người đã ở trong một ngôi trường được dùng làm nơi trú ẩn."
+ },
+ {
+  "w": "warning",
+  "p": "n",
+  "i": "/ˈwɔːrnɪŋ/",
+  "m": "lời cảnh báo",
+  "e": "The government gave a warning about the coming storm.",
+  "t": "Chính phủ đã đưa ra cảnh báo về cơn bão sắp tới."
+ },
+ {
+  "w": "extreme",
+  "p": "adj",
+  "i": "/ɪkˈstriːm/",
+  "m": "cực đoan, khắc nghiệt",
+  "e": "Extreme weather is becoming more common around the world.",
+  "t": "Thời tiết cực đoan ngày càng phổ biến trên khắp thế giới."
+ },
+ {
+  "w": "power cut",
+  "p": "n",
+  "i": "/ˈpaʊər kʌt/",
+  "m": "sự cắt điện, mất điện",
+  "e": "The storm caused a power cut across the city.",
+  "t": "Cơn bão đã gây mất điện trên toàn thành phố."
+ },
+ {
+  "w": "climate change",
+  "p": "n",
+  "i": "/ˈklaɪmət tʃeɪndʒ/",
+  "m": "biến đổi khí hậu",
+  "e": "Climate change is making summers hotter every year.",
+  "t": "Biến đổi khí hậu đang khiến mùa hè mỗi năm một nóng hơn."
+ },
+ {
+  "w": "sea level",
+  "p": "n",
+  "i": "/ˈsiː ˌlevl/",
+  "m": "mực nước biển",
+  "e": "Rising sea levels are a threat to coastal cities.",
+  "t": "Mực nước biển dâng là mối đe dọa đối với các thành phố ven biển."
+ },
+ {
+  "w": "homeless",
+  "p": "adj",
+  "i": "/ˈhoʊmləs/",
+  "m": "mất nhà cửa, vô gia cư",
+  "e": "The earthquake left thousands of people homeless.",
+  "t": "Trận động đất khiến hàng nghìn người mất nhà cửa."
+ },
+ {
+  "w": "dry season",
+  "p": "n",
+  "i": "/ˈdraɪ ˌsiːzn/",
+  "m": "mùa khô",
+  "e": "Rivers in the south get very low during the dry season.",
+  "t": "Vào mùa khô, các con sông ở miền Nam xuống rất thấp."
+ },
+ {
+  "w": "donate",
+  "p": "v",
+  "i": "/ˈdoʊneɪt/",
+  "m": "quyên góp, ủng hộ",
+  "e": "Many people donated money to the flood victims.",
+  "t": "Nhiều người đã quyên góp tiền cho các nạn nhân lũ lụt."
+ },
+ {
+  "w": "relief",
+  "p": "n",
+  "i": "/rɪˈliːf/",
+  "m": "sự cứu trợ",
+  "e": "Relief workers brought clean water and medicine.",
+  "t": "Các nhân viên cứu trợ đã mang nước sạch và thuốc men đến."
+ },
+ {
+  "w": "crop",
+  "p": "n",
+  "i": "/krɑːp/",
+  "m": "mùa màng, vụ mùa, cây trồng",
+  "e": "The drought destroyed most of the rice crop this year.",
+  "t": "Hạn hán đã phá hủy phần lớn vụ lúa năm nay."
+ },
+ {
+  "w": "atmosphere",
+  "p": "n",
+  "i": "/ˈætməsfɪr/",
+  "m": "bầu khí quyển",
+  "e": "The atmosphere around the earth is getting warmer.",
+  "t": "Bầu khí quyển quanh Trái Đất đang ngày càng nóng lên."
+ },
+ {
+  "w": "tropical",
+  "p": "adj",
+  "i": "/ˈtrɑːpɪkəl/",
+  "m": "nhiệt đới",
+  "e": "Vietnam has a hot and wet tropical climate.",
+  "t": "Việt Nam có khí hậu nhiệt đới nóng ẩm."
+ },
+ {
+  "w": "carbon",
+  "p": "n",
+  "i": "/ˈkɑːrbən/",
+  "m": "các-bon, khí các-bon",
+  "e": "Planting trees can help remove carbon from the air.",
+  "t": "Trồng cây có thể giúp loại bỏ khí các-bon khỏi không khí."
+ },
+ {
+  "w": "severe",
+  "p": "adj",
+  "i": "/səˈvɪr/",
+  "m": "dữ dội, nghiêm trọng",
+  "e": "The severe storm destroyed hundreds of homes.",
+  "t": "Cơn bão dữ dội đã phá hủy hàng trăm ngôi nhà."
+ },
+ {
+  "w": "gale",
+  "p": "n",
+  "i": "/ɡeɪl/",
+  "m": "gió mạnh, gió giật",
+  "e": "A strong gale blew the roof off the old house.",
+  "t": "Một trận gió mạnh đã thổi bay mái của ngôi nhà cũ."
+ },
+ {
+  "w": "snowfall",
+  "p": "n",
+  "i": "/ˈsnoʊfɔːl/",
+  "m": "trận tuyết rơi, lượng tuyết rơi",
+  "e": "Heavy snowfall closed the mountain roads last night.",
+  "t": "Tuyết rơi dày đã khiến các con đường trên núi bị phong tỏa đêm qua."
+ },
+ {
+  "w": "affect",
+  "p": "v",
+  "i": "/əˈfekt/",
+  "m": "ảnh hưởng đến",
+  "e": "Climate change affects farmers in many different ways.",
+  "t": "Biến đổi khí hậu ảnh hưởng đến nông dân theo nhiều cách khác nhau."
+ },
+ {
+  "w": "reduce",
+  "p": "v",
+  "i": "/rɪˈduːs/",
+  "m": "giảm, cắt giảm",
+  "e": "We must reduce the amount of energy we use.",
+  "t": "Chúng ta phải giảm lượng năng lượng mình sử dụng."
+ },
+ {
+  "w": "prevent",
+  "p": "v",
+  "i": "/prɪˈvent/",
+  "m": "ngăn chặn, phòng ngừa",
+  "e": "The new walls will prevent floods in the city.",
+  "t": "Những bức tường mới sẽ ngăn chặn lũ lụt trong thành phố."
+ },
+ {
+  "w": "natural disaster",
+  "p": "n",
+  "i": "/ˌnætʃərəl dɪˈzæstər/",
+  "m": "thiên tai",
+  "e": "Floods are the most common natural disaster in this region.",
+  "t": "Lũ lụt là loại thiên tai phổ biến nhất ở khu vực này."
+ }
 ]

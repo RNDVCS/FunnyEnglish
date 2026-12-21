@@ -1,26 +1,258 @@
 [
-{"w": "boss", "p": "n", "i": "/bɔːs/", "m": "sếp, ông chủ", "e": "My boss wants the report by Friday.", "t": "Sếp tôi muốn có bản báo cáo trước thứ Sáu."},
-{"w": "colleague", "p": "n", "i": "/ˈkɑːliːɡ/", "m": "đồng nghiệp", "e": "I have lunch with my colleagues every day.", "t": "Tôi ăn trưa với đồng nghiệp mỗi ngày."},
-{"w": "salary", "p": "n", "i": "/ˈsæləri/", "m": "tiền lương", "e": "She gets a good salary at her new job.", "t": "Cô ấy nhận được mức lương tốt ở công việc mới."},
-{"w": "earn", "p": "v", "i": "/ɜːrn/", "m": "kiếm (tiền)", "e": "He earns money by teaching English online.", "t": "Anh ấy kiếm tiền bằng việc dạy tiếng Anh trực tuyến."},
-{"w": "employee", "p": "n", "i": "/ɪmˈplɔɪiː/", "m": "nhân viên, người lao động", "e": "The company has about fifty employees.", "t": "Công ty có khoảng năm mươi nhân viên."},
-{"w": "manager", "p": "n", "i": "/ˈmænɪdʒər/", "m": "người quản lý", "e": "I need to talk to the manager.", "t": "Tôi cần nói chuyện với người quản lý."},
-{"w": "successful", "p": "adj", "i": "/səkˈsesfəl/", "m": "thành công", "e": "Her small shop became very successful.", "t": "Cửa hàng nhỏ của cô ấy đã trở nên rất thành công."},
-{"w": "secretary", "p": "n", "i": "/ˈsekrəteri/", "m": "thư ký", "e": "The secretary answers the phone in the office.", "t": "Thư ký trả lời điện thoại trong văn phòng."},
-{"w": "engineer", "p": "n", "i": "/ˌendʒɪˈnɪr/", "m": "kỹ sư", "e": "My brother works as an engineer in Da Nang.", "t": "Anh trai tôi làm kỹ sư ở Đà Nẵng."},
-{"w": "factory", "p": "n", "i": "/ˈfæktəri/", "m": "nhà máy, xưởng", "e": "Many workers in this factory make shoes.", "t": "Nhiều công nhân trong nhà máy này làm giày."},
-{"w": "conference", "p": "n", "i": "/ˈkɑːnfərəns/", "m": "hội nghị", "e": "She is speaking at a big conference today.", "t": "Hôm nay cô ấy phát biểu tại một hội nghị lớn."},
-{"w": "interview", "p": "n", "i": "/ˈɪntərvjuː/", "m": "cuộc phỏng vấn", "e": "I have a job interview tomorrow morning.", "t": "Sáng mai tôi có một buổi phỏng vấn xin việc."},
-{"w": "cash", "p": "n", "i": "/kæʃ/", "m": "tiền mặt", "e": "Can I pay in cash here?", "t": "Ở đây tôi có thể trả bằng tiền mặt không?"},
-{"w": "lend", "p": "v", "i": "/lend/", "m": "cho mượn, cho vay", "e": "Could you lend me some money until Friday?", "t": "Bạn có thể cho tôi mượn ít tiền đến thứ Sáu không?"},
-{"w": "sale", "p": "n", "i": "/seɪl/", "m": "sự bán, đợt giảm giá", "e": "This house is for sale.", "t": "Ngôi nhà này đang được rao bán."},
-{"w": "customer", "p": "n", "i": "/ˈkʌstəmər/", "m": "khách hàng", "e": "The shop gives every customer a free drink.", "t": "Cửa hàng tặng mỗi khách hàng một đồ uống miễn phí."},
-{"w": "organize", "p": "v", "i": "/ˈɔːrɡənaɪz/", "m": "tổ chức, sắp xếp", "e": "She organized a meeting for the whole team.", "t": "Cô ấy đã tổ chức một cuộc họp cho cả nhóm."},
-{"w": "career", "p": "n", "i": "/kəˈrɪr/", "m": "sự nghiệp, nghề nghiệp", "e": "He started his career as a waiter.", "t": "Anh ấy bắt đầu sự nghiệp bằng nghề bồi bàn."},
-{"w": "task", "p": "n", "i": "/tæsk/", "m": "nhiệm vụ, công việc", "e": "My first task today is to answer emails.", "t": "Việc đầu tiên của tôi hôm nay là trả lời email."},
-{"w": "schedule", "p": "n", "i": "/ˈskedʒuːl/", "m": "lịch trình, lịch làm việc", "e": "I have a very busy schedule this week.", "t": "Tuần này lịch làm việc của tôi rất bận."},
-{"w": "department", "p": "n", "i": "/dɪˈpɑːrtmənt/", "m": "phòng, ban (trong công ty)", "e": "She works in the sales department.", "t": "Cô ấy làm việc ở phòng kinh doanh."},
-{"w": "credit card", "p": "n", "i": "/ˈkredɪt kɑːrd/", "m": "thẻ tín dụng", "e": "You can pay by credit card here.", "t": "Bạn có thể thanh toán bằng thẻ tín dụng ở đây."},
-{"w": "owner", "p": "n", "i": "/ˈoʊnər/", "m": "người chủ, chủ sở hữu", "e": "The owner of the restaurant is very friendly.", "t": "Chủ nhà hàng rất thân thiện."},
-{"w": "experience", "p": "n", "i": "/ɪkˈspɪriəns/", "m": "kinh nghiệm", "e": "Do you have any experience in sales?", "t": "Bạn có kinh nghiệm bán hàng không?"}
+ {
+  "w": "worker",
+  "p": "n",
+  "i": "/ˈwɜːrkər/",
+  "m": "công nhân, người lao động",
+  "e": "The workers start at seven.",
+  "t": "Công nhân bắt đầu làm việc lúc bảy giờ."
+ },
+ {
+  "w": "waiter",
+  "p": "n",
+  "i": "/ˈweɪtər/",
+  "m": "người phục vụ, bồi bàn",
+  "e": "The waiter brings us the menu.",
+  "t": "Người phục vụ mang thực đơn cho chúng tôi."
+ },
+ {
+  "w": "boss",
+  "p": "n",
+  "i": "/bɔːs/",
+  "m": "sếp, ông chủ",
+  "e": "My boss wants the report by Friday.",
+  "t": "Sếp tôi muốn có bản báo cáo trước thứ Sáu."
+ },
+ {
+  "w": "colleague",
+  "p": "n",
+  "i": "/ˈkɑːliːɡ/",
+  "m": "đồng nghiệp",
+  "e": "I have lunch with my colleagues every day.",
+  "t": "Tôi ăn trưa với đồng nghiệp mỗi ngày."
+ },
+ {
+  "w": "earn",
+  "p": "v",
+  "i": "/ɜːrn/",
+  "m": "kiếm (tiền)",
+  "e": "He earns money by teaching English online.",
+  "t": "Anh ấy kiếm tiền bằng việc dạy tiếng Anh trực tuyến."
+ },
+ {
+  "w": "manager",
+  "p": "n",
+  "i": "/ˈmænɪdʒər/",
+  "m": "người quản lý",
+  "e": "I need to talk to the manager.",
+  "t": "Tôi cần nói chuyện với người quản lý."
+ },
+ {
+  "w": "successful",
+  "p": "adj",
+  "i": "/səkˈsesfəl/",
+  "m": "thành công",
+  "e": "Her small shop became very successful.",
+  "t": "Cửa hàng nhỏ của cô ấy đã trở nên rất thành công."
+ },
+ {
+  "w": "secretary",
+  "p": "n",
+  "i": "/ˈsekrəteri/",
+  "m": "thư ký",
+  "e": "The secretary answers the phone in the office.",
+  "t": "Thư ký trả lời điện thoại trong văn phòng."
+ },
+ {
+  "w": "engineer",
+  "p": "n",
+  "i": "/ˌendʒɪˈnɪr/",
+  "m": "kỹ sư",
+  "e": "My brother works as an engineer in Da Nang.",
+  "t": "Anh trai tôi làm kỹ sư ở Đà Nẵng."
+ },
+ {
+  "w": "factory",
+  "p": "n",
+  "i": "/ˈfæktəri/",
+  "m": "nhà máy, xưởng",
+  "e": "Many workers in this factory make shoes.",
+  "t": "Nhiều công nhân trong nhà máy này làm giày."
+ },
+ {
+  "w": "lend",
+  "p": "v",
+  "i": "/lend/",
+  "m": "cho mượn, cho vay",
+  "e": "Could you lend me some money until Friday?",
+  "t": "Bạn có thể cho tôi mượn ít tiền đến thứ Sáu không?"
+ },
+ {
+  "w": "career",
+  "p": "n",
+  "i": "/kəˈrɪr/",
+  "m": "sự nghiệp, nghề nghiệp",
+  "e": "He started his career as a waiter.",
+  "t": "Anh ấy bắt đầu sự nghiệp bằng nghề bồi bàn."
+ },
+ {
+  "w": "department",
+  "p": "n",
+  "i": "/dɪˈpɑːrtmənt/",
+  "m": "phòng, ban (trong công ty)",
+  "e": "She works in the sales department.",
+  "t": "Cô ấy làm việc ở phòng kinh doanh."
+ },
+ {
+  "w": "experience",
+  "p": "n",
+  "i": "/ɪkˈspɪriəns/",
+  "m": "kinh nghiệm",
+  "e": "Do you have any experience in sales?",
+  "t": "Bạn có kinh nghiệm bán hàng không?"
+ },
+ {
+  "w": "staff",
+  "p": "n",
+  "i": "/stæf/",
+  "m": "nhân viên (nói chung)",
+  "e": "The hotel staff were very helpful and kind.",
+  "t": "Nhân viên khách sạn rất nhiệt tình và tốt bụng."
+ },
+ {
+  "w": "fire",
+  "p": "v",
+  "i": "/ˈfaɪər/",
+  "m": "sa thải, đuổi việc",
+  "e": "The manager fired him for being late too often.",
+  "t": "Người quản lý đã sa thải anh ta vì đi làm muộn quá nhiều lần."
+ },
+ {
+  "w": "mechanic",
+  "p": "n",
+  "i": "/məˈkænɪk/",
+  "m": "thợ máy, thợ sửa xe",
+  "e": "The mechanic fixed my motorbike in an hour.",
+  "t": "Người thợ đã sửa xong xe máy của tôi trong một giờ."
+ },
+ {
+  "w": "pilot",
+  "p": "n",
+  "i": "/ˈpaɪlət/",
+  "m": "phi công",
+  "e": "My uncle is a pilot, so he travels a lot.",
+  "t": "Chú tôi là phi công nên chú đi rất nhiều nơi."
+ },
+ {
+  "w": "receptionist",
+  "p": "n",
+  "i": "/rɪˈsepʃənɪst/",
+  "m": "nhân viên lễ tân",
+  "e": "The receptionist gave us the room key.",
+  "t": "Nhân viên lễ tân đưa cho chúng tôi chìa khóa phòng."
+ },
+ {
+  "w": "cleaner",
+  "p": "n",
+  "i": "/ˈkliːnər/",
+  "m": "người dọn dẹp, lao công",
+  "e": "The cleaner comes to the office every evening.",
+  "t": "Người lao công đến văn phòng mỗi tối."
+ },
+ {
+  "w": "businessman",
+  "p": "n",
+  "i": "/ˈbɪznəsmæn/",
+  "m": "doanh nhân (nam)",
+  "e": "He is a successful businessman.",
+  "t": "Ông ấy là một doanh nhân thành đạt."
+ },
+ {
+  "w": "businesswoman",
+  "p": "n",
+  "i": "/ˈbɪznəsˌwʊmən/",
+  "m": "nữ doanh nhân",
+  "e": "My aunt is a businesswoman in Ho Chi Minh City.",
+  "t": "Dì tôi là một nữ doanh nhân ở Thành phố Hồ Chí Minh."
+ },
+ {
+  "w": "occupation",
+  "p": "n",
+  "i": "/ˌɑːkjəˈpeɪʃən/",
+  "m": "nghề nghiệp",
+  "e": "Please write your name and occupation on the form.",
+  "t": "Vui lòng ghi tên và nghề nghiệp của bạn vào mẫu đơn."
+ },
+ {
+  "w": "document",
+  "p": "n",
+  "i": "/ˈdɑːkjəmənt/",
+  "m": "tài liệu, giấy tờ",
+  "e": "I need to print this document before the meeting.",
+  "t": "Tôi cần in tài liệu này trước cuộc họp."
+ },
+ {
+  "w": "file",
+  "p": "n",
+  "i": "/faɪl/",
+  "m": "tệp (máy tính); hồ sơ",
+  "e": "Please send me the file by email.",
+  "t": "Vui lòng gửi tệp cho tôi qua email."
+ },
+ {
+  "w": "folder",
+  "p": "n",
+  "i": "/ˈfoʊldər/",
+  "m": "bìa hồ sơ, thư mục",
+  "e": "Put all the papers in this folder.",
+  "t": "Hãy để tất cả giấy tờ vào bìa hồ sơ này."
+ },
+ {
+  "w": "contact",
+  "p": "v",
+  "i": "/ˈkɑːntækt/",
+  "m": "liên lạc, liên hệ",
+  "e": "Please contact me if you have any questions.",
+  "t": "Vui lòng liên hệ với tôi nếu bạn có câu hỏi nào."
+ },
+ {
+  "w": "builder",
+  "p": "n",
+  "i": "/ˈbɪldər/",
+  "m": "thợ xây",
+  "e": "The builders are working on a new school.",
+  "t": "Những người thợ xây đang xây một ngôi trường mới."
+ },
+ {
+  "w": "office worker",
+  "p": "n",
+  "i": "/ˈɔːfɪs ˌwɜːrkər/",
+  "m": "nhân viên văn phòng",
+  "e": "Many office workers eat lunch near here.",
+  "t": "Nhiều nhân viên văn phòng ăn trưa ở gần đây."
+ },
+ {
+  "w": "lunch break",
+  "p": "n",
+  "i": "/ˈlʌntʃ ˌbreɪk/",
+  "m": "giờ nghỉ trưa",
+  "e": "We have a one-hour lunch break.",
+  "t": "Chúng tôi có một tiếng nghỉ trưa."
+ },
+ {
+  "w": "waitress",
+  "p": "n",
+  "i": "/ˈweɪtrəs/",
+  "m": "nữ phục vụ, nữ bồi bàn",
+  "e": "The waitress brought us two cups of coffee.",
+  "t": "Cô phục vụ mang cho chúng tôi hai tách cà phê."
+ },
+ {
+  "w": "get a job",
+  "p": "phr",
+  "i": "/ɡet ə ˈdʒɑːb/",
+  "m": "kiếm được việc làm",
+  "e": "She wants to get a job in a bank.",
+  "t": "Cô ấy muốn xin được việc ở một ngân hàng."
+ }
 ]

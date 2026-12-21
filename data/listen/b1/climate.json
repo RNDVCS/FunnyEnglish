@@ -1,4 +1,173 @@
 [
-{"title": "Typhoon Leaves Thousands Homeless in Coastal Provinces", "vi": "Bão khiến hàng nghìn người mất nhà cửa ở các tỉnh ven biển", "text": "A powerful [typhoon] hit three coastal provinces early this morning, bringing strong winds and heavy rain. More than five thousand people have been left [homeless], and many roads are under water. Soldiers and volunteers worked through the night to [rescue] families from flooded villages. The storm also caused a [power] cut across the region, and schools will stay closed until Wednesday. Local officials say the [damage] to farms and fishing boats is very serious. Relief workers are bringing food, clean water and medicine to people staying in temporary [shelters]. The weather [forecast] says more rain is expected over the next two days.", "tr": "Một cơn bão mạnh đã đổ bộ vào ba tỉnh ven biển vào sáng sớm nay, kèm theo gió mạnh và mưa lớn. Hơn năm nghìn người đã mất nhà cửa và nhiều tuyến đường bị ngập trong nước. Bộ đội và tình nguyện viên đã làm việc suốt đêm để giải cứu các gia đình khỏi những ngôi làng bị ngập. Cơn bão cũng gây mất điện trên toàn khu vực, và các trường học sẽ đóng cửa đến thứ Tư. Chính quyền địa phương cho biết thiệt hại đối với đồng ruộng và tàu thuyền đánh cá là rất nghiêm trọng. Các nhân viên cứu trợ đang mang lương thực, nước sạch và thuốc men đến cho người dân ở các nơi trú ẩn tạm thời. Dự báo thời tiết cho biết mưa sẽ còn tiếp tục trong hai ngày tới."},
-{"title": "Opening Speech at the Regional Climate Conference", "vi": "Bài phát biểu khai mạc Hội nghị Khí hậu khu vực", "text": "Good morning, ladies and gentlemen. Thank you all for coming to this important [conference]. Our region is facing more [extreme] weather than ever before. Every year, storms become stronger, summers become hotter, and rising sea [levels] threaten our coastal cities. Climate change is no longer a problem for the future. It is happening [now]. Today, I would like to make three proposals. First, we must build better [warning] systems so that people have time to leave their homes. Second, we need to plant more forests to keep our land safe from floods. Third, richer countries should [support] poorer neighbors with money and technology. If we work together, I believe we can [protect] our people and our planet. Thank you.", "tr": "Xin chào buổi sáng, thưa quý vị. Cảm ơn tất cả quý vị đã đến tham dự hội nghị quan trọng này. Khu vực của chúng ta đang phải đối mặt với thời tiết cực đoan nhiều hơn bao giờ hết. Mỗi năm, bão ngày càng mạnh hơn, mùa hè ngày càng nóng hơn, và mực nước biển dâng cao đang đe dọa các thành phố ven biển của chúng ta. Biến đổi khí hậu không còn là vấn đề của tương lai. Nó đang diễn ra ngay lúc này. Hôm nay, tôi xin đưa ra ba đề xuất. Thứ nhất, chúng ta phải xây dựng hệ thống cảnh báo tốt hơn để người dân có thời gian rời khỏi nhà. Thứ hai, chúng ta cần trồng thêm rừng để giữ cho đất đai an toàn trước lũ lụt. Thứ ba, các nước giàu hơn nên hỗ trợ các nước láng giềng nghèo hơn về tài chính và công nghệ. Nếu chúng ta cùng chung tay, tôi tin rằng chúng ta có thể bảo vệ người dân và hành tinh của mình. Xin cảm ơn."}
+ {
+  "title": "Typhoon Leaves Thousands Homeless in Coastal Provinces",
+  "vi": "Bão khiến hàng nghìn người mất nhà cửa ở các tỉnh ven biển",
+  "type": "news",
+  "text": "A powerful [typhoon] hit three coastal provinces early this morning, bringing strong winds and heavy rain. More than five thousand people have been left [homeless], and many roads are under water. Soldiers and volunteers worked through the night to [rescue] families from flooded villages. The storm also caused a [power] cut across the region, and schools will stay closed until Wednesday. Local officials say the [damage] to farms and fishing boats is very serious. Relief workers are bringing food, clean water and medicine to people staying in temporary [shelters]. The weather [forecast] says more rain is expected over the next two days.",
+  "tr": "Một cơn bão mạnh đã đổ bộ vào ba tỉnh ven biển vào sáng sớm nay, kèm theo gió mạnh và mưa lớn. Hơn năm nghìn người đã mất nhà cửa và nhiều tuyến đường bị ngập trong nước. Bộ đội và tình nguyện viên đã làm việc suốt đêm để giải cứu các gia đình khỏi những ngôi làng bị ngập. Cơn bão cũng gây mất điện trên toàn khu vực, và các trường học sẽ đóng cửa đến thứ Tư. Chính quyền địa phương cho biết thiệt hại đối với đồng ruộng và tàu thuyền đánh cá là rất nghiêm trọng. Các nhân viên cứu trợ đang mang lương thực, nước sạch và thuốc men đến cho người dân ở các nơi trú ẩn tạm thời. Dự báo thời tiết cho biết mưa sẽ còn tiếp tục trong hai ngày tới.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/taɪˈfun/",
+    "m": "bão nhiệt đới"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈhoʊmləs/",
+    "m": "mất nhà cửa"
+   },
+   {
+    "p": "v",
+    "i": "/ˈrɛskju/",
+    "m": "giải cứu"
+   },
+   {
+    "p": "n",
+    "i": "/ˈpaʊər/",
+    "m": "điện (mất điện)"
+   },
+   {
+    "p": "n",
+    "i": "/ˈdæmɪdʒ/",
+    "m": "thiệt hại"
+   },
+   {
+    "p": "n",
+    "i": "/ˈʃɛltərz/",
+    "m": "nơi trú ẩn"
+   },
+   {
+    "p": "n",
+    "i": "/ˈfɔrkæst/",
+    "m": "bản dự báo"
+   }
+  ]
+ },
+ {
+  "title": "Opening Speech at the Regional Climate Conference",
+  "vi": "Bài phát biểu khai mạc Hội nghị Khí hậu khu vực",
+  "type": "speech",
+  "text": "Good morning, ladies and gentlemen. Thank you all for coming to this important [conference]. Our region is facing more [extreme] weather than ever before. Every year, storms become stronger, summers become hotter, and rising sea [levels] threaten our coastal cities. Climate change is no longer a problem for the future. It is happening [now]. Today, I would like to make three proposals. First, we must build better [warning] systems so that people have time to leave their homes. Second, we need to plant more forests to keep our land safe from floods. Third, richer countries should [support] poorer neighbors with money and technology. If we work together, I believe we can [protect] our people and our planet. Thank you.",
+  "tr": "Xin chào buổi sáng, thưa quý vị. Cảm ơn tất cả quý vị đã đến tham dự hội nghị quan trọng này. Khu vực của chúng ta đang phải đối mặt với thời tiết cực đoan nhiều hơn bao giờ hết. Mỗi năm, bão ngày càng mạnh hơn, mùa hè ngày càng nóng hơn, và mực nước biển dâng cao đang đe dọa các thành phố ven biển của chúng ta. Biến đổi khí hậu không còn là vấn đề của tương lai. Nó đang diễn ra ngay lúc này. Hôm nay, tôi xin đưa ra ba đề xuất. Thứ nhất, chúng ta phải xây dựng hệ thống cảnh báo tốt hơn để người dân có thời gian rời khỏi nhà. Thứ hai, chúng ta cần trồng thêm rừng để giữ cho đất đai an toàn trước lũ lụt. Thứ ba, các nước giàu hơn nên hỗ trợ các nước láng giềng nghèo hơn về tài chính và công nghệ. Nếu chúng ta cùng chung tay, tôi tin rằng chúng ta có thể bảo vệ người dân và hành tinh của mình. Xin cảm ơn.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈkɑnfərəns/",
+    "m": "hội nghị"
+   },
+   {
+    "p": "adj",
+    "i": "/ɪkˈstrim/",
+    "m": "khắc nghiệt, cực đoan"
+   },
+   {
+    "p": "n",
+    "i": "/ˈlɛvəlz/",
+    "m": "mực (nước biển)"
+   },
+   {
+    "p": "adv",
+    "i": "/naʊ/",
+    "m": "ngay bây giờ"
+   },
+   {
+    "p": "n",
+    "i": "/ˈwɔrnɪŋ/",
+    "m": "cảnh báo"
+   },
+   {
+    "p": "v",
+    "i": "/səˈpɔrt/",
+    "m": "hỗ trợ"
+   },
+   {
+    "p": "v",
+    "i": "/prəˈtɛkt/",
+    "m": "bảo vệ"
+   }
+  ]
+ },
+ {
+  "title": "Staying Safe in the Summer Heat",
+  "vi": "Giữ an toàn trong cái nóng mùa hè",
+  "type": "radio",
+  "text": "You're listening to City Radio, and this is our weekly program about the environment. This summer has been one of the hottest on record. Last week, the temperature reached forty degrees, and many people said it was [boiling] even at night. Doctors say the [heat] is most dangerous for older people and young children. So how can you stay safe? First, drink plenty of water, even when you don't feel thirsty. Second, stay in the [shade] between eleven and three. Scientists [warn] that summers like this will become more common because of climate [change]. Next week, we'll talk to a farmer about how the long dry [season] is affecting his [crops]. Thanks for listening.",
+  "tr": "Bạn đang nghe Đài phát thanh Thành phố, và đây là chương trình hằng tuần của chúng tôi về môi trường. Mùa hè năm nay là một trong những mùa hè nóng nhất từng được ghi nhận. Tuần trước, nhiệt độ lên tới bốn mươi độ, và nhiều người nói trời nóng như thiêu ngay cả vào ban đêm. Các bác sĩ cho biết cái nóng nguy hiểm nhất đối với người cao tuổi và trẻ nhỏ. Vậy làm thế nào để giữ an toàn? Trước hết, hãy uống nhiều nước, ngay cả khi bạn không thấy khát. Thứ hai, hãy ở trong bóng râm từ mười một giờ trưa đến ba giờ chiều. Các nhà khoa học cảnh báo rằng những mùa hè như thế này sẽ ngày càng phổ biến do biến đổi khí hậu. Tuần tới, chúng tôi sẽ trò chuyện với một người nông dân về việc mùa khô kéo dài đang ảnh hưởng thế nào đến mùa màng của ông. Cảm ơn các bạn đã lắng nghe.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˈbɔɪlɪŋ/",
+    "m": "nóng như thiêu"
+   },
+   {
+    "p": "n",
+    "i": "/hit/",
+    "m": "cái nóng"
+   },
+   {
+    "p": "n",
+    "i": "/ʃeɪd/",
+    "m": "bóng râm"
+   },
+   {
+    "p": "v",
+    "i": "/wɔrn/",
+    "m": "cảnh báo"
+   },
+   {
+    "p": "n",
+    "i": "/tʃeɪndʒ/",
+    "m": "sự biến đổi"
+   },
+   {
+    "p": "n",
+    "i": "/ˈsizən/",
+    "m": "mùa"
+   },
+   {
+    "p": "n",
+    "i": "/krɑps/",
+    "m": "cây trồng, mùa màng"
+   }
+  ]
+ },
+ {
+  "title": "Change of Plans Because of the Storm",
+  "vi": "Đổi kế hoạch vì cơn bão",
+  "type": "message",
+  "text": "Hi Lan, it's Minh. I'm calling about our camping trip this weekend. I've just watched the weather [forecast], and it's not good news. A big [rainstorm] is coming on Saturday, with strong winds and [thunder] in the afternoon. The campsite is right next to the river, so it could be [dangerous] if the water rises. How about going the weekend after instead? I've already phoned the campsite, and we can change the booking for free. Also, there might be a [power] cut in our area tonight, so please charge your phone. Oh, and our class is collecting clothes for families who lost their homes in last month's floods. I'm going to [donate] some warm jackets. Call me back when you get this. Bye!",
+  "tr": "Chào Lan, Minh đây. Mình gọi về chuyến cắm trại cuối tuần này của tụi mình. Mình vừa xem dự báo thời tiết, và tin không vui lắm. Một trận mưa bão lớn sẽ đến vào thứ Bảy, kèm theo gió mạnh và sấm sét vào buổi chiều. Khu cắm trại nằm ngay cạnh sông, nên có thể sẽ nguy hiểm nếu nước dâng lên. Hay là tụi mình đi vào cuối tuần sau nhé? Mình đã gọi cho khu cắm trại rồi, và tụi mình có thể đổi lịch đặt chỗ miễn phí. Còn nữa, tối nay khu mình có thể bị cắt điện, nên bạn nhớ sạc điện thoại nhé. À, lớp mình đang quyên góp quần áo cho những gia đình bị mất nhà trong trận lũ tháng trước. Mình sẽ quyên góp vài chiếc áo khoác ấm. Nhận được tin nhắn thì gọi lại cho mình nhé. Tạm biệt!",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈfɔrkæst/",
+    "m": "dự báo"
+   },
+   {
+    "p": "n",
+    "i": "/ˈreɪnˌstɔrm/",
+    "m": "mưa bão"
+   },
+   {
+    "p": "n",
+    "i": "/ˈθʌndər/",
+    "m": "sấm sét"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈdeɪndʒərəs/",
+    "m": "nguy hiểm"
+   },
+   {
+    "p": "n",
+    "i": "/ˈpaʊər/",
+    "m": "điện (cắt điện)"
+   },
+   {
+    "p": "v",
+    "i": "/ˈdoʊneɪt/",
+    "m": "quyên góp"
+   }
+  ]
+ }
 ]
