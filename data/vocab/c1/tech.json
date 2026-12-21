@@ -350,5 +350,133 @@
   "m": "mã nguồn mở",
   "e": "Many developers contribute to open-source projects for free.",
   "t": "Nhiều nhà phát triển đóng góp miễn phí cho các dự án mã nguồn mở."
+ },
+ {
+  "w": "cache",
+  "p": "n",
+  "i": "/kæʃ/",
+  "m": "bộ nhớ đệm",
+  "e": "Clearing the browser cache often fixes loading problems.",
+  "t": "Xóa bộ nhớ đệm của trình duyệt thường khắc phục được lỗi tải trang."
+ },
+ {
+  "w": "outage",
+  "p": "n",
+  "i": "/ˈaʊtɪdʒ/",
+  "m": "sự cố mất kết nối, mất điện",
+  "e": "A network outage left thousands of users without internet access.",
+  "t": "Một sự cố mạng khiến hàng nghìn người dùng mất kết nối internet."
+ },
+ {
+  "w": "specification",
+  "p": "n",
+  "i": "/ˌspesɪfɪˈkeɪʃən/",
+  "m": "thông số kỹ thuật",
+  "e": "Please check the technical specification before ordering the parts.",
+  "t": "Vui lòng kiểm tra thông số kỹ thuật trước khi đặt mua linh kiện."
+ },
+ {
+  "w": "iteration",
+  "p": "n",
+  "i": "/ˌɪtəˈreɪʃən/",
+  "m": "phiên bản, lần lặp",
+  "e": "Each new iteration of the app runs faster than the last.",
+  "t": "Mỗi phiên bản mới của ứng dụng chạy nhanh hơn bản trước."
+ },
+ {
+  "w": "patch",
+  "p": "n",
+  "i": "/pætʃ/",
+  "m": "bản vá (phần mềm)",
+  "e": "The developers released a patch to fix the security flaw.",
+  "t": "Các nhà phát triển đã phát hành một bản vá để sửa lỗ hổng bảo mật."
+ },
+ {
+  "w": "transistor",
+  "p": "n",
+  "i": "/trænˈzɪstər/",
+  "m": "bóng bán dẫn",
+  "e": "The transistor made small and cheap radios possible.",
+  "t": "Bóng bán dẫn đã giúp tạo ra những chiếc radio nhỏ và rẻ."
+ },
+ {
+  "w": "deploy",
+  "p": "v",
+  "i": "/dɪˈplɔɪ/",
+  "m": "triển khai",
+  "e": "The company will deploy the new software across all its offices.",
+  "t": "Công ty sẽ triển khai phần mềm mới tại tất cả văn phòng của mình."
+ },
+ {
+  "w": "render",
+  "p": "v",
+  "i": "/ˈrendər/",
+  "m": "kết xuất (đồ họa)",
+  "e": "The computer takes several minutes to render each animated scene.",
+  "t": "Máy tính mất vài phút để kết xuất mỗi cảnh hoạt hình."
+ },
+ {
+  "w": "compress",
+  "p": "v",
+  "i": "/kəmˈpres/",
+  "m": "nén (dữ liệu)",
+  "e": "You should compress the large files before sending them by email.",
+  "t": "Bạn nên nén các tệp lớn trước khi gửi qua email."
+ },
+ {
+  "w": "disrupt",
+  "p": "v",
+  "i": "/dɪsˈrʌpt/",
+  "m": "làm gián đoạn",
+  "e": "The cyberattack disrupted online banking services for two days.",
+  "t": "Cuộc tấn công mạng đã làm gián đoạn dịch vụ ngân hàng trực tuyến trong hai ngày."
+ },
+ {
+  "w": "override",
+  "p": "v",
+  "i": "/ˌoʊvərˈraɪd/",
+  "m": "ghi đè, vô hiệu hóa",
+  "e": "Pilots can override the autopilot system in an emergency.",
+  "t": "Phi công có thể vô hiệu hóa hệ thống lái tự động trong trường hợp khẩn cấp."
+ },
+ {
+  "w": "computational",
+  "p": "adj",
+  "i": "/ˌkɑːmpjəˈteɪʃənəl/",
+  "m": "thuộc về tính toán",
+  "e": "Training the model requires enormous computational power.",
+  "t": "Việc huấn luyện mô hình đòi hỏi sức mạnh tính toán khổng lồ."
+ },
+ {
+  "w": "programmable",
+  "p": "adj",
+  "i": "/proʊˈɡræməbəl/",
+  "m": "có thể lập trình",
+  "e": "This programmable robot can be taught to sort packages.",
+  "t": "Con robot lập trình được này có thể được dạy để phân loại bưu kiện."
+ },
+ {
+  "w": "augmented reality",
+  "p": "n",
+  "i": "/ɔːɡˈmentɪd riˈæləti/",
+  "m": "thực tế tăng cường",
+  "e": "Augmented reality lets shoppers see furniture in their own homes.",
+  "t": "Thực tế tăng cường cho phép người mua hàng nhìn thấy đồ nội thất ngay trong nhà mình."
+ },
+ {
+  "w": "operating system",
+  "p": "n",
+  "i": "/ˈɑːpəreɪtɪŋ ˈsɪstəm/",
+  "m": "hệ điều hành",
+  "e": "My phone needs an update to the latest operating system.",
+  "t": "Điện thoại của tôi cần cập nhật lên hệ điều hành mới nhất."
+ },
+ {
+  "w": "cloud computing",
+  "p": "n",
+  "i": "/ˈklaʊd kəmˈpjuːtɪŋ/",
+  "m": "điện toán đám mây",
+  "e": "Cloud computing allows small firms to rent powerful servers cheaply.",
+  "t": "Điện toán đám mây cho phép các công ty nhỏ thuê máy chủ mạnh với giá rẻ."
  }
 ]

@@ -350,5 +350,133 @@
   "m": "cây gia phả",
   "e": "My grandfather showed me our family tree.",
   "t": "Ông tôi cho tôi xem cây gia phả của gia đình."
+ },
+ {
+  "w": "toaster",
+  "p": "n",
+  "i": "/ˈtoʊstər/",
+  "m": "máy nướng bánh mì",
+  "e": "I put two slices of bread in the toaster.",
+  "t": "Tôi cho hai lát bánh mì vào máy nướng bánh mì."
+ },
+ {
+  "w": "jug",
+  "p": "n",
+  "i": "/dʒʌɡ/",
+  "m": "cái bình (để rót nước)",
+  "e": "She filled the jug with cold water.",
+  "t": "Cô ấy đổ đầy nước lạnh vào bình."
+ },
+ {
+  "w": "dryer",
+  "p": "n",
+  "i": "/ˈdraɪər/",
+  "m": "máy sấy quần áo",
+  "e": "Please take the clothes out of the dryer.",
+  "t": "Làm ơn lấy quần áo ra khỏi máy sấy."
+ },
+ {
+  "w": "electrical",
+  "p": "adj",
+  "i": "/ɪˈlektrɪkəl/",
+  "m": "(thuộc về) điện",
+  "e": "There is an electrical problem in the kitchen.",
+  "t": "Có một sự cố về điện trong nhà bếp."
+ },
+ {
+  "w": "brick",
+  "p": "n",
+  "i": "/brɪk/",
+  "m": "gạch",
+  "e": "Their house is made of red brick.",
+  "t": "Ngôi nhà của họ được xây bằng gạch đỏ."
+ },
+ {
+  "w": "mailbox",
+  "p": "n",
+  "i": "/ˈmeɪlbɑːks/",
+  "m": "hộp thư (trước nhà)",
+  "e": "I found a letter in our mailbox this morning.",
+  "t": "Sáng nay tôi thấy một lá thư trong hộp thư nhà mình."
+ },
+ {
+  "w": "lighting",
+  "p": "n",
+  "i": "/ˈlaɪtɪŋ/",
+  "m": "ánh sáng, hệ thống chiếu sáng",
+  "e": "The lighting in our living room is soft and warm.",
+  "t": "Ánh sáng trong phòng khách nhà tôi dịu và ấm áp."
+ },
+ {
+  "w": "villa",
+  "p": "n",
+  "i": "/ˈvɪlə/",
+  "m": "biệt thự",
+  "e": "They live in a large villa with a garden.",
+  "t": "Họ sống trong một căn biệt thự lớn có vườn."
+ },
+ {
+  "w": "stepbrother",
+  "p": "n",
+  "i": "/ˈstepbrʌðər/",
+  "m": "anh/em trai kế",
+  "e": "My stepbrother moved in with us last year.",
+  "t": "Anh trai kế của tôi chuyển đến sống với chúng tôi năm ngoái."
+ },
+ {
+  "w": "stepsister",
+  "p": "n",
+  "i": "/ˈstepsɪstər/",
+  "m": "chị/em gái kế",
+  "e": "I share a bedroom with my stepsister.",
+  "t": "Tôi ở chung phòng ngủ với em gái kế."
+ },
+ {
+  "w": "sister-in-law",
+  "p": "n",
+  "i": "/ˈsɪstər ɪn lɔː/",
+  "m": "chị/em dâu, chị/em chồng",
+  "e": "My sister-in-law is coming to dinner tonight.",
+  "t": "Tối nay chị dâu tôi sẽ đến ăn tối."
+ },
+ {
+  "w": "father-in-law",
+  "p": "n",
+  "i": "/ˈfɑːðər ɪn lɔː/",
+  "m": "bố vợ, bố chồng",
+  "e": "Her father-in-law lives with them in the city.",
+  "t": "Bố chồng cô ấy sống cùng họ ở thành phố."
+ },
+ {
+  "w": "half-brother",
+  "p": "n",
+  "i": "/ˈhæf brʌðər/",
+  "m": "anh/em trai cùng cha hoặc cùng mẹ",
+  "e": "My half-brother is ten years older than me.",
+  "t": "Anh trai cùng cha khác mẹ của tôi lớn hơn tôi mười tuổi."
+ },
+ {
+  "w": "adopted",
+  "p": "adj",
+  "i": "/əˈdɑːptɪd/",
+  "m": "được nhận nuôi",
+  "e": "Their adopted daughter is now eight years old.",
+  "t": "Con gái nuôi của họ giờ đã tám tuổi."
+ },
+ {
+  "w": "ground floor",
+  "p": "n",
+  "i": "/ˌɡraʊnd ˈflɔːr/",
+  "m": "tầng trệt",
+  "e": "Our apartment is on the ground floor.",
+  "t": "Căn hộ của chúng tôi ở tầng trệt."
+ },
+ {
+  "w": "take after",
+  "p": "phr",
+  "i": "/ˌteɪk ˈæftər/",
+  "m": "giống (cha mẹ, người thân)",
+  "e": "She really takes after her mother.",
+  "t": "Cô ấy thật sự rất giống mẹ."
  }
 ]

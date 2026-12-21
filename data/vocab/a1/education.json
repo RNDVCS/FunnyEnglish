@@ -246,5 +246,77 @@
   "m": "đúng, chính xác",
   "e": "Your answer is correct.",
   "t": "Câu trả lời của bạn đúng rồi."
+ },
+ {
+  "w": "reading",
+  "p": "n",
+  "i": "/ˈriːdɪŋ/",
+  "m": "việc đọc, môn đọc",
+  "e": "Reading helps you learn new words.",
+  "t": "Đọc sách giúp bạn học được từ mới."
+ },
+ {
+  "w": "playground",
+  "p": "n",
+  "i": "/ˈpleɪɡraʊnd/",
+  "m": "sân chơi",
+  "e": "The kids are playing on the playground.",
+  "t": "Bọn trẻ đang chơi ở sân chơi."
+ },
+ {
+  "w": "complete",
+  "p": "v",
+  "i": "/kəmˈpliːt/",
+  "m": "hoàn thành, điền cho đủ",
+  "e": "Complete the sentences with the right words.",
+  "t": "Hãy hoàn thành các câu bằng những từ đúng."
+ },
+ {
+  "w": "paper",
+  "p": "n",
+  "i": "/ˈpeɪpər/",
+  "m": "giấy",
+  "e": "Write your name on the paper.",
+  "t": "Hãy viết tên của bạn lên tờ giấy."
+ },
+ {
+  "w": "point",
+  "p": "v",
+  "i": "/pɔɪnt/",
+  "m": "chỉ (tay vào)",
+  "e": "Point to the picture of the cat.",
+  "t": "Hãy chỉ vào bức tranh con mèo."
+ },
+ {
+  "w": "know",
+  "p": "v",
+  "i": "/noʊ/",
+  "m": "biết",
+  "e": "Do you know the answer?",
+  "t": "Bạn có biết câu trả lời không?"
+ },
+ {
+  "w": "quiet",
+  "p": "adj",
+  "i": "/ˈkwaɪət/",
+  "m": "yên lặng, trật tự",
+  "e": "Please be quiet during the test.",
+  "t": "Hãy giữ trật tự trong giờ kiểm tra."
+ },
+ {
+  "w": "children",
+  "p": "n",
+  "i": "/ˈtʃɪldrən/",
+  "m": "trẻ em, bọn trẻ (số nhiều)",
+  "e": "The children are reading in class.",
+  "t": "Bọn trẻ đang đọc sách trong lớp."
+ },
+ {
+  "w": "how many",
+  "p": "phr",
+  "i": "/haʊ ˈmeni/",
+  "m": "bao nhiêu (đếm được)",
+  "e": "How many students are in your class?",
+  "t": "Lớp bạn có bao nhiêu học sinh?"
  }
 ]

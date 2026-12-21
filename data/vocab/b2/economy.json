@@ -350,5 +350,133 @@
   "m": "giá rẻ, chi phí thấp",
   "e": "Low-cost airlines have made air travel cheaper for everyone.",
   "t": "Các hãng hàng không giá rẻ đã giúp việc đi máy bay rẻ hơn cho mọi người."
+ },
+ {
+  "w": "output",
+  "p": "n",
+  "i": "/ˈaʊtpʊt/",
+  "m": "sản lượng",
+  "e": "The factory increased its output by hiring more workers.",
+  "t": "Nhà máy tăng sản lượng bằng cách thuê thêm công nhân."
+ },
+ {
+  "w": "startup",
+  "p": "n",
+  "i": "/ˈstɑːrtʌp/",
+  "m": "công ty khởi nghiệp",
+  "e": "She left her bank job to launch a tech startup.",
+  "t": "Cô ấy bỏ việc ở ngân hàng để thành lập một công ty khởi nghiệp công nghệ."
+ },
+ {
+  "w": "corporate",
+  "p": "adj",
+  "i": "/ˈkɔːrpərət/",
+  "m": "thuộc doanh nghiệp",
+  "e": "The government cut corporate taxes to attract foreign investors.",
+  "t": "Chính phủ cắt giảm thuế doanh nghiệp để thu hút nhà đầu tư nước ngoài."
+ },
+ {
+  "w": "supplier",
+  "p": "n",
+  "i": "/səˈplaɪər/",
+  "m": "nhà cung cấp",
+  "e": "The company found a cheaper supplier of raw materials.",
+  "t": "Công ty đã tìm được nhà cung cấp nguyên liệu thô rẻ hơn."
+ },
+ {
+  "w": "tycoon",
+  "p": "n",
+  "i": "/taɪˈkuːn/",
+  "m": "ông trùm kinh doanh",
+  "e": "The property tycoon owns hotels in several countries.",
+  "t": "Ông trùm bất động sản sở hữu khách sạn ở nhiều quốc gia."
+ },
+ {
+  "w": "merge",
+  "p": "v",
+  "i": "/mɜːrdʒ/",
+  "m": "sáp nhập",
+  "e": "The two banks agreed to merge next year.",
+  "t": "Hai ngân hàng đã đồng ý sáp nhập vào năm tới."
+ },
+ {
+  "w": "acquire",
+  "p": "v",
+  "i": "/əˈkwaɪər/",
+  "m": "mua lại, thâu tóm",
+  "e": "A large foreign company plans to acquire the local brand.",
+  "t": "Một công ty nước ngoài lớn dự định mua lại thương hiệu nội địa."
+ },
+ {
+  "w": "takeover",
+  "p": "n",
+  "i": "/ˈteɪkoʊvər/",
+  "m": "sự thâu tóm công ty",
+  "e": "The takeover made him the richest man in the industry.",
+  "t": "Thương vụ thâu tóm đã biến ông thành người giàu nhất trong ngành."
+ },
+ {
+  "w": "developed",
+  "p": "adj",
+  "i": "/dɪˈveləpt/",
+  "m": "phát triển (quốc gia)",
+  "e": "People in developed countries usually live longer.",
+  "t": "Người dân ở các nước phát triển thường sống lâu hơn."
+ },
+ {
+  "w": "stagnant",
+  "p": "adj",
+  "i": "/ˈstæɡnənt/",
+  "m": "trì trệ",
+  "e": "Wages have remained stagnant while prices keep rising.",
+  "t": "Tiền lương vẫn trì trệ trong khi giá cả liên tục tăng."
+ },
+ {
+  "w": "thrive",
+  "p": "v",
+  "i": "/θraɪv/",
+  "m": "phát đạt, phát triển mạnh",
+  "e": "Small businesses thrive when taxes are low.",
+  "t": "Doanh nghiệp nhỏ phát triển mạnh khi thuế thấp."
+ },
+ {
+  "w": "expansion",
+  "p": "n",
+  "i": "/ɪkˈspænʃən/",
+  "m": "sự mở rộng",
+  "e": "The company announced a rapid expansion into Asian markets.",
+  "t": "Công ty công bố kế hoạch mở rộng nhanh chóng sang các thị trường châu Á."
+ },
+ {
+  "w": "diversify",
+  "p": "v",
+  "i": "/dɪˈvɜːrsɪfaɪ/",
+  "m": "đa dạng hóa",
+  "e": "Farmers were advised to diversify their crops.",
+  "t": "Nông dân được khuyên nên đa dạng hóa cây trồng."
+ },
+ {
+  "w": "growth rate",
+  "p": "n",
+  "i": "/ˈɡroʊθ reɪt/",
+  "m": "tốc độ tăng trưởng",
+  "e": "The growth rate slowed sharply during the pandemic.",
+  "t": "Tốc độ tăng trưởng chậm lại rõ rệt trong đại dịch."
+ },
+ {
+  "w": "supply chain",
+  "p": "n",
+  "i": "/səˈplaɪ tʃeɪn/",
+  "m": "chuỗi cung ứng",
+  "e": "The storm caused serious problems in the supply chain.",
+  "t": "Cơn bão gây ra những vấn đề nghiêm trọng trong chuỗi cung ứng."
+ },
+ {
+  "w": "wholesaler",
+  "p": "n",
+  "i": "/ˈhoʊlseɪlər/",
+  "m": "nhà bán buôn",
+  "e": "Shops buy their goods in bulk from a wholesaler.",
+  "t": "Các cửa hàng mua hàng số lượng lớn từ nhà bán buôn."
  }
 ]

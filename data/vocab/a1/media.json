@@ -222,5 +222,69 @@
   "m": "thật, có thật",
   "e": "Is this a real photo?",
   "t": "Đây có phải là ảnh thật không?"
+ },
+ {
+  "w": "actually",
+  "p": "adv",
+  "i": "/ˈæktʃuəli/",
+  "m": "thật ra, thực ra",
+  "e": "Actually, the story in the paper is not true.",
+  "t": "Thật ra, câu chuyện trên báo không đúng sự thật."
+ },
+ {
+  "w": "about",
+  "p": "prep",
+  "i": "/əˈbaʊt/",
+  "m": "về (chủ đề gì)",
+  "e": "This article is about a famous singer.",
+  "t": "Bài báo này viết về một ca sĩ nổi tiếng."
+ },
+ {
+  "w": "on",
+  "p": "adv",
+  "i": "/ɑːn/",
+  "m": "đang chiếu, đang phát sóng",
+  "e": "What's on TV tonight?",
+  "t": "Tối nay trên TV có chương trình gì?"
+ },
+ {
+  "w": "hey",
+  "p": "int",
+  "i": "/heɪ/",
+  "m": "này, ê (gọi, gây chú ý)",
+  "e": "Hey, did you see my new post?",
+  "t": "Này, bạn đã xem bài đăng mới của tôi chưa?"
+ },
+ {
+  "w": "now",
+  "p": "adv",
+  "i": "/naʊ/",
+  "m": "bây giờ, lúc này",
+  "e": "Let's watch the news now.",
+  "t": "Chúng ta xem tin tức bây giờ đi."
+ },
+ {
+  "w": "also",
+  "p": "adv",
+  "i": "/ˈɔːlsoʊ/",
+  "m": "cũng",
+  "e": "You can also read the news online.",
+  "t": "Bạn cũng có thể đọc tin tức trên mạng."
+ },
+ {
+  "w": "see you",
+  "p": "int",
+  "i": "/ˈsiː juː/",
+  "m": "hẹn gặp lại",
+  "e": "See you on the show next week!",
+  "t": "Hẹn gặp lại các bạn trong chương trình tuần sau!"
+ },
+ {
+  "w": "especially",
+  "p": "adv",
+  "i": "/ɪˈspeʃəli/",
+  "m": "đặc biệt là",
+  "e": "This show is especially popular with children.",
+  "t": "Chương trình này đặc biệt được trẻ em yêu thích."
  }
 ]

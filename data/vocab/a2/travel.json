@@ -262,5 +262,61 @@
   "m": "xếp, đóng gói (hành lý)",
   "e": "Have you packed your bags yet?",
   "t": "Bạn đã xếp hành lý chưa?"
+ },
+ {
+  "w": "campsite",
+  "p": "n",
+  "i": "/ˈkæmpsaɪt/",
+  "m": "khu cắm trại",
+  "e": "We put up our tent at the campsite.",
+  "t": "Chúng tôi dựng lều ở khu cắm trại."
+ },
+ {
+  "w": "railway",
+  "p": "n",
+  "i": "/ˈreɪlweɪ/",
+  "m": "đường sắt",
+  "e": "The old railway goes along the coast.",
+  "t": "Tuyến đường sắt cũ chạy dọc theo bờ biển."
+ },
+ {
+  "w": "tram",
+  "p": "n",
+  "i": "/træm/",
+  "m": "xe điện (chạy trên đường ray)",
+  "e": "You can take a tram to the city center.",
+  "t": "Bạn có thể đi xe điện vào trung tâm thành phố."
+ },
+ {
+  "w": "airplane",
+  "p": "n",
+  "i": "/ˈerpleɪn/",
+  "m": "máy bay",
+  "e": "It was my first time on an airplane.",
+  "t": "Đó là lần đầu tiên tôi đi máy bay."
+ },
+ {
+  "w": "guest-house",
+  "p": "n",
+  "i": "/ˈɡest haʊs/",
+  "m": "nhà khách, nhà nghỉ",
+  "e": "We stayed in a small guest-house by the sea.",
+  "t": "Chúng tôi ở trong một nhà nghỉ nhỏ cạnh biển."
+ },
+ {
+  "w": "mile",
+  "p": "n",
+  "i": "/maɪl/",
+  "m": "dặm (khoảng một phẩy sáu ki-lô-mét)",
+  "e": "The beach is two miles from our hotel.",
+  "t": "Bãi biển cách khách sạn của chúng tôi hai dặm."
+ },
+ {
+  "w": "return ticket",
+  "p": "n",
+  "i": "/rɪˈtɜːrn ˌtɪkɪt/",
+  "m": "vé khứ hồi",
+  "e": "I bought a return ticket to Hanoi.",
+  "t": "Tôi đã mua một vé khứ hồi đi Hà Nội."
  }
 ]

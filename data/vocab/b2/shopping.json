@@ -366,5 +366,117 @@
   "m": "sự chi tiêu",
   "e": "Consumer spending usually rises before the holidays.",
   "t": "Chi tiêu của người tiêu dùng thường tăng trước các dịp lễ."
+ },
+ {
+  "w": "restock",
+  "p": "v",
+  "i": "/riːˈstɑːk/",
+  "m": "bổ sung hàng, nhập thêm hàng",
+  "e": "The staff restock the shelves early every morning.",
+  "t": "Nhân viên bổ sung hàng lên kệ vào sáng sớm mỗi ngày."
+ },
+ {
+  "w": "sold-out",
+  "p": "adj",
+  "i": "/ˌsoʊldˈaʊt/",
+  "m": "đã bán hết",
+  "e": "The sold-out jacket will be back in stores next month.",
+  "t": "Chiếc áo khoác đã bán hết sẽ có hàng lại vào tháng sau."
+ },
+ {
+  "w": "refurbished",
+  "p": "adj",
+  "i": "/ˌriːˈfɜːrbɪʃt/",
+  "m": "được tân trang lại",
+  "e": "I bought a refurbished laptop to save money.",
+  "t": "Tôi mua một chiếc máy tính xách tay tân trang để tiết kiệm tiền."
+ },
+ {
+  "w": "cashback",
+  "p": "n",
+  "i": "/ˈkæʃbæk/",
+  "m": "tiền hoàn lại",
+  "e": "This credit card gives you cashback on every purchase.",
+  "t": "Thẻ tín dụng này hoàn tiền cho bạn trên mọi giao dịch mua."
+ },
+ {
+  "w": "pricing",
+  "p": "n",
+  "i": "/ˈpraɪsɪŋ/",
+  "m": "cách định giá",
+  "e": "Customers love the store because of its fair pricing.",
+  "t": "Khách hàng yêu thích cửa hàng vì cách định giá hợp lý."
+ },
+ {
+  "w": "worthless",
+  "p": "adj",
+  "i": "/ˈwɜːrθləs/",
+  "m": "vô giá trị",
+  "e": "The ring turned out to be worthless plastic.",
+  "t": "Chiếc nhẫn hóa ra chỉ là nhựa vô giá trị."
+ },
+ {
+  "w": "authentic",
+  "p": "adj",
+  "i": "/ɔːˈθentɪk/",
+  "m": "thật, chính hãng",
+  "e": "Make sure the designer bag is authentic before you pay.",
+  "t": "Hãy chắc chắn chiếc túi hàng hiệu là hàng thật trước khi trả tiền."
+ },
+ {
+  "w": "unwrap",
+  "p": "v",
+  "i": "/ʌnˈræp/",
+  "m": "mở gói, bóc giấy gói",
+  "e": "The children couldn't wait to unwrap their presents.",
+  "t": "Bọn trẻ nóng lòng muốn bóc quà của mình."
+ },
+ {
+  "w": "grocer",
+  "p": "n",
+  "i": "/ˈɡroʊsər/",
+  "m": "người bán tạp hóa",
+  "e": "The local grocer always saves fresh bread for us.",
+  "t": "Người bán tạp hóa trong khu luôn để dành bánh mì tươi cho chúng tôi."
+ },
+ {
+  "w": "drugstore",
+  "p": "n",
+  "i": "/ˈdrʌɡstɔːr/",
+  "m": "hiệu thuốc, cửa hàng dược mỹ phẩm",
+  "e": "I picked up some shampoo at the drugstore.",
+  "t": "Tôi đã mua ít dầu gội ở hiệu thuốc."
+ },
+ {
+  "w": "knockoff",
+  "p": "n",
+  "i": "/ˈnɑːkɔːf/",
+  "m": "hàng nhái",
+  "e": "That watch looks expensive, but it is just a cheap knockoff.",
+  "t": "Chiếc đồng hồ đó trông đắt tiền nhưng chỉ là hàng nhái rẻ tiền."
+ },
+ {
+  "w": "self-checkout",
+  "p": "n",
+  "i": "/ˌselfˈtʃekaʊt/",
+  "m": "quầy tự thanh toán",
+  "e": "There was no line at the self-checkout today.",
+  "t": "Hôm nay quầy tự thanh toán không có ai xếp hàng."
+ },
+ {
+  "w": "convenience store",
+  "p": "n",
+  "i": "/kənˈviːniəns stɔːr/",
+  "m": "cửa hàng tiện lợi",
+  "e": "The convenience store on our street is open all night.",
+  "t": "Cửa hàng tiện lợi trên phố nhà tôi mở cửa suốt đêm."
+ },
+ {
+  "w": "shopping spree",
+  "p": "n",
+  "i": "/ˈʃɑːpɪŋ spriː/",
+  "m": "đợt mua sắm thả ga",
+  "e": "She went on a shopping spree after getting her bonus.",
+  "t": "Cô ấy đi mua sắm thả ga sau khi nhận tiền thưởng."
  }
 ]

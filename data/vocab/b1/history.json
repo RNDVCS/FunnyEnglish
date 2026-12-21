@@ -350,5 +350,133 @@
   "m": "chôn, chôn cất",
   "e": "Many ancient kings were buried with their gold.",
   "t": "Nhiều vị vua thời cổ được chôn cất cùng với vàng bạc của họ."
+ },
+ {
+  "w": "cathedral",
+  "p": "n",
+  "i": "/kəˈθiːdrəl/",
+  "m": "nhà thờ lớn",
+  "e": "The old cathedral took more than a century to build.",
+  "t": "Nhà thờ lớn cổ kính này mất hơn một thế kỷ để xây dựng."
+ },
+ {
+  "w": "antique",
+  "p": "adj",
+  "i": "/ænˈtiːk/",
+  "m": "cổ (đồ vật)",
+  "e": "My grandmother keeps an antique clock in the living room.",
+  "t": "Bà tôi giữ một chiếc đồng hồ cổ trong phòng khách."
+ },
+ {
+  "w": "former",
+  "p": "adj",
+  "i": "/ˈfɔːrmər/",
+  "m": "cũ, trước đây",
+  "e": "This building was the former home of the king.",
+  "t": "Tòa nhà này từng là nơi ở cũ của nhà vua."
+ },
+ {
+  "w": "decade",
+  "p": "n",
+  "i": "/ˈdekeɪd/",
+  "m": "thập kỷ",
+  "e": "The war lasted for almost a decade.",
+  "t": "Cuộc chiến kéo dài gần một thập kỷ."
+ },
+ {
+  "w": "merchant",
+  "p": "n",
+  "i": "/ˈmɜːrtʃənt/",
+  "m": "thương nhân, nhà buôn",
+  "e": "Foreign merchants came to the port to buy silk.",
+  "t": "Các thương nhân nước ngoài đến cảng để mua lụa."
+ },
+ {
+  "w": "fort",
+  "p": "n",
+  "i": "/fɔːrt/",
+  "m": "pháo đài",
+  "e": "Soldiers built a fort on the hill to protect the town.",
+  "t": "Binh lính xây một pháo đài trên đồi để bảo vệ thị trấn."
+ },
+ {
+  "w": "sailor",
+  "p": "n",
+  "i": "/ˈseɪlər/",
+  "m": "thủy thủ",
+  "e": "The sailors traveled for months to reach the new land.",
+  "t": "Các thủy thủ đi biển hàng tháng trời để đến vùng đất mới."
+ },
+ {
+  "w": "lord",
+  "p": "n",
+  "i": "/lɔːrd/",
+  "m": "lãnh chúa",
+  "e": "The lord owned all the land around the castle.",
+  "t": "Lãnh chúa sở hữu toàn bộ đất đai quanh lâu đài."
+ },
+ {
+  "w": "expedition",
+  "p": "n",
+  "i": "/ˌekspəˈdɪʃən/",
+  "m": "cuộc thám hiểm",
+  "e": "Their expedition across the desert lasted three months.",
+  "t": "Cuộc thám hiểm băng qua sa mạc của họ kéo dài ba tháng."
+ },
+ {
+  "w": "funeral",
+  "p": "n",
+  "i": "/ˈfjuːnərəl/",
+  "m": "đám tang",
+  "e": "Many people came to the funeral of the old leader.",
+  "t": "Nhiều người đã đến dự đám tang của vị lãnh đạo già."
+ },
+ {
+  "w": "priest",
+  "p": "n",
+  "i": "/priːst/",
+  "m": "linh mục, thầy tu",
+  "e": "The priest read a prayer at the start of the ceremony.",
+  "t": "Vị linh mục đọc lời cầu nguyện khi buổi lễ bắt đầu."
+ },
+ {
+  "w": "spirit",
+  "p": "n",
+  "i": "/ˈspɪrɪt/",
+  "m": "linh hồn, vong linh",
+  "e": "Many people believe the spirits of their ancestors protect them.",
+  "t": "Nhiều người tin rằng linh hồn tổ tiên che chở cho họ."
+ },
+ {
+  "w": "tribal",
+  "p": "adj",
+  "i": "/ˈtraɪbəl/",
+  "m": "(thuộc) bộ lạc",
+  "e": "The museum shows tribal masks from many countries.",
+  "t": "Bảo tàng trưng bày mặt nạ bộ lạc từ nhiều quốc gia."
+ },
+ {
+  "w": "defend",
+  "p": "v",
+  "i": "/dɪˈfend/",
+  "m": "bảo vệ, phòng thủ",
+  "e": "The soldiers fought hard to defend the city.",
+  "t": "Binh lính đã chiến đấu kiên cường để bảo vệ thành phố."
+ },
+ {
+  "w": "settle",
+  "p": "v",
+  "i": "/ˈsetəl/",
+  "m": "định cư",
+  "e": "The first farmers settled near the river.",
+  "t": "Những người nông dân đầu tiên định cư gần con sông."
+ },
+ {
+  "w": "capture",
+  "p": "v",
+  "i": "/ˈkæptʃər/",
+  "m": "chiếm, bắt giữ",
+  "e": "The enemy captured the castle after a long battle.",
+  "t": "Kẻ thù chiếm được lâu đài sau một trận đánh dài."
  }
 ]

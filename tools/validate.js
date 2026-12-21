@@ -21,6 +21,8 @@ const POS = Object.keys(CATALOG.pos);
 const WORD_RE = /^[A-Za-z](?:[A-Za-z'\- ]*[A-Za-z])?$/;
 const TOKEN_RE = /^[A-Za-z](?:[A-Za-z'\-]*[A-Za-z])?$/;
 const EX_LIMITS = { a1: [3, 9], a2: [4, 10], b1: [5, 12], b2: [5, 12], c1: [6, 14], c2: [6, 14] };
+const DIALOGUE = ['conversation', 'interview', 'enquiry', 'discussion'];
+const TAG_RE = /(^|\s)([A-Z]):\s+/g;
 const PASSAGE_WORDS = { a1: [40, 100], a2: [50, 120], b1: [70, 150], b2: [90, 170], c1: [100, 190], c2: [110, 200] };
 // Số từ mỗi file chủ đề: tối thiểu (mục tiêu: A1 28, A2 32, B1–C2 44, IELTS 32)
 const MIN_WORDS = { a1: 16, a2: 24, b1: 32, b2: 32, c1: 32, c2: 32 };
@@ -142,6 +144,25 @@ for (const lv of levels) {
             if (typeof p.yt !== 'object' || typeof p.yt.id !== 'string') err(f, L + ': "yt" phải dạng {"id": "...", "start": giây, "end": giây}');
           }
           if (typeof p.text !== 'string') return;
+          // Hội thoại: "sp" 2–3 nhân vật, lời mở đầu bằng "A: ", "B: "…; bài khác không được có nhãn người nói
+          const tags = [...p.text.matchAll(TAG_RE)].map(m => m[2]);
+          if (DIALOGUE.includes(p.type)) {
+            if (!Array.isArray(p.sp) || p.sp.length < 2 || p.sp.length > 3) err(f, L + ': hội thoại cần "sp" gồm 2–3 nhân vật [{"n": tên, "g": "f"|"m"}]');
+            else p.sp.forEach((x, i) => {
+              if (!x || typeof x.n !== 'string' || !x.n.trim() || x.n.length > 24) err(f, L + ': sp[' + i + '].n phải là tên ngắn (≤ 24 ký tự)');
+              if (!x || !['f', 'm'].includes(x.g)) err(f, L + ': sp[' + i + '].g phải là "f" hoặc "m"');
+            });
+            if (!/^A:\s/.test(p.text)) err(f, L + ': hội thoại phải bắt đầu bằng "A: "');
+            const n = Array.isArray(p.sp) ? p.sp.length : 2;
+            if (tags.some(t => t.charCodeAt(0) - 65 >= n)) err(f, L + ': nhãn người nói vượt quá số nhân vật trong "sp"');
+            if (tags.length < 4) err(f, L + ': hội thoại cần ít nhất 4 lượt lời');
+            if (new Set(tags).size < 2) err(f, L + ': hội thoại cần ít nhất 2 người nói');
+            if (/(^|\s)[A-Z]:\s+(?=[A-Z]:|$)/.test(p.text)) err(f, L + ': có lượt lời rỗng');
+            if (typeof p.tr === 'string' && !/^A:\s/.test(p.tr)) err(f, L + ': bản dịch hội thoại cũng phải chia lượt "A: … B: …"');
+          } else {
+            if (p.sp != null) err(f, L + ': chỉ bài hội thoại (' + DIALOGUE.join(', ') + ') mới có "sp"');
+            if (tags.length) err(f, L + ': bài không phải hội thoại nhưng có nhãn người nói "' + tags[0] + ':"');
+          }
           const blanks = [...p.text.matchAll(/\[([^\]]*)\]/g)].map(m => m[1]);
           if (blanks.length < 5 || blanks.length > 10) err(f, L + ': cần 5–10 chỗ trống [..], đang có ' + blanks.length);
           for (const b of blanks) if (!TOKEN_RE.test(b)) err(f, L + ': chỗ trống phải là MỘT từ: [' + b + ']');
@@ -150,7 +171,7 @@ for (const lv of levels) {
           if (/[\[\]]/.test(p.text.replace(/\[[^\]]*\]/g, ''))) err(f, L + ': ngoặc vuông không cân');
           if (/[;"“”()…]/.test(p.text)) err(f, L + ': không dùng ; " ( ) …');
           if (/\b[A-Za-z]\.[A-Za-z]/.test(p.text) || /\b(Mr|Mrs|Ms|Dr|St|etc)\./.test(p.text) || /\d\.\d/.test(p.text)) err(f, L + ': không dùng viết tắt có dấu chấm hoặc số thập phân');
-          const plain = p.text.replace(/[\[\]]/g, '');
+          const plain = p.text.replace(TAG_RE, '$1').replace(/[\[\]]/g, '');
           const nWords = plain.split(/\s+/).filter(Boolean).length;
           const [mn, mx] = PASSAGE_WORDS[lv];
           if (nWords < mn || nWords > mx) err(f, L + ': bài dài ' + nWords + ' từ (cho phép ' + mn + '–' + mx + ')');

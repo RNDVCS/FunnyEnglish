@@ -350,5 +350,133 @@
   "m": "tiến hóa",
   "e": "Many scientists believe that birds evolved from dinosaurs.",
   "t": "Nhiều nhà khoa học tin rằng chim tiến hóa từ khủng long."
+ },
+ {
+  "w": "visible",
+  "p": "adj",
+  "i": "/ˈvɪzəbəl/",
+  "m": "có thể nhìn thấy",
+  "e": "Some stars are visible without a telescope.",
+  "t": "Một số ngôi sao có thể nhìn thấy mà không cần kính thiên văn."
+ },
+ {
+  "w": "microscopic",
+  "p": "adj",
+  "i": "/ˌmaɪkrəˈskɑːpɪk/",
+  "m": "cực nhỏ, vi mô",
+  "e": "The water contained microscopic creatures that we could not see.",
+  "t": "Nước chứa những sinh vật cực nhỏ mà chúng tôi không thể nhìn thấy."
+ },
+ {
+  "w": "biological",
+  "p": "adj",
+  "i": "/ˌbaɪəˈlɑːdʒɪkəl/",
+  "m": "thuộc về sinh học",
+  "e": "Sleep is a biological need for all animals.",
+  "t": "Giấc ngủ là nhu cầu sinh học của mọi loài động vật."
+ },
+ {
+  "w": "reproduce",
+  "p": "v",
+  "i": "/ˌriːprəˈduːs/",
+  "m": "sinh sản",
+  "e": "Some plants reproduce by spreading their seeds in the wind.",
+  "t": "Một số loài cây sinh sản bằng cách phát tán hạt theo gió."
+ },
+ {
+  "w": "classify",
+  "p": "v",
+  "i": "/ˈklæsɪfaɪ/",
+  "m": "phân loại",
+  "e": "Scientists classify animals into groups by their features.",
+  "t": "Các nhà khoa học phân loại động vật thành các nhóm theo đặc điểm."
+ },
+ {
+  "w": "condense",
+  "p": "v",
+  "i": "/kənˈdens/",
+  "m": "ngưng tụ",
+  "e": "Steam will condense into water on a cold window.",
+  "t": "Hơi nước sẽ ngưng tụ thành nước trên ô cửa sổ lạnh."
+ },
+ {
+  "w": "nitrogen",
+  "p": "n",
+  "i": "/ˈnaɪtrədʒən/",
+  "m": "khí ni-tơ",
+  "e": "Most of the air we breathe is nitrogen.",
+  "t": "Phần lớn không khí chúng ta hít thở là khí ni-tơ."
+ },
+ {
+  "w": "laser",
+  "p": "n",
+  "i": "/ˈleɪzər/",
+  "m": "tia laser",
+  "e": "The doctor used a laser to repair his eye.",
+  "t": "Bác sĩ dùng tia laser để chữa mắt cho anh ấy."
+ },
+ {
+  "w": "circuit",
+  "p": "n",
+  "i": "/ˈsɜːrkɪt/",
+  "m": "mạch điện",
+  "e": "The bulb lights up when the circuit is complete.",
+  "t": "Bóng đèn sáng lên khi mạch điện được nối kín."
+ },
+ {
+  "w": "voltage",
+  "p": "n",
+  "i": "/ˈvoʊltɪdʒ/",
+  "m": "điện áp",
+  "e": "This device needs a higher voltage to work properly.",
+  "t": "Thiết bị này cần điện áp cao hơn để hoạt động bình thường."
+ },
+ {
+  "w": "lens",
+  "p": "n",
+  "i": "/lenz/",
+  "m": "thấu kính",
+  "e": "A lens bends light to make objects look bigger.",
+  "t": "Thấu kính bẻ cong ánh sáng để làm vật thể trông to hơn."
+ },
+ {
+  "w": "geology",
+  "p": "n",
+  "i": "/dʒiˈɑːlədʒi/",
+  "m": "địa chất học",
+  "e": "She studied geology to learn how mountains form.",
+  "t": "Cô ấy học địa chất học để tìm hiểu cách núi hình thành."
+ },
+ {
+  "w": "nucleus",
+  "p": "n",
+  "i": "/ˈnuːkliəs/",
+  "m": "nhân (tế bào, nguyên tử)",
+  "e": "The nucleus controls everything that happens inside a cell.",
+  "t": "Nhân điều khiển mọi hoạt động bên trong tế bào."
+ },
+ {
+  "w": "vapor",
+  "p": "n",
+  "i": "/ˈveɪpər/",
+  "m": "hơi (nước)",
+  "e": "Water turns into vapor when it is heated.",
+  "t": "Nước biến thành hơi khi bị đun nóng."
+ },
+ {
+  "w": "proof",
+  "p": "n",
+  "i": "/pruːf/",
+  "m": "bằng chứng",
+  "e": "There is no scientific proof that the drink works.",
+  "t": "Không có bằng chứng khoa học nào cho thấy loại đồ uống đó có tác dụng."
+ },
+ {
+  "w": "copper",
+  "p": "n",
+  "i": "/ˈkɑːpər/",
+  "m": "đồng (kim loại)",
+  "e": "Electric wires are often made of copper.",
+  "t": "Dây điện thường được làm bằng đồng."
  }
 ]

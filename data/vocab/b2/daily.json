@@ -366,5 +366,117 @@
   "m": "bừa bãi, thiếu ngăn nắp",
   "e": "My brother is so disorganized that he always loses his keys.",
   "t": "Anh trai tôi bừa bãi đến mức lúc nào cũng làm mất chìa khóa."
+ },
+ {
+  "w": "snore",
+  "p": "v",
+  "i": "/snɔːr/",
+  "m": "ngáy",
+  "e": "My brother snores so loudly that nobody can sleep.",
+  "t": "Anh trai tôi ngáy to đến mức không ai ngủ được."
+ },
+ {
+  "w": "razor",
+  "p": "n",
+  "i": "/ˈreɪzər/",
+  "m": "dao cạo",
+  "e": "He forgot to pack his razor for the trip.",
+  "t": "Anh ấy quên mang theo dao cạo cho chuyến đi."
+ },
+ {
+  "w": "reheat",
+  "p": "v",
+  "i": "/riːˈhiːt/",
+  "m": "hâm nóng lại",
+  "e": "You can reheat the soup in the microwave.",
+  "t": "Bạn có thể hâm nóng lại món súp trong lò vi sóng."
+ },
+ {
+  "w": "floss",
+  "p": "v",
+  "i": "/flɑːs/",
+  "m": "xỉa răng bằng chỉ nha khoa",
+  "e": "My dentist told me to floss every night.",
+  "t": "Nha sĩ bảo tôi dùng chỉ nha khoa mỗi tối."
+ },
+ {
+  "w": "tiresome",
+  "p": "adj",
+  "i": "/ˈtaɪərsəm/",
+  "m": "mệt mỏi, nhàm chán",
+  "e": "Filling in the same forms every week is tiresome.",
+  "t": "Điền cùng những mẫu đơn mỗi tuần thật nhàm chán."
+ },
+ {
+  "w": "exhausting",
+  "p": "adj",
+  "i": "/ɪɡˈzɑːstɪŋ/",
+  "m": "làm kiệt sức",
+  "e": "Looking after three young children all day is exhausting.",
+  "t": "Chăm ba đứa trẻ nhỏ cả ngày thật kiệt sức."
+ },
+ {
+  "w": "laundromat",
+  "p": "n",
+  "i": "/ˈlɔːndrəmæt/",
+  "m": "tiệm giặt tự động",
+  "e": "Our washing machine broke, so we went to the laundromat.",
+  "t": "Máy giặt nhà tôi hỏng nên chúng tôi đến tiệm giặt tự động."
+ },
+ {
+  "w": "bathe",
+  "p": "v",
+  "i": "/beɪð/",
+  "m": "tắm, tắm rửa",
+  "e": "She bathes the baby every evening before bed.",
+  "t": "Cô ấy tắm cho em bé mỗi tối trước khi ngủ."
+ },
+ {
+  "w": "well-rested",
+  "p": "adj",
+  "i": "/ˌwelˈrestɪd/",
+  "m": "được nghỉ ngơi đầy đủ",
+  "e": "I feel well-rested after a long weekend at home.",
+  "t": "Tôi thấy được nghỉ ngơi đầy đủ sau kỳ nghỉ cuối tuần dài ở nhà."
+ },
+ {
+  "w": "dash",
+  "p": "v",
+  "i": "/dæʃ/",
+  "m": "lao đi, chạy vội",
+  "e": "I dashed to the bus stop but still missed the bus.",
+  "t": "Tôi lao ra trạm xe buýt nhưng vẫn lỡ chuyến."
+ },
+ {
+  "w": "binge-watch",
+  "p": "v",
+  "i": "/ˈbɪndʒ wɑːtʃ/",
+  "m": "xem liền một mạch nhiều tập phim",
+  "e": "We binge-watched the whole series over the weekend.",
+  "t": "Chúng tôi xem liền một mạch cả bộ phim vào cuối tuần."
+ },
+ {
+  "w": "sleep-deprived",
+  "p": "adj",
+  "i": "/ˈsliːp dɪˌpraɪvd/",
+  "m": "thiếu ngủ",
+  "e": "New parents are often sleep-deprived for months.",
+  "t": "Các bậc cha mẹ mới sinh con thường thiếu ngủ suốt nhiều tháng."
+ },
+ {
+  "w": "wind down",
+  "p": "phr",
+  "i": "/waɪnd daʊn/",
+  "m": "thư giãn, nghỉ ngơi dần",
+  "e": "I like to wind down with a book before bed.",
+  "t": "Tôi thích thư giãn với một cuốn sách trước khi ngủ."
+ },
+ {
+  "w": "night owl",
+  "p": "n",
+  "i": "/ˈnaɪt aʊl/",
+  "m": "cú đêm, người hay thức khuya",
+  "e": "My sister is a night owl who rarely sleeps before two.",
+  "t": "Chị tôi là cú đêm, hiếm khi ngủ trước hai giờ."
  }
 ]

@@ -350,5 +350,133 @@
   "m": "mỉa mai, châm biếm",
   "e": "I could tell from his sarcastic tone that he was annoyed.",
   "t": "Qua giọng mỉa mai của anh ấy, tôi biết anh ấy đang bực mình."
+ },
+ {
+  "w": "conscientious",
+  "p": "adj",
+  "i": "/ˌkɑːnʃiˈenʃəs/",
+  "m": "tận tâm, chu đáo",
+  "e": "She is a conscientious friend who never forgets a birthday.",
+  "t": "Cô ấy là một người bạn chu đáo, không bao giờ quên ngày sinh nhật."
+ },
+ {
+  "w": "down-to-earth",
+  "p": "adj",
+  "i": "/ˌdaʊn tu ˈɝːθ/",
+  "m": "thực tế, giản dị",
+  "e": "Despite his fame, the actor is remarkably down-to-earth.",
+  "t": "Dù nổi tiếng, nam diễn viên ấy vẫn rất giản dị."
+ },
+ {
+  "w": "hypocritical",
+  "p": "adj",
+  "i": "/ˌhɪpəˈkrɪtɪkəl/",
+  "m": "đạo đức giả",
+  "e": "It is hypocritical to demand honesty while telling lies yourself.",
+  "t": "Thật đạo đức giả khi đòi hỏi sự trung thực trong khi chính mình lại nói dối."
+ },
+ {
+  "w": "possessive",
+  "p": "adj",
+  "i": "/pəˈzesɪv/",
+  "m": "chiếm hữu, hay ghen",
+  "e": "Her boyfriend became possessive and jealous of her friends.",
+  "t": "Bạn trai cô ấy trở nên chiếm hữu và ghen tị với bạn bè của cô."
+ },
+ {
+  "w": "selfless",
+  "p": "adj",
+  "i": "/ˈselfləs/",
+  "m": "vị tha, quên mình",
+  "e": "The nurse's selfless care touched every patient on the ward.",
+  "t": "Sự chăm sóc quên mình của cô y tá đã làm cảm động mọi bệnh nhân trong khoa."
+ },
+ {
+  "w": "timid",
+  "p": "adj",
+  "i": "/ˈtɪmɪd/",
+  "m": "nhút nhát, rụt rè",
+  "e": "The timid boy hid behind his mother when guests arrived.",
+  "t": "Cậu bé nhút nhát nấp sau lưng mẹ khi khách đến."
+ },
+ {
+  "w": "wary",
+  "p": "adj",
+  "i": "/ˈweri/",
+  "m": "thận trọng, dè chừng",
+  "e": "Children should be wary of strangers who offer them gifts.",
+  "t": "Trẻ em nên dè chừng những người lạ tặng quà cho chúng."
+ },
+ {
+  "w": "dependable",
+  "p": "adj",
+  "i": "/dɪˈpendəbəl/",
+  "m": "đáng tin cậy",
+  "e": "Tom is a dependable friend who always keeps his promises.",
+  "t": "Tom là một người bạn đáng tin cậy, luôn giữ lời hứa."
+ },
+ {
+  "w": "mischievous",
+  "p": "adj",
+  "i": "/ˈmɪstʃɪvəs/",
+  "m": "tinh nghịch, tinh quái",
+  "e": "The mischievous twins hid their teacher's glasses as a joke.",
+  "t": "Cặp song sinh tinh nghịch giấu kính của cô giáo để đùa."
+ },
+ {
+  "w": "grudge",
+  "p": "n",
+  "i": "/ɡrʌdʒ/",
+  "m": "mối hận, sự để bụng",
+  "e": "He still holds a grudge against his brother after many years.",
+  "t": "Anh ấy vẫn còn để bụng anh trai mình sau nhiều năm."
+ },
+ {
+  "w": "arrogance",
+  "p": "n",
+  "i": "/ˈerəɡəns/",
+  "m": "sự kiêu ngạo, ngạo mạn",
+  "e": "His arrogance made it hard for him to keep friends.",
+  "t": "Sự kiêu ngạo khiến anh ấy khó giữ được bạn bè."
+ },
+ {
+  "w": "insecurity",
+  "p": "n",
+  "i": "/ˌɪnsɪˈkjʊrəti/",
+  "m": "sự bất an, thiếu tự tin",
+  "e": "Her constant bragging hides a deep sense of insecurity.",
+  "t": "Việc cô ấy liên tục khoe khoang che giấu một cảm giác bất an sâu sắc."
+ },
+ {
+  "w": "soulmate",
+  "p": "n",
+  "i": "/ˈsoʊlmeɪt/",
+  "m": "tri kỷ, người bạn đời định mệnh",
+  "e": "After twenty years together, she still calls him her soulmate.",
+  "t": "Sau hai mươi năm bên nhau, cô ấy vẫn gọi anh là tri kỷ của mình."
+ },
+ {
+  "w": "confide",
+  "p": "v",
+  "i": "/kənˈfaɪd/",
+  "m": "tâm sự, giãi bày",
+  "e": "She confided in her sister about her worries.",
+  "t": "Cô ấy tâm sự với chị gái về những nỗi lo của mình."
+ },
+ {
+  "w": "befriend",
+  "p": "v",
+  "i": "/bɪˈfrend/",
+  "m": "kết bạn với",
+  "e": "On his first day at school, an older student befriended him.",
+  "t": "Vào ngày đầu tiên đến trường, một học sinh lớn hơn đã kết bạn với cậu."
+ },
+ {
+  "w": "boast",
+  "p": "v",
+  "i": "/boʊst/",
+  "m": "khoe khoang",
+  "e": "He likes to boast about his expensive car.",
+  "t": "Anh ta thích khoe khoang về chiếc xe đắt tiền của mình."
  }
 ]

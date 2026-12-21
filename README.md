@@ -43,9 +43,9 @@ Giao diện **dùng tốt trên điện thoại**: trang chủ gọn (mỗi ch�
 
 ## Nội dung có sẵn
 
-* **6.777 từ vựng**, không trùng giữa các cấp và các chủ đề:
-  * 5.241 từ chung (22 chủ đề ở mỗi cấp): A1 657, A2 695, B1 968, B2 985, C1 968, C2 968;
-  * 1.536 từ IELTS: 4 cấp × 12 chủ đề × 32 từ.
+* **8.921 từ vựng**, không trùng giữa các cấp và các chủ đề:
+  * 7.001 từ chung (22 chủ đề ở mỗi cấp): A1 858, A2 863, B1 1.320, B2 1.320, C1 1.320, C2 1.320;
+  * 1.920 từ IELTS: 4 cấp × 12 chủ đề × 40 từ.
 
   Mỗi từ có phiên âm IPA (Anh-Mỹ), loại từ, nghĩa tiếng Việt, câu ví dụ và bản dịch. Câu ví dụ cũng là đề của chế độ Ghép câu. Mỗi lượt chơi bốc ngẫu nhiên từ kho của tổ hợp đó, ưu tiên từ bạn hay bắn trượt.
 * **672 bài nghe đọc bằng giọng máy**, 4.803 chỗ trống, chỗ trống nào cũng có nghĩa tiếng Việt:
@@ -147,7 +147,7 @@ Dữ liệu gốc nằm trong `data/`. Các trang trong `play/` là **file sinh 
 * `e`: câu ví dụ. Câu này cũng được dùng cho chế độ Ghép câu nên không được chứa chữ số, dấu ngoặc kép hay dấu chấm phẩy.
 * `t`: bản dịch của câu ví dụ.
 
-Mỗi file có tối thiểu A1 16, A2 24, B1–C2 32 từ (IELTS 28), tối đa 60 từ. Hiện các file chung có 28–35 từ ở A1, 25–34 ở A2 và 44–46 từ B1 trở lên; file IELTS có 32 từ.
+Mỗi file có tối thiểu A1 16, A2 24, B1–C2 32 từ (IELTS 28), tối đa 60 từ. Hiện các file chung có 34–40 từ ở A1, 30–40 ở A2 và 60 từ từ B1 trở lên; file IELTS có 40 từ.
 
 **Bài nghe giọng máy**: `data/listen/<cấp>/<chủ-đề>.json`
 ```json

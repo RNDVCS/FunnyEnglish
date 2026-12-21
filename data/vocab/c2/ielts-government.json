@@ -254,5 +254,69 @@
   "m": "chế độ thuế lũy tiến",
   "e": "Progressive taxation requires the wealthy to pay a higher share of their income.",
   "t": "Chế độ thuế lũy tiến buộc người giàu đóng thuế theo tỷ lệ thu nhập cao hơn."
+ },
+ {
+  "w": "rent-seeking",
+  "p": "n",
+  "i": "/ˈrɛnt ˌsikɪŋ/",
+  "m": "hành vi trục lợi",
+  "e": "Generous subsidies often encourage rent-seeking rather than genuine innovation.",
+  "t": "Các khoản trợ cấp hào phóng thường khuyến khích hành vi trục lợi hơn là đổi mới thực sự."
+ },
+ {
+  "w": "enshrine",
+  "p": "v",
+  "i": "/ɪnˈʃraɪn/",
+  "m": "ghi nhận chính thức (trong luật)",
+  "e": "Free healthcare is enshrined in the constitution of several countries.",
+  "t": "Chăm sóc y tế miễn phí được ghi nhận trong hiến pháp của một số quốc gia."
+ },
+ {
+  "w": "unaccountable",
+  "p": "adj",
+  "i": "/ˌʌnəˈkaʊntəbəl/",
+  "m": "không chịu trách nhiệm giải trình",
+  "e": "Unelected and unaccountable officials now shape much of national policy.",
+  "t": "Những quan chức không do dân bầu và không phải giải trình hiện định hình phần lớn chính sách quốc gia."
+ },
+ {
+  "w": "ineptitude",
+  "p": "n",
+  "i": "/ɪˈnɛptəˌtud/",
+  "m": "sự bất tài, vụng về",
+  "e": "The slow response to the floods exposed the ineptitude of local authorities.",
+  "t": "Phản ứng chậm chạp trước lũ lụt đã phơi bày sự bất tài của chính quyền địa phương."
+ },
+ {
+  "w": "siphon off",
+  "p": "v",
+  "i": "/ˈsaɪfən ˌɔf/",
+  "m": "rút ruột, biển thủ",
+  "e": "Corrupt officials siphoned off funds intended for rural schools.",
+  "t": "Các quan chức tham nhũng đã rút ruột những khoản tiền dành cho trường học nông thôn."
+ },
+ {
+  "w": "misallocation",
+  "p": "n",
+  "i": "/ˌmɪsæləˈkeɪʃən/",
+  "m": "sự phân bổ sai",
+  "e": "The misallocation of public funds left vital services chronically underfunded.",
+  "t": "Việc phân bổ sai công quỹ khiến các dịch vụ thiết yếu thường xuyên thiếu kinh phí."
+ },
+ {
+  "w": "social contract",
+  "p": "n",
+  "i": "/ˈsoʊʃəl ˈkɑnˌtrækt/",
+  "m": "khế ước xã hội",
+  "e": "Paying taxes is part of the social contract between citizens and the state.",
+  "t": "Nộp thuế là một phần của khế ước xã hội giữa công dân và nhà nước."
+ },
+ {
+  "w": "libertarian",
+  "p": "adj",
+  "i": "/ˌlɪbərˈtɛriən/",
+  "m": "theo chủ nghĩa tự do cá nhân",
+  "e": "Libertarian thinkers argue that the state should interfere as little as possible.",
+  "t": "Các nhà tư tưởng theo chủ nghĩa tự do cá nhân cho rằng nhà nước nên can thiệp càng ít càng tốt."
  }
 ]

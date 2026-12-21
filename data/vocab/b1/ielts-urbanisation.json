@@ -254,5 +254,69 @@
   "m": "vỉa hè",
   "e": "Street vendors often block the sidewalk in Hanoi.",
   "t": "Người bán hàng rong thường lấn chiếm vỉa hè ở Hà Nội."
+ },
+ {
+  "w": "bike-sharing",
+  "p": "n",
+  "i": "/ˈbaɪk ˌʃerɪŋ/",
+  "m": "dịch vụ xe đạp công cộng",
+  "e": "A bike-sharing scheme can reduce traffic in the city.",
+  "t": "Chương trình xe đạp công cộng có thể giảm bớt giao thông trong thành phố."
+ },
+ {
+  "w": "fast-paced",
+  "p": "adj",
+  "i": "/ˌfæstˈpeɪst/",
+  "m": "nhịp độ nhanh, hối hả",
+  "e": "Some people cannot cope with the fast-paced life of big cities.",
+  "t": "Một số người không thể thích nghi với cuộc sống hối hả ở các thành phố lớn."
+ },
+ {
+  "w": "roadworks",
+  "p": "n",
+  "i": "/ˈroʊdwɝːks/",
+  "m": "công trình sửa đường",
+  "e": "Endless roadworks make driving to work very slow.",
+  "t": "Những công trình sửa đường bất tận khiến việc lái xe đi làm rất chậm."
+ },
+ {
+  "w": "widen",
+  "p": "v",
+  "i": "/ˈwaɪdən/",
+  "m": "mở rộng (đường sá)",
+  "e": "The city plans to widen the main roads next year.",
+  "t": "Thành phố dự định mở rộng các con đường chính vào năm tới."
+ },
+ {
+  "w": "traffic-free",
+  "p": "adj",
+  "i": "/ˌtræfɪk ˈfriː/",
+  "m": "cấm xe cộ, không có xe cộ",
+  "e": "The old town has become a traffic-free zone.",
+  "t": "Khu phố cổ đã trở thành khu vực cấm xe cộ."
+ },
+ {
+  "w": "car-dependent",
+  "p": "adj",
+  "i": "/ˈkɑːr dɪˌpendənt/",
+  "m": "phụ thuộc vào ô tô",
+  "e": "People in car-dependent suburbs have to drive everywhere.",
+  "t": "Người dân ở những vùng ngoại ô phụ thuộc vào ô tô phải lái xe đi khắp nơi."
+ },
+ {
+  "w": "hustle and bustle",
+  "p": "n",
+  "i": "/ˌhʌsəl ən ˈbʌsəl/",
+  "m": "sự hối hả nhộn nhịp",
+  "e": "I love the hustle and bustle of city life.",
+  "t": "Tôi yêu sự hối hả nhộn nhịp của cuộc sống thành thị."
+ },
+ {
+  "w": "rural area",
+  "p": "n",
+  "i": "/ˈrʊrəl ˌeriə/",
+  "m": "vùng nông thôn",
+  "e": "Young people are leaving rural areas to find work.",
+  "t": "Người trẻ đang rời bỏ vùng nông thôn để tìm việc làm."
  }
 ]

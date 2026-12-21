@@ -254,5 +254,69 @@
   "m": "kem bôi (da)",
   "e": "Put this cream on your arm twice a day.",
   "t": "Bôi kem này lên tay hai lần một ngày."
+ },
+ {
+  "w": "catch a cold",
+  "p": "phr",
+  "i": "/ˌkætʃ ə ˈkoʊld/",
+  "m": "bị cảm lạnh",
+  "e": "Wear a coat or you will catch a cold.",
+  "t": "Mặc áo khoác vào nếu không con sẽ bị cảm lạnh."
+ },
+ {
+  "w": "sickness",
+  "p": "n",
+  "i": "/ˈsɪknəs/",
+  "m": "sự ốm đau, bệnh",
+  "e": "He missed two days of school because of sickness.",
+  "t": "Cậu ấy nghỉ học hai ngày vì bị ốm."
+ },
+ {
+  "w": "tiredness",
+  "p": "n",
+  "i": "/ˈtaɪərdnəs/",
+  "m": "sự mệt mỏi",
+  "e": "Too little sleep can cause tiredness.",
+  "t": "Ngủ quá ít có thể gây ra mệt mỏi."
+ },
+ {
+  "w": "weakness",
+  "p": "n",
+  "i": "/ˈwiːknəs/",
+  "m": "sự yếu ớt, mệt lả",
+  "e": "Hunger can cause weakness and headaches.",
+  "t": "Đói có thể khiến người mệt lả và đau đầu."
+ },
+ {
+  "w": "healthily",
+  "p": "adv",
+  "i": "/ˈhelθɪli/",
+  "m": "một cách lành mạnh",
+  "e": "My family tries to eat healthily.",
+  "t": "Gia đình tôi cố gắng ăn uống lành mạnh."
+ },
+ {
+  "w": "eyeglasses",
+  "p": "n",
+  "i": "/ˈaɪɡlæsɪz/",
+  "m": "kính mắt",
+  "e": "Grandma needs her eyeglasses to read.",
+  "t": "Bà cần đeo kính để đọc sách."
+ },
+ {
+  "w": "warm-up",
+  "p": "n",
+  "i": "/ˈwɔːrm ʌp/",
+  "m": "bài khởi động",
+  "e": "Always do a warm-up before you exercise.",
+  "t": "Hãy luôn khởi động trước khi tập thể dục."
+ },
+ {
+  "w": "push-up",
+  "p": "n",
+  "i": "/ˈpʊʃ ʌp/",
+  "m": "động tác chống đẩy",
+  "e": "He does twenty push-ups every morning.",
+  "t": "Anh ấy chống đẩy hai mươi cái mỗi sáng."
  }
 ]

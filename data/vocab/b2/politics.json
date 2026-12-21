@@ -350,5 +350,133 @@
   "m": "phó tổng thống, phó chủ tịch nước",
   "e": "The vice president will lead the delegation to the summit.",
   "t": "Phó chủ tịch nước sẽ dẫn đầu phái đoàn tới hội nghị thượng đỉnh."
+ },
+ {
+  "w": "hijack",
+  "p": "v",
+  "i": "/ˈhaɪdʒæk/",
+  "m": "cướp (máy bay, xe)",
+  "e": "Two armed men tried to hijack the plane.",
+  "t": "Hai kẻ có vũ trang đã tìm cách cướp máy bay."
+ },
+ {
+  "w": "legalize",
+  "p": "v",
+  "i": "/ˈliːɡəlaɪz/",
+  "m": "hợp pháp hóa",
+  "e": "The new law will legalize street vending in some areas.",
+  "t": "Luật mới sẽ hợp pháp hóa việc bán hàng rong ở một số khu vực."
+ },
+ {
+  "w": "run for",
+  "p": "v",
+  "i": "/ˈrʌn fɔːr/",
+  "m": "ra tranh cử",
+  "e": "She plans to run for mayor next year.",
+  "t": "Bà ấy dự định ra tranh cử thị trưởng vào năm tới."
+ },
+ {
+  "w": "take office",
+  "p": "v",
+  "i": "/teɪk ˈɑːfɪs/",
+  "m": "nhậm chức",
+  "e": "The new president will take office in January.",
+  "t": "Tân tổng thống sẽ nhậm chức vào tháng Một."
+ },
+ {
+  "w": "left-wing",
+  "p": "adj",
+  "i": "/ˌleft ˈwɪŋ/",
+  "m": "thuộc cánh tả",
+  "e": "The left-wing party promised free healthcare for everyone.",
+  "t": "Đảng cánh tả hứa hẹn chăm sóc y tế miễn phí cho tất cả mọi người."
+ },
+ {
+  "w": "liberal",
+  "p": "adj",
+  "i": "/ˈlɪbərəl/",
+  "m": "tự do, cởi mở",
+  "e": "He holds liberal views on education and religion.",
+  "t": "Ông ấy có quan điểm cởi mở về giáo dục và tôn giáo."
+ },
+ {
+  "w": "radical",
+  "p": "adj",
+  "i": "/ˈrædɪkəl/",
+  "m": "triệt để, cấp tiến",
+  "e": "The government promised radical changes to the tax system.",
+  "t": "Chính phủ hứa hẹn những thay đổi triệt để đối với hệ thống thuế."
+ },
+ {
+  "w": "judicial",
+  "p": "adj",
+  "i": "/dʒuˈdɪʃəl/",
+  "m": "thuộc tư pháp",
+  "e": "The judicial system must be fair to everyone.",
+  "t": "Hệ thống tư pháp phải công bằng với tất cả mọi người."
+ },
+ {
+  "w": "senator",
+  "p": "n",
+  "i": "/ˈsenətər/",
+  "m": "thượng nghị sĩ",
+  "e": "The senator gave a speech about climate policy.",
+  "t": "Vị thượng nghị sĩ đã có bài phát biểu về chính sách khí hậu."
+ },
+ {
+  "w": "rally",
+  "p": "n",
+  "i": "/ˈræli/",
+  "m": "cuộc mít tinh",
+  "e": "Thousands of supporters attended the election rally.",
+  "t": "Hàng nghìn người ủng hộ đã tham dự cuộc mít tinh tranh cử."
+ },
+ {
+  "w": "coup",
+  "p": "n",
+  "i": "/kuː/",
+  "m": "cuộc đảo chính",
+  "e": "The army seized power in a military coup.",
+  "t": "Quân đội đã nắm quyền trong một cuộc đảo chính quân sự."
+ },
+ {
+  "w": "attorney",
+  "p": "n",
+  "i": "/əˈtɜːrni/",
+  "m": "luật sư",
+  "e": "His attorney advised him not to answer any questions.",
+  "t": "Luật sư của anh ta khuyên anh không trả lời bất kỳ câu hỏi nào."
+ },
+ {
+  "w": "alibi",
+  "p": "n",
+  "i": "/ˈæləbaɪ/",
+  "m": "bằng chứng ngoại phạm",
+  "e": "The suspect had a strong alibi for that night.",
+  "t": "Nghi phạm có bằng chứng ngoại phạm vững chắc cho đêm hôm đó."
+ },
+ {
+  "w": "accomplice",
+  "p": "n",
+  "i": "/əˈkɑːmplɪs/",
+  "m": "kẻ đồng lõa",
+  "e": "Police arrested the thief and his accomplice.",
+  "t": "Cảnh sát đã bắt tên trộm và kẻ đồng lõa của hắn."
+ },
+ {
+  "w": "gangster",
+  "p": "n",
+  "i": "/ˈɡæŋstər/",
+  "m": "kẻ xã hội đen",
+  "e": "The gangster was finally caught after years on the run.",
+  "t": "Tên xã hội đen cuối cùng đã bị bắt sau nhiều năm lẩn trốn."
+ },
+ {
+  "w": "arson",
+  "p": "n",
+  "i": "/ˈɑːrsən/",
+  "m": "tội cố ý gây hỏa hoạn",
+  "e": "The man was charged with arson after the warehouse fire.",
+  "t": "Người đàn ông bị buộc tội cố ý gây hỏa hoạn sau vụ cháy nhà kho."
  }
 ]

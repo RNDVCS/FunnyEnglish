@@ -254,5 +254,61 @@
   "m": "ngày xưa, thời xưa",
   "e": "In the old days, people washed clothes in the river.",
   "t": "Ngày xưa, người ta giặt quần áo ở sông."
+ },
+ {
+  "w": "in the past",
+  "p": "phr",
+  "i": "/ɪn ðə ˈpæst/",
+  "m": "trong quá khứ, ngày trước",
+  "e": "In the past, people wrote letters by hand.",
+  "t": "Ngày trước, người ta viết thư bằng tay."
+ },
+ {
+  "w": "horseback",
+  "p": "n",
+  "i": "/ˈhɔːrsbæk/",
+  "m": "lưng ngựa (đi bằng ngựa)",
+  "e": "Long ago, people traveled on horseback.",
+  "t": "Ngày xưa, người ta đi lại bằng ngựa."
+ },
+ {
+  "w": "cowboy",
+  "p": "n",
+  "i": "/ˈkaʊbɔɪ/",
+  "m": "chàng cao bồi",
+  "e": "The old cowboy told stories about the Wild West.",
+  "t": "Ông cao bồi già kể chuyện về miền Viễn Tây hoang dã."
+ },
+ {
+  "w": "firelight",
+  "p": "n",
+  "i": "/ˈfaɪərlaɪt/",
+  "m": "ánh lửa",
+  "e": "In the old days, people read by firelight.",
+  "t": "Ngày xưa, người ta đọc sách dưới ánh lửa."
+ },
+ {
+  "w": "shipbuilding",
+  "p": "n",
+  "i": "/ˈʃɪpbɪldɪŋ/",
+  "m": "nghề đóng tàu",
+  "e": "This town was famous for shipbuilding.",
+  "t": "Thị trấn này từng nổi tiếng với nghề đóng tàu."
+ },
+ {
+  "w": "timeless",
+  "p": "adj",
+  "i": "/ˈtaɪmləs/",
+  "m": "vượt thời gian, không bao giờ cũ",
+  "e": "Romeo and Juliet is a timeless love story.",
+  "t": "Romeo và Juliet là một câu chuyện tình yêu vượt thời gian."
+ },
+ {
+  "w": "torch",
+  "p": "n",
+  "i": "/tɔːrtʃ/",
+  "m": "ngọn đuốc",
+  "e": "The men carried torches into the dark cave.",
+  "t": "Những người đàn ông mang đuốc vào hang tối."
  }
 ]

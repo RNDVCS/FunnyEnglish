@@ -350,5 +350,133 @@
   "m": "nạp lại năng lượng",
   "e": "A quiet weekend at home helps me recharge after a busy week.",
   "t": "Một cuối tuần yên tĩnh ở nhà giúp tôi nạp lại năng lượng sau một tuần bận rộn."
+ },
+ {
+  "w": "misplace",
+  "p": "v",
+  "i": "/ˌmɪsˈpleɪs/",
+  "m": "để thất lạc, để quên chỗ",
+  "e": "I tend to misplace my keys when I am in a hurry.",
+  "t": "Tôi hay để quên chìa khóa khi đang vội."
+ },
+ {
+  "w": "doze",
+  "p": "v",
+  "i": "/doʊz/",
+  "m": "chợp mắt, ngủ lơ mơ",
+  "e": "Grandpa likes to doze in his armchair after lunch.",
+  "t": "Ông thích chợp mắt trên ghế bành sau bữa trưa."
+ },
+ {
+  "w": "downtime",
+  "p": "n",
+  "i": "/ˈdaʊntaɪm/",
+  "m": "thời gian nghỉ ngơi, thư giãn",
+  "e": "Everyone needs some downtime after a busy week at work.",
+  "t": "Ai cũng cần chút thời gian nghỉ ngơi sau một tuần làm việc bận rộn."
+ },
+ {
+  "w": "mealtime",
+  "p": "n",
+  "i": "/ˈmiːltaɪm/",
+  "m": "giờ ăn, bữa ăn",
+  "e": "Our family has a strict rule against phones at mealtimes.",
+  "t": "Gia đình tôi có quy định nghiêm ngặt không dùng điện thoại trong giờ ăn."
+ },
+ {
+  "w": "on the go",
+  "p": "phr",
+  "i": "/ɑːn ðə ˈɡoʊ/",
+  "m": "bận rộn, luôn chân luôn tay",
+  "e": "My mother is always on the go from morning till night.",
+  "t": "Mẹ tôi lúc nào cũng luôn chân luôn tay từ sáng đến tối."
+ },
+ {
+  "w": "early riser",
+  "p": "n",
+  "i": "/ˌɝːli ˈraɪzɚ/",
+  "m": "người dậy sớm",
+  "e": "As an early riser, she finishes her workout before sunrise.",
+  "t": "Là người dậy sớm, cô ấy tập thể dục xong trước khi mặt trời mọc."
+ },
+ {
+  "w": "multitasking",
+  "p": "n",
+  "i": "/ˌmʌltiˈtæskɪŋ/",
+  "m": "làm nhiều việc cùng lúc",
+  "e": "Constant multitasking can leave you feeling exhausted by evening.",
+  "t": "Việc liên tục làm nhiều việc cùng lúc có thể khiến bạn kiệt sức vào buổi tối."
+ },
+ {
+  "w": "pace of life",
+  "p": "n",
+  "i": "/ˌpeɪs əv ˈlaɪf/",
+  "m": "nhịp sống",
+  "e": "The pace of life in the countryside is much slower.",
+  "t": "Nhịp sống ở nông thôn chậm hơn nhiều."
+ },
+ {
+  "w": "pressed for time",
+  "p": "phr",
+  "i": "/ˌprest fɚ ˈtaɪm/",
+  "m": "eo hẹp về thời gian",
+  "e": "If you are pressed for time, just grab a sandwich.",
+  "t": "Nếu bạn không có nhiều thời gian, cứ lấy tạm một chiếc bánh mì kẹp."
+ },
+ {
+  "w": "laid-back",
+  "p": "adj",
+  "i": "/ˌleɪdˈbæk/",
+  "m": "thoải mái, thong thả",
+  "e": "Weekends at our house are quiet and laid-back.",
+  "t": "Cuối tuần ở nhà tôi yên tĩnh và thong thả."
+ },
+ {
+  "w": "brisk",
+  "p": "adj",
+  "i": "/brɪsk/",
+  "m": "nhanh, rảo bước",
+  "e": "I start each day with a brisk walk around the park.",
+  "t": "Tôi bắt đầu mỗi ngày bằng một cuộc đi bộ nhanh quanh công viên."
+ },
+ {
+  "w": "disruption",
+  "p": "n",
+  "i": "/dɪsˈrʌpʃən/",
+  "m": "sự gián đoạn, xáo trộn",
+  "e": "The roadworks caused major disruption to my morning commute.",
+  "t": "Việc sửa đường gây xáo trộn lớn cho chuyến đi làm buổi sáng của tôi."
+ },
+ {
+  "w": "grumble",
+  "p": "v",
+  "i": "/ˈɡrʌmbəl/",
+  "m": "càu nhàu, phàn nàn",
+  "e": "My brother always grumbles about having to wash the dishes.",
+  "t": "Anh trai tôi lúc nào cũng càu nhàu khi phải rửa bát."
+ },
+ {
+  "w": "refreshed",
+  "p": "adj",
+  "i": "/rɪˈfreʃt/",
+  "m": "sảng khoái, khỏe khoắn",
+  "e": "After a cool shower, I felt completely refreshed.",
+  "t": "Sau khi tắm nước mát, tôi thấy hoàn toàn sảng khoái."
+ },
+ {
+  "w": "cluttered",
+  "p": "adj",
+  "i": "/ˈklʌtɚd/",
+  "m": "bừa bộn, ngổn ngang",
+  "e": "It is hard to concentrate at a cluttered desk.",
+  "t": "Thật khó tập trung bên một chiếc bàn bừa bộn."
+ },
+ {
+  "w": "time management",
+  "p": "n",
+  "i": "/ˈtaɪm ˌmænɪdʒmənt/",
+  "m": "quản lý thời gian",
+  "e": "Good time management makes busy days far less stressful.",
+  "t": "Quản lý thời gian tốt giúp những ngày bận rộn bớt căng thẳng hơn nhiều."
  }
 ]

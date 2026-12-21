@@ -350,5 +350,133 @@
   "m": "(thuộc) quân sự",
   "e": "Bach Dang was one of the greatest military victories in our history.",
   "t": "Bạch Đằng là một trong những chiến thắng quân sự vĩ đại nhất trong lịch sử nước ta."
+ },
+ {
+  "w": "heroic",
+  "p": "adj",
+  "i": "/hɪˈroʊɪk/",
+  "m": "anh hùng, quả cảm",
+  "e": "Children learn about the heroic soldiers who defended the country.",
+  "t": "Trẻ em được học về những người lính anh hùng đã bảo vệ đất nước."
+ },
+ {
+  "w": "noble",
+  "p": "adj",
+  "i": "/ˈnoʊbəl/",
+  "m": "thuộc dòng dõi quý tộc",
+  "e": "She was born into a noble family in the old capital.",
+  "t": "Bà sinh ra trong một gia đình quý tộc ở kinh đô cũ."
+ },
+ {
+  "w": "liberate",
+  "p": "v",
+  "i": "/ˈlɪbəreɪt/",
+  "m": "giải phóng",
+  "e": "The army marched in to liberate the city.",
+  "t": "Quân đội tiến vào để giải phóng thành phố."
+ },
+ {
+  "w": "oppress",
+  "p": "v",
+  "i": "/əˈpres/",
+  "m": "áp bức",
+  "e": "The cruel ruler continued to oppress the poor farmers.",
+  "t": "Kẻ cai trị tàn ác tiếp tục áp bức những người nông dân nghèo."
+ },
+ {
+  "w": "assassinate",
+  "p": "v",
+  "i": "/əˈsæsəneɪt/",
+  "m": "ám sát",
+  "e": "Someone tried to assassinate the king during the festival.",
+  "t": "Có kẻ đã tìm cách ám sát nhà vua trong lễ hội."
+ },
+ {
+  "w": "monarch",
+  "p": "n",
+  "i": "/ˈmɑːnərk/",
+  "m": "quân chủ, quốc vương",
+  "e": "The last monarch of the dynasty gave up the throne.",
+  "t": "Vị quân chủ cuối cùng của triều đại đã thoái vị."
+ },
+ {
+  "w": "armor",
+  "p": "n",
+  "i": "/ˈɑːrmər/",
+  "m": "áo giáp",
+  "e": "The soldiers wore heavy armor made of metal.",
+  "t": "Những người lính mặc áo giáp nặng làm bằng kim loại."
+ },
+ {
+  "w": "shield",
+  "p": "n",
+  "i": "/ʃiːld/",
+  "m": "cái khiên",
+  "e": "The warrior raised his shield to block the arrows.",
+  "t": "Người chiến binh giơ khiên lên để đỡ những mũi tên."
+ },
+ {
+  "w": "knight",
+  "p": "n",
+  "i": "/naɪt/",
+  "m": "hiệp sĩ",
+  "e": "In medieval times, a knight served his king loyally.",
+  "t": "Thời trung cổ, hiệp sĩ trung thành phục vụ nhà vua."
+ },
+ {
+  "w": "slavery",
+  "p": "n",
+  "i": "/ˈsleɪvəri/",
+  "m": "chế độ nô lệ",
+  "e": "Many countries ended slavery in the nineteenth century.",
+  "t": "Nhiều quốc gia đã xóa bỏ chế độ nô lệ vào thế kỷ mười chín."
+ },
+ {
+  "w": "peasant",
+  "p": "n",
+  "i": "/ˈpezənt/",
+  "m": "nông dân (thời xưa)",
+  "e": "Each peasant had to give rice to the landlord.",
+  "t": "Mỗi người nông dân phải nộp thóc cho địa chủ."
+ },
+ {
+  "w": "rebel",
+  "p": "n",
+  "i": "/ˈrebəl/",
+  "m": "quân nổi dậy",
+  "e": "The rebel leader gathered an army in the mountains.",
+  "t": "Thủ lĩnh quân nổi dậy tập hợp quân đội ở vùng núi."
+ },
+ {
+  "w": "reunification",
+  "p": "n",
+  "i": "/ˌriːjuːnɪfɪˈkeɪʃən/",
+  "m": "sự thống nhất đất nước",
+  "e": "The country celebrates reunification every year with parades.",
+  "t": "Đất nước kỷ niệm ngày thống nhất hằng năm bằng các cuộc diễu hành."
+ },
+ {
+  "w": "mausoleum",
+  "p": "n",
+  "i": "/ˌmɔːsəˈliːəm/",
+  "m": "lăng, lăng mộ",
+  "e": "Thousands of visitors queue outside the mausoleum every morning.",
+  "t": "Hàng nghìn du khách xếp hàng bên ngoài lăng mỗi buổi sáng."
+ },
+ {
+  "w": "successor",
+  "p": "n",
+  "i": "/səkˈsesər/",
+  "m": "người kế vị",
+  "e": "The old king chose his youngest son as his successor.",
+  "t": "Vị vua già chọn con trai út làm người kế vị."
+ },
+ {
+  "w": "battlefield",
+  "p": "n",
+  "i": "/ˈbætəlfiːld/",
+  "m": "chiến trường",
+  "e": "The famous battlefield is now a peaceful rice field.",
+  "t": "Chiến trường nổi tiếng nay đã là một cánh đồng lúa yên bình."
  }
 ]

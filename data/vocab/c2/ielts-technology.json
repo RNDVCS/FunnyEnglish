@@ -254,5 +254,69 @@
   "m": "tin tặc vì mục đích chính trị",
   "e": "Hacktivism blurs the line between political protest and cybercrime.",
   "t": "Hoạt động tin tặc vì mục đích chính trị làm mờ ranh giới giữa biểu tình chính trị và tội phạm mạng."
+ },
+ {
+  "w": "circumvent",
+  "p": "v",
+  "i": "/ˌsɜrkəmˈvɛnt/",
+  "m": "lách, né tránh (quy định)",
+  "e": "Tech-savvy teenagers easily circumvent the parental controls on their devices.",
+  "t": "Những thiếu niên rành công nghệ dễ dàng lách qua chế độ kiểm soát của phụ huynh trên thiết bị của mình."
+ },
+ {
+  "w": "eavesdrop",
+  "p": "v",
+  "i": "/ˈivzˌdrɑp/",
+  "m": "nghe lén",
+  "e": "Smart speakers could eavesdrop on private conversations without users realizing it.",
+  "t": "Loa thông minh có thể nghe lén các cuộc trò chuyện riêng tư mà người dùng không hề hay biết."
+ },
+ {
+  "w": "inscrutable",
+  "p": "adj",
+  "i": "/ɪnˈskrutəbəl/",
+  "m": "khó hiểu, khó lý giải",
+  "e": "Many artificial intelligence systems reach inscrutable decisions that even their designers cannot explain.",
+  "t": "Nhiều hệ thống trí tuệ nhân tạo đưa ra những quyết định khó hiểu mà ngay cả người thiết kế cũng không giải thích được."
+ },
+ {
+  "w": "frictionless",
+  "p": "adj",
+  "i": "/ˈfrɪkʃənləs/",
+  "m": "trơn tru, không chút trở ngại",
+  "e": "Frictionless online payments encourage impulsive spending among young consumers.",
+  "t": "Thanh toán trực tuyến quá dễ dàng khuyến khích chi tiêu bốc đồng ở người tiêu dùng trẻ."
+ },
+ {
+  "w": "sentient",
+  "p": "adj",
+  "i": "/ˈsɛnʃənt/",
+  "m": "có tri giác, có cảm nhận",
+  "e": "Some researchers warn that machines may one day become genuinely sentient.",
+  "t": "Một số nhà nghiên cứu cảnh báo rằng một ngày nào đó máy móc có thể thực sự có tri giác."
+ },
+ {
+  "w": "techlash",
+  "p": "n",
+  "i": "/ˈtɛkˌlæʃ/",
+  "m": "làn sóng phản đối giới công nghệ",
+  "e": "The recent techlash reflects growing public distrust of powerful digital platforms.",
+  "t": "Làn sóng phản đối giới công nghệ gần đây phản ánh sự mất lòng tin ngày càng tăng của công chúng với các nền tảng số quyền lực."
+ },
+ {
+  "w": "technological determinism",
+  "p": "n",
+  "i": "/ˌtɛknəˈlɑdʒɪkəl dɪˈtɜrməˌnɪzəm/",
+  "m": "thuyết quyết định luận công nghệ",
+  "e": "Critics of technological determinism insist that society shapes technology, not the reverse.",
+  "t": "Những người phản đối thuyết quyết định luận công nghệ khẳng định rằng xã hội định hình công nghệ chứ không phải ngược lại."
+ },
+ {
+  "w": "render obsolete",
+  "p": "v",
+  "i": "/ˈrɛndər ˌɑbsəˈlit/",
+  "m": "khiến trở nên lỗi thời",
+  "e": "Rapid automation could render obsolete the skills that workers spent years acquiring.",
+  "t": "Tự động hóa nhanh chóng có thể khiến những kỹ năng mà người lao động mất nhiều năm tích lũy trở nên lỗi thời."
  }
 ]

@@ -350,5 +350,133 @@
   "m": "đúng giờ",
   "e": "I always try to get to school on time.",
   "t": "Tôi luôn cố gắng đến trường đúng giờ."
+ },
+ {
+  "w": "ironing",
+  "p": "n",
+  "i": "/ˈaɪərnɪŋ/",
+  "m": "việc ủi quần áo",
+  "e": "I usually do the ironing on Sunday evenings.",
+  "t": "Tôi thường ủi quần áo vào các buổi tối Chủ nhật."
+ },
+ {
+  "w": "washing",
+  "p": "n",
+  "i": "/ˈwɑːʃɪŋ/",
+  "m": "quần áo giặt, đồ giặt",
+  "e": "Please hang the washing outside to dry.",
+  "t": "Hãy phơi đồ giặt ra ngoài cho khô nhé."
+ },
+ {
+  "w": "undress",
+  "p": "v",
+  "i": "/ʌnˈdres/",
+  "m": "cởi quần áo",
+  "e": "The little boy undressed and jumped into the bath.",
+  "t": "Cậu bé cởi quần áo rồi nhảy vào bồn tắm."
+ },
+ {
+  "w": "lately",
+  "p": "adv",
+  "i": "/ˈleɪtli/",
+  "m": "gần đây, dạo này",
+  "e": "I have been very busy lately.",
+  "t": "Dạo này tôi rất bận."
+ },
+ {
+  "w": "meanwhile",
+  "p": "adv",
+  "i": "/ˈmiːnwaɪl/",
+  "m": "trong khi đó",
+  "e": "I cooked dinner, and meanwhile my sister set the table.",
+  "t": "Tôi nấu bữa tối, trong khi đó em gái tôi dọn bàn ăn."
+ },
+ {
+  "w": "typically",
+  "p": "adv",
+  "i": "/ˈtɪpɪkli/",
+  "m": "thường thì, thông thường",
+  "e": "I typically get home from work at about six.",
+  "t": "Tôi thường đi làm về nhà vào khoảng sáu giờ."
+ },
+ {
+  "w": "frequently",
+  "p": "adv",
+  "i": "/ˈfriːkwəntli/",
+  "m": "thường xuyên",
+  "e": "She frequently forgets her keys at home.",
+  "t": "Cô ấy thường xuyên để quên chìa khóa ở nhà."
+ },
+ {
+  "w": "fortnight",
+  "p": "n",
+  "i": "/ˈfɔːrtnaɪt/",
+  "m": "hai tuần",
+  "e": "I visit my grandparents once a fortnight.",
+  "t": "Tôi đến thăm ông bà hai tuần một lần."
+ },
+ {
+  "w": "nightmare",
+  "p": "n",
+  "i": "/ˈnaɪtmer/",
+  "m": "ác mộng",
+  "e": "I had a terrible nightmare last night.",
+  "t": "Tối qua tôi gặp một cơn ác mộng khủng khiếp."
+ },
+ {
+  "w": "dusty",
+  "p": "adj",
+  "i": "/ˈdʌsti/",
+  "m": "bụi bặm, phủ đầy bụi",
+  "e": "The old books on the shelf are very dusty.",
+  "t": "Những cuốn sách cũ trên kệ phủ đầy bụi."
+ },
+ {
+  "w": "hairdryer",
+  "p": "n",
+  "i": "/ˈherdraɪər/",
+  "m": "máy sấy tóc",
+  "e": "I dry my hair with a hairdryer every morning.",
+  "t": "Mỗi sáng tôi sấy tóc bằng máy sấy tóc."
+ },
+ {
+  "w": "dirt",
+  "p": "n",
+  "i": "/dɜːrt/",
+  "m": "bụi bẩn, đất bẩn",
+  "e": "There was dirt all over the kitchen floor.",
+  "t": "Có bụi bẩn khắp sàn bếp."
+ },
+ {
+  "w": "remind",
+  "p": "v",
+  "i": "/rɪˈmaɪnd/",
+  "m": "nhắc nhở",
+  "e": "Please remind me to buy some milk.",
+  "t": "Hãy nhắc tôi mua một ít sữa nhé."
+ },
+ {
+  "w": "disturb",
+  "p": "v",
+  "i": "/dɪˈstɜːrb/",
+  "m": "làm phiền",
+  "e": "Please don't disturb me while I'm studying.",
+  "t": "Làm ơn đừng làm phiền tôi khi tôi đang học."
+ },
+ {
+  "w": "plug in",
+  "p": "phr",
+  "i": "/ˌplʌɡ ˈɪn/",
+  "m": "cắm điện, cắm sạc",
+  "e": "Remember to plug in your phone before bed.",
+  "t": "Nhớ cắm sạc điện thoại trước khi đi ngủ nhé."
+ },
+ {
+  "w": "get ready",
+  "p": "phr",
+  "i": "/ˌɡet ˈredi/",
+  "m": "chuẩn bị, sửa soạn",
+  "e": "It takes me twenty minutes to get ready for school.",
+  "t": "Tôi mất hai mươi phút để chuẩn bị đi học."
  }
 ]

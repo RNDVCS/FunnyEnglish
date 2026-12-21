@@ -350,5 +350,133 @@
   "m": "chưa được khám phá, chưa có trên bản đồ",
   "e": "The explorers ventured into uncharted territory deep in the jungle.",
   "t": "Các nhà thám hiểm mạo hiểm tiến vào vùng đất chưa được khám phá sâu trong rừng rậm."
+ },
+ {
+  "w": "mecca",
+  "p": "n",
+  "i": "/ˈmekə/",
+  "m": "thánh địa, điểm đến thu hút",
+  "e": "The old town has become a mecca for backpackers from around the world.",
+  "t": "Khu phố cổ đã trở thành thánh địa của dân du lịch ba lô khắp thế giới."
+ },
+ {
+  "w": "hideaway",
+  "p": "n",
+  "i": "/ˈhaɪdəweɪ/",
+  "m": "nơi ẩn náu yên tĩnh",
+  "e": "They spent their honeymoon in a secluded mountain hideaway.",
+  "t": "Họ hưởng tuần trăng mật ở một nơi ẩn náu hẻo lánh trên núi."
+ },
+ {
+  "w": "travelogue",
+  "p": "n",
+  "i": "/ˈtrævəlɔːɡ/",
+  "m": "ký sự du lịch",
+  "e": "Her witty travelogue describes a year spent cycling across Africa.",
+  "t": "Cuốn ký sự du lịch dí dỏm của cô ấy kể về một năm đạp xe khắp châu Phi."
+ },
+ {
+  "w": "day-tripper",
+  "p": "n",
+  "i": "/ˈdeɪ ˌtrɪpər/",
+  "m": "khách du lịch trong ngày",
+  "e": "On sunny weekends the village is overrun with day-trippers.",
+  "t": "Vào những ngày cuối tuần nắng đẹp, ngôi làng chật kín khách du lịch trong ngày."
+ },
+ {
+  "w": "quay",
+  "p": "n",
+  "i": "/kiː/",
+  "m": "bến cảng, cầu tàu",
+  "e": "Fishing boats were unloading their catch along the quay.",
+  "t": "Những chiếc thuyền đánh cá đang dỡ mẻ cá dọc bến cảng."
+ },
+ {
+  "w": "promenade",
+  "p": "n",
+  "i": "/ˌprɑːməˈneɪd/",
+  "m": "đường đi dạo ven biển",
+  "e": "We strolled along the seafront promenade after dinner.",
+  "t": "Chúng tôi tản bộ dọc con đường đi dạo ven biển sau bữa tối."
+ },
+ {
+  "w": "acclimatize",
+  "p": "v",
+  "i": "/əˈklaɪmətaɪz/",
+  "m": "thích nghi với khí hậu, môi trường",
+  "e": "Climbers need several days to acclimatize to the thin mountain air.",
+  "t": "Người leo núi cần vài ngày để thích nghi với không khí loãng trên núi."
+ },
+ {
+  "w": "rubberneck",
+  "p": "v",
+  "i": "/ˈrʌbərnek/",
+  "m": "ngoái cổ nhìn tò mò",
+  "e": "Traffic slowed to a crawl as drivers rubbernecked at the accident.",
+  "t": "Xe cộ nhích từng chút vì tài xế ngoái cổ nhìn vụ tai nạn."
+ },
+ {
+  "w": "stow",
+  "p": "v",
+  "i": "/stoʊ/",
+  "m": "xếp gọn, cất gọn",
+  "e": "Please stow your hand luggage in the overhead compartment.",
+  "t": "Vui lòng xếp gọn hành lý xách tay vào ngăn phía trên."
+ },
+ {
+  "w": "rove",
+  "p": "v",
+  "i": "/roʊv/",
+  "m": "đi lang thang, rong ruổi",
+  "e": "As students, they roved across the continent with just a rucksack each.",
+  "t": "Thời sinh viên, họ rong ruổi khắp lục địa, mỗi người chỉ với một chiếc ba lô."
+ },
+ {
+  "w": "rustic",
+  "p": "adj",
+  "i": "/ˈrʌstɪk/",
+  "m": "mộc mạc, đậm chất thôn quê",
+  "e": "We stayed in a rustic farmhouse with no electricity or internet.",
+  "t": "Chúng tôi ở trong một ngôi nhà nông trại mộc mạc không có điện lẫn internet."
+ },
+ {
+  "w": "impassable",
+  "p": "adj",
+  "i": "/ɪmˈpæsəbəl/",
+  "m": "không thể đi qua được",
+  "e": "Heavy snow left the mountain roads impassable for days.",
+  "t": "Tuyết dày khiến các con đường núi không thể đi qua suốt nhiều ngày."
+ },
+ {
+  "w": "perilous",
+  "p": "adj",
+  "i": "/ˈperələs/",
+  "m": "hiểm nguy, đầy nguy hiểm",
+  "e": "The perilous journey across the desert took three weeks.",
+  "t": "Hành trình đầy hiểm nguy băng qua sa mạc kéo dài ba tuần."
+ },
+ {
+  "w": "out-of-the-way",
+  "p": "adj",
+  "i": "/ˌaʊt əv ðə ˈweɪ/",
+  "m": "hẻo lánh, xa xôi",
+  "e": "We found a charming out-of-the-way inn far from the tourist crowds.",
+  "t": "Chúng tôi tìm được một quán trọ hẻo lánh xinh xắn, cách xa đám đông du khách."
+ },
+ {
+  "w": "itchy feet",
+  "p": "phr",
+  "i": "/ˌɪtʃi ˈfiːt/",
+  "m": "máu xê dịch, ngứa chân muốn đi",
+  "e": "After a month at home, I always get itchy feet again.",
+  "t": "Ở nhà được một tháng là tôi lại ngứa chân muốn đi."
+ },
+ {
+  "w": "middle of nowhere",
+  "p": "phr",
+  "i": "/ˌmɪdəl əv ˈnoʊwer/",
+  "m": "nơi khỉ ho cò gáy",
+  "e": "Our bus broke down in the middle of nowhere.",
+  "t": "Xe buýt của chúng tôi bị hỏng giữa nơi khỉ ho cò gáy."
  }
 ]

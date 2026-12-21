@@ -350,5 +350,133 @@
   "m": "cộng sinh",
   "e": "Clownfish and sea anemones share a symbiotic relationship.",
   "t": "Cá hề và hải quỳ có mối quan hệ cộng sinh với nhau."
+ },
+ {
+  "w": "marsh",
+  "p": "n",
+  "i": "/mɑːrʃ/",
+  "m": "đầm lầy",
+  "e": "Herons wade through the marsh in search of small fish.",
+  "t": "Những con diệc lội qua đầm lầy để tìm cá nhỏ."
+ },
+ {
+  "w": "flora",
+  "p": "n",
+  "i": "/ˈflɔːrə/",
+  "m": "hệ thực vật",
+  "e": "The botanist spent years studying the native flora of the region.",
+  "t": "Nhà thực vật học đã dành nhiều năm nghiên cứu hệ thực vật bản địa của vùng."
+ },
+ {
+  "w": "instinct",
+  "p": "n",
+  "i": "/ˈɪnstɪŋkt/",
+  "m": "bản năng",
+  "e": "Young turtles head for the sea by pure instinct.",
+  "t": "Rùa con hướng ra biển hoàn toàn theo bản năng."
+ },
+ {
+  "w": "sanctuary",
+  "p": "n",
+  "i": "/ˈsæŋktʃueri/",
+  "m": "khu bảo tồn (động vật)",
+  "e": "The injured eagle was taken to a wildlife sanctuary.",
+  "t": "Con đại bàng bị thương được đưa đến một khu bảo tồn động vật hoang dã."
+ },
+ {
+  "w": "decay",
+  "p": "n",
+  "i": "/dɪˈkeɪ/",
+  "m": "sự mục rữa, phân hủy",
+  "e": "Fallen leaves slowly turn into soil through natural decay.",
+  "t": "Lá rụng dần biến thành đất nhờ quá trình phân hủy tự nhiên."
+ },
+ {
+  "w": "aquatic",
+  "p": "adj",
+  "i": "/əˈkwætɪk/",
+  "m": "thủy sinh, sống dưới nước",
+  "e": "Frogs, fish and many aquatic plants live in this pond.",
+  "t": "Ếch, cá và nhiều loài thực vật thủy sinh sống trong ao này."
+ },
+ {
+  "w": "terrestrial",
+  "p": "adj",
+  "i": "/təˈrestriəl/",
+  "m": "sống trên cạn",
+  "e": "Most terrestrial animals cannot survive long without fresh water.",
+  "t": "Hầu hết động vật trên cạn không thể sống lâu nếu thiếu nước ngọt."
+ },
+ {
+  "w": "migratory",
+  "p": "adj",
+  "i": "/ˈmaɪɡrətɔːri/",
+  "m": "di cư",
+  "e": "Migratory birds stop at the lake to rest every autumn.",
+  "t": "Chim di cư dừng lại ở hồ để nghỉ ngơi mỗi mùa thu."
+ },
+ {
+  "w": "predatory",
+  "p": "adj",
+  "i": "/ˈpredətɔːri/",
+  "m": "săn mồi",
+  "e": "Sharks are among the most efficient predatory fish in the ocean.",
+  "t": "Cá mập là một trong những loài cá săn mồi hiệu quả nhất đại dương."
+ },
+ {
+  "w": "deciduous",
+  "p": "adj",
+  "i": "/dɪˈsɪdʒuəs/",
+  "m": "rụng lá theo mùa",
+  "e": "Deciduous trees lose their leaves before the winter arrives.",
+  "t": "Cây rụng lá theo mùa trút hết lá trước khi mùa đông đến."
+ },
+ {
+  "w": "flourish",
+  "p": "v",
+  "i": "/ˈflɜːrɪʃ/",
+  "m": "phát triển mạnh, sinh sôi",
+  "e": "Wild orchids flourish in the warm and humid forest.",
+  "t": "Hoa lan rừng phát triển mạnh trong khu rừng ấm và ẩm."
+ },
+ {
+  "w": "decompose",
+  "p": "v",
+  "i": "/ˌdiːkəmˈpoʊz/",
+  "m": "phân hủy",
+  "e": "Plastic bags can take centuries to decompose in nature.",
+  "t": "Túi ni lông có thể mất hàng thế kỷ để phân hủy trong tự nhiên."
+ },
+ {
+  "w": "spawn",
+  "p": "v",
+  "i": "/spɔːn/",
+  "m": "đẻ trứng (cá, ếch)",
+  "e": "Salmon swim upstream every year to spawn in the river.",
+  "t": "Cá hồi bơi ngược dòng mỗi năm để đẻ trứng trên sông."
+ },
+ {
+  "w": "swarm",
+  "p": "n",
+  "i": "/swɔːrm/",
+  "m": "đàn, bầy (côn trùng)",
+  "e": "A swarm of bees settled on the branch of the tree.",
+  "t": "Một đàn ong đậu trên cành cây."
+ },
+ {
+  "w": "coral reef",
+  "p": "n",
+  "i": "/ˈkɔːrəl riːf/",
+  "m": "rạn san hô",
+  "e": "Colorful fish hide among the branches of the coral reef.",
+  "t": "Những con cá sặc sỡ ẩn nấp giữa các nhánh của rạn san hô."
+ },
+ {
+  "w": "rodent",
+  "p": "n",
+  "i": "/ˈroʊdənt/",
+  "m": "loài gặm nhấm",
+  "e": "The squirrel is a small rodent with a bushy tail.",
+  "t": "Sóc là một loài gặm nhấm nhỏ có chiếc đuôi rậm."
  }
 ]

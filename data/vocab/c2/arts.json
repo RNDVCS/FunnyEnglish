@@ -350,5 +350,133 @@
   "m": "ngẫu hứng, ứng tác",
   "e": "The pianist gave an impromptu performance in the hotel lobby.",
   "t": "Nghệ sĩ dương cầm đã biểu diễn ngẫu hứng ở sảnh khách sạn."
+ },
+ {
+  "w": "trite",
+  "p": "adj",
+  "i": "/traɪt/",
+  "m": "sáo rỗng, nhàm",
+  "e": "The film was beautifully shot, but its dialogue felt trite.",
+  "t": "Bộ phim được quay rất đẹp, nhưng lời thoại nghe thật sáo rỗng."
+ },
+ {
+  "w": "thespian",
+  "p": "n",
+  "i": "/ˈθespiən/",
+  "m": "diễn viên kịch",
+  "e": "The veteran thespian returned to the stage after a decade abroad.",
+  "t": "Nam diễn viên kịch kỳ cựu trở lại sân khấu sau mười năm ở nước ngoài."
+ },
+ {
+  "w": "upstage",
+  "p": "v",
+  "i": "/ˌʌpˈsteɪdʒ/",
+  "m": "lấn át, làm lu mờ",
+  "e": "The child actor managed to upstage the famous lead in every scene.",
+  "t": "Diễn viên nhí đã lấn át cả nam chính nổi tiếng trong mọi cảnh diễn."
+ },
+ {
+  "w": "steal the show",
+  "p": "phr",
+  "i": "/ˌstiːl ðə ˈʃoʊ/",
+  "m": "nổi bật nhất, chiếm hết sự chú ý",
+  "e": "The young violinist is expected to steal the show tonight.",
+  "t": "Nghệ sĩ vĩ cầm trẻ được kỳ vọng sẽ là tâm điểm của buổi diễn tối nay."
+ },
+ {
+  "w": "break a leg",
+  "p": "phr",
+  "i": "/ˌbreɪk ə ˈleɡ/",
+  "m": "chúc diễn thành công",
+  "e": "Before the curtain rose, the director told us to break a leg.",
+  "t": "Trước khi màn nhung kéo lên, đạo diễn chúc chúng tôi diễn thật thành công."
+ },
+ {
+  "w": "trope",
+  "p": "n",
+  "i": "/troʊp/",
+  "m": "mô-típ quen thuộc, lối mòn",
+  "e": "The lost twin is a familiar trope in television dramas.",
+  "t": "Người anh em sinh đôi thất lạc là một mô-típ quen thuộc trong phim truyền hình."
+ },
+ {
+  "w": "subtext",
+  "p": "n",
+  "i": "/ˈsʌbtekst/",
+  "m": "ẩn ý, hàm ý",
+  "e": "Beneath the comedy lies a powerful subtext about poverty and class.",
+  "t": "Ẩn dưới lớp hài hước là một hàm ý mạnh mẽ về nghèo đói và giai cấp."
+ },
+ {
+  "w": "allusion",
+  "p": "n",
+  "i": "/əˈluːʒn/",
+  "m": "sự ám chỉ, điển tích",
+  "e": "The novel's title is an allusion to an old folk legend.",
+  "t": "Tên cuốn tiểu thuyết là sự ám chỉ đến một truyền thuyết dân gian xưa."
+ },
+ {
+  "w": "timbre",
+  "p": "n",
+  "i": "/ˈtæmbər/",
+  "m": "âm sắc",
+  "e": "The singer's warm timbre makes even sad songs sound comforting.",
+  "t": "Âm sắc ấm áp của ca sĩ khiến ngay cả những bài hát buồn cũng nghe thật an ủi."
+ },
+ {
+  "w": "impresario",
+  "p": "n",
+  "i": "/ˌɪmprəˈsɑːrioʊ/",
+  "m": "ông bầu (nghệ thuật)",
+  "e": "A wealthy impresario financed the opera's first international tour.",
+  "t": "Một ông bầu giàu có đã tài trợ cho chuyến lưu diễn quốc tế đầu tiên của vở opera."
+ },
+ {
+  "w": "homage",
+  "p": "n",
+  "i": "/ˈɑːmɪdʒ/",
+  "m": "sự tôn vinh, lời tri ân",
+  "e": "The director's latest film is a loving homage to classic silent cinema.",
+  "t": "Bộ phim mới nhất của đạo diễn là lời tri ân trìu mến dành cho dòng phim câm kinh điển."
+ },
+ {
+  "w": "spellbinding",
+  "p": "adj",
+  "i": "/ˈspelbaɪndɪŋ/",
+  "m": "mê hoặc, làm say mê",
+  "e": "Her spellbinding performance left the audience in complete silence.",
+  "t": "Màn trình diễn mê hoặc của cô khiến khán giả hoàn toàn lặng im."
+ },
+ {
+  "w": "bravura",
+  "p": "n",
+  "i": "/brəˈvʊrə/",
+  "m": "sự điêu luyện, phô diễn tài nghệ",
+  "e": "The pianist played the difficult concerto with great bravura.",
+  "t": "Nghệ sĩ dương cầm trình diễn bản concerto khó với tài nghệ vô cùng điêu luyện."
+ },
+ {
+  "w": "anti-hero",
+  "p": "n",
+  "i": "/ˈænti ˌhɪroʊ/",
+  "m": "nhân vật phản anh hùng",
+  "e": "The detective is a classic anti-hero, flawed, bitter and morally ambiguous.",
+  "t": "Viên thám tử là kiểu nhân vật phản anh hùng điển hình, đầy khuyết điểm, cay đắng và mơ hồ về đạo đức."
+ },
+ {
+  "w": "histrionic",
+  "p": "adj",
+  "i": "/ˌhɪstriˈɑːnɪk/",
+  "m": "cường điệu, kịch tính thái quá",
+  "e": "Critics mocked the actor's histrionic style as outdated and exaggerated.",
+  "t": "Giới phê bình chế giễu lối diễn cường điệu của nam diễn viên là lỗi thời và thái quá."
+ },
+ {
+  "w": "muse",
+  "p": "n",
+  "i": "/mjuːz/",
+  "m": "nàng thơ, nguồn cảm hứng",
+  "e": "The painter's wife served as his muse for over forty years.",
+  "t": "Vợ của họa sĩ là nàng thơ của ông suốt hơn bốn mươi năm."
  }
 ]

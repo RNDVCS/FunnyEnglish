@@ -270,5 +270,53 @@
   "m": "chiên, rán",
   "e": "We had fried rice for lunch.",
   "t": "Chúng tôi ăn cơm chiên vào bữa trưa."
+ },
+ {
+  "w": "chopsticks",
+  "p": "n",
+  "i": "/ˈtʃɑːpstɪks/",
+  "m": "đũa",
+  "e": "We eat rice with chopsticks.",
+  "t": "Chúng tôi ăn cơm bằng đũa."
+ },
+ {
+  "w": "cereal",
+  "p": "n",
+  "i": "/ˈsɪriəl/",
+  "m": "ngũ cốc (ăn sáng)",
+  "e": "I have cereal with milk for breakfast.",
+  "t": "Tôi ăn ngũ cốc với sữa vào bữa sáng."
+ },
+ {
+  "w": "grilled",
+  "p": "adj",
+  "i": "/ɡrɪld/",
+  "m": "nướng (trên vỉ)",
+  "e": "My dad loves grilled fish with rice.",
+  "t": "Bố tôi rất thích cá nướng ăn với cơm."
+ },
+ {
+  "w": "tasty",
+  "p": "adj",
+  "i": "/ˈteɪsti/",
+  "m": "ngon",
+  "e": "This chicken soup is really tasty.",
+  "t": "Món súp gà này thật sự rất ngon."
+ },
+ {
+  "w": "fast food",
+  "p": "n",
+  "i": "/ˌfæst ˈfuːd/",
+  "m": "đồ ăn nhanh",
+  "e": "Eating too much fast food is bad for you.",
+  "t": "Ăn quá nhiều đồ ăn nhanh không tốt cho bạn."
+ },
+ {
+  "w": "yogurt",
+  "p": "n",
+  "i": "/ˈjoʊɡərt/",
+  "m": "sữa chua",
+  "e": "She eats a cup of yogurt every day.",
+  "t": "Cô ấy ăn một hộp sữa chua mỗi ngày."
  }
 ]

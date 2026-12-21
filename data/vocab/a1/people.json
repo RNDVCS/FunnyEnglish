@@ -238,5 +238,85 @@
   "m": "mời",
   "e": "They invited all their friends to the party.",
   "t": "Họ đã mời tất cả bạn bè đến bữa tiệc."
+ },
+ {
+  "w": "granddaughter",
+  "p": "n",
+  "i": "/ˈɡrændɔːtər/",
+  "m": "cháu gái (của ông bà)",
+  "e": "Their granddaughter visits them every Sunday.",
+  "t": "Cháu gái của họ đến thăm họ mỗi Chủ nhật."
+ },
+ {
+  "w": "grandson",
+  "p": "n",
+  "i": "/ˈɡrænsʌn/",
+  "m": "cháu trai (của ông bà)",
+  "e": "The old man walks with his grandson.",
+  "t": "Ông cụ đi dạo cùng cháu trai của mình."
+ },
+ {
+  "w": "guy",
+  "p": "n",
+  "i": "/ɡaɪ/",
+  "m": "anh chàng, gã",
+  "e": "He is a really nice guy.",
+  "t": "Anh ấy là một anh chàng rất tốt."
+ },
+ {
+  "w": "age",
+  "p": "n",
+  "i": "/eɪdʒ/",
+  "m": "tuổi",
+  "e": "My brother and I are the same age.",
+  "t": "Anh trai tôi và tôi bằng tuổi nhau."
+ },
+ {
+  "w": "first name",
+  "p": "n",
+  "i": "/ˈfɝːst neɪm/",
+  "m": "tên (không kèm họ)",
+  "e": "What is your first name?",
+  "t": "Tên của bạn là gì?"
+ },
+ {
+  "w": "how old",
+  "p": "phr",
+  "i": "/haʊ oʊld/",
+  "m": "bao nhiêu tuổi",
+  "e": "How old is your sister?",
+  "t": "Chị gái bạn bao nhiêu tuổi?"
+ },
+ {
+  "w": "naughty",
+  "p": "adj",
+  "i": "/ˈnɔːti/",
+  "m": "nghịch ngợm, hư",
+  "e": "The naughty boy broke the window.",
+  "t": "Cậu bé nghịch ngợm làm vỡ cửa sổ."
+ },
+ {
+  "w": "silly",
+  "p": "adj",
+  "i": "/ˈsɪli/",
+  "m": "ngớ ngẩn, ngốc nghếch",
+  "e": "My little sister makes silly faces.",
+  "t": "Em gái tôi hay làm mặt ngớ ngẩn."
+ },
+ {
+  "w": "afraid",
+  "p": "adj",
+  "i": "/əˈfreɪd/",
+  "m": "sợ, sợ hãi",
+  "e": "My little brother is afraid of dogs.",
+  "t": "Em trai tôi sợ chó."
+ },
+ {
+  "w": "thin",
+  "p": "adj",
+  "i": "/θɪn/",
+  "m": "gầy",
+  "e": "My uncle is tall and thin.",
+  "t": "Chú tôi cao và gầy."
  }
 ]

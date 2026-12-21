@@ -86,7 +86,10 @@
       story: ['📖', 'Câu chuyện'], guide: ['🧭', 'Hướng dẫn viên'], ad: ['🛍️', 'Quảng cáo'],
       weather: ['🌦️', 'Dự báo thời tiết'], review: ['⭐', 'Bài nhận xét'], speech: ['🎤', 'Bài phát biểu'],
       lecture: ['🎓', 'Bài giảng (IELTS Listening 4)'], essay: ['✍️', 'Bài luận mẫu (IELTS Writing 2)'],
-      longturn: ['🗨️', 'Bài nói mẫu (IELTS Speaking 2)'], tour: ['🏛️', 'Giới thiệu địa điểm (IELTS Listening 2)']
+      longturn: ['🗨️', 'Bài nói mẫu (IELTS Speaking 2)'], tour: ['🏛️', 'Giới thiệu địa điểm (IELTS Listening 2)'],
+      // hội thoại nhiều giọng (cần trường "sp")
+      conversation: ['💬', 'Hội thoại'], interview: ['🎙️', 'Phỏng vấn'],
+      enquiry: ['☎️', 'Hỏi thông tin (IELTS Listening 1)'], discussion: ['👥', 'Thảo luận (IELTS Listening 3)']
     },
     pos: {
       n: 'danh từ', v: 'động từ', adj: 'tính từ', adv: 'trạng từ',

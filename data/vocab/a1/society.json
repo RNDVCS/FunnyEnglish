@@ -230,5 +230,77 @@
   "m": "cô bé, con gái",
   "e": "The girls are singing at the party.",
   "t": "Các cô bé đang hát ở bữa tiệc."
+ },
+ {
+  "w": "women",
+  "p": "n",
+  "i": "/ˈwɪmɪn/",
+  "m": "phụ nữ (số nhiều)",
+  "e": "Many women work in this town.",
+  "t": "Nhiều phụ nữ làm việc ở thị trấn này."
+ },
+ {
+  "w": "swimming pool",
+  "p": "n",
+  "i": "/ˈswɪmɪŋ ˌpuːl/",
+  "m": "bể bơi",
+  "e": "Our town has a new swimming pool.",
+  "t": "Thị trấn chúng tôi có một bể bơi mới."
+ },
+ {
+  "w": "bus station",
+  "p": "n",
+  "i": "/ˈbʌs ˌsteɪʃən/",
+  "m": "bến xe buýt",
+  "e": "The bus station is in the center of town.",
+  "t": "Bến xe buýt ở trung tâm thị trấn."
+ },
+ {
+  "w": "picnic",
+  "p": "n",
+  "i": "/ˈpɪknɪk/",
+  "m": "buổi dã ngoại",
+  "e": "We had a picnic in the park.",
+  "t": "Chúng tôi đã đi dã ngoại trong công viên."
+ },
+ {
+  "w": "noise",
+  "p": "n",
+  "i": "/nɔɪz/",
+  "m": "tiếng ồn",
+  "e": "There is a lot of noise in the city.",
+  "t": "Thành phố có rất nhiều tiếng ồn."
+ },
+ {
+  "w": "shout",
+  "p": "v",
+  "i": "/ʃaʊt/",
+  "m": "la hét, hét to",
+  "e": "Please don't shout in the street at night.",
+  "t": "Làm ơn đừng la hét ngoài đường vào ban đêm."
+ },
+ {
+  "w": "alone",
+  "p": "adj",
+  "i": "/əˈloʊn/",
+  "m": "một mình",
+  "e": "My grandmother lives alone in the village.",
+  "t": "Bà tôi sống một mình ở làng."
+ },
+ {
+  "w": "quietly",
+  "p": "adv",
+  "i": "/ˈkwaɪətli/",
+  "m": "khẽ, nhỏ nhẹ",
+  "e": "Please speak quietly in the library.",
+  "t": "Làm ơn nói khẽ trong thư viện."
+ },
+ {
+  "w": "let's",
+  "p": "v",
+  "i": "/lets/",
+  "m": "chúng ta hãy",
+  "e": "Let's help clean the park together.",
+  "t": "Chúng ta hãy cùng nhau giúp dọn dẹp công viên."
  }
 ]

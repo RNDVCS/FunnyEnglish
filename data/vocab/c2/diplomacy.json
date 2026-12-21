@@ -350,5 +350,133 @@
   "m": "con bài mặc cả",
   "e": "The prisoners were used as a bargaining chip in the negotiations.",
   "t": "Các tù nhân bị dùng làm con bài mặc cả trong các cuộc đàm phán."
+ },
+ {
+  "w": "plenipotentiary",
+  "p": "n",
+  "i": "/ˌplenɪpəˈtenʃieri/",
+  "m": "đại diện toàn quyền",
+  "e": "The ambassador was sent as a plenipotentiary with full authority to sign.",
+  "t": "Đại sứ được cử đi với tư cách đại diện toàn quyền, có đầy đủ thẩm quyền ký kết."
+ },
+ {
+  "w": "reciprocity",
+  "p": "n",
+  "i": "/ˌresɪˈprɑːsəti/",
+  "m": "nguyên tắc có đi có lại",
+  "e": "The visa agreement is based on the principle of reciprocity.",
+  "t": "Hiệp định thị thực dựa trên nguyên tắc có đi có lại."
+ },
+ {
+  "w": "demilitarize",
+  "p": "v",
+  "i": "/diːˈmɪlɪtəraɪz/",
+  "m": "phi quân sự hóa",
+  "e": "Both sides agreed to demilitarize the border area within a year.",
+  "t": "Hai bên đồng ý phi quân sự hóa khu vực biên giới trong vòng một năm."
+ },
+ {
+  "w": "arbitrate",
+  "p": "v",
+  "i": "/ˈɑːrbɪtreɪt/",
+  "m": "phân xử, làm trọng tài",
+  "e": "An international court was asked to arbitrate the maritime dispute.",
+  "t": "Một tòa án quốc tế được đề nghị phân xử vụ tranh chấp trên biển."
+ },
+ {
+  "w": "go-between",
+  "p": "n",
+  "i": "/ˈɡoʊ bɪˌtwiːn/",
+  "m": "người trung gian",
+  "e": "A neutral country acted as a go-between in the secret talks.",
+  "t": "Một quốc gia trung lập đóng vai trò trung gian trong các cuộc đàm phán bí mật."
+ },
+ {
+  "w": "flout",
+  "p": "v",
+  "i": "/flaʊt/",
+  "m": "ngang nhiên vi phạm, coi thường",
+  "e": "The regime continues to flout international law with impunity.",
+  "t": "Chế độ này tiếp tục ngang nhiên vi phạm luật pháp quốc tế mà không bị trừng phạt."
+ },
+ {
+  "w": "frosty",
+  "p": "adj",
+  "i": "/ˈfrɔːsti/",
+  "m": "lạnh nhạt (quan hệ)",
+  "e": "Relations between the two capitals have remained frosty since the incident.",
+  "t": "Quan hệ giữa hai thủ đô vẫn lạnh nhạt kể từ sau vụ việc."
+ },
+ {
+  "w": "acrimonious",
+  "p": "adj",
+  "i": "/ˌækrɪˈmoʊniəs/",
+  "m": "gay gắt, cay độc",
+  "e": "The summit ended in an acrimonious dispute over trade quotas.",
+  "t": "Hội nghị thượng đỉnh kết thúc bằng một cuộc tranh cãi gay gắt về hạn ngạch thương mại."
+ },
+ {
+  "w": "rift",
+  "p": "n",
+  "i": "/rɪft/",
+  "m": "sự rạn nứt",
+  "e": "The border clash caused a deep rift between the former allies.",
+  "t": "Cuộc đụng độ biên giới đã gây ra sự rạn nứt sâu sắc giữa hai đồng minh cũ."
+ },
+ {
+  "w": "posturing",
+  "p": "n",
+  "i": "/ˈpɑːstʃərɪŋ/",
+  "m": "sự phô trương, làm bộ",
+  "e": "Analysts dismissed the threats as mere political posturing before the talks.",
+  "t": "Các nhà phân tích cho rằng những lời đe dọa đó chỉ là màn phô trương chính trị trước đàm phán."
+ },
+ {
+  "w": "face-saving",
+  "p": "adj",
+  "i": "/ˈfeɪs ˌseɪvɪŋ/",
+  "m": "giữ thể diện",
+  "e": "Negotiators searched for a face-saving formula that both sides could accept.",
+  "t": "Các nhà đàm phán tìm kiếm một phương án giữ thể diện mà cả hai bên đều chấp nhận được."
+ },
+ {
+  "w": "horse-trading",
+  "p": "n",
+  "i": "/ˈhɔːrs ˌtreɪdɪŋ/",
+  "m": "sự mặc cả, đổi chác",
+  "e": "After weeks of horse-trading, the delegates finally reached a deal.",
+  "t": "Sau nhiều tuần mặc cả đổi chác, các đại biểu cuối cùng đã đạt được thỏa thuận."
+ },
+ {
+  "w": "incursion",
+  "p": "n",
+  "i": "/ɪnˈkɜːrʒn/",
+  "m": "sự xâm nhập, đột kích",
+  "e": "The government protested against the armed incursion into its territory.",
+  "t": "Chính phủ phản đối cuộc xâm nhập vũ trang vào lãnh thổ của mình."
+ },
+ {
+  "w": "geopolitics",
+  "p": "n",
+  "i": "/ˌdʒiːoʊˈpɑːlətɪks/",
+  "m": "địa chính trị",
+  "e": "Energy pipelines have become a central issue in regional geopolitics.",
+  "t": "Các đường ống năng lượng đã trở thành vấn đề trọng tâm trong địa chính trị khu vực."
+ },
+ {
+  "w": "red line",
+  "p": "n",
+  "i": "/ˌred ˈlaɪn/",
+  "m": "giới hạn đỏ",
+  "e": "Any attack on civilians would cross a clear red line.",
+  "t": "Bất kỳ cuộc tấn công nào nhằm vào dân thường đều sẽ vượt qua giới hạn đỏ."
+ },
+ {
+  "w": "bone of contention",
+  "p": "n",
+  "i": "/ˌboʊn əv kənˈtenʃn/",
+  "m": "nguyên nhân tranh chấp",
+  "e": "The tiny island has long been a bone of contention between the neighbors.",
+  "t": "Hòn đảo nhỏ từ lâu đã là nguyên nhân tranh chấp giữa hai nước láng giềng."
  }
 ]

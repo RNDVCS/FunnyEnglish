@@ -350,5 +350,133 @@
   "m": "thái độ",
   "e": "She has a positive attitude to life.",
   "t": "Cô ấy có thái độ tích cực với cuộc sống."
+ },
+ {
+  "w": "bride",
+  "p": "n",
+  "i": "/braɪd/",
+  "m": "cô dâu",
+  "e": "The bride wore a beautiful white dress.",
+  "t": "Cô dâu mặc một chiếc váy trắng tuyệt đẹp."
+ },
+ {
+  "w": "groom",
+  "p": "n",
+  "i": "/ɡruːm/",
+  "m": "chú rể",
+  "e": "The groom gave a short speech at the wedding.",
+  "t": "Chú rể có một bài phát biểu ngắn trong đám cưới."
+ },
+ {
+  "w": "honeymoon",
+  "p": "n",
+  "i": "/ˈhʌnimuːn/",
+  "m": "tuần trăng mật",
+  "e": "The couple went to the beach for their honeymoon.",
+  "t": "Cặp đôi đi biển để hưởng tuần trăng mật."
+ },
+ {
+  "w": "courage",
+  "p": "n",
+  "i": "/ˈkɜːrɪdʒ/",
+  "m": "lòng can đảm",
+  "e": "It took courage to tell her the truth.",
+  "t": "Phải can đảm lắm mới nói được sự thật với cô ấy."
+ },
+ {
+  "w": "youth",
+  "p": "n",
+  "i": "/juːθ/",
+  "m": "tuổi trẻ, thời trẻ",
+  "e": "My father played football a lot in his youth.",
+  "t": "Thời trẻ, bố tôi chơi bóng đá rất nhiều."
+ },
+ {
+  "w": "middle-aged",
+  "p": "adj",
+  "i": "/ˌmɪdəl ˈeɪdʒd/",
+  "m": "trung niên",
+  "e": "A middle-aged man was sitting next to me.",
+  "t": "Một người đàn ông trung niên đang ngồi cạnh tôi."
+ },
+ {
+  "w": "charming",
+  "p": "adj",
+  "i": "/ˈtʃɑːrmɪŋ/",
+  "m": "duyên dáng, cuốn hút",
+  "e": "Her new boyfriend is polite and charming.",
+  "t": "Bạn trai mới của cô ấy lịch sự và cuốn hút."
+ },
+ {
+  "w": "sensible",
+  "p": "adj",
+  "i": "/ˈsensəbəl/",
+  "m": "khôn ngoan, biết điều",
+  "e": "She is a sensible girl who rarely makes mistakes.",
+  "t": "Cô ấy là một cô gái biết điều, hiếm khi mắc lỗi."
+ },
+ {
+  "w": "careless",
+  "p": "adj",
+  "i": "/ˈkerləs/",
+  "m": "cẩu thả, bất cẩn",
+  "e": "It was careless of me to lose my keys.",
+  "t": "Tôi thật bất cẩn khi làm mất chìa khóa."
+ },
+ {
+  "w": "gentle",
+  "p": "adj",
+  "i": "/ˈdʒentəl/",
+  "m": "hiền lành, dịu dàng",
+  "e": "My grandfather is a kind and gentle man.",
+  "t": "Ông tôi là một người tốt bụng và hiền lành."
+ },
+ {
+  "w": "annoyed",
+  "p": "adj",
+  "i": "/əˈnɔɪd/",
+  "m": "bực mình, khó chịu",
+  "e": "She was annoyed because her brother was late again.",
+  "t": "Cô ấy bực mình vì em trai lại đến muộn."
+ },
+ {
+  "w": "relieved",
+  "p": "adj",
+  "i": "/rɪˈliːvd/",
+  "m": "nhẹ nhõm",
+  "e": "I was relieved to hear that everyone was safe.",
+  "t": "Tôi thấy nhẹ nhõm khi nghe tin mọi người đều an toàn."
+ },
+ {
+  "w": "miserable",
+  "p": "adj",
+  "i": "/ˈmɪzərəbəl/",
+  "m": "khổ sở, buồn bã",
+  "e": "He felt miserable after his girlfriend left him.",
+  "t": "Anh ấy thấy khổ sở sau khi bạn gái rời bỏ anh."
+ },
+ {
+  "w": "confused",
+  "p": "adj",
+  "i": "/kənˈfjuːzd/",
+  "m": "bối rối",
+  "e": "I was confused by his strange behavior.",
+  "t": "Tôi bối rối trước cách cư xử kỳ lạ của anh ấy."
+ },
+ {
+  "w": "blame",
+  "p": "v",
+  "i": "/bleɪm/",
+  "m": "đổ lỗi",
+  "e": "Don't blame your sister for your own mistakes.",
+  "t": "Đừng đổ lỗi cho em gái vì lỗi của chính con."
+ },
+ {
+  "w": "in love",
+  "p": "phr",
+  "i": "/ɪn ˈlʌv/",
+  "m": "đang yêu",
+  "e": "They fell in love when they were at college.",
+  "t": "Họ yêu nhau khi đang học đại học."
  }
 ]

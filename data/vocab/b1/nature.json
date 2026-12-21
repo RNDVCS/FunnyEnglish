@@ -350,5 +350,133 @@
   "m": "trong lành, tinh khiết",
   "e": "The air in the mountains is fresh and pure.",
   "t": "Không khí trên núi trong lành và tinh khiết."
+ },
+ {
+  "w": "creek",
+  "p": "n",
+  "i": "/kriːk/",
+  "m": "con lạch, suối nhỏ",
+  "e": "The children played in the creek behind the farm.",
+  "t": "Bọn trẻ chơi đùa ở con lạch phía sau trang trại."
+ },
+ {
+  "w": "pine",
+  "p": "n",
+  "i": "/paɪn/",
+  "m": "cây thông",
+  "e": "Tall pine trees cover the side of the mountain.",
+  "t": "Những cây thông cao phủ kín sườn núi."
+ },
+ {
+  "w": "oak",
+  "p": "n",
+  "i": "/oʊk/",
+  "m": "cây sồi",
+  "e": "An old oak stands in the middle of the field.",
+  "t": "Một cây sồi già đứng giữa cánh đồng."
+ },
+ {
+  "w": "wolf",
+  "p": "n",
+  "i": "/wʊlf/",
+  "m": "con sói",
+  "e": "We heard a wolf howling in the forest at night.",
+  "t": "Chúng tôi nghe thấy một con sói hú trong rừng vào ban đêm."
+ },
+ {
+  "w": "seal",
+  "p": "n",
+  "i": "/siːl/",
+  "m": "con hải cẩu",
+  "e": "A seal was lying on the rocks in the sun.",
+  "t": "Một con hải cẩu đang nằm phơi nắng trên những tảng đá."
+ },
+ {
+  "w": "peninsula",
+  "p": "n",
+  "i": "/pəˈnɪnsələ/",
+  "m": "bán đảo",
+  "e": "The peninsula has the sea on three sides.",
+  "t": "Bán đảo có biển bao quanh ba mặt."
+ },
+ {
+  "w": "ridge",
+  "p": "n",
+  "i": "/rɪdʒ/",
+  "m": "sống núi, dãy đồi",
+  "e": "We walked along the ridge to the top of the hill.",
+  "t": "Chúng tôi đi bộ dọc theo sống núi lên đỉnh đồi."
+ },
+ {
+  "w": "rose",
+  "p": "n",
+  "i": "/roʊz/",
+  "m": "hoa hồng",
+  "e": "She planted a red rose in her garden.",
+  "t": "Cô ấy trồng một cây hoa hồng đỏ trong vườn."
+ },
+ {
+  "w": "farmland",
+  "p": "n",
+  "i": "/ˈfɑːrmlænd/",
+  "m": "đất nông nghiệp",
+  "e": "Much of the old forest has become farmland.",
+  "t": "Phần lớn khu rừng cũ đã trở thành đất nông nghiệp."
+ },
+ {
+  "w": "wheat",
+  "p": "n",
+  "i": "/wiːt/",
+  "m": "lúa mì",
+  "e": "Farmers grow wheat on the flat land near the river.",
+  "t": "Nông dân trồng lúa mì trên vùng đất bằng gần sông."
+ },
+ {
+  "w": "palm",
+  "p": "n",
+  "i": "/pɑːm/",
+  "m": "cây cọ",
+  "e": "Palm trees grow along the sandy beach.",
+  "t": "Những cây cọ mọc dọc theo bãi biển đầy cát."
+ },
+ {
+  "w": "steep",
+  "p": "adj",
+  "i": "/stiːp/",
+  "m": "dốc",
+  "e": "The path up the mountain is very steep.",
+  "t": "Con đường lên núi rất dốc."
+ },
+ {
+  "w": "shallow",
+  "p": "adj",
+  "i": "/ˈʃæloʊ/",
+  "m": "nông, cạn",
+  "e": "The water here is shallow enough for children.",
+  "t": "Nước ở đây đủ nông cho trẻ em."
+ },
+ {
+  "w": "underwater",
+  "p": "adj",
+  "i": "/ˌʌndərˈwɑːtər/",
+  "m": "dưới nước",
+  "e": "Divers took underwater photos of the colorful fish.",
+  "t": "Thợ lặn chụp ảnh dưới nước những con cá đầy màu sắc."
+ },
+ {
+  "w": "dig",
+  "p": "v",
+  "i": "/dɪɡ/",
+  "m": "đào",
+  "e": "Rabbits dig holes in the ground to live in.",
+  "t": "Thỏ đào hang dưới đất để sống."
+ },
+ {
+  "w": "float",
+  "p": "v",
+  "i": "/floʊt/",
+  "m": "nổi, trôi",
+  "e": "Dry leaves float slowly down the river.",
+  "t": "Những chiếc lá khô trôi chậm xuôi dòng sông."
  }
 ]

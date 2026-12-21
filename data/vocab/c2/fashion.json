@@ -350,5 +350,133 @@
   "m": "phong cách tự tin, phóng khoáng",
   "e": "She wears vintage hats with real panache.",
   "t": "Cô ấy đội những chiếc mũ cổ điển với phong thái rất cuốn hút."
+ },
+ {
+  "w": "modish",
+  "p": "adj",
+  "i": "/ˈmoʊdɪʃ/",
+  "m": "hợp thời trang, mốt",
+  "e": "She always wears the most modish outfits to gallery openings.",
+  "t": "Cô ấy luôn mặc những bộ đồ hợp mốt nhất khi đến các buổi khai mạc triển lãm."
+ },
+ {
+  "w": "flamboyant",
+  "p": "adj",
+  "i": "/flæmˈbɔɪənt/",
+  "m": "lòe loẹt, phô trương",
+  "e": "The singer was famous for his flamboyant stage costumes.",
+  "t": "Ca sĩ ấy nổi tiếng với những bộ trang phục sân khấu lòe loẹt, phô trương."
+ },
+ {
+  "w": "frayed",
+  "p": "adj",
+  "i": "/freɪd/",
+  "m": "sờn, tưa chỉ",
+  "e": "His frayed cuffs revealed how long he had owned the shirt.",
+  "t": "Cổ tay áo sờn rách cho thấy anh ấy đã mặc chiếc áo đó lâu đến mức nào."
+ },
+ {
+  "w": "demure",
+  "p": "adj",
+  "i": "/dɪˈmjʊr/",
+  "m": "kín đáo, nhã nhặn",
+  "e": "She chose a demure navy dress for the job interview.",
+  "t": "Cô ấy chọn một chiếc váy xanh navy kín đáo cho buổi phỏng vấn xin việc."
+ },
+ {
+  "w": "unflattering",
+  "p": "adj",
+  "i": "/ʌnˈflætərɪŋ/",
+  "m": "không tôn dáng, làm xấu đi",
+  "e": "Harsh fluorescent lighting makes almost every outfit look unflattering.",
+  "t": "Ánh đèn huỳnh quang gắt khiến hầu như bộ đồ nào trông cũng kém đẹp."
+ },
+ {
+  "w": "fetching",
+  "p": "adj",
+  "i": "/ˈfetʃɪŋ/",
+  "m": "duyên dáng, quyến rũ",
+  "e": "You look very fetching in that emerald green scarf.",
+  "t": "Trông bạn thật duyên dáng với chiếc khăn quàng màu xanh ngọc lục bảo đó."
+ },
+ {
+  "w": "couturier",
+  "p": "n",
+  "i": "/kuːˈtʊrieɪ/",
+  "m": "nhà thiết kế thời trang cao cấp",
+  "e": "The bride's gown was created by a celebrated couturier.",
+  "t": "Chiếc váy cưới của cô dâu do một nhà thiết kế thời trang cao cấp lừng danh tạo ra."
+ },
+ {
+  "w": "hemline",
+  "p": "n",
+  "i": "/ˈhemlaɪn/",
+  "m": "đường gấu váy, độ dài váy",
+  "e": "Designers raised hemlines dramatically during the swinging sixties.",
+  "t": "Các nhà thiết kế đã nâng gấu váy lên ngắn hẳn trong thập niên sáu mươi sôi động."
+ },
+ {
+  "w": "clotheshorse",
+  "p": "n",
+  "i": "/ˈkloʊzhɔːrs/",
+  "m": "người mê quần áo, chuộng ăn diện",
+  "e": "My sister is a real clotheshorse who buys something new every week.",
+  "t": "Chị tôi đúng là người mê quần áo, tuần nào cũng mua đồ mới."
+ },
+ {
+  "w": "silhouette",
+  "p": "n",
+  "i": "/ˌsɪluˈet/",
+  "m": "dáng, phom trang phục",
+  "e": "This season's coats have a loose and oversized silhouette.",
+  "t": "Áo khoác mùa này có phom dáng rộng và ngoại cỡ."
+ },
+ {
+  "w": "vogue",
+  "p": "n",
+  "i": "/voʊɡ/",
+  "m": "mốt, sự thịnh hành",
+  "e": "Wide-leg pants are back in vogue this fall.",
+  "t": "Quần ống rộng lại thịnh hành vào mùa thu này."
+ },
+ {
+  "w": "flaunt",
+  "p": "v",
+  "i": "/flɔːnt/",
+  "m": "khoe khoang, phô trương",
+  "e": "He loves to flaunt his designer watches on social media.",
+  "t": "Anh ta thích khoe những chiếc đồng hồ hàng hiệu trên mạng xã hội."
+ },
+ {
+  "w": "don",
+  "p": "v",
+  "i": "/dɑːn/",
+  "m": "mặc vào, đội vào",
+  "e": "The guests donned masks and capes for the costume ball.",
+  "t": "Các vị khách đeo mặt nạ và khoác áo choàng để dự dạ hội hóa trang."
+ },
+ {
+  "w": "darn",
+  "p": "v",
+  "i": "/dɑːrn/",
+  "m": "mạng, vá (quần áo)",
+  "e": "My grandmother still darns the holes in our woolen socks.",
+  "t": "Bà tôi vẫn mạng lại những lỗ thủng trên đôi tất len của chúng tôi."
+ },
+ {
+  "w": "fashion victim",
+  "p": "phr",
+  "i": "/ˈfæʃən ˌvɪktɪm/",
+  "m": "người chạy theo mốt mù quáng",
+  "e": "He is such a fashion victim that he follows every ridiculous trend.",
+  "t": "Anh ta chạy theo mốt mù quáng đến mức xu hướng lố bịch nào cũng đu theo."
+ },
+ {
+  "w": "dressed to kill",
+  "p": "phr",
+  "i": "/ˌdrest tə ˈkɪl/",
+  "m": "ăn diện lộng lẫy, đẹp hút hồn",
+  "e": "She arrived at the gala dressed to kill in red silk.",
+  "t": "Cô ấy đến buổi dạ tiệc trong bộ lụa đỏ lộng lẫy hút hồn."
  }
 ]

@@ -350,5 +350,133 @@
   "m": "cổ tay áo",
   "e": "There was a coffee stain on the cuff of his shirt.",
   "t": "Có một vết cà phê trên cổ tay áo sơ mi của anh ấy."
+ },
+ {
+  "w": "retro",
+  "p": "adj",
+  "i": "/ˈretroʊ/",
+  "m": "phong cách hoài cổ",
+  "e": "She loves wearing retro dresses from the sixties.",
+  "t": "Cô ấy thích mặc những chiếc váy phong cách hoài cổ từ thập niên sáu mươi."
+ },
+ {
+  "w": "elegance",
+  "p": "n",
+  "i": "/ˈeləɡəns/",
+  "m": "sự thanh lịch, tao nhã",
+  "e": "The simple black dress gave her an air of elegance.",
+  "t": "Chiếc váy đen đơn giản mang lại cho cô ấy vẻ thanh lịch."
+ },
+ {
+  "w": "glamour",
+  "p": "n",
+  "i": "/ˈɡlæmɚ/",
+  "m": "vẻ hào nhoáng, quyến rũ",
+  "e": "Many teenagers are drawn to the glamour of the fashion world.",
+  "t": "Nhiều thanh thiếu niên bị cuốn hút bởi vẻ hào nhoáng của giới thời trang."
+ },
+ {
+  "w": "wrinkled",
+  "p": "adj",
+  "i": "/ˈrɪŋkəld/",
+  "m": "nhăn nhúm, bị nhàu",
+  "e": "Your shirt is wrinkled, so iron it before the interview.",
+  "t": "Áo sơ mi của bạn bị nhàu, nên hãy ủi nó trước buổi phỏng vấn."
+ },
+ {
+  "w": "neckline",
+  "p": "n",
+  "i": "/ˈneklaɪn/",
+  "m": "đường viền cổ áo",
+  "e": "The dress has a high neckline and long sleeves.",
+  "t": "Chiếc váy có đường viền cổ cao và tay dài."
+ },
+ {
+  "w": "dated",
+  "p": "adj",
+  "i": "/ˈdeɪtɪd/",
+  "m": "lỗi thời, lạc mốt",
+  "e": "Those huge shoulder pads look very dated today.",
+  "t": "Những miếng độn vai to đó ngày nay trông rất lỗi thời."
+ },
+ {
+  "w": "fashion-conscious",
+  "p": "adj",
+  "i": "/ˈfæʃən ˌkɑːnʃəs/",
+  "m": "sành điệu, chú trọng thời trang",
+  "e": "Fashion-conscious shoppers queue for hours to buy the new collection.",
+  "t": "Những người mua sắm sành điệu xếp hàng hàng giờ để mua bộ sưu tập mới."
+ },
+ {
+  "w": "fashion statement",
+  "p": "n",
+  "i": "/ˈfæʃən ˌsteɪtmənt/",
+  "m": "tuyên ngôn thời trang",
+  "e": "His bright red sneakers are quite a fashion statement.",
+  "t": "Đôi giày thể thao đỏ rực của anh ấy đúng là một tuyên ngôn thời trang."
+ },
+ {
+  "w": "pendant",
+  "p": "n",
+  "i": "/ˈpendənt/",
+  "m": "mặt dây chuyền",
+  "e": "She wore a silver pendant that belonged to her grandmother.",
+  "t": "Cô ấy đeo một mặt dây chuyền bạc từng thuộc về bà mình."
+ },
+ {
+  "w": "knitwear",
+  "p": "n",
+  "i": "/ˈnɪtwer/",
+  "m": "đồ len dệt kim",
+  "e": "Cozy knitwear is essential for the cold winter months.",
+  "t": "Đồ len ấm áp là thứ không thể thiếu trong những tháng mùa đông lạnh giá."
+ },
+ {
+  "w": "pastel",
+  "p": "adj",
+  "i": "/pæˈstel/",
+  "m": "màu phấn, màu nhạt dịu",
+  "e": "Pastel colors like pale pink are popular in spring.",
+  "t": "Những màu phấn như hồng nhạt rất được ưa chuộng vào mùa xuân."
+ },
+ {
+  "w": "crease",
+  "p": "v",
+  "i": "/kriːs/",
+  "m": "làm nhàu, bị nhăn",
+  "e": "Silk creases easily, so fold it carefully in your suitcase.",
+  "t": "Lụa rất dễ nhàu, nên hãy gấp cẩn thận khi xếp vào vali."
+ },
+ {
+  "w": "alteration",
+  "p": "n",
+  "i": "/ˌɑːltəˈreɪʃən/",
+  "m": "sự sửa (quần áo cho vừa)",
+  "e": "The tailor made a few alterations so the suit fits perfectly.",
+  "t": "Thợ may đã sửa lại vài chỗ để bộ com-lê vừa vặn hoàn hảo."
+ },
+ {
+  "w": "drape",
+  "p": "v",
+  "i": "/dreɪp/",
+  "m": "khoác hờ, phủ (vải)",
+  "e": "She draped a silk scarf loosely around her shoulders.",
+  "t": "Cô ấy khoác hờ một chiếc khăn lụa quanh vai."
+ },
+ {
+  "w": "accentuate",
+  "p": "v",
+  "i": "/əkˈsentʃueɪt/",
+  "m": "làm nổi bật",
+  "e": "A wide belt can accentuate your waist.",
+  "t": "Một chiếc thắt lưng bản to có thể làm nổi bật vòng eo của bạn."
+ },
+ {
+  "w": "ill-fitting",
+  "p": "adj",
+  "i": "/ˌɪlˈfɪtɪŋ/",
+  "m": "không vừa vặn",
+  "e": "He looked uncomfortable in his ill-fitting borrowed suit.",
+  "t": "Anh ấy trông không thoải mái trong bộ com-lê đi mượn không vừa vặn."
  }
 ]

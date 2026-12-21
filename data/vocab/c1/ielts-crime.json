@@ -254,5 +254,69 @@
   "m": "(cơ quan) thực thi pháp luật",
   "e": "Law enforcement agencies must cooperate to fight organized crime.",
   "t": "Các cơ quan thực thi pháp luật phải hợp tác để chống tội phạm có tổ chức."
+ },
+ {
+  "w": "condone",
+  "p": "v",
+  "i": "/kənˈdoʊn/",
+  "m": "dung túng, bỏ qua",
+  "e": "Society must never condone violence, whatever the circumstances.",
+  "t": "Xã hội không bao giờ được dung túng bạo lực, dù trong hoàn cảnh nào."
+ },
+ {
+  "w": "detain",
+  "p": "v",
+  "i": "/dɪˈteɪn/",
+  "m": "giam giữ, tạm giữ",
+  "e": "Police may detain suspects for questioning without charging them.",
+  "t": "Cảnh sát có thể tạm giữ nghi phạm để thẩm vấn mà không buộc tội họ."
+ },
+ {
+  "w": "illicit",
+  "p": "adj",
+  "i": "/ɪˈlɪsɪt/",
+  "m": "bất hợp pháp, phi pháp",
+  "e": "The black market in illicit goods costs governments billions in lost taxes.",
+  "t": "Thị trường chợ đen hàng hóa phi pháp khiến các chính phủ thất thu hàng tỷ tiền thuế."
+ },
+ {
+  "w": "marginalized",
+  "p": "adj",
+  "i": "/ˈmɑrdʒənəˌlaɪzd/",
+  "m": "bị gạt ra lề xã hội",
+  "e": "Young people from marginalized communities are more vulnerable to gang recruitment.",
+  "t": "Thanh niên từ các cộng đồng bị gạt ra lề xã hội dễ bị các băng nhóm lôi kéo hơn."
+ },
+ {
+  "w": "conviction",
+  "p": "n",
+  "i": "/kənˈvɪkʃən/",
+  "m": "sự kết án, bản án",
+  "e": "A criminal conviction can make it extremely difficult to find work.",
+  "t": "Một bản án hình sự có thể khiến việc tìm việc làm trở nên vô cùng khó khăn."
+ },
+ {
+  "w": "wrongdoing",
+  "p": "n",
+  "i": "/ˈrɔŋˌduɪŋ/",
+  "m": "hành vi sai trái",
+  "e": "The company director denied any wrongdoing despite overwhelming evidence.",
+  "t": "Giám đốc công ty phủ nhận mọi hành vi sai trái bất chấp bằng chứng áp đảo."
+ },
+ {
+  "w": "breeding ground",
+  "p": "n",
+  "i": "/ˈbridɪŋ ˌɡraʊnd/",
+  "m": "nơi sinh sôi, môi trường nảy nở",
+  "e": "Overcrowded prisons can become a breeding ground for further crime.",
+  "t": "Các nhà tù quá tải có thể trở thành nơi sinh sôi thêm tội phạm."
+ },
+ {
+  "w": "drug trafficking",
+  "p": "n",
+  "i": "/ˈdrʌɡ ˌtræfɪkɪŋ/",
+  "m": "buôn bán ma túy",
+  "e": "Drug trafficking carries extremely severe penalties in many Asian countries.",
+  "t": "Buôn bán ma túy phải chịu hình phạt cực kỳ nghiêm khắc ở nhiều nước châu Á."
  }
 ]

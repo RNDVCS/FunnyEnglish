@@ -254,5 +254,69 @@
   "m": "thiên văn học",
   "e": "Advances in astronomy help us understand the universe.",
   "t": "Những tiến bộ trong thiên văn học giúp chúng ta hiểu về vũ trụ."
+ },
+ {
+  "w": "evidence-based",
+  "p": "adj",
+  "i": "/ˈevɪdəns ˌbeɪst/",
+  "m": "dựa trên bằng chứng",
+  "e": "Doctors should only use evidence-based treatments.",
+  "t": "Bác sĩ chỉ nên sử dụng các phương pháp điều trị dựa trên bằng chứng."
+ },
+ {
+  "w": "unproven",
+  "p": "adj",
+  "i": "/ʌnˈpruːvən/",
+  "m": "chưa được chứng minh",
+  "e": "Many health supplements make unproven claims about their benefits.",
+  "t": "Nhiều thực phẩm chức năng đưa ra những tuyên bố chưa được chứng minh về lợi ích của chúng."
+ },
+ {
+  "w": "scientifically",
+  "p": "adv",
+  "i": "/ˌsaɪənˈtɪfɪkli/",
+  "m": "một cách khoa học, về mặt khoa học",
+  "e": "The new drug must be scientifically tested before it is sold.",
+  "t": "Loại thuốc mới phải được kiểm nghiệm một cách khoa học trước khi được bán ra."
+ },
+ {
+  "w": "modification",
+  "p": "n",
+  "i": "/ˌmɑːdɪfɪˈkeɪʃən/",
+  "m": "sự biến đổi, sự sửa đổi",
+  "e": "Genetic modification can make crops resistant to disease.",
+  "t": "Biến đổi gen có thể giúp cây trồng kháng bệnh."
+ },
+ {
+  "w": "analysis",
+  "p": "n",
+  "i": "/əˈnæləsɪs/",
+  "m": "sự phân tích",
+  "e": "Careful analysis of the data took the team several months.",
+  "t": "Việc phân tích dữ liệu cẩn thận đã khiến cả nhóm mất vài tháng."
+ },
+ {
+  "w": "high-risk",
+  "p": "adj",
+  "i": "/ˌhaɪ ˈrɪsk/",
+  "m": "rủi ro cao",
+  "e": "Sending humans to Mars is still a high-risk project.",
+  "t": "Đưa con người lên sao Hỏa vẫn là một dự án có rủi ro cao."
+ },
+ {
+  "w": "designer baby",
+  "p": "n",
+  "i": "/dɪˌzaɪnər ˈbeɪbi/",
+  "m": "em bé được chỉnh sửa gen theo ý muốn",
+  "e": "Many people worry that gene editing will lead to designer babies.",
+  "t": "Nhiều người lo ngại rằng chỉnh sửa gen sẽ dẫn đến những em bé được thiết kế theo ý muốn."
+ },
+ {
+  "w": "genetic testing",
+  "p": "n",
+  "i": "/dʒəˌnetɪk ˈtestɪŋ/",
+  "m": "xét nghiệm di truyền",
+  "e": "Genetic testing can reveal the risk of some diseases.",
+  "t": "Xét nghiệm di truyền có thể cho biết nguy cơ mắc một số bệnh."
  }
 ]

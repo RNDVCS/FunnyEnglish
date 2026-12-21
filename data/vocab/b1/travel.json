@@ -350,5 +350,133 @@
   "m": "trả phòng (khách sạn)",
   "e": "We have to check out of the hotel by noon.",
   "t": "Chúng tôi phải trả phòng khách sạn trước buổi trưa."
+ },
+ {
+  "w": "booking",
+  "p": "n",
+  "i": "/ˈbʊkɪŋ/",
+  "m": "sự đặt chỗ, đặt phòng",
+  "e": "I made a booking for two nights at the hotel.",
+  "t": "Tôi đã đặt phòng hai đêm ở khách sạn."
+ },
+ {
+  "w": "cab",
+  "p": "n",
+  "i": "/kæb/",
+  "m": "xe taxi",
+  "e": "We took a cab from the airport to the hotel.",
+  "t": "Chúng tôi đi taxi từ sân bay về khách sạn."
+ },
+ {
+  "w": "cabin",
+  "p": "n",
+  "i": "/ˈkæbɪn/",
+  "m": "khoang, buồng (trên tàu, máy bay)",
+  "e": "Our cabin on the ship had a small window.",
+  "t": "Khoang của chúng tôi trên tàu có một ô cửa sổ nhỏ."
+ },
+ {
+  "w": "nightlife",
+  "p": "n",
+  "i": "/ˈnaɪtlaɪf/",
+  "m": "cuộc sống về đêm",
+  "e": "This city is famous for its exciting nightlife.",
+  "t": "Thành phố này nổi tiếng với cuộc sống về đêm sôi động."
+ },
+ {
+  "w": "crossroads",
+  "p": "n",
+  "i": "/ˈkrɔːsroʊdz/",
+  "m": "ngã tư",
+  "e": "Turn left when you reach the crossroads.",
+  "t": "Hãy rẽ trái khi bạn đến ngã tư."
+ },
+ {
+  "w": "seaside",
+  "p": "n",
+  "i": "/ˈsiːsaɪd/",
+  "m": "bờ biển, miền biển",
+  "e": "We spent a week at the seaside last summer.",
+  "t": "Mùa hè năm ngoái chúng tôi đã nghỉ một tuần ở biển."
+ },
+ {
+  "w": "sight",
+  "p": "n",
+  "i": "/saɪt/",
+  "m": "thắng cảnh, cảnh đẹp",
+  "e": "We visited all the famous sights in the old town.",
+  "t": "Chúng tôi đã tham quan mọi thắng cảnh nổi tiếng ở khu phố cổ."
+ },
+ {
+  "w": "distance",
+  "p": "n",
+  "i": "/ˈdɪstəns/",
+  "m": "khoảng cách",
+  "e": "The distance from here to the beach is quite short.",
+  "t": "Khoảng cách từ đây đến bãi biển khá ngắn."
+ },
+ {
+  "w": "duty-free",
+  "p": "adj",
+  "i": "/ˌduːti ˈfriː/",
+  "m": "miễn thuế",
+  "e": "She bought some perfume at the duty-free shop.",
+  "t": "Cô ấy mua một ít nước hoa ở cửa hàng miễn thuế."
+ },
+ {
+  "w": "guided",
+  "p": "adj",
+  "i": "/ˈɡaɪdɪd/",
+  "m": "có hướng dẫn viên",
+  "e": "We went on a guided tour of the museum.",
+  "t": "Chúng tôi tham gia một chuyến tham quan bảo tàng có hướng dẫn viên."
+ },
+ {
+  "w": "situated",
+  "p": "adj",
+  "i": "/ˈsɪtʃueɪtɪd/",
+  "m": "nằm ở, tọa lạc",
+  "e": "Our hotel is situated near the beach.",
+  "t": "Khách sạn của chúng tôi nằm gần bãi biển."
+ },
+ {
+  "w": "brake",
+  "p": "v",
+  "i": "/breɪk/",
+  "m": "phanh, thắng (xe)",
+  "e": "The driver braked suddenly to avoid a dog.",
+  "t": "Tài xế phanh gấp để tránh một con chó."
+ },
+ {
+  "w": "porter",
+  "p": "n",
+  "i": "/ˈpɔːrtər/",
+  "m": "người khuân vác hành lý",
+  "e": "The porter carried our bags to the room.",
+  "t": "Người khuân vác mang hành lý của chúng tôi lên phòng."
+ },
+ {
+  "w": "on foot",
+  "p": "phr",
+  "i": "/ɑːn ˈfʊt/",
+  "m": "đi bộ",
+  "e": "The old town is best explored on foot.",
+  "t": "Cách tốt nhất để khám phá khu phố cổ là đi bộ."
+ },
+ {
+  "w": "railroad",
+  "p": "n",
+  "i": "/ˈreɪlroʊd/",
+  "m": "đường sắt",
+  "e": "The old railroad runs along the coast.",
+  "t": "Tuyến đường sắt cũ chạy dọc theo bờ biển."
+ },
+ {
+  "w": "double room",
+  "p": "n",
+  "i": "/ˌdʌbəl ˈruːm/",
+  "m": "phòng đôi",
+  "e": "We booked a double room with a sea view.",
+  "t": "Chúng tôi đã đặt một phòng đôi nhìn ra biển."
  }
 ]

@@ -254,5 +254,69 @@
   "m": "quả cầu tuyết",
   "e": "The children threw snowballs at each other.",
   "t": "Bọn trẻ ném những quả cầu tuyết vào nhau."
+ },
+ {
+  "w": "ice-cold",
+  "p": "adj",
+  "i": "/ˌaɪs ˈkoʊld/",
+  "m": "lạnh như băng, lạnh buốt",
+  "e": "The wind was ice-cold this morning.",
+  "t": "Sáng nay gió lạnh buốt."
+ },
+ {
+  "w": "wintry",
+  "p": "adj",
+  "i": "/ˈwɪntri/",
+  "m": "lạnh giá như mùa đông",
+  "e": "It was a dark and wintry afternoon.",
+  "t": "Đó là một buổi chiều u tối và lạnh giá."
+ },
+ {
+  "w": "springtime",
+  "p": "n",
+  "i": "/ˈsprɪŋtaɪm/",
+  "m": "mùa xuân, tiết xuân",
+  "e": "The trees are full of flowers in springtime.",
+  "t": "Vào mùa xuân cây cối nở đầy hoa."
+ },
+ {
+  "w": "summertime",
+  "p": "n",
+  "i": "/ˈsʌmərtaɪm/",
+  "m": "mùa hè, dịp hè",
+  "e": "In summertime we often swim in the river.",
+  "t": "Vào mùa hè chúng tôi thường bơi ở sông."
+ },
+ {
+  "w": "nightfall",
+  "p": "n",
+  "i": "/ˈnaɪtfɔːl/",
+  "m": "lúc chạng vạng, lúc trời tối",
+  "e": "We must get home before nightfall.",
+  "t": "Chúng ta phải về đến nhà trước khi trời tối."
+ },
+ {
+  "w": "daybreak",
+  "p": "n",
+  "i": "/ˈdeɪbreɪk/",
+  "m": "rạng sáng, lúc bình minh",
+  "e": "The birds start singing at daybreak.",
+  "t": "Chim bắt đầu hót lúc rạng sáng."
+ },
+ {
+  "w": "hot weather",
+  "p": "n",
+  "i": "/ˌhɑːt ˈweðər/",
+  "m": "thời tiết nóng",
+  "e": "Drink lots of water in hot weather.",
+  "t": "Hãy uống nhiều nước khi trời nóng."
+ },
+ {
+  "w": "windless",
+  "p": "adj",
+  "i": "/ˈwɪndləs/",
+  "m": "lặng gió, không có gió",
+  "e": "It was a hot and windless day.",
+  "t": "Đó là một ngày nóng nực và lặng gió."
  }
 ]

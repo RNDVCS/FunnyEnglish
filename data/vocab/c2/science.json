@@ -350,5 +350,133 @@
   "m": "nhịp sinh học ngày đêm",
   "e": "Night shifts can seriously disrupt your circadian rhythm.",
   "t": "Làm ca đêm có thể làm rối loạn nghiêm trọng nhịp sinh học của bạn."
+ },
+ {
+  "w": "spurious",
+  "p": "adj",
+  "i": "/ˈspjʊriəs/",
+  "m": "giả tạo, không có cơ sở",
+  "e": "The study found a spurious link between chocolate and intelligence.",
+  "t": "Nghiên cứu đã tìm ra một mối liên hệ không có cơ sở giữa sô cô la và trí thông minh."
+ },
+ {
+  "w": "quantum leap",
+  "p": "n",
+  "i": "/ˌkwɑːntəm ˈliːp/",
+  "m": "bước nhảy vọt",
+  "e": "The invention of the microscope was a quantum leap for biology.",
+  "t": "Việc phát minh ra kính hiển vi là một bước nhảy vọt của sinh học."
+ },
+ {
+  "w": "blue-sky",
+  "p": "adj",
+  "i": "/ˌbluː ˈskaɪ/",
+  "m": "(nghiên cứu) thuần lý thuyết, chưa ứng dụng",
+  "e": "The institute funds blue-sky research with no immediate commercial value.",
+  "t": "Viện tài trợ cho nghiên cứu thuần lý thuyết chưa có giá trị thương mại trước mắt."
+ },
+ {
+  "w": "inert",
+  "p": "adj",
+  "i": "/ɪˈnɜːrt/",
+  "m": "trơ (về mặt hóa học)",
+  "e": "Helium is an inert gas that rarely reacts with other elements.",
+  "t": "Heli là một khí trơ hiếm khi phản ứng với các nguyên tố khác."
+ },
+ {
+  "w": "viscous",
+  "p": "adj",
+  "i": "/ˈvɪskəs/",
+  "m": "sệt, nhớt",
+  "e": "Honey is far more viscous than water at room temperature.",
+  "t": "Ở nhiệt độ phòng, mật ong sệt hơn nước rất nhiều."
+ },
+ {
+  "w": "oxidize",
+  "p": "v",
+  "i": "/ˈɑːksɪdaɪz/",
+  "m": "ô-xy hóa",
+  "e": "Iron begins to oxidize quickly when exposed to moist air.",
+  "t": "Sắt bắt đầu bị ô-xy hóa nhanh khi tiếp xúc với không khí ẩm."
+ },
+ {
+  "w": "petri dish",
+  "p": "n",
+  "i": "/ˈpiːtri dɪʃ/",
+  "m": "đĩa petri (nuôi cấy vi khuẩn)",
+  "e": "Bacteria multiplied rapidly in the petri dish overnight.",
+  "t": "Vi khuẩn sinh sôi nhanh chóng trong đĩa petri chỉ sau một đêm."
+ },
+ {
+  "w": "guinea pig",
+  "p": "n",
+  "i": "/ˈɡɪni pɪɡ/",
+  "m": "vật thí nghiệm (nghĩa bóng)",
+  "e": "I volunteered as a guinea pig for the new vaccine trial.",
+  "t": "Tôi tình nguyện làm vật thí nghiệm cho đợt thử nghiệm vắc xin mới."
+ },
+ {
+  "w": "cherry-pick",
+  "p": "v",
+  "i": "/ˈtʃeri pɪk/",
+  "m": "chọn lọc có lợi (dữ liệu)",
+  "e": "Honest researchers never cherry-pick data to support their theory.",
+  "t": "Những nhà nghiên cứu trung thực không bao giờ chỉ chọn dữ liệu có lợi để ủng hộ giả thuyết của mình."
+ },
+ {
+  "w": "heuristic",
+  "p": "n",
+  "i": "/hjʊˈrɪstɪk/",
+  "m": "phương pháp suy đoán theo kinh nghiệm",
+  "e": "Scientists often rely on a simple heuristic to narrow down possibilities.",
+  "t": "Các nhà khoa học thường dựa vào một phương pháp suy đoán đơn giản để thu hẹp các khả năng."
+ },
+ {
+  "w": "antimatter",
+  "p": "n",
+  "i": "/ˈæntiˌmætər/",
+  "m": "phản vật chất",
+  "e": "When antimatter meets ordinary matter, both are instantly destroyed.",
+  "t": "Khi phản vật chất gặp vật chất thông thường, cả hai lập tức bị hủy diệt."
+ },
+ {
+  "w": "subatomic",
+  "p": "adj",
+  "i": "/ˌsʌbəˈtɑːmɪk/",
+  "m": "hạ nguyên tử",
+  "e": "Physicists study subatomic particles by smashing them together at high speed.",
+  "t": "Các nhà vật lý nghiên cứu hạt hạ nguyên tử bằng cách cho chúng va chạm ở tốc độ cao."
+ },
+ {
+  "w": "anecdotal",
+  "p": "adj",
+  "i": "/ˌænɪkˈdoʊtl/",
+  "m": "dựa trên giai thoại, không kiểm chứng",
+  "e": "Anecdotal evidence is no substitute for a controlled clinical trial.",
+  "t": "Bằng chứng dựa trên giai thoại không thể thay thế một thử nghiệm lâm sàng có đối chứng."
+ },
+ {
+  "w": "quantifiable",
+  "p": "adj",
+  "i": "/ˈkwɑːntɪfaɪəbl/",
+  "m": "định lượng được",
+  "e": "The experiment produced clear and quantifiable improvements in crop yield.",
+  "t": "Thí nghiệm mang lại những cải thiện rõ rệt và định lượng được về năng suất cây trồng."
+ },
+ {
+  "w": "double helix",
+  "p": "n",
+  "i": "/ˌdʌbl ˈhiːlɪks/",
+  "m": "chuỗi xoắn kép (ADN)",
+  "e": "The discovery of the double helix transformed our understanding of life.",
+  "t": "Việc khám phá ra chuỗi xoắn kép đã thay đổi hiểu biết của chúng ta về sự sống."
+ },
+ {
+  "w": "corrosive",
+  "p": "adj",
+  "i": "/kəˈroʊsɪv/",
+  "m": "có tính ăn mòn",
+  "e": "Wear gloves because this acid is highly corrosive to skin.",
+  "t": "Hãy đeo găng tay vì axit này có tính ăn mòn da rất mạnh."
  }
 ]

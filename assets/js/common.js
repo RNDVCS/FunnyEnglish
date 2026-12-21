@@ -103,16 +103,38 @@
       });
       return best;
     },
+    /* Chọn giọng cho nhân vật trong hội thoại: g = 'f' (nữ) | 'm' (nam).
+       Ưu tiên một giọng tiếng Anh đúng giới tính (đoán theo tên giọng); máy chỉ có một giọng thì đổi cao độ. */
+    cast: function (g) {
+      var main = this.voice || this.pick(Settings.accent);
+      var res = { voice: main, pitch: g === 'f' ? 1.18 : 0.82 };
+      if (!this.supported) return res;
+      var vs = speechSynthesis.getVoices() || [];
+      var want = String(Settings.accent || 'en-US').toLowerCase();
+      var re = g === 'f' ? Speech.FEMALE : Speech.MALE, other = g === 'f' ? Speech.MALE : Speech.FEMALE;
+      var best = null, bs = -1;
+      vs.forEach(function (v) {
+        var l = String(v.lang || '').replace('_', '-').toLowerCase();
+        if (l.indexOf('en') !== 0 || !re.test(v.name) || other.test(v.name)) return;
+        var s = l === want ? 10 : 4;
+        if (/natural|neural|online/i.test(v.name)) s += 5;
+        if (/google/i.test(v.name)) s += 3;
+        if (s > bs) { bs = s; best = v; }
+      });
+      if (best) { res.voice = best; res.pitch = 1; }
+      return res;
+    },
     speak: function (text, opts) {
       opts = opts || {};
       var done = function () { if (opts.onend) opts.onend(); };
       if (!this.supported || !text) { setTimeout(done, 0); return null; }
       if (!this.voice) this.voice = this.pick(Settings.accent);
       var u = new SpeechSynthesisUtterance(text);
-      if (this.voice) u.voice = this.voice;
-      u.lang = this.voice ? this.voice.lang : Settings.accent;
+      var vo = opts.voice || this.voice;
+      if (vo) u.voice = vo;
+      u.lang = vo ? vo.lang : Settings.accent;
       u.rate = opts.rate || Settings.rate;
-      u.pitch = 1;
+      u.pitch = opts.pitch || 1;
       var self = this, fired = false;
       u.onend = u.onerror = function () {
         if (fired) return; fired = true;
@@ -128,6 +150,9 @@
     },
     stop: function () { if (this.supported) speechSynthesis.cancel(); }
   };
+  // Đoán giới tính giọng theo tên (Windows, macOS, iOS, Android, Chrome, Edge)
+  Speech.FEMALE = /female|samantha|karen|moira|serena|tessa|fiona|victoria|zira|aria|jenny|sonia|libby|ava\b|allison|susan|emma|hazel|catherine|joanna|kendra|kimberly|salli|ivy|amy|michelle|natasha|clara|nancy|emily|olivia|maisie|google us english/i;
+  Speech.MALE = /\bmale\b|daniel|\balex\b|fred\b|\btom\b|david|\bmark\b|\bguy\b|ryan|george|james|brian|matthew|justin|joey|oliver|arthur|aaron|eric\b|roger|christopher|andrew|william|liam|thomas|davis|tony|rishi|gordon|lee\b/i;
 
   /* ---------- Hiệu ứng âm thanh tổng hợp bằng WebAudio (không cần file) ---------- */
   var Sfx = {

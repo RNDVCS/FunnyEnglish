@@ -230,5 +230,93 @@
   "m": "trò chơi cờ bàn",
   "e": "We played board games together all evening.",
   "t": "Chúng tôi chơi cờ bàn cùng nhau suốt buổi tối."
+ },
+ {
+  "w": "baseball",
+  "p": "n",
+  "i": "/ˈbeɪsbɔːl/",
+  "m": "bóng chày",
+  "e": "We play baseball after school.",
+  "t": "Chúng tôi chơi bóng chày sau giờ học."
+ },
+ {
+  "w": "hockey",
+  "p": "n",
+  "i": "/ˈhɑːki/",
+  "m": "khúc côn cầu",
+  "e": "My cousin plays hockey on the ice.",
+  "t": "Anh họ tôi chơi khúc côn cầu trên băng."
+ },
+ {
+  "w": "skateboard",
+  "p": "n",
+  "i": "/ˈskeɪtbɔːrd/",
+  "m": "ván trượt",
+  "e": "He rides his skateboard in the park.",
+  "t": "Cậu ấy đi ván trượt trong công viên."
+ },
+ {
+  "w": "ice skating",
+  "p": "n",
+  "i": "/ˈaɪs skeɪtɪŋ/",
+  "m": "môn trượt băng",
+  "e": "We go ice skating in winter.",
+  "t": "Chúng tôi đi trượt băng vào mùa đông."
+ },
+ {
+  "w": "bat",
+  "p": "n",
+  "i": "/bæt/",
+  "m": "gậy (bóng chày)",
+  "e": "He hits the ball with a bat.",
+  "t": "Cậu ấy đánh bóng bằng gậy."
+ },
+ {
+  "w": "net",
+  "p": "n",
+  "i": "/net/",
+  "m": "lưới (khung thành, sân bóng)",
+  "e": "The ball went into the net.",
+  "t": "Quả bóng đã bay vào lưới."
+ },
+ {
+  "w": "hit",
+  "p": "v",
+  "i": "/hɪt/",
+  "m": "đánh, đập (bóng)",
+  "e": "Hit the ball as hard as you can.",
+  "t": "Hãy đánh bóng mạnh hết sức có thể."
+ },
+ {
+  "w": "bounce",
+  "p": "v",
+  "i": "/baʊns/",
+  "m": "đập (bóng) cho nảy",
+  "e": "Bounce the ball two times.",
+  "t": "Hãy đập bóng nảy hai lần."
+ },
+ {
+  "w": "running",
+  "p": "n",
+  "i": "/ˈrʌnɪŋ/",
+  "m": "môn chạy bộ",
+  "e": "Running is my favorite sport.",
+  "t": "Chạy bộ là môn thể thao yêu thích của tôi."
+ },
+ {
+  "w": "hop",
+  "p": "v",
+  "i": "/hɑːp/",
+  "m": "nhảy lò cò",
+  "e": "Can you hop on one leg?",
+  "t": "Bạn có thể nhảy lò cò bằng một chân không?"
+ },
+ {
+  "w": "second",
+  "p": "adj",
+  "i": "/ˈsekənd/",
+  "m": "thứ hai, (về) nhì",
+  "e": "Our team finished second in the race.",
+  "t": "Đội chúng tôi về nhì trong cuộc đua."
  }
 ]

@@ -254,5 +254,69 @@
   "m": "sự đồng ý có hiểu biết",
   "e": "No clinical trial may begin without the informed consent of participants.",
   "t": "Không thử nghiệm lâm sàng nào được bắt đầu khi chưa có sự đồng ý có hiểu biết của người tham gia."
+ },
+ {
+  "w": "confirmation bias",
+  "p": "n",
+  "i": "/ˌkɑnfərˈmeɪʃən ˈbaɪəs/",
+  "m": "thiên kiến xác nhận",
+  "e": "Confirmation bias leads researchers to notice only data that supports their hypothesis.",
+  "t": "Thiên kiến xác nhận khiến các nhà nghiên cứu chỉ chú ý đến những dữ liệu ủng hộ giả thuyết của họ."
+ },
+ {
+  "w": "incontrovertible",
+  "p": "adj",
+  "i": "/ˌɪnkɑntrəˈvɜrtəbəl/",
+  "m": "không thể chối cãi",
+  "e": "There is now incontrovertible evidence that smoking causes cancer.",
+  "t": "Hiện đã có bằng chứng không thể chối cãi rằng hút thuốc gây ung thư."
+ },
+ {
+  "w": "counterintuitive",
+  "p": "adj",
+  "i": "/ˌkaʊntərɪnˈtuɪtɪv/",
+  "m": "trái với trực giác",
+  "e": "Many findings in quantum physics seem deeply counterintuitive to non-specialists.",
+  "t": "Nhiều phát hiện trong vật lý lượng tử có vẻ rất trái với trực giác đối với người không chuyên."
+ },
+ {
+  "w": "discredit",
+  "p": "v",
+  "i": "/dɪsˈkrɛdɪt/",
+  "m": "làm mất uy tín",
+  "e": "The fraudulent study was later discredited and withdrawn by the journal.",
+  "t": "Nghiên cứu gian lận về sau đã bị mất uy tín và bị tạp chí rút lại."
+ },
+ {
+  "w": "orthodoxy",
+  "p": "n",
+  "i": "/ˈɔrθəˌdɑksi/",
+  "m": "quan điểm chính thống",
+  "e": "Great discoveries often begin by challenging the scientific orthodoxy of the day.",
+  "t": "Những khám phá vĩ đại thường bắt đầu bằng việc thách thức quan điểm khoa học chính thống đương thời."
+ },
+ {
+  "w": "unverifiable",
+  "p": "adj",
+  "i": "/ʌnˈvɛrəˌfaɪəbəl/",
+  "m": "không thể kiểm chứng",
+  "e": "Claims that are unverifiable have no place in a scientific debate.",
+  "t": "Những tuyên bố không thể kiểm chứng không có chỗ trong một cuộc tranh luận khoa học."
+ },
+ {
+  "w": "de-extinction",
+  "p": "n",
+  "i": "/ˌdiɪkˈstɪŋkʃən/",
+  "m": "sự hồi sinh loài đã tuyệt chủng",
+  "e": "Advocates of de-extinction hope to bring back the woolly mammoth.",
+  "t": "Những người ủng hộ việc hồi sinh loài tuyệt chủng hy vọng đưa voi ma mút lông xoăn trở lại."
+ },
+ {
+  "w": "unintended consequences",
+  "p": "n",
+  "i": "/ˌʌnɪnˈtɛndɪd ˈkɑnsəˌkwɛnsɪz/",
+  "m": "hậu quả ngoài ý muốn",
+  "e": "Releasing genetically modified mosquitoes could have unintended consequences for ecosystems.",
+  "t": "Việc thả muỗi biến đổi gen có thể gây ra những hậu quả ngoài ý muốn cho hệ sinh thái."
  }
 ]

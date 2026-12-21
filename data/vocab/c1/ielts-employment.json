@@ -254,5 +254,69 @@
   "m": "(thời gian) thử việc",
   "e": "New staff must complete a probationary period of three months.",
   "t": "Nhân viên mới phải hoàn thành thời gian thử việc ba tháng."
+ },
+ {
+  "w": "adaptability",
+  "p": "n",
+  "i": "/əˌdæptəˈbɪləti/",
+  "m": "khả năng thích nghi",
+  "e": "In a fast-changing economy, adaptability matters more than any single skill.",
+  "t": "Trong một nền kinh tế thay đổi nhanh, khả năng thích nghi quan trọng hơn bất kỳ kỹ năng đơn lẻ nào."
+ },
+ {
+  "w": "versatile",
+  "p": "adj",
+  "i": "/ˈvɜrsətəl/",
+  "m": "đa năng, linh hoạt",
+  "e": "Employers increasingly seek versatile staff who can perform several roles.",
+  "t": "Nhà tuyển dụng ngày càng tìm kiếm nhân viên đa năng có thể đảm nhận nhiều vai trò."
+ },
+ {
+  "w": "stagnate",
+  "p": "v",
+  "i": "/ˈstæɡˌneɪt/",
+  "m": "trì trệ, giậm chân tại chỗ",
+  "e": "Without regular training, many workers find that their careers stagnate.",
+  "t": "Không được đào tạo thường xuyên, nhiều người lao động nhận thấy sự nghiệp của mình bị trì trệ."
+ },
+ {
+  "w": "hierarchical",
+  "p": "adj",
+  "i": "/ˌhaɪəˈrɑrkɪkəl/",
+  "m": "phân cấp, nặng tính thứ bậc",
+  "e": "Young graduates often dislike rigid, hierarchical management structures.",
+  "t": "Sinh viên mới tốt nghiệp thường không thích cơ cấu quản lý cứng nhắc, nặng tính thứ bậc."
+ },
+ {
+  "w": "joblessness",
+  "p": "n",
+  "i": "/ˈdʒɑbləsnəs/",
+  "m": "tình trạng thất nghiệp",
+  "e": "Long periods of joblessness can seriously damage mental health and confidence.",
+  "t": "Thất nghiệp kéo dài có thể gây tổn hại nghiêm trọng đến sức khỏe tinh thần và sự tự tin."
+ },
+ {
+  "w": "laid-off",
+  "p": "adj",
+  "i": "/ˌleɪdˈɔf/",
+  "m": "bị cho nghỉ việc, bị sa thải",
+  "e": "Retraining programs help laid-off factory workers find new jobs.",
+  "t": "Các chương trình đào tạo lại giúp công nhân nhà máy bị sa thải tìm được việc làm mới."
+ },
+ {
+  "w": "collaborative",
+  "p": "adj",
+  "i": "/kəˈlæbərətɪv/",
+  "m": "mang tính hợp tác",
+  "e": "Open-plan offices are designed to encourage a more collaborative atmosphere.",
+  "t": "Văn phòng không gian mở được thiết kế để khuyến khích bầu không khí hợp tác hơn."
+ },
+ {
+  "w": "diligence",
+  "p": "n",
+  "i": "/ˈdɪlədʒəns/",
+  "m": "sự cần cù, siêng năng",
+  "e": "Promotion should reward diligence and results rather than seniority.",
+  "t": "Việc thăng chức nên ghi nhận sự cần cù và kết quả hơn là thâm niên."
  }
 ]

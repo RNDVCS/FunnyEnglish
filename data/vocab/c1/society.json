@@ -350,5 +350,133 @@
   "m": "chung, thuộc cộng đồng",
   "e": "Residents share a communal garden behind the apartment block.",
   "t": "Cư dân dùng chung một khu vườn phía sau dãy chung cư."
+ },
+ {
+  "w": "elite",
+  "p": "n",
+  "i": "/eɪˈliːt/",
+  "m": "tầng lớp tinh hoa, giới thượng lưu",
+  "e": "Only a small elite could afford a university education back then.",
+  "t": "Hồi đó chỉ một tầng lớp tinh hoa nhỏ mới đủ khả năng học đại học."
+ },
+ {
+  "w": "privilege",
+  "p": "n",
+  "i": "/ˈprɪvəlɪdʒ/",
+  "m": "đặc quyền",
+  "e": "Access to clean water should be a right, not a privilege.",
+  "t": "Tiếp cận nước sạch phải là một quyền, chứ không phải một đặc quyền."
+ },
+ {
+  "w": "exclusion",
+  "p": "n",
+  "i": "/ɪkˈskluːʒən/",
+  "m": "sự loại trừ, gạt ra ngoài",
+  "e": "Poverty often leads to social exclusion and loneliness.",
+  "t": "Nghèo đói thường dẫn đến việc bị gạt ra bên lề xã hội và cô đơn."
+ },
+ {
+  "w": "outreach",
+  "p": "n",
+  "i": "/ˈaʊtriːtʃ/",
+  "m": "hoạt động tiếp cận, hỗ trợ cộng đồng",
+  "e": "The charity runs an outreach program for homeless young people.",
+  "t": "Tổ chức từ thiện điều hành một chương trình hỗ trợ cộng đồng cho thanh niên vô gia cư."
+ },
+ {
+  "w": "feminism",
+  "p": "n",
+  "i": "/ˈfemənɪzəm/",
+  "m": "chủ nghĩa nữ quyền",
+  "e": "Feminism has changed attitudes toward women in the workplace.",
+  "t": "Chủ nghĩa nữ quyền đã thay đổi thái độ đối với phụ nữ ở nơi làm việc."
+ },
+ {
+  "w": "civil society",
+  "p": "n",
+  "i": "/ˌsɪvəl səˈsaɪəti/",
+  "m": "xã hội dân sự",
+  "e": "Civil society groups play a vital role in protecting human rights.",
+  "t": "Các nhóm xã hội dân sự đóng vai trò thiết yếu trong việc bảo vệ nhân quyền."
+ },
+ {
+  "w": "wealth gap",
+  "p": "n",
+  "i": "/ˈwelθ ɡæp/",
+  "m": "khoảng cách giàu nghèo",
+  "e": "The wealth gap between rich and poor continues to widen.",
+  "t": "Khoảng cách giàu nghèo tiếp tục gia tăng."
+ },
+ {
+  "w": "hate crime",
+  "p": "n",
+  "i": "/ˈheɪt kraɪm/",
+  "m": "tội ác thù hận",
+  "e": "The attack on the mosque was investigated as a hate crime.",
+  "t": "Vụ tấn công nhà thờ Hồi giáo được điều tra như một tội ác thù hận."
+ },
+ {
+  "w": "uphold",
+  "p": "v",
+  "i": "/ʌpˈhoʊld/",
+  "m": "duy trì, bảo vệ (quyền, luật)",
+  "e": "Courts must uphold the rights of every citizen equally.",
+  "t": "Tòa án phải bảo vệ quyền của mọi công dân một cách bình đẳng."
+ },
+ {
+  "w": "conform",
+  "p": "v",
+  "i": "/kənˈfɔːrm/",
+  "m": "tuân theo, làm theo số đông",
+  "e": "Teenagers often feel pressure to conform to their peers.",
+  "t": "Thanh thiếu niên thường cảm thấy áp lực phải làm theo bạn bè đồng trang lứa."
+ },
+ {
+  "w": "impoverish",
+  "p": "v",
+  "i": "/ɪmˈpɑːvərɪʃ/",
+  "m": "làm nghèo đi, bần cùng hóa",
+  "e": "High rents can impoverish families who are already struggling.",
+  "t": "Tiền thuê nhà cao có thể bần cùng hóa những gia đình vốn đã chật vật."
+ },
+ {
+  "w": "systemic",
+  "p": "adj",
+  "i": "/sɪˈstemɪk/",
+  "m": "mang tính hệ thống",
+  "e": "The report revealed systemic racism within the police force.",
+  "t": "Báo cáo tiết lộ nạn phân biệt chủng tộc mang tính hệ thống trong lực lượng cảnh sát."
+ },
+ {
+  "w": "discriminatory",
+  "p": "adj",
+  "i": "/dɪˈskrɪmɪnətɔːri/",
+  "m": "mang tính phân biệt đối xử",
+  "e": "The new law bans discriminatory hiring practices.",
+  "t": "Luật mới cấm các hành vi tuyển dụng mang tính phân biệt đối xử."
+ },
+ {
+  "w": "progressive",
+  "p": "adj",
+  "i": "/prəˈɡresɪv/",
+  "m": "tiến bộ, cấp tiến",
+  "e": "The city is known for its progressive attitudes toward minorities.",
+  "t": "Thành phố nổi tiếng với thái độ tiến bộ đối với các nhóm thiểu số."
+ },
+ {
+  "w": "intolerant",
+  "p": "adj",
+  "i": "/ɪnˈtɑːlərənt/",
+  "m": "không khoan dung, cố chấp",
+  "e": "Some people remain intolerant of different religious beliefs.",
+  "t": "Một số người vẫn không khoan dung với các niềm tin tôn giáo khác."
+ },
+ {
+  "w": "tight-knit",
+  "p": "adj",
+  "i": "/ˌtaɪt ˈnɪt/",
+  "m": "gắn bó khăng khít",
+  "e": "She grew up in a tight-knit community where everyone helped each other.",
+  "t": "Cô lớn lên trong một cộng đồng gắn bó, nơi mọi người giúp đỡ lẫn nhau."
  }
 ]

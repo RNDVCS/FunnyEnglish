@@ -350,5 +350,133 @@
   "m": "dây chằng",
   "e": "The goalkeeper tore a knee ligament during training.",
   "t": "Thủ môn bị rách dây chằng đầu gối trong buổi tập."
+ },
+ {
+  "w": "odds",
+  "p": "n",
+  "i": "/ɑːdz/",
+  "m": "khả năng, tỷ lệ cược",
+  "e": "Against all odds, the underdogs won the final.",
+  "t": "Bất chấp mọi dự đoán, đội cửa dưới đã thắng trận chung kết."
+ },
+ {
+  "w": "scout",
+  "p": "n",
+  "i": "/skaʊt/",
+  "m": "người tuyển trạch tài năng",
+  "e": "A scout from a top club came to watch the young striker.",
+  "t": "Một tuyển trạch viên từ câu lạc bộ hàng đầu đã đến xem tiền đạo trẻ thi đấu."
+ },
+ {
+  "w": "rookie",
+  "p": "n",
+  "i": "/ˈrʊki/",
+  "m": "tân binh, vận động viên mới",
+  "e": "The rookie scored twice in his very first professional game.",
+  "t": "Tân binh ghi hai bàn ngay trong trận đấu chuyên nghiệp đầu tiên."
+ },
+ {
+  "w": "hat-trick",
+  "p": "n",
+  "i": "/ˈhæt trɪk/",
+  "m": "cú hat-trick (ghi ba bàn)",
+  "e": "The striker scored a hat-trick in the second half.",
+  "t": "Tiền đạo đã lập một cú hat-trick trong hiệp hai."
+ },
+ {
+  "w": "qualifier",
+  "p": "n",
+  "i": "/ˈkwɑːlɪfaɪɚ/",
+  "m": "trận vòng loại",
+  "e": "The team must win this qualifier to reach the finals.",
+  "t": "Đội phải thắng trận vòng loại này để vào vòng chung kết."
+ },
+ {
+  "w": "reflex",
+  "p": "n",
+  "i": "/ˈriːfleks/",
+  "m": "phản xạ",
+  "e": "Goalkeepers need lightning reflexes to stop powerful shots.",
+  "t": "Thủ môn cần phản xạ nhanh như chớp để cản những cú sút mạnh."
+ },
+ {
+  "w": "suspension",
+  "p": "n",
+  "i": "/səˈspenʃən/",
+  "m": "án treo giò, sự đình chỉ",
+  "e": "He received a three-match suspension for violent conduct.",
+  "t": "Anh ấy bị treo giò ba trận vì hành vi bạo lực."
+ },
+ {
+  "w": "winning streak",
+  "p": "n",
+  "i": "/ˈwɪnɪŋ ˌstriːk/",
+  "m": "chuỗi trận thắng",
+  "e": "Their winning streak finally ended after ten straight victories.",
+  "t": "Chuỗi trận thắng của họ cuối cùng cũng kết thúc sau mười chiến thắng liên tiếp."
+ },
+ {
+  "w": "equalize",
+  "p": "v",
+  "i": "/ˈiːkwəlaɪz/",
+  "m": "gỡ hòa",
+  "e": "The visitors equalized in the final minute of the match.",
+  "t": "Đội khách đã gỡ hòa ở phút cuối cùng của trận đấu."
+ },
+ {
+  "w": "thrash",
+  "p": "v",
+  "i": "/θræʃ/",
+  "m": "thắng đậm, đè bẹp",
+  "e": "Our team thrashed their rivals in the opening game.",
+  "t": "Đội chúng tôi đã đè bẹp đối thủ trong trận mở màn."
+ },
+ {
+  "w": "intercept",
+  "p": "v",
+  "i": "/ˌɪntɚˈsept/",
+  "m": "cắt bóng, chặn đường chuyền",
+  "e": "The defender intercepted the pass and started a quick attack.",
+  "t": "Hậu vệ cắt được đường chuyền và phát động một đợt tấn công nhanh."
+ },
+ {
+  "w": "dodge",
+  "p": "v",
+  "i": "/dɑːdʒ/",
+  "m": "né, tránh",
+  "e": "The boxer dodged every punch his opponent threw.",
+  "t": "Võ sĩ né được mọi cú đấm của đối thủ."
+ },
+ {
+  "w": "root for",
+  "p": "v",
+  "i": "/ˈruːt fɔːr/",
+  "m": "cổ vũ, ủng hộ",
+  "e": "The whole town is rooting for the local team tonight.",
+  "t": "Cả thị trấn đang cổ vũ cho đội nhà tối nay."
+ },
+ {
+  "w": "formidable",
+  "p": "adj",
+  "i": "/ˈfɔːrmɪdəbəl/",
+  "m": "đáng gờm, ghê gớm",
+  "e": "The champions will be formidable opponents in the final.",
+  "t": "Đội vô địch sẽ là đối thủ đáng gờm trong trận chung kết."
+ },
+ {
+  "w": "reigning",
+  "p": "adj",
+  "i": "/ˈreɪnɪŋ/",
+  "m": "đương kim (vô địch)",
+  "e": "The reigning champion defended her title with ease.",
+  "t": "Đương kim vô địch đã bảo vệ danh hiệu một cách dễ dàng."
+ },
+ {
+  "w": "invincible",
+  "p": "adj",
+  "i": "/ɪnˈvɪnsəbəl/",
+  "m": "bất khả chiến bại",
+  "e": "After twenty wins in a row, the team seemed invincible.",
+  "t": "Sau hai mươi trận thắng liên tiếp, đội bóng dường như bất khả chiến bại."
  }
 ]

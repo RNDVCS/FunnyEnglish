@@ -254,5 +254,69 @@
   "m": "đầy rẫy tội phạm",
   "e": "Many families are moving out of crime-ridden neighborhoods.",
   "t": "Nhiều gia đình đang chuyển khỏi những khu phố đầy rẫy tội phạm."
+ },
+ {
+  "w": "unpunished",
+  "p": "adj",
+  "i": "/ʌnˈpʌnɪʃt/",
+  "m": "không bị trừng phạt",
+  "e": "Too many serious crimes still go unpunished.",
+  "t": "Quá nhiều tội ác nghiêm trọng vẫn không bị trừng phạt."
+ },
+ {
+  "w": "non-violent",
+  "p": "adj",
+  "i": "/ˌnɑːnˈvaɪələnt/",
+  "m": "không dùng bạo lực",
+  "e": "Non-violent offenders could do community service instead of prison.",
+  "t": "Những người phạm tội không dùng bạo lực có thể làm lao động công ích thay vì ngồi tù."
+ },
+ {
+  "w": "intimidate",
+  "p": "v",
+  "i": "/ɪnˈtɪmɪdeɪt/",
+  "m": "đe dọa, uy hiếp",
+  "e": "Local gangs often intimidate small shop owners.",
+  "t": "Các băng nhóm địa phương thường đe dọa những chủ cửa hàng nhỏ."
+ },
+ {
+  "w": "firearm",
+  "p": "n",
+  "i": "/ˈfaɪərɑːrm/",
+  "m": "súng, vũ khí",
+  "e": "Strict laws on firearms can reduce violent crime.",
+  "t": "Luật nghiêm ngặt về súng đạn có thể làm giảm tội phạm bạo lực."
+ },
+ {
+  "w": "lawless",
+  "p": "adj",
+  "i": "/ˈlɔːləs/",
+  "m": "vô pháp luật, hỗn loạn",
+  "e": "Some parts of the city became almost lawless at night.",
+  "t": "Một số khu vực của thành phố trở nên gần như vô pháp luật vào ban đêm."
+ },
+ {
+  "w": "drink-driving",
+  "p": "n",
+  "i": "/ˌdrɪŋk ˈdraɪvɪŋ/",
+  "m": "lái xe khi say rượu",
+  "e": "Drink-driving causes thousands of deaths on the roads every year.",
+  "t": "Lái xe khi say rượu gây ra hàng nghìn ca tử vong trên đường mỗi năm."
+ },
+ {
+  "w": "organized crime",
+  "p": "n",
+  "i": "/ˌɔːrɡənaɪzd ˈkraɪm/",
+  "m": "tội phạm có tổ chức",
+  "e": "Organized crime groups often make money from drugs.",
+  "t": "Các nhóm tội phạm có tổ chức thường kiếm tiền từ ma túy."
+ },
+ {
+  "w": "police presence",
+  "p": "n",
+  "i": "/pəˈliːs ˌprezəns/",
+  "m": "sự hiện diện của cảnh sát",
+  "e": "A strong police presence makes the streets feel safer.",
+  "t": "Sự hiện diện mạnh mẽ của cảnh sát khiến đường phố có cảm giác an toàn hơn."
  }
 ]

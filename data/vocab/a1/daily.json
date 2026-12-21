@@ -254,5 +254,69 @@
   "m": "chăn, mền",
   "e": "It is cold, so I need a blanket.",
   "t": "Trời lạnh nên tôi cần một cái chăn."
+ },
+ {
+  "w": "always",
+  "p": "adv",
+  "i": "/ˈɔːlweɪz/",
+  "m": "luôn luôn",
+  "e": "I always brush my teeth after breakfast.",
+  "t": "Tôi luôn đánh răng sau bữa sáng."
+ },
+ {
+  "w": "usually",
+  "p": "adv",
+  "i": "/ˈjuːʒuəli/",
+  "m": "thường thường, thông thường",
+  "e": "I usually walk to school.",
+  "t": "Tôi thường đi bộ đến trường."
+ },
+ {
+  "w": "often",
+  "p": "adv",
+  "i": "/ˈɔːfən/",
+  "m": "hay, thường xuyên",
+  "e": "My father often cooks on Sundays.",
+  "t": "Bố tôi hay nấu ăn vào Chủ nhật."
+ },
+ {
+  "w": "sometimes",
+  "p": "adv",
+  "i": "/ˈsʌmtaɪmz/",
+  "m": "thỉnh thoảng, đôi khi",
+  "e": "I sometimes read before bed.",
+  "t": "Thỉnh thoảng tôi đọc sách trước khi ngủ."
+ },
+ {
+  "w": "never",
+  "p": "adv",
+  "i": "/ˈnevər/",
+  "m": "không bao giờ",
+  "e": "She never drinks coffee at night.",
+  "t": "Cô ấy không bao giờ uống cà phê vào buổi tối."
+ },
+ {
+  "w": "day",
+  "p": "n",
+  "i": "/deɪ/",
+  "m": "ngày",
+  "e": "What do you do every day?",
+  "t": "Bạn làm gì mỗi ngày?"
+ },
+ {
+  "w": "toothbrush",
+  "p": "n",
+  "i": "/ˈtuːθbrʌʃ/",
+  "m": "bàn chải đánh răng",
+  "e": "My toothbrush is in the bathroom.",
+  "t": "Bàn chải đánh răng của tôi ở trong phòng tắm."
+ },
+ {
+  "w": "go to bed",
+  "p": "phr",
+  "i": "/ɡoʊ tə bed/",
+  "m": "đi ngủ",
+  "e": "Children should go to bed early.",
+  "t": "Trẻ em nên đi ngủ sớm."
  }
 ]

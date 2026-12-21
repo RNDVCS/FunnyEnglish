@@ -350,5 +350,133 @@
   "m": "công ty, hãng",
   "e": "Many foreign firms have opened factories in Vietnam.",
   "t": "Nhiều công ty nước ngoài đã mở nhà máy tại Việt Nam."
+ },
+ {
+  "w": "bank account",
+  "p": "n",
+  "i": "/ˈbæŋk əˌkaʊnt/",
+  "m": "tài khoản ngân hàng",
+  "e": "You need a bank account to receive your salary.",
+  "t": "Bạn cần có tài khoản ngân hàng để nhận lương."
+ },
+ {
+  "w": "annual",
+  "p": "adj",
+  "i": "/ˈænjuəl/",
+  "m": "hằng năm",
+  "e": "The annual report shows that sales went up.",
+  "t": "Báo cáo thường niên cho thấy doanh số đã tăng."
+ },
+ {
+  "w": "gain",
+  "p": "v",
+  "i": "/ɡeɪn/",
+  "m": "giành được, có thêm",
+  "e": "The company gained many new customers last year.",
+  "t": "Công ty đã có thêm nhiều khách hàng mới vào năm ngoái."
+ },
+ {
+  "w": "manufacturer",
+  "p": "n",
+  "i": "/ˌmænjəˈfæktʃərər/",
+  "m": "nhà sản xuất",
+  "e": "The car manufacturer opened a new factory in the south.",
+  "t": "Hãng sản xuất ô tô đã mở một nhà máy mới ở miền Nam."
+ },
+ {
+  "w": "cargo",
+  "p": "n",
+  "i": "/ˈkɑːrɡoʊ/",
+  "m": "hàng hóa (chở trên tàu)",
+  "e": "Large ships carry cargo between the two ports.",
+  "t": "Những con tàu lớn chở hàng hóa giữa hai cảng."
+ },
+ {
+  "w": "percentage",
+  "p": "n",
+  "i": "/pərˈsentɪdʒ/",
+  "m": "tỷ lệ phần trăm",
+  "e": "A large percentage of the population works in farming.",
+  "t": "Một tỷ lệ lớn dân số làm nghề nông."
+ },
+ {
+  "w": "insurance",
+  "p": "n",
+  "i": "/ɪnˈʃʊrəns/",
+  "m": "bảo hiểm",
+  "e": "Car insurance has become more expensive this year.",
+  "t": "Bảo hiểm ô tô đã đắt hơn trong năm nay."
+ },
+ {
+  "w": "fortune",
+  "p": "n",
+  "i": "/ˈfɔːrtʃən/",
+  "m": "gia tài, khối tài sản lớn",
+  "e": "He made a fortune by selling computer games.",
+  "t": "Anh ấy kiếm được cả một gia tài nhờ bán trò chơi điện tử."
+ },
+ {
+  "w": "minimum",
+  "p": "adj",
+  "i": "/ˈmɪnɪməm/",
+  "m": "tối thiểu",
+  "e": "The government raised the minimum wage this year.",
+  "t": "Chính phủ đã tăng mức lương tối thiểu trong năm nay."
+ },
+ {
+  "w": "shipment",
+  "p": "n",
+  "i": "/ˈʃɪpmənt/",
+  "m": "lô hàng",
+  "e": "The shipment of coffee arrived at the port on time.",
+  "t": "Lô hàng cà phê đã đến cảng đúng hạn."
+ },
+ {
+  "w": "quarterly",
+  "p": "adj",
+  "i": "/ˈkwɔːrtərli/",
+  "m": "hằng quý",
+  "e": "The company publishes its quarterly results today.",
+  "t": "Hôm nay công ty công bố kết quả kinh doanh hằng quý."
+ },
+ {
+  "w": "own",
+  "p": "v",
+  "i": "/oʊn/",
+  "m": "sở hữu",
+  "e": "The state owns most of the large banks.",
+  "t": "Nhà nước sở hữu phần lớn các ngân hàng lớn."
+ },
+ {
+  "w": "run out",
+  "p": "phr",
+  "i": "/rʌn ˈaʊt/",
+  "m": "cạn kiệt, hết",
+  "e": "Many small companies may run out of money this year.",
+  "t": "Nhiều công ty nhỏ có thể cạn tiền trong năm nay."
+ },
+ {
+  "w": "pay off",
+  "p": "phr",
+  "i": "/peɪ ˈɔːf/",
+  "m": "trả hết (nợ)",
+  "e": "It took him ten years to pay off the loan.",
+  "t": "Anh ấy mất mười năm để trả hết khoản vay."
+ },
+ {
+  "w": "overall",
+  "p": "adj",
+  "i": "/ˌoʊvərˈɔːl/",
+  "m": "tổng thể, toàn bộ",
+  "e": "The overall cost of the project was too high.",
+  "t": "Tổng chi phí của dự án quá cao."
+ },
+ {
+  "w": "accounting",
+  "p": "n",
+  "i": "/əˈkaʊntɪŋ/",
+  "m": "kế toán",
+  "e": "He works in the accounting department of a bank.",
+  "t": "Anh ấy làm việc ở phòng kế toán của một ngân hàng."
  }
 ]

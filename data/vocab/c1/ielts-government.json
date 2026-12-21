@@ -254,5 +254,69 @@
   "m": "lệnh cấm, sự cấm đoán",
   "e": "A total prohibition on alcohol rarely works in practice.",
   "t": "Lệnh cấm rượu hoàn toàn hiếm khi hiệu quả trên thực tế."
+ },
+ {
+  "w": "legislative",
+  "p": "adj",
+  "i": "/ˈlɛdʒɪsˌleɪtɪv/",
+  "m": "thuộc về lập pháp",
+  "e": "Stronger legislative action is needed to protect consumers from online fraud.",
+  "t": "Cần có hành động lập pháp mạnh mẽ hơn để bảo vệ người tiêu dùng khỏi lừa đảo trực tuyến."
+ },
+ {
+  "w": "imposition",
+  "p": "n",
+  "i": "/ˌɪmpəˈzɪʃən/",
+  "m": "sự áp đặt (thuế, luật)",
+  "e": "The imposition of a tax on sugary drinks proved surprisingly popular.",
+  "t": "Việc áp thuế lên đồ uống có đường hóa ra lại được ủng hộ một cách bất ngờ."
+ },
+ {
+  "w": "inefficiency",
+  "p": "n",
+  "i": "/ˌɪnɪˈfɪʃənsi/",
+  "m": "sự kém hiệu quả",
+  "e": "Critics blame bureaucratic inefficiency for the long delays in public projects.",
+  "t": "Các nhà phê bình đổ lỗi cho sự kém hiệu quả của bộ máy hành chính về những chậm trễ kéo dài trong các dự án công."
+ },
+ {
+  "w": "compliance",
+  "p": "n",
+  "i": "/kəmˈplaɪəns/",
+  "m": "sự tuân thủ",
+  "e": "Strict inspections are needed to ensure compliance with safety regulations.",
+  "t": "Cần kiểm tra nghiêm ngặt để đảm bảo sự tuân thủ các quy định an toàn."
+ },
+ {
+  "w": "contentious",
+  "p": "adj",
+  "i": "/kənˈtɛnʃəs/",
+  "m": "gây tranh cãi",
+  "e": "Raising the retirement age remains a highly contentious issue.",
+  "t": "Việc nâng tuổi nghỉ hưu vẫn là một vấn đề gây nhiều tranh cãi."
+ },
+ {
+  "w": "scrap",
+  "p": "v",
+  "i": "/skræp/",
+  "m": "hủy bỏ, bãi bỏ",
+  "e": "The government decided to scrap the unpopular tax after mass protests.",
+  "t": "Chính phủ quyết định bãi bỏ loại thuế không được lòng dân sau các cuộc biểu tình lớn."
+ },
+ {
+  "w": "austerity measures",
+  "p": "n",
+  "i": "/ɔˈstɛrəti ˈmɛʒərz/",
+  "m": "các biện pháp thắt lưng buộc bụng",
+  "e": "Harsh austerity measures led to deep cuts in hospitals and schools.",
+  "t": "Các biện pháp thắt lưng buộc bụng khắc nghiệt đã dẫn đến cắt giảm sâu ngân sách bệnh viện và trường học."
+ },
+ {
+  "w": "civil liberties",
+  "p": "n",
+  "i": "/ˈsɪvəl ˈlɪbərtiz/",
+  "m": "các quyền tự do dân sự",
+  "e": "Mass surveillance programs raise serious concerns about civil liberties.",
+  "t": "Các chương trình giám sát đại trà làm dấy lên lo ngại nghiêm trọng về các quyền tự do dân sự."
  }
 ]

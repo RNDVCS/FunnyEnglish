@@ -254,5 +254,69 @@
   "m": "hội nghị trực tuyến qua video",
   "e": "Videoconferencing has reduced the need for expensive business travel.",
   "t": "Họp trực tuyến qua video đã giảm bớt nhu cầu đi công tác tốn kém."
+ },
+ {
+  "w": "advent",
+  "p": "n",
+  "i": "/ˈædvɛnt/",
+  "m": "sự ra đời, xuất hiện",
+  "e": "The advent of smartphones has transformed the way people communicate.",
+  "t": "Sự ra đời của điện thoại thông minh đã thay đổi cách con người giao tiếp."
+ },
+ {
+  "w": "outpace",
+  "p": "v",
+  "i": "/ˌaʊtˈpeɪs/",
+  "m": "vượt nhanh hơn, bỏ xa",
+  "e": "Technological change often outpaces the ability of lawmakers to regulate it.",
+  "t": "Sự thay đổi công nghệ thường diễn ra nhanh hơn khả năng quản lý của các nhà làm luật."
+ },
+ {
+  "w": "digitization",
+  "p": "n",
+  "i": "/ˌdɪdʒətəˈzeɪʃən/",
+  "m": "sự số hóa",
+  "e": "The digitization of public services has made paperwork far less time-consuming.",
+  "t": "Việc số hóa các dịch vụ công đã giúp thủ tục giấy tờ đỡ tốn thời gian hơn nhiều."
+ },
+ {
+  "w": "infringement",
+  "p": "n",
+  "i": "/ɪnˈfrɪndʒmənt/",
+  "m": "sự xâm phạm, vi phạm",
+  "e": "Constant online tracking is an infringement of our right to privacy.",
+  "t": "Việc theo dõi trực tuyến liên tục là sự xâm phạm quyền riêng tư của chúng ta."
+ },
+ {
+  "w": "data privacy",
+  "p": "n",
+  "i": "/ˈdeɪtə ˈpraɪvəsi/",
+  "m": "quyền riêng tư dữ liệu",
+  "e": "Stricter laws on data privacy are needed to protect ordinary users.",
+  "t": "Cần có luật nghiêm ngặt hơn về quyền riêng tư dữ liệu để bảo vệ người dùng bình thường."
+ },
+ {
+  "w": "seamlessly",
+  "p": "adv",
+  "i": "/ˈsimləsli/",
+  "m": "một cách liền mạch, trơn tru",
+  "e": "Modern devices connect seamlessly, allowing users to switch between them easily.",
+  "t": "Các thiết bị hiện đại kết nối liền mạch, giúp người dùng chuyển đổi giữa chúng dễ dàng."
+ },
+ {
+  "w": "data-driven",
+  "p": "adj",
+  "i": "/ˈdeɪtə ˌdrɪvən/",
+  "m": "dựa trên dữ liệu",
+  "e": "Data-driven decision making has become standard practice in most large companies.",
+  "t": "Ra quyết định dựa trên dữ liệu đã trở thành thông lệ ở hầu hết các công ty lớn."
+ },
+ {
+  "w": "screen addiction",
+  "p": "n",
+  "i": "/ˈskrin əˈdɪkʃən/",
+  "m": "chứng nghiện màn hình",
+  "e": "Screen addiction among teenagers has been linked to poor sleep and anxiety.",
+  "t": "Chứng nghiện màn hình ở thanh thiếu niên có liên quan đến giấc ngủ kém và lo âu."
  }
 ]

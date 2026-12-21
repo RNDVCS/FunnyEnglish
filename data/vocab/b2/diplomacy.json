@@ -350,5 +350,133 @@
   "m": "chuyến thăm cấp nhà nước",
   "e": "The Japanese emperor made a state visit to Vietnam.",
   "t": "Nhật hoàng đã có chuyến thăm cấp nhà nước tới Việt Nam."
+ },
+ {
+  "w": "escalate",
+  "p": "v",
+  "i": "/ˈeskəleɪt/",
+  "m": "leo thang",
+  "e": "Both sides must act carefully so the conflict does not escalate.",
+  "t": "Cả hai bên phải hành động thận trọng để xung đột không leo thang."
+ },
+ {
+  "w": "propose",
+  "p": "v",
+  "i": "/prəˈpoʊz/",
+  "m": "đề xuất",
+  "e": "The minister will propose a new plan at the summit.",
+  "t": "Bộ trưởng sẽ đề xuất một kế hoạch mới tại hội nghị thượng đỉnh."
+ },
+ {
+  "w": "assure",
+  "p": "v",
+  "i": "/əˈʃʊr/",
+  "m": "cam đoan, trấn an",
+  "e": "The ambassador tried to assure the public that relations were good.",
+  "t": "Đại sứ cố gắng trấn an dư luận rằng quan hệ hai nước vẫn tốt đẹp."
+ },
+ {
+  "w": "vow",
+  "p": "v",
+  "i": "/vaʊ/",
+  "m": "thề, cam kết",
+  "e": "Both leaders vow to work together for lasting peace.",
+  "t": "Hai nhà lãnh đạo thề cùng nhau hợp tác vì hòa bình lâu dài."
+ },
+ {
+  "w": "break off",
+  "p": "v",
+  "i": "/breɪk ˈɔːf/",
+  "m": "cắt đứt (quan hệ)",
+  "e": "The two countries decided to break off diplomatic relations.",
+  "t": "Hai nước quyết định cắt đứt quan hệ ngoại giao."
+ },
+ {
+  "w": "neutral",
+  "p": "adj",
+  "i": "/ˈnuːtrəl/",
+  "m": "trung lập",
+  "e": "Switzerland stayed neutral during both world wars.",
+  "t": "Thụy Sĩ giữ vị thế trung lập trong cả hai cuộc thế chiến."
+ },
+ {
+  "w": "allied",
+  "p": "adj",
+  "i": "/ˈælaɪd/",
+  "m": "thuộc đồng minh",
+  "e": "The allied nations met to discuss their joint defense.",
+  "t": "Các quốc gia đồng minh đã họp để thảo luận về việc phòng thủ chung."
+ },
+ {
+  "w": "regional",
+  "p": "adj",
+  "i": "/ˈriːdʒənəl/",
+  "m": "thuộc khu vực",
+  "e": "The meeting focused on regional security in Southeast Asia.",
+  "t": "Cuộc họp tập trung vào vấn đề an ninh khu vực ở Đông Nam Á."
+ },
+ {
+  "w": "truce",
+  "p": "n",
+  "i": "/truːs/",
+  "m": "cuộc đình chiến",
+  "e": "The two sides agreed to a short truce during the holiday.",
+  "t": "Hai bên đồng ý đình chiến ngắn ngày trong dịp lễ."
+ },
+ {
+  "w": "consul",
+  "p": "n",
+  "i": "/ˈkɑːnsəl/",
+  "m": "lãnh sự",
+  "e": "The consul helped the stranded tourists return home.",
+  "t": "Ngài lãnh sự đã giúp những du khách bị mắc kẹt trở về nhà."
+ },
+ {
+  "w": "courtesy",
+  "p": "n",
+  "i": "/ˈkɜːrtəsi/",
+  "m": "phép lịch sự, xã giao",
+  "e": "The president paid a courtesy visit to the king.",
+  "t": "Tổng thống đã có chuyến thăm xã giao nhà vua."
+ },
+ {
+  "w": "misunderstanding",
+  "p": "n",
+  "i": "/ˌmɪsʌndərˈstændɪŋ/",
+  "m": "sự hiểu lầm",
+  "e": "A small misunderstanding almost caused a serious dispute.",
+  "t": "Một sự hiểu lầm nhỏ suýt gây ra tranh chấp nghiêm trọng."
+ },
+ {
+  "w": "stability",
+  "p": "n",
+  "i": "/stəˈbɪləti/",
+  "m": "sự ổn định",
+  "e": "Trade between neighbors helps maintain stability in the region.",
+  "t": "Thương mại giữa các nước láng giềng giúp duy trì sự ổn định trong khu vực."
+ },
+ {
+  "w": "peacekeeper",
+  "p": "n",
+  "i": "/ˈpiːskiːpər/",
+  "m": "lính gìn giữ hòa bình",
+  "e": "The peacekeeper helped local families return to their village.",
+  "t": "Người lính gìn giữ hòa bình đã giúp các gia đình địa phương trở về làng."
+ },
+ {
+  "w": "national anthem",
+  "p": "n",
+  "i": "/ˌnæʃənəl ˈænθəm/",
+  "m": "quốc ca",
+  "e": "Everyone stood up when the national anthem was played.",
+  "t": "Mọi người đứng dậy khi quốc ca vang lên."
+ },
+ {
+  "w": "common ground",
+  "p": "n",
+  "i": "/ˌkɑːmən ˈɡraʊnd/",
+  "m": "điểm chung",
+  "e": "The negotiators finally found some common ground.",
+  "t": "Các nhà đàm phán cuối cùng đã tìm được một số điểm chung."
  }
 ]

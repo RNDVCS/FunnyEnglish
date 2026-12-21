@@ -254,5 +254,69 @@
   "m": "khủng hoảng nhà ở",
   "e": "Young professionals are the hardest hit by the current housing crisis.",
   "t": "Những người trẻ đi làm là đối tượng chịu ảnh hưởng nặng nề nhất bởi cuộc khủng hoảng nhà ở hiện nay."
+ },
+ {
+  "w": "revitalize",
+  "p": "v",
+  "i": "/riˈvaɪtəˌlaɪz/",
+  "m": "hồi sinh, làm sống lại",
+  "e": "The council plans to revitalize the old docks with shops and parks.",
+  "t": "Hội đồng thành phố dự định hồi sinh khu bến cảng cũ bằng các cửa hàng và công viên."
+ },
+ {
+  "w": "inner-city",
+  "p": "adj",
+  "i": "/ˌɪnərˈsɪti/",
+  "m": "thuộc khu nội đô nghèo",
+  "e": "Many inner-city schools struggle with overcrowding and limited funding.",
+  "t": "Nhiều trường học ở khu nội đô nghèo phải vật lộn với tình trạng quá tải và kinh phí hạn hẹp."
+ },
+ {
+  "w": "alienating",
+  "p": "adj",
+  "i": "/ˈeɪliəˌneɪtɪŋ/",
+  "m": "khiến thấy xa lạ, cô lập",
+  "e": "Life in a huge, impersonal city can be deeply alienating.",
+  "t": "Cuộc sống ở một thành phố khổng lồ, lạnh lùng có thể khiến người ta thấy vô cùng xa lạ, cô độc."
+ },
+ {
+  "w": "gridlocked",
+  "p": "adj",
+  "i": "/ˈɡrɪdˌlɑkt/",
+  "m": "tắc nghẽn hoàn toàn",
+  "e": "During rush hour the city center becomes completely gridlocked.",
+  "t": "Vào giờ cao điểm, trung tâm thành phố bị tắc nghẽn hoàn toàn."
+ },
+ {
+  "w": "underinvestment",
+  "p": "n",
+  "i": "/ˌʌndərɪnˈvɛstmənt/",
+  "m": "sự đầu tư không đủ",
+  "e": "Decades of underinvestment have left public transport in a poor state.",
+  "t": "Nhiều thập kỷ đầu tư không đủ đã khiến giao thông công cộng xuống cấp."
+ },
+ {
+  "w": "segregated",
+  "p": "adj",
+  "i": "/ˈsɛɡrəˌɡeɪtɪd/",
+  "m": "bị phân tách, tách biệt",
+  "e": "Rapid urbanization has produced cities segregated by wealth and class.",
+  "t": "Đô thị hóa nhanh chóng đã tạo ra những thành phố bị phân tách theo giàu nghèo và giai cấp."
+ },
+ {
+  "w": "planning permission",
+  "p": "n",
+  "i": "/ˈplænɪŋ pərˈmɪʃən/",
+  "m": "giấy phép xây dựng",
+  "e": "Developers must obtain planning permission before building on green land.",
+  "t": "Các chủ đầu tư phải xin giấy phép xây dựng trước khi xây trên đất xanh."
+ },
+ {
+  "w": "public space",
+  "p": "n",
+  "i": "/ˈpʌblɪk ˈspeɪs/",
+  "m": "không gian công cộng",
+  "e": "Well-designed public space encourages residents to interact with their neighbors.",
+  "t": "Không gian công cộng được thiết kế tốt khuyến khích cư dân giao lưu với hàng xóm."
  }
 ]

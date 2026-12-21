@@ -350,5 +350,133 @@
   "m": "thuộc kiến tạo (địa chất)",
   "e": "Earthquakes occur when tectonic plates suddenly shift.",
   "t": "Động đất xảy ra khi các mảng kiến tạo đột ngột dịch chuyển."
+ },
+ {
+  "w": "membrane",
+  "p": "n",
+  "i": "/ˈmembreɪn/",
+  "m": "màng (tế bào)",
+  "e": "A thin membrane surrounds every cell in the body.",
+  "t": "Một lớp màng mỏng bao quanh mọi tế bào trong cơ thể."
+ },
+ {
+  "w": "metabolism",
+  "p": "n",
+  "i": "/məˈtæbəlɪzəm/",
+  "m": "sự trao đổi chất",
+  "e": "Regular exercise can speed up your metabolism significantly.",
+  "t": "Tập thể dục đều đặn có thể làm tăng đáng kể quá trình trao đổi chất."
+ },
+ {
+  "w": "photosynthesis",
+  "p": "n",
+  "i": "/ˌfoʊtoʊˈsɪnθəsɪs/",
+  "m": "sự quang hợp",
+  "e": "Plants use sunlight to make food through photosynthesis.",
+  "t": "Thực vật dùng ánh sáng mặt trời để tạo ra thức ăn nhờ quang hợp."
+ },
+ {
+  "w": "evaporation",
+  "p": "n",
+  "i": "/ɪˌvæpəˈreɪʃən/",
+  "m": "sự bay hơi",
+  "e": "Heat speeds up the evaporation of water from the lake.",
+  "t": "Nhiệt làm tăng tốc độ bay hơi của nước trong hồ."
+ },
+ {
+  "w": "corrosion",
+  "p": "n",
+  "i": "/kəˈroʊʒən/",
+  "m": "sự ăn mòn",
+  "e": "Salt water causes rapid corrosion of metal parts.",
+  "t": "Nước mặn gây ra sự ăn mòn nhanh chóng các bộ phận kim loại."
+ },
+ {
+  "w": "fermentation",
+  "p": "n",
+  "i": "/ˌfɜːrmenˈteɪʃən/",
+  "m": "sự lên men",
+  "e": "Yeast turns sugar into alcohol during fermentation.",
+  "t": "Men biến đường thành cồn trong quá trình lên men."
+ },
+ {
+  "w": "residue",
+  "p": "n",
+  "i": "/ˈrezɪduː/",
+  "m": "cặn, chất còn lại",
+  "e": "The chemical reaction left a white residue in the test tube.",
+  "t": "Phản ứng hóa học để lại một lớp cặn trắng trong ống nghiệm."
+ },
+ {
+  "w": "acceleration",
+  "p": "n",
+  "i": "/əkˌseləˈreɪʃən/",
+  "m": "gia tốc, sự tăng tốc",
+  "e": "The experiment measured the acceleration of a falling ball.",
+  "t": "Thí nghiệm đo gia tốc của một quả bóng đang rơi."
+ },
+ {
+  "w": "antibody",
+  "p": "n",
+  "i": "/ˈæntiˌbɑːdi/",
+  "m": "kháng thể",
+  "e": "The body produces an antibody to fight each new virus.",
+  "t": "Cơ thể tạo ra kháng thể để chống lại mỗi loại vi rút mới."
+ },
+ {
+  "w": "magnify",
+  "p": "v",
+  "i": "/ˈmæɡnɪfaɪ/",
+  "m": "phóng đại",
+  "e": "The microscope can magnify a sample a thousand times.",
+  "t": "Kính hiển vi có thể phóng đại mẫu vật lên một nghìn lần."
+ },
+ {
+  "w": "sterilize",
+  "p": "v",
+  "i": "/ˈsterəlaɪz/",
+  "m": "khử trùng, tiệt trùng",
+  "e": "Researchers sterilize all the equipment before each experiment.",
+  "t": "Các nhà nghiên cứu khử trùng mọi thiết bị trước mỗi thí nghiệm."
+ },
+ {
+  "w": "disprove",
+  "p": "v",
+  "i": "/dɪsˈpruːv/",
+  "m": "bác bỏ, chứng minh là sai",
+  "e": "New evidence may disprove the theory completely.",
+  "t": "Bằng chứng mới có thể bác bỏ hoàn toàn giả thuyết đó."
+ },
+ {
+  "w": "isolate",
+  "p": "v",
+  "i": "/ˈaɪsəleɪt/",
+  "m": "tách riêng, phân lập",
+  "e": "Scientists managed to isolate the gene responsible for the disease.",
+  "t": "Các nhà khoa học đã tách được gen gây ra căn bệnh này."
+ },
+ {
+  "w": "radioactive",
+  "p": "adj",
+  "i": "/ˌreɪdioʊˈæktɪv/",
+  "m": "phóng xạ",
+  "e": "Radioactive waste must be stored safely for thousands of years.",
+  "t": "Chất thải phóng xạ phải được lưu trữ an toàn trong hàng nghìn năm."
+ },
+ {
+  "w": "soluble",
+  "p": "adj",
+  "i": "/ˈsɑːljəbəl/",
+  "m": "hòa tan được",
+  "e": "Sugar is soluble in water, but sand is not.",
+  "t": "Đường tan được trong nước, nhưng cát thì không."
+ },
+ {
+  "w": "systematic",
+  "p": "adj",
+  "i": "/ˌsɪstəˈmætɪk/",
+  "m": "có hệ thống",
+  "e": "The team carried out a systematic study of the samples.",
+  "t": "Nhóm đã tiến hành một nghiên cứu có hệ thống về các mẫu vật."
  }
 ]

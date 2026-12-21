@@ -254,5 +254,69 @@
   "m": "sự kèm cặp, dìu dắt",
   "e": "Peer mentoring helps new students adapt to university life.",
   "t": "Việc các bạn cùng trang lứa kèm cặp giúp tân sinh viên thích nghi với cuộc sống đại học."
+ },
+ {
+  "w": "cultivate",
+  "p": "v",
+  "i": "/ˈkʌltəˌveɪt/",
+  "m": "nuôi dưỡng, trau dồi",
+  "e": "Schools should cultivate curiosity rather than simply transmit facts.",
+  "t": "Trường học nên nuôi dưỡng sự tò mò thay vì chỉ truyền đạt kiến thức."
+ },
+ {
+  "w": "stifle",
+  "p": "v",
+  "i": "/ˈstaɪfəl/",
+  "m": "kìm hãm, bóp nghẹt",
+  "e": "Critics argue that rigid exam systems stifle creativity in young learners.",
+  "t": "Các nhà phê bình cho rằng hệ thống thi cử cứng nhắc kìm hãm sự sáng tạo của người học trẻ."
+ },
+ {
+  "w": "conducive",
+  "p": "adj",
+  "i": "/kənˈdusɪv/",
+  "m": "có lợi cho, thuận lợi cho",
+  "e": "A quiet and well-equipped classroom is conducive to effective learning.",
+  "t": "Một lớp học yên tĩnh và được trang bị tốt sẽ thuận lợi cho việc học hiệu quả."
+ },
+ {
+  "w": "disengaged",
+  "p": "adj",
+  "i": "/ˌdɪsɪnˈɡeɪdʒd/",
+  "m": "thờ ơ, không hứng thú",
+  "e": "Students who feel disengaged in class are more likely to drop out.",
+  "t": "Học sinh cảm thấy thờ ơ trong lớp có nhiều khả năng bỏ học hơn."
+ },
+ {
+  "w": "competence",
+  "p": "n",
+  "i": "/ˈkɑmpətəns/",
+  "m": "năng lực",
+  "e": "Employers value practical competence as much as academic qualifications.",
+  "t": "Nhà tuyển dụng coi trọng năng lực thực tế ngang với bằng cấp học thuật."
+ },
+ {
+  "w": "mastery",
+  "p": "n",
+  "i": "/ˈmæstəri/",
+  "m": "sự thông thạo, tinh thông",
+  "e": "Achieving mastery of a foreign language requires years of consistent practice.",
+  "t": "Để thông thạo một ngoại ngữ cần nhiều năm luyện tập đều đặn."
+ },
+ {
+  "w": "vocational training",
+  "p": "n",
+  "i": "/voʊˈkeɪʃənəl ˈtreɪnɪŋ/",
+  "m": "đào tạo nghề",
+  "e": "Vocational training offers a valuable alternative to a university degree.",
+  "t": "Đào tạo nghề mang lại một lựa chọn thay thế giá trị cho tấm bằng đại học."
+ },
+ {
+  "w": "learning outcomes",
+  "p": "n",
+  "i": "/ˈlɜrnɪŋ ˈaʊtˌkʌmz/",
+  "m": "kết quả học tập",
+  "e": "Smaller classes tend to produce better learning outcomes for weaker students.",
+  "t": "Lớp học sĩ số nhỏ thường mang lại kết quả học tập tốt hơn cho học sinh yếu."
  }
 ]

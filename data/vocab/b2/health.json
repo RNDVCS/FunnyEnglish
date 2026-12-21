@@ -358,5 +358,125 @@
   "m": "nhiệt kế",
   "e": "Use a thermometer to check the baby's temperature.",
   "t": "Hãy dùng nhiệt kế để đo nhiệt độ cho em bé."
+ },
+ {
+  "w": "nauseous",
+  "p": "adj",
+  "i": "/ˈnɔːʃəs/",
+  "m": "buồn nôn",
+  "e": "The smell of the medicine made me feel nauseous.",
+  "t": "Mùi thuốc làm tôi thấy buồn nôn."
+ },
+ {
+  "w": "numb",
+  "p": "adj",
+  "i": "/nʌm/",
+  "m": "tê, tê cóng",
+  "e": "My fingers went numb in the freezing wind.",
+  "t": "Các ngón tay tôi tê cóng trong gió lạnh buốt."
+ },
+ {
+  "w": "stiff",
+  "p": "adj",
+  "i": "/stɪf/",
+  "m": "cứng, mỏi cơ",
+  "e": "My neck is stiff after sleeping in a strange position.",
+  "t": "Cổ tôi bị cứng sau khi ngủ sai tư thế."
+ },
+ {
+  "w": "hoarse",
+  "p": "adj",
+  "i": "/hɔːrs/",
+  "m": "khàn giọng",
+  "e": "Her voice was hoarse after a week with a bad cold.",
+  "t": "Giọng cô ấy khàn đi sau một tuần bị cảm nặng."
+ },
+ {
+  "w": "nearsighted",
+  "p": "adj",
+  "i": "/ˈnɪrsaɪtɪd/",
+  "m": "cận thị",
+  "e": "I am nearsighted, so I need glasses to drive.",
+  "t": "Tôi bị cận thị nên cần đeo kính khi lái xe."
+ },
+ {
+  "w": "shiver",
+  "p": "v",
+  "i": "/ˈʃɪvər/",
+  "m": "run, rùng mình",
+  "e": "The patient was shivering with a high fever.",
+  "t": "Bệnh nhân run lên vì sốt cao."
+ },
+ {
+  "w": "disinfect",
+  "p": "v",
+  "i": "/ˌdɪsɪnˈfekt/",
+  "m": "khử trùng",
+  "e": "The nurse disinfected the cut before covering it.",
+  "t": "Y tá khử trùng vết cắt trước khi băng lại."
+ },
+ {
+  "w": "stitches",
+  "p": "n",
+  "i": "/ˈstɪtʃɪz/",
+  "m": "mũi khâu",
+  "e": "He needed six stitches after falling off his bike.",
+  "t": "Anh ấy phải khâu sáu mũi sau khi ngã xe đạp."
+ },
+ {
+  "w": "stretcher",
+  "p": "n",
+  "i": "/ˈstretʃər/",
+  "m": "cáng cứu thương",
+  "e": "The injured player was carried off on a stretcher.",
+  "t": "Cầu thủ bị thương được khiêng ra ngoài bằng cáng."
+ },
+ {
+  "w": "ointment",
+  "p": "n",
+  "i": "/ˈɔɪntmənt/",
+  "m": "thuốc mỡ",
+  "e": "Put some ointment on the burn twice a day.",
+  "t": "Bôi một ít thuốc mỡ lên vết bỏng hai lần mỗi ngày."
+ },
+ {
+  "w": "heartbeat",
+  "p": "n",
+  "i": "/ˈhɑːrtbiːt/",
+  "m": "nhịp tim",
+  "e": "The doctor listened to the baby's heartbeat.",
+  "t": "Bác sĩ nghe nhịp tim của em bé."
+ },
+ {
+  "w": "liver",
+  "p": "n",
+  "i": "/ˈlɪvər/",
+  "m": "gan",
+  "e": "Drinking too much alcohol can damage your liver.",
+  "t": "Uống quá nhiều rượu có thể làm hại gan của bạn."
+ },
+ {
+  "w": "inhaler",
+  "p": "n",
+  "i": "/ɪnˈheɪlər/",
+  "m": "ống hít",
+  "e": "She always carries an inhaler because of her asthma.",
+  "t": "Cô ấy luôn mang theo ống hít vì bị hen suyễn."
+ },
+ {
+  "w": "blood test",
+  "p": "n",
+  "i": "/ˈblʌd test/",
+  "m": "xét nghiệm máu",
+  "e": "The doctor sent me for a blood test.",
+  "t": "Bác sĩ cho tôi đi xét nghiệm máu."
+ },
+ {
+  "w": "wear off",
+  "p": "phr",
+  "i": "/wer ˈɔːf/",
+  "m": "hết tác dụng, dịu dần",
+  "e": "The pain will return when the medicine wears off.",
+  "t": "Cơn đau sẽ trở lại khi thuốc hết tác dụng."
  }
 ]

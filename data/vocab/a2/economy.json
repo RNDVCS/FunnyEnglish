@@ -222,5 +222,77 @@
   "m": "việc bán hàng",
   "e": "Selling vegetables at the market is hard work.",
   "t": "Bán rau ở chợ là công việc vất vả."
+ },
+ {
+  "w": "cheque",
+  "p": "n",
+  "i": "/tʃek/",
+  "m": "séc, chi phiếu (Anh-Anh; Mỹ: check)",
+  "e": "My grandfather still pays his bills by cheque.",
+  "t": "Ông tôi vẫn thanh toán hóa đơn bằng séc."
+ },
+ {
+  "w": "buying",
+  "p": "n",
+  "i": "/ˈbaɪɪŋ/",
+  "m": "việc mua, sự mua bán",
+  "e": "Buying a house costs a lot of money.",
+  "t": "Mua một ngôi nhà tốn rất nhiều tiền."
+ },
+ {
+  "w": "best-selling",
+  "p": "adj",
+  "i": "/ˌbest ˈselɪŋ/",
+  "m": "bán chạy nhất",
+  "e": "This is our best-selling phone this year.",
+  "t": "Đây là chiếc điện thoại bán chạy nhất của chúng tôi năm nay."
+ },
+ {
+  "w": "fast-growing",
+  "p": "adj",
+  "i": "/ˌfæst ˈɡroʊɪŋ/",
+  "m": "phát triển nhanh",
+  "e": "Vietnam has a fast-growing economy.",
+  "t": "Việt Nam có nền kinh tế phát triển nhanh."
+ },
+ {
+  "w": "oilfield",
+  "p": "n",
+  "i": "/ˈɔɪlfiːld/",
+  "m": "mỏ dầu",
+  "e": "Many people work at the oilfield near the coast.",
+  "t": "Nhiều người làm việc ở mỏ dầu gần bờ biển."
+ },
+ {
+  "w": "teller",
+  "p": "n",
+  "i": "/ˈtelər/",
+  "m": "giao dịch viên ngân hàng",
+  "e": "The teller at the bank counted my money.",
+  "t": "Nhân viên giao dịch ở ngân hàng đếm tiền cho tôi."
+ },
+ {
+  "w": "maker",
+  "p": "n",
+  "i": "/ˈmeɪkər/",
+  "m": "nhà sản xuất, hãng sản xuất",
+  "e": "This company is a famous car maker.",
+  "t": "Công ty này là một hãng sản xuất ô tô nổi tiếng."
+ },
+ {
+  "w": "fishery",
+  "p": "n",
+  "i": "/ˈfɪʃəri/",
+  "m": "nghề cá, ngư trường",
+  "e": "The fishery gives jobs to many people here.",
+  "t": "Nghề cá mang lại việc làm cho nhiều người ở đây."
+ },
+ {
+  "w": "fish farm",
+  "p": "n",
+  "i": "/ˈfɪʃ fɑːrm/",
+  "m": "trang trại nuôi cá",
+  "e": "My uncle has a fish farm near the river.",
+  "t": "Chú tôi có một trang trại nuôi cá gần sông."
  }
 ]

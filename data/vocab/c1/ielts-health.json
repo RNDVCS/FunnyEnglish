@@ -254,5 +254,69 @@
   "m": "y học thay thế",
   "e": "Some patients turn to alternative medicine when conventional treatment fails.",
   "t": "Một số bệnh nhân tìm đến y học thay thế khi cách chữa trị thông thường thất bại."
+ },
+ {
+  "w": "afflict",
+  "p": "v",
+  "i": "/əˈflɪkt/",
+  "m": "gây khổ sở, hành hạ (bệnh tật)",
+  "e": "Obesity now afflicts millions of children in wealthy countries.",
+  "t": "Béo phì hiện đang hành hạ hàng triệu trẻ em ở các nước giàu."
+ },
+ {
+  "w": "uninsured",
+  "p": "adj",
+  "i": "/ˌʌnɪnˈʃʊrd/",
+  "m": "không có bảo hiểm",
+  "e": "Uninsured patients often delay treatment until their condition becomes serious.",
+  "t": "Bệnh nhân không có bảo hiểm thường trì hoãn điều trị cho đến khi bệnh trở nặng."
+ },
+ {
+  "w": "affordability",
+  "p": "n",
+  "i": "/əˌfɔrdəˈbɪləti/",
+  "m": "khả năng chi trả",
+  "e": "The affordability of medicine remains a major concern for poorer families.",
+  "t": "Khả năng chi trả tiền thuốc vẫn là mối lo lớn đối với các gia đình nghèo hơn."
+ },
+ {
+  "w": "therapeutic",
+  "p": "adj",
+  "i": "/ˌθɛrəˈpjutɪk/",
+  "m": "có tác dụng trị liệu",
+  "e": "Many people find gardening and outdoor exercise genuinely therapeutic.",
+  "t": "Nhiều người thấy làm vườn và tập thể dục ngoài trời thực sự có tác dụng trị liệu."
+ },
+ {
+  "w": "overindulgence",
+  "p": "n",
+  "i": "/ˌoʊvərɪnˈdʌldʒəns/",
+  "m": "sự ăn uống quá độ",
+  "e": "Overindulgence in sugary snacks contributes to tooth decay and weight gain.",
+  "t": "Việc ăn quá nhiều đồ ăn vặt ngọt góp phần gây sâu răng và tăng cân."
+ },
+ {
+  "w": "underserved",
+  "p": "adj",
+  "i": "/ˌʌndərˈsɜrvd/",
+  "m": "chưa được phục vụ đầy đủ",
+  "e": "Mobile clinics bring basic healthcare to underserved rural communities.",
+  "t": "Các phòng khám lưu động mang dịch vụ y tế cơ bản đến những cộng đồng nông thôn còn thiếu thốn."
+ },
+ {
+  "w": "risk factor",
+  "p": "n",
+  "i": "/ˈrɪsk ˌfæktər/",
+  "m": "yếu tố nguy cơ",
+  "e": "Smoking is the single greatest risk factor for lung cancer.",
+  "t": "Hút thuốc là yếu tố nguy cơ lớn nhất gây ung thư phổi."
+ },
+ {
+  "w": "early detection",
+  "p": "n",
+  "i": "/ˈɜrli dɪˈtɛkʃən/",
+  "m": "sự phát hiện sớm",
+  "e": "Regular screening allows for the early detection of many cancers.",
+  "t": "Khám sàng lọc định kỳ giúp phát hiện sớm nhiều loại ung thư."
  }
 ]

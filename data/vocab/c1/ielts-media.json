@@ -254,5 +254,69 @@
   "m": "quảng cáo nhờ người nổi tiếng",
   "e": "Celebrity endorsement can make even ordinary products seem desirable.",
   "t": "Việc người nổi tiếng quảng bá có thể khiến cả những sản phẩm bình thường trở nên hấp dẫn."
+ },
+ {
+  "w": "manipulation",
+  "p": "n",
+  "i": "/məˌnɪpjəˈleɪʃən/",
+  "m": "sự thao túng, chỉnh sửa",
+  "e": "Viewers should be alert to the manipulation of images in advertising.",
+  "t": "Người xem nên cảnh giác với việc chỉnh sửa, thao túng hình ảnh trong quảng cáo."
+ },
+ {
+  "w": "fabricated",
+  "p": "adj",
+  "i": "/ˈfæbrɪˌkeɪtɪd/",
+  "m": "bịa đặt, ngụy tạo",
+  "e": "The newspaper apologized after publishing a fabricated interview with a minister.",
+  "t": "Tờ báo đã xin lỗi sau khi đăng một cuộc phỏng vấn bịa đặt với một bộ trưởng."
+ },
+ {
+  "w": "baseless",
+  "p": "adj",
+  "i": "/ˈbeɪsləs/",
+  "m": "vô căn cứ",
+  "e": "The celebrity dismissed the tabloid rumors as completely baseless.",
+  "t": "Người nổi tiếng bác bỏ những tin đồn trên báo lá cải là hoàn toàn vô căn cứ."
+ },
+ {
+  "w": "stereotypical",
+  "p": "adj",
+  "i": "/ˌstɛriəˈtɪpɪkəl/",
+  "m": "rập khuôn, theo khuôn mẫu",
+  "e": "Television dramas still often show women in stereotypical roles.",
+  "t": "Phim truyền hình vẫn thường khắc họa phụ nữ trong những vai trò rập khuôn."
+ },
+ {
+  "w": "polarized",
+  "p": "adj",
+  "i": "/ˈpoʊləˌraɪzd/",
+  "m": "bị phân cực",
+  "e": "Partisan news channels have made public debate increasingly polarized.",
+  "t": "Các kênh tin tức thiên vị đảng phái đã khiến tranh luận công khai ngày càng phân cực."
+ },
+ {
+  "w": "downplay",
+  "p": "v",
+  "i": "/ˈdaʊnˌpleɪ/",
+  "m": "xem nhẹ, giảm nhẹ",
+  "e": "Some outlets downplay stories that might embarrass their advertisers.",
+  "t": "Một số cơ quan báo chí xem nhẹ những tin có thể gây bất lợi cho các nhà quảng cáo của họ."
+ },
+ {
+  "w": "demonize",
+  "p": "v",
+  "i": "/ˈdiməˌnaɪz/",
+  "m": "bôi xấu, quỷ hóa",
+  "e": "Sections of the press regularly demonize immigrants and asylum seekers.",
+  "t": "Một bộ phận báo chí thường xuyên bôi xấu người nhập cư và người xin tị nạn."
+ },
+ {
+  "w": "media bias",
+  "p": "n",
+  "i": "/ˈmidiə ˈbaɪəs/",
+  "m": "sự thiên vị của truyền thông",
+  "e": "Media bias can shape how voters perceive political candidates.",
+  "t": "Sự thiên vị của truyền thông có thể định hình cách cử tri nhìn nhận các ứng cử viên."
  }
 ]

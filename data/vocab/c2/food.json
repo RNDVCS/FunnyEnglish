@@ -350,5 +350,133 @@
   "m": "món khai vị",
   "e": "Waiters circulated with trays of hors d'oeuvres before the speeches.",
   "t": "Bồi bàn đi vòng quanh với những khay món khai vị trước các bài phát biểu."
+ },
+ {
+  "w": "sustenance",
+  "p": "n",
+  "i": "/ˈsʌstənəns/",
+  "m": "thức ăn nuôi sống, chất dinh dưỡng",
+  "e": "The stranded hikers relied on wild berries for sustenance.",
+  "t": "Những người leo núi bị mắc kẹt phải sống nhờ quả mọng dại."
+ },
+ {
+  "w": "sommelier",
+  "p": "n",
+  "i": "/ˌsʌməlˈjeɪ/",
+  "m": "chuyên gia rượu vang nhà hàng",
+  "e": "The sommelier recommended a crisp white wine to accompany the fish.",
+  "t": "Chuyên gia rượu vang gợi ý một loại vang trắng thanh mát để dùng kèm món cá."
+ },
+ {
+  "w": "dollop",
+  "p": "n",
+  "i": "/ˈdɑːləp/",
+  "m": "một thìa đầy, một cục",
+  "e": "Serve the warm pie with a generous dollop of cream.",
+  "t": "Hãy dọn chiếc bánh nướng còn ấm kèm một thìa kem thật đầy."
+ },
+ {
+  "w": "hankering",
+  "p": "n",
+  "i": "/ˈhæŋkərɪŋ/",
+  "m": "sự thèm muốn, khao khát",
+  "e": "I have a sudden hankering for my mother's chicken soup.",
+  "t": "Tôi bỗng thèm món súp gà mẹ nấu."
+ },
+ {
+  "w": "dregs",
+  "p": "n",
+  "i": "/dreɡz/",
+  "m": "cặn, phần cặn bã cuối cùng",
+  "e": "He drained his coffee and left only the bitter dregs.",
+  "t": "Anh ấy uống cạn cà phê, chỉ để lại chút cặn đắng."
+ },
+ {
+  "w": "smidgen",
+  "p": "n",
+  "i": "/ˈsmɪdʒən/",
+  "m": "một chút xíu, một tí",
+  "e": "Add just a smidgen of chili to give the sauce some warmth.",
+  "t": "Thêm một chút xíu ớt để nước sốt có vị ấm nồng."
+ },
+ {
+  "w": "guzzle",
+  "p": "v",
+  "i": "/ˈɡʌzəl/",
+  "m": "tu ừng ực, ăn uống ngấu nghiến",
+  "e": "The kids guzzled soda all afternoon at the birthday party.",
+  "t": "Bọn trẻ tu nước ngọt ừng ực suốt buổi chiều ở bữa tiệc sinh nhật."
+ },
+ {
+  "w": "baste",
+  "p": "v",
+  "i": "/beɪst/",
+  "m": "phết nước sốt khi nướng",
+  "e": "Remember to baste the turkey with its juices every half hour.",
+  "t": "Nhớ phết nước thịt lên con gà tây cứ nửa tiếng một lần."
+ },
+ {
+  "w": "sear",
+  "p": "v",
+  "i": "/sɪr/",
+  "m": "áp chảo lửa lớn, làm xém mặt",
+  "e": "Sear the steak over high heat to lock in the flavor.",
+  "t": "Áp chảo miếng bít tết trên lửa lớn để giữ trọn hương vị."
+ },
+ {
+  "w": "savor",
+  "p": "v",
+  "i": "/ˈseɪvər/",
+  "m": "thưởng thức, nhâm nhi",
+  "e": "Take your time and savor every bite of this dessert.",
+  "t": "Hãy thong thả thưởng thức từng miếng của món tráng miệng này."
+ },
+ {
+  "w": "cloying",
+  "p": "adj",
+  "i": "/ˈklɔɪɪŋ/",
+  "m": "ngọt gắt, ngấy",
+  "e": "The frosting was so sweet that it became cloying after a few bites.",
+  "t": "Lớp kem phủ ngọt đến mức ăn vài miếng đã thấy ngấy."
+ },
+ {
+  "w": "stodgy",
+  "p": "adj",
+  "i": "/ˈstɑːdʒi/",
+  "m": "nặng bụng, khó tiêu",
+  "e": "The canteen served stodgy puddings that sat heavily in your stomach.",
+  "t": "Nhà ăn phục vụ những món bánh pudding nặng bụng, ăn xong cứ thấy ì ạch."
+ },
+ {
+  "w": "peckish",
+  "p": "adj",
+  "i": "/ˈpekɪʃ/",
+  "m": "hơi đói, đói lưng lửng",
+  "e": "If you feel peckish later, there are snacks in the cupboard.",
+  "t": "Nếu lát nữa thấy hơi đói thì có đồ ăn vặt trong tủ."
+ },
+ {
+  "w": "pungent",
+  "p": "adj",
+  "i": "/ˈpʌndʒənt/",
+  "m": "hăng, nồng",
+  "e": "The pungent smell of fermented fish sauce filled the kitchen.",
+  "t": "Mùi nước mắm lên men nồng nặc lan khắp căn bếp."
+ },
+ {
+  "w": "square meal",
+  "p": "phr",
+  "i": "/ˌskwer ˈmiːl/",
+  "m": "bữa ăn no đủ, tử tế",
+  "e": "Many students rarely get a square meal during exam season.",
+  "t": "Nhiều sinh viên hiếm khi được ăn một bữa tử tế trong mùa thi."
+ },
+ {
+  "w": "comfort food",
+  "p": "phr",
+  "i": "/ˈkʌmfərt ˌfuːd/",
+  "m": "món ăn quen thuộc mang lại cảm giác dễ chịu",
+  "e": "On cold winter nights, nothing beats a bowl of comfort food.",
+  "t": "Vào những đêm đông lạnh giá, không gì bằng một bát món ăn quen thuộc ấm lòng."
  }
 ]

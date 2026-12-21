@@ -350,5 +350,133 @@
   "m": "sinh viên năm nhất",
   "e": "As a freshman, he found the campus huge and confusing.",
   "t": "Khi còn là sinh viên năm nhất, cậu ấy thấy khuôn viên trường rộng và khó tìm đường."
+ },
+ {
+  "w": "tertiary",
+  "p": "adj",
+  "i": "/ˈtɝːʃieri/",
+  "m": "bậc đại học, cao đẳng",
+  "e": "More young people now go on to tertiary education.",
+  "t": "Ngày nay ngày càng nhiều người trẻ học lên bậc đại học."
+ },
+ {
+  "w": "distinction",
+  "p": "n",
+  "i": "/dɪˈstɪŋkʃən/",
+  "m": "loại xuất sắc (khi tốt nghiệp)",
+  "e": "She graduated with distinction in chemistry.",
+  "t": "Cô ấy tốt nghiệp loại xuất sắc ngành hóa học."
+ },
+ {
+  "w": "disciplinary",
+  "p": "adj",
+  "i": "/ˈdɪsəplɪneri/",
+  "m": "(thuộc) kỷ luật",
+  "e": "The school took disciplinary action against the students who cheated.",
+  "t": "Nhà trường đã áp dụng biện pháp kỷ luật đối với những học sinh gian lận."
+ },
+ {
+  "w": "comprehend",
+  "p": "v",
+  "i": "/ˌkɑːmprɪˈhend/",
+  "m": "hiểu, lĩnh hội",
+  "e": "Some students struggle to comprehend complex scientific texts.",
+  "t": "Một số học sinh gặp khó khăn trong việc hiểu các văn bản khoa học phức tạp."
+ },
+ {
+  "w": "ace",
+  "p": "v",
+  "i": "/eɪs/",
+  "m": "làm bài xuất sắc, đạt điểm cao",
+  "e": "She studied hard all term and aced her final exams.",
+  "t": "Cô ấy học chăm chỉ cả học kỳ và đạt điểm xuất sắc trong kỳ thi cuối kỳ."
+ },
+ {
+  "w": "glossary",
+  "p": "n",
+  "i": "/ˈɡlɑːsəri/",
+  "m": "bảng chú giải thuật ngữ",
+  "e": "Difficult terms are explained in the glossary at the back.",
+  "t": "Các thuật ngữ khó được giải thích trong bảng chú giải ở cuối sách."
+ },
+ {
+  "w": "module",
+  "p": "n",
+  "i": "/ˈmɑːdʒuːl/",
+  "m": "học phần",
+  "e": "The course consists of six modules, including one on statistics.",
+  "t": "Khóa học gồm sáu học phần, trong đó có một học phần về thống kê."
+ },
+ {
+  "w": "prerequisite",
+  "p": "n",
+  "i": "/priˈrekwəzɪt/",
+  "m": "điều kiện tiên quyết",
+  "e": "Basic algebra is a prerequisite for this physics course.",
+  "t": "Đại số cơ bản là điều kiện tiên quyết cho khóa học vật lý này."
+ },
+ {
+  "w": "fellowship",
+  "p": "n",
+  "i": "/ˈfeloʊʃɪp/",
+  "m": "học bổng nghiên cứu",
+  "e": "He won a research fellowship at a leading university.",
+  "t": "Anh ấy giành được học bổng nghiên cứu tại một trường đại học hàng đầu."
+ },
+ {
+  "w": "humanities",
+  "p": "n",
+  "i": "/hjuːˈmænətiz/",
+  "m": "các ngành khoa học nhân văn",
+  "e": "She chose to study the humanities rather than engineering.",
+  "t": "Cô ấy chọn học các ngành nhân văn thay vì kỹ thuật."
+ },
+ {
+  "w": "reasoning",
+  "p": "n",
+  "i": "/ˈriːzənɪŋ/",
+  "m": "khả năng lập luận, suy luận",
+  "e": "Math puzzles help children develop logical reasoning.",
+  "t": "Các câu đố toán học giúp trẻ phát triển khả năng suy luận logic."
+ },
+ {
+  "w": "learning curve",
+  "p": "n",
+  "i": "/ˈlɝːnɪŋ ˌkɝːv/",
+  "m": "quá trình học hỏi, làm quen",
+  "e": "Learning a new language involves a steep learning curve.",
+  "t": "Học một ngôn ngữ mới đòi hỏi một quá trình làm quen đầy khó khăn."
+ },
+ {
+  "w": "brush up on",
+  "p": "v",
+  "i": "/ˌbrʌʃ ˈʌp ɑːn/",
+  "m": "ôn lại, trau dồi lại",
+  "e": "I need to brush up on my French before the exchange trip.",
+  "t": "Tôi cần ôn lại tiếng Pháp trước chuyến đi trao đổi."
+ },
+ {
+  "w": "skim",
+  "p": "v",
+  "i": "/skɪm/",
+  "m": "đọc lướt",
+  "e": "Skim the article first to get the main idea.",
+  "t": "Hãy đọc lướt bài báo trước để nắm ý chính."
+ },
+ {
+  "w": "paraphrase",
+  "p": "v",
+  "i": "/ˈperəfreɪz/",
+  "m": "diễn đạt lại bằng lời khác",
+  "e": "Students must learn to paraphrase sources instead of copying them.",
+  "t": "Học sinh phải học cách diễn đạt lại nguồn tài liệu thay vì sao chép."
+ },
+ {
+  "w": "excel",
+  "p": "v",
+  "i": "/ɪkˈsel/",
+  "m": "xuất sắc, giỏi vượt trội",
+  "e": "He excels at mathematics but struggles with essay writing.",
+  "t": "Cậu ấy học rất giỏi toán nhưng gặp khó khăn với việc viết luận."
  }
 ]

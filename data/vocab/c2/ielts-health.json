@@ -254,5 +254,69 @@
   "m": "sơ suất nghề nghiệp (y khoa)",
   "e": "The surgeon was sued for malpractice after the operation went wrong.",
   "t": "Bác sĩ phẫu thuật bị kiện vì sơ suất nghề nghiệp sau khi ca mổ gặp sự cố."
+ },
+ {
+  "w": "medicalize",
+  "p": "v",
+  "i": "/ˈmɛdɪkəˌlaɪz/",
+  "m": "y tế hóa, coi như bệnh lý",
+  "e": "Critics argue that modern society tends to medicalize ordinary sadness.",
+  "t": "Các nhà phê bình cho rằng xã hội hiện đại có xu hướng coi nỗi buồn thông thường là bệnh lý."
+ },
+ {
+  "w": "debilitate",
+  "p": "v",
+  "i": "/dɪˈbɪləˌteɪt/",
+  "m": "làm suy nhược, suy yếu",
+  "e": "Chronic stress can debilitate the immune system over time.",
+  "t": "Căng thẳng kéo dài có thể làm suy yếu hệ miễn dịch theo thời gian."
+ },
+ {
+  "w": "overdiagnosis",
+  "p": "n",
+  "i": "/ˌoʊvərˌdaɪəɡˈnoʊsɪs/",
+  "m": "sự chẩn đoán quá mức",
+  "e": "Overdiagnosis exposes patients to needless anxiety and unnecessary treatment.",
+  "t": "Chẩn đoán quá mức khiến bệnh nhân lo âu vô ích và phải điều trị không cần thiết."
+ },
+ {
+  "w": "paternalistic",
+  "p": "adj",
+  "i": "/pəˌtɜrnəˈlɪstɪk/",
+  "m": "mang tính gia trưởng, áp đặt",
+  "e": "Some view sugar taxes as a paternalistic intrusion into personal choice.",
+  "t": "Một số người coi thuế đường là sự can thiệp mang tính áp đặt vào lựa chọn cá nhân."
+ },
+ {
+  "w": "hypochondria",
+  "p": "n",
+  "i": "/ˌhaɪpəˈkɑndriə/",
+  "m": "chứng nghi bệnh",
+  "e": "Endless online searching for symptoms can fuel hypochondria in anxious people.",
+  "t": "Việc tra cứu triệu chứng trên mạng không ngừng có thể làm trầm trọng chứng nghi bệnh ở người hay lo âu."
+ },
+ {
+  "w": "virulence",
+  "p": "n",
+  "i": "/ˈvɪrjələns/",
+  "m": "độc lực, mức độ nguy hiểm",
+  "e": "The virulence of new flu strains makes annual vaccination essential.",
+  "t": "Độc lực của các chủng cúm mới khiến việc tiêm phòng hằng năm trở nên thiết yếu."
+ },
+ {
+  "w": "medical tourism",
+  "p": "n",
+  "i": "/ˈmɛdɪkəl ˈtʊrɪzəm/",
+  "m": "du lịch chữa bệnh",
+  "e": "Medical tourism allows patients to obtain cheaper surgery abroad.",
+  "t": "Du lịch chữa bệnh cho phép bệnh nhân được phẫu thuật với chi phí rẻ hơn ở nước ngoài."
+ },
+ {
+  "w": "placebo effect",
+  "p": "n",
+  "i": "/pləˈsiboʊ ɪˈfɛkt/",
+  "m": "hiệu ứng giả dược",
+  "e": "Much of the apparent benefit of alternative remedies is simply the placebo effect.",
+  "t": "Phần lớn lợi ích bề ngoài của các phương thuốc thay thế chỉ đơn giản là hiệu ứng giả dược."
  }
 ]

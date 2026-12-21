@@ -254,5 +254,69 @@
   "m": "phía tây",
   "e": "The beach is in the west of the island.",
   "t": "Bãi biển nằm ở phía tây của hòn đảo."
+ },
+ {
+  "w": "get on",
+  "p": "phr",
+  "i": "/ɡet ˈɑːn/",
+  "m": "lên (xe buýt, tàu)",
+  "e": "We get on the bus here.",
+  "t": "Chúng tôi lên xe buýt ở đây."
+ },
+ {
+  "w": "come back",
+  "p": "phr",
+  "i": "/kʌm ˈbæk/",
+  "m": "quay lại, trở về",
+  "e": "When will you come back from your trip?",
+  "t": "Khi nào bạn đi du lịch về?"
+ },
+ {
+  "w": "island",
+  "p": "n",
+  "i": "/ˈaɪlənd/",
+  "m": "hòn đảo",
+  "e": "We went to a small island by boat.",
+  "t": "Chúng tôi đi thuyền đến một hòn đảo nhỏ."
+ },
+ {
+  "w": "way",
+  "p": "n",
+  "i": "/weɪ/",
+  "m": "đường đi, lối đi",
+  "e": "Can you tell me the way to the station?",
+  "t": "Bạn có thể chỉ cho tôi đường đến nhà ga không?"
+ },
+ {
+  "w": "turn",
+  "p": "v",
+  "i": "/tɝːn/",
+  "m": "rẽ",
+  "e": "Turn left at the next street.",
+  "t": "Rẽ trái ở con phố tiếp theo."
+ },
+ {
+  "w": "countryside",
+  "p": "n",
+  "i": "/ˈkʌntrisaɪd/",
+  "m": "vùng nông thôn",
+  "e": "We spent our holiday in the countryside.",
+  "t": "Chúng tôi đi nghỉ ở vùng nông thôn."
+ },
+ {
+  "w": "waterfall",
+  "p": "n",
+  "i": "/ˈwɔːtərfɔːl/",
+  "m": "thác nước",
+  "e": "Tourists love to visit the big waterfall.",
+  "t": "Khách du lịch thích đến thăm thác nước lớn."
+ },
+ {
+  "w": "opposite",
+  "p": "prep",
+  "i": "/ˈɑːpəzɪt/",
+  "m": "đối diện",
+  "e": "The hotel is opposite the park.",
+  "t": "Khách sạn ở đối diện công viên."
  }
 ]

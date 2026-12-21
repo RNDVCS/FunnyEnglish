@@ -222,5 +222,93 @@
   "m": "mẫu đơn, biểu mẫu",
   "e": "Please write your name on this form.",
   "t": "Vui lòng viết tên của bạn vào mẫu đơn này."
+ },
+ {
+  "w": "business person",
+  "p": "n",
+  "i": "/ˈbɪznəs ˌpɝːsən/",
+  "m": "doanh nhân",
+  "e": "She is a busy business person.",
+  "t": "Cô ấy là một doanh nhân bận rộn."
+ },
+ {
+  "w": "working hours",
+  "p": "n",
+  "i": "/ˈwɝːkɪŋ ˌaʊərz/",
+  "m": "giờ làm việc",
+  "e": "My working hours are very long.",
+  "t": "Giờ làm việc của tôi rất dài."
+ },
+ {
+  "w": "have to",
+  "p": "v",
+  "i": "/ˈhæv tə/",
+  "m": "phải",
+  "e": "I have to work on Saturday.",
+  "t": "Tôi phải làm việc vào thứ Bảy."
+ },
+ {
+  "w": "get to",
+  "p": "v",
+  "i": "/ˈɡet tuː/",
+  "m": "đến (nơi nào)",
+  "e": "How do you get to work?",
+  "t": "Bạn đi làm bằng cách nào?"
+ },
+ {
+  "w": "o'clock",
+  "p": "adv",
+  "i": "/əˈklɑːk/",
+  "m": "giờ (đúng)",
+  "e": "I start work at nine o'clock.",
+  "t": "Tôi bắt đầu làm việc lúc chín giờ."
+ },
+ {
+  "w": "tractor",
+  "p": "n",
+  "i": "/ˈtræktər/",
+  "m": "máy kéo",
+  "e": "The farmer drives a big tractor.",
+  "t": "Người nông dân lái một chiếc máy kéo lớn."
+ },
+ {
+  "w": "model",
+  "p": "n",
+  "i": "/ˈmɑːdəl/",
+  "m": "người mẫu",
+  "e": "She works as a fashion model.",
+  "t": "Cô ấy làm người mẫu thời trang."
+ },
+ {
+  "w": "quickly",
+  "p": "adv",
+  "i": "/ˈkwɪkli/",
+  "m": "nhanh, nhanh chóng",
+  "e": "He finished his work quickly.",
+  "t": "Anh ấy làm xong việc rất nhanh."
+ },
+ {
+  "w": "still",
+  "p": "adv",
+  "i": "/stɪl/",
+  "m": "vẫn, vẫn còn",
+  "e": "Dad is still at the office.",
+  "t": "Bố vẫn còn ở văn phòng."
+ },
+ {
+  "w": "phone call",
+  "p": "n",
+  "i": "/ˈfoʊn ˌkɔːl/",
+  "m": "cuộc gọi điện thoại",
+  "e": "I have an important phone call at ten.",
+  "t": "Tôi có một cuộc gọi quan trọng lúc mười giờ."
+ },
+ {
+  "w": "miss",
+  "p": "v",
+  "i": "/mɪs/",
+  "m": "lỡ, bỏ lỡ",
+  "e": "Don't miss the meeting this afternoon.",
+  "t": "Đừng bỏ lỡ cuộc họp chiều nay."
  }
 ]

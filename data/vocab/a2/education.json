@@ -254,5 +254,69 @@
   "m": "trường cao đẳng, đại học",
   "e": "My sister goes to college in Hanoi.",
   "t": "Chị tôi học đại học ở Hà Nội."
+ },
+ {
+  "w": "blackboard",
+  "p": "n",
+  "i": "/ˈblækbɔːrd/",
+  "m": "bảng đen",
+  "e": "The teacher wrote the date on the blackboard.",
+  "t": "Cô giáo viết ngày tháng lên bảng đen."
+ },
+ {
+  "w": "headteacher",
+  "p": "n",
+  "i": "/ˌhedˈtiːtʃər/",
+  "m": "hiệu trưởng",
+  "e": "The headteacher visited our class today.",
+  "t": "Thầy hiệu trưởng đến thăm lớp chúng tôi hôm nay."
+ },
+ {
+  "w": "glue",
+  "p": "n",
+  "i": "/ɡluː/",
+  "m": "keo dán, hồ dán",
+  "e": "Use some glue to stick the picture here.",
+  "t": "Dùng một ít keo để dán bức tranh vào đây."
+ },
+ {
+  "w": "fill in",
+  "p": "phr",
+  "i": "/ˌfɪl ˈɪn/",
+  "m": "điền vào (chỗ trống, mẫu đơn)",
+  "e": "Please fill in the missing words.",
+  "t": "Hãy điền những từ còn thiếu vào chỗ trống."
+ },
+ {
+  "w": "schoolbag",
+  "p": "n",
+  "i": "/ˈskuːlbæɡ/",
+  "m": "cặp sách",
+  "e": "My schoolbag is full of heavy books.",
+  "t": "Cặp sách của tôi đầy những quyển sách nặng."
+ },
+ {
+  "w": "listening",
+  "p": "n",
+  "i": "/ˈlɪsənɪŋ/",
+  "m": "kỹ năng nghe, phần nghe",
+  "e": "Listening is the hardest part of the test.",
+  "t": "Phần nghe là phần khó nhất của bài kiểm tra."
+ },
+ {
+  "w": "speaking",
+  "p": "n",
+  "i": "/ˈspiːkɪŋ/",
+  "m": "kỹ năng nói, phần nói",
+  "e": "We practice speaking English in pairs.",
+  "t": "Chúng tôi luyện nói tiếng Anh theo cặp."
+ },
+ {
+  "w": "school trip",
+  "p": "n",
+  "i": "/ˈskuːl trɪp/",
+  "m": "chuyến dã ngoại của trường",
+  "e": "Our class went to the zoo on a school trip.",
+  "t": "Lớp chúng tôi đi sở thú trong một chuyến dã ngoại của trường."
  }
 ]

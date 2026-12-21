@@ -366,5 +366,117 @@
   "m": "thiết bị báo khói",
   "e": "The smoke alarm went off when I burned the toast.",
   "t": "Chuông báo khói kêu khi tôi làm cháy bánh mì nướng."
+ },
+ {
+  "w": "quilt",
+  "p": "n",
+  "i": "/kwɪlt/",
+  "m": "chăn bông, chăn chần",
+  "e": "My grandmother made this warm quilt by hand.",
+  "t": "Bà tôi đã tự tay làm chiếc chăn bông ấm này."
+ },
+ {
+  "w": "gutter",
+  "p": "n",
+  "i": "/ˈɡʌtər/",
+  "m": "máng xối",
+  "e": "Leaves have blocked the gutter on our roof again.",
+  "t": "Lá cây lại làm tắc máng xối trên mái nhà chúng tôi."
+ },
+ {
+  "w": "boiler",
+  "p": "n",
+  "i": "/ˈbɔɪlər/",
+  "m": "nồi hơi, bình đun nước nóng",
+  "e": "The boiler broke, so we had no hot water.",
+  "t": "Bình nước nóng bị hỏng nên chúng tôi không có nước nóng."
+ },
+ {
+  "w": "doorknob",
+  "p": "n",
+  "i": "/ˈdɔːrnɑːb/",
+  "m": "tay nắm cửa",
+  "e": "He turned the doorknob slowly and stepped inside.",
+  "t": "Anh ấy xoay tay nắm cửa từ từ rồi bước vào."
+ },
+ {
+  "w": "courtyard",
+  "p": "n",
+  "i": "/ˈkɔːrtjɑːrd/",
+  "m": "sân trong",
+  "e": "The old house has a quiet courtyard with a fountain.",
+  "t": "Ngôi nhà cổ có một sân trong yên tĩnh với đài phun nước."
+ },
+ {
+  "w": "roomy",
+  "p": "adj",
+  "i": "/ˈruːmi/",
+  "m": "rộng rãi",
+  "e": "The new apartment is roomy enough for the whole family.",
+  "t": "Căn hộ mới đủ rộng rãi cho cả gia đình."
+ },
+ {
+  "w": "moldy",
+  "p": "adj",
+  "i": "/ˈmoʊldi/",
+  "m": "bị mốc",
+  "e": "The bathroom walls became moldy after the rainy season.",
+  "t": "Tường nhà tắm bị mốc sau mùa mưa."
+ },
+ {
+  "w": "built-in",
+  "p": "adj",
+  "i": "/ˌbɪltˈɪn/",
+  "m": "gắn liền, âm tường",
+  "e": "The bedroom has a large built-in closet.",
+  "t": "Phòng ngủ có một tủ quần áo âm tường lớn."
+ },
+ {
+  "w": "tile",
+  "p": "n",
+  "i": "/taɪl/",
+  "m": "gạch lát, ngói",
+  "e": "We chose white tiles for the kitchen floor.",
+  "t": "Chúng tôi chọn gạch trắng để lát sàn bếp."
+ },
+ {
+  "w": "nanny",
+  "p": "n",
+  "i": "/ˈnæni/",
+  "m": "bảo mẫu, vú nuôi",
+  "e": "They hired a nanny to look after their twins.",
+  "t": "Họ thuê một bảo mẫu để trông cặp song sinh."
+ },
+ {
+  "w": "stroller",
+  "p": "n",
+  "i": "/ˈstroʊlər/",
+  "m": "xe đẩy em bé",
+  "e": "She pushed the baby in a stroller around the park.",
+  "t": "Cô ấy đẩy em bé trong xe đẩy quanh công viên."
+ },
+ {
+  "w": "housemate",
+  "p": "n",
+  "i": "/ˈhaʊsmeɪt/",
+  "m": "bạn ở chung nhà",
+  "e": "My housemate always leaves dirty dishes in the sink.",
+  "t": "Bạn ở chung nhà của tôi luôn để bát đĩa bẩn trong bồn rửa."
+ },
+ {
+  "w": "backyard",
+  "p": "n",
+  "i": "/ˌbækˈjɑːrd/",
+  "m": "sân sau",
+  "e": "The kids are playing football in the backyard.",
+  "t": "Bọn trẻ đang chơi bóng đá ở sân sau."
+ },
+ {
+  "w": "light switch",
+  "p": "n",
+  "i": "/ˈlaɪt swɪtʃ/",
+  "m": "công tắc đèn",
+  "e": "I felt along the wall for the light switch.",
+  "t": "Tôi lần dọc bức tường để tìm công tắc đèn."
  }
 ]

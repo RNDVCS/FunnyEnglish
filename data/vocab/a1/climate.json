@@ -222,5 +222,85 @@
   "m": "rừng rậm",
   "e": "It is hot and wet in the jungle.",
   "t": "Trong rừng rậm trời nóng và ẩm ướt."
+ },
+ {
+  "w": "polar bear",
+  "p": "n",
+  "i": "/ˈpoʊlər ˌber/",
+  "m": "gấu Bắc Cực",
+  "e": "Polar bears live in very cold places.",
+  "t": "Gấu Bắc Cực sống ở những nơi rất lạnh."
+ },
+ {
+  "w": "penguin",
+  "p": "n",
+  "i": "/ˈpeŋɡwɪn/",
+  "m": "chim cánh cụt",
+  "e": "Penguins walk on the ice and snow.",
+  "t": "Chim cánh cụt đi trên băng và tuyết."
+ },
+ {
+  "w": "field",
+  "p": "n",
+  "i": "/fiːld/",
+  "m": "cánh đồng",
+  "e": "The field is dry because there is no rain.",
+  "t": "Cánh đồng khô hạn vì trời không mưa."
+ },
+ {
+  "w": "almost",
+  "p": "adv",
+  "i": "/ˈɔːlmoʊst/",
+  "m": "hầu như, gần như",
+  "e": "It almost never snows here.",
+  "t": "Ở đây hầu như không bao giờ có tuyết."
+ },
+ {
+  "w": "a little",
+  "p": "adv",
+  "i": "/ə ˈlɪtəl/",
+  "m": "một chút, một ít",
+  "e": "It rained a little this morning.",
+  "t": "Sáng nay trời mưa một chút."
+ },
+ {
+  "w": "go out",
+  "p": "phr",
+  "i": "/ɡoʊ ˈaʊt/",
+  "m": "ra ngoài",
+  "e": "Don't go out when it is very windy.",
+  "t": "Đừng ra ngoài khi trời gió to."
+ },
+ {
+  "w": "worst",
+  "p": "adj",
+  "i": "/wɝːst/",
+  "m": "tồi tệ nhất",
+  "e": "This is the worst storm this year.",
+  "t": "Đây là cơn bão tồi tệ nhất năm nay."
+ },
+ {
+  "w": "top",
+  "p": "n",
+  "i": "/tɑːp/",
+  "m": "đỉnh, phía trên cùng",
+  "e": "There is snow on the top of the mountain.",
+  "t": "Có tuyết trên đỉnh núi."
+ },
+ {
+  "w": "look out",
+  "p": "phr",
+  "i": "/lʊk ˈaʊt/",
+  "m": "coi chừng, cẩn thận",
+  "e": "Look out, there is ice on the road!",
+  "t": "Coi chừng, trên đường có băng!"
+ },
+ {
+  "w": "above",
+  "p": "prep",
+  "i": "/əˈbʌv/",
+  "m": "ở trên, phía trên",
+  "e": "The sun is above the clouds.",
+  "t": "Mặt trời ở phía trên những đám mây."
  }
 ]

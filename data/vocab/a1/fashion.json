@@ -238,5 +238,85 @@
   "m": "ăn diện, mặc đẹp; hóa trang",
   "e": "The children dress up for the party.",
   "t": "Bọn trẻ ăn diện để đi dự tiệc."
+ },
+ {
+  "w": "boots",
+  "p": "n",
+  "i": "/buːts/",
+  "m": "đôi ủng, giày bốt",
+  "e": "I wear boots when it snows.",
+  "t": "Tôi đi bốt khi trời có tuyết."
+ },
+ {
+  "w": "sock",
+  "p": "n",
+  "i": "/sɑːk/",
+  "m": "chiếc tất, vớ",
+  "e": "I can't find my other sock.",
+  "t": "Tôi không tìm thấy chiếc tất còn lại."
+ },
+ {
+  "w": "shorts",
+  "p": "n",
+  "i": "/ʃɔːrts/",
+  "m": "quần soóc, quần đùi",
+  "e": "He wears shorts in the summer.",
+  "t": "Anh ấy mặc quần soóc vào mùa hè."
+ },
+ {
+  "w": "swimsuit",
+  "p": "n",
+  "i": "/ˈswɪmsuːt/",
+  "m": "đồ bơi",
+  "e": "Don't forget your swimsuit for the beach.",
+  "t": "Đừng quên mang đồ bơi khi đi biển."
+ },
+ {
+  "w": "baseball cap",
+  "p": "n",
+  "i": "/ˈbeɪsbɔːl kæp/",
+  "m": "mũ lưỡi trai",
+  "e": "My brother always wears a baseball cap.",
+  "t": "Anh trai tôi luôn đội mũ lưỡi trai."
+ },
+ {
+  "w": "make-up",
+  "p": "n",
+  "i": "/ˈmeɪk ʌp/",
+  "m": "đồ trang điểm",
+  "e": "She never wears make-up to school.",
+  "t": "Cô ấy không bao giờ trang điểm khi đi học."
+ },
+ {
+  "w": "brown",
+  "p": "adj",
+  "i": "/braʊn/",
+  "m": "màu nâu",
+  "e": "I like your brown jacket.",
+  "t": "Tôi thích chiếc áo khoác màu nâu của bạn."
+ },
+ {
+  "w": "purple",
+  "p": "adj",
+  "i": "/ˈpɝːpəl/",
+  "m": "màu tím",
+  "e": "She is wearing a purple dress.",
+  "t": "Cô ấy đang mặc một chiếc váy tím."
+ },
+ {
+  "w": "yellow",
+  "p": "adj",
+  "i": "/ˈjeloʊ/",
+  "m": "màu vàng",
+  "e": "My new hat is yellow.",
+  "t": "Chiếc mũ mới của tôi màu vàng."
+ },
+ {
+  "w": "gray",
+  "p": "adj",
+  "i": "/ɡreɪ/",
+  "m": "màu xám",
+  "e": "My grandfather wears a gray sweater.",
+  "t": "Ông tôi mặc một chiếc áo len màu xám."
  }
 ]

@@ -254,5 +254,69 @@
   "m": "lãng phí thực phẩm",
   "e": "Reducing food waste would ease pressure on farmland and landfills.",
   "t": "Giảm lãng phí thực phẩm sẽ giảm bớt áp lực lên đất canh tác và bãi rác."
+ },
+ {
+  "w": "preservation",
+  "p": "n",
+  "i": "/ˌprɛzərˈveɪʃən/",
+  "m": "sự bảo tồn, gìn giữ",
+  "e": "The preservation of rainforests should be a global priority.",
+  "t": "Việc bảo tồn rừng mưa nhiệt đới nên là một ưu tiên toàn cầu."
+ },
+ {
+  "w": "sustainability",
+  "p": "n",
+  "i": "/səˌsteɪnəˈbɪləti/",
+  "m": "tính bền vững",
+  "e": "Many companies now claim to put sustainability at the heart of their business.",
+  "t": "Nhiều công ty giờ đây tuyên bố đặt tính bền vững vào trọng tâm hoạt động kinh doanh."
+ },
+ {
+  "w": "jeopardize",
+  "p": "v",
+  "i": "/ˈdʒɛpərˌdaɪz/",
+  "m": "gây nguy hại, đe dọa",
+  "e": "Uncontrolled tourism could jeopardize the survival of coral reefs.",
+  "t": "Du lịch không được kiểm soát có thể đe dọa sự tồn tại của các rạn san hô."
+ },
+ {
+  "w": "discharge",
+  "p": "v",
+  "i": "/dɪsˈtʃɑrdʒ/",
+  "m": "thải ra, xả ra",
+  "e": "Factories that discharge chemicals into rivers should face heavy fines.",
+  "t": "Các nhà máy xả hóa chất ra sông nên bị phạt nặng."
+ },
+ {
+  "w": "noxious",
+  "p": "adj",
+  "i": "/ˈnɑkʃəs/",
+  "m": "độc hại (khí, khói)",
+  "e": "Heavy traffic fills city streets with noxious fumes every morning.",
+  "t": "Giao thông đông đúc khiến đường phố ngập khói độc hại mỗi sáng."
+ },
+ {
+  "w": "non-renewable",
+  "p": "adj",
+  "i": "/ˌnɑnrɪˈnuəbəl/",
+  "m": "không tái tạo được",
+  "e": "Coal and oil are non-renewable resources that will eventually run out.",
+  "t": "Than và dầu là những tài nguyên không tái tạo được, rồi sẽ cạn kiệt."
+ },
+ {
+  "w": "man-made",
+  "p": "adj",
+  "i": "/ˌmænˈmeɪd/",
+  "m": "do con người tạo ra",
+  "e": "Most scientists agree that global warming is largely man-made.",
+  "t": "Hầu hết các nhà khoa học đồng ý rằng sự nóng lên toàn cầu phần lớn do con người gây ra."
+ },
+ {
+  "w": "environmental impact",
+  "p": "n",
+  "i": "/ɪnˌvaɪrənˈmɛntəl ˈɪmpækt/",
+  "m": "tác động môi trường",
+  "e": "Every new airport should undergo a thorough assessment of its environmental impact.",
+  "t": "Mỗi sân bay mới cần được đánh giá kỹ lưỡng về tác động môi trường."
  }
 ]

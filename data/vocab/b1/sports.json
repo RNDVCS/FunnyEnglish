@@ -350,5 +350,133 @@
   "m": "tham gia",
   "e": "All students can take part in the school sports day.",
   "t": "Tất cả học sinh đều có thể tham gia ngày hội thể thao của trường."
+ },
+ {
+  "w": "shoot",
+  "p": "v",
+  "i": "/ʃuːt/",
+  "m": "sút (bóng), ném (bóng)",
+  "e": "He can shoot with both feet.",
+  "t": "Anh ấy có thể sút bằng cả hai chân."
+ },
+ {
+  "w": "row",
+  "p": "v",
+  "i": "/roʊ/",
+  "m": "chèo thuyền",
+  "e": "We rowed the boat across the lake.",
+  "t": "Chúng tôi chèo thuyền qua hồ."
+ },
+ {
+  "w": "attempt",
+  "p": "v",
+  "i": "/əˈtempt/",
+  "m": "cố gắng, thử",
+  "e": "He attempted a difficult jump but fell.",
+  "t": "Anh ấy thử một cú nhảy khó nhưng bị ngã."
+ },
+ {
+  "w": "sporty",
+  "p": "adj",
+  "i": "/ˈspɔːrti/",
+  "m": "mê thể thao, giỏi thể thao",
+  "e": "My brother is very sporty and plays football every day.",
+  "t": "Anh trai tôi rất mê thể thao và chơi bóng đá mỗi ngày."
+ },
+ {
+  "w": "active",
+  "p": "adj",
+  "i": "/ˈæktɪv/",
+  "m": "năng động, hoạt động nhiều",
+  "e": "My grandfather is still very active and plays tennis.",
+  "t": "Ông tôi vẫn còn rất năng động và chơi quần vợt."
+ },
+ {
+  "w": "powerful",
+  "p": "adj",
+  "i": "/ˈpaʊərfəl/",
+  "m": "mạnh mẽ",
+  "e": "He scored a goal with a powerful kick.",
+  "t": "Anh ấy ghi bàn bằng một cú sút mạnh mẽ."
+ },
+ {
+  "w": "racing",
+  "p": "n",
+  "i": "/ˈreɪsɪŋ/",
+  "m": "môn đua (xe, ngựa)",
+  "e": "My uncle loves watching car racing on television.",
+  "t": "Chú tôi rất thích xem đua xe trên ti vi."
+ },
+ {
+  "w": "golfer",
+  "p": "n",
+  "i": "/ˈɡɑːlfər/",
+  "m": "người chơi gôn",
+  "e": "The young golfer won her first big tournament.",
+  "t": "Nữ golf thủ trẻ đã thắng giải đấu lớn đầu tiên của mình."
+ },
+ {
+  "w": "surfer",
+  "p": "n",
+  "i": "/ˈsɜːrfər/",
+  "m": "người lướt sóng",
+  "e": "The surfers were waiting for a big wave.",
+  "t": "Những người lướt sóng đang chờ một con sóng lớn."
+ },
+ {
+  "w": "sportswoman",
+  "p": "n",
+  "i": "/ˈspɔːrtswʊmən/",
+  "m": "nữ vận động viên",
+  "e": "She is one of the best sportswomen in the country.",
+  "t": "Cô ấy là một trong những nữ vận động viên giỏi nhất cả nước."
+ },
+ {
+  "w": "locker",
+  "p": "n",
+  "i": "/ˈlɑːkər/",
+  "m": "tủ có khóa",
+  "e": "Leave your bag in a locker before you swim.",
+  "t": "Hãy cất túi vào tủ khóa trước khi bơi."
+ },
+ {
+  "w": "wetsuit",
+  "p": "n",
+  "i": "/ˈwetsuːt/",
+  "m": "bộ đồ lặn",
+  "e": "You need a wetsuit to surf in cold water.",
+  "t": "Bạn cần một bộ đồ lặn để lướt sóng ở vùng nước lạnh."
+ },
+ {
+  "w": "speed",
+  "p": "n",
+  "i": "/spiːd/",
+  "m": "tốc độ",
+  "e": "The cyclists rode down the hill at high speed.",
+  "t": "Các tay đua xe đạp lao xuống đồi với tốc độ cao."
+ },
+ {
+  "w": "session",
+  "p": "n",
+  "i": "/ˈseʃən/",
+  "m": "buổi (tập)",
+  "e": "We have a training session every Tuesday evening.",
+  "t": "Chúng tôi có một buổi tập vào mỗi tối thứ Ba."
+ },
+ {
+  "w": "rock climbing",
+  "p": "n",
+  "i": "/ˈrɑːk klaɪmɪŋ/",
+  "m": "leo núi đá",
+  "e": "We went rock climbing in the mountains last summer.",
+  "t": "Mùa hè năm ngoái chúng tôi đi leo núi đá ở vùng núi."
+ },
+ {
+  "w": "world record",
+  "p": "n",
+  "i": "/ˌwɜːrld ˈrekərd/",
+  "m": "kỷ lục thế giới",
+  "e": "She broke the world record in the long jump.",
+  "t": "Cô ấy đã phá kỷ lục thế giới ở môn nhảy xa."
  }
 ]

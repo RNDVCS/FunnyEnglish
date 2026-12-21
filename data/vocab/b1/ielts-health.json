@@ -254,5 +254,69 @@
   "m": "bệnh tâm thần, rối loạn tâm lý",
   "e": "People with mental illness should not feel ashamed to get help.",
   "t": "Người mắc bệnh tâm lý không nên ngại tìm kiếm sự giúp đỡ."
+ },
+ {
+  "w": "cigarette",
+  "p": "n",
+  "i": "/ˈsɪɡəret/",
+  "m": "điếu thuốc lá",
+  "e": "The price of cigarettes should be much higher.",
+  "t": "Giá thuốc lá nên cao hơn nhiều."
+ },
+ {
+  "w": "snacking",
+  "p": "n",
+  "i": "/ˈsnækɪŋ/",
+  "m": "thói quen ăn vặt",
+  "e": "Snacking between meals can lead to weight gain.",
+  "t": "Ăn vặt giữa các bữa ăn có thể dẫn đến tăng cân."
+ },
+ {
+  "w": "takeaway",
+  "p": "n",
+  "i": "/ˈteɪkəweɪ/",
+  "m": "đồ ăn mua mang về",
+  "e": "Eating a takeaway every night is bad for your health.",
+  "t": "Ăn đồ ăn mua mang về mỗi tối có hại cho sức khỏe của bạn."
+ },
+ {
+  "w": "sugar-free",
+  "p": "adj",
+  "i": "/ˌʃʊɡər ˈfriː/",
+  "m": "không đường",
+  "e": "Sugar-free drinks are a better choice for children.",
+  "t": "Đồ uống không đường là lựa chọn tốt hơn cho trẻ em."
+ },
+ {
+  "w": "high-fat",
+  "p": "adj",
+  "i": "/ˌhaɪ ˈfæt/",
+  "m": "nhiều chất béo",
+  "e": "A high-fat diet increases the risk of heart disease.",
+  "t": "Chế độ ăn nhiều chất béo làm tăng nguy cơ mắc bệnh tim."
+ },
+ {
+  "w": "energetic",
+  "p": "adj",
+  "i": "/ˌenərˈdʒetɪk/",
+  "m": "tràn đầy năng lượng",
+  "e": "Regular exercise makes people feel more energetic.",
+  "t": "Tập thể dục đều đặn khiến mọi người cảm thấy tràn đầy năng lượng hơn."
+ },
+ {
+  "w": "smoking ban",
+  "p": "n",
+  "i": "/ˈsmoʊkɪŋ ˌbæn/",
+  "m": "lệnh cấm hút thuốc",
+  "e": "The smoking ban in restaurants has protected many workers.",
+  "t": "Lệnh cấm hút thuốc trong nhà hàng đã bảo vệ nhiều người lao động."
+ },
+ {
+  "w": "tooth decay",
+  "p": "n",
+  "i": "/ˈtuːθ dɪˌkeɪ/",
+  "m": "sâu răng",
+  "e": "Sugary drinks are a major cause of tooth decay.",
+  "t": "Đồ uống có đường là nguyên nhân chính gây sâu răng."
  }
 ]

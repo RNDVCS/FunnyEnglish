@@ -254,5 +254,69 @@
   "m": "do nhà nước điều hành",
   "e": "State-run television often avoids criticizing the government.",
   "t": "Truyền hình nhà nước thường tránh chỉ trích chính phủ."
+ },
+ {
+  "w": "attention-seeking",
+  "p": "adj",
+  "i": "/əˈtenʃən ˌsiːkɪŋ/",
+  "m": "thích gây chú ý",
+  "e": "Some celebrities post attention-seeking photos to stay famous.",
+  "t": "Một số người nổi tiếng đăng những bức ảnh gây chú ý để giữ sự nổi tiếng."
+ },
+ {
+  "w": "ill-informed",
+  "p": "adj",
+  "i": "/ˌɪl ɪnˈfɔːrmd/",
+  "m": "thiếu hiểu biết, nắm thông tin sai lệch",
+  "e": "People who only read headlines are often ill-informed.",
+  "t": "Những người chỉ đọc tiêu đề thường nắm thông tin sai lệch."
+ },
+ {
+  "w": "brand-conscious",
+  "p": "adj",
+  "i": "/ˈbrænd ˌkɑːnʃəs/",
+  "m": "chuộng hàng hiệu",
+  "e": "Advertising makes young people more brand-conscious than ever.",
+  "t": "Quảng cáo khiến giới trẻ chuộng hàng hiệu hơn bao giờ hết."
+ },
+ {
+  "w": "commercialized",
+  "p": "adj",
+  "i": "/kəˈmɝːʃəlaɪzd/",
+  "m": "bị thương mại hóa",
+  "e": "Many festivals have become too commercialized because of advertising.",
+  "t": "Nhiều lễ hội đã trở nên quá thương mại hóa vì quảng cáo."
+ },
+ {
+  "w": "graphic",
+  "p": "adj",
+  "i": "/ˈɡræfɪk/",
+  "m": "(hình ảnh) trần trụi, rùng rợn",
+  "e": "News programs should warn viewers before showing graphic images.",
+  "t": "Các chương trình thời sự nên cảnh báo người xem trước khi chiếu những hình ảnh rùng rợn."
+ },
+ {
+  "w": "photoshopped",
+  "p": "adj",
+  "i": "/ˈfoʊtoʊʃɑːpt/",
+  "m": "được chỉnh sửa ảnh",
+  "e": "Photoshopped pictures of models can harm young people's confidence.",
+  "t": "Những bức ảnh người mẫu đã qua chỉnh sửa có thể làm tổn hại sự tự tin của người trẻ."
+ },
+ {
+  "w": "content creator",
+  "p": "n",
+  "i": "/ˈkɑːntent kriˌeɪtər/",
+  "m": "người sáng tạo nội dung",
+  "e": "Many teenagers now dream of becoming a content creator.",
+  "t": "Nhiều thiếu niên hiện nay mơ ước trở thành người sáng tạo nội dung."
+ },
+ {
+  "w": "pop-up ad",
+  "p": "n",
+  "i": "/ˈpɑːp ʌp ˌæd/",
+  "m": "quảng cáo bật lên",
+  "e": "Pop-up ads make many websites annoying to use.",
+  "t": "Quảng cáo bật lên khiến nhiều trang web gây khó chịu khi sử dụng."
  }
 ]

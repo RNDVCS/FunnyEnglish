@@ -254,5 +254,69 @@
   "m": "quỹ nhà ở",
   "e": "Much of the city's housing stock is old and poorly insulated.",
   "t": "Phần lớn quỹ nhà ở của thành phố đã cũ và cách nhiệt kém."
+ },
+ {
+  "w": "anomie",
+  "p": "n",
+  "i": "/ˈænəmi/",
+  "m": "tình trạng lạc lõng, mất chuẩn mực",
+  "e": "Sociologists link the anomie of big cities to rising rates of depression.",
+  "t": "Các nhà xã hội học liên hệ tình trạng lạc lõng, mất chuẩn mực ở các thành phố lớn với tỷ lệ trầm cảm gia tăng."
+ },
+ {
+  "w": "atomized",
+  "p": "adj",
+  "i": "/ˈætəˌmaɪzd/",
+  "m": "rời rạc, thiếu gắn kết",
+  "e": "In atomized urban societies, many people barely know their neighbors.",
+  "t": "Trong những xã hội đô thị rời rạc, nhiều người hầu như không quen biết hàng xóm."
+ },
+ {
+  "w": "walkability",
+  "p": "n",
+  "i": "/ˌwɔkəˈbɪləti/",
+  "m": "mức độ thuận tiện cho đi bộ",
+  "e": "Improving walkability reduces car use and makes neighborhoods safer.",
+  "t": "Cải thiện mức độ thuận tiện cho đi bộ giúp giảm sử dụng ô tô và khiến khu dân cư an toàn hơn."
+ },
+ {
+  "w": "squatting",
+  "p": "n",
+  "i": "/ˈskwɑtɪŋ/",
+  "m": "việc chiếm dụng nhà đất trái phép",
+  "e": "Soaring rents have led to a rise in squatting in abandoned buildings.",
+  "t": "Giá thuê nhà tăng vọt dẫn đến gia tăng tình trạng chiếm dụng trái phép các tòa nhà bỏ hoang."
+ },
+ {
+  "w": "placelessness",
+  "p": "n",
+  "i": "/ˈpleɪsləsnəs/",
+  "m": "sự vô bản sắc của nơi chốn",
+  "e": "Identical shopping malls create a feeling of placelessness in modern cities.",
+  "t": "Những trung tâm mua sắm giống hệt nhau tạo ra cảm giác vô bản sắc ở các thành phố hiện đại."
+ },
+ {
+  "w": "bulldoze",
+  "p": "v",
+  "i": "/ˈbʊlˌdoʊz/",
+  "m": "san phẳng, ủi sập",
+  "e": "Developers bulldozed historic neighborhoods to make way for luxury towers.",
+  "t": "Các chủ đầu tư đã san phẳng những khu phố lịch sử để nhường chỗ cho các tòa tháp hạng sang."
+ },
+ {
+  "w": "price out",
+  "p": "v",
+  "i": "/ˈpraɪs ˌaʊt/",
+  "m": "đẩy ra ngoài vì giá quá cao",
+  "e": "Rising property values are pricing young families out of the city center.",
+  "t": "Giá bất động sản tăng cao đang khiến các gia đình trẻ không đủ khả năng sống ở trung tâm thành phố."
+ },
+ {
+  "w": "property speculation",
+  "p": "n",
+  "i": "/ˈprɑpərti ˌspɛkjəˈleɪʃən/",
+  "m": "đầu cơ bất động sản",
+  "e": "Property speculation has pushed housing beyond the reach of ordinary workers.",
+  "t": "Đầu cơ bất động sản đã đẩy giá nhà ở vượt quá khả năng của người lao động bình thường."
  }
 ]

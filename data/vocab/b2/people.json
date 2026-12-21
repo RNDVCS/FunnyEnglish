@@ -358,5 +358,125 @@
   "m": "vụng về",
   "e": "I am so clumsy that I often drop things.",
   "t": "Tôi vụng về đến mức hay làm rơi đồ."
+ },
+ {
+  "w": "bad-tempered",
+  "p": "adj",
+  "i": "/ˌbædˈtempərd/",
+  "m": "nóng tính, dễ cáu",
+  "e": "Our neighbor is a bad-tempered old man who shouts a lot.",
+  "t": "Hàng xóm của chúng tôi là một ông già nóng tính hay quát tháo."
+ },
+ {
+  "w": "big-headed",
+  "p": "adj",
+  "i": "/ˌbɪɡˈhedɪd/",
+  "m": "tự cao, kiêu ngạo",
+  "e": "He became rather big-headed after winning the prize.",
+  "t": "Anh ấy trở nên khá tự cao sau khi đoạt giải."
+ },
+ {
+  "w": "courageous",
+  "p": "adj",
+  "i": "/kəˈreɪdʒəs/",
+  "m": "can đảm, dũng cảm",
+  "e": "It was courageous of her to speak up in the meeting.",
+  "t": "Cô ấy thật can đảm khi lên tiếng trong cuộc họp."
+ },
+ {
+  "w": "compassionate",
+  "p": "adj",
+  "i": "/kəmˈpæʃənət/",
+  "m": "giàu lòng trắc ẩn",
+  "e": "She is a compassionate person who always helps others.",
+  "t": "Cô ấy là người giàu lòng trắc ẩn, luôn giúp đỡ người khác."
+ },
+ {
+  "w": "kind-hearted",
+  "p": "adj",
+  "i": "/ˌkaɪndˈhɑːrtɪd/",
+  "m": "tốt bụng, nhân hậu",
+  "e": "A kind-hearted stranger paid for my coffee this morning.",
+  "t": "Một người lạ tốt bụng đã trả tiền cà phê cho tôi sáng nay."
+ },
+ {
+  "w": "well-mannered",
+  "p": "adj",
+  "i": "/ˌwelˈmænərd/",
+  "m": "lịch sự, có giáo dục",
+  "e": "Their children are quiet and very well-mannered.",
+  "t": "Con cái họ trầm tính và rất lễ phép."
+ },
+ {
+  "w": "disrespectful",
+  "p": "adj",
+  "i": "/ˌdɪsrɪˈspektfəl/",
+  "m": "thiếu tôn trọng, vô lễ",
+  "e": "It is disrespectful to interrupt your teacher like that.",
+  "t": "Ngắt lời thầy cô như thế là vô lễ."
+ },
+ {
+  "w": "insecure",
+  "p": "adj",
+  "i": "/ˌɪnsɪˈkjʊr/",
+  "m": "thiếu tự tin, bất an",
+  "e": "He feels insecure about his appearance.",
+  "t": "Anh ấy cảm thấy thiếu tự tin về ngoại hình của mình."
+ },
+ {
+  "w": "tense",
+  "p": "adj",
+  "i": "/tens/",
+  "m": "căng thẳng",
+  "e": "Everyone felt tense while waiting for the results.",
+  "t": "Mọi người đều thấy căng thẳng khi chờ kết quả."
+ },
+ {
+  "w": "heartbroken",
+  "p": "adj",
+  "i": "/ˈhɑːrtbroʊkən/",
+  "m": "đau lòng, tan nát cõi lòng",
+  "e": "She was heartbroken when her best friend moved abroad.",
+  "t": "Cô ấy đau lòng khi người bạn thân nhất chuyển ra nước ngoài."
+ },
+ {
+  "w": "extrovert",
+  "p": "n",
+  "i": "/ˈekstrəvɜːrt/",
+  "m": "người hướng ngoại",
+  "e": "As an extrovert, he loves meeting new people.",
+  "t": "Là người hướng ngoại, anh ấy rất thích gặp gỡ người mới."
+ },
+ {
+  "w": "breakup",
+  "p": "n",
+  "i": "/ˈbreɪkʌp/",
+  "m": "sự chia tay",
+  "e": "He was very upset after his breakup with his girlfriend.",
+  "t": "Anh ấy rất buồn sau khi chia tay bạn gái."
+ },
+ {
+  "w": "quarrel",
+  "p": "v",
+  "i": "/ˈkwɔːrəl/",
+  "m": "cãi nhau",
+  "e": "The two brothers often quarrel about small things.",
+  "t": "Hai anh em thường cãi nhau vì những chuyện nhỏ."
+ },
+ {
+  "w": "put up with",
+  "p": "phr",
+  "i": "/pʊt ˈʌp wɪð/",
+  "m": "chịu đựng",
+  "e": "I can't put up with his rude behavior any longer.",
+  "t": "Tôi không thể chịu đựng thái độ thô lỗ của anh ta thêm nữa."
+ },
+ {
+  "w": "let down",
+  "p": "phr",
+  "i": "/let ˈdaʊn/",
+  "m": "làm ai thất vọng",
+  "e": "I promised to help, and I won't let you down.",
+  "t": "Tôi đã hứa giúp và tôi sẽ không làm bạn thất vọng."
  }
 ]

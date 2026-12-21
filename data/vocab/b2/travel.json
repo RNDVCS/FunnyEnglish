@@ -358,5 +358,125 @@
   "m": "kem chống nắng",
   "e": "Put on sunscreen before you go to the beach.",
   "t": "Hãy thoa kem chống nắng trước khi ra biển."
+ },
+ {
+  "w": "yacht",
+  "p": "n",
+  "i": "/jɑːt/",
+  "m": "du thuyền",
+  "e": "They spent the summer sailing around the islands on a yacht.",
+  "t": "Họ dành cả mùa hè đi du thuyền quanh các hòn đảo."
+ },
+ {
+  "w": "deck",
+  "p": "n",
+  "i": "/dek/",
+  "m": "boong tàu",
+  "e": "We stood on the deck and watched the sunset.",
+  "t": "Chúng tôi đứng trên boong tàu ngắm hoàng hôn."
+ },
+ {
+  "w": "takeoff",
+  "p": "n",
+  "i": "/ˈteɪkɔːf/",
+  "m": "sự cất cánh",
+  "e": "Please keep your seat belt fastened during takeoff.",
+  "t": "Vui lòng thắt dây an toàn trong lúc máy bay cất cánh."
+ },
+ {
+  "w": "landing",
+  "p": "n",
+  "i": "/ˈlændɪŋ/",
+  "m": "sự hạ cánh",
+  "e": "The pilot made a smooth landing despite the strong wind.",
+  "t": "Phi công hạ cánh êm ái dù gió mạnh."
+ },
+ {
+  "w": "disembark",
+  "p": "v",
+  "i": "/ˌdɪsɪmˈbɑːrk/",
+  "m": "xuống tàu, xuống máy bay",
+  "e": "Passengers may disembark once the ship has docked.",
+  "t": "Hành khách có thể xuống tàu khi tàu đã cập bến."
+ },
+ {
+  "w": "guesthouse",
+  "p": "n",
+  "i": "/ˈɡesthaʊs/",
+  "m": "nhà khách, nhà nghỉ",
+  "e": "We stayed in a small family guesthouse near the beach.",
+  "t": "Chúng tôi ở trong một nhà nghỉ gia đình nhỏ gần bãi biển."
+ },
+ {
+  "w": "snorkel",
+  "p": "v",
+  "i": "/ˈsnɔːrkl/",
+  "m": "lặn với ống thở",
+  "e": "We went snorkeling among the colorful fish.",
+  "t": "Chúng tôi lặn với ống thở giữa những đàn cá đầy màu sắc."
+ },
+ {
+  "w": "trekking",
+  "p": "n",
+  "i": "/ˈtrekɪŋ/",
+  "m": "đi bộ đường dài, leo núi",
+  "e": "Trekking in the northern mountains is popular with young tourists.",
+  "t": "Đi bộ đường dài ở vùng núi phía bắc được khách du lịch trẻ ưa chuộng."
+ },
+ {
+  "w": "safari",
+  "p": "n",
+  "i": "/səˈfɑːri/",
+  "m": "chuyến đi xem thú hoang dã",
+  "e": "On our safari, we saw lions and elephants up close.",
+  "t": "Trong chuyến đi xem thú hoang dã, chúng tôi thấy sư tử và voi ở cự ly gần."
+ },
+ {
+  "w": "phrasebook",
+  "p": "n",
+  "i": "/ˈfreɪzbʊk/",
+  "m": "sổ tay hội thoại",
+  "e": "I always carry a phrasebook when I visit a new country.",
+  "t": "Tôi luôn mang theo sổ tay hội thoại khi đến một đất nước mới."
+ },
+ {
+  "w": "panoramic",
+  "p": "adj",
+  "i": "/ˌpænəˈræmɪk/",
+  "m": "toàn cảnh",
+  "e": "The hotel room offers a panoramic view of the bay.",
+  "t": "Phòng khách sạn có tầm nhìn toàn cảnh ra vịnh."
+ },
+ {
+  "w": "well-traveled",
+  "p": "adj",
+  "i": "/ˌwelˈtrævəld/",
+  "m": "đi nhiều nơi, từng trải",
+  "e": "My uncle is well-traveled and has visited forty countries.",
+  "t": "Chú tôi đã đi nhiều nơi và từng đến bốn mươi quốc gia."
+ },
+ {
+  "w": "divert",
+  "p": "v",
+  "i": "/daɪˈvɜːrt/",
+  "m": "chuyển hướng",
+  "e": "Our flight was diverted to another airport because of fog.",
+  "t": "Chuyến bay của chúng tôi bị chuyển hướng sang sân bay khác vì sương mù."
+ },
+ {
+  "w": "guided tour",
+  "p": "n",
+  "i": "/ˌɡaɪdɪd ˈtʊr/",
+  "m": "chuyến tham quan có hướng dẫn viên",
+  "e": "We took a guided tour of the old city.",
+  "t": "Chúng tôi tham gia một chuyến tham quan phố cổ có hướng dẫn viên."
+ },
+ {
+  "w": "fully booked",
+  "p": "adj",
+  "i": "/ˌfʊli ˈbʊkt/",
+  "m": "đã kín chỗ, hết phòng",
+  "e": "All the hotels in town were fully booked for the festival.",
+  "t": "Tất cả khách sạn trong thị trấn đều đã kín phòng dịp lễ hội."
  }
 ]

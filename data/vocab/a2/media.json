@@ -254,5 +254,61 @@
   "m": "khác thường",
   "e": "The TV show had an unusual ending.",
   "t": "Chương trình truyền hình có một cái kết khác thường."
+ },
+ {
+  "w": "stamp",
+  "p": "n",
+  "i": "/stæmp/",
+  "m": "con tem",
+  "e": "You need a stamp to send this letter.",
+  "t": "Bạn cần một con tem để gửi lá thư này."
+ },
+ {
+  "w": "envelope",
+  "p": "n",
+  "i": "/ˈenvəloʊp/",
+  "m": "phong bì",
+  "e": "She put the photo in an envelope.",
+  "t": "Cô ấy cho tấm ảnh vào phong bì."
+ },
+ {
+  "w": "postage",
+  "p": "n",
+  "i": "/ˈpoʊstɪdʒ/",
+  "m": "bưu phí, cước gửi thư",
+  "e": "How much is the postage for this parcel?",
+  "t": "Bưu phí cho gói hàng này là bao nhiêu?"
+ },
+ {
+  "w": "postbox",
+  "p": "n",
+  "i": "/ˈpoʊstbɑːks/",
+  "m": "thùng thư (Anh-Anh; Mỹ: mailbox)",
+  "e": "I dropped the letter into the red postbox.",
+  "t": "Tôi bỏ lá thư vào thùng thư màu đỏ."
+ },
+ {
+  "w": "likes",
+  "p": "n",
+  "i": "/laɪks/",
+  "m": "lượt thích (trên mạng xã hội)",
+  "e": "My new video got hundreds of likes.",
+  "t": "Video mới của tôi có hàng trăm lượt thích."
+ },
+ {
+  "w": "bookmark",
+  "p": "n",
+  "i": "/ˈbʊkmɑːrk/",
+  "m": "thẻ đánh dấu trang sách",
+  "e": "Use a bookmark so you don't lose your page.",
+  "t": "Hãy dùng thẻ đánh dấu để không bị mất trang đang đọc."
+ },
+ {
+  "w": "tv show",
+  "p": "n",
+  "i": "/ˌtiː ˈviː ʃoʊ/",
+  "m": "chương trình truyền hình",
+  "e": "What is your favorite TV show?",
+  "t": "Chương trình truyền hình yêu thích của bạn là gì?"
  }
 ]

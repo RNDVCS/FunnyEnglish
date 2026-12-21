@@ -350,5 +350,133 @@
   "m": "vấn đề bị lợi dụng để tranh giành chính trị",
   "e": "Health care has become a political football in this election.",
   "t": "Y tế đã trở thành quả bóng chính trị trong cuộc bầu cử này."
+ },
+ {
+  "w": "rabble-rouser",
+  "p": "n",
+  "i": "/ˈræbl ˌraʊzər/",
+  "m": "kẻ kích động quần chúng",
+  "e": "The rabble-rouser urged the crowd to march on parliament.",
+  "t": "Kẻ kích động quần chúng hô hào đám đông tuần hành đến quốc hội."
+ },
+ {
+  "w": "incumbency",
+  "p": "n",
+  "i": "/ɪnˈkʌmbənsi/",
+  "m": "nhiệm kỳ đương nhiệm",
+  "e": "During her incumbency, the mayor expanded public transport dramatically.",
+  "t": "Trong nhiệm kỳ của mình, bà thị trưởng đã mở rộng giao thông công cộng đáng kể."
+ },
+ {
+  "w": "backpedal",
+  "p": "v",
+  "i": "/ˈbækpedl/",
+  "m": "thoái lui, rút lại lời hứa",
+  "e": "The minister was forced to backpedal on his promise to cut taxes.",
+  "t": "Bộ trưởng buộc phải rút lại lời hứa cắt giảm thuế."
+ },
+ {
+  "w": "equivocate",
+  "p": "v",
+  "i": "/ɪˈkwɪvəkeɪt/",
+  "m": "nói nước đôi",
+  "e": "When asked about the scandal, the senator continued to equivocate.",
+  "t": "Khi được hỏi về vụ bê bối, thượng nghị sĩ tiếp tục nói nước đôi."
+ },
+ {
+  "w": "embattled",
+  "p": "adj",
+  "i": "/ɪmˈbætld/",
+  "m": "đang lao đao, bị công kích",
+  "e": "The embattled prime minister faced growing calls for his resignation.",
+  "t": "Vị thủ tướng đang lao đao đối mặt với những lời kêu gọi từ chức ngày càng nhiều."
+ },
+ {
+  "w": "turncoat",
+  "p": "n",
+  "i": "/ˈtɜːrnkoʊt/",
+  "m": "kẻ trở cờ, kẻ phản bội",
+  "e": "Party loyalists branded him a turncoat after he joined the opposition.",
+  "t": "Những người trung thành với đảng gọi ông là kẻ trở cờ sau khi ông gia nhập phe đối lập."
+ },
+ {
+  "w": "kingmaker",
+  "p": "n",
+  "i": "/ˈkɪŋmeɪkər/",
+  "m": "nhân tố quyết định ai nắm quyền",
+  "e": "With just a few seats, the small party became the kingmaker.",
+  "t": "Chỉ với vài ghế, đảng nhỏ trở thành nhân tố quyết định ai sẽ nắm quyền."
+ },
+ {
+  "w": "strongman",
+  "p": "n",
+  "i": "/ˈstrɔːŋmæn/",
+  "m": "nhà lãnh đạo độc đoán",
+  "e": "The country was ruled for decades by a military strongman.",
+  "t": "Đất nước bị một nhà lãnh đạo quân sự độc đoán cai trị suốt nhiều thập kỷ."
+ },
+ {
+  "w": "vote-rigging",
+  "p": "n",
+  "i": "/ˈvoʊt ˌrɪɡɪŋ/",
+  "m": "gian lận bầu cử",
+  "e": "Observers reported widespread vote-rigging in several rural districts.",
+  "t": "Các quan sát viên báo cáo tình trạng gian lận bầu cử tràn lan ở một số huyện nông thôn."
+ },
+ {
+  "w": "gaffe",
+  "p": "n",
+  "i": "/ɡæf/",
+  "m": "lời nói hớ, sự lỡ lời",
+  "e": "One careless gaffe during the debate cost him thousands of votes.",
+  "t": "Chỉ một câu nói hớ trong buổi tranh luận đã khiến ông mất hàng nghìn phiếu bầu."
+ },
+ {
+  "w": "hot-button",
+  "p": "adj",
+  "i": "/ˈhɑːt ˌbʌtn/",
+  "m": "nóng, gây tranh cãi gay gắt",
+  "e": "Immigration remains a hot-button issue in this year's election.",
+  "t": "Nhập cư vẫn là vấn đề nóng gây tranh cãi trong cuộc bầu cử năm nay."
+ },
+ {
+  "w": "centrist",
+  "p": "n",
+  "i": "/ˈsentrɪst/",
+  "m": "người theo đường lối trung dung",
+  "e": "As a centrist, she attracted voters from both major parties.",
+  "t": "Là người theo đường lối trung dung, bà thu hút cử tri từ cả hai đảng lớn."
+ },
+ {
+  "w": "hardliner",
+  "p": "n",
+  "i": "/ˌhɑːrdˈlaɪnər/",
+  "m": "người theo đường lối cứng rắn",
+  "e": "Every hardliner in the party rejected the proposed compromise.",
+  "t": "Mọi người theo đường lối cứng rắn trong đảng đều bác bỏ đề xuất thỏa hiệp."
+ },
+ {
+  "w": "infighting",
+  "p": "n",
+  "i": "/ˈɪnfaɪtɪŋ/",
+  "m": "đấu đá nội bộ",
+  "e": "Bitter infighting has left the ruling party weak and divided.",
+  "t": "Cuộc đấu đá nội bộ gay gắt khiến đảng cầm quyền suy yếu và chia rẽ."
+ },
+ {
+  "w": "old guard",
+  "p": "n",
+  "i": "/ˌoʊld ˈɡɑːrd/",
+  "m": "lớp lão thành bảo thủ",
+  "e": "The party's old guard resisted every attempt at reform.",
+  "t": "Lớp lão thành bảo thủ của đảng chống lại mọi nỗ lực cải cách."
+ },
+ {
+  "w": "cult of personality",
+  "p": "n",
+  "i": "/ˌkʌlt əv ˌpɜːrsəˈnæləti/",
+  "m": "sự sùng bái cá nhân",
+  "e": "The dictator built a cult of personality around himself.",
+  "t": "Nhà độc tài đã dựng nên sự sùng bái cá nhân xoay quanh bản thân."
  }
 ]

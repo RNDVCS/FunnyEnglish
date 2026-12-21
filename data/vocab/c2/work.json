@@ -350,5 +350,133 @@
   "m": "việc làm thêm kiếm thu nhập phụ",
   "e": "Many young graduates run a side hustle selling clothes online.",
   "t": "Nhiều người trẻ mới tốt nghiệp làm thêm nghề phụ là bán quần áo trên mạng."
+ },
+ {
+  "w": "workhorse",
+  "p": "n",
+  "i": "/ˈwɝːkhɔːrs/",
+  "m": "người làm việc cần mẫn, trâu cày",
+  "e": "She is the workhorse of the department, quietly handling every crisis.",
+  "t": "Cô ấy là người làm việc cần mẫn nhất phòng, lặng lẽ xử lý mọi sự cố."
+ },
+ {
+  "w": "slacker",
+  "p": "n",
+  "i": "/ˈslækər/",
+  "m": "kẻ lười biếng, người trốn việc",
+  "e": "One slacker on the team can drag down everyone's morale.",
+  "t": "Chỉ một kẻ lười biếng trong nhóm cũng có thể kéo tinh thần cả đội đi xuống."
+ },
+ {
+  "w": "legwork",
+  "p": "n",
+  "i": "/ˈleɡwɝːk/",
+  "m": "việc chạy vạy, khâu thu thập thông tin",
+  "e": "The interns did most of the legwork for the market research.",
+  "t": "Các thực tập sinh làm phần lớn việc chạy vạy cho cuộc nghiên cứu thị trường."
+ },
+ {
+  "w": "yes-man",
+  "p": "n",
+  "i": "/ˈjes mæn/",
+  "m": "kẻ ba phải, người chỉ biết vâng dạ",
+  "e": "The director surrounded himself with yes-men who never challenged him.",
+  "t": "Giám đốc vây quanh mình toàn những kẻ ba phải chẳng bao giờ dám phản bác."
+ },
+ {
+  "w": "headcount",
+  "p": "n",
+  "i": "/ˈhedkaʊnt/",
+  "m": "số lượng nhân sự",
+  "e": "The company plans to reduce its headcount by a tenth next year.",
+  "t": "Công ty dự định cắt giảm một phần mười số nhân sự vào năm tới."
+ },
+ {
+  "w": "busywork",
+  "p": "n",
+  "i": "/ˈbɪziˌwɝːk/",
+  "m": "việc vặt vô bổ cho có việc",
+  "e": "Much of the training consisted of pointless busywork.",
+  "t": "Phần lớn khóa đào tạo chỉ toàn những việc vặt vô bổ."
+ },
+ {
+  "w": "liaise",
+  "p": "v",
+  "i": "/liˈeɪz/",
+  "m": "liên lạc, phối hợp",
+  "e": "Our project manager liaises closely with suppliers overseas.",
+  "t": "Quản lý dự án của chúng tôi phối hợp chặt chẽ với các nhà cung cấp ở nước ngoài."
+ },
+ {
+  "w": "spearhead",
+  "p": "v",
+  "i": "/ˈspɪrhed/",
+  "m": "dẫn đầu, đi tiên phong",
+  "e": "She was chosen to spearhead the company's expansion into new markets.",
+  "t": "Cô ấy được chọn để dẫn dắt việc mở rộng của công ty sang các thị trường mới."
+ },
+ {
+  "w": "rubber-stamp",
+  "p": "v",
+  "i": "/ˌrʌbər ˈstæmp/",
+  "m": "phê duyệt chiếu lệ",
+  "e": "The board simply rubber-stamped the manager's proposals without discussion.",
+  "t": "Hội đồng quản trị chỉ phê duyệt chiếu lệ các đề xuất của giám đốc mà chẳng thảo luận gì."
+ },
+ {
+  "w": "workmanlike",
+  "p": "adj",
+  "i": "/ˈwɝːkmənlaɪk/",
+  "m": "làm được việc nhưng không xuất sắc",
+  "e": "He delivered a workmanlike report that was accurate but uninspired.",
+  "t": "Anh ấy nộp một bản báo cáo làm được việc, chính xác nhưng thiếu điểm nhấn."
+ },
+ {
+  "w": "exacting",
+  "p": "adj",
+  "i": "/ɪɡˈzæktɪŋ/",
+  "m": "khắt khe, đòi hỏi cao",
+  "e": "The firm's exacting standards leave no room for careless mistakes.",
+  "t": "Tiêu chuẩn khắt khe của công ty không chừa chỗ cho những lỗi cẩu thả."
+ },
+ {
+  "w": "back-breaking",
+  "p": "adj",
+  "i": "/ˈbækˌbreɪkɪŋ/",
+  "m": "cực nhọc, nặng nhọc",
+  "e": "Harvesting tea by hand is slow and back-breaking work.",
+  "t": "Hái chè bằng tay là công việc chậm chạp và cực nhọc."
+ },
+ {
+  "w": "cushy",
+  "p": "adj",
+  "i": "/ˈkʊʃi/",
+  "m": "nhàn hạ, ngon ăn",
+  "e": "He landed a cushy job at his uncle's firm with a generous salary.",
+  "t": "Anh ta kiếm được một công việc nhàn hạ ở công ty của chú mình với mức lương hậu hĩnh."
+ },
+ {
+  "w": "inept",
+  "p": "adj",
+  "i": "/ɪˈnept/",
+  "m": "vụng về, bất tài",
+  "e": "The inept manager lost two major clients in a single month.",
+  "t": "Viên quản lý bất tài đã để mất hai khách hàng lớn chỉ trong một tháng."
+ },
+ {
+  "w": "snowed under",
+  "p": "phr",
+  "i": "/ˌsnoʊd ˈʌndər/",
+  "m": "ngập đầu trong công việc",
+  "e": "I am completely snowed under with paperwork this week.",
+  "t": "Tuần này tôi ngập đầu trong đống giấy tờ."
+ },
+ {
+  "w": "pass the buck",
+  "p": "phr",
+  "i": "/ˌpæs ðə ˈbʌk/",
+  "m": "đùn đẩy trách nhiệm",
+  "e": "When the project failed, everyone tried to pass the buck.",
+  "t": "Khi dự án thất bại, ai cũng tìm cách đùn đẩy trách nhiệm."
  }
 ]

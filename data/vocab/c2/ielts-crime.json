@@ -254,5 +254,69 @@
   "m": "sự nghi vấn dựa trên chủng tộc",
   "e": "Critics claim that random street searches often involve racial profiling.",
   "t": "Những người chỉ trích cho rằng các cuộc khám xét ngẫu nhiên trên phố thường mang tính nghi vấn dựa trên chủng tộc."
+ },
+ {
+  "w": "mete out",
+  "p": "v",
+  "i": "/ˈmit ˌaʊt/",
+  "m": "đưa ra, giáng (hình phạt)",
+  "e": "Judges should mete out punishments that fit the severity of the crime.",
+  "t": "Thẩm phán nên đưa ra hình phạt tương xứng với mức độ nghiêm trọng của tội ác."
+ },
+ {
+  "w": "complicit",
+  "p": "adj",
+  "i": "/kəmˈplɪsɪt/",
+  "m": "đồng lõa",
+  "e": "Officials who ignore bribery are effectively complicit in the crime.",
+  "t": "Các quan chức làm ngơ trước nạn hối lộ thực chất là đồng lõa với tội ác."
+ },
+ {
+  "w": "nefarious",
+  "p": "adj",
+  "i": "/nɪˈfɛriəs/",
+  "m": "bất chính, đê tiện",
+  "e": "Criminal networks exploit the dark web for all kinds of nefarious purposes.",
+  "t": "Các mạng lưới tội phạm lợi dụng web đen cho đủ mọi mục đích bất chính."
+ },
+ {
+  "w": "amnesty",
+  "p": "n",
+  "i": "/ˈæmnəsti/",
+  "m": "sự ân xá, đặc xá",
+  "e": "The government declared an amnesty for anyone handing in illegal weapons.",
+  "t": "Chính phủ tuyên bố ân xá cho bất kỳ ai giao nộp vũ khí trái phép."
+ },
+ {
+  "w": "collusion",
+  "p": "n",
+  "i": "/kəˈluʒən/",
+  "m": "sự thông đồng, câu kết",
+  "e": "Investigators uncovered collusion between corrupt police officers and drug gangs.",
+  "t": "Các điều tra viên phát hiện sự câu kết giữa cảnh sát tham nhũng và các băng đảng ma túy."
+ },
+ {
+  "w": "irredeemable",
+  "p": "adj",
+  "i": "/ˌɪrɪˈdiməbəl/",
+  "m": "không thể cải tạo, hết đường cứu",
+  "e": "No offender should be written off as irredeemable.",
+  "t": "Không người phạm tội nào nên bị coi là không thể cải tạo được."
+ },
+ {
+  "w": "money laundering",
+  "p": "n",
+  "i": "/ˈmʌni ˈlɔndərɪŋ/",
+  "m": "hoạt động rửa tiền",
+  "e": "Banks are legally required to report suspected money laundering.",
+  "t": "Các ngân hàng có nghĩa vụ pháp lý phải báo cáo các trường hợp nghi rửa tiền."
+ },
+ {
+  "w": "miscreant",
+  "p": "n",
+  "i": "/ˈmɪskriənt/",
+  "m": "kẻ bất lương, kẻ phạm tội",
+  "e": "Publicly shaming petty miscreants rarely changes their behavior.",
+  "t": "Việc bêu riếu công khai những kẻ phạm tội vặt hiếm khi thay đổi được hành vi của họ."
  }
 ]

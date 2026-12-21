@@ -350,5 +350,133 @@
   "m": "cắt nhỏ, thái nhỏ",
   "e": "Cut up the carrots into small pieces.",
   "t": "Hãy thái cà rốt thành những miếng nhỏ."
+ },
+ {
+  "w": "cabbage",
+  "p": "n",
+  "i": "/ˈkæbɪdʒ/",
+  "m": "bắp cải",
+  "e": "My mother makes soup with cabbage and carrots.",
+  "t": "Mẹ tôi nấu canh với bắp cải và cà rốt."
+ },
+ {
+  "w": "spinach",
+  "p": "n",
+  "i": "/ˈspɪnɪtʃ/",
+  "m": "rau chân vịt, cải bó xôi",
+  "e": "Spinach is full of vitamins and very healthy.",
+  "t": "Rau chân vịt chứa nhiều vitamin và rất tốt cho sức khỏe."
+ },
+ {
+  "w": "peach",
+  "p": "n",
+  "i": "/piːtʃ/",
+  "m": "quả đào",
+  "e": "This peach is sweet and very juicy.",
+  "t": "Quả đào này ngọt và rất mọng nước."
+ },
+ {
+  "w": "peanut",
+  "p": "n",
+  "i": "/ˈpiːnʌt/",
+  "m": "đậu phộng, lạc",
+  "e": "She bought a bag of roasted peanuts.",
+  "t": "Cô ấy mua một túi đậu phộng rang."
+ },
+ {
+  "w": "tuna",
+  "p": "n",
+  "i": "/ˈtuːnə/",
+  "m": "cá ngừ",
+  "e": "I made a tuna sandwich for lunch.",
+  "t": "Tôi làm một chiếc bánh mì kẹp cá ngừ cho bữa trưa."
+ },
+ {
+  "w": "corn",
+  "p": "n",
+  "i": "/kɔːrn/",
+  "m": "ngô, bắp",
+  "e": "We grilled some corn at the picnic.",
+  "t": "Chúng tôi nướng bắp trong buổi dã ngoại."
+ },
+ {
+  "w": "vanilla",
+  "p": "n",
+  "i": "/vəˈnɪlə/",
+  "m": "vani",
+  "e": "Would you like vanilla or chocolate ice cream?",
+  "t": "Bạn muốn kem vani hay kem sô-cô-la?"
+ },
+ {
+  "w": "saucer",
+  "p": "n",
+  "i": "/ˈsɔːsər/",
+  "m": "đĩa lót tách",
+  "e": "She put the cup back on its saucer.",
+  "t": "Cô ấy đặt chiếc tách trở lại đĩa lót."
+ },
+ {
+  "w": "olive",
+  "p": "n",
+  "i": "/ˈɑːlɪv/",
+  "m": "quả ô liu",
+  "e": "She added some olives to the salad.",
+  "t": "Cô ấy cho thêm vài quả ô liu vào món salad."
+ },
+ {
+  "w": "bunch",
+  "p": "n",
+  "i": "/bʌntʃ/",
+  "m": "chùm, nải, bó",
+  "e": "I bought a bunch of bananas at the market.",
+  "t": "Tôi đã mua một nải chuối ở chợ."
+ },
+ {
+  "w": "hunger",
+  "p": "n",
+  "i": "/ˈhʌŋɡər/",
+  "m": "cơn đói, sự đói",
+  "e": "The baby was crying with hunger.",
+  "t": "Em bé đang khóc vì đói."
+ },
+ {
+  "w": "bite",
+  "p": "v",
+  "i": "/baɪt/",
+  "m": "cắn",
+  "e": "He bit into the apple and smiled.",
+  "t": "Anh ấy cắn một miếng táo rồi mỉm cười."
+ },
+ {
+  "w": "dip",
+  "p": "v",
+  "i": "/dɪp/",
+  "m": "nhúng, chấm",
+  "e": "Dip the bread into the soup before you eat it.",
+  "t": "Hãy chấm bánh mì vào súp trước khi ăn."
+ },
+ {
+  "w": "oily",
+  "p": "adj",
+  "i": "/ˈɔɪli/",
+  "m": "nhiều dầu mỡ",
+  "e": "This fried chicken is too oily for me.",
+  "t": "Món gà rán này quá nhiều dầu mỡ đối với tôi."
+ },
+ {
+  "w": "mouth-watering",
+  "p": "adj",
+  "i": "/ˈmaʊθ wɔːtərɪŋ/",
+  "m": "ngon chảy nước miếng",
+  "e": "The bakery sells mouth-watering cakes and pies.",
+  "t": "Tiệm bánh bán những chiếc bánh ngon chảy nước miếng."
+ },
+ {
+  "w": "heat up",
+  "p": "phr",
+  "i": "/ˌhiːt ˈʌp/",
+  "m": "hâm nóng",
+  "e": "Can you heat up the soup for dinner?",
+  "t": "Bạn có thể hâm nóng món súp cho bữa tối không?"
  }
 ]

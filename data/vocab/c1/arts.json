@@ -350,5 +350,133 @@
   "m": "thuộc sân khấu",
   "e": "The company has produced several successful theatrical productions.",
   "t": "Đoàn đã dàn dựng nhiều vở diễn sân khấu thành công."
+ },
+ {
+  "w": "interpretation",
+  "p": "n",
+  "i": "/ɪnˌtɜːrprɪˈteɪʃən/",
+  "m": "cách diễn giải, thể hiện",
+  "e": "The pianist gave a fresh interpretation of a classic piece.",
+  "t": "Nghệ sĩ dương cầm đã mang đến một cách thể hiện mới mẻ cho một tác phẩm kinh điển."
+ },
+ {
+  "w": "troupe",
+  "p": "n",
+  "i": "/truːp/",
+  "m": "đoàn (kịch, múa)",
+  "e": "A touring troupe of dancers performed in the village square.",
+  "t": "Một đoàn vũ công lưu diễn đã biểu diễn ở quảng trường làng."
+ },
+ {
+  "w": "climax",
+  "p": "n",
+  "i": "/ˈklaɪmæks/",
+  "m": "cao trào, đỉnh điểm",
+  "e": "The film reaches its climax in a dramatic chase scene.",
+  "t": "Bộ phim lên đến cao trào trong một cảnh rượt đuổi kịch tính."
+ },
+ {
+  "w": "metaphor",
+  "p": "n",
+  "i": "/ˈmetəfɔːr/",
+  "m": "phép ẩn dụ",
+  "e": "The poet uses the ocean as a metaphor for loneliness.",
+  "t": "Nhà thơ dùng đại dương làm ẩn dụ cho sự cô đơn."
+ },
+ {
+  "w": "imagery",
+  "p": "n",
+  "i": "/ˈɪmɪdʒəri/",
+  "m": "hình ảnh (trong văn thơ)",
+  "e": "Her poems are full of rich imagery drawn from nature.",
+  "t": "Thơ của cô tràn đầy những hình ảnh phong phú lấy từ thiên nhiên."
+ },
+ {
+  "w": "irony",
+  "p": "n",
+  "i": "/ˈaɪrəni/",
+  "m": "sự trớ trêu, mỉa mai",
+  "e": "The play is full of irony and dark humor.",
+  "t": "Vở kịch đầy sự mỉa mai và hài hước đen."
+ },
+ {
+  "w": "collage",
+  "p": "n",
+  "i": "/kəˈlɑːʒ/",
+  "m": "tranh cắt dán",
+  "e": "The students made a collage from old magazines and photographs.",
+  "t": "Các học sinh làm một bức tranh cắt dán từ tạp chí cũ và ảnh."
+ },
+ {
+  "w": "mosaic",
+  "p": "n",
+  "i": "/moʊˈzeɪɪk/",
+  "m": "tranh khảm",
+  "e": "The church floor is decorated with an ancient mosaic.",
+  "t": "Sàn nhà thờ được trang trí bằng một bức tranh khảm cổ."
+ },
+ {
+  "w": "installation",
+  "p": "n",
+  "i": "/ˌɪnstəˈleɪʃən/",
+  "m": "tác phẩm sắp đặt",
+  "e": "Visitors can walk through the light installation in the main hall.",
+  "t": "Khách tham quan có thể đi xuyên qua tác phẩm sắp đặt ánh sáng ở sảnh chính."
+ },
+ {
+  "w": "craftsmanship",
+  "p": "n",
+  "i": "/ˈkræftsmənʃɪp/",
+  "m": "tay nghề thủ công",
+  "e": "The furniture shows remarkable craftsmanship and attention to detail.",
+  "t": "Đồ nội thất thể hiện tay nghề đáng nể và sự tỉ mỉ đến từng chi tiết."
+ },
+ {
+  "w": "palette",
+  "p": "n",
+  "i": "/ˈpælət/",
+  "m": "bảng màu",
+  "e": "The artist works with a limited palette of blues and greens.",
+  "t": "Họa sĩ làm việc với một bảng màu hạn chế gồm các sắc xanh lam và xanh lục."
+ },
+ {
+  "w": "prose",
+  "p": "n",
+  "i": "/proʊz/",
+  "m": "văn xuôi",
+  "e": "The novel is written in clear and elegant prose.",
+  "t": "Cuốn tiểu thuyết được viết bằng văn xuôi rõ ràng và thanh lịch."
+ },
+ {
+  "w": "evoke",
+  "p": "v",
+  "i": "/ɪˈvoʊk/",
+  "m": "gợi lên",
+  "e": "The old songs evoke memories of a peaceful childhood.",
+  "t": "Những bài hát xưa gợi lại ký ức về một tuổi thơ bình yên."
+ },
+ {
+  "w": "narrate",
+  "p": "v",
+  "i": "/ˈnæreɪt/",
+  "m": "kể chuyện, dẫn truyện",
+  "e": "A famous actor was hired to narrate the documentary.",
+  "t": "Một diễn viên nổi tiếng được thuê để dẫn chuyện cho bộ phim tài liệu."
+ },
+ {
+  "w": "expressive",
+  "p": "adj",
+  "i": "/ɪkˈspresɪv/",
+  "m": "giàu biểu cảm",
+  "e": "The dancer has an extremely expressive face and graceful movements.",
+  "t": "Vũ công có gương mặt vô cùng biểu cảm và những chuyển động uyển chuyển."
+ },
+ {
+  "w": "thought-provoking",
+  "p": "adj",
+  "i": "/ˈθɔːt prəˌvoʊkɪŋ/",
+  "m": "gợi suy nghĩ, đáng suy ngẫm",
+  "e": "The exhibition offers a thought-provoking look at modern life.",
+  "t": "Triển lãm mang đến một góc nhìn đáng suy ngẫm về cuộc sống hiện đại."
  }
 ]

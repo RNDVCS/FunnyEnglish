@@ -278,5 +278,45 @@
   "m": "cái đuôi",
   "e": "My cat has a long black tail.",
   "t": "Con mèo của tôi có cái đuôi dài màu đen."
+ },
+ {
+  "w": "tiger",
+  "p": "n",
+  "i": "/ˈtaɪɡər/",
+  "m": "con hổ",
+  "e": "Tigers live in the forest.",
+  "t": "Hổ sống trong rừng."
+ },
+ {
+  "w": "elephant",
+  "p": "n",
+  "i": "/ˈeləfənt/",
+  "m": "con voi",
+  "e": "An elephant has big ears.",
+  "t": "Con voi có đôi tai to."
+ },
+ {
+  "w": "rabbit",
+  "p": "n",
+  "i": "/ˈræbɪt/",
+  "m": "con thỏ",
+  "e": "The rabbit is eating a carrot.",
+  "t": "Con thỏ đang ăn một củ cà rốt."
+ },
+ {
+  "w": "duck",
+  "p": "n",
+  "i": "/dʌk/",
+  "m": "con vịt",
+  "e": "The ducks are swimming on the lake.",
+  "t": "Những con vịt đang bơi trên hồ."
+ },
+ {
+  "w": "snake",
+  "p": "n",
+  "i": "/sneɪk/",
+  "m": "con rắn",
+  "e": "Be careful, there is a snake in the grass!",
+  "t": "Cẩn thận, có một con rắn trong bãi cỏ!"
  }
 ]

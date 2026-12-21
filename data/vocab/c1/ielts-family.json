@@ -254,5 +254,69 @@
   "m": "chế độ nhận nuôi tạm thời",
   "e": "Children in foster care often move between several homes.",
   "t": "Trẻ được nhận nuôi tạm thời thường phải chuyển qua nhiều gia đình."
+ },
+ {
+  "w": "obedience",
+  "p": "n",
+  "i": "/oʊˈbidiəns/",
+  "m": "sự vâng lời",
+  "e": "Traditional parenting placed great emphasis on obedience and respect for elders.",
+  "t": "Cách nuôi dạy truyền thống rất coi trọng sự vâng lời và kính trọng người lớn tuổi."
+ },
+ {
+  "w": "authoritative",
+  "p": "adj",
+  "i": "/əˈθɔrəˌteɪtɪv/",
+  "m": "nghiêm mà ân cần (cách nuôi dạy)",
+  "e": "Psychologists recommend an authoritative style that combines warmth with clear rules.",
+  "t": "Các nhà tâm lý học khuyến nghị phong cách nuôi dạy nghiêm mà ân cần, kết hợp sự ấm áp với quy tắc rõ ràng."
+ },
+ {
+  "w": "coddle",
+  "p": "v",
+  "i": "/ˈkɑdəl/",
+  "m": "nuông chiều, bao bọc quá mức",
+  "e": "Parents who coddle their children may leave them unprepared for adult life.",
+  "t": "Cha mẹ quá nuông chiều con cái có thể khiến chúng không sẵn sàng cho cuộc sống trưởng thành."
+ },
+ {
+  "w": "overbearing",
+  "p": "adj",
+  "i": "/ˌoʊvərˈbɛrɪŋ/",
+  "m": "hống hách, áp đặt",
+  "e": "An overbearing father can make teenagers secretive and resentful.",
+  "t": "Một người cha áp đặt có thể khiến thanh thiếu niên trở nên giấu giếm và oán giận."
+ },
+ {
+  "w": "bereavement",
+  "p": "n",
+  "i": "/bɪˈrivmənt/",
+  "m": "sự mất người thân",
+  "e": "Children need extra support after a bereavement in the family.",
+  "t": "Trẻ em cần được hỗ trợ nhiều hơn sau khi gia đình có người qua đời."
+ },
+ {
+  "w": "entitlement",
+  "p": "n",
+  "i": "/ɪnˈtaɪtəlmənt/",
+  "m": "tâm lý cho mình có đặc quyền",
+  "e": "Excessive spoiling can foster a sense of entitlement in young people.",
+  "t": "Việc nuông chiều quá mức có thể nuôi dưỡng tâm lý cho rằng mình có đặc quyền ở người trẻ."
+ },
+ {
+  "w": "separation",
+  "p": "n",
+  "i": "/ˌsɛpəˈreɪʃən/",
+  "m": "sự ly thân, chia tay",
+  "e": "Parental separation can have a lasting impact on young children.",
+  "t": "Việc cha mẹ ly thân có thể ảnh hưởng lâu dài đến trẻ nhỏ."
+ },
+ {
+  "w": "family unit",
+  "p": "n",
+  "i": "/ˈfæməli ˈjunɪt/",
+  "m": "đơn vị gia đình",
+  "e": "The traditional family unit has changed dramatically over recent decades.",
+  "t": "Đơn vị gia đình truyền thống đã thay đổi đáng kể trong những thập kỷ gần đây."
  }
 ]

@@ -254,5 +254,69 @@
   "m": "hoa dại",
   "e": "Wildflowers grow everywhere on the hill.",
   "t": "Hoa dại mọc khắp nơi trên ngọn đồi."
+ },
+ {
+  "w": "sheep",
+  "p": "n",
+  "i": "/ʃiːp/",
+  "m": "con cừu",
+  "e": "The sheep are eating grass on the hill.",
+  "t": "Đàn cừu đang ăn cỏ trên đồi."
+ },
+ {
+  "w": "hole",
+  "p": "n",
+  "i": "/hoʊl/",
+  "m": "cái lỗ, cái hang",
+  "e": "The rabbit ran into a hole in the ground.",
+  "t": "Con thỏ chạy vào một cái hang dưới đất."
+ },
+ {
+  "w": "sunflower",
+  "p": "n",
+  "i": "/ˈsʌnflaʊər/",
+  "m": "hoa hướng dương",
+  "e": "Sunflowers always turn toward the sun.",
+  "t": "Hoa hướng dương luôn quay về phía mặt trời."
+ },
+ {
+  "w": "starfish",
+  "p": "n",
+  "i": "/ˈstɑːrfɪʃ/",
+  "m": "sao biển",
+  "e": "We found a starfish on the beach.",
+  "t": "Chúng tôi tìm thấy một con sao biển trên bãi biển."
+ },
+ {
+  "w": "riverbank",
+  "p": "n",
+  "i": "/ˈrɪvərbæŋk/",
+  "m": "bờ sông",
+  "e": "We had a picnic on the riverbank.",
+  "t": "Chúng tôi đi dã ngoại trên bờ sông."
+ },
+ {
+  "w": "treetop",
+  "p": "n",
+  "i": "/ˈtriːtɑːp/",
+  "m": "ngọn cây",
+  "e": "A monkey is sitting in the treetop.",
+  "t": "Một con khỉ đang ngồi trên ngọn cây."
+ },
+ {
+  "w": "grassy",
+  "p": "adj",
+  "i": "/ˈɡræsi/",
+  "m": "phủ đầy cỏ",
+  "e": "The children played on a grassy hill.",
+  "t": "Bọn trẻ chơi đùa trên một ngọn đồi đầy cỏ."
+ },
+ {
+  "w": "leafy",
+  "p": "adj",
+  "i": "/ˈliːfi/",
+  "m": "nhiều lá, rợp bóng cây",
+  "e": "We walked along a quiet leafy street.",
+  "t": "Chúng tôi đi dọc một con phố yên tĩnh rợp bóng cây."
  }
 ]

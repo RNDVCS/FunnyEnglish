@@ -350,5 +350,133 @@
   "m": "đi công tác",
   "e": "My father often travels abroad on business.",
   "t": "Bố tôi thường đi công tác nước ngoài."
+ },
+ {
+  "w": "banker",
+  "p": "n",
+  "i": "/ˈbæŋkər/",
+  "m": "người làm ngân hàng",
+  "e": "Her father is a banker in the city.",
+  "t": "Bố cô ấy làm ngân hàng ở thành phố."
+ },
+ {
+  "w": "electrician",
+  "p": "n",
+  "i": "/ɪˌlekˈtrɪʃən/",
+  "m": "thợ điện",
+  "e": "We called an electrician to fix the lights.",
+  "t": "Chúng tôi đã gọi thợ điện đến sửa đèn."
+ },
+ {
+  "w": "baker",
+  "p": "n",
+  "i": "/ˈbeɪkər/",
+  "m": "thợ làm bánh",
+  "e": "The baker starts work at four every morning.",
+  "t": "Người thợ làm bánh bắt đầu làm việc lúc bốn giờ mỗi sáng."
+ },
+ {
+  "w": "expert",
+  "p": "n",
+  "i": "/ˈekspɜːrt/",
+  "m": "chuyên gia",
+  "e": "She is an expert in computer security.",
+  "t": "Cô ấy là chuyên gia về bảo mật máy tính."
+ },
+ {
+  "w": "position",
+  "p": "n",
+  "i": "/pəˈzɪʃən/",
+  "m": "vị trí (công việc)",
+  "e": "He applied for a position at a large bank.",
+  "t": "Anh ấy đã ứng tuyển vào một vị trí tại một ngân hàng lớn."
+ },
+ {
+  "w": "effort",
+  "p": "n",
+  "i": "/ˈefərt/",
+  "m": "sự nỗ lực",
+  "e": "She put a lot of effort into her new job.",
+  "t": "Cô ấy đã dồn nhiều nỗ lực vào công việc mới."
+ },
+ {
+  "w": "reward",
+  "p": "n",
+  "i": "/rɪˈwɔːrd/",
+  "m": "phần thưởng",
+  "e": "The company gave him a reward for his hard work.",
+  "t": "Công ty đã thưởng cho anh ấy vì sự chăm chỉ."
+ },
+ {
+  "w": "manage",
+  "p": "v",
+  "i": "/ˈmænɪdʒ/",
+  "m": "quản lý",
+  "e": "She manages a team of ten people.",
+  "t": "Cô ấy quản lý một nhóm mười người."
+ },
+ {
+  "w": "assist",
+  "p": "v",
+  "i": "/əˈsɪst/",
+  "m": "hỗ trợ, giúp đỡ",
+  "e": "Two new workers will assist you in the office.",
+  "t": "Hai nhân viên mới sẽ hỗ trợ bạn ở văn phòng."
+ },
+ {
+  "w": "postpone",
+  "p": "v",
+  "i": "/poʊstˈpoʊn/",
+  "m": "hoãn lại",
+  "e": "The meeting has been postponed until next week.",
+  "t": "Cuộc họp đã được hoãn đến tuần sau."
+ },
+ {
+  "w": "confirm",
+  "p": "v",
+  "i": "/kənˈfɜːrm/",
+  "m": "xác nhận",
+  "e": "Please confirm the time of the interview by email.",
+  "t": "Vui lòng xác nhận thời gian phỏng vấn qua email."
+ },
+ {
+  "w": "require",
+  "p": "v",
+  "i": "/rɪˈkwaɪər/",
+  "m": "yêu cầu, đòi hỏi",
+  "e": "This job requires good computer skills.",
+  "t": "Công việc này đòi hỏi kỹ năng máy tính tốt."
+ },
+ {
+  "w": "succeed",
+  "p": "v",
+  "i": "/səkˈsiːd/",
+  "m": "thành công",
+  "e": "If you work hard, you will succeed in your career.",
+  "t": "Nếu chăm chỉ, bạn sẽ thành công trong sự nghiệp."
+ },
+ {
+  "w": "working",
+  "p": "adj",
+  "i": "/ˈwɜːrkɪŋ/",
+  "m": "(thuộc về) làm việc",
+  "e": "The workers want better working conditions.",
+  "t": "Công nhân muốn có điều kiện làm việc tốt hơn."
+ },
+ {
+  "w": "taxi driver",
+  "p": "n",
+  "i": "/ˈtæksi draɪvər/",
+  "m": "tài xế taxi",
+  "e": "The taxi driver took us straight to the hotel.",
+  "t": "Tài xế taxi đưa chúng tôi thẳng đến khách sạn."
+ },
+ {
+  "w": "team leader",
+  "p": "n",
+  "i": "/ˈtiːm liːdər/",
+  "m": "trưởng nhóm",
+  "e": "Our team leader gives us tasks every Monday.",
+  "t": "Trưởng nhóm giao việc cho chúng tôi vào mỗi thứ Hai."
  }
 ]

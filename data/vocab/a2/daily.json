@@ -262,5 +262,61 @@
   "m": "nằm xuống, nằm nghỉ",
   "e": "I feel tired, so I will lie down.",
   "t": "Tôi thấy mệt nên sẽ nằm nghỉ một lát."
+ },
+ {
+  "w": "weekday",
+  "p": "n",
+  "i": "/ˈwiːkdeɪ/",
+  "m": "ngày thường (thứ Hai đến thứ Sáu)",
+  "e": "On weekdays I get up at six.",
+  "t": "Vào ngày thường tôi dậy lúc sáu giờ."
+ },
+ {
+  "w": "lunchtime",
+  "p": "n",
+  "i": "/ˈlʌntʃtaɪm/",
+  "m": "giờ ăn trưa",
+  "e": "I usually meet my friends at lunchtime.",
+  "t": "Tôi thường gặp bạn bè vào giờ ăn trưa."
+ },
+ {
+  "w": "noon",
+  "p": "n",
+  "i": "/nuːn/",
+  "m": "buổi trưa, mười hai giờ trưa",
+  "e": "The shop closes at noon on Sundays.",
+  "t": "Cửa hàng đóng cửa lúc mười hai giờ trưa vào Chủ nhật."
+ },
+ {
+  "w": "supper",
+  "p": "n",
+  "i": "/ˈsʌpər/",
+  "m": "bữa tối (nhẹ)",
+  "e": "We have a light supper before bed.",
+  "t": "Chúng tôi ăn một bữa tối nhẹ trước khi đi ngủ."
+ },
+ {
+  "w": "afterwards",
+  "p": "adv",
+  "i": "/ˈæftərwərdz/",
+  "m": "sau đó, về sau",
+  "e": "We had dinner and watched a movie afterwards.",
+  "t": "Chúng tôi ăn tối và sau đó xem một bộ phim."
+ },
+ {
+  "w": "make the bed",
+  "p": "phr",
+  "i": "/meɪk ðə bed/",
+  "m": "dọn giường, gấp chăn gối",
+  "e": "I make the bed every morning.",
+  "t": "Sáng nào tôi cũng dọn giường."
+ },
+ {
+  "w": "wardrobe",
+  "p": "n",
+  "i": "/ˈwɔːrdroʊb/",
+  "m": "tủ quần áo",
+  "e": "She hung her new dress in the wardrobe.",
+  "t": "Cô ấy treo chiếc váy mới vào tủ quần áo."
  }
 ]

@@ -837,11 +837,29 @@
     var pi = last == null ? Math.floor(Math.random() * passages.length) : (last + 1) % passages.length;
     Store.set(key, pi);
     var P = passages[pi];
-    var sents = P.sents ? P.sents.slice() :
-      (P.text.match(/[^.!?]+[.!?]+|[^.!?]+$/g) || [P.text]).map(function (s) { return s.trim(); }).filter(Boolean);
+    // Hội thoại: "sp" = danh sách nhân vật [{n: tên, g: 'f'|'m'}], lời trong "text" mở đầu bằng "A: ", "B: ", "C: "
+    var SP = Array.isArray(P.sp) && P.sp.length ? P.sp : null;
+    function splitSents(t) {
+      return (t.match(/[^.!?]+[.!?]+|[^.!?]+$/g) || [t]).map(function (s) { return s.trim(); }).filter(Boolean);
+    }
+    function splitTurns(t) {
+      var out = [], re = /(^|\s)([A-C]):\s+/g, m, cur = null, pos = 0;
+      while ((m = re.exec(t))) {
+        if (cur) cur.text = t.slice(pos, m.index).trim();
+        cur = { who: m[2].charCodeAt(0) - 65, text: '' }; out.push(cur);
+        pos = re.lastIndex;
+      }
+      if (cur) cur.text = t.slice(pos).trim();
+      return out;
+    }
+    function spName(k) { return (SP && SP[k] && SP[k].n) || String.fromCharCode(65 + k); }
+    var turns = SP ? splitTurns(P.text) : null;
+    var sents = [], sentWho = [];
+    if (turns) turns.forEach(function (tu) { splitSents(tu.text).forEach(function (x) { sents.push(x); sentWho.push(tu.who); }); });
+    else sents = P.sents ? P.sents.slice() : splitSents(P.text);
     var fullText = P.text || sents.join(' ');
     var blanks = [], plain = [];
-    var html = sents.map(function (s, i) {
+    var sentHTML = sents.map(function (s, i) {
       plain.push(s.replace(/[\[\]]/g, ''));
       var body = U.esc(s).replace(/\[([^\]]+)\]/g, function (m0, w) {
         var id = blanks.length;
@@ -849,7 +867,37 @@
         return '<span class="blank" data-b="' + id + '" style="min-width:' + (w.length * 0.6 + 1.2).toFixed(1) + 'em"></span>';
       });
       return '<span class="sent" data-s="' + i + '">' + body + '</span>';
-    }).join(' ');
+    });
+    var html;
+    if (turns) {
+      var si0 = 0;
+      html = turns.map(function (tu) {
+        var n = splitSents(tu.text).length, part = sentHTML.slice(si0, si0 + n).join(' ');
+        si0 += n;
+        return '<div class="turn sp' + tu.who + '"><b class="who">' + U.esc(spName(tu.who)) + ':</b> ' + part + '</div>';
+      }).join('');
+    } else html = sentHTML.join(' ');
+    // giọng đọc cho từng nhân vật (chọn lúc phát vì danh sách giọng có thể tải muộn)
+    var castCache = null;
+    function voiceFor(i) {
+      if (!SP) return null;
+      if (!castCache) {
+        castCache = SP.map(function (x) { return Speech.cast(x.g); });
+        // hai nhân vật trùng giọng → đổi cao độ cho dễ phân biệt
+        for (var a = 0; a < castCache.length; a++) for (var b = 0; b < a; b++) {
+          if (castCache[a].voice === castCache[b].voice && Math.abs(castCache[a].pitch - castCache[b].pitch) < 0.1) castCache[a] = { voice: castCache[a].voice, pitch: castCache[b].pitch + (SP[a].g === 'f' ? 0.16 : -0.16) };
+        }
+      }
+      return castCache[sentWho[i]] || null;
+    }
+    // bản dịch hội thoại: thay "A:" bằng tên nhân vật, mỗi lượt lời một dòng
+    function trHTML() {
+      var t = U.esc(P.tr || '');
+      if (!SP) return t;
+      return t.replace(/(^|\s)([A-C]):\s+/g, function (m0, pre, L) {
+        return (pre ? '<br>' : '') + '<b class="who sp' + (L.charCodeAt(0) - 65) + '">' + U.esc(spName(L.charCodeAt(0) - 65)) + ':</b> ';
+      });
+    }
     var bi = 0, finished = false;
     var pool = {};
     (G.extra || []).forEach(function (w) { pool[w.toLowerCase()] = w; });
@@ -917,7 +965,8 @@
         if (tok !== playTok) return;
         if (i > chainTo || i >= plain.length) { chainOn = false; setSpeaking(-1); return; }
         setSpeaking(i);
-        Speech.speak(plain[i], { rate: Settings.rate, onend: function () {
+        var vc = voiceFor(i);
+        Speech.speak(plain[i], { rate: Settings.rate, voice: vc && vc.voice, pitch: vc && vc.pitch, onend: function () {
           if (tok !== playTok) return;
           played = Math.max(played, i);
           setTimeout(function () { step(i + 1); }, 220);
@@ -1147,11 +1196,16 @@
       summary: function () {
         // đoạn văn: từ đã điền được tô sáng, bấm để nghe, kèm nghĩa nhỏ màu xanh ngay sau
         var k = 0;
-        var full = U.esc(fullText).replace(/\[([^\]]+)\]/g, function (m0, w) {
-          var gl = gloss(k++);
-          return '<mark data-say="' + w + '"' + (gl ? ' title="' + U.esc(gl.m) + '"' : '') + '>' + w + '</mark>' +
-            (gl ? '<span class="gl">' + U.esc(gl.m) + '</span>' : '');
-        });
+        var markUp = function (t) {
+          return U.esc(t).replace(/\[([^\]]+)\]/g, function (m0, w) {
+            var gl = gloss(k++);
+            return '<mark data-say="' + w + '"' + (gl ? ' title="' + U.esc(gl.m) + '"' : '') + '>' + w + '</mark>' +
+              (gl ? '<span class="gl">' + U.esc(gl.m) + '</span>' : '');
+          });
+        };
+        var full = turns ? turns.map(function (tu) {
+          return '<span class="turn sp' + tu.who + '"><b class="who">' + U.esc(spName(tu.who)) + ':</b> ' + markUp(tu.text) + '</span>';
+        }).join('') : markUp(fullText);
         var c = P.src;
         var words = blanks.map(function (b, i) { return gloss(i); }).filter(Boolean);
         var wl = words.length ? '<h4>📝 Từ trong bài (' + words.length + ')</h4><ul class="wlist">' + words.map(function (it) {
@@ -1162,7 +1216,7 @@
           (GENRE ? '<p class="sum-genre">' + U.esc(GENRE[1]) + ' · ' + U.esc(P.vi || '') + '</p>' : '') +
           '<p class="sum-passage">' + full + '</p>' +
           '<p><button class="btn small" id="oReplay">▶ Nghe lại cả bài</button></p>' + wl +
-          (P.tr ? '<details class="sum-tr"' + (W > 760 ? ' open' : '') + '><summary>🇻🇳 Bản dịch</summary><p>' + U.esc(P.tr) + '</p></details>' : '') +
+          (P.tr ? '<details class="sum-tr"' + (W > 760 ? ' open' : '') + '><summary>🇻🇳 Bản dịch</summary><p>' + trHTML() + '</p></details>' : '') +
           (c ? '<p class="sum-src">Nguồn: ' + (c.url ? '<a href="' + U.esc(c.url) + '" target="_blank" rel="noopener">' + U.esc(c.name) + '</a>' : U.esc(c.name)) +
             (c.credit ? ' — ' + U.esc(c.credit) : '') + (c.license ? ' · ' + U.esc(c.license) : '') + '</p>' : '');
       },

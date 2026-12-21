@@ -350,5 +350,133 @@
   "m": "nhai lại, học vẹt rồi trả bài",
   "e": "Students should analyze ideas rather than simply regurgitate facts.",
   "t": "Học sinh nên phân tích ý tưởng thay vì chỉ học vẹt rồi nhắc lại kiến thức."
+ },
+ {
+  "w": "bookish",
+  "p": "adj",
+  "i": "/ˈbʊkɪʃ/",
+  "m": "mọt sách, ham đọc sách",
+  "e": "As a bookish child, she spent every lunch break in the library.",
+  "t": "Vốn là đứa trẻ mọt sách, giờ nghỉ trưa nào cô bé cũng ở thư viện."
+ },
+ {
+  "w": "cerebral",
+  "p": "adj",
+  "i": "/səˈriːbrəl/",
+  "m": "nặng tính trí tuệ, hàn lâm",
+  "e": "His lectures are rather cerebral for first-year students.",
+  "t": "Các bài giảng của ông ấy khá nặng tính hàn lâm đối với sinh viên năm nhất."
+ },
+ {
+  "w": "numerate",
+  "p": "adj",
+  "i": "/ˈnuːmərət/",
+  "m": "có khả năng tính toán",
+  "e": "Employers want graduates who are both literate and numerate.",
+  "t": "Nhà tuyển dụng muốn những sinh viên tốt nghiệp vừa đọc viết tốt vừa giỏi tính toán."
+ },
+ {
+  "w": "inarticulate",
+  "p": "adj",
+  "i": "/ˌɪnɑːrˈtɪkjələt/",
+  "m": "ăn nói vụng về, khó diễn đạt",
+  "e": "He knew the answer but was too inarticulate to explain it clearly.",
+  "t": "Cậu ấy biết câu trả lời nhưng quá vụng về để giải thích rõ ràng."
+ },
+ {
+  "w": "monograph",
+  "p": "n",
+  "i": "/ˈmɑːnəɡræf/",
+  "m": "chuyên khảo",
+  "e": "The professor has published a monograph on medieval education.",
+  "t": "Giáo sư đã xuất bản một cuốn chuyên khảo về nền giáo dục thời trung cổ."
+ },
+ {
+  "w": "tome",
+  "p": "n",
+  "i": "/toʊm/",
+  "m": "cuốn sách dày cộp",
+  "e": "Students groaned at the weighty tome assigned for summer reading.",
+  "t": "Sinh viên than trời trước cuốn sách dày cộp được giao đọc trong hè."
+ },
+ {
+  "w": "alumnus",
+  "p": "n",
+  "i": "/əˈlʌmnəs/",
+  "m": "cựu sinh viên",
+  "e": "As a proud alumnus, he donates to his old university every year.",
+  "t": "Là một cựu sinh viên đầy tự hào, năm nào ông ấy cũng quyên góp cho trường cũ."
+ },
+ {
+  "w": "rubric",
+  "p": "n",
+  "i": "/ˈruːbrɪk/",
+  "m": "bảng tiêu chí chấm điểm",
+  "e": "The teacher shared the grading rubric before we started the essay.",
+  "t": "Cô giáo chia sẻ bảng tiêu chí chấm điểm trước khi chúng tôi bắt đầu viết bài luận."
+ },
+ {
+  "w": "dunce",
+  "p": "n",
+  "i": "/dʌns/",
+  "m": "kẻ ngốc, học trò dốt",
+  "e": "Nobody should be made to feel like a dunce for asking questions.",
+  "t": "Không ai đáng bị coi như kẻ dốt chỉ vì đặt câu hỏi."
+ },
+ {
+  "w": "overachiever",
+  "p": "n",
+  "i": "/ˌoʊvərəˈtʃiːvər/",
+  "m": "người luôn nỗ lực vượt chỉ tiêu",
+  "e": "A classic overachiever, she joined every club and still got top grades.",
+  "t": "Đúng kiểu người luôn muốn vượt trội, cô ấy tham gia mọi câu lạc bộ mà vẫn đạt điểm cao nhất."
+ },
+ {
+  "w": "all-nighter",
+  "p": "n",
+  "i": "/ˌɔːl ˈnaɪtər/",
+  "m": "sự thức trắng đêm (để học, làm việc)",
+  "e": "I pulled an all-nighter to finish my term paper.",
+  "t": "Tôi đã thức trắng đêm để hoàn thành bài tiểu luận cuối kỳ."
+ },
+ {
+  "w": "annotate",
+  "p": "v",
+  "i": "/ˈænəteɪt/",
+  "m": "chú thích, ghi chú",
+  "e": "Students are encouraged to annotate the poem in the margins.",
+  "t": "Học sinh được khuyến khích ghi chú bài thơ ở lề giấy."
+ },
+ {
+  "w": "impart",
+  "p": "v",
+  "i": "/ɪmˈpɑːrt/",
+  "m": "truyền đạt, truyền thụ",
+  "e": "A good teacher imparts not only knowledge but also curiosity.",
+  "t": "Một người thầy giỏi không chỉ truyền đạt kiến thức mà còn khơi dậy sự tò mò."
+ },
+ {
+  "w": "accredit",
+  "p": "v",
+  "i": "/əˈkredɪt/",
+  "m": "công nhận, kiểm định chất lượng",
+  "e": "Only programs accredited by the ministry can award recognized degrees.",
+  "t": "Chỉ những chương trình được bộ kiểm định mới được cấp bằng có giá trị công nhận."
+ },
+ {
+  "w": "hit the books",
+  "p": "phr",
+  "i": "/ˌhɪt ðə ˈbʊks/",
+  "m": "vùi đầu vào học",
+  "e": "Exams start next week, so it is time to hit the books.",
+  "t": "Tuần sau là thi rồi, đã đến lúc phải vùi đầu vào học."
+ },
+ {
+  "w": "school of thought",
+  "p": "phr",
+  "i": "/ˌskuːl əv ˈθɔːt/",
+  "m": "trường phái tư tưởng",
+  "e": "One school of thought holds that children learn best through play.",
+  "t": "Một trường phái cho rằng trẻ em học tốt nhất qua vui chơi."
  }
 ]

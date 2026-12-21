@@ -222,5 +222,101 @@
   "m": "nhiệt độ, cơn sốt",
   "e": "The baby has a high temperature.",
   "t": "Em bé bị sốt cao."
+ },
+ {
+  "w": "neck",
+  "p": "n",
+  "i": "/nek/",
+  "m": "cổ",
+  "e": "My neck hurts today.",
+  "t": "Hôm nay cổ tôi bị đau."
+ },
+ {
+  "w": "earache",
+  "p": "n",
+  "i": "/ˈɪreɪk/",
+  "m": "chứng đau tai",
+  "e": "I have an earache, so I'm staying home.",
+  "t": "Tôi bị đau tai nên tôi ở nhà."
+ },
+ {
+  "w": "toothache",
+  "p": "n",
+  "i": "/ˈtuːθeɪk/",
+  "m": "chứng đau răng",
+  "e": "He has a toothache and needs a dentist.",
+  "t": "Cậu ấy bị đau răng và cần đi nha sĩ."
+ },
+ {
+  "w": "stomach-ache",
+  "p": "n",
+  "i": "/ˈstʌmək eɪk/",
+  "m": "chứng đau bụng",
+  "e": "I ate too much and got a stomach-ache.",
+  "t": "Tôi ăn quá nhiều nên bị đau bụng."
+ },
+ {
+  "w": "weak",
+  "p": "adj",
+  "i": "/wiːk/",
+  "m": "yếu, yếu ớt",
+  "e": "She feels weak after being sick.",
+  "t": "Cô ấy cảm thấy yếu sau khi bị ốm."
+ },
+ {
+  "w": "well",
+  "p": "adj",
+  "i": "/wel/",
+  "m": "khỏe, khỏe mạnh",
+  "e": "I don't feel well today.",
+  "t": "Hôm nay tôi thấy không khỏe."
+ },
+ {
+  "w": "cry",
+  "p": "v",
+  "i": "/kraɪ/",
+  "m": "khóc",
+  "e": "The boy cried because his arm hurt.",
+  "t": "Cậu bé khóc vì cánh tay bị đau."
+ },
+ {
+  "w": "fat",
+  "p": "adj",
+  "i": "/fæt/",
+  "m": "béo, mập",
+  "e": "Too much sugar can make you fat.",
+  "t": "Ăn quá nhiều đường có thể làm bạn béo lên."
+ },
+ {
+  "w": "careful",
+  "p": "adj",
+  "i": "/ˈkerfəl/",
+  "m": "cẩn thận",
+  "e": "Be careful with that knife!",
+  "t": "Hãy cẩn thận với con dao đó!"
+ },
+ {
+  "w": "toothpaste",
+  "p": "n",
+  "i": "/ˈtuːθpeɪst/",
+  "m": "kem đánh răng",
+  "e": "Put a little toothpaste on your toothbrush.",
+  "t": "Hãy cho một chút kem đánh răng lên bàn chải."
+ },
+ {
+  "w": "asleep",
+  "p": "adj",
+  "i": "/əˈsliːp/",
+  "m": "đang ngủ",
+  "e": "The sick boy is asleep now.",
+  "t": "Cậu bé bị ốm giờ đã ngủ rồi."
+ },
+ {
+  "w": "badly",
+  "p": "adv",
+  "i": "/ˈbædli/",
+  "m": "nặng, nghiêm trọng",
+  "e": "He hurt his leg badly.",
+  "t": "Anh ấy bị thương ở chân khá nặng."
  }
 ]

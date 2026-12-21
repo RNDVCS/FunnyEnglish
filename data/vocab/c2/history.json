@@ -350,5 +350,133 @@
   "m": "người thừa kế đương nhiên",
   "e": "As the eldest son, he was the heir apparent to the throne.",
   "t": "Là con trai cả, anh ấy là người thừa kế ngai vàng đương nhiên."
+ },
+ {
+  "w": "erstwhile",
+  "p": "adj",
+  "i": "/ˈɜːrstwaɪl/",
+  "m": "trước đây, cũ",
+  "e": "The two erstwhile enemies signed a peace treaty after centuries of war.",
+  "t": "Hai kẻ thù cũ đã ký hòa ước sau nhiều thế kỷ chiến tranh."
+ },
+ {
+  "w": "accession",
+  "p": "n",
+  "i": "/əkˈseʃn/",
+  "m": "sự lên ngôi",
+  "e": "The emperor's accession to the throne was celebrated across the land.",
+  "t": "Việc hoàng đế lên ngôi được ăn mừng khắp cả nước."
+ },
+ {
+  "w": "heresy",
+  "p": "n",
+  "i": "/ˈherəsi/",
+  "m": "tội dị giáo, tà thuyết",
+  "e": "In medieval Europe, questioning the church could be punished as heresy.",
+  "t": "Ở châu Âu thời trung cổ, việc chất vấn nhà thờ có thể bị trừng phạt như tội dị giáo."
+ },
+ {
+  "w": "regent",
+  "p": "n",
+  "i": "/ˈriːdʒənt/",
+  "m": "quan nhiếp chính",
+  "e": "Because the king was only six, his uncle ruled as regent.",
+  "t": "Vì nhà vua mới sáu tuổi nên chú của ngài cai trị với tư cách nhiếp chính."
+ },
+ {
+  "w": "dominion",
+  "p": "n",
+  "i": "/dəˈmɪnjən/",
+  "m": "quyền thống trị, lãnh thổ cai trị",
+  "e": "The empire extended its dominion over the entire river delta.",
+  "t": "Đế chế mở rộng quyền thống trị ra toàn bộ vùng châu thổ."
+ },
+ {
+  "w": "marauding",
+  "p": "adj",
+  "i": "/məˈrɔːdɪŋ/",
+  "m": "đi cướp phá",
+  "e": "Coastal villages built walls to keep out marauding pirates.",
+  "t": "Các làng ven biển xây tường để ngăn bọn cướp biển đi cướp phá."
+ },
+ {
+  "w": "chieftain",
+  "p": "n",
+  "i": "/ˈtʃiːftən/",
+  "m": "tù trưởng, thủ lĩnh bộ tộc",
+  "e": "The local chieftain swore loyalty to the new king.",
+  "t": "Vị tù trưởng địa phương thề trung thành với nhà vua mới."
+ },
+ {
+  "w": "garrison",
+  "p": "n",
+  "i": "/ˈɡærɪsn/",
+  "m": "quân đồn trú",
+  "e": "A small garrison defended the fortress through the long winter.",
+  "t": "Một đội quân đồn trú nhỏ đã bảo vệ pháo đài suốt mùa đông dài."
+ },
+ {
+  "w": "scribe",
+  "p": "n",
+  "i": "/skraɪb/",
+  "m": "người chép sách, thư lại",
+  "e": "A royal scribe recorded every decree on strips of bamboo.",
+  "t": "Một viên thư lại của triều đình ghi chép mọi chiếu chỉ lên thẻ tre."
+ },
+ {
+  "w": "zenith",
+  "p": "n",
+  "i": "/ˈziːnɪθ/",
+  "m": "đỉnh cao, thời cực thịnh",
+  "e": "The kingdom reached its zenith under the reign of a wise queen.",
+  "t": "Vương quốc đạt đến thời kỳ cực thịnh dưới triều đại của một nữ hoàng anh minh."
+ },
+ {
+  "w": "exodus",
+  "p": "n",
+  "i": "/ˈeksədəs/",
+  "m": "cuộc di cư ồ ạt",
+  "e": "The famine triggered a mass exodus from the countryside to the cities.",
+  "t": "Nạn đói đã gây ra một cuộc di cư ồ ạt từ nông thôn ra thành thị."
+ },
+ {
+  "w": "fiefdom",
+  "p": "n",
+  "i": "/ˈfiːfdəm/",
+  "m": "thái ấp, lãnh địa phong kiến",
+  "e": "Each noble ruled his fiefdom with almost total independence.",
+  "t": "Mỗi quý tộc cai quản thái ấp của mình gần như hoàn toàn độc lập."
+ },
+ {
+  "w": "hunter-gatherer",
+  "p": "n",
+  "i": "/ˈhʌntər ˌɡæðərər/",
+  "m": "người săn bắt hái lượm",
+  "e": "For most of history, every human was a hunter-gatherer.",
+  "t": "Trong phần lớn lịch sử, mọi con người đều là người săn bắt hái lượm."
+ },
+ {
+  "w": "postcolonial",
+  "p": "adj",
+  "i": "/ˌpoʊstkəˈloʊniəl/",
+  "m": "hậu thuộc địa",
+  "e": "Postcolonial nations struggled to rebuild their economies after independence.",
+  "t": "Các quốc gia hậu thuộc địa chật vật tái thiết kinh tế sau khi giành độc lập."
+ },
+ {
+  "w": "fall from grace",
+  "p": "n",
+  "i": "/ˌfɔːl frəm ˈɡreɪs/",
+  "m": "sự thất sủng",
+  "e": "The general's sudden fall from grace shocked the royal court.",
+  "t": "Việc vị tướng đột ngột thất sủng khiến cả triều đình bàng hoàng."
+ },
+ {
+  "w": "days of yore",
+  "p": "n",
+  "i": "/ˌdeɪz əv ˈjɔːr/",
+  "m": "thuở xa xưa",
+  "e": "In the days of yore, travelers crossed these mountains on horseback.",
+  "t": "Thuở xa xưa, lữ khách vượt qua những ngọn núi này trên lưng ngựa."
  }
 ]

@@ -254,5 +254,69 @@
   "m": "báo lá cải rẻ tiền",
   "e": "Politicians often blame the gutter press for invading their privacy.",
   "t": "Các chính trị gia thường đổ lỗi cho báo lá cải rẻ tiền vì xâm phạm đời tư của họ."
+ },
+ {
+  "w": "pander",
+  "p": "v",
+  "i": "/ˈpændər/",
+  "m": "chiều theo (thị hiếu thấp)",
+  "e": "Tabloids pander to the public appetite for celebrity scandal.",
+  "t": "Báo lá cải chiều theo sự thèm khát của công chúng đối với bê bối của người nổi tiếng."
+ },
+ {
+  "w": "hoodwink",
+  "p": "v",
+  "i": "/ˈhʊdˌwɪŋk/",
+  "m": "lừa bịp, đánh lừa",
+  "e": "Misleading advertisements hoodwink consumers into buying products they do not need.",
+  "t": "Các quảng cáo gây hiểu lầm lừa người tiêu dùng mua những sản phẩm họ không cần."
+ },
+ {
+  "w": "specious",
+  "p": "adj",
+  "i": "/ˈspiʃəs/",
+  "m": "có vẻ đúng nhưng sai lệch",
+  "e": "The advertisement relied on specious claims about the health benefits of the drink.",
+  "t": "Quảng cáo dựa vào những tuyên bố nghe có vẻ hợp lý nhưng sai lệch về lợi ích sức khỏe của đồ uống."
+ },
+ {
+  "w": "vacuous",
+  "p": "adj",
+  "i": "/ˈvækjuəs/",
+  "m": "rỗng tuếch, vô nghĩa",
+  "e": "Reality shows are often criticized for their vacuous and scripted content.",
+  "t": "Các chương trình truyền hình thực tế thường bị chỉ trích vì nội dung rỗng tuếch và dàn dựng."
+ },
+ {
+  "w": "credulity",
+  "p": "n",
+  "i": "/krəˈdulɪti/",
+  "m": "sự cả tin",
+  "e": "Conspiracy theorists exploit the credulity of anxious and isolated people.",
+  "t": "Những kẻ tung thuyết âm mưu lợi dụng sự cả tin của những người lo âu và cô lập."
+ },
+ {
+  "w": "churnalism",
+  "p": "n",
+  "i": "/ˈtʃɜrnəˌlɪzəm/",
+  "m": "lối báo chí sao chép thông cáo",
+  "e": "Underfunded newsrooms increasingly resort to churnalism, recycling press releases as news.",
+  "t": "Các tòa soạn thiếu kinh phí ngày càng dựa vào lối báo chí sao chép, biến thông cáo báo chí thành tin tức."
+ },
+ {
+  "w": "false balance",
+  "p": "n",
+  "i": "/ˈfɔls ˈbæləns/",
+  "m": "sự cân bằng giả tạo",
+  "e": "Giving climate skeptics equal airtime creates a false balance in coverage.",
+  "t": "Cho những người hoài nghi về khí hậu thời lượng ngang bằng tạo ra sự cân bằng giả tạo trong việc đưa tin."
+ },
+ {
+  "w": "chilling effect",
+  "p": "n",
+  "i": "/ˈtʃɪlɪŋ ɪˈfɛkt/",
+  "m": "hiệu ứng làm nhụt chí, răn đe",
+  "e": "Harsh defamation laws have a chilling effect on investigative journalism.",
+  "t": "Luật phỉ báng khắt khe gây hiệu ứng làm nhụt chí đối với báo chí điều tra."
  }
 ]

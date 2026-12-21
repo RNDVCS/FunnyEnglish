@@ -350,5 +350,133 @@
   "m": "tham nhũng",
   "e": "The corrupt official was sent to prison for ten years.",
   "t": "Viên quan chức tham nhũng đã bị phạt mười năm tù."
+ },
+ {
+  "w": "declare",
+  "p": "v",
+  "i": "/dɪˈkler/",
+  "m": "tuyên bố",
+  "e": "The leader declared that the war was over.",
+  "t": "Nhà lãnh đạo tuyên bố rằng chiến tranh đã kết thúc."
+ },
+ {
+  "w": "deny",
+  "p": "v",
+  "i": "/dɪˈnaɪ/",
+  "m": "phủ nhận",
+  "e": "The politician denied taking any money from the company.",
+  "t": "Chính trị gia phủ nhận việc nhận bất kỳ khoản tiền nào từ công ty."
+ },
+ {
+  "w": "reject",
+  "p": "v",
+  "i": "/rɪˈdʒekt/",
+  "m": "bác bỏ, từ chối",
+  "e": "The voters rejected the plan for a new tax.",
+  "t": "Cử tri đã bác bỏ kế hoạch áp thuế mới."
+ },
+ {
+  "w": "stand for",
+  "p": "phr",
+  "i": "/ˈstænd fɔːr/",
+  "m": "ra ứng cử",
+  "e": "She plans to stand for election next year.",
+  "t": "Cô ấy dự định ra ứng cử vào năm tới."
+ },
+ {
+  "w": "forbidden",
+  "p": "adj",
+  "i": "/fərˈbɪdən/",
+  "m": "bị cấm",
+  "e": "Smoking is forbidden in all public buildings.",
+  "t": "Hút thuốc bị cấm ở tất cả các tòa nhà công cộng."
+ },
+ {
+  "w": "presidential",
+  "p": "adj",
+  "i": "/ˌprezɪˈdenʃəl/",
+  "m": "(thuộc) tổng thống",
+  "e": "The presidential election takes place every four years.",
+  "t": "Cuộc bầu cử tổng thống diễn ra bốn năm một lần."
+ },
+ {
+  "w": "parliamentary",
+  "p": "adj",
+  "i": "/ˌpɑːrləˈmentəri/",
+  "m": "(thuộc) quốc hội, nghị viện",
+  "e": "Women won more parliamentary seats than ever before.",
+  "t": "Phụ nữ giành được nhiều ghế trong quốc hội hơn bao giờ hết."
+ },
+ {
+  "w": "bomb",
+  "p": "n",
+  "i": "/bɑːm/",
+  "m": "quả bom",
+  "e": "The police found a bomb near the railway station.",
+  "t": "Cảnh sát phát hiện một quả bom gần nhà ga."
+ },
+ {
+  "w": "terrorist",
+  "p": "n",
+  "i": "/ˈterərɪst/",
+  "m": "kẻ khủng bố",
+  "e": "The terrorists were arrested before the attack.",
+  "t": "Những kẻ khủng bố đã bị bắt trước khi kịp tấn công."
+ },
+ {
+  "w": "policeman",
+  "p": "n",
+  "i": "/pəˈliːsmən/",
+  "m": "nam cảnh sát",
+  "e": "A policeman stopped the car and checked the driver.",
+  "t": "Một cảnh sát đã chặn chiếc xe và kiểm tra tài xế."
+ },
+ {
+  "w": "inspector",
+  "p": "n",
+  "i": "/ɪnˈspektər/",
+  "m": "thanh tra",
+  "e": "A police inspector questioned everyone in the building.",
+  "t": "Một thanh tra cảnh sát đã thẩm vấn mọi người trong tòa nhà."
+ },
+ {
+  "w": "committee",
+  "p": "n",
+  "i": "/kəˈmɪti/",
+  "m": "ủy ban",
+  "e": "A committee was set up to study the new law.",
+  "t": "Một ủy ban đã được thành lập để nghiên cứu luật mới."
+ },
+ {
+  "w": "clue",
+  "p": "n",
+  "i": "/kluː/",
+  "m": "manh mối",
+  "e": "The detective found an important clue at the scene.",
+  "t": "Thám tử tìm thấy một manh mối quan trọng tại hiện trường."
+ },
+ {
+  "w": "shooting",
+  "p": "n",
+  "i": "/ˈʃuːtɪŋ/",
+  "m": "vụ nổ súng",
+  "e": "There was a shooting outside the bank last night.",
+  "t": "Đã xảy ra một vụ nổ súng bên ngoài ngân hàng tối qua."
+ },
+ {
+  "w": "kill",
+  "p": "v",
+  "i": "/kɪl/",
+  "m": "giết",
+  "e": "He was found guilty of trying to kill his business partner.",
+  "t": "Hắn bị kết tội âm mưu giết đối tác kinh doanh."
+ },
+ {
+  "w": "badge",
+  "p": "n",
+  "i": "/bædʒ/",
+  "m": "phù hiệu, huy hiệu",
+  "e": "Every police officer wears a badge with their name.",
+  "t": "Mỗi cảnh sát đều đeo một phù hiệu có tên của mình."
  }
 ]

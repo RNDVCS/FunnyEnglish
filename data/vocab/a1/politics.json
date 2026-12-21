@@ -222,5 +222,69 @@
   "m": "để, cho phép",
   "e": "Please let everyone speak.",
   "t": "Xin hãy để mọi người được phát biểu."
+ },
+ {
+  "w": "because of",
+  "p": "phr",
+  "i": "/bɪˈkʌz əv/",
+  "m": "vì, bởi vì",
+  "e": "People are angry because of the new rules.",
+  "t": "Mọi người tức giận vì những quy định mới."
+ },
+ {
+  "w": "make sure",
+  "p": "v",
+  "i": "/meɪk ˈʃʊr/",
+  "m": "đảm bảo, chắc chắn rằng",
+  "e": "The police make sure everyone is safe.",
+  "t": "Cảnh sát đảm bảo mọi người được an toàn."
+ },
+ {
+  "w": "at all",
+  "p": "phr",
+  "i": "/ət ˈɔːl/",
+  "m": "chút nào, hoàn toàn (không)",
+  "e": "I don't agree with him at all.",
+  "t": "Tôi hoàn toàn không đồng ý với ông ấy."
+ },
+ {
+  "w": "exactly",
+  "p": "adv",
+  "i": "/ɪɡˈzæktli/",
+  "m": "chính xác, đúng như vậy",
+  "e": "That is exactly what I think.",
+  "t": "Đó chính xác là điều tôi nghĩ."
+ },
+ {
+  "w": "however",
+  "p": "adv",
+  "i": "/haʊˈevər/",
+  "m": "tuy nhiên",
+  "e": "However, not everyone agrees with the plan.",
+  "t": "Tuy nhiên, không phải ai cũng đồng ý với kế hoạch."
+ },
+ {
+  "w": "instead",
+  "p": "adv",
+  "i": "/ɪnˈsted/",
+  "m": "thay vào đó",
+  "e": "Don't shout, talk to them instead.",
+  "t": "Đừng la hét, thay vào đó hãy nói chuyện với họ."
+ },
+ {
+  "w": "men",
+  "p": "n",
+  "i": "/men/",
+  "m": "đàn ông, nam giới (số nhiều)",
+  "e": "Men and women can do the same jobs.",
+  "t": "Nam giới và phụ nữ có thể làm những công việc như nhau."
+ },
+ {
+  "w": "cannot",
+  "p": "v",
+  "i": "/ˈkænɑːt/",
+  "m": "không thể; không được phép",
+  "e": "You cannot park your car here.",
+  "t": "Bạn không được đỗ xe ở đây."
  }
 ]

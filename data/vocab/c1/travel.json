@@ -350,5 +350,133 @@
   "m": "mệt do lệch múi giờ",
   "e": "I was too jet-lagged to enjoy my first day in Paris.",
   "t": "Tôi mệt vì lệch múi giờ đến mức không tận hưởng được ngày đầu ở Paris."
+ },
+ {
+  "w": "pilgrim",
+  "p": "n",
+  "i": "/ˈpɪlɡrɪm/",
+  "m": "người hành hương",
+  "e": "Thousands of pilgrims visit the ancient temple every spring.",
+  "t": "Hàng nghìn người hành hương đến thăm ngôi đền cổ mỗi mùa xuân."
+ },
+ {
+  "w": "nomad",
+  "p": "n",
+  "i": "/ˈnoʊmæd/",
+  "m": "người du mục",
+  "e": "Digital nomads work online while traveling from country to country.",
+  "t": "Những người du mục kỹ thuật số làm việc trực tuyến trong khi đi từ nước này sang nước khác."
+ },
+ {
+  "w": "legroom",
+  "p": "n",
+  "i": "/ˈleɡruːm/",
+  "m": "chỗ để chân",
+  "e": "Budget airlines offer very little legroom on long flights.",
+  "t": "Các hãng hàng không giá rẻ có rất ít chỗ để chân trên những chuyến bay dài."
+ },
+ {
+  "w": "altitude",
+  "p": "n",
+  "i": "/ˈæltɪtuːd/",
+  "m": "độ cao (so với mực nước biển)",
+  "e": "Some hikers feel dizzy at high altitude.",
+  "t": "Một số người leo núi cảm thấy chóng mặt ở độ cao lớn."
+ },
+ {
+  "w": "navigation",
+  "p": "n",
+  "i": "/ˌnævɪˈɡeɪʃən/",
+  "m": "sự định vị, dẫn đường",
+  "e": "We relied on the navigation app to find the remote village.",
+  "t": "Chúng tôi dựa vào ứng dụng dẫn đường để tìm ngôi làng hẻo lánh."
+ },
+ {
+  "w": "peak season",
+  "p": "n",
+  "i": "/ˈpiːk ˌsiːzən/",
+  "m": "mùa cao điểm",
+  "e": "Hotel prices double during the peak season.",
+  "t": "Giá khách sạn tăng gấp đôi vào mùa cao điểm."
+ },
+ {
+  "w": "motion sickness",
+  "p": "n",
+  "i": "/ˈmoʊʃən ˌsɪknəs/",
+  "m": "chứng say tàu xe",
+  "e": "Sitting near the front of the bus can reduce motion sickness.",
+  "t": "Ngồi gần phía trước xe buýt có thể giảm chứng say xe."
+ },
+ {
+  "w": "vacate",
+  "p": "v",
+  "i": "/ˈveɪkeɪt/",
+  "m": "rời khỏi, trả (phòng)",
+  "e": "Guests must vacate their rooms by eleven in the morning.",
+  "t": "Khách phải trả phòng trước mười một giờ sáng."
+ },
+ {
+  "w": "reroute",
+  "p": "v",
+  "i": "/ˌriːˈruːt/",
+  "m": "chuyển hướng, đổi lộ trình",
+  "e": "Our flight was rerouted because of a storm over the sea.",
+  "t": "Chuyến bay của chúng tôi bị đổi hướng vì một cơn bão trên biển."
+ },
+ {
+  "w": "sightsee",
+  "p": "v",
+  "i": "/ˈsaɪtsiː/",
+  "m": "đi ngắm cảnh, tham quan",
+  "e": "We spent the whole afternoon sightseeing in the old quarter.",
+  "t": "Chúng tôi dành cả buổi chiều đi tham quan khu phố cổ."
+ },
+ {
+  "w": "awe-inspiring",
+  "p": "adj",
+  "i": "/ˈɑː ɪnˌspaɪrɪŋ/",
+  "m": "đầy choáng ngợp, gây kinh ngạc",
+  "e": "The view from the mountain top was truly awe-inspiring.",
+  "t": "Quang cảnh từ đỉnh núi thật sự khiến người ta choáng ngợp."
+ },
+ {
+  "w": "idyllic",
+  "p": "adj",
+  "i": "/aɪˈdɪlɪk/",
+  "m": "bình yên, thơ mộng",
+  "e": "We spent a week on an idyllic island with white beaches.",
+  "t": "Chúng tôi đã dành một tuần trên một hòn đảo thơ mộng với những bãi biển cát trắng."
+ },
+ {
+  "w": "quaint",
+  "p": "adj",
+  "i": "/kweɪnt/",
+  "m": "cổ kính, duyên dáng",
+  "e": "The quaint fishing village is full of narrow cobbled streets.",
+  "t": "Ngôi làng chài cổ kính có rất nhiều con phố nhỏ lát đá."
+ },
+ {
+  "w": "long-haul",
+  "p": "adj",
+  "i": "/ˌlɑːŋˈhɑːl/",
+  "m": "(chuyến bay) đường dài",
+  "e": "Drink plenty of water on long-haul flights.",
+  "t": "Hãy uống nhiều nước trên những chuyến bay đường dài."
+ },
+ {
+  "w": "landlocked",
+  "p": "adj",
+  "i": "/ˈlændlɑːkt/",
+  "m": "không giáp biển",
+  "e": "Since the country is landlocked, there are no beach resorts.",
+  "t": "Vì đất nước này không giáp biển nên không có khu nghỉ dưỡng biển nào."
+ },
+ {
+  "w": "must-see",
+  "p": "adj",
+  "i": "/ˈmʌst siː/",
+  "m": "nhất định phải xem",
+  "e": "The old town is a must-see attraction for every visitor.",
+  "t": "Phố cổ là điểm tham quan nhất định phải ghé đối với mọi du khách."
  }
 ]

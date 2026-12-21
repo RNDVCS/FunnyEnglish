@@ -254,5 +254,69 @@
   "m": "nhu cầu đặc biệt (khuyết tật)",
   "e": "Children with special needs deserve extra support at school.",
   "t": "Trẻ có nhu cầu đặc biệt cần được hỗ trợ thêm ở trường."
+ },
+ {
+  "w": "top-performing",
+  "p": "adj",
+  "i": "/ˌtɑːp pərˈfɔːrmɪŋ/",
+  "m": "có thành tích hàng đầu",
+  "e": "Top-performing schools often attract the best teachers.",
+  "t": "Các trường có thành tích hàng đầu thường thu hút những giáo viên giỏi nhất."
+ },
+ {
+  "w": "rigid",
+  "p": "adj",
+  "i": "/ˈrɪdʒɪd/",
+  "m": "cứng nhắc",
+  "e": "A rigid curriculum leaves little room for creativity.",
+  "t": "Một chương trình học cứng nhắc chừa rất ít chỗ cho sự sáng tạo."
+ },
+ {
+  "w": "irrelevant",
+  "p": "adj",
+  "i": "/ɪˈreləvənt/",
+  "m": "không liên quan, không thiết thực",
+  "e": "Students often complain that some subjects are irrelevant to real life.",
+  "t": "Học sinh thường phàn nàn rằng một số môn học không liên quan đến cuộc sống thực tế."
+ },
+ {
+  "w": "misbehavior",
+  "p": "n",
+  "i": "/ˌmɪsbɪˈheɪvjər/",
+  "m": "hành vi sai trái, cư xử không đúng mực",
+  "e": "Teachers deal with misbehavior in different ways.",
+  "t": "Giáo viên xử lý hành vi sai trái theo những cách khác nhau."
+ },
+ {
+  "w": "extracurricular activities",
+  "p": "n",
+  "i": "/ˌekstrəkəˈrɪkjələr ækˈtɪvətiz/",
+  "m": "hoạt động ngoại khóa",
+  "e": "Extracurricular activities help students develop social skills.",
+  "t": "Các hoạt động ngoại khóa giúp học sinh phát triển kỹ năng xã hội."
+ },
+ {
+  "w": "overloaded",
+  "p": "adj",
+  "i": "/ˌoʊvərˈloʊdɪd/",
+  "m": "quá tải",
+  "e": "Many students feel overloaded with homework and tests.",
+  "t": "Nhiều học sinh cảm thấy quá tải vì bài tập về nhà và các bài kiểm tra."
+ },
+ {
+  "w": "work experience",
+  "p": "n",
+  "i": "/ˈwɝːk ɪkˌspɪriəns/",
+  "m": "kinh nghiệm làm việc",
+  "e": "Students should gain some work experience before they graduate.",
+  "t": "Sinh viên nên tích lũy một chút kinh nghiệm làm việc trước khi tốt nghiệp."
+ },
+ {
+  "w": "underqualified",
+  "p": "adj",
+  "i": "/ˌʌndərˈkwɑːlɪfaɪd/",
+  "m": "không đủ trình độ",
+  "e": "Many rural schools still rely on underqualified teachers.",
+  "t": "Nhiều trường học ở nông thôn vẫn phải dựa vào những giáo viên không đủ trình độ."
  }
 ]

@@ -254,5 +254,69 @@
   "m": "các thế hệ tương lai",
   "e": "Science should help protect the planet for future generations.",
   "t": "Khoa học nên giúp bảo vệ hành tinh cho các thế hệ tương lai."
+ },
+ {
+  "w": "life-changing",
+  "p": "adj",
+  "i": "/ˈlaɪf ˌtʃeɪndʒɪŋ/",
+  "m": "thay đổi cuộc đời",
+  "e": "New medicines have been life-changing for many patients.",
+  "t": "Các loại thuốc mới đã thay đổi cuộc đời của nhiều bệnh nhân."
+ },
+ {
+  "w": "unnatural",
+  "p": "adj",
+  "i": "/ʌnˈnætʃərəl/",
+  "m": "trái tự nhiên",
+  "e": "Some people feel that changing the genes of food is unnatural.",
+  "t": "Một số người cảm thấy việc thay đổi gen của thực phẩm là trái tự nhiên."
+ },
+ {
+  "w": "unexplored",
+  "p": "adj",
+  "i": "/ˌʌnɪkˈsplɔːrd/",
+  "m": "chưa được khám phá",
+  "e": "Most of the deep ocean is still unexplored.",
+  "t": "Phần lớn đại dương sâu thẳm vẫn chưa được khám phá."
+ },
+ {
+  "w": "immoral",
+  "p": "adj",
+  "i": "/ɪˈmɔːrəl/",
+  "m": "trái đạo đức",
+  "e": "Many people believe that testing cosmetics on animals is immoral.",
+  "t": "Nhiều người tin rằng thử nghiệm mỹ phẩm trên động vật là trái đạo đức."
+ },
+ {
+  "w": "survival",
+  "p": "n",
+  "i": "/sərˈvaɪvəl/",
+  "m": "sự sống còn, sự tồn tại",
+  "e": "Science may be the key to the survival of our planet.",
+  "t": "Khoa học có thể là chìa khóa cho sự tồn tại của hành tinh chúng ta."
+ },
+ {
+  "w": "taxpayer-funded",
+  "p": "adj",
+  "i": "/ˈtækspeɪər ˌfʌndɪd/",
+  "m": "được tài trợ bằng tiền thuế",
+  "e": "Taxpayer-funded research should help ordinary people.",
+  "t": "Nghiên cứu được tài trợ bằng tiền thuế nên giúp ích cho người dân bình thường."
+ },
+ {
+  "w": "cure for cancer",
+  "p": "n",
+  "i": "/ˌkjʊr fər ˈkænsər/",
+  "m": "thuốc chữa ung thư",
+  "e": "Scientists are still searching for a cure for cancer.",
+  "t": "Các nhà khoa học vẫn đang tìm kiếm thuốc chữa bệnh ung thư."
+ },
+ {
+  "w": "medical breakthrough",
+  "p": "n",
+  "i": "/ˌmedɪkəl ˈbreɪkθruː/",
+  "m": "bước đột phá y học",
+  "e": "Vaccines were one of the greatest medical breakthroughs in history.",
+  "t": "Vắc-xin là một trong những bước đột phá y học vĩ đại nhất trong lịch sử."
  }
 ]

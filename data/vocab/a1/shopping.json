@@ -222,5 +222,101 @@
   "m": "lấy, chọn mua",
   "e": "I will take the blue one, please.",
   "t": "Tôi sẽ lấy cái màu xanh."
+ },
+ {
+  "w": "pay for",
+  "p": "phr",
+  "i": "/ˈpeɪ fɔːr/",
+  "m": "trả tiền cho (món gì)",
+  "e": "I need to pay for these shoes.",
+  "t": "Tôi cần trả tiền cho đôi giày này."
+ },
+ {
+  "w": "a lot",
+  "p": "adv",
+  "i": "/ə ˈlɑːt/",
+  "m": "nhiều, rất nhiều",
+  "e": "These new phones cost a lot.",
+  "t": "Mấy chiếc điện thoại mới này đắt lắm."
+ },
+ {
+  "w": "else",
+  "p": "adv",
+  "i": "/els/",
+  "m": "khác, nữa",
+  "e": "Do you want anything else?",
+  "t": "Bạn có muốn mua gì nữa không?"
+ },
+ {
+  "w": "line",
+  "p": "n",
+  "i": "/laɪn/",
+  "m": "hàng (người xếp hàng)",
+  "e": "We waited in line to pay.",
+  "t": "Chúng tôi xếp hàng chờ trả tiền."
+ },
+ {
+  "w": "only",
+  "p": "adv",
+  "i": "/ˈoʊnli/",
+  "m": "chỉ",
+  "e": "This pen is only one dollar.",
+  "t": "Cây bút này chỉ có một đô la."
+ },
+ {
+  "w": "here",
+  "p": "adv",
+  "i": "/hɪr/",
+  "m": "đây, ở đây",
+  "e": "Here is your change.",
+  "t": "Tiền thừa của bạn đây."
+ },
+ {
+  "w": "set",
+  "p": "n",
+  "i": "/set/",
+  "m": "bộ (đồ vật cùng loại)",
+  "e": "She bought a new set of cups.",
+  "t": "Cô ấy đã mua một bộ cốc mới."
+ },
+ {
+  "w": "doll",
+  "p": "n",
+  "i": "/dɑːl/",
+  "m": "búp bê",
+  "e": "I bought a doll for my sister.",
+  "t": "Tôi đã mua một con búp bê cho em gái."
+ },
+ {
+  "w": "full",
+  "p": "adj",
+  "i": "/fʊl/",
+  "m": "đầy",
+  "e": "My shopping basket is full.",
+  "t": "Giỏ mua hàng của tôi đầy rồi."
+ },
+ {
+  "w": "perfect",
+  "p": "adj",
+  "i": "/ˈpɝːfɪkt/",
+  "m": "hoàn hảo, rất vừa ý",
+  "e": "This jacket is perfect for me.",
+  "t": "Chiếc áo khoác này thật hoàn hảo với tôi."
+ },
+ {
+  "w": "watermelon",
+  "p": "n",
+  "i": "/ˈwɔːtərmelən/",
+  "m": "dưa hấu",
+  "e": "How much is this watermelon?",
+  "t": "Quả dưa hấu này bao nhiêu tiền?"
+ },
+ {
+  "w": "several",
+  "p": "adj",
+  "i": "/ˈsevrəl/",
+  "m": "vài, một số",
+  "e": "We visited several shops today.",
+  "t": "Hôm nay chúng tôi đã ghé vài cửa hàng."
  }
 ]

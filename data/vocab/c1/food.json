@@ -350,5 +350,133 @@
   "m": "giòn",
   "e": "Fresh carrots are sweet and crunchy when eaten raw.",
   "t": "Cà rốt tươi ăn sống có vị ngọt và giòn."
+ },
+ {
+  "w": "crust",
+  "p": "n",
+  "i": "/krʌst/",
+  "m": "vỏ bánh, lớp vỏ ngoài",
+  "e": "I love pizza with a thin and crispy crust.",
+  "t": "Tôi thích pizza có lớp vỏ bánh mỏng và giòn."
+ },
+ {
+  "w": "helping",
+  "p": "n",
+  "i": "/ˈhelpɪŋ/",
+  "m": "suất, phần ăn (mỗi lần lấy)",
+  "e": "The stew was so good that I had a second helping.",
+  "t": "Món hầm ngon đến nỗi tôi ăn thêm suất thứ hai."
+ },
+ {
+  "w": "undercooked",
+  "p": "adj",
+  "i": "/ˌʌndɚˈkʊkt/",
+  "m": "chưa chín kỹ",
+  "e": "Eating undercooked chicken can make you seriously ill.",
+  "t": "Ăn thịt gà chưa chín kỹ có thể khiến bạn ốm nặng."
+ },
+ {
+  "w": "intolerance",
+  "p": "n",
+  "i": "/ɪnˈtɑːlɚəns/",
+  "m": "chứng không dung nạp (thức ăn)",
+  "e": "People with lactose intolerance should avoid most dairy products.",
+  "t": "Người mắc chứng không dung nạp lactose nên tránh hầu hết các sản phẩm từ sữa."
+ },
+ {
+  "w": "soggy",
+  "p": "adj",
+  "i": "/ˈsɑːɡi/",
+  "m": "ỉu, sũng nước",
+  "e": "The fries went soggy after sitting in the bag too long.",
+  "t": "Khoai tây chiên bị ỉu sau khi để trong túi quá lâu."
+ },
+ {
+  "w": "hearty",
+  "p": "adj",
+  "i": "/ˈhɑːrti/",
+  "m": "thịnh soạn, no nê",
+  "e": "We had a hearty breakfast before the long hike.",
+  "t": "Chúng tôi ăn một bữa sáng thịnh soạn trước chuyến đi bộ đường dài."
+ },
+ {
+  "w": "indigestion",
+  "p": "n",
+  "i": "/ˌɪndɪˈdʒestʃən/",
+  "m": "chứng khó tiêu",
+  "e": "Eating too quickly often gives me indigestion.",
+  "t": "Ăn quá nhanh thường khiến tôi bị khó tiêu."
+ },
+ {
+  "w": "quench",
+  "p": "v",
+  "i": "/kwentʃ/",
+  "m": "làm dịu (cơn khát)",
+  "e": "Nothing quenches your thirst like a glass of cold water.",
+  "t": "Không gì làm dịu cơn khát bằng một cốc nước lạnh."
+ },
+ {
+  "w": "yeast",
+  "p": "n",
+  "i": "/jiːst/",
+  "m": "men (làm bánh)",
+  "e": "Add the yeast to warm water before mixing the dough.",
+  "t": "Cho men vào nước ấm trước khi nhào bột."
+ },
+ {
+  "w": "defrost",
+  "p": "v",
+  "i": "/ˌdiːˈfrɑːst/",
+  "m": "rã đông",
+  "e": "Remember to defrost the fish in the fridge overnight.",
+  "t": "Nhớ rã đông cá trong tủ lạnh qua đêm."
+ },
+ {
+  "w": "chewy",
+  "p": "adj",
+  "i": "/ˈtʃuːi/",
+  "m": "dai",
+  "e": "The steak was so chewy that I could barely eat it.",
+  "t": "Miếng bít tết dai đến mức tôi gần như không ăn nổi."
+ },
+ {
+  "w": "home-cooked",
+  "p": "adj",
+  "i": "/ˌhoʊmˈkʊkt/",
+  "m": "nấu tại nhà",
+  "e": "Nothing beats a home-cooked meal after a long trip.",
+  "t": "Không gì tuyệt hơn một bữa cơm nhà nấu sau chuyến đi dài."
+ },
+ {
+  "w": "moist",
+  "p": "adj",
+  "i": "/mɔɪst/",
+  "m": "ẩm, mềm ẩm (bánh)",
+  "e": "This chocolate cake is rich and wonderfully moist.",
+  "t": "Chiếc bánh sô-cô-la này đậm vị và mềm ẩm tuyệt vời."
+ },
+ {
+  "w": "foodie",
+  "p": "n",
+  "i": "/ˈfuːdi/",
+  "m": "người sành ăn",
+  "e": "As a true foodie, she travels just to try local dishes.",
+  "t": "Là một người sành ăn thực thụ, cô ấy đi du lịch chỉ để thử các món địa phương."
+ },
+ {
+  "w": "casserole",
+  "p": "n",
+  "i": "/ˈkæsəroʊl/",
+  "m": "món hầm (nướng trong lò)",
+  "e": "Grandma baked a chicken casserole for the family dinner.",
+  "t": "Bà nướng một món gà hầm cho bữa tối của cả nhà."
+ },
+ {
+  "w": "ladle",
+  "p": "n",
+  "i": "/ˈleɪdəl/",
+  "m": "cái muôi, vá múc canh",
+  "e": "She served the soup with a large wooden ladle.",
+  "t": "Cô ấy múc súp bằng một chiếc muôi gỗ lớn."
  }
 ]

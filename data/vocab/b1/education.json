@@ -350,5 +350,133 @@
   "m": "gạch chân",
   "e": "Underline the new words in the text.",
   "t": "Hãy gạch chân các từ mới trong bài đọc."
+ },
+ {
+  "w": "arithmetic",
+  "p": "n",
+  "i": "/əˈrɪθmətɪk/",
+  "m": "số học, phép tính",
+  "e": "My little brother is good at arithmetic.",
+  "t": "Em trai tôi tính toán rất giỏi."
+ },
+ {
+  "w": "comma",
+  "p": "n",
+  "i": "/ˈkɑːmə/",
+  "m": "dấu phẩy",
+  "e": "Put a comma between the two parts of the sentence.",
+  "t": "Hãy đặt dấu phẩy giữa hai vế của câu."
+ },
+ {
+  "w": "vowel",
+  "p": "n",
+  "i": "/ˈvaʊəl/",
+  "m": "nguyên âm",
+  "e": "The word apple begins with a vowel.",
+  "t": "Từ apple bắt đầu bằng một nguyên âm."
+ },
+ {
+  "w": "consonant",
+  "p": "n",
+  "i": "/ˈkɑːnsənənt/",
+  "m": "phụ âm",
+  "e": "Some English consonants are hard for Vietnamese learners.",
+  "t": "Một số phụ âm tiếng Anh khá khó với người học Việt Nam."
+ },
+ {
+  "w": "examiner",
+  "p": "n",
+  "i": "/ɪɡˈzæmɪnər/",
+  "m": "giám khảo",
+  "e": "The examiner asked me to describe my hometown.",
+  "t": "Giám khảo yêu cầu tôi mô tả quê hương của mình."
+ },
+ {
+  "w": "correction",
+  "p": "n",
+  "i": "/kəˈrekʃən/",
+  "m": "sự sửa lỗi, chỗ sửa",
+  "e": "The teacher made some corrections to my essay.",
+  "t": "Cô giáo đã sửa một vài chỗ trong bài luận của tôi."
+ },
+ {
+  "w": "librarian",
+  "p": "n",
+  "i": "/laɪˈbreriən/",
+  "m": "thủ thư",
+  "e": "The librarian helped me find a book about history.",
+  "t": "Thủ thư đã giúp tôi tìm một cuốn sách về lịch sử."
+ },
+ {
+  "w": "capital letter",
+  "p": "n",
+  "i": "/ˌkæpɪtəl ˈletər/",
+  "m": "chữ in hoa",
+  "e": "Start every sentence with a capital letter.",
+  "t": "Hãy bắt đầu mỗi câu bằng một chữ in hoa."
+ },
+ {
+  "w": "elementary",
+  "p": "adj",
+  "i": "/ˌelɪˈmentəri/",
+  "m": "sơ cấp, cơ bản",
+  "e": "She is taking an elementary French course.",
+  "t": "Cô ấy đang học một khóa tiếng Pháp sơ cấp."
+ },
+ {
+  "w": "intermediate",
+  "p": "adj",
+  "i": "/ˌɪntərˈmiːdiət/",
+  "m": "trung cấp",
+  "e": "This book is for students at intermediate level.",
+  "t": "Cuốn sách này dành cho học sinh trình độ trung cấp."
+ },
+ {
+  "w": "written",
+  "p": "adj",
+  "i": "/ˈrɪtən/",
+  "m": "(bằng) viết",
+  "e": "We have a written test on Friday.",
+  "t": "Chúng tôi có một bài kiểm tra viết vào thứ Sáu."
+ },
+ {
+  "w": "multiply",
+  "p": "v",
+  "i": "/ˈmʌltɪplaɪ/",
+  "m": "nhân (phép tính)",
+  "e": "If you multiply three by four, you get twelve.",
+  "t": "Nếu bạn nhân ba với bốn, bạn sẽ được mười hai."
+ },
+ {
+  "w": "subtract",
+  "p": "v",
+  "i": "/səbˈtrækt/",
+  "m": "trừ (phép tính)",
+  "e": "Subtract five from ten and write the answer.",
+  "t": "Hãy lấy mười trừ năm rồi viết đáp án."
+ },
+ {
+  "w": "register",
+  "p": "v",
+  "i": "/ˈredʒɪstər/",
+  "m": "đăng ký",
+  "e": "You must register for the course before Monday.",
+  "t": "Bạn phải đăng ký khóa học trước thứ Hai."
+ },
+ {
+  "w": "primary school",
+  "p": "n",
+  "i": "/ˈpraɪmeri skuːl/",
+  "m": "trường tiểu học",
+  "e": "My younger sister is still at primary school.",
+  "t": "Em gái tôi vẫn đang học tiểu học."
+ },
+ {
+  "w": "cross out",
+  "p": "phr",
+  "i": "/ˌkrɔːs ˈaʊt/",
+  "m": "gạch bỏ",
+  "e": "Cross out the wrong answer and write the correct one.",
+  "t": "Hãy gạch bỏ đáp án sai và viết đáp án đúng."
  }
 ]

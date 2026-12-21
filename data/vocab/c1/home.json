@@ -350,5 +350,133 @@
   "m": "nhà một tầng",
   "e": "My grandparents moved into a bungalow so they could avoid stairs.",
   "t": "Ông bà tôi chuyển đến một ngôi nhà một tầng để khỏi phải leo cầu thang."
+ },
+ {
+  "w": "residence",
+  "p": "n",
+  "i": "/ˈrezɪdəns/",
+  "m": "nơi cư trú, chỗ ở",
+  "e": "The family's main residence is an old farmhouse outside the city.",
+  "t": "Nơi ở chính của gia đình là một ngôi nhà trang trại cũ ở ngoại thành."
+ },
+ {
+  "w": "decor",
+  "p": "n",
+  "i": "/deɪˈkɔːr/",
+  "m": "cách trang trí nội thất",
+  "e": "We chose a simple decor with white walls and wooden furniture.",
+  "t": "Chúng tôi chọn cách trang trí đơn giản với tường trắng và đồ gỗ."
+ },
+ {
+  "w": "housekeeping",
+  "p": "n",
+  "i": "/ˈhaʊsˌkiːpɪŋ/",
+  "m": "việc nội trợ, dọn dẹp nhà cửa",
+  "e": "They share the housekeeping so that nobody feels overloaded.",
+  "t": "Họ chia sẻ việc nội trợ để không ai cảm thấy quá tải."
+ },
+ {
+  "w": "motherhood",
+  "p": "n",
+  "i": "/ˈmʌðɚhʊd/",
+  "m": "thiên chức làm mẹ",
+  "e": "She found motherhood both exhausting and deeply rewarding.",
+  "t": "Cô ấy thấy việc làm mẹ vừa mệt mỏi vừa vô cùng đáng giá."
+ },
+ {
+  "w": "firstborn",
+  "p": "n",
+  "i": "/ˈfɝːstbɔːrn/",
+  "m": "con đầu lòng",
+  "e": "Their firstborn arrived just a week after they moved house.",
+  "t": "Đứa con đầu lòng của họ chào đời chỉ một tuần sau khi họ chuyển nhà."
+ },
+ {
+  "w": "reunite",
+  "p": "v",
+  "i": "/ˌriːjuːˈnaɪt/",
+  "m": "đoàn tụ, sum họp",
+  "e": "The war separated the brothers, but they were reunited decades later.",
+  "t": "Chiến tranh chia cắt hai anh em, nhưng nhiều thập kỷ sau họ đã được đoàn tụ."
+ },
+ {
+  "w": "down payment",
+  "p": "n",
+  "i": "/ˌdaʊn ˈpeɪmənt/",
+  "m": "khoản trả trước (khi mua nhà)",
+  "e": "They saved for years to make a down payment on a house.",
+  "t": "Họ tiết kiệm nhiều năm để trả trước một khoản tiền mua nhà."
+ },
+ {
+  "w": "handyman",
+  "p": "n",
+  "i": "/ˈhændimæn/",
+  "m": "thợ sửa chữa vặt",
+  "e": "We hired a handyman to fix the broken shelves and doors.",
+  "t": "Chúng tôi thuê một thợ sửa chữa vặt để sửa kệ và cửa bị hỏng."
+ },
+ {
+  "w": "soundproof",
+  "p": "adj",
+  "i": "/ˈsaʊndpruːf/",
+  "m": "cách âm",
+  "e": "The musician turned his garage into a soundproof studio.",
+  "t": "Người nhạc sĩ biến ga-ra của mình thành một phòng thu cách âm."
+ },
+ {
+  "w": "airy",
+  "p": "adj",
+  "i": "/ˈeri/",
+  "m": "thoáng đãng, thoáng khí",
+  "e": "The new apartment is bright and airy, with huge windows.",
+  "t": "Căn hộ mới sáng sủa và thoáng đãng, với những ô cửa sổ lớn."
+ },
+ {
+  "w": "skylight",
+  "p": "n",
+  "i": "/ˈskaɪlaɪt/",
+  "m": "cửa sổ mái",
+  "e": "A skylight in the roof lets sunshine pour into the kitchen.",
+  "t": "Ô cửa sổ mái giúp ánh nắng tràn vào gian bếp."
+ },
+ {
+  "w": "leaky",
+  "p": "adj",
+  "i": "/ˈliːki/",
+  "m": "bị dột, bị rò rỉ",
+  "e": "We put a bucket under the leaky roof during the storm.",
+  "t": "Chúng tôi đặt một cái xô dưới mái nhà bị dột trong cơn bão."
+ },
+ {
+  "w": "homecoming",
+  "p": "n",
+  "i": "/ˈhoʊmˌkʌmɪŋ/",
+  "m": "sự trở về nhà",
+  "e": "The whole family cooked a feast to celebrate his homecoming.",
+  "t": "Cả gia đình nấu một bữa tiệc để mừng anh ấy trở về nhà."
+ },
+ {
+  "w": "relocation",
+  "p": "n",
+  "i": "/ˌriːloʊˈkeɪʃən/",
+  "m": "sự chuyển nơi ở",
+  "e": "The company paid for our relocation to the new city.",
+  "t": "Công ty đã chi trả việc chuyển nhà của chúng tôi đến thành phố mới."
+ },
+ {
+  "w": "floor plan",
+  "p": "n",
+  "i": "/ˈflɔːr plæn/",
+  "m": "sơ đồ mặt bằng",
+  "e": "The open floor plan makes the living area feel larger.",
+  "t": "Sơ đồ mặt bằng mở khiến khu vực sinh hoạt có cảm giác rộng hơn."
+ },
+ {
+  "w": "caretaker",
+  "p": "n",
+  "i": "/ˈkerˌteɪkɚ/",
+  "m": "người trông nom nhà cửa",
+  "e": "The caretaker checks the empty house every week during winter.",
+  "t": "Người trông nhà kiểm tra căn nhà trống mỗi tuần trong mùa đông."
  }
 ]

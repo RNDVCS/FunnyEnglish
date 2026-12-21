@@ -254,5 +254,69 @@
   "m": "hiệu ứng nhà kính",
   "e": "The greenhouse effect is making our planet warmer.",
   "t": "Hiệu ứng nhà kính đang làm hành tinh của chúng ta nóng lên."
+ },
+ {
+  "w": "refillable",
+  "p": "adj",
+  "i": "/ˌriːˈfɪləbəl/",
+  "m": "có thể đổ đầy lại",
+  "e": "I always carry a refillable water bottle to school.",
+  "t": "Tôi luôn mang theo một chai nước có thể đổ đầy lại khi đến trường."
+ },
+ {
+  "w": "plant-based",
+  "p": "adj",
+  "i": "/ˈplænt ˌbeɪst/",
+  "m": "thuần thực vật, làm từ thực vật",
+  "e": "A plant-based diet is better for the planet.",
+  "t": "Chế độ ăn thuần thực vật tốt hơn cho hành tinh."
+ },
+ {
+  "w": "unpolluted",
+  "p": "adj",
+  "i": "/ˌʌnpəˈluːtɪd/",
+  "m": "không bị ô nhiễm",
+  "e": "The village still has clean and unpolluted rivers.",
+  "t": "Ngôi làng vẫn còn những dòng sông sạch và không bị ô nhiễm."
+ },
+ {
+  "w": "standby",
+  "p": "n",
+  "i": "/ˈstændbaɪ/",
+  "m": "chế độ chờ (của thiết bị điện)",
+  "e": "Do not leave your television on standby all night.",
+  "t": "Đừng để tivi ở chế độ chờ suốt đêm."
+ },
+ {
+  "w": "campaigner",
+  "p": "n",
+  "i": "/kæmˈpeɪnər/",
+  "m": "nhà vận động",
+  "e": "Green campaigners want a ban on plastic bags.",
+  "t": "Các nhà vận động vì môi trường muốn cấm túi ni lông."
+ },
+ {
+  "w": "endanger",
+  "p": "v",
+  "i": "/ɪnˈdeɪndʒər/",
+  "m": "gây nguy hiểm cho",
+  "e": "Plastic waste in the sea can endanger many animals.",
+  "t": "Rác thải nhựa trên biển có thể gây nguy hiểm cho nhiều loài động vật."
+ },
+ {
+  "w": "chop down",
+  "p": "v",
+  "i": "/ˌtʃɑːp ˈdaʊn/",
+  "m": "chặt, đốn (cây)",
+  "e": "People should not chop down the old trees in the park.",
+  "t": "Mọi người không nên chặt những cây cổ thụ trong công viên."
+ },
+ {
+  "w": "bottled water",
+  "p": "n",
+  "i": "/ˌbɑːtəld ˈwɔːtər/",
+  "m": "nước đóng chai",
+  "e": "Buying bottled water creates a lot of plastic waste.",
+  "t": "Việc mua nước đóng chai tạo ra rất nhiều rác thải nhựa."
  }
 ]

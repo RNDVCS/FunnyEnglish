@@ -350,5 +350,133 @@
   "m": "giấu tên, không nêu tên",
   "e": "The story was based on information from an unnamed source.",
   "t": "Bài báo dựa trên thông tin từ một nguồn tin giấu tên."
+ },
+ {
+  "w": "hype",
+  "p": "n",
+  "i": "/haɪp/",
+  "m": "sự thổi phồng, quảng cáo rùm beng",
+  "e": "The film failed to live up to all the media hype.",
+  "t": "Bộ phim không đáp ứng được những lời thổi phồng của truyền thông."
+ },
+ {
+  "w": "obituary",
+  "p": "n",
+  "i": "/oʊˈbɪtʃueri/",
+  "m": "cáo phó",
+  "e": "The newspaper published a long obituary of the famous writer.",
+  "t": "Tờ báo đăng một bài cáo phó dài về nhà văn nổi tiếng."
+ },
+ {
+  "w": "affiliate",
+  "p": "n",
+  "i": "/əˈfɪliət/",
+  "m": "đài, công ty liên kết",
+  "e": "The story was first broadcast by a local affiliate of the network.",
+  "t": "Câu chuyện được phát sóng lần đầu bởi một đài địa phương liên kết với mạng lưới."
+ },
+ {
+  "w": "publicist",
+  "p": "n",
+  "i": "/ˈpʌblɪsɪst/",
+  "m": "người lo quảng bá, chuyên viên PR",
+  "e": "The star hired a publicist to handle questions from reporters.",
+  "t": "Ngôi sao đã thuê một chuyên viên quan hệ báo chí để xử lý câu hỏi của phóng viên."
+ },
+ {
+  "w": "public relations",
+  "p": "n",
+  "i": "/ˈpʌblɪk rɪˈleɪʃənz/",
+  "m": "quan hệ công chúng",
+  "e": "She works in public relations for a large television network.",
+  "t": "Cô ấy làm quan hệ công chúng cho một mạng lưới truyền hình lớn."
+ },
+ {
+  "w": "news anchor",
+  "p": "n",
+  "i": "/ˈnuːz ˌæŋkər/",
+  "m": "người dẫn bản tin",
+  "e": "The news anchor calmly reported the breaking story live on air.",
+  "t": "Người dẫn bản tin bình tĩnh đưa tin nóng trực tiếp trên sóng."
+ },
+ {
+  "w": "free press",
+  "p": "n",
+  "i": "/ˌfriː ˈpres/",
+  "m": "báo chí tự do",
+  "e": "A free press is essential for holding leaders accountable.",
+  "t": "Một nền báo chí tự do là điều thiết yếu để buộc các nhà lãnh đạo chịu trách nhiệm."
+ },
+ {
+  "w": "scrutinize",
+  "p": "v",
+  "i": "/ˈskruːtənaɪz/",
+  "m": "xem xét kỹ lưỡng",
+  "e": "Reporters will scrutinize every word of the official statement.",
+  "t": "Các phóng viên sẽ xem xét kỹ lưỡng từng chữ trong tuyên bố chính thức."
+ },
+ {
+  "w": "speculate",
+  "p": "v",
+  "i": "/ˈspekjəleɪt/",
+  "m": "suy đoán, đồn đoán",
+  "e": "Newspapers began to speculate about the reasons for his resignation.",
+  "t": "Báo chí bắt đầu suy đoán về lý do ông từ chức."
+ },
+ {
+  "w": "allege",
+  "p": "v",
+  "i": "/əˈledʒ/",
+  "m": "cáo buộc, cho là",
+  "e": "The article alleges that the company hid important safety data.",
+  "t": "Bài báo cáo buộc rằng công ty đã che giấu dữ liệu an toàn quan trọng."
+ },
+ {
+  "w": "disclose",
+  "p": "v",
+  "i": "/dɪsˈkloʊz/",
+  "m": "tiết lộ, công bố",
+  "e": "The reporter refused to disclose the identity of her source.",
+  "t": "Nữ phóng viên từ chối tiết lộ danh tính nguồn tin của mình."
+ },
+ {
+  "w": "reputable",
+  "p": "adj",
+  "i": "/ˈrepjətəbəl/",
+  "m": "có uy tín, đáng tin cậy",
+  "e": "Always check the facts against a reputable news source.",
+  "t": "Hãy luôn đối chiếu sự việc với một nguồn tin uy tín."
+ },
+ {
+  "w": "high-profile",
+  "p": "adj",
+  "i": "/ˌhaɪ ˈproʊfaɪl/",
+  "m": "nổi bật, được chú ý nhiều",
+  "e": "The magazine interviewed several high-profile figures from the business world.",
+  "t": "Tạp chí đã phỏng vấn một số nhân vật nổi tiếng trong giới kinh doanh."
+ },
+ {
+  "w": "in-depth",
+  "p": "adj",
+  "i": "/ˌɪn ˈdepθ/",
+  "m": "chuyên sâu, kỹ lưỡng",
+  "e": "The documentary provides an in-depth look at the refugee crisis.",
+  "t": "Bộ phim tài liệu đưa ra một cái nhìn chuyên sâu về cuộc khủng hoảng người tị nạn."
+ },
+ {
+  "w": "topical",
+  "p": "adj",
+  "i": "/ˈtɑːpɪkəl/",
+  "m": "mang tính thời sự",
+  "e": "The talk show discusses topical issues such as housing and jobs.",
+  "t": "Chương trình trò chuyện bàn về những vấn đề thời sự như nhà ở và việc làm."
+ },
+ {
+  "w": "unfounded",
+  "p": "adj",
+  "i": "/ʌnˈfaʊndɪd/",
+  "m": "vô căn cứ",
+  "e": "The rumors spread online turned out to be completely unfounded.",
+  "t": "Những tin đồn lan truyền trên mạng hóa ra hoàn toàn vô căn cứ."
  }
 ]

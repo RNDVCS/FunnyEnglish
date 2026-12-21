@@ -230,5 +230,93 @@
   "m": "có thể",
   "e": "Is it possible to live on the moon?",
   "t": "Con người có thể sống trên mặt trăng không?"
+ },
+ {
+  "w": "round",
+  "p": "adj",
+  "i": "/raʊnd/",
+  "m": "tròn",
+  "e": "The moon is big and round tonight.",
+  "t": "Tối nay mặt trăng to và tròn."
+ },
+ {
+  "w": "add",
+  "p": "v",
+  "i": "/æd/",
+  "m": "cộng; thêm vào",
+  "e": "Add two and three to make five.",
+  "t": "Cộng hai với ba được năm."
+ },
+ {
+  "w": "middle",
+  "p": "n",
+  "i": "/ˈmɪdəl/",
+  "m": "chính giữa",
+  "e": "Draw a circle in the middle of the page.",
+  "t": "Hãy vẽ một hình tròn ở chính giữa trang giấy."
+ },
+ {
+  "w": "whale",
+  "p": "n",
+  "i": "/weɪl/",
+  "m": "cá voi",
+  "e": "A whale is not a fish.",
+  "t": "Cá voi không phải là cá."
+ },
+ {
+  "w": "shark",
+  "p": "n",
+  "i": "/ʃɑːrk/",
+  "m": "cá mập",
+  "e": "Sharks have lots of sharp teeth.",
+  "t": "Cá mập có rất nhiều răng sắc nhọn."
+ },
+ {
+  "w": "leaves",
+  "p": "n",
+  "i": "/liːvz/",
+  "m": "những chiếc lá",
+  "e": "Plants make food in their leaves.",
+  "t": "Cây tạo ra thức ăn trong lá của chúng."
+ },
+ {
+  "w": "shell",
+  "p": "n",
+  "i": "/ʃel/",
+  "m": "vỏ (ốc, trứng)",
+  "e": "Snails carry their shell on their back.",
+  "t": "Ốc sên mang vỏ trên lưng."
+ },
+ {
+  "w": "bottom",
+  "p": "n",
+  "i": "/ˈbɑːtəm/",
+  "m": "đáy, phần dưới cùng",
+  "e": "Some fish live at the bottom of the sea.",
+  "t": "Một số loài cá sống ở đáy biển."
+ },
+ {
+  "w": "how long",
+  "p": "phr",
+  "i": "/haʊ ˈlɔːŋ/",
+  "m": "dài bao nhiêu; bao lâu",
+  "e": "How long is the longest river?",
+  "t": "Con sông dài nhất dài bao nhiêu?"
+ },
+ {
+  "w": "third",
+  "p": "adj",
+  "i": "/θɝːd/",
+  "m": "thứ ba",
+  "e": "Earth is the third planet from the sun.",
+  "t": "Trái Đất là hành tinh thứ ba tính từ Mặt Trời."
+ },
+ {
+  "w": "maybe",
+  "p": "adv",
+  "i": "/ˈmeɪbi/",
+  "m": "có lẽ",
+  "e": "Maybe there is life on other planets.",
+  "t": "Có lẽ có sự sống trên các hành tinh khác."
  }
 ]

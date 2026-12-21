@@ -350,5 +350,133 @@
   "m": "thiên tai",
   "e": "Floods are the most common natural disaster in this region.",
   "t": "Lũ lụt là loại thiên tai phổ biến nhất ở khu vực này."
+ },
+ {
+  "w": "on fire",
+  "p": "phr",
+  "i": "/ɑːn ˈfaɪər/",
+  "m": "đang cháy, bốc cháy",
+  "e": "The whole hillside was on fire after the long dry summer.",
+  "t": "Cả sườn đồi bốc cháy sau mùa hè khô hạn kéo dài."
+ },
+ {
+  "w": "cut off",
+  "p": "phr",
+  "i": "/kʌt ˈɔːf/",
+  "m": "cô lập, chia cắt",
+  "e": "Heavy snow cut off the mountain villages for days.",
+  "t": "Tuyết rơi dày đã cô lập các ngôi làng miền núi nhiều ngày liền."
+ },
+ {
+  "w": "explode",
+  "p": "v",
+  "i": "/ɪkˈsploʊd/",
+  "m": "nổ tung, phun trào",
+  "e": "Scientists think the volcano may explode again soon.",
+  "t": "Các nhà khoa học cho rằng ngọn núi lửa có thể sớm phun trào trở lại."
+ },
+ {
+  "w": "rough",
+  "p": "adj",
+  "i": "/rʌf/",
+  "m": "động, dữ dội (biển)",
+  "e": "The sea was too rough for the boats to go out.",
+  "t": "Biển động quá mạnh nên thuyền không thể ra khơi."
+ },
+ {
+  "w": "sudden",
+  "p": "adj",
+  "i": "/ˈsʌdn/",
+  "m": "bất ngờ, đột ngột",
+  "e": "A sudden storm hit the coast last night.",
+  "t": "Một cơn bão bất ngờ đã đổ bộ vào bờ biển đêm qua."
+ },
+ {
+  "w": "dramatic",
+  "p": "adj",
+  "i": "/drəˈmætɪk/",
+  "m": "mạnh mẽ, đột ngột",
+  "e": "There has been a dramatic change in the weather.",
+  "t": "Thời tiết đã thay đổi một cách đột ngột."
+ },
+ {
+  "w": "flame",
+  "p": "n",
+  "i": "/fleɪm/",
+  "m": "ngọn lửa",
+  "e": "The flames spread quickly through the dry forest.",
+  "t": "Ngọn lửa lan nhanh qua khu rừng khô."
+ },
+ {
+  "w": "panic",
+  "p": "n",
+  "i": "/ˈpænɪk/",
+  "m": "sự hoảng loạn",
+  "e": "There was panic in the streets when the earthquake started.",
+  "t": "Đường phố trở nên hoảng loạn khi động đất bắt đầu."
+ },
+ {
+  "w": "risk",
+  "p": "n",
+  "i": "/rɪsk/",
+  "m": "nguy cơ, rủi ro",
+  "e": "People living near rivers face a high risk of flooding.",
+  "t": "Người dân sống gần sông có nguy cơ bị lũ lụt cao."
+ },
+ {
+  "w": "threat",
+  "p": "n",
+  "i": "/θret/",
+  "m": "mối đe dọa",
+  "e": "Rising sea levels are a serious threat to coastal cities.",
+  "t": "Mực nước biển dâng là mối đe dọa nghiêm trọng với các thành phố ven biển."
+ },
+ {
+  "w": "blackout",
+  "p": "n",
+  "i": "/ˈblækaʊt/",
+  "m": "sự mất điện diện rộng",
+  "e": "The storm caused a blackout across the whole city.",
+  "t": "Cơn bão gây mất điện trên toàn thành phố."
+ },
+ {
+  "w": "greenhouse",
+  "p": "n",
+  "i": "/ˈɡriːnhaʊs/",
+  "m": "nhà kính",
+  "e": "Greenhouse gases trap heat in the atmosphere.",
+  "t": "Khí nhà kính giữ nhiệt trong bầu khí quyển."
+ },
+ {
+  "w": "degrees",
+  "p": "n",
+  "i": "/dɪˈɡriːz/",
+  "m": "độ (nhiệt độ)",
+  "e": "It was almost forty degrees in the city yesterday.",
+  "t": "Hôm qua thành phố nóng gần bốn mươi độ."
+ },
+ {
+  "w": "flash",
+  "p": "n",
+  "i": "/flæʃ/",
+  "m": "tia chớp, ánh lóe",
+  "e": "We saw a flash of lightning over the hills.",
+  "t": "Chúng tôi thấy một tia chớp lóe lên trên những ngọn đồi."
+ },
+ {
+  "w": "ash",
+  "p": "n",
+  "i": "/æʃ/",
+  "m": "tro, tàn tro",
+  "e": "Ash from the volcano covered cars and houses.",
+  "t": "Tro từ núi lửa phủ kín xe cộ và nhà cửa."
+ },
+ {
+  "w": "snowstorm",
+  "p": "n",
+  "i": "/ˈsnoʊstɔːrm/",
+  "m": "bão tuyết",
+  "e": "The snowstorm closed all the roads for two days.",
+  "t": "Trận bão tuyết làm đóng cửa mọi con đường suốt hai ngày."
  }
 ]

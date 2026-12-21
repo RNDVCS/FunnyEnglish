@@ -222,5 +222,53 @@
   "m": "lớn, rộng",
   "e": "My uncle has a large farm.",
   "t": "Chú tôi có một trang trại lớn."
+ },
+ {
+  "w": "make money",
+  "p": "phr",
+  "i": "/meɪk ˈmʌni/",
+  "m": "kiếm tiền",
+  "e": "He makes money by selling fruit.",
+  "t": "Anh ấy kiếm tiền bằng cách bán trái cây."
+ },
+ {
+  "w": "bank card",
+  "p": "n",
+  "i": "/ˈbæŋk ˌkɑːrd/",
+  "m": "thẻ ngân hàng",
+  "e": "Can I pay with my bank card?",
+  "t": "Tôi có thể trả bằng thẻ ngân hàng không?"
+ },
+ {
+  "w": "rice field",
+  "p": "n",
+  "i": "/ˈraɪs ˌfiːld/",
+  "m": "ruộng lúa",
+  "e": "Many farmers work in the rice fields.",
+  "t": "Nhiều nông dân làm việc trên ruộng lúa."
+ },
+ {
+  "w": "give back",
+  "p": "phr",
+  "i": "/ɡɪv ˈbæk/",
+  "m": "trả lại",
+  "e": "Please give back the money tomorrow.",
+  "t": "Làm ơn trả lại tiền vào ngày mai."
+ },
+ {
+  "w": "over",
+  "p": "prep",
+  "i": "/ˈoʊvər/",
+  "m": "hơn, trên (số lượng)",
+  "e": "This house costs over a million dollars.",
+  "t": "Ngôi nhà này giá hơn một triệu đô la."
+ },
+ {
+  "w": "various",
+  "p": "adj",
+  "i": "/ˈveriəs/",
+  "m": "nhiều loại khác nhau",
+  "e": "This country sells various kinds of fruit.",
+  "t": "Đất nước này bán nhiều loại trái cây khác nhau."
  }
 ]

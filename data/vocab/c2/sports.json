@@ -350,5 +350,133 @@
   "m": "sự hồi sinh, trỗi dậy",
   "e": "The club's resurgence under the new coach has thrilled loyal supporters.",
   "t": "Sự hồi sinh của câu lạc bộ dưới thời tân huấn luyện viên khiến cổ động viên trung thành phấn khích."
+ },
+ {
+  "w": "outclass",
+  "p": "v",
+  "i": "/ˌaʊtˈklæs/",
+  "m": "vượt trội hẳn, áp đảo",
+  "e": "The champion completely outclassed her opponent in the final set.",
+  "t": "Nhà vô địch hoàn toàn áp đảo đối thủ trong set cuối cùng."
+ },
+ {
+  "w": "spar",
+  "p": "v",
+  "i": "/spɑːr/",
+  "m": "đấu tập (quyền anh)",
+  "e": "The boxer spars with his trainer for an hour every morning.",
+  "t": "Võ sĩ quyền anh đấu tập với huấn luyện viên một tiếng mỗi sáng."
+ },
+ {
+  "w": "relegate",
+  "p": "v",
+  "i": "/ˈreləɡeɪt/",
+  "m": "đánh xuống hạng dưới",
+  "e": "The club was relegated after losing its last five matches.",
+  "t": "Câu lạc bộ bị xuống hạng sau khi thua năm trận cuối."
+ },
+ {
+  "w": "walkover",
+  "p": "n",
+  "i": "/ˈwɔːkoʊvər/",
+  "m": "chiến thắng dễ dàng",
+  "e": "Everyone expected a walkover, but the underdogs fought bravely.",
+  "t": "Ai cũng nghĩ đó sẽ là chiến thắng dễ dàng, nhưng đội cửa dưới đã chiến đấu quả cảm."
+ },
+ {
+  "w": "deadlock",
+  "p": "n",
+  "i": "/ˈdedlɑːk/",
+  "m": "thế bế tắc, thế giằng co",
+  "e": "A late penalty finally broke the deadlock in the second half.",
+  "t": "Một quả phạt đền muộn cuối cùng đã phá vỡ thế bế tắc trong hiệp hai."
+ },
+ {
+  "w": "adulation",
+  "p": "n",
+  "i": "/ˌædʒəˈleɪʃən/",
+  "m": "sự tung hô, sự tôn sùng",
+  "e": "The young striker basked in the adulation of the home crowd.",
+  "t": "Tiền đạo trẻ đắm mình trong sự tung hô của khán giả nhà."
+ },
+ {
+  "w": "all-rounder",
+  "p": "n",
+  "i": "/ˌɔːl ˈraʊndər/",
+  "m": "vận động viên toàn diện",
+  "e": "As a gifted all-rounder, she excels at both batting and bowling.",
+  "t": "Là một vận động viên toàn diện tài năng, cô ấy giỏi cả đánh bóng lẫn ném bóng."
+ },
+ {
+  "w": "pacesetter",
+  "p": "n",
+  "i": "/ˈpeɪsˌsetər/",
+  "m": "người dẫn tốc độ",
+  "e": "The pacesetter dropped out after ten kilometers, as planned.",
+  "t": "Người dẫn tốc độ rời cuộc đua sau mười cây số, đúng như kế hoạch."
+ },
+ {
+  "w": "linchpin",
+  "p": "n",
+  "i": "/ˈlɪntʃpɪn/",
+  "m": "trụ cột, nhân tố then chốt",
+  "e": "The veteran goalkeeper is the linchpin of the team's defense.",
+  "t": "Thủ môn kỳ cựu là trụ cột trong hàng phòng ngự của đội."
+ },
+ {
+  "w": "athleticism",
+  "p": "n",
+  "i": "/æθˈletɪsɪzəm/",
+  "m": "tố chất thể thao, sự khỏe khoắn dẻo dai",
+  "e": "Fans marveled at the gymnast's grace and athleticism.",
+  "t": "Người hâm mộ trầm trồ trước sự uyển chuyển và tố chất thể thao của vận động viên thể dục."
+ },
+ {
+  "w": "indefatigable",
+  "p": "adj",
+  "i": "/ˌɪndɪˈfætɪɡəbəl/",
+  "m": "không biết mệt mỏi",
+  "e": "The indefatigable marathon runner trained through rain and snow.",
+  "t": "Vận động viên marathon không biết mệt mỏi ấy tập luyện bất kể mưa hay tuyết."
+ },
+ {
+  "w": "lopsided",
+  "p": "adj",
+  "i": "/ˌlɑːpˈsaɪdɪd/",
+  "m": "chênh lệch, một chiều",
+  "e": "The lopsided score reflected the gulf in class between the teams.",
+  "t": "Tỷ số chênh lệch phản ánh khoảng cách đẳng cấp giữa hai đội."
+ },
+ {
+  "w": "hard-fought",
+  "p": "adj",
+  "i": "/ˌhɑːrd ˈfɔːt/",
+  "m": "giành được đầy vất vả",
+  "e": "They secured a hard-fought victory in extra time.",
+  "t": "Họ giành được một chiến thắng đầy vất vả trong hiệp phụ."
+ },
+ {
+  "w": "lackluster",
+  "p": "adj",
+  "i": "/ˈlækˌlʌstər/",
+  "m": "nhạt nhòa, kém cỏi",
+  "e": "After a lackluster first half, the team came alive after the break.",
+  "t": "Sau hiệp một nhạt nhòa, toàn đội bừng tỉnh sau giờ nghỉ."
+ },
+ {
+  "w": "neck and neck",
+  "p": "phr",
+  "i": "/ˌnek ən ˈnek/",
+  "m": "ngang ngửa, bám sát nhau",
+  "e": "The two horses were neck and neck as they approached the finish line.",
+  "t": "Hai con ngựa ngang ngửa nhau khi tiến gần vạch đích."
+ },
+ {
+  "w": "sore loser",
+  "p": "phr",
+  "i": "/ˌsɔːr ˈluːzər/",
+  "m": "người thua mà cay cú",
+  "e": "Nobody likes a sore loser who blames the referee for every defeat.",
+  "t": "Chẳng ai ưa kẻ thua cay cú đổ lỗi cho trọng tài sau mỗi trận thua."
  }
 ]

@@ -350,5 +350,133 @@
   "m": "bộ định tuyến, cục phát wifi",
   "e": "If the internet is slow, try restarting the router.",
   "t": "Nếu mạng chậm, hãy thử khởi động lại cục phát wifi."
+ },
+ {
+  "w": "scanner",
+  "p": "n",
+  "i": "/ˈskænər/",
+  "m": "máy quét",
+  "e": "I used a scanner to copy my old photos.",
+  "t": "Tôi dùng máy quét để sao chép những bức ảnh cũ."
+ },
+ {
+  "w": "screenshot",
+  "p": "n",
+  "i": "/ˈskriːnʃɑːt/",
+  "m": "ảnh chụp màn hình",
+  "e": "She took a screenshot of the error message.",
+  "t": "Cô ấy chụp ảnh màn hình thông báo lỗi."
+ },
+ {
+  "w": "inbox",
+  "p": "n",
+  "i": "/ˈɪnbɑːks/",
+  "m": "hộp thư đến",
+  "e": "My inbox is full of emails from work.",
+  "t": "Hộp thư đến của tôi đầy email công việc."
+ },
+ {
+  "w": "adapter",
+  "p": "n",
+  "i": "/əˈdæptər/",
+  "m": "bộ chuyển đổi, đầu nối",
+  "e": "You need an adapter to charge your laptop abroad.",
+  "t": "Bạn cần một bộ chuyển đổi để sạc máy tính xách tay ở nước ngoài."
+ },
+ {
+  "w": "hyperlink",
+  "p": "n",
+  "i": "/ˈhaɪpərlɪŋk/",
+  "m": "siêu liên kết",
+  "e": "Click the hyperlink to open the full report.",
+  "t": "Nhấp vào siêu liên kết để mở toàn bộ báo cáo."
+ },
+ {
+  "w": "font",
+  "p": "n",
+  "i": "/fɑːnt/",
+  "m": "phông chữ",
+  "e": "Please change the font to make the text easier to read.",
+  "t": "Vui lòng đổi phông chữ để văn bản dễ đọc hơn."
+ },
+ {
+  "w": "projector",
+  "p": "n",
+  "i": "/prəˈdʒektər/",
+  "m": "máy chiếu",
+  "e": "The teacher showed the video with a projector.",
+  "t": "Giáo viên chiếu video bằng máy chiếu."
+ },
+ {
+  "w": "hotspot",
+  "p": "n",
+  "i": "/ˈhɑːtspɑːt/",
+  "m": "điểm phát wifi",
+  "e": "I turned my phone into a hotspot for my laptop.",
+  "t": "Tôi biến điện thoại thành điểm phát wifi cho máy tính xách tay."
+ },
+ {
+  "w": "spyware",
+  "p": "n",
+  "i": "/ˈspaɪwer/",
+  "m": "phần mềm gián điệp",
+  "e": "The spyware secretly recorded everything he typed.",
+  "t": "Phần mềm gián điệp đã bí mật ghi lại mọi thứ anh ấy gõ."
+ },
+ {
+  "w": "paste",
+  "p": "v",
+  "i": "/peɪst/",
+  "m": "dán (văn bản)",
+  "e": "Copy the address and paste it into the search box.",
+  "t": "Sao chép địa chỉ rồi dán vào ô tìm kiếm."
+ },
+ {
+  "w": "disconnect",
+  "p": "v",
+  "i": "/ˌdɪskəˈnekt/",
+  "m": "ngắt kết nối",
+  "e": "The internet will disconnect if the signal is weak.",
+  "t": "Mạng internet sẽ bị ngắt kết nối nếu tín hiệu yếu."
+ },
+ {
+  "w": "configure",
+  "p": "v",
+  "i": "/kənˈfɪɡjər/",
+  "m": "cài đặt cấu hình",
+  "e": "The technician will configure the new printer for us.",
+  "t": "Kỹ thuật viên sẽ cài đặt cấu hình máy in mới cho chúng ta."
+ },
+ {
+  "w": "uninstall",
+  "p": "v",
+  "i": "/ˌʌnɪnˈstɔːl/",
+  "m": "gỡ cài đặt",
+  "e": "You should uninstall apps that you never use.",
+  "t": "Bạn nên gỡ cài đặt những ứng dụng mà bạn không bao giờ dùng."
+ },
+ {
+  "w": "customize",
+  "p": "v",
+  "i": "/ˈkʌstəmaɪz/",
+  "m": "tùy chỉnh",
+  "e": "You can customize the home screen with your own photos.",
+  "t": "Bạn có thể tùy chỉnh màn hình chính bằng ảnh của riêng mình."
+ },
+ {
+  "w": "high-speed",
+  "p": "adj",
+  "i": "/ˌhaɪ ˈspiːd/",
+  "m": "tốc độ cao",
+  "e": "Most homes in the city now have high-speed internet.",
+  "t": "Hầu hết các hộ gia đình trong thành phố hiện có internet tốc độ cao."
+ },
+ {
+  "w": "cordless",
+  "p": "adj",
+  "i": "/ˈkɔːrdləs/",
+  "m": "không dây cắm",
+  "e": "This cordless vacuum cleaner is easy to carry around.",
+  "t": "Chiếc máy hút bụi không dây này rất dễ mang đi khắp nơi."
  }
 ]

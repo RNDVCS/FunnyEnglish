@@ -350,5 +350,133 @@
   "m": "ứng cử viên",
   "e": "Three candidates are competing in the local election.",
   "t": "Ba ứng cử viên đang tranh cử trong cuộc bầu cử địa phương."
+ },
+ {
+  "w": "society",
+  "p": "n",
+  "i": "/səˈsaɪəti/",
+  "m": "xã hội",
+  "e": "Older people play an important role in society.",
+  "t": "Người cao tuổi đóng vai trò quan trọng trong xã hội."
+ },
+ {
+  "w": "union",
+  "p": "n",
+  "i": "/ˈjuːnjən/",
+  "m": "công đoàn",
+  "e": "The workers joined a union to fight for better pay.",
+  "t": "Công nhân gia nhập công đoàn để đấu tranh đòi lương cao hơn."
+ },
+ {
+  "w": "lack",
+  "p": "n",
+  "i": "/læk/",
+  "m": "sự thiếu hụt",
+  "e": "A lack of jobs forces young people to move to cities.",
+  "t": "Sự thiếu việc làm buộc người trẻ phải chuyển lên thành phố."
+ },
+ {
+  "w": "situation",
+  "p": "n",
+  "i": "/ˌsɪtʃuˈeɪʃən/",
+  "m": "tình hình, tình trạng",
+  "e": "The housing situation in big cities is very difficult.",
+  "t": "Tình hình nhà ở tại các thành phố lớn rất khó khăn."
+ },
+ {
+  "w": "opportunity",
+  "p": "n",
+  "i": "/ˌɑːpərˈtuːnəti/",
+  "m": "cơ hội",
+  "e": "Every child should have the opportunity to go to school.",
+  "t": "Mọi trẻ em đều nên có cơ hội được đến trường."
+ },
+ {
+  "w": "care",
+  "p": "n",
+  "i": "/ker/",
+  "m": "sự chăm sóc",
+  "e": "Old people who live alone need care and support.",
+  "t": "Người già sống một mình cần được chăm sóc và hỗ trợ."
+ },
+ {
+  "w": "duty",
+  "p": "n",
+  "i": "/ˈduːti/",
+  "m": "bổn phận, nghĩa vụ",
+  "e": "It is our duty to help people in need.",
+  "t": "Giúp đỡ người gặp khó khăn là bổn phận của chúng ta."
+ },
+ {
+  "w": "deserve",
+  "p": "v",
+  "i": "/dɪˈzɜːrv/",
+  "m": "xứng đáng",
+  "e": "Everyone deserves a fair chance in life.",
+  "t": "Ai cũng xứng đáng có một cơ hội công bằng trong cuộc sống."
+ },
+ {
+  "w": "ignore",
+  "p": "v",
+  "i": "/ɪɡˈnɔːr/",
+  "m": "phớt lờ, bỏ qua",
+  "e": "We cannot ignore the problems of poor families.",
+  "t": "Chúng ta không thể phớt lờ những khó khăn của các gia đình nghèo."
+ },
+ {
+  "w": "march",
+  "p": "v",
+  "i": "/mɑːrtʃ/",
+  "m": "tuần hành, diễu hành",
+  "e": "Thousands of people marched through the city center.",
+  "t": "Hàng nghìn người đã tuần hành qua trung tâm thành phố."
+ },
+ {
+  "w": "awareness",
+  "p": "n",
+  "i": "/əˈwernəs/",
+  "m": "nhận thức",
+  "e": "The campaign raised awareness of child poverty.",
+  "t": "Chiến dịch đã nâng cao nhận thức về tình trạng trẻ em nghèo."
+ },
+ {
+  "w": "status",
+  "p": "n",
+  "i": "/ˈsteɪtəs/",
+  "m": "địa vị",
+  "e": "Some people care too much about money and status.",
+  "t": "Một số người quá coi trọng tiền bạc và địa vị."
+ },
+ {
+  "w": "female",
+  "p": "adj",
+  "i": "/ˈfiːmeɪl/",
+  "m": "(thuộc) nữ giới",
+  "e": "The number of female doctors has grown quickly.",
+  "t": "Số lượng bác sĩ nữ đã tăng nhanh."
+ },
+ {
+  "w": "private",
+  "p": "adj",
+  "i": "/ˈpraɪvət/",
+  "m": "tư nhân, tư thục",
+  "e": "Rich families often send their children to private schools.",
+  "t": "Các gia đình giàu thường cho con học trường tư."
+ },
+ {
+  "w": "concern",
+  "p": "n",
+  "i": "/kənˈsɜːrn/",
+  "m": "mối lo ngại",
+  "e": "Rising crime is a major concern for local people.",
+  "t": "Tội phạm gia tăng là mối lo ngại lớn của người dân địa phương."
+ },
+ {
+  "w": "district",
+  "p": "n",
+  "i": "/ˈdɪstrɪkt/",
+  "m": "quận, khu vực",
+  "e": "Many poor families live in this district of the city.",
+  "t": "Nhiều gia đình nghèo sống ở quận này của thành phố."
  }
 ]

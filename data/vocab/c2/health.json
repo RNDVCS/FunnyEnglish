@@ -350,5 +350,133 @@
   "m": "thuốc đắp, miếng đắp",
   "e": "Grandma applied a warm herbal poultice to my swollen ankle.",
   "t": "Bà đắp một miếng thuốc thảo dược ấm lên mắt cá chân sưng của tôi."
+ },
+ {
+  "w": "sprightly",
+  "p": "adj",
+  "i": "/ˈspraɪtli/",
+  "m": "nhanh nhẹn, quắc thước",
+  "e": "My sprightly grandfather still swims every morning at eighty.",
+  "t": "Ông tôi quắc thước, tám mươi tuổi vẫn bơi mỗi sáng."
+ },
+ {
+  "w": "haggard",
+  "p": "adj",
+  "i": "/ˈhæɡərd/",
+  "m": "hốc hác, phờ phạc",
+  "e": "After weeks of sleepless nights, she looked pale and haggard.",
+  "t": "Sau nhiều tuần mất ngủ, trông cô ấy xanh xao và hốc hác."
+ },
+ {
+  "w": "woozy",
+  "p": "adj",
+  "i": "/ˈwuːzi/",
+  "m": "choáng váng, lâng lâng",
+  "e": "The anesthetic left me feeling woozy for several hours.",
+  "t": "Thuốc gây mê khiến tôi choáng váng suốt mấy tiếng đồng hồ."
+ },
+ {
+  "w": "clammy",
+  "p": "adj",
+  "i": "/ˈklæmi/",
+  "m": "nhớp nháp, lạnh ẩm",
+  "e": "His hands were cold and clammy, a classic sign of shock.",
+  "t": "Tay anh ấy lạnh và nhớp nháp, một dấu hiệu điển hình của sốc."
+ },
+ {
+  "w": "psychosomatic",
+  "p": "adj",
+  "i": "/ˌsaɪkoʊsəˈmætɪk/",
+  "m": "tâm thể, do tâm lý gây ra",
+  "e": "Doctors suspected that her chronic headaches were psychosomatic.",
+  "t": "Các bác sĩ nghi ngờ chứng đau đầu kinh niên của cô ấy là do tâm lý gây ra."
+ },
+ {
+  "w": "malignant",
+  "p": "adj",
+  "i": "/məˈlɪɡnənt/",
+  "m": "ác tính",
+  "e": "Further tests confirmed that the tumor was not malignant.",
+  "t": "Các xét nghiệm thêm đã xác nhận khối u không phải ác tính."
+ },
+ {
+  "w": "frailty",
+  "p": "n",
+  "i": "/ˈfreɪlti/",
+  "m": "sự yếu ớt, sự suy nhược",
+  "e": "Physical frailty greatly increases the risk of falls among the elderly.",
+  "t": "Sự suy nhược thể chất làm tăng đáng kể nguy cơ té ngã ở người cao tuổi."
+ },
+ {
+  "w": "affliction",
+  "p": "n",
+  "i": "/əˈflɪkʃən/",
+  "m": "bệnh tật, nỗi khổ đau",
+  "e": "Arthritis is a painful affliction that affects millions of older people.",
+  "t": "Viêm khớp là căn bệnh đau đớn ảnh hưởng đến hàng triệu người cao tuổi."
+ },
+ {
+  "w": "malingerer",
+  "p": "n",
+  "i": "/məˈlɪŋɡərər/",
+  "m": "người giả ốm để trốn việc",
+  "e": "The coach dismissed him as a malingerer, but his injury was real.",
+  "t": "Huấn luyện viên coi anh là kẻ giả ốm trốn việc, nhưng chấn thương là thật."
+ },
+ {
+  "w": "vertigo",
+  "p": "n",
+  "i": "/ˈvɝːtɪɡoʊ/",
+  "m": "chứng chóng mặt, hoa mắt khi ở trên cao",
+  "e": "She suffers from vertigo whenever she looks down from a height.",
+  "t": "Cô ấy bị chóng mặt mỗi khi nhìn xuống từ trên cao."
+ },
+ {
+  "w": "prognosis",
+  "p": "n",
+  "i": "/prɑːɡˈnoʊsɪs/",
+  "m": "tiên lượng bệnh",
+  "e": "With early treatment, the prognosis for most patients is excellent.",
+  "t": "Nếu được điều trị sớm, tiên lượng của phần lớn bệnh nhân là rất tốt."
+ },
+ {
+  "w": "succumb",
+  "p": "v",
+  "i": "/səˈkʌm/",
+  "m": "không qua khỏi, chống chọi không nổi",
+  "e": "The elderly patient eventually succumbed to pneumonia.",
+  "t": "Bệnh nhân cao tuổi cuối cùng đã không qua khỏi vì viêm phổi."
+ },
+ {
+  "w": "allay",
+  "p": "v",
+  "i": "/əˈleɪ/",
+  "m": "làm dịu, làm giảm bớt (lo âu)",
+  "e": "The surgeon tried to allay our fears about the operation.",
+  "t": "Bác sĩ phẫu thuật cố gắng làm dịu nỗi lo của chúng tôi về ca mổ."
+ },
+ {
+  "w": "wheeze",
+  "p": "v",
+  "i": "/wiːz/",
+  "m": "thở khò khè",
+  "e": "The asthmatic child was wheezing badly after running.",
+  "t": "Đứa trẻ bị hen suyễn thở khò khè dữ dội sau khi chạy."
+ },
+ {
+  "w": "pull through",
+  "p": "phr",
+  "i": "/ˌpʊl ˈθruː/",
+  "m": "qua khỏi, vượt qua cơn nguy kịch",
+  "e": "Doctors are confident that she will pull through after surgery.",
+  "t": "Các bác sĩ tin chắc cô ấy sẽ qua khỏi sau ca phẫu thuật."
+ },
+ {
+  "w": "under the weather",
+  "p": "phr",
+  "i": "/ˌʌndər ðə ˈweðər/",
+  "m": "thấy khó ở, hơi mệt trong người",
+  "e": "I am feeling a bit under the weather, so I will stay home.",
+  "t": "Tôi thấy hơi mệt trong người nên sẽ ở nhà."
  }
 ]

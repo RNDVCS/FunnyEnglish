@@ -254,5 +254,61 @@
   "m": "đĩa CD",
   "e": "My father still keeps his old CDs.",
   "t": "Bố tôi vẫn giữ những chiếc đĩa CD cũ."
+ },
+ {
+  "w": "dvd",
+  "p": "n",
+  "i": "/ˌdiː viː ˈdiː/",
+  "m": "đĩa DVD",
+  "e": "We watched a DVD at home last night.",
+  "t": "Tối qua chúng tôi xem đĩa DVD ở nhà."
+ },
+ {
+  "w": "chatroom",
+  "p": "n",
+  "i": "/ˈtʃætruːm/",
+  "m": "phòng chat (trên mạng)",
+  "e": "Never give your home address in a chatroom.",
+  "t": "Đừng bao giờ cho địa chỉ nhà trong phòng chat."
+ },
+ {
+  "w": "messaging",
+  "p": "n",
+  "i": "/ˈmesɪdʒɪŋ/",
+  "m": "việc nhắn tin",
+  "e": "Most teenagers use a messaging app every day.",
+  "t": "Hầu hết thanh thiếu niên dùng ứng dụng nhắn tin mỗi ngày."
+ },
+ {
+  "w": "recorder",
+  "p": "n",
+  "i": "/rɪˈkɔːrdər/",
+  "m": "máy ghi âm",
+  "e": "The reporter put a small recorder on the table.",
+  "t": "Phóng viên đặt một chiếc máy ghi âm nhỏ lên bàn."
+ },
+ {
+  "w": "email address",
+  "p": "n",
+  "i": "/ˈiːmeɪl əˌdres/",
+  "m": "địa chỉ email",
+  "e": "Please write your email address here.",
+  "t": "Vui lòng viết địa chỉ email của bạn vào đây."
+ },
+ {
+  "w": "sign in",
+  "p": "phr",
+  "i": "/ˌsaɪn ˈɪn/",
+  "m": "đăng nhập",
+  "e": "Sign in with your name and password.",
+  "t": "Hãy đăng nhập bằng tên và mật khẩu của bạn."
+ },
+ {
+  "w": "computer game",
+  "p": "n",
+  "i": "/kəmˈpjuːtər ɡeɪm/",
+  "m": "trò chơi máy tính",
+  "e": "My brother plays computer games after school.",
+  "t": "Em trai tôi chơi trò chơi máy tính sau giờ học."
  }
 ]

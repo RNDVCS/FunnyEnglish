@@ -254,5 +254,69 @@
   "m": "trẻ sơ sinh",
   "e": "Mothers need support when caring for an infant.",
   "t": "Các bà mẹ cần được hỗ trợ khi chăm sóc trẻ sơ sinh."
+ },
+ {
+  "w": "closeness",
+  "p": "n",
+  "i": "/ˈkloʊsnəs/",
+  "m": "sự gần gũi, thân thiết",
+  "e": "Eating meals together builds closeness between family members.",
+  "t": "Ăn cơm cùng nhau tạo nên sự gần gũi giữa các thành viên trong gia đình."
+ },
+ {
+  "w": "two-parent",
+  "p": "adj",
+  "i": "/ˌtuː ˈperənt/",
+  "m": "(gia đình) có đủ cha lẫn mẹ",
+  "e": "Children from two-parent families are not always happier.",
+  "t": "Trẻ em trong các gia đình có đủ cha mẹ không phải lúc nào cũng hạnh phúc hơn."
+ },
+ {
+  "w": "pampered",
+  "p": "adj",
+  "i": "/ˈpæmpərd/",
+  "m": "được nuông chiều",
+  "e": "Pampered children may struggle to cope with difficulties later.",
+  "t": "Những đứa trẻ được nuông chiều có thể gặp khó khăn khi đối mặt với thử thách sau này."
+ },
+ {
+  "w": "heart-to-heart",
+  "p": "n",
+  "i": "/ˌhɑːrt tə ˈhɑːrt/",
+  "m": "cuộc trò chuyện tâm tình",
+  "e": "A heart-to-heart with a parent can solve many problems.",
+  "t": "Một cuộc trò chuyện tâm tình với cha mẹ có thể giải quyết nhiều vấn đề."
+ },
+ {
+  "w": "co-parenting",
+  "p": "n",
+  "i": "/ˌkoʊ ˈperəntɪŋ/",
+  "m": "việc cùng nuôi dạy con (sau ly hôn)",
+  "e": "After a divorce, successful co-parenting needs good communication.",
+  "t": "Sau ly hôn, việc cùng nuôi dạy con thành công cần sự giao tiếp tốt."
+ },
+ {
+  "w": "child-centered",
+  "p": "adj",
+  "i": "/ˌtʃaɪld ˈsentərd/",
+  "m": "lấy trẻ em làm trung tâm",
+  "e": "Modern families tend to be more child-centered than in the past.",
+  "t": "Các gia đình hiện đại có xu hướng lấy con cái làm trung tâm nhiều hơn trước đây."
+ },
+ {
+  "w": "latchkey kid",
+  "p": "n",
+  "i": "/ˈlætʃkiː ˌkɪd/",
+  "m": "trẻ tự ở nhà một mình khi cha mẹ đi làm",
+  "e": "As a latchkey kid, he often came home to an empty house.",
+  "t": "Là một đứa trẻ thường tự ở nhà, cậu ấy hay trở về một ngôi nhà trống."
+ },
+ {
+  "w": "foster parent",
+  "p": "n",
+  "i": "/ˌfɔːstər ˈperənt/",
+  "m": "cha mẹ nuôi tạm thời",
+  "e": "Foster parents give a safe home to children in need.",
+  "t": "Cha mẹ nuôi tạm thời mang lại một mái ấm an toàn cho những đứa trẻ khó khăn."
  }
 ]

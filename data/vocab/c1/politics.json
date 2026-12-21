@@ -350,5 +350,133 @@
   "m": "chuyên quyền, độc đoán",
   "e": "The autocratic ruler silenced anyone who criticized him.",
   "t": "Nhà cầm quyền chuyên chế đã bịt miệng bất kỳ ai chỉ trích ông ta."
+ },
+ {
+  "w": "rhetoric",
+  "p": "n",
+  "i": "/ˈretərɪk/",
+  "m": "lời lẽ hùng biện, lời hoa mỹ",
+  "e": "Voters are tired of empty rhetoric and want real action.",
+  "t": "Cử tri đã chán những lời hoa mỹ sáo rỗng và muốn hành động thực sự."
+ },
+ {
+  "w": "dictatorship",
+  "p": "n",
+  "i": "/dɪkˈteɪtərʃɪp/",
+  "m": "chế độ độc tài",
+  "e": "The country suffered under a brutal military dictatorship for decades.",
+  "t": "Đất nước chịu đựng một chế độ độc tài quân sự tàn bạo trong nhiều thập kỷ."
+ },
+ {
+  "w": "nominee",
+  "p": "n",
+  "i": "/ˌnɑːməˈniː/",
+  "m": "người được đề cử",
+  "e": "The party announced its nominee for the presidential election.",
+  "t": "Đảng đã công bố ứng viên được đề cử cho cuộc bầu cử tổng thống."
+ },
+ {
+  "w": "inauguration",
+  "p": "n",
+  "i": "/ɪˌnɔːɡjəˈreɪʃən/",
+  "m": "lễ nhậm chức",
+  "e": "Thousands of people attended the inauguration of the new president.",
+  "t": "Hàng nghìn người đã tham dự lễ nhậm chức của tân tổng thống."
+ },
+ {
+  "w": "front-runner",
+  "p": "n",
+  "i": "/ˈfrʌnt ˌrʌnər/",
+  "m": "ứng viên dẫn đầu",
+  "e": "She is the clear front-runner in the race for mayor.",
+  "t": "Bà là ứng viên dẫn đầu rõ ràng trong cuộc đua vào ghế thị trưởng."
+ },
+ {
+  "w": "pollster",
+  "p": "n",
+  "i": "/ˈpoʊlstər/",
+  "m": "người làm thăm dò dư luận",
+  "e": "A leading pollster predicted a narrow victory for the opposition.",
+  "t": "Một nhà thăm dò dư luận hàng đầu dự đoán phe đối lập sẽ thắng sít sao."
+ },
+ {
+  "w": "think tank",
+  "p": "n",
+  "i": "/ˈθɪŋk tæŋk/",
+  "m": "viện nghiên cứu chính sách",
+  "e": "A think tank published a report on reforming the tax system.",
+  "t": "Một viện nghiên cứu chính sách đã công bố báo cáo về cải cách hệ thống thuế."
+ },
+ {
+  "w": "ruling party",
+  "p": "n",
+  "i": "/ˈruːlɪŋ ˈpɑːrti/",
+  "m": "đảng cầm quyền",
+  "e": "The ruling party lost its majority in the latest election.",
+  "t": "Đảng cầm quyền đã mất thế đa số trong cuộc bầu cử gần nhất."
+ },
+ {
+  "w": "rig",
+  "p": "v",
+  "i": "/rɪɡ/",
+  "m": "gian lận (bầu cử)",
+  "e": "The opposition accused the government of trying to rig the vote.",
+  "t": "Phe đối lập cáo buộc chính phủ tìm cách gian lận bầu cử."
+ },
+ {
+  "w": "convene",
+  "p": "v",
+  "i": "/kənˈviːn/",
+  "m": "triệu tập",
+  "e": "The president will convene an emergency meeting of the cabinet.",
+  "t": "Tổng thống sẽ triệu tập một cuộc họp khẩn cấp của nội các."
+ },
+ {
+  "w": "amend",
+  "p": "v",
+  "i": "/əˈmend/",
+  "m": "sửa đổi (luật)",
+  "e": "Parliament voted to amend the law on freedom of speech.",
+  "t": "Quốc hội đã bỏ phiếu sửa đổi luật về tự do ngôn luận."
+ },
+ {
+  "w": "step down",
+  "p": "v",
+  "i": "/ˌstep ˈdaʊn/",
+  "m": "từ chức",
+  "e": "The minister was forced to step down after the scandal.",
+  "t": "Vị bộ trưởng buộc phải từ chức sau vụ bê bối."
+ },
+ {
+  "w": "right-wing",
+  "p": "adj",
+  "i": "/ˌraɪt ˈwɪŋ/",
+  "m": "cánh hữu",
+  "e": "The right-wing party promised to lower taxes for businesses.",
+  "t": "Đảng cánh hữu hứa sẽ giảm thuế cho doanh nghiệp."
+ },
+ {
+  "w": "hard-line",
+  "p": "adj",
+  "i": "/ˌhɑːrd ˈlaɪn/",
+  "m": "cứng rắn, theo đường lối cứng",
+  "e": "The new leader has taken a hard-line approach to immigration.",
+  "t": "Nhà lãnh đạo mới đã áp dụng cách tiếp cận cứng rắn đối với vấn đề nhập cư."
+ },
+ {
+  "w": "ministerial",
+  "p": "adj",
+  "i": "/ˌmɪnɪˈstɪriəl/",
+  "m": "thuộc bộ trưởng, cấp bộ",
+  "e": "He resigned from his ministerial post to spend time with his family.",
+  "t": "Ông từ bỏ chức vụ bộ trưởng để dành thời gian cho gia đình."
+ },
+ {
+  "w": "reformist",
+  "p": "adj",
+  "i": "/rɪˈfɔːrmɪst/",
+  "m": "theo đường lối cải cách",
+  "e": "The reformist candidate promised to fight corruption in government.",
+  "t": "Ứng viên theo đường lối cải cách hứa sẽ chống tham nhũng trong chính phủ."
  }
 ]

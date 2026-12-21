@@ -254,5 +254,69 @@
   "m": "lối đi, đường mòn",
   "e": "A small path goes from the gate to the door.",
   "t": "Một lối đi nhỏ dẫn từ cổng vào đến cửa nhà."
+ },
+ {
+  "w": "bookshelf",
+  "p": "n",
+  "i": "/ˈbʊkʃelf/",
+  "m": "giá sách, kệ sách",
+  "e": "There is a big bookshelf in my bedroom.",
+  "t": "Có một cái giá sách lớn trong phòng ngủ của tôi."
+ },
+ {
+  "w": "sitting room",
+  "p": "n",
+  "i": "/ˈsɪtɪŋ ruːm/",
+  "m": "phòng khách",
+  "e": "Grandpa is reading in the sitting room.",
+  "t": "Ông đang đọc sách trong phòng khách."
+ },
+ {
+  "w": "front door",
+  "p": "n",
+  "i": "/ˌfrʌnt ˈdɔːr/",
+  "m": "cửa trước, cửa chính",
+  "e": "Someone is knocking at the front door.",
+  "t": "Có ai đó đang gõ cửa trước."
+ },
+ {
+  "w": "rooftop",
+  "p": "n",
+  "i": "/ˈruːftɑːp/",
+  "m": "mái nhà, sân thượng",
+  "e": "We dry our clothes on the rooftop.",
+  "t": "Chúng tôi phơi quần áo trên sân thượng."
+ },
+ {
+  "w": "doorway",
+  "p": "n",
+  "i": "/ˈdɔːrweɪ/",
+  "m": "lối ra vào, ô cửa",
+  "e": "The cat was sleeping in the doorway.",
+  "t": "Con mèo đang ngủ ngay ở lối ra vào."
+ },
+ {
+  "w": "gardener",
+  "p": "n",
+  "i": "/ˈɡɑːrdnər/",
+  "m": "người làm vườn",
+  "e": "The gardener waters the flowers every day.",
+  "t": "Người làm vườn tưới hoa mỗi ngày."
+ },
+ {
+  "w": "cleaning",
+  "p": "n",
+  "i": "/ˈkliːnɪŋ/",
+  "m": "việc lau dọn, dọn dẹp",
+  "e": "We do the cleaning together on Saturdays.",
+  "t": "Chúng tôi cùng nhau dọn dẹp vào các ngày thứ Bảy."
+ },
+ {
+  "w": "guest room",
+  "p": "n",
+  "i": "/ˈɡest ruːm/",
+  "m": "phòng dành cho khách",
+  "e": "Our aunt sleeps in the guest room.",
+  "t": "Dì của chúng tôi ngủ trong phòng dành cho khách."
  }
 ]

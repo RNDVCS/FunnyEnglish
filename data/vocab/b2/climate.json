@@ -350,5 +350,133 @@
   "m": "oi bức, nóng ẩm",
   "e": "Hanoi is often hot and muggy in the middle of summer.",
   "t": "Hà Nội thường nóng nực và oi bức vào giữa mùa hè."
+ },
+ {
+  "w": "catastrophe",
+  "p": "n",
+  "i": "/kəˈtæstrəfi/",
+  "m": "thảm họa",
+  "e": "The flood was a catastrophe for local farmers.",
+  "t": "Trận lũ là một thảm họa đối với nông dân địa phương."
+ },
+ {
+  "w": "magnitude",
+  "p": "n",
+  "i": "/ˈmæɡnɪtuːd/",
+  "m": "cường độ (động đất)",
+  "e": "Scientists quickly measured the magnitude of the earthquake.",
+  "t": "Các nhà khoa học nhanh chóng đo cường độ của trận động đất."
+ },
+ {
+  "w": "gust",
+  "p": "n",
+  "i": "/ɡʌst/",
+  "m": "cơn gió mạnh",
+  "e": "A sudden gust of wind blew my umbrella away.",
+  "t": "Một cơn gió mạnh bất chợt thổi bay chiếc ô của tôi."
+ },
+ {
+  "w": "mist",
+  "p": "n",
+  "i": "/mɪst/",
+  "m": "sương mù nhẹ",
+  "e": "A thin mist covered the valley in the early morning.",
+  "t": "Một lớp sương mỏng bao phủ thung lũng vào sáng sớm."
+ },
+ {
+  "w": "haze",
+  "p": "n",
+  "i": "/heɪz/",
+  "m": "màn khói mù",
+  "e": "A thick haze of smoke hung over the city.",
+  "t": "Một màn khói mù dày đặc bao trùm thành phố."
+ },
+ {
+  "w": "damp",
+  "p": "adj",
+  "i": "/dæmp/",
+  "m": "ẩm ướt",
+  "e": "The walls feel damp after a week of rain.",
+  "t": "Những bức tường ẩm ướt sau một tuần mưa."
+ },
+ {
+  "w": "chilly",
+  "p": "adj",
+  "i": "/ˈtʃɪli/",
+  "m": "se lạnh, lạnh lẽo",
+  "e": "Take a jacket because the evenings are chilly here.",
+  "t": "Hãy mang áo khoác vì buổi tối ở đây se lạnh."
+ },
+ {
+  "w": "sleet",
+  "p": "n",
+  "i": "/sliːt/",
+  "m": "mưa tuyết",
+  "e": "Heavy sleet made the roads very slippery.",
+  "t": "Mưa tuyết dày khiến đường rất trơn."
+ },
+ {
+  "w": "drench",
+  "p": "v",
+  "i": "/drentʃ/",
+  "m": "làm ướt sũng",
+  "e": "A sudden storm can drench you in seconds.",
+  "t": "Một cơn bão bất chợt có thể làm bạn ướt sũng trong vài giây."
+ },
+ {
+  "w": "frostbite",
+  "p": "n",
+  "i": "/ˈfrɔːstbaɪt/",
+  "m": "chứng tê cóng",
+  "e": "The climbers suffered frostbite on their fingers and toes.",
+  "t": "Những người leo núi bị tê cóng ở ngón tay và ngón chân."
+ },
+ {
+  "w": "rubble",
+  "p": "n",
+  "i": "/ˈrʌbəl/",
+  "m": "đống đổ nát",
+  "e": "Rescuers searched the rubble for survivors.",
+  "t": "Lực lượng cứu hộ tìm kiếm người sống sót trong đống đổ nát."
+ },
+ {
+  "w": "wreckage",
+  "p": "n",
+  "i": "/ˈrekɪdʒ/",
+  "m": "mảnh vỡ, xác tàu",
+  "e": "The storm left the wreckage of boats along the beach.",
+  "t": "Cơn bão để lại xác tàu thuyền dọc bãi biển."
+ },
+ {
+  "w": "forecaster",
+  "p": "n",
+  "i": "/ˈfɔːrkæstər/",
+  "m": "người dự báo thời tiết",
+  "e": "The forecaster warned of heavy rain this weekend.",
+  "t": "Người dự báo thời tiết cảnh báo có mưa lớn vào cuối tuần này."
+ },
+ {
+  "w": "relief worker",
+  "p": "n",
+  "i": "/rɪˈliːf ˌwɜːrkər/",
+  "m": "nhân viên cứu trợ",
+  "e": "A relief worker handed out food and clean water.",
+  "t": "Một nhân viên cứu trợ phát thức ăn và nước sạch."
+ },
+ {
+  "w": "destructive",
+  "p": "adj",
+  "i": "/dɪˈstrʌktɪv/",
+  "m": "có sức tàn phá",
+  "e": "It was the most destructive storm in fifty years.",
+  "t": "Đó là cơn bão có sức tàn phá lớn nhất trong năm mươi năm."
+ },
+ {
+  "w": "wash away",
+  "p": "v",
+  "i": "/wɑːʃ əˈweɪ/",
+  "m": "cuốn trôi",
+  "e": "The heavy rain could wash away the new road.",
+  "t": "Mưa lớn có thể cuốn trôi con đường mới."
  }
 ]

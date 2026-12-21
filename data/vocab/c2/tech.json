@@ -350,5 +350,133 @@
   "m": "hệ sinh thái khép kín",
   "e": "Critics say the platform is a walled garden that traps users.",
   "t": "Giới phê bình cho rằng nền tảng này là một hệ sinh thái khép kín giam chân người dùng."
+ },
+ {
+  "w": "supersede",
+  "p": "v",
+  "i": "/ˌsuːpərˈsiːd/",
+  "m": "thay thế (cái cũ)",
+  "e": "Few experts expected smartphones to supersede digital cameras so quickly.",
+  "t": "Ít chuyên gia ngờ rằng điện thoại thông minh lại thay thế máy ảnh kỹ thuật số nhanh đến vậy."
+ },
+ {
+  "w": "retrofit",
+  "p": "v",
+  "i": "/ˈretroʊfɪt/",
+  "m": "lắp thêm, cải tạo (thiết bị cũ)",
+  "e": "Engineers plan to retrofit older buses with electric engines.",
+  "t": "Các kỹ sư dự định lắp động cơ điện cho những chiếc xe buýt cũ."
+ },
+ {
+  "w": "reverse-engineer",
+  "p": "v",
+  "i": "/ˌrɪvɜːrs endʒɪˈnɪr/",
+  "m": "phân tích ngược (sản phẩm)",
+  "e": "Rival firms tried to reverse-engineer the chip within weeks of its launch.",
+  "t": "Các hãng đối thủ đã tìm cách phân tích ngược con chip chỉ vài tuần sau khi nó ra mắt."
+ },
+ {
+  "w": "foolproof",
+  "p": "adj",
+  "i": "/ˈfuːlpruːf/",
+  "m": "chắc chắn, không thể sai hỏng",
+  "e": "No security system is completely foolproof against determined hackers.",
+  "t": "Không hệ thống bảo mật nào an toàn tuyệt đối trước những tin tặc quyết tâm."
+ },
+ {
+  "w": "fail-safe",
+  "p": "adj",
+  "i": "/ˈfeɪl seɪf/",
+  "m": "có cơ chế tự an toàn khi hỏng",
+  "e": "The reactor has a fail-safe mechanism that shuts it down automatically.",
+  "t": "Lò phản ứng có cơ chế an toàn tự động ngắt khi gặp sự cố."
+ },
+ {
+  "w": "defunct",
+  "p": "adj",
+  "i": "/dɪˈfʌŋkt/",
+  "m": "không còn tồn tại, ngừng hoạt động",
+  "e": "Many photos were lost when the defunct website deleted its archives.",
+  "t": "Nhiều bức ảnh đã mất khi trang web ngừng hoạt động xóa kho lưu trữ của mình."
+ },
+ {
+  "w": "bells and whistles",
+  "p": "n",
+  "i": "/ˌbelz ən ˈwɪslz/",
+  "m": "tính năng phụ hào nhoáng",
+  "e": "I want a reliable laptop, not one with all the bells and whistles.",
+  "t": "Tôi muốn một chiếc máy tính xách tay bền bỉ, chứ không cần đủ thứ tính năng hào nhoáng."
+ },
+ {
+  "w": "teething problems",
+  "p": "n",
+  "i": "/ˈtiːðɪŋ ˌprɑːbləmz/",
+  "m": "trục trặc ban đầu",
+  "e": "The new booking app suffered some teething problems during its first week.",
+  "t": "Ứng dụng đặt chỗ mới gặp một số trục trặc ban đầu trong tuần đầu tiên."
+ },
+ {
+  "w": "killer app",
+  "p": "n",
+  "i": "/ˈkɪlər æp/",
+  "m": "ứng dụng chủ lực, ứng dụng đột phá",
+  "e": "Messaging became the killer app that sold millions of smartphones.",
+  "t": "Nhắn tin trở thành ứng dụng chủ lực giúp bán được hàng triệu chiếc điện thoại thông minh."
+ },
+ {
+  "w": "cyborg",
+  "p": "n",
+  "i": "/ˈsaɪbɔːrɡ/",
+  "m": "người máy sinh học",
+  "e": "The novel imagines a future where every soldier is a cyborg.",
+  "t": "Cuốn tiểu thuyết hình dung một tương lai nơi mọi người lính đều là người máy sinh học."
+ },
+ {
+  "w": "pixelated",
+  "p": "adj",
+  "i": "/ˈpɪksəleɪtɪd/",
+  "m": "bị vỡ hạt, vỡ điểm ảnh",
+  "e": "The video call kept freezing and the picture looked badly pixelated.",
+  "t": "Cuộc gọi video liên tục bị đứng hình và hình ảnh vỡ hạt rất nặng."
+ },
+ {
+  "w": "jailbreak",
+  "p": "v",
+  "i": "/ˈdʒeɪlbreɪk/",
+  "m": "bẻ khóa (điện thoại, thiết bị)",
+  "e": "Users who jailbreak their phones may lose the manufacturer's warranty.",
+  "t": "Người dùng bẻ khóa điện thoại có thể mất quyền bảo hành của nhà sản xuất."
+ },
+ {
+  "w": "hologram",
+  "p": "n",
+  "i": "/ˈhɑːləɡræm/",
+  "m": "ảnh ba chiều",
+  "e": "The late singer appeared on stage as a lifelike hologram.",
+  "t": "Cố ca sĩ xuất hiện trên sân khấu dưới dạng một hình ảnh ba chiều sống động như thật."
+ },
+ {
+  "w": "metaverse",
+  "p": "n",
+  "i": "/ˈmetəvɜːrs/",
+  "m": "vũ trụ ảo",
+  "e": "Brands are opening virtual stores in the metaverse to attract younger shoppers.",
+  "t": "Các thương hiệu đang mở cửa hàng ảo trong vũ trụ ảo để thu hút khách hàng trẻ."
+ },
+ {
+  "w": "reinvent the wheel",
+  "p": "phr",
+  "i": "/ˌriːɪnˈvent ðə ˈwiːl/",
+  "m": "phí công làm lại thứ đã có",
+  "e": "Use the existing software library instead of trying to reinvent the wheel.",
+  "t": "Hãy dùng thư viện phần mềm có sẵn thay vì phí công làm lại thứ đã có."
+ },
+ {
+  "w": "repurpose",
+  "p": "v",
+  "i": "/ˌriːˈpɜːrpəs/",
+  "m": "chuyển sang mục đích sử dụng khác",
+  "e": "The team managed to repurpose old phones as security cameras.",
+  "t": "Nhóm đã tận dụng những chiếc điện thoại cũ để làm camera an ninh."
  }
 ]

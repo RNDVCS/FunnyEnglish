@@ -254,5 +254,69 @@
   "m": "ban quản lý; sự quản lý",
   "e": "The workers are unhappy with the new management.",
   "t": "Công nhân không hài lòng với ban quản lý mới."
+ },
+ {
+  "w": "sack",
+  "p": "v",
+  "i": "/sæk/",
+  "m": "sa thải, đuổi việc",
+  "e": "He was sacked for being late too often.",
+  "t": "Anh ấy bị đuổi việc vì đi làm muộn quá thường xuyên."
+ },
+ {
+  "w": "prospects",
+  "p": "n",
+  "i": "/ˈprɑːspekts/",
+  "m": "triển vọng (nghề nghiệp)",
+  "e": "A university degree usually improves your prospects of finding work.",
+  "t": "Bằng đại học thường cải thiện triển vọng tìm được việc làm của bạn."
+ },
+ {
+  "w": "challenging",
+  "p": "adj",
+  "i": "/ˈtʃælɪndʒɪŋ/",
+  "m": "đầy thử thách",
+  "e": "Many people prefer a challenging job to an easy one.",
+  "t": "Nhiều người thích một công việc đầy thử thách hơn một công việc dễ dàng."
+ },
+ {
+  "w": "pay rise",
+  "p": "n",
+  "i": "/ˈpeɪ ˌraɪz/",
+  "m": "sự tăng lương",
+  "e": "Workers asked for a pay rise because prices kept going up.",
+  "t": "Công nhân đề nghị tăng lương vì giá cả liên tục tăng."
+ },
+ {
+  "w": "job hunting",
+  "p": "n",
+  "i": "/ˈdʒɑːb ˌhʌntɪŋ/",
+  "m": "việc tìm kiếm việc làm",
+  "e": "Job hunting can be stressful for new graduates.",
+  "t": "Việc tìm kiếm việc làm có thể gây căng thẳng cho sinh viên mới ra trường."
+ },
+ {
+  "w": "recruiter",
+  "p": "n",
+  "i": "/rɪˈkruːtər/",
+  "m": "nhà tuyển dụng",
+  "e": "A recruiter called me about a job at a bank.",
+  "t": "Một nhà tuyển dụng đã gọi cho tôi về một công việc ở ngân hàng."
+ },
+ {
+  "w": "nine-to-five",
+  "p": "adj",
+  "i": "/ˌnaɪn tə ˈfaɪv/",
+  "m": "(công việc) giờ hành chính",
+  "e": "Many young people do not want a boring nine-to-five job.",
+  "t": "Nhiều người trẻ không muốn một công việc giờ hành chính nhàm chán."
+ },
+ {
+  "w": "workmate",
+  "p": "n",
+  "i": "/ˈwɝːkmeɪt/",
+  "m": "bạn đồng nghiệp",
+  "e": "Friendly workmates make a job much more enjoyable.",
+  "t": "Đồng nghiệp thân thiện khiến công việc trở nên thú vị hơn nhiều."
  }
 ]

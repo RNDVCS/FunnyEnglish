@@ -254,5 +254,69 @@
   "m": "sự tự chăm sóc bản thân",
   "e": "Self-care is important for people with stressful jobs.",
   "t": "Tự chăm sóc bản thân rất quan trọng với những người làm công việc căng thẳng."
+ },
+ {
+  "w": "stress-related",
+  "p": "adj",
+  "i": "/ˈstres rɪˌleɪtɪd/",
+  "m": "liên quan đến căng thẳng",
+  "e": "Stress-related illnesses are common among office workers.",
+  "t": "Các bệnh liên quan đến căng thẳng thường gặp ở nhân viên văn phòng."
+ },
+ {
+  "w": "smoke-free",
+  "p": "adj",
+  "i": "/ˌsmoʊk ˈfriː/",
+  "m": "không khói thuốc",
+  "e": "All hospitals and schools should be smoke-free.",
+  "t": "Tất cả bệnh viện và trường học đều nên là nơi không khói thuốc."
+ },
+ {
+  "w": "malnourished",
+  "p": "adj",
+  "i": "/ˌmælˈnɝːɪʃt/",
+  "m": "suy dinh dưỡng",
+  "e": "Many children in poor regions are still malnourished.",
+  "t": "Nhiều trẻ em ở các vùng nghèo vẫn bị suy dinh dưỡng."
+ },
+ {
+  "w": "consultation",
+  "p": "n",
+  "i": "/ˌkɑːnsəlˈteɪʃən/",
+  "m": "buổi khám, tư vấn (với bác sĩ)",
+  "e": "Online consultations save patients a trip to the hospital.",
+  "t": "Khám bệnh trực tuyến giúp bệnh nhân khỏi phải đến bệnh viện."
+ },
+ {
+  "w": "alcoholism",
+  "p": "n",
+  "i": "/ˈælkəhɑːlɪzəm/",
+  "m": "chứng nghiện rượu",
+  "e": "Alcoholism can destroy both health and family life.",
+  "t": "Chứng nghiện rượu có thể hủy hoại cả sức khỏe lẫn đời sống gia đình."
+ },
+ {
+  "w": "passive smoking",
+  "p": "n",
+  "i": "/ˌpæsɪv ˈsmoʊkɪŋ/",
+  "m": "hút thuốc thụ động",
+  "e": "Passive smoking is especially harmful to young children.",
+  "t": "Hút thuốc thụ động đặc biệt có hại cho trẻ nhỏ."
+ },
+ {
+  "w": "obesity rate",
+  "p": "n",
+  "i": "/oʊˈbiːsəti ˌreɪt/",
+  "m": "tỷ lệ béo phì",
+  "e": "The obesity rate among teenagers has risen sharply.",
+  "t": "Tỷ lệ béo phì ở thanh thiếu niên đã tăng mạnh."
+ },
+ {
+  "w": "herbal",
+  "p": "adj",
+  "i": "/ˈɝːbəl/",
+  "m": "(làm từ) thảo dược",
+  "e": "Some people prefer herbal medicine to modern drugs.",
+  "t": "Một số người thích thuốc thảo dược hơn thuốc tây hiện đại."
  }
 ]

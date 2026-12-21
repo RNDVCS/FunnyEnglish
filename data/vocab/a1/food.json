@@ -278,5 +278,45 @@
   "m": "kem (ăn)",
   "e": "The children love ice cream.",
   "t": "Bọn trẻ rất thích ăn kem."
+ },
+ {
+  "w": "potato",
+  "p": "n",
+  "i": "/pəˈteɪtoʊ/",
+  "m": "khoai tây",
+  "e": "My mom cooks potatoes for dinner.",
+  "t": "Mẹ tôi nấu khoai tây cho bữa tối."
+ },
+ {
+  "w": "tomato",
+  "p": "n",
+  "i": "/təˈmeɪtoʊ/",
+  "m": "cà chua",
+  "e": "This soup is made with tomatoes.",
+  "t": "Món súp này được nấu từ cà chua."
+ },
+ {
+  "w": "salad",
+  "p": "n",
+  "i": "/ˈsæləd/",
+  "m": "món rau trộn, xa lát",
+  "e": "I eat a salad for lunch.",
+  "t": "Tôi ăn xa lát vào bữa trưa."
+ },
+ {
+  "w": "burger",
+  "p": "n",
+  "i": "/ˈbɝːɡər/",
+  "m": "bánh mì kẹp thịt, hamburger",
+  "e": "He wants a burger and some fries.",
+  "t": "Cậu ấy muốn một cái hamburger và ít khoai tây chiên."
+ },
+ {
+  "w": "thirsty",
+  "p": "adj",
+  "i": "/ˈθɝːsti/",
+  "m": "khát nước",
+  "e": "I am thirsty and want some water.",
+  "t": "Tôi khát và muốn uống chút nước."
  }
 ]

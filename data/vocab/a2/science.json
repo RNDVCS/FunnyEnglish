@@ -254,5 +254,69 @@
   "m": "mức, mực (nước)",
   "e": "The water level in the glass went up.",
   "t": "Mực nước trong cốc đã dâng lên."
+ },
+ {
+  "w": "enormous",
+  "p": "adj",
+  "i": "/ɪˈnɔːrməs/",
+  "m": "khổng lồ, to lớn",
+  "e": "Jupiter is an enormous planet.",
+  "t": "Sao Mộc là một hành tinh khổng lồ."
+ },
+ {
+  "w": "spacewalk",
+  "p": "n",
+  "i": "/ˈspeɪswɔːk/",
+  "m": "chuyến đi bộ ngoài không gian",
+  "e": "The astronaut did a spacewalk for six hours.",
+  "t": "Phi hành gia đi bộ ngoài không gian trong sáu giờ."
+ },
+ {
+  "w": "light-year",
+  "p": "n",
+  "i": "/ˈlaɪt jɪr/",
+  "m": "năm ánh sáng",
+  "e": "That star is many light-years away from us.",
+  "t": "Ngôi sao đó cách chúng ta nhiều năm ánh sáng."
+ },
+ {
+  "w": "seawater",
+  "p": "n",
+  "i": "/ˈsiːwɔːtər/",
+  "m": "nước biển",
+  "e": "Seawater is too salty to drink.",
+  "t": "Nước biển quá mặn để uống."
+ },
+ {
+  "w": "testing",
+  "p": "n",
+  "i": "/ˈtestɪŋ/",
+  "m": "việc thử nghiệm, kiểm tra",
+  "e": "The new medicine needs more testing.",
+  "t": "Loại thuốc mới cần được thử nghiệm thêm."
+ },
+ {
+  "w": "night sky",
+  "p": "n",
+  "i": "/ˌnaɪt ˈskaɪ/",
+  "m": "bầu trời đêm",
+  "e": "We can see many stars in the night sky.",
+  "t": "Chúng ta có thể thấy nhiều ngôi sao trên bầu trời đêm."
+ },
+ {
+  "w": "science fair",
+  "p": "n",
+  "i": "/ˈsaɪəns fer/",
+  "m": "hội chợ khoa học",
+  "e": "Our robot won a prize at the science fair.",
+  "t": "Chú rô-bốt của chúng tôi đoạt giải ở hội chợ khoa học."
+ },
+ {
+  "w": "space travel",
+  "p": "n",
+  "i": "/ˈspeɪs ˌtrævəl/",
+  "m": "du hành vũ trụ",
+  "e": "Space travel is still very expensive.",
+  "t": "Du hành vũ trụ vẫn còn rất tốn kém."
  }
 ]

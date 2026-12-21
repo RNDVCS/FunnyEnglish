@@ -358,5 +358,125 @@
   "m": "một miếng (đầy miệng)",
   "e": "He took a mouthful of rice and smiled.",
   "t": "Anh ấy ăn một miếng cơm và mỉm cười."
+ },
+ {
+  "w": "whisk",
+  "p": "v",
+  "i": "/wɪsk/",
+  "m": "đánh trứng, đánh bông",
+  "e": "Whisk the eggs and sugar until the mixture is light.",
+  "t": "Đánh trứng với đường cho đến khi hỗn hợp bông nhẹ."
+ },
+ {
+  "w": "knead",
+  "p": "v",
+  "i": "/niːd/",
+  "m": "nhào bột",
+  "e": "Knead the dough for about ten minutes.",
+  "t": "Nhào bột trong khoảng mười phút."
+ },
+ {
+  "w": "serving",
+  "p": "n",
+  "i": "/ˈsɜːrvɪŋ/",
+  "m": "khẩu phần, suất ăn",
+  "e": "This recipe makes four servings of pasta.",
+  "t": "Công thức này làm được bốn suất mì Ý."
+ },
+ {
+  "w": "fiber",
+  "p": "n",
+  "i": "/ˈfaɪbər/",
+  "m": "chất xơ",
+  "e": "Brown rice contains more fiber than white rice.",
+  "t": "Gạo lứt chứa nhiều chất xơ hơn gạo trắng."
+ },
+ {
+  "w": "ginger",
+  "p": "n",
+  "i": "/ˈdʒɪndʒər/",
+  "m": "gừng",
+  "e": "My mother adds fresh ginger to her chicken soup.",
+  "t": "Mẹ tôi cho gừng tươi vào món súp gà."
+ },
+ {
+  "w": "broth",
+  "p": "n",
+  "i": "/brɔːθ/",
+  "m": "nước dùng, nước hầm",
+  "e": "The secret of good pho is a rich beef broth.",
+  "t": "Bí quyết của món phở ngon là nước dùng bò đậm đà."
+ },
+ {
+  "w": "dumpling",
+  "p": "n",
+  "i": "/ˈdʌmplɪŋ/",
+  "m": "bánh bao, sủi cảo",
+  "e": "We made pork dumplings together for the New Year.",
+  "t": "Chúng tôi cùng nhau làm sủi cảo nhân thịt heo dịp năm mới."
+ },
+ {
+  "w": "craving",
+  "p": "n",
+  "i": "/ˈkreɪvɪŋ/",
+  "m": "sự thèm ăn",
+  "e": "I have a sudden craving for chocolate ice cream.",
+  "t": "Tôi bỗng thèm kem sô cô la."
+ },
+ {
+  "w": "gulp",
+  "p": "v",
+  "i": "/ɡʌlp/",
+  "m": "nuốt ực, uống ừng ực",
+  "e": "He gulped down his coffee and ran out the door.",
+  "t": "Anh ấy uống ực cốc cà phê rồi chạy ra cửa."
+ },
+ {
+  "w": "caffeine",
+  "p": "n",
+  "i": "/kæˈfiːn/",
+  "m": "chất cafein",
+  "e": "I try to avoid caffeine in the evening.",
+  "t": "Tôi cố tránh dùng cafein vào buổi tối."
+ },
+ {
+  "w": "processed",
+  "p": "adj",
+  "i": "/ˈprɑːsest/",
+  "m": "đã qua chế biến",
+  "e": "Doctors advise eating less processed meat.",
+  "t": "Bác sĩ khuyên nên ăn ít thịt chế biến sẵn hơn."
+ },
+ {
+  "w": "low-fat",
+  "p": "adj",
+  "i": "/ˌloʊˈfæt/",
+  "m": "ít béo",
+  "e": "She always buys low-fat yogurt for breakfast.",
+  "t": "Cô ấy luôn mua sữa chua ít béo cho bữa sáng."
+ },
+ {
+  "w": "shellfish",
+  "p": "n",
+  "i": "/ˈʃelfɪʃ/",
+  "m": "động vật có vỏ, hải sản có vỏ",
+  "e": "He is allergic to shellfish such as shrimp and crab.",
+  "t": "Anh ấy bị dị ứng với hải sản có vỏ như tôm và cua."
+ },
+ {
+  "w": "sweet tooth",
+  "p": "n",
+  "i": "/ˈswiːt tuːθ/",
+  "m": "sự hảo ngọt",
+  "e": "My dad has a sweet tooth and loves cakes.",
+  "t": "Bố tôi hảo ngọt và rất thích bánh ngọt."
+ },
+ {
+  "w": "side dish",
+  "p": "n",
+  "i": "/ˈsaɪd dɪʃ/",
+  "m": "món ăn kèm",
+  "e": "We served the fish with a side dish of salad.",
+  "t": "Chúng tôi phục vụ món cá kèm một đĩa salad."
  }
 ]

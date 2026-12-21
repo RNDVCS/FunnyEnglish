@@ -350,5 +350,133 @@
   "m": "móng vuốt",
   "e": "The eagle caught the fish with its sharp claws.",
   "t": "Con đại bàng bắt cá bằng những móng vuốt sắc nhọn."
+ },
+ {
+  "w": "meadow",
+  "p": "n",
+  "i": "/ˈmedoʊ/",
+  "m": "đồng cỏ",
+  "e": "Wild flowers cover the meadow every spring.",
+  "t": "Hoa dại phủ kín đồng cỏ mỗi mùa xuân."
+ },
+ {
+  "w": "vegetation",
+  "p": "n",
+  "i": "/ˌvedʒəˈteɪʃən/",
+  "m": "thảm thực vật",
+  "e": "The island is covered in thick green vegetation.",
+  "t": "Hòn đảo được bao phủ bởi thảm thực vật xanh rậm rạp."
+ },
+ {
+  "w": "carnivore",
+  "p": "n",
+  "i": "/ˈkɑːrnɪvɔːr/",
+  "m": "động vật ăn thịt",
+  "e": "A lion is a carnivore that hunts other animals.",
+  "t": "Sư tử là loài động vật ăn thịt săn các con vật khác."
+ },
+ {
+  "w": "shrub",
+  "p": "n",
+  "i": "/ʃrʌb/",
+  "m": "cây bụi",
+  "e": "A small bird built its nest in the shrub.",
+  "t": "Một chú chim nhỏ làm tổ trong bụi cây."
+ },
+ {
+  "w": "fungus",
+  "p": "n",
+  "i": "/ˈfʌŋɡəs/",
+  "m": "nấm (sinh vật)",
+  "e": "A strange fungus was growing on the fallen tree.",
+  "t": "Một loại nấm lạ đang mọc trên thân cây đổ."
+ },
+ {
+  "w": "moss",
+  "p": "n",
+  "i": "/mɔːs/",
+  "m": "rêu",
+  "e": "The old stones by the river were covered in moss.",
+  "t": "Những hòn đá cũ bên sông phủ đầy rêu."
+ },
+ {
+  "w": "bloom",
+  "p": "v",
+  "i": "/bluːm/",
+  "m": "nở hoa",
+  "e": "These cherry trees bloom for only two weeks each year.",
+  "t": "Những cây anh đào này chỉ nở hoa hai tuần mỗi năm."
+ },
+ {
+  "w": "wilderness",
+  "p": "n",
+  "i": "/ˈwɪldərnəs/",
+  "m": "vùng hoang dã",
+  "e": "They spent a week camping in the wilderness.",
+  "t": "Họ đã cắm trại một tuần trong vùng hoang dã."
+ },
+ {
+  "w": "beak",
+  "p": "n",
+  "i": "/biːk/",
+  "m": "mỏ chim",
+  "e": "The bird cracked the seed open with its beak.",
+  "t": "Con chim dùng mỏ mổ vỡ hạt."
+ },
+ {
+  "w": "amphibian",
+  "p": "n",
+  "i": "/æmˈfɪbiən/",
+  "m": "động vật lưỡng cư",
+  "e": "A frog is an amphibian that lives on land and in water.",
+  "t": "Ếch là loài lưỡng cư sống cả trên cạn lẫn dưới nước."
+ },
+ {
+  "w": "pollen",
+  "p": "n",
+  "i": "/ˈpɑːlən/",
+  "m": "phấn hoa",
+  "e": "Bees carry pollen from one flower to another.",
+  "t": "Ong mang phấn hoa từ bông hoa này sang bông hoa khác."
+ },
+ {
+  "w": "lagoon",
+  "p": "n",
+  "i": "/ləˈɡuːn/",
+  "m": "đầm phá",
+  "e": "The calm lagoon is home to many kinds of fish.",
+  "t": "Đầm phá yên tĩnh là nơi sinh sống của nhiều loài cá."
+ },
+ {
+  "w": "native",
+  "p": "adj",
+  "i": "/ˈneɪtɪv/",
+  "m": "bản địa",
+  "e": "This plant is native to the mountains of northern Vietnam.",
+  "t": "Loài cây này có nguồn gốc bản địa ở vùng núi phía Bắc Việt Nam."
+ },
+ {
+  "w": "poisonous",
+  "p": "adj",
+  "i": "/ˈpɔɪzənəs/",
+  "m": "có độc",
+  "e": "Never touch that frog because its skin is poisonous.",
+  "t": "Đừng bao giờ chạm vào con ếch đó vì da nó có độc."
+ },
+ {
+  "w": "rugged",
+  "p": "adj",
+  "i": "/ˈrʌɡɪd/",
+  "m": "gồ ghề, hiểm trở",
+  "e": "The hikers crossed a rugged mountain area.",
+  "t": "Những người leo núi băng qua một vùng núi hiểm trở."
+ },
+ {
+  "w": "sprout",
+  "p": "v",
+  "i": "/spraʊt/",
+  "m": "nảy mầm",
+  "e": "The seeds began to sprout after a few days of rain.",
+  "t": "Hạt giống bắt đầu nảy mầm sau vài ngày mưa."
  }
 ]

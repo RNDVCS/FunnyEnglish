@@ -127,6 +127,11 @@ body.game-page { overflow: hidden; position: fixed; inset: 0; user-select: none;
 .l-yt iframe { border-radius: 10px; max-width: 100%; }
 .l-text { margin-top: 8px; max-height: 27vh; overflow: auto; font-size: 17px; line-height: 1.85; padding-right: 4px; scroll-behavior: smooth; }
 .sent { border-radius: 6px; transition: background .3s; padding: 1px 0; }
+.turn { display: block; margin: 2px 0 6px; }
+.who { font-weight: 800; margin-right: 2px; }
+.who.sp0, .sp0 > .who { color: #7ff6ff; }
+.who.sp1, .sp1 > .who { color: #ff9ad5; }
+.who.sp2, .sp2 > .who { color: #ffd54a; }
 .sent.speaking { background: rgba(90, 240, 255, 0.14); box-shadow: 0 0 0 3px rgba(90, 240, 255, 0.14); }
 .blank {
   display: inline-block; height: 1.45em; vertical-align: -0.3em; margin: 0 2px; border-bottom: 2px solid rgba(255, 255, 255, 0.45);

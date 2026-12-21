@@ -254,5 +254,69 @@
   "m": "nợ công quốc gia",
   "e": "High spending has pushed the national debt to record levels.",
   "t": "Chi tiêu cao đã đẩy nợ công quốc gia lên mức kỷ lục."
+ },
+ {
+  "w": "poverty-stricken",
+  "p": "adj",
+  "i": "/ˈpɑːvərti ˌstrɪkən/",
+  "m": "nghèo khổ, nghèo đói",
+  "e": "More funding should go to poverty-stricken regions.",
+  "t": "Nên dành thêm ngân sách cho các vùng nghèo khổ."
+ },
+ {
+  "w": "overpaid",
+  "p": "adj",
+  "i": "/ˌoʊvərˈpeɪd/",
+  "m": "được trả lương quá cao",
+  "e": "Many people feel that top politicians are overpaid.",
+  "t": "Nhiều người cảm thấy các chính trị gia cấp cao được trả lương quá cao."
+ },
+ {
+  "w": "cost-cutting",
+  "p": "adj",
+  "i": "/ˈkɔːst ˌkʌtɪŋ/",
+  "m": "cắt giảm chi phí",
+  "e": "Cost-cutting measures have closed many local libraries.",
+  "t": "Các biện pháp cắt giảm chi phí đã khiến nhiều thư viện địa phương phải đóng cửa."
+ },
+ {
+  "w": "subsidized",
+  "p": "adj",
+  "i": "/ˈsʌbsɪdaɪzd/",
+  "m": "được trợ giá",
+  "e": "Subsidized bus fares help low-income families travel to work.",
+  "t": "Giá vé xe buýt được trợ giá giúp các gia đình thu nhập thấp đi làm."
+ },
+ {
+  "w": "evade",
+  "p": "v",
+  "i": "/ɪˈveɪd/",
+  "m": "trốn tránh (thuế, trách nhiệm)",
+  "e": "Some wealthy people evade taxes by hiding money abroad.",
+  "t": "Một số người giàu trốn thuế bằng cách giấu tiền ở nước ngoài."
+ },
+ {
+  "w": "short-sighted",
+  "p": "adj",
+  "i": "/ˌʃɔːrtˈsaɪtɪd/",
+  "m": "thiển cận",
+  "e": "Cutting the education budget is a short-sighted decision.",
+  "t": "Cắt giảm ngân sách giáo dục là một quyết định thiển cận."
+ },
+ {
+  "w": "enforcement",
+  "p": "n",
+  "i": "/ɪnˈfɔːrsmənt/",
+  "m": "sự thực thi (luật pháp)",
+  "e": "New laws are useless without proper enforcement.",
+  "t": "Luật mới sẽ vô ích nếu không được thực thi đúng cách."
+ },
+ {
+  "w": "value for money",
+  "p": "n",
+  "i": "/ˌvæljuː fər ˈmʌni/",
+  "m": "đáng đồng tiền bát gạo",
+  "e": "Taxpayers expect public projects to offer value for money.",
+  "t": "Người nộp thuế mong đợi các dự án công xứng đáng với số tiền bỏ ra."
  }
 ]

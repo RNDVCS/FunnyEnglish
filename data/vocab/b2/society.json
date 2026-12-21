@@ -350,5 +350,133 @@
   "m": "nhà tạm trú cho người vô gia cư",
   "e": "The homeless shelter provides hot meals and beds every night.",
   "t": "Nhà tạm trú cho người vô gia cư cung cấp bữa ăn nóng và giường ngủ mỗi đêm."
+ },
+ {
+  "w": "diverse",
+  "p": "adj",
+  "i": "/daɪˈvɜːrs/",
+  "m": "đa dạng",
+  "e": "Our city has a diverse population from many cultures.",
+  "t": "Thành phố của chúng tôi có dân cư đa dạng đến từ nhiều nền văn hóa."
+ },
+ {
+  "w": "privileged",
+  "p": "adj",
+  "i": "/ˈprɪvəlɪdʒd/",
+  "m": "có đặc quyền, sung túc",
+  "e": "She grew up in a privileged family with private tutors.",
+  "t": "Cô ấy lớn lên trong một gia đình sung túc có gia sư riêng."
+ },
+ {
+  "w": "well-off",
+  "p": "adj",
+  "i": "/ˌwel ˈɔːf/",
+  "m": "khá giả",
+  "e": "His parents are well-off, so he never worries about money.",
+  "t": "Bố mẹ anh ấy khá giả nên anh chẳng bao giờ lo về tiền bạc."
+ },
+ {
+  "w": "hardship",
+  "p": "n",
+  "i": "/ˈhɑːrdʃɪp/",
+  "m": "sự khó khăn, gian khổ",
+  "e": "Many families faced great hardship after the factory closed.",
+  "t": "Nhiều gia đình gặp khó khăn lớn sau khi nhà máy đóng cửa."
+ },
+ {
+  "w": "norm",
+  "p": "n",
+  "i": "/nɔːrm/",
+  "m": "chuẩn mực, điều bình thường",
+  "e": "Living with grandparents is the norm in many Asian families.",
+  "t": "Sống cùng ông bà là điều bình thường trong nhiều gia đình châu Á."
+ },
+ {
+  "w": "immigrate",
+  "p": "v",
+  "i": "/ˈɪmɪɡreɪt/",
+  "m": "nhập cư",
+  "e": "His family decided to immigrate to Canada for a better life.",
+  "t": "Gia đình anh ấy quyết định nhập cư vào Canada để có cuộc sống tốt hơn."
+ },
+ {
+  "w": "unrest",
+  "p": "n",
+  "i": "/ʌnˈrest/",
+  "m": "tình trạng bất ổn",
+  "e": "Rising prices led to social unrest in several cities.",
+  "t": "Giá cả tăng cao dẫn đến bất ổn xã hội ở một số thành phố."
+ },
+ {
+  "w": "riot",
+  "p": "n",
+  "i": "/ˈraɪət/",
+  "m": "cuộc bạo loạn",
+  "e": "Police tried to stop the riot outside the stadium.",
+  "t": "Cảnh sát cố gắng ngăn chặn cuộc bạo loạn bên ngoài sân vận động."
+ },
+ {
+  "w": "advocate",
+  "p": "v",
+  "i": "/ˈædvəkeɪt/",
+  "m": "ủng hộ, vận động cho",
+  "e": "The group continues to advocate equal pay for women.",
+  "t": "Nhóm này tiếp tục vận động cho việc trả lương bình đẳng cho phụ nữ."
+ },
+ {
+  "w": "philanthropist",
+  "p": "n",
+  "i": "/fɪˈlænθrəpɪst/",
+  "m": "nhà từ thiện",
+  "e": "A rich philanthropist paid for the new hospital in our town.",
+  "t": "Một nhà từ thiện giàu có đã chi tiền xây bệnh viện mới ở thị trấn chúng tôi."
+ },
+ {
+  "w": "isolation",
+  "p": "n",
+  "i": "/ˌaɪsəˈleɪʃən/",
+  "m": "sự cô lập, cô độc",
+  "e": "Many elderly people suffer from isolation and loneliness.",
+  "t": "Nhiều người cao tuổi phải chịu cảnh cô lập và cô đơn."
+ },
+ {
+  "w": "inclusion",
+  "p": "n",
+  "i": "/ɪnˈkluːʒən/",
+  "m": "sự hòa nhập",
+  "e": "The school promotes the inclusion of children with disabilities.",
+  "t": "Nhà trường thúc đẩy sự hòa nhập của trẻ khuyết tật."
+ },
+ {
+  "w": "demonstrator",
+  "p": "n",
+  "i": "/ˈdemənstreɪtər/",
+  "m": "người biểu tình",
+  "e": "A demonstrator held up a sign asking for cleaner air.",
+  "t": "Một người biểu tình giơ tấm biển đòi không khí sạch hơn."
+ },
+ {
+  "w": "ethnic group",
+  "p": "n",
+  "i": "/ˈeθnɪk ɡruːp/",
+  "m": "nhóm dân tộc",
+  "e": "Each ethnic group has its own language and festivals.",
+  "t": "Mỗi dân tộc có ngôn ngữ và lễ hội riêng."
+ },
+ {
+  "w": "fit in",
+  "p": "v",
+  "i": "/fɪt ˈɪn/",
+  "m": "hòa đồng, thích nghi",
+  "e": "It took the new student months to fit in at school.",
+  "t": "Cậu học sinh mới mất mấy tháng mới hòa đồng được ở trường."
+ },
+ {
+  "w": "sexism",
+  "p": "n",
+  "i": "/ˈseksɪzəm/",
+  "m": "sự phân biệt giới tính",
+  "e": "Women still face sexism in many workplaces.",
+  "t": "Phụ nữ vẫn phải đối mặt với nạn phân biệt giới tính ở nhiều nơi làm việc."
  }
 ]

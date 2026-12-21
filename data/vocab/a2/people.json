@@ -254,5 +254,69 @@
   "m": "có vẻ, dường như",
   "e": "Your new friend seems very nice.",
   "t": "Người bạn mới của bạn có vẻ rất dễ mến."
+ },
+ {
+  "w": "granddad",
+  "p": "n",
+  "i": "/ˈɡrænddæd/",
+  "m": "ông (cách gọi thân mật)",
+  "e": "My granddad tells us funny stories.",
+  "t": "Ông tôi kể cho chúng tôi những câu chuyện vui."
+ },
+ {
+  "w": "granny",
+  "p": "n",
+  "i": "/ˈɡræni/",
+  "m": "bà (cách gọi thân mật)",
+  "e": "We visit Granny every Sunday afternoon.",
+  "t": "Chúng tôi đến thăm bà vào mỗi chiều Chủ nhật."
+ },
+ {
+  "w": "grown-up",
+  "p": "adj",
+  "i": "/ˌɡroʊn ˈʌp/",
+  "m": "đã trưởng thành, đã lớn",
+  "e": "She has two grown-up sons.",
+  "t": "Bà ấy có hai người con trai đã trưởng thành."
+ },
+ {
+  "w": "best friend",
+  "p": "n",
+  "i": "/ˌbest ˈfrend/",
+  "m": "bạn thân nhất",
+  "e": "Lan is my best friend at school.",
+  "t": "Lan là bạn thân nhất của tôi ở trường."
+ },
+ {
+  "w": "make friends",
+  "p": "phr",
+  "i": "/meɪk ˈfrendz/",
+  "m": "kết bạn",
+  "e": "It is easy to make friends at summer camp.",
+  "t": "Kết bạn ở trại hè thật dễ dàng."
+ },
+ {
+  "w": "sadness",
+  "p": "n",
+  "i": "/ˈsædnəs/",
+  "m": "nỗi buồn",
+  "e": "I could see the sadness in his eyes.",
+  "t": "Tôi có thể thấy nỗi buồn trong mắt anh ấy."
+ },
+ {
+  "w": "mad",
+  "p": "adj",
+  "i": "/mæd/",
+  "m": "tức giận, bực mình",
+  "e": "Dad was mad at me for coming home late.",
+  "t": "Bố giận tôi vì tôi về nhà muộn."
+ },
+ {
+  "w": "smiling",
+  "p": "adj",
+  "i": "/ˈsmaɪlɪŋ/",
+  "m": "tươi cười, mỉm cười",
+  "e": "A smiling girl opened the door for us.",
+  "t": "Một cô bé tươi cười ra mở cửa cho chúng tôi."
  }
 ]

@@ -350,5 +350,133 @@
   "m": "vòm nhiệt (khối khí nóng bị giữ lại)",
   "e": "A stubborn heat dome kept temperatures soaring for two weeks.",
   "t": "Một vòm nhiệt dai dẳng khiến nhiệt độ tăng vọt suốt hai tuần."
+ },
+ {
+  "w": "searing",
+  "p": "adj",
+  "i": "/ˈsɪrɪŋ/",
+  "m": "nóng như thiêu đốt",
+  "e": "Farmers rested in the shade to escape the searing midday heat.",
+  "t": "Nông dân nghỉ dưới bóng râm để tránh cái nóng như thiêu đốt giữa trưa."
+ },
+ {
+  "w": "stifling",
+  "p": "adj",
+  "i": "/ˈstaɪflɪŋ/",
+  "m": "ngột ngạt, oi bức",
+  "e": "The air in the city was stifling before the storm broke.",
+  "t": "Không khí trong thành phố ngột ngạt trước khi cơn bão ập đến."
+ },
+ {
+  "w": "sun-baked",
+  "p": "adj",
+  "i": "/ˈsʌn beɪkt/",
+  "m": "bị nắng nung khô",
+  "e": "Cracks spread across the sun-baked fields after months without rain.",
+  "t": "Những vết nứt lan khắp cánh đồng khô cháy vì nắng sau nhiều tháng không mưa."
+ },
+ {
+  "w": "storm-ravaged",
+  "p": "adj",
+  "i": "/ˈstɔːrm ˌrævɪdʒd/",
+  "m": "bị bão tàn phá",
+  "e": "Volunteers delivered food to storm-ravaged villages along the coast.",
+  "t": "Tình nguyện viên mang lương thực đến những ngôi làng ven biển bị bão tàn phá."
+ },
+ {
+  "w": "drought-stricken",
+  "p": "adj",
+  "i": "/ˈdraʊt ˌstrɪkən/",
+  "m": "bị hạn hán hoành hành",
+  "e": "The government sent water trucks to drought-stricken provinces in the south.",
+  "t": "Chính phủ đã điều xe chở nước đến các tỉnh phía nam bị hạn hán hoành hành."
+ },
+ {
+  "w": "unseasonable",
+  "p": "adj",
+  "i": "/ʌnˈsiːznəbl/",
+  "m": "trái mùa, bất thường",
+  "e": "An unseasonable frost destroyed much of the early tea harvest.",
+  "t": "Một đợt sương giá trái mùa đã phá hủy phần lớn vụ chè sớm."
+ },
+ {
+  "w": "calve",
+  "p": "v",
+  "i": "/kæv/",
+  "m": "(sông băng) vỡ ra, tách khối",
+  "e": "Huge chunks of ice calve from the glacier every summer.",
+  "t": "Mỗi mùa hè, những khối băng khổng lồ lại vỡ ra từ sông băng."
+ },
+ {
+  "w": "microclimate",
+  "p": "n",
+  "i": "/ˈmaɪkroʊˌklaɪmət/",
+  "m": "vi khí hậu",
+  "e": "The sheltered valley has a mild microclimate ideal for growing grapes.",
+  "t": "Thung lũng kín gió có vi khí hậu ôn hòa, lý tưởng để trồng nho."
+ },
+ {
+  "w": "inhospitable",
+  "p": "adj",
+  "i": "/ˌɪnhɑːˈspɪtəbl/",
+  "m": "khắc nghiệt, khó sinh sống",
+  "e": "Rising temperatures could make large regions inhospitable to human life.",
+  "t": "Nhiệt độ tăng có thể khiến nhiều vùng rộng lớn trở nên khắc nghiệt, khó cho con người sinh sống."
+ },
+ {
+  "w": "alarmist",
+  "p": "adj",
+  "i": "/əˈlɑːrmɪst/",
+  "m": "báo động thái quá, gây hoang mang",
+  "e": "Critics dismissed the report as alarmist, but its predictions came true.",
+  "t": "Giới phê bình gạt bỏ bản báo cáo vì cho là báo động thái quá, nhưng các dự đoán của nó đã thành sự thật."
+ },
+ {
+  "w": "eco-anxiety",
+  "p": "n",
+  "i": "/ˌiːkoʊ æŋˈzaɪəti/",
+  "m": "nỗi lo âu về môi trường",
+  "e": "Many young people suffer from eco-anxiety about the planet's future.",
+  "t": "Nhiều người trẻ mang nỗi lo âu về tương lai của hành tinh."
+ },
+ {
+  "w": "bracing",
+  "p": "adj",
+  "i": "/ˈbreɪsɪŋ/",
+  "m": "(không khí) lạnh mà sảng khoái",
+  "e": "We took a long walk in the bracing sea air.",
+  "t": "Chúng tôi đi dạo thật lâu trong không khí biển se lạnh mà sảng khoái."
+ },
+ {
+  "w": "sodden",
+  "p": "adj",
+  "i": "/ˈsɑːdn/",
+  "m": "ướt sũng",
+  "e": "After a week of monsoon rain, the fields were completely sodden.",
+  "t": "Sau một tuần mưa gió mùa, những cánh đồng ướt sũng hoàn toàn."
+ },
+ {
+  "w": "climatologist",
+  "p": "n",
+  "i": "/ˌklaɪməˈtɑːlədʒɪst/",
+  "m": "nhà khí hậu học",
+  "e": "The climatologist warned that heatwaves would become longer and more frequent.",
+  "t": "Nhà khí hậu học cảnh báo các đợt nắng nóng sẽ kéo dài hơn và thường xuyên hơn."
+ },
+ {
+  "w": "emitter",
+  "p": "n",
+  "i": "/ɪˈmɪtər/",
+  "m": "nguồn phát thải",
+  "e": "Coal power makes the country a major emitter of greenhouse gases.",
+  "t": "Nhiệt điện than khiến quốc gia này trở thành nguồn phát thải khí nhà kính lớn."
+ },
+ {
+  "w": "weather the storm",
+  "p": "phr",
+  "i": "/ˈweðər ðə ˈstɔːrm/",
+  "m": "vượt qua sóng gió",
+  "e": "Few small farms can weather the storm when floods destroy a harvest.",
+  "t": "Ít trang trại nhỏ nào vượt qua nổi sóng gió khi lũ lụt phá hủy cả một vụ mùa."
  }
 ]

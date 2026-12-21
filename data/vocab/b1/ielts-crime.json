@@ -254,5 +254,69 @@
   "m": "tiền án tiền sự",
   "e": "It is hard to find a job with a criminal record.",
   "t": "Rất khó tìm việc khi đã có tiền án."
+ },
+ {
+  "w": "underage",
+  "p": "adj",
+  "i": "/ˌʌndərˈeɪdʒ/",
+  "m": "chưa đủ tuổi (theo luật)",
+  "e": "Shops must not sell alcohol to underage customers.",
+  "t": "Các cửa hàng không được bán rượu cho khách hàng chưa đủ tuổi."
+ },
+ {
+  "w": "suspicious",
+  "p": "adj",
+  "i": "/səˈspɪʃəs/",
+  "m": "đáng ngờ, khả nghi",
+  "e": "Please call the police if you see anything suspicious.",
+  "t": "Hãy gọi cảnh sát nếu bạn thấy bất cứ điều gì khả nghi."
+ },
+ {
+  "w": "drug-related",
+  "p": "adj",
+  "i": "/ˈdrʌɡ rɪˌleɪtɪd/",
+  "m": "liên quan đến ma túy",
+  "e": "Drug-related crime is a serious problem in many cities.",
+  "t": "Tội phạm liên quan đến ma túy là một vấn đề nghiêm trọng ở nhiều thành phố."
+ },
+ {
+  "w": "dishonest",
+  "p": "adj",
+  "i": "/dɪsˈɑːnɪst/",
+  "m": "không trung thực, gian dối",
+  "e": "Dishonest people often use the internet to cheat others.",
+  "t": "Những kẻ gian dối thường dùng internet để lừa người khác."
+ },
+ {
+  "w": "gambling",
+  "p": "n",
+  "i": "/ˈɡæmblɪŋ/",
+  "m": "cờ bạc",
+  "e": "Gambling can push people into debt and crime.",
+  "t": "Cờ bạc có thể đẩy con người vào nợ nần và tội phạm."
+ },
+ {
+  "w": "ex-prisoner",
+  "p": "n",
+  "i": "/ˌeksˈprɪzənər/",
+  "m": "người từng ngồi tù",
+  "e": "Ex-prisoners often find it hard to get a job.",
+  "t": "Những người từng ngồi tù thường gặp khó khăn khi tìm việc."
+ },
+ {
+  "w": "get away with",
+  "p": "phr",
+  "i": "/ˌɡet əˈweɪ wɪð/",
+  "m": "thoát tội, làm sai mà không bị phạt",
+  "e": "Some young people think they can get away with stealing.",
+  "t": "Một số người trẻ nghĩ rằng họ có thể ăn cắp mà không bị trừng phạt."
+ },
+ {
+  "w": "street crime",
+  "p": "n",
+  "i": "/ˈstriːt ˌkraɪm/",
+  "m": "tội phạm đường phố",
+  "e": "Better street lighting can help to reduce street crime.",
+  "t": "Chiếu sáng đường phố tốt hơn có thể giúp giảm tội phạm đường phố."
  }
 ]

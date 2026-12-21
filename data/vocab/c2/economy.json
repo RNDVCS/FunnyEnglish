@@ -350,5 +350,133 @@
   "m": "hạ cánh mềm (kinh tế)",
   "e": "The central bank hopes to engineer a soft landing for the economy.",
   "t": "Ngân hàng trung ương hy vọng tạo ra một cú hạ cánh mềm cho nền kinh tế."
+ },
+ {
+  "w": "uptick",
+  "p": "n",
+  "i": "/ˈʌptɪk/",
+  "m": "sự nhích lên nhẹ",
+  "e": "Economists noted a slight uptick in consumer spending last month.",
+  "t": "Các nhà kinh tế ghi nhận chi tiêu tiêu dùng nhích lên nhẹ trong tháng trước."
+ },
+ {
+  "w": "anemic",
+  "p": "adj",
+  "i": "/əˈniːmɪk/",
+  "m": "yếu ớt, èo uột",
+  "e": "Despite lower interest rates, growth remained anemic throughout the year.",
+  "t": "Bất chấp lãi suất giảm, tăng trưởng vẫn èo uột suốt cả năm."
+ },
+ {
+  "w": "overheat",
+  "p": "v",
+  "i": "/ˌoʊvərˈhiːt/",
+  "m": "tăng trưởng quá nóng",
+  "e": "Cheap credit can cause the housing market to overheat.",
+  "t": "Tín dụng giá rẻ có thể khiến thị trường nhà đất tăng trưởng quá nóng."
+ },
+ {
+  "w": "duopoly",
+  "p": "n",
+  "i": "/duːˈɑːpəli/",
+  "m": "thế độc quyền của hai hãng",
+  "e": "Two airlines share a comfortable duopoly on domestic routes.",
+  "t": "Hai hãng hàng không cùng nắm thế độc quyền thoải mái trên các đường bay nội địa."
+ },
+ {
+  "w": "antitrust",
+  "p": "adj",
+  "i": "/ˌæntiˈtrʌst/",
+  "m": "chống độc quyền",
+  "e": "Regulators launched an antitrust investigation into the tech giant.",
+  "t": "Cơ quan quản lý đã mở cuộc điều tra chống độc quyền đối với gã khổng lồ công nghệ."
+ },
+ {
+  "w": "nosedive",
+  "p": "n",
+  "i": "/ˈnoʊzdaɪv/",
+  "m": "sự lao dốc",
+  "e": "The currency took a nosedive after the election results were announced.",
+  "t": "Đồng tiền lao dốc sau khi kết quả bầu cử được công bố."
+ },
+ {
+  "w": "bootstrap",
+  "p": "v",
+  "i": "/ˈbuːtstræp/",
+  "m": "tự bỏ vốn gây dựng (doanh nghiệp)",
+  "e": "The founders decided to bootstrap the company instead of seeking investors.",
+  "t": "Các nhà sáng lập quyết định tự bỏ vốn gây dựng công ty thay vì tìm nhà đầu tư."
+ },
+ {
+  "w": "profiteering",
+  "p": "n",
+  "i": "/ˌprɑːfəˈtɪrɪŋ/",
+  "m": "sự trục lợi",
+  "e": "The government warned shops against profiteering during the flood crisis.",
+  "t": "Chính phủ cảnh báo các cửa hàng không được trục lợi trong cuộc khủng hoảng lũ lụt."
+ },
+ {
+  "w": "excise",
+  "p": "n",
+  "i": "/ˈeksaɪz/",
+  "m": "thuế tiêu thụ đặc biệt",
+  "e": "The excise on tobacco and alcohol was raised again this year.",
+  "t": "Thuế tiêu thụ đặc biệt đối với thuốc lá và rượu bia lại được tăng trong năm nay."
+ },
+ {
+  "w": "bonanza",
+  "p": "n",
+  "i": "/bəˈnænzə/",
+  "m": "nguồn lợi lớn bất ngờ",
+  "e": "The oil discovery created an economic bonanza for the region.",
+  "t": "Việc phát hiện ra dầu mỏ đã mang lại nguồn lợi kinh tế lớn cho khu vực."
+ },
+ {
+  "w": "leverage",
+  "p": "n",
+  "i": "/ˈlevərɪdʒ/",
+  "m": "đòn bẩy tài chính",
+  "e": "Excessive leverage left many banks exposed when house prices fell.",
+  "t": "Đòn bẩy tài chính quá mức khiến nhiều ngân hàng lâm nguy khi giá nhà giảm."
+ },
+ {
+  "w": "consortium",
+  "p": "n",
+  "i": "/kənˈsɔːrʃiəm/",
+  "m": "liên danh, liên minh doanh nghiệp",
+  "e": "A consortium of foreign banks agreed to finance the new bridge.",
+  "t": "Một liên danh các ngân hàng nước ngoài đã đồng ý tài trợ cho cây cầu mới."
+ },
+ {
+  "w": "indebted",
+  "p": "adj",
+  "i": "/ɪnˈdetɪd/",
+  "m": "mắc nợ, nợ nần",
+  "e": "Heavily indebted households cut back sharply on spending.",
+  "t": "Các hộ gia đình nợ nần chồng chất đã cắt giảm mạnh chi tiêu."
+ },
+ {
+  "w": "recession-proof",
+  "p": "adj",
+  "i": "/rɪˈseʃn pruːf/",
+  "m": "miễn nhiễm với suy thoái",
+  "e": "Healthcare is often seen as a recession-proof industry.",
+  "t": "Y tế thường được coi là ngành miễn nhiễm với suy thoái."
+ },
+ {
+  "w": "cash cow",
+  "p": "n",
+  "i": "/ˈkæʃ kaʊ/",
+  "m": "con gà đẻ trứng vàng",
+  "e": "The printer business remains the company's reliable cash cow.",
+  "t": "Mảng máy in vẫn là con gà đẻ trứng vàng ổn định của công ty."
+ },
+ {
+  "w": "boom and bust",
+  "p": "n",
+  "i": "/ˌbuːm ən ˈbʌst/",
+  "m": "chu kỳ bùng nổ và suy sụp",
+  "e": "The region's economy has endured decades of boom and bust.",
+  "t": "Nền kinh tế của khu vực đã trải qua hàng chục năm bùng nổ rồi suy sụp."
  }
 ]

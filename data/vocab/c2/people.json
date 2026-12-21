@@ -350,5 +350,133 @@
   "m": "hợp nhau ngay, ăn ý",
   "e": "The two neighbors hit it off at their very first meeting.",
   "t": "Hai người hàng xóm hợp nhau ngay từ lần gặp đầu tiên."
+ },
+ {
+  "w": "churlish",
+  "p": "adj",
+  "i": "/ˈtʃɝːlɪʃ/",
+  "m": "thô lỗ, khiếm nhã",
+  "e": "It would be churlish to refuse such a generous invitation.",
+  "t": "Từ chối một lời mời hào phóng như vậy thì thật khiếm nhã."
+ },
+ {
+  "w": "brusque",
+  "p": "adj",
+  "i": "/brʌsk/",
+  "m": "cộc lốc, lỗ mãng",
+  "e": "His brusque manner often offends people who do not know him.",
+  "t": "Thái độ cộc lốc của anh ấy thường làm mất lòng những người không quen biết anh."
+ },
+ {
+  "w": "vivacious",
+  "p": "adj",
+  "i": "/vɪˈveɪʃəs/",
+  "m": "hoạt bát, sôi nổi",
+  "e": "Their vivacious hostess kept the conversation flowing all evening.",
+  "t": "Bà chủ nhà hoạt bát giữ cho cuộc trò chuyện sôi nổi suốt buổi tối."
+ },
+ {
+  "w": "sanctimonious",
+  "p": "adj",
+  "i": "/ˌsæŋktɪˈmoʊniəs/",
+  "m": "ra vẻ đạo đức, đạo đức giả",
+  "e": "Nobody enjoys a sanctimonious lecture from someone who breaks the rules himself.",
+  "t": "Chẳng ai thích bị lên lớp kiểu đạo đức giả bởi kẻ chính mình cũng phạm luật."
+ },
+ {
+  "w": "disingenuous",
+  "p": "adj",
+  "i": "/ˌdɪsɪnˈdʒenjuəs/",
+  "m": "không thành thật, giả vờ ngây thơ",
+  "e": "It was disingenuous of her to claim she knew nothing about the plan.",
+  "t": "Cô ấy thật không thành thật khi khẳng định mình chẳng biết gì về kế hoạch."
+ },
+ {
+  "w": "feckless",
+  "p": "adj",
+  "i": "/ˈfekləs/",
+  "m": "vô dụng, thiếu trách nhiệm",
+  "e": "Her feckless brother has never held down a job for long.",
+  "t": "Người anh vô dụng của cô ấy chưa bao giờ giữ được việc làm lâu."
+ },
+ {
+  "w": "unflappable",
+  "p": "adj",
+  "i": "/ʌnˈflæpəbəl/",
+  "m": "điềm tĩnh, không hề nao núng",
+  "e": "Even in a crisis, our unflappable neighbor never raises her voice.",
+  "t": "Ngay cả khi khủng hoảng, bà hàng xóm điềm tĩnh của chúng tôi cũng chẳng bao giờ lớn tiếng."
+ },
+ {
+  "w": "recluse",
+  "p": "n",
+  "i": "/ˈrekluːs/",
+  "m": "người sống ẩn dật",
+  "e": "After his wife died, the old writer became a virtual recluse.",
+  "t": "Sau khi vợ mất, nhà văn già gần như trở thành người sống ẩn dật."
+ },
+ {
+  "w": "killjoy",
+  "p": "n",
+  "i": "/ˈkɪldʒɔɪ/",
+  "m": "người phá đám, kẻ làm cụt hứng",
+  "e": "Don't be such a killjoy and come dancing with us!",
+  "t": "Đừng làm kẻ phá đám nữa, ra nhảy cùng chúng tôi đi!"
+ },
+ {
+  "w": "braggart",
+  "p": "n",
+  "i": "/ˈbræɡərt/",
+  "m": "kẻ khoác lác, người hay khoe khoang",
+  "e": "Nobody believed the braggart's stories about meeting famous movie stars.",
+  "t": "Chẳng ai tin những chuyện kẻ khoác lác kể về việc gặp các ngôi sao điện ảnh."
+ },
+ {
+  "w": "falling-out",
+  "p": "n",
+  "i": "/ˌfɔːlɪŋ ˈaʊt/",
+  "m": "sự bất hòa, sự cãi nhau",
+  "e": "The two brothers had a falling-out over their father's will.",
+  "t": "Hai anh em bất hòa với nhau vì bản di chúc của cha."
+ },
+ {
+  "w": "ingratiate",
+  "p": "v",
+  "i": "/ɪnˈɡreɪʃieɪt/",
+  "m": "lấy lòng, nịnh bợ",
+  "e": "He tried to ingratiate himself with his new colleagues by bringing cakes.",
+  "t": "Anh ta cố lấy lòng đồng nghiệp mới bằng cách mang bánh ngọt đến."
+ },
+ {
+  "w": "snub",
+  "p": "v",
+  "i": "/snʌb/",
+  "m": "phớt lờ, làm ngơ một cách khinh khỉnh",
+  "e": "She felt deeply hurt when her old friend snubbed her at the party.",
+  "t": "Cô ấy thấy rất tổn thương khi người bạn cũ phớt lờ mình ở bữa tiệc."
+ },
+ {
+  "w": "cajole",
+  "p": "v",
+  "i": "/kəˈdʒoʊl/",
+  "m": "dỗ ngọt, tán tỉnh để thuyết phục",
+  "e": "We finally cajoled our shy cousin into singing a song.",
+  "t": "Cuối cùng chúng tôi cũng dỗ ngọt được cô em họ nhút nhát hát một bài."
+ },
+ {
+  "w": "bad blood",
+  "p": "phr",
+  "i": "/ˌbæd ˈblʌd/",
+  "m": "mối hiềm khích, thù hằn",
+  "e": "There has been bad blood between the two families for decades.",
+  "t": "Giữa hai gia đình đã có mối hiềm khích suốt nhiều thập kỷ."
+ },
+ {
+  "w": "cold fish",
+  "p": "phr",
+  "i": "/ˌkoʊld ˈfɪʃ/",
+  "m": "người lạnh lùng, khó gần",
+  "e": "Her new boyfriend seemed a bit of a cold fish at first.",
+  "t": "Lúc đầu bạn trai mới của cô ấy có vẻ là người hơi lạnh lùng, khó gần."
  }
 ]

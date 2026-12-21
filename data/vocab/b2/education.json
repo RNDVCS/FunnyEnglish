@@ -358,5 +358,125 @@
   "m": "đình chỉ (học)",
   "e": "He was suspended from school for fighting.",
   "t": "Cậu ấy bị đình chỉ học vì đánh nhau."
+ },
+ {
+  "w": "algebra",
+  "p": "n",
+  "i": "/ˈældʒɪbrə/",
+  "m": "đại số",
+  "e": "We are learning how to solve problems in algebra.",
+  "t": "Chúng tôi đang học cách giải các bài toán đại số."
+ },
+ {
+  "w": "geometry",
+  "p": "n",
+  "i": "/dʒiˈɑːmətri/",
+  "m": "hình học",
+  "e": "In geometry class, we measured the angles of triangles.",
+  "t": "Trong giờ hình học, chúng tôi đo các góc của tam giác."
+ },
+ {
+  "w": "fraction",
+  "p": "n",
+  "i": "/ˈfrækʃən/",
+  "m": "phân số",
+  "e": "Half and a quarter are both simple fractions.",
+  "t": "Một nửa và một phần tư đều là những phân số đơn giản."
+ },
+ {
+  "w": "philosophy",
+  "p": "n",
+  "i": "/fəˈlɑːsəfi/",
+  "m": "triết học",
+  "e": "She decided to study philosophy at university.",
+  "t": "Cô ấy quyết định học triết học ở đại học."
+ },
+ {
+  "w": "psychology",
+  "p": "n",
+  "i": "/saɪˈkɑːlədʒi/",
+  "m": "tâm lý học",
+  "e": "He is taking a course in child psychology.",
+  "t": "Anh ấy đang theo học một khóa tâm lý học trẻ em."
+ },
+ {
+  "w": "attentive",
+  "p": "adj",
+  "i": "/əˈtentɪv/",
+  "m": "chăm chú, chú ý",
+  "e": "The students were very attentive during the science lesson.",
+  "t": "Học sinh rất chăm chú trong giờ học khoa học."
+ },
+ {
+  "w": "proofread",
+  "p": "v",
+  "i": "/ˈpruːfriːd/",
+  "m": "đọc soát lỗi",
+  "e": "Always proofread your essay before you hand it in.",
+  "t": "Luôn đọc soát lỗi bài luận trước khi nộp."
+ },
+ {
+  "w": "summarize",
+  "p": "v",
+  "i": "/ˈsʌməraɪz/",
+  "m": "tóm tắt",
+  "e": "Please summarize the main ideas of the article.",
+  "t": "Hãy tóm tắt các ý chính của bài báo."
+ },
+ {
+  "w": "counselor",
+  "p": "n",
+  "i": "/ˈkaʊnsələr/",
+  "m": "chuyên viên tư vấn",
+  "e": "The school counselor helped me choose a university.",
+  "t": "Chuyên viên tư vấn của trường đã giúp tôi chọn trường đại học."
+ },
+ {
+  "w": "sophomore",
+  "p": "n",
+  "i": "/ˈsɑːfəmɔːr/",
+  "m": "sinh viên năm hai",
+  "e": "My cousin is now a sophomore studying engineering.",
+  "t": "Anh họ tôi hiện là sinh viên năm hai ngành kỹ thuật."
+ },
+ {
+  "w": "self-taught",
+  "p": "adj",
+  "i": "/ˌselfˈtɔːt/",
+  "m": "tự học",
+  "e": "He is a self-taught programmer who never went to college.",
+  "t": "Anh ấy là lập trình viên tự học, chưa từng học đại học."
+ },
+ {
+  "w": "cheating",
+  "p": "n",
+  "i": "/ˈtʃiːtɪŋ/",
+  "m": "sự gian lận",
+  "e": "Two students were punished for cheating in the exam.",
+  "t": "Hai học sinh bị phạt vì gian lận trong kỳ thi."
+ },
+ {
+  "w": "encyclopedia",
+  "p": "n",
+  "i": "/ɪnˌsaɪkləˈpiːdiə/",
+  "m": "bách khoa toàn thư",
+  "e": "I looked up the answer in an online encyclopedia.",
+  "t": "Tôi tra câu trả lời trong một bộ bách khoa toàn thư trực tuyến."
+ },
+ {
+  "w": "field trip",
+  "p": "n",
+  "i": "/ˈfiːld trɪp/",
+  "m": "chuyến đi thực tế",
+  "e": "Our class went on a field trip to the science museum.",
+  "t": "Lớp chúng tôi đi thực tế ở bảo tàng khoa học."
+ },
+ {
+  "w": "well-read",
+  "p": "adj",
+  "i": "/ˌwelˈred/",
+  "m": "đọc nhiều, hiểu rộng",
+  "e": "Our teacher is well-read and knows a lot about history.",
+  "t": "Thầy giáo chúng tôi đọc nhiều và hiểu biết rộng về lịch sử."
  }
 ]

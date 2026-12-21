@@ -350,5 +350,133 @@
   "m": "chặt chém, bán giá cắt cổ",
   "e": "Some hotels gouge visitors during the festival season.",
   "t": "Một số khách sạn chặt chém du khách vào mùa lễ hội."
+ },
+ {
+  "w": "wares",
+  "p": "n",
+  "i": "/werz/",
+  "m": "hàng hóa bày bán",
+  "e": "Street vendors displayed their wares along the riverbank.",
+  "t": "Những người bán hàng rong bày hàng hóa dọc bờ sông."
+ },
+ {
+  "w": "trinket",
+  "p": "n",
+  "i": "/ˈtrɪŋkɪt/",
+  "m": "đồ trang sức rẻ tiền, đồ lặt vặt",
+  "e": "She bought a few cheap trinkets as souvenirs for her friends.",
+  "t": "Cô ấy mua vài món đồ lặt vặt rẻ tiền làm quà lưu niệm cho bạn bè."
+ },
+ {
+  "w": "clientele",
+  "p": "n",
+  "i": "/ˌklaɪənˈtel/",
+  "m": "khách hàng, tập khách hàng",
+  "e": "The boutique caters to a wealthy and discerning clientele.",
+  "t": "Cửa hàng thời trang ấy phục vụ tập khách hàng giàu có và sành điệu."
+ },
+ {
+  "w": "footfall",
+  "p": "n",
+  "i": "/ˈfʊtfɔːl/",
+  "m": "lượng khách ghé qua cửa hàng",
+  "e": "The new mall has boosted footfall in the town center.",
+  "t": "Trung tâm thương mại mới đã làm tăng lượng khách đến khu trung tâm thị trấn."
+ },
+ {
+  "w": "freebie",
+  "p": "n",
+  "i": "/ˈfriːbi/",
+  "m": "quà tặng kèm miễn phí",
+  "e": "Customers who spend over fifty dollars receive a freebie at checkout.",
+  "t": "Khách hàng chi trên năm mươi đô la sẽ nhận một món quà miễn phí khi thanh toán."
+ },
+ {
+  "w": "outlay",
+  "p": "n",
+  "i": "/ˈaʊtleɪ/",
+  "m": "khoản chi tiêu, tiền bỏ ra",
+  "e": "The initial outlay on furniture was far more than we expected.",
+  "t": "Khoản chi ban đầu cho đồ nội thất cao hơn nhiều so với dự tính của chúng tôi."
+ },
+ {
+  "w": "memorabilia",
+  "p": "n",
+  "i": "/ˌmemərəˈbɪliə/",
+  "m": "đồ kỷ niệm, vật lưu niệm sưu tầm",
+  "e": "The shop sells sports memorabilia signed by famous athletes.",
+  "t": "Cửa hàng bán những kỷ vật thể thao có chữ ký của các vận động viên nổi tiếng."
+ },
+ {
+  "w": "barter",
+  "p": "v",
+  "i": "/ˈbɑːrtər/",
+  "m": "đổi hàng lấy hàng",
+  "e": "At the village market, farmers still barter rice for vegetables.",
+  "t": "Ở chợ làng, nông dân vẫn đổi gạo lấy rau."
+ },
+ {
+  "w": "skimp",
+  "p": "v",
+  "i": "/skɪmp/",
+  "m": "bủn xỉn, cắt xén",
+  "e": "Never skimp on a good pair of shoes or a decent mattress.",
+  "t": "Đừng bao giờ tiết kiệm bủn xỉn khi mua một đôi giày tốt hay một tấm nệm tử tế."
+ },
+ {
+  "w": "hawk",
+  "p": "v",
+  "i": "/hɔːk/",
+  "m": "bán rong, rao bán",
+  "e": "Vendors hawked cheap sunglasses to tourists on the beach.",
+  "t": "Những người bán rong chào mời kính râm rẻ tiền cho du khách trên bãi biển."
+ },
+ {
+  "w": "no-frills",
+  "p": "adj",
+  "i": "/ˌnoʊ ˈfrɪlz/",
+  "m": "bình dân, không kèm dịch vụ phụ",
+  "e": "The no-frills supermarket keeps prices low by skipping fancy displays.",
+  "t": "Siêu thị bình dân ấy giữ giá thấp nhờ bỏ qua khâu trưng bày cầu kỳ."
+ },
+ {
+  "w": "pre-owned",
+  "p": "adj",
+  "i": "/ˌpriː ˈoʊnd/",
+  "m": "đã qua sử dụng",
+  "e": "The dealer offers certified pre-owned cars at reasonable prices.",
+  "t": "Đại lý bán những chiếc xe đã qua sử dụng có chứng nhận với giá hợp lý."
+ },
+ {
+  "w": "dirt-cheap",
+  "p": "adj",
+  "i": "/ˌdɝːt ˈtʃiːp/",
+  "m": "rẻ như bèo",
+  "e": "Vegetables are dirt-cheap at the market just before closing time.",
+  "t": "Rau ở chợ rẻ như bèo vào lúc sắp tan chợ."
+ },
+ {
+  "w": "shopworn",
+  "p": "adj",
+  "i": "/ˈʃɑːpwɔːrn/",
+  "m": "cũ bẩn vì trưng bày lâu",
+  "e": "The store sold the slightly shopworn jackets at half price.",
+  "t": "Cửa hàng bán nửa giá những chiếc áo khoác hơi cũ vì trưng bày lâu."
+ },
+ {
+  "w": "splash out",
+  "p": "phr",
+  "i": "/ˌsplæʃ ˈaʊt/",
+  "m": "vung tiền, chi mạnh tay",
+  "e": "We decided to splash out on a new sofa for the living room.",
+  "t": "Chúng tôi quyết định chi mạnh tay mua một bộ sofa mới cho phòng khách."
+ },
+ {
+  "w": "daylight robbery",
+  "p": "phr",
+  "i": "/ˌdeɪlaɪt ˈrɑːbəri/",
+  "m": "giá cắt cổ, trắng trợn chặt chém",
+  "e": "Charging ten dollars for a bottle of water is daylight robbery!",
+  "t": "Bán mười đô la một chai nước thì đúng là chặt chém trắng trợn!"
  }
 ]

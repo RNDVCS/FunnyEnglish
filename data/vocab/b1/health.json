@@ -350,5 +350,133 @@
   "m": "sơ cứu",
   "e": "Every teacher at our school knows first aid.",
   "t": "Mọi giáo viên ở trường chúng tôi đều biết sơ cứu."
+ },
+ {
+  "w": "aspirin",
+  "p": "n",
+  "i": "/ˈæsprɪn/",
+  "m": "thuốc aspirin",
+  "e": "I took an aspirin for my headache.",
+  "t": "Tôi đã uống một viên aspirin vì bị đau đầu."
+ },
+ {
+  "w": "wheelchair",
+  "p": "n",
+  "i": "/ˈwiːltʃer/",
+  "m": "xe lăn",
+  "e": "After the accident, he had to use a wheelchair.",
+  "t": "Sau tai nạn, anh ấy phải ngồi xe lăn."
+ },
+ {
+  "w": "thumb",
+  "p": "n",
+  "i": "/θʌm/",
+  "m": "ngón tay cái",
+  "e": "I cut my thumb while I was cooking.",
+  "t": "Tôi bị đứt ngón tay cái khi đang nấu ăn."
+ },
+ {
+  "w": "wrist",
+  "p": "n",
+  "i": "/rɪst/",
+  "m": "cổ tay",
+  "e": "She fell and broke her wrist.",
+  "t": "Cô ấy bị ngã và gãy cổ tay."
+ },
+ {
+  "w": "chest",
+  "p": "n",
+  "i": "/tʃest/",
+  "m": "ngực",
+  "e": "He felt a sharp pain in his chest.",
+  "t": "Anh ấy cảm thấy một cơn đau nhói ở ngực."
+ },
+ {
+  "w": "hip",
+  "p": "n",
+  "i": "/hɪp/",
+  "m": "hông",
+  "e": "My grandmother hurt her hip when she fell.",
+  "t": "Bà tôi bị đau hông khi bị ngã."
+ },
+ {
+  "w": "relaxation",
+  "p": "n",
+  "i": "/ˌriːlækˈseɪʃən/",
+  "m": "sự thư giãn",
+  "e": "Listening to soft music is good for relaxation.",
+  "t": "Nghe nhạc nhẹ rất tốt cho việc thư giãn."
+ },
+ {
+  "w": "condition",
+  "p": "n",
+  "i": "/kənˈdɪʃən/",
+  "m": "bệnh, tình trạng sức khỏe",
+  "e": "My grandfather has a serious heart condition.",
+  "t": "Ông tôi mắc bệnh tim nghiêm trọng."
+ },
+ {
+  "w": "deaf",
+  "p": "adj",
+  "i": "/def/",
+  "m": "điếc, nặng tai",
+  "e": "My grandmother is a little deaf, so please speak loudly.",
+  "t": "Bà tôi hơi nặng tai, nên hãy nói to lên nhé."
+ },
+ {
+  "w": "blind",
+  "p": "adj",
+  "i": "/blaɪnd/",
+  "m": "mù, khiếm thị",
+  "e": "The blind man walked with a white stick.",
+  "t": "Người đàn ông khiếm thị đi bộ với chiếc gậy trắng."
+ },
+ {
+  "w": "depressed",
+  "p": "adj",
+  "i": "/dɪˈprest/",
+  "m": "chán nản, trầm cảm",
+  "e": "He felt depressed after he lost his job.",
+  "t": "Anh ấy cảm thấy chán nản sau khi mất việc."
+ },
+ {
+  "w": "alive",
+  "p": "adj",
+  "i": "/əˈlaɪv/",
+  "m": "còn sống",
+  "e": "The doctors worked hard to keep him alive.",
+  "t": "Các bác sĩ đã nỗ lực để giữ anh ấy sống sót."
+ },
+ {
+  "w": "urgent",
+  "p": "adj",
+  "i": "/ˈɜːrdʒənt/",
+  "m": "khẩn cấp",
+  "e": "The patient needs urgent medical care.",
+  "t": "Bệnh nhân cần được chăm sóc y tế khẩn cấp."
+ },
+ {
+  "w": "twist",
+  "p": "v",
+  "i": "/twɪst/",
+  "m": "trật, bong gân",
+  "e": "I twisted my knee while I was running.",
+  "t": "Tôi bị trật đầu gối khi đang chạy."
+ },
+ {
+  "w": "take care of",
+  "p": "phr",
+  "i": "/teɪk ˈker ʌv/",
+  "m": "chăm sóc",
+  "e": "You should take better care of your health.",
+  "t": "Bạn nên chăm sóc sức khỏe của mình tốt hơn."
+ },
+ {
+  "w": "waiting room",
+  "p": "n",
+  "i": "/ˈweɪtɪŋ ruːm/",
+  "m": "phòng chờ",
+  "e": "We sat in the doctor's waiting room for an hour.",
+  "t": "Chúng tôi ngồi trong phòng chờ của bác sĩ suốt một tiếng."
  }
 ]

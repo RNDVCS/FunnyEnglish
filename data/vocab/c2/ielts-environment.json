@@ -254,5 +254,69 @@
   "m": "loài xâm lấn",
   "e": "Invasive species can wipe out native wildlife within a few years.",
   "t": "Các loài xâm lấn có thể xóa sổ động vật hoang dã bản địa chỉ trong vài năm."
+ },
+ {
+  "w": "pernicious",
+  "p": "adj",
+  "i": "/pərˈnɪʃəs/",
+  "m": "nguy hại ngấm ngầm",
+  "e": "The pernicious effects of microplastics on marine life are only now emerging.",
+  "t": "Tác hại ngấm ngầm của vi nhựa đối với sinh vật biển giờ mới bắt đầu lộ rõ."
+ },
+ {
+  "w": "unabated",
+  "p": "adj",
+  "i": "/ˌʌnəˈbeɪtɪd/",
+  "m": "không suy giảm, không ngừng",
+  "e": "If emissions continue unabated, many coastal cities will be submerged.",
+  "t": "Nếu khí thải tiếp tục không suy giảm, nhiều thành phố ven biển sẽ bị nhấn chìm."
+ },
+ {
+  "w": "short-termism",
+  "p": "n",
+  "i": "/ˌʃɔrtˈtɜrmɪzəm/",
+  "m": "tư duy ngắn hạn",
+  "e": "Political short-termism often prevents governments from tackling environmental problems.",
+  "t": "Tư duy ngắn hạn trong chính trị thường ngăn cản các chính phủ giải quyết vấn đề môi trường."
+ },
+ {
+  "w": "plunder",
+  "p": "v",
+  "i": "/ˈplʌndər/",
+  "m": "cướp bóc, khai thác bừa bãi",
+  "e": "Multinational corporations have plundered the natural resources of poorer nations.",
+  "t": "Các tập đoàn đa quốc gia đã khai thác bừa bãi tài nguyên thiên nhiên của các quốc gia nghèo hơn."
+ },
+ {
+  "w": "toxicity",
+  "p": "n",
+  "i": "/tɑkˈsɪsəti/",
+  "m": "độc tính",
+  "e": "The toxicity of industrial waste makes its safe disposal extremely costly.",
+  "t": "Độc tính của chất thải công nghiệp khiến việc xử lý an toàn trở nên vô cùng tốn kém."
+ },
+ {
+  "w": "heedless",
+  "p": "adj",
+  "i": "/ˈhidləs/",
+  "m": "bất chấp, thiếu thận trọng",
+  "e": "Our heedless consumption of natural resources cannot continue indefinitely.",
+  "t": "Việc tiêu thụ tài nguyên thiên nhiên một cách bất chấp của chúng ta không thể tiếp diễn mãi."
+ },
+ {
+  "w": "carbon pricing",
+  "p": "n",
+  "i": "/ˈkɑrbən ˈpraɪsɪŋ/",
+  "m": "định giá carbon",
+  "e": "Economists argue that carbon pricing is the most efficient way to cut emissions.",
+  "t": "Các nhà kinh tế cho rằng định giá carbon là cách hiệu quả nhất để cắt giảm khí thải."
+ },
+ {
+  "w": "bioaccumulation",
+  "p": "n",
+  "i": "/ˌbaɪoʊəˌkjumjəˈleɪʃən/",
+  "m": "sự tích tụ sinh học",
+  "e": "Through bioaccumulation, pesticides become concentrated in predators at the top of food chains.",
+  "t": "Thông qua tích tụ sinh học, thuốc trừ sâu tập trung với nồng độ cao ở các loài săn mồi đầu chuỗi thức ăn."
  }
 ]

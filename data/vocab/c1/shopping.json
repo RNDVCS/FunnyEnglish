@@ -350,5 +350,133 @@
   "m": "cao cấp, sang trọng",
   "e": "The new mall is full of upscale shops and restaurants.",
   "t": "Trung tâm thương mại mới toàn là cửa hàng và nhà hàng cao cấp."
+ },
+ {
+  "w": "budgeting",
+  "p": "n",
+  "i": "/ˈbʌdʒɪtɪŋ/",
+  "m": "việc lập ngân sách chi tiêu",
+  "e": "Careful budgeting helps us avoid running out of money each month.",
+  "t": "Việc lập ngân sách cẩn thận giúp chúng tôi không bị hết tiền mỗi tháng."
+ },
+ {
+  "w": "non-refundable",
+  "p": "adj",
+  "i": "/ˌnɑːn rɪˈfʌndəbəl/",
+  "m": "không được hoàn tiền",
+  "e": "Sale items are non-refundable, so check them before you pay.",
+  "t": "Hàng giảm giá không được hoàn tiền, nên hãy kiểm tra trước khi thanh toán."
+ },
+ {
+  "w": "bazaar",
+  "p": "n",
+  "i": "/bəˈzɑːr/",
+  "m": "khu chợ phiên, chợ bán đồ",
+  "e": "We bought spices and rugs at the busy bazaar.",
+  "t": "Chúng tôi mua gia vị và thảm ở khu chợ đông đúc."
+ },
+ {
+  "w": "rebate",
+  "p": "n",
+  "i": "/ˈriːbeɪt/",
+  "m": "khoản tiền được hoàn lại",
+  "e": "Customers who buy the fridge this month get a cash rebate.",
+  "t": "Khách hàng mua tủ lạnh trong tháng này được hoàn lại một khoản tiền mặt."
+ },
+ {
+  "w": "inflated",
+  "p": "adj",
+  "i": "/ɪnˈfleɪtɪd/",
+  "m": "bị đội lên, bị thổi phồng (giá)",
+  "e": "Tourist shops often sell souvenirs at inflated prices.",
+  "t": "Các cửa hàng du lịch thường bán đồ lưu niệm với giá bị đội lên."
+ },
+ {
+  "w": "giveaway",
+  "p": "n",
+  "i": "/ˈɡɪvəweɪ/",
+  "m": "quà tặng miễn phí (khuyến mãi)",
+  "e": "The store handed out free tote bags as a giveaway.",
+  "t": "Cửa hàng phát túi vải miễn phí làm quà khuyến mãi."
+ },
+ {
+  "w": "recall",
+  "p": "n",
+  "i": "/ˈriːkɑːl/",
+  "m": "sự thu hồi (sản phẩm lỗi)",
+  "e": "The maker announced a recall of thousands of faulty heaters.",
+  "t": "Nhà sản xuất thông báo thu hồi hàng nghìn máy sưởi bị lỗi."
+ },
+ {
+  "w": "flagship",
+  "p": "n",
+  "i": "/ˈflæɡʃɪp/",
+  "m": "cửa hàng chủ lực, hàng chủ lực",
+  "e": "The brand's flagship store downtown is always crowded.",
+  "t": "Cửa hàng chủ lực của thương hiệu ở trung tâm lúc nào cũng đông khách."
+ },
+ {
+  "w": "middleman",
+  "p": "n",
+  "i": "/ˈmɪdəlmæn/",
+  "m": "người trung gian",
+  "e": "Buying directly from farmers cuts out the middleman.",
+  "t": "Mua trực tiếp từ nông dân giúp loại bỏ khâu trung gian."
+ },
+ {
+  "w": "resale",
+  "p": "n",
+  "i": "/ˈriːseɪl/",
+  "m": "sự bán lại",
+  "e": "Designer bags often have a high resale value.",
+  "t": "Túi hàng hiệu thường có giá trị bán lại cao."
+ },
+ {
+  "w": "big-ticket",
+  "p": "adj",
+  "i": "/ˌbɪɡ ˈtɪkɪt/",
+  "m": "đắt tiền, giá trị lớn",
+  "e": "Most families save for months before buying big-ticket items.",
+  "t": "Hầu hết các gia đình tiết kiệm nhiều tháng trước khi mua những món đồ đắt tiền."
+ },
+ {
+  "w": "bundle",
+  "p": "n",
+  "i": "/ˈbʌndəl/",
+  "m": "gói sản phẩm bán kèm",
+  "e": "The phone comes in a bundle with headphones and a case.",
+  "t": "Chiếc điện thoại được bán theo gói kèm tai nghe và ốp lưng."
+ },
+ {
+  "w": "economize",
+  "p": "v",
+  "i": "/ɪˈkɑːnəmaɪz/",
+  "m": "tiết kiệm, chi tiêu dè sẻn",
+  "e": "We economize by cooking at home instead of eating out.",
+  "t": "Chúng tôi tiết kiệm bằng cách nấu ăn ở nhà thay vì ăn ngoài."
+ },
+ {
+  "w": "snap up",
+  "p": "v",
+  "i": "/ˌsnæp ˈʌp/",
+  "m": "mua vội, tranh mua",
+  "e": "Shoppers snapped up the discounted laptops within an hour.",
+  "t": "Khách hàng đã tranh nhau mua hết những chiếc máy tính xách tay giảm giá chỉ trong một giờ."
+ },
+ {
+  "w": "fork out",
+  "p": "v",
+  "i": "/ˌfɔːrk ˈaʊt/",
+  "m": "chi (một khoản tiền lớn, miễn cưỡng)",
+  "e": "We had to fork out a fortune for the new washing machine.",
+  "t": "Chúng tôi đã phải chi cả một gia tài cho chiếc máy giặt mới."
+ },
+ {
+  "w": "generic",
+  "p": "adj",
+  "i": "/dʒəˈnerɪk/",
+  "m": "không mang nhãn hiệu",
+  "e": "Generic products are often just as good as famous brands.",
+  "t": "Các sản phẩm không mang nhãn hiệu thường tốt không kém các thương hiệu nổi tiếng."
  }
 ]

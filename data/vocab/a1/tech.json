@@ -246,5 +246,77 @@
   "m": "người máy, rô-bốt",
   "e": "This robot can clean the floor.",
   "t": "Con rô-bốt này có thể lau sàn nhà."
+ },
+ {
+  "w": "mouse",
+  "p": "n",
+  "i": "/maʊs/",
+  "m": "chuột (máy tính)",
+  "e": "Click on the picture with your mouse.",
+  "t": "Hãy nhấp vào bức ảnh bằng chuột."
+ },
+ {
+  "w": "break down",
+  "p": "phr",
+  "i": "/breɪk ˈdaʊn/",
+  "m": "bị hỏng (máy móc)",
+  "e": "My old computer often breaks down.",
+  "t": "Chiếc máy tính cũ của tôi hay bị hỏng."
+ },
+ {
+  "w": "slow",
+  "p": "adj",
+  "i": "/sloʊ/",
+  "m": "chậm",
+  "e": "My computer is too slow.",
+  "t": "Máy tính của tôi chậm quá."
+ },
+ {
+  "w": "quick",
+  "p": "adj",
+  "i": "/kwɪk/",
+  "m": "nhanh, nhanh gọn",
+  "e": "Send me a quick message.",
+  "t": "Gửi nhanh cho tôi một tin nhắn nhé."
+ },
+ {
+  "w": "case",
+  "p": "n",
+  "i": "/keɪs/",
+  "m": "vỏ, ốp, hộp đựng",
+  "e": "I bought a new case for my phone.",
+  "t": "Tôi đã mua một chiếc ốp mới cho điện thoại."
+ },
+ {
+  "w": "at the moment",
+  "p": "adv",
+  "i": "/æt ðə ˈmoʊmənt/",
+  "m": "lúc này, hiện tại",
+  "e": "The internet is not working at the moment.",
+  "t": "Hiện tại mạng internet không hoạt động."
+ },
+ {
+  "w": "pick up",
+  "p": "phr",
+  "i": "/pɪk ˈʌp/",
+  "m": "nhấc máy (nghe điện thoại)",
+  "e": "Please pick up the phone.",
+  "t": "Làm ơn nhấc máy nghe điện thoại."
+ },
+ {
+  "w": "back",
+  "p": "adv",
+  "i": "/bæk/",
+  "m": "lại (gọi lại, gửi lại)",
+  "e": "I will call you back later.",
+  "t": "Tôi sẽ gọi lại cho bạn sau."
+ },
+ {
+  "w": "off",
+  "p": "adv",
+  "i": "/ɔːf/",
+  "m": "tắt (máy, thiết bị)",
+  "e": "Your phone must be off in class.",
+  "t": "Điện thoại của em phải tắt trong giờ học."
  }
 ]

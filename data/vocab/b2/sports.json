@@ -366,5 +366,117 @@
   "m": "cây lao; môn ném lao",
   "e": "She threw the javelin further than anyone else.",
   "t": "Cô ấy ném lao xa hơn bất kỳ ai khác."
+ },
+ {
+  "w": "midfielder",
+  "p": "n",
+  "i": "/ˈmɪdfiːldər/",
+  "m": "tiền vệ",
+  "e": "The young midfielder passed the ball to the striker.",
+  "t": "Tiền vệ trẻ chuyền bóng cho tiền đạo."
+ },
+ {
+  "w": "offside",
+  "p": "adj",
+  "i": "/ˌɔːfˈsaɪd/",
+  "m": "việt vị",
+  "e": "The goal didn't count because the player was offside.",
+  "t": "Bàn thắng không được tính vì cầu thủ đó việt vị."
+ },
+ {
+  "w": "header",
+  "p": "n",
+  "i": "/ˈhedər/",
+  "m": "cú đánh đầu",
+  "e": "He scored the winning goal with a powerful header.",
+  "t": "Anh ấy ghi bàn thắng quyết định bằng một cú đánh đầu mạnh mẽ."
+ },
+ {
+  "w": "hurdles",
+  "p": "n",
+  "i": "/ˈhɜːrdlz/",
+  "m": "môn chạy vượt rào",
+  "e": "She won a gold medal in the women's hurdles.",
+  "t": "Cô ấy giành huy chương vàng ở nội dung chạy vượt rào nữ."
+ },
+ {
+  "w": "fencing",
+  "p": "n",
+  "i": "/ˈfensɪŋ/",
+  "m": "môn đấu kiếm",
+  "e": "Fencing requires speed, balance and quick thinking.",
+  "t": "Đấu kiếm đòi hỏi tốc độ, sự thăng bằng và tư duy nhanh."
+ },
+ {
+  "w": "gymnast",
+  "p": "n",
+  "i": "/ˈdʒɪmnæst/",
+  "m": "vận động viên thể dục dụng cụ",
+  "e": "The gymnast landed perfectly after a difficult jump.",
+  "t": "Vận động viên thể dục dụng cụ tiếp đất hoàn hảo sau cú nhảy khó."
+ },
+ {
+  "w": "kayak",
+  "p": "v",
+  "i": "/ˈkaɪæk/",
+  "m": "chèo thuyền kayak",
+  "e": "We kayaked along the river for three hours.",
+  "t": "Chúng tôi chèo thuyền kayak dọc con sông trong ba giờ."
+ },
+ {
+  "w": "rink",
+  "p": "n",
+  "i": "/rɪŋk/",
+  "m": "sân trượt băng",
+  "e": "The kids spent the afternoon at the ice rink.",
+  "t": "Bọn trẻ dành cả buổi chiều ở sân trượt băng."
+ },
+ {
+  "w": "record-breaking",
+  "p": "adj",
+  "i": "/ˈrekərd ˌbreɪkɪŋ/",
+  "m": "phá kỷ lục",
+  "e": "The swimmer finished with a record-breaking time.",
+  "t": "Vận động viên bơi về đích với thành tích phá kỷ lục."
+ },
+ {
+  "w": "mascot",
+  "p": "n",
+  "i": "/ˈmæskɑːt/",
+  "m": "linh vật",
+  "e": "The team mascot danced with fans before the game.",
+  "t": "Linh vật của đội nhảy múa cùng người hâm mộ trước trận đấu."
+ },
+ {
+  "w": "treadmill",
+  "p": "n",
+  "i": "/ˈtredmɪl/",
+  "m": "máy chạy bộ",
+  "e": "I run on the treadmill when it rains outside.",
+  "t": "Tôi chạy trên máy chạy bộ khi trời mưa."
+ },
+ {
+  "w": "outrun",
+  "p": "v",
+  "i": "/ˌaʊtˈrʌn/",
+  "m": "chạy nhanh hơn",
+  "e": "Nobody on the team can outrun our fastest winger.",
+  "t": "Không ai trong đội chạy nhanh hơn cầu thủ chạy cánh nhanh nhất của chúng tôi."
+ },
+ {
+  "w": "cheer on",
+  "p": "phr",
+  "i": "/tʃɪr ˈɑːn/",
+  "m": "cổ vũ",
+  "e": "Thousands of fans came to cheer on their team.",
+  "t": "Hàng nghìn người hâm mộ đến cổ vũ đội nhà."
+ },
+ {
+  "w": "cool down",
+  "p": "phr",
+  "i": "/kuːl ˈdaʊn/",
+  "m": "thả lỏng sau khi tập",
+  "e": "Always cool down with gentle stretches after a run.",
+  "t": "Luôn thả lỏng bằng các động tác giãn cơ nhẹ sau khi chạy."
  }
 ]

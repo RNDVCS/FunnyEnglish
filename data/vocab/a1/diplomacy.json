@@ -222,5 +222,101 @@
   "m": "lẫn nhau, nhau",
   "e": "The two countries help each other.",
   "t": "Hai nước giúp đỡ lẫn nhau."
+ },
+ {
+  "w": "hello",
+  "p": "int",
+  "i": "/həˈloʊ/",
+  "m": "xin chào",
+  "e": "Hello, nice to meet you.",
+  "t": "Xin chào, rất vui được gặp bạn."
+ },
+ {
+  "w": "goodbye",
+  "p": "int",
+  "i": "/ɡʊdˈbaɪ/",
+  "m": "tạm biệt",
+  "e": "Let's say goodbye to our visitors.",
+  "t": "Chúng ta hãy chào tạm biệt các vị khách."
+ },
+ {
+  "w": "please",
+  "p": "int",
+  "i": "/pliːz/",
+  "m": "xin mời, làm ơn",
+  "e": "Please sit down and have some tea.",
+  "t": "Xin mời ngồi xuống và dùng chút trà."
+ },
+ {
+  "w": "sorry",
+  "p": "adj",
+  "i": "/ˈsɑːri/",
+  "m": "xin lỗi; lấy làm tiếc",
+  "e": "I am sorry for being late.",
+  "t": "Tôi xin lỗi vì đã đến muộn."
+ },
+ {
+  "w": "pardon",
+  "p": "int",
+  "i": "/ˈpɑːrdən/",
+  "m": "xin lỗi, xin nhắc lại",
+  "e": "Pardon, can you say that again?",
+  "t": "Xin lỗi, bạn có thể nói lại không?"
+ },
+ {
+  "w": "mind",
+  "p": "v",
+  "i": "/maɪnd/",
+  "m": "phiền, thấy phiền",
+  "e": "Do you mind if I sit here?",
+  "t": "Bạn có phiền nếu tôi ngồi đây không?"
+ },
+ {
+  "w": "yes",
+  "p": "int",
+  "i": "/jes/",
+  "m": "vâng, có, đồng ý",
+  "e": "Yes, we agree with your idea.",
+  "t": "Vâng, chúng tôi đồng ý với ý kiến của bạn."
+ },
+ {
+  "w": "okay",
+  "p": "int",
+  "i": "/oʊˈkeɪ/",
+  "m": "được rồi, đồng ý",
+  "e": "Okay, let's start the meeting.",
+  "t": "Được rồi, chúng ta bắt đầu cuộc họp nhé."
+ },
+ {
+  "w": "good morning",
+  "p": "int",
+  "i": "/ɡʊd ˈmɔːrnɪŋ/",
+  "m": "chào buổi sáng",
+  "e": "Good morning, how are you today?",
+  "t": "Chào buổi sáng, hôm nay bạn thế nào?"
+ },
+ {
+  "w": "no problem",
+  "p": "int",
+  "i": "/ˌnoʊ ˈprɑːbləm/",
+  "m": "không sao, không có gì",
+  "e": "No problem, I am happy to help.",
+  "t": "Không có gì, tôi rất vui được giúp."
+ },
+ {
+  "w": "first of all",
+  "p": "adv",
+  "i": "/ˈfɝːst əv ˌɔːl/",
+  "m": "trước hết, trước tiên",
+  "e": "First of all, thank you for coming.",
+  "t": "Trước hết, cảm ơn các bạn đã đến."
+ },
+ {
+  "w": "great",
+  "p": "adj",
+  "i": "/ɡreɪt/",
+  "m": "tuyệt, rất hay",
+  "e": "That is a great idea!",
+  "t": "Đó là một ý tưởng tuyệt vời!"
  }
 ]

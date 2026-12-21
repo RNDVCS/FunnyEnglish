@@ -270,5 +270,53 @@
   "m": "tủ sách, giá sách",
   "e": "There are many books in the bookcase.",
   "t": "Có rất nhiều sách trong tủ sách."
+ },
+ {
+  "w": "bath",
+  "p": "n",
+  "i": "/bæθ/",
+  "m": "bồn tắm; việc tắm bồn",
+  "e": "I take a bath every evening.",
+  "t": "Tôi tắm bồn mỗi buổi tối."
+ },
+ {
+  "w": "under",
+  "p": "prep",
+  "i": "/ˈʌndər/",
+  "m": "ở dưới, bên dưới",
+  "e": "The cat is sleeping under the bed.",
+  "t": "Con mèo đang ngủ dưới gầm giường."
+ },
+ {
+  "w": "behind",
+  "p": "prep",
+  "i": "/bɪˈhaɪnd/",
+  "m": "ở phía sau",
+  "e": "The garden is behind our house.",
+  "t": "Khu vườn ở phía sau nhà chúng tôi."
+ },
+ {
+  "w": "between",
+  "p": "prep",
+  "i": "/bɪˈtwiːn/",
+  "m": "ở giữa (hai người, vật)",
+  "e": "The table is between the two chairs.",
+  "t": "Cái bàn ở giữa hai cái ghế."
+ },
+ {
+  "w": "next to",
+  "p": "prep",
+  "i": "/ˈnekst tuː/",
+  "m": "bên cạnh, sát cạnh",
+  "e": "The bathroom is next to my bedroom.",
+  "t": "Phòng tắm ở ngay cạnh phòng ngủ của tôi."
+ },
+ {
+  "w": "put",
+  "p": "v",
+  "i": "/pʊt/",
+  "m": "đặt, để",
+  "e": "Please put your shoes by the door.",
+  "t": "Hãy để giày của bạn cạnh cửa."
  }
 ]

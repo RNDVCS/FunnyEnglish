@@ -254,5 +254,69 @@
   "m": "chỉ nói một ngôn ngữ",
   "e": "Monolingual workers may find it harder to work abroad.",
   "t": "Người lao động chỉ biết một ngôn ngữ có thể khó làm việc ở nước ngoài hơn."
+ },
+ {
+  "w": "cross-border",
+  "p": "adj",
+  "i": "/ˌkrɔːs ˈbɔːrdər/",
+  "m": "xuyên biên giới",
+  "e": "Cross-border trade has grown rapidly in recent decades.",
+  "t": "Thương mại xuyên biên giới đã tăng nhanh trong những thập kỷ gần đây."
+ },
+ {
+  "w": "standardize",
+  "p": "v",
+  "i": "/ˈstændərdaɪz/",
+  "m": "tiêu chuẩn hóa, làm cho đồng nhất",
+  "e": "Global chains tend to standardize food and shops everywhere.",
+  "t": "Các chuỗi toàn cầu có xu hướng làm cho đồ ăn và cửa hàng ở khắp nơi trở nên giống nhau."
+ },
+ {
+  "w": "westernized",
+  "p": "adj",
+  "i": "/ˈwestərnaɪzd/",
+  "m": "bị phương Tây hóa",
+  "e": "Young people in Asian cities are becoming more westernized.",
+  "t": "Giới trẻ ở các thành phố châu Á đang ngày càng bị phương Tây hóa."
+ },
+ {
+  "w": "interdependent",
+  "p": "adj",
+  "i": "/ˌɪntərdɪˈpendənt/",
+  "m": "phụ thuộc lẫn nhau",
+  "e": "The economies of the world are now highly interdependent.",
+  "t": "Các nền kinh tế trên thế giới hiện nay phụ thuộc lẫn nhau rất nhiều."
+ },
+ {
+  "w": "homegrown",
+  "p": "adj",
+  "i": "/ˌhoʊmˈɡroʊn/",
+  "m": "nội địa, của trong nước",
+  "e": "Some homegrown brands struggle to compete with global giants.",
+  "t": "Một số thương hiệu nội địa gặp khó khăn khi cạnh tranh với các tập đoàn toàn cầu."
+ },
+ {
+  "w": "universal",
+  "p": "adj",
+  "i": "/ˌjuːnɪˈvɝːsəl/",
+  "m": "phổ biến khắp nơi, toàn cầu",
+  "e": "English has become the universal language of business.",
+  "t": "Tiếng Anh đã trở thành ngôn ngữ chung của giới kinh doanh."
+ },
+ {
+  "w": "national identity",
+  "p": "n",
+  "i": "/ˌnæʃənəl aɪˈdentəti/",
+  "m": "bản sắc dân tộc",
+  "e": "Some people fear that globalization weakens national identity.",
+  "t": "Một số người lo ngại rằng toàn cầu hóa làm suy yếu bản sắc dân tộc."
+ },
+ {
+  "w": "migrant worker",
+  "p": "n",
+  "i": "/ˌmaɪɡrənt ˈwɝːkər/",
+  "m": "lao động nhập cư",
+  "e": "Migrant workers often send money home to their families.",
+  "t": "Lao động nhập cư thường gửi tiền về cho gia đình."
  }
 ]

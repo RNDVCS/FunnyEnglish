@@ -254,5 +254,69 @@
   "m": "tái thiết, hồi sinh (khu vực)",
   "e": "The city plans to regenerate the old port area.",
   "t": "Thành phố dự định tái thiết khu cảng cũ."
+ },
+ {
+  "w": "urbanized",
+  "p": "adj",
+  "i": "/ˈɝːbənaɪzd/",
+  "m": "được đô thị hóa",
+  "e": "Vietnam is becoming more urbanized every year.",
+  "t": "Việt Nam đang ngày càng được đô thị hóa hơn mỗi năm."
+ },
+ {
+  "w": "low-rise",
+  "p": "adj",
+  "i": "/ˈloʊ ˌraɪz/",
+  "m": "thấp tầng",
+  "e": "Many planners prefer low-rise housing with small gardens.",
+  "t": "Nhiều nhà quy hoạch thích nhà ở thấp tầng có vườn nhỏ."
+ },
+ {
+  "w": "bypass",
+  "p": "n",
+  "i": "/ˈbaɪpæs/",
+  "m": "đường tránh, đường vòng",
+  "e": "A new bypass will keep heavy trucks out of the town.",
+  "t": "Một con đường tránh mới sẽ giữ xe tải nặng tránh xa thị trấn."
+ },
+ {
+  "w": "soulless",
+  "p": "adj",
+  "i": "/ˈsoʊlləs/",
+  "m": "vô hồn, thiếu sức sống",
+  "e": "Some new suburbs feel soulless because they lack shops and parks.",
+  "t": "Một số khu ngoại ô mới có cảm giác vô hồn vì thiếu cửa hàng và công viên."
+ },
+ {
+  "w": "abandoned",
+  "p": "adj",
+  "i": "/əˈbændənd/",
+  "m": "bị bỏ hoang",
+  "e": "Abandoned factories can be turned into homes and offices.",
+  "t": "Những nhà máy bị bỏ hoang có thể được biến thành nhà ở và văn phòng."
+ },
+ {
+  "w": "concrete jungle",
+  "p": "n",
+  "i": "/ˌkɑːnkriːt ˈdʒʌŋɡəl/",
+  "m": "rừng bê tông",
+  "e": "Without parks, a city quickly turns into a concrete jungle.",
+  "t": "Không có công viên, một thành phố sẽ nhanh chóng biến thành rừng bê tông."
+ },
+ {
+  "w": "sense of community",
+  "p": "n",
+  "i": "/ˌsens əv kəˈmjuːnəti/",
+  "m": "tinh thần cộng đồng, sự gắn kết",
+  "e": "People in big cities often lose their sense of community.",
+  "t": "Người dân ở các thành phố lớn thường mất đi tinh thần cộng đồng."
+ },
+ {
+  "w": "living space",
+  "p": "n",
+  "i": "/ˈlɪvɪŋ ˌspeɪs/",
+  "m": "không gian sống",
+  "e": "Young families in cities often have very little living space.",
+  "t": "Các gia đình trẻ ở thành phố thường có rất ít không gian sống."
  }
 ]

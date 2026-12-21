@@ -350,5 +350,133 @@
   "m": "nắm quyền, làm chủ trong nhà",
   "e": "Everyone knows that Grandma rules the roost in our family.",
   "t": "Ai cũng biết bà nội là người nắm quyền trong gia đình tôi."
+ },
+ {
+  "w": "black sheep",
+  "p": "phr",
+  "i": "/ˌblæk ˈʃiːp/",
+  "m": "kẻ khác người, đứa con hư trong nhà",
+  "e": "Uncle Joe was always regarded as the black sheep of the family.",
+  "t": "Chú Joe luôn bị coi là kẻ khác người trong gia đình."
+ },
+ {
+  "w": "flesh and blood",
+  "p": "phr",
+  "i": "/ˌfleʃ ən ˈblʌd/",
+  "m": "ruột thịt, máu mủ",
+  "e": "How could you treat your own flesh and blood so cruelly?",
+  "t": "Sao anh có thể đối xử tàn nhẫn với chính máu mủ ruột thịt của mình như vậy?"
+ },
+ {
+  "w": "home truths",
+  "p": "phr",
+  "i": "/ˌhoʊm ˈtruːθs/",
+  "m": "sự thật mất lòng",
+  "e": "Her sister finally told her a few home truths about her behavior.",
+  "t": "Cuối cùng chị gái cũng nói cho cô ấy vài sự thật mất lòng về cách cư xử của cô."
+ },
+ {
+  "w": "snug",
+  "p": "adj",
+  "i": "/snʌɡ/",
+  "m": "ấm cúng, ấm áp",
+  "e": "The cottage felt snug and warm despite the storm outside.",
+  "t": "Căn nhà tranh vẫn ấm cúng dù bên ngoài đang có bão."
+ },
+ {
+  "w": "poky",
+  "p": "adj",
+  "i": "/ˈpoʊki/",
+  "m": "chật chội, tù túng",
+  "e": "They squeezed into a poky apartment above a noisy bakery.",
+  "t": "Họ chen chúc trong một căn hộ chật chội phía trên một tiệm bánh ồn ào."
+ },
+ {
+  "w": "immaculate",
+  "p": "adj",
+  "i": "/ɪˈmækjələt/",
+  "m": "sạch tinh tươm, không tì vết",
+  "e": "She keeps her kitchen immaculate even with three young children.",
+  "t": "Cô ấy giữ căn bếp sạch tinh tươm dù có ba đứa con nhỏ."
+ },
+ {
+  "w": "alcove",
+  "p": "n",
+  "i": "/ˈælkoʊv/",
+  "m": "hốc tường",
+  "e": "A small writing desk fits neatly into the alcove by the window.",
+  "t": "Một chiếc bàn viết nhỏ vừa khít trong hốc tường cạnh cửa sổ."
+ },
+ {
+  "w": "upholstery",
+  "p": "n",
+  "i": "/əpˈhoʊlstəri/",
+  "m": "vải bọc đồ nội thất",
+  "e": "The cat has shredded the upholstery on our new sofa.",
+  "t": "Con mèo đã cào rách lớp vải bọc trên chiếc sofa mới của chúng tôi."
+ },
+ {
+  "w": "paraphernalia",
+  "p": "n",
+  "i": "/ˌpærəfərˈneɪliə/",
+  "m": "đồ đạc lỉnh kỉnh",
+  "e": "The hallway was cluttered with strollers and other baby paraphernalia.",
+  "t": "Hành lang bừa bộn xe đẩy và đủ thứ đồ lỉnh kỉnh của em bé."
+ },
+ {
+  "w": "fixer-upper",
+  "p": "n",
+  "i": "/ˌfɪksər ˈʌpər/",
+  "m": "nhà cũ cần sửa sang",
+  "e": "They bought a cheap fixer-upper and renovated it themselves.",
+  "t": "Họ mua một căn nhà cũ giá rẻ cần sửa sang và tự cải tạo nó."
+ },
+ {
+  "w": "guardianship",
+  "p": "n",
+  "i": "/ˈɡɑːrdiənʃɪp/",
+  "m": "quyền giám hộ",
+  "e": "After the accident, their aunt was granted guardianship of the children.",
+  "t": "Sau vụ tai nạn, người dì được trao quyền giám hộ bọn trẻ."
+ },
+ {
+  "w": "genealogy",
+  "p": "n",
+  "i": "/ˌdʒiːniˈælədʒi/",
+  "m": "phả hệ, gia phả",
+  "e": "Grandpa spent his retirement researching the family genealogy.",
+  "t": "Ông tôi dành những năm nghỉ hưu để nghiên cứu gia phả dòng họ."
+ },
+ {
+  "w": "bicker",
+  "p": "v",
+  "i": "/ˈbɪkər/",
+  "m": "cãi vặt, cãi nhau chí chóe",
+  "e": "The twins bicker constantly over whose turn it is to wash up.",
+  "t": "Hai anh em sinh đôi suốt ngày cãi vặt xem đến lượt ai rửa bát."
+ },
+ {
+  "w": "dote",
+  "p": "v",
+  "i": "/doʊt/",
+  "m": "cưng chiều, yêu thương hết mực",
+  "e": "My grandmother absolutely dotes on her only grandson.",
+  "t": "Bà tôi cưng chiều đứa cháu trai duy nhất hết mực."
+ },
+ {
+  "w": "wean",
+  "p": "v",
+  "i": "/wiːn/",
+  "m": "cai sữa, cai dần",
+  "e": "It took months to wean the baby off night feeds.",
+  "t": "Phải mất nhiều tháng mới cai được cữ bú đêm cho em bé."
+ },
+ {
+  "w": "eviction",
+  "p": "n",
+  "i": "/ɪˈvɪkʃən/",
+  "m": "sự bị đuổi khỏi nhà",
+  "e": "The family faced eviction after falling behind on the rent.",
+  "t": "Gia đình ấy đối mặt với nguy cơ bị đuổi khỏi nhà vì nợ tiền thuê."
  }
 ]

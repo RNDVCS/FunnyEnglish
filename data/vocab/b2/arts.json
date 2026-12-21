@@ -350,5 +350,133 @@
   "m": "giàu trí tưởng tượng",
   "e": "The director is famous for his imaginative and colorful films.",
   "t": "Vị đạo diễn nổi tiếng với những bộ phim giàu trí tưởng tượng và đầy màu sắc."
+ },
+ {
+  "w": "easel",
+  "p": "n",
+  "i": "/ˈiːzəl/",
+  "m": "giá vẽ",
+  "e": "The artist set up her easel beside the lake.",
+  "t": "Nữ họa sĩ dựng giá vẽ bên hồ."
+ },
+ {
+  "w": "verse",
+  "p": "n",
+  "i": "/vɜːrs/",
+  "m": "đoạn (thơ, bài hát)",
+  "e": "She can sing every verse of that old song.",
+  "t": "Cô ấy có thể hát mọi đoạn của bài hát cũ đó."
+ },
+ {
+  "w": "narrator",
+  "p": "n",
+  "i": "/ˈnæreɪtər/",
+  "m": "người kể chuyện",
+  "e": "The narrator of the story is a young girl.",
+  "t": "Người kể chuyện trong truyện là một cô bé."
+ },
+ {
+  "w": "autobiography",
+  "p": "n",
+  "i": "/ˌɔːtəbaɪˈɑːɡrəfi/",
+  "m": "tự truyện",
+  "e": "The singer wrote an autobiography about her difficult childhood.",
+  "t": "Nữ ca sĩ đã viết một cuốn tự truyện về tuổi thơ khó khăn của mình."
+ },
+ {
+  "w": "choreographer",
+  "p": "n",
+  "i": "/ˌkɔːriˈɑːɡrəfər/",
+  "m": "biên đạo múa",
+  "e": "The choreographer taught the dancers a new routine.",
+  "t": "Biên đạo múa dạy các vũ công một bài nhảy mới."
+ },
+ {
+  "w": "duet",
+  "p": "n",
+  "i": "/duˈet/",
+  "m": "bài song ca, song tấu",
+  "e": "The two singers performed a beautiful duet together.",
+  "t": "Hai ca sĩ đã cùng song ca một bài hát tuyệt đẹp."
+ },
+ {
+  "w": "handicraft",
+  "p": "n",
+  "i": "/ˈhændikræft/",
+  "m": "nghề thủ công",
+  "e": "Weaving baskets is a traditional handicraft in this village.",
+  "t": "Đan giỏ là một nghề thủ công truyền thống ở làng này."
+ },
+ {
+  "w": "lacquer",
+  "p": "n",
+  "i": "/ˈlækər/",
+  "m": "sơn mài",
+  "e": "Vietnamese lacquer paintings are famous for their deep colors.",
+  "t": "Tranh sơn mài Việt Nam nổi tiếng với màu sắc sâu lắng."
+ },
+ {
+  "w": "filmmaker",
+  "p": "n",
+  "i": "/ˈfɪlmmeɪkər/",
+  "m": "nhà làm phim",
+  "e": "The young filmmaker won a prize for her first movie.",
+  "t": "Nhà làm phim trẻ đã giành giải thưởng cho bộ phim đầu tay."
+ },
+ {
+  "w": "harmony",
+  "p": "n",
+  "i": "/ˈhɑːrməni/",
+  "m": "hòa âm, sự hài hòa",
+  "e": "The choir sang in perfect harmony.",
+  "t": "Dàn hợp xướng hát hòa âm hoàn hảo."
+ },
+ {
+  "w": "acclaimed",
+  "p": "adj",
+  "i": "/əˈkleɪmd/",
+  "m": "được ca ngợi",
+  "e": "He is a highly acclaimed director from Japan.",
+  "t": "Ông là một đạo diễn rất được ca ngợi đến từ Nhật Bản."
+ },
+ {
+  "w": "acoustic",
+  "p": "adj",
+  "i": "/əˈkuːstɪk/",
+  "m": "(nhạc cụ) mộc",
+  "e": "He played an acoustic guitar at the small cafe.",
+  "t": "Anh ấy chơi đàn ghi-ta mộc ở quán cà phê nhỏ."
+ },
+ {
+  "w": "literary",
+  "p": "adj",
+  "i": "/ˈlɪtəreri/",
+  "m": "thuộc văn học",
+  "e": "The novel won a major literary prize last year.",
+  "t": "Cuốn tiểu thuyết đã giành một giải thưởng văn học lớn năm ngoái."
+ },
+ {
+  "w": "symbolize",
+  "p": "v",
+  "i": "/ˈsɪmbəlaɪz/",
+  "m": "tượng trưng cho",
+  "e": "The lotus flowers in her paintings symbolize purity.",
+  "t": "Những bông sen trong tranh của cô ấy tượng trưng cho sự thuần khiết."
+ },
+ {
+  "w": "interpret",
+  "p": "v",
+  "i": "/ɪnˈtɜːrprɪt/",
+  "m": "diễn giải, thể hiện",
+  "e": "Each actor tries to interpret the role in a new way.",
+  "t": "Mỗi diễn viên cố gắng thể hiện vai diễn theo một cách mới."
+ },
+ {
+  "w": "sell out",
+  "p": "v",
+  "i": "/sel ˈaʊt/",
+  "m": "bán hết vé",
+  "e": "Tickets for the show usually sell out within hours.",
+  "t": "Vé xem buổi diễn thường bán hết chỉ trong vài giờ."
  }
 ]

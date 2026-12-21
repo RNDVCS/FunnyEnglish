@@ -350,5 +350,133 @@
   "m": "cài đặt, thiết lập",
   "e": "It only took ten minutes to set up the new computer.",
   "t": "Chỉ mất mười phút để cài đặt chiếc máy tính mới."
+ },
+ {
+  "w": "disk",
+  "p": "n",
+  "i": "/dɪsk/",
+  "m": "đĩa (lưu trữ)",
+  "e": "All my old photos are saved on this disk.",
+  "t": "Tất cả ảnh cũ của tôi được lưu trên chiếc đĩa này."
+ },
+ {
+  "w": "fax",
+  "p": "n",
+  "i": "/fæks/",
+  "m": "bản fax, máy fax",
+  "e": "The office still sends some documents by fax.",
+  "t": "Văn phòng vẫn gửi một số tài liệu bằng fax."
+ },
+ {
+  "w": "hand-held",
+  "p": "adj",
+  "i": "/ˈhændheld/",
+  "m": "cầm tay",
+  "e": "He plays games on a small hand-held console.",
+  "t": "Anh ấy chơi trò chơi trên một máy chơi game cầm tay nhỏ."
+ },
+ {
+  "w": "transfer",
+  "p": "v",
+  "i": "/trænsˈfɜːr/",
+  "m": "chuyển (dữ liệu)",
+  "e": "You can transfer the photos from your phone to your laptop.",
+  "t": "Bạn có thể chuyển ảnh từ điện thoại sang máy tính xách tay."
+ },
+ {
+  "w": "dial",
+  "p": "v",
+  "i": "/ˈdaɪəl/",
+  "m": "quay số, bấm số",
+  "e": "Dial this number if you need technical help.",
+  "t": "Hãy bấm số này nếu bạn cần hỗ trợ kỹ thuật."
+ },
+ {
+  "w": "switch on",
+  "p": "phr",
+  "i": "/swɪtʃ ˈɑːn/",
+  "m": "bật (máy)",
+  "e": "Switch on the computer and wait for a moment.",
+  "t": "Hãy bật máy tính lên và đợi một lát."
+ },
+ {
+  "w": "backup",
+  "p": "n",
+  "i": "/ˈbækʌp/",
+  "m": "bản sao lưu",
+  "e": "Always keep a backup of your important files.",
+  "t": "Luôn giữ một bản sao lưu các tệp quan trọng của bạn."
+ },
+ {
+  "w": "audio",
+  "p": "n",
+  "i": "/ˈɔːdioʊ/",
+  "m": "âm thanh",
+  "e": "The audio in this video is not very clear.",
+  "t": "Âm thanh trong video này không rõ lắm."
+ },
+ {
+  "w": "filter",
+  "p": "n",
+  "i": "/ˈfɪltər/",
+  "m": "bộ lọc",
+  "e": "She added a filter to the photo before posting it.",
+  "t": "Cô ấy thêm bộ lọc vào bức ảnh trước khi đăng."
+ },
+ {
+  "w": "format",
+  "p": "n",
+  "i": "/ˈfɔːrmæt/",
+  "m": "định dạng",
+  "e": "Please save the file in a different format.",
+  "t": "Vui lòng lưu tệp ở một định dạng khác."
+ },
+ {
+  "w": "wire",
+  "p": "n",
+  "i": "/waɪər/",
+  "m": "dây điện",
+  "e": "Connect the red wire to the battery.",
+  "t": "Hãy nối dây màu đỏ vào cục pin."
+ },
+ {
+  "w": "motor",
+  "p": "n",
+  "i": "/ˈmoʊtər/",
+  "m": "động cơ, mô-tơ",
+  "e": "This toy car has a small electric motor.",
+  "t": "Chiếc ô tô đồ chơi này có một động cơ điện nhỏ."
+ },
+ {
+  "w": "radar",
+  "p": "n",
+  "i": "/ˈreɪdɑːr/",
+  "m": "ra-đa",
+  "e": "The ship appeared on the radar screen.",
+  "t": "Con tàu xuất hiện trên màn hình ra-đa."
+ },
+ {
+  "w": "mechanical",
+  "p": "adj",
+  "i": "/məˈkænɪkəl/",
+  "m": "(thuộc) máy móc, cơ khí",
+  "e": "The flight was delayed because of a mechanical problem.",
+  "t": "Chuyến bay bị hoãn do sự cố máy móc."
+ },
+ {
+  "w": "compact",
+  "p": "adj",
+  "i": "/kəmˈpækt/",
+  "m": "nhỏ gọn",
+  "e": "This compact camera fits easily in your pocket.",
+  "t": "Chiếc máy ảnh nhỏ gọn này dễ dàng bỏ vừa túi của bạn."
+ },
+ {
+  "w": "flash drive",
+  "p": "n",
+  "i": "/ˈflæʃ draɪv/",
+  "m": "ổ USB",
+  "e": "I copied all my homework onto a flash drive.",
+  "t": "Tôi đã sao chép tất cả bài tập về nhà vào một chiếc USB."
  }
 ]

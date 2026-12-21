@@ -350,5 +350,133 @@
   "m": "thất thường",
   "e": "Farmers are struggling with increasingly erratic rainfall.",
   "t": "Nông dân đang chật vật với lượng mưa ngày càng thất thường."
+ },
+ {
+  "w": "withstand",
+  "p": "v",
+  "i": "/wɪðˈstænd/",
+  "m": "chịu được, chống chọi",
+  "e": "The new houses are designed to withstand strong typhoons.",
+  "t": "Những ngôi nhà mới được thiết kế để chịu được các cơn bão mạnh."
+ },
+ {
+  "w": "hazard",
+  "p": "n",
+  "i": "/ˈhæzərd/",
+  "m": "mối nguy hiểm",
+  "e": "Rising sea levels pose a serious hazard to coastal cities.",
+  "t": "Mực nước biển dâng gây ra mối nguy nghiêm trọng cho các thành phố ven biển."
+ },
+ {
+  "w": "irrigation",
+  "p": "n",
+  "i": "/ˌɪrɪˈɡeɪʃən/",
+  "m": "sự tưới tiêu, thủy lợi",
+  "e": "Farmers rely on irrigation when the rainy season arrives late.",
+  "t": "Nông dân phải dựa vào thủy lợi khi mùa mưa đến muộn."
+ },
+ {
+  "w": "reservoir",
+  "p": "n",
+  "i": "/ˈrezərvwɑːr/",
+  "m": "hồ chứa nước",
+  "e": "Water levels in the reservoir have dropped sharply this summer.",
+  "t": "Mực nước trong hồ chứa đã giảm mạnh vào mùa hè này."
+ },
+ {
+  "w": "drainage",
+  "p": "n",
+  "i": "/ˈdreɪnɪdʒ/",
+  "m": "sự thoát nước",
+  "e": "Poor drainage caused the streets to flood after heavy rain.",
+  "t": "Hệ thống thoát nước kém khiến đường phố ngập sau mưa lớn."
+ },
+ {
+  "w": "dehydration",
+  "p": "n",
+  "i": "/ˌdiːhaɪˈdreɪʃən/",
+  "m": "sự mất nước (cơ thể)",
+  "e": "During the heatwave, many elderly people suffered from dehydration.",
+  "t": "Trong đợt nắng nóng, nhiều người cao tuổi bị mất nước."
+ },
+ {
+  "w": "climatic",
+  "p": "adj",
+  "i": "/klaɪˈmætɪk/",
+  "m": "thuộc về khí hậu",
+  "e": "Climatic conditions in the region have changed over the past century.",
+  "t": "Điều kiện khí hậu trong vùng đã thay đổi trong thế kỷ qua."
+ },
+ {
+  "w": "strand",
+  "p": "v",
+  "i": "/strænd/",
+  "m": "làm mắc kẹt",
+  "e": "The sudden snowstorm stranded hundreds of drivers on the highway.",
+  "t": "Trận bão tuyết bất ngờ khiến hàng trăm tài xế mắc kẹt trên đường cao tốc."
+ },
+ {
+  "w": "recede",
+  "p": "v",
+  "i": "/rɪˈsiːd/",
+  "m": "rút đi (nước lũ)",
+  "e": "The floodwaters finally began to recede after a week.",
+  "t": "Nước lũ cuối cùng cũng bắt đầu rút sau một tuần."
+ },
+ {
+  "w": "crumble",
+  "p": "v",
+  "i": "/ˈkrʌmbəl/",
+  "m": "vỡ vụn, sạt lở",
+  "e": "Without the trees, the riverbank began to crumble into the water.",
+  "t": "Không còn cây cối, bờ sông bắt đầu sạt lở xuống nước."
+ },
+ {
+  "w": "endure",
+  "p": "v",
+  "i": "/ɪnˈdʊr/",
+  "m": "chịu đựng",
+  "e": "Farmers had to endure months without a single drop of rain.",
+  "t": "Nông dân phải chịu đựng nhiều tháng không có một giọt mưa."
+ },
+ {
+  "w": "hydroelectric",
+  "p": "adj",
+  "i": "/ˌhaɪdroʊɪˈlektrɪk/",
+  "m": "thuộc thủy điện",
+  "e": "The hydroelectric dam supplies electricity to the whole province.",
+  "t": "Đập thủy điện cung cấp điện cho toàn tỉnh."
+ },
+ {
+  "w": "renewables",
+  "p": "n",
+  "i": "/rɪˈnuːəbəlz/",
+  "m": "năng lượng tái tạo",
+  "e": "The country now produces most of its electricity from renewables.",
+  "t": "Đất nước này hiện sản xuất phần lớn điện năng từ năng lượng tái tạo."
+ },
+ {
+  "w": "sea wall",
+  "p": "n",
+  "i": "/ˈsiː wɔːl/",
+  "m": "đê biển, tường chắn sóng",
+  "e": "The town built a sea wall to protect homes from storm waves.",
+  "t": "Thị trấn xây một con đê biển để bảo vệ nhà cửa khỏi sóng bão."
+ },
+ {
+  "w": "extreme weather",
+  "p": "n",
+  "i": "/ɪkˈstriːm ˈweðər/",
+  "m": "thời tiết cực đoan",
+  "e": "Extreme weather is becoming more frequent in many parts of the world.",
+  "t": "Thời tiết cực đoan đang trở nên thường xuyên hơn ở nhiều nơi trên thế giới."
+ },
+ {
+  "w": "imminent",
+  "p": "adj",
+  "i": "/ˈɪmɪnənt/",
+  "m": "sắp xảy ra",
+  "e": "Residents were warned that a powerful storm was imminent.",
+  "t": "Người dân được cảnh báo rằng một cơn bão mạnh sắp ập đến."
  }
 ]

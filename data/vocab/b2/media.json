@@ -350,5 +350,133 @@
   "m": "quảng bá, công khai",
   "e": "The band used social media to publicize their new album.",
   "t": "Ban nhạc dùng mạng xã hội để quảng bá album mới."
+ },
+ {
+  "w": "highlight",
+  "p": "v",
+  "i": "/ˈhaɪlaɪt/",
+  "m": "nêu bật, làm nổi bật",
+  "e": "The documentary aims to highlight the dangers of plastic waste.",
+  "t": "Bộ phim tài liệu nhằm nêu bật những nguy hại của rác thải nhựa."
+ },
+ {
+  "w": "circulate",
+  "p": "v",
+  "i": "/ˈsɜːrkjəleɪt/",
+  "m": "lan truyền",
+  "e": "False stories can circulate quickly on social media.",
+  "t": "Những câu chuyện sai sự thật có thể lan truyền nhanh chóng trên mạng xã hội."
+ },
+ {
+  "w": "report on",
+  "p": "v",
+  "i": "/rɪˈpɔːrt ɑːn/",
+  "m": "đưa tin về",
+  "e": "Journalists were sent to report on the floods.",
+  "t": "Các nhà báo được cử đi đưa tin về trận lũ."
+ },
+ {
+  "w": "feature",
+  "p": "v",
+  "i": "/ˈfiːtʃər/",
+  "m": "giới thiệu nổi bật",
+  "e": "Next month the magazine will feature a famous chef.",
+  "t": "Tháng tới tạp chí sẽ có bài giới thiệu nổi bật về một đầu bếp nổi tiếng."
+ },
+ {
+  "w": "factual",
+  "p": "adj",
+  "i": "/ˈfæktʃuəl/",
+  "m": "dựa trên sự thật",
+  "e": "The article gives a factual account of the accident.",
+  "t": "Bài báo tường thuật vụ tai nạn đúng theo sự thật."
+ },
+ {
+  "w": "balanced",
+  "p": "adj",
+  "i": "/ˈbælənst/",
+  "m": "cân bằng, khách quan",
+  "e": "Good journalists try to give a balanced view of events.",
+  "t": "Nhà báo giỏi cố gắng đưa ra cái nhìn khách quan về các sự kiện."
+ },
+ {
+  "w": "televised",
+  "p": "adj",
+  "i": "/ˈtelɪvaɪzd/",
+  "m": "được truyền hình",
+  "e": "Millions watched the televised debate between the candidates.",
+  "t": "Hàng triệu người đã xem cuộc tranh luận được truyền hình giữa các ứng viên."
+ },
+ {
+  "w": "trending",
+  "p": "adj",
+  "i": "/ˈtrendɪŋ/",
+  "m": "đang thịnh hành",
+  "e": "Her song quickly became a trending topic online.",
+  "t": "Bài hát của cô nhanh chóng trở thành chủ đề đang thịnh hành trên mạng."
+ },
+ {
+  "w": "bulletin",
+  "p": "n",
+  "i": "/ˈbʊlətɪn/",
+  "m": "bản tin",
+  "e": "We heard the news on the evening bulletin.",
+  "t": "Chúng tôi nghe tin đó trên bản tin buổi tối."
+ },
+ {
+  "w": "leaflet",
+  "p": "n",
+  "i": "/ˈliːflət/",
+  "m": "tờ rơi",
+  "e": "I picked up a leaflet about the new museum.",
+  "t": "Tôi đã lấy một tờ rơi giới thiệu về bảo tàng mới."
+ },
+ {
+  "w": "supplement",
+  "p": "n",
+  "i": "/ˈsʌplɪmənt/",
+  "m": "phụ trương (báo)",
+  "e": "The Sunday paper comes with a free travel supplement.",
+  "t": "Tờ báo Chủ nhật có kèm một phụ trương du lịch miễn phí."
+ },
+ {
+  "w": "accuracy",
+  "p": "n",
+  "i": "/ˈækjərəsi/",
+  "m": "độ chính xác",
+  "e": "Editors must check the accuracy of every story.",
+  "t": "Biên tập viên phải kiểm tra độ chính xác của mọi bài báo."
+ },
+ {
+  "w": "crossword",
+  "p": "n",
+  "i": "/ˈkrɔːswɜːrd/",
+  "m": "trò chơi ô chữ",
+  "e": "My grandfather does the newspaper crossword every morning.",
+  "t": "Ông tôi giải ô chữ trên báo mỗi sáng."
+ },
+ {
+  "w": "meme",
+  "p": "n",
+  "i": "/miːm/",
+  "m": "ảnh chế, meme",
+  "e": "The funny meme was shared by millions of people.",
+  "t": "Bức ảnh chế hài hước được hàng triệu người chia sẻ."
+ },
+ {
+  "w": "insider",
+  "p": "n",
+  "i": "/ˌɪnˈsaɪdər/",
+  "m": "người trong cuộc",
+  "e": "An insider told reporters about the secret plan.",
+  "t": "Một người trong cuộc đã kể với phóng viên về kế hoạch bí mật."
+ },
+ {
+  "w": "news feed",
+  "p": "n",
+  "i": "/ˈnuːz fiːd/",
+  "m": "bảng tin",
+  "e": "I saw the story on my news feed this morning.",
+  "t": "Tôi thấy câu chuyện đó trên bảng tin sáng nay."
  }
 ]

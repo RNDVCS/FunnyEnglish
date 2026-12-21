@@ -254,5 +254,69 @@
   "m": "đổi mới, sáng tạo",
   "e": "Companies that fail to innovate are quickly overtaken by competitors.",
   "t": "Những công ty không đổi mới sẽ nhanh chóng bị đối thủ vượt mặt."
+ },
+ {
+  "w": "quantitative",
+  "p": "adj",
+  "i": "/ˈkwɑntəˌteɪtɪv/",
+  "m": "định lượng",
+  "e": "Quantitative studies allow researchers to measure effects with greater precision.",
+  "t": "Các nghiên cứu định lượng cho phép nhà nghiên cứu đo lường tác động chính xác hơn."
+ },
+ {
+  "w": "replication",
+  "p": "n",
+  "i": "/ˌrɛpləˈkeɪʃən/",
+  "m": "sự lặp lại (thí nghiệm)",
+  "e": "Independent replication is essential before a new finding can be trusted.",
+  "t": "Việc lặp lại thí nghiệm một cách độc lập là thiết yếu trước khi một phát hiện mới được tin cậy."
+ },
+ {
+  "w": "validity",
+  "p": "n",
+  "i": "/vəˈlɪdəti/",
+  "m": "tính xác đáng, giá trị",
+  "e": "Small sample sizes call into question the validity of the results.",
+  "t": "Cỡ mẫu nhỏ khiến tính xác đáng của kết quả bị đặt dấu hỏi."
+ },
+ {
+  "w": "skepticism",
+  "p": "n",
+  "i": "/ˈskɛptəˌsɪzəm/",
+  "m": "sự hoài nghi",
+  "e": "Healthy skepticism is a vital part of the scientific mindset.",
+  "t": "Tinh thần hoài nghi lành mạnh là một phần quan trọng của tư duy khoa học."
+ },
+ {
+  "w": "misconception",
+  "p": "n",
+  "i": "/ˌmɪskənˈsɛpʃən/",
+  "m": "quan niệm sai lầm",
+  "e": "It is a common misconception that scientists always agree with one another.",
+  "t": "Một quan niệm sai lầm phổ biến là các nhà khoa học luôn đồng ý với nhau."
+ },
+ {
+  "w": "unravel",
+  "p": "v",
+  "i": "/ʌnˈrævəl/",
+  "m": "làm sáng tỏ, giải mã",
+  "e": "Scientists are still trying to unravel the mysteries of the human brain.",
+  "t": "Các nhà khoa học vẫn đang cố gắng làm sáng tỏ những bí ẩn của bộ não con người."
+ },
+ {
+  "w": "gene therapy",
+  "p": "n",
+  "i": "/ˈdʒin ˌθɛrəpi/",
+  "m": "liệu pháp gen",
+  "e": "Gene therapy offers hope to patients with previously incurable inherited diseases.",
+  "t": "Liệu pháp gen mang lại hy vọng cho bệnh nhân mắc các bệnh di truyền trước đây không thể chữa khỏi."
+ },
+ {
+  "w": "public funding",
+  "p": "n",
+  "i": "/ˈpʌblɪk ˈfʌndɪŋ/",
+  "m": "nguồn tài trợ công",
+  "e": "Basic research depends heavily on public funding because profits are uncertain.",
+  "t": "Nghiên cứu cơ bản phụ thuộc nhiều vào nguồn tài trợ công vì lợi nhuận không chắc chắn."
  }
 ]

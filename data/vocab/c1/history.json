@@ -350,5 +350,133 @@
   "m": "thuộc triều đại, vương triều",
   "e": "Dynastic marriages helped royal families form powerful alliances.",
   "t": "Những cuộc hôn nhân giữa các vương triều giúp các hoàng tộc tạo nên liên minh hùng mạnh."
+ },
+ {
+  "w": "burial",
+  "p": "n",
+  "i": "/ˈberiəl/",
+  "m": "sự chôn cất, mai táng",
+  "e": "Archaeologists discovered an ancient burial site near the river.",
+  "t": "Các nhà khảo cổ phát hiện một khu chôn cất cổ gần con sông."
+ },
+ {
+  "w": "warfare",
+  "p": "n",
+  "i": "/ˈwɔːrfer/",
+  "m": "chiến tranh, chiến trận",
+  "e": "Ancient warfare relied heavily on horses and simple weapons.",
+  "t": "Chiến tranh thời cổ đại phụ thuộc nhiều vào ngựa và vũ khí thô sơ."
+ },
+ {
+  "w": "invader",
+  "p": "n",
+  "i": "/ɪnˈveɪdər/",
+  "m": "kẻ xâm lược",
+  "e": "The invader was finally driven out of the country after ten years.",
+  "t": "Kẻ xâm lược cuối cùng đã bị đánh đuổi khỏi đất nước sau mười năm."
+ },
+ {
+  "w": "abolition",
+  "p": "n",
+  "i": "/ˌæbəˈlɪʃən/",
+  "m": "sự bãi bỏ",
+  "e": "The abolition of slavery changed the nation forever.",
+  "t": "Việc bãi bỏ chế độ nô lệ đã thay đổi đất nước mãi mãi."
+ },
+ {
+  "w": "plague",
+  "p": "n",
+  "i": "/pleɪɡ/",
+  "m": "bệnh dịch (hạch)",
+  "e": "A deadly plague swept through the medieval city in the summer.",
+  "t": "Một trận dịch hạch chết chóc đã càn quét thành phố thời trung cổ vào mùa hè."
+ },
+ {
+  "w": "exile",
+  "p": "n",
+  "i": "/ˈeɡzaɪl/",
+  "m": "sự lưu đày, lưu vong",
+  "e": "The defeated king spent the rest of his life in exile.",
+  "t": "Vị vua bại trận sống phần đời còn lại nơi lưu vong."
+ },
+ {
+  "w": "mythology",
+  "p": "n",
+  "i": "/mɪˈθɑːlədʒi/",
+  "m": "thần thoại",
+  "e": "Dragons play an important role in the mythology of many cultures.",
+  "t": "Rồng đóng vai trò quan trọng trong thần thoại của nhiều nền văn hóa."
+ },
+ {
+  "w": "patriot",
+  "p": "n",
+  "i": "/ˈpeɪtriət/",
+  "m": "người yêu nước",
+  "e": "He is remembered as a true patriot who died for his country.",
+  "t": "Ông được nhớ đến như một người yêu nước thực sự đã hy sinh vì tổ quốc."
+ },
+ {
+  "w": "remains",
+  "p": "n",
+  "i": "/rɪˈmeɪnz/",
+  "m": "tàn tích, di hài",
+  "e": "The remains of an old fortress still stand on the hill.",
+  "t": "Tàn tích của một pháo đài cổ vẫn còn đứng trên đồi."
+ },
+ {
+  "w": "tribute",
+  "p": "n",
+  "i": "/ˈtrɪbjuːt/",
+  "m": "cống phẩm, sự triều cống",
+  "e": "Conquered kingdoms had to pay tribute to the emperor every year.",
+  "t": "Các vương quốc bị chinh phục phải triều cống hoàng đế hằng năm."
+ },
+ {
+  "w": "unify",
+  "p": "v",
+  "i": "/ˈjuːnɪfaɪ/",
+  "m": "thống nhất",
+  "e": "The king fought for years to unify the divided country.",
+  "t": "Nhà vua đã chiến đấu nhiều năm để thống nhất đất nước bị chia cắt."
+ },
+ {
+  "w": "decipher",
+  "p": "v",
+  "i": "/dɪˈsaɪfər/",
+  "m": "giải mã",
+  "e": "Scholars spent decades trying to decipher the ancient writing.",
+  "t": "Các học giả đã mất hàng thập kỷ để cố giải mã chữ viết cổ."
+ },
+ {
+  "w": "persecute",
+  "p": "v",
+  "i": "/ˈpɜːrsɪkjuːt/",
+  "m": "ngược đãi, đàn áp",
+  "e": "The emperor began to persecute scholars who criticized him.",
+  "t": "Hoàng đế bắt đầu đàn áp những học giả chỉ trích ông."
+ },
+ {
+  "w": "archaeological",
+  "p": "adj",
+  "i": "/ˌɑːrkiəˈlɑːdʒɪkəl/",
+  "m": "thuộc về khảo cổ học",
+  "e": "The archaeological team uncovered pottery that is three thousand years old.",
+  "t": "Nhóm khảo cổ đã phát hiện đồ gốm có niên đại ba nghìn năm."
+ },
+ {
+  "w": "primitive",
+  "p": "adj",
+  "i": "/ˈprɪmətɪv/",
+  "m": "thô sơ, nguyên thủy",
+  "e": "Early humans made primitive tools from stone and bone.",
+  "t": "Người tiền sử đã làm ra những công cụ thô sơ từ đá và xương."
+ },
+ {
+  "w": "war-torn",
+  "p": "adj",
+  "i": "/ˈwɔːr tɔːrn/",
+  "m": "bị chiến tranh tàn phá",
+  "e": "Thousands of refugees fled the war-torn region in search of safety.",
+  "t": "Hàng nghìn người tị nạn đã rời bỏ vùng bị chiến tranh tàn phá để tìm nơi an toàn."
  }
 ]

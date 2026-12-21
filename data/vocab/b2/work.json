@@ -366,5 +366,117 @@
   "m": "lời mời làm việc",
   "e": "She accepted a job offer from a bank in Singapore.",
   "t": "Cô ấy đã nhận lời mời làm việc của một ngân hàng ở Singapore."
+ },
+ {
+  "w": "proposal",
+  "p": "n",
+  "i": "/prəˈpoʊzl/",
+  "m": "bản đề xuất",
+  "e": "The manager accepted my proposal for a new project.",
+  "t": "Quản lý đã chấp nhận bản đề xuất dự án mới của tôi."
+ },
+ {
+  "w": "cubicle",
+  "p": "n",
+  "i": "/ˈkjuːbɪkl/",
+  "m": "ô làm việc ngăn vách",
+  "e": "He spends eight hours a day in a small cubicle.",
+  "t": "Anh ấy dành tám tiếng mỗi ngày trong một ô làm việc nhỏ."
+ },
+ {
+  "w": "open-plan",
+  "p": "adj",
+  "i": "/ˌoʊpənˈplæn/",
+  "m": "không gian mở, không vách ngăn",
+  "e": "Our company moved to an open-plan office last year.",
+  "t": "Công ty chúng tôi chuyển sang văn phòng không gian mở năm ngoái."
+ },
+ {
+  "w": "coordinate",
+  "p": "v",
+  "i": "/koʊˈɔːrdɪneɪt/",
+  "m": "điều phối",
+  "e": "She coordinates the work of three different teams.",
+  "t": "Cô ấy điều phối công việc của ba nhóm khác nhau."
+ },
+ {
+  "w": "cooperate",
+  "p": "v",
+  "i": "/koʊˈɑːpəreɪt/",
+  "m": "hợp tác",
+  "e": "The two departments must cooperate to finish on time.",
+  "t": "Hai phòng ban phải hợp tác để hoàn thành đúng hạn."
+ },
+ {
+  "w": "warehouse",
+  "p": "n",
+  "i": "/ˈwerhaʊs/",
+  "m": "nhà kho",
+  "e": "He works night shifts at a large warehouse.",
+  "t": "Anh ấy làm ca đêm ở một nhà kho lớn."
+ },
+ {
+  "w": "unpaid",
+  "p": "adj",
+  "i": "/ˌʌnˈpeɪd/",
+  "m": "không được trả lương",
+  "e": "Many students do unpaid work to gain experience.",
+  "t": "Nhiều sinh viên làm việc không lương để lấy kinh nghiệm."
+ },
+ {
+  "w": "administrative",
+  "p": "adj",
+  "i": "/ədˈmɪnɪstreɪtɪv/",
+  "m": "thuộc hành chính",
+  "e": "She handles all the administrative tasks in the office.",
+  "t": "Cô ấy lo mọi công việc hành chính trong văn phòng."
+ },
+ {
+  "w": "janitor",
+  "p": "n",
+  "i": "/ˈdʒænɪtər/",
+  "m": "người lao công, người trông coi tòa nhà",
+  "e": "The janitor locks the building every night at ten.",
+  "t": "Người lao công khóa cửa tòa nhà lúc mười giờ mỗi tối."
+ },
+ {
+  "w": "efficiency",
+  "p": "n",
+  "i": "/ɪˈfɪʃənsi/",
+  "m": "hiệu quả, năng suất",
+  "e": "The new software has improved our efficiency.",
+  "t": "Phần mềm mới đã nâng cao hiệu quả làm việc của chúng tôi."
+ },
+ {
+  "w": "deputy",
+  "p": "n",
+  "i": "/ˈdepjuti/",
+  "m": "phó, cấp phó",
+  "e": "The deputy manager runs the store when the boss is away.",
+  "t": "Phó quản lý điều hành cửa hàng khi sếp vắng mặt."
+ },
+ {
+  "w": "human resources",
+  "p": "n",
+  "i": "/ˌhjuːmən ˈriːsɔːrsɪz/",
+  "m": "phòng nhân sự",
+  "e": "Please send your application to human resources.",
+  "t": "Vui lòng gửi đơn ứng tuyển của bạn đến phòng nhân sự."
+ },
+ {
+  "w": "pay raise",
+  "p": "n",
+  "i": "/ˈpeɪ reɪz/",
+  "m": "sự tăng lương",
+  "e": "After two years, she finally asked for a pay raise.",
+  "t": "Sau hai năm, cuối cùng cô ấy cũng đề nghị tăng lương."
+ },
+ {
+  "w": "draw up",
+  "p": "phr",
+  "i": "/drɔː ˈʌp/",
+  "m": "soạn thảo, lập ra",
+  "e": "The lawyer will draw up a new contract for us.",
+  "t": "Luật sư sẽ soạn thảo một hợp đồng mới cho chúng tôi."
  }
 ]

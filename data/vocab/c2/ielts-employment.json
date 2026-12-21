@@ -254,5 +254,69 @@
   "m": "hai người chia nhau một công việc",
   "e": "Job sharing allows parents to balance their careers with childcare.",
   "t": "Việc chia sẻ công việc cho phép các bậc cha mẹ cân bằng sự nghiệp với việc chăm con."
+ },
+ {
+  "w": "thankless",
+  "p": "adj",
+  "i": "/ˈθæŋkləs/",
+  "m": "bạc bẽo, không được ghi nhận",
+  "e": "Care work is often a thankless and poorly paid occupation.",
+  "t": "Công việc chăm sóc thường là một nghề bạc bẽo và được trả lương thấp."
+ },
+ {
+  "w": "arduous",
+  "p": "adj",
+  "i": "/ˈɑrdʒuəs/",
+  "m": "gian khổ, nặng nhọc",
+  "e": "Miners endure arduous conditions for relatively modest pay.",
+  "t": "Thợ mỏ chịu đựng điều kiện làm việc nặng nhọc với mức lương khá khiêm tốn."
+ },
+ {
+  "w": "tokenism",
+  "p": "n",
+  "i": "/ˈtoʊkəˌnɪzəm/",
+  "m": "sự làm cho có, tính hình thức",
+  "e": "Appointing a single woman to the board may amount to mere tokenism.",
+  "t": "Việc bổ nhiệm duy nhất một phụ nữ vào hội đồng quản trị có thể chỉ mang tính hình thức."
+ },
+ {
+  "w": "unemployable",
+  "p": "adj",
+  "i": "/ˌʌnɪmˈplɔɪəbəl/",
+  "m": "không thể kiếm được việc",
+  "e": "Without basic digital skills, older workers risk becoming unemployable.",
+  "t": "Không có kỹ năng số cơ bản, người lao động lớn tuổi có nguy cơ không thể tìm được việc làm."
+ },
+ {
+  "w": "workfare",
+  "p": "n",
+  "i": "/ˈwɜrkˌfɛr/",
+  "m": "chế độ làm việc đổi trợ cấp",
+  "e": "Under workfare schemes, the unemployed must work in exchange for benefits.",
+  "t": "Theo các chương trình làm việc đổi trợ cấp, người thất nghiệp phải làm việc để được nhận trợ cấp."
+ },
+ {
+  "w": "slog",
+  "p": "v",
+  "i": "/slɑɡ/",
+  "m": "làm việc cật lực, vất vả",
+  "e": "Junior lawyers often slog through eighty-hour weeks to secure promotion.",
+  "t": "Các luật sư trẻ thường làm việc cật lực tám mươi giờ mỗi tuần để được thăng chức."
+ },
+ {
+  "w": "hustle culture",
+  "p": "n",
+  "i": "/ˈhʌsəl ˌkʌltʃər/",
+  "m": "văn hóa cày cuốc",
+  "e": "Hustle culture glorifies overwork and leaves little time for family.",
+  "t": "Văn hóa cày cuốc tôn vinh việc làm quá sức và để lại rất ít thời gian cho gia đình."
+ },
+ {
+  "w": "quiet quitting",
+  "p": "n",
+  "i": "/ˈkwaɪət ˈkwɪtɪŋ/",
+  "m": "việc làm cầm chừng",
+  "e": "Quiet quitting reflects widespread disillusionment with demanding employers.",
+  "t": "Xu hướng làm việc cầm chừng phản ánh sự vỡ mộng lan rộng với những nhà tuyển dụng đòi hỏi quá cao."
  }
 ]

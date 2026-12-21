@@ -254,5 +254,69 @@
   "m": "phá rừng",
   "e": "Large areas of land were deforested to grow palm oil.",
   "t": "Nhiều vùng đất rộng lớn đã bị phá rừng để trồng cọ dầu."
+ },
+ {
+  "w": "fuel-efficient",
+  "p": "adj",
+  "i": "/ˈfjuːəl ɪˌfɪʃənt/",
+  "m": "tiết kiệm nhiên liệu",
+  "e": "Fuel-efficient cars produce less pollution than older models.",
+  "t": "Những chiếc xe tiết kiệm nhiên liệu thải ra ít ô nhiễm hơn các mẫu xe cũ."
+ },
+ {
+  "w": "drastic",
+  "p": "adj",
+  "i": "/ˈdræstɪk/",
+  "m": "quyết liệt, mạnh mẽ",
+  "e": "Governments must take drastic action to cut emissions.",
+  "t": "Các chính phủ phải hành động quyết liệt để cắt giảm khí thải."
+ },
+ {
+  "w": "minimize",
+  "p": "v",
+  "i": "/ˈmɪnəmaɪz/",
+  "m": "giảm thiểu",
+  "e": "Factories should minimize the amount of waste they produce.",
+  "t": "Các nhà máy nên giảm thiểu lượng chất thải mà họ tạo ra."
+ },
+ {
+  "w": "contaminated",
+  "p": "adj",
+  "i": "/kənˈtæməneɪtɪd/",
+  "m": "bị nhiễm bẩn, bị ô nhiễm",
+  "e": "Drinking contaminated water can make people seriously ill.",
+  "t": "Uống nước bị nhiễm bẩn có thể khiến người ta bị bệnh nặng."
+ },
+ {
+  "w": "waste management",
+  "p": "n",
+  "i": "/ˈweɪst ˌmænɪdʒmənt/",
+  "m": "quản lý chất thải",
+  "e": "Good waste management keeps our cities clean and healthy.",
+  "t": "Quản lý chất thải tốt giữ cho các thành phố của chúng ta sạch sẽ và lành mạnh."
+ },
+ {
+  "w": "acid rain",
+  "p": "n",
+  "i": "/ˌæsɪd ˈreɪn/",
+  "m": "mưa axit",
+  "e": "Acid rain can damage forests, lakes and old buildings.",
+  "t": "Mưa axit có thể làm hại rừng, hồ và các tòa nhà cổ."
+ },
+ {
+  "w": "dispose",
+  "p": "v",
+  "i": "/dɪˈspoʊz/",
+  "m": "vứt bỏ, xử lý (rác thải)",
+  "e": "Households should dispose of old batteries safely.",
+  "t": "Các hộ gia đình nên xử lý pin cũ một cách an toàn."
+ },
+ {
+  "w": "non-toxic",
+  "p": "adj",
+  "i": "/ˌnɑːnˈtɑːksɪk/",
+  "m": "không độc hại",
+  "e": "Many shops now sell non-toxic cleaning products.",
+  "t": "Nhiều cửa hàng hiện nay bán các sản phẩm tẩy rửa không độc hại."
  }
 ]

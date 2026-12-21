@@ -350,5 +350,133 @@
   "m": "đang giảm giá; được bán",
   "e": "These jackets are on sale for half price.",
   "t": "Những chiếc áo khoác này đang được giảm nửa giá."
+ },
+ {
+  "w": "sum",
+  "p": "n",
+  "i": "/sʌm/",
+  "m": "khoản (tiền)",
+  "e": "He spent a large sum of money on a new car.",
+  "t": "Anh ấy đã chi một khoản tiền lớn để mua xe mới."
+ },
+ {
+  "w": "salesman",
+  "p": "n",
+  "i": "/ˈseɪlzmən/",
+  "m": "nhân viên bán hàng (nam)",
+  "e": "The salesman showed us the newest phones.",
+  "t": "Người bán hàng cho chúng tôi xem những chiếc điện thoại mới nhất."
+ },
+ {
+  "w": "credit",
+  "p": "n",
+  "i": "/ˈkredɪt/",
+  "m": "tín dụng, sự mua chịu",
+  "e": "Can I buy this sofa on credit?",
+  "t": "Tôi có thể mua trả góp chiếc ghế sofa này không?"
+ },
+ {
+  "w": "signature",
+  "p": "n",
+  "i": "/ˈsɪɡnətʃər/",
+  "m": "chữ ký",
+  "e": "Please put your signature at the bottom of the receipt.",
+  "t": "Vui lòng ký tên ở cuối hóa đơn."
+ },
+ {
+  "w": "range",
+  "p": "n",
+  "i": "/reɪndʒ/",
+  "m": "loạt, nhiều loại",
+  "e": "This store sells a wide range of shoes.",
+  "t": "Cửa hàng này bán rất nhiều loại giày."
+ },
+ {
+  "w": "dozen",
+  "p": "n",
+  "i": "/ˈdʌzən/",
+  "m": "một tá (mười hai)",
+  "e": "I bought a dozen eggs at the supermarket.",
+  "t": "Tôi đã mua một tá trứng ở siêu thị."
+ },
+ {
+  "w": "stock",
+  "p": "n",
+  "i": "/stɑːk/",
+  "m": "hàng hóa trong kho",
+  "e": "The shop is getting new stock next week.",
+  "t": "Cửa hàng sẽ nhập hàng mới vào tuần sau."
+ },
+ {
+  "w": "dealer",
+  "p": "n",
+  "i": "/ˈdiːlər/",
+  "m": "đại lý, người buôn bán",
+  "e": "My uncle bought his car from a local dealer.",
+  "t": "Chú tôi mua xe ở một đại lý gần nhà."
+ },
+ {
+  "w": "self-service",
+  "p": "adj",
+  "i": "/ˌself ˈsɜːrvɪs/",
+  "m": "tự phục vụ",
+  "e": "The supermarket has self-service checkouts.",
+  "t": "Siêu thị có các quầy thanh toán tự phục vụ."
+ },
+ {
+  "w": "limited",
+  "p": "adj",
+  "i": "/ˈlɪmɪtɪd/",
+  "m": "có hạn, hạn chế",
+  "e": "The offer is only for a limited time.",
+  "t": "Ưu đãi chỉ áp dụng trong thời gian có hạn."
+ },
+ {
+  "w": "broke",
+  "p": "adj",
+  "i": "/broʊk/",
+  "m": "cháy túi, hết tiền",
+  "e": "I can't buy anything because I'm broke.",
+  "t": "Tôi không mua được gì vì tôi hết sạch tiền rồi."
+ },
+ {
+  "w": "damaged",
+  "p": "adj",
+  "i": "/ˈdæmɪdʒd/",
+  "m": "bị hư hỏng",
+  "e": "The box was damaged, so I took it back.",
+  "t": "Cái hộp bị hư hỏng nên tôi đã mang trả lại."
+ },
+ {
+  "w": "original",
+  "p": "adj",
+  "i": "/əˈrɪdʒənəl/",
+  "m": "ban đầu, gốc",
+  "e": "The original price of this coat was much higher.",
+  "t": "Giá gốc của chiếc áo khoác này cao hơn nhiều."
+ },
+ {
+  "w": "pick",
+  "p": "v",
+  "i": "/pɪk/",
+  "m": "chọn, lựa",
+  "e": "You can pick any two items for half price.",
+  "t": "Bạn có thể chọn hai món bất kỳ với giá một nửa."
+ },
+ {
+  "w": "opening hours",
+  "p": "n",
+  "i": "/ˈoʊpənɪŋ aʊərz/",
+  "m": "giờ mở cửa",
+  "e": "Please check the opening hours before you go.",
+  "t": "Hãy kiểm tra giờ mở cửa trước khi đi."
+ },
+ {
+  "w": "window shopping",
+  "p": "n",
+  "i": "/ˈwɪndoʊ ʃɑːpɪŋ/",
+  "m": "đi ngắm hàng (không mua)",
+  "e": "We went window shopping in the city center.",
+  "t": "Chúng tôi đi ngắm hàng ở trung tâm thành phố."
  }
 ]

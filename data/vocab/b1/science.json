@@ -350,5 +350,133 @@
   "m": "vô hình, không nhìn thấy được",
   "e": "Air is invisible, but we can feel it moving.",
   "t": "Không khí thì vô hình, nhưng ta có thể cảm nhận nó chuyển động."
+ },
+ {
+  "w": "depth",
+  "p": "n",
+  "i": "/depθ/",
+  "m": "độ sâu",
+  "e": "Scientists measured the depth of the lake.",
+  "t": "Các nhà khoa học đã đo độ sâu của hồ."
+ },
+ {
+  "w": "volume",
+  "p": "n",
+  "i": "/ˈvɑːljuːm/",
+  "m": "thể tích",
+  "e": "We measured the volume of water in the glass.",
+  "t": "Chúng tôi đo thể tích nước trong cốc."
+ },
+ {
+  "w": "unit",
+  "p": "n",
+  "i": "/ˈjuːnɪt/",
+  "m": "đơn vị (đo lường)",
+  "e": "The meter is a unit of length.",
+  "t": "Mét là một đơn vị đo chiều dài."
+ },
+ {
+  "w": "powder",
+  "p": "n",
+  "i": "/ˈpaʊdər/",
+  "m": "bột",
+  "e": "Mix the white powder with a little water.",
+  "t": "Trộn bột trắng với một ít nước."
+ },
+ {
+  "w": "mass",
+  "p": "n",
+  "i": "/mæs/",
+  "m": "khối lượng",
+  "e": "The mass of an object does not change in space.",
+  "t": "Khối lượng của một vật không thay đổi trong không gian."
+ },
+ {
+  "w": "angle",
+  "p": "n",
+  "i": "/ˈæŋɡəl/",
+  "m": "góc",
+  "e": "The light hits the mirror at an angle.",
+  "t": "Ánh sáng chiếu vào gương theo một góc nghiêng."
+ },
+ {
+  "w": "layer",
+  "p": "n",
+  "i": "/ˈleɪər/",
+  "m": "lớp",
+  "e": "The ozone layer protects the earth from harmful sunlight.",
+  "t": "Tầng ôzôn bảo vệ trái đất khỏi ánh nắng có hại."
+ },
+ {
+  "w": "diameter",
+  "p": "n",
+  "i": "/daɪˈæmɪtər/",
+  "m": "đường kính",
+  "e": "Measure the diameter of the circle with a ruler.",
+  "t": "Hãy đo đường kính của hình tròn bằng thước kẻ."
+ },
+ {
+  "w": "steel",
+  "p": "n",
+  "i": "/stiːl/",
+  "m": "thép",
+  "e": "Steel is made mostly from iron and carbon.",
+  "t": "Thép được làm chủ yếu từ sắt và cacbon."
+ },
+ {
+  "w": "crystal",
+  "p": "n",
+  "i": "/ˈkrɪstəl/",
+  "m": "tinh thể",
+  "e": "Salt forms small crystals when the water dries.",
+  "t": "Muối tạo thành những tinh thể nhỏ khi nước khô đi."
+ },
+ {
+  "w": "exact",
+  "p": "adj",
+  "i": "/ɪɡˈzækt/",
+  "m": "chính xác",
+  "e": "We need the exact temperature of the liquid.",
+  "t": "Chúng ta cần biết nhiệt độ chính xác của chất lỏng."
+ },
+ {
+  "w": "mathematical",
+  "p": "adj",
+  "i": "/ˌmæθəˈmætɪkəl/",
+  "m": "thuộc toán học",
+  "e": "Scientists use mathematical models to predict the weather.",
+  "t": "Các nhà khoa học dùng mô hình toán học để dự báo thời tiết."
+ },
+ {
+  "w": "approximately",
+  "p": "adv",
+  "i": "/əˈprɑːksɪmətli/",
+  "m": "khoảng, xấp xỉ",
+  "e": "Sunlight takes approximately eight minutes to reach the earth.",
+  "t": "Ánh sáng mặt trời mất khoảng tám phút để đến trái đất."
+ },
+ {
+  "w": "reflect",
+  "p": "v",
+  "i": "/rɪˈflekt/",
+  "m": "phản chiếu",
+  "e": "The moon reflects light from the sun.",
+  "t": "Mặt trăng phản chiếu ánh sáng từ mặt trời."
+ },
+ {
+  "w": "spin",
+  "p": "v",
+  "i": "/spɪn/",
+  "m": "quay, xoay tròn",
+  "e": "The earth spins around once every day.",
+  "t": "Trái đất tự quay một vòng mỗi ngày."
+ },
+ {
+  "w": "consist",
+  "p": "v",
+  "i": "/kənˈsɪst/",
+  "m": "gồm có, bao gồm",
+  "e": "Water consists of hydrogen and oxygen.",
+  "t": "Nước gồm có hiđrô và ôxy."
  }
 ]

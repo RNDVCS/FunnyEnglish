@@ -350,5 +350,133 @@
   "m": "bôi nhọ, vu khống thô bỉ",
   "e": "The blog spread scurrilous rumors about the candidate's family.",
   "t": "Trang blog lan truyền những tin đồn bôi nhọ về gia đình ứng viên."
+ },
+ {
+  "w": "slant",
+  "p": "n",
+  "i": "/slænt/",
+  "m": "góc nhìn thiên lệch",
+  "e": "The newspaper gave the story a strong political slant.",
+  "t": "Tờ báo đưa câu chuyện theo một góc nhìn thiên lệch rõ rệt về chính trị."
+ },
+ {
+  "w": "smear",
+  "p": "v",
+  "i": "/smɪr/",
+  "m": "bôi nhọ",
+  "e": "Rival outlets tried to smear the candidate with false rumors.",
+  "t": "Các cơ quan báo chí đối thủ tìm cách bôi nhọ ứng viên bằng những tin đồn sai sự thật."
+ },
+ {
+  "w": "doctored",
+  "p": "adj",
+  "i": "/ˈdɑːktərd/",
+  "m": "bị chỉnh sửa, làm giả",
+  "e": "The viral image turned out to be a doctored photograph.",
+  "t": "Hình ảnh lan truyền trên mạng hóa ra là một tấm ảnh đã bị chỉnh sửa."
+ },
+ {
+  "w": "contrarian",
+  "p": "n",
+  "i": "/kənˈtreriən/",
+  "m": "người hay đi ngược số đông",
+  "e": "The columnist enjoys playing the contrarian on every popular issue.",
+  "t": "Nhà bình luận thích đóng vai người đi ngược số đông trong mọi vấn đề được quan tâm."
+ },
+ {
+  "w": "provocateur",
+  "p": "n",
+  "i": "/proʊˌvɑːkəˈtɜːr/",
+  "m": "kẻ khiêu khích",
+  "e": "The talk show host built his career as a professional provocateur.",
+  "t": "Người dẫn chương trình gây dựng sự nghiệp như một kẻ khiêu khích chuyên nghiệp."
+ },
+ {
+  "w": "telegenic",
+  "p": "adj",
+  "i": "/ˌteləˈdʒenɪk/",
+  "m": "ăn hình (trên truyền hình)",
+  "e": "Producers wanted a young, telegenic presenter for the morning show.",
+  "t": "Nhà sản xuất muốn một người dẫn trẻ trung, ăn hình cho chương trình buổi sáng."
+ },
+ {
+  "w": "pithy",
+  "p": "adj",
+  "i": "/ˈpɪθi/",
+  "m": "súc tích, ngắn gọn mà sâu sắc",
+  "e": "Editors love a pithy quote that fits neatly into a headline.",
+  "t": "Biên tập viên rất thích một câu trích dẫn súc tích vừa vặn với dòng tít."
+ },
+ {
+  "w": "glib",
+  "p": "adj",
+  "i": "/ɡlɪb/",
+  "m": "trơn tru mà hời hợt",
+  "e": "The spokesperson gave a glib answer that satisfied no one.",
+  "t": "Người phát ngôn đưa ra một câu trả lời trơn tru nhưng hời hợt, chẳng làm ai hài lòng."
+ },
+ {
+  "w": "rebuttal",
+  "p": "n",
+  "i": "/rɪˈbʌtl/",
+  "m": "lời phản bác",
+  "e": "The minister published a furious rebuttal of the newspaper's claims.",
+  "t": "Bộ trưởng đã công bố lời phản bác giận dữ đối với những cáo buộc của tờ báo."
+ },
+ {
+  "w": "tip-off",
+  "p": "n",
+  "i": "/ˈtɪp ɔːf/",
+  "m": "tin mật báo",
+  "e": "Acting on an anonymous tip-off, reporters uncovered the bribery scheme.",
+  "t": "Nhờ một tin mật báo nặc danh, các phóng viên đã phanh phui đường dây hối lộ."
+ },
+ {
+  "w": "punditry",
+  "p": "n",
+  "i": "/ˈpʌndɪtri/",
+  "m": "lời bình luận của giới chuyên gia",
+  "e": "Cable news offers endless punditry but very little actual reporting.",
+  "t": "Các kênh tin tức truyền hình cáp đưa ra vô số lời bình luận nhưng rất ít tin tức thực sự."
+ },
+ {
+  "w": "fawning",
+  "p": "adj",
+  "i": "/ˈfɔːnɪŋ/",
+  "m": "xu nịnh, bợ đỡ",
+  "e": "The state channel aired a fawning interview with the president.",
+  "t": "Kênh truyền hình nhà nước phát sóng một cuộc phỏng vấn đầy xu nịnh với tổng thống."
+ },
+ {
+  "w": "hearsay",
+  "p": "n",
+  "i": "/ˈhɪrseɪ/",
+  "m": "lời đồn đại",
+  "e": "Responsible journalists do not publish stories based on mere hearsay.",
+  "t": "Nhà báo có trách nhiệm không đăng bài chỉ dựa trên lời đồn đại."
+ },
+ {
+  "w": "titillate",
+  "p": "v",
+  "i": "/ˈtɪtɪleɪt/",
+  "m": "kích thích sự tò mò (dung tục)",
+  "e": "Tabloid headlines are designed to titillate rather than inform.",
+  "t": "Tít báo lá cải được viết ra để kích thích sự tò mò hơn là để cung cấp thông tin."
+ },
+ {
+  "w": "talking head",
+  "p": "n",
+  "i": "/ˌtɔːkɪŋ ˈhed/",
+  "m": "khách mời bình luận trên truyền hình",
+  "e": "Every channel invited the same talking head to explain the crisis.",
+  "t": "Kênh nào cũng mời cùng một vị khách bình luận lên giải thích cuộc khủng hoảng."
+ },
+ {
+  "w": "trial by media",
+  "p": "n",
+  "i": "/ˌtraɪəl baɪ ˈmiːdiə/",
+  "m": "sự phán xét của truyền thông",
+  "e": "The footballer complained that he faced trial by media before any charges.",
+  "t": "Cầu thủ phàn nàn rằng anh đã bị truyền thông phán xét trước cả khi bị buộc tội."
  }
 ]
