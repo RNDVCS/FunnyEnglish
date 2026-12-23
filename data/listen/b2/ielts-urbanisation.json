@@ -245,8 +245,8 @@
   ]
  },
  {
-  "title": "Renting a Flat in the City Centre",
-  "vi": "Thuê căn hộ ở trung tâm thành phố",
+  "title": "Renting a Desk at a Co-working Space",
+  "vi": "Thuê chỗ ngồi tại không gian làm việc chung",
   "type": "enquiry",
   "sp": [
    {
@@ -258,48 +258,48 @@
     "g": "f"
    }
   ],
-  "text": "A: Good afternoon, City Homes Lettings, Oliver speaking. B: Hi, I'm calling about the one-bedroom flat on Canal Street that's advertised online. Is it still [available]? A: Yes, it is. It's on the fourth floor of a modern [tower] block, with great views of the skyline. B: Sounds nice. How much is the rent? A: Nine hundred and fifty pounds a month, plus a [deposit] of one month's rent. B: Is it [furnished]? A: Yes, fully. Water is included, but electricity and internet are extra. B: What's the area like? It's not too noisy, is it? A: It's quite [lively] at weekends, but the windows are double glazed. And the location is really [convenient]. The station is only a five-minute walk away. B: Is there any parking? A: No, I'm afraid not. But there's a secure [storage] room for bikes in the basement. B: That's fine. I don't drive anyway. Could I [view] the flat this week? A: How about Friday at half past twelve? B: Perfect. My name's Thao Nguyen.",
-  "tr": "A: Chào buổi chiều, công ty cho thuê nhà City Homes, Oliver nghe đây. B: Chào anh, tôi gọi về căn hộ một phòng ngủ trên đường Canal được đăng quảng cáo trên mạng. Căn hộ còn trống không ạ? A: Vâng, vẫn còn. Nó ở tầng bốn của một tòa nhà cao tầng hiện đại, nhìn ra đường chân trời thành phố rất đẹp. B: Nghe hay đấy. Tiền thuê bao nhiêu ạ? A: Chín trăm năm mươi bảng một tháng, cộng thêm tiền đặt cọc bằng một tháng tiền thuê. B: Căn hộ có sẵn đồ nội thất không? A: Có, đầy đủ. Tiền nước đã bao gồm, nhưng điện và internet thì tính riêng. B: Khu vực đó thế nào? Không ồn quá chứ? A: Cuối tuần thì khá nhộn nhịp, nhưng cửa sổ là loại kính hai lớp. Và vị trí thì rất thuận tiện. Nhà ga chỉ cách năm phút đi bộ. B: Có chỗ đỗ xe không? A: Rất tiếc là không. Nhưng dưới tầng hầm có một phòng cất xe đạp an toàn. B: Không sao. Dù sao tôi cũng không lái xe. Tuần này tôi có thể đến xem căn hộ được không? A: Thứ Sáu lúc mười hai giờ rưỡi được không ạ? B: Hoàn hảo. Tôi tên là Thảo Nguyễn.",
+  "text": "A: Good morning, Hive Workspace, Oliver speaking. B: Hi. I'm a freelance designer, and my flat is too small to work in, so I'd like to rent a [desk]. A: Sure. We have two options. A [flexible] desk means you sit wherever there's space, and it's ninety pounds a month. A fixed desk is your own [permanent] place with a locker, for a hundred and forty. B: I'd prefer the fixed one. Is the building open at weekends? A: Yes, members have [access] twenty-four hours a day with a key card. B: Great. Can I use the meeting rooms? A: You get five hours free each month. After that, it's eight pounds an hour. B: And is there parking? A: No, but we're very well [connected]. The tram stop is right outside, and there's secure bike [storage] in the basement. B: Perfect. Where exactly are you? A: Forty-five Canal Street, in a converted [warehouse]. B: Can I visit first? A: Of course. Come on Friday for a free trial day. Just bring some ID, and we can set up your [membership] then.",
+  "tr": "A: Chào buổi sáng, Hive Workspace, Oliver xin nghe. B: Chào anh. Tôi là nhà thiết kế tự do, mà căn hộ của tôi quá nhỏ để làm việc, nên tôi muốn thuê một chỗ ngồi làm việc. A: Vâng. Chúng tôi có hai lựa chọn. Chỗ ngồi linh hoạt nghĩa là chị ngồi bất cứ đâu còn trống, giá chín mươi bảng một tháng. Chỗ ngồi cố định là chỗ riêng lâu dài của chị, kèm một tủ khóa, giá một trăm bốn mươi bảng. B: Tôi thích chỗ cố định hơn. Tòa nhà có mở cửa cuối tuần không? A: Có, hội viên được ra vào hai mươi bốn giờ mỗi ngày bằng thẻ từ. B: Tuyệt. Tôi có được dùng phòng họp không? A: Mỗi tháng chị được miễn phí năm giờ. Sau đó là tám bảng một giờ. B: Còn chỗ đỗ xe thì sao? A: Không có, nhưng chỗ chúng tôi giao thông rất thuận tiện. Trạm xe điện ngay bên ngoài, và có kho để xe đạp an toàn dưới tầng hầm. B: Tuyệt vời. Chính xác thì các anh ở đâu? A: Số bốn mươi lăm phố Canal, trong một nhà kho cũ đã được cải tạo. B: Tôi có thể đến xem trước không? A: Tất nhiên. Thứ Sáu chị đến dùng thử miễn phí một ngày nhé. Chỉ cần mang theo giấy tờ tùy thân, và chúng tôi sẽ làm thẻ hội viên cho chị luôn.",
   "g": [
    {
+    "p": "n",
+    "i": "/dɛsk/",
+    "m": "bàn, chỗ ngồi làm việc"
+   },
+   {
     "p": "adj",
-    "i": "/əˈveɪləbəl/",
-    "m": "còn trống, sẵn có"
+    "i": "/ˈflɛksəbəl/",
+    "m": "linh hoạt"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈpɝmənənt/",
+    "m": "cố định, lâu dài"
    },
    {
     "p": "n",
-    "i": "/ˈtaʊɚ/",
-    "m": "tòa tháp (nhà cao tầng)"
-   },
-   {
-    "p": "n",
-    "i": "/dɪˈpɑzɪt/",
-    "m": "tiền đặt cọc"
+    "i": "/ˈæksɛs/",
+    "m": "quyền ra vào"
    },
    {
     "p": "adj",
-    "i": "/ˈfɝnɪʃt/",
-    "m": "có sẵn đồ nội thất"
-   },
-   {
-    "p": "adj",
-    "i": "/ˈlaɪvli/",
-    "m": "sôi động, nhộn nhịp"
-   },
-   {
-    "p": "adj",
-    "i": "/kənˈvinjənt/",
-    "m": "thuận tiện"
+    "i": "/kəˈnɛktɪd/",
+    "m": "được kết nối giao thông"
    },
    {
     "p": "n",
     "i": "/ˈstɔrɪdʒ/",
-    "m": "nơi cất giữ"
+    "m": "chỗ cất giữ"
    },
    {
-    "p": "v",
-    "i": "/vju/",
-    "m": "xem (nhà)"
+    "p": "n",
+    "i": "/ˈwɛrˌhaʊs/",
+    "m": "nhà kho"
+   },
+   {
+    "p": "n",
+    "i": "/ˈmɛmbərˌʃɪp/",
+    "m": "tư cách hội viên"
    }
   ]
  }

@@ -194,5 +194,112 @@
     "m": "sự cải tạo, phục hồi nhân cách"
    }
   ]
+ },
+ {
+  "title": "Tour: Inside a forensic science laboratory",
+  "vi": "Tham quan: Bên trong phòng thí nghiệm khoa học hình sự",
+  "type": "tour",
+  "text": "Good morning, and welcome to the regional forensic science laboratory. I'll be your guide for the next hour. Before we start, I'm afraid I'll have to ask you to leave your phones in the lockers, as photography isn't permitted beyond this point. Our first stop is the evidence reception area. Every item that arrives here is logged and sealed, because if the chain of custody is broken, the evidence may be [inadmissible] in court. Next door is the fingerprint unit. Contrary to what you see on television, matching prints is a [painstaking] process that can take days rather than seconds. Upstairs, you'll find the DNA laboratory. Here, even a single hair can help to identify a [culprit], or, just as importantly, to [exonerate] someone who has been wrongly accused. Staff wear protective suits at all times to avoid [contaminating] samples. Our final stop is the digital forensics team, who recover deleted messages and photos from seized phones. Their work has become [indispensable] in cases of fraud and drug [trafficking]. At the end, there'll be a chance to ask questions, but please don't ask about [ongoing] cases.",
+  "tr": "Chào buổi sáng và chào mừng các bạn đến phòng thí nghiệm khoa học hình sự khu vực. Tôi sẽ là hướng dẫn viên của các bạn trong một giờ tới. Trước khi bắt đầu, tôi e là phải đề nghị các bạn để điện thoại trong tủ khóa, vì từ đây trở đi không được phép chụp ảnh. Điểm dừng đầu tiên là khu tiếp nhận vật chứng. Mọi vật phẩm đến đây đều được ghi sổ và niêm phong, vì nếu chuỗi bảo quản vật chứng bị đứt quãng, vật chứng có thể không được chấp nhận tại tòa. Ngay bên cạnh là bộ phận vân tay. Trái với những gì bạn thấy trên truyền hình, việc đối chiếu dấu vân tay là một quá trình tỉ mỉ có thể mất nhiều ngày chứ không phải vài giây. Trên tầng là phòng thí nghiệm ADN. Ở đây, chỉ một sợi tóc cũng có thể giúp xác định thủ phạm, hoặc, quan trọng không kém, minh oan cho người bị buộc tội oan. Nhân viên luôn mặc đồ bảo hộ để tránh làm nhiễm bẩn mẫu vật. Điểm dừng cuối cùng là nhóm điều tra kỹ thuật số, những người khôi phục tin nhắn và ảnh đã bị xóa từ những chiếc điện thoại bị thu giữ. Công việc của họ đã trở nên không thể thiếu trong các vụ lừa đảo và buôn bán ma túy. Cuối buổi sẽ có thời gian để đặt câu hỏi, nhưng xin đừng hỏi về các vụ án đang được điều tra.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˌɪnədˈmɪsəbəl/",
+    "m": "không được chấp nhận làm chứng cứ"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈpeɪnzˌteɪkɪŋ/",
+    "m": "tỉ mỉ, công phu"
+   },
+   {
+    "p": "n",
+    "i": "/ˈkʌlprɪt/",
+    "m": "thủ phạm"
+   },
+   {
+    "p": "v",
+    "i": "/ɪɡˈzɑnəˌreɪt/",
+    "m": "minh oan"
+   },
+   {
+    "p": "v",
+    "i": "/kənˈtæməˌneɪtɪŋ/",
+    "m": "làm nhiễm bẩn"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌɪndɪˈspɛnsəbəl/",
+    "m": "không thể thiếu"
+   },
+   {
+    "p": "n",
+    "i": "/ˈtræfɪkɪŋ/",
+    "m": "sự buôn bán trái phép"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈɑnˌɡoʊɪŋ/",
+    "m": "đang diễn ra"
+   }
+  ]
+ },
+ {
+  "title": "Mapping Bicycle Theft on Campus",
+  "vi": "Lập bản đồ các vụ trộm xe đạp trong trường",
+  "type": "discussion",
+  "sp": [
+   {
+    "n": "Tutor",
+    "g": "m"
+   },
+   {
+    "n": "Chloe",
+    "g": "f"
+   },
+   {
+    "n": "Phong",
+    "g": "m"
+   }
+  ],
+  "text": "A: So, you've been mapping bicycle thefts around the campus. What patterns have emerged? B: The most striking one is that thefts are heavily [concentrated] near the library and the sports center. Those two areas account for over half the reported cases. C: And most of them happen in the evening, when there's hardly anyone around. A: Have you thought about why those spots are so [vulnerable]? C: We think it's partly the lighting. Both racks are in quite [secluded] corners, and there are no cameras. B: Though I'd be careful about assuming cameras would [deter] thieves. Some studies suggest offenders simply move somewhere else. A: That's what criminologists call [displacement]. It's worth discussing in your report. C: There's another problem too. We're relying on official reports, but lots of students don't bother to report a stolen bike. A: Yes, so your figures probably [underestimate] the real scale. B: Should we run a quick survey to fill that gap? A: I think that's [sensible], as long as you keep it anonymous. Victims are often embarrassed if they forgot to lock their bike.",
+  "tr": "A: Vậy là các em đã lập bản đồ các vụ trộm xe đạp quanh khuôn viên trường. Có những quy luật nào lộ ra? B: Điều nổi bật nhất là các vụ trộm tập trung dày đặc gần thư viện và trung tâm thể thao. Hai khu vực này chiếm hơn một nửa số vụ được báo cáo. C: Và phần lớn xảy ra vào buổi tối, khi hầu như không có ai xung quanh. A: Các em đã nghĩ xem vì sao những chỗ đó lại dễ bị nhắm tới như vậy chưa? C: Bọn em nghĩ một phần là do ánh sáng. Cả hai bãi để xe đều nằm ở những góc khá khuất, và không có camera. B: Dù vậy, tớ sẽ thận trọng khi cho rằng camera sẽ răn đe được kẻ trộm. Một số nghiên cứu cho thấy kẻ phạm tội chỉ đơn giản là chuyển sang chỗ khác. A: Đó là điều các nhà tội phạm học gọi là sự dịch chuyển tội phạm. Điều này đáng được bàn đến trong báo cáo của các em. C: Còn một vấn đề nữa. Bọn em đang dựa vào các báo cáo chính thức, nhưng nhiều sinh viên chẳng buồn trình báo khi bị mất xe. A: Đúng vậy, nên số liệu của các em có lẽ đã đánh giá thấp quy mô thực tế. B: Vậy bọn em có nên làm một khảo sát nhanh để lấp khoảng trống đó không ạ? A: Thầy nghĩ như vậy là hợp lý, miễn là giữ ẩn danh. Nạn nhân thường ngại ngùng nếu họ quên khóa xe.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˈkɑnsənˌtreɪtɪd/",
+    "m": "tập trung"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈvʌlnərəbəl/",
+    "m": "dễ bị nhắm tới, dễ tổn thương"
+   },
+   {
+    "p": "adj",
+    "i": "/sɪˈkludɪd/",
+    "m": "hẻo lánh, khuất"
+   },
+   {
+    "p": "v",
+    "i": "/dɪˈtɜr/",
+    "m": "răn đe, ngăn chặn"
+   },
+   {
+    "p": "n",
+    "i": "/dɪsˈpleɪsmənt/",
+    "m": "sự dịch chuyển tội phạm"
+   },
+   {
+    "p": "v",
+    "i": "/ˌʌndərˈɛstəˌmeɪt/",
+    "m": "đánh giá thấp"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈsɛnsəbəl/",
+    "m": "hợp lý"
+   }
+  ]
  }
 ]

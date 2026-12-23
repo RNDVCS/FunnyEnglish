@@ -238,5 +238,162 @@
     "m": "rành rành, trắng trợn"
    }
   ]
+ },
+ {
+  "title": "Weather Update for Sunday's City Marathon",
+  "vi": "Cập nhật thời tiết cho cuộc thi marathon thành phố ngày Chủ nhật",
+  "type": "weather",
+  "text": "Good evening. Here's the forecast for this weekend, with a special focus on Sunday's city marathon. Saturday will be hot and sunny, with temperatures reaching a [scorching] thirty-six degrees by mid-afternoon. Overnight, cloud will build from the west, and we may see some light [drizzle] before dawn. That's actually good news for runners, as the race starts at five in the morning, when it should be noticeably cooler. However, [humidity] will remain very high, which makes it harder for the body to cool itself through sweat. Organizers are urging all participants to stay well [hydrated] and to listen to their bodies. If you feel dizzy or start to suffer muscle [cramps], slow down or stop at one of the medical tents along the route. By late morning, [gusts] of up to forty kilometers an hour are expected along the riverside section, so the final stretch could be a real test of [endurance]. Officials have said the race will not be [postponed] unless thunderstorms develop. Good luck to everyone taking part.",
+  "tr": "Chào buổi tối. Sau đây là dự báo thời tiết cuối tuần này, đặc biệt chú trọng vào cuộc thi marathon thành phố hôm Chủ nhật. Thứ Bảy trời sẽ nắng nóng, nhiệt độ lên tới mức nóng như thiêu ba mươi sáu độ vào giữa buổi chiều. Trong đêm, mây sẽ kéo đến từ phía tây, và có thể có mưa phùn nhẹ trước bình minh. Đó thực ra là tin tốt cho các vận động viên, vì cuộc đua bắt đầu lúc năm giờ sáng, khi trời sẽ mát hơn rõ rệt. Tuy nhiên, độ ẩm vẫn sẽ rất cao, khiến cơ thể khó tự làm mát bằng mồ hôi hơn. Ban tổ chức kêu gọi tất cả người tham gia uống đủ nước và lắng nghe cơ thể mình. Nếu bạn thấy chóng mặt hoặc bắt đầu bị chuột rút, hãy chạy chậm lại hoặc dừng ở một trong các lều y tế dọc tuyến đường. Đến cuối buổi sáng, dự kiến sẽ có những cơn gió giật lên tới bốn mươi ki-lô-mét một giờ dọc đoạn ven sông, nên chặng cuối có thể là một thử thách thực sự về sức bền. Ban tổ chức cho biết cuộc đua sẽ không bị hoãn trừ khi có giông bão. Chúc mọi người tham gia may mắn.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˈskɔrtʃɪŋ/",
+    "m": "nóng như thiêu đốt"
+   },
+   {
+    "p": "n",
+    "i": "/ˈdrɪzəl/",
+    "m": "mưa phùn"
+   },
+   {
+    "p": "n",
+    "i": "/hjuˈmɪdəti/",
+    "m": "độ ẩm"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈhaɪˌdreɪtɪd/",
+    "m": "đủ nước (cho cơ thể)"
+   },
+   {
+    "p": "n",
+    "i": "/kræmps/",
+    "m": "chứng chuột rút"
+   },
+   {
+    "p": "n",
+    "i": "/ɡʌsts/",
+    "m": "cơn gió giật"
+   },
+   {
+    "p": "n",
+    "i": "/ɛnˈdʊrəns/",
+    "m": "sức bền"
+   },
+   {
+    "p": "v",
+    "i": "/poʊstˈpoʊnd/",
+    "m": "hoãn lại"
+   }
+  ]
+ },
+ {
+  "title": "A Physiotherapist's Talk on Weekend Injuries",
+  "vi": "Bài nói chuyện của chuyên gia vật lý trị liệu về chấn thương cuối tuần",
+  "type": "talk",
+  "text": "Thanks for having me at the club tonight. As a [physiotherapist], I see the same injuries every Monday morning, mostly from people who sit at a desk all week and then play football or badminton flat out at the weekend. The most common problem is a strained [hamstring], the muscle at the back of the thigh. It usually happens when players sprint without warming up properly. The second is ankle and knee damage, especially torn [ligaments], which can keep you out of action for months. So what can you do? First, never skip the [warm-up]. Ten minutes of light jogging and dynamic stretches makes a huge difference. Second, build your fitness gradually. If you only play once a week, add a couple of short [cardio] sessions on other days. Third, don't play through pain. Too many people simply [disregard] the warning signs, and a minor strain becomes a serious tear. Finally, give your body time to [recover]. Rest isn't laziness, it's part of training. And if you're [prone] to injury, come and see me before things get worse.",
+  "tr": "Cảm ơn câu lạc bộ đã mời tôi đến tối nay. Là một chuyên gia vật lý trị liệu, sáng thứ Hai nào tôi cũng gặp những chấn thương giống nhau, chủ yếu từ những người ngồi bàn giấy cả tuần rồi cuối tuần lại chơi bóng đá hay cầu lông hết sức mình. Vấn đề phổ biến nhất là căng cơ gân kheo, tức là cơ ở mặt sau đùi. Nó thường xảy ra khi người chơi chạy nước rút mà không khởi động kỹ. Thứ hai là tổn thương ở mắt cá chân và đầu gối, đặc biệt là rách dây chằng, có thể khiến bạn phải nghỉ thi đấu hàng tháng trời. Vậy bạn có thể làm gì? Thứ nhất, đừng bao giờ bỏ qua phần khởi động. Mười phút chạy bộ nhẹ và các động tác giãn cơ chủ động tạo ra khác biệt rất lớn. Thứ hai, hãy nâng cao thể lực từ từ. Nếu bạn chỉ chơi một lần mỗi tuần, hãy thêm vài buổi tập tim mạch ngắn vào những ngày khác. Thứ ba, đừng cố chơi khi đang đau. Có quá nhiều người phớt lờ các dấu hiệu cảnh báo, và một chỗ căng cơ nhẹ trở thành một vết rách nghiêm trọng. Cuối cùng, hãy cho cơ thể thời gian để hồi phục. Nghỉ ngơi không phải là lười biếng, đó là một phần của việc tập luyện. Và nếu bạn dễ bị chấn thương, hãy đến gặp tôi trước khi mọi chuyện tệ hơn.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˌfɪzioʊˈθɛrəpɪst/",
+    "m": "chuyên gia vật lý trị liệu"
+   },
+   {
+    "p": "n",
+    "i": "/ˈhæmˌstrɪŋ/",
+    "m": "cơ gân kheo (sau đùi)"
+   },
+   {
+    "p": "n",
+    "i": "/ˈlɪɡəmənts/",
+    "m": "dây chằng"
+   },
+   {
+    "p": "n",
+    "i": "/ˈwɔrmˌʌp/",
+    "m": "phần khởi động"
+   },
+   {
+    "p": "n",
+    "i": "/ˈkɑrdioʊ/",
+    "m": "bài tập tim mạch"
+   },
+   {
+    "p": "v",
+    "i": "/ˌdɪsrɪˈɡɑrd/",
+    "m": "phớt lờ, coi nhẹ"
+   },
+   {
+    "p": "v",
+    "i": "/rɪˈkʌvər/",
+    "m": "hồi phục"
+   },
+   {
+    "p": "adj",
+    "i": "/proʊn/",
+    "m": "dễ bị, có xu hướng bị"
+   }
+  ]
+ },
+ {
+  "title": "Life as a Football Referee",
+  "vi": "Cuộc sống của một trọng tài bóng đá",
+  "type": "interview",
+  "sp": [
+   {
+    "n": "Hoang",
+    "g": "m"
+   },
+   {
+    "n": "Thanh Ha",
+    "g": "f"
+   }
+  ],
+  "text": "A: My guest today is one of the few women refereeing in the national league. Thanh Ha, what drew you to such a [thankless] job? B: It's not as thankless as people think. I played as a teenager, but I wasn't good enough to turn professional. Refereeing kept me close to the game. A: Fans can be brutal, though. Do you hear them [heckling] you? B: All the time. When forty thousand people are chanting against you, it's hard to ignore. But you learn to block it out and stay [composed]. A: What's the hardest decision to make? B: Penalties, without doubt. You have a split second to decide whether it was a genuine [foul] or a player diving. A: So players do try to [deceive] referees? B: Some do. The [seasoned] professionals are very clever at it. Good positioning helps a lot. A: Have you ever made a mistake that cost a team? B: Of course. The key is not to let one error shake your [confidence] for the rest of the match. A: And what keeps you going? B: Those rare games where nobody mentions the referee at all. That's when I know I've been [invisible] in the best sense.",
+  "tr": "A: Khách mời hôm nay của tôi là một trong số ít phụ nữ làm trọng tài ở giải vô địch quốc gia. Chị Thanh Hà, điều gì đã cuốn hút chị đến với một công việc bạc bẽo như vậy? B: Nó không bạc bẽo như mọi người nghĩ đâu. Hồi thiếu niên tôi có chơi bóng, nhưng không đủ giỏi để lên chuyên nghiệp. Làm trọng tài giúp tôi được gắn bó với bóng đá. A: Nhưng cổ động viên có thể rất tàn nhẫn. Chị có nghe thấy họ la ó chị không? B: Lúc nào cũng nghe. Khi bốn mươi nghìn người đang hô vang phản đối mình, thật khó mà phớt lờ. Nhưng mình học được cách gạt nó ra khỏi đầu và giữ bình tĩnh. A: Quyết định nào khó đưa ra nhất? B: Chắc chắn là phạt đền. Chị chỉ có một tích tắc để quyết định đó là một pha phạm lỗi thật hay cầu thủ ăn vạ. A: Vậy là cầu thủ có tìm cách đánh lừa trọng tài thật sao? B: Một số thì có. Những cầu thủ chuyên nghiệp dày dạn kinh nghiệm rất khéo trò này. Chọn vị trí đứng tốt giúp ích rất nhiều. A: Chị đã bao giờ mắc lỗi khiến một đội phải trả giá chưa? B: Tất nhiên rồi. Điều quan trọng là đừng để một sai sót làm lung lay sự tự tin của mình trong phần còn lại của trận đấu. A: Vậy điều gì giúp chị tiếp tục? B: Những trận hiếm hoi mà không ai nhắc gì đến trọng tài cả. Đó là lúc tôi biết mình đã vô hình theo nghĩa tốt đẹp nhất.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˈθæŋkləs/",
+    "m": "bạc bẽo, không được ghi nhận"
+   },
+   {
+    "p": "v",
+    "i": "/ˈhɛklɪŋ/",
+    "m": "la ó, chế giễu"
+   },
+   {
+    "p": "adj",
+    "i": "/kəmˈpoʊzd/",
+    "m": "bình tĩnh, điềm tĩnh"
+   },
+   {
+    "p": "n",
+    "i": "/faʊl/",
+    "m": "pha phạm lỗi"
+   },
+   {
+    "p": "v",
+    "i": "/dɪˈsiv/",
+    "m": "đánh lừa"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈsizənd/",
+    "m": "dày dạn kinh nghiệm"
+   },
+   {
+    "p": "n",
+    "i": "/ˈkɑnfədəns/",
+    "m": "sự tự tin"
+   },
+   {
+    "p": "adj",
+    "i": "/ɪnˈvɪzəbəl/",
+    "m": "vô hình, không ai để ý"
+   }
+  ]
  }
 ]

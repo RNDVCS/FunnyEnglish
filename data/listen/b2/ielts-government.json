@@ -240,56 +240,61 @@
   ]
  },
  {
-  "title": "Applying for a Community Grant",
-  "vi": "Xin tài trợ cho dự án cộng đồng",
+  "title": "Booking a Bulky Waste Collection",
+  "vi": "Đặt lịch thu gom rác cồng kềnh",
   "type": "enquiry",
   "sp": [
    {
-    "n": "Peter",
+    "n": "Mark",
     "g": "m"
    },
    {
-    "n": "Hanh",
+    "n": "Thu",
     "g": "f"
    }
   ],
-  "text": "A: Riverside Council, community funding team. Peter speaking. B: Hello. I run a small residents' group in Elm Park, and we'd like to apply for a community [grant]. A: Certainly. What's the project? B: We want to turn an empty piece of land into a garden, where older residents and children can grow vegetables together. A: That sounds very [worthwhile]. Groups can apply for up to five thousand pounds. B: Who decides which projects get [funding]? A: A panel of councillors and local residents. They look at how many people will [benefit] and whether the project offers good value for money. B: When's the [deadline]? A: Applications close on Friday the thirtieth of May. You'll need to include a [budget] showing exactly how you'll spend the money. B: Do we have to be a registered charity? A: No, but you need a bank account in the group's name and at least three people on your [committee]. B: We have five. A: Perfect. I'll email you the form. What's your name and address? B: Hanh Bui, twelve Elm Park Road.",
-  "tr": "A: Hội đồng thành phố Riverside, nhóm tài trợ cộng đồng. Peter nghe đây. B: Xin chào. Tôi điều hành một nhóm cư dân nhỏ ở Elm Park, và chúng tôi muốn xin một khoản tài trợ cộng đồng. A: Tất nhiên rồi. Dự án là gì vậy chị? B: Chúng tôi muốn biến một mảnh đất trống thành khu vườn, nơi người cao tuổi và trẻ em có thể cùng nhau trồng rau. A: Nghe rất đáng làm. Các nhóm có thể xin tối đa năm nghìn bảng. B: Ai quyết định dự án nào được cấp kinh phí? A: Một hội đồng gồm các ủy viên hội đồng thành phố và cư dân địa phương. Họ xem có bao nhiêu người được hưởng lợi và dự án có xứng đáng với số tiền bỏ ra không. B: Hạn chót là khi nào? A: Hồ sơ đóng vào thứ Sáu ngày ba mươi tháng Năm. Chị cần kèm theo một bản ngân sách cho thấy chính xác các chị sẽ chi tiền thế nào. B: Chúng tôi có phải là tổ chức từ thiện đã đăng ký không? A: Không, nhưng chị cần một tài khoản ngân hàng đứng tên nhóm và ít nhất ba người trong ban điều hành. B: Chúng tôi có năm người. A: Tuyệt. Tôi sẽ gửi mẫu đơn qua email cho chị. Cho tôi xin tên và địa chỉ của chị? B: Hạnh Bùi, số mười hai đường Elm Park.",
+  "text": "A: Northgate Council, waste services. Mark speaking. B: Hello. We're moving house next month, and I need to get rid of some large items. A: Certainly. We offer a [bulky] waste collection. What have you got? B: An old sofa, a broken fridge and two mattresses. A: Fridges need special handling, so there's an extra [charge]. B: How much will it be altogether? A: Twenty-five pounds for up to three items, plus fifteen for the fridge. B: Fine. Is there a [discount] for pensioners? My mother lives with me. A: Only if the account is in her name, I'm afraid. Our next free [slot] is Tuesday the ninth of May, between seven and two. B: Perfect. We live on the third floor, though. A: Then leave everything by the main entrance the night before, but don't [block] the pavement. Can I take your name and address? B: Thu Pham, flat six, fourteen Brook Road. A: Thanks. You'll get a [reference] number by text. And we [recycle] as much as we can, so very little ends up in [landfill].",
+  "tr": "A: Hội đồng thành phố Northgate, dịch vụ rác thải. Mark xin nghe. B: Xin chào. Tháng sau nhà tôi chuyển nhà, và tôi cần bỏ một số đồ lớn. A: Vâng. Chúng tôi có dịch vụ thu gom rác cồng kềnh. Chị có những gì? B: Một bộ sofa cũ, một tủ lạnh hỏng và hai tấm nệm. A: Tủ lạnh cần xử lý đặc biệt, nên sẽ có thêm một khoản phí. B: Tổng cộng hết bao nhiêu ạ? A: Hai mươi lăm bảng cho tối đa ba món, cộng mười lăm bảng cho tủ lạnh. B: Được ạ. Có giảm giá cho người hưởng lương hưu không? Mẹ tôi sống cùng tôi. A: Tiếc là chỉ khi tài khoản đứng tên bà thôi. Lịch trống gần nhất của chúng tôi là thứ Ba, ngày chín tháng Năm, từ bảy giờ đến hai giờ. B: Tuyệt. Nhưng nhà tôi ở tầng ba. A: Vậy chị để mọi thứ cạnh lối vào chính từ tối hôm trước, nhưng đừng chắn vỉa hè. Cho tôi xin tên và địa chỉ của chị? B: Thu Phạm, căn hộ số sáu, số mười bốn đường Brook. A: Cảm ơn chị. Chị sẽ nhận được mã số tham chiếu qua tin nhắn. Và chúng tôi tái chế nhiều nhất có thể, nên rất ít thứ bị đưa ra bãi chôn lấp.",
   "g": [
    {
-    "p": "n",
-    "i": "/ɡrænt/",
-    "m": "khoản tài trợ"
-   },
-   {
     "p": "adj",
-    "i": "/ˌwɝθˈwaɪl/",
-    "m": "đáng làm, bõ công"
+    "i": "/ˈbʌlki/",
+    "m": "cồng kềnh"
    },
    {
     "p": "n",
-    "i": "/ˈfʌndɪŋ/",
-    "m": "kinh phí, tài trợ"
+    "i": "/tʃɑrdʒ/",
+    "m": "khoản phí"
+   },
+   {
+    "p": "n",
+    "i": "/ˈdɪsˌkaʊnt/",
+    "m": "sự giảm giá"
+   },
+   {
+    "p": "n",
+    "i": "/slɑt/",
+    "m": "khung giờ trống"
    },
    {
     "p": "v",
-    "i": "/ˈbɛnəfɪt/",
-    "m": "được hưởng lợi"
+    "i": "/blɑk/",
+    "m": "chắn, cản lối"
    },
    {
     "p": "n",
-    "i": "/ˈdɛdˌlaɪn/",
-    "m": "hạn chót"
+    "i": "/ˈrɛfərəns/",
+    "m": "mã tham chiếu"
+   },
+   {
+    "p": "v",
+    "i": "/riˈsaɪkəl/",
+    "m": "tái chế"
    },
    {
     "p": "n",
-    "i": "/ˈbʌdʒɪt/",
-    "m": "bản ngân sách"
-   },
-   {
-    "p": "n",
-    "i": "/kəˈmɪti/",
-    "m": "ban điều hành, ủy ban"
+    "i": "/ˈlændˌfɪl/",
+    "m": "bãi chôn lấp rác"
    }
   ]
  }

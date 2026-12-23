@@ -235,46 +235,46 @@
   ]
  },
  {
-  "title": "Welcome Week Campus Tour",
-  "vi": "Tham quan khuôn viên trường trong Tuần đón tân sinh viên",
+  "title": "How to Write an Email to Your Teacher",
+  "vi": "Cách viết email cho giáo viên",
   "type": "guide",
-  "text": "Hello, everyone, and welcome to Thang Long University. I'm Hieu, a third-year student, and I'll be showing you around the [campus] this morning. On your left is the main building, where most of your [lectures] take place. The largest hall can [hold] four hundred students! Straight ahead is the library. During exam periods, it stays open until ten at night, so it's a great place to [concentrate]. Behind it, you'll find the [canteen]. Lunch there costs only twenty-five thousand dong, and the noodles are excellent. Please look at the notice board outside the main office every week, because any changes to your classes are [posted] there. Finally, don't forget to collect your student card before Friday. You'll need to bring a passport photo and your [acceptance] letter. Okay, let's move on to the sports hall.",
-  "tr": "Xin chào mọi người, chào mừng các bạn đến với Trường Đại học Thăng Long. Mình là Hiếu, sinh viên năm ba, và sáng nay mình sẽ dẫn các bạn đi tham quan khuôn viên trường. Bên trái các bạn là tòa nhà chính, nơi diễn ra phần lớn các buổi giảng của các bạn. Giảng đường lớn nhất có thể chứa bốn trăm sinh viên! Đi thẳng phía trước là thư viện. Trong mùa thi, thư viện mở cửa đến mười giờ tối, nên đó là nơi tuyệt vời để tập trung học. Phía sau thư viện, các bạn sẽ thấy căng tin. Bữa trưa ở đó chỉ hai mươi lăm nghìn đồng, và món mì rất ngon. Hãy xem bảng thông báo bên ngoài văn phòng chính mỗi tuần, vì mọi thay đổi về lớp học đều được dán ở đó. Cuối cùng, đừng quên nhận thẻ sinh viên trước thứ Sáu. Các bạn cần mang theo một ảnh hộ chiếu và giấy báo trúng tuyển. Được rồi, chúng ta cùng đi tiếp đến nhà thi đấu nhé.",
+  "text": "Do you need to email a teacher or lecturer but don't know how to start? Follow these simple steps. First, write a clear subject line, such as Question about the history [assignment]. Your teacher may receive fifty emails a day, so make yours easy to find. Next, begin with a polite [greeting], like Dear Ms Lan, not just Hi. In the first sentence, say who you are and which class you are in. Then explain your question or [request] in two or three short sentences. If you are asking for more time, give a good [reason] and suggest a new date. Before you press send, read your email again and check your [spelling] and [grammar]. Avoid emojis and text language. Finally, end with Thank you and your full name. And be [patient]. Most teachers reply within two working days, so don't send the same message again an hour later.",
+  "tr": "Bạn cần gửi email cho giáo viên hoặc giảng viên nhưng không biết bắt đầu thế nào? Hãy làm theo những bước đơn giản sau. Trước tiên, hãy viết một dòng tiêu đề rõ ràng, chẳng hạn Câu hỏi về bài tập môn lịch sử. Giáo viên của bạn có thể nhận năm mươi email mỗi ngày, vì vậy hãy làm cho email của bạn dễ tìm. Tiếp theo, mở đầu bằng một lời chào lịch sự, như Kính gửi cô Lan, chứ đừng chỉ viết Chào. Trong câu đầu tiên, hãy nói bạn là ai và học lớp nào. Sau đó trình bày câu hỏi hoặc yêu cầu của bạn trong hai, ba câu ngắn. Nếu bạn xin thêm thời gian, hãy đưa ra lý do chính đáng và đề xuất một ngày mới. Trước khi bấm gửi, hãy đọc lại email và kiểm tra chính tả cũng như ngữ pháp. Tránh dùng biểu tượng cảm xúc và ngôn ngữ nhắn tin. Cuối cùng, kết thúc bằng lời cảm ơn và họ tên đầy đủ của bạn. Và hãy kiên nhẫn. Hầu hết giáo viên trả lời trong vòng hai ngày làm việc, nên đừng gửi lại cùng một tin nhắn chỉ một tiếng sau.",
   "g": [
    {
     "p": "n",
-    "i": "/ˈkæmpəs/",
-    "m": "khuôn viên trường"
+    "i": "/əˈsaɪnmənt/",
+    "m": "bài tập được giao"
    },
    {
     "p": "n",
-    "i": "/ˈlɛktʃərz/",
-    "m": "buổi giảng, bài giảng"
-   },
-   {
-    "p": "v",
-    "i": "/hoʊld/",
-    "m": "chứa được"
-   },
-   {
-    "p": "v",
-    "i": "/ˈkɑnsənˌtreɪt/",
-    "m": "tập trung"
+    "i": "/ˈɡritɪŋ/",
+    "m": "lời chào"
    },
    {
     "p": "n",
-    "i": "/kænˈtin/",
-    "m": "căng tin"
-   },
-   {
-    "p": "v",
-    "i": "/ˈpoʊstɪd/",
-    "m": "được dán, đăng lên"
+    "i": "/rɪˈkwɛst/",
+    "m": "lời đề nghị, yêu cầu"
    },
    {
     "p": "n",
-    "i": "/əkˈsɛptəns/",
-    "m": "sự chấp nhận, trúng tuyển"
+    "i": "/ˈrizən/",
+    "m": "lý do"
+   },
+   {
+    "p": "n",
+    "i": "/ˈspɛlɪŋ/",
+    "m": "chính tả"
+   },
+   {
+    "p": "n",
+    "i": "/ˈɡræmər/",
+    "m": "ngữ pháp"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈpeɪʃənt/",
+    "m": "kiên nhẫn"
    }
   ]
  },

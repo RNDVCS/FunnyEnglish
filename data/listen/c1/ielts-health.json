@@ -198,5 +198,113 @@
     "m": "một cách có phê phán"
    }
   ]
+ },
+ {
+  "title": "Lecture: Road injuries, a neglected epidemic",
+  "vi": "Bài giảng: Tai nạn giao thông, một đại dịch bị xem nhẹ",
+  "type": "lecture",
+  "text": "Good afternoon. When we think of epidemics, we tend to picture viruses. Yet in many countries, the leading killer of people aged fifteen to twenty-nine isn't a disease at all. It's the road. Today I want to argue that traffic injuries should be treated as a public health problem rather than simply a matter of bad driving. The traditional approach blames individuals, the reckless speeder or the drunk rider, and responds with fines and campaigns. These have their place, but they assume people can be trained never to make mistakes, which is [unrealistic]. The so-called safe system approach starts from a different [premise]. Humans will always err, so roads should be designed to make those errors [survivable]. In practice, that means lower speed limits in residential areas, separate lanes for motorbikes and junctions that force drivers to slow down. There's also a data problem. Police records tend to [underestimate] injuries, so researchers increasingly rely on hospital admissions, which reveal the true [burden]. Finally, many deaths occur in the first hour, before the victim reaches [specialist] care. Countries that have adopted this [holistic] view have cut road deaths [substantially].",
+  "tr": "Chào buổi chiều. Khi nghĩ đến dịch bệnh, chúng ta thường hình dung đến virus. Thế nhưng ở nhiều quốc gia, kẻ giết người hàng đầu đối với những người từ mười lăm đến hai mươi chín tuổi hoàn toàn không phải là bệnh tật. Đó là đường sá. Hôm nay tôi muốn lập luận rằng tai nạn giao thông nên được xem là một vấn đề sức khỏe cộng đồng chứ không chỉ đơn thuần là chuyện lái xe kém. Cách tiếp cận truyền thống đổ lỗi cho cá nhân, kẻ phóng nhanh liều lĩnh hay người lái xe say rượu, và đối phó bằng tiền phạt cùng các chiến dịch tuyên truyền. Những biện pháp này có vai trò của chúng, nhưng chúng mặc định rằng con người có thể được rèn luyện để không bao giờ mắc lỗi, điều đó là phi thực tế. Cái gọi là cách tiếp cận hệ thống an toàn bắt đầu từ một tiền đề khác. Con người sẽ luôn mắc sai lầm, vì vậy đường sá nên được thiết kế sao cho những sai lầm ấy không gây tử vong. Trên thực tế, điều đó có nghĩa là giới hạn tốc độ thấp hơn ở khu dân cư, làn riêng cho xe máy và những nút giao buộc người lái phải giảm tốc. Ngoài ra còn có vấn đề về dữ liệu. Hồ sơ của cảnh sát thường đánh giá thấp số ca thương tích, nên các nhà nghiên cứu ngày càng dựa vào số ca nhập viện, vốn phản ánh gánh nặng thực sự. Cuối cùng, nhiều ca tử vong xảy ra trong giờ đầu tiên, trước khi nạn nhân đến được nơi chăm sóc chuyên khoa. Những quốc gia áp dụng cách nhìn toàn diện này đã giảm đáng kể số người chết vì tai nạn giao thông.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˌʌnriəˈlɪstɪk/",
+    "m": "phi thực tế"
+   },
+   {
+    "p": "n",
+    "i": "/ˈprɛmɪs/",
+    "m": "tiền đề"
+   },
+   {
+    "p": "adj",
+    "i": "/sərˈvaɪvəbəl/",
+    "m": "có thể sống sót được"
+   },
+   {
+    "p": "v",
+    "i": "/ˌʌndərˈɛstəˌmeɪt/",
+    "m": "đánh giá thấp"
+   },
+   {
+    "p": "n",
+    "i": "/ˈbɜrdən/",
+    "m": "gánh nặng"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈspɛʃəlɪst/",
+    "m": "chuyên khoa"
+   },
+   {
+    "p": "adj",
+    "i": "/hoʊˈlɪstɪk/",
+    "m": "toàn diện"
+   },
+   {
+    "p": "adv",
+    "i": "/səbˈstænʃəli/",
+    "m": "một cách đáng kể"
+   }
+  ]
+ },
+ {
+  "title": "Researching Sleep among Night-Shift Nurses",
+  "vi": "Nghiên cứu giấc ngủ của điều dưỡng làm ca đêm",
+  "type": "discussion",
+  "sp": [
+   {
+    "n": "Tutor",
+    "g": "m"
+   },
+   {
+    "n": "Linh",
+    "g": "f"
+   }
+  ],
+  "text": "A: Come in, Linh. You wanted to talk about your project on night-shift nurses? B: Yes. I've drafted the questionnaire, but I'm worried it's too long. It takes about forty minutes to complete. A: That's a real concern. Nurses coming off a twelve-hour shift will be [exhausted], and long surveys tend to have high [dropout] rates. B: So should I cut some sections? A: I would. Focus on the questions that relate directly to your research question. What's your main [hypothesis]? B: That nurses on rotating shifts report poorer sleep than those on permanent nights. A: Interesting. But how will you measure sleep quality? Self-reports aren't always [reliable]. B: I was thinking of asking a small group to wear fitness trackers as well, so I can [cross-check] the two kinds of data. A: That would certainly [strengthen] your methodology. Just make sure you get [informed] consent and explain how the data will be stored. B: Of course. I'll also need to be careful not to [stigmatize] anyone who admits to struggling. A: Good. That kind of sensitivity matters.",
+  "tr": "A: Mời em vào, Linh. Em muốn trao đổi về dự án nghiên cứu điều dưỡng làm ca đêm phải không? B: Vâng ạ. Em đã soạn bảng câu hỏi, nhưng em lo là nó quá dài. Mất khoảng bốn mươi phút mới làm xong. A: Đó đúng là điều đáng lo. Các điều dưỡng vừa xong ca mười hai tiếng sẽ kiệt sức, và những bảng khảo sát dài thường có tỷ lệ bỏ dở cao. B: Vậy em có nên cắt bớt vài phần không ạ? A: Nếu là thầy thì thầy sẽ cắt. Hãy tập trung vào những câu liên quan trực tiếp đến câu hỏi nghiên cứu. Giả thuyết chính của em là gì? B: Rằng các điều dưỡng làm ca xoay vòng cho biết họ ngủ kém hơn những người làm đêm cố định. A: Thú vị đấy. Nhưng em sẽ đo chất lượng giấc ngủ bằng cách nào? Tự báo cáo không phải lúc nào cũng đáng tin cậy. B: Em định nhờ một nhóm nhỏ đeo thêm thiết bị theo dõi sức khỏe, để em có thể đối chiếu hai loại dữ liệu. A: Điều đó chắc chắn sẽ củng cố phương pháp của em. Chỉ cần nhớ xin sự đồng ý sau khi đã giải thích đầy đủ, và nói rõ dữ liệu sẽ được lưu trữ ra sao. B: Tất nhiên ạ. Em cũng cần cẩn thận để không kỳ thị bất kỳ ai thừa nhận mình đang gặp khó khăn. A: Tốt. Sự tế nhị như vậy rất quan trọng.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ɪɡˈzɔstɪd/",
+    "m": "kiệt sức"
+   },
+   {
+    "p": "n",
+    "i": "/ˈdrɑpˌaʊt/",
+    "m": "sự bỏ dở giữa chừng"
+   },
+   {
+    "p": "n",
+    "i": "/haɪˈpɑθəsɪs/",
+    "m": "giả thuyết"
+   },
+   {
+    "p": "adj",
+    "i": "/rɪˈlaɪəbəl/",
+    "m": "đáng tin cậy"
+   },
+   {
+    "p": "v",
+    "i": "/ˈkrɔsˌtʃɛk/",
+    "m": "đối chiếu, kiểm tra chéo"
+   },
+   {
+    "p": "v",
+    "i": "/ˈstrɛŋkθən/",
+    "m": "củng cố"
+   },
+   {
+    "p": "adj",
+    "i": "/ɪnˈfɔrmd/",
+    "m": "được giải thích đầy đủ"
+   },
+   {
+    "p": "v",
+    "i": "/ˈstɪɡməˌtaɪz/",
+    "m": "kỳ thị"
+   }
+  ]
  }
 ]

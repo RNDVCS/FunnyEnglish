@@ -284,57 +284,52 @@
   ]
  },
  {
-  "title": "Notes for Our House-Sitter",
-  "vi": "Lời dặn cho người trông nhà",
+  "title": "Voicemail to the Removal Company",
+  "vi": "Tin nhắn thoại gửi công ty chuyển nhà",
   "type": "message",
-  "text": "Hi Mai, it's Tom. Thanks again for agreeing to [house-sit] while we're away. Just a few things before you settle in. The front door sticks a little, so give it a firm push until you hear it click. Please don't leave the back door [ajar], or the cat will escape into the neighbor's garden. The stairs [creak] terribly at night, but I promise the house isn't haunted. If the power goes off, the [fuse] box is in the cupboard under the stairs. Just flip the red switch back up. The [thermostat] in the hall is set to twenty-two degrees, so there's no need to touch it. In the evenings, it's worth closing the wooden [shutters], as the street lights are quite bright. If you lock yourself out, call the [locksmith] whose number is on the fridge, not us, because we'll be hiking with no signal. Our rather [nosy] neighbor may pop round to ask questions. She means well, honestly. Enjoy the house!",
-  "tr": "Chào Mai, Tom đây. Cảm ơn em lần nữa vì đã nhận lời trông nhà giúp trong lúc bọn anh đi vắng. Có vài điều trước khi em dọn vào ở. Cửa trước hơi kẹt, nên em hãy đẩy mạnh cho đến khi nghe tiếng tách. Đừng để cửa sau khép hờ nhé, không thì con mèo sẽ trốn sang vườn nhà hàng xóm. Cầu thang kêu cót két ghê lắm vào ban đêm, nhưng anh hứa là nhà không có ma đâu. Nếu mất điện, hộp cầu chì nằm trong tủ dưới gầm cầu thang. Em chỉ cần bật công tắc màu đỏ lên lại. Bộ điều nhiệt ở hành lang đã được đặt ở hai mươi hai độ, nên em không cần chỉnh gì cả. Buổi tối, em nên đóng cửa chớp gỗ lại, vì đèn đường khá sáng. Nếu em bị khóa ngoài, hãy gọi thợ khóa có số điện thoại dán trên tủ lạnh, đừng gọi bọn anh, vì bọn anh sẽ đi bộ đường dài ở chỗ không có sóng. Bà hàng xóm khá tò mò của bọn anh có thể ghé qua hỏi han. Bà ấy có ý tốt thôi, thật đấy. Chúc em ở nhà vui vẻ!",
+  "text": "Hi, this is Linh Tran calling about the move you've got booked for Saturday morning. There are a few things I'd like to [flag] before your team turns up. First, our lane is far too narrow for a truck, so the driver will have to park on the main road and the crew will need to carry everything about fifty meters. Second, the flat is on the fourth floor and there's no lift, which I realize isn't ideal. The real headache is my grandmother's wardrobe. It's solid rosewood and incredibly heavy, so it'll have to be [dismantled] rather than carried down in one piece. Please wrap the carved doors carefully, because they're quite [delicate]. I've packed the kitchen myself, and the boxes of glasses are clearly marked as [fragile]. Could you also confirm whether your [insurance] covers any damage on the stairs? I've already paid the [deposit], so I'd just like an [itemized] invoice for the balance on the day. Oh, and if the crew could get here before eight, we'd avoid the worst of the heat. Thanks, and give me a call back when you get a chance.",
+  "tr": "Chào anh chị, tôi là Linh Trần, gọi về lịch chuyển nhà mà bên anh chị đã nhận đặt vào sáng thứ Bảy. Có vài điều tôi muốn lưu ý trước khi đội của anh chị đến. Thứ nhất, ngõ nhà tôi quá hẹp, xe tải không vào được, nên tài xế sẽ phải đỗ ngoài đường lớn và các anh sẽ cần khuân mọi thứ đi khoảng năm mươi mét. Thứ hai, căn hộ ở tầng bốn và không có thang máy, tôi biết là không thuận tiện lắm. Điều đau đầu nhất là cái tủ quần áo của bà tôi. Nó làm bằng gỗ trắc nguyên khối và nặng kinh khủng, nên sẽ phải tháo rời ra chứ không thể khiêng nguyên chiếc xuống được. Làm ơn bọc kỹ mấy cánh cửa chạm khắc, vì chúng khá dễ hỏng. Tôi đã tự đóng gói đồ trong bếp, và các thùng đựng ly cốc đều được ghi rõ là dễ vỡ. Anh chị có thể xác nhận giúp tôi là bảo hiểm của công ty có chi trả cho hư hỏng xảy ra trên cầu thang không? Tôi đã trả tiền đặt cọc rồi, nên hôm đó tôi chỉ cần một hóa đơn ghi chi tiết từng khoản cho số tiền còn lại. À, nếu đội có thể đến trước tám giờ thì chúng ta sẽ tránh được lúc nóng nhất. Cảm ơn anh chị, khi nào tiện thì gọi lại cho tôi nhé.",
   "g": [
    {
     "p": "v",
-    "i": "/ˈhaʊsˌsɪt/",
-    "m": "trông nhà hộ"
-   },
-   {
-    "p": "adj",
-    "i": "/əˈdʒɑr/",
-    "m": "khép hờ, hé mở"
+    "i": "/flæɡ/",
+    "m": "lưu ý, nêu ra"
    },
    {
     "p": "v",
-    "i": "/krik/",
-    "m": "kêu cót két"
-   },
-   {
-    "p": "n",
-    "i": "/fjuz/",
-    "m": "cầu chì"
-   },
-   {
-    "p": "n",
-    "i": "/ˈθɝməˌstæt/",
-    "m": "bộ điều nhiệt"
-   },
-   {
-    "p": "n",
-    "i": "/ˈʃʌtərz/",
-    "m": "cửa chớp"
-   },
-   {
-    "p": "n",
-    "i": "/ˈlɑkˌsmɪθ/",
-    "m": "thợ khóa"
+    "i": "/dɪˈsmæntəld/",
+    "m": "tháo rời"
    },
    {
     "p": "adj",
-    "i": "/ˈnoʊzi/",
-    "m": "tò mò, hay soi mói"
+    "i": "/ˈdɛləkət/",
+    "m": "dễ hỏng, mỏng manh"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈfrædʒəl/",
+    "m": "dễ vỡ"
+   },
+   {
+    "p": "n",
+    "i": "/ɪnˈʃʊrəns/",
+    "m": "bảo hiểm"
+   },
+   {
+    "p": "n",
+    "i": "/dɪˈpɑzɪt/",
+    "m": "tiền đặt cọc"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈaɪtəˌmaɪzd/",
+    "m": "ghi chi tiết từng khoản"
    }
   ]
  },
  {
-  "title": "Making the Most of a Small Apartment",
-  "vi": "Tận dụng tối đa một căn hộ nhỏ",
+  "title": "Interview: Life in a Floating House",
+  "vi": "Phỏng vấn: Cuộc sống trong ngôi nhà nổi",
   "type": "interview",
   "sp": [
    {
@@ -342,52 +337,47 @@
     "g": "m"
    },
    {
-    "n": "Ngoc Lan",
+    "n": "Nga",
     "g": "f"
    }
   ],
-  "text": "A: My guest today is an architect who specializes in tiny city apartments. Ngoc Lan, many young people here live in quite [cramped] conditions. Can a small flat ever feel spacious? B: Definitely. It's less about size and more about light and [layout]. A well-planned thirty square meters can feel bigger than a badly designed sixty. A: So where do you start? B: With the windows. A [south-facing] room gets plenty of natural light, but in our climate it can also overheat, so I often add shading. A: What about apartments with very little daylight? B: Pale walls, mirrors and, if the building allows it, a [skylight] can work wonders. A: And storage? That always seems to be the sticking point. B: It is. I design furniture that does two jobs, like a bed with drawers built in. But most clients need to [declutter] before anything else. A: Is that a difficult conversation? B: Sometimes. People get very attached to old [furnishings]. A: Any final tips? B: Good [ventilation] matters more than people think. A home that feels [airy] also feels larger and healthier.",
-  "tr": "A: Khách mời hôm nay của tôi là một kiến trúc sư chuyên về những căn hộ siêu nhỏ trong thành phố. Chị Ngọc Lan, nhiều người trẻ ở đây sống trong điều kiện khá chật chội. Một căn hộ nhỏ có bao giờ tạo cảm giác rộng rãi được không? B: Chắc chắn là được. Vấn đề không nằm nhiều ở diện tích mà ở ánh sáng và cách bố trí. Ba mươi mét vuông được thiết kế tốt có thể cho cảm giác rộng hơn sáu mươi mét vuông thiết kế tồi. A: Vậy chị bắt đầu từ đâu? B: Từ cửa sổ. Một căn phòng hướng nam nhận được nhiều ánh sáng tự nhiên, nhưng với khí hậu ở đây nó cũng có thể quá nóng, nên tôi thường thêm mái che nắng. A: Còn những căn hộ có rất ít ánh sáng ban ngày thì sao? B: Tường màu nhạt, gương và, nếu tòa nhà cho phép, một ô cửa sổ trần có thể tạo nên điều kỳ diệu. A: Còn chỗ để đồ? Đó dường như luôn là điểm vướng mắc. B: Đúng vậy. Tôi thiết kế đồ nội thất làm được hai việc, như giường có ngăn kéo gắn sẵn. Nhưng phần lớn khách hàng cần dọn bớt đồ đạc trước tiên. A: Đó có phải là một cuộc trò chuyện khó khăn không? B: Đôi khi thôi. Người ta rất gắn bó với đồ đạc nội thất cũ. A: Chị có lời khuyên cuối cùng nào không? B: Thông gió tốt quan trọng hơn mọi người nghĩ. Một ngôi nhà thoáng đãng cũng cho cảm giác rộng hơn và lành mạnh hơn.",
+  "text": "A: My guest today lives somewhere most of us have only seen in photos. Nga, your house actually floats on the river near Chau Doc, doesn't it? B: It does. It sits on a platform of steel drums and timber, and underneath there's a cage where we raise fish. So our livelihood is literally in the basement. A: What a way to put it! Doesn't the house move around? B: A little. When big boats pass, it [sways] gently, but you stop noticing after a week or so. A: What about floods? The river must rise [dramatically] in the rainy season. B: That's the beauty of it. We simply rise with the water. People on land worry about their homes being [submerged], but we just loosen the ropes. A: Are there any downsides? B: Plenty. Metal [corrodes] in the damp, and we have to be very strict about [hygiene], because whatever we throw away ends up in the water our fish live in. A: I've heard the authorities want to [relocate] some families. B: They do, partly for safety and water quality. I understand their reasons, but this is our home. We'd be very [reluctant] to leave.",
+  "tr": "A: Khách mời hôm nay của tôi sống ở một nơi mà hầu hết chúng ta chỉ mới thấy qua ảnh. Chị Nga, nhà chị thực sự nổi trên sông gần Châu Đốc, phải không ạ? B: Đúng vậy. Nhà đặt trên một cái sàn làm bằng thùng phuy sắt và gỗ, bên dưới là một cái lồng để nuôi cá. Vậy nên kế sinh nhai của chúng tôi nằm đúng nghĩa đen ở dưới tầng hầm. A: Cách nói thật thú vị! Ngôi nhà không bị trôi đi trôi lại sao? B: Có một chút. Khi tàu lớn đi qua, nhà khẽ đung đưa, nhưng chừng một tuần là chị không để ý nữa. A: Thế còn lũ thì sao? Mùa mưa chắc nước sông dâng lên rất mạnh. B: Đó chính là cái hay. Chúng tôi chỉ việc nổi lên theo mực nước. Người trên bờ lo nhà mình bị ngập chìm, còn chúng tôi chỉ cần nới dây neo ra. A: Có điều gì bất tiện không ạ? B: Nhiều chứ. Kim loại bị ăn mòn vì ẩm, và chúng tôi phải hết sức nghiêm ngặt về vệ sinh, vì bất cứ thứ gì vứt đi cũng sẽ rơi xuống chính dòng nước cá đang sống. A: Tôi nghe nói chính quyền muốn di dời một số hộ gia đình. B: Đúng vậy, một phần vì an toàn và chất lượng nước. Chị hiểu lý do của họ, nhưng đây là nhà của chúng tôi. Chúng tôi sẽ rất miễn cưỡng nếu phải rời đi.",
   "g": [
    {
+    "p": "v",
+    "i": "/sweɪz/",
+    "m": "đung đưa, lắc lư"
+   },
+   {
+    "p": "adv",
+    "i": "/drəˈmætɪkli/",
+    "m": "một cách mạnh mẽ, đột ngột"
+   },
+   {
     "p": "adj",
-    "i": "/kræmpt/",
-    "m": "chật chội, tù túng"
-   },
-   {
-    "p": "n",
-    "i": "/ˈleɪˌaʊt/",
-    "m": "cách bố trí, bố cục"
-   },
-   {
-    "p": "adj",
-    "i": "/ˈsaʊθˌfeɪsɪŋ/",
-    "m": "hướng nam"
-   },
-   {
-    "p": "n",
-    "i": "/ˈskaɪˌlaɪt/",
-    "m": "cửa sổ trần, cửa mái"
+    "i": "/səbˈmɜrdʒd/",
+    "m": "bị ngập chìm"
    },
    {
     "p": "v",
-    "i": "/diˈklʌtər/",
-    "m": "dọn bớt đồ đạc lộn xộn"
+    "i": "/kəˈroʊdz/",
+    "m": "bị ăn mòn, gỉ sét"
    },
    {
     "p": "n",
-    "i": "/ˈfɝnɪʃɪŋz/",
-    "m": "đồ đạc nội thất"
+    "i": "/ˈhaɪˌdʒin/",
+    "m": "vệ sinh"
    },
    {
-    "p": "n",
-    "i": "/ˌvɛntəˈleɪʃən/",
-    "m": "sự thông gió"
+    "p": "v",
+    "i": "/riˈloʊkeɪt/",
+    "m": "di dời"
    },
    {
     "p": "adj",
-    "i": "/ˈɛri/",
-    "m": "thoáng đãng, thoáng khí"
+    "i": "/rɪˈlʌktənt/",
+    "m": "miễn cưỡng, ngần ngại"
    }
   ]
  }

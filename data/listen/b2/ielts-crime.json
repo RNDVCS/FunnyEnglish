@@ -255,56 +255,61 @@
   ]
  },
  {
-  "title": "Reporting a Stolen Bicycle",
-  "vi": "Trình báo mất xe đạp",
+  "title": "Volunteering with Victim Support",
+  "vi": "Làm tình nguyện viên hỗ trợ nạn nhân",
   "type": "enquiry",
   "sp": [
    {
-    "n": "Officer",
+    "n": "Helen",
     "g": "f"
    },
    {
-    "n": "Marco",
+    "n": "Daniel",
     "g": "m"
    }
   ],
-  "text": "A: Westbridge Police, non-emergency line. How can I help? B: Hi, I'd like to report a [theft]. My bike was stolen from outside my flat last night. A: I'm sorry to hear that. Was it locked? B: Yes, with a chain lock, but they must have cut through it. A: And when did you last see it? B: About eight in the evening. When I came out at seven this morning, it was gone. A: Can you [describe] the bike? B: It's a dark green mountain bike, about two years old. It cost me four hundred and fifty pounds. A: Does it have a [serial] number? B: Yes, I registered it online. I can email it to you. A: That's very helpful. Are there any security [cameras] nearby? B: There's one above the shop across the road. A: Great. We'll check the [footage]. Bike crime is quite common in your area, so I'd also recommend contacting your [insurer]. B: OK, I will. A: You'll get a crime [reference] number by email. Could I have your full name and address? B: Marco Rossi, eighteen Queen Street.",
-  "tr": "A: Cảnh sát Westbridge, đường dây không khẩn cấp. Tôi có thể giúp gì? B: Chào chị, tôi muốn trình báo một vụ trộm. Xe đạp của tôi bị lấy cắp ngay bên ngoài căn hộ tối qua. A: Tôi rất tiếc. Xe có khóa không? B: Có, bằng khóa xích, nhưng chắc họ đã cắt đứt nó. A: Lần cuối anh nhìn thấy xe là khi nào? B: Khoảng tám giờ tối. Lúc tôi ra ngoài vào bảy giờ sáng nay thì nó đã biến mất. A: Anh mô tả chiếc xe được không? B: Đó là một chiếc xe đạp leo núi màu xanh lá đậm, khoảng hai năm tuổi. Tôi mua nó bốn trăm năm mươi bảng. A: Xe có số sê-ri không? B: Có, tôi đã đăng ký trên mạng. Tôi có thể gửi email cho chị. A: Như vậy rất có ích. Gần đó có camera an ninh nào không? B: Có một cái phía trên cửa hàng bên kia đường. A: Tốt. Chúng tôi sẽ kiểm tra đoạn phim ghi hình. Tội phạm trộm xe đạp khá phổ biến ở khu vực của anh, nên tôi cũng khuyên anh liên hệ với công ty bảo hiểm. B: Vâng, tôi sẽ làm. A: Anh sẽ nhận được mã số hồ sơ vụ việc qua email. Cho tôi xin họ tên đầy đủ và địa chỉ của anh? B: Marco Rossi, số mười tám đường Queen.",
+  "text": "A: Westbridge Victim Support, Helen speaking. B: Hi, my name's Daniel Moore. I saw your poster in the library, and I'm interested in [volunteering]. A: That's great. Our volunteers give practical and emotional support to people who've been [victims] of crime, such as burglary or [assault]. B: Do I need any experience? A: No, but you'll have to complete our [training] course. It runs on six Tuesday evenings, from half past six to nine, starting on the fourth of March. B: Is there a fee? A: No, it's free, and we pay your travel [expenses]. B: How much time would I need to give? A: At least four hours a week, for a minimum of twelve months. B: That's fine. I work from home, so I'm quite [flexible]. A: Good. We'll also need two [references] and a criminal record check. B: Of course. Where's your office? A: Twenty-two Mill Lane, above the bakery. The first meeting is an informal chat, and everything you hear as a volunteer stays strictly [confidential]. B: Sounds good. I'll see you there.",
+  "tr": "A: Trung tâm Hỗ trợ Nạn nhân Westbridge, Helen xin nghe. B: Chào chị, tôi là Daniel Moore. Tôi thấy tờ áp phích của trung tâm ở thư viện, và tôi muốn làm tình nguyện viên. A: Tuyệt quá. Tình nguyện viên của chúng tôi hỗ trợ thiết thực và về mặt tinh thần cho những người là nạn nhân của tội phạm, như trộm đột nhập hay hành hung. B: Tôi có cần kinh nghiệm không? A: Không, nhưng anh sẽ phải hoàn thành khóa đào tạo của chúng tôi. Khóa học diễn ra vào sáu tối thứ Ba, từ sáu rưỡi đến chín giờ, bắt đầu từ ngày bốn tháng Ba. B: Có mất phí không ạ? A: Không, hoàn toàn miễn phí, và chúng tôi chi trả chi phí đi lại cho anh. B: Tôi cần dành bao nhiêu thời gian? A: Ít nhất bốn giờ một tuần, trong tối thiểu mười hai tháng. B: Được ạ. Tôi làm việc tại nhà, nên thời gian khá linh hoạt. A: Tốt. Chúng tôi cũng cần hai người giới thiệu và kiểm tra lý lịch tư pháp. B: Tất nhiên rồi. Văn phòng của chị ở đâu? A: Số hai mươi hai đường Mill Lane, phía trên tiệm bánh. Buổi gặp đầu tiên là một cuộc trò chuyện thân mật, và mọi điều anh nghe được khi làm tình nguyện viên đều được giữ bí mật tuyệt đối. B: Nghe hay đấy. Hẹn gặp chị ở đó.",
   "g": [
    {
-    "p": "n",
-    "i": "/θɛft/",
-    "m": "vụ trộm"
+    "p": "v",
+    "i": "/ˌvɑlənˈtɪrɪŋ/",
+    "m": "làm tình nguyện"
    },
    {
-    "p": "v",
-    "i": "/dɪˈskraɪb/",
-    "m": "mô tả"
+    "p": "n",
+    "i": "/ˈvɪktɪmz/",
+    "m": "nạn nhân"
+   },
+   {
+    "p": "n",
+    "i": "/əˈsɔlt/",
+    "m": "sự hành hung"
+   },
+   {
+    "p": "n",
+    "i": "/ˈtreɪnɪŋ/",
+    "m": "sự đào tạo"
+   },
+   {
+    "p": "n",
+    "i": "/ɪkˈspɛnsɪz/",
+    "m": "chi phí, công tác phí"
    },
    {
     "p": "adj",
-    "i": "/ˈsɪriəl/",
-    "m": "theo sê-ri (số sê-ri)"
+    "i": "/ˈflɛksəbəl/",
+    "m": "linh hoạt"
    },
    {
     "p": "n",
-    "i": "/ˈkæmərəz/",
-    "m": "máy quay, camera"
+    "i": "/ˈrɛfərənsɪz/",
+    "m": "người giới thiệu, thư giới thiệu"
    },
    {
-    "p": "n",
-    "i": "/ˈfʊtɪdʒ/",
-    "m": "đoạn phim ghi hình"
-   },
-   {
-    "p": "n",
-    "i": "/ɪnˈʃʊrɚ/",
-    "m": "công ty bảo hiểm"
-   },
-   {
-    "p": "n",
-    "i": "/ˈrɛfərəns/",
-    "m": "mã số tham chiếu"
+    "p": "adj",
+    "i": "/ˌkɑnfɪˈdɛnʃəl/",
+    "m": "bí mật, kín"
    }
   ]
  }

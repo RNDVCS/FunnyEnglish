@@ -203,5 +203,113 @@
     "m": "phân xử"
    }
   ]
+ },
+ {
+  "title": "Lecture: Devolution and the Question of Scale",
+  "vi": "Bài giảng: Phân quyền và câu hỏi về cấp độ quản lý",
+  "type": "lecture",
+  "text": "Good morning. Today I want to explore a question that every state must answer sooner or later: which decisions should be made centrally, and which should be left to regions or towns? The guiding idea for many political scientists is [subsidiarity], the principle that power should rest at the lowest level capable of exercising it effectively. Advocates of [devolution] make two main arguments. First, local officials are closer to the people they serve, so they're better placed to [tailor] services to local needs. Second, smaller units of government can [experiment]. If one city's housing policy fails, the damage is contained, and if it succeeds, others can copy it. Critics, however, raise some [legitimate] concerns. Poorer regions may lack the tax base to fund decent services, so devolution can [entrench] existing inequalities. There's also the risk of [duplication], with several layers of government doing the same job. And local politics isn't always cleaner than national politics. Without scrutiny from a strong local press, it can become [susceptible] to cronyism. The lesson, I'd suggest, is that the real question isn't whether to devolve power, but what to devolve, and with what safeguards.",
+  "tr": "Chào buổi sáng. Hôm nay tôi muốn tìm hiểu một câu hỏi mà sớm hay muộn mọi nhà nước đều phải trả lời: những quyết định nào nên được đưa ra ở cấp trung ương, và những quyết định nào nên để cho các vùng hay thị trấn? Ý tưởng định hướng đối với nhiều nhà khoa học chính trị là nguyên tắc tản quyền, tức là quyền lực nên nằm ở cấp thấp nhất có khả năng thực thi nó một cách hiệu quả. Những người ủng hộ việc phân quyền cho địa phương đưa ra hai lập luận chính. Thứ nhất, quan chức địa phương gần gũi hơn với người dân mà họ phục vụ, nên họ ở vị trí tốt hơn để điều chỉnh dịch vụ cho phù hợp với nhu cầu địa phương. Thứ hai, các đơn vị chính quyền nhỏ hơn có thể thử nghiệm. Nếu chính sách nhà ở của một thành phố thất bại, thiệt hại được khoanh vùng, còn nếu thành công, những nơi khác có thể học theo. Tuy nhiên, những người phản biện nêu ra một số mối lo ngại chính đáng. Những vùng nghèo hơn có thể thiếu nguồn thu thuế để chi trả cho các dịch vụ tử tế, nên phân quyền có thể làm bất bình đẳng sẵn có thêm ăn sâu. Còn có nguy cơ chồng chéo, khi nhiều cấp chính quyền cùng làm một việc. Và chính trị địa phương không phải lúc nào cũng trong sạch hơn chính trị quốc gia. Nếu không có sự giám sát của một nền báo chí địa phương vững mạnh, nó có thể dễ bị chủ nghĩa thân hữu chi phối. Bài học, theo tôi, là câu hỏi thực sự không phải là có nên phân quyền hay không, mà là phân quyền những gì, và với những biện pháp bảo đảm nào.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/səbˌsɪdiˈɛrəti/",
+    "m": "nguyên tắc tản quyền về cấp thấp"
+   },
+   {
+    "p": "n",
+    "i": "/ˌdɛvəˈluʃən/",
+    "m": "sự phân quyền cho địa phương"
+   },
+   {
+    "p": "v",
+    "i": "/ˈteɪlər/",
+    "m": "điều chỉnh cho phù hợp"
+   },
+   {
+    "p": "v",
+    "i": "/ɪkˈspɛrəˌmɛnt/",
+    "m": "thử nghiệm"
+   },
+   {
+    "p": "adj",
+    "i": "/ləˈdʒɪtəmət/",
+    "m": "chính đáng"
+   },
+   {
+    "p": "v",
+    "i": "/ɪnˈtrɛntʃ/",
+    "m": "làm ăn sâu, cố hữu hóa"
+   },
+   {
+    "p": "n",
+    "i": "/ˌdupləˈkeɪʃən/",
+    "m": "sự chồng chéo, trùng lặp"
+   },
+   {
+    "p": "adj",
+    "i": "/səˈsɛptəbəl/",
+    "m": "dễ bị ảnh hưởng"
+   }
+  ]
+ },
+ {
+  "title": "Discussion: Evaluating Online Public Services",
+  "vi": "Thảo luận: Đánh giá dịch vụ công trực tuyến",
+  "type": "discussion",
+  "sp": [
+   {
+    "n": "Hien",
+    "g": "f"
+   },
+   {
+    "n": "Marco",
+    "g": "m"
+   }
+  ],
+  "text": "A: Marco, I've finished reading the government's report on moving public services online. It's glowing, as you'd expect. B: Let me guess. It claims huge savings and much happier citizens? A: Pretty much. Processing times for business licences have apparently halved. B: Well, that's plausible. Cutting out paperwork must make the system less [cumbersome]. A: Agreed, but I'm sceptical about the satisfaction figures. They only surveyed people who'd completed an application online. B: Ah, so anyone who gave up halfway was [excluded]. That's quite a significant [omission]. A: Exactly. And those are likely to be older or rural residents, who are already [marginalized]. B: So one argument we could make is that digitization risks creating a two-tier system. A: Yes, although I don't want us to sound [dismissive]. For most people, it's a genuine improvement. B: Fair enough. Perhaps we could recommend keeping in-person offices as a [fallback]? A: Good idea. And we should mention data security. Centralizing so much personal information makes it an [attractive] target for hackers. B: True. Let's look for an independent [audit] rather than relying on the government's own claims.",
+  "tr": "A: Marco này, mình đã đọc xong báo cáo của chính phủ về việc đưa dịch vụ công lên mạng. Đúng như dự đoán, nó toàn lời khen ngợi. B: Để mình đoán nhé. Nó tuyên bố tiết kiệm được rất nhiều tiền và người dân hài lòng hơn hẳn chứ gì? A: Gần như vậy. Thời gian xử lý giấy phép kinh doanh có vẻ đã giảm một nửa. B: Chà, điều đó nghe cũng hợp lý. Bớt giấy tờ chắc chắn làm hệ thống đỡ rườm rà hơn. A: Đồng ý, nhưng mình hoài nghi về số liệu mức độ hài lòng. Họ chỉ khảo sát những người đã hoàn tất hồ sơ trực tuyến. B: À, vậy ai bỏ dở giữa chừng đều bị loại ra. Đó là một sự bỏ sót khá đáng kể. A: Chính xác. Và đó nhiều khả năng là người cao tuổi hoặc cư dân nông thôn, những người vốn đã bị gạt ra bên lề. B: Vậy một lập luận chúng ta có thể đưa ra là số hóa có nguy cơ tạo ra một hệ thống hai tầng. A: Đúng, dù mình không muốn chúng ta nghe có vẻ phủ nhận sạch trơn. Với phần lớn mọi người, đó là một sự cải thiện thực sự. B: Cũng đúng. Có lẽ chúng ta có thể đề xuất giữ lại các văn phòng tiếp dân trực tiếp như một phương án dự phòng? A: Ý hay. Và chúng ta nên nhắc đến an ninh dữ liệu. Việc tập trung quá nhiều thông tin cá nhân vào một chỗ khiến nó trở thành mục tiêu hấp dẫn đối với tin tặc. B: Đúng. Hãy tìm một bản kiểm toán độc lập thay vì dựa vào những tuyên bố của chính chính phủ.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˈkʌmbərsəm/",
+    "m": "rườm rà, cồng kềnh"
+   },
+   {
+    "p": "v",
+    "i": "/ɪkˈskludɪd/",
+    "m": "bị loại ra"
+   },
+   {
+    "p": "n",
+    "i": "/oʊˈmɪʃən/",
+    "m": "sự bỏ sót"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈmɑrdʒənəˌlaɪzd/",
+    "m": "bị gạt ra bên lề"
+   },
+   {
+    "p": "adj",
+    "i": "/dɪsˈmɪsɪv/",
+    "m": "phủ nhận, xem nhẹ"
+   },
+   {
+    "p": "n",
+    "i": "/ˈfɔlˌbæk/",
+    "m": "phương án dự phòng"
+   },
+   {
+    "p": "adj",
+    "i": "/əˈtræktɪv/",
+    "m": "hấp dẫn"
+   },
+   {
+    "p": "n",
+    "i": "/ˈɔdɪt/",
+    "m": "cuộc kiểm toán, đánh giá"
+   }
+  ]
  }
 ]

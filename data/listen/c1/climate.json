@@ -245,46 +245,51 @@
   ]
  },
  {
-  "title": "Weather Update: No Relief Yet from the Northern Heatwave",
-  "vi": "Bản tin thời tiết: Đợt nắng nóng ở miền Bắc chưa hạ nhiệt",
+  "title": "Weather: The Damp Season Returns to the North",
+  "vi": "Thời tiết: Nồm ẩm trở lại miền Bắc",
   "type": "weather",
-  "text": "Good evening. The heatwave that has gripped the northern provinces for the past week shows no sign of letting up. Temperatures in Hanoi climbed to forty-one degrees this afternoon, and with humidity also high, it felt even hotter. People are urged to stay indoors in the middle of the day and to watch for signs of [dehydration], especially in young children and the elderly. Electricity demand has surged as households run air conditioners around the clock, and the power company has warned that it may have to [ration] supplies in some districts. Further south, the picture is very different. A band of [torrential] rain is expected to [lash] the central coast from Tuesday, bringing a serious risk of flash floods. Residents of [low-lying] areas should prepare for disruption and follow local advice. Forecasters point out that spells of extreme heat like this have become noticeably more frequent, and nights are staying [unseasonably] warm, which gives people little chance to recover. Looking ahead, there may be some [relief] next week, when cooler air from the north should bring temperatures down by a few degrees. Until then, stay safe and stay cool.",
-  "tr": "Chào buổi tối. Đợt nắng nóng bao trùm các tỉnh miền Bắc suốt tuần qua vẫn chưa có dấu hiệu dịu đi. Nhiệt độ ở Hà Nội chiều nay đã lên tới bốn mươi mốt độ, và do độ ẩm cũng cao nên cảm giác còn nóng hơn. Người dân được khuyến cáo ở trong nhà vào giữa ngày và để ý các dấu hiệu mất nước, nhất là ở trẻ nhỏ và người cao tuổi. Nhu cầu điện tăng vọt khi các hộ gia đình bật điều hòa suốt ngày đêm, và công ty điện lực đã cảnh báo có thể phải hạn chế cấp điện ở một số quận. Xa hơn về phía nam, tình hình lại rất khác. Một dải mưa xối xả dự kiến sẽ quất mạnh vào vùng duyên hải miền Trung từ thứ Ba, kéo theo nguy cơ lũ quét nghiêm trọng. Cư dân ở các vùng trũng thấp nên chuẩn bị cho tình trạng gián đoạn và làm theo hướng dẫn của địa phương. Các chuyên gia dự báo chỉ ra rằng những đợt nắng nóng cực đoan như thế này đã trở nên thường xuyên hơn rõ rệt, và ban đêm vẫn ấm một cách bất thường so với mùa, khiến người dân có rất ít cơ hội hồi sức. Nhìn về phía trước, tuần sau có thể sẽ dễ chịu hơn đôi chút, khi không khí mát hơn từ phía bắc tràn về làm nhiệt độ giảm vài độ. Từ giờ đến lúc đó, hãy giữ an toàn và giữ mát cơ thể.",
+  "text": "Good evening. If your floors have felt slippery and your laundry refuses to dry, you're not imagining it. The damp season has returned to the north. Warm, moist air has drifted in from the sea, and when it meets walls and tiles that are still cold after the winter, the moisture [condenses] on every surface. Humidity in Hanoi will stay close to one hundred percent until Thursday, with patches of persistent [drizzle] and low cloud. On the coast, dense sea fog will cut visibility sharply, and boat trips in Ha Long Bay may be held back until it begins to [dissipate] in the late morning. Keep windows shut during the day, as opening them only lets more [humid] air in. A dehumidifier will help, and take care on wet stairs, which can be [treacherous]. Forecasters say milder winters are making these [muggy] spells longer and more frequent. Relief should arrive on Friday with a fresh [surge] of cold, dry air from the northeast, bringing clearer skies and a sharp drop in temperature. Until then, expect [mildew] in the wardrobe and a long wait for clean socks.",
+  "tr": "Chào buổi tối quý vị. Nếu sàn nhà của bạn trơn trượt và quần áo phơi mãi không khô, thì đó không phải do bạn tưởng tượng. Mùa nồm ẩm đã trở lại miền Bắc. Không khí ấm và ẩm đã tràn vào từ biển, và khi gặp những bức tường, nền gạch vẫn còn lạnh sau mùa đông, hơi nước ngưng tụ trên mọi bề mặt. Độ ẩm ở Hà Nội sẽ duy trì gần một trăm phần trăm cho đến thứ Năm, kèm theo mưa phùn kéo dài từng đợt và mây thấp. Ở vùng ven biển, sương mù dày đặc trên biển sẽ làm tầm nhìn giảm mạnh, và các chuyến tàu thăm vịnh Hạ Long có thể phải lùi lại cho đến khi sương bắt đầu tan vào cuối buổi sáng. Hãy đóng cửa sổ vào ban ngày, vì mở ra chỉ khiến thêm không khí ẩm tràn vào. Máy hút ẩm sẽ giúp ích, và hãy cẩn thận trên những bậc cầu thang ướt vì chúng có thể rất nguy hiểm. Các nhà dự báo cho biết những mùa đông ấm hơn đang khiến các đợt nồm oi ẩm này kéo dài hơn và xảy ra thường xuyên hơn. Thời tiết sẽ dễ chịu hơn vào thứ Sáu khi một đợt không khí lạnh và khô mới tràn về từ phía đông bắc, mang theo bầu trời quang đãng hơn và nhiệt độ giảm mạnh. Cho đến lúc đó, hãy chuẩn bị tinh thần cho nấm mốc trong tủ quần áo và chờ rất lâu mới có tất sạch để đi.",
   "g": [
    {
-    "p": "n",
-    "i": "/ˌdihaɪˈdreɪʃən/",
-    "m": "tình trạng mất nước"
-   },
-   {
     "p": "v",
-    "i": "/ˈræʃən/",
-    "m": "hạn chế, phân phối theo định mức"
-   },
-   {
-    "p": "adj",
-    "i": "/tɔˈrɛnʃəl/",
-    "m": "xối xả, như trút nước"
-   },
-   {
-    "p": "v",
-    "i": "/læʃ/",
-    "m": "quất mạnh, đập mạnh vào"
-   },
-   {
-    "p": "adj",
-    "i": "/ˌloʊˈlaɪɪŋ/",
-    "m": "trũng thấp"
-   },
-   {
-    "p": "adv",
-    "i": "/ʌnˈsizənəbli/",
-    "m": "bất thường so với mùa"
+    "i": "/kənˈdɛnsɪz/",
+    "m": "ngưng tụ"
    },
    {
     "p": "n",
-    "i": "/rɪˈlif/",
-    "m": "sự dễ chịu, sự giải tỏa"
+    "i": "/ˈdrɪzəl/",
+    "m": "mưa phùn"
+   },
+   {
+    "p": "v",
+    "i": "/ˈdɪsəˌpeɪt/",
+    "m": "tan đi, tan biến"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈhjumɪd/",
+    "m": "ẩm ướt"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈtrɛtʃərəs/",
+    "m": "nguy hiểm, dễ gây tai nạn"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈmʌɡi/",
+    "m": "oi bức, nồm ẩm"
+   },
+   {
+    "p": "n",
+    "i": "/sɝdʒ/",
+    "m": "đợt tràn về, đợt dâng lên"
+   },
+   {
+    "p": "n",
+    "i": "/ˈmɪlˌdu/",
+    "m": "nấm mốc"
    }
   ]
  },

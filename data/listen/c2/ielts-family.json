@@ -199,5 +199,108 @@
     "m": "có thể đứng vững"
    }
   ]
+ },
+ {
+  "title": "Speaking Part 2: Describe a Family Disagreement That Ended Well",
+  "vi": "Nói Phần 2: Kể về một bất đồng trong gia đình có kết thúc tốt đẹp",
+  "type": "longturn",
+  "text": "I'd like to describe a disagreement in my family that, for a while, looked as though it might never be resolved. It happened when my older sister, Thao, announced at dinner that she was turning down a place at medical school to study animation. My parents were [aghast]. They'd made considerable sacrifices to pay for her extra tuition, and to them, giving up a secure career for something so [precarious] seemed almost reckless. For several weeks, the atmosphere at home was decidedly [frosty]. Meals were eaten in near silence, and I found myself acting as a kind of go-between. What turned things around, I think, was my sister's decision to stop arguing and start showing. She invited our parents to a student film screening, and seeing her work projected on a big screen, along with the audience's reaction to it, clearly [disarmed] them. My father admitted afterwards that he'd been [conflating] her happiness with her security. In the end, a [truce] of sorts was reached, and she agreed to take a business course alongside her degree. Looking back, it taught me that persuasion often owes more to [empathy] than to argument.",
+  "tr": "Tôi muốn kể về một bất đồng trong gia đình tôi mà có một thời gian tưởng như sẽ không bao giờ giải quyết được. Chuyện xảy ra khi chị gái tôi, Thảo, tuyên bố trong bữa tối rằng chị sẽ từ chối suất học ở trường y để theo học ngành hoạt hình. Bố mẹ tôi sững sờ. Họ đã hy sinh rất nhiều để trả tiền học thêm cho chị, và với họ, việc từ bỏ một nghề nghiệp ổn định để theo đuổi một thứ bấp bênh như vậy gần như là liều lĩnh. Trong vài tuần liền, bầu không khí trong nhà lạnh nhạt hẳn đi. Các bữa ăn diễn ra gần như trong im lặng, và tôi thấy mình đóng vai một kiểu người trung gian. Tôi nghĩ điều đã xoay chuyển tình thế là việc chị tôi quyết định thôi tranh cãi mà bắt đầu cho bố mẹ thấy. Chị mời bố mẹ đến một buổi chiếu phim của sinh viên, và việc thấy tác phẩm của chị được chiếu trên màn ảnh lớn, cùng phản ứng của khán giả, rõ ràng đã khiến họ mềm lòng. Sau đó bố tôi thừa nhận rằng ông đã đánh đồng hạnh phúc của chị với sự ổn định. Cuối cùng, hai bên cũng đạt được một kiểu thỏa hiệp, và chị đồng ý học thêm một khóa kinh doanh song song với chương trình chính. Nhìn lại, chuyện đó dạy tôi rằng thuyết phục thường dựa vào sự thấu cảm nhiều hơn là lý lẽ.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/əˈɡæst/",
+    "m": "sững sờ, kinh hoàng"
+   },
+   {
+    "p": "adj",
+    "i": "/prɪˈkɛriəs/",
+    "m": "bấp bênh"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈfrɔsti/",
+    "m": "lạnh nhạt, căng thẳng"
+   },
+   {
+    "p": "v",
+    "i": "/dɪsˈɑrmd/",
+    "m": "làm mềm lòng, làm dịu đi"
+   },
+   {
+    "p": "v",
+    "i": "/kənˈfleɪtɪŋ/",
+    "m": "đánh đồng, nhập làm một"
+   },
+   {
+    "p": "n",
+    "i": "/trus/",
+    "m": "sự đình chiến, thỏa hiệp"
+   },
+   {
+    "p": "n",
+    "i": "/ˈɛmpəθi/",
+    "m": "sự thấu cảm"
+   }
+  ]
+ },
+ {
+  "title": "Discussion: Why Don't More Fathers Take Parental Leave?",
+  "vi": "Thảo luận: Vì sao ít người cha nghỉ phép chăm con?",
+  "type": "discussion",
+  "sp": [
+   {
+    "n": "Linh",
+    "g": "f"
+   },
+   {
+    "n": "Owen",
+    "g": "m"
+   }
+  ],
+  "text": "A: Owen, I've been going through the data on parental leave for our seminar paper, and it's quite revealing. B: Go on. A: Even where fathers are entitled to several months of paid leave, most take only a [fraction] of it. B: Is that because the pay is lower than their normal salary? A: Partly. Since men still tend to earn more, it's often more [pragmatic] for the mother to stay at home. B: So it's a rational choice rather than a cultural one? A: Not entirely. Several studies found that men fear being seen as less [committed] at work. There's a real [stigma] attached to it. B: And I suppose that [reinforces] the idea that childcare is women's work. A: Exactly. It also helps explain why women end up doing a second shift of housework after their paid job. B: Hang on, though. Didn't one country tackle this with a use-it-or-lose-it quota for fathers? A: Yes, and uptake rose [dramatically]. It's a compelling case study. B: We should be careful, though. That country already had fairly [egalitarian] attitudes, so the policy might not [transfer] easily elsewhere. A: Good point. Let's acknowledge that in our conclusion.",
+  "tr": "A: Owen này, mình đang xem qua dữ liệu về chế độ nghỉ phép chăm con cho bài tiểu luận seminar, và nó cho thấy khá nhiều điều. B: Kể tiếp đi. A: Ngay cả ở những nơi người cha được hưởng vài tháng nghỉ phép có lương, phần lớn họ chỉ dùng một phần nhỏ trong số đó. B: Có phải vì tiền trợ cấp thấp hơn mức lương thường ngày của họ không? A: Một phần thôi. Vì đàn ông vẫn thường kiếm được nhiều hơn, nên để người mẹ ở nhà thường là lựa chọn thực tế hơn. B: Vậy đó là một lựa chọn lý trí chứ không phải do văn hóa à? A: Không hoàn toàn. Một số nghiên cứu cho thấy đàn ông sợ bị coi là kém tận tâm với công việc. Việc đó thực sự bị kỳ thị. B: Và mình đoán điều đó càng củng cố quan niệm rằng chăm con là việc của phụ nữ. A: Chính xác. Nó cũng góp phần giải thích vì sao phụ nữ rốt cuộc phải làm thêm một ca việc nhà sau công việc được trả lương. B: Nhưng khoan đã. Chẳng phải có một nước đã giải quyết chuyện này bằng một hạn ngạch dành riêng cho người cha, không dùng thì mất sao? A: Đúng, và tỷ lệ người cha nghỉ phép đã tăng vọt. Đó là một tình huống nghiên cứu rất thuyết phục. B: Nhưng chúng ta nên cẩn thận. Nước đó vốn đã có quan niệm khá bình đẳng, nên chính sách này có thể không dễ áp dụng sang nơi khác. A: Ý hay. Hãy thừa nhận điều đó trong phần kết luận.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈfrækʃən/",
+    "m": "một phần nhỏ"
+   },
+   {
+    "p": "adj",
+    "i": "/præɡˈmætɪk/",
+    "m": "thực tế"
+   },
+   {
+    "p": "adj",
+    "i": "/kəˈmɪtɪd/",
+    "m": "tận tâm, gắn bó"
+   },
+   {
+    "p": "n",
+    "i": "/ˈstɪɡmə/",
+    "m": "sự kỳ thị"
+   },
+   {
+    "p": "v",
+    "i": "/ˌriɪnˈfɔrsɪz/",
+    "m": "củng cố"
+   },
+   {
+    "p": "adv",
+    "i": "/drəˈmætɪkli/",
+    "m": "một cách mạnh mẽ, đột biến"
+   },
+   {
+    "p": "adj",
+    "i": "/ɪˌɡæləˈtɛriən/",
+    "m": "bình đẳng"
+   },
+   {
+    "p": "v",
+    "i": "/trænsˈfɜr/",
+    "m": "áp dụng sang, chuyển giao"
+   }
+  ]
  }
 ]

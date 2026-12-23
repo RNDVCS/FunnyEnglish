@@ -250,41 +250,26 @@
   ]
  },
  {
-  "title": "Weather: a long dry season in the south",
-  "vi": "Thời tiết: mùa khô kéo dài ở miền Nam",
+  "title": "Weather: still air and smog over Hanoi",
+  "vi": "Thời tiết: lặng gió và khói mù bao phủ Hà Nội",
   "type": "weather",
-  "text": "And now for the weather. It's going to be another hot, dry week across the south, with temperatures reaching thirty-seven degrees in Can Tho by Wednesday. Skies will stay mostly clear, and there's little chance of rain before the end of the month. [Forecasters] say the dry season is now arriving earlier and lasting longer than it did a generation ago. With rivers so low, seawater is pushing much further [inland] than usual. Officials have issued an [alert] for five coastal provinces, where canals are already too salty for rice and fruit trees. Farmers are advised to [store] fresh water now and to stop watering their crops with canal water. In the north, it's a different story. A cold spell will bring [chilly] mornings and thick [haze] around Hanoi. Drivers should take care, as [visibility] may be poor. Conditions should improve by the weekend. Down south, please drink plenty of water and avoid the midday sun, as the risk of [dehydration] is high.",
-  "tr": "Và bây giờ là phần thời tiết. Miền Nam sẽ trải qua thêm một tuần nóng và khô, nhiệt độ ở Cần Thơ lên tới ba mươi bảy độ vào thứ Tư. Bầu trời phần lớn sẽ quang đãng, và hầu như không có khả năng mưa trước cuối tháng. Các nhà dự báo cho biết mùa khô giờ đây đến sớm hơn và kéo dài hơn so với một thế hệ trước. Do mực nước sông quá thấp, nước biển đang lấn sâu vào đất liền hơn nhiều so với bình thường. Chính quyền đã phát cảnh báo cho năm tỉnh ven biển, nơi nước kênh rạch đã quá mặn đối với lúa và cây ăn trái. Nông dân được khuyến cáo tích trữ nước ngọt ngay từ bây giờ và ngừng dùng nước kênh để tưới cây. Ở miền Bắc thì lại khác. Một đợt rét sẽ mang đến những buổi sáng se lạnh và sương mù dày đặc quanh Hà Nội. Các tài xế nên cẩn thận, vì tầm nhìn có thể bị hạn chế. Thời tiết sẽ dễ chịu hơn vào cuối tuần. Ở phía Nam, xin hãy uống nhiều nước và tránh ra nắng giữa trưa, vì nguy cơ mất nước đang ở mức cao.",
+  "text": "Good evening, and here's the weather. Hanoi has had another grey, [overcast] day, and the air quality is getting worse. A layer of warm air is sitting above the city like a lid, trapping cooler air, dust and [exhaust] fumes near the ground. Forecasters call this a temperature inversion, and it's common in the north at this time of year. With hardly any wind, the [haze] is unlikely to clear before Thursday. Air quality readings in several districts reached the unhealthy range this afternoon, and [visibility] on the ring roads fell to about two kilometers. Doctors advise older people, young children and anyone with asthma to stay indoors and [postpone] outdoor exercise. If you have to go out, wear a well-fitting mask. Some relief is on the way, though. A cold spell arriving on Thursday night will bring strong northerly [gusts] and a little drizzle. That should [disperse] the smog by Friday morning. Temperatures will drop to around fourteen degrees, so it'll feel quite [chilly].",
+  "tr": "Chào buổi tối, sau đây là bản tin thời tiết. Hà Nội vừa trải qua thêm một ngày xám xịt, u ám, và chất lượng không khí đang ngày càng xấu đi. Một lớp không khí ấm đang nằm phía trên thành phố như một cái nắp, giữ không khí lạnh hơn, bụi và khói xả xe cộ sát mặt đất. Các chuyên gia dự báo gọi đây là hiện tượng nghịch nhiệt, và nó thường xảy ra ở miền Bắc vào thời điểm này trong năm. Do gần như không có gió, lớp khói mù khó có thể tan trước thứ Năm. Chỉ số chất lượng không khí ở một số quận đã lên mức có hại cho sức khỏe vào chiều nay, và tầm nhìn trên các tuyến đường vành đai giảm xuống còn khoảng hai cây số. Các bác sĩ khuyên người cao tuổi, trẻ nhỏ và những ai bị hen suyễn nên ở trong nhà và hoãn tập thể dục ngoài trời. Nếu phải ra ngoài, hãy đeo khẩu trang vừa khít. Tuy nhiên, sắp có tin vui. Một đợt không khí lạnh tràn về vào tối thứ Năm sẽ mang theo những cơn gió giật mạnh hướng bắc và một ít mưa phùn. Điều đó sẽ làm khói mù tan đi vào sáng thứ Sáu. Nhiệt độ sẽ giảm xuống khoảng mười bốn độ, nên trời sẽ khá se lạnh.",
   "g": [
    {
-    "p": "n",
-    "i": "/ˈfɔrˌkæstɚz/",
-    "m": "nhà dự báo thời tiết"
-   },
-   {
-    "p": "adv",
-    "i": "/ˈɪnˌlænd/",
-    "m": "sâu vào đất liền"
-   },
-   {
-    "p": "n",
-    "i": "/əˈlɝt/",
-    "m": "cảnh báo"
-   },
-   {
-    "p": "v",
-    "i": "/stɔr/",
-    "m": "tích trữ"
-   },
-   {
     "p": "adj",
-    "i": "/ˈtʃɪli/",
-    "m": "se lạnh"
+    "i": "/ˈoʊvərˌkæst/",
+    "m": "u ám, nhiều mây"
+   },
+   {
+    "p": "n",
+    "i": "/ɪɡˈzɔst/",
+    "m": "khí thải xe cộ"
    },
    {
     "p": "n",
     "i": "/heɪz/",
-    "m": "sương mù, khói mù"
+    "m": "khói mù, sương mù khô"
    },
    {
     "p": "n",
@@ -292,9 +277,24 @@
     "m": "tầm nhìn"
    },
    {
+    "p": "v",
+    "i": "/poʊstˈpoʊn/",
+    "m": "hoãn lại"
+   },
+   {
     "p": "n",
-    "i": "/ˌdihaɪˈdreɪʃən/",
-    "m": "sự mất nước"
+    "i": "/ɡʌsts/",
+    "m": "cơn gió giật"
+   },
+   {
+    "p": "v",
+    "i": "/dɪˈspɝs/",
+    "m": "làm tan, xua tan"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈtʃɪli/",
+    "m": "se lạnh"
    }
   ]
  },

@@ -235,56 +235,56 @@
   ]
  },
  {
-  "title": "Getting a Laptop Repaired",
-  "vi": "Mang máy tính xách tay đi sửa",
+  "title": "Getting Internet at Home",
+  "vi": "Lắp đặt internet tại nhà",
   "type": "enquiry",
   "sp": [
    {
-    "n": "Khoa",
+    "n": "Minh",
     "g": "m"
    },
    {
-    "n": "Sophie",
+    "n": "Laura",
     "g": "f"
    }
   ],
-  "text": "A: Good morning, Fix-It Computer Repairs, Khoa speaking. B: Hi. My laptop stopped working yesterday. The screen just stays black. A: I'm sorry to hear that. Did you drop it or spill anything on it? B: No, but it got very hot last week. A: It might be the [battery] or the fan. We'll need to [examine] it first. B: How much does that cost? A: The check is free. If we need to [replace] a part, it's usually between five hundred thousand and one million dong. B: OK. Will I lose my files? All my university work is on it. A: Don't worry, we can [recover] most files. But you should always keep a [backup] online. B: You're right. Can I bring it in today? A: Of course. We're at ninety-one Le Loi Street, and we're open until seven. What's your name, please? B: Sophie Clark. A: Thanks, Sophie. Please bring your [charger] as well. It should be [repaired] by Friday.",
-  "tr": "A: Chào buổi sáng, Tiệm sửa máy tính Fix-It, Khoa xin nghe. B: Chào anh. Hôm qua máy tính xách tay của tôi bị hỏng. Màn hình cứ đen thui. A: Tiếc quá. Chị có làm rơi máy hay làm đổ gì lên máy không? B: Không, nhưng tuần trước máy bị nóng lắm. A: Có thể là do pin hoặc quạt. Trước tiên chúng tôi cần kiểm tra máy đã. B: Việc đó tốn bao nhiêu tiền? A: Kiểm tra thì miễn phí. Nếu cần thay linh kiện thì thường từ năm trăm nghìn đến một triệu đồng. B: Được. Tôi có bị mất dữ liệu không? Toàn bộ bài vở đại học của tôi ở trong đó. A: Chị đừng lo, chúng tôi có thể khôi phục hầu hết các tệp. Nhưng chị nên luôn giữ một bản sao lưu trên mạng. B: Anh nói đúng. Hôm nay tôi mang máy đến được không? A: Tất nhiên. Chúng tôi ở số chín mươi mốt đường Lê Lợi, mở cửa đến bảy giờ. Cho tôi xin tên chị? B: Sophie Clark. A: Cảm ơn Sophie. Chị nhớ mang theo cả bộ sạc nhé. Máy sẽ được sửa xong trước thứ Sáu.",
+  "text": "A: Good afternoon, Skyline Broadband, Minh speaking. B: Hi. I've just moved into a new flat, and I'd like to get internet at home. A: Of course. What do you mainly use it for? B: I work from home, so I need a [reliable] connection for video calls, and my flatmate [streams] films every evening. A: Then I'd recommend our Fibre Plus package. It's much [faster] than our basic plan. B: How much is it? A: Three hundred and fifty thousand dong a month, on a twelve-month [contract]. B: Is the [router] included? A: Yes, it's free, and so is the [installation]. B: Great. When can an engineer come? A: The earliest is Wednesday the ninth, between eight and twelve. B: That's fine. I'll be at home. A: Can I have the address? B: It's Flat Six, Fifteen Nguyen Trai Street, Thanh Xuan District. A: And your name? B: Laura Bennett. A: Thank you, Laura. We'll send you a [confirmation] email today.",
+  "tr": "A: Chào buổi chiều, Skyline Broadband, Minh nghe đây. B: Chào anh. Tôi vừa chuyển đến một căn hộ mới, và tôi muốn lắp internet tại nhà. A: Vâng ạ. Chị chủ yếu dùng internet vào việc gì ạ? B: Tôi làm việc tại nhà, nên tôi cần đường truyền ổn định cho các cuộc gọi video, còn bạn cùng phòng tôi thì xem phim trực tuyến mỗi tối. A: Vậy tôi khuyên chị dùng gói Fibre Plus. Gói này nhanh hơn nhiều so với gói cơ bản. B: Giá bao nhiêu ạ? A: Ba trăm năm mươi nghìn đồng một tháng, với hợp đồng mười hai tháng. B: Có kèm bộ phát wifi không? A: Có, bộ phát được miễn phí, việc lắp đặt cũng vậy. B: Tuyệt. Khi nào kỹ thuật viên có thể đến? A: Sớm nhất là thứ Tư ngày mùng chín, từ tám giờ đến mười hai giờ trưa. B: Được ạ. Tôi sẽ ở nhà. A: Cho tôi xin địa chỉ ạ? B: Căn hộ số sáu, số mười lăm phố Nguyễn Trãi, quận Thanh Xuân. A: Còn tên chị là gì ạ? B: Laura Bennett. A: Cảm ơn chị Laura. Hôm nay chúng tôi sẽ gửi email xác nhận cho chị.",
   "g": [
    {
-    "p": "n",
-    "i": "/ˈbætəri/",
-    "m": "pin"
+    "p": "adj",
+    "i": "/rɪˈlaɪəbəl/",
+    "m": "ổn định, đáng tin cậy"
    },
    {
     "p": "v",
-    "i": "/ɪɡˈzæmɪn/",
-    "m": "kiểm tra kỹ"
+    "i": "/strimz/",
+    "m": "xem trực tuyến"
    },
    {
-    "p": "v",
-    "i": "/rɪˈpleɪs/",
-    "m": "thay thế"
-   },
-   {
-    "p": "v",
-    "i": "/rɪˈkʌvər/",
-    "m": "khôi phục, lấy lại"
+    "p": "adj",
+    "i": "/ˈfæstər/",
+    "m": "nhanh hơn"
    },
    {
     "p": "n",
-    "i": "/ˈbækˌʌp/",
-    "m": "bản sao lưu"
+    "i": "/ˈkɑnˌtrækt/",
+    "m": "hợp đồng"
    },
    {
     "p": "n",
-    "i": "/ˈtʃɑrdʒər/",
-    "m": "bộ sạc"
+    "i": "/ˈraʊtər/",
+    "m": "bộ định tuyến, bộ phát wifi"
    },
    {
-    "p": "v",
-    "i": "/rɪˈpɛrd/",
-    "m": "được sửa chữa"
+    "p": "n",
+    "i": "/ˌɪnstəˈleɪʃən/",
+    "m": "việc lắp đặt"
+   },
+   {
+    "p": "n",
+    "i": "/ˌkɑnfərˈmeɪʃən/",
+    "m": "sự xác nhận"
    }
   ]
  }

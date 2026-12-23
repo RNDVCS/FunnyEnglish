@@ -284,51 +284,46 @@
   ]
  },
  {
-  "title": "My Year of Buying Nothing New",
-  "vi": "Một năm tôi không mua gì mới",
+  "title": "The Parcel That Wasn't Mine",
+  "vi": "Gói hàng không phải của tôi",
   "type": "story",
-  "text": "Two years ago, I looked around my tiny flat and realized I owned four rice cookers. Not one of them had been a [necessity]. They were [impulse] buys, picked up during late-night sales or because a friend had recommended them. That was the moment I decided to spend a whole year buying nothing new, apart from food and medicine. The first month was harder than I'd expected. I hadn't appreciated how many of my purchases were [frivolous], made simply out of boredom. Whenever I felt the urge to [splurge], I made myself wait thirty days, and almost always the desire faded. Gradually, I learned to [economize] in ways I'd never considered. I repaired a torn backpack instead of replacing it, swapped books with colleagues and found a perfectly good desk on a [resale] website. My parents, who had always been [thrifty], were quietly amused. By the end of the year, I had saved enough for a trip to Japan. More importantly, I'd become far less [materialistic]. And yes, I finally sold three of those rice cookers.",
-  "tr": "Hai năm trước, tôi nhìn quanh căn hộ bé xíu của mình và nhận ra mình đang sở hữu bốn cái nồi cơm điện. Không cái nào trong số đó là thứ thật sự cần thiết. Chúng đều là những món mua theo cảm hứng, vớ được trong các đợt giảm giá đêm khuya hoặc vì một người bạn giới thiệu. Đó là lúc tôi quyết định dành trọn một năm không mua bất cứ thứ gì mới, ngoài thức ăn và thuốc men. Tháng đầu tiên khó hơn tôi tưởng. Trước đó tôi chưa nhận ra có bao nhiêu món đồ mình mua là phù phiếm, chỉ vì buồn chán. Mỗi khi thấy thôi thúc muốn vung tiền, tôi bắt mình đợi ba mươi ngày, và gần như lúc nào ham muốn ấy cũng tan biến. Dần dần, tôi học được cách tiết kiệm theo những cách mà trước đây tôi chưa bao giờ nghĩ tới. Tôi vá lại chiếc ba lô bị rách thay vì mua cái mới, trao đổi sách với đồng nghiệp và tìm được một chiếc bàn còn rất tốt trên một trang web bán đồ cũ. Bố mẹ tôi, vốn luôn tằn tiện, thầm thấy buồn cười. Đến cuối năm, tôi đã để dành đủ tiền cho một chuyến đi Nhật Bản. Quan trọng hơn, tôi đã bớt thực dụng đi rất nhiều. Và vâng, cuối cùng tôi cũng đã bán được ba cái nồi cơm điện ấy.",
+  "text": "Last month, a parcel arrived addressed to Nguyen Thi Lan, which is my name, so I opened it without a second thought. Inside was a pair of hand-embroidered silk slippers, clearly [pricey], and a card that read, Happy seventieth birthday, Mom. I hadn't ordered anything, and I'm thirty-two. It turned out the [courier] had delivered it to the wrong building on the same street. The [invoice] showed the sender's phone number, so I called, feeling slightly sheepish. The woman who answered was [mortified]. She lived in Australia, had paid an [extortionate] fee for express delivery, and her mother's birthday was the next day. Rather than send it back and risk another mix-up, I offered to deliver it myself. That evening, I knocked on a door three blocks away. An elderly woman opened it, and when she saw the slippers, her eyes filled with tears. She insisted I stay for tea and cake. Now we meet every Sunday at the market, where she points out which [vendors] can be trusted and which ones [inflate] their prices for younger shoppers. Not bad for a parcel that wasn't mine.",
+  "tr": "Tháng trước, có một gói hàng gửi tới đề tên Nguyễn Thị Lan, đúng tên tôi, nên tôi mở ra mà chẳng nghĩ ngợi gì. Bên trong là một đôi dép lụa thêu tay, rõ ràng là đắt tiền, cùng một tấm thiệp ghi: Chúc mừng sinh nhật bảy mươi tuổi, mẹ yêu. Tôi đâu có đặt mua gì, mà tôi mới ba mươi hai tuổi. Hóa ra bên chuyển phát đã giao nhầm sang một tòa nhà khác trên cùng con phố. Hóa đơn có ghi số điện thoại người gửi, nên tôi gọi điện, thấy hơi ngượng. Người phụ nữ nghe máy thì xấu hổ vô cùng. Chị ấy sống ở Úc, đã trả một khoản phí đắt cắt cổ cho dịch vụ chuyển phát nhanh, và sinh nhật mẹ chị ấy lại là ngay ngày hôm sau. Thay vì gửi trả lại và có nguy cơ lại nhầm lẫn lần nữa, tôi đề nghị tự mình mang đến. Tối hôm đó, tôi gõ cửa một ngôi nhà cách đó ba dãy phố. Một bà cụ ra mở cửa, và khi nhìn thấy đôi dép, mắt bà rưng rưng. Bà nhất định giữ tôi lại uống trà ăn bánh. Giờ đây chúng tôi gặp nhau mỗi Chủ nhật ở chợ, nơi bà chỉ cho tôi những người bán hàng nào đáng tin và những ai hay nâng giá với khách trẻ. Thế cũng không tệ đối với một gói hàng vốn chẳng phải của mình.",
   "g": [
    {
-    "p": "n",
-    "i": "/nəˈsɛsəti/",
-    "m": "thứ cần thiết"
+    "p": "adj",
+    "i": "/ˈpraɪsi/",
+    "m": "đắt tiền"
    },
    {
     "p": "n",
-    "i": "/ˈɪmˌpʌls/",
-    "m": "sự bốc đồng (impulse buy)"
+    "i": "/ˈkʊriər/",
+    "m": "người, công ty chuyển phát"
+   },
+   {
+    "p": "n",
+    "i": "/ˈɪnˌvɔɪs/",
+    "m": "hóa đơn"
    },
    {
     "p": "adj",
-    "i": "/ˈfrɪvələs/",
-    "m": "phù phiếm, vô bổ"
+    "i": "/ˈmɔrtəˌfaɪd/",
+    "m": "xấu hổ, bối rối vô cùng"
+   },
+   {
+    "p": "adj",
+    "i": "/ɪkˈstɔrʃənət/",
+    "m": "đắt cắt cổ"
+   },
+   {
+    "p": "n",
+    "i": "/ˈvɛndərz/",
+    "m": "người bán hàng"
    },
    {
     "p": "v",
-    "i": "/splɝdʒ/",
-    "m": "vung tiền, tiêu xả láng"
-   },
-   {
-    "p": "v",
-    "i": "/ɪˈkɑnəˌmaɪz/",
-    "m": "tiết kiệm, chi tiêu dè sẻn"
-   },
-   {
-    "p": "n",
-    "i": "/ˈriˌseɪl/",
-    "m": "việc bán lại đồ cũ"
-   },
-   {
-    "p": "adj",
-    "i": "/ˈθrɪfti/",
-    "m": "tằn tiện, tiết kiệm"
-   },
-   {
-    "p": "adj",
-    "i": "/məˌtɪriəˈlɪstɪk/",
-    "m": "thực dụng, trọng vật chất"
+    "i": "/ɪnˈfleɪt/",
+    "m": "nâng, thổi phồng (giá)"
    }
   ]
  },

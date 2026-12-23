@@ -198,5 +198,113 @@
     "m": "thứ thay thế"
    }
   ]
+ },
+ {
+  "title": "Tour: Inside a Waste-to-Energy Plant",
+  "vi": "Tham quan: Bên trong nhà máy đốt rác phát điện",
+  "type": "tour",
+  "text": "Good morning, everyone, and welcome to the Green River Energy Recovery Centre. I'll be your guide for the next forty minutes, so please keep your hard hats on and stay behind the yellow lines. We're starting in the tipping hall, where around three thousand tonnes of household rubbish arrive every day. Until this plant opened, almost all of it was dumped in landfill, where it gave off methane and leaked [contaminants] into the groundwater. Below us is the bunker, where cranes mix the waste so that it burns evenly. Now, I'm well aware that [incineration] has a poor reputation, and some of that criticism isn't entirely [unfounded]. Older plants released [noxious] fumes, which is why ours uses a series of filters to capture fine particles before anything reaches the chimney. Upstairs is the control room, where engineers [scrutinize] emissions data around the clock. The leftover ash is turned into paving blocks, which further reduces our ecological [footprint]. That said, we'd be the first to admit that burning rubbish is no [substitute] for producing less of it. Our long-term goal is a [circular] economy, in which this plant is the last resort rather than the first.",
+  "tr": "Chào buổi sáng mọi người, và chào mừng đến Trung tâm Thu hồi Năng lượng Green River. Tôi sẽ là hướng dẫn viên của các bạn trong bốn mươi phút tới, vì vậy xin hãy luôn đội mũ bảo hộ và đứng sau vạch vàng. Chúng ta bắt đầu ở sảnh đổ rác, nơi mỗi ngày có khoảng ba nghìn tấn rác sinh hoạt được chở đến. Trước khi nhà máy này đi vào hoạt động, gần như toàn bộ số rác đó bị đổ ra bãi chôn lấp, nơi nó thải ra khí mê-tan và làm rò rỉ chất gây ô nhiễm vào nước ngầm. Bên dưới chúng ta là hầm chứa rác, nơi những chiếc cần cẩu đảo trộn rác để rác cháy đều. Tôi biết rõ việc đốt rác có tiếng không tốt, và một phần những lời chỉ trích đó không hoàn toàn vô căn cứ. Các nhà máy đời cũ thải ra khói độc hại, vì vậy nhà máy của chúng tôi dùng một loạt bộ lọc để giữ lại bụi mịn trước khi bất cứ thứ gì lên tới ống khói. Trên lầu là phòng điều khiển, nơi các kỹ sư giám sát kỹ lưỡng dữ liệu khí thải suốt ngày đêm. Phần tro còn lại được làm thành gạch lát đường, giúp giảm thêm dấu chân sinh thái của chúng tôi. Dù vậy, chúng tôi sẽ là người đầu tiên thừa nhận rằng đốt rác không thể thay thế cho việc tạo ra ít rác hơn. Mục tiêu lâu dài của chúng tôi là một nền kinh tế tuần hoàn, trong đó nhà máy này là giải pháp cuối cùng chứ không phải lựa chọn đầu tiên.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/kənˈtæmənənts/",
+    "m": "chất gây ô nhiễm"
+   },
+   {
+    "p": "n",
+    "i": "/ɪnˌsɪnəˈreɪʃən/",
+    "m": "việc đốt rác, thiêu hủy"
+   },
+   {
+    "p": "adj",
+    "i": "/ʌnˈfaʊndɪd/",
+    "m": "vô căn cứ"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈnɑkʃəs/",
+    "m": "độc hại"
+   },
+   {
+    "p": "v",
+    "i": "/ˈskrutənˌaɪz/",
+    "m": "giám sát kỹ lưỡng"
+   },
+   {
+    "p": "n",
+    "i": "/ˈfʊtˌprɪnt/",
+    "m": "dấu chân, mức tác động"
+   },
+   {
+    "p": "n",
+    "i": "/ˈsʌbstəˌtut/",
+    "m": "sự thay thế"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈsɜrkjələr/",
+    "m": "tuần hoàn"
+   }
+  ]
+ },
+ {
+  "title": "Discussion: Sampling Water Quality in West Lake",
+  "vi": "Thảo luận: Lấy mẫu chất lượng nước ở Hồ Tây",
+  "type": "discussion",
+  "sp": [
+   {
+    "n": "Minh Anh",
+    "g": "f"
+   },
+   {
+    "n": "Lucas",
+    "g": "m"
+   }
+  ],
+  "text": "A: So, Lucas, have you had a chance to look over the water samples from West Lake? B: I have, and frankly, they're a bit of a mixed bag. The phosphate levels near the storm drains are alarmingly high, which fits the [eutrophication] hypothesis. A: But? B: But we only sampled in the dry season. Monsoon [runoff] could change the picture entirely, so I'd hate to [extrapolate] from such a narrow window. A: That's a fair point. Still, the algal blooms we photographed were pretty [conclusive], weren't they? B: They're suggestive, certainly, but a photo isn't data. We'd need oxygen readings to show the oxygen is actually being [depleted]. A: Hang on, didn't the university lab offer to lend us a meter? B: They did, actually. Good thinking. A: And I think our recommendations section needs work. Saying the city should just cut pollution sounds a bit [glib]. B: Agreed. We should look at [remediation] options that have worked elsewhere, like floating wetlands. A: And be upfront about the costs. Otherwise the whole thing comes across as [naive]. B: Right, let's split it. You take the costs, and I'll redo the sampling plan.",
+  "tr": "A: Lucas này, cậu đã kịp xem qua các mẫu nước lấy ở Hồ Tây chưa? B: Rồi, và nói thật thì kết quả khá lẫn lộn. Nồng độ phốt phát gần các cống thoát nước mưa cao đến mức đáng báo động, điều này khớp với giả thuyết về hiện tượng phú dưỡng. A: Nhưng sao? B: Nhưng chúng ta chỉ lấy mẫu vào mùa khô. Dòng nước chảy tràn vào mùa mưa có thể làm thay đổi hoàn toàn bức tranh, nên mình không muốn suy rộng từ một khoảng thời gian hẹp như thế. A: Có lý đấy. Dù vậy, những đám tảo nở rộ mà chúng ta chụp được khá là thuyết phục, phải không? B: Chắc chắn chúng gợi ý điều gì đó, nhưng một bức ảnh không phải là dữ liệu. Chúng ta cần số đo ôxy để chứng minh rằng ôxy thực sự đang bị cạn kiệt. A: Khoan đã, chẳng phải phòng thí nghiệm của trường từng đề nghị cho chúng ta mượn máy đo sao? B: Đúng là vậy thật. Ý hay đấy. A: Và mình nghĩ phần kiến nghị cần chỉnh sửa. Nói rằng thành phố chỉ cần cắt giảm ô nhiễm nghe hơi hời hợt. B: Đồng ý. Chúng ta nên xem xét những phương án khắc phục ô nhiễm đã thành công ở nơi khác, như các thảm đất ngập nước nổi. A: Và phải nói thẳng về chi phí. Nếu không, cả bài sẽ có vẻ ngây thơ. B: Được rồi, chia việc nhé. Cậu lo phần chi phí, còn mình sẽ làm lại kế hoạch lấy mẫu.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/juˌtroʊfəˈkeɪʃən/",
+    "m": "hiện tượng phú dưỡng"
+   },
+   {
+    "p": "n",
+    "i": "/ˈrʌnˌɔf/",
+    "m": "dòng nước chảy tràn"
+   },
+   {
+    "p": "v",
+    "i": "/ɪkˈstræpəˌleɪt/",
+    "m": "suy rộng, ngoại suy"
+   },
+   {
+    "p": "adj",
+    "i": "/kənˈklusɪv/",
+    "m": "có tính kết luận, thuyết phục"
+   },
+   {
+    "p": "v",
+    "i": "/dɪˈplitɪd/",
+    "m": "bị cạn kiệt"
+   },
+   {
+    "p": "adj",
+    "i": "/ɡlɪb/",
+    "m": "hời hợt, dễ dãi"
+   },
+   {
+    "p": "n",
+    "i": "/rɪˌmidiˈeɪʃən/",
+    "m": "sự khắc phục ô nhiễm"
+   },
+   {
+    "p": "adj",
+    "i": "/nɑˈiv/",
+    "m": "ngây thơ"
+   }
+  ]
  }
 ]

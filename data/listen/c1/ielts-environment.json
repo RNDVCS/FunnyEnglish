@@ -195,46 +195,46 @@
   ]
  },
  {
-  "title": "Tour: The mangrove forest at Can Gio",
-  "vi": "Tham quan: Rừng ngập mặn Cần Giờ",
+  "title": "Tour: A Wildlife Rescue Centre",
+  "vi": "Tham quan: Trung tâm cứu hộ động vật hoang dã",
   "type": "tour",
-  "text": "Welcome, everyone, and thank you for making the trip out to Can Gio. Before we set off, here's a quick overview. This forest was almost completely destroyed during the war, and what you see today is the result of a long [reforestation] program that began in the late nineteen seventies. Mangroves are remarkably [resilient], but they are also surprisingly [fragile] once their root systems are disturbed. On your left you'll notice the nursery, where young seedlings are grown for about six months before being planted out. Further along, we'll pass an area that was cleared for shrimp farming. The ponds were abandoned years ago, but the soil is still too salty for trees to take hold, so the damage there may be [irreparable] without outside help. Our team monitors water quality every week, because [discharge] from factories upstream could still [jeopardize] the whole ecosystem. Finally, at the end of the trail there's an observation tower. From the top you'll get a sense of the sheer scale of the [preservation] effort, and if you're lucky, you might spot some long-tailed macaques.",
-  "tr": "Chào mừng mọi người, và cảm ơn các bạn đã đến tận Cần Giờ. Trước khi xuất phát, tôi xin giới thiệu sơ qua. Khu rừng này gần như bị tàn phá hoàn toàn trong chiến tranh, và những gì các bạn thấy hôm nay là kết quả của một chương trình trồng lại rừng lâu dài bắt đầu từ cuối những năm bảy mươi. Rừng ngập mặn có sức phục hồi đáng kinh ngạc, nhưng chúng cũng mong manh đến bất ngờ một khi hệ rễ bị xáo trộn. Bên trái, các bạn sẽ thấy vườn ươm, nơi cây con được chăm khoảng sáu tháng trước khi đem ra trồng. Đi xa hơn, chúng ta sẽ đi qua một khu vực từng bị phát quang để nuôi tôm. Các ao nuôi đã bị bỏ hoang từ nhiều năm trước, nhưng đất vẫn còn quá mặn để cây bén rễ, nên thiệt hại ở đó có thể không thể khắc phục nếu không có sự trợ giúp từ bên ngoài. Nhóm chúng tôi theo dõi chất lượng nước hằng tuần, vì nước thải từ các nhà máy ở thượng nguồn vẫn có thể đe dọa toàn bộ hệ sinh thái. Cuối cùng, ở cuối đường mòn có một tháp quan sát. Từ trên đỉnh, các bạn sẽ cảm nhận được quy mô to lớn của nỗ lực bảo tồn, và nếu may mắn, các bạn có thể bắt gặp vài chú khỉ đuôi dài.",
+  "text": "Good morning, everyone, and welcome to the rescue centre. First, a couple of ground rules. Please keep your voices low, and don't try to feed or touch the animals. Most of them arrived here [traumatized], and sudden noises can cause them real distress. Nearly every animal you'll see today was [confiscated] from traffickers, restaurants or private homes. Our first stop is the pangolin unit. Pangolins are among the most heavily [trafficked] mammals on earth, prized for their scales and meat, and they're hard to keep alive in captivity, because they eat only particular ants and termites. Next, we'll pass the bear enclosures. Several of these bears spent years in tiny cages on bile farms, and some still pace in circles out of habit. Our ultimate goal is to [release] animals back into the wild, but only once they can [forage] and avoid people on their own. Sadly, these bears will never be fit for release, so they'll live out their lives here in [semi-wild] conditions. Finally, we'll visit the education centre, because in the long run, [curbing] demand matters even more than rescuing individual animals.",
+  "tr": "Chào buổi sáng mọi người, và chào mừng đến với trung tâm cứu hộ. Trước tiên là vài quy định cơ bản. Xin hãy nói nhỏ, và đừng cố cho ăn hay chạm vào các con vật. Hầu hết chúng đến đây trong tình trạng bị sang chấn, và những tiếng động đột ngột có thể khiến chúng thực sự hoảng sợ. Gần như mọi con vật các bạn thấy hôm nay đều bị tịch thu từ tay những kẻ buôn lậu, các nhà hàng hoặc nhà riêng. Điểm dừng đầu tiên là khu tê tê. Tê tê là một trong những loài thú bị buôn bán trái phép nhiều nhất trên trái đất, bị săn lùng vì vảy và thịt, và chúng rất khó nuôi sống trong điều kiện nuôi nhốt, vì chúng chỉ ăn một số loại kiến và mối nhất định. Tiếp theo, chúng ta sẽ đi qua khu chuồng gấu. Nhiều con gấu ở đây đã sống nhiều năm trong những chiếc chuồng chật hẹp ở các trại nuôi lấy mật, và một số con vẫn đi vòng tròn theo thói quen. Mục tiêu cuối cùng của chúng tôi là thả các con vật trở về tự nhiên, nhưng chỉ khi chúng có thể tự kiếm ăn và tránh xa con người. Đáng buồn là những con gấu này sẽ không bao giờ đủ điều kiện để thả, nên chúng sẽ sống hết đời ở đây trong điều kiện bán hoang dã. Cuối cùng, chúng ta sẽ ghé trung tâm giáo dục, bởi về lâu dài, việc kiềm chế nhu cầu còn quan trọng hơn cả việc cứu từng cá thể động vật.",
   "g": [
    {
-    "p": "n",
-    "i": "/ˌrifɔrəˈsteɪʃən/",
-    "m": "sự trồng lại rừng"
-   },
-   {
     "p": "adj",
-    "i": "/rɪˈzɪljənt/",
-    "m": "có sức phục hồi tốt"
-   },
-   {
-    "p": "adj",
-    "i": "/ˈfrædʒəl/",
-    "m": "mong manh, dễ tổn thương"
-   },
-   {
-    "p": "adj",
-    "i": "/ɪˈrɛpərəbəl/",
-    "m": "không thể khắc phục"
-   },
-   {
-    "p": "n",
-    "i": "/ˈdɪstʃɑrdʒ/",
-    "m": "nước thải xả ra"
+    "i": "/ˈtrɔməˌtaɪzd/",
+    "m": "bị sang chấn"
    },
    {
     "p": "v",
-    "i": "/ˈdʒɛpərˌdaɪz/",
-    "m": "đe dọa, gây nguy hại"
+    "i": "/ˈkɑnfəˌskeɪtɪd/",
+    "m": "bị tịch thu"
    },
    {
-    "p": "n",
-    "i": "/ˌprɛzərˈveɪʃən/",
-    "m": "sự bảo tồn"
+    "p": "v",
+    "i": "/ˈtræfɪkt/",
+    "m": "bị buôn bán trái phép"
+   },
+   {
+    "p": "v",
+    "i": "/rɪˈlis/",
+    "m": "thả ra"
+   },
+   {
+    "p": "v",
+    "i": "/ˈfɔrɪdʒ/",
+    "m": "tự kiếm ăn"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌsɛmiˈwaɪld/",
+    "m": "bán hoang dã"
+   },
+   {
+    "p": "v",
+    "i": "/ˈkɜrbɪŋ/",
+    "m": "kiềm chế, hạn chế"
    }
   ]
  },

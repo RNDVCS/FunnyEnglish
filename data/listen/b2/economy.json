@@ -299,51 +299,46 @@
   ]
  },
  {
-  "title": "A simple guide to your monthly budget",
-  "vi": "Hướng dẫn đơn giản lập ngân sách hằng tháng",
+  "title": "Your first tax return, step by step",
+  "vi": "Tờ khai thuế đầu tiên của bạn, từng bước một",
   "type": "guide",
-  "text": "Do you often reach the end of the month wondering where your salary went? Here's a simple way to build a budget you can actually stick to. First, track every single [expense] for one month, from rent to that daily iced coffee. Most people are shocked by how much they spend on small things. Next, divide your [income] into three parts. Around half should cover needs such as housing, food and transport. Up to a third can go on wants, like eating out or new clothes. The rest should go straight into [savings] or towards paying off [debts]. Many experts recommend setting up an automatic transfer on payday, so you save before you're [tempted] to spend. It's also wise to build an emergency fund that could cover three months of living costs, in case you lose your job or fall ill. Finally, review your budget regularly, because prices and [circumstances] change. A budget isn't about [depriving] yourself. It's about making sure your money goes where it [matters] most.",
-  "tr": "Bạn có thường đến cuối tháng mà tự hỏi lương của mình đã đi đâu hết không? Đây là một cách đơn giản để lập ngân sách mà bạn thực sự có thể duy trì. Đầu tiên, hãy ghi lại từng khoản chi tiêu trong một tháng, từ tiền thuê nhà đến ly cà phê đá mỗi ngày. Hầu hết mọi người đều sốc khi thấy mình tiêu bao nhiêu tiền cho những thứ nhỏ nhặt. Tiếp theo, hãy chia thu nhập của bạn thành ba phần. Khoảng một nửa dành cho các nhu cầu thiết yếu như nhà ở, ăn uống và đi lại. Tối đa một phần ba có thể dành cho những mong muốn, như đi ăn ngoài hay mua quần áo mới. Phần còn lại nên được đưa thẳng vào tiền tiết kiệm hoặc dùng để trả nợ. Nhiều chuyên gia khuyên nên cài đặt chuyển khoản tự động vào ngày nhận lương, để bạn tiết kiệm trước khi bị cám dỗ tiêu xài. Cũng nên xây dựng một quỹ khẩn cấp đủ trang trải ba tháng sinh hoạt phí, phòng khi bạn mất việc hoặc ốm đau. Cuối cùng, hãy xem lại ngân sách thường xuyên, vì giá cả và hoàn cảnh luôn thay đổi. Lập ngân sách không phải là bắt bản thân nhịn thiếu. Mà là để đảm bảo tiền của bạn được dùng vào những việc quan trọng nhất.",
+  "text": "You've just finished your first year in a paid job, and it's time to file your first tax return. Don't panic. Step one is to gather your documents. You'll need the yearly statement from your employer, which shows your total salary and how much tax has already been [deducted]. Step two is to add any other income, such as money from freelance work. Even small amounts are usually [taxable], so don't leave them out. Step three is to check which [allowances] you can claim. In many countries, you can reduce your bill if you support children or elderly parents, or if you give to charity. Keep all the [receipts], because the tax office may ask to see them. Step four is to fill in the form online and check every figure twice. Finally, [submit] it before the deadline. If you've paid too much, you'll get a [refund]. If you've paid too little, you'll have to pay the difference, and paying late usually means a [penalty].",
+  "tr": "Bạn vừa hoàn thành năm đầu tiên đi làm có lương, và đã đến lúc nộp tờ khai thuế đầu tiên. Đừng hoảng. Bước một là thu thập giấy tờ. Bạn sẽ cần bản kê khai hằng năm từ chủ lao động, trong đó ghi tổng tiền lương và số thuế đã bị khấu trừ. Bước hai là cộng thêm mọi khoản thu nhập khác, chẳng hạn tiền làm việc tự do. Ngay cả những khoản nhỏ thường cũng phải chịu thuế, vì vậy đừng bỏ sót. Bước ba là kiểm tra xem bạn được hưởng những khoản giảm trừ nào. Ở nhiều nước, bạn có thể giảm số thuế phải nộp nếu đang nuôi con nhỏ hoặc cha mẹ già, hoặc nếu bạn quyên góp từ thiện. Hãy giữ lại tất cả hóa đơn, vì cơ quan thuế có thể yêu cầu xem. Bước bốn là điền tờ khai trực tuyến và kiểm tra mọi con số hai lần. Cuối cùng, hãy nộp trước hạn chót. Nếu đã nộp thừa, bạn sẽ được hoàn thuế. Nếu nộp thiếu, bạn sẽ phải đóng phần chênh lệch, và nộp muộn thường bị phạt.",
   "g": [
    {
-    "p": "n",
-    "i": "/ɪkˈspɛns/",
-    "m": "khoản chi tiêu"
-   },
-   {
-    "p": "n",
-    "i": "/ˈɪnˌkʌm/",
-    "m": "thu nhập"
-   },
-   {
-    "p": "n",
-    "i": "/ˈseɪvɪŋz/",
-    "m": "tiền tiết kiệm"
-   },
-   {
-    "p": "n",
-    "i": "/dɛts/",
-    "m": "khoản nợ"
+    "p": "v",
+    "i": "/dɪˈdʌktɪd/",
+    "m": "khấu trừ"
    },
    {
     "p": "adj",
-    "i": "/ˈtɛmptɪd/",
-    "m": "bị cám dỗ"
+    "i": "/ˈtæksəbəl/",
+    "m": "phải chịu thuế"
    },
    {
     "p": "n",
-    "i": "/ˈsɝkəmˌstænsɪz/",
-    "m": "hoàn cảnh"
+    "i": "/əˈlaʊənsɪz/",
+    "m": "khoản giảm trừ"
+   },
+   {
+    "p": "n",
+    "i": "/rɪˈsits/",
+    "m": "hóa đơn, biên lai"
    },
    {
     "p": "v",
-    "i": "/dɪˈpraɪvɪŋ/",
-    "m": "bắt nhịn thiếu, tước đi"
+    "i": "/səbˈmɪt/",
+    "m": "nộp"
    },
    {
-    "p": "v",
-    "i": "/ˈmætɚz/",
-    "m": "quan trọng, có ý nghĩa"
+    "p": "n",
+    "i": "/ˈriˌfʌnd/",
+    "m": "tiền hoàn lại"
+   },
+   {
+    "p": "n",
+    "i": "/ˈpɛnəlti/",
+    "m": "tiền phạt"
    }
   ]
  },

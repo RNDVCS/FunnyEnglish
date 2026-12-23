@@ -194,5 +194,113 @@
     "m": "mang tính phân biệt đối xử"
    }
   ]
+ },
+ {
+  "title": "Tour: Inside a Security Operations Centre",
+  "vi": "Tham quan: Bên trong trung tâm điều hành an ninh mạng",
+  "type": "tour",
+  "text": "Welcome, everyone, to the security operations centre. Before we go in, a quick reminder that this is a live environment, so please don't photograph the screens, as they may show confidential client information. Right, the large room ahead of you is what we call the floor. Analysts here work in shifts around the clock, watching for anything [anomalous] on our clients' networks. The wall of screens at the front shows attempted attacks in real time. Most of them are automated and fairly crude, but a handful are far more [sophisticated]. To your left is the threat intelligence team. They track criminal gangs and, increasingly, state-backed hackers who aim to [infiltrate] power grids and hospitals. Next door, we train our clients' staff, because the weakest link is usually human. A single careless click on a phishing email can [circumvent] even the most expensive defences. We also run drills using [deepfake] voice messages, which have become worryingly [convincing]. Finally, at the far end is the incident response room, where we coordinate things if a breach does occur. Speed is crucial, because the longer attackers go [undetected], the more damage they can [inflict]. Any questions so far? No? Then let's head inside.",
+  "tr": "Chào mừng mọi người đến với trung tâm điều hành an ninh mạng. Trước khi vào, xin nhắc nhanh rằng đây là môi trường đang vận hành thực tế, nên xin đừng chụp ảnh các màn hình, vì chúng có thể hiển thị thông tin mật của khách hàng. Được rồi, căn phòng lớn trước mặt các bạn là nơi chúng tôi gọi là sàn trực. Các chuyên viên phân tích ở đây làm việc theo ca suốt ngày đêm, theo dõi bất cứ dấu hiệu bất thường nào trên mạng của khách hàng. Bức tường màn hình phía trước hiển thị các cuộc tấn công đang diễn ra theo thời gian thực. Phần lớn chúng là tự động và khá thô sơ, nhưng một số ít thì tinh vi hơn nhiều. Bên trái các bạn là đội tình báo về mối đe dọa. Họ theo dõi các băng nhóm tội phạm và, ngày càng nhiều, cả những tin tặc được nhà nước hậu thuẫn nhằm xâm nhập vào lưới điện và bệnh viện. Ở phòng bên cạnh, chúng tôi đào tạo nhân viên của khách hàng, vì mắt xích yếu nhất thường là con người. Chỉ một cú nhấp chuột bất cẩn vào email lừa đảo cũng có thể vượt qua cả những hệ thống phòng thủ đắt tiền nhất. Chúng tôi cũng tổ chức diễn tập bằng các tin nhắn thoại giả mạo deepfake, thứ đã trở nên giống thật đến mức đáng lo ngại. Cuối cùng, ở cuối dãy là phòng ứng phó sự cố, nơi chúng tôi điều phối mọi việc nếu xảy ra một vụ xâm phạm. Tốc độ là yếu tố then chốt, vì kẻ tấn công càng không bị phát hiện lâu thì chúng càng gây ra nhiều thiệt hại. Đến giờ có ai có câu hỏi nào không? Không à? Vậy chúng ta vào trong thôi.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/əˈnɑmələs/",
+    "m": "bất thường"
+   },
+   {
+    "p": "adj",
+    "i": "/səˈfɪstəˌkeɪtɪd/",
+    "m": "tinh vi"
+   },
+   {
+    "p": "v",
+    "i": "/ɪnˈfɪlˌtreɪt/",
+    "m": "xâm nhập"
+   },
+   {
+    "p": "v",
+    "i": "/ˌsɜrkəmˈvɛnt/",
+    "m": "vượt qua, lách qua"
+   },
+   {
+    "p": "n",
+    "i": "/ˈdipˌfeɪk/",
+    "m": "nội dung giả mạo bằng AI"
+   },
+   {
+    "p": "adj",
+    "i": "/kənˈvɪnsɪŋ/",
+    "m": "thuyết phục, giống thật"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌʌndɪˈtɛktɪd/",
+    "m": "không bị phát hiện"
+   },
+   {
+    "p": "v",
+    "i": "/ɪnˈflɪkt/",
+    "m": "gây ra (thiệt hại)"
+   }
+  ]
+ },
+ {
+  "title": "Discussion: Facial Recognition in Schools",
+  "vi": "Thảo luận: Nhận diện khuôn mặt trong trường học",
+  "type": "discussion",
+  "sp": [
+   {
+    "n": "Thu",
+    "g": "f"
+   },
+   {
+    "n": "Daniel",
+    "g": "m"
+   }
+  ],
+  "text": "A: Daniel, I've been reading up on our case study, the school that introduced facial recognition for registration. B: Oh, the one that claimed it saved teachers ten minutes a day? A: That's the one. The efficiency gains are real, but I can't help feeling it's a [disproportionate] response to a fairly minor problem. B: I'm not sure I'd go that far. Taking the register by hand is tedious, and the system is completely [frictionless] for students. A: Frictionless, yes, but that's partly the problem. Children are being conditioned to accept [pervasive] monitoring as normal. B: Hmm, that's a slippery slope argument, though. Can we actually evidence it? A: Fair point. But there's also the question of consent. Minors can't meaningfully agree to having their biometric data [harvested]. B: True, and the parents weren't properly consulted, which strikes me as a serious [oversight]. A: And remember, the system is [opaque]. Nobody could explain how long the images were stored. B: So perhaps our argument shouldn't be that the technology is inherently [sinister], but that it was introduced without adequate [safeguards]. A: I like that. It's more nuanced, and far easier to defend.",
+  "tr": "A: Daniel này, mình đang đọc kỹ về tình huống nghiên cứu của chúng ta, ngôi trường đưa nhận diện khuôn mặt vào để điểm danh. B: À, cái trường tuyên bố là nó giúp giáo viên tiết kiệm mười phút mỗi ngày phải không? A: Đúng nó đấy. Lợi ích về hiệu quả là có thật, nhưng mình không khỏi cảm thấy đó là một phản ứng thái quá cho một vấn đề khá nhỏ. B: Mình không chắc sẽ nói đến mức đó. Điểm danh bằng tay rất tẻ nhạt, còn hệ thống này thì hoàn toàn liền mạch, không chút phiền hà với học sinh. A: Liền mạch thì đúng, nhưng đó lại chính là một phần của vấn đề. Trẻ em đang bị tập cho quen với việc bị giám sát tràn lan như một điều bình thường. B: Hmm, nhưng đó là lập luận kiểu dốc trượt. Chúng ta có thực sự chứng minh được không? A: Cũng đúng. Nhưng còn vấn đề về sự đồng ý nữa. Trẻ vị thành niên không thể thực sự đồng ý cho người khác thu thập dữ liệu sinh trắc học của mình. B: Đúng vậy, và phụ huynh cũng không được hỏi ý kiến đầy đủ, điều mà mình thấy là một sơ suất nghiêm trọng. A: Và nhớ rằng hệ thống này thiếu minh bạch. Không ai giải thích được hình ảnh được lưu trữ trong bao lâu. B: Vậy có lẽ lập luận của chúng ta không nên là công nghệ này vốn dĩ đáng sợ, mà là nó đã được đưa vào mà không có biện pháp bảo vệ thích đáng. A: Mình thích ý đó. Nó tinh tế hơn, và dễ bảo vệ hơn nhiều.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˌdɪsprəˈpɔrʃənət/",
+    "m": "thái quá, không tương xứng"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈfrɪkʃənləs/",
+    "m": "liền mạch, không phiền hà"
+   },
+   {
+    "p": "adj",
+    "i": "/pərˈveɪsɪv/",
+    "m": "tràn lan, lan khắp"
+   },
+   {
+    "p": "v",
+    "i": "/ˈhɑrvɪstɪd/",
+    "m": "bị thu thập (dữ liệu)"
+   },
+   {
+    "p": "n",
+    "i": "/ˈoʊvərˌsaɪt/",
+    "m": "sơ suất"
+   },
+   {
+    "p": "adj",
+    "i": "/oʊˈpeɪk/",
+    "m": "thiếu minh bạch, khó hiểu"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈsɪnɪstər/",
+    "m": "đáng sợ, nham hiểm"
+   },
+   {
+    "p": "n",
+    "i": "/ˈseɪfˌɡɑrdz/",
+    "m": "biện pháp bảo vệ"
+   }
+  ]
  }
 ]

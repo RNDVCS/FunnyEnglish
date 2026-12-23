@@ -245,8 +245,8 @@
   ]
  },
  {
-  "title": "Registering for a Children's Coding Camp",
-  "vi": "Đăng ký trại hè lập trình cho trẻ em",
+  "title": "Booking a Virtual Reality Party",
+  "vi": "Đặt tiệc sinh nhật thực tế ảo",
   "type": "enquiry",
   "sp": [
    {
@@ -258,43 +258,43 @@
     "g": "f"
    }
   ],
-  "text": "A: Code Kids Summer Camp, Ben speaking. B: Hi, I'd like to [enrol] my son on your summer coding camp. He's eleven. A: Great. We have two groups. The beginners' group learns to design simple games, and the [advanced] group builds small robots. B: He's done a little [programming] at school, but not much. A: Then I'd recommend the beginners' group. It runs from Monday the fourth to Friday the eighth of August, nine till three. B: How much is it? A: One hundred and eighty pounds for the week, including lunch. B: Does he need to bring his own laptop? A: No, all the [equipment] is provided. B: That's good. One more thing. Will the children be online a lot? I worry about [screen] time. A: Actually, half the day is [hands-on] activities without computers, like building circuits. And all websites are [filtered] for safety. B: Perfect. Where exactly is it? A: At Hillside School, fifteen Park Avenue. Can I take his name? B: It's Minh Pham.",
-  "tr": "A: Trại hè Code Kids, Ben nghe đây. B: Chào anh, tôi muốn đăng ký cho con trai tham gia trại hè lập trình của các anh. Cháu mười một tuổi. A: Tuyệt. Chúng tôi có hai nhóm. Nhóm cơ bản học thiết kế trò chơi đơn giản, còn nhóm nâng cao chế tạo rô-bốt nhỏ. B: Cháu đã học lập trình một chút ở trường, nhưng không nhiều. A: Vậy tôi khuyên chị chọn nhóm cơ bản. Trại kéo dài từ thứ Hai ngày bốn đến thứ Sáu ngày tám tháng Tám, từ chín giờ đến ba giờ. B: Phí bao nhiêu vậy anh? A: Một trăm tám mươi bảng cho cả tuần, bao gồm bữa trưa. B: Cháu có cần mang máy tính xách tay riêng không? A: Không, toàn bộ thiết bị đều được cung cấp. B: Thế thì tốt. Còn một điều nữa. Bọn trẻ có lên mạng nhiều không? Tôi lo về thời gian dùng màn hình. A: Thật ra nửa ngày là các hoạt động thực hành không dùng máy tính, như lắp mạch điện. Và mọi trang web đều được lọc để đảm bảo an toàn. B: Hoàn hảo. Chính xác thì trại ở đâu? A: Ở trường Hillside, số mười lăm đại lộ Park. Cho tôi xin tên cháu? B: Cháu tên là Minh Phạm.",
+  "text": "A: Good afternoon, Virtual Zone, Ben speaking. B: Hi. I'd like to book a [virtual] reality party for my son's birthday. He's turning twelve. A: Lovely. How many children will there be? B: About ten. A: That's fine. Our party room holds up to twelve [players]. The minimum age is ten, because younger children can find the [headsets] too heavy. B: No problem, they're all in his class. What do the kids actually do? A: They play team games, like escaping from a pirate ship. Each game lasts about fifteen minutes. B: Is it safe? Some children get motion sickness. A: Our staff [supervise] every game, and the kids take short breaks between rounds. B: How much does it cost? A: Two hundred and fifty pounds for two hours, including pizza and drinks. B: Do you have any [availability] on Saturday the sixteenth? A: We've got a [slot] at two o'clock. B: Perfect. Where are you exactly? A: Unit three, Harbour Retail Park, on Dock Road. B: Great. Do I need to pay now? A: Just fifty pounds to [confirm] the booking.",
+  "tr": "A: Chào buổi chiều, Virtual Zone, Ben xin nghe. B: Chào anh. Tôi muốn đặt một bữa tiệc thực tế ảo cho sinh nhật con trai tôi. Cháu sắp tròn mười hai tuổi. A: Tuyệt quá. Sẽ có bao nhiêu bạn nhỏ ạ? B: Khoảng mười cháu. A: Được ạ. Phòng tiệc của chúng tôi chứa tối đa mười hai người chơi. Độ tuổi tối thiểu là mười, vì trẻ nhỏ hơn có thể thấy kính thực tế ảo quá nặng. B: Không sao, các cháu đều học cùng lớp con tôi. Thế bọn trẻ sẽ làm gì? A: Các cháu chơi trò chơi đồng đội, như trốn thoát khỏi tàu cướp biển. Mỗi trò kéo dài khoảng mười lăm phút. B: Có an toàn không? Một số trẻ bị say, chóng mặt. A: Nhân viên của chúng tôi giám sát mọi trò chơi, và các cháu được nghỉ ngắn giữa các lượt. B: Chi phí bao nhiêu ạ? A: Hai trăm năm mươi bảng cho hai giờ, bao gồm pizza và đồ uống. B: Thứ Bảy ngày mười sáu bên anh còn chỗ không? A: Chúng tôi còn một khung giờ lúc hai giờ chiều. B: Tuyệt. Chính xác thì bên anh ở đâu? A: Gian số ba, khu mua sắm Harbour Retail Park, trên đường Dock. B: Tốt quá. Tôi có cần trả tiền bây giờ không? A: Chị chỉ cần trả năm mươi bảng để xác nhận đặt chỗ.",
   "g": [
    {
-    "p": "v",
-    "i": "/ɪnˈroʊl/",
-    "m": "đăng ký học"
-   },
-   {
     "p": "adj",
-    "i": "/ədˈvænst/",
-    "m": "nâng cao"
+    "i": "/ˈvɝtʃuəl/",
+    "m": "ảo"
    },
    {
     "p": "n",
-    "i": "/ˈproʊˌɡræmɪŋ/",
-    "m": "việc lập trình"
+    "i": "/ˈpleɪərz/",
+    "m": "người chơi"
    },
    {
     "p": "n",
-    "i": "/ɪˈkwɪpmənt/",
-    "m": "thiết bị"
-   },
-   {
-    "p": "n",
-    "i": "/skrin/",
-    "m": "màn hình"
-   },
-   {
-    "p": "adj",
-    "i": "/ˌhændzˈɑn/",
-    "m": "thực hành"
+    "i": "/ˈhɛdˌsɛts/",
+    "m": "kính, bộ đeo đầu"
    },
    {
     "p": "v",
-    "i": "/ˈfɪltɚd/",
-    "m": "được lọc"
+    "i": "/ˈsupərˌvaɪz/",
+    "m": "giám sát"
+   },
+   {
+    "p": "n",
+    "i": "/əˌveɪləˈbɪləti/",
+    "m": "chỗ trống, lịch còn trống"
+   },
+   {
+    "p": "n",
+    "i": "/slɑt/",
+    "m": "khung giờ"
+   },
+   {
+    "p": "v",
+    "i": "/kənˈfɝm/",
+    "m": "xác nhận"
    }
   ]
  }

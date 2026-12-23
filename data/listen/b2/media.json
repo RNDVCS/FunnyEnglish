@@ -250,100 +250,90 @@
   ]
  },
  {
-  "title": "Who decides what becomes news?",
-  "vi": "Ai quyết định điều gì trở thành tin tức?",
+  "title": "How streaming changed the way we watch",
+  "vi": "Phát trực tuyến đã thay đổi cách chúng ta xem truyền hình",
   "type": "lecture",
-  "text": "Good afternoon. Thousands of events happen every day, but only a handful reach our screens. So who decides what becomes news? Media scholars call these people gatekeepers. Traditionally, they were [editors] at newspapers and television stations, who chose which stories to [cover] and which to ignore. A story was more likely to be [selected] if it was recent, local, involved famous people or contained conflict. Editors also decide on [framing], meaning which angle to emphasize. The same protest, for example, can be presented as a fight for rights or as a threat to public order. Today, much of this gatekeeping is done by [algorithms] on social media. They [prioritize] content that keeps us scrolling, which often means stories that make us angry or afraid. As a result, two people can form completely different [impressions] of the same day's events. For next week's seminar, find one story [reported] by two different outlets and compare how each one framed it.",
-  "tr": "Chào buổi chiều. Mỗi ngày có hàng nghìn sự kiện xảy ra, nhưng chỉ một số ít xuất hiện trên màn hình của chúng ta. Vậy ai quyết định điều gì trở thành tin tức? Các học giả truyền thông gọi những người này là người gác cổng. Theo truyền thống, đó là các biên tập viên ở báo in và đài truyền hình, những người chọn tin nào để đưa và tin nào để bỏ qua. Một câu chuyện dễ được chọn hơn nếu nó mới xảy ra, ở gần, liên quan đến người nổi tiếng hoặc có xung đột. Các biên tập viên còn quyết định cách định khung câu chuyện, tức là nhấn mạnh vào góc nhìn nào. Chẳng hạn, cùng một cuộc biểu tình có thể được trình bày như cuộc đấu tranh vì quyền lợi hoặc như mối đe dọa đối với trật tự công cộng. Ngày nay, phần lớn việc gác cổng này do các thuật toán trên mạng xã hội đảm nhận. Chúng ưu tiên những nội dung khiến ta cứ lướt mãi, mà thường là những câu chuyện làm ta tức giận hoặc sợ hãi. Kết quả là hai người có thể có những ấn tượng hoàn toàn khác nhau về các sự kiện trong cùng một ngày. Cho buổi thảo luận tuần sau, các bạn hãy tìm một câu chuyện được hai cơ quan báo chí khác nhau đưa tin và so sánh cách mỗi bên định khung nó.",
+  "text": "Good afternoon. Today we're looking at how streaming has changed television. Not long ago, whole families sat down at eight o'clock because a [broadcaster] had decided that was when their favorite drama would be on. If you missed it, you simply missed it. Success was measured by [ratings], and shows were paid for by the [commercials] that interrupted them every fifteen minutes. Streaming services turned this model upside down. Viewers now choose what to watch and when, and many finish a whole series in a single weekend, a habit known as [binge-watching]. Instead of advertisers, the main source of income is monthly [subscribers], so the real goal is to stop people from cancelling. That is why platforms study our viewing habits so closely and [recommend] shows we are likely to enjoy. Some critics argue that this traps us in a narrow diet of familiar content. Others point out that small local productions can now find a [global] audience. Next week, we'll ask what all this means for traditional TV channels.",
+  "tr": "Chào buổi chiều các bạn. Hôm nay chúng ta sẽ tìm hiểu việc phát trực tuyến đã thay đổi truyền hình như thế nào. Cách đây không lâu, cả gia đình cùng ngồi xuống lúc tám giờ tối vì một đài truyền hình đã quyết định đó là giờ chiếu bộ phim họ yêu thích. Nếu lỡ thì đành chịu lỡ. Thành công được đo bằng tỉ suất người xem, và các chương trình được trả tiền nhờ những đoạn quảng cáo chen ngang cứ mười lăm phút một lần. Các dịch vụ phát trực tuyến đã đảo ngược hoàn toàn mô hình này. Giờ đây người xem tự chọn xem gì và xem lúc nào, và nhiều người xem hết cả một bộ phim chỉ trong một dịp cuối tuần, thói quen được gọi là xem liền một mạch. Thay vì nhà quảng cáo, nguồn thu chính là những người đăng ký trả phí hằng tháng, nên mục tiêu thật sự là giữ chân họ không hủy đăng ký. Đó là lý do các nền tảng nghiên cứu thói quen xem của chúng ta rất kỹ và gợi ý những chương trình ta có khả năng thích. Một số nhà phê bình cho rằng điều này nhốt chúng ta trong một chế độ nội dung hạn hẹp, quen thuộc. Những người khác chỉ ra rằng các tác phẩm nhỏ của địa phương giờ đây có thể tìm được khán giả toàn cầu. Tuần sau, chúng ta sẽ bàn xem tất cả những điều này có ý nghĩa gì với các kênh truyền hình truyền thống.",
   "g": [
    {
     "p": "n",
-    "i": "/ˈɛdɪtɚz/",
-    "m": "biên tập viên"
-   },
-   {
-    "p": "v",
-    "i": "/ˈkʌvɚ/",
-    "m": "đưa tin"
-   },
-   {
-    "p": "v",
-    "i": "/sɪˈlɛktɪd/",
-    "m": "được chọn"
+    "i": "/ˈbrɔdˌkæstər/",
+    "m": "đài truyền hình, đơn vị phát sóng"
    },
    {
     "p": "n",
-    "i": "/ˈfreɪmɪŋ/",
-    "m": "cách định khung (tin)"
+    "i": "/ˈreɪtɪŋz/",
+    "m": "tỉ suất người xem"
    },
    {
     "p": "n",
-    "i": "/ˈælɡəˌrɪðəmz/",
-    "m": "thuật toán"
-   },
-   {
-    "p": "v",
-    "i": "/praɪˈɔrəˌtaɪz/",
-    "m": "ưu tiên"
+    "i": "/kəˈmɝʃəlz/",
+    "m": "đoạn quảng cáo trên truyền hình"
    },
    {
     "p": "n",
-    "i": "/ɪmˈprɛʃənz/",
-    "m": "ấn tượng"
+    "i": "/ˈbɪndʒˌwɑtʃɪŋ/",
+    "m": "xem liền một mạch nhiều tập"
+   },
+   {
+    "p": "n",
+    "i": "/səbˈskraɪbərz/",
+    "m": "người đăng ký trả phí"
    },
    {
     "p": "v",
-    "i": "/rɪˈpɔrtɪd/",
-    "m": "được đưa tin"
+    "i": "/ˌrɛkəˈmɛnd/",
+    "m": "gợi ý, đề xuất"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈɡloʊbəl/",
+    "m": "toàn cầu"
    }
   ]
  },
  {
-  "title": "My month without social media",
-  "vi": "Một tháng không mạng xã hội của tôi",
+  "title": "Life as a subtitle translator",
+  "vi": "Nghề dịch phụ đề",
   "type": "talk",
-  "text": "A few months ago, I realized I was checking my phone more than a hundred times a day. So I tried an experiment. For thirty days, I deleted every social media app. The first week was surprisingly hard. I kept reaching for my phone out of [habit], and I felt [anxious] that I was missing something important. But by the second week, things began to change. I was sleeping better, and I'd started reading [proper] books again. I also noticed how much of what I used to see online was [trivial], like celebrity gossip and arguments between strangers. Of course, there were [drawbacks]. I missed a friend's birthday party because the invitation was only posted in a group chat. And I had to make more [effort] to stay in touch, which meant actual phone calls. When the month ended, I reinstalled just one app, and I've turned off all its [notifications]. My advice? You don't have to quit completely. Just be more [deliberate] about when and why you scroll.",
-  "tr": "Vài tháng trước, tôi nhận ra mình kiểm tra điện thoại hơn một trăm lần mỗi ngày. Vì vậy tôi đã thử một thí nghiệm. Trong ba mươi ngày, tôi xóa tất cả các ứng dụng mạng xã hội. Tuần đầu tiên khó khăn đến bất ngờ. Tôi cứ theo thói quen mà với lấy điện thoại, và tôi cảm thấy lo lắng rằng mình đang bỏ lỡ điều gì đó quan trọng. Nhưng đến tuần thứ hai, mọi thứ bắt đầu thay đổi. Tôi ngủ ngon hơn, và tôi lại bắt đầu đọc những cuốn sách thực sự. Tôi cũng nhận ra phần lớn những gì mình từng xem trên mạng thật vụn vặt, như chuyện phiếm về người nổi tiếng hay những cuộc cãi vã giữa những người lạ. Tất nhiên cũng có những bất lợi. Tôi lỡ mất tiệc sinh nhật của một người bạn vì lời mời chỉ được đăng trong một nhóm chat. Và tôi phải nỗ lực nhiều hơn để giữ liên lạc, nghĩa là phải gọi điện thật sự. Khi hết tháng, tôi chỉ cài lại đúng một ứng dụng, và tôi đã tắt hết thông báo của nó. Lời khuyên của tôi ư? Bạn không cần bỏ hẳn. Chỉ cần có chủ đích hơn về việc khi nào và vì sao bạn lướt mạng.",
+  "text": "Hi, everyone. When people ask what I do, I usually say I put words at the bottom of the screen. For the past six years, I've worked as a subtitle translator, mostly turning Korean dramas into Vietnamese. It sounds easy, but it's surprisingly [demanding]. The biggest challenge is space. A subtitle can only have two short lines, and it has to stay on screen long enough for viewers to read it. So I'm constantly [condensing] what the characters say without losing the meaning. Jokes are the hardest part. A [pun] that works perfectly in English often makes no sense in Vietnamese, so I have to invent a new joke that fits the scene. Slang and cultural [references] are tricky too. Deadlines are tight as well. When a series is released [simultaneously] in several countries, I might have just two days to translate a whole episode. Still, I love it. My favorite [comments] online come from viewers who didn't even [notice] the subtitles. That means I've done my job well.",
+  "tr": "Chào mọi người. Khi ai đó hỏi tôi làm nghề gì, tôi thường nói rằng tôi đặt chữ ở cuối màn hình. Sáu năm qua, tôi làm nghề dịch phụ đề, chủ yếu chuyển phim truyền hình Hàn Quốc sang tiếng Việt. Nghe thì dễ, nhưng thực ra đòi hỏi rất cao. Thử thách lớn nhất là không gian. Một dòng phụ đề chỉ được có hai dòng ngắn, và phải ở trên màn hình đủ lâu để người xem đọc kịp. Vì vậy tôi liên tục phải rút gọn lời nhân vật mà không làm mất ý nghĩa. Truyện cười là phần khó nhất. Một câu chơi chữ rất hay trong tiếng Anh thường chẳng có nghĩa gì trong tiếng Việt, nên tôi phải nghĩ ra một câu đùa mới hợp với cảnh phim. Tiếng lóng và những chi tiết ám chỉ văn hóa cũng rất khó. Hạn chót cũng gấp gáp. Khi một bộ phim được phát hành đồng thời ở nhiều nước, tôi có thể chỉ có hai ngày để dịch cả một tập. Dù vậy, tôi vẫn yêu công việc này. Những bình luận trên mạng tôi thích nhất là của những khán giả thậm chí không nhận ra có phụ đề. Điều đó có nghĩa là tôi đã làm tốt công việc của mình.",
   "g": [
    {
-    "p": "n",
-    "i": "/ˈhæbɪt/",
-    "m": "thói quen"
+    "p": "adj",
+    "i": "/dɪˈmændɪŋ/",
+    "m": "đòi hỏi cao, vất vả"
    },
    {
-    "p": "adj",
-    "i": "/ˈæŋkʃəs/",
-    "m": "lo lắng"
-   },
-   {
-    "p": "adj",
-    "i": "/ˈprɑpɚ/",
-    "m": "thực sự, đúng nghĩa"
-   },
-   {
-    "p": "adj",
-    "i": "/ˈtrɪviəl/",
-    "m": "vụn vặt, tầm thường"
+    "p": "v",
+    "i": "/kənˈdɛnsɪŋ/",
+    "m": "rút gọn"
    },
    {
     "p": "n",
-    "i": "/ˈdrɔˌbæks/",
-    "m": "bất lợi, nhược điểm"
+    "i": "/pʌn/",
+    "m": "lối chơi chữ"
    },
    {
     "p": "n",
-    "i": "/ˈɛfɚt/",
-    "m": "nỗ lực"
+    "i": "/ˈrɛfərənsɪz/",
+    "m": "chi tiết ám chỉ, liên hệ"
+   },
+   {
+    "p": "adv",
+    "i": "/ˌsaɪməlˈteɪniəsli/",
+    "m": "đồng thời"
    },
    {
     "p": "n",
-    "i": "/ˌnoʊtəfəˈkeɪʃənz/",
-    "m": "thông báo"
+    "i": "/ˈkɑmɛnts/",
+    "m": "bình luận"
    },
    {
-    "p": "adj",
-    "i": "/dɪˈlɪbərət/",
-    "m": "có chủ đích"
+    "p": "v",
+    "i": "/ˈnoʊtɪs/",
+    "m": "nhận ra, để ý"
    }
   ]
  },

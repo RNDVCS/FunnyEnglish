@@ -248,5 +248,147 @@
     "m": "sự hoài nghi"
    }
   ]
+ },
+ {
+  "title": "Logged Off Podcast: Who Is Designing Your Attention?",
+  "vi": "Podcast Logged Off: Ai đang thiết kế sự chú ý của bạn?",
+  "type": "podcast",
+  "text": "Welcome to Logged Off, the podcast about living with technology rather than for it. Have you ever opened an app to check one message and looked up forty minutes later, wondering where the time went? You're not weak-willed. You're up against some of the most sophisticated design on the planet. Many apps earn their money from advertising, which means their real product is your attention. So they are [engineered] to keep you scrolling. Endless feeds remove any natural stopping point. Notifications arrive at unpredictable moments, which, as psychologists have long known, is the most [addictive] reward pattern of all. And recommendation [algorithms] learn exactly what keeps you hooked, whether it's cute animals or posts that make you furious. None of this is [accidental]. So what can you do? Start small. Switch off all [nonessential] notifications. Move distracting apps off your home screen, so that opening them takes a [conscious] decision. Some listeners tell me that turning their screen black and white makes their phone dramatically less [appealing]. Try one change this week, and let me know how it goes.",
+  "tr": "Chào mừng các bạn đến với Logged Off, podcast về cách sống cùng công nghệ chứ không phải sống vì nó. Bạn đã bao giờ mở một ứng dụng để xem một tin nhắn rồi ngẩng lên thì đã bốn mươi phút trôi qua, tự hỏi thời gian đã đi đâu mất chưa? Bạn không phải người thiếu ý chí. Bạn đang phải đối đầu với một số thiết kế tinh vi nhất hành tinh. Nhiều ứng dụng kiếm tiền từ quảng cáo, nghĩa là sản phẩm thật sự của họ chính là sự chú ý của bạn. Vì thế chúng được thiết kế có chủ đích để giữ bạn lướt mãi. Những bảng tin vô tận xóa bỏ mọi điểm dừng tự nhiên. Thông báo đến vào những thời điểm khó đoán, mà như các nhà tâm lý học từ lâu đã biết, đó là kiểu phần thưởng gây nghiện nhất. Còn các thuật toán đề xuất thì học được chính xác điều gì khiến bạn bị cuốn vào, dù đó là những con vật dễ thương hay những bài đăng khiến bạn tức điên. Không điều gì trong số này là ngẫu nhiên cả. Vậy bạn có thể làm gì? Hãy bắt đầu từ những việc nhỏ. Tắt tất cả các thông báo không thiết yếu. Chuyển những ứng dụng gây xao nhãng ra khỏi màn hình chính, để việc mở chúng phải là một quyết định có ý thức. Một số thính giả kể với tôi rằng chuyển màn hình sang chế độ đen trắng khiến điện thoại kém hấp dẫn đi rất nhiều. Hãy thử một thay đổi trong tuần này và cho tôi biết kết quả nhé.",
+  "g": [
+   {
+    "p": "v",
+    "i": "/ˌɛndʒəˈnɪrd/",
+    "m": "được thiết kế có chủ đích"
+   },
+   {
+    "p": "adj",
+    "i": "/əˈdɪktɪv/",
+    "m": "gây nghiện"
+   },
+   {
+    "p": "n",
+    "i": "/ˈælɡəˌrɪðəmz/",
+    "m": "thuật toán"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌæksəˈdɛntəl/",
+    "m": "ngẫu nhiên, tình cờ"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌnɑnɪˈsɛnʃəl/",
+    "m": "không thiết yếu"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈkɑnʃəs/",
+    "m": "có ý thức"
+   },
+   {
+    "p": "adj",
+    "i": "/əˈpilɪŋ/",
+    "m": "hấp dẫn, lôi cuốn"
+   }
+  ]
+ },
+ {
+  "title": "Keynote: Building Technology for Everyone",
+  "vi": "Bài phát biểu chính: Xây dựng công nghệ cho tất cả mọi người",
+  "type": "speech",
+  "text": "Thank you, and good morning. I'd like to begin with a confession. Ten years ago, I designed an app used by millions of people every day, and I was very proud of it. Then a blind student told me she couldn't use it at all, because the buttons had no labels her screen reader could understand. Fixing that would have taken our team an afternoon. It had simply never occurred to us. That conversation changed the way I work. Accessibility is often treated as an [afterthought], something to [patch] in at the end, if any budget is left. I believe it belongs in the very first [prototype]. And here is the surprising part. Features designed for people with disabilities [frequently] end up benefiting everyone. Think of [captions], which help people watching videos on a noisy bus. Voice control helps drivers keep their eyes on the road. Clear, [intuitive] interfaces help older users and exhausted users alike. So I'd ask you to do one thing. Invite people with disabilities to test your products, and really listen to them. Design that [excludes] no one is not charity. It is simply good design.",
+  "tr": "Xin cảm ơn, và chào buổi sáng. Tôi muốn bắt đầu bằng một lời thú nhận. Mười năm trước, tôi thiết kế một ứng dụng được hàng triệu người dùng mỗi ngày, và tôi rất tự hào về nó. Rồi một nữ sinh viên khiếm thị nói với tôi rằng cô hoàn toàn không dùng được ứng dụng đó, vì các nút bấm không có nhãn mà phần mềm đọc màn hình của cô có thể hiểu. Sửa lỗi đó chỉ tốn của nhóm chúng tôi một buổi chiều. Đơn giản là chúng tôi chưa bao giờ nghĩ đến. Cuộc trò chuyện đó đã thay đổi cách tôi làm việc. Khả năng tiếp cận thường bị coi là thứ tính sau, một thứ được vá thêm vào lúc cuối, nếu còn dư ngân sách. Tôi tin rằng nó phải có mặt ngay từ bản mẫu đầu tiên. Và đây là điều bất ngờ. Những tính năng được thiết kế cho người khuyết tật thường xuyên mang lại lợi ích cho tất cả mọi người. Hãy nghĩ đến phụ đề, thứ giúp những người xem video trên chuyến xe buýt ồn ào. Điều khiển bằng giọng nói giúp tài xế giữ mắt trên đường. Giao diện rõ ràng, dễ dùng giúp cả người lớn tuổi lẫn người dùng đang mệt mỏi. Vì vậy tôi mong các bạn làm một việc. Hãy mời người khuyết tật dùng thử sản phẩm của các bạn, và thực sự lắng nghe họ. Thiết kế không loại trừ ai không phải là làm từ thiện. Đó đơn giản là thiết kế tốt.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈæftərˌθɔt/",
+    "m": "thứ tính sau, việc nghĩ đến sau"
+   },
+   {
+    "p": "v",
+    "i": "/pætʃ/",
+    "m": "vá, bổ sung thêm vào"
+   },
+   {
+    "p": "n",
+    "i": "/ˈproʊtəˌtaɪp/",
+    "m": "bản mẫu, nguyên mẫu"
+   },
+   {
+    "p": "adv",
+    "i": "/ˈfrikwəntli/",
+    "m": "thường xuyên"
+   },
+   {
+    "p": "n",
+    "i": "/ˈkæpʃənz/",
+    "m": "phụ đề"
+   },
+   {
+    "p": "adj",
+    "i": "/ɪnˈtuɪtɪv/",
+    "m": "dễ hiểu, dễ dùng"
+   },
+   {
+    "p": "v",
+    "i": "/ɪkˈskludz/",
+    "m": "loại trừ"
+   }
+  ]
+ },
+ {
+  "title": "Interview: Why Batteries Grow Old",
+  "vi": "Phỏng vấn: Vì sao pin bị chai",
+  "type": "interview",
+  "sp": [
+   {
+    "n": "Host",
+    "g": "f"
+   },
+   {
+    "n": "Quang",
+    "g": "m"
+   }
+  ],
+  "text": "A: Why does a phone that lasted all day when it was new barely make it to lunchtime two years later? My guest, Quang, designs batteries for a living. Quang, what's going on? B: Chemistry, mostly. Every time you charge and drain a lithium-ion battery, tiny [irreversible] changes happen inside it. Over hundreds of cycles, its [capacity] slowly shrinks. A: So it's [inevitable]? B: The aging is, but the speed isn't. Heat is the real enemy. Leaving your phone on a car dashboard in the sun can do more [damage] than a year of normal use. A: What about charging overnight? People argue about that endlessly. B: Modern phones are fairly clever. The [firmware] slows charging near the top to reduce stress. But sitting at a hundred percent for hours still wears a battery out faster. A: Any practical advice? B: Don't let it run completely flat, keep it cool, and if your phone has an [optimized] charging setting, switch it on. A: And when it finally dies? B: Replace the battery, not the phone. Too many devices become [obsolete] simply because a cheap part is hard to swap. That's a design choice, not a law of physics.",
+  "tr": "A: Tại sao một chiếc điện thoại hồi mới dùng được cả ngày mà hai năm sau chỉ trụ được đến giờ trưa? Khách mời của tôi, anh Quang, làm nghề thiết kế pin. Anh Quang, chuyện gì đang xảy ra vậy? B: Chủ yếu là do hóa học. Mỗi lần bạn sạc rồi xả một viên pin lithium-ion, bên trong lại xảy ra những thay đổi nhỏ không thể đảo ngược. Qua hàng trăm chu kỳ, dung lượng của nó dần dần giảm đi. A: Vậy là không thể tránh khỏi sao? B: Sự lão hóa thì không tránh được, nhưng tốc độ thì có thể. Nhiệt mới là kẻ thù thật sự. Để điện thoại trên táp-lô ô tô dưới nắng có thể gây hư hại nhiều hơn cả một năm sử dụng bình thường. A: Còn sạc qua đêm thì sao? Người ta tranh cãi chuyện đó mãi không thôi. B: Điện thoại hiện đại khá thông minh. Phần mềm điều khiển sẽ làm chậm tốc độ sạc khi pin gần đầy để giảm áp lực. Nhưng để pin ở mức một trăm phần trăm hàng giờ liền vẫn khiến nó hao mòn nhanh hơn. A: Anh có lời khuyên thiết thực nào không? B: Đừng để pin cạn kiệt hoàn toàn, giữ máy mát, và nếu điện thoại có chế độ sạc tối ưu thì hãy bật lên. A: Thế khi pin cuối cùng cũng hỏng hẳn thì sao? B: Hãy thay pin, đừng thay điện thoại. Quá nhiều thiết bị trở nên lỗi thời chỉ vì một linh kiện rẻ tiền lại khó thay. Đó là một lựa chọn thiết kế, chứ không phải định luật vật lý.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˌɪrɪˈvɜrsəbəl/",
+    "m": "không thể đảo ngược"
+   },
+   {
+    "p": "n",
+    "i": "/kəˈpæsəti/",
+    "m": "dung lượng"
+   },
+   {
+    "p": "adj",
+    "i": "/ɪˈnɛvɪtəbəl/",
+    "m": "không thể tránh khỏi"
+   },
+   {
+    "p": "n",
+    "i": "/ˈdæmɪdʒ/",
+    "m": "sự hư hại"
+   },
+   {
+    "p": "n",
+    "i": "/ˈfɜrmˌwɛr/",
+    "m": "phần mềm điều khiển thiết bị"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈɑptəˌmaɪzd/",
+    "m": "được tối ưu hóa"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌɑbsəˈlit/",
+    "m": "lỗi thời"
+   }
+  ]
  }
 ]

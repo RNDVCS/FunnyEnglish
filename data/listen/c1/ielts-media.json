@@ -204,5 +204,107 @@
     "m": "thu hẹp"
    }
   ]
+ },
+ {
+  "title": "Speaking Part 2: A Time I Believed a False News Story",
+  "vi": "Nói phần 2: Lần tôi tin một tin giả",
+  "type": "longturn",
+  "text": "I'd like to describe a time when I was taken in by a false news story. It happened about two years ago, during the rainy season. A post started circulating on social media claiming that a large dam upstream from my city was about to collapse. It included a dramatic photo of cracked concrete and an [urgent] warning to leave the area immediately. I'm usually fairly skeptical, but the post looked so [convincing] that I forwarded it to my family group chat without a second thought. Within an hour, my aunt was packing her bags. Later that evening, the provincial authorities issued a statement saying the dam was perfectly safe and that the photo had been taken in another country years earlier. I felt incredibly [gullible], and slightly guilty for spreading [panic]. Looking back, it taught me a valuable lesson about [verifying] information before sharing it. These days, I always check whether a story has been covered by [reputable] news outlets, and I'm much more aware of how easily emotions can [cloud] our judgment.",
+  "tr": "Tôi muốn kể về một lần tôi bị một tin giả đánh lừa. Chuyện xảy ra khoảng hai năm trước, vào mùa mưa. Một bài đăng bắt đầu lan truyền trên mạng xã hội, khẳng định rằng một con đập lớn ở thượng nguồn thành phố tôi sắp vỡ. Nó kèm theo một bức ảnh bê tông nứt toác đầy kịch tính và một lời cảnh báo khẩn cấp, kêu gọi rời khỏi khu vực ngay lập tức. Tôi thường khá hoài nghi, nhưng bài đăng trông thuyết phục đến mức tôi chuyển tiếp nó vào nhóm chat gia đình mà chẳng nghĩ ngợi gì. Chỉ trong vòng một giờ, dì tôi đã thu dọn hành lý. Tối hôm đó, chính quyền tỉnh ra thông báo rằng con đập hoàn toàn an toàn và bức ảnh được chụp ở một nước khác từ nhiều năm trước. Tôi thấy mình thật cả tin, và hơi áy náy vì đã gieo rắc sự hoảng loạn. Nhìn lại, chuyện đó dạy tôi một bài học quý giá về việc xác minh thông tin trước khi chia sẻ. Ngày nay, tôi luôn kiểm tra xem một tin có được các cơ quan báo chí uy tín đưa hay không, và tôi ý thức rõ hơn nhiều về việc cảm xúc có thể dễ dàng che mờ khả năng phán đoán của chúng ta.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˈɜrdʒənt/",
+    "m": "khẩn cấp"
+   },
+   {
+    "p": "adj",
+    "i": "/kənˈvɪnsɪŋ/",
+    "m": "thuyết phục, như thật"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈɡʌləbəl/",
+    "m": "cả tin"
+   },
+   {
+    "p": "n",
+    "i": "/ˈpænɪk/",
+    "m": "sự hoảng loạn"
+   },
+   {
+    "p": "v",
+    "i": "/ˈvɛrəˌfaɪɪŋ/",
+    "m": "xác minh"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈrɛpjətəbəl/",
+    "m": "có uy tín"
+   },
+   {
+    "p": "v",
+    "i": "/klaʊd/",
+    "m": "che mờ, làm lu mờ"
+   }
+  ]
+ },
+ {
+  "title": "Studying Reader Comments on News Sites",
+  "vi": "Nghiên cứu bình luận của độc giả trên các trang tin",
+  "type": "discussion",
+  "sp": [
+   {
+    "n": "Tutor",
+    "g": "f"
+   },
+   {
+    "n": "Ben",
+    "g": "m"
+   },
+   {
+    "n": "Huong",
+    "g": "f"
+   }
+  ],
+  "text": "A: So, how's your analysis of the reader comments coming along? B: Slowly. We've coded about six hundred comments from three news sites, and roughly a quarter were [abusive] in some way. C: Although that depends on how you define abuse. Ben and I disagreed about sarcasm quite a lot. A: That's perfectly normal, but you'll need to report how often you agreed, or the examiners will question your [reliability]. B: Right. The most interesting finding is that the site with active [moderation] had far fewer hostile comments. C: But it also had fewer comments overall. So we can't tell whether moderation changes behavior or simply [deters] people from posting. A: Good, that's exactly the kind of [caveat] you should include. Did any editors explain why they'd closed comments altogether? B: Two did. They said the cost of monitoring everything was simply [prohibitive]. C: Though one admitted they'd lost a valuable source of story ideas and [corrections] from readers. A: That's a nice tension to end your discussion on.",
+  "tr": "A: Thế, phần phân tích bình luận của độc giả tiến triển đến đâu rồi? B: Chậm lắm ạ. Bọn em đã mã hóa khoảng sáu trăm bình luận từ ba trang tin, và khoảng một phần tư mang tính lăng mạ theo cách nào đó. C: Mặc dù điều đó còn tùy vào cách mình định nghĩa lăng mạ. Em và Ben bất đồng khá nhiều về những câu mỉa mai. A: Chuyện đó hoàn toàn bình thường, nhưng các em cần báo cáo mức độ hai người đồng ý với nhau, nếu không giám khảo sẽ nghi ngờ độ tin cậy của các em. B: Vâng. Phát hiện thú vị nhất là trang tin có kiểm duyệt tích cực có ít bình luận thù địch hơn hẳn. C: Nhưng tổng số bình luận ở đó cũng ít hơn. Nên mình không thể biết việc kiểm duyệt làm thay đổi hành vi hay chỉ đơn giản là khiến người ta ngại đăng bài. A: Tốt, đó chính là kiểu lưu ý các em nên đưa vào. Có biên tập viên nào giải thích vì sao họ đóng hẳn phần bình luận không? B: Có hai người ạ. Họ nói chi phí để giám sát mọi thứ đơn giản là quá đắt đỏ. C: Dù vậy, một người thừa nhận họ đã mất đi một nguồn ý tưởng bài viết và những lời đính chính quý giá từ độc giả. A: Đó là một mâu thuẫn hay để kết thúc phần thảo luận của các em.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/əˈbjusɪv/",
+    "m": "lăng mạ, xúc phạm"
+   },
+   {
+    "p": "n",
+    "i": "/rɪˌlaɪəˈbɪləti/",
+    "m": "độ tin cậy"
+   },
+   {
+    "p": "n",
+    "i": "/ˌmɑdəˈreɪʃən/",
+    "m": "sự kiểm duyệt"
+   },
+   {
+    "p": "v",
+    "i": "/dɪˈtɜrz/",
+    "m": "làm nản lòng, ngăn cản"
+   },
+   {
+    "p": "n",
+    "i": "/ˈkæviˌɑt/",
+    "m": "lời lưu ý, điều kiện"
+   },
+   {
+    "p": "adj",
+    "i": "/proʊˈhɪbətɪv/",
+    "m": "quá đắt đỏ, không kham nổi"
+   },
+   {
+    "p": "n",
+    "i": "/kəˈrɛkʃənz/",
+    "m": "lời đính chính"
+   }
+  ]
  }
 ]

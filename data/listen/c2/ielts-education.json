@@ -204,5 +204,117 @@
     "m": "một cách cẩn trọng, tỉ mỉ"
    }
   ]
+ },
+ {
+  "title": "Speaking Part 2: Describe a Subject You Struggled With at School",
+  "vi": "Bài nói mẫu: Mô tả một môn học bạn từng chật vật ở trường",
+  "type": "longturn",
+  "text": "I'm going to talk about chemistry, which I struggled with for most of secondary school. The problem wasn't that I lacked ability, or at least I hope not, but that the subject was taught in a very [prescriptive] way. We were expected to memorize equations and reproduce them in exams, and the whole system rewarded [cramming] rather than genuine understanding. Because the tests were so [high-stakes], I'd spend the night before each one learning formulas by heart, only to forget them a week later. Unsurprisingly, I became rather [disaffected], and I was quietly [pigeonholed] as someone who simply wasn't scientific. What changed things was a teacher who arrived in my final year. She would ask us to predict what would happen before every experiment, and then explain why we'd been wrong. It sounds trivial, but it gave us a kind of [metacognition], an awareness of how we were actually thinking. For the first time, my [inquisitiveness] was rewarded rather than [stifled]. I didn't become a chemist in the end, but I did learn that being bad at a subject often says more about how it's taught than about the learner.",
+  "tr": "Tôi sẽ nói về môn hóa học, môn mà tôi chật vật gần suốt những năm trung học. Vấn đề không phải là tôi thiếu năng lực, hoặc ít nhất tôi hy vọng là không, mà là môn này được dạy theo một cách rất rập khuôn, áp đặt. Chúng tôi phải học thuộc các phương trình rồi chép lại trong bài thi, và cả hệ thống khen thưởng việc học nhồi nhét hơn là sự hiểu biết thực sự. Vì các bài kiểm tra mang tính quyết định quá lớn, tôi thường thức cả đêm trước mỗi bài để học thuộc lòng công thức, rồi chỉ một tuần sau là quên sạch. Chẳng có gì ngạc nhiên khi tôi trở nên khá chán nản, mất hứng thú, và tôi lặng lẽ bị dán nhãn là người đơn giản là không có đầu óc khoa học. Điều làm mọi thứ thay đổi là một cô giáo về trường vào năm cuối của tôi. Cô thường yêu cầu chúng tôi dự đoán điều gì sẽ xảy ra trước mỗi thí nghiệm, rồi giải thích vì sao chúng tôi đã đoán sai. Nghe thì có vẻ nhỏ nhặt, nhưng nó mang lại cho chúng tôi một kiểu siêu nhận thức, tức là ý thức được mình thực sự đang suy nghĩ như thế nào. Lần đầu tiên, sự ham tìm hiểu của tôi được khuyến khích thay vì bị dập tắt. Cuối cùng tôi không trở thành nhà hóa học, nhưng tôi đã học được rằng việc học kém một môn thường nói lên nhiều điều về cách môn đó được dạy hơn là về người học.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/prəˈskrɪptɪv/",
+    "m": "rập khuôn, áp đặt"
+   },
+   {
+    "p": "n",
+    "i": "/ˈkræmɪŋ/",
+    "m": "việc học nhồi nhét"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈhaɪˈsteɪks/",
+    "m": "mang tính quyết định lớn"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌdɪsəˈfɛktɪd/",
+    "m": "chán nản, mất hứng thú"
+   },
+   {
+    "p": "v",
+    "i": "/ˈpɪdʒənˌhoʊld/",
+    "m": "bị dán nhãn, bị xếp loại"
+   },
+   {
+    "p": "n",
+    "i": "/ˌmɛtəkɑɡˈnɪʃən/",
+    "m": "siêu nhận thức"
+   },
+   {
+    "p": "n",
+    "i": "/ɪnˈkwɪzətɪvnəs/",
+    "m": "tính ham tìm hiểu"
+   },
+   {
+    "p": "v",
+    "i": "/ˈstaɪfəld/",
+    "m": "bị dập tắt, kìm hãm"
+   }
+  ]
+ },
+ {
+  "title": "Discussion: Why Do First-Year Students Drop Out?",
+  "vi": "Thảo luận: Vì sao sinh viên năm nhất bỏ học?",
+  "type": "discussion",
+  "sp": [
+   {
+    "n": "Tutor",
+    "g": "f"
+   },
+   {
+    "n": "Khanh",
+    "g": "m"
+   },
+   {
+    "n": "Sophie",
+    "g": "f"
+   }
+  ],
+  "text": "A: So, how's your project on first-year dropout rates coming along? B: Quite well, I think. We surveyed students who'd left within a year, and the main reason they gave was financial pressure. C: Though I'm not convinced we can take that at face value. Money is a fairly [palatable] explanation, and it's easier to admit than feeling out of your depth. A: That's a perceptive point. So how are you addressing it? C: We've added follow-up interviews, and they paint a rather different picture. Many said they'd felt isolated and hadn't known where to turn for [pastoral] support. B: Which matters, because the university has been actively [widening] participation. Far more students are now the first in their family to go to university, so they may lack the cultural capital to [navigate] the system. A: Careful, though. That framing can sound rather [patronizing]. B: Fair enough. We'll present it as a gap in information rather than ability. C: And since our sample is small, we'll treat the findings as [tentative]. A: Sensible. And what could the university actually do to reduce [attrition]? B: A peer mentoring scheme looks the most [promising], so that's where our recommendations will focus.",
+  "tr": "A: Thế dự án của các em về tỷ lệ bỏ học năm nhất tiến triển thế nào rồi? B: Em nghĩ là khá tốt ạ. Bọn em đã khảo sát những sinh viên bỏ học trong vòng một năm, và lý do chính họ đưa ra là áp lực tài chính. C: Dù vậy em không chắc chúng ta có thể tin ngay vào điều đó. Tiền bạc là một lời giải thích khá dễ chấp nhận, và thừa nhận nó dễ hơn thừa nhận mình bị quá sức. A: Đó là một nhận xét tinh tế. Vậy các em xử lý vấn đề đó thế nào? C: Bọn em đã bổ sung các cuộc phỏng vấn tiếp theo, và chúng cho thấy một bức tranh khá khác. Nhiều bạn nói họ đã cảm thấy bị cô lập và không biết tìm đến đâu để được hỗ trợ tinh thần. B: Điều đó quan trọng, vì trường đang tích cực mở rộng cơ hội tiếp cận đại học. Ngày càng nhiều sinh viên là người đầu tiên trong gia đình học đại học, nên họ có thể thiếu vốn văn hóa để xoay xở trong hệ thống. A: Nhưng cẩn thận nhé. Cách diễn đạt đó có thể nghe khá kẻ cả. B: Vâng, cũng đúng ạ. Bọn em sẽ trình bày đó là khoảng trống về thông tin chứ không phải về năng lực. C: Và vì mẫu của bọn em nhỏ, bọn em sẽ coi các kết quả chỉ mang tính tạm thời. A: Hợp lý. Vậy nhà trường thực sự có thể làm gì để giảm tỷ lệ bỏ học? B: Một chương trình sinh viên kèm cặp sinh viên có vẻ triển vọng nhất, nên các kiến nghị của bọn em sẽ tập trung vào đó.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˈpælətəbəl/",
+    "m": "dễ chấp nhận"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈpæstərəl/",
+    "m": "(thuộc) chăm sóc, hỗ trợ tinh thần"
+   },
+   {
+    "p": "v",
+    "i": "/ˈwaɪdənɪŋ/",
+    "m": "mở rộng"
+   },
+   {
+    "p": "v",
+    "i": "/ˈnævəˌɡeɪt/",
+    "m": "xoay xở, định hướng trong"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈpeɪtrəˌnaɪzɪŋ/",
+    "m": "kẻ cả, trịch thượng"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈtɛntətɪv/",
+    "m": "tạm thời, chưa chắc chắn"
+   },
+   {
+    "p": "n",
+    "i": "/əˈtrɪʃən/",
+    "m": "tỷ lệ bỏ học, sự hao hụt"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈprɑməsɪŋ/",
+    "m": "triển vọng, đầy hứa hẹn"
+   }
+  ]
  }
 ]

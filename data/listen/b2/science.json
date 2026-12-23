@@ -343,8 +343,8 @@
   ]
  },
  {
-  "title": "When the Results Don't Match",
-  "vi": "Khi kết quả không như dự đoán",
+  "title": "Does Chocolate Really Make You Smarter?",
+  "vi": "Sô-cô-la có thật sự giúp bạn thông minh hơn?",
   "type": "conversation",
   "sp": [
    {
@@ -356,28 +356,23 @@
     "g": "f"
    }
   ],
-  "text": "A: Emma, have you seen the results? Our seedlings barely grew. B: I know. I don't get it. Our [hypothesis] was that plants given more light would grow faster. A: Right, but the ones under the lamp are actually shorter than the ones by the window. B: Could the lamp have been too hot? Maybe it dried out the [soil]. A: Possibly. We didn't [measure] the temperature, which was a mistake. B: Did we give them all the same amount of water? A: I think so, but I didn't write it down every day, so I can't [prove] it. B: Hmm. Then we can't say for sure that light was the only [variable] we changed. A: Exactly. So what do we put in the report? B: We should be honest. We can explain that the results didn't [support] our hypothesis and suggest some possible reasons. A: And recommend that next time we [control] the temperature and keep a proper record. B: Good idea. A failed experiment can still teach us something. A: True. Our teacher says that's exactly what real [scientists] do.",
-  "tr": "A: Emma, cậu xem kết quả chưa? Cây con của mình gần như không lớn. B: Mình biết. Mình không hiểu nổi. Giả thuyết của mình là cây được chiếu nhiều ánh sáng hơn sẽ lớn nhanh hơn. A: Đúng, nhưng mấy cây dưới đèn lại còn thấp hơn mấy cây cạnh cửa sổ. B: Có phải đèn nóng quá không? Có thể nó làm khô đất. A: Có thể lắm. Mình đã không đo nhiệt độ, đó là một sai sót. B: Mình có tưới cho tất cả lượng nước như nhau không? A: Mình nghĩ là có, nhưng mình không ghi lại mỗi ngày, nên không chứng minh được. B: Ừm. Vậy thì mình không thể chắc chắn rằng ánh sáng là biến số duy nhất mình thay đổi. A: Chính xác. Thế mình viết gì vào báo cáo? B: Mình nên trung thực. Mình có thể giải thích rằng kết quả không ủng hộ giả thuyết của mình và đưa ra vài lý do có thể. A: Và đề xuất rằng lần sau mình sẽ kiểm soát nhiệt độ và ghi chép đầy đủ. B: Ý hay đấy. Một thí nghiệm thất bại vẫn có thể dạy mình điều gì đó. A: Đúng vậy. Cô giáo mình bảo đó chính là việc các nhà khoa học thực thụ vẫn làm.",
+  "text": "A: Emma, look at this headline. Eating chocolate makes you smarter, say scientists. B: Ha, I wish. What did the study actually find? A: Apparently, countries that eat more chocolate win more Nobel prizes. B: That's a [correlation], not proof. It doesn't mean one thing [causes] the other. A: Fair enough. But couldn't chocolate be good for your brain? B: Maybe, but think about it. Richer countries can afford more chocolate, and they also spend more on universities and research. Wealth could be the real [factor]. A: Oh, I see. So there's a hidden [variable]. B: Exactly. And how many people were studied? A: None, really. It just compared about twenty countries. B: That's a tiny [sample]. To test the idea properly, you'd need a controlled [experiment]. A: Like giving one group chocolate and another group a [placebo]? B: Right, and then comparing their test scores. A: So the headline is basically [misleading]. B: I'd say so. But it's a perfect example for our presentation on bad science.",
+  "tr": "A: Emma, xem tiêu đề này này. Các nhà khoa học nói ăn sô-cô-la giúp bạn thông minh hơn. B: Ha, ước gì thế thật. Nghiên cứu thực ra phát hiện ra điều gì? A: Hình như những nước ăn nhiều sô-cô-la hơn thì giành được nhiều giải Nobel hơn. B: Đó là một mối tương quan, chứ không phải bằng chứng. Nó không có nghĩa là cái này gây ra cái kia. A: Cũng đúng. Nhưng chẳng lẽ sô-cô-la không tốt cho não sao? B: Có thể, nhưng cậu nghĩ mà xem. Các nước giàu hơn có tiền mua nhiều sô-cô-la hơn, và họ cũng chi nhiều hơn cho các trường đại học và nghiên cứu. Sự giàu có mới có thể là yếu tố thực sự. A: À, tớ hiểu rồi. Vậy là có một biến số ẩn. B: Chính xác. Thế họ đã nghiên cứu bao nhiêu người? A: Thật ra là không ai cả. Họ chỉ so sánh khoảng hai mươi quốc gia. B: Đó là một mẫu quá nhỏ. Muốn kiểm chứng ý tưởng này cho đúng, cần một thí nghiệm có đối chứng. A: Kiểu như cho một nhóm ăn sô-cô-la và nhóm kia dùng giả dược à? B: Đúng, rồi so sánh điểm kiểm tra của họ. A: Vậy về cơ bản tiêu đề này gây hiểu lầm. B: Tớ nghĩ vậy. Nhưng đây là một ví dụ hoàn hảo cho bài thuyết trình của chúng mình về khoa học kém chất lượng.",
   "g": [
    {
     "p": "n",
-    "i": "/haɪˈpɑθəsɪs/",
-    "m": "giả thuyết"
+    "i": "/ˌkɔrəˈleɪʃən/",
+    "m": "mối tương quan"
+   },
+   {
+    "p": "v",
+    "i": "/ˈkɔzɪz/",
+    "m": "gây ra"
    },
    {
     "p": "n",
-    "i": "/sɔɪl/",
-    "m": "đất"
-   },
-   {
-    "p": "v",
-    "i": "/ˈmɛʒɚ/",
-    "m": "đo"
-   },
-   {
-    "p": "v",
-    "i": "/pruv/",
-    "m": "chứng minh"
+    "i": "/ˈfæktər/",
+    "m": "yếu tố"
    },
    {
     "p": "n",
@@ -385,19 +380,24 @@
     "m": "biến số"
    },
    {
-    "p": "v",
-    "i": "/səˈpɔrt/",
-    "m": "ủng hộ, củng cố"
-   },
-   {
-    "p": "v",
-    "i": "/kənˈtroʊl/",
-    "m": "kiểm soát"
+    "p": "n",
+    "i": "/ˈsæmpəl/",
+    "m": "mẫu nghiên cứu"
    },
    {
     "p": "n",
-    "i": "/ˈsaɪəntɪsts/",
-    "m": "nhà khoa học"
+    "i": "/ɪkˈspɛrəmənt/",
+    "m": "thí nghiệm"
+   },
+   {
+    "p": "n",
+    "i": "/pləˈsiboʊ/",
+    "m": "giả dược"
+   },
+   {
+    "p": "adj",
+    "i": "/mɪsˈlidɪŋ/",
+    "m": "gây hiểu lầm"
    }
   ]
  }

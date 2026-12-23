@@ -255,51 +255,51 @@
   ]
  },
  {
-  "title": "Why cramming doesn't work",
-  "vi": "Vì sao học nhồi nhét không hiệu quả",
+  "title": "Laptop or pen? Taking notes in lectures",
+  "vi": "Máy tính hay bút? Ghi chép trong giờ giảng",
   "type": "lecture",
-  "text": "Good morning, everyone. Before your exams start next month, I'd like to share some research on how we learn. Many students prepare by [cramming], reading their notes again and again the night before a test. It feels productive, but most of that information is forgotten within days. Why? Because the brain [retains] information much better when we return to it several times, with gaps in between. This is called spaced practice. So instead of studying one subject for six hours, [review] it for thirty minutes on several different days. A second technique is testing yourself. Rather than simply rereading a chapter, close the book and try to [summarize] it in your own words, or use [flashcards] to check what you remember. It's harder, but that effort is exactly what helps you [memorize] things. Finally, don't [underestimate] sleep. While you're asleep, your brain organizes what you learned during the day. A tired student will struggle to [concentrate], however hard they work.",
-  "tr": "Chào buổi sáng các em. Trước khi kỳ thi bắt đầu vào tháng tới, tôi muốn chia sẻ một số nghiên cứu về cách chúng ta học. Nhiều sinh viên ôn thi bằng cách học nhồi nhét, đọc đi đọc lại ghi chép vào đêm trước khi thi. Cảm giác thì có vẻ hiệu quả, nhưng phần lớn thông tin đó sẽ bị quên trong vài ngày. Tại sao vậy? Bởi vì não ghi nhớ thông tin tốt hơn nhiều khi chúng ta quay lại với nó nhiều lần, có những khoảng nghỉ xen giữa. Cách này gọi là luyện tập giãn cách. Vì vậy, thay vì học một môn trong sáu tiếng, hãy ôn lại nó ba mươi phút vào nhiều ngày khác nhau. Kỹ thuật thứ hai là tự kiểm tra. Thay vì chỉ đọc lại một chương, hãy gấp sách lại và thử tóm tắt nó bằng lời của chính mình, hoặc dùng thẻ ghi nhớ để kiểm tra xem mình nhớ được gì. Cách này khó hơn, nhưng chính nỗ lực đó giúp các em ghi nhớ. Cuối cùng, đừng đánh giá thấp giấc ngủ. Khi các em ngủ, não sắp xếp lại những gì đã học trong ngày. Một sinh viên mệt mỏi sẽ khó tập trung, dù có học chăm chỉ đến đâu.",
+  "text": "Good afternoon. Look around this hall and you'll see more laptops than notebooks. So, is it better to take notes by hand or on a screen? Most of us type much faster than we write, so a laptop seems the obvious choice. However, several studies suggest that speed isn't everything. Fast typists tend to [transcribe] a lecture almost word for word, without really thinking about it. Students writing by hand can't keep up, so they're forced to listen, [select] the key points and put them in their own words. That extra effort seems to improve [comprehension]. In tests a week later, handwriters were often better at explaining ideas, even though their notes were shorter. Laptops bring another problem too. It's very easy to get [distracted] by messages and websites, and that can affect the students sitting nearby. Still, laptops are great for [organizing] and searching notes later. My advice is to [experiment]. Try writing a simple [outline] on paper, then type it up afterwards to [review] it.",
+  "tr": "Chào buổi chiều. Hãy nhìn quanh giảng đường này và các bạn sẽ thấy máy tính xách tay nhiều hơn vở ghi. Vậy ghi chép bằng tay hay trên màn hình thì tốt hơn? Hầu hết chúng ta gõ nhanh hơn viết nhiều, nên máy tính có vẻ là lựa chọn hiển nhiên. Tuy nhiên, một số nghiên cứu cho thấy tốc độ không phải là tất cả. Những người gõ nhanh có xu hướng chép lại bài giảng gần như từng chữ một mà không thực sự suy nghĩ. Sinh viên viết tay không theo kịp, nên buộc phải lắng nghe, chọn lọc những ý chính và diễn đạt lại bằng lời của mình. Nỗ lực thêm đó dường như giúp cải thiện khả năng hiểu bài. Trong các bài kiểm tra một tuần sau đó, những người viết tay thường giải thích ý tưởng tốt hơn, dù ghi chép của họ ngắn hơn. Máy tính còn mang đến một vấn đề khác. Rất dễ bị phân tâm bởi tin nhắn và các trang web, và điều đó cũng có thể ảnh hưởng đến các bạn ngồi gần. Dù vậy, máy tính rất tuyệt để sắp xếp và tìm kiếm ghi chép về sau. Lời khuyên của tôi là hãy thử nghiệm. Hãy thử viết một dàn ý đơn giản trên giấy, rồi sau đó gõ lại để ôn tập.",
   "g": [
    {
     "p": "v",
-    "i": "/ˈkræmɪŋ/",
-    "m": "học nhồi nhét"
+    "i": "/trænˈskraɪb/",
+    "m": "chép lại nguyên văn"
    },
    {
     "p": "v",
-    "i": "/rɪˈteɪnz/",
-    "m": "ghi nhớ, giữ lại"
-   },
-   {
-    "p": "v",
-    "i": "/rɪˈvjuː/",
-    "m": "ôn lại"
-   },
-   {
-    "p": "v",
-    "i": "/ˈsʌməraɪz/",
-    "m": "tóm tắt"
+    "i": "/səˈlɛkt/",
+    "m": "chọn lọc"
    },
    {
     "p": "n",
-    "i": "/ˈflæʃkɑːrdz/",
-    "m": "thẻ ghi nhớ"
+    "i": "/ˌkɑmprɪˈhɛnʃən/",
+    "m": "khả năng hiểu"
+   },
+   {
+    "p": "adj",
+    "i": "/dɪˈstræktɪd/",
+    "m": "bị phân tâm"
    },
    {
     "p": "v",
-    "i": "/ˈmeməraɪz/",
-    "m": "ghi nhớ, học thuộc"
+    "i": "/ˈɔrɡəˌnaɪzɪŋ/",
+    "m": "sắp xếp"
    },
    {
     "p": "v",
-    "i": "/ˌʌndərˈestɪmeɪt/",
-    "m": "đánh giá thấp"
+    "i": "/ɪkˈspɛrəˌmɛnt/",
+    "m": "thử nghiệm"
+   },
+   {
+    "p": "n",
+    "i": "/ˈaʊtˌlaɪn/",
+    "m": "dàn ý"
    },
    {
     "p": "v",
-    "i": "/ˈkɑːnsəntreɪt/",
-    "m": "tập trung"
+    "i": "/rɪˈvju/",
+    "m": "ôn lại"
    }
   ]
  },

@@ -260,100 +260,95 @@
   ]
  },
  {
-  "title": "Hoi An, the great trading port",
-  "vi": "Hội An, thương cảng sầm uất một thời",
+  "title": "How Vietnamese got its alphabet",
+  "vi": "Tiếng Việt đã có bảng chữ cái như thế nào",
   "type": "lecture",
-  "text": "Good morning. Today we're looking at Hoi An, which in the seventeenth century was one of the busiest ports in Southeast Asia. The Nguyen lords who ruled the region [encouraged] foreign trade to strengthen their economy. Every year, merchant ships from China, Japan and Europe arrived with the [seasonal] winds, carrying silver, copper and porcelain. They [exchanged] these goods for local silk, sugar, pepper and precious woods. Because the winds only changed direction months later, traders often had to wait in the town, and some eventually [settled] there for good. Japanese and Chinese communities built their own streets, temples and meeting halls, many of which [survive] today. By the late eighteenth century, however, the port began to [decline]. Wars disrupted trade, and the river slowly filled with sand, so larger ships moved to Da Nang instead. Ironically, this decline [preserved] the old town, because nobody could afford to rebuild it. Next time, we'll compare Hoi An with other ports along the [maritime] trade routes of Asia.",
-  "tr": "Chào buổi sáng. Hôm nay chúng ta sẽ tìm hiểu về Hội An, nơi vào thế kỷ mười bảy là một trong những cảng biển sầm uất nhất Đông Nam Á. Các chúa Nguyễn cai quản vùng đất này đã khuyến khích ngoại thương để củng cố nền kinh tế. Hằng năm, các thương thuyền từ Trung Quốc, Nhật Bản và châu Âu theo gió mùa cập bến, chở theo bạc, đồng và đồ sứ. Họ trao đổi những hàng hóa này lấy tơ lụa, đường, hồ tiêu và các loại gỗ quý của địa phương. Vì phải nhiều tháng sau gió mới đổi chiều, các thương nhân thường phải chờ đợi trong thị trấn, và một số người cuối cùng đã định cư hẳn ở đó. Cộng đồng người Nhật và người Hoa xây dựng phố xá, chùa chiền và hội quán riêng, nhiều công trình trong số đó vẫn còn tồn tại đến ngày nay. Tuy nhiên, đến cuối thế kỷ mười tám, thương cảng bắt đầu suy tàn. Chiến tranh làm gián đoạn giao thương, và dòng sông dần bị cát bồi lấp, nên các tàu lớn chuyển sang Đà Nẵng. Trớ trêu thay, chính sự suy tàn này đã giữ gìn phố cổ, vì không ai đủ tiền để xây lại. Buổi sau, chúng ta sẽ so sánh Hội An với các cảng khác dọc theo những tuyến thương mại hàng hải của châu Á.",
+  "text": "Good morning. Today I want to look at a question that surprises many visitors. Why is Vietnamese written in the Latin alphabet, when its neighbours use different scripts? For centuries, official documents in Vietnam were written in classical Chinese. Scholars also developed chu nom, a [script] that adapted Chinese characters to write Vietnamese words. Both took years to master, so only a small educated [elite] could read them. In the seventeenth century, European [missionaries] arrived and needed a quick way to learn the language. Working with Vietnamese helpers, they created a system based on Latin letters, with small marks to show the [tones]. For more than two hundred years, however, it was used mainly within the church. The real [breakthrough] came in the early twentieth century, when reformers and newspapers promoted it as a fast route to mass [literacy]. After nineteen forty-five, a national campaign taught millions of adults to read, and the new alphabet became the [standard]. Next week, we'll see how it is changing online.",
+  "tr": "Chào buổi sáng. Hôm nay tôi muốn bàn về một câu hỏi khiến nhiều du khách ngạc nhiên. Vì sao tiếng Việt được viết bằng bảng chữ cái La-tinh, trong khi các nước láng giềng dùng những hệ chữ rất khác? Trong nhiều thế kỷ, văn bản chính thức ở Việt Nam được viết bằng chữ Hán cổ. Các học giả cũng phát triển chữ Nôm, một hệ chữ mượn chữ Hán để ghi lại từ tiếng Việt. Cả hai đều phải mất nhiều năm mới thành thạo, nên chỉ một tầng lớp tinh hoa nhỏ có học thức mới đọc được. Vào thế kỷ mười bảy, các nhà truyền giáo châu Âu đến và cần một cách nhanh chóng để học tiếng. Cùng với những người giúp việc người Việt, họ tạo ra một hệ thống dựa trên chữ cái La-tinh, với những dấu nhỏ để thể hiện thanh điệu. Tuy nhiên, trong hơn hai trăm năm, hệ chữ này chủ yếu chỉ được dùng trong nhà thờ. Bước đột phá thực sự đến vào đầu thế kỷ hai mươi, khi các nhà cải cách và báo chí cổ vũ nó như một con đường nhanh chóng để xóa mù chữ cho đại chúng. Sau năm một nghìn chín trăm bốn mươi lăm, một chiến dịch toàn quốc đã dạy hàng triệu người lớn biết đọc, và bảng chữ cái mới trở thành chuẩn mực. Tuần sau, chúng ta sẽ xem nó đang thay đổi ra sao trên mạng.",
   "g": [
    {
-    "p": "v",
-    "i": "/ɪnˈkɝɪdʒd/",
-    "m": "khuyến khích"
+    "p": "n",
+    "i": "/skrɪpt/",
+    "m": "hệ chữ viết"
    },
    {
-    "p": "adj",
-    "i": "/ˈsizənəl/",
-    "m": "theo mùa"
+    "p": "n",
+    "i": "/ɪˈlit/",
+    "m": "tầng lớp tinh hoa"
    },
    {
-    "p": "v",
-    "i": "/ɪksˈtʃeɪndʒd/",
-    "m": "trao đổi"
+    "p": "n",
+    "i": "/ˈmɪʃəˌnɛriz/",
+    "m": "nhà truyền giáo"
    },
    {
-    "p": "v",
-    "i": "/ˈsɛtəld/",
-    "m": "định cư"
+    "p": "n",
+    "i": "/toʊnz/",
+    "m": "thanh điệu"
    },
    {
-    "p": "v",
-    "i": "/sɚˈvaɪv/",
-    "m": "còn tồn tại"
+    "p": "n",
+    "i": "/ˈbreɪkˌθru/",
+    "m": "bước đột phá"
    },
    {
-    "p": "v",
-    "i": "/dɪˈklaɪn/",
-    "m": "suy tàn"
+    "p": "n",
+    "i": "/ˈlɪtərəsi/",
+    "m": "khả năng đọc viết"
    },
    {
-    "p": "v",
-    "i": "/prɪˈzɝvd/",
-    "m": "giữ gìn, bảo tồn"
-   },
-   {
-    "p": "adj",
-    "i": "/ˈmɛrəˌtaɪm/",
-    "m": "hàng hải, trên biển"
+    "p": "n",
+    "i": "/ˈstændərd/",
+    "m": "chuẩn mực"
    }
   ]
  },
  {
-  "title": "My Grandmother's Ration Book",
-  "vi": "Cuốn sổ tem phiếu của bà tôi",
+  "title": "The lake that disappeared",
+  "vi": "Hồ nước đã biến mất",
   "type": "story",
-  "text": "When I was fifteen, my grandmother showed me a faded booklet she had kept in a drawer for forty years. It was her family's ration book from the early nineteen eighties, a time when food and goods were strictly [controlled] by the state. Each month, the book [entitled] her family to a fixed amount of rice, meat, sugar and cloth. She told me how she used to wake at four in the morning to line up outside the state shop, only to find that the meat had [sold] out. People left a brick or an old hat in the line to [hold] their place. Despite the [hardship], she remembered neighbors sharing whatever they had. I was [amazed] by how much life had changed within one generation. After the reforms of the late nineteen eighties, markets reopened and shops slowly filled with goods. Today, the booklet hangs in a glass frame on her wall, a [reminder], she says, never to waste food or take [abundance] for granted.",
-  "tr": "Năm tôi mười lăm tuổi, bà tôi cho tôi xem một cuốn sổ đã bạc màu mà bà cất trong ngăn kéo suốt bốn mươi năm. Đó là sổ tem phiếu của gia đình bà từ đầu những năm tám mươi, thời mà lương thực và hàng hóa bị nhà nước kiểm soát chặt chẽ. Mỗi tháng, cuốn sổ cho phép gia đình bà được nhận một lượng gạo, thịt, đường và vải cố định. Bà kể rằng bà thường dậy từ bốn giờ sáng để xếp hàng trước cửa hàng mậu dịch, rồi mới phát hiện ra thịt đã bán hết. Người ta đặt một viên gạch hay một chiếc mũ cũ vào hàng để giữ chỗ. Dù gian khổ, bà vẫn nhớ hàng xóm sẵn lòng chia sẻ cho nhau bất cứ thứ gì họ có. Tôi kinh ngạc khi thấy cuộc sống đã thay đổi nhiều đến thế chỉ trong vòng một thế hệ. Sau công cuộc đổi mới cuối những năm tám mươi, chợ búa mở cửa trở lại và các cửa hàng dần đầy ắp hàng hóa. Ngày nay, cuốn sổ được lồng trong khung kính treo trên tường nhà bà, bà bảo đó là lời nhắc nhở đừng bao giờ lãng phí thức ăn hay coi sự đủ đầy là điều hiển nhiên.",
+  "text": "Last year, while I was [researching] my family's history, I came across an old map of Hanoi in the national library. It was drawn in nineteen twenty-five, and at first everything looked [familiar]. Then I noticed something strange. Right where my grandparents' street is today, the map showed a large lake. Puzzled, I asked my grandmother. She laughed and told me that when she was a girl, children used to swim there in summer, and fishermen [rowed] across it at dawn. As the city grew, the lake slowly became [polluted]. In the nineteen sixties, it was [drained] and filled with earth so that houses could be built for factory workers. Suddenly I understood why our lane [floods] after every heavy storm. The water is simply trying to go home. Hanoi has lost dozens of lakes like this over the past century. I've since [framed] a copy of the map and hung it in our living room. Whenever it rains, Grandma points at the [faded] blue shape and smiles.",
+  "tr": "Năm ngoái, khi đang tìm hiểu lịch sử gia đình, tôi tình cờ thấy một tấm bản đồ cũ của Hà Nội trong thư viện quốc gia. Nó được vẽ năm một nghìn chín trăm hai mươi lăm, và thoạt nhìn mọi thứ đều có vẻ quen thuộc. Rồi tôi để ý thấy một điều lạ. Ngay chỗ con phố nhà ông bà tôi ngày nay, tấm bản đồ lại vẽ một cái hồ lớn. Thấy khó hiểu, tôi hỏi bà. Bà cười và kể rằng hồi bà còn nhỏ, trẻ con thường bơi ở đó vào mùa hè, còn ngư dân chèo thuyền qua hồ lúc rạng đông. Khi thành phố lớn dần, hồ dần dần bị ô nhiễm. Vào những năm sáu mươi, hồ bị tháo cạn nước và lấp đất để xây nhà cho công nhân nhà máy. Bỗng nhiên tôi hiểu vì sao ngõ nhà mình lại ngập sau mỗi trận mưa lớn. Nước chỉ đang cố tìm về nhà mà thôi. Hà Nội đã mất hàng chục cái hồ như thế trong thế kỷ qua. Từ đó, tôi đã đóng khung một bản sao của tấm bản đồ và treo trong phòng khách. Mỗi khi trời mưa, bà lại chỉ vào hình khối màu xanh đã phai và mỉm cười.",
   "g": [
    {
     "p": "v",
-    "i": "/kənˈtroʊld/",
-    "m": "kiểm soát"
-   },
-   {
-    "p": "v",
-    "i": "/ɪnˈtaɪtəld/",
-    "m": "cho quyền được hưởng"
-   },
-   {
-    "p": "v",
-    "i": "/soʊld/",
-    "m": "bán (hết)"
-   },
-   {
-    "p": "v",
-    "i": "/hoʊld/",
-    "m": "giữ (chỗ)"
-   },
-   {
-    "p": "n",
-    "i": "/ˈhɑrdʃɪp/",
-    "m": "sự gian khổ"
+    "i": "/rɪˈsɝtʃɪŋ/",
+    "m": "tìm hiểu, nghiên cứu"
    },
    {
     "p": "adj",
-    "i": "/əˈmeɪzd/",
-    "m": "kinh ngạc"
+    "i": "/fəˈmɪljər/",
+    "m": "quen thuộc"
    },
    {
-    "p": "n",
-    "i": "/rɪˈmaɪndɚ/",
-    "m": "lời nhắc nhở"
+    "p": "v",
+    "i": "/roʊd/",
+    "m": "chèo thuyền"
    },
    {
-    "p": "n",
-    "i": "/əˈbʌndəns/",
-    "m": "sự đủ đầy, dồi dào"
+    "p": "adj",
+    "i": "/pəˈlutɪd/",
+    "m": "bị ô nhiễm"
+   },
+   {
+    "p": "v",
+    "i": "/dreɪnd/",
+    "m": "tháo cạn nước"
+   },
+   {
+    "p": "v",
+    "i": "/flʌdz/",
+    "m": "bị ngập"
+   },
+   {
+    "p": "v",
+    "i": "/freɪmd/",
+    "m": "đóng khung"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈfeɪdɪd/",
+    "m": "đã phai màu"
    }
   ]
  },

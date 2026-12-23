@@ -196,51 +196,51 @@
   ]
  },
  {
-  "title": "Grandparents and Childcare",
-  "vi": "Ông bà và việc chăm sóc con cháu",
+  "title": "Does Birth Order Shape Personality?",
+  "vi": "Thứ tự sinh có định hình tính cách không?",
   "type": "lecture",
-  "text": "Good morning. Last week we looked at the nuclear family. Today I'd like to focus on a group that is often forgotten: grandparents. In many Asian countries, including Vietnam, grandparents play a [central] role in raising children. When both parents work long hours, grandparents often take children to school, cook their meals and look after them when they are [ill]. For parents, this [reduces] the cost of childcare. Children also benefit, because they learn family [traditions] and stories from an older generation. However, there can be some [disadvantages]. Grandparents may feel tired, especially if they are in poor [health]. There can also be [disagreements] about how to bring up children. For example, grandparents may [spoil] the children with sweets, while parents want them to eat healthily. In the next part of the lecture, we'll compare this situation with families in Europe.",
-  "tr": "Chào buổi sáng. Tuần trước chúng ta đã tìm hiểu về gia đình hạt nhân. Hôm nay tôi muốn tập trung vào một nhóm người thường bị lãng quên: ông bà. Ở nhiều nước châu Á, trong đó có Việt Nam, ông bà đóng vai trò trung tâm trong việc nuôi dạy con cháu. Khi cả bố và mẹ đều làm việc nhiều giờ, ông bà thường đưa cháu đi học, nấu ăn cho cháu và chăm sóc cháu khi cháu ốm. Đối với cha mẹ, điều này giúp giảm chi phí trông trẻ. Trẻ em cũng được lợi, vì các em học được những truyền thống và câu chuyện gia đình từ thế hệ đi trước. Tuy nhiên, cũng có thể có một số bất lợi. Ông bà có thể thấy mệt mỏi, đặc biệt nếu sức khỏe không tốt. Cũng có thể xảy ra bất đồng về cách nuôi dạy trẻ. Ví dụ, ông bà có thể chiều hư cháu bằng bánh kẹo, trong khi cha mẹ lại muốn con ăn uống lành mạnh. Trong phần tiếp theo của bài giảng, chúng ta sẽ so sánh tình hình này với các gia đình ở châu Âu.",
+  "text": "Good morning. Last week we looked at family size. Today I'd like to ask a popular question. Does your position in the family shape your personality? Many people believe that the [eldest] child is responsible and hard-working, because parents expect a lot from their first-born. Middle children are often described as good at sharing and solving [arguments], since they have to get along with everyone. The youngest child, people say, is more relaxed and sometimes a little [spoiled]. These ideas are very [common], but what does the research say? Some early studies found small [differences]. However, more recent research with very large groups found almost no link between birth order and personality. Things like family [income], parenting style and the age gap between children seem to [matter] much more. So next time someone says you behave like a typical youngest child, you can politely [disagree].",
+  "tr": "Chào buổi sáng. Tuần trước chúng ta đã tìm hiểu về quy mô gia đình. Hôm nay tôi muốn đặt ra một câu hỏi rất phổ biến. Vị trí của bạn trong gia đình có định hình tính cách của bạn không? Nhiều người tin rằng con cả thường có trách nhiệm và chăm chỉ, vì cha mẹ kỳ vọng nhiều ở đứa con đầu lòng. Con giữa thường được mô tả là giỏi chia sẻ và giải quyết tranh cãi, vì các em phải hòa thuận với tất cả mọi người. Còn con út, người ta nói, thì thoải mái hơn và đôi khi hơi được nuông chiều. Những quan niệm này rất phổ biến, nhưng nghiên cứu nói gì? Một số nghiên cứu ban đầu tìm thấy vài khác biệt nhỏ. Tuy nhiên, các nghiên cứu gần đây với những nhóm người rất lớn hầu như không thấy mối liên hệ nào giữa thứ tự sinh và tính cách. Những yếu tố như thu nhập gia đình, cách nuôi dạy con và khoảng cách tuổi giữa các con dường như quan trọng hơn nhiều. Vì vậy, lần tới nếu ai đó nói bạn cư xử đúng kiểu con út, bạn có thể lịch sự không đồng ý.",
   "g": [
    {
     "p": "adj",
-    "i": "/ˈsɛntrəl/",
-    "m": "trung tâm, chủ chốt"
+    "i": "/ˈɛldəst/",
+    "m": "lớn tuổi nhất, cả"
+   },
+   {
+    "p": "n",
+    "i": "/ˈɑrɡjəmənts/",
+    "m": "cuộc tranh cãi"
    },
    {
     "p": "adj",
-    "i": "/ɪl/",
-    "m": "ốm"
+    "i": "/spɔɪld/",
+    "m": "được nuông chiều"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈkɑmən/",
+    "m": "phổ biến"
+   },
+   {
+    "p": "n",
+    "i": "/ˈdɪfərənsəz/",
+    "m": "sự khác biệt"
+   },
+   {
+    "p": "n",
+    "i": "/ˈɪnˌkʌm/",
+    "m": "thu nhập"
    },
    {
     "p": "v",
-    "i": "/rɪˈdusɪz/",
-    "m": "làm giảm"
-   },
-   {
-    "p": "n",
-    "i": "/trəˈdɪʃənz/",
-    "m": "truyền thống"
-   },
-   {
-    "p": "n",
-    "i": "/ˌdɪsədˈvæntɪdʒɪz/",
-    "m": "bất lợi"
-   },
-   {
-    "p": "n",
-    "i": "/hɛlθ/",
-    "m": "sức khỏe"
-   },
-   {
-    "p": "n",
-    "i": "/ˌdɪsəˈɡrimənts/",
-    "m": "sự bất đồng"
+    "i": "/ˈmætər/",
+    "m": "có ý nghĩa, quan trọng"
    },
    {
     "p": "v",
-    "i": "/spɔɪl/",
-    "m": "chiều hư"
+    "i": "/ˌdɪsəˈɡri/",
+    "m": "không đồng ý"
    }
   ]
  },

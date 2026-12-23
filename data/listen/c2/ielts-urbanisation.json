@@ -198,5 +198,113 @@
     "m": "mang tính đại diện"
    }
   ]
+ },
+ {
+  "title": "Speaking Part 2: Describe a City You Would Like to Live In",
+  "vi": "Bài nói mẫu: Mô tả một thành phố bạn muốn sống",
+  "type": "longturn",
+  "text": "I'd like to talk about Copenhagen, which I visited for a week last spring and which, if I'm honest, I'd move to tomorrow. What struck me first was how [walkable] the city is. Coming from Ho Chi Minh City, where getting anywhere means battling through traffic on a motorbike, I found it almost disorienting that I could stroll from one side of the centre to the other in half an hour. Much of the old town has been [pedestrianized], and there are wide cycle lanes everywhere, so cars feel like guests rather than owners of the street. Another thing I loved was the harbour. It used to be [contaminated] by industrial waste, but it's been cleaned up so thoroughly that people now swim in it on summer evenings. I suppose what appeals to me most is that the city feels [compact] without being [cramped]. Of course, it isn't [flawless]. Housing is notoriously expensive, and I gather many young people are being [priced] out. Still, if I could choose anywhere, I'd want to live somewhere designed around people rather than cars, and Copenhagen seems to [epitomize] that idea.",
+  "tr": "Tôi muốn nói về Copenhagen, thành phố tôi đã đến thăm một tuần vào mùa xuân năm ngoái và, nói thật, tôi sẵn sàng chuyển đến đó ngay ngày mai. Điều khiến tôi ấn tượng đầu tiên là thành phố rất thuận tiện cho việc đi bộ. Đến từ Thành phố Hồ Chí Minh, nơi đi đâu cũng có nghĩa là phải vật lộn với dòng xe cộ trên chiếc xe máy, tôi gần như thấy lạ lẫm khi có thể thong thả đi bộ từ đầu này sang đầu kia của trung tâm chỉ trong nửa tiếng. Phần lớn khu phố cổ đã được chuyển thành phố đi bộ, và đâu đâu cũng có làn xe đạp rộng rãi, nên xe hơi giống như khách chứ không phải chủ nhân của con phố. Một điều khác tôi rất thích là bến cảng. Nơi đó từng bị ô nhiễm bởi chất thải công nghiệp, nhưng đã được làm sạch triệt để đến mức giờ đây người ta bơi ở đó vào những buổi tối mùa hè. Tôi đoán điều cuốn hút tôi nhất là thành phố có cảm giác nhỏ gọn mà không chật chội. Dĩ nhiên, nó không hoàn hảo. Nhà ở nổi tiếng là đắt đỏ, và theo tôi biết thì nhiều người trẻ đang bị giá cả đẩy ra khỏi thành phố. Dù vậy, nếu được chọn bất cứ nơi nào, tôi muốn sống ở một nơi được thiết kế xoay quanh con người chứ không phải xe hơi, và Copenhagen dường như là hình mẫu tiêu biểu cho ý tưởng đó.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˈwɔkəbəl/",
+    "m": "thuận tiện để đi bộ"
+   },
+   {
+    "p": "v",
+    "i": "/pəˈdɛstriəˌnaɪzd/",
+    "m": "được chuyển thành phố đi bộ"
+   },
+   {
+    "p": "v",
+    "i": "/kənˈtæməˌneɪtɪd/",
+    "m": "bị ô nhiễm"
+   },
+   {
+    "p": "adj",
+    "i": "/kəmˈpækt/",
+    "m": "nhỏ gọn"
+   },
+   {
+    "p": "adj",
+    "i": "/kræmpt/",
+    "m": "chật chội"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈflɔləs/",
+    "m": "hoàn hảo, không tì vết"
+   },
+   {
+    "p": "v",
+    "i": "/praɪst/",
+    "m": "(bị giá cả) đẩy ra"
+   },
+   {
+    "p": "v",
+    "i": "/ɪˈpɪtəˌmaɪz/",
+    "m": "là hình mẫu tiêu biểu cho"
+   }
+  ]
+ },
+ {
+  "title": "Discussion: Mapping the Urban Heat Island",
+  "vi": "Thảo luận: Lập bản đồ đảo nhiệt đô thị",
+  "type": "discussion",
+  "sp": [
+   {
+    "n": "Ngoc",
+    "g": "f"
+   },
+   {
+    "n": "Ben",
+    "g": "m"
+   }
+  ],
+  "text": "A: Ben, I've plotted the temperature readings from our sensors onto the city map. Want to have a look? B: Sure. Wow, the difference is bigger than I'd expected. The industrial zone is nearly four degrees hotter than the park. A: Right, which supports the [hypothesis] that concrete and asphalt [absorb] heat during the day and release it at night. B: It does. But hang on, weren't two of the sensors in direct sunlight? A: Yes, I'm afraid so. We should probably [exclude] those readings, or at least flag them. B: Agreed. Otherwise the examiners will say our data is [unreliable]. A: Another thing I noticed is that the poorest neighbourhoods are consistently the hottest. B: That's interesting. It fits with what we read about green space being [unevenly] distributed. A: Exactly. Wealthier districts have tree-lined streets, while the [densest] areas have hardly any shade. B: So our recommendations could focus on tree planting and reflective roofs in those districts. A: Yes, though we shouldn't [overstate] what they can achieve. Trees take decades to mature. B: True. Let's call them [complementary] measures, alongside better building design.",
+  "tr": "A: Ben ơi, mình đã đưa các số đo nhiệt độ từ cảm biến của chúng ta lên bản đồ thành phố rồi. Cậu muốn xem không? B: Có chứ. Chà, mức chênh lệch lớn hơn mình tưởng. Khu công nghiệp nóng hơn công viên gần bốn độ. A: Đúng vậy, điều này ủng hộ giả thuyết rằng bê tông và nhựa đường hấp thụ nhiệt vào ban ngày rồi tỏa ra vào ban đêm. B: Đúng thế. Nhưng khoan, chẳng phải có hai cảm biến bị đặt dưới nắng trực tiếp sao? A: Ừ, tiếc là vậy. Có lẽ chúng ta nên loại bỏ các số đo đó, hoặc ít nhất là đánh dấu chúng. B: Đồng ý. Nếu không, giám khảo sẽ nói dữ liệu của chúng ta không đáng tin cậy. A: Một điều nữa mình để ý là những khu dân cư nghèo nhất luôn là nơi nóng nhất. B: Thú vị đấy. Nó khớp với những gì chúng ta đã đọc về việc không gian xanh được phân bố không đồng đều. A: Chính xác. Các quận giàu hơn có những con phố rợp bóng cây, còn những khu dân cư dày đặc nhất thì hầu như chẳng có bóng mát. B: Vậy các kiến nghị của chúng ta có thể tập trung vào trồng cây và mái nhà phản quang ở những khu đó. A: Ừ, dù chúng ta không nên phóng đại những gì các biện pháp đó có thể đạt được. Cây cần hàng chục năm mới lớn. B: Đúng. Hãy gọi chúng là những biện pháp bổ trợ, song song với thiết kế công trình tốt hơn.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/haɪˈpɑθəsɪs/",
+    "m": "giả thuyết"
+   },
+   {
+    "p": "v",
+    "i": "/əbˈzɔrb/",
+    "m": "hấp thụ"
+   },
+   {
+    "p": "v",
+    "i": "/ɪkˈsklud/",
+    "m": "loại bỏ"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌʌnrɪˈlaɪəbəl/",
+    "m": "không đáng tin cậy"
+   },
+   {
+    "p": "adv",
+    "i": "/ʌnˈivənli/",
+    "m": "không đồng đều"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈdɛnsɪst/",
+    "m": "dày đặc nhất, đông đúc nhất"
+   },
+   {
+    "p": "v",
+    "i": "/ˌoʊvərˈsteɪt/",
+    "m": "phóng đại"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌkɑmpləˈmɛntəri/",
+    "m": "bổ trợ, bổ sung"
+   }
+  ]
  }
 ]

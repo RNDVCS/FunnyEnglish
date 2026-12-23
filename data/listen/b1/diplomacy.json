@@ -289,51 +289,46 @@
   ]
  },
  {
-  "title": "Welcome to the Southeast Asian Friendship Festival",
-  "vi": "Chào mừng đến Lễ hội Hữu nghị Đông Nam Á",
+  "title": "Before the Conference: Using Your Headset",
+  "vi": "Trước hội nghị: Cách dùng tai nghe phiên dịch",
   "type": "announce",
-  "text": "Good afternoon, everyone, and welcome to the Southeast Asian Friendship Festival. This year, more than twenty embassies and student groups have [joined] us to share their food, music and traditions. Please take a [map] from the information tent. You'll find stalls from every country in the region along the lake, so why not [taste] Thai curry, Filipino desserts and Lao sticky rice in one afternoon? At three o'clock, there will be a traditional dance [performance] on the main stage, followed by a cooking [competition] between chefs from Malaysia and Vietnam. At the culture tent, children can try on traditional costumes and learn how to [greet] people in five different languages. The festival ends at nine with [fireworks] over the lake. Please keep the park clean and use the recycling bins. Enjoy the festival, and get to know our [neighbors]!",
-  "tr": "Xin chào buổi chiều tất cả mọi người, chào mừng quý vị đến với Lễ hội Hữu nghị Đông Nam Á. Năm nay, hơn hai mươi đại sứ quán và nhóm sinh viên đã cùng tham gia với chúng ta để chia sẻ ẩm thực, âm nhạc và truyền thống của họ. Xin quý vị lấy một tấm bản đồ ở lều thông tin. Quý vị sẽ thấy các gian hàng của mọi quốc gia trong khu vực dọc bờ hồ, vậy sao không thử nếm cà ri Thái, món tráng miệng Philippines và xôi Lào ngay trong một buổi chiều? Lúc ba giờ, sẽ có một tiết mục biểu diễn múa truyền thống trên sân khấu chính, tiếp theo là cuộc thi nấu ăn giữa các đầu bếp đến từ Malaysia và Việt Nam. Tại lều văn hóa, các em nhỏ có thể mặc thử trang phục truyền thống và học cách chào hỏi bằng năm thứ tiếng khác nhau. Lễ hội kết thúc lúc chín giờ với màn pháo hoa trên mặt hồ. Xin quý vị giữ gìn công viên sạch sẽ và sử dụng thùng rác tái chế. Chúc quý vị vui vẻ tại lễ hội và hiểu thêm về các nước láng giềng của chúng ta!",
+  "text": "Good morning, ladies and gentlemen, and welcome to the Regional Youth Conference on Clean Energy. Before the opening session begins, here is some information about [interpretation]. Today's speeches will be given in English, Vietnamese, Thai and Indonesian. To follow them in your own language, please use the [headset] on your desk. Choose channel one for English, channel two for Vietnamese, channel three for Thai and channel four for Indonesian. You can [adjust] the volume with the small wheel on the side. If you want to ask a question, press the red button on your [microphone] and wait for the chair to call your name. Please speak slowly so that the [interpreters] can follow you. During the sessions, please keep your phones on silent. At the end of the day, kindly [return] your headset to the desk by the main [entrance]. Thank you, and enjoy the conference.",
+  "tr": "Xin chào quý vị, và chào mừng quý vị đến với Hội nghị Thanh niên khu vực về Năng lượng sạch. Trước khi phiên khai mạc bắt đầu, xin gửi tới quý vị một số thông tin về phiên dịch. Các bài phát biểu hôm nay sẽ bằng tiếng Anh, tiếng Việt, tiếng Thái và tiếng Indonesia. Để nghe bằng ngôn ngữ của mình, quý vị vui lòng sử dụng tai nghe đặt trên bàn. Chọn kênh một cho tiếng Anh, kênh hai cho tiếng Việt, kênh ba cho tiếng Thái và kênh bốn cho tiếng Indonesia. Quý vị có thể điều chỉnh âm lượng bằng núm xoay nhỏ ở bên cạnh. Nếu muốn đặt câu hỏi, xin bấm nút đỏ trên micro và chờ chủ tọa gọi tên. Xin vui lòng nói chậm để các phiên dịch viên có thể theo kịp. Trong các phiên họp, xin để điện thoại ở chế độ im lặng. Cuối ngày, xin vui lòng trả lại tai nghe tại bàn cạnh lối vào chính. Xin cảm ơn, và chúc quý vị một hội nghị thật thú vị.",
   "g": [
    {
-    "p": "v",
-    "i": "/dʒɔɪnd/",
-    "m": "tham gia cùng"
+    "p": "n",
+    "i": "/ɪnˌtɜrprəˈteɪʃən/",
+    "m": "việc phiên dịch"
    },
    {
     "p": "n",
-    "i": "/mæp/",
-    "m": "bản đồ"
-   },
-   {
-    "p": "v",
-    "i": "/teɪst/",
-    "m": "nếm thử"
-   },
-   {
-    "p": "n",
-    "i": "/pərˈfɔrməns/",
-    "m": "tiết mục biểu diễn"
-   },
-   {
-    "p": "n",
-    "i": "/ˌkɑmpəˈtɪʃən/",
-    "m": "cuộc thi"
+    "i": "/ˈhɛdˌsɛt/",
+    "m": "tai nghe có micro"
    },
    {
     "p": "v",
-    "i": "/ɡrit/",
-    "m": "chào hỏi"
+    "i": "/əˈdʒʌst/",
+    "m": "điều chỉnh"
    },
    {
     "p": "n",
-    "i": "/ˈfaɪərˌwɜrks/",
-    "m": "pháo hoa"
+    "i": "/ˈmaɪkrəˌfoʊn/",
+    "m": "micro"
    },
    {
     "p": "n",
-    "i": "/ˈneɪbərz/",
-    "m": "nước láng giềng"
+    "i": "/ɪnˈtɜrprətərz/",
+    "m": "phiên dịch viên"
+   },
+   {
+    "p": "v",
+    "i": "/rɪˈtɜrn/",
+    "m": "trả lại"
+   },
+   {
+    "p": "n",
+    "i": "/ˈɛntrəns/",
+    "m": "lối vào"
    }
   ]
  },

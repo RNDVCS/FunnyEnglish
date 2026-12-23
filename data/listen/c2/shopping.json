@@ -238,5 +238,152 @@
     "m": "được thèm muốn"
    }
   ]
+ },
+ {
+  "title": "Guide: Your First Auction",
+  "vi": "Hướng dẫn: Lần đầu đi đấu giá",
+  "type": "guide",
+  "text": "Auctions can seem [intimidating] to newcomers, with their rapid-fire patter and mysterious nods, but with a little preparation they're one of the most rewarding ways to shop. Here's how to approach your first one. Start with the viewing day, usually a day or two before the sale. Examine every [lot] you're interested in closely, because items are sold as seen, and once the hammer falls there's no returning a chair with a wobbly leg. Next, read the catalog carefully. The estimate printed beside each item is only a guide, and many lots carry a [reserve], a confidential minimum below which they won't be sold. Remember too that the hammer price is not what you'll pay. Most auction houses add a buyer's [premium], often a fifth or more, plus tax. Then set yourself a firm ceiling and stick to it. The atmosphere in the room can be [intoxicating], and bidding wars are how sensible people end up paying double. Don't worry about [inadvertently] buying something by scratching your nose. Auctioneers are adept at telling a twitch from a bid. Finally, if you can't attend in person, most houses accept [commission] bids in advance or online.",
+  "tr": "Đấu giá có thể khiến người mới cảm thấy e ngại, với những tràng lời nói liến thoắng và những cái gật đầu bí ẩn, nhưng chỉ cần chuẩn bị một chút, đó là một trong những cách mua sắm thú vị nhất. Đây là cách để bạn bước vào phiên đấu giá đầu tiên. Hãy bắt đầu với ngày xem hàng, thường là một hai ngày trước phiên đấu giá. Hãy kiểm tra kỹ từng món hàng bạn quan tâm, vì hàng được bán theo hiện trạng, và một khi búa đã gõ thì không có chuyện trả lại chiếc ghế bị lung lay chân. Tiếp theo, hãy đọc kỹ danh mục. Mức giá ước tính in bên cạnh mỗi món chỉ mang tính tham khảo, và nhiều món có giá sàn, một mức tối thiểu được giữ kín mà dưới mức đó món hàng sẽ không được bán. Cũng hãy nhớ rằng giá gõ búa không phải là số tiền bạn sẽ trả. Hầu hết các nhà đấu giá cộng thêm phí người mua, thường từ một phần năm trở lên, cộng với thuế. Sau đó hãy tự đặt cho mình một mức trần cố định và giữ đúng nó. Không khí trong phòng có thể khiến người ta say sưa, và những cuộc đua trả giá chính là lý do những người tỉnh táo cuối cùng phải trả gấp đôi. Đừng lo chuyện vô tình mua phải món gì đó chỉ vì gãi mũi. Người điều khiển đấu giá rất giỏi phân biệt một cái giật mình với một lần trả giá. Cuối cùng, nếu bạn không thể có mặt trực tiếp, hầu hết các nhà đấu giá đều nhận ủy thác trả giá trước hoặc qua mạng.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ɪnˈtɪmɪˌdeɪtɪŋ/",
+    "m": "đáng ngại, gây e dè"
+   },
+   {
+    "p": "n",
+    "i": "/lɑt/",
+    "m": "món hàng (trong phiên đấu giá)"
+   },
+   {
+    "p": "n",
+    "i": "/rɪˈzɜrv/",
+    "m": "giá sàn (giữ kín)"
+   },
+   {
+    "p": "n",
+    "i": "/ˈprimiəm/",
+    "m": "phí cộng thêm"
+   },
+   {
+    "p": "adj",
+    "i": "/ɪnˈtɑksɪˌkeɪtɪŋ/",
+    "m": "làm say sưa, cuốn hút"
+   },
+   {
+    "p": "adv",
+    "i": "/ˌɪnədˈvɜrtəntli/",
+    "m": "vô tình"
+   },
+   {
+    "p": "n",
+    "i": "/kəˈmɪʃən/",
+    "m": "ủy thác (trả giá trước)"
+   }
+  ]
+ },
+ {
+  "title": "Announcement: The Last Days of a Family Haberdashery",
+  "vi": "Thông báo: Những ngày cuối của tiệm kim chỉ gia đình",
+  "type": "announce",
+  "text": "Good morning, shoppers, and thank you for coming in. This is Pham Thi Lan, the owner, speaking. As many of our regular [clientele] already know, after fifty-two years on Hang Bo Street, this family [haberdashery] will be closing its doors at the end of the month. My parents opened the shop with a single drawer of buttons, and it has been a privilege to serve you. Sadly, [footfall] has fallen steadily since online shopping took hold, and our rent has risen to the point where the business is no longer [viable]. From today, everything in the shop, ribbons, lace, zips, thread and our famous silk buttons, is reduced by half. The display cabinets and the old brass till are also for sale, so do ask at the counter. Please be aware that all sales are final, and we cannot offer refunds or exchanges. Customers who have items on [consignment] with us should collect them by Friday. To everyone who has [patronised] this little shop over the decades, thank you. We hope you'll keep supporting the small [brick-and-mortar] shops that remain on this street. Without you, our city loses its character.",
+  "tr": "Chào buổi sáng quý khách, và cảm ơn quý khách đã ghé cửa hàng. Tôi là Phạm Thị Lan, chủ cửa hàng, xin được thông báo. Như nhiều khách quen của chúng tôi đã biết, sau năm mươi hai năm trên phố Hàng Bồ, tiệm kim chỉ của gia đình chúng tôi sẽ đóng cửa vào cuối tháng này. Bố mẹ tôi đã mở tiệm chỉ với một ngăn kéo cúc áo, và được phục vụ quý khách là một vinh dự. Đáng buồn là lượng khách ghé tiệm đã giảm đều đặn từ khi mua sắm trực tuyến lên ngôi, và tiền thuê nhà đã tăng đến mức việc kinh doanh không còn trụ nổi. Từ hôm nay, mọi thứ trong tiệm, ruy băng, ren, khóa kéo, chỉ và những chiếc cúc lụa nổi tiếng của chúng tôi, đều giảm một nửa giá. Các tủ trưng bày và chiếc két tiền bằng đồng cũ cũng được bán, xin quý khách hỏi tại quầy. Xin lưu ý rằng mọi giao dịch đều không thể thay đổi, và chúng tôi không thể hoàn tiền hay đổi hàng. Những khách hàng đang gửi bán hàng tại tiệm vui lòng đến nhận lại trước thứ Sáu. Xin cảm ơn tất cả những ai đã ủng hộ tiệm nhỏ này suốt nhiều thập kỷ qua. Chúng tôi mong quý khách sẽ tiếp tục ủng hộ những cửa hàng truyền thống nhỏ còn lại trên phố này. Thiếu quý khách, thành phố của chúng ta sẽ mất đi bản sắc.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˌklaɪənˈtɛl/",
+    "m": "khách hàng (nói chung)"
+   },
+   {
+    "p": "n",
+    "i": "/ˈhæbərˌdæʃəri/",
+    "m": "tiệm kim chỉ, đồ may vá"
+   },
+   {
+    "p": "n",
+    "i": "/ˈfʊtˌfɔl/",
+    "m": "lượng khách ghé cửa hàng"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈvaɪəbəl/",
+    "m": "khả thi, trụ được"
+   },
+   {
+    "p": "n",
+    "i": "/kənˈsaɪnmənt/",
+    "m": "sự ký gửi hàng"
+   },
+   {
+    "p": "v",
+    "i": "/ˈpeɪtrəˌnaɪzd/",
+    "m": "ủng hộ, làm khách quen"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌbrɪkənˈmɔrtər/",
+    "m": "(cửa hàng) truyền thống, có mặt bằng"
+   }
+  ]
+ },
+ {
+  "title": "A Second-Hand Scooter and a Lesson Learnt",
+  "vi": "Chiếc xe máy cũ và một bài học",
+  "type": "conversation",
+  "sp": [
+   {
+    "n": "Hieu",
+    "g": "m"
+   },
+   {
+    "n": "Rachel",
+    "g": "f"
+   }
+  ],
+  "text": "A: Rachel, you'll never guess what happened with that second-hand scooter I bought online. B: Oh no. It's not the one that was such an incredible bargain, is it? A: That's the one. The photos showed a [gleaming], barely used machine. What turned up was a rusty old [dud] that won't even start. B: Classic [bait] and switch. Did the seller at least pick up the phone? A: Eventually, and then he pointed out that the listing said sold as seen. Apparently that was buried in the small print. B: Hang on, didn't you look at it in person before paying? A: Well, no. He said there was another buyer, and I panicked. B: Hieu, that's the oldest trick in the book. Manufactured [urgency]. A: I know, I know. I was completely [hoodwinked]. B: Have you reported him to the platform? Some of them do [reimburse] buyers who've been [swindled]. A: I've filed a complaint, but I'm not holding my breath. B: Well, if all else fails, you've got yourself a very expensive garden ornament. A: Thanks for the sympathy. B: Seriously, though, next time take a mechanic with you. A cheap scooter can turn out to be [ruinous].",
+  "tr": "A: Rachel, cậu sẽ không đoán nổi chuyện gì đã xảy ra với chiếc xe máy cũ tớ mua trên mạng đâu. B: Ôi không. Đừng nói là chiếc xe được giá hời không tưởng ấy nhé? A: Chính nó đấy. Ảnh chụp thì là một chiếc xe sáng bóng, gần như chưa đi. Thứ được giao đến lại là một cái xe cũ rỉ sét vô dụng, nổ máy còn không được. B: Đúng kiểu treo đầu dê bán thịt chó. Thế người bán có chịu nghe máy không? A: Cuối cùng cũng nghe, rồi anh ta chỉ ra rằng tin đăng có ghi bán theo hiện trạng. Hóa ra dòng đó bị giấu trong phần chữ nhỏ. B: Khoan đã, thế cậu không xem xe tận mắt trước khi trả tiền à? A: Ờ, không. Anh ta bảo có người mua khác, thế là tớ cuống lên. B: Hiếu ơi, đó là chiêu cũ rích nhất rồi. Tạo ra sự gấp gáp giả tạo. A: Tớ biết, tớ biết mà. Tớ bị lừa trắng trợn. B: Cậu đã báo anh ta với sàn chưa? Một số sàn có hoàn tiền cho người mua bị lừa đảo đấy. A: Tớ đã gửi khiếu nại rồi, nhưng chẳng hy vọng mấy. B: Thôi, nếu mọi cách đều thất bại thì cậu cũng có được một món đồ trang trí sân vườn cực kỳ đắt tiền. A: Cảm ơn sự cảm thông của cậu nhé. B: Nói nghiêm túc này, lần sau hãy dẫn theo một thợ máy. Một chiếc xe rẻ có thể hóa ra lại khiến cậu tốn kém khủng khiếp đấy.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˈɡlimɪŋ/",
+    "m": "sáng bóng"
+   },
+   {
+    "p": "n",
+    "i": "/dʌd/",
+    "m": "đồ vô dụng, đồ hỏng"
+   },
+   {
+    "p": "n",
+    "i": "/beɪt/",
+    "m": "mồi nhử (chiêu lừa tráo hàng)"
+   },
+   {
+    "p": "n",
+    "i": "/ˈɜrdʒənsi/",
+    "m": "sự gấp gáp"
+   },
+   {
+    "p": "v",
+    "i": "/ˈhʊdˌwɪŋkt/",
+    "m": "bị lừa bịp"
+   },
+   {
+    "p": "v",
+    "i": "/ˌriɪmˈbɜrs/",
+    "m": "hoàn tiền, bồi hoàn"
+   },
+   {
+    "p": "v",
+    "i": "/ˈswɪndəld/",
+    "m": "bị lừa đảo"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈruɪnəs/",
+    "m": "tốn kém khủng khiếp"
+   }
+  ]
  }
 ]

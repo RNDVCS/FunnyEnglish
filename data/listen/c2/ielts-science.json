@@ -203,5 +203,108 @@
     "m": "những điều chưa chắc chắn"
    }
   ]
+ },
+ {
+  "title": "Lecture: The Crowded Orbit",
+  "vi": "Bài giảng: Quỹ đạo đông đúc",
+  "type": "lecture",
+  "text": "Good afternoon. When we picture space, most of us imagine a vast, empty void. Yet the region just a few hundred kilometers above our heads is becoming [alarmingly] crowded. Today it contains thousands of working satellites, along with millions of fragments of [debris], from spent rocket stages to flecks of paint. That may sound harmless, but at orbital speeds, roughly ten times faster than a rifle bullet, even a fragment the size of a marble can [cripple] a satellite. The greatest fear is a scenario first described in the nineteen seventies, in which one collision generates a cloud of fragments that trigger further collisions in a [cascade]. In the worst case, certain orbits could become unusable for generations. Several factors have [exacerbated] the problem. The cost of launches has plummeted, and private companies are now deploying vast constellations of small satellites to provide internet access. Meanwhile, a handful of [deliberate] weapons tests have scattered debris across busy orbits. Proposed remedies range from requiring operators to bring satellites down at the end of their lives to experimental missions that would capture junk with nets or harpoons. The difficulty, as so often, is [enforcement]. Who, after all, has jurisdiction in orbit?",
+  "tr": "Chào buổi chiều. Khi hình dung về không gian, hầu hết chúng ta tưởng tượng ra một khoảng không bao la, trống rỗng. Thế nhưng vùng chỉ cách đầu chúng ta vài trăm cây số đang trở nên đông đúc đến mức đáng báo động. Ngày nay nơi đó có hàng nghìn vệ tinh đang hoạt động, cùng hàng triệu mảnh rác vũ trụ, từ các tầng tên lửa đã qua sử dụng đến những vụn sơn nhỏ. Nghe thì có vẻ vô hại, nhưng ở tốc độ quỹ đạo, nhanh gấp khoảng mười lần một viên đạn súng trường, ngay cả một mảnh vỡ cỡ viên bi cũng có thể làm hỏng nặng một vệ tinh. Nỗi lo lớn nhất là một kịch bản được mô tả lần đầu vào những năm bảy mươi, trong đó một vụ va chạm tạo ra một đám mảnh vỡ, kéo theo các vụ va chạm khác thành một chuỗi dây chuyền. Trong trường hợp xấu nhất, một số quỹ đạo có thể không còn sử dụng được trong nhiều thế hệ. Nhiều yếu tố đã làm vấn đề trầm trọng thêm. Chi phí phóng đã giảm mạnh, và các công ty tư nhân hiện đang triển khai những chòm vệ tinh nhỏ khổng lồ để cung cấp internet. Trong khi đó, một vài vụ thử vũ khí có chủ ý đã rải mảnh vỡ khắp các quỹ đạo đông đúc. Các giải pháp được đề xuất trải từ việc buộc nhà vận hành đưa vệ tinh xuống khi hết tuổi thọ, đến những sứ mệnh thử nghiệm dùng lưới hoặc lao móc để thu gom rác. Khó khăn, như thường lệ, nằm ở việc thực thi. Suy cho cùng, ai có quyền tài phán trên quỹ đạo?",
+  "g": [
+   {
+    "p": "adv",
+    "i": "/əˈlɑrmɪŋli/",
+    "m": "đến mức đáng báo động"
+   },
+   {
+    "p": "n",
+    "i": "/dəˈbri/",
+    "m": "mảnh vỡ, rác vũ trụ"
+   },
+   {
+    "p": "v",
+    "i": "/ˈkrɪpəl/",
+    "m": "làm tê liệt, làm hỏng nặng"
+   },
+   {
+    "p": "n",
+    "i": "/kæˈskeɪd/",
+    "m": "chuỗi dây chuyền"
+   },
+   {
+    "p": "v",
+    "i": "/ɪɡˈzæsərˌbeɪtɪd/",
+    "m": "làm trầm trọng thêm"
+   },
+   {
+    "p": "adj",
+    "i": "/dɪˈlɪbərət/",
+    "m": "có chủ ý, cố ý"
+   },
+   {
+    "p": "n",
+    "i": "/ɪnˈfɔrsmənt/",
+    "m": "việc thực thi"
+   }
+  ]
+ },
+ {
+  "title": "Discussion: Designing a Citizen Science Project",
+  "vi": "Thảo luận: Thiết kế một dự án khoa học công dân",
+  "type": "discussion",
+  "sp": [
+   {
+    "n": "Yen",
+    "g": "f"
+   },
+   {
+    "n": "Arjun",
+    "g": "m"
+   }
+  ],
+  "text": "A: Arjun, have you had any thoughts about the citizen science proposal? B: A few. I like the idea of recruiting volunteers to host air quality sensors on their balconies. We'd get far wider [coverage] than the official monitoring stations. A: Exactly, and it gets the public [engaged] with the issue. My only worry is accuracy. Those low-cost sensors aren't nearly as [precise] as professional equipment. B: True, but we could [calibrate] them against one of the official stations before handing them out. A: Good idea. What about humidity, though? I've read it can [distort] the readings quite badly. B: Hmm, I hadn't thought of that. We'd need to factor it into the analysis. A: The other issue is keeping volunteers motivated. Lots of projects start with great enthusiasm, and then participation starts to [dwindle] after a few weeks. B: Maybe we could send them a monthly summary so they can see what their data has [revealed]? A: Nice. People are more likely to stay involved if they feel their contribution matters. B: And we'll need clear consent forms, since the sensors show where people live. A: Right. Privacy needs to be [integral] to the design, not an afterthought.",
+  "tr": "A: Arjun ơi, cậu đã có ý tưởng gì cho đề xuất dự án khoa học công dân chưa? B: Có vài ý. Mình thích ý tưởng tuyển tình nguyện viên đặt cảm biến chất lượng không khí trên ban công nhà họ. Chúng ta sẽ có độ phủ rộng hơn nhiều so với các trạm quan trắc chính thức. A: Chính xác, và nó khiến người dân quan tâm, tham gia vào vấn đề. Mối lo duy nhất của mình là độ chính xác. Những cảm biến giá rẻ đó còn kém xa thiết bị chuyên nghiệp về độ chính xác. B: Đúng, nhưng chúng ta có thể hiệu chuẩn chúng theo một trạm chính thức trước khi phát ra. A: Ý hay. Nhưng còn độ ẩm thì sao? Mình đọc thấy nó có thể làm sai lệch số đo khá nghiêm trọng. B: Hừm, mình chưa nghĩ đến điều đó. Chúng ta sẽ cần tính đến nó trong phần phân tích. A: Vấn đề còn lại là giữ cho tình nguyện viên có động lực. Rất nhiều dự án khởi đầu đầy nhiệt huyết, rồi sự tham gia bắt đầu dần ít đi sau vài tuần. B: Có lẽ chúng ta có thể gửi họ bản tóm tắt hằng tháng để họ thấy dữ liệu của mình đã cho thấy điều gì? A: Hay đấy. Mọi người dễ gắn bó hơn nếu họ cảm thấy đóng góp của mình có ý nghĩa. B: Và chúng ta sẽ cần mẫu đơn đồng ý rõ ràng, vì cảm biến cho biết nơi người ta sống. A: Đúng vậy. Quyền riêng tư phải là phần không thể thiếu trong thiết kế, chứ không phải chuyện nghĩ đến sau cùng.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈkʌvərɪdʒ/",
+    "m": "độ phủ, phạm vi bao phủ"
+   },
+   {
+    "p": "adj",
+    "i": "/ɪnˈɡeɪdʒd/",
+    "m": "quan tâm, tham gia"
+   },
+   {
+    "p": "adj",
+    "i": "/prɪˈsaɪs/",
+    "m": "chính xác"
+   },
+   {
+    "p": "v",
+    "i": "/ˈkæləˌbreɪt/",
+    "m": "hiệu chuẩn"
+   },
+   {
+    "p": "v",
+    "i": "/dɪˈstɔrt/",
+    "m": "làm sai lệch"
+   },
+   {
+    "p": "v",
+    "i": "/ˈdwɪndəl/",
+    "m": "dần suy giảm"
+   },
+   {
+    "p": "v",
+    "i": "/rɪˈvild/",
+    "m": "cho thấy, tiết lộ"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈɪntəɡrəl/",
+    "m": "không thể thiếu"
+   }
+  ]
  }
 ]

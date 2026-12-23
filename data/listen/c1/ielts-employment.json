@@ -204,5 +204,117 @@
     "m": "mơ hồ, tối nghĩa"
    }
   ]
+ },
+ {
+  "title": "Lecture: Should Salaries Be Secret?",
+  "vi": "Bài giảng: Lương có nên được giữ bí mật?",
+  "type": "lecture",
+  "text": "Good afternoon. Today's topic may make some of you slightly uncomfortable, because it concerns something many of us were raised never to discuss, namely how much we earn. In most workplaces, salaries are treated as confidential, and some contracts even [prohibit] staff from sharing them. Employers argue that secrecy protects privacy and prevents [resentment] between colleagues. Critics, however, claim it mainly protects employers. When nobody knows what anyone else earns, it's very hard to spot unfair [disparities], whether between men and women or between new recruits and loyal, long-serving staff. Several countries now require larger companies to publish their gender pay gap, and some go further, obliging employers to state the salary range in every job [advertisement]. The early evidence is mixed. Pay gaps do tend to [narrow], but more slowly than campaigners hoped, partly because firms respond by offering smaller rises across the board. There's also a risk of [demotivating] high performers if everyone's pay looks the same. So transparency is no magic [remedy]. Still, it shifts the burden of [justification] onto employers, and that alone may change their behavior.",
+  "tr": "Chào buổi chiều. Chủ đề hôm nay có thể khiến một số bạn hơi khó chịu, vì nó liên quan đến một điều mà nhiều người trong chúng ta được dạy là không bao giờ nên bàn đến, đó là mình kiếm được bao nhiêu tiền. Ở hầu hết các nơi làm việc, lương được coi là thông tin bảo mật, và một số hợp đồng thậm chí còn cấm nhân viên chia sẻ mức lương. Giới chủ lập luận rằng việc giữ bí mật bảo vệ quyền riêng tư và ngăn sự bất bình giữa các đồng nghiệp. Tuy nhiên, những người phê phán cho rằng nó chủ yếu bảo vệ giới chủ. Khi không ai biết người khác kiếm được bao nhiêu, rất khó phát hiện những chênh lệch bất công, dù là giữa nam và nữ hay giữa người mới tuyển và những nhân viên trung thành đã gắn bó lâu năm. Một số quốc gia hiện yêu cầu các công ty lớn công bố khoảng cách lương theo giới, và có nơi còn đi xa hơn, buộc nhà tuyển dụng ghi rõ khung lương trong mọi mẩu tin tuyển dụng. Bằng chứng ban đầu còn trái chiều. Khoảng cách lương quả có xu hướng thu hẹp, nhưng chậm hơn mong đợi của các nhà vận động, một phần vì các công ty phản ứng bằng cách tăng lương ít hơn cho tất cả mọi người. Cũng có nguy cơ làm nhụt chí những người làm việc xuất sắc nếu lương của ai trông cũng như nhau. Vậy nên minh bạch không phải là phương thuốc thần kỳ. Dù vậy, nó chuyển gánh nặng phải giải trình sang phía giới chủ, và chỉ riêng điều đó cũng có thể thay đổi cách họ hành xử.",
+  "g": [
+   {
+    "p": "v",
+    "i": "/proʊˈhɪbɪt/",
+    "m": "cấm"
+   },
+   {
+    "p": "n",
+    "i": "/rɪˈzɛntmənt/",
+    "m": "sự bất bình, oán giận"
+   },
+   {
+    "p": "n",
+    "i": "/dɪˈspɛrətiz/",
+    "m": "sự chênh lệch"
+   },
+   {
+    "p": "n",
+    "i": "/ˌædvərˈtaɪzmənt/",
+    "m": "mẩu quảng cáo, tin tuyển dụng"
+   },
+   {
+    "p": "v",
+    "i": "/ˈnæroʊ/",
+    "m": "thu hẹp"
+   },
+   {
+    "p": "adj",
+    "i": "/diˈmoʊtəˌveɪtɪŋ/",
+    "m": "làm nhụt chí, mất động lực"
+   },
+   {
+    "p": "n",
+    "i": "/ˈrɛmədi/",
+    "m": "phương thuốc, giải pháp"
+   },
+   {
+    "p": "n",
+    "i": "/ˌdʒʌstəfəˈkeɪʃən/",
+    "m": "sự giải trình, biện minh"
+   }
+  ]
+ },
+ {
+  "title": "Analyzing Interviews with Remote Workers",
+  "vi": "Phân tích phỏng vấn người làm việc từ xa",
+  "type": "discussion",
+  "sp": [
+   {
+    "n": "Jake",
+    "g": "m"
+   },
+   {
+    "n": "Thao",
+    "g": "f"
+   },
+   {
+    "n": "Leila",
+    "g": "f"
+   }
+  ],
+  "text": "A: Right, we've coded all twenty interviews with remote workers. What themes stand out to you? B: The biggest one for me is [isolation]. Almost everyone mentioned missing the informal chats you get in an office. C: Yes, but I'd say that was mainly true of younger staff. The older interviewees seemed to [relish] working from home. A: That's an interesting split. Do you think it's about age, or about career stage? C: Probably career stage. Junior employees rely on colleagues for [mentoring], and that's much harder to arrange online. B: There's also the issue of visibility. A few people worried that their managers would [overlook] them for promotion because they were rarely in the office. A: So remote work might [entrench] existing inequalities rather than reduce them. B: Possibly, although our sample is too small to say that [definitively]. C: Agreed. We should frame it as a tentative finding that [warrants] further research. A: Fine. And let's include a few direct quotes. They'll make the analysis more [compelling].",
+  "tr": "A: Được rồi, chúng ta đã mã hóa xong cả hai mươi cuộc phỏng vấn với người làm việc từ xa. Các cậu thấy những chủ đề nào nổi bật? B: Với tớ, lớn nhất là sự cô lập. Hầu như ai cũng nhắc đến việc nhớ những cuộc trò chuyện tự nhiên ở văn phòng. C: Đúng, nhưng tớ cho là điều đó chủ yếu đúng với nhân viên trẻ. Những người được phỏng vấn lớn tuổi hơn có vẻ rất thích làm việc ở nhà. A: Sự khác biệt đó thú vị đấy. Các cậu nghĩ đó là do tuổi tác hay do giai đoạn sự nghiệp? C: Có lẽ là giai đoạn sự nghiệp. Nhân viên mới vào nghề dựa vào đồng nghiệp để được kèm cặp, và việc đó khó sắp xếp hơn nhiều khi làm trực tuyến. B: Còn chuyện được cấp trên nhìn thấy nữa. Vài người lo rằng quản lý sẽ bỏ qua họ khi xét thăng chức vì họ hiếm khi có mặt ở văn phòng. A: Vậy làm việc từ xa có thể khiến những bất bình đẳng sẵn có càng ăn sâu hơn thay vì giảm bớt chúng. B: Có thể, dù mẫu của chúng ta quá nhỏ để khẳng định chắc chắn điều đó. C: Đồng ý. Ta nên trình bày nó như một phát hiện mang tính thăm dò, đáng được nghiên cứu thêm. A: Được. Và hãy đưa vào vài câu trích dẫn trực tiếp. Chúng sẽ làm phần phân tích thuyết phục hơn.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˌaɪsəˈleɪʃən/",
+    "m": "sự cô lập"
+   },
+   {
+    "p": "v",
+    "i": "/ˈrɛlɪʃ/",
+    "m": "rất thích, tận hưởng"
+   },
+   {
+    "p": "n",
+    "i": "/ˈmɛnˌtɔrɪŋ/",
+    "m": "sự kèm cặp, dìu dắt"
+   },
+   {
+    "p": "v",
+    "i": "/ˌoʊvərˈlʊk/",
+    "m": "bỏ qua, không để ý đến"
+   },
+   {
+    "p": "v",
+    "i": "/ɪnˈtrɛntʃ/",
+    "m": "làm ăn sâu, củng cố thêm"
+   },
+   {
+    "p": "adv",
+    "i": "/dɪˈfɪnətɪvli/",
+    "m": "một cách chắc chắn"
+   },
+   {
+    "p": "v",
+    "i": "/ˈwɔrənts/",
+    "m": "đáng để, cần có"
+   },
+   {
+    "p": "adj",
+    "i": "/kəmˈpɛlɪŋ/",
+    "m": "thuyết phục, hấp dẫn"
+   }
+  ]
  }
 ]

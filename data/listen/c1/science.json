@@ -328,31 +328,41 @@
   ]
  },
  {
-  "title": "Counting Fireflies for Science",
-  "vi": "Đếm đom đóm vì khoa học",
+  "title": "What My DNA Test Revealed",
+  "vi": "Kết quả xét nghiệm ADN của tôi nói gì",
   "type": "conversation",
   "sp": [
    {
-    "n": "Minh Anh",
+    "n": "Thu",
     "g": "f"
    },
    {
-    "n": "Jake",
+    "n": "Daniel",
     "g": "m"
    }
   ],
-  "text": "A: Jake, have you seen this? The university is looking for volunteers to count fireflies in the countryside outside the city. B: Fireflies? Is that real science, or just a nice evening out? A: It's real. They want to find out whether light pollution is causing them to [decline]. Apparently the males flash to attract females, and bright streetlights [interfere] with the signals. B: Interesting. But surely amateurs counting insects in the dark won't produce reliable [data]? A: That's what I thought, but they've thought it through. Everyone follows the same [protocol]. Same time of night, same length of walk, and you record the weather as well. B: I suppose with enough volunteers, the random errors would cancel each other out. A: Exactly. A [sample] that large makes up for a lot of individual mistakes. B: And what do we get out of it, apart from mosquito bites? A: A training session with real [entomologists], for one thing. And your name in the acknowledgments if they publish. B: Now that's [tempting]. All right, sign us both up.",
-  "tr": "A: Jake, cậu thấy cái này chưa? Trường đại học đang tìm tình nguyện viên đi đếm đom đóm ở vùng quê ngoại thành. B: Đom đóm á? Đó là khoa học thật hay chỉ là một buổi tối đi chơi vui vẻ? A: Thật mà. Họ muốn tìm hiểu xem ô nhiễm ánh sáng có đang khiến đom đóm suy giảm hay không. Hình như con đực phát sáng để thu hút con cái, và đèn đường quá sáng gây nhiễu tín hiệu đó. B: Thú vị đấy. Nhưng chắc chắn mấy người nghiệp dư đếm côn trùng trong bóng tối thì không thể cho ra dữ liệu đáng tin cậy đâu nhỉ? A: Tớ cũng nghĩ thế, nhưng họ tính kỹ rồi. Ai cũng làm theo cùng một quy trình. Cùng giờ trong đêm, cùng quãng đường đi bộ, và còn phải ghi lại cả thời tiết nữa. B: Tớ đoán với đủ số tình nguyện viên thì các sai số ngẫu nhiên sẽ triệt tiêu lẫn nhau. A: Chính xác. Một mẫu lớn như vậy sẽ bù lại rất nhiều lỗi của từng cá nhân. B: Thế bọn mình được lợi gì, ngoài mấy vết muỗi đốt? A: Trước hết là một buổi tập huấn với các nhà côn trùng học thực thụ. Và tên cậu sẽ có trong phần cảm ơn nếu họ công bố nghiên cứu. B: Nghe hấp dẫn đấy. Được rồi, đăng ký cho cả hai đứa mình đi.",
+  "text": "A: Daniel, guess what arrived this morning? The results of that DNA test I sent off. B: The one where you had to spit into a little tube? So, any surprises? A: A few. Apparently about a tenth of my [ancestry] traces back to southern China, which my family never mentioned. B: Interesting. But how [accurate] are those percentages, really? A: That's the catch. The company compares your [genome] with reference samples from people around the world, so the result is only as good as their database. B: Right, and I imagine some regions are barely represented. A: Exactly. The website admits the estimates are [statistical] rather than conclusive. B: What bothers me more is the privacy side. Who actually owns your [data] once you've sent it off? A: I did read the fine print. They say they won't share it without [consent], but they can use it for research. B: Hmm. Remember, it's not just your DNA. It reveals things about your [relatives] too, and they never agreed to anything. A: True. I hadn't thought of that. Maybe I should have asked my mom first. B: Well, at least you've got a good story for Tet dinner.",
+  "tr": "A: Daniel, đoán xem sáng nay có gì này? Kết quả bài xét nghiệm ADN mà mình gửi đi đấy. B: Cái bài mà cậu phải nhổ nước bọt vào một cái ống nhỏ ấy à? Thế có gì bất ngờ không? A: Có vài điều. Hình như khoảng một phần mười nguồn gốc tổ tiên của mình bắt nguồn từ miền nam Trung Quốc, chuyện mà gia đình mình chưa bao giờ nhắc tới. B: Thú vị đấy. Nhưng mấy con số phần trăm đó thực sự chính xác đến đâu? A: Đó mới là vấn đề. Công ty so sánh bộ gen của cậu với các mẫu tham chiếu của nhiều người trên khắp thế giới, nên kết quả chỉ tốt được bằng cơ sở dữ liệu của họ thôi. B: Đúng rồi, và mình đoán có những vùng hầu như chẳng có mẫu nào. A: Chính xác. Trang web cũng thừa nhận các ước tính chỉ mang tính thống kê chứ không phải kết luận chắc chắn. B: Điều làm mình băn khoăn hơn là chuyện quyền riêng tư. Một khi cậu đã gửi đi thì ai thực sự sở hữu dữ liệu của cậu? A: Mình có đọc kỹ phần chữ nhỏ. Họ nói sẽ không chia sẻ nếu không có sự đồng ý của mình, nhưng họ được dùng nó để nghiên cứu. B: Hừm. Nhớ là đâu chỉ có ADN của cậu. Nó còn tiết lộ thông tin về cả họ hàng của cậu nữa, mà họ có đồng ý gì đâu. A: Đúng thật. Mình chưa nghĩ tới chuyện đó. Lẽ ra mình nên hỏi mẹ trước. B: Thôi, ít ra cậu cũng có chuyện hay để kể trong bữa cơm Tết.",
   "g": [
    {
-    "p": "v",
-    "i": "/dɪˈklaɪn/",
-    "m": "suy giảm"
+    "p": "n",
+    "i": "/ˈænˌsɛstri/",
+    "m": "nguồn gốc tổ tiên"
    },
    {
-    "p": "v",
-    "i": "/ˌɪntərˈfɪr/",
-    "m": "gây nhiễu, cản trở"
+    "p": "adj",
+    "i": "/ˈækjərət/",
+    "m": "chính xác"
+   },
+   {
+    "p": "n",
+    "i": "/ˈdʒiˌnoʊm/",
+    "m": "bộ gen"
+   },
+   {
+    "p": "adj",
+    "i": "/stəˈtɪstɪkəl/",
+    "m": "mang tính thống kê"
    },
    {
     "p": "n",
@@ -361,23 +371,13 @@
    },
    {
     "p": "n",
-    "i": "/ˈproʊtəˌkɔl/",
-    "m": "quy trình, giao thức"
+    "i": "/kənˈsɛnt/",
+    "m": "sự đồng ý"
    },
    {
     "p": "n",
-    "i": "/ˈsæmpəl/",
-    "m": "mẫu (nghiên cứu)"
-   },
-   {
-    "p": "n",
-    "i": "/ˌɛntəˈmɑlədʒɪsts/",
-    "m": "nhà côn trùng học"
-   },
-   {
-    "p": "adj",
-    "i": "/ˈtɛmptɪŋ/",
-    "m": "hấp dẫn, đầy cám dỗ"
+    "i": "/ˈrɛlətɪvz/",
+    "m": "họ hàng, người thân"
    }
   ]
  }

@@ -284,56 +284,46 @@
   ]
  },
  {
-  "title": "My Grandfather's Dan Bau",
-  "vi": "Cây đàn bầu của ông tôi",
+  "title": "The Portrait by the River",
+  "vi": "Bức chân dung bên bờ sông",
   "type": "story",
-  "text": "When I was ten, I found a strange instrument in my grandfather's cupboard. It was a long wooden box with only one [string] and a thin stick at one end. Grandpa smiled and told me it was a dan bau. He had played it in a [folk] music group when he was young. Then he sat down and began to play. I couldn't [believe] my ears. With just one string, he made a sound like a person singing, sometimes sad and sometimes [cheerful]. For the next three years, he gave me a lesson every Sunday. It was much harder than it looked, and I often wanted to [quit]. Grandpa always said that [patience] mattered more than talent. Last month, I [performed] at our school concert. When I finished, the hall was completely [silent], and then everyone clapped. I looked for Grandpa in the [audience]. He was wiping his eyes.",
-  "tr": "Năm tôi mười tuổi, tôi tìm thấy một nhạc cụ lạ trong tủ của ông. Đó là một chiếc hộp gỗ dài chỉ có một sợi dây và một cái cần mảnh ở một đầu. Ông mỉm cười và bảo tôi đó là cây đàn bầu. Hồi trẻ ông từng chơi đàn trong một nhóm nhạc dân gian. Rồi ông ngồi xuống và bắt đầu đàn. Tôi không thể tin vào tai mình. Chỉ với một sợi dây, ông tạo ra âm thanh như tiếng người hát, lúc buồn bã, lúc vui tươi. Suốt ba năm sau đó, chủ nhật nào ông cũng dạy tôi một buổi. Học đàn khó hơn nhiều so với vẻ ngoài của nó, và tôi thường muốn bỏ cuộc. Ông luôn nói rằng sự kiên nhẫn quan trọng hơn tài năng. Tháng trước, tôi đã biểu diễn trong buổi hòa nhạc của trường. Khi tôi đàn xong, cả hội trường hoàn toàn im lặng, rồi mọi người vỗ tay. Tôi tìm ông trong đám khán giả. Ông đang lau nước mắt.",
+  "text": "On my last evening in Hoi An, I stopped to watch an old man drawing people by the river. He used only a pencil and a small piece of [charcoal], but his pictures looked almost alive. When he asked if I wanted a [portrait], I said yes, although I felt a bit shy. I sat on a plastic stool while he worked. He didn't talk much. He just looked at me [carefully] and then back at his paper. After twenty minutes, he turned the [sketch] around. I was [surprised]. The face was definitely mine, but it looked tired and worried. He said, You smile with your mouth, but not with your eyes. He was right. I had been [stressed] about my new job for months. I paid him and thanked him. Now the drawing hangs in my room, and it [reminds] me to slow down and enjoy life more.",
+  "tr": "Vào buổi tối cuối cùng ở Hội An, tôi dừng lại xem một ông cụ vẽ chân dung người qua đường bên bờ sông. Ông chỉ dùng một cây bút chì và một mẩu than vẽ nhỏ, nhưng những bức tranh của ông trông gần như sống động. Khi ông hỏi tôi có muốn vẽ một bức chân dung không, tôi đồng ý, dù hơi ngại. Tôi ngồi trên một chiếc ghế nhựa trong lúc ông vẽ. Ông không nói nhiều. Ông chỉ nhìn tôi thật kỹ rồi lại nhìn xuống tờ giấy. Sau hai mươi phút, ông xoay bức phác họa lại. Tôi rất ngạc nhiên. Khuôn mặt đúng là của tôi, nhưng trông mệt mỏi và lo âu. Ông nói: Cháu cười bằng miệng, nhưng mắt thì không cười. Ông nói đúng. Đã mấy tháng nay tôi căng thẳng vì công việc mới. Tôi trả tiền và cảm ơn ông. Giờ bức tranh treo trong phòng tôi, và nó nhắc tôi sống chậm lại và tận hưởng cuộc sống nhiều hơn.",
   "g": [
    {
     "p": "n",
-    "i": "/strɪŋ/",
-    "m": "dây đàn"
-   },
-   {
-    "p": "adj",
-    "i": "/foʊk/",
-    "m": "dân gian"
-   },
-   {
-    "p": "v",
-    "i": "/bɪˈliv/",
-    "m": "tin"
-   },
-   {
-    "p": "adj",
-    "i": "/ˈtʃɪrfəl/",
-    "m": "vui tươi"
-   },
-   {
-    "p": "v",
-    "i": "/kwɪt/",
-    "m": "bỏ cuộc"
+    "i": "/ˈtʃɑrˌkoʊl/",
+    "m": "than vẽ"
    },
    {
     "p": "n",
-    "i": "/ˈpeɪʃəns/",
-    "m": "sự kiên nhẫn"
+    "i": "/ˈpɔrtrət/",
+    "m": "bức chân dung"
    },
    {
-    "p": "v",
-    "i": "/pərˈfɔrmd/",
-    "m": "biểu diễn"
-   },
-   {
-    "p": "adj",
-    "i": "/ˈsaɪlənt/",
-    "m": "im lặng"
+    "p": "adv",
+    "i": "/ˈkɛrfəli/",
+    "m": "một cách kỹ lưỡng"
    },
    {
     "p": "n",
-    "i": "/ˈɔdiəns/",
-    "m": "khán giả"
+    "i": "/skɛtʃ/",
+    "m": "bức phác họa"
+   },
+   {
+    "p": "adj",
+    "i": "/sərˈpraɪzd/",
+    "m": "ngạc nhiên"
+   },
+   {
+    "p": "adj",
+    "i": "/strɛst/",
+    "m": "căng thẳng"
+   },
+   {
+    "p": "v",
+    "i": "/rɪˈmaɪndz/",
+    "m": "nhắc nhở"
    }
   ]
  },

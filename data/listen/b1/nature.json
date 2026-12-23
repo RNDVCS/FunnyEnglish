@@ -235,51 +235,46 @@
   ]
  },
  {
-  "title": "The Night the Turtles Came",
-  "vi": "Đêm rùa con ra biển",
+  "title": "The Bees in Our Roof",
+  "vi": "Đàn ong trên mái nhà",
   "type": "story",
-  "text": "Last summer, my cousin Lan spent two weeks as a volunteer on Con Dao island. Her job was to [protect] sea turtle nests on the beach. Every night she walked along the [shore] with a small red torch, because bright light can confuse the turtles. One evening, she noticed the sand moving near a [palm] tree. Then a tiny head appeared, and another, and another. Nearly a hundred baby turtles were climbing out of the nest. Lan held her breath. The babies didn't need any help. They simply followed the moonlight on the [waves] and hurried towards the water. A few minutes later, the last one began to [float] away. Lan told me she felt incredibly [lucky] that night. Only about one baby turtle in a thousand [survives] to become an adult, so every single nest really [matters].",
-  "tr": "Mùa hè năm ngoái, chị họ Lan của tôi đã dành hai tuần làm tình nguyện viên ở Côn Đảo. Nhiệm vụ của chị là bảo vệ các ổ trứng rùa biển trên bãi cát. Đêm nào chị cũng đi dọc bờ biển với một chiếc đèn pin nhỏ màu đỏ, vì ánh sáng chói có thể khiến rùa bị lạc hướng. Một buổi tối, chị để ý thấy cát đang chuyển động gần một cây cọ. Rồi một cái đầu nhỏ xíu nhô lên, rồi thêm một cái nữa, rồi lại thêm một cái nữa. Gần một trăm chú rùa con đang bò ra khỏi ổ. Lan nín thở. Những chú rùa con không cần ai giúp cả. Chúng chỉ đi theo ánh trăng trên những con sóng và vội vã tiến về phía biển. Vài phút sau, chú rùa cuối cùng bắt đầu nổi bập bềnh trôi ra xa. Lan kể với tôi rằng đêm đó chị cảm thấy vô cùng may mắn. Chỉ khoảng một trong một nghìn chú rùa con sống sót đến khi trưởng thành, vì vậy từng ổ trứng đều thực sự quan trọng.",
+  "text": "Last spring, we heard a loud humming sound from the roof above my bedroom. When Dad climbed up to look, he found thousands of bees going in and out of a small hole under the [tiles]. My mother wanted to call someone to [spray] them with poison, but our neighbor had a better idea. She gave us the number of a local [beekeeper], Mr Thanh. He arrived the next morning wearing a white suit and a hat with a net. Very slowly, he removed a few tiles and found a huge [nest] full of honey. He explained that bees are very important because they [pollinate] fruit trees and vegetables. Then he gently moved the queen into a wooden box, and the other bees [followed] her. A month later, he came back with a jar of honey as a [gift]. It was the sweetest honey I have ever tasted.",
+  "tr": "Mùa xuân năm ngoái, nhà tôi nghe thấy tiếng vo ve rất to phát ra từ mái nhà phía trên phòng ngủ của tôi. Khi bố trèo lên xem, bố thấy hàng nghìn con ong bay ra bay vào một cái lỗ nhỏ dưới lớp ngói. Mẹ tôi muốn gọi người đến phun thuốc diệt chúng, nhưng bà hàng xóm có một ý hay hơn. Bà cho chúng tôi số điện thoại của một người nuôi ong ở địa phương, chú Thành. Sáng hôm sau chú đến, mặc bộ đồ trắng và đội mũ có lưới. Rất chậm rãi, chú gỡ vài viên ngói ra và tìm thấy một tổ ong khổng lồ đầy mật. Chú giải thích rằng ong rất quan trọng vì chúng thụ phấn cho cây ăn quả và rau. Rồi chú nhẹ nhàng đưa ong chúa vào một chiếc hộp gỗ, và những con ong khác bay theo nó. Một tháng sau, chú quay lại tặng chúng tôi một hũ mật ong làm quà. Đó là thứ mật ong ngọt nhất tôi từng được nếm.",
   "g": [
    {
+    "p": "n",
+    "i": "/taɪlz/",
+    "m": "ngói lợp mái"
+   },
+   {
     "p": "v",
-    "i": "/prəˈtɛkt/",
-    "m": "bảo vệ"
+    "i": "/spreɪ/",
+    "m": "phun, xịt"
    },
    {
     "p": "n",
-    "i": "/ʃɔr/",
-    "m": "bờ biển"
+    "i": "/ˈbiˌkipər/",
+    "m": "người nuôi ong"
    },
    {
     "p": "n",
-    "i": "/pɑm/",
-    "m": "cây cọ"
+    "i": "/nɛst/",
+    "m": "tổ"
+   },
+   {
+    "p": "v",
+    "i": "/ˈpɑləˌneɪt/",
+    "m": "thụ phấn"
+   },
+   {
+    "p": "v",
+    "i": "/ˈfɑloʊd/",
+    "m": "đi theo"
    },
    {
     "p": "n",
-    "i": "/weɪvz/",
-    "m": "những con sóng"
-   },
-   {
-    "p": "v",
-    "i": "/floʊt/",
-    "m": "nổi, trôi bập bềnh"
-   },
-   {
-    "p": "adj",
-    "i": "/ˈlʌki/",
-    "m": "may mắn"
-   },
-   {
-    "p": "v",
-    "i": "/sərˈvaɪvz/",
-    "m": "sống sót"
-   },
-   {
-    "p": "v",
-    "i": "/ˈmætərz/",
-    "m": "quan trọng, có ý nghĩa"
+    "i": "/ɡɪft/",
+    "m": "món quà"
    }
   ]
  },

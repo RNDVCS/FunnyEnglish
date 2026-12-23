@@ -253,5 +253,162 @@
     "m": "nối chuyến"
    }
   ]
+ },
+ {
+  "title": "Announcement: Before We Enter the Cave",
+  "vi": "Thông báo: Trước khi vào hang",
+  "type": "announce",
+  "text": "Good morning, everyone, and welcome to Phong Nha. In a few minutes, we'll board the boats that take us upriver to the cave entrance, so please listen carefully to the following safety information. Life jackets must be worn at all times on the river, even by strong swimmers. Inside the cave, the paths can be wet and [slippery], and some sections involve steep steps, so please wear the helmets provided and keep to the marked route. The rock formations you'll see took hundreds of thousands of years to grow. Please don't touch them, as even the oil from your skin can [discolor] the stone. Flash photography is not permitted in the inner chambers, where it disturbs the bats that [roost] on the ceiling. It's [considerably] cooler inside, so you may want a light jacket. If you suffer from [claustrophobia] or find stairs difficult, let one of our guides know now, and we'll suggest a shorter, more [accessible] route. Finally, please stay with your group. The cave system is vast, and it's easy to become [disoriented] in the dark. Thank you, and enjoy this truly [awe-inspiring] place.",
+  "tr": "Xin chào quý khách, chào mừng quý khách đến với Phong Nha. Trong ít phút nữa, chúng ta sẽ lên thuyền ngược dòng sông đến cửa hang, vì vậy xin quý khách chú ý lắng nghe những thông tin an toàn sau đây. Áo phao phải được mặc suốt thời gian trên sông, kể cả với những người bơi giỏi. Bên trong hang, lối đi có thể ẩm ướt và trơn trượt, một số đoạn có bậc thang dốc, vì vậy xin quý khách đội mũ bảo hiểm được phát và đi theo đúng lối đã đánh dấu. Những khối đá mà quý khách sắp thấy phải mất hàng trăm nghìn năm mới hình thành. Xin đừng chạm vào chúng, vì ngay cả dầu trên da tay cũng có thể làm đá đổi màu. Không được chụp ảnh có đèn flash trong các khoang sâu bên trong, vì ánh đèn làm phiền đàn dơi trú trên trần hang. Bên trong mát hơn đáng kể, nên quý khách có thể cần một chiếc áo khoác mỏng. Nếu quý khách mắc chứng sợ không gian hẹp hoặc khó khăn khi leo bậc thang, xin báo ngay cho hướng dẫn viên, chúng tôi sẽ gợi ý một lộ trình ngắn hơn và dễ đi hơn. Cuối cùng, xin quý khách luôn đi cùng đoàn. Hệ thống hang rất rộng lớn, và rất dễ mất phương hướng trong bóng tối. Xin cảm ơn, và chúc quý khách tận hưởng nơi thực sự hùng vĩ này.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˈslɪpəri/",
+    "m": "trơn trượt"
+   },
+   {
+    "p": "v",
+    "i": "/dɪsˈkʌlər/",
+    "m": "làm đổi màu, làm xỉn màu"
+   },
+   {
+    "p": "v",
+    "i": "/rust/",
+    "m": "đậu, trú ngụ (dơi, chim)"
+   },
+   {
+    "p": "adv",
+    "i": "/kənˈsɪdərəbli/",
+    "m": "đáng kể"
+   },
+   {
+    "p": "n",
+    "i": "/ˌklɔstrəˈfoʊbiə/",
+    "m": "chứng sợ không gian hẹp"
+   },
+   {
+    "p": "adj",
+    "i": "/əkˈsɛsəbəl/",
+    "m": "dễ đi lại, dễ tiếp cận"
+   },
+   {
+    "p": "adj",
+    "i": "/dɪsˈɔriˌɛntɪd/",
+    "m": "mất phương hướng"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈɔ ɪnˌspaɪərɪŋ/",
+    "m": "hùng vĩ, khiến kinh ngạc"
+   }
+  ]
+ },
+ {
+  "title": "Three Days in a Hamlet Above the Clouds",
+  "vi": "Ba ngày ở một thôn bản trên mây",
+  "type": "story",
+  "text": "Last autumn, my friend Carlos and I were riding motorbikes through Ha Giang when a landslide blocked the only road ahead. The police told us it would be [impassable] for at least three days. With no [detour] possible, we turned back to the last village we had passed, a tiny [hamlet] of a dozen wooden houses clinging to the hillside. We had no booking and spoke almost no Hmong, yet a family invited us in without hesitation. They were incredibly [hospitable], sharing their corn wine and insisting we take the warmest blankets. During the day, we helped in the fields and went on a long [trek] with the family's teenage son. He seemed to float over the steep, rocky [terrain] while we gasped for breath. In the evenings, we sat by the fire as mist rolled in over the valley. It was the most [serene] place I've ever stayed. When the road finally reopened, I felt genuinely sad to leave. No [itinerary] could ever have planned an experience like that.",
+  "tr": "Mùa thu năm ngoái, tôi và cậu bạn Carlos đang đi xe máy qua Hà Giang thì một vụ sạt lở đất chặn mất con đường duy nhất phía trước. Cảnh sát bảo chúng tôi rằng đường sẽ không thể đi qua được trong ít nhất ba ngày. Không có đường vòng nào khả thi, chúng tôi quay lại ngôi làng cuối cùng vừa đi qua, một thôn bản nhỏ xíu với chừng một chục ngôi nhà gỗ bám vào sườn đồi. Chúng tôi không đặt chỗ trước và gần như không biết tiếng Mông, vậy mà một gia đình đã mời chúng tôi vào nhà không chút do dự. Họ hiếu khách vô cùng, chia sẻ rượu ngô và nhất quyết nhường chúng tôi những tấm chăn ấm nhất. Ban ngày, chúng tôi giúp việc đồng áng và đi bộ đường dài cùng cậu con trai tuổi thiếu niên của gia đình. Cậu ấy như lướt trên địa hình dốc đứng, lởm chởm đá trong khi chúng tôi thở hổn hển. Buổi tối, chúng tôi ngồi bên bếp lửa khi sương mù tràn xuống thung lũng. Đó là nơi thanh bình nhất mà tôi từng ở. Khi con đường cuối cùng cũng thông, tôi thực sự buồn khi phải rời đi. Không lịch trình nào có thể lên kế hoạch cho một trải nghiệm như thế.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ɪmˈpæsəbəl/",
+    "m": "không thể đi qua"
+   },
+   {
+    "p": "n",
+    "i": "/ˈdiˌtʊr/",
+    "m": "đường vòng"
+   },
+   {
+    "p": "n",
+    "i": "/ˈhæmlət/",
+    "m": "thôn, bản nhỏ"
+   },
+   {
+    "p": "adj",
+    "i": "/hɑˈspɪtəbəl/",
+    "m": "hiếu khách"
+   },
+   {
+    "p": "n",
+    "i": "/trɛk/",
+    "m": "chuyến đi bộ đường dài"
+   },
+   {
+    "p": "n",
+    "i": "/təˈreɪn/",
+    "m": "địa hình"
+   },
+   {
+    "p": "adj",
+    "i": "/səˈrin/",
+    "m": "thanh bình, yên ả"
+   },
+   {
+    "p": "n",
+    "i": "/aɪˈtɪnəˌrɛri/",
+    "m": "lịch trình chuyến đi"
+   }
+  ]
+ },
+ {
+  "title": "Life as a Digital Nomad",
+  "vi": "Cuộc sống của một người du mục kỹ thuật số",
+  "type": "interview",
+  "sp": [
+   {
+    "n": "Peter",
+    "g": "m"
+   },
+   {
+    "n": "Hanh",
+    "g": "f"
+   }
+  ],
+  "text": "A: My guest has spent the last four years working from her laptop in more than twenty countries. Hanh, what does a typical week look like for a digital [nomad]? B: Honestly, it's less glamorous than social media suggests. Most days I'm in a co-working space answering emails, just like anyone else. A: But you get to [roam] the world. B: True, and I love that. But constant travel is exhausting. Every time I arrive somewhere new, I need a few days to [acclimatize], especially to the heat or the altitude. A: And the time differences? B: Those are the worst part. Being [jet-lagged] during a client meeting is no fun. A: What about the practical side, like visas? B: That's something people underestimate. You must be careful never to [overstay] your visa, because the penalties can be severe. A: Do you ever get lonely? B: Sometimes. Friendships tend to be [fleeting], because everyone moves on after a month or two. And I always get [homesick] around Tet. A: Would you recommend it? B: For a while, yes. But I've realized I want a base. Next year I'm settling in Da Lat, and I'll travel [occasionally] rather than constantly.",
+  "tr": "A: Khách mời của tôi đã dành bốn năm qua làm việc bằng chiếc máy tính xách tay ở hơn hai mươi quốc gia. Chị Hạnh, một tuần điển hình của một người du mục kỹ thuật số trông như thế nào? B: Thật lòng mà nói, nó kém hào nhoáng hơn những gì mạng xã hội cho thấy. Hầu hết các ngày tôi ngồi ở một không gian làm việc chung để trả lời email, y như bao người khác. A: Nhưng chị được rong ruổi khắp thế giới. B: Đúng vậy, và tôi rất thích điều đó. Nhưng di chuyển liên tục thì rất mệt. Mỗi lần đến một nơi mới, tôi cần vài ngày để thích nghi, nhất là với cái nóng hoặc độ cao. A: Còn chênh lệch múi giờ thì sao? B: Đó là phần tệ nhất. Bị lệch múi giờ trong một cuộc họp với khách hàng chẳng vui chút nào. A: Còn mặt thực tế, như thị thực chẳng hạn? B: Đó là điều mọi người hay đánh giá thấp. Chị phải cẩn thận để không bao giờ ở quá hạn thị thực, vì hình phạt có thể rất nặng. A: Chị có bao giờ thấy cô đơn không? B: Thỉnh thoảng. Tình bạn thường thoáng qua, vì ai cũng đi tiếp sau một hai tháng. Và tôi luôn nhớ nhà vào dịp Tết. A: Chị có khuyên người khác thử không? B: Trong một thời gian thì có. Nhưng tôi đã nhận ra mình muốn có một chốn đi về. Năm tới tôi sẽ định cư ở Đà Lạt, và chỉ thỉnh thoảng mới đi du lịch thay vì đi liên tục.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈnoʊˌmæd/",
+    "m": "người du mục"
+   },
+   {
+    "p": "v",
+    "i": "/roʊm/",
+    "m": "rong ruổi, đi lang thang"
+   },
+   {
+    "p": "v",
+    "i": "/əˈklaɪməˌtaɪz/",
+    "m": "thích nghi (khí hậu, độ cao)"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈdʒɛtˌlæɡd/",
+    "m": "bị lệch múi giờ"
+   },
+   {
+    "p": "v",
+    "i": "/ˌoʊvərˈsteɪ/",
+    "m": "ở quá hạn"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈflitɪŋ/",
+    "m": "thoáng qua, ngắn ngủi"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈhoʊmˌsɪk/",
+    "m": "nhớ nhà"
+   },
+   {
+    "p": "adv",
+    "i": "/əˈkeɪʒənəli/",
+    "m": "thỉnh thoảng"
+   }
+  ]
  }
 ]

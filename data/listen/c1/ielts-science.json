@@ -199,5 +199,103 @@
     "m": "khía cạnh"
    }
   ]
+ },
+ {
+  "title": "Tour: Inside the seed bank",
+  "vi": "Tham quan: Bên trong ngân hàng hạt giống",
+  "type": "tour",
+  "text": "Good afternoon, everyone, and welcome to the seed bank. Let me start by explaining what we actually do. This facility stores seeds from more than ten thousand plant [varieties], including many traditional types of rice that farmers no longer grow. The idea is to [safeguard] genetic diversity, so that if a disease or a changing climate wipes out a crop, scientists can [retrieve] seeds with useful traits. Through the window on your left, you'll see the drying room. Seeds must be dried very carefully before storage, because any remaining moisture would make them [deteriorate] quickly. Next, we'll pass the laboratory where samples are tested every few years to check they're still [viable]. Not all of them are, I'm afraid, so we regularly have to grow fresh plants and collect new seeds. Finally, we'll go down to the cold vault, which is kept at minus twenty degrees, so do put on the jackets provided. Many visitors find it surprisingly [moving] to stand among so many seeds, because they represent centuries of farming knowledge. It's a [sobering] reminder of how much we stand to lose.",
+  "tr": "Chào buổi chiều mọi người, và chào mừng đến ngân hàng hạt giống. Hãy để tôi bắt đầu bằng việc giải thích chúng tôi thực sự làm gì. Cơ sở này lưu trữ hạt giống của hơn mười nghìn giống cây trồng, trong đó có nhiều giống lúa truyền thống mà nông dân không còn trồng nữa. Mục đích là bảo vệ sự đa dạng di truyền, để nếu dịch bệnh hay khí hậu biến đổi xóa sổ một loại cây trồng, các nhà khoa học có thể lấy ra những hạt giống mang đặc tính hữu ích. Qua cửa sổ bên trái, các bạn sẽ thấy phòng sấy. Hạt giống phải được sấy rất cẩn thận trước khi lưu trữ, vì bất kỳ độ ẩm nào còn sót lại cũng sẽ khiến chúng nhanh chóng hư hỏng. Tiếp theo, chúng ta sẽ đi qua phòng thí nghiệm, nơi các mẫu được kiểm tra vài năm một lần để chắc chắn chúng vẫn còn khả năng nảy mầm. Rất tiếc là không phải mẫu nào cũng vậy, nên chúng tôi thường xuyên phải trồng cây mới và thu hạt mới. Cuối cùng, chúng ta sẽ xuống hầm lạnh, nơi luôn giữ ở âm hai mươi độ, nên xin hãy mặc áo khoác được phát. Nhiều du khách thấy xúc động đến bất ngờ khi đứng giữa vô vàn hạt giống như vậy, vì chúng đại diện cho hàng thế kỷ tri thức nhà nông. Đó là một lời nhắc nhở đầy suy ngẫm về việc chúng ta có nguy cơ mất đi nhiều đến mức nào.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/vəˈraɪətiz/",
+    "m": "giống cây trồng"
+   },
+   {
+    "p": "v",
+    "i": "/ˈseɪfˌɡɑrd/",
+    "m": "bảo vệ, gìn giữ"
+   },
+   {
+    "p": "v",
+    "i": "/rɪˈtriv/",
+    "m": "lấy ra, thu hồi"
+   },
+   {
+    "p": "v",
+    "i": "/dɪˈtɪriəˌreɪt/",
+    "m": "hư hỏng, xuống cấp"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈvaɪəbəl/",
+    "m": "còn khả năng nảy mầm"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈmuvɪŋ/",
+    "m": "gây xúc động"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈsoʊbərɪŋ/",
+    "m": "khiến phải suy ngẫm nghiêm túc"
+   }
+  ]
+ },
+ {
+  "title": "Can People Really Taste the Difference?",
+  "vi": "Người ta có thật sự nếm ra sự khác biệt?",
+  "type": "discussion",
+  "sp": [
+   {
+    "n": "Tutor",
+    "g": "m"
+   },
+   {
+    "n": "Trang",
+    "g": "f"
+   }
+  ],
+  "text": "A: So, Trang, your group wants to find out whether people can actually tell bottled water from tap water. How will you run it? B: We'll give each volunteer three [unlabeled] cups, two from one source and one from the other, and ask them to pick the odd one out. A: Good choice. That's far more [rigorous] than simply asking which one they prefer. But how will you stop people guessing from the cups themselves? B: We'll use identical paper cups and serve everything at the same temperature, so there are no visual [cues]. A: And the order? B: It'll be [randomized] for each person. Otherwise, the first sip might always taste fresher. A: Exactly. Now, who's handing out the cups? B: Me, I suppose. A: Then you might [inadvertently] give something away with your expression. Ideally, whoever serves shouldn't know which is which either. B: Oh, so it's double-blind. That makes sense. A: One last thing. If a third of people choose correctly by pure chance, how many volunteers will you need for a [statistically] meaningful result? B: Honestly, I haven't [calculated] that yet. I'll work it out before Friday.",
+  "tr": "A: Vậy Trang, nhóm em muốn tìm hiểu xem người ta có thực sự phân biệt được nước đóng chai với nước máy không. Các em sẽ tiến hành thế nào? B: Bọn em sẽ đưa cho mỗi tình nguyện viên ba cốc không dán nhãn, hai cốc từ một nguồn và một cốc từ nguồn kia, rồi yêu cầu họ chọn ra cốc khác biệt. A: Lựa chọn tốt. Cách đó chặt chẽ hơn nhiều so với chỉ hỏi họ thích cốc nào hơn. Nhưng làm sao các em ngăn người ta đoán dựa vào chính mấy cái cốc? B: Bọn em sẽ dùng các cốc giấy giống hệt nhau và rót tất cả ở cùng một nhiệt độ, để không có dấu hiệu nào nhìn thấy được. A: Còn thứ tự thì sao? B: Thứ tự sẽ được xáo ngẫu nhiên cho từng người ạ. Nếu không, ngụm đầu tiên có thể lúc nào cũng có vị tươi mát hơn. A: Chính xác. Giờ thì ai sẽ phát cốc? B: Chắc là em ạ. A: Vậy thì em có thể vô tình để lộ điều gì đó qua nét mặt. Lý tưởng nhất là người rót nước cũng không biết cốc nào là cốc nào. B: À, vậy là thử nghiệm mù đôi. Hợp lý ạ. A: Một điều cuối cùng. Nếu một phần ba số người chọn đúng hoàn toàn nhờ may mắn, các em sẽ cần bao nhiêu tình nguyện viên để có kết quả có ý nghĩa thống kê? B: Thật lòng là em chưa tính toán điều đó. Em sẽ tính xong trước thứ Sáu ạ.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ʌnˈleɪbəld/",
+    "m": "không dán nhãn"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈrɪɡərəs/",
+    "m": "chặt chẽ, nghiêm ngặt"
+   },
+   {
+    "p": "n",
+    "i": "/kjuz/",
+    "m": "dấu hiệu, gợi ý"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈrændəˌmaɪzd/",
+    "m": "được xáo ngẫu nhiên"
+   },
+   {
+    "p": "adv",
+    "i": "/ˌɪnədˈvɜrtəntli/",
+    "m": "một cách vô tình"
+   },
+   {
+    "p": "adv",
+    "i": "/stəˈtɪstɪkli/",
+    "m": "về mặt thống kê"
+   },
+   {
+    "p": "v",
+    "i": "/ˈkælkjəˌleɪtɪd/",
+    "m": "tính toán"
+   }
+  ]
  }
 ]

@@ -203,5 +203,108 @@
     "m": "mang tính trừng phạt"
    }
   ]
+ },
+ {
+  "title": "Tour: Inside the Port Customs Inspection Center",
+  "vi": "Tham quan: Bên trong trung tâm kiểm tra hải quan tại cảng",
+  "type": "tour",
+  "text": "Good morning, and welcome to the customs inspection center at Cai Mep port. I'm a senior officer here, and I'll be showing you how we try to stop illicit goods from slipping through. Every day, several thousand containers pass through this terminal, and we can physically open only a small fraction of them. So our first stop is the risk assessment room. Analysts here study shipping documents for [anomalies], such as a cargo of cheap plastic toys declared at an [implausibly] high value, which can be a sign of money laundering. Next, we'll go out to the scanner. Trucks drive slowly through this arch, and the X-ray image lets officers spot hidden compartments without unloading a thing. Over to your left is the kennel. Our sniffer dogs are trained to detect drugs and cash, and frankly they're more [discerning] than any machine. Finally, this warehouse holds goods we've [confiscated]. Most of it is [counterfeit], from fake medicines to designer handbags. Smugglers are endlessly [ingenious], so the job is a constant game of cat and mouse. Please stay behind the yellow line, as [forklifts] operate here all day.",
+  "tr": "Chào buổi sáng, và chào mừng các bạn đến với trung tâm kiểm tra hải quan tại cảng Cái Mép. Tôi là một cán bộ cấp cao ở đây, và tôi sẽ cho các bạn thấy cách chúng tôi cố gắng ngăn hàng hóa bất hợp pháp lọt qua. Mỗi ngày có vài nghìn container đi qua bến này, và chúng tôi chỉ có thể mở kiểm tra thực tế một phần rất nhỏ trong số đó. Vì vậy, điểm dừng đầu tiên của chúng ta là phòng đánh giá rủi ro. Các chuyên viên phân tích ở đây xem xét chứng từ vận chuyển để tìm điểm bất thường, chẳng hạn một lô đồ chơi nhựa rẻ tiền được khai giá trị cao đến mức khó tin, điều có thể là dấu hiệu của rửa tiền. Tiếp theo, chúng ta sẽ ra chỗ máy soi. Xe tải chạy chậm qua mái vòm này, và hình ảnh X-quang giúp cán bộ phát hiện các ngăn bí mật mà không cần dỡ bất cứ thứ gì xuống. Phía bên trái các bạn là khu chuồng chó. Chó nghiệp vụ của chúng tôi được huấn luyện để phát hiện ma túy và tiền mặt, và thật lòng mà nói, chúng nhạy bén hơn bất kỳ cỗ máy nào. Cuối cùng, nhà kho này chứa hàng hóa chúng tôi đã tịch thu. Phần lớn là hàng giả, từ thuốc giả đến túi xách hàng hiệu. Bọn buôn lậu thì xoay xở tài tình không ngừng, nên công việc này là một cuộc chơi mèo vờn chuột bất tận. Xin hãy đứng sau vạch vàng, vì xe nâng hoạt động ở đây cả ngày.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/əˈnɑməliz/",
+    "m": "điểm bất thường"
+   },
+   {
+    "p": "adv",
+    "i": "/ɪmˈplɔzəbli/",
+    "m": "một cách khó tin"
+   },
+   {
+    "p": "adj",
+    "i": "/dɪˈsɜrnɪŋ/",
+    "m": "tinh tường, nhạy bén"
+   },
+   {
+    "p": "v",
+    "i": "/ˈkɑnfəˌskeɪtɪd/",
+    "m": "tịch thu"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈkaʊntərˌfɪt/",
+    "m": "giả, giả mạo"
+   },
+   {
+    "p": "adj",
+    "i": "/ɪnˈdʒinjəs/",
+    "m": "khéo léo, tài tình"
+   },
+   {
+    "p": "n",
+    "i": "/ˈfɔrkˌlɪfts/",
+    "m": "xe nâng hàng"
+   }
+  ]
+ },
+ {
+  "title": "Discussion: Why Crime Statistics Can Mislead",
+  "vi": "Thảo luận: Vì sao số liệu tội phạm có thể gây hiểu lầm",
+  "type": "discussion",
+  "sp": [
+   {
+    "n": "Hai",
+    "g": "m"
+   },
+   {
+    "n": "Grace",
+    "g": "f"
+   }
+  ],
+  "text": "A: Grace, I've been comparing the two sets of crime figures for our presentation, and they don't tell the same story at all. B: Which two? Police-recorded crime and the victim survey? A: Exactly. Recorded burglaries have fallen, but the survey suggests they've barely changed. B: That's hardly surprising, though. Lots of crimes simply go unreported, especially if people think the police won't do anything. A: True, [underreporting] is a huge problem. But it cuts both ways. When the police launched that campaign on domestic abuse, recorded cases [soared]. B: Right, which doesn't necessarily mean abuse had become more [prevalent]. It might just mean victims felt more confident about coming forward. A: Exactly. So if we rely on police data alone, our conclusions could be quite [misleading]. B: Agreed. Though the survey has its own [limitations]. It doesn't cover crimes against businesses, and people often misremember dates. A: Maybe that's our main argument, then. Neither source is [definitive], so they need to be read together. B: Good. And let's include a case study, like the fall in car theft. Most experts [attribute] that to better locks rather than policing. A: Nice. That'll make the point more [tangible].",
+  "tr": "A: Grace này, mình đang so sánh hai bộ số liệu tội phạm cho bài thuyết trình, và chúng hoàn toàn không kể cùng một câu chuyện. B: Hai bộ nào cơ? Số vụ phạm tội do cảnh sát ghi nhận và khảo sát nạn nhân à? A: Đúng thế. Số vụ trộm đột nhập được ghi nhận đã giảm, nhưng khảo sát cho thấy con số hầu như không thay đổi. B: Nhưng điều đó đâu có gì lạ. Rất nhiều vụ phạm tội đơn giản là không được trình báo, nhất là khi người dân nghĩ cảnh sát sẽ chẳng làm gì. A: Đúng, việc trình báo không đầy đủ là một vấn đề rất lớn. Nhưng nó tác động theo cả hai chiều. Khi cảnh sát phát động chiến dịch về bạo lực gia đình, số vụ được ghi nhận đã tăng vọt. B: Phải, và điều đó không nhất thiết có nghĩa là bạo lực đã trở nên phổ biến hơn. Có thể nó chỉ có nghĩa là nạn nhân cảm thấy tự tin hơn để lên tiếng. A: Chính xác. Vậy nếu chỉ dựa vào số liệu của cảnh sát, kết luận của chúng ta có thể khá sai lệch. B: Đồng ý. Dù vậy, khảo sát cũng có những hạn chế riêng. Nó không bao gồm tội phạm nhắm vào doanh nghiệp, và người ta thường nhớ nhầm ngày tháng. A: Vậy có lẽ đó sẽ là lập luận chính của chúng ta. Không nguồn nào mang tính kết luận cuối cùng, nên cần đọc chúng cùng nhau. B: Tốt. Và hãy đưa thêm một ví dụ cụ thể, như việc trộm xe hơi giảm mạnh. Phần lớn chuyên gia cho rằng đó là nhờ khóa tốt hơn chứ không phải nhờ công tác cảnh sát. A: Hay đấy. Như thế luận điểm sẽ cụ thể, dễ hình dung hơn.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˌʌndərrɪˈpɔrtɪŋ/",
+    "m": "việc trình báo không đầy đủ"
+   },
+   {
+    "p": "v",
+    "i": "/sɔrd/",
+    "m": "tăng vọt"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈprɛvələnt/",
+    "m": "phổ biến"
+   },
+   {
+    "p": "adj",
+    "i": "/mɪsˈlidɪŋ/",
+    "m": "gây hiểu lầm, sai lệch"
+   },
+   {
+    "p": "n",
+    "i": "/ˌlɪmɪˈteɪʃənz/",
+    "m": "những hạn chế"
+   },
+   {
+    "p": "adj",
+    "i": "/dɪˈfɪnətɪv/",
+    "m": "mang tính kết luận cuối cùng"
+   },
+   {
+    "p": "v",
+    "i": "/əˈtrɪbjut/",
+    "m": "cho là do"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈtændʒəbəl/",
+    "m": "cụ thể, hữu hình"
+   }
+  ]
  }
 ]

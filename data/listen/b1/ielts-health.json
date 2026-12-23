@@ -186,51 +186,46 @@
   ]
  },
  {
-  "title": "Before the Charity Fun Run",
-  "vi": "Trước giờ xuất phát giải chạy từ thiện",
+  "title": "Welcome, New Hospital Volunteers",
+  "vi": "Chào mừng tình nguyện viên mới của bệnh viện",
   "type": "tour",
-  "text": "Good morning, runners, and thank you for joining the West Lake Charity Fun Run. All the money we raise today will go to research into heart [disease]. Before we start, here's some important information. The route is five kilometres long and goes around the lake twice. You can run, jog or walk, so don't worry about your [fitness] level. There are two water stations, one near the start and one by the temple. Please drink [regularly], especially as it's going to be hot today. If you feel dizzy or [unwell], stop and tell one of our helpers in yellow jackets. A [nurse] will be waiting at the first-aid tent next to the finish line. Remember to [stretch] your legs before you begin, to avoid [injuries]. After the race, there will be free fruit and [healthy] snacks for everyone.",
-  "tr": "Chào buổi sáng các vận động viên, và cảm ơn các bạn đã tham gia Giải chạy Từ thiện Hồ Tây. Toàn bộ số tiền chúng ta quyên góp được hôm nay sẽ dành cho việc nghiên cứu bệnh tim. Trước khi bắt đầu, đây là một số thông tin quan trọng. Đường chạy dài năm ki-lô-mét, đi vòng quanh hồ hai lần. Các bạn có thể chạy nhanh, chạy chậm hoặc đi bộ, vì vậy đừng lo về thể lực của mình. Có hai trạm nước, một trạm gần vạch xuất phát và một trạm cạnh ngôi chùa. Xin hãy uống nước thường xuyên, nhất là vì hôm nay trời sẽ nóng. Nếu thấy chóng mặt hoặc không khỏe, hãy dừng lại và báo cho một trong những người hỗ trợ mặc áo khoác vàng. Một y tá sẽ túc trực ở lều sơ cứu cạnh vạch đích. Hãy nhớ giãn cơ chân trước khi bắt đầu để tránh chấn thương. Sau cuộc đua sẽ có trái cây và đồ ăn nhẹ lành mạnh miễn phí cho mọi người.",
+  "text": "Good morning, and thank you all for joining the volunteer programme at Riverside Children's Hospital. I'm Linda Ho, the volunteer [coordinator], and I'll show you around before your first [shift]. We're starting here in the main hall, where you'll sign in and collect your name badge every time you come. Please never enter a ward without it. On the second floor is the play room. Most of you will spend your time here, reading stories and playing games with [patients] who are well enough to leave their beds. Before you touch any toys or [equipment], you must clean your hands at one of the gel stations. Children who are seriously ill can easily catch [infections]. Also, please don't visit if you have a cold or a [fever]. Finally, everything you hear about patients is private, so please keep it [confidential]. Now, let's go upstairs.",
+  "tr": "Chào buổi sáng, và cảm ơn tất cả các bạn đã tham gia chương trình tình nguyện tại Bệnh viện Nhi Riverside. Tôi là Linda Ho, điều phối viên tình nguyện, và tôi sẽ dẫn các bạn đi xem một vòng trước ca làm việc đầu tiên. Chúng ta bắt đầu ở sảnh chính, nơi mỗi lần đến các bạn sẽ ký tên và nhận thẻ tên. Xin đừng bao giờ vào khu điều trị khi không đeo thẻ. Tầng hai là phòng vui chơi. Phần lớn các bạn sẽ dành thời gian ở đây, đọc truyện và chơi trò chơi với những bệnh nhân đủ khỏe để rời giường. Trước khi chạm vào đồ chơi hay thiết bị nào, các bạn phải làm sạch tay ở một trong các điểm đặt gel rửa tay. Trẻ bị bệnh nặng rất dễ bị nhiễm trùng. Ngoài ra, xin đừng đến nếu các bạn bị cảm lạnh hoặc sốt. Cuối cùng, mọi điều các bạn nghe được về bệnh nhân đều là riêng tư, vì vậy xin hãy giữ bí mật. Giờ chúng ta lên tầng trên nhé.",
   "g": [
    {
     "p": "n",
-    "i": "/dɪˈziz/",
-    "m": "bệnh"
+    "i": "/koʊˈɔrdəˌneɪtər/",
+    "m": "điều phối viên"
    },
    {
     "p": "n",
-    "i": "/ˈfɪtnəs/",
-    "m": "thể lực"
+    "i": "/ʃɪft/",
+    "m": "ca làm việc"
    },
    {
-    "p": "adv",
-    "i": "/ˈrɛɡjələrli/",
-    "m": "thường xuyên, đều đặn"
+    "p": "n",
+    "i": "/ˈpeɪʃənts/",
+    "m": "bệnh nhân"
+   },
+   {
+    "p": "n",
+    "i": "/ɪˈkwɪpmənt/",
+    "m": "thiết bị"
+   },
+   {
+    "p": "n",
+    "i": "/ɪnˈfɛkʃənz/",
+    "m": "sự nhiễm trùng"
+   },
+   {
+    "p": "n",
+    "i": "/ˈfivər/",
+    "m": "cơn sốt"
    },
    {
     "p": "adj",
-    "i": "/ʌnˈwɛl/",
-    "m": "không khỏe, mệt"
-   },
-   {
-    "p": "n",
-    "i": "/nɝs/",
-    "m": "y tá"
-   },
-   {
-    "p": "v",
-    "i": "/strɛtʃ/",
-    "m": "giãn cơ, duỗi"
-   },
-   {
-    "p": "n",
-    "i": "/ˈɪndʒəriz/",
-    "m": "chấn thương"
-   },
-   {
-    "p": "adj",
-    "i": "/ˈhɛlθi/",
-    "m": "lành mạnh, tốt cho sức khỏe"
+    "i": "/ˌkɑnfəˈdɛnʃəl/",
+    "m": "bí mật, kín"
    }
   ]
  },

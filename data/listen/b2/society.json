@@ -250,51 +250,46 @@
   ]
  },
  {
-  "title": "Three generations under one roof",
-  "vi": "Ba thế hệ dưới một mái nhà",
+  "title": "Borrow, don't buy: the street that shares its tools",
+  "vi": "Mượn chứ đừng mua: con phố chia sẻ dụng cụ",
   "type": "radio",
-  "text": "This is Family Matters on City Radio, and this morning we've been asking you about life in multigenerational homes. In Vietnam, it's still common for grandparents, parents and children to share one house, but young couples [increasingly] prefer to live on their own. Our first caller, Hanh from Hai Phong, said living with her in-laws has been a huge [support]. Her mother-in-law collects the children from school, which allows Hanh to work full-time. However, she admitted that [privacy] is sometimes a problem, especially when there are [disagreements] about how to raise the kids. Our second caller, a retired teacher called Peter, who moved here from Canada, said he [envies] Vietnamese families. In his country, he said, many elderly people live alone and suffer from [loneliness]. Finally, a student named Tuan said he loves hearing his grandfather's stories, although the [generation] gap means they rarely agree about music or money. After the news, a family [counselor] will share tips on keeping the peace at home. Stay with us.",
-  "tr": "Đây là chương trình Chuyện gia đình trên Đài phát thanh Thành phố, và sáng nay chúng tôi đã hỏi quý vị về cuộc sống trong những gia đình nhiều thế hệ. Ở Việt Nam, việc ông bà, cha mẹ và con cái sống chung một nhà vẫn còn phổ biến, nhưng các cặp vợ chồng trẻ ngày càng thích ở riêng. Thính giả gọi đến đầu tiên, chị Hạnh ở Hải Phòng, cho biết việc sống cùng nhà chồng là một chỗ dựa rất lớn. Mẹ chồng chị đón các cháu đi học về, nhờ vậy chị Hạnh có thể làm việc toàn thời gian. Tuy nhiên, chị thừa nhận rằng sự riêng tư đôi khi là một vấn đề, nhất là khi có bất đồng về cách nuôi dạy con. Thính giả thứ hai, một giáo viên đã nghỉ hưu tên Peter chuyển từ Canada sang đây sinh sống, nói rằng ông ngưỡng mộ các gia đình Việt Nam. Ông kể rằng ở đất nước ông, nhiều người cao tuổi sống một mình và chịu cảnh cô đơn. Cuối cùng, một sinh viên tên Tuấn nói cậu rất thích nghe ông nội kể chuyện, dù khoảng cách thế hệ khiến hai ông cháu hiếm khi đồng quan điểm về âm nhạc hay tiền bạc. Sau phần tin tức, một chuyên gia tư vấn gia đình sẽ chia sẻ bí quyết giữ hòa khí trong nhà. Hãy tiếp tục đồng hành cùng chúng tôi.",
+  "text": "Good morning, and welcome back to Neighborhood Life on City Radio. Do you own a drill that you've used only twice? You're not alone. Experts say the average household drill is used for less than fifteen minutes in its entire [lifetime]. That's why the residents of one small lane in Da Nang decided to [share] instead. Last year, they turned an empty garage into a tool library. Neighbors [donated] ladders, saws, sewing machines and even a pressure washer, and now anyone in the lane can [borrow] them for free, just like books. A retired engineer named Quang checks every tool and [repairs] anything that breaks. The organizers say the project has saved families money and cut [waste], but the biggest benefit has been social. People who once barely said hello now stop to chat, swap advice and help each other out. They've even started a weekend [workshop] where teenagers learn basic carpentry. Want to start one in your street? Call us after the news for their tips.",
+  "tr": "Chào buổi sáng, chào mừng các bạn trở lại với chương trình Đời sống khu phố trên Đài Phát thanh Thành phố. Bạn có sở hữu một chiếc máy khoan mới dùng đúng hai lần không? Bạn không phải người duy nhất đâu. Các chuyên gia cho biết một chiếc máy khoan gia đình trung bình được dùng chưa đến mười lăm phút trong suốt cả vòng đời của nó. Đó là lý do cư dân của một con ngõ nhỏ ở Đà Nẵng quyết định dùng chung thay vì mua riêng. Năm ngoái, họ biến một gara bỏ trống thành thư viện dụng cụ. Hàng xóm quyên góp thang, cưa, máy khâu và cả một máy rửa áp lực, và giờ đây bất kỳ ai trong ngõ cũng có thể mượn miễn phí, giống như mượn sách. Một kỹ sư về hưu tên Quang kiểm tra từng món dụng cụ và sửa bất cứ thứ gì bị hỏng. Những người tổ chức cho biết dự án đã giúp các gia đình tiết kiệm tiền và giảm rác thải, nhưng lợi ích lớn nhất lại là về mặt xã hội. Những người trước đây hầu như chẳng chào nhau giờ dừng lại trò chuyện, trao đổi kinh nghiệm và giúp đỡ lẫn nhau. Họ thậm chí còn mở một lớp thực hành cuối tuần, nơi thanh thiếu niên học nghề mộc cơ bản. Bạn muốn lập một thư viện như vậy ở phố mình? Hãy gọi cho chúng tôi sau bản tin để nhận lời khuyên của họ.",
   "g": [
    {
-    "p": "adv",
-    "i": "/ɪnˈkrisɪŋli/",
-    "m": "ngày càng"
-   },
-   {
     "p": "n",
-    "i": "/səˈpɔrt/",
-    "m": "chỗ dựa, sự hỗ trợ"
-   },
-   {
-    "p": "n",
-    "i": "/ˈpraɪvəsi/",
-    "m": "sự riêng tư"
-   },
-   {
-    "p": "n",
-    "i": "/ˌdɪsəˈɡrimənts/",
-    "m": "sự bất đồng"
+    "i": "/ˈlaɪfˌtaɪm/",
+    "m": "vòng đời, suốt đời"
    },
    {
     "p": "v",
-    "i": "/ˈɛnviz/",
-    "m": "ngưỡng mộ, ghen tị"
+    "i": "/ʃɛr/",
+    "m": "dùng chung, chia sẻ"
+   },
+   {
+    "p": "v",
+    "i": "/ˈdoʊˌneɪtɪd/",
+    "m": "quyên góp, tặng"
+   },
+   {
+    "p": "v",
+    "i": "/ˈbɑroʊ/",
+    "m": "mượn"
+   },
+   {
+    "p": "v",
+    "i": "/rɪˈpɛrz/",
+    "m": "sửa chữa"
    },
    {
     "p": "n",
-    "i": "/ˈloʊnlinəs/",
-    "m": "sự cô đơn"
+    "i": "/weɪst/",
+    "m": "rác thải, sự lãng phí"
    },
    {
     "p": "n",
-    "i": "/ˌdʒɛnəˈreɪʃən/",
-    "m": "thế hệ"
-   },
-   {
-    "p": "n",
-    "i": "/ˈkaʊnsəlɚ/",
-    "m": "chuyên gia tư vấn"
+    "i": "/ˈwɝkˌʃɑp/",
+    "m": "lớp thực hành"
    }
   ]
  },

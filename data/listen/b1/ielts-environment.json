@@ -230,56 +230,56 @@
   ]
  },
  {
-  "title": "Volunteering for a Beach Clean-Up",
-  "vi": "Đăng ký tình nguyện dọn dẹp bãi biển",
+  "title": "Hiring Reusable Plates for a Wedding",
+  "vi": "Thuê bát đĩa dùng nhiều lần cho đám cưới",
   "type": "enquiry",
   "sp": [
    {
-    "n": "Mai",
+    "n": "Grace",
     "g": "f"
    },
    {
-    "n": "Oliver",
+    "n": "Hung",
     "g": "m"
    }
   ],
-  "text": "A: Hello, Green Coast Volunteers, Mai speaking. B: Hi, I saw your poster about the beach clean-up. I'd like to [volunteer] with three friends. A: Wonderful! It's on Saturday the twelfth of April. Can I take your name? B: Yes, it's Oliver Grant. A: Thanks, Oliver. We'll meet at eight o'clock outside the Blue Sea Hotel, at fifteen Vo Nguyen Giap Street. B: Do we need to bring any [equipment]? A: No, we'll [provide] gloves and rubbish bags. Just bring a hat and a [reusable] water bottle. B: Is there a fee? A: It's free, but we ask for a [donation] of fifty thousand dong if you'd like a T-shirt. B: Sounds fair. What do you do with the rubbish? A: We [sort] it on the beach. Plastic bottles and cans go for [recycling]. B: Great. How long does it last? A: About three hours. We finish at eleven with a free lunch.",
-  "tr": "A: Xin chào, Tình nguyện viên Bờ biển Xanh, Mai xin nghe. B: Chào chị, tôi thấy tấm áp phích của các chị về buổi dọn dẹp bãi biển. Tôi muốn làm tình nguyện viên cùng ba người bạn. A: Tuyệt quá! Buổi đó diễn ra vào thứ Bảy, ngày mười hai tháng Tư. Cho tôi xin tên anh nhé? B: Vâng, tôi là Oliver Grant. A: Cảm ơn Oliver. Chúng ta sẽ gặp nhau lúc tám giờ trước khách sạn Blue Sea, số mười lăm đường Võ Nguyên Giáp. B: Chúng tôi có cần mang theo dụng cụ gì không? A: Không cần, chúng tôi sẽ cung cấp găng tay và túi đựng rác. Anh chỉ cần mang mũ và một chai nước dùng lại được. B: Có mất phí không ạ? A: Miễn phí, nhưng nếu anh muốn có áo phông thì chúng tôi xin một khoản quyên góp năm mươi nghìn đồng. B: Hợp lý đấy. Các chị làm gì với số rác đó? A: Chúng tôi phân loại ngay trên bãi biển. Chai nhựa và lon được đem đi tái chế. B: Tuyệt. Buổi đó kéo dài bao lâu? A: Khoảng ba tiếng. Chúng ta kết thúc lúc mười một giờ với bữa trưa miễn phí.",
+  "text": "A: Good morning, Green Table Hire, Grace speaking. B: Hi, my name's Tran Quoc Hung. My daughter's getting married next month, and we'd like to avoid [disposable] plastic at the party. A: Great idea. We hire out real plates, glasses and metal [cutlery]. How many guests are you expecting? B: About one hundred and twenty. A: Then our large package is best. It's two million five hundred thousand dong, including [delivery]. B: Do we have to wash everything afterwards? A: No, just scrape off the food and put everything back in the [crates]. We do the washing. B: That's a relief. Is there a [deposit]? A: Yes, one million, which we return if nothing is [broken]. B: Fair enough. The party's on Saturday the fourteenth of June. A: Then we'll deliver on Friday afternoon. What's the address? B: Eighteen Hoa Binh Street, Ward Five. A: Thank you. I'll email you a [receipt] today.",
+  "tr": "A: Chào buổi sáng, dịch vụ cho thuê Green Table, Grace nghe đây. B: Chào chị, tôi là Trần Quốc Hùng. Tháng sau con gái tôi lấy chồng, và chúng tôi muốn tránh dùng đồ nhựa dùng một lần trong tiệc. A: Ý tưởng hay lắm. Chúng tôi cho thuê đĩa, ly thật và dao nĩa bằng kim loại. Anh dự kiến có bao nhiêu khách ạ? B: Khoảng một trăm hai mươi người. A: Vậy gói lớn là phù hợp nhất. Giá hai triệu năm trăm nghìn đồng, đã gồm phí giao hàng. B: Chúng tôi có phải rửa hết mọi thứ sau đó không? A: Không, anh chỉ cần gạt bỏ thức ăn thừa và cho mọi thứ trở lại vào thùng. Chúng tôi sẽ rửa. B: Thế thì nhẹ cả người. Có phải đặt cọc không? A: Có, một triệu, chúng tôi sẽ hoàn lại nếu không có gì bị vỡ. B: Hợp lý đấy. Tiệc vào thứ Bảy ngày mười bốn tháng Sáu. A: Vậy chúng tôi sẽ giao hàng vào chiều thứ Sáu. Địa chỉ của anh là gì ạ? B: Số mười tám phố Hòa Bình, phường Năm. A: Cảm ơn anh. Hôm nay tôi sẽ gửi biên lai qua email cho anh.",
   "g": [
    {
-    "p": "v",
-    "i": "/ˌvɑlənˈtɪr/",
-    "m": "làm tình nguyện"
+    "p": "adj",
+    "i": "/dɪˈspoʊzəbəl/",
+    "m": "dùng một lần"
    },
    {
     "p": "n",
-    "i": "/ɪˈkwɪpmənt/",
-    "m": "dụng cụ, thiết bị"
+    "i": "/ˈkʌtləri/",
+    "m": "dao, nĩa, thìa"
    },
    {
-    "p": "v",
-    "i": "/prəˈvaɪd/",
-    "m": "cung cấp"
+    "p": "n",
+    "i": "/dɪˈlɪvəri/",
+    "m": "việc giao hàng"
+   },
+   {
+    "p": "n",
+    "i": "/kreɪts/",
+    "m": "thùng thưa đựng đồ"
+   },
+   {
+    "p": "n",
+    "i": "/dɪˈpɑzət/",
+    "m": "tiền đặt cọc"
    },
    {
     "p": "adj",
-    "i": "/riˈjuzəbəl/",
-    "m": "dùng lại được"
+    "i": "/ˈbroʊkən/",
+    "m": "bị vỡ"
    },
    {
     "p": "n",
-    "i": "/doʊˈneɪʃən/",
-    "m": "khoản quyên góp"
-   },
-   {
-    "p": "v",
-    "i": "/sɔrt/",
-    "m": "phân loại"
-   },
-   {
-    "p": "n",
-    "i": "/riˈsaɪklɪŋ/",
-    "m": "việc tái chế"
+    "i": "/rɪˈsit/",
+    "m": "biên lai"
    }
   ]
  }

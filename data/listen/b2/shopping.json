@@ -333,8 +333,8 @@
   ]
  },
  {
-  "title": "A Year Without Shopping",
-  "vi": "Một năm không mua sắm",
+  "title": "Confessions of a Mystery Shopper",
+  "vi": "Tâm sự của một khách hàng bí mật",
   "type": "interview",
   "sp": [
    {
@@ -346,43 +346,48 @@
     "g": "f"
    }
   ],
-  "text": "A: Sarah, last year you decided not to buy anything new for twelve months. Why? B: I realized I'd become a bit of a [shopaholic]. I was buying clothes I never wore, just because they were on sale. A: So what were the rules? B: I could buy food, medicine and [toiletries]. If I really needed something else, I had to buy it [secondhand]. A: What was the hardest part? B: The first two months. Whenever I felt bored or stressed, I wanted to open a shopping app. Those [impulse] purchases had become a habit. A: How did you resist? B: I kept a [wishlist]. If I still wanted something after thirty days, I wrote it down for the following year. A: Did you save much money? B: Around forty million dong. But the biggest change was my attitude. I stopped believing every new product was a [must-have]. A: Would you recommend it? B: Absolutely, even for just a month. You'll be surprised how little you need, and how much [calmer] you feel.",
-  "tr": "A: Sarah, năm ngoái chị quyết định không mua bất cứ thứ gì mới trong mười hai tháng. Vì sao vậy? B: Tôi nhận ra mình đã trở thành một kiểu người nghiện mua sắm. Tôi mua những bộ quần áo chẳng bao giờ mặc, chỉ vì chúng đang giảm giá. A: Vậy các quy tắc là gì? B: Tôi được mua đồ ăn, thuốc men và đồ vệ sinh cá nhân. Nếu thật sự cần thứ gì khác, tôi phải mua đồ cũ. A: Phần khó nhất là gì? B: Hai tháng đầu. Mỗi khi thấy chán hay căng thẳng, tôi lại muốn mở ứng dụng mua sắm. Những lần mua sắm bốc đồng ấy đã trở thành thói quen. A: Chị đã cưỡng lại bằng cách nào? B: Tôi lập một danh sách mong muốn. Nếu sau ba mươi ngày tôi vẫn muốn món gì đó, tôi ghi nó lại cho năm sau. A: Chị có tiết kiệm được nhiều tiền không? B: Khoảng bốn mươi triệu đồng. Nhưng thay đổi lớn nhất là ở thái độ của tôi. Tôi thôi tin rằng mọi sản phẩm mới đều là thứ nhất định phải có. A: Chị có khuyên mọi người thử không? B: Chắc chắn rồi, dù chỉ một tháng thôi. Bạn sẽ ngạc nhiên vì mình cần ít đến thế nào, và thấy bình tâm hơn biết bao.",
+  "text": "A: Sarah, you work as a mystery shopper. What exactly does that involve? B: Companies pay me to visit their shops or restaurants, pretending to be an [ordinary] customer. Then I write a detailed report on what I [experienced]. A: What kind of things do you check? B: Everything. How long I had to wait, whether the staff greeted me, and whether the [cashier] offered me a receipt. A: Do you ever get caught? B: Once or twice. You have to stay [anonymous], so I never take notes in the shop. I type everything up in the car afterwards. A: Is it well paid? B: Not really. It's usually a small [fee], and the cost of the meal or product is [refunded]. A: Do staff get into trouble because of you? B: That's a common [misconception]. Most companies use the reports for training, not to punish people. And when someone's excellent, I always mention them by name. A: So you can actually help them? B: Absolutely. A good report can even lead to a [bonus].",
+  "tr": "A: Sarah, chị làm nghề khách hàng bí mật. Công việc đó cụ thể là gì vậy? B: Các công ty trả tiền để tôi đến cửa hàng hoặc nhà hàng của họ, giả làm một khách hàng bình thường. Sau đó tôi viết một bản báo cáo chi tiết về những gì mình đã trải qua. A: Chị kiểm tra những gì? B: Mọi thứ. Tôi phải chờ bao lâu, nhân viên có chào tôi không, và nhân viên thu ngân có đưa hóa đơn cho tôi không. A: Chị đã bao giờ bị phát hiện chưa? B: Một hai lần. Phải giữ kín danh tính, nên tôi không bao giờ ghi chép trong cửa hàng. Tôi gõ lại mọi thứ trong xe ô tô sau đó. A: Công việc này có được trả lương cao không? B: Không hẳn. Thường chỉ là một khoản phí nhỏ, và tiền bữa ăn hay sản phẩm được hoàn lại. A: Nhân viên có gặp rắc rối vì chị không? B: Đó là một quan niệm sai lầm phổ biến. Hầu hết các công ty dùng báo cáo để đào tạo, chứ không phải để phạt người ta. Và khi ai đó làm rất tốt, tôi luôn nêu đích danh họ. A: Vậy là chị thực sự có thể giúp họ? B: Chắc chắn rồi. Một bản báo cáo tốt thậm chí có thể mang lại tiền thưởng cho họ.",
   "g": [
    {
-    "p": "n",
-    "i": "/ˌʃɑːpəˈhɑːlɪk/",
-    "m": "người nghiện mua sắm"
+    "p": "adj",
+    "i": "/ˈɔrdəˌnɛri/",
+    "m": "bình thường"
+   },
+   {
+    "p": "v",
+    "i": "/ɪkˈspɪriənst/",
+    "m": "trải qua"
    },
    {
     "p": "n",
-    "i": "/ˈtɔɪlətriz/",
-    "m": "đồ vệ sinh cá nhân"
-   },
-   {
-    "p": "adv",
-    "i": "/ˈsekəndhænd/",
-    "m": "đồ cũ, đã qua sử dụng"
-   },
-   {
-    "p": "n",
-    "i": "/ˈɪmpʌls/",
-    "m": "sự bốc đồng"
-   },
-   {
-    "p": "n",
-    "i": "/ˈwɪʃlɪst/",
-    "m": "danh sách mong muốn"
-   },
-   {
-    "p": "n",
-    "i": "/ˈmʌst hæv/",
-    "m": "thứ nhất định phải có"
+    "i": "/kæˈʃɪr/",
+    "m": "nhân viên thu ngân"
    },
    {
     "p": "adj",
-    "i": "/ˈkɑːmər/",
-    "m": "bình tĩnh hơn, thư thái hơn"
+    "i": "/əˈnɑnəməs/",
+    "m": "ẩn danh, giấu tên"
+   },
+   {
+    "p": "n",
+    "i": "/fi/",
+    "m": "khoản phí, thù lao"
+   },
+   {
+    "p": "v",
+    "i": "/rɪˈfʌndɪd/",
+    "m": "được hoàn tiền"
+   },
+   {
+    "p": "n",
+    "i": "/ˌmɪskənˈsɛpʃən/",
+    "m": "quan niệm sai lầm"
+   },
+   {
+    "p": "n",
+    "i": "/ˈboʊnəs/",
+    "m": "tiền thưởng"
    }
   ]
  }

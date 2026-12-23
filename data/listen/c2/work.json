@@ -258,5 +258,162 @@
     "m": "trách nhiệm (pass the buck)"
    }
   ]
+ },
+ {
+  "title": "Message: Sorry to Disturb Your Holiday",
+  "vi": "Tin nhắn thoại: Xin lỗi vì làm phiền kỳ nghỉ của chị",
+  "type": "message",
+  "text": "Hi Ha, it's Marcus from the office. I'm so sorry to ring you on holiday, and please feel free to ignore this until you're back, but I'm a bit out of my depth. The Phoenix account has gone sideways. Their marketing director called this morning, absolutely [livid], because the launch materials we promised for Monday haven't arrived. It turns out the design team assumed we'd sent the final brief, and we assumed they had it, so the whole thing simply [slipped] through the cracks. I know, I know. We dropped the ball. I've apologised [profusely] and promised them a draft by Thursday. The trouble is, the team is completely [swamped], and I'm not sure I can [liaise] with their side as smoothly as you do. Could you possibly send me a quick email with the name of the right contact over there? I'll do all the [legwork] myself, I promise. It would be [remiss] of me not to warn you that they mentioned reviewing their contract. Honestly, I'll understand if you'd rather not hear any of this until next week. Enjoy the beach, and sorry again for the [intrusion].",
+  "tr": "Chào chị Hà, em là Marcus ở văn phòng đây. Em rất xin lỗi vì gọi cho chị trong kỳ nghỉ, chị cứ bỏ qua tin này cho đến khi về cũng được, nhưng em hơi quá sức rồi. Khách hàng Phoenix đang trục trặc. Giám đốc marketing bên họ gọi sáng nay, giận tím mặt, vì tài liệu ra mắt mà mình hứa giao hôm thứ Hai vẫn chưa đến. Hóa ra nhóm thiết kế tưởng mình đã gửi bản yêu cầu cuối cùng, còn mình thì tưởng họ đã có, nên toàn bộ việc này cứ thế bị bỏ sót. Em biết, em biết. Mình đã để hỏng việc. Em đã xin lỗi rối rít và hứa gửi họ bản nháp trước thứ Năm. Vấn đề là cả nhóm đang ngập đầu trong công việc, và em không chắc mình có thể phối hợp với phía họ trơn tru như chị. Chị có thể gửi nhanh cho em một email với tên người liên hệ phù hợp bên đó được không ạ? Em hứa sẽ tự làm hết mọi việc chạy vạy. Em sẽ thật thiếu sót nếu không báo trước với chị rằng họ có nhắc đến chuyện xem xét lại hợp đồng. Thật lòng, em sẽ hiểu nếu chị không muốn nghe chuyện này cho đến tuần sau. Chị tận hưởng bãi biển nhé, và một lần nữa xin lỗi vì đã làm phiền.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˈlɪvɪd/",
+    "m": "giận tím mặt"
+   },
+   {
+    "p": "v",
+    "i": "/slɪpt/",
+    "m": "lọt (qua kẽ hở), bị bỏ sót"
+   },
+   {
+    "p": "adv",
+    "i": "/prəˈfjusli/",
+    "m": "rối rít, liên tục"
+   },
+   {
+    "p": "adj",
+    "i": "/swɑmpt/",
+    "m": "ngập đầu (trong công việc)"
+   },
+   {
+    "p": "v",
+    "i": "/liˈeɪz/",
+    "m": "liên lạc, phối hợp"
+   },
+   {
+    "p": "n",
+    "i": "/ˈlɛɡˌwɜrk/",
+    "m": "việc chạy vạy, việc tay chân"
+   },
+   {
+    "p": "adj",
+    "i": "/rɪˈmɪs/",
+    "m": "thiếu sót, tắc trách"
+   },
+   {
+    "p": "n",
+    "i": "/ɪnˈtruʒən/",
+    "m": "sự làm phiền, xâm phạm"
+   }
+  ]
+ },
+ {
+  "title": "Ad: Wanted, a Self-Starter Who Hates Busywork",
+  "vi": "Quảng cáo tuyển dụng: Cần người chủ động, ghét việc vặt vô nghĩa",
+  "type": "ad",
+  "text": "Are you a [self-starter] who would rather solve a problem than sit in a meeting about it? Riverbend Analytics, a fast-growing data firm in Da Nang, is looking for a junior project coordinator to join our small, [collegial] team. We'll be honest. This job is no [sinecure]. Our clients are [exacting], deadlines are tight, and in your first few months you'll do plenty of [unglamorous] legwork while you learn the ropes. In return, we offer something rarer than free snacks. You'll have genuine [latitude] to shape how we work, a mentor who actually answers your questions, and a clear route to promotion for those who show initiative. We've abolished pointless [busywork], so there are no daily status reports that nobody reads. Pay is competitive, and the perks include flexible hours, a generous training budget and a month-long sabbatical after five years. No previous experience is required, but you'll need sharp analytical [acumen], excellent written English and a sense of humour. Applications close at the end of the month. Tell us, in no more than one page, about a problem you solved that nobody asked you to.",
+  "tr": "Bạn có phải là người chủ động, thích giải quyết vấn đề hơn là ngồi họp về nó? Riverbend Analytics, một công ty dữ liệu đang phát triển nhanh ở Đà Nẵng, đang tìm một điều phối viên dự án cấp cơ sở để gia nhập đội ngũ nhỏ, hòa đồng của chúng tôi. Chúng tôi sẽ nói thật. Công việc này không phải chỗ ngồi chơi xơi nước. Khách hàng của chúng tôi rất khắt khe, thời hạn gấp rút, và trong vài tháng đầu bạn sẽ làm khá nhiều việc chạy vạy chẳng hào nhoáng gì trong lúc học việc. Đổi lại, chúng tôi mang đến thứ hiếm hơn đồ ăn vặt miễn phí. Bạn sẽ có quyền tự do thực sự để định hình cách chúng tôi làm việc, một người hướng dẫn thật sự trả lời câu hỏi của bạn, và một lộ trình thăng tiến rõ ràng cho những ai thể hiện sự chủ động. Chúng tôi đã bãi bỏ những việc vặt vô nghĩa, nên không có những bản báo cáo tình hình hằng ngày mà chẳng ai đọc. Mức lương cạnh tranh, và các phúc lợi bao gồm giờ làm linh hoạt, ngân sách đào tạo hào phóng và một tháng nghỉ phép dài hạn sau năm năm làm việc. Không yêu cầu kinh nghiệm, nhưng bạn cần óc phân tích nhạy bén, khả năng viết tiếng Anh xuất sắc và khiếu hài hước. Hạn nộp hồ sơ là cuối tháng này. Hãy kể cho chúng tôi, trong không quá một trang, về một vấn đề bạn đã tự giải quyết mà không ai yêu cầu.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˌsɛlfˈstɑrtər/",
+    "m": "người tự chủ động làm việc"
+   },
+   {
+    "p": "adj",
+    "i": "/kəˈlidʒəl/",
+    "m": "hòa đồng, gắn bó như đồng nghiệp"
+   },
+   {
+    "p": "n",
+    "i": "/ˈsaɪnəˌkjʊr/",
+    "m": "việc nhàn ngồi chơi xơi nước"
+   },
+   {
+    "p": "adj",
+    "i": "/ɪɡˈzæktɪŋ/",
+    "m": "khắt khe, đòi hỏi cao"
+   },
+   {
+    "p": "adj",
+    "i": "/ʌnˈɡlæmərəs/",
+    "m": "chẳng hào nhoáng"
+   },
+   {
+    "p": "n",
+    "i": "/ˈlætəˌtud/",
+    "m": "quyền tự do hành động"
+   },
+   {
+    "p": "n",
+    "i": "/ˈbɪziˌwɜrk/",
+    "m": "việc vặt vô nghĩa"
+   },
+   {
+    "p": "n",
+    "i": "/əˈkjumən/",
+    "m": "sự nhạy bén, sắc sảo"
+   }
+  ]
+ },
+ {
+  "title": "Interview: Why I Blew the Whistle",
+  "vi": "Phỏng vấn: Vì sao tôi tố giác sai phạm",
+  "type": "interview",
+  "sp": [
+   {
+    "n": "Natalie",
+    "g": "f"
+   },
+   {
+    "n": "Hoang",
+    "g": "m"
+   }
+  ],
+  "text": "A: Hoang, two years ago you exposed a fraud at the construction firm where you worked as an accountant. What first made you suspicious? B: Payments to subcontractors I'd never heard of, invoices for materials that never seemed to arrive. Individually they looked like [clerical] errors, but together they formed a pattern. A: When did you realise someone was [embezzling] money? B: When I traced three of those subcontractors to the same address, a flat belonging to the finance director's brother-in-law. A: Did you go to your managers first? B: I did, and I was told, very politely, that it was beyond my [purview]. A week later I was moved to a different department. A: That sounds like [retaliation]. B: Officially it was a restructure. A: So what made you go to the authorities? B: I kept thinking about the [fiduciary] duty we owed to shareholders, and about the families who'd bought flats in buildings that might have used cheaper materials. A: Do you regret it? B: Not the decision. But the [ostracism] was brutal. Colleagues I'd known for a decade stopped speaking to me. A: And the finance director? B: He was [ousted] and later convicted. Being proved right was a [vindication], but it didn't feel like a victory.",
+  "tr": "A: Anh Hoàng, hai năm trước anh đã phanh phui một vụ gian lận tại công ty xây dựng nơi anh làm kế toán. Điều gì đầu tiên khiến anh nghi ngờ? B: Những khoản thanh toán cho các nhà thầu phụ mà tôi chưa từng nghe tên, những hóa đơn vật liệu dường như chẳng bao giờ được giao tới. Riêng lẻ thì chúng trông như lỗi sổ sách, nhưng gộp lại thì chúng thành một quy luật. A: Khi nào anh nhận ra có người đang biển thủ tiền? B: Khi tôi lần ra ba trong số các nhà thầu phụ đó có cùng một địa chỉ, một căn hộ thuộc về anh rể của giám đốc tài chính. A: Anh có báo với cấp trên trước không? B: Có, và tôi được bảo, rất lịch sự, rằng việc đó nằm ngoài phạm vi trách nhiệm của tôi. Một tuần sau tôi bị chuyển sang phòng khác. A: Nghe giống như bị trả đũa. B: Về mặt chính thức thì đó là tái cơ cấu. A: Vậy điều gì khiến anh báo lên cơ quan chức năng? B: Tôi cứ nghĩ mãi về nghĩa vụ ủy thác mà chúng tôi có với các cổ đông, và về những gia đình đã mua căn hộ trong những tòa nhà có thể đã dùng vật liệu rẻ tiền hơn. A: Anh có hối hận không? B: Không hối hận về quyết định. Nhưng sự tẩy chay thật tàn nhẫn. Những đồng nghiệp tôi quen cả chục năm không thèm nói chuyện với tôi nữa. A: Còn vị giám đốc tài chính? B: Ông ta bị hất cẳng và sau đó bị kết án. Được chứng minh là mình đúng là một sự minh oan, nhưng tôi không cảm thấy đó là chiến thắng.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˈklɛrɪkəl/",
+    "m": "thuộc sổ sách, văn thư"
+   },
+   {
+    "p": "v",
+    "i": "/ɪmˈbɛzlɪŋ/",
+    "m": "biển thủ, tham ô"
+   },
+   {
+    "p": "n",
+    "i": "/ˈpɜrˌvju/",
+    "m": "phạm vi trách nhiệm"
+   },
+   {
+    "p": "n",
+    "i": "/rɪˌtæliˈeɪʃən/",
+    "m": "sự trả đũa"
+   },
+   {
+    "p": "adj",
+    "i": "/fɪˈduʃiˌɛri/",
+    "m": "(nghĩa vụ) ủy thác"
+   },
+   {
+    "p": "n",
+    "i": "/ˈɑstrəˌsɪzəm/",
+    "m": "sự tẩy chay, xa lánh"
+   },
+   {
+    "p": "v",
+    "i": "/ˈaʊstɪd/",
+    "m": "bị hất cẳng, phế truất"
+   },
+   {
+    "p": "n",
+    "i": "/ˌvɪndɪˈkeɪʃən/",
+    "m": "sự minh oan, chứng minh đúng"
+   }
+  ]
  }
 ]

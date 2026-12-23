@@ -248,5 +248,162 @@
     "m": "giao việc cho người khác"
    }
   ]
+ },
+ {
+  "title": "Announcement: Registering for Next Semester's Courses",
+  "vi": "Thông báo: Đăng ký học phần cho học kỳ tới",
+  "type": "announce",
+  "text": "This is an announcement for all undergraduate students. Online registration for next semester's courses opens on Monday at eight in the morning. The process has changed this year, so please listen carefully. Registration will take place in three [phases]. Final-year students will have priority access on Monday, followed by third-years on Tuesday and everyone else from Wednesday. Before you choose a [module], check that you have completed any [prerequisite] courses, as the system will automatically reject your application if you haven't. Popular courses fill up within minutes, so we strongly recommend preparing a list of alternatives in advance. If a course is full, you may join the [waitlist], and you'll be notified by email if a place becomes available. Please note that the [deadline] for adding or dropping courses is the end of the second teaching week. After that, any changes will require written approval from your faculty, and late withdrawals will appear on your [transcript]. Students who receive a [bursary] must stay enrolled in at least fifteen credits to remain [eligible]. If you run into any problems, the student office will be open until seven every evening next week.",
+  "tr": "Đây là thông báo dành cho toàn thể sinh viên đại học. Việc đăng ký trực tuyến các học phần cho học kỳ tới sẽ mở vào thứ Hai lúc tám giờ sáng. Năm nay quy trình đã thay đổi, vì vậy các bạn hãy lắng nghe kỹ. Việc đăng ký sẽ diễn ra theo ba giai đoạn. Sinh viên năm cuối sẽ được ưu tiên đăng ký vào thứ Hai, tiếp theo là sinh viên năm ba vào thứ Ba và tất cả các sinh viên còn lại từ thứ Tư. Trước khi chọn một học phần, hãy kiểm tra xem bạn đã hoàn thành các môn tiên quyết hay chưa, vì hệ thống sẽ tự động từ chối đăng ký của bạn nếu chưa. Các môn học được ưa chuộng sẽ kín chỗ chỉ trong vài phút, vì vậy chúng tôi đặc biệt khuyên các bạn chuẩn bị trước một danh sách môn thay thế. Nếu một môn đã đủ chỗ, bạn có thể vào danh sách chờ, và bạn sẽ được thông báo qua email nếu có chỗ trống. Xin lưu ý rằng hạn chót để thêm hoặc hủy môn học là cuối tuần học thứ hai. Sau thời điểm đó, mọi thay đổi đều cần sự chấp thuận bằng văn bản của khoa, và việc rút môn muộn sẽ được ghi vào bảng điểm của bạn. Những sinh viên nhận trợ cấp học tập phải duy trì đăng ký ít nhất mười lăm tín chỉ để tiếp tục đủ điều kiện. Nếu gặp bất kỳ vấn đề gì, văn phòng sinh viên sẽ mở cửa đến bảy giờ tối mỗi ngày trong tuần tới.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈfeɪzɪz/",
+    "m": "giai đoạn"
+   },
+   {
+    "p": "n",
+    "i": "/ˈmɑdʒul/",
+    "m": "học phần"
+   },
+   {
+    "p": "adj",
+    "i": "/priˈrɛkwəzɪt/",
+    "m": "tiên quyết"
+   },
+   {
+    "p": "n",
+    "i": "/ˈweɪtˌlɪst/",
+    "m": "danh sách chờ"
+   },
+   {
+    "p": "n",
+    "i": "/ˈdɛdˌlaɪn/",
+    "m": "hạn chót"
+   },
+   {
+    "p": "n",
+    "i": "/ˈtrænˌskrɪpt/",
+    "m": "bảng điểm"
+   },
+   {
+    "p": "n",
+    "i": "/ˈbɝsəri/",
+    "m": "trợ cấp học tập, học bổng"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈɛlɪdʒəbəl/",
+    "m": "đủ điều kiện"
+   }
+  ]
+ },
+ {
+  "title": "My Mother's Night Classes",
+  "vi": "Những lớp học buổi tối của mẹ tôi",
+  "type": "story",
+  "text": "My mother left school at fourteen to help my grandparents sell vegetables at the market. For thirty years, she never mentioned it. Then, the autumn I started high school, she announced over dinner that she had [enrolled] in evening classes to finish her own education. My father nearly choked on his rice. I was [mortified]. At first, she came home exhausted, spread her textbooks across the kitchen table and [wrestled] with algebra until midnight. One night I heard her sigh in frustration, and almost reluctantly, I sat down and showed her how to [isolate] the unknown. She picked it up faster than I had. Soon I was explaining equations, and she was quizzing me on history, which she found fascinating and I found tedious. Her teachers praised her [diligent] note-taking, and slowly my embarrassment turned into something closer to pride. Three years later, we sat the national exam in the same week. She passed, with an [outstanding] score in literature. She framed the [certificate] and hung it above her market stall, where every customer could see it. She still says I was her best [tutor].",
+  "tr": "Mẹ tôi nghỉ học năm mười bốn tuổi để phụ ông bà tôi bán rau ngoài chợ. Suốt ba mươi năm, mẹ chưa bao giờ nhắc đến chuyện đó. Rồi vào mùa thu năm tôi bắt đầu vào cấp ba, trong bữa tối mẹ tuyên bố rằng mẹ đã đăng ký học các lớp buổi tối để học cho xong chương trình của mình. Bố tôi suýt nghẹn cơm. Còn tôi thì xấu hổ vô cùng. Lúc đầu, mẹ về nhà mệt rã rời, bày sách vở khắp bàn bếp và vật lộn với môn đại số đến tận nửa đêm. Một tối, tôi nghe mẹ thở dài bực bội, và gần như miễn cưỡng, tôi ngồi xuống chỉ cho mẹ cách tách riêng ẩn số. Mẹ hiểu bài còn nhanh hơn tôi ngày trước. Chẳng bao lâu sau, tôi giảng phương trình cho mẹ, còn mẹ thì kiểm tra bài lịch sử của tôi, môn mà mẹ thấy hấp dẫn còn tôi thấy chán ngắt. Thầy cô khen mẹ ghi chép rất chăm chỉ, và dần dần nỗi ngượng ngùng của tôi biến thành một thứ gần với niềm tự hào. Ba năm sau, hai mẹ con thi tốt nghiệp quốc gia trong cùng một tuần. Mẹ thi đỗ, với điểm văn xuất sắc. Mẹ đóng khung tấm bằng và treo nó phía trên sạp hàng ngoài chợ, nơi khách hàng nào cũng nhìn thấy. Đến giờ mẹ vẫn nói tôi là gia sư giỏi nhất của mẹ.",
+  "g": [
+   {
+    "p": "v",
+    "i": "/ɛnˈroʊld/",
+    "m": "đăng ký học, ghi danh"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈmɔrtəˌfaɪd/",
+    "m": "xấu hổ vô cùng"
+   },
+   {
+    "p": "v",
+    "i": "/ˈrɛsəld/",
+    "m": "vật lộn"
+   },
+   {
+    "p": "v",
+    "i": "/ˈaɪsəˌleɪt/",
+    "m": "tách riêng, cô lập"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈdɪlədʒənt/",
+    "m": "chăm chỉ, cần mẫn"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌaʊtˈstændɪŋ/",
+    "m": "xuất sắc"
+   },
+   {
+    "p": "n",
+    "i": "/sərˈtɪfɪkət/",
+    "m": "bằng, giấy chứng nhận"
+   },
+   {
+    "p": "n",
+    "i": "/ˈtutər/",
+    "m": "gia sư"
+   }
+  ]
+ },
+ {
+  "title": "University or Vocational College?",
+  "vi": "Đại học hay trường nghề?",
+  "type": "conversation",
+  "sp": [
+   {
+    "n": "Minh",
+    "g": "m"
+   },
+   {
+    "n": "Mum",
+    "g": "f"
+   }
+  ],
+  "text": "A: Mum, have you got a minute? I want to talk about next year. B: Of course. Have you finished your university applications? A: That's the thing. I'm not sure I want to go to university at all. I've been looking at a [vocational] course in hospitality instead. B: Hospitality? But you've got the grades for a [prestigious] university. Your father and I always hoped you'd study economics. A: I know, but I'm not interested in economics. I love cooking, and this course is really [hands-on]. Half of it is training in hotel kitchens. B: Will a certificate like that be enough, though? Employers often want a proper degree. A: Not in this industry. Experience matters more than [credentials]. And the [tuition] is a fraction of what a degree costs. B: I suppose you wouldn't graduate with a mountain of [debt]. A: Exactly. And I can always study for a degree later if I want to. B: What are the job [prospects] like? A: Really good. Tourism is booming, and skilled chefs are in short supply. B: Well, you've clearly done your research. Let me talk to your father, but I think you've made a [persuasive] case.",
+  "tr": "A: Mẹ ơi, mẹ có rảnh một chút không? Con muốn nói chuyện về năm sau. B: Tất nhiên rồi. Con đã nộp xong hồ sơ vào đại học chưa? A: Chuyện là vậy đó. Con không chắc mình có muốn học đại học nữa không. Con đang tìm hiểu một khóa đào tạo nghề về nhà hàng khách sạn. B: Nhà hàng khách sạn á? Nhưng điểm của con đủ vào một trường đại học danh tiếng mà. Bố mẹ luôn mong con học kinh tế. A: Con biết, nhưng con không hứng thú với kinh tế. Con thích nấu ăn, và khóa học này rất thực hành. Một nửa thời gian là thực tập trong bếp khách sạn. B: Nhưng một tấm chứng chỉ như vậy có đủ không? Nhà tuyển dụng thường muốn bằng đại học chính quy. A: Ngành này thì không mẹ ạ. Kinh nghiệm quan trọng hơn bằng cấp. Mà học phí chỉ bằng một phần nhỏ so với chi phí học đại học. B: Mẹ đoán là con sẽ không phải ra trường với cả núi nợ. A: Đúng vậy. Và nếu muốn, con luôn có thể học lấy bằng đại học sau. B: Triển vọng việc làm thế nào? A: Rất tốt mẹ ạ. Du lịch đang bùng nổ, và đầu bếp lành nghề đang rất thiếu. B: Ừ, rõ ràng là con đã tìm hiểu kỹ. Để mẹ nói chuyện với bố con, nhưng mẹ nghĩ con đã đưa ra những lý lẽ rất thuyết phục.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/voʊˈkeɪʃənəl/",
+    "m": "thuộc dạy nghề"
+   },
+   {
+    "p": "adj",
+    "i": "/prɛˈstɪdʒəs/",
+    "m": "danh tiếng, uy tín"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌhændzˈɑn/",
+    "m": "thiên về thực hành"
+   },
+   {
+    "p": "n",
+    "i": "/krəˈdɛnʃəlz/",
+    "m": "bằng cấp, chứng chỉ"
+   },
+   {
+    "p": "n",
+    "i": "/tuˈɪʃən/",
+    "m": "học phí"
+   },
+   {
+    "p": "n",
+    "i": "/dɛt/",
+    "m": "nợ, khoản nợ"
+   },
+   {
+    "p": "n",
+    "i": "/ˈprɑˌspɛkts/",
+    "m": "triển vọng, cơ hội"
+   },
+   {
+    "p": "adj",
+    "i": "/pərˈsweɪsɪv/",
+    "m": "có sức thuyết phục"
+   }
+  ]
  }
 ]

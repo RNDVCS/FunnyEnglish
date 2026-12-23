@@ -198,5 +198,113 @@
     "m": "đánh giá"
    }
   ]
+ },
+ {
+  "title": "Tour: The metro operations center",
+  "vi": "Tham quan: Trung tâm điều hành metro",
+  "type": "tour",
+  "text": "Hello, everyone, and welcome to the operations center for the city's new metro line. In a moment we'll go into the control room, but first, a little background. Ten years ago, the roads in this part of the city were almost permanently [gridlocked], and commuters could spend two hours a day in traffic. The metro was designed to [alleviate] that pressure by offering a fast, reliable alternative. On the large screen in front of you, you can see every train on the line in real time. The operators [monitor] passenger numbers constantly, and at peak times they can add extra trains within minutes. Over to your right is the maintenance team. Because the system is still new, they're watching closely for any [glitches] in the signal equipment. We're often asked whether the metro has actually reduced [congestion]. The honest answer is that it's helped, but car ownership is still rising. That's why the city is also building park-and-ride facilities on the [periphery]. Finally, the station upstairs was designed as a [mixed-use] development, with shops and apartments above the platforms, to make the area more [vibrant].",
+  "tr": "Xin chào mọi người, và chào mừng đến trung tâm điều hành của tuyến metro mới của thành phố. Lát nữa chúng ta sẽ vào phòng điều khiển, nhưng trước hết là đôi chút bối cảnh. Mười năm trước, đường sá ở khu vực này của thành phố gần như lúc nào cũng tắc nghẽn, và người đi làm có thể mất hai tiếng mỗi ngày vì kẹt xe. Tuyến metro được thiết kế để giảm bớt áp lực đó bằng cách mang lại một lựa chọn nhanh chóng và đáng tin cậy. Trên màn hình lớn trước mặt, các bạn có thể thấy mọi đoàn tàu trên tuyến theo thời gian thực. Các nhân viên điều hành liên tục theo dõi lượng hành khách, và vào giờ cao điểm, họ có thể bổ sung thêm tàu chỉ trong vài phút. Phía bên phải là đội bảo trì. Vì hệ thống vẫn còn mới, họ đang theo dõi sát sao mọi trục trặc trong thiết bị tín hiệu. Chúng tôi thường được hỏi liệu metro có thực sự giảm ùn tắc hay không. Câu trả lời thật lòng là nó có giúp ích, nhưng số người sở hữu ô tô vẫn đang tăng. Đó là lý do thành phố cũng đang xây các bãi gửi xe để đổi sang tàu ở vùng ven. Cuối cùng, nhà ga trên tầng được thiết kế theo mô hình đa chức năng, với cửa hàng và căn hộ phía trên sân ga, để khu vực này trở nên sôi động hơn.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˈɡrɪdˌlɑkt/",
+    "m": "tắc nghẽn hoàn toàn"
+   },
+   {
+    "p": "v",
+    "i": "/əˈliviˌeɪt/",
+    "m": "giảm bớt, làm dịu"
+   },
+   {
+    "p": "v",
+    "i": "/ˈmɑnətər/",
+    "m": "theo dõi, giám sát"
+   },
+   {
+    "p": "n",
+    "i": "/ˈɡlɪtʃɪz/",
+    "m": "trục trặc nhỏ"
+   },
+   {
+    "p": "n",
+    "i": "/kənˈdʒɛstʃən/",
+    "m": "sự ùn tắc"
+   },
+   {
+    "p": "n",
+    "i": "/pəˈrɪfəri/",
+    "m": "vùng ven, ngoại vi"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌmɪkstˈjus/",
+    "m": "đa chức năng"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈvaɪbrənt/",
+    "m": "sôi động"
+   }
+  ]
+ },
+ {
+  "title": "Evaluating a Car-Free Street Trial",
+  "vi": "Đánh giá đợt thí điểm phố không ô tô",
+  "type": "discussion",
+  "sp": [
+   {
+    "n": "Tutor",
+    "g": "f"
+   },
+   {
+    "n": "Quang",
+    "g": "m"
+   }
+  ],
+  "text": "A: So, Quang, you've been looking at the car-free trial in the old town. What's your overall assessment? B: Broadly positive. Footfall at local businesses went up by about a fifth, and air quality improved noticeably. A: That sounds [encouraging]. But are you confident the trial caused those changes? B: Not entirely. It ran during the dry season, when there are more tourists anyway. So some of the increase might be [seasonal]. A: Good, that's exactly the kind of [caveat] examiners like to see. What about the residents? B: That's where it gets more [contentious]. Shop owners were mostly happy, but some older residents felt the area had become too noisy at night. A: Did you interview them directly? B: Yes, about twenty. Several also complained that traffic had simply been [diverted] onto the neighboring streets. A: Then you'll need data from those streets too. Otherwise, you can't tell whether the problem has been solved or just [shifted] elsewhere. B: Right. I'll try to [obtain] the traffic counts from the city council. A: Excellent. That would make your conclusions far more [persuasive].",
+  "tr": "A: Vậy Quang, em đã tìm hiểu đợt thí điểm cấm ô tô ở khu phố cổ. Đánh giá tổng thể của em thế nào? B: Nhìn chung là tích cực ạ. Lượng khách đến các cửa hàng địa phương tăng khoảng một phần năm, và chất lượng không khí cải thiện rõ rệt. A: Nghe rất đáng khích lệ. Nhưng em có chắc chính đợt thí điểm đã tạo ra những thay đổi đó không? B: Không hoàn toàn ạ. Nó diễn ra vào mùa khô, khi vốn dĩ đã có nhiều khách du lịch hơn. Nên một phần mức tăng có thể là do yếu tố mùa vụ. A: Tốt, đó chính là kiểu lưu ý mà giám khảo thích thấy. Còn người dân thì sao? B: Đó là chỗ vấn đề gây tranh cãi hơn. Chủ cửa hàng phần lớn hài lòng, nhưng một số cư dân lớn tuổi cảm thấy khu vực trở nên quá ồn ào vào ban đêm. A: Em có phỏng vấn trực tiếp họ không? B: Có ạ, khoảng hai mươi người. Một số còn phàn nàn rằng xe cộ chỉ đơn giản là bị chuyển hướng sang các con phố lân cận. A: Vậy em cũng cần dữ liệu từ những con phố đó. Nếu không, em không thể biết vấn đề đã được giải quyết hay chỉ bị đẩy sang chỗ khác. B: Vâng ạ. Em sẽ cố gắng xin số liệu đếm lưu lượng xe từ ủy ban thành phố. A: Rất tốt. Điều đó sẽ khiến kết luận của em thuyết phục hơn nhiều.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ɪnˈkɜrɪdʒɪŋ/",
+    "m": "đáng khích lệ"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈsizənəl/",
+    "m": "theo mùa"
+   },
+   {
+    "p": "n",
+    "i": "/ˈkæviˌæt/",
+    "m": "lời lưu ý, điều kiện kèm"
+   },
+   {
+    "p": "adj",
+    "i": "/kənˈtɛnʃəs/",
+    "m": "gây tranh cãi"
+   },
+   {
+    "p": "v",
+    "i": "/dɪˈvɜrtɪd/",
+    "m": "chuyển hướng"
+   },
+   {
+    "p": "v",
+    "i": "/ˈʃɪftɪd/",
+    "m": "dịch chuyển, đẩy sang"
+   },
+   {
+    "p": "v",
+    "i": "/əbˈteɪn/",
+    "m": "có được, thu thập"
+   },
+   {
+    "p": "adj",
+    "i": "/pərˈsweɪsɪv/",
+    "m": "có sức thuyết phục"
+   }
+  ]
  }
 ]

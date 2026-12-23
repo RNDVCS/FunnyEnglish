@@ -230,56 +230,56 @@
   ]
  },
  {
-  "title": "Hosting an International Student",
-  "vi": "Đón du học sinh quốc tế về ở cùng",
+  "title": "Sending a Parcel Overseas",
+  "vi": "Gửi bưu kiện ra nước ngoài",
   "type": "enquiry",
   "sp": [
    {
-    "n": "Emma",
+    "n": "Hannah",
     "g": "f"
    },
    {
-    "n": "Long",
+    "n": "Duc",
     "g": "m"
    }
   ],
-  "text": "A: Good morning, Global Friends Homestay Programme, Emma speaking. B: Hi, my name's Do Van Long. My family would like to [host] an international student. A: Wonderful. Our students come from many countries, including Japan, Germany and Brazil. They usually stay for one [semester]. B: Do they need their own room? A: Yes, and you'll provide breakfast and dinner. In return, we pay four million dong a month to [cover] the costs. B: That's fair. Will the student speak Vietnamese? A: Usually only a little, so it's a great chance for [cultural] exchange. Many families say their children's English [improves] a lot. B: Good, my daughter would love that. A: We'll need to see your home first. Could you give me your address? B: It's fifty-four Tran Phu Street. A: Thanks. Could I come on Saturday at ten? B: Yes, that's [convenient]. A: Great. I'll also tell you about the student's [background] and food habits.",
-  "tr": "A: Chào buổi sáng, Chương trình Homestay Global Friends, Emma xin nghe. B: Chào chị, tôi tên là Đỗ Văn Long. Gia đình tôi muốn đón một du học sinh quốc tế về ở cùng. A: Tuyệt quá. Học sinh của chúng tôi đến từ nhiều nước, trong đó có Nhật Bản, Đức và Bra-xin. Các em thường ở trong một học kỳ. B: Các em có cần phòng riêng không? A: Có, và gia đình anh sẽ lo bữa sáng và bữa tối. Đổi lại, chúng tôi trả bốn triệu đồng một tháng để trang trải chi phí. B: Hợp lý đấy. Học sinh có nói được tiếng Việt không? A: Thường chỉ một chút thôi, nên đây là cơ hội tuyệt vời để giao lưu văn hóa. Nhiều gia đình nói rằng tiếng Anh của con họ tiến bộ rất nhiều. B: Tốt quá, con gái tôi sẽ rất thích. A: Trước tiên chúng tôi cần đến xem nhà anh. Anh cho tôi xin địa chỉ được không? B: Số năm mươi tư đường Trần Phú. A: Cảm ơn anh. Tôi đến vào thứ Bảy lúc mười giờ được không? B: Được, giờ đó thuận tiện. A: Tuyệt. Tôi cũng sẽ kể cho anh về hoàn cảnh và thói quen ăn uống của học sinh.",
+  "text": "A: Good morning, Swift Parcels, Hannah speaking. B: Hi, I'd like to send a parcel to my sister in Canada. A: Certainly. What's [inside]? B: Some clothes, two books and a box of green tea. A: That's fine, but food must stay in its original [packaging]. How heavy is it? B: About three kilos. A: Then our standard service costs nine hundred thousand dong and takes ten working days. Our [express] service takes four days, but it costs twice as much. B: Standard is fine. Do I need to fill in a [customs] form? A: Yes, you have to list each item and its [value]. B: OK. Can someone [collect] it from my flat? A: Yes, on Thursday between two and five in the afternoon. What's the address? B: Forty-two Tran Phu Street, Hai Ba Trung District. A: And your full name? B: Nguyen Van Duc. A: Thanks, Duc. We'll send you a tracking number by [text].",
+  "tr": "A: Chào buổi sáng, Swift Parcels, Hannah nghe đây. B: Chào chị, tôi muốn gửi một bưu kiện cho em gái tôi ở Canada. A: Vâng ạ. Bên trong có gì ạ? B: Vài bộ quần áo, hai cuốn sách và một hộp trà xanh. A: Được ạ, nhưng đồ ăn phải còn nguyên bao bì gốc. Bưu kiện nặng bao nhiêu ạ? B: Khoảng ba ký. A: Vậy dịch vụ tiêu chuẩn của chúng tôi giá chín trăm nghìn đồng và mất mười ngày làm việc. Dịch vụ chuyển phát nhanh mất bốn ngày, nhưng giá gấp đôi. B: Tiêu chuẩn là được rồi. Tôi có cần điền tờ khai hải quan không? A: Có, anh phải liệt kê từng món đồ và giá trị của nó. B: Vâng. Có ai đến lấy hàng ở căn hộ của tôi được không? A: Được ạ, vào thứ Năm, từ hai đến năm giờ chiều. Địa chỉ của anh là gì ạ? B: Số bốn mươi hai phố Trần Phú, quận Hai Bà Trưng. A: Còn họ tên đầy đủ của anh? B: Nguyễn Văn Đức. A: Cảm ơn anh Đức. Chúng tôi sẽ gửi mã theo dõi đơn hàng cho anh qua tin nhắn.",
   "g": [
    {
-    "p": "v",
-    "i": "/hoʊst/",
-    "m": "đón tiếp, cho ở cùng"
+    "p": "adv",
+    "i": "/ˌɪnˈsaɪd/",
+    "m": "ở bên trong"
    },
    {
     "p": "n",
-    "i": "/səˈmɛstər/",
-    "m": "học kỳ"
-   },
-   {
-    "p": "v",
-    "i": "/ˈkʌvər/",
-    "m": "trang trải (chi phí)"
+    "i": "/ˈpækɪdʒɪŋ/",
+    "m": "bao bì"
    },
    {
     "p": "adj",
-    "i": "/ˈkʌltʃərəl/",
-    "m": "thuộc về văn hóa"
-   },
-   {
-    "p": "v",
-    "i": "/ɪmˈpruvz/",
-    "m": "tiến bộ, cải thiện"
-   },
-   {
-    "p": "adj",
-    "i": "/kənˈvinjənt/",
-    "m": "thuận tiện"
+    "i": "/ɪkˈsprɛs/",
+    "m": "chuyển phát nhanh"
    },
    {
     "p": "n",
-    "i": "/ˈbækˌɡraʊnd/",
-    "m": "hoàn cảnh, xuất thân"
+    "i": "/ˈkʌstəmz/",
+    "m": "hải quan"
+   },
+   {
+    "p": "n",
+    "i": "/ˈvælju/",
+    "m": "giá trị"
+   },
+   {
+    "p": "v",
+    "i": "/kəˈlɛkt/",
+    "m": "đến lấy, thu gom"
+   },
+   {
+    "p": "n",
+    "i": "/tɛkst/",
+    "m": "tin nhắn điện thoại"
    }
   ]
  }

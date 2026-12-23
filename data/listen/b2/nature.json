@@ -250,50 +250,50 @@
   ]
  },
  {
-  "title": "Mangroves: the forests that guard the coast",
-  "vi": "Rừng ngập mặn: những cánh rừng canh giữ bờ biển",
+  "title": "Bats: the misunderstood night workers",
+  "vi": "Loài dơi: những người lao động ban đêm bị hiểu lầm",
   "type": "lecture",
-  "text": "Good morning, everyone. Today we're going to look at mangrove forests, which grow along [tropical] coasts where rivers meet the sea. Vietnam's best-known example is Can Gio, just south of Ho Chi Minh City. Mangroves are remarkable because they can survive in salty water that would kill most other trees. Their [tangled] roots hold the mud in place and protect the [coastline] from waves and storms. In fact, a wide belt of mangroves can reduce the height of storm waves by more than half. These forests are also a nursery for young fish, crabs and shrimp, which [shelter] among the roots until they are big enough to escape [predators]. On top of that, mangroves store huge amounts of carbon in their [soil]. Unfortunately, large areas were [cleared] in the past to make room for shrimp farms. Today, local communities are replanting them, but it's slow and expensive work. For next week, please read chapter four, which explains why this unique [habitat] is so valuable.",
-  "tr": "Chào buổi sáng các bạn. Hôm nay chúng ta sẽ tìm hiểu về rừng ngập mặn, loại rừng mọc dọc theo những bờ biển nhiệt đới, nơi sông gặp biển. Ví dụ nổi tiếng nhất ở Việt Nam là Cần Giờ, ngay phía nam Thành phố Hồ Chí Minh. Cây ngập mặn rất đặc biệt vì chúng có thể sống trong nước mặn, thứ nước sẽ giết chết hầu hết các loài cây khác. Bộ rễ chằng chịt của chúng giữ bùn tại chỗ và bảo vệ bờ biển khỏi sóng và bão. Thực tế, một dải rừng ngập mặn rộng có thể làm giảm hơn một nửa chiều cao của sóng bão. Những khu rừng này cũng là nơi ươm nuôi cá con, cua và tôm, chúng trú ẩn giữa các bộ rễ cho đến khi đủ lớn để thoát khỏi kẻ săn mồi. Thêm vào đó, rừng ngập mặn lưu trữ một lượng carbon khổng lồ trong đất. Đáng tiếc là trước đây nhiều diện tích lớn đã bị phá để lấy chỗ làm đầm nuôi tôm. Ngày nay, cộng đồng địa phương đang trồng lại rừng, nhưng đó là công việc chậm chạp và tốn kém. Cho tuần sau, các bạn hãy đọc chương bốn, chương này giải thích vì sao môi trường sống độc đáo này lại quý giá đến vậy.",
+  "text": "Good morning. Today's topic is an animal that many people fear, the bat. In films, bats are linked with darkness and danger, but in reality they're some of the most useful creatures on the planet. There are more than a thousand [species], and Vietnam alone has over a hundred. Most bats are [nocturnal], sleeping in caves or trees during the day and hunting at night. So how do they find food in complete darkness? Many use [echolocation]. They make high-pitched calls and listen for the echoes, which tell them exactly where an insect is. A single bat can eat thousands of mosquitoes and crop [pests] in one night, saving farmers a fortune in chemicals. Fruit bats play a different role. They [pollinate] flowers and spread seeds over long distances, helping forests to [regenerate]. Durian trees, for example, depend largely on bats. Sadly, many bat populations are [declining] because of hunting and the loss of their [habitats]. Next week, we'll look at how caves can be protected.",
+  "tr": "Chào buổi sáng. Chủ đề hôm nay là một loài vật mà nhiều người sợ, đó là con dơi. Trong phim ảnh, dơi gắn liền với bóng tối và nguy hiểm, nhưng thực ra chúng là một trong những sinh vật có ích nhất trên hành tinh. Có hơn một nghìn loài dơi, và riêng Việt Nam đã có hơn một trăm loài. Phần lớn dơi sống về đêm, ban ngày ngủ trong hang hoặc trên cây và đi săn vào ban đêm. Vậy làm sao chúng tìm được thức ăn trong bóng tối hoàn toàn? Nhiều loài dùng khả năng định vị bằng tiếng vang. Chúng phát ra những tiếng kêu tần số cao và lắng nghe tiếng vọng lại, từ đó biết chính xác vị trí của con côn trùng. Một con dơi có thể ăn hàng nghìn con muỗi và sâu bọ hại mùa màng chỉ trong một đêm, giúp nông dân tiết kiệm cả một khoản lớn tiền thuốc hóa học. Dơi ăn quả lại đóng một vai trò khác. Chúng thụ phấn cho hoa và phát tán hạt giống đi xa, giúp rừng tái sinh. Chẳng hạn, cây sầu riêng phụ thuộc phần lớn vào loài dơi. Đáng buồn là nhiều quần thể dơi đang suy giảm do bị săn bắt và mất môi trường sống. Tuần sau, chúng ta sẽ tìm hiểu cách bảo vệ các hang động.",
   "g": [
    {
-    "p": "adj",
-    "i": "/ˈtrɑpɪkəl/",
-    "m": "nhiệt đới"
+    "p": "n",
+    "i": "/ˈspiʃiz/",
+    "m": "loài"
    },
    {
     "p": "adj",
-    "i": "/ˈtæŋɡəld/",
-    "m": "chằng chịt, rối vào nhau"
+    "i": "/nɑkˈtɝnəl/",
+    "m": "sống về đêm"
    },
    {
     "p": "n",
-    "i": "/ˈkoʊstˌlaɪn/",
-    "m": "đường bờ biển"
+    "i": "/ˌɛkoʊloʊˈkeɪʃən/",
+    "m": "định vị bằng tiếng vang"
+   },
+   {
+    "p": "n",
+    "i": "/pɛsts/",
+    "m": "sâu bọ gây hại"
    },
    {
     "p": "v",
-    "i": "/ˈʃɛltɚ/",
-    "m": "trú ẩn"
-   },
-   {
-    "p": "n",
-    "i": "/ˈprɛdətɚz/",
-    "m": "kẻ săn mồi"
-   },
-   {
-    "p": "n",
-    "i": "/sɔɪl/",
-    "m": "đất"
+    "i": "/ˈpɑləˌneɪt/",
+    "m": "thụ phấn"
    },
    {
     "p": "v",
-    "i": "/klɪrd/",
-    "m": "bị phát quang, bị chặt phá"
+    "i": "/rɪˈdʒɛnəˌreɪt/",
+    "m": "tái sinh"
+   },
+   {
+    "p": "v",
+    "i": "/dɪˈklaɪnɪŋ/",
+    "m": "suy giảm"
    },
    {
     "p": "n",
-    "i": "/ˈhæbɪˌtæt/",
+    "i": "/ˈhæbɪˌtæts/",
     "m": "môi trường sống"
    }
   ]

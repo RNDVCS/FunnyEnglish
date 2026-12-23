@@ -313,51 +313,56 @@
   ]
  },
  {
-  "title": "Asking for a Day Off",
-  "vi": "Xin nghỉ một ngày",
+  "title": "Getting Ready for the Office Move",
+  "vi": "Chuẩn bị chuyển văn phòng",
   "type": "conversation",
   "sp": [
    {
-    "n": "Mai",
+    "n": "Thao",
     "g": "f"
    },
    {
-    "n": "David",
+    "n": "Kevin",
     "g": "m"
    }
   ],
-  "text": "A: David, do you have a moment? B: Sure, Mai. What's up? A: I was wondering if I could take next Friday off. My sister is getting married in Can Tho. B: Congratulations! Friday is the day of the sales meeting, though. Is your report ready? A: Almost. I could finish it by Wednesday, well before the [deadline]. B: That would work. But who will [handle] your customers while you're away? A: I've already asked Quang. He's happy to [cover] for me. B: Great. And could we [postpone] your training session with the new staff? A: Yes, I'll move it to the following Monday. B: Okay, then. Please fill in the leave form online, and I'll [confirm] it today. A: Thanks so much, David. I really [appreciate] it.",
-  "tr": "A: Anh David, anh có rảnh một chút không ạ? B: Có chứ, Mai. Có chuyện gì vậy? A: Em muốn hỏi liệu em có thể nghỉ vào thứ Sáu tới không ạ. Chị gái em cưới ở Cần Thơ. B: Chúc mừng em! Nhưng thứ Sáu là ngày họp kinh doanh đấy. Báo cáo của em xong chưa? A: Gần xong rồi ạ. Em có thể hoàn thành vào thứ Tư, trước hạn chót khá lâu. B: Vậy thì được. Nhưng ai sẽ lo khách hàng của em khi em vắng mặt? A: Em đã nhờ anh Quang rồi ạ. Anh ấy sẵn lòng làm thay em. B: Tốt lắm. Và mình có thể hoãn buổi đào tạo của em với nhân viên mới không? A: Được ạ, em sẽ dời sang thứ Hai tuần sau. B: Vậy thì ổn. Em điền đơn xin nghỉ trực tuyến nhé, hôm nay anh sẽ duyệt. A: Cảm ơn anh nhiều lắm, anh David. Em thực sự rất cảm kích.",
+  "text": "A: Kevin, have you heard? We're moving to the new office on Monday. B: Yes, I got the email. Do we really have to do all the packing ourselves? A: Only our own desks. A [removal] company will move the furniture on Saturday. B: OK. What about the computers? A: The IT team will [disconnect] them on Friday afternoon, so please save all your files first. B: Good point. And how many boxes do we get? A: Three each. Put a [label] on every box with your name and your new desk number. B: Fine. Do you know where we'll sit? A: Our team is on the fifth floor, next to the meeting rooms. B: Great. Is there any [parking]? A: Not much, but the building is right next to the metro [station]. B: Even better. I can stop driving. A: One more thing. Let's [organize] a small party on Monday afternoon to celebrate. B: Good idea. I'll [order] some cakes.",
+  "tr": "A: Kevin, anh nghe tin chưa? Thứ Hai này mình chuyển sang văn phòng mới đấy. B: Ừ, tôi nhận được email rồi. Mình phải tự đóng gói hết thật à? A: Chỉ bàn làm việc của mình thôi. Một công ty chuyển nhà sẽ chuyển đồ đạc vào thứ Bảy. B: Được. Còn máy tính thì sao? A: Bộ phận IT sẽ ngắt kết nối máy vào chiều thứ Sáu, nên anh nhớ lưu hết các tệp trước nhé. B: Ý hay đấy. Thế mỗi người được bao nhiêu thùng? A: Ba thùng một người. Dán nhãn lên từng thùng, ghi tên anh và số bàn mới. B: Được thôi. Chị có biết mình sẽ ngồi đâu không? A: Nhóm mình ở tầng năm, cạnh các phòng họp. B: Tuyệt. Có chỗ đỗ xe không? A: Không nhiều lắm, nhưng tòa nhà ở ngay cạnh ga tàu điện ngầm. B: Thế còn hay hơn. Tôi có thể thôi lái xe rồi. A: Còn một việc nữa. Mình tổ chức một bữa tiệc nhỏ vào chiều thứ Hai để ăn mừng nhé. B: Ý hay đấy. Tôi sẽ đặt ít bánh ngọt.",
   "g": [
    {
     "p": "n",
-    "i": "/ˈdɛdˌlaɪn/",
-    "m": "hạn chót"
+    "i": "/rɪˈmuvəl/",
+    "m": "sự chuyển dọn đồ đạc"
    },
    {
     "p": "v",
-    "i": "/ˈhændəl/",
-    "m": "xử lý, lo liệu"
+    "i": "/ˌdɪskəˈnɛkt/",
+    "m": "ngắt kết nối"
+   },
+   {
+    "p": "n",
+    "i": "/ˈleɪbəl/",
+    "m": "nhãn dán"
+   },
+   {
+    "p": "n",
+    "i": "/ˈpɑrkɪŋ/",
+    "m": "chỗ đỗ xe"
+   },
+   {
+    "p": "n",
+    "i": "/ˈsteɪʃən/",
+    "m": "nhà ga"
    },
    {
     "p": "v",
-    "i": "/ˈkʌvər/",
-    "m": "làm thay"
+    "i": "/ˈɔrɡəˌnaɪz/",
+    "m": "tổ chức"
    },
    {
     "p": "v",
-    "i": "/poʊstˈpoʊn/",
-    "m": "hoãn lại"
-   },
-   {
-    "p": "v",
-    "i": "/kənˈfɜrm/",
-    "m": "xác nhận, duyệt"
-   },
-   {
-    "p": "v",
-    "i": "/əˈpriʃiˌeɪt/",
-    "m": "cảm kích"
+    "i": "/ˈɔrdər/",
+    "m": "đặt mua"
    }
   ]
  }

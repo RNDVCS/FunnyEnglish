@@ -263,5 +263,157 @@
     "m": "mang tính cách mạng"
    }
   ]
+ },
+ {
+  "title": "Announcement: The Old Network Switches Off",
+  "vi": "Thông báo: Mạng di động cũ sắp ngừng hoạt động",
+  "type": "announce",
+  "text": "This is an important announcement for all of our mobile customers. As part of a nationwide upgrade, our second-generation network will be [decommissioned] in stages over the coming months, starting with the northern provinces in September. The airwaves it currently occupies will be [reallocated] to faster networks, which will mean better coverage and quicker data for the vast majority of users. However, some older handsets rely entirely on the old network and will stop working altogether once it is switched off. These include many basic phones favored by older people, as well as certain home alarm systems, card payment terminals and vehicle trackers. If you're unsure whether your device is [compatible], simply text CHECK to our free number for a reply within minutes. Customers with an [obsolete] handset can exchange it for a newer phone at any of our stores at a heavily [subsidized] price, and those receiving social assistance are entitled to a replacement free of charge. If you look after an elderly relative, please help them make the switch [promptly], so they aren't left [stranded] without a way to call for help. We apologize for any inconvenience and thank you for your patience during this [transition].",
+  "tr": "Đây là thông báo quan trọng gửi tới tất cả khách hàng di động của chúng tôi. Trong khuôn khổ đợt nâng cấp trên toàn quốc, mạng thế hệ thứ hai của chúng tôi sẽ lần lượt ngừng hoạt động trong những tháng tới, bắt đầu từ các tỉnh phía bắc vào tháng Chín. Băng tần mà mạng này đang sử dụng sẽ được phân bổ lại cho các mạng nhanh hơn, đồng nghĩa với vùng phủ sóng tốt hơn và dữ liệu nhanh hơn cho đại đa số người dùng. Tuy nhiên, một số máy điện thoại đời cũ hoàn toàn phụ thuộc vào mạng cũ và sẽ ngừng hoạt động hẳn khi mạng bị tắt. Trong đó có nhiều điện thoại cơ bản được người cao tuổi ưa dùng, cũng như một số hệ thống báo động gia đình, máy thanh toán thẻ và thiết bị định vị xe. Nếu bạn không chắc thiết bị của mình có tương thích hay không, chỉ cần nhắn chữ CHECK đến số miễn phí của chúng tôi để nhận trả lời trong vài phút. Khách hàng có máy đã lỗi thời có thể đổi lấy điện thoại đời mới tại bất kỳ cửa hàng nào của chúng tôi với giá được trợ giá mạnh, và những người đang nhận trợ cấp xã hội được thay máy miễn phí. Nếu bạn đang chăm sóc người thân cao tuổi, xin hãy giúp họ chuyển đổi kịp thời, để họ không bị rơi vào cảnh bơ vơ không có cách nào gọi trợ giúp. Chúng tôi xin lỗi vì mọi bất tiện và cảm ơn sự kiên nhẫn của quý khách trong quá trình chuyển đổi này.",
+  "g": [
+   {
+    "p": "v",
+    "i": "/ˌdikəˈmɪʃənd/",
+    "m": "cho ngừng hoạt động"
+   },
+   {
+    "p": "v",
+    "i": "/riˈæləˌkeɪtɪd/",
+    "m": "phân bổ lại"
+   },
+   {
+    "p": "adj",
+    "i": "/kəmˈpætəbəl/",
+    "m": "tương thích"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌɑbsəˈlit/",
+    "m": "lỗi thời"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈsʌbsəˌdaɪzd/",
+    "m": "được trợ giá"
+   },
+   {
+    "p": "adv",
+    "i": "/ˈprɑmptli/",
+    "m": "kịp thời, nhanh chóng"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈstrændɪd/",
+    "m": "bơ vơ, bị mắc kẹt"
+   },
+   {
+    "p": "n",
+    "i": "/trænˈzɪʃən/",
+    "m": "quá trình chuyển đổi"
+   }
+  ]
+ },
+ {
+  "title": "Lecture: How Satellites Tell You Where You Are",
+  "vi": "Bài giảng: Vệ tinh cho bạn biết mình đang ở đâu như thế nào",
+  "type": "lecture",
+  "text": "Good morning. Most of you probably consulted a navigation app on your way here this morning, without giving it a moment's thought. Today I want to explain what's happening behind that blue dot on your screen, because it's more [ingenious] than most people realize. Around thirty satellites orbit the Earth some twenty thousand kilometers up, each carrying an atomic clock and continuously [broadcasting] its position and the exact time. Your phone doesn't send anything back. It simply listens. By measuring how long each signal took to arrive, it can calculate its distance from at least four satellites and work out where those distances [intersect]. This process is known as [trilateration]. The catch is that radio signals travel at the speed of light, so a timing error of a single millionth of a second would put you three hundred meters out. Stranger still, the clocks must be [corrected] for relativity. Because the satellites move fast and sit higher in the Earth's gravitational field, their clocks run [fractionally] faster than ours, and without adjustment, your position would [drift] by around ten kilometers a day. In other words, every time you find a café, Einstein's physics is quietly helping you.",
+  "tr": "Chào buổi sáng. Có lẽ hầu hết các bạn đã dùng một ứng dụng dẫn đường trên đường đến đây sáng nay mà chẳng hề bận tâm. Hôm nay tôi muốn giải thích điều gì đang diễn ra đằng sau chấm xanh trên màn hình của các bạn, vì nó tài tình hơn nhiều so với người ta nghĩ. Khoảng ba mươi vệ tinh bay quanh Trái Đất ở độ cao chừng hai mươi nghìn cây số, mỗi vệ tinh mang một đồng hồ nguyên tử và liên tục phát đi vị trí của nó cùng thời gian chính xác. Điện thoại của bạn không gửi lại gì cả. Nó chỉ lắng nghe. Bằng cách đo thời gian mỗi tín hiệu cần để đến nơi, nó có thể tính khoảng cách tới ít nhất bốn vệ tinh và xác định điểm mà các khoảng cách đó giao nhau. Quá trình này được gọi là định vị ba điểm. Điều trớ trêu là tín hiệu vô tuyến đi với tốc độ ánh sáng, nên chỉ một sai số thời gian một phần triệu giây cũng khiến bạn lệch đi ba trăm mét. Lạ hơn nữa, các đồng hồ phải được hiệu chỉnh theo thuyết tương đối. Vì các vệ tinh di chuyển nhanh và nằm cao hơn trong trường hấp dẫn của Trái Đất, đồng hồ của chúng chạy nhanh hơn đồng hồ của chúng ta một chút xíu, và nếu không điều chỉnh, vị trí của bạn sẽ trôi lệch khoảng mười cây số mỗi ngày. Nói cách khác, mỗi lần bạn tìm được một quán cà phê, vật lý của Einstein đang lặng lẽ giúp bạn.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ɪnˈdʒinjəs/",
+    "m": "tài tình, khéo léo"
+   },
+   {
+    "p": "v",
+    "i": "/ˈbrɔdˌkæstɪŋ/",
+    "m": "phát (tín hiệu)"
+   },
+   {
+    "p": "v",
+    "i": "/ˌɪntərˈsɛkt/",
+    "m": "giao nhau"
+   },
+   {
+    "p": "n",
+    "i": "/ˌtraɪlætəˈreɪʃən/",
+    "m": "phép định vị ba điểm"
+   },
+   {
+    "p": "v",
+    "i": "/kəˈrɛktɪd/",
+    "m": "hiệu chỉnh"
+   },
+   {
+    "p": "adv",
+    "i": "/ˈfrækʃənəli/",
+    "m": "một chút xíu"
+   },
+   {
+    "p": "v",
+    "i": "/drɪft/",
+    "m": "trôi lệch dần"
+   }
+  ]
+ },
+ {
+  "title": "Twelve Features Too Many",
+  "vi": "Thừa mười hai tính năng",
+  "type": "conversation",
+  "sp": [
+   {
+    "n": "Thao",
+    "g": "f"
+   },
+   {
+    "n": "Ben",
+    "g": "m"
+   }
+  ],
+  "text": "A: Ben, I've just seen the new wish list. Twelve extra features, two weeks before launch? B: I know how it looks. But sales insist clients won't sign without voice control and an AI assistant. A: That's classic feature creep. We'll end up with an app crammed with bells and whistles that does nothing [reliably]. B: You're being a bit [melodramatic]. Couldn't we just [bolt] them on now and tidy up later? A: That's exactly how you end up with a [kludge] nobody dares to touch. Our [codebase] is already held together with sticky tape. B: Fine, but I can't go back to sales empty-handed. A: Then let's [prioritize]. Pick the two features clients genuinely need, and we'll ship those properly. The rest can wait for version two. B: And the AI assistant? A: Honestly, at this stage it's [vaporware]. We'd be promising something we can't deliver. B: All right, you've convinced me. But you're explaining it to the sales director. A: Deal. Just don't let them [ambush] me with three more ideas in the meeting.",
+  "tr": "A: Ben, tôi vừa xem danh sách yêu cầu mới. Thêm mười hai tính năng, hai tuần trước ngày ra mắt á? B: Tôi biết nghe có vẻ tệ. Nhưng bên kinh doanh khăng khăng rằng khách hàng sẽ không ký nếu thiếu điều khiển bằng giọng nói và trợ lý AI. A: Đó đúng là kiểu phình tính năng điển hình. Cuối cùng mình sẽ có một ứng dụng nhồi nhét đủ thứ màu mè mà chẳng chạy ổn định được cái gì. B: Chị hơi bi kịch hóa rồi. Mình không thể gắn tạm chúng vào bây giờ rồi dọn dẹp sau à? A: Đó chính xác là cách người ta tạo ra một mớ chắp vá chẳng ai dám động vào. Mã nguồn của mình vốn đã được giữ lại bằng băng dính rồi. B: Được, nhưng tôi không thể quay lại gặp bên kinh doanh tay trắng. A: Vậy thì mình xếp thứ tự ưu tiên. Chọn hai tính năng khách hàng thật sự cần, và mình sẽ làm chúng cho tử tế. Phần còn lại để dành cho phiên bản hai. B: Còn trợ lý AI thì sao? A: Thật lòng, ở giai đoạn này nó chỉ là phần mềm trên giấy. Mình sẽ hứa hẹn một thứ không thể giao được. B: Được rồi, chị thuyết phục được tôi rồi. Nhưng chị sẽ là người giải thích với giám đốc kinh doanh đấy. A: Đồng ý. Chỉ cần đừng để họ phục kích tôi bằng thêm ba ý tưởng nữa trong cuộc họp.",
+  "g": [
+   {
+    "p": "adv",
+    "i": "/rɪˈlaɪəbli/",
+    "m": "một cách ổn định, đáng tin cậy"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌmɛlədrəˈmætɪk/",
+    "m": "bi kịch hóa, cường điệu"
+   },
+   {
+    "p": "v",
+    "i": "/boʊlt/",
+    "m": "gắn thêm, gắn tạm"
+   },
+   {
+    "p": "n",
+    "i": "/kludʒ/",
+    "m": "giải pháp chắp vá"
+   },
+   {
+    "p": "n",
+    "i": "/ˈkoʊdˌbeɪs/",
+    "m": "mã nguồn"
+   },
+   {
+    "p": "v",
+    "i": "/praɪˈɔrəˌtaɪz/",
+    "m": "xếp thứ tự ưu tiên"
+   },
+   {
+    "p": "n",
+    "i": "/ˈveɪpərˌwɛr/",
+    "m": "phần mềm chỉ có trên giấy"
+   },
+   {
+    "p": "v",
+    "i": "/ˈæmbʊʃ/",
+    "m": "phục kích, bất ngờ dồn ép"
+   }
+  ]
  }
 ]

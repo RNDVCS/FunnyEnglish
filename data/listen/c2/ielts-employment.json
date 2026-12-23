@@ -184,5 +184,117 @@
     "m": "có sắc thái, tinh tế"
    }
   ]
+ },
+ {
+  "title": "Speaking Part 2: Describe Someone Who Changed Career",
+  "vi": "Bài nói mẫu: Mô tả một người đã chuyển nghề",
+  "type": "longturn",
+  "text": "I'd like to describe my uncle Quang, who made a rather dramatic career change about five years ago. For nearly two decades he'd worked as a loan officer at a bank in Hanoi. On paper, it was an enviable position, with a decent salary and generous benefits, but he once admitted that the job had become a [thankless] grind of targets and paperwork. He was also working such long hours that the family barely saw him, and I think he realized he was on the verge of [burnout]. So, to everyone's astonishment, he handed in his [resignation] and enrolled on a pottery course in Bat Trang, a village famous for its ceramics. My grandparents thought he'd taken leave of his senses. Admittedly, the first couple of years were [precarious]. His income was [erratic], and he had to dip into his savings more than once. These days, though, his workshop is thriving, and he runs classes for tourists as well. What I admire most is that he wasn't afraid to [relinquish] security for something more [fulfilling]. It's made me realize that a career doesn't have to be a straight line, and that it's never too late to [reinvent] yourself.",
+  "tr": "Tôi muốn kể về chú Quang của tôi, người đã có một cuộc chuyển nghề khá ngoạn mục khoảng năm năm trước. Suốt gần hai mươi năm, chú làm cán bộ tín dụng ở một ngân hàng tại Hà Nội. Trên giấy tờ, đó là một vị trí đáng mơ ước, với mức lương khá và phúc lợi hậu hĩnh, nhưng có lần chú thừa nhận rằng công việc đã trở thành một vòng xoay chỉ tiêu và giấy tờ nặng nhọc mà chẳng được ai ghi nhận. Chú cũng làm việc nhiều giờ đến mức gia đình hầu như chẳng gặp được chú, và tôi nghĩ chú nhận ra mình đang trên bờ vực kiệt sức. Vì vậy, trước sự sửng sốt của mọi người, chú nộp đơn từ chức và đăng ký một khóa học làm gốm ở Bát Tràng, ngôi làng nổi tiếng với đồ gốm sứ. Ông bà tôi nghĩ chú bị mất trí rồi. Phải thừa nhận rằng vài năm đầu khá bấp bênh. Thu nhập của chú thất thường, và đã hơn một lần chú phải rút tiền tiết kiệm. Tuy vậy, giờ đây xưởng gốm của chú đang phát đạt, và chú còn mở lớp dạy cho khách du lịch. Điều tôi ngưỡng mộ nhất là chú không ngại từ bỏ sự ổn định để theo đuổi một điều mang lại nhiều mãn nguyện hơn. Điều đó khiến tôi nhận ra rằng sự nghiệp không nhất thiết phải là một đường thẳng, và không bao giờ là quá muộn để làm mới bản thân.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˈθæŋkləs/",
+    "m": "vất vả mà chẳng được ghi nhận"
+   },
+   {
+    "p": "n",
+    "i": "/ˈbɜrnˌaʊt/",
+    "m": "tình trạng kiệt sức"
+   },
+   {
+    "p": "n",
+    "i": "/ˌrɛzɪɡˈneɪʃən/",
+    "m": "đơn từ chức"
+   },
+   {
+    "p": "adj",
+    "i": "/prɪˈkɛriəs/",
+    "m": "bấp bênh"
+   },
+   {
+    "p": "adj",
+    "i": "/ɪˈrætɪk/",
+    "m": "thất thường"
+   },
+   {
+    "p": "v",
+    "i": "/rɪˈlɪŋkwɪʃ/",
+    "m": "từ bỏ"
+   },
+   {
+    "p": "adj",
+    "i": "/fʊlˈfɪlɪŋ/",
+    "m": "mang lại sự mãn nguyện"
+   },
+   {
+    "p": "v",
+    "i": "/ˌriɪnˈvɛnt/",
+    "m": "làm mới, tái tạo (bản thân)"
+   }
+  ]
+ },
+ {
+  "title": "Discussion: Interviewing Delivery Riders About Gig Work",
+  "vi": "Thảo luận: Phỏng vấn tài xế giao hàng về việc làm tự do",
+  "type": "discussion",
+  "sp": [
+   {
+    "n": "Tutor",
+    "g": "m"
+   },
+   {
+    "n": "Mai",
+    "g": "f"
+   },
+   {
+    "n": "Jack",
+    "g": "m"
+   }
+  ],
+  "text": "A: Let's hear about your fieldwork. You've been interviewing delivery riders in Ho Chi Minh City, haven't you? B: Yes, twenty so far. What surprised us was how many of them actually value the [flexibility]. Several are students who fit shifts around their lectures. C: Although I'd argue that flexibility is a bit of a [euphemism]. The app decides how much they earn per order, and the rates can change overnight. A: So their income is fairly [unpredictable]? C: Very. And because they're classed as partners rather than employees, they're not [entitled] to sick pay or insurance. B: That's true, but most of them said they'd still rather do this than work in a factory. A: That's an important tension. How are you going to [reconcile] those two perspectives? B: We thought we'd present them side by side rather than force a single conclusion. A: That's reasonable. But be wary of [sampling] bias. The riders who agreed to talk to you may well be the more [contented] ones. C: Good point. Riders who've quit might tell a very different story. A: Exactly. See if you can track down a few. It would make your findings far more [credible].",
+  "tr": "A: Nào, hãy kể về công việc thực địa của các em. Các em đang phỏng vấn các tài xế giao hàng ở Thành phố Hồ Chí Minh, phải không? B: Vâng ạ, đến nay là hai mươi người. Điều làm bọn em ngạc nhiên là có rất nhiều người thực sự coi trọng sự linh hoạt. Một vài người là sinh viên, sắp xếp ca làm xen kẽ với giờ học. C: Dù vậy em cho rằng chữ linh hoạt có phần là cách nói giảm nói tránh. Ứng dụng quyết định họ kiếm được bao nhiêu cho mỗi đơn, và mức giá có thể thay đổi chỉ sau một đêm. A: Vậy thu nhập của họ khá khó đoán trước à? C: Rất khó đoán ạ. Và vì họ được xếp là đối tác chứ không phải nhân viên, họ không được hưởng lương nghỉ ốm hay bảo hiểm. B: Đúng vậy, nhưng phần lớn họ nói rằng họ vẫn thích làm việc này hơn là làm trong nhà máy. A: Đó là một mâu thuẫn quan trọng. Các em sẽ dung hòa hai góc nhìn đó như thế nào? B: Bọn em nghĩ sẽ trình bày chúng song song thay vì ép ra một kết luận duy nhất. A: Hợp lý đấy. Nhưng hãy cẩn thận với sai lệch do chọn mẫu. Những tài xế đồng ý nói chuyện với các em rất có thể là những người hài lòng hơn. C: Ý hay ạ. Những tài xế đã nghỉ việc có thể sẽ kể một câu chuyện rất khác. A: Chính xác. Hãy thử tìm gặp vài người như vậy. Điều đó sẽ làm cho kết quả của các em đáng tin cậy hơn nhiều.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˌflɛksəˈbɪləti/",
+    "m": "sự linh hoạt"
+   },
+   {
+    "p": "n",
+    "i": "/ˈjufəˌmɪzəm/",
+    "m": "cách nói giảm nói tránh"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌʌnprɪˈdɪktəbəl/",
+    "m": "khó đoán trước"
+   },
+   {
+    "p": "adj",
+    "i": "/ɪnˈtaɪtəld/",
+    "m": "được quyền hưởng"
+   },
+   {
+    "p": "v",
+    "i": "/ˈrɛkənˌsaɪl/",
+    "m": "dung hòa"
+   },
+   {
+    "p": "n",
+    "i": "/ˈsæmplɪŋ/",
+    "m": "việc chọn mẫu"
+   },
+   {
+    "p": "adj",
+    "i": "/kənˈtɛntɪd/",
+    "m": "hài lòng, mãn nguyện"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈkrɛdəbəl/",
+    "m": "đáng tin cậy"
+   }
+  ]
  }
 ]

@@ -238,5 +238,152 @@
     "m": "ngắn gọn, cụt lủn"
    }
   ]
+ },
+ {
+  "title": "Voicemail from the Business Desk",
+  "vi": "Lời nhắn thoại từ ban kinh tế",
+  "type": "message",
+  "text": "Hi Minh, it's Grace from the business desk. Sorry to call so late, but I've just read your draft on the port deal and I need to flag a few things before the morning conference. First, the ministry's report is [embargoed] until noon on Thursday, so whatever happens, nothing goes online before then. If we break it early, we'll lose access for months. Second, the line about the contractor taking [kickbacks] is explosive, and right now it rests on a single [unattributed] source. Legal will kill it unless we can [corroborate] it with documents or a second person on the record. I'm not doubting you, but we can't afford another [retraction] this year. Third, and this is minor, your [lede] is buried in paragraph four. Move the ministry's figures to the top and cut most of the background. Otherwise it's sharp, [pithy] work, and I think it could lead the business section. Call me back whenever you get this. I'll be up anyway.",
+  "tr": "Chào Minh, Grace ở ban kinh tế đây. Xin lỗi vì gọi muộn thế này, nhưng tôi vừa đọc bản nháp của anh về thương vụ cảng biển và cần lưu ý anh vài điểm trước cuộc họp buổi sáng. Thứ nhất, báo cáo của bộ đang bị cấm công bố đến trưa thứ Năm, nên dù có chuyện gì thì cũng không được đăng gì lên mạng trước thời điểm đó. Nếu mình đưa tin sớm, mình sẽ mất quyền tiếp cận nguồn tin trong nhiều tháng. Thứ hai, câu về việc nhà thầu nhận lại quả rất dễ gây bùng nổ, và hiện giờ nó chỉ dựa vào một nguồn tin giấu tên duy nhất. Bộ phận pháp lý sẽ gạt nó đi trừ khi mình chứng thực được bằng tài liệu hoặc một người thứ hai chịu đứng tên. Tôi không nghi ngờ anh, nhưng năm nay mình không thể chịu thêm một lần đính chính rút bài nữa. Thứ ba, và đây là chuyện nhỏ, câu dẫn của anh bị chôn ở đoạn thứ tư. Hãy đưa các số liệu của bộ lên đầu và cắt bớt phần lớn bối cảnh. Ngoài ra thì bài viết sắc sảo và súc tích, và tôi nghĩ nó có thể lên đầu trang kinh tế. Khi nào nghe được tin nhắn này thì gọi lại cho tôi nhé. Dù sao tôi cũng còn thức.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ɛmˈbɑrɡoʊd/",
+    "m": "bị cấm công bố trước hạn"
+   },
+   {
+    "p": "n",
+    "i": "/ˈkɪkˌbæks/",
+    "m": "tiền lại quả"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌʌnəˈtrɪbjətɪd/",
+    "m": "giấu tên, không nêu nguồn"
+   },
+   {
+    "p": "v",
+    "i": "/kəˈrɑbəˌreɪt/",
+    "m": "chứng thực, xác nhận thêm"
+   },
+   {
+    "p": "n",
+    "i": "/rɪˈtrækʃən/",
+    "m": "sự rút lại, đính chính"
+   },
+   {
+    "p": "n",
+    "i": "/lid/",
+    "m": "câu dẫn đầu bài báo"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈpɪθi/",
+    "m": "súc tích, cô đọng"
+   }
+  ]
+ },
+ {
+  "title": "Podcast: In Praise of the Correction",
+  "vi": "Podcast: Ca ngợi lời đính chính",
+  "type": "podcast",
+  "text": "Welcome to Fourth Estate, the podcast about how journalism works and why it sometimes doesn't. I'm Laura. This week I want to talk about the least glamorous corner of any newspaper, the corrections column. Most readers skip it, and many editors would rather it didn't exist. Admitting an error feels like handing ammunition to critics who already think the press is [mendacious]. Yet I'd argue the opposite. A publication that never corrects itself isn't infallible, it's simply [unaccountable]. Mistakes are inevitable when you're racing the clock, piecing events together from [hearsay], press releases and frantic phone calls. What matters is what happens next. The best newsrooms correct errors promptly and [prominently], rather than quietly editing an article and hoping nobody notices. Some even publish a regular column explaining how a story went wrong, whether a quote was [garbled] or a photo was [misattributed]. There's evidence that, far from eroding trust, this kind of [candor] tends to strengthen it. So the next time you spot a correction, don't sneer. It may well be the most honest paragraph in the paper.",
+  "tr": "Chào mừng các bạn đến với Fourth Estate, podcast về cách báo chí vận hành và vì sao đôi khi nó không vận hành được. Tôi là Laura. Tuần này tôi muốn nói về góc kém hào nhoáng nhất của bất kỳ tờ báo nào, chuyên mục đính chính. Phần lớn độc giả bỏ qua nó, và nhiều biên tập viên ước gì nó không tồn tại. Thừa nhận sai sót giống như trao thêm đạn dược cho những người chỉ trích vốn đã cho rằng báo chí dối trá. Nhưng tôi lại cho rằng điều ngược lại mới đúng. Một ấn phẩm không bao giờ tự đính chính không phải là không bao giờ sai, mà đơn giản là không chịu trách nhiệm trước ai. Sai sót là không thể tránh khỏi khi bạn chạy đua với thời gian, chắp nối sự việc từ tin đồn, thông cáo báo chí và những cuộc điện thoại cuống cuồng. Điều quan trọng là chuyện gì xảy ra tiếp theo. Những tòa soạn giỏi nhất sửa lỗi kịp thời và ở vị trí dễ thấy, thay vì lặng lẽ chỉnh sửa bài viết và mong không ai để ý. Một số nơi còn đăng một chuyên mục định kỳ giải thích một bài báo đã sai ở đâu, dù là một câu trích dẫn bị bóp méo hay một bức ảnh bị ghi sai nguồn. Có bằng chứng cho thấy sự thẳng thắn như vậy không làm xói mòn mà còn thường củng cố lòng tin. Vậy lần tới khi bạn thấy một lời đính chính, đừng cười khẩy. Rất có thể đó là đoạn văn trung thực nhất của tờ báo.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/mɛnˈdeɪʃəs/",
+    "m": "dối trá"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌʌnəˈkaʊntəbəl/",
+    "m": "không chịu trách nhiệm trước ai"
+   },
+   {
+    "p": "n",
+    "i": "/ˈhɪrˌseɪ/",
+    "m": "tin đồn, lời nghe kể lại"
+   },
+   {
+    "p": "adv",
+    "i": "/ˈprɑmənəntli/",
+    "m": "ở vị trí dễ thấy, nổi bật"
+   },
+   {
+    "p": "v",
+    "i": "/ˈɡɑrbəld/",
+    "m": "bị bóp méo, bị cắt xén sai"
+   },
+   {
+    "p": "v",
+    "i": "/ˌmɪsəˈtrɪbjətɪd/",
+    "m": "bị ghi sai nguồn"
+   },
+   {
+    "p": "n",
+    "i": "/ˈkændər/",
+    "m": "sự thẳng thắn"
+   }
+  ]
+ },
+ {
+  "title": "Interview: Confessions of a Tabloid Reporter",
+  "vi": "Phỏng vấn: Lời thú nhận của một phóng viên báo lá cải",
+  "type": "interview",
+  "sp": [
+   {
+    "n": "Nadia",
+    "g": "f"
+   },
+   {
+    "n": "Simon",
+    "g": "m"
+   }
+  ],
+  "text": "A: My guest spent eleven years at a tabloid before quitting in disgust. Simon, what finally made you walk away? B: A story about a pop singer's breakdown. We camped outside the hospital for three days, and when I saw the photos we'd run, I felt [complicit] in something ugly. A: Was that kind of [intrusion] routine? B: Utterly. We'd rifle through bins, pay informants and dress up [innuendo] as news. Every headline was designed to [titillate] rather than inform. A: Didn't you worry about being sued? B: Constantly, but the lawyers were brilliant at keeping us just this side of [libelous]. Words like allegedly and reportedly do a lot of heavy lifting. A: Some would argue readers simply get what they [crave]. B: That's the convenient defense. The papers feed people's [voyeuristic] instincts and then claim they're merely serving the public. A: Do you have any regrets about your own work? B: Plenty. I once wrote a [hatchet] job on a teacher who'd done nothing wrong. She lost her job, and I still think about her.",
+  "tr": "A: Khách mời của tôi đã làm cho một tờ báo lá cải mười một năm trước khi bỏ việc vì chán ghét. Simon, điều gì cuối cùng khiến anh rời đi? B: Một bài báo về việc một ca sĩ nhạc pop suy sụp tinh thần. Chúng tôi cắm trại bên ngoài bệnh viện suốt ba ngày, và khi tôi nhìn thấy những bức ảnh chúng tôi đã đăng, tôi thấy mình đồng lõa với một điều xấu xa. A: Kiểu xâm phạm đời tư như vậy có phải là chuyện thường ngày không? B: Hoàn toàn. Chúng tôi lục lọi thùng rác, trả tiền cho người chỉ điểm và khoác cho những lời bóng gió vỏ bọc tin tức. Mọi dòng tít đều được thiết kế để kích thích sự tò mò rẻ tiền chứ không phải để cung cấp thông tin. A: Anh không lo bị kiện sao? B: Lúc nào cũng lo, nhưng các luật sư cực giỏi trong việc giữ chúng tôi vừa đủ ở bên này lằn ranh phỉ báng. Những từ như được cho là hay theo tin đồn gánh vác rất nhiều việc. A: Có người sẽ cho rằng độc giả chỉ đơn giản nhận được thứ họ thèm muốn. B: Đó là lời bào chữa tiện lợi. Các tờ báo nuôi dưỡng bản năng tò mò soi mói của người ta rồi tuyên bố mình chỉ đang phục vụ công chúng. A: Anh có hối tiếc gì về công việc của chính mình không? B: Rất nhiều. Có lần tôi viết một bài bôi nhọ một giáo viên chẳng làm gì sai cả. Cô ấy mất việc, và đến giờ tôi vẫn nghĩ về cô ấy.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/kəmˈplɪsɪt/",
+    "m": "đồng lõa"
+   },
+   {
+    "p": "n",
+    "i": "/ɪnˈtruʒən/",
+    "m": "sự xâm phạm (đời tư)"
+   },
+   {
+    "p": "n",
+    "i": "/ˌɪnjuˈɛndoʊ/",
+    "m": "lời bóng gió, ám chỉ"
+   },
+   {
+    "p": "v",
+    "i": "/ˈtɪtəˌleɪt/",
+    "m": "kích thích tò mò rẻ tiền"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈlaɪbələs/",
+    "m": "mang tính phỉ báng"
+   },
+   {
+    "p": "v",
+    "i": "/kreɪv/",
+    "m": "thèm muốn, khao khát"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌvɔɪjəˈrɪstɪk/",
+    "m": "tò mò soi mói"
+   },
+   {
+    "p": "n",
+    "i": "/ˈhætʃɪt/",
+    "m": "(bài) bôi nhọ, đánh hội đồng"
+   }
+  ]
  }
 ]

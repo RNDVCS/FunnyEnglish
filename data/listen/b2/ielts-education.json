@@ -191,52 +191,57 @@
   ]
  },
  {
-  "title": "Lecture: The rise of online learning",
-  "vi": "Bài giảng: Sự phát triển của học trực tuyến",
+  "title": "Lecture: Learning through play",
+  "vi": "Bài giảng: Học qua vui chơi",
   "type": "lecture",
-  "text": "Good morning. Today's lecture looks at the rapid growth of online learning. Twenty years ago, [distance] learning usually meant receiving textbooks by post. Now, thanks to fast internet, students can attend live classes from almost anywhere. Supporters point out several clear advantages. Online courses tend to be cheaper, and they allow working adults to study [flexibly] around their jobs. This makes [lifelong] learning a realistic option for millions of people. Well-designed courses can also be highly [interactive], with quizzes, videos and discussion forums. However, the research also reveals some problems. Many learners find it hard to stay [motivated] without a teacher in the room, and a surprising number never finish their course. Studying alone requires a great deal of [self-discipline]. Employers, too, are sometimes unsure whether online qualifications are properly [accredited]. In the second half of the lecture, we'll consider how universities are combining online and face-to-face teaching to get the best of both.",
-  "tr": "Chào buổi sáng. Bài giảng hôm nay tìm hiểu sự phát triển nhanh chóng của việc học trực tuyến. Hai mươi năm trước, học từ xa thường có nghĩa là nhận sách giáo khoa qua đường bưu điện. Giờ đây, nhờ internet tốc độ cao, sinh viên có thể tham gia các lớp học trực tiếp từ hầu như bất cứ đâu. Những người ủng hộ chỉ ra một số ưu điểm rõ ràng. Các khóa học trực tuyến thường rẻ hơn, và chúng cho phép người lớn đang đi làm học tập linh hoạt xoay quanh công việc của mình. Điều này khiến việc học tập suốt đời trở thành lựa chọn thực tế cho hàng triệu người. Các khóa học được thiết kế tốt cũng có thể mang tính tương tác cao, với các câu đố, video và diễn đàn thảo luận. Tuy nhiên, nghiên cứu cũng cho thấy một số vấn đề. Nhiều người học thấy khó duy trì động lực khi không có giáo viên trong phòng, và một số lượng đáng ngạc nhiên không bao giờ hoàn thành khóa học. Tự học đòi hỏi rất nhiều tính kỷ luật tự giác. Các nhà tuyển dụng cũng đôi khi không chắc liệu bằng cấp trực tuyến có được công nhận chính thức hay không. Trong nửa sau của bài giảng, chúng ta sẽ xem xét cách các trường đại học kết hợp dạy trực tuyến và dạy trực tiếp để tận dụng ưu điểm của cả hai.",
+  "text": "Good morning. Today we'll look at early childhood education, and in particular at the idea of learning through play. In many countries, parents worry that their children will fall behind, so they push them to read and write as early as possible. However, a growing body of research suggests that, for children under six, play is far more [effective] than formal lessons. When children build with blocks, they develop early maths skills, such as measuring and counting. When they act out stories, they expand their [vocabulary] and learn to see things from another person's point of view. Group games teach them to take turns, [negotiate] and manage their emotions. These social skills are strong [predictors] of success later at school. Of course, play-based learning doesn't mean leaving children alone. Teachers set up activities, ask [open-ended] questions and spend time [observing] each child's progress. Critics argue that this approach is difficult to [assess]. In the second half, we'll examine that [criticism] in more detail.",
+  "tr": "Chào buổi sáng. Hôm nay chúng ta sẽ tìm hiểu về giáo dục mầm non, đặc biệt là quan điểm học qua vui chơi. Ở nhiều nước, cha mẹ lo con mình sẽ bị tụt lại phía sau, nên ép con học đọc học viết càng sớm càng tốt. Tuy nhiên, ngày càng nhiều nghiên cứu cho thấy với trẻ dưới sáu tuổi, vui chơi hiệu quả hơn nhiều so với các bài học chính quy. Khi trẻ xếp khối, các em phát triển những kỹ năng toán học ban đầu, như đo lường và đếm. Khi đóng vai kể chuyện, các em mở rộng vốn từ vựng và học cách nhìn sự việc từ góc nhìn của người khác. Các trò chơi theo nhóm dạy các em biết chờ đến lượt, thương lượng và kiểm soát cảm xúc. Những kỹ năng xã hội này là yếu tố dự báo mạnh mẽ cho sự thành công ở trường sau này. Tất nhiên, học qua vui chơi không có nghĩa là để mặc trẻ một mình. Giáo viên chuẩn bị các hoạt động, đặt những câu hỏi mở và dành thời gian quan sát sự tiến bộ của từng em. Những người phản đối cho rằng cách tiếp cận này khó đánh giá. Trong phần hai, chúng ta sẽ xem xét kỹ hơn lời phê bình đó.",
   "g": [
    {
-    "p": "n",
-    "i": "/ˈdɪstəns/",
-    "m": "khoảng cách (học từ xa)"
-   },
-   {
-    "p": "adv",
-    "i": "/ˈflɛksəbli/",
-    "m": "một cách linh hoạt"
-   },
-   {
     "p": "adj",
-    "i": "/ˈlaɪfˌlɔŋ/",
-    "m": "suốt đời"
-   },
-   {
-    "p": "adj",
-    "i": "/ˌɪntɚˈæktɪv/",
-    "m": "có tính tương tác"
-   },
-   {
-    "p": "adj",
-    "i": "/ˈmoʊtəˌveɪtɪd/",
-    "m": "có động lực"
+    "i": "/ɪˈfɛktɪv/",
+    "m": "hiệu quả"
    },
    {
     "p": "n",
-    "i": "/ˌsɛlfˈdɪsəplɪn/",
-    "m": "tính kỷ luật tự giác"
+    "i": "/voʊˈkæbjəˌlɛri/",
+    "m": "vốn từ vựng"
+   },
+   {
+    "p": "v",
+    "i": "/nɪˈɡoʊʃiˌeɪt/",
+    "m": "thương lượng"
+   },
+   {
+    "p": "n",
+    "i": "/prɪˈdɪktərz/",
+    "m": "yếu tố dự báo"
    },
    {
     "p": "adj",
-    "i": "/əˈkrɛdɪtɪd/",
-    "m": "được công nhận chính thức"
+    "i": "/ˌoʊpənˈɛndɪd/",
+    "m": "mở, không có đáp án cố định"
+   },
+   {
+    "p": "v",
+    "i": "/əbˈzɝvɪŋ/",
+    "m": "quan sát"
+   },
+   {
+    "p": "v",
+    "i": "/əˈsɛs/",
+    "m": "đánh giá"
+   },
+   {
+    "p": "n",
+    "i": "/ˈkrɪtəˌsɪzəm/",
+    "m": "lời phê bình"
    }
   ]
  },
  {
-  "title": "Booking a Private Tutor",
-  "vi": "Thuê gia sư riêng",
+  "title": "Applying for a Room in Student Halls",
+  "vi": "Đăng ký phòng ở ký túc xá sinh viên",
   "type": "enquiry",
   "sp": [
    {
@@ -248,43 +253,48 @@
     "g": "m"
    }
   ],
-  "text": "A: Bright Minds Tutoring, Emma speaking. B: Hello. I'm looking for a maths tutor for my daughter. She's fifteen, and she's been [struggling] since she changed schools. A: I'm sorry to hear that. Is she preparing for any exams? B: Yes, her end-of-year exams are in June. She understands the lessons, but she gets very anxious under [pressure]. A: That's very common. All our tutors are [qualified] teachers, and they always start with a short [assessment] to find any gaps. B: And how much does it cost? A: Thirty pounds an hour, or two hundred and fifty for a block of ten lessons. B: Can the lessons be online? A: Yes, or the tutor can come to your home. Most parents prefer [face-to-face] sessions for teenagers. B: At home would be better. She's free on Wednesday afternoons after four. A: I'll check with Mrs Harris. She's very [patient] and [experienced] with exam nerves. Could I have your address? B: Twenty-one Station Road. And my name's Tuan Le.",
-  "tr": "A: Trung tâm gia sư Bright Minds, Emma nghe đây. B: Xin chào. Tôi đang tìm gia sư toán cho con gái tôi. Cháu mười lăm tuổi, và cháu gặp khó khăn từ khi chuyển trường. A: Tôi rất tiếc khi nghe vậy. Cháu có đang ôn thi kỳ thi nào không ạ? B: Có, kỳ thi cuối năm của cháu vào tháng Sáu. Cháu hiểu bài trên lớp, nhưng rất lo lắng khi bị áp lực. A: Chuyện đó rất phổ biến. Tất cả gia sư của chúng tôi đều là giáo viên có trình độ chuyên môn, và họ luôn bắt đầu bằng một bài đánh giá ngắn để tìm ra những lỗ hổng kiến thức. B: Thế học phí là bao nhiêu? A: Ba mươi bảng một giờ, hoặc hai trăm năm mươi bảng cho một gói mười buổi. B: Có thể học trực tuyến không? A: Có, hoặc gia sư có thể đến nhà anh. Hầu hết phụ huynh thích các buổi học trực tiếp cho con tuổi thiếu niên. B: Học ở nhà thì tốt hơn. Cháu rảnh vào chiều thứ Tư sau bốn giờ. A: Tôi sẽ hỏi cô Harris. Cô ấy rất kiên nhẫn và có kinh nghiệm giúp học sinh vượt qua nỗi lo thi cử. Cho tôi xin địa chỉ của anh? B: Số hai mươi mốt đường Station. Và tôi tên là Tuấn Lê.",
+  "text": "A: University Accommodation Office, Emma speaking. B: Hi, I'm starting a master's degree in September, and I'd like to apply for a room in [halls]. A: Of course. Can I have your name? B: Tuan Nguyen. A: Thanks, Tuan. We have two halls with [vacancies]. Riverside Hall has single rooms with a private bathroom for a hundred and sixty pounds a week. B: That's a bit expensive for me. A: Then try Oak House. The rooms are [shared] between two students, and it's ninety-five a week. B: Are meals [included]? A: At Oak House, yes. You get breakfast and dinner on weekdays. B: That sounds better. How far is it from the campus? A: About fifteen minutes on foot, or five by bike. B: And what do I need to pay to [reserve] a room? A: A [deposit] of two hundred pounds, which you get back at the end of your [contract] if there's no damage. B: How long is the contract? A: Forty-one weeks. I'll email you an [application] form today.",
+  "tr": "A: Phòng Nhà ở của trường đại học, Emma xin nghe. B: Chào chị, tôi sẽ bắt đầu học thạc sĩ vào tháng Chín, và tôi muốn đăng ký một phòng ở ký túc xá. A: Tất nhiên rồi. Cho tôi xin tên anh? B: Tuấn Nguyễn. A: Cảm ơn anh Tuấn. Chúng tôi có hai khu ký túc xá còn chỗ trống. Riverside Hall có phòng đơn với phòng tắm riêng, giá một trăm sáu mươi bảng một tuần. B: Hơi đắt với tôi. A: Vậy anh thử Oak House xem. Các phòng ở đó dành cho hai sinh viên ở chung, giá chín mươi lăm bảng một tuần. B: Có bao gồm bữa ăn không ạ? A: Ở Oak House thì có. Anh được ăn sáng và ăn tối vào các ngày trong tuần. B: Nghe hợp lý hơn. Ở đó cách khuôn viên trường bao xa? A: Khoảng mười lăm phút đi bộ, hoặc năm phút đi xe đạp. B: Thế tôi cần trả bao nhiêu để giữ phòng? A: Một khoản đặt cọc hai trăm bảng, sẽ được hoàn lại khi hết hợp đồng nếu không có hư hại gì. B: Hợp đồng kéo dài bao lâu ạ? A: Bốn mươi mốt tuần. Hôm nay tôi sẽ gửi email cho anh mẫu đơn đăng ký.",
   "g": [
    {
+    "p": "n",
+    "i": "/hɔlz/",
+    "m": "ký túc xá"
+   },
+   {
+    "p": "n",
+    "i": "/ˈveɪkənsiz/",
+    "m": "chỗ trống"
+   },
+   {
     "p": "v",
-    "i": "/ˈstrʌɡəlɪŋ/",
-    "m": "gặp khó khăn, chật vật"
+    "i": "/ʃɛrd/",
+    "m": "ở chung, dùng chung"
+   },
+   {
+    "p": "v",
+    "i": "/ɪnˈkludɪd/",
+    "m": "được bao gồm"
+   },
+   {
+    "p": "v",
+    "i": "/rɪˈzɝv/",
+    "m": "đặt trước, giữ chỗ"
    },
    {
     "p": "n",
-    "i": "/ˈprɛʃɚ/",
-    "m": "áp lực"
-   },
-   {
-    "p": "adj",
-    "i": "/ˈkwɑləˌfaɪd/",
-    "m": "có trình độ chuyên môn"
+    "i": "/dɪˈpɑzɪt/",
+    "m": "tiền đặt cọc"
    },
    {
     "p": "n",
-    "i": "/əˈsɛsmənt/",
-    "m": "bài đánh giá"
+    "i": "/ˈkɑnˌtrækt/",
+    "m": "hợp đồng"
    },
    {
-    "p": "adj",
-    "i": "/ˌfeɪstəˈfeɪs/",
-    "m": "trực tiếp, mặt đối mặt"
-   },
-   {
-    "p": "adj",
-    "i": "/ˈpeɪʃənt/",
-    "m": "kiên nhẫn"
-   },
-   {
-    "p": "adj",
-    "i": "/ɪkˈspɪriənst/",
-    "m": "có kinh nghiệm"
+    "p": "n",
+    "i": "/ˌæpləˈkeɪʃən/",
+    "m": "đơn đăng ký"
    }
   ]
  }
