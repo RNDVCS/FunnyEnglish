@@ -415,5 +415,108 @@
     "m": "phục kích, bất ngờ dồn ép"
    }
   ]
+ },
+ {
+  "title": "Vlog: Forty-Eight Hours as Bait",
+  "vi": "Vlog: Bốn mươi tám giờ làm mồi nhử",
+  "type": "vlog",
+  "text": "Hey everyone, welcome back. So, two days ago I plugged a fake smart camera into my home network. It isn't really a camera. It's a [honeypot], a decoy designed to look vulnerable so that I can watch who comes knocking. And wow, they came fast. The first login attempt arrived within eleven minutes, from a server on the other side of the world, trying default passwords like admin and one two three four. Most of what you're seeing on this screen is automated junk. This bot, for instance, tried to install a [cryptojacking] script, which would quietly borrow my electricity to mine coins for somebody else. Nobody bothered with a [zero-day], because frankly, they didn't need one. The scarier moment was this one. Someone got in and immediately tried to [exfiltrate] the address book, then scanned for other devices on the network. That's the whole point of the exercise. One badly configured gadget is a doorway to everything else. So, lessons. Device [hardening] isn't glamorous, but changing passwords and updating [firmware] stops almost all of this. And no, I'm not claiming any of it was [state-sponsored]. It was just the internet being the internet.",
+  "tr": "Chào mọi người, chào mừng quay lại. Hai ngày trước mình đã cắm một chiếc camera thông minh giả vào mạng gia đình. Nó không thực sự là camera. Nó là một chiếc bẫy mạng, một mồi nhử được thiết kế trông như dễ bị tấn công để mình có thể xem ai đến gõ cửa. Và trời ơi, họ đến nhanh thật. Lần thử đăng nhập đầu tiên đến chỉ trong vòng mười một phút, từ một máy chủ ở bên kia thế giới, thử những mật khẩu mặc định như admin và một hai ba bốn. Hầu hết những gì các bạn thấy trên màn hình này là rác tự động. Ví dụ con bot này đã cố cài một đoạn mã đào tiền ảo trái phép, thứ sẽ âm thầm mượn điện nhà mình để đào coin cho người khác. Không ai buồn dùng đến lỗ hổng zero-day, vì nói thẳng ra là họ chẳng cần. Khoảnh khắc đáng sợ hơn là đây. Có người đã vào được và lập tức tìm cách lấy trộm danh bạ, rồi quét tìm các thiết bị khác trong mạng. Đó chính là mục đích của thí nghiệm này. Một thiết bị cấu hình kém là cánh cửa dẫn tới mọi thứ khác. Vậy bài học là gì. Gia cố bảo mật thiết bị không hào nhoáng gì, nhưng đổi mật khẩu và cập nhật phần mềm điều khiển sẽ chặn được gần như tất cả những chuyện này. Và không, mình không nói rằng bất kỳ vụ nào trong đó là do nhà nước bảo trợ. Đó chỉ là internet vẫn là internet mà thôi.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈhʌniˌpɑt/",
+    "m": "bẫy mạng, hệ thống mồi nhử"
+   },
+   {
+    "p": "n",
+    "i": "/ˈkrɪptoʊˌdʒækɪŋ/",
+    "m": "chiếm máy để đào tiền ảo"
+   },
+   {
+    "p": "n",
+    "i": "/ˈzɪroʊˌdeɪ/",
+    "m": "lỗ hổng chưa được vá"
+   },
+   {
+    "p": "v",
+    "i": "/ˈɛksfɪlˌtreɪt/",
+    "m": "lấy trộm dữ liệu ra ngoài"
+   },
+   {
+    "p": "n",
+    "i": "/ˈhɑrdənɪŋ/",
+    "m": "sự gia cố bảo mật"
+   },
+   {
+    "p": "n",
+    "i": "/ˈfɜrmˌwɛr/",
+    "m": "phần mềm điều khiển thiết bị"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌsteɪtˈspɑnsərd/",
+    "m": "do nhà nước bảo trợ"
+   }
+  ]
+ },
+ {
+  "title": "Debate: Hacking Your Own Insulin Pump",
+  "vi": "Tranh biện: Tự can thiệp vào máy bơm insulin của mình",
+  "type": "debate",
+  "sp": [
+   {
+    "n": "Thu",
+    "g": "f"
+   },
+   {
+    "n": "Henrik",
+    "g": "m"
+   }
+  ],
+  "text": "A: I'll argue that patients should have a legal right to modify the software running their own medical devices. My son has diabetes, and, tired of waiting for official updates, we chose to [sideload] an open-source app that links his sensor and pump into a [closed-loop] system. His nights have never been safer. B: And I'd argue that one family's success, however moving, is a poor basis for policy. These devices are regulated because a single faulty line of code can deliver a [lethal] dose. A: Yet the approved systems lag years behind. Patient communities test these algorithms openly, on thousands of users. Regulators are mistaking [lock-in] for safety. B: That's unfair. Once a phone is [rooted], every protection the manufacturer built in disappears. If something goes wrong, there's no recall and no accountability. And the same logic would soon extend to [implantable] devices like pacemakers. A: I'm not asking for blanket permission, only a framework that recognises informed consent. B: I'd welcome one, but let's not succumb to [techno-optimism]. The people who thrive on these systems are technically [literate] and well supported. The ones who struggle rarely make headlines. A: Then design the safeguards around them, rather than locking everyone out.",
+  "tr": "A: Tôi sẽ lập luận rằng bệnh nhân nên có quyền hợp pháp sửa đổi phần mềm chạy trên chính thiết bị y tế của họ. Con trai tôi bị tiểu đường, và vì mệt mỏi chờ đợi các bản cập nhật chính thức, chúng tôi đã chọn tự cài một ứng dụng mã nguồn mở kết nối cảm biến và máy bơm của cháu thành một hệ thống vòng kín. Chưa bao giờ những đêm của cháu an toàn hơn thế. B: Còn tôi sẽ lập luận rằng thành công của một gia đình, dù cảm động đến đâu, cũng là nền tảng kém cho chính sách. Những thiết bị này được quản lý chặt vì chỉ một dòng mã lỗi cũng có thể bơm ra một liều gây chết người. A: Thế nhưng các hệ thống được phê duyệt lại chậm hơn nhiều năm. Cộng đồng bệnh nhân kiểm thử các thuật toán này công khai, trên hàng nghìn người dùng. Các nhà quản lý đang nhầm sự trói buộc vào nhà sản xuất với sự an toàn. B: Như vậy là không công bằng. Một khi điện thoại đã bị bẻ khóa quyền quản trị, mọi lớp bảo vệ mà nhà sản xuất cài sẵn đều biến mất. Nếu có sự cố, sẽ không có thu hồi và không ai chịu trách nhiệm. Và cùng logic đó chẳng mấy chốc sẽ lan sang cả các thiết bị cấy ghép như máy tạo nhịp tim. A: Tôi không xin một sự cho phép tràn lan, chỉ xin một khuôn khổ công nhận sự đồng thuận có hiểu biết. B: Tôi hoan nghênh một khuôn khổ như vậy, nhưng đừng sa vào chủ nghĩa lạc quan công nghệ. Những người hưởng lợi từ các hệ thống này đều am hiểu kỹ thuật và được hỗ trợ tốt. Những người gặp khó khăn hiếm khi lên báo. A: Vậy thì hãy thiết kế các biện pháp bảo vệ xoay quanh họ, thay vì khóa cửa với tất cả mọi người.",
+  "g": [
+   {
+    "p": "v",
+    "i": "/ˈsaɪdˌloʊd/",
+    "m": "tự cài ứng dụng ngoài kho chính thức"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌkloʊzdˈlup/",
+    "m": "vòng kín, tự điều chỉnh"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈliθəl/",
+    "m": "gây chết người"
+   },
+   {
+    "p": "n",
+    "i": "/ˈlɑkˌɪn/",
+    "m": "sự trói buộc vào nhà cung cấp"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈrutɪd/",
+    "m": "đã bẻ khóa quyền quản trị"
+   },
+   {
+    "p": "adj",
+    "i": "/ɪmˈplæntəbəl/",
+    "m": "có thể cấy ghép"
+   },
+   {
+    "p": "n",
+    "i": "/ˌtɛknoʊˈɑptəˌmɪzəm/",
+    "m": "sự lạc quan về công nghệ"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈlɪtərət/",
+    "m": "am hiểu, thành thạo"
+   }
+  ]
  }
 ]

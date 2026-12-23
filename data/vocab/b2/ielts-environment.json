@@ -398,5 +398,405 @@
   "m": "ý thức bảo vệ môi trường",
   "e": "Schools play a key role in raising environmental awareness.",
   "t": "Trường học đóng vai trò then chốt trong việc nâng cao ý thức bảo vệ môi trường."
+ },
+ {
+  "w": "composting",
+  "p": "n",
+  "i": "/ˈkɑːmpoʊstɪŋ/",
+  "m": "việc ủ phân hữu cơ",
+  "e": "Composting kitchen waste reduces the amount of rubbish sent to landfill.",
+  "t": "Ủ phân từ rác nhà bếp giúp giảm lượng rác đưa đến bãi chôn lấp."
+ },
+ {
+  "w": "incinerator",
+  "p": "n",
+  "i": "/ɪnˈsɪnəreɪtər/",
+  "m": "lò đốt rác",
+  "e": "Residents protested against plans to build a new incinerator nearby.",
+  "t": "Cư dân phản đối kế hoạch xây một lò đốt rác mới gần đó."
+ },
+ {
+  "w": "halve",
+  "p": "v",
+  "i": "/hæv/",
+  "m": "giảm một nửa",
+  "e": "The city aims to halve its carbon emissions within ten years.",
+  "t": "Thành phố đặt mục tiêu giảm một nửa lượng khí thải các-bon trong mười năm."
+ },
+ {
+  "w": "adverse",
+  "p": "adj",
+  "i": "/ædˈvɝːs/",
+  "m": "bất lợi, có hại",
+  "e": "Air pollution has adverse effects on the health of children.",
+  "t": "Ô nhiễm không khí có tác động bất lợi đến sức khỏe của trẻ em."
+ },
+ {
+  "w": "outweigh",
+  "p": "v",
+  "i": "/ˌaʊtˈweɪ/",
+  "m": "lớn hơn, trội hơn",
+  "e": "The long-term benefits of solar power outweigh the initial costs.",
+  "t": "Lợi ích lâu dài của điện mặt trời lớn hơn chi phí ban đầu."
+ },
+ {
+  "w": "combat",
+  "p": "v",
+  "i": "/kəmˈbæt/",
+  "m": "chống lại, đấu tranh với",
+  "e": "Governments must work together to combat climate change.",
+  "t": "Các chính phủ phải hợp tác để chống lại biến đổi khí hậu."
+ },
+ {
+  "w": "halt",
+  "p": "v",
+  "i": "/hɔːlt/",
+  "m": "chặn đứng, làm ngừng lại",
+  "e": "Urgent action is needed to halt the loss of wildlife.",
+  "t": "Cần hành động khẩn cấp để chặn đứng sự suy giảm động vật hoang dã."
+ },
+ {
+  "w": "carpooling",
+  "p": "n",
+  "i": "/ˈkɑːrpuːlɪŋ/",
+  "m": "việc đi chung xe",
+  "e": "Carpooling cuts traffic and saves commuters money on fuel.",
+  "t": "Đi chung xe giúp giảm ùn tắc và tiết kiệm tiền xăng cho người đi làm."
+ },
+ {
+  "w": "long-lasting",
+  "p": "adj",
+  "i": "/ˌlɔːŋˈlæstɪŋ/",
+  "m": "lâu dài, kéo dài",
+  "e": "The oil spill caused long-lasting damage to the coastline.",
+  "t": "Vụ tràn dầu gây ra thiệt hại lâu dài cho bờ biển."
+ },
+ {
+  "w": "litterbug",
+  "p": "n",
+  "i": "/ˈlɪtərbʌɡ/",
+  "m": "người xả rác bừa bãi",
+  "e": "Any litterbug caught dropping rubbish in the park will be fined.",
+  "t": "Bất kỳ ai xả rác bừa bãi trong công viên bị bắt gặp sẽ bị phạt."
+ },
+ {
+  "w": "salvage",
+  "p": "v",
+  "i": "/ˈsælvɪdʒ/",
+  "m": "tận dụng lại, cứu vớt",
+  "e": "Volunteers salvage old furniture so that it is not thrown away.",
+  "t": "Các tình nguyện viên tận dụng đồ nội thất cũ để chúng không bị vứt đi."
+ },
+ {
+  "w": "decomposition",
+  "p": "n",
+  "i": "/ˌdiːkɑːmpəˈzɪʃən/",
+  "m": "sự phân hủy",
+  "e": "Plastic bags resist decomposition for hundreds of years.",
+  "t": "Túi ni lông khó bị phân hủy trong hàng trăm năm."
+ },
+ {
+  "w": "manure",
+  "p": "n",
+  "i": "/məˈnʊr/",
+  "m": "phân chuồng",
+  "e": "Many organic farmers use animal manure instead of chemicals.",
+  "t": "Nhiều nông dân hữu cơ dùng phân chuồng thay cho hóa chất."
+ },
+ {
+  "w": "insecticide",
+  "p": "n",
+  "i": "/ɪnˈsektɪsaɪd/",
+  "m": "thuốc diệt côn trùng",
+  "e": "Heavy insecticide use has been linked to the decline of bees.",
+  "t": "Việc dùng nhiều thuốc diệt côn trùng có liên quan đến sự suy giảm loài ong."
+ },
+ {
+  "w": "eco-warrior",
+  "p": "n",
+  "i": "/ˈiːkoʊ ˌwɔːriər/",
+  "m": "chiến binh bảo vệ môi trường",
+  "e": "She became an eco-warrior after seeing the polluted river.",
+  "t": "Cô ấy trở thành chiến binh bảo vệ môi trường sau khi thấy dòng sông bị ô nhiễm."
+ },
+ {
+  "w": "gas-guzzling",
+  "p": "adj",
+  "i": "/ˈɡæsˌɡʌzlɪŋ/",
+  "m": "ngốn nhiều xăng",
+  "e": "Many families are replacing gas-guzzling cars with smaller models.",
+  "t": "Nhiều gia đình đang thay những chiếc xe ngốn xăng bằng các mẫu xe nhỏ hơn."
+ },
+ {
+  "w": "e-bike",
+  "p": "n",
+  "i": "/ˈiː baɪk/",
+  "m": "xe đạp điện",
+  "e": "Commuting by e-bike is cheaper and cleaner than driving.",
+  "t": "Đi làm bằng xe đạp điện rẻ hơn và sạch hơn lái ô tô."
+ },
+ {
+  "w": "drought-prone",
+  "p": "adj",
+  "i": "/ˈdraʊt proʊn/",
+  "m": "dễ bị hạn hán",
+  "e": "Farmers in drought-prone areas need crops that use less water.",
+  "t": "Nông dân ở vùng dễ bị hạn hán cần các loại cây trồng tốn ít nước hơn."
+ },
+ {
+  "w": "single-use plastics",
+  "p": "n",
+  "i": "/ˌsɪŋɡəl juːs ˈplæstɪks/",
+  "m": "nhựa dùng một lần",
+  "e": "Many countries have banned single-use plastics such as straws.",
+  "t": "Nhiều nước đã cấm nhựa dùng một lần như ống hút."
+ },
+ {
+  "w": "landfill site",
+  "p": "n",
+  "i": "/ˈlændfɪl saɪt/",
+  "m": "bãi chôn lấp rác",
+  "e": "The local landfill site will be full within five years.",
+  "t": "Bãi chôn lấp rác ở địa phương sẽ đầy trong vòng năm năm."
+ },
+ {
+  "w": "air pollution",
+  "p": "n",
+  "i": "/ˈer pəˌluːʃən/",
+  "m": "ô nhiễm không khí",
+  "e": "Air pollution is a serious problem in many large cities.",
+  "t": "Ô nhiễm không khí là một vấn đề nghiêm trọng ở nhiều thành phố lớn."
+ },
+ {
+  "w": "toxic waste",
+  "p": "n",
+  "i": "/ˌtɑːksɪk ˈweɪst/",
+  "m": "chất thải độc hại",
+  "e": "The factory was fined for dumping toxic waste into the river.",
+  "t": "Nhà máy bị phạt vì đổ chất thải độc hại xuống sông."
+ },
+ {
+  "w": "electric vehicle",
+  "p": "n",
+  "i": "/ɪˌlektrɪk ˈviːəkəl/",
+  "m": "xe điện",
+  "e": "The government offers lower taxes to anyone who buys an electric vehicle.",
+  "t": "Chính phủ giảm thuế cho bất kỳ ai mua xe điện."
+ },
+ {
+  "w": "cut down on",
+  "p": "v",
+  "i": "/ˌkʌt ˈdaʊn ɑːn/",
+  "m": "cắt giảm (lượng dùng)",
+  "e": "We should all cut down on the amount of plastic we use.",
+  "t": "Tất cả chúng ta nên cắt giảm lượng nhựa mình sử dụng."
+ },
+ {
+  "w": "wake-up call",
+  "p": "n",
+  "i": "/ˈweɪk ʌp ˌkɔːl/",
+  "m": "hồi chuông cảnh tỉnh",
+  "e": "The floods were a wake-up call for the whole region.",
+  "t": "Trận lũ là hồi chuông cảnh tỉnh cho cả khu vực."
+ },
+ {
+  "w": "hazy",
+  "p": "adj",
+  "i": "/ˈheɪzi/",
+  "m": "mù khói, mờ mịt",
+  "e": "On hazy days the city skyline almost disappears.",
+  "t": "Vào những ngày mù khói, đường chân trời thành phố gần như biến mất."
+ },
+ {
+  "w": "murky",
+  "p": "adj",
+  "i": "/ˈmɝːki/",
+  "m": "đục ngầu",
+  "e": "Waste from the factory turned the river murky and brown.",
+  "t": "Chất thải từ nhà máy làm dòng sông đục ngầu và chuyển màu nâu."
+ },
+ {
+  "w": "eco-minded",
+  "p": "adj",
+  "i": "/ˌiːkoʊ ˈmaɪndɪd/",
+  "m": "có ý thức bảo vệ môi trường",
+  "e": "Eco-minded shoppers often bring their own bags to the supermarket.",
+  "t": "Người mua sắm có ý thức môi trường thường mang túi riêng đến siêu thị."
+ },
+ {
+  "w": "wildlife-friendly",
+  "p": "adj",
+  "i": "/ˈwaɪldlaɪf ˌfrendli/",
+  "m": "thân thiện với động vật hoang dã",
+  "e": "The council is planting wildlife-friendly gardens along the main road.",
+  "t": "Chính quyền địa phương đang trồng những khu vườn thân thiện với động vật hoang dã dọc đường chính."
+ },
+ {
+  "w": "whaling",
+  "p": "n",
+  "i": "/ˈweɪlɪŋ/",
+  "m": "nghề săn cá voi",
+  "e": "Commercial whaling has pushed several species close to extinction.",
+  "t": "Săn cá voi thương mại đã đẩy nhiều loài đến gần bờ tuyệt chủng."
+ },
+ {
+  "w": "wastewater",
+  "p": "n",
+  "i": "/ˈweɪstˌwɔːtər/",
+  "m": "nước thải",
+  "e": "Untreated wastewater from homes often flows straight into the sea.",
+  "t": "Nước thải chưa qua xử lý từ các hộ gia đình thường chảy thẳng ra biển."
+ },
+ {
+  "w": "environmentally",
+  "p": "adv",
+  "i": "/ɪnˌvaɪrənˈmentəli/",
+  "m": "về mặt môi trường",
+  "e": "Flying is one of the most environmentally damaging ways to travel.",
+  "t": "Đi máy bay là một trong những cách di chuyển gây hại nhất cho môi trường."
+ },
+ {
+  "w": "wastefully",
+  "p": "adv",
+  "i": "/ˈweɪstfəli/",
+  "m": "một cách lãng phí",
+  "e": "Rich countries use water and energy far too wastefully.",
+  "t": "Các nước giàu sử dụng nước và năng lượng quá lãng phí."
+ },
+ {
+  "w": "responsibly",
+  "p": "adv",
+  "i": "/rɪˈspɑːnsəbli/",
+  "m": "một cách có trách nhiệm",
+  "e": "Tourists should behave responsibly when they visit coral reefs.",
+  "t": "Khách du lịch nên cư xử có trách nhiệm khi tham quan các rạn san hô."
+ },
+ {
+  "w": "wind-powered",
+  "p": "adj",
+  "i": "/ˈwɪnd ˌpaʊərd/",
+  "m": "chạy bằng sức gió",
+  "e": "The island now gets most of its electricity from wind-powered turbines.",
+  "t": "Hòn đảo hiện lấy phần lớn điện năng từ các tua-bin chạy bằng sức gió."
+ },
+ {
+  "w": "polystyrene",
+  "p": "n",
+  "i": "/ˌpɑːliˈstaɪriːn/",
+  "m": "nhựa xốp, mút xốp",
+  "e": "Takeaway food often comes in polystyrene boxes that are hard to recycle.",
+  "t": "Đồ ăn mang đi thường được đựng trong hộp xốp khó tái chế."
+ },
+ {
+  "w": "sustain",
+  "p": "v",
+  "i": "/səˈsteɪn/",
+  "m": "duy trì, chịu đựng được",
+  "e": "The planet cannot sustain this level of consumption for long.",
+  "t": "Trái Đất không thể duy trì mức tiêu dùng này lâu dài."
+ },
+ {
+  "w": "microbead",
+  "p": "n",
+  "i": "/ˈmaɪkroʊbiːd/",
+  "m": "hạt vi nhựa (trong mỹ phẩm)",
+  "e": "Each microbead in a face wash can end up in the ocean.",
+  "t": "Mỗi hạt vi nhựa trong sữa rửa mặt đều có thể trôi ra đại dương."
+ },
+ {
+  "w": "trafficker",
+  "p": "n",
+  "i": "/ˈtræfɪkər/",
+  "m": "kẻ buôn lậu (động vật, hàng cấm)",
+  "e": "Police arrested a wildlife trafficker carrying rare turtles.",
+  "t": "Cảnh sát bắt giữ một kẻ buôn lậu động vật hoang dã mang theo rùa quý hiếm."
+ },
+ {
+  "w": "tree-hugger",
+  "p": "n",
+  "i": "/ˈtriː ˌhʌɡər/",
+  "m": "người mê bảo vệ môi trường (đùa)",
+  "e": "He was proud to be called a tree-hugger by his friends.",
+  "t": "Anh ấy tự hào khi bị bạn bè gọi là kẻ mê bảo vệ cây xanh."
+ },
+ {
+  "w": "carbon-free",
+  "p": "adj",
+  "i": "/ˌkɑːrbən ˈfriː/",
+  "m": "không phát thải các-bon",
+  "e": "The country plans to have a carbon-free power supply by mid-century.",
+  "t": "Quốc gia này dự định có nguồn điện không phát thải các-bon vào giữa thế kỷ."
+ },
+ {
+  "w": "gasoline",
+  "p": "n",
+  "i": "/ˈɡæsəliːn/",
+  "m": "xăng",
+  "e": "Rising gasoline prices have encouraged more people to cycle.",
+  "t": "Giá xăng tăng đã khuyến khích nhiều người đạp xe hơn."
+ },
+ {
+  "w": "power station",
+  "p": "n",
+  "i": "/ˈpaʊər ˌsteɪʃən/",
+  "m": "nhà máy điện",
+  "e": "The old coal power station will close next year.",
+  "t": "Nhà máy nhiệt điện than cũ sẽ đóng cửa vào năm sau."
+ },
+ {
+  "w": "organic farming",
+  "p": "n",
+  "i": "/ɔːrˌɡænɪk ˈfɑːrmɪŋ/",
+  "m": "canh tác hữu cơ",
+  "e": "Organic farming avoids the use of artificial pesticides.",
+  "t": "Canh tác hữu cơ tránh sử dụng thuốc trừ sâu nhân tạo."
+ },
+ {
+  "w": "melting ice caps",
+  "p": "n",
+  "i": "/ˌmeltɪŋ ˈaɪs kæps/",
+  "m": "băng ở hai cực tan chảy",
+  "e": "Melting ice caps are causing sea levels to rise.",
+  "t": "Băng ở hai cực tan chảy đang khiến mực nước biển dâng cao."
+ },
+ {
+  "w": "wipe out",
+  "p": "v",
+  "i": "/ˌwaɪp ˈaʊt/",
+  "m": "xóa sổ, tiêu diệt hoàn toàn",
+  "e": "A single disease could wipe out the entire frog population.",
+  "t": "Chỉ một căn bệnh cũng có thể xóa sổ toàn bộ quần thể ếch."
+ },
+ {
+  "w": "fish stocks",
+  "p": "n",
+  "i": "/ˈfɪʃ stɑːks/",
+  "m": "trữ lượng cá",
+  "e": "Fish stocks in the region have fallen sharply.",
+  "t": "Trữ lượng cá trong khu vực đã giảm mạnh."
+ },
+ {
+  "w": "upward trend",
+  "p": "n",
+  "i": "/ˌʌpwərd ˈtrend/",
+  "m": "xu hướng tăng",
+  "e": "The chart shows an upward trend in global temperatures.",
+  "t": "Biểu đồ cho thấy xu hướng tăng của nhiệt độ toàn cầu."
+ },
+ {
+  "w": "government intervention",
+  "p": "n",
+  "i": "/ˌɡʌvərnmənt ˌɪntərˈvenʃən/",
+  "m": "sự can thiệp của chính phủ",
+  "e": "Some argue that only government intervention can reduce pollution.",
+  "t": "Một số người cho rằng chỉ sự can thiệp của chính phủ mới giảm được ô nhiễm."
+ },
+ {
+  "w": "at stake",
+  "p": "phr",
+  "i": "/æt ˈsteɪk/",
+  "m": "bị đe dọa, đang lâm nguy",
+  "e": "The future of our planet is at stake.",
+  "t": "Tương lai của hành tinh chúng ta đang bị đe dọa."
  }
 ]

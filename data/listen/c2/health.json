@@ -405,5 +405,103 @@
     "m": "tái phát, sa vào lại"
    }
   ]
+ },
+ {
+  "title": "Documentary: The Coordinator Who Asks the Hardest Question",
+  "vi": "Phim tài liệu: Người điều phối đặt câu hỏi khó nhất",
+  "type": "documentary",
+  "text": "It is past midnight on the neurosurgical ward, and the only sound is the steady sigh of a [ventilator]. In bed four lies a man of thirty-eight, a motorbike courier who suffered a catastrophic brain [hemorrhage] two days ago. His [neurosurgeon] has done everything possible. This afternoon, two independent teams confirmed that he is [brain-dead]. Machines are now keeping his heart beating, and somewhere in the corridor his family is waiting for news they already half know. This is where Ha comes in. For eleven years she has coordinated organ donation at this hospital, and she is about to have the conversation most doctors dread. She does not rush. She explains, gently and more than once, that the [life-sustaining] equipment cannot bring him back. Only later does she raise the possibility that his kidneys, his liver and even his [cornea] tissue might give strangers a future. In a country where donation is still rare, refusals are common, and Ha never argues. Tonight, after a long silence, his mother says yes. Within hours, a [renal] transplant team is on its way from Ho Chi Minh City.",
+  "tr": "Đã quá nửa đêm ở khoa phẫu thuật thần kinh, và âm thanh duy nhất là tiếng thở đều đều của một chiếc máy thở. Trên giường số bốn là một người đàn ông ba mươi tám tuổi, một người giao hàng bằng xe máy bị xuất huyết não nghiêm trọng hai ngày trước. Bác sĩ phẫu thuật thần kinh của anh đã làm mọi điều có thể. Chiều nay, hai nhóm bác sĩ độc lập đã xác nhận anh bị chết não. Giờ đây máy móc đang giữ cho tim anh đập, và đâu đó ngoài hành lang, gia đình anh đang chờ một tin mà họ đã lờ mờ đoán được. Đây là lúc chị Hà xuất hiện. Suốt mười một năm, chị điều phối việc hiến tạng tại bệnh viện này, và chị sắp bước vào cuộc trò chuyện mà hầu hết các bác sĩ đều sợ. Chị không vội vàng. Chị giải thích, nhẹ nhàng và nhiều lần, rằng các thiết bị duy trì sự sống không thể đưa anh trở lại. Mãi sau đó chị mới gợi ra khả năng rằng thận, gan và cả mô giác mạc của anh có thể trao cho những người xa lạ một tương lai. Ở một đất nước mà việc hiến tạng vẫn còn hiếm, lời từ chối là chuyện thường, và chị Hà không bao giờ tranh cãi. Đêm nay, sau một khoảng lặng dài, mẹ anh đồng ý. Chỉ trong vài giờ, một đội ghép thận đã lên đường từ Thành phố Hồ Chí Minh.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈvɛntəˌleɪtər/",
+    "m": "máy thở"
+   },
+   {
+    "p": "n",
+    "i": "/ˈhɛmərɪdʒ/",
+    "m": "sự xuất huyết"
+   },
+   {
+    "p": "n",
+    "i": "/ˈnʊroʊˌsɝdʒən/",
+    "m": "bác sĩ phẫu thuật thần kinh"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈbreɪnˌdɛd/",
+    "m": "chết não"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈlaɪfsəˌsteɪnɪŋ/",
+    "m": "duy trì sự sống"
+   },
+   {
+    "p": "n",
+    "i": "/ˈkɔrniə/",
+    "m": "giác mạc"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈrinəl/",
+    "m": "thuộc về thận"
+   }
+  ]
+ },
+ {
+  "title": "Phone Call: The Travel Clinic Before Fieldwork in Mozambique",
+  "vi": "Cuộc gọi: Gọi phòng khám du lịch trước chuyến thực địa ở Mozambique",
+  "type": "phone",
+  "sp": [
+   {
+    "n": "Gabriel",
+    "g": "m"
+   },
+   {
+    "n": "Nurse Thanh",
+    "g": "f"
+   }
+  ],
+  "text": "A: Hello, is that the travel clinic? My name's Gabriel Nguyen. I'm flying to northern Mozambique in three weeks for fieldwork, and I've no idea what I need. B: Three weeks is cutting it fine, but it's manageable. Will you be in a rural area? A: Very. We're camping by a river for two months. B: Then malaria is the main concern. I'd recommend daily tablets as [prophylaxis], starting a couple of days before you leave. Dengue is also [mosquito-borne], so pack a strong repellent and cover up at dusk. A: Sorry, you're breaking up. Starting when? B: A couple of days before departure. Cholera and typhoid are both [waterborne], so filter or boil everything you drink. Are you on any regular medication? A: Just one, for rheumatoid arthritis. It dampens my immune system. B: That matters. It means you're [immunosuppressed], so certain live vaccines may be unsafe, and your [susceptibility] to infection generally is higher. Have you ever had [anaphylaxis] after an injection? A: Never. B: Good. And when was your last [tetanus] jab? A: Honestly, probably at school. B: Then you'll need a booster as well. Can you come in on Thursday morning? I'll text you the address and a checklist.",
+  "tr": "A: A lô, có phải phòng khám du lịch không ạ? Tôi tên là Gabriel Nguyễn. Ba tuần nữa tôi bay sang miền bắc Mozambique để đi thực địa, và tôi hoàn toàn không biết mình cần chuẩn bị gì. B: Ba tuần là hơi sát nút, nhưng vẫn xoay xở được. Anh sẽ ở vùng nông thôn à? A: Rất hẻo lánh. Chúng tôi cắm trại bên một con sông trong hai tháng. B: Vậy thì sốt rét là mối lo chính. Tôi khuyên anh uống thuốc hằng ngày để dự phòng, bắt đầu vài ngày trước khi đi. Sốt xuất huyết cũng lây truyền qua muỗi, nên hãy mang theo thuốc chống muỗi loại mạnh và mặc kín khi chạng vạng. A: Xin lỗi, tiếng bị ngắt quãng. Bắt đầu khi nào ạ? B: Vài ngày trước khi khởi hành. Bệnh tả và thương hàn đều lây qua đường nước, nên hãy lọc hoặc đun sôi mọi thứ anh uống. Anh có đang dùng thuốc gì thường xuyên không? A: Chỉ một loại thôi, cho bệnh viêm khớp dạng thấp. Nó làm giảm hệ miễn dịch của tôi. B: Điều đó quan trọng đấy. Nghĩa là anh bị suy giảm miễn dịch, nên một số vắc-xin sống có thể không an toàn, và nhìn chung anh dễ bị nhiễm trùng hơn. Anh đã từng bị sốc phản vệ sau khi tiêm chưa? A: Chưa bao giờ. B: Tốt. Thế lần cuối anh tiêm phòng uốn ván là khi nào? A: Thật lòng thì chắc là hồi còn đi học. B: Vậy anh cũng cần tiêm nhắc lại. Sáng thứ Năm anh đến được không? Tôi sẽ nhắn tin cho anh địa chỉ và một danh sách cần chuẩn bị.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˌproʊfəˈlæksɪs/",
+    "m": "sự dự phòng bệnh"
+   },
+   {
+    "p": "adj",
+    "i": "/məˈskitoʊˌbɔrn/",
+    "m": "lây truyền qua muỗi"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈwɔtərˌbɔrn/",
+    "m": "lây qua đường nước"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌɪmjənoʊsəˈprɛst/",
+    "m": "bị suy giảm miễn dịch"
+   },
+   {
+    "p": "n",
+    "i": "/səˌsɛptəˈbɪləti/",
+    "m": "tính dễ mắc bệnh"
+   },
+   {
+    "p": "n",
+    "i": "/ˌænəfəˈlæksɪs/",
+    "m": "sốc phản vệ"
+   },
+   {
+    "p": "n",
+    "i": "/ˈtɛtənəs/",
+    "m": "bệnh uốn ván"
+   }
+  ]
  }
 ]

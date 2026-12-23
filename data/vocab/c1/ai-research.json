@@ -398,5 +398,245 @@
   "m": "suy luận vật lý",
   "e": "Stacking blocks safely requires physical reasoning about balance and weight.",
   "t": "Xếp chồng các khối an toàn đòi hỏi suy luận vật lý về cân bằng và trọng lượng."
+ },
+ {
+  "w": "sim-to-real",
+  "p": "adj",
+  "i": "/ˌsɪm tə ˈril/",
+  "m": "từ mô phỏng sang thực tế",
+  "e": "Sim-to-real methods let skills learned in simulation work on physical robots.",
+  "t": "Các phương pháp chuyển từ mô phỏng sang thực tế giúp kỹ năng học trong mô phỏng hoạt động trên robot thật."
+ },
+ {
+  "w": "multi-agent",
+  "p": "adj",
+  "i": "/ˌmʌlti ˈeɪdʒənt/",
+  "m": "đa tác tử",
+  "e": "In multi-agent settings, each robot must predict what the others will do.",
+  "t": "Trong môi trường đa tác tử, mỗi robot phải dự đoán những robot khác sẽ làm gì."
+ },
+ {
+  "w": "dexterous",
+  "p": "adj",
+  "i": "/ˈdɛkstərəs/",
+  "m": "khéo léo (đôi tay)",
+  "e": "A dexterous robot hand can turn a key or button a shirt.",
+  "t": "Một bàn tay robot khéo léo có thể vặn chìa khóa hoặc cài khuy áo."
+ },
+ {
+  "w": "odometry",
+  "p": "n",
+  "i": "/oʊˈdɑmətri/",
+  "m": "phép đo hành trình (ước tính quãng đi)",
+  "e": "Wheel odometry slowly drifts, so the robot also relies on cameras.",
+  "t": "Phép đo hành trình bằng bánh xe dần bị sai lệch, nên robot còn dựa vào camera."
+ },
+ {
+  "w": "egocentric",
+  "p": "adj",
+  "i": "/ˌiɡoʊˈsɛntrɪk/",
+  "m": "từ góc nhìn thứ nhất",
+  "e": "Egocentric video is filmed from the point of view of the wearer.",
+  "t": "Video góc nhìn thứ nhất được quay từ điểm nhìn của người đeo máy."
+ },
+ {
+  "w": "analogy",
+  "p": "n",
+  "i": "/əˈnælədʒi/",
+  "m": "phép loại suy",
+  "e": "Solving an analogy means spotting the shared structure of two situations.",
+  "t": "Giải một phép loại suy nghĩa là nhận ra cấu trúc chung của hai tình huống."
+ },
+ {
+  "w": "transferability",
+  "p": "n",
+  "i": "/trænsˌfɝəˈbɪləti/",
+  "m": "khả năng chuyển giao",
+  "e": "The team measured the transferability of features across very different tasks.",
+  "t": "Nhóm đã đo khả năng chuyển giao của các đặc trưng giữa những nhiệm vụ rất khác nhau."
+ },
+ {
+  "w": "goal-conditioned",
+  "p": "adj",
+  "i": "/ˈɡoʊl kənˌdɪʃənd/",
+  "m": "có điều kiện theo mục tiêu",
+  "e": "A goal-conditioned policy can reach whatever target position we give it.",
+  "t": "Một chính sách có điều kiện theo mục tiêu có thể đến bất kỳ vị trí đích nào ta đưa ra."
+ },
+ {
+  "w": "neuromorphic",
+  "p": "adj",
+  "i": "/ˌnʊroʊˈmɔrfɪk/",
+  "m": "mô phỏng cấu trúc thần kinh",
+  "e": "Neuromorphic chips send signals in short bursts, much like real neurons.",
+  "t": "Chip mô phỏng thần kinh gửi tín hiệu thành từng đợt ngắn, rất giống nơ-ron thật."
+ },
+ {
+  "w": "object-centric",
+  "p": "adj",
+  "i": "/ˈɑbdʒɛkt ˌsɛntrɪk/",
+  "m": "lấy vật thể làm trung tâm",
+  "e": "Object-centric models describe a scene as a set of separate things.",
+  "t": "Các mô hình lấy vật thể làm trung tâm mô tả một cảnh như tập hợp những vật riêng biệt."
+ },
+ {
+  "w": "replan",
+  "p": "v",
+  "i": "/riˈplæn/",
+  "m": "lập lại kế hoạch",
+  "e": "When a door is locked, the agent must quickly replan its route.",
+  "t": "Khi một cánh cửa bị khóa, tác tử phải nhanh chóng lập lại lộ trình."
+ },
+ {
+  "w": "subtask",
+  "p": "n",
+  "i": "/ˈsʌbˌtæsk/",
+  "m": "nhiệm vụ con",
+  "e": "Each subtask, like washing the cup, is easier to learn alone.",
+  "t": "Mỗi nhiệm vụ con, như rửa cốc, dễ học hơn khi tách riêng."
+ },
+ {
+  "w": "anthropomorphism",
+  "p": "n",
+  "i": "/ˌænθrəpəˈmɔrˌfɪzəm/",
+  "m": "nhân cách hóa (gán tính người cho máy)",
+  "e": "Anthropomorphism makes people believe a chatbot has real feelings.",
+  "t": "Xu hướng nhân cách hóa khiến người ta tin rằng chatbot có cảm xúc thật."
+ },
+ {
+  "w": "reward shaping",
+  "p": "n",
+  "i": "/rɪˈwɔrd ˌʃeɪpɪŋ/",
+  "m": "định hình phần thưởng",
+  "e": "Reward shaping gives the agent small hints on the way to the goal.",
+  "t": "Định hình phần thưởng cho tác tử những gợi ý nhỏ trên đường đến mục tiêu."
+ },
+ {
+  "w": "sparse reward",
+  "p": "n",
+  "i": "/ˈspɑrs rɪˈwɔrd/",
+  "m": "phần thưởng thưa",
+  "e": "With a sparse reward, the robot only learns when it finally succeeds.",
+  "t": "Với phần thưởng thưa, robot chỉ học được khi cuối cùng nó thành công."
+ },
+ {
+  "w": "curriculum learning",
+  "p": "n",
+  "i": "/kəˈrɪkjələm ˌlɝnɪŋ/",
+  "m": "học theo lộ trình từ dễ đến khó",
+  "e": "Curriculum learning starts with easy tasks and slowly makes them harder.",
+  "t": "Học theo lộ trình bắt đầu từ nhiệm vụ dễ rồi dần dần làm chúng khó hơn."
+ },
+ {
+  "w": "domain randomization",
+  "p": "n",
+  "i": "/doʊˈmeɪn ˌrændəməˈzeɪʃən/",
+  "m": "ngẫu nhiên hóa miền",
+  "e": "Domain randomization changes colors and lighting so the robot copes with reality.",
+  "t": "Ngẫu nhiên hóa miền thay đổi màu sắc và ánh sáng để robot đối phó được với thực tế."
+ },
+ {
+  "w": "tree search",
+  "p": "n",
+  "i": "/ˈtri ˌsɝtʃ/",
+  "m": "tìm kiếm trên cây",
+  "e": "Tree search lets the program look many moves ahead before choosing.",
+  "t": "Tìm kiếm trên cây cho phép chương trình nhìn trước nhiều nước đi trước khi chọn."
+ },
+ {
+  "w": "inverse reinforcement learning",
+  "p": "n",
+  "i": "/ˈɪnvɝs ˌriɪnˈfɔrsmənt ˈlɝnɪŋ/",
+  "m": "học tăng cường ngược",
+  "e": "Inverse reinforcement learning infers the goal from watching an expert act.",
+  "t": "Học tăng cường ngược suy ra mục tiêu bằng cách quan sát một chuyên gia hành động."
+ },
+ {
+  "w": "emergent behavior",
+  "p": "n",
+  "i": "/ɪˈmɝdʒənt bɪˈheɪvjɚ/",
+  "m": "hành vi tự nảy sinh",
+  "e": "The hide and seek agents showed emergent behavior that nobody had programmed.",
+  "t": "Các tác tử chơi trốn tìm thể hiện hành vi tự nảy sinh mà không ai lập trình."
+ },
+ {
+  "w": "action space",
+  "p": "n",
+  "i": "/ˈækʃən ˌspeɪs/",
+  "m": "không gian hành động",
+  "e": "The action space of a driving agent includes steering, braking and speeding up.",
+  "t": "Không gian hành động của một tác tử lái xe gồm đánh lái, phanh và tăng tốc."
+ },
+ {
+  "w": "end effector",
+  "p": "n",
+  "i": "/ˈɛnd ɪˌfɛktɚ/",
+  "m": "bộ phận công tác cuối (tay robot)",
+  "e": "The end effector can be a gripper, a suction cup or a welding tool.",
+  "t": "Bộ phận công tác cuối có thể là một kẹp gắp, một giác hút hoặc một dụng cụ hàn."
+ },
+ {
+  "w": "point cloud",
+  "p": "n",
+  "i": "/ˈpɔɪnt ˌklaʊd/",
+  "m": "đám mây điểm",
+  "e": "The laser scanner turns the room into a dense point cloud.",
+  "t": "Máy quét laser biến căn phòng thành một đám mây điểm dày đặc."
+ },
+ {
+  "w": "depth estimation",
+  "p": "n",
+  "i": "/ˈdɛpθ ˌɛstəˈmeɪʃən/",
+  "m": "ước lượng độ sâu",
+  "e": "Depth estimation tells the robot how far away each object is.",
+  "t": "Ước lượng độ sâu cho robot biết mỗi vật ở cách bao xa."
+ },
+ {
+  "w": "pose estimation",
+  "p": "n",
+  "i": "/ˈpoʊz ˌɛstəˈmeɪʃən/",
+  "m": "ước lượng tư thế",
+  "e": "Pose estimation tracks the position of every joint in a dancer.",
+  "t": "Ước lượng tư thế theo dõi vị trí của mọi khớp trên cơ thể vũ công."
+ },
+ {
+  "w": "causal inference",
+  "p": "n",
+  "i": "/ˈkɔzəl ˈɪnfərəns/",
+  "m": "suy luận nhân quả",
+  "e": "Causal inference asks what would change if we acted differently.",
+  "t": "Suy luận nhân quả đặt câu hỏi điều gì sẽ thay đổi nếu ta hành động khác đi."
+ },
+ {
+  "w": "program synthesis",
+  "p": "n",
+  "i": "/ˈproʊˌɡræm ˈsɪnθəsɪs/",
+  "m": "tổng hợp chương trình",
+  "e": "Program synthesis writes a small program that explains the given examples.",
+  "t": "Tổng hợp chương trình viết ra một chương trình nhỏ giải thích được các ví dụ cho trước."
+ },
+ {
+  "w": "distribution shift",
+  "p": "n",
+  "i": "/ˌdɪstrəˈbjuʃən ˌʃɪft/",
+  "m": "dịch chuyển phân phối",
+  "e": "A distribution shift occurs when test data looks different from training data.",
+  "t": "Dịch chuyển phân phối xảy ra khi dữ liệu kiểm tra khác với dữ liệu huấn luyện."
+ },
+ {
+  "w": "intrinsic motivation",
+  "p": "n",
+  "i": "/ɪnˈtrɪnzɪk ˌmoʊtəˈveɪʃən/",
+  "m": "động lực nội tại",
+  "e": "Intrinsic motivation pushes the agent to explore even without any reward.",
+  "t": "Động lực nội tại thúc đẩy tác tử khám phá ngay cả khi không có phần thưởng."
+ },
+ {
+  "w": "theory of mind",
+  "p": "n",
+  "i": "/ˈθiəri əv ˈmaɪnd/",
+  "m": "khả năng hiểu tâm trí người khác",
+  "e": "Theory of mind lets a child guess what someone else believes.",
+  "t": "Khả năng hiểu tâm trí người khác giúp đứa trẻ đoán được người khác đang tin điều gì."
  }
 ]

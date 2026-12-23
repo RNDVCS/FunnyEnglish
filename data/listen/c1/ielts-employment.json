@@ -316,5 +316,59 @@
     "m": "thuyết phục, hấp dẫn"
    }
   ]
+ },
+ {
+  "title": "Debate: Should Whistleblowers Be Paid Rewards?",
+  "vi": "Tranh luận: Có nên thưởng tiền cho người tố giác?",
+  "type": "debate",
+  "sp": [
+   {
+    "n": "Grace",
+    "g": "f"
+   },
+   {
+    "n": "Khoa",
+    "g": "m"
+   }
+  ],
+  "text": "A: Khoa, I'll put it plainly. If we want more [whistleblowing], we should pay people for it. Some regulators already give informants a share of any fine. B: I see the logic, but money changes the motive. People might report rumours just to get rich, and honest managers would waste months defending themselves. A: The evidence doesn't really support that. Most whistleblowers suffer for speaking up. They face [dismissal], or they're quietly moved into [dead-end] roles until they resign. A reward simply compensates them for a career they've lost. B: Then the answer is stronger legal protection, not a prize. A: Protection laws exist, but they're painfully slow. A worker on a [probationary] contract can't wait three years for a tribunal. B: Fair enough, but think about the effect on colleagues. In a [hierarchical] company, staff already feel [demoralized] when trust breaks down. Bounties could make everyone suspicious of everyone else. A: Or they could push employers to fix problems early, before anyone has a reason to report them. B: That's optimistic. I'd rather build cultures where raising concerns is normal, so nobody ends up [disillusioned] enough to go outside. A: Well, at least we agree on the goal.",
+  "tr": "A: Khoa, tớ nói thẳng nhé. Nếu muốn có thêm nhiều hành vi tố giác sai phạm, chúng ta nên trả tiền cho người làm việc đó. Một số cơ quan quản lý đã chia cho người cung cấp thông tin một phần tiền phạt. B: Tớ hiểu lập luận đó, nhưng tiền bạc làm thay đổi động cơ. Người ta có thể tố cáo cả tin đồn chỉ để làm giàu, còn những người quản lý trung thực sẽ mất hàng tháng trời để tự bào chữa. A: Bằng chứng không thực sự ủng hộ điều đó. Phần lớn người tố giác phải chịu thiệt vì dám lên tiếng. Họ bị sa thải, hoặc lặng lẽ bị chuyển sang những vị trí không có tương lai cho đến khi tự nghỉ việc. Khoản thưởng chỉ đơn giản là bù đắp cho sự nghiệp mà họ đã mất. B: Vậy thì giải pháp là bảo vệ pháp lý mạnh hơn, chứ không phải một giải thưởng. A: Luật bảo vệ đã có, nhưng chậm đến mức khổ sở. Một người lao động đang trong hợp đồng thử việc không thể chờ ba năm để ra hội đồng xét xử. B: Cũng đúng, nhưng hãy nghĩ đến ảnh hưởng tới đồng nghiệp. Trong một công ty phân cấp nặng nề, nhân viên vốn đã thấy chán nản khi lòng tin đổ vỡ. Tiền thưởng có thể khiến ai cũng nghi ngờ lẫn nhau. A: Hoặc nó có thể thúc đẩy giới chủ sửa chữa sai sót sớm, trước khi có ai đó có lý do để tố giác. B: Thế thì lạc quan quá. Tớ thà xây dựng văn hóa mà việc nêu lên mối lo ngại là chuyện bình thường, để không ai vỡ mộng đến mức phải tố giác ra bên ngoài. A: Chà, ít nhất chúng ta đồng ý với nhau về mục tiêu.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈwɪslˌbloʊɪŋ/",
+    "m": "việc tố giác sai phạm"
+   },
+   {
+    "p": "n",
+    "i": "/dɪsˈmɪsəl/",
+    "m": "sự sa thải"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌded ˈend/",
+    "m": "không có tương lai"
+   },
+   {
+    "p": "adj",
+    "i": "/proʊˈbeɪʃəˌnɛri/",
+    "m": "thử việc"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌhaɪəˈrɑrkɪkəl/",
+    "m": "phân cấp, thứ bậc"
+   },
+   {
+    "p": "adj",
+    "i": "/dɪˈmɔːrəlaɪzd/",
+    "m": "chán nản, mất tinh thần"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌdɪsɪˈluːʒənd/",
+    "m": "vỡ mộng"
+   }
+  ]
  }
 ]

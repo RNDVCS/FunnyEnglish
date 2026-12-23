@@ -306,5 +306,63 @@
     "m": "ngây thơ"
    }
   ]
+ },
+ {
+  "title": "Debate: Should Rivers Have Legal Rights?",
+  "vi": "Tranh luận: Có nên trao quyền pháp lý cho các dòng sông?",
+  "type": "debate",
+  "sp": [
+   {
+    "n": "Moderator",
+    "g": "m"
+   },
+   {
+    "n": "Ingrid",
+    "g": "f"
+   },
+   {
+    "n": "Bao",
+    "g": "m"
+   }
+  ],
+  "text": "A: Should major rivers become legal persons, with guardians able to sue on their behalf? Ingrid, you support this. B: Current law treats a river as a mere resource, which is why so many are dammed, dredged and poisoned. An [ecocentric] framework recognises that the river has interests of its own, and it lets communities resist [rapacious] mining firms before the damage is done. C: The sentiment is appealing, but rivers granted personhood are often just as polluted years later. Without enforcement, it becomes a [performative] gesture letting governments look progressive while the sand dredgers carry on. B: That's an argument for resourcing guardians properly, not for abandoning the idea. It also shifts our relationship from ownership to [custodianship]. C: Yet who speaks for the river? Upstream farmers and downstream fishers want different things, so courts would referee endless disputes, a [piecemeal] response to what is really a planning problem. B: Courts already referee those disputes, only with the river absent. Personhood just gives it a voice against [depredation] that regulation has failed to stop. A: Bao, your alternative? C: Manage the whole basin as a shared [commons] with binding limits on extraction, and stop pretending a legal metaphor can substitute for political will.",
+  "tr": "A: Các con sông lớn có nên trở thành pháp nhân, với những người giám hộ có quyền khởi kiện thay cho chúng không? Ingrid, chị ủng hộ điều này. B: Luật hiện hành coi dòng sông đơn thuần là một nguồn tài nguyên, và đó là lý do rất nhiều con sông bị đắp đập, nạo vét và đầu độc. Một khung pháp lý lấy sinh thái làm trung tâm thừa nhận dòng sông có lợi ích của riêng nó, và cho phép cộng đồng chống lại những công ty khai khoáng tham lam trước khi thiệt hại xảy ra. C: Tình cảm ấy rất cuốn hút, nhưng những con sông được trao tư cách pháp nhân nhiều năm sau thường vẫn ô nhiễm y như cũ. Không có cơ chế thực thi, nó trở thành một cử chỉ làm màu giúp chính phủ trông có vẻ tiến bộ trong khi các tàu hút cát vẫn tiếp tục hoạt động. B: Đó là lý lẽ để cấp đủ nguồn lực cho người giám hộ, chứ không phải để từ bỏ ý tưởng. Nó còn chuyển mối quan hệ của chúng ta từ sở hữu sang trách nhiệm gìn giữ. C: Nhưng ai sẽ lên tiếng thay dòng sông? Nông dân thượng nguồn và ngư dân hạ nguồn muốn những điều khác nhau, nên tòa án sẽ phải phân xử vô số tranh chấp, một cách ứng phó chắp vá cho thứ thực chất là vấn đề quy hoạch. B: Tòa án vốn đã phân xử những tranh chấp đó, chỉ là vắng mặt dòng sông. Tư cách pháp nhân chỉ đơn giản trao cho nó tiếng nói chống lại sự tàn phá mà các quy định đã không ngăn được. A: Bảo, phương án thay thế của anh là gì? C: Quản lý toàn bộ lưu vực như một tài nguyên chung với những giới hạn khai thác có tính ràng buộc, và thôi giả vờ rằng một phép ẩn dụ pháp lý có thể thay thế cho ý chí chính trị.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˌiːkoʊˈsentrɪk/",
+    "m": "lấy sinh thái làm trung tâm"
+   },
+   {
+    "p": "adj",
+    "i": "/rəˈpeɪʃəs/",
+    "m": "tham lam, vơ vét"
+   },
+   {
+    "p": "adj",
+    "i": "/pərˈfɔːrmətɪv/",
+    "m": "mang tính trình diễn, làm màu"
+   },
+   {
+    "p": "n",
+    "i": "/kʌˈstoʊdiənʃɪp/",
+    "m": "trách nhiệm gìn giữ, trông nom"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈpiːsmiːl/",
+    "m": "chắp vá, manh mún"
+   },
+   {
+    "p": "n",
+    "i": "/ˌdeprəˈdeɪʃən/",
+    "m": "sự tàn phá, cướp bóc"
+   },
+   {
+    "p": "n",
+    "i": "/ˈkɑːmənz/",
+    "m": "tài nguyên chung"
+   }
+  ]
  }
 ]

@@ -296,5 +296,64 @@
     "m": "đáng tin cậy"
    }
   ]
+ },
+ {
+  "title": "Debate: Should the State Guarantee Everyone a Job?",
+  "vi": "Tranh luận: Nhà nước có nên bảo đảm việc làm cho mọi người?",
+  "type": "debate",
+  "sp": [
+   {
+    "n": "Priya",
+    "g": "f"
+   },
+   {
+    "n": "Quang",
+    "g": "m"
+   }
+  ],
+  "text": "A: Long-term [worklessness] corrodes individuals and communities alike, so the state should act as employer of last resort, offering a job at a living wage to anyone who wants one. B: Admirable, but what would these people actually do? History is littered with [make-work] schemes where participants dug holes and filled them again. A: Only when they're badly designed. There's no shortage of [unwaged] work that society desperately needs, from elder care to restoring wetlands. A guarantee simply pays for it. B: And it sets a floor that private employers must match. In effect the state takes over [wage-setting] for the whole low-paid economy, pricing small firms out of existence. A: Or force them to stop paying poverty wages. Besides, pilot schemes suggest participants move into private jobs faster, because their skills and confidence stay intact. B: That's plausible for [frictional] unemployment, people between jobs. But in a downturn you'd have millions on the payroll and a powerful lobby resisting any cut, the classic recipe for [overmanning]. A: Whereas the alternative is punitive [welfare-to-work] programmes that push people into insecure, [contingent] jobs and call it success. B: I'd rather reform those than build a vast public employer that's almost impossible to dismantle.",
+  "tr": "A: Tình trạng không có việc làm kéo dài bào mòn cả cá nhân lẫn cộng đồng, vì thế nhà nước nên đóng vai trò nhà tuyển dụng cuối cùng, cung cấp một công việc với mức lương đủ sống cho bất kỳ ai muốn làm. B: Đáng trân trọng đấy, nhưng những người này thực sự sẽ làm gì? Lịch sử đầy rẫy những chương trình bày việc ra cho có, trong đó người tham gia đào hố rồi lại lấp đi. A: Chỉ khi chúng được thiết kế tồi thôi. Không hề thiếu những công việc không được trả lương mà xã hội đang rất cần, từ chăm sóc người già đến phục hồi vùng đất ngập nước. Chương trình bảo đảm việc làm chỉ đơn giản là trả tiền cho những việc đó. B: Và nó đặt ra một mức sàn mà các doanh nghiệp tư nhân buộc phải theo. Trên thực tế, nhà nước sẽ nắm quyền ấn định mức lương cho toàn bộ khu vực lương thấp, đẩy các doanh nghiệp nhỏ ra khỏi thị trường. A: Hoặc buộc họ thôi trả mức lương nghèo đói. Hơn nữa, các chương trình thí điểm cho thấy người tham gia chuyển sang việc làm tư nhân nhanh hơn, vì kỹ năng và sự tự tin của họ không bị mai một. B: Điều đó hợp lý với thất nghiệp tạm thời, tức những người đang chuyển việc. Nhưng khi kinh tế suy thoái, sẽ có hàng triệu người trong bảng lương và một nhóm lợi ích hùng mạnh chống lại mọi sự cắt giảm, công thức kinh điển cho tình trạng thừa nhân công. A: Trong khi lựa chọn thay thế là những chương trình chuyển từ trợ cấp sang việc làm đầy tính trừng phạt, đẩy người ta vào những công việc bấp bênh, tạm thời rồi gọi đó là thành công. B: Tôi thà cải tổ những chương trình ấy còn hơn xây dựng một nhà tuyển dụng công khổng lồ gần như không thể giải thể.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈwɝːkləsnəs/",
+    "m": "tình trạng không có việc làm kéo dài"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈmeɪk ˌwɝːk/",
+    "m": "bày ra chỉ để có việc làm"
+   },
+   {
+    "p": "adj",
+    "i": "/ʌnˈweɪdʒd/",
+    "m": "không được trả lương"
+   },
+   {
+    "p": "n",
+    "i": "/ˈweɪdʒ ˌsetɪŋ/",
+    "m": "việc ấn định mức lương"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈfrɪkʃənəl/",
+    "m": "tạm thời do đang chuyển việc"
+   },
+   {
+    "p": "n",
+    "i": "/ˌoʊvərˈmænɪŋ/",
+    "m": "tình trạng thừa nhân công"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌwelfer tə ˈwɝːk/",
+    "m": "chuyển từ hưởng trợ cấp sang đi làm"
+   },
+   {
+    "p": "adj",
+    "i": "/kənˈtɪndʒənt/",
+    "m": "tạm thời, theo nhu cầu"
+   }
+  ]
  }
 ]

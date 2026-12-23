@@ -302,5 +302,54 @@
     "m": "trước, sớm (đăng ký trước)"
    }
   ]
+ },
+ {
+  "title": "Back at Work After Retirement",
+  "vi": "Trở lại làm việc sau khi nghỉ hưu",
+  "type": "documentary",
+  "text": "At a busy supermarket in Ho Chi Minh City, Mister Long is putting fresh vegetables on the shelves. He is sixty-eight. After forty years as a bus driver, he stopped working, but [retirement] was not what he expected. He felt bored and lonely at home. So last year, he applied for a [part-time] job here. He works four mornings a week, and the hours are [flexible], so he can still look after his grandchildren. Around the world, more older people are returning to the [workplace]. For some, the reason is money. For others, like Mister Long, it is about feeling useful. Employers also benefit. Older staff are often [hardworking] and reliable, and they can share their experience with younger [workmates]. Watch how he shows a young cashier the best way to pack eggs. Studies suggest that this kind of [teamwork] makes the whole store more [productive].",
+  "tr": "Tại một siêu thị đông đúc ở Thành phố Hồ Chí Minh, ông Long đang xếp rau tươi lên kệ. Ông năm nay sáu mươi tám tuổi. Sau bốn mươi năm làm tài xế xe buýt, ông nghỉ làm, nhưng cuộc sống hưu trí không như ông mong đợi. Ở nhà, ông thấy buồn chán và cô đơn. Vì vậy năm ngoái, ông nộp đơn xin một công việc bán thời gian ở đây. Ông làm bốn buổi sáng mỗi tuần, và giờ giấc linh hoạt, nên ông vẫn có thể trông các cháu. Trên khắp thế giới, ngày càng nhiều người lớn tuổi quay trở lại nơi làm việc. Với một số người, lý do là tiền bạc. Với những người khác, như ông Long, đó là cảm giác mình còn có ích. Người sử dụng lao động cũng được lợi. Nhân viên lớn tuổi thường chăm chỉ và đáng tin cậy, và họ có thể chia sẻ kinh nghiệm với các đồng nghiệp trẻ hơn. Hãy xem cách ông chỉ cho một cô thu ngân trẻ cách xếp trứng tốt nhất. Các nghiên cứu cho thấy tinh thần làm việc nhóm kiểu này giúp cả cửa hàng làm việc hiệu quả hơn.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/rɪˈtaɪərmənt/",
+    "m": "sự nghỉ hưu"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈpɑrtˈtaɪm/",
+    "m": "bán thời gian"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈflɛksəbəl/",
+    "m": "linh hoạt"
+   },
+   {
+    "p": "n",
+    "i": "/ˈwɝkˌpleɪs/",
+    "m": "nơi làm việc"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈhɑrdˈwɝkɪŋ/",
+    "m": "chăm chỉ"
+   },
+   {
+    "p": "n",
+    "i": "/ˈwɝkˌmeɪts/",
+    "m": "đồng nghiệp"
+   },
+   {
+    "p": "n",
+    "i": "/ˈtimˌwɝk/",
+    "m": "tinh thần làm việc nhóm"
+   },
+   {
+    "p": "adj",
+    "i": "/prəˈdʌktɪv/",
+    "m": "năng suất, hiệu quả"
+   }
+  ]
  }
 ]

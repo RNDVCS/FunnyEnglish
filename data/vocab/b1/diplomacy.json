@@ -494,5 +494,157 @@
   "m": "thủ đô",
   "e": "Leaders from many nations met in the capital city.",
   "t": "Lãnh đạo của nhiều quốc gia đã gặp nhau tại thủ đô."
+ },
+ {
+  "w": "respond",
+  "p": "v",
+  "i": "/rɪˈspɑːnd/",
+  "m": "đáp lại, phản hồi",
+  "e": "The government will respond to the letter next week.",
+  "t": "Chính phủ sẽ phản hồi bức thư vào tuần tới."
+ },
+ {
+  "w": "recognition",
+  "p": "n",
+  "i": "/ˌrekəɡˈnɪʃən/",
+  "m": "sự công nhận",
+  "e": "The small country is hoping for international recognition.",
+  "t": "Đất nước nhỏ bé đang hy vọng nhận được sự công nhận quốc tế."
+ },
+ {
+  "w": "alongside",
+  "p": "prep",
+  "i": "/əˌlɔːŋˈsaɪd/",
+  "m": "cùng với, sát cánh với",
+  "e": "Our doctors worked alongside doctors from other countries.",
+  "t": "Các bác sĩ của chúng tôi làm việc cùng với bác sĩ từ các nước khác."
+ },
+ {
+  "w": "collaboration",
+  "p": "n",
+  "i": "/kəˌlæbəˈreɪʃən/",
+  "m": "sự hợp tác, cộng tác",
+  "e": "The new bridge is a collaboration between two nations.",
+  "t": "Cây cầu mới là kết quả hợp tác giữa hai quốc gia."
+ },
+ {
+  "w": "appreciation",
+  "p": "n",
+  "i": "/əˌpriːʃiˈeɪʃən/",
+  "m": "sự cảm kích, biết ơn",
+  "e": "The minister expressed his appreciation for their help.",
+  "t": "Vị bộ trưởng bày tỏ sự cảm kích trước sự giúp đỡ của họ."
+ },
+ {
+  "w": "intention",
+  "p": "n",
+  "i": "/ɪnˈtenʃən/",
+  "m": "ý định",
+  "e": "We have no intention of leaving the talks.",
+  "t": "Chúng tôi không có ý định rời khỏi cuộc đàm phán."
+ },
+ {
+  "w": "confirmation",
+  "p": "n",
+  "i": "/ˌkɑːnfərˈmeɪʃən/",
+  "m": "sự xác nhận",
+  "e": "We are still waiting for confirmation of the meeting date.",
+  "t": "Chúng tôi vẫn đang chờ xác nhận ngày họp."
+ },
+ {
+  "w": "consideration",
+  "p": "n",
+  "i": "/kənˌsɪdəˈreɪʃən/",
+  "m": "sự cân nhắc, xem xét",
+  "e": "Your request is now under consideration.",
+  "t": "Yêu cầu của bạn hiện đang được xem xét."
+ },
+ {
+  "w": "gentleman",
+  "p": "n",
+  "i": "/ˈdʒentəlmən/",
+  "m": "quý ông",
+  "e": "A gentleman from the embassy will meet you at the airport.",
+  "t": "Một quý ông từ đại sứ quán sẽ đón bạn ở sân bay."
+ },
+ {
+  "w": "honored",
+  "p": "adj",
+  "i": "/ˈɑːnərd/",
+  "m": "vinh dự, hân hạnh",
+  "e": "We are honored to welcome you to our country.",
+  "t": "Chúng tôi rất vinh dự được chào đón quý vị đến đất nước chúng tôi."
+ },
+ {
+  "w": "respected",
+  "p": "adj",
+  "i": "/rɪˈspektɪd/",
+  "m": "được kính trọng",
+  "e": "She is a respected leader all over the world.",
+  "t": "Bà ấy là một nhà lãnh đạo được kính trọng trên khắp thế giới."
+ },
+ {
+  "w": "high-level",
+  "p": "adj",
+  "i": "/ˌhaɪ ˈlevəl/",
+  "m": "cấp cao",
+  "e": "The two countries held high-level talks in the capital.",
+  "t": "Hai nước đã tổ chức hội đàm cấp cao tại thủ đô."
+ },
+ {
+  "w": "two-way",
+  "p": "adj",
+  "i": "/ˌtuː ˈweɪ/",
+  "m": "hai chiều",
+  "e": "Two-way trade between the countries grew last year.",
+  "t": "Thương mại hai chiều giữa hai nước đã tăng vào năm ngoái."
+ },
+ {
+  "w": "world peace",
+  "p": "n",
+  "i": "/ˌwɜːrld ˈpiːs/",
+  "m": "hòa bình thế giới",
+  "e": "Many leaders spoke about the need for world peace.",
+  "t": "Nhiều nhà lãnh đạo đã nói về sự cần thiết của hòa bình thế giới."
+ },
+ {
+  "w": "peace agreement",
+  "p": "n",
+  "i": "/ˈpiːs əˌɡriːmənt/",
+  "m": "hiệp định hòa bình",
+  "e": "Both sides signed a peace agreement after the war.",
+  "t": "Hai bên đã ký hiệp định hòa bình sau chiến tranh."
+ },
+ {
+  "w": "trade agreement",
+  "p": "n",
+  "i": "/ˈtreɪd əˌɡriːmənt/",
+  "m": "hiệp định thương mại",
+  "e": "The new trade agreement will lower taxes on rice.",
+  "t": "Hiệp định thương mại mới sẽ giảm thuế đối với gạo."
+ },
+ {
+  "w": "official visit",
+  "p": "n",
+  "i": "/əˌfɪʃəl ˈvɪzɪt/",
+  "m": "chuyến thăm chính thức",
+  "e": "The president is on an official visit to our country.",
+  "t": "Tổng thống đang có chuyến thăm chính thức đến đất nước chúng ta."
+ },
+ {
+  "w": "work together",
+  "p": "phr",
+  "i": "/wɜːrk təˈɡeðər/",
+  "m": "cùng làm việc, hợp tác với nhau",
+  "e": "Nations must work together to protect the oceans.",
+  "t": "Các quốc gia phải cùng nhau hợp tác để bảo vệ đại dương."
+ },
+ {
+  "w": "special guest",
+  "p": "n",
+  "i": "/ˌspeʃəl ˈɡest/",
+  "m": "khách mời đặc biệt",
+  "e": "The prime minister was the special guest at the dinner.",
+  "t": "Thủ tướng là khách mời đặc biệt tại bữa tối."
  }
 ]

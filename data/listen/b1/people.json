@@ -370,5 +370,49 @@
     "m": "sự lãng mạn"
    }
   ]
+ },
+ {
+  "title": "Diary: Reading the News to Mister Quang",
+  "vi": "Nhật ký: Đọc báo cho ông Quang",
+  "type": "diary",
+  "text": "Dear Diary, today was my first afternoon as a volunteer at the care home on Le Loi Street. I was quite [anxious] on the bus, because I'm not very good with strangers. The nurse introduced me to Mister Quang, a former history teacher who can't see well anymore. My job is to read the newspaper to him. At first I read too fast, and he laughed and asked me to slow down. I felt so [embarrassed]! But he's very [gentle] and patient. After the news, he told me stories from his [childhood] in Hue, and I completely forgot about the time. He has such a [wise] way of looking at life. When I left, he held my hand and said he was [grateful]. Honestly, I'm the one who should say thank you. I feel [proud] of myself tonight, and I'm already looking forward to next Tuesday.",
+  "tr": "Nhật ký thân mến, hôm nay là buổi chiều đầu tiên mình làm tình nguyện viên ở viện dưỡng lão trên phố Lê Lợi. Trên xe buýt mình khá lo lắng, vì mình không giỏi tiếp xúc với người lạ. Cô y tá giới thiệu mình với ông Quang, một thầy giáo dạy sử đã nghỉ hưu, giờ mắt không còn nhìn rõ nữa. Việc của mình là đọc báo cho ông nghe. Lúc đầu mình đọc nhanh quá, và ông bật cười, bảo mình đọc chậm lại. Mình thấy ngượng quá đi mất! Nhưng ông rất hiền từ và kiên nhẫn. Sau phần tin tức, ông kể cho mình nghe những chuyện thời thơ ấu của ông ở Huế, và mình quên hẳn cả thời gian. Ông có một cách nhìn cuộc sống thật thông thái. Lúc mình về, ông nắm tay mình và nói ông rất biết ơn. Thật lòng mà nói, mình mới là người phải nói lời cảm ơn. Tối nay mình thấy tự hào về bản thân, và mình đã mong đến thứ Ba tuần sau lắm rồi.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˈæŋkʃəs/",
+    "m": "lo lắng"
+   },
+   {
+    "p": "adj",
+    "i": "/ɪmˈbærəst/",
+    "m": "ngượng, xấu hổ"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈdʒɛntəl/",
+    "m": "hiền từ, dịu dàng"
+   },
+   {
+    "p": "n",
+    "i": "/ˈtʃaɪldˌhʊd/",
+    "m": "thời thơ ấu"
+   },
+   {
+    "p": "adj",
+    "i": "/waɪz/",
+    "m": "thông thái, khôn ngoan"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈɡreɪtfəl/",
+    "m": "biết ơn"
+   },
+   {
+    "p": "adj",
+    "i": "/praʊd/",
+    "m": "tự hào"
+   }
+  ]
  }
 ]

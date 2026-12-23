@@ -398,5 +398,245 @@
   "m": "bộ tăng độ phân giải (upsampler)",
   "e": "A second upsampler raises the image to a much higher resolution.",
   "t": "Một bộ tăng độ phân giải thứ hai nâng ảnh lên độ phân giải cao hơn nhiều."
+ },
+ {
+  "w": "self-instruct",
+  "p": "n",
+  "i": "/ˌsɛlf ɪnˈstrʌkt/",
+  "m": "tự sinh dữ liệu hướng dẫn (self-instruct)",
+  "e": "With self-instruct, a model writes its own training tasks from a few seeds.",
+  "t": "Với self-instruct, mô hình tự viết các nhiệm vụ huấn luyện từ một vài mẫu khởi đầu."
+ },
+ {
+  "w": "verifier",
+  "p": "n",
+  "i": "/ˈvɛrəˌfaɪɚ/",
+  "m": "bộ kiểm chứng (chấm lời giải)",
+  "e": "A trained verifier ranks candidate solutions and keeps the most reliable one.",
+  "t": "Một bộ kiểm chứng đã huấn luyện xếp hạng các lời giải ứng viên và giữ lại lời giải đáng tin nhất."
+ },
+ {
+  "w": "regurgitation",
+  "p": "n",
+  "i": "/riˌɡɝdʒəˈteɪʃən/",
+  "m": "sự lặp lại nguyên văn dữ liệu huấn luyện",
+  "e": "Verbatim regurgitation of training text raises serious copyright concerns.",
+  "t": "Việc lặp lại nguyên văn văn bản huấn luyện gây ra những lo ngại nghiêm trọng về bản quyền."
+ },
+ {
+  "w": "tokenizer-free",
+  "p": "adj",
+  "i": "/ˈtoʊkəˌnaɪzɚ ˌfri/",
+  "m": "không dùng bộ tách token",
+  "e": "Tokenizer-free models read raw bytes and avoid awkward word splits.",
+  "t": "Các mô hình không dùng bộ tách token đọc trực tiếp byte thô và tránh được những cách tách từ vụng về."
+ },
+ {
+  "w": "degeneration",
+  "p": "n",
+  "i": "/dɪˌdʒɛnəˈreɪʃən/",
+  "m": "sự thoái hóa văn bản (lặp, nhạt)",
+  "e": "Greedy decoding often slides into degeneration, repeating the same phrase endlessly.",
+  "t": "Giải mã tham lam thường rơi vào thoái hóa, lặp đi lặp lại cùng một cụm từ mãi."
+ },
+ {
+  "w": "mode-seeking",
+  "p": "adj",
+  "i": "/ˈmoʊd ˌsikɪŋ/",
+  "m": "bám đỉnh phân phối (mode-seeking)",
+  "e": "A mode-seeking objective tends to produce safe but rather bland responses.",
+  "t": "Một mục tiêu bám đỉnh phân phối có xu hướng tạo ra câu trả lời an toàn nhưng khá nhạt nhẽo."
+ },
+ {
+  "w": "encoder-only",
+  "p": "adj",
+  "i": "/ɪnˈkoʊdɚ ˌoʊnli/",
+  "m": "chỉ có bộ mã hóa",
+  "e": "Encoder-only models excel at classification but cannot easily generate text.",
+  "t": "Các mô hình chỉ có bộ mã hóa giỏi phân loại nhưng khó sinh văn bản."
+ },
+ {
+  "w": "unembedding",
+  "p": "n",
+  "i": "/ˌʌnɪmˈbɛdɪŋ/",
+  "m": "phép giải nhúng (chiếu ra từ vựng)",
+  "e": "The unembedding matrix maps the final hidden state onto vocabulary scores.",
+  "t": "Ma trận giải nhúng chiếu trạng thái ẩn cuối cùng thành điểm số trên bộ từ vựng."
+ },
+ {
+  "w": "pre-norm",
+  "p": "adj",
+  "i": "/ˌpri ˈnɔrm/",
+  "m": "chuẩn hóa trước (pre-norm)",
+  "e": "Pre-norm transformers train more stably when the network is very deep.",
+  "t": "Các transformer chuẩn hóa trước huấn luyện ổn định hơn khi mạng rất sâu."
+ },
+ {
+  "w": "best-of-n",
+  "p": "adj",
+  "i": "/ˌbɛst əv ˈɛn/",
+  "m": "chọn mẫu tốt nhất trong n mẫu",
+  "e": "Best-of-n sampling draws several answers and lets a reward model choose.",
+  "t": "Lấy mẫu tốt nhất trong n tạo ra nhiều câu trả lời và để mô hình phần thưởng chọn."
+ },
+ {
+  "w": "needle-in-a-haystack",
+  "p": "adj",
+  "i": "/ˌnidəl ɪn ə ˈheɪˌstæk/",
+  "m": "mò kim đáy bể (kiểm tra ngữ cảnh dài)",
+  "e": "A needle-in-a-haystack test hides one fact deep inside a long document.",
+  "t": "Bài kiểm tra mò kim đáy bể giấu một dữ kiện sâu bên trong một tài liệu dài."
+ },
+ {
+  "w": "prefill",
+  "p": "n",
+  "i": "/ˈpriˌfɪl/",
+  "m": "giai đoạn nạp trước (xử lý câu lệnh)",
+  "e": "During prefill, the model processes the whole prompt in one parallel pass.",
+  "t": "Trong giai đoạn nạp trước, mô hình xử lý toàn bộ câu lệnh trong một lượt song song."
+ },
+ {
+  "w": "subquadratic",
+  "p": "adj",
+  "i": "/ˌsʌbkwɑˈdrætɪk/",
+  "m": "dưới bậc hai (về độ phức tạp)",
+  "e": "Subquadratic attention schemes promise contexts of millions of tokens.",
+  "t": "Các cơ chế chú ý dưới bậc hai hứa hẹn ngữ cảnh dài tới hàng triệu token."
+ },
+ {
+  "w": "polysemy",
+  "p": "n",
+  "i": "/pəˈlɪsəmi/",
+  "m": "hiện tượng đa nghĩa",
+  "e": "Polysemy forces the model to choose a meaning of bank from context.",
+  "t": "Hiện tượng đa nghĩa buộc mô hình chọn nghĩa của từ bank dựa vào ngữ cảnh."
+ },
+ {
+  "w": "instruction-tuned",
+  "p": "adj",
+  "i": "/ɪnˈstrʌkʃən ˌtund/",
+  "m": "đã tinh chỉnh theo chỉ dẫn",
+  "e": "An instruction-tuned model follows requests far better than its base version.",
+  "t": "Một mô hình đã tinh chỉnh theo chỉ dẫn làm theo yêu cầu tốt hơn nhiều so với bản gốc."
+ },
+ {
+  "w": "key-value cache",
+  "p": "n",
+  "i": "/ˈki ˈvælju ˌkæʃ/",
+  "m": "bộ nhớ đệm khóa và giá trị",
+  "e": "The key-value cache saves earlier attention results so each new token is cheaper.",
+  "t": "Bộ nhớ đệm khóa và giá trị lưu kết quả chú ý trước đó để mỗi token mới tốn ít chi phí hơn."
+ },
+ {
+  "w": "grouped-query attention",
+  "p": "n",
+  "i": "/ˈɡruptˌkwɪri əˈtɛnʃən/",
+  "m": "chú ý theo nhóm truy vấn",
+  "e": "Grouped-query attention shares keys across heads to shrink memory use.",
+  "t": "Chú ý theo nhóm truy vấn dùng chung khóa giữa các đầu chú ý để giảm bộ nhớ."
+ },
+ {
+  "w": "sliding window attention",
+  "p": "n",
+  "i": "/ˈslaɪdɪŋ ˈwɪndoʊ əˈtɛnʃən/",
+  "m": "chú ý cửa sổ trượt",
+  "e": "Sliding window attention lets each token see only its nearby neighbors.",
+  "t": "Chú ý cửa sổ trượt chỉ cho mỗi token nhìn thấy các token lân cận."
+ },
+ {
+  "w": "state space model",
+  "p": "n",
+  "i": "/ˈsteɪt ˈspeɪs ˈmɑdəl/",
+  "m": "mô hình không gian trạng thái",
+  "e": "A state space model processes long sequences in linear time.",
+  "t": "Mô hình không gian trạng thái xử lý các chuỗi dài trong thời gian tuyến tính."
+ },
+ {
+  "w": "attention sink",
+  "p": "n",
+  "i": "/əˈtɛnʃən ˌsɪŋk/",
+  "m": "điểm hút chú ý",
+  "e": "The first token often acts as an attention sink, soaking up spare weight.",
+  "t": "Token đầu tiên thường đóng vai trò điểm hút chú ý, hấp thụ phần trọng số dư thừa."
+ },
+ {
+  "w": "length generalization",
+  "p": "n",
+  "i": "/ˈlɛŋkθ ˌdʒɛnərələˈzeɪʃən/",
+  "m": "khái quát hóa theo độ dài",
+  "e": "Length generalization fails when models meet sequences longer than any seen in training.",
+  "t": "Khái quát hóa theo độ dài thất bại khi mô hình gặp chuỗi dài hơn mọi chuỗi đã thấy lúc huấn luyện."
+ },
+ {
+  "w": "logit lens",
+  "p": "n",
+  "i": "/ˈloʊdʒɪt ˌlɛnz/",
+  "m": "lăng kính logit (đọc lớp ẩn ra từ)",
+  "e": "The logit lens decodes hidden states from middle layers into likely words.",
+  "t": "Lăng kính logit giải mã các trạng thái ẩn ở lớp giữa thành những từ có khả năng xuất hiện."
+ },
+ {
+  "w": "rejection sampling",
+  "p": "n",
+  "i": "/rɪˈdʒɛkʃən ˌsæmplɪŋ/",
+  "m": "lấy mẫu loại bỏ",
+  "e": "Rejection sampling keeps only the generated answers that pass every check.",
+  "t": "Lấy mẫu loại bỏ chỉ giữ lại các câu trả lời được sinh ra vượt qua mọi bước kiểm tra."
+ },
+ {
+  "w": "constrained decoding",
+  "p": "n",
+  "i": "/kənˈstreɪnd diˈkoʊdɪŋ/",
+  "m": "giải mã có ràng buộc",
+  "e": "Constrained decoding guarantees that every output follows the required grammar.",
+  "t": "Giải mã có ràng buộc bảo đảm mọi đầu ra đều tuân theo ngữ pháp yêu cầu."
+ },
+ {
+  "w": "model merging",
+  "p": "n",
+  "i": "/ˈmɑdəl ˌmɝdʒɪŋ/",
+  "m": "hợp nhất mô hình",
+  "e": "Model merging averages the weights of two fine-tuned models into one.",
+  "t": "Hợp nhất mô hình lấy trung bình trọng số của hai mô hình đã tinh chỉnh thành một."
+ },
+ {
+  "w": "process supervision",
+  "p": "n",
+  "i": "/ˈprɑsɛs ˌsupɚˈvɪʒən/",
+  "m": "giám sát quá trình (chấm từng bước)",
+  "e": "Process supervision rewards each correct reasoning step, not just the final answer.",
+  "t": "Giám sát quá trình thưởng cho từng bước suy luận đúng, chứ không chỉ đáp án cuối cùng."
+ },
+ {
+  "w": "data contamination",
+  "p": "n",
+  "i": "/ˈdeɪtə kənˌtæməˈneɪʃən/",
+  "m": "nhiễm bẩn dữ liệu (lộ đề kiểm tra)",
+  "e": "Data contamination can make a weak model look brilliant on public benchmarks.",
+  "t": "Nhiễm bẩn dữ liệu có thể khiến một mô hình yếu trông xuất sắc trên các bộ đánh giá công khai."
+ },
+ {
+  "w": "flow matching",
+  "p": "n",
+  "i": "/ˈfloʊ ˌmætʃɪŋ/",
+  "m": "khớp dòng (phương pháp mô hình sinh)",
+  "e": "Flow matching learns a smooth path that carries noise toward real images.",
+  "t": "Khớp dòng học một đường đi mượt đưa nhiễu dần về phía ảnh thật."
+ },
+ {
+  "w": "vision transformer",
+  "p": "n",
+  "i": "/ˈvɪʒən trænsˈfɔrmɚ/",
+  "m": "transformer thị giác",
+  "e": "A vision transformer cuts each image into patches and treats them as tokens.",
+  "t": "Transformer thị giác cắt mỗi ảnh thành các mảnh và coi chúng như token."
+ },
+ {
+  "w": "model collapse",
+  "p": "n",
+  "i": "/ˈmɑdəl kəˌlæps/",
+  "m": "sụp đổ mô hình (do học dữ liệu tự sinh)",
+  "e": "Repeatedly training on synthetic text can cause model collapse over time.",
+  "t": "Việc liên tục huấn luyện trên văn bản tổng hợp có thể gây sụp đổ mô hình theo thời gian."
  }
 ]

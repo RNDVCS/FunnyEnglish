@@ -398,5 +398,245 @@
   "m": "chưa được giải quyết",
   "e": "Teaching robots to tie shoelaces is still unsolved.",
   "t": "Việc dạy robot buộc dây giày vẫn chưa được giải quyết."
+ },
+ {
+  "w": "self-play",
+  "p": "n",
+  "i": "/ˌsɛlf ˈpleɪ/",
+  "m": "tự chơi với chính mình (để học)",
+  "e": "Through self-play, the program became a strong chess player.",
+  "t": "Nhờ tự chơi với chính mình, chương trình đã trở thành một kỳ thủ cờ vua mạnh."
+ },
+ {
+  "w": "trial-and-error",
+  "p": "adj",
+  "i": "/ˌtraɪəl ən ˈɛrɚ/",
+  "m": "thử và sai",
+  "e": "Trial-and-error learning lets the robot improve after every fall.",
+  "t": "Học bằng cách thử và sai giúp robot tiến bộ sau mỗi lần ngã."
+ },
+ {
+  "w": "multi-step",
+  "p": "adj",
+  "i": "/ˌmʌlti ˈstɛp/",
+  "m": "gồm nhiều bước",
+  "e": "Agents still struggle with long, multi-step tasks like booking a trip.",
+  "t": "Các tác tử vẫn gặp khó với những nhiệm vụ dài, gồm nhiều bước như đặt một chuyến đi."
+ },
+ {
+  "w": "neuroscientist",
+  "p": "n",
+  "i": "/ˌnʊroʊˈsaɪəntɪst/",
+  "m": "nhà khoa học thần kinh",
+  "e": "A neuroscientist and a roboticist wrote the paper together.",
+  "t": "Một nhà khoa học thần kinh và một chuyên gia robot đã cùng viết bài báo."
+ },
+ {
+  "w": "consciousness",
+  "p": "n",
+  "i": "/ˈkɑnʃəsnəs/",
+  "m": "ý thức",
+  "e": "Nobody knows whether a machine could ever have consciousness.",
+  "t": "Không ai biết liệu một cỗ máy có thể có ý thức hay không."
+ },
+ {
+  "w": "self-aware",
+  "p": "adj",
+  "i": "/ˌsɛlf əˈwɛr/",
+  "m": "có khả năng tự nhận thức",
+  "e": "In the film, the computer suddenly becomes self-aware.",
+  "t": "Trong bộ phim, chiếc máy tính đột nhiên có khả năng tự nhận thức."
+ },
+ {
+  "w": "superintelligent",
+  "p": "adj",
+  "i": "/ˌsupɚɪnˈtɛlɪdʒənt/",
+  "m": "siêu thông minh",
+  "e": "Some experts worry about a superintelligent system that nobody controls.",
+  "t": "Một số chuyên gia lo ngại về một hệ thống siêu thông minh mà không ai kiểm soát."
+ },
+ {
+  "w": "demo",
+  "p": "n",
+  "i": "/ˈdɛmoʊ/",
+  "m": "bản trình diễn (demo)",
+  "e": "The demo showed a robot folding laundry, but it was slow.",
+  "t": "Bản trình diễn cho thấy một robot gấp quần áo, nhưng nó làm khá chậm."
+ },
+ {
+  "w": "mimic",
+  "p": "v",
+  "i": "/ˈmɪmɪk/",
+  "m": "bắt chước, mô phỏng theo",
+  "e": "The robot learned to mimic the movements of a human dancer.",
+  "t": "Robot đã học cách bắt chước các động tác của một vũ công."
+ },
+ {
+  "w": "solver",
+  "p": "n",
+  "i": "/ˈsɑlvɚ/",
+  "m": "bộ giải (bài toán, câu đố)",
+  "e": "The puzzle solver found the answer faster than any human.",
+  "t": "Bộ giải câu đố tìm ra đáp án nhanh hơn bất kỳ người nào."
+ },
+ {
+  "w": "adaptable",
+  "p": "adj",
+  "i": "/əˈdæptəbəl/",
+  "m": "dễ thích nghi",
+  "e": "A truly adaptable robot could work in any kitchen.",
+  "t": "Một robot thật sự dễ thích nghi có thể làm việc trong bất kỳ căn bếp nào."
+ },
+ {
+  "w": "simulate",
+  "p": "v",
+  "i": "/ˈsɪmjəˌleɪt/",
+  "m": "mô phỏng",
+  "e": "Researchers simulate thousands of falls before testing the real robot.",
+  "t": "Các nhà nghiên cứu mô phỏng hàng nghìn cú ngã trước khi thử nghiệm robot thật."
+ },
+ {
+  "w": "self-correct",
+  "p": "v",
+  "i": "/ˌsɛlf kəˈrɛkt/",
+  "m": "tự sửa lỗi",
+  "e": "Good agents notice their own mistakes and self-correct.",
+  "t": "Những tác tử tốt tự nhận ra sai lầm của mình và tự sửa lỗi."
+ },
+ {
+  "w": "game-changing",
+  "p": "adj",
+  "i": "/ˈɡeɪm ˌtʃeɪndʒɪŋ/",
+  "m": "mang tính bước ngoặt",
+  "e": "Many call the new model game-changing, but experts are more careful.",
+  "t": "Nhiều người gọi mô hình mới là bước ngoặt, nhưng các chuyên gia thận trọng hơn."
+ },
+ {
+  "w": "self-organizing",
+  "p": "adj",
+  "i": "/ˌsɛlf ˈɔrɡəˌnaɪzɪŋ/",
+  "m": "tự tổ chức",
+  "e": "A self-organizing group of drones can search a forest together.",
+  "t": "Một nhóm drone tự tổ chức có thể cùng nhau tìm kiếm trong khu rừng."
+ },
+ {
+  "w": "protein folding",
+  "p": "n",
+  "i": "/ˈproʊˌtin ˈfoʊldɪŋ/",
+  "m": "sự gấp cuộn protein",
+  "e": "Deep learning has made huge progress on protein folding.",
+  "t": "Học sâu đã đạt tiến bộ vượt bậc trong bài toán gấp cuộn protein."
+ },
+ {
+  "w": "drug discovery",
+  "p": "n",
+  "i": "/ˈdrʌɡ dɪˌskʌvəri/",
+  "m": "khám phá thuốc mới",
+  "e": "Machine learning could make drug discovery faster and cheaper.",
+  "t": "Học máy có thể giúp việc khám phá thuốc mới nhanh hơn và rẻ hơn."
+ },
+ {
+  "w": "obstacle avoidance",
+  "p": "n",
+  "i": "/ˈɑbstəkəl əˌvɔɪdəns/",
+  "m": "tránh chướng ngại vật",
+  "e": "Good obstacle avoidance stops the drone from hitting trees.",
+  "t": "Khả năng tránh chướng ngại vật tốt giúp drone không đâm vào cây."
+ },
+ {
+  "w": "path planning",
+  "p": "n",
+  "i": "/ˈpæθ ˌplænɪŋ/",
+  "m": "lập kế hoạch đường đi",
+  "e": "Path planning helps the robot find the shortest safe route.",
+  "t": "Lập kế hoạch đường đi giúp robot tìm ra lộ trình an toàn ngắn nhất."
+ },
+ {
+  "w": "long-term planning",
+  "p": "n",
+  "i": "/ˌlɔŋ ˈtɝm ˈplænɪŋ/",
+  "m": "lập kế hoạch dài hạn",
+  "e": "Current agents are still weak at long-term planning.",
+  "t": "Các tác tử hiện nay vẫn còn yếu ở khả năng lập kế hoạch dài hạn."
+ },
+ {
+  "w": "social robot",
+  "p": "n",
+  "i": "/ˈsoʊʃəl ˈroʊˌbɑt/",
+  "m": "robot xã hội (giao tiếp với người)",
+  "e": "The social robot reminds elderly people to take their medicine.",
+  "t": "Robot xã hội nhắc người cao tuổi uống thuốc."
+ },
+ {
+  "w": "brain-computer interface",
+  "p": "n",
+  "i": "/ˌbreɪn kəmˈpjutɚ ˈɪntɚˌfeɪs/",
+  "m": "giao diện não và máy tính",
+  "e": "A brain-computer interface let the patient type using only thoughts.",
+  "t": "Một giao diện não và máy tính đã giúp bệnh nhân gõ chữ chỉ bằng suy nghĩ."
+ },
+ {
+  "w": "digital twin",
+  "p": "n",
+  "i": "/ˈdɪdʒɪtəl ˈtwɪn/",
+  "m": "bản sao số (mô hình ảo của vật thật)",
+  "e": "Engineers test changes on a digital twin of the factory first.",
+  "t": "Các kỹ sư thử nghiệm thay đổi trên bản sao số của nhà máy trước."
+ },
+ {
+  "w": "physics engine",
+  "p": "n",
+  "i": "/ˈfɪzɪks ˌɛndʒən/",
+  "m": "bộ máy mô phỏng vật lý",
+  "e": "The physics engine makes objects fall and bounce realistically.",
+  "t": "Bộ máy mô phỏng vật lý khiến các vật rơi và nảy lên như thật."
+ },
+ {
+  "w": "simulated environment",
+  "p": "n",
+  "i": "/ˈsɪmjəˌleɪtɪd ɪnˈvaɪrənmənt/",
+  "m": "môi trường mô phỏng",
+  "e": "The agent practiced in a simulated environment before going outside.",
+  "t": "Tác tử đã luyện tập trong môi trường mô phỏng trước khi ra ngoài thực tế."
+ },
+ {
+  "w": "legged robot",
+  "p": "n",
+  "i": "/ˈlɛɡɪd ˈroʊˌbɑt/",
+  "m": "robot có chân",
+  "e": "A legged robot can climb stairs that wheels cannot handle.",
+  "t": "Robot có chân có thể leo những bậc thang mà bánh xe không vượt qua được."
+ },
+ {
+  "w": "swarm intelligence",
+  "p": "n",
+  "i": "/ˈswɔrm ɪnˌtɛlɪdʒəns/",
+  "m": "trí tuệ bầy đàn",
+  "e": "Swarm intelligence lets simple robots solve problems as a team.",
+  "t": "Trí tuệ bầy đàn giúp những robot đơn giản giải quyết vấn đề theo nhóm."
+ },
+ {
+  "w": "motor skill",
+  "p": "n",
+  "i": "/ˈmoʊtɚ ˌskɪl/",
+  "m": "kỹ năng vận động",
+  "e": "Tying shoelaces is a hard motor skill for robots.",
+  "t": "Buộc dây giày là một kỹ năng vận động khó đối với robot."
+ },
+ {
+  "w": "research lab",
+  "p": "n",
+  "i": "/ˈrisɝtʃ ˌlæb/",
+  "m": "phòng thí nghiệm nghiên cứu",
+  "e": "The research lab shares its code with other scientists.",
+  "t": "Phòng thí nghiệm nghiên cứu chia sẻ mã nguồn với các nhà khoa học khác."
+ },
+ {
+  "w": "benchmark score",
+  "p": "n",
+  "i": "/ˈbɛntʃˌmɑrk ˌskɔr/",
+  "m": "điểm trên bài đánh giá chuẩn",
+  "e": "A high benchmark score does not always mean real intelligence.",
+  "t": "Điểm đánh giá chuẩn cao không phải lúc nào cũng có nghĩa là trí thông minh thực sự."
  }
 ]

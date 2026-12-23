@@ -534,5 +534,125 @@
   "m": "lỗi thời, lạc mốt",
   "e": "Those jeans look a bit out of date now.",
   "t": "Chiếc quần jean đó giờ trông hơi lỗi thời."
+ },
+ {
+  "w": "socks",
+  "p": "n",
+  "i": "/sɑːks/",
+  "m": "tất, vớ",
+  "e": "I need a new pair of socks for the winter.",
+  "t": "Tôi cần một đôi tất mới cho mùa đông."
+ },
+ {
+  "w": "gloves",
+  "p": "n",
+  "i": "/ɡlʌvz/",
+  "m": "găng tay",
+  "e": "Wear your gloves because it's freezing outside.",
+  "t": "Đeo găng tay vào vì ngoài trời lạnh cóng."
+ },
+ {
+  "w": "hard-wearing",
+  "p": "adj",
+  "i": "/ˌhɑːrd ˈwerɪŋ/",
+  "m": "bền, mặc lâu không hỏng",
+  "e": "These hard-wearing boots are great for walking.",
+  "t": "Đôi ủng bền chắc này rất hợp để đi bộ."
+ },
+ {
+  "w": "woolly",
+  "p": "adj",
+  "i": "/ˈwʊli/",
+  "m": "bằng len",
+  "e": "She knitted a woolly hat for her grandson.",
+  "t": "Bà đan một chiếc mũ len cho cháu trai."
+ },
+ {
+  "w": "tan",
+  "p": "n",
+  "i": "/tæn/",
+  "m": "làn da rám nắng",
+  "e": "She came back from the beach with a lovely tan.",
+  "t": "Cô ấy trở về từ bãi biển với làn da rám nắng đẹp."
+ },
+ {
+  "w": "see-through",
+  "p": "adj",
+  "i": "/ˈsiː θruː/",
+  "m": "mỏng xuyên thấu, trong suốt",
+  "e": "This shirt is too see-through to wear to work.",
+  "t": "Chiếc áo này quá mỏng, nhìn xuyên thấu, không mặc đi làm được."
+ },
+ {
+  "w": "nightwear",
+  "p": "n",
+  "i": "/ˈnaɪtwer/",
+  "m": "đồ ngủ",
+  "e": "The nightwear section is on the second floor.",
+  "t": "Khu đồ ngủ ở tầng hai."
+ },
+ {
+  "w": "beachwear",
+  "p": "n",
+  "i": "/ˈbiːtʃwer/",
+  "m": "đồ đi biển",
+  "e": "The shop sells colorful beachwear in the summer.",
+  "t": "Cửa hàng bán đồ đi biển sặc sỡ vào mùa hè."
+ },
+ {
+  "w": "torn",
+  "p": "adj",
+  "i": "/tɔːrn/",
+  "m": "rách",
+  "e": "Many teenagers like wearing torn jeans.",
+  "t": "Nhiều bạn trẻ thích mặc quần bò rách."
+ },
+ {
+  "w": "washable",
+  "p": "adj",
+  "i": "/ˈwɑːʃəbəl/",
+  "m": "giặt được",
+  "e": "Is this jacket washable, or does it need dry cleaning?",
+  "t": "Chiếc áo khoác này giặt được không, hay phải giặt khô?"
+ },
+ {
+  "w": "hairbrush",
+  "p": "n",
+  "i": "/ˈherbrʌʃ/",
+  "m": "lược chải tóc",
+  "e": "She keeps a small hairbrush in her handbag.",
+  "t": "Cô ấy luôn để một chiếc lược nhỏ trong túi xách."
+ },
+ {
+  "w": "in fashion",
+  "p": "phr",
+  "i": "/ɪn ˈfæʃən/",
+  "m": "đang thịnh hành, hợp mốt",
+  "e": "Wide trousers are in fashion again this year.",
+  "t": "Quần ống rộng lại đang thịnh hành năm nay."
+ },
+ {
+  "w": "fashion show",
+  "p": "n",
+  "i": "/ˈfæʃən ʃoʊ/",
+  "m": "buổi trình diễn thời trang",
+  "e": "The students organized a fashion show for charity.",
+  "t": "Các sinh viên đã tổ chức một buổi trình diễn thời trang từ thiện."
+ },
+ {
+  "w": "clothes shop",
+  "p": "n",
+  "i": "/ˈkloʊðz ʃɑːp/",
+  "m": "cửa hàng quần áo",
+  "e": "She works part-time in a clothes shop downtown.",
+  "t": "Cô ấy làm bán thời gian ở một cửa hàng quần áo trong trung tâm."
+ },
+ {
+  "w": "hairy",
+  "p": "adj",
+  "i": "/ˈheri/",
+  "m": "rậm lông, nhiều lông",
+  "e": "He has big, hairy arms like his father.",
+  "t": "Anh ấy có đôi cánh tay to, nhiều lông giống bố."
  }
 ]

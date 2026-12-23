@@ -398,5 +398,245 @@
   "m": "đồng bộ",
   "e": "Synchronous training waits for every worker before updating the weights.",
   "t": "Huấn luyện đồng bộ chờ tất cả các máy xong việc rồi mới cập nhật trọng số."
+ },
+ {
+  "w": "half-precision",
+  "p": "adj",
+  "i": "/ˌhæf prɪˈsɪʒən/",
+  "m": "độ chính xác một nửa (số thực ngắn)",
+  "e": "Storing weights in half-precision format halves the memory needed.",
+  "t": "Lưu trọng số ở định dạng độ chính xác một nửa giúp giảm một nửa bộ nhớ cần dùng."
+ },
+ {
+  "w": "four-bit",
+  "p": "adj",
+  "i": "/ˌfɔːr ˈbɪt/",
+  "m": "bốn bit (mức lượng tử hóa rất thấp)",
+  "e": "A four-bit version of the model fits on one gaming card.",
+  "t": "Phiên bản bốn bit của mô hình vừa với một card đồ họa chơi game."
+ },
+ {
+  "w": "fixed-point",
+  "p": "adj",
+  "i": "/ˌfɪkst ˈpɔɪnt/",
+  "m": "dấu phẩy tĩnh",
+  "e": "Many phone chips are optimized for fixed-point arithmetic.",
+  "t": "Nhiều chip điện thoại được tối ưu cho phép tính dấu phẩy tĩnh."
+ },
+ {
+  "w": "latency-sensitive",
+  "p": "adj",
+  "i": "/ˈleɪtənsi ˌsɛnsɪtɪv/",
+  "m": "nhạy với độ trễ",
+  "e": "Voice assistants are latency-sensitive, so they run close to users.",
+  "t": "Trợ lý giọng nói rất nhạy với độ trễ nên được chạy gần người dùng."
+ },
+ {
+  "w": "memory-intensive",
+  "p": "adj",
+  "i": "/ˈmɛməri ɪnˌtɛnsɪv/",
+  "m": "tốn nhiều bộ nhớ",
+  "e": "Very long conversations are memory-intensive for the serving system.",
+  "t": "Các cuộc hội thoại rất dài tốn nhiều bộ nhớ đối với hệ thống phục vụ."
+ },
+ {
+  "w": "compute-intensive",
+  "p": "adj",
+  "i": "/kəmˈpjuːt ɪnˌtɛnsɪv/",
+  "m": "tốn nhiều năng lực tính toán",
+  "e": "Pre-training is far more compute-intensive than fine-tuning.",
+  "t": "Tiền huấn luyện tốn năng lực tính toán hơn nhiều so với tinh chỉnh."
+ },
+ {
+  "w": "multi-cloud",
+  "p": "adj",
+  "i": "/ˌmʌltiˈklaʊd/",
+  "m": "đa đám mây",
+  "e": "The firm chose a multi-cloud strategy to avoid relying on one supplier.",
+  "t": "Công ty chọn chiến lược đa đám mây để tránh phụ thuộc vào một nhà cung cấp."
+ },
+ {
+  "w": "hypervisor",
+  "p": "n",
+  "i": "/ˈhaɪpɚˌvaɪzɚ/",
+  "m": "trình ảo hóa (quản lý các máy ảo)",
+  "e": "The hypervisor shares one physical server among several virtual machines.",
+  "t": "Trình ảo hóa chia một máy chủ vật lý cho nhiều máy ảo dùng chung."
+ },
+ {
+  "w": "bare-metal",
+  "p": "adj",
+  "i": "/ˌbɛr ˈmɛtəl/",
+  "m": "máy vật lý chuyên dụng, không ảo hóa",
+  "e": "They rented bare-metal servers to squeeze out every bit of performance.",
+  "t": "Họ thuê máy chủ vật lý chuyên dụng để vắt kiệt từng chút hiệu năng."
+ },
+ {
+  "w": "autoscaler",
+  "p": "n",
+  "i": "/ˈɔːtoʊˌskeɪlɚ/",
+  "m": "bộ tự động co giãn tài nguyên",
+  "e": "The autoscaler adds servers whenever the request queue grows.",
+  "t": "Bộ tự động co giãn thêm máy chủ mỗi khi hàng đợi yêu cầu dài ra."
+ },
+ {
+  "w": "fabless",
+  "p": "adj",
+  "i": "/ˈfæbləs/",
+  "m": "không có nhà máy (chỉ thiết kế chip)",
+  "e": "A fabless company designs chips but pays a foundry to make them.",
+  "t": "Một công ty không có nhà máy tự thiết kế chip nhưng thuê xưởng đúc sản xuất."
+ },
+ {
+  "w": "egress",
+  "p": "n",
+  "i": "/ˈiːɡrɛs/",
+  "m": "lưu lượng dữ liệu đi ra (khỏi đám mây)",
+  "e": "Cloud providers often charge high fees for data egress.",
+  "t": "Các nhà cung cấp đám mây thường thu phí cao cho lưu lượng dữ liệu đi ra."
+ },
+ {
+  "w": "ingestion",
+  "p": "n",
+  "i": "/ɪnˈdʒɛstʃən/",
+  "m": "sự nạp dữ liệu (vào hệ thống)",
+  "e": "Data ingestion from millions of web pages took several weeks.",
+  "t": "Việc nạp dữ liệu từ hàng triệu trang web mất vài tuần."
+ },
+ {
+  "w": "upweight",
+  "p": "v",
+  "i": "/ʌpˈweɪt/",
+  "m": "tăng tỷ trọng (một nguồn dữ liệu)",
+  "e": "The team decided to upweight code and math in the data mixture.",
+  "t": "Nhóm quyết định tăng tỷ trọng mã nguồn và toán học trong hỗn hợp dữ liệu."
+ },
+ {
+  "w": "high-throughput",
+  "p": "adj",
+  "i": "/ˌhaɪ ˈθruːˌpʊt/",
+  "m": "thông lượng cao",
+  "e": "A high-throughput system can answer thousands of requests at once.",
+  "t": "Một hệ thống thông lượng cao có thể trả lời hàng nghìn yêu cầu cùng lúc."
+ },
+ {
+  "w": "post-training quantization",
+  "p": "n",
+  "i": "/poʊst ˈtreɪnɪŋ ˌkwɑːntɪˈzeɪʃən/",
+  "m": "lượng tử hóa sau huấn luyện",
+  "e": "Post-training quantization shrinks a model without retraining it.",
+  "t": "Lượng tử hóa sau huấn luyện thu nhỏ mô hình mà không cần huấn luyện lại."
+ },
+ {
+  "w": "weight quantization",
+  "p": "n",
+  "i": "/ˈweɪt ˌkwɑːntɪˈzeɪʃən/",
+  "m": "lượng tử hóa trọng số",
+  "e": "Weight quantization stores each parameter with fewer bits.",
+  "t": "Lượng tử hóa trọng số lưu mỗi tham số bằng ít bit hơn."
+ },
+ {
+  "w": "quantization error",
+  "p": "n",
+  "i": "/ˌkwɑːntɪˈzeɪʃən ˌɛrɚ/",
+  "m": "sai số lượng tử hóa",
+  "e": "A few unusually large values can cause a big quantization error.",
+  "t": "Một vài giá trị lớn bất thường có thể gây ra sai số lượng tử hóa lớn."
+ },
+ {
+  "w": "calibration dataset",
+  "p": "n",
+  "i": "/ˌkæləˈbreɪʃən ˌdeɪtəsɛt/",
+  "m": "tập dữ liệu hiệu chỉnh",
+  "e": "A small calibration dataset helps choose the right scaling factors.",
+  "t": "Một tập dữ liệu hiệu chỉnh nhỏ giúp chọn đúng các hệ số tỷ lệ."
+ },
+ {
+  "w": "batch inference",
+  "p": "n",
+  "i": "/ˈbætʃ ˌɪnfərəns/",
+  "m": "suy luận theo lô",
+  "e": "Batch inference is cheaper when results are not needed immediately.",
+  "t": "Suy luận theo lô rẻ hơn khi không cần kết quả ngay lập tức."
+ },
+ {
+  "w": "dynamic batching",
+  "p": "n",
+  "i": "/daɪˈnæmɪk ˈbætʃɪŋ/",
+  "m": "gom lô động (gộp yêu cầu khi chạy)",
+  "e": "Dynamic batching groups incoming requests to keep the chips busy.",
+  "t": "Gom lô động gộp các yêu cầu đến để giữ cho chip luôn bận rộn."
+ },
+ {
+  "w": "inference engine",
+  "p": "n",
+  "i": "/ˈɪnfərəns ˌɛndʒɪn/",
+  "m": "công cụ suy luận (phần mềm chạy mô hình)",
+  "e": "The new inference engine doubled the number of users per server.",
+  "t": "Công cụ suy luận mới đã tăng gấp đôi số người dùng trên mỗi máy chủ."
+ },
+ {
+  "w": "prompt caching",
+  "p": "n",
+  "i": "/ˈprɑːmpt ˌkæʃɪŋ/",
+  "m": "lưu đệm lời nhắc (tái dùng phần đã xử lý)",
+  "e": "Prompt caching avoids reprocessing the same long instructions every time.",
+  "t": "Lưu đệm lời nhắc giúp tránh xử lý lại cùng một hướng dẫn dài mỗi lần."
+ },
+ {
+  "w": "cache hit",
+  "p": "n",
+  "i": "/ˈkæʃ ˌhɪt/",
+  "m": "lần trúng bộ đệm",
+  "e": "A cache hit returns the stored result almost instantly.",
+  "t": "Một lần trúng bộ đệm trả về kết quả đã lưu gần như tức thì."
+ },
+ {
+  "w": "tokens per second",
+  "p": "n",
+  "i": "/ˈtoʊkənz pɚ ˈsɛkənd/",
+  "m": "số token mỗi giây (tốc độ sinh văn bản)",
+  "e": "The faster chip produces twice as many tokens per second.",
+  "t": "Con chip nhanh hơn tạo ra số token mỗi giây nhiều gấp đôi."
+ },
+ {
+  "w": "cost per token",
+  "p": "n",
+  "i": "/ˈkɔːst pɚ ˈtoʊkən/",
+  "m": "chi phí trên mỗi token",
+  "e": "Smarter batching has cut the cost per token dramatically.",
+  "t": "Cách gom lô thông minh hơn đã cắt giảm mạnh chi phí trên mỗi token."
+ },
+ {
+  "w": "spot instance",
+  "p": "n",
+  "i": "/ˈspɑːt ˌɪnstəns/",
+  "m": "máy thuê giá rẻ, có thể bị thu hồi",
+  "e": "Spot instances are cheap but can be taken away without warning.",
+  "t": "Máy thuê giá rẻ có chi phí thấp nhưng có thể bị thu hồi mà không báo trước."
+ },
+ {
+  "w": "export control",
+  "p": "n",
+  "i": "/ˈɛkspɔːrt kənˌtroʊl/",
+  "m": "biện pháp kiểm soát xuất khẩu",
+  "e": "New export controls limit which countries can buy advanced chips.",
+  "t": "Các biện pháp kiểm soát xuất khẩu mới hạn chế những nước được mua chip tiên tiến."
+ },
+ {
+  "w": "process node",
+  "p": "n",
+  "i": "/ˈprɑːsɛs ˌnoʊd/",
+  "m": "tiến trình công nghệ (chế tạo chip)",
+  "e": "Moving to a smaller process node packs in more transistors.",
+  "t": "Chuyển sang tiến trình nhỏ hơn giúp nhồi thêm nhiều bóng bán dẫn."
+ },
+ {
+  "w": "advanced packaging",
+  "p": "n",
+  "i": "/ədˈvænst ˈpækɪdʒɪŋ/",
+  "m": "đóng gói tiên tiến (ghép nhiều chip)",
+  "e": "Advanced packaging places memory right next to the processor.",
+  "t": "Công nghệ đóng gói tiên tiến đặt bộ nhớ ngay sát bộ xử lý."
  }
 ]

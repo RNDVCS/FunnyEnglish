@@ -410,5 +410,103 @@
     "m": "thỉnh thoảng"
    }
   ]
+ },
+ {
+  "title": "Midnight on the Far Side of Security",
+  "vi": "Nửa đêm ở phía bên kia cửa an ninh",
+  "type": "documentary",
+  "text": "It is midnight at the airport, and the terminals are almost empty. But out on the [airside], beyond the security gates that passengers never cross, the night shift is just getting started. A tug tows a huge [jetliner] slowly along the [taxiway]. It is heading for a brightly lit [hangar], where a team of engineers is waiting. Tonight they have six hours to inspect its engines, its tires and hundreds of sensors before the first morning flight. If they find a serious fault, the plane will be [grounded], and dozens of schedules will have to change. Meanwhile, at the next gate, cleaners rush through the cabin of a plane that landed only forty minutes ago. Caterers load fresh meal trolleys into the [galley], while a fuel truck pulls up beneath the wing. By five o'clock, the incoming [aircrew] arrives for its briefing, coffee in hand. Few travelers ever see any of this. Yet every smooth departure depends on people working through the night, in the roar and glare of an airport that never truly sleeps.",
+  "tr": "Bây giờ là nửa đêm ở sân bay, và các nhà ga gần như vắng tanh. Nhưng ngoài khu vực sân đỗ, phía sau những cửa an ninh mà hành khách không bao giờ bước qua, ca đêm chỉ mới bắt đầu. Một chiếc xe kéo chậm rãi kéo một chiếc máy bay phản lực chở khách khổng lồ dọc theo đường lăn. Nó đang tiến về một nhà chứa máy bay sáng rực đèn, nơi một đội kỹ sư đang chờ sẵn. Đêm nay họ có sáu tiếng để kiểm tra động cơ, lốp và hàng trăm cảm biến trước chuyến bay sớm đầu tiên. Nếu phát hiện một lỗi nghiêm trọng, chiếc máy bay sẽ bị cấm bay, và hàng chục lịch trình sẽ phải thay đổi. Trong khi đó, ở cửa bên cạnh, nhân viên vệ sinh hối hả dọn khoang hành khách của một chiếc máy bay vừa hạ cánh chỉ bốn mươi phút trước. Nhân viên suất ăn chất những xe đẩy đồ ăn mới vào khu bếp trên máy bay, trong khi một xe tiếp nhiên liệu dừng lại bên dưới cánh. Đến năm giờ, tổ bay của chuyến tiếp theo có mặt để họp giao ban, tay cầm ly cà phê. Rất ít hành khách từng thấy những cảnh này. Thế nhưng mỗi chuyến khởi hành suôn sẻ đều phụ thuộc vào những con người làm việc xuyên đêm, giữa tiếng gầm và ánh đèn chói lóa của một sân bay không bao giờ thực sự ngủ.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈɛrˌsaɪd/",
+    "m": "khu vực sân đỗ sau an ninh"
+   },
+   {
+    "p": "n",
+    "i": "/ˈdʒɛtˌlaɪnər/",
+    "m": "máy bay phản lực chở khách"
+   },
+   {
+    "p": "n",
+    "i": "/ˈtæksiˌweɪ/",
+    "m": "đường lăn"
+   },
+   {
+    "p": "n",
+    "i": "/ˈhæŋər/",
+    "m": "nhà chứa máy bay"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈɡraʊndɪd/",
+    "m": "bị cấm bay"
+   },
+   {
+    "p": "n",
+    "i": "/ˈɡæli/",
+    "m": "bếp trên máy bay"
+   },
+   {
+    "p": "n",
+    "i": "/ˈɛrˌkru/",
+    "m": "tổ bay"
+   }
+  ]
+ },
+ {
+  "title": "Stuck on the Line to Hai Phong",
+  "vi": "Mắc kẹt trên tuyến tàu đi Hải Phòng",
+  "type": "phone",
+  "sp": [
+   {
+    "n": "Khai",
+    "g": "m"
+   },
+   {
+    "n": "Isabel",
+    "g": "f"
+   }
+  ],
+  "text": "A: Northern Rail customer line, Khai speaking. B: Hello, can you hear me? I'm on the half past ten train to Hai Phong, and we've been at a [standstill] outside Gia Lam for forty minutes. A: I'm sorry about that. There's a signal fault, and a freight train is blocking the line. B: Will we be moving soon? My elderly mother is with me, and she uses a wheelchair. We have an [onward] connection to the ferry at Ben Binh. A: Sorry, you're breaking up. Did you say the ferry? B: Yes, the ferry. Can you hear me now? A: Better, thanks. The train will make an [unscheduled] stop at the next station, and a replacement bus will take passengers the rest of the way. B: Is that station [step-free]? There's no way she can manage stairs. A: Let me check. Yes, it has lifts, and staff will help you at the [interchange]. B: And our ferry seats were [pre-booked]. Will they let us change them? A: Ferry tickets are usually [non-transferable], but if you keep your delay certificate, most operators will rebook you. I'll text you a copy now. B: Thank you, that's a huge relief.",
+  "tr": "A: Đường dây khách hàng Đường sắt Miền Bắc, Khải nghe đây. B: Alô, anh có nghe thấy tôi không? Tôi đang ở trên chuyến tàu mười giờ rưỡi đi Hải Phòng, và tàu đã đứng yên ngoài ga Gia Lâm được bốn mươi phút rồi. A: Tôi rất xin lỗi về chuyện đó. Có sự cố tín hiệu, và một đoàn tàu hàng đang chắn đường. B: Bao giờ tàu mới chạy tiếp? Mẹ tôi đã lớn tuổi đi cùng tôi, và bà phải ngồi xe lăn. Chúng tôi còn phải nối chuyến tiếp theo lên phà ở bến Bính. A: Xin lỗi, tín hiệu của chị bị ngắt quãng. Chị nói phà phải không? B: Vâng, phà. Giờ anh nghe rõ chưa? A: Rõ hơn rồi, cảm ơn chị. Tàu sẽ dừng ngoài kế hoạch ở ga kế tiếp, và một xe buýt thay thế sẽ chở hành khách đi nốt quãng đường còn lại. B: Ga đó có lối đi không bậc thang không? Bà ấy không thể nào đi cầu thang được. A: Để tôi kiểm tra. Có, ga có thang máy, và nhân viên sẽ hỗ trợ chị ở điểm trung chuyển. B: Còn chỗ trên phà của chúng tôi đã được đặt trước. Họ có cho chúng tôi đổi không? A: Vé phà thường không thể chuyển nhượng, nhưng nếu chị giữ giấy xác nhận tàu trễ, hầu hết các hãng sẽ đổi chuyến cho chị. Tôi sẽ nhắn bản sao cho chị ngay bây giờ. B: Cảm ơn anh, thế thì tôi nhẹ cả người.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈstændˌstɪl/",
+    "m": "tình trạng đứng yên"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈɑnwərd/",
+    "m": "tiếp nối (chặng sau)"
+   },
+   {
+    "p": "adj",
+    "i": "/ʌnˈskɛdʒuld/",
+    "m": "ngoài kế hoạch, đột xuất"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌstɛp ˈfri/",
+    "m": "không có bậc thang"
+   },
+   {
+    "p": "n",
+    "i": "/ˈɪntərˌtʃeɪndʒ/",
+    "m": "điểm trung chuyển"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌpriˈbʊkt/",
+    "m": "đã đặt trước"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌnɑn trænsˈfɝəbəl/",
+    "m": "không thể chuyển nhượng"
+   }
+  ]
  }
 ]

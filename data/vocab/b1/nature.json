@@ -534,5 +534,205 @@
   "m": "thùng rác",
   "e": "Please put your litter in the rubbish bin.",
   "t": "Vui lòng bỏ rác vào thùng rác."
+ },
+ {
+  "w": "log",
+  "p": "n",
+  "i": "/lɔːɡ/",
+  "m": "khúc gỗ, súc gỗ",
+  "e": "We sat on a fallen log by the river.",
+  "t": "Chúng tôi ngồi trên một khúc gỗ đổ bên bờ sông."
+ },
+ {
+  "w": "firewood",
+  "p": "n",
+  "i": "/ˈfaɪərwʊd/",
+  "m": "củi",
+  "e": "The children collected firewood in the forest.",
+  "t": "Bọn trẻ nhặt củi trong rừng."
+ },
+ {
+  "w": "hillside",
+  "p": "n",
+  "i": "/ˈhɪlsaɪd/",
+  "m": "sườn đồi",
+  "e": "Sheep were eating grass on the hillside.",
+  "t": "Những con cừu đang ăn cỏ trên sườn đồi."
+ },
+ {
+  "w": "hilly",
+  "p": "adj",
+  "i": "/ˈhɪli/",
+  "m": "có nhiều đồi",
+  "e": "The north of the country is very hilly.",
+  "t": "Miền bắc của đất nước có rất nhiều đồi."
+ },
+ {
+  "w": "wooded",
+  "p": "adj",
+  "i": "/ˈwʊdɪd/",
+  "m": "có nhiều cây cối",
+  "e": "Their house is next to a quiet wooded area.",
+  "t": "Nhà của họ nằm cạnh một khu vực nhiều cây cối yên tĩnh."
+ },
+ {
+  "w": "hunter",
+  "p": "n",
+  "i": "/ˈhʌntər/",
+  "m": "thợ săn",
+  "e": "The hunter followed the deer through the snow.",
+  "t": "Người thợ săn lần theo con hươu qua lớp tuyết."
+ },
+ {
+  "w": "hunting",
+  "p": "n",
+  "i": "/ˈhʌntɪŋ/",
+  "m": "việc săn bắn",
+  "e": "Hunting is not allowed in this national park.",
+  "t": "Việc săn bắn không được phép trong vườn quốc gia này."
+ },
+ {
+  "w": "chase",
+  "p": "v",
+  "i": "/tʃeɪs/",
+  "m": "đuổi theo, rượt đuổi",
+  "e": "The dog likes to chase birds in the garden.",
+  "t": "Con chó thích đuổi theo chim trong vườn."
+ },
+ {
+  "w": "poison",
+  "p": "v",
+  "i": "/ˈpɔɪzən/",
+  "m": "làm nhiễm độc, đầu độc",
+  "e": "Chemicals from the factory poisoned the river.",
+  "t": "Hóa chất từ nhà máy đã làm nhiễm độc dòng sông."
+ },
+ {
+  "w": "chick",
+  "p": "n",
+  "i": "/tʃɪk/",
+  "m": "chim non, gà con",
+  "e": "The mother bird brings food to her chicks.",
+  "t": "Chim mẹ mang thức ăn về cho những chú chim non."
+ },
+ {
+  "w": "pearl",
+  "p": "n",
+  "i": "/pɜːrl/",
+  "m": "ngọc trai",
+  "e": "The diver found a pearl inside the shell.",
+  "t": "Người thợ lặn tìm thấy một viên ngọc trai bên trong vỏ sò."
+ },
+ {
+  "w": "naturally",
+  "p": "adv",
+  "i": "/ˈnætʃərəli/",
+  "m": "một cách tự nhiên",
+  "e": "These plants grow naturally near the coast.",
+  "t": "Những loài cây này mọc tự nhiên gần bờ biển."
+ },
+ {
+  "w": "saltwater",
+  "p": "adj",
+  "i": "/ˈsɔːltwɔːtər/",
+  "m": "(thuộc) nước mặn",
+  "e": "Some saltwater fish cannot live in rivers.",
+  "t": "Một số loài cá nước mặn không thể sống ở sông."
+ },
+ {
+  "w": "honeybee",
+  "p": "n",
+  "i": "/ˈhʌnibiː/",
+  "m": "ong mật",
+  "e": "A honeybee visits hundreds of flowers every day.",
+  "t": "Một con ong mật ghé thăm hàng trăm bông hoa mỗi ngày."
+ },
+ {
+  "w": "snow-covered",
+  "p": "adj",
+  "i": "/ˈsnoʊ ˌkʌvərd/",
+  "m": "phủ đầy tuyết",
+  "e": "We could see snow-covered mountains from our window.",
+  "t": "Chúng tôi có thể nhìn thấy những ngọn núi phủ đầy tuyết từ cửa sổ."
+ },
+ {
+  "w": "tree-lined",
+  "p": "adj",
+  "i": "/ˈtriː laɪnd/",
+  "m": "có hàng cây hai bên",
+  "e": "They walked slowly along a quiet tree-lined road.",
+  "t": "Họ đi bộ chậm rãi dọc theo một con đường yên tĩnh có hàng cây hai bên."
+ },
+ {
+  "w": "meat-eating",
+  "p": "adj",
+  "i": "/ˈmiːt ˌiːtɪŋ/",
+  "m": "ăn thịt",
+  "e": "Tigers are large meat-eating animals.",
+  "t": "Hổ là loài động vật ăn thịt cỡ lớn."
+ },
+ {
+  "w": "plant-eating",
+  "p": "adj",
+  "i": "/ˈplænt ˌiːtɪŋ/",
+  "m": "ăn thực vật",
+  "e": "Elephants are huge plant-eating animals.",
+  "t": "Voi là loài động vật ăn thực vật khổng lồ."
+ },
+ {
+  "w": "cut down",
+  "p": "phr",
+  "i": "/kʌt daʊn/",
+  "m": "chặt hạ (cây)",
+  "e": "They cut down hundreds of trees to build the road.",
+  "t": "Họ đã chặt hạ hàng trăm cây để làm con đường."
+ },
+ {
+  "w": "in the wild",
+  "p": "phr",
+  "i": "/ɪn ðə waɪld/",
+  "m": "trong môi trường hoang dã",
+  "e": "Very few of these tigers still live in the wild.",
+  "t": "Rất ít con hổ loài này còn sống trong môi trường hoang dã."
+ },
+ {
+  "w": "sea creature",
+  "p": "n",
+  "i": "/ˈsiː ˌkriːtʃər/",
+  "m": "sinh vật biển",
+  "e": "We saw many strange sea creatures at the aquarium.",
+  "t": "Chúng tôi đã thấy nhiều sinh vật biển kỳ lạ ở thủy cung."
+ },
+ {
+  "w": "animal shelter",
+  "p": "n",
+  "i": "/ˈænɪməl ˌʃeltər/",
+  "m": "trại cứu hộ động vật",
+  "e": "We adopted our dog from an animal shelter.",
+  "t": "Chúng tôi nhận nuôi chú chó từ một trại cứu hộ động vật."
+ },
+ {
+  "w": "feed on",
+  "p": "phr",
+  "i": "/fiːd ɑːn/",
+  "m": "ăn (làm thức ăn chính)",
+  "e": "Many small birds feed on insects and seeds.",
+  "t": "Nhiều loài chim nhỏ ăn côn trùng và hạt."
+ },
+ {
+  "w": "set free",
+  "p": "phr",
+  "i": "/set friː/",
+  "m": "thả tự do",
+  "e": "The injured bird was set free after a week.",
+  "t": "Con chim bị thương được thả tự do sau một tuần."
+ },
+ {
+  "w": "lay eggs",
+  "p": "phr",
+  "i": "/leɪ eɡz/",
+  "m": "đẻ trứng",
+  "e": "Most birds lay eggs in the spring.",
+  "t": "Hầu hết các loài chim đẻ trứng vào mùa xuân."
  }
 ]

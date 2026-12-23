@@ -395,5 +395,113 @@
     "m": "ảnh hưởng đến"
    }
   ]
+ },
+ {
+  "title": "Our Moot Court Final",
+  "vi": "Trận chung kết phiên tòa giả định của chúng tôi",
+  "type": "vlog",
+  "text": "Hey everyone! It's seven in the morning and I'm too nervous to eat breakfast. Today is the final of the national moot court competition. That's a mock trial where law students argue an invented case before real judges. My partner Đạt and I are [counsel] for the defense. Our client, who doesn't actually exist, is accused of hacking a city water system. Okay, we're here. There's even a real [bailiff] at the door! Right, it's lunchtime and I can finally talk. This morning I had to [cross-examine] the expert witness, and my hands were shaking. But I got him to admit the log files were incomplete. Then Đạt argued that the evidence wasn't [admissible] because it was collected without a [warrant]. He quoted a [precedent] from a famous privacy case, and one judge actually nodded! The judge who will [preside] over the afternoon is known for being brutal. Update: it's nine at night. We lost, by a single point. The judges said our argument would go far in an [appellate] court, though. I'm gutted, but I've never been more sure I want to be a lawyer.",
+  "tr": "Chào mọi người! Bây giờ là bảy giờ sáng và mình hồi hộp đến mức không ăn nổi bữa sáng. Hôm nay là trận chung kết cuộc thi phiên tòa giả định toàn quốc. Đó là một phiên tòa mô phỏng nơi sinh viên luật tranh tụng một vụ án hư cấu trước mặt các thẩm phán thật. Bạn cùng đội của mình là Đạt và mình là luật sư bên bào chữa. Thân chủ của bọn mình, người không hề có thật, bị cáo buộc tấn công hệ thống cấp nước của một thành phố. Rồi, bọn mình đến nơi rồi. Thậm chí còn có một nhân viên tòa án thật đứng ở cửa! Được rồi, giờ là giờ ăn trưa và cuối cùng mình cũng nói được. Sáng nay mình phải thẩm vấn đối chất nhân chứng chuyên môn, và tay mình run bần bật. Nhưng mình đã khiến ông ấy thừa nhận các tệp nhật ký không đầy đủ. Sau đó Đạt lập luận rằng chứng cứ không được chấp nhận vì nó được thu thập mà không có lệnh khám xét. Cậu ấy trích dẫn một tiền lệ từ một vụ án nổi tiếng về quyền riêng tư, và một thẩm phán còn gật đầu nữa! Thẩm phán sẽ chủ tọa buổi chiều nổi tiếng là cực kỳ khắt khe. Cập nhật: bây giờ là chín giờ tối. Bọn mình thua, chỉ kém một điểm. Dù vậy, các thẩm phán nói lập luận của bọn mình sẽ tiến xa ở tòa phúc thẩm. Mình buồn lắm, nhưng mình chưa bao giờ chắc chắn hơn rằng mình muốn trở thành luật sư.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈkaʊnsəl/",
+    "m": "luật sư (bên bào chữa)"
+   },
+   {
+    "p": "n",
+    "i": "/ˈbeɪlɪf/",
+    "m": "nhân viên tòa án"
+   },
+   {
+    "p": "v",
+    "i": "/ˌkrɔːsɪɡˈzæmɪn/",
+    "m": "thẩm vấn đối chất (nhân chứng)"
+   },
+   {
+    "p": "adj",
+    "i": "/ədˈmɪsəbəl/",
+    "m": "được chấp nhận (làm chứng cứ)"
+   },
+   {
+    "p": "n",
+    "i": "/ˈwɔrənt/",
+    "m": "lệnh (khám xét, bắt giữ)"
+   },
+   {
+    "p": "n",
+    "i": "/ˈpresɪdənt/",
+    "m": "tiền lệ (pháp lý)"
+   },
+   {
+    "p": "v",
+    "i": "/prɪˈzaɪd/",
+    "m": "chủ trì, chủ tọa"
+   },
+   {
+    "p": "adj",
+    "i": "/əˈpelət/",
+    "m": "thuộc phúc thẩm"
+   }
+  ]
+ },
+ {
+  "title": "Calling About the Karaoke Rules",
+  "vi": "Gọi điện hỏi về quy định hát karaoke",
+  "type": "phone",
+  "sp": [
+   {
+    "n": "Bảo",
+    "g": "m"
+   },
+   {
+    "n": "Council Office",
+    "g": "f"
+   }
+  ],
+  "text": "A: Hello, is that the office of Council Member Hoàng? B: Yes, this is Thanh, her assistant. How can I help? A: My name's Bảo. I'm a [constituent] of hers from Ward Seven, and I'm calling about the karaoke [ordinance]. I heard last night's vote didn't happen. B: That's right. The meeting had to [adjourn] early because several members walked out. A: Walked out? Over karaoke? B: You'd be amazed. It's one of the most [polarizing] issues we've had this year. Some people see it as part of every family celebration, and others haven't slept properly in months. A: I'm in the second group. My neighbors sing until two in the morning. B: The council will resume its [deliberation] next Thursday, and residents can speak for three minutes each. A: Sorry, you're breaking up. Did you say three minutes? B: Yes, three. You'd need to register by Monday. A: And if it passes, when would it take effect? B: Formal [enactment] would probably be in January. But the vote will be close, and the result may well be [contested]. A: Honestly, I'd settle for a ten o'clock limit on weeknights. B: That's exactly the [amendment] she's proposing. I'll email you the details.",
+  "tr": "A: Alô, có phải văn phòng của nghị viên Hoàng không ạ? B: Vâng, tôi là Thanh, trợ lý của bà ấy. Tôi có thể giúp gì ạ? A: Tôi tên Bảo. Tôi là cử tri của bà ấy ở Phường Bảy, và tôi gọi về quy định hát karaoke. Tôi nghe nói cuộc bỏ phiếu tối qua không diễn ra. B: Đúng vậy. Cuộc họp đã phải tạm hoãn sớm vì vài thành viên bỏ ra về. A: Bỏ ra về ư? Chỉ vì karaoke? B: Anh sẽ ngạc nhiên đấy. Đó là một trong những vấn đề gây chia rẽ nhất mà chúng tôi gặp trong năm nay. Có người coi đó là một phần của mọi cuộc vui gia đình, còn người khác đã mấy tháng nay không ngủ được tử tế. A: Tôi thuộc nhóm thứ hai. Hàng xóm nhà tôi hát đến hai giờ sáng. B: Hội đồng sẽ tiếp tục thảo luận vào thứ Năm tới, và mỗi cư dân được phát biểu ba phút. A: Xin lỗi, tiếng chị bị ngắt quãng. Chị nói ba phút phải không? B: Vâng, ba phút. Anh cần đăng ký trước thứ Hai. A: Thế nếu được thông qua thì khi nào nó có hiệu lực? B: Việc ban hành chính thức có lẽ sẽ vào tháng Một. Nhưng cuộc bỏ phiếu sẽ rất sít sao, và kết quả rất có thể sẽ bị phản đối. A: Thật lòng mà nói, tôi chấp nhận giới hạn đến mười giờ vào các tối ngày thường. B: Đó chính là bản sửa đổi mà bà ấy đang đề xuất. Tôi sẽ gửi email cho anh thông tin chi tiết.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/kənˈstɪtʃuənt/",
+    "m": "cử tri (của một khu vực bầu cử)"
+   },
+   {
+    "p": "n",
+    "i": "/ˈɔːrdənəns/",
+    "m": "quy định, sắc lệnh (của địa phương)"
+   },
+   {
+    "p": "v",
+    "i": "/əˈdʒɜːrn/",
+    "m": "hoãn, tạm ngừng (phiên họp)"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈpoʊləraɪzɪŋ/",
+    "m": "gây chia rẽ sâu sắc"
+   },
+   {
+    "p": "n",
+    "i": "/dɪˌlɪbəˈreɪʃən/",
+    "m": "sự thảo luận, cân nhắc"
+   },
+   {
+    "p": "n",
+    "i": "/ɪˈnæktmənt/",
+    "m": "sự ban hành (luật)"
+   },
+   {
+    "p": "adj",
+    "i": "/kənˈtestɪd/",
+    "m": "bị phản đối, bị tranh cãi"
+   },
+   {
+    "p": "n",
+    "i": "/əˈmɛndmənt/",
+    "m": "bản sửa đổi, tu chính"
+   }
+  ]
  }
 ]

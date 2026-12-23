@@ -670,5 +670,141 @@
   "m": "bảng thông báo",
   "e": "The exam results are on the notice board.",
   "t": "Kết quả thi được dán trên bảng thông báo."
+ },
+ {
+  "w": "booklet",
+  "p": "n",
+  "i": "/ˈbʊklət/",
+  "m": "cuốn sách nhỏ, tập sách mỏng",
+  "e": "Each student received a booklet with the exam rules.",
+  "t": "Mỗi học sinh nhận được một cuốn sách nhỏ ghi quy định thi."
+ },
+ {
+  "w": "marker",
+  "p": "n",
+  "i": "/ˈmɑːrkər/",
+  "m": "bút dạ",
+  "e": "The teacher wrote the new words with a red marker.",
+  "t": "Cô giáo viết các từ mới bằng bút dạ đỏ."
+ },
+ {
+  "w": "schoolchildren",
+  "p": "n",
+  "i": "/ˈskuːlˌtʃɪldrən/",
+  "m": "học sinh, trẻ em đi học",
+  "e": "Hundreds of schoolchildren visited the museum today.",
+  "t": "Hàng trăm học sinh đã đến thăm bảo tàng hôm nay."
+ },
+ {
+  "w": "pairwork",
+  "p": "n",
+  "i": "/ˈperwɜːrk/",
+  "m": "hoạt động theo cặp",
+  "e": "We do a lot of pairwork in our English class.",
+  "t": "Chúng tôi làm nhiều hoạt động theo cặp trong giờ tiếng Anh."
+ },
+ {
+  "w": "groupwork",
+  "p": "n",
+  "i": "/ˈɡruːpwɜːrk/",
+  "m": "hoạt động nhóm",
+  "e": "Our teacher believes groupwork helps shy students speak more.",
+  "t": "Cô giáo tin rằng hoạt động nhóm giúp học sinh nhút nhát nói nhiều hơn."
+ },
+ {
+  "w": "speller",
+  "p": "n",
+  "i": "/ˈspelər/",
+  "m": "người đánh vần (giỏi, kém)",
+  "e": "She is a good speller and rarely makes mistakes.",
+  "t": "Cô ấy đánh vần giỏi và hiếm khi mắc lỗi."
+ },
+ {
+  "w": "educated",
+  "p": "adj",
+  "i": "/ˈedʒəkeɪtɪd/",
+  "m": "có học thức",
+  "e": "My grandmother was an educated woman who loved books.",
+  "t": "Bà tôi là một người phụ nữ có học thức, rất yêu sách."
+ },
+ {
+  "w": "learning",
+  "p": "n",
+  "i": "/ˈlɜːrnɪŋ/",
+  "m": "việc học, sự học tập",
+  "e": "Games can make learning more fun for children.",
+  "t": "Trò chơi có thể khiến việc học trở nên vui hơn với trẻ em."
+ },
+ {
+  "w": "phrase",
+  "p": "n",
+  "i": "/freɪz/",
+  "m": "cụm từ",
+  "e": "Write down every new phrase in your notebook.",
+  "t": "Hãy ghi lại mọi cụm từ mới vào vở."
+ },
+ {
+  "w": "marking",
+  "p": "n",
+  "i": "/ˈmɑːrkɪŋ/",
+  "m": "việc chấm bài",
+  "e": "Teachers often spend their weekends doing marking.",
+  "t": "Giáo viên thường dành cả cuối tuần để chấm bài."
+ },
+ {
+  "w": "final-year",
+  "p": "adj",
+  "i": "/ˌfaɪnəl ˈjɪr/",
+  "m": "năm cuối",
+  "e": "She is a final-year student at the university.",
+  "t": "Cô ấy là sinh viên năm cuối của trường đại học."
+ },
+ {
+  "w": "half-term",
+  "p": "n",
+  "i": "/ˌhæf ˈtɜːrm/",
+  "m": "kỳ nghỉ ngắn giữa học kỳ",
+  "e": "We are going to visit our grandparents at half-term.",
+  "t": "Chúng tôi sẽ về thăm ông bà vào kỳ nghỉ giữa học kỳ."
+ },
+ {
+  "w": "breaktime",
+  "p": "n",
+  "i": "/ˈbreɪktaɪm/",
+  "m": "giờ ra chơi",
+  "e": "The children play football at breaktime.",
+  "t": "Bọn trẻ chơi bóng đá vào giờ ra chơi."
+ },
+ {
+  "w": "mid-term",
+  "p": "adj",
+  "i": "/ˌmɪd ˈtɜːrm/",
+  "m": "giữa kỳ",
+  "e": "I'm studying hard for my mid-term exams.",
+  "t": "Tôi đang học chăm chỉ cho kỳ thi giữa kỳ."
+ },
+ {
+  "w": "take notes",
+  "p": "phr",
+  "i": "/teɪk ˈnoʊts/",
+  "m": "ghi chép",
+  "e": "Remember to take notes during the lecture.",
+  "t": "Nhớ ghi chép trong suốt bài giảng nhé."
+ },
+ {
+  "w": "question mark",
+  "p": "n",
+  "i": "/ˈkwestʃən mɑːrk/",
+  "m": "dấu chấm hỏi",
+  "e": "Don't forget the question mark at the end.",
+  "t": "Đừng quên dấu chấm hỏi ở cuối câu."
+ },
+ {
+  "w": "high school",
+  "p": "n",
+  "i": "/ˈhaɪ skuːl/",
+  "m": "trường trung học",
+  "e": "My sister will finish high school next year.",
+  "t": "Chị tôi sẽ tốt nghiệp trung học vào năm sau."
  }
 ]

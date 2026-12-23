@@ -316,5 +316,63 @@
     "m": "ký xác nhận, ủng hộ"
    }
   ]
+ },
+ {
+  "title": "Debate: Should Patients Pay a Fee to See a Doctor?",
+  "vi": "Tranh luận: Người bệnh có nên trả phí khi đi khám bác sĩ?",
+  "type": "debate",
+  "sp": [
+   {
+    "n": "Moderator",
+    "g": "m"
+   },
+   {
+    "n": "Phuong",
+    "g": "f"
+   },
+   {
+    "n": "Arjun",
+    "g": "m"
+   }
+  ],
+  "text": "A: The motion is that patients in a tax-funded system should pay a small charge each time they see a family doctor. Phuong, you're proposing. B: Our [creaking] primary care system offers appointments as though they cost nothing, so demand is effectively limitless. A modest [co-payment] would deter trivial visits, shorten waits for the genuinely sick and raise revenue for [cash-starved] clinics. C: But charges can't tell trivial from serious. Wherever fees are introduced, poorer patients postpone visits, even for symptoms that later prove to be cancer, and [noncompliance] with follow-up appointments rises. You save a little at the front door and pay far more in emergency admissions. B: Then exempt children, pensioners and the chronically ill. What I dispute is the assumption that every visit is necessary. Many doctors insist most involve minor ailments that would resolve unaided. C: They say so [anecdotally], but audits rarely bear it out. And exemptions generate paperwork that swallows much of the revenue. B: Free access also fuels [overtreatment], because patients expect a prescription to justify the trip. C: That argues for better consultations, not fees. A [single-payer] system exists precisely so that price never stands between a patient and a diagnosis.",
+  "tr": "A: Kiến nghị đặt ra là người bệnh trong một hệ thống được tài trợ bằng thuế nên trả một khoản phí nhỏ mỗi lần đến khám bác sĩ gia đình. Phương, chị là bên đề xuất. B: Hệ thống chăm sóc ban đầu xuống cấp của chúng ta cung cấp lịch khám như thể chúng không tốn đồng nào, nên nhu cầu gần như vô hạn. Một khoản đồng chi trả khiêm tốn sẽ ngăn những lần khám không cần thiết, rút ngắn thời gian chờ cho người thực sự ốm và tăng nguồn thu cho các phòng khám đang thiếu tiền trầm trọng. C: Nhưng khoản phí không phân biệt được bệnh nhẹ với bệnh nặng. Ở bất cứ nơi nào áp dụng phí, người nghèo đều trì hoãn việc đi khám, ngay cả với những triệu chứng về sau hóa ra là ung thư, và tình trạng không tuân thủ lịch tái khám gia tăng. Ta tiết kiệm được chút ít ở cửa trước rồi phải trả nhiều hơn hẳn cho những ca nhập viện cấp cứu. B: Vậy thì miễn phí cho trẻ em, người hưu trí và người mắc bệnh mãn tính. Điều tôi phản đối là giả định rằng lần khám nào cũng cần thiết. Nhiều bác sĩ khẳng định đa số các ca chỉ là bệnh vặt tự khỏi được. C: Họ nói vậy theo kinh nghiệm truyền miệng, nhưng các cuộc kiểm tra hiếm khi xác nhận điều đó. Hơn nữa, các khoản miễn trừ sinh ra giấy tờ nuốt mất phần lớn nguồn thu. B: Khám miễn phí còn thúc đẩy việc điều trị quá mức, vì người bệnh mong có đơn thuốc cho bõ công đi lại. C: Điều đó cho thấy cần những buổi khám tốt hơn, chứ không phải thu phí. Hệ thống một bên chi trả tồn tại chính là để giá cả không bao giờ chen vào giữa người bệnh và chẩn đoán.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˈkriːkɪŋ/",
+    "m": "cũ kỹ, xuống cấp"
+   },
+   {
+    "p": "n",
+    "i": "/ˈkoʊ ˌpeɪmənt/",
+    "m": "khoản đồng chi trả"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈkæʃ ˌstɑːrvd/",
+    "m": "thiếu tiền trầm trọng"
+   },
+   {
+    "p": "n",
+    "i": "/ˌnɑːnkəmˈplaɪəns/",
+    "m": "sự không tuân thủ điều trị"
+   },
+   {
+    "p": "adv",
+    "i": "/ˌænɪkˈdoʊtəli/",
+    "m": "theo lời kể, chưa được kiểm chứng"
+   },
+   {
+    "p": "n",
+    "i": "/ˌoʊvɚˈtriːtmənt/",
+    "m": "việc điều trị quá mức"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌsɪŋɡəl ˈpeɪɚ/",
+    "m": "do một bên, thường là nhà nước, chi trả"
+   }
+  ]
  }
 ]

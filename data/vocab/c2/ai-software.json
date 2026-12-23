@@ -398,5 +398,245 @@
   "m": "đánh giá ngoài chính sách (dùng log cũ)",
   "e": "Off-policy evaluation estimates a new ranker using logs from the old one.",
   "t": "Đánh giá ngoài chính sách ước lượng một bộ xếp hạng mới bằng nhật ký của bộ cũ."
+ },
+ {
+  "w": "compaction",
+  "p": "n",
+  "i": "/kəmˈpækʃən/",
+  "m": "nén gộp dữ liệu (dọn bản ghi cũ)",
+  "e": "Background compaction merges old log files and removes deleted records.",
+  "t": "Quá trình nén gộp chạy nền hợp nhất các tệp nhật ký cũ và loại bỏ bản ghi đã xóa."
+ },
+ {
+  "w": "bikeshedding",
+  "p": "n",
+  "i": "/ˈbaɪkˌʃɛdɪŋ/",
+  "m": "sa đà tranh cãi chuyện vặt",
+  "e": "The meeting turned into bikeshedding about button colors instead of security.",
+  "t": "Cuộc họp biến thành màn tranh cãi chuyện vặt về màu nút bấm thay vì bảo mật."
+ },
+ {
+  "w": "copy-on-write",
+  "p": "adj",
+  "i": "/ˌkɑːpi ɑːn ˈraɪt/",
+  "m": "sao chép khi ghi",
+  "e": "A copy-on-write file system only duplicates data when someone changes it.",
+  "t": "Hệ thống tệp sao chép khi ghi chỉ nhân bản dữ liệu khi có người thay đổi nó."
+ },
+ {
+  "w": "lock-free",
+  "p": "adj",
+  "i": "/ˌlɑːk ˈfriː/",
+  "m": "không dùng khóa (đồng bộ không chặn)",
+  "e": "Lock-free queues let many threads proceed without waiting for each other.",
+  "t": "Hàng đợi không dùng khóa cho phép nhiều luồng chạy tiếp mà không phải chờ nhau."
+ },
+ {
+  "w": "coroutine",
+  "p": "n",
+  "i": "/ˈkoʊruːˌtiːn/",
+  "m": "đồng thường trình (hàm dừng rồi chạy tiếp)",
+  "e": "Each coroutine pauses while waiting for the network and then resumes.",
+  "t": "Mỗi đồng thường trình tạm dừng khi chờ mạng rồi chạy tiếp."
+ },
+ {
+  "w": "transpiler",
+  "p": "n",
+  "i": "/trænsˈpaɪlɚ/",
+  "m": "trình chuyển mã giữa các ngôn ngữ",
+  "e": "A transpiler converts modern code into a version older browsers understand.",
+  "t": "Trình chuyển mã chuyển mã hiện đại sang phiên bản mà trình duyệt cũ hiểu được."
+ },
+ {
+  "w": "backfill",
+  "p": "n",
+  "i": "/ˈbækˌfɪl/",
+  "m": "đợt chạy bù (tính lại dữ liệu quá khứ)",
+  "e": "After the bug fix, a backfill recomputed six months of features.",
+  "t": "Sau khi sửa lỗi, một đợt chạy bù đã tính lại đặc trưng của sáu tháng."
+ },
+ {
+  "w": "greenfield",
+  "p": "adj",
+  "i": "/ˈɡriːnˌfiːld/",
+  "m": "làm từ đầu (không vướng hệ thống cũ)",
+  "e": "Greenfield projects are rare, so most engineers inherit old code.",
+  "t": "Dự án làm từ đầu rất hiếm nên phần lớn kỹ sư phải tiếp quản mã cũ."
+ },
+ {
+  "w": "cruft",
+  "p": "n",
+  "i": "/krʌft/",
+  "m": "mã thừa tích tụ, rác kỹ thuật",
+  "e": "Years of cruft made the build painfully slow and fragile.",
+  "t": "Nhiều năm tích tụ mã thừa khiến quá trình build chậm và dễ hỏng một cách khổ sở."
+ },
+ {
+  "w": "shim",
+  "p": "n",
+  "i": "/ʃɪm/",
+  "m": "lớp chêm (mã tương thích tạm thời)",
+  "e": "We added a thin shim so old clients could call the new interface.",
+  "t": "Chúng tôi thêm một lớp chêm mỏng để ứng dụng khách cũ gọi được giao diện mới."
+ },
+ {
+  "w": "repository-level",
+  "p": "adj",
+  "i": "/rɪˈpɑːzəˌtɔːri ˌlɛvəl/",
+  "m": "ở cấp toàn kho mã",
+  "e": "Repository-level tasks require the model to understand many files together.",
+  "t": "Các tác vụ ở cấp toàn kho mã đòi hỏi mô hình hiểu nhiều tệp cùng lúc."
+ },
+ {
+  "w": "long-tail",
+  "p": "adj",
+  "i": "/ˌlɔːŋ ˈteɪl/",
+  "m": "thuộc phần đuôi dài (mục hiếm, ít người xem)",
+  "e": "Good recommenders also surface long-tail items that few people have seen.",
+  "t": "Hệ gợi ý tốt cũng đưa ra những mục thuộc phần đuôi dài mà ít người từng xem."
+ },
+ {
+  "w": "training-serving skew",
+  "p": "n",
+  "i": "/ˈtreɪnɪŋ ˈsɝːvɪŋ ˌskjuː/",
+  "m": "độ lệch giữa huấn luyện và phục vụ",
+  "e": "Training-serving skew appeared because the two pipelines computed features differently.",
+  "t": "Độ lệch giữa huấn luyện và phục vụ xuất hiện vì hai luồng xử lý tính đặc trưng khác nhau."
+ },
+ {
+  "w": "degenerate feedback loop",
+  "p": "n",
+  "i": "/dɪˈdʒɛnərət ˈfiːdbæk ˌluːp/",
+  "m": "vòng phản hồi suy biến (gợi ý tự củng cố)",
+  "e": "A degenerate feedback loop keeps recommending what users already clicked.",
+  "t": "Vòng phản hồi suy biến cứ tiếp tục gợi ý những gì người dùng đã nhấp."
+ },
+ {
+  "w": "popularity bias",
+  "p": "n",
+  "i": "/ˌpɑːpjəˈlærəti ˌbaɪəs/",
+  "m": "thiên lệch về mục phổ biến",
+  "e": "Popularity bias pushes famous songs ahead of equally good unknown ones.",
+  "t": "Thiên lệch phổ biến đẩy những bài hát nổi tiếng lên trên các bài ít tên tuổi nhưng hay không kém."
+ },
+ {
+  "w": "inverse propensity scoring",
+  "p": "n",
+  "i": "/ˈɪnvɝːs prəˈpɛnsəti ˈskɔːrɪŋ/",
+  "m": "trọng số nghịch đảo xác suất được hiển thị",
+  "e": "Inverse propensity scoring corrects for items that were shown more often.",
+  "t": "Phương pháp trọng số nghịch đảo xác suất hiệu chỉnh cho những mục được hiển thị nhiều hơn."
+ },
+ {
+  "w": "approximate nearest neighbor",
+  "p": "n",
+  "i": "/əˈprɑːksɪmət ˈnɪrəst ˈneɪbɚ/",
+  "m": "láng giềng gần nhất xấp xỉ (tìm vector)",
+  "e": "Approximate nearest neighbor search trades a little accuracy for huge speed.",
+  "t": "Tìm láng giềng gần nhất xấp xỉ đánh đổi chút độ chính xác để có tốc độ rất cao."
+ },
+ {
+  "w": "product quantization",
+  "p": "n",
+  "i": "/ˈprɑːdʌkt ˌkwɑːntɪˈzeɪʃən/",
+  "m": "lượng tử hóa tích (nén vector để tìm kiếm)",
+  "e": "Product quantization compresses each embedding into a few short codes.",
+  "t": "Lượng tử hóa tích nén mỗi vector nhúng thành vài mã ngắn."
+ },
+ {
+  "w": "reciprocal rank fusion",
+  "p": "n",
+  "i": "/rɪˈsɪprəkəl ˈræŋk ˌfjuːʒən/",
+  "m": "hợp nhất thứ hạng nghịch đảo",
+  "e": "Reciprocal rank fusion merges keyword and vector results into one list.",
+  "t": "Hợp nhất thứ hạng nghịch đảo gộp kết quả từ khóa và kết quả vector thành một danh sách."
+ },
+ {
+  "w": "query expansion",
+  "p": "n",
+  "i": "/ˈkwɪri ɪkˌspænʃən/",
+  "m": "mở rộng truy vấn",
+  "e": "Query expansion adds synonyms so that fewer relevant documents are missed.",
+  "t": "Mở rộng truy vấn thêm từ đồng nghĩa để bớt bỏ sót tài liệu liên quan."
+ },
+ {
+  "w": "dark launch",
+  "p": "n",
+  "i": "/ˈdɑːrk ˌlɔːntʃ/",
+  "m": "phát hành ngầm (bật tính năng chưa công bố)",
+  "e": "The dark launch tested the new backend before any user could see it.",
+  "t": "Đợt phát hành ngầm đã thử phần máy chủ mới trước khi bất kỳ người dùng nào thấy được."
+ },
+ {
+  "w": "cache invalidation",
+  "p": "n",
+  "i": "/ˈkæʃ ɪnˌvælɪˈdeɪʃən/",
+  "m": "vô hiệu hóa bộ đệm",
+  "e": "Cache invalidation is notoriously hard because stale copies hide everywhere.",
+  "t": "Vô hiệu hóa bộ đệm nổi tiếng là khó vì các bản sao cũ ẩn nấp khắp nơi."
+ },
+ {
+  "w": "hedged request",
+  "p": "n",
+  "i": "/ˈhɛdʒd rɪˌkwɛst/",
+  "m": "yêu cầu dự phòng (gửi trùng để giảm trễ)",
+  "e": "A hedged request goes to a second server if the first is slow.",
+  "t": "Yêu cầu dự phòng được gửi tới máy chủ thứ hai nếu máy đầu tiên phản hồi chậm."
+ },
+ {
+  "w": "property-based testing",
+  "p": "n",
+  "i": "/ˈprɑːpɚti ˌbeɪst ˈtɛstɪŋ/",
+  "m": "kiểm thử dựa trên thuộc tính",
+  "e": "Property-based testing generates thousands of random inputs to break assumptions.",
+  "t": "Kiểm thử dựa trên thuộc tính sinh hàng nghìn đầu vào ngẫu nhiên để phá các giả định."
+ },
+ {
+  "w": "metamorphic testing",
+  "p": "n",
+  "i": "/ˌmɛtəˈmɔːrfɪk ˈtɛstɪŋ/",
+  "m": "kiểm thử biến hình (so quan hệ giữa đầu ra)",
+  "e": "Metamorphic testing checks that rotating an image never changes its label.",
+  "t": "Kiểm thử biến hình kiểm tra rằng việc xoay ảnh không bao giờ làm đổi nhãn của nó."
+ },
+ {
+  "w": "test oracle",
+  "p": "n",
+  "i": "/ˈtɛst ˌɔːrəkəl/",
+  "m": "nguồn phán định kết quả đúng (khi kiểm thử)",
+  "e": "Without a test oracle, nobody can say whether the output is correct.",
+  "t": "Không có nguồn phán định, không ai có thể nói kết quả có đúng hay không."
+ },
+ {
+  "w": "automated program repair",
+  "p": "n",
+  "i": "/ˈɔːtəmeɪtɪd ˈproʊɡræm rɪˌpɛr/",
+  "m": "tự động sửa lỗi chương trình",
+  "e": "Automated program repair proposes patches that must still pass every test.",
+  "t": "Tự động sửa lỗi chương trình đề xuất các bản vá vẫn phải vượt qua mọi bài kiểm thử."
+ },
+ {
+  "w": "yak shaving",
+  "p": "n",
+  "i": "/ˈjæk ˌʃeɪvɪŋ/",
+  "m": "chuỗi việc vặt phải làm trước việc chính",
+  "e": "Fixing one typo became an afternoon of yak shaving through old tools.",
+  "t": "Sửa một lỗi chính tả biến thành cả buổi chiều làm hàng loạt việc vặt với các công cụ cũ."
+ },
+ {
+  "w": "bus factor",
+  "p": "n",
+  "i": "/ˈbʌs ˌfæktɚ/",
+  "m": "số người chủ chốt mà thiếu là dự án đình trệ",
+  "e": "The project has a bus factor of one, which worries the managers.",
+  "t": "Dự án chỉ có đúng một người nắm then chốt, điều khiến các quản lý lo lắng."
+ },
+ {
+  "w": "leaky abstraction",
+  "p": "n",
+  "i": "/ˈliːki æbˈstrækʃən/",
+  "m": "lớp trừu tượng rò rỉ (lộ chi tiết bên dưới)",
+  "e": "The storage library becomes a leaky abstraction once the network fails.",
+  "t": "Thư viện lưu trữ trở thành lớp trừu tượng rò rỉ một khi mạng gặp sự cố."
  }
 ]

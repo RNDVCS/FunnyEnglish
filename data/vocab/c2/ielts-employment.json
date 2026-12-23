@@ -398,5 +398,405 @@
   "m": "lao động tri thức",
   "e": "A knowledge worker can often do the job from anywhere with an internet connection.",
   "t": "Một lao động tri thức thường có thể làm việc ở bất cứ đâu có kết nối internet."
+ },
+ {
+  "w": "worklessness",
+  "p": "n",
+  "i": "/ˈwɝːkləsnəs/",
+  "m": "tình trạng không có việc làm kéo dài",
+  "e": "Generations of worklessness have left some towns deeply demoralized.",
+  "t": "Nhiều thế hệ không có việc làm đã khiến một số thị trấn hoàn toàn mất tinh thần."
+ },
+ {
+  "w": "rationalization",
+  "p": "n",
+  "i": "/ˌræʃənələˈzeɪʃən/",
+  "m": "sự hợp lý hóa, tinh giản nhân sự",
+  "e": "The rationalization of the plant cost hundreds of skilled jobs.",
+  "t": "Việc hợp lý hóa nhà máy đã xóa sổ hàng trăm việc làm có tay nghề."
+ },
+ {
+  "w": "job-shedding",
+  "p": "n",
+  "i": "/ˈdʒɑːb ˌʃedɪŋ/",
+  "m": "việc cắt bỏ hàng loạt việc làm",
+  "e": "Banks have engaged in large-scale job-shedding as branches close.",
+  "t": "Các ngân hàng cắt bỏ việc làm trên quy mô lớn khi chi nhánh đóng cửa."
+ },
+ {
+  "w": "contingent",
+  "p": "adj",
+  "i": "/kənˈtɪndʒənt/",
+  "m": "(lao động) tạm thời, theo nhu cầu",
+  "e": "Firms increasingly rely on a contingent workforce of temps and freelancers.",
+  "t": "Doanh nghiệp ngày càng dựa vào lực lượng lao động tạm thời gồm nhân viên thời vụ và người làm tự do."
+ },
+ {
+  "w": "atypical",
+  "p": "adj",
+  "i": "/eɪˈtɪpɪkəl/",
+  "m": "không điển hình, phi tiêu chuẩn",
+  "e": "Part-time and temporary contracts are classed as atypical employment.",
+  "t": "Hợp đồng bán thời gian và tạm thời được xếp vào loại việc làm phi tiêu chuẩn."
+ },
+ {
+  "w": "returnship",
+  "p": "n",
+  "i": "/rɪˈtɝːnʃɪp/",
+  "m": "chương trình hỗ trợ quay lại làm việc",
+  "e": "After raising her children, she rejoined the bank through a paid returnship.",
+  "t": "Sau thời gian nuôi con, cô trở lại ngân hàng qua một chương trình hỗ trợ quay lại làm việc có lương."
+ },
+ {
+  "w": "parity",
+  "p": "n",
+  "i": "/ˈperəti/",
+  "m": "sự ngang bằng",
+  "e": "Female staff are still far from achieving parity with male colleagues.",
+  "t": "Nhân viên nữ vẫn còn lâu mới đạt được sự ngang bằng với đồng nghiệp nam."
+ },
+ {
+  "w": "insourcing",
+  "p": "n",
+  "i": "/ˈɪnsɔːrsɪŋ/",
+  "m": "việc đưa dịch vụ thuê ngoài về tự làm",
+  "e": "After many complaints, the council opted for insourcing its cleaning services.",
+  "t": "Sau nhiều lời phàn nàn, hội đồng chọn tự đảm nhận lại dịch vụ vệ sinh thay vì thuê ngoài."
+ },
+ {
+  "w": "retool",
+  "p": "v",
+  "i": "/ˌriːˈtuːl/",
+  "m": "trang bị kỹ năng mới, chuyển đổi nghề",
+  "e": "Displaced miners were given grants to retool for careers in renewables.",
+  "t": "Thợ mỏ mất việc được cấp tiền để trang bị kỹ năng mới cho nghề năng lượng tái tạo."
+ },
+ {
+  "w": "jobs-rich",
+  "p": "adj",
+  "i": "/ˈdʒɑːbz ˌrɪtʃ/",
+  "m": "tạo ra nhiều việc làm",
+  "e": "Ministers hailed the jobs-rich recovery, though wages remained flat.",
+  "t": "Các bộ trưởng ca ngợi đà phục hồi tạo nhiều việc làm, dù tiền lương vẫn giậm chân tại chỗ."
+ },
+ {
+  "w": "welfare-to-work",
+  "p": "adj",
+  "i": "/ˌwelfer tə ˈwɝːk/",
+  "m": "chuyển từ hưởng trợ cấp sang đi làm",
+  "e": "Critics say welfare-to-work programs push people into insecure jobs.",
+  "t": "Giới phê bình cho rằng các chương trình chuyển từ trợ cấp sang đi làm đẩy người ta vào việc bấp bênh."
+ },
+ {
+  "w": "dog-eat-dog",
+  "p": "adj",
+  "i": "/ˌdɔːɡ iːt ˈdɔːɡ/",
+  "m": "cạnh tranh khốc liệt, cá lớn nuốt cá bé",
+  "e": "Junior lawyers describe a dog-eat-dog culture of endless hours.",
+  "t": "Các luật sư trẻ mô tả một văn hóa cạnh tranh khốc liệt với giờ làm bất tận."
+ },
+ {
+  "w": "wage-setting",
+  "p": "n",
+  "i": "/ˈweɪdʒ ˌsetɪŋ/",
+  "m": "việc ấn định mức lương",
+  "e": "Centralized wage-setting keeps pay gaps small in some countries.",
+  "t": "Cơ chế ấn định lương tập trung giữ cho chênh lệch thu nhập nhỏ ở một số nước."
+ },
+ {
+  "w": "job-matching",
+  "p": "n",
+  "i": "/ˈdʒɑːb ˌmætʃɪŋ/",
+  "m": "việc kết nối người tìm việc với vị trí",
+  "e": "Online platforms have made job-matching faster but not necessarily fairer.",
+  "t": "Nền tảng trực tuyến giúp kết nối việc làm nhanh hơn nhưng chưa chắc công bằng hơn."
+ },
+ {
+  "w": "sweated",
+  "p": "adj",
+  "i": "/ˈswetɪd/",
+  "m": "(lao động) bị bóc lột nặng nề",
+  "e": "The report exposed sweated labor in garment workshops across the city.",
+  "t": "Bản báo cáo phơi bày nạn bóc lột lao động trong các xưởng may khắp thành phố."
+ },
+ {
+  "w": "bonded",
+  "p": "adj",
+  "i": "/ˈbɑːndɪd/",
+  "m": "(lao động) gán nợ",
+  "e": "Thousands remain in bonded labor, working to repay inherited debts.",
+  "t": "Hàng nghìn người vẫn phải lao động gán nợ để trả những khoản nợ thừa kế."
+ },
+ {
+  "w": "antiwork",
+  "p": "adj",
+  "i": "/ˌæntiˈwɝːk/",
+  "m": "chống lại văn hóa đề cao công việc",
+  "e": "The antiwork movement questions why work should dominate our lives.",
+  "t": "Phong trào chống văn hóa đề cao công việc đặt câu hỏi vì sao công việc phải chi phối cuộc sống."
+ },
+ {
+  "w": "overmanning",
+  "p": "n",
+  "i": "/ˌoʊvərˈmænɪŋ/",
+  "m": "tình trạng thừa nhân công",
+  "e": "Decades of overmanning made the state shipyards hopelessly uncompetitive.",
+  "t": "Nhiều thập kỷ thừa nhân công khiến các xưởng đóng tàu nhà nước mất hẳn sức cạnh tranh."
+ },
+ {
+  "w": "featherbedding",
+  "p": "n",
+  "i": "/ˈfeðərˌbedɪŋ/",
+  "m": "việc duy trì vị trí thừa không cần thiết",
+  "e": "Management accused the union of featherbedding by insisting on extra crew.",
+  "t": "Ban giám đốc cáo buộc công đoàn duy trì vị trí thừa khi đòi bố trí thêm nhân sự."
+ },
+ {
+  "w": "make-work",
+  "p": "adj",
+  "i": "/ˈmeɪk ˌwɝːk/",
+  "m": "(việc) bày ra chỉ để có việc làm",
+  "e": "Critics dismissed the program as a make-work scheme with no lasting value.",
+  "t": "Giới phê bình gạt bỏ chương trình như một kế hoạch bày việc ra cho có, không có giá trị lâu dài."
+ },
+ {
+  "w": "strikebreaker",
+  "p": "n",
+  "i": "/ˈstraɪkˌbreɪkər/",
+  "m": "người phá đình công",
+  "e": "Every strikebreaker who crossed the picket line was jeered by protesters.",
+  "t": "Mỗi người phá đình công vượt qua hàng rào đều bị người biểu tình la ó."
+ },
+ {
+  "w": "union-busting",
+  "p": "n",
+  "i": "/ˈjuːnjən ˌbʌstɪŋ/",
+  "m": "việc triệt phá công đoàn",
+  "e": "The firm hired consultants who specialize in union-busting.",
+  "t": "Công ty thuê các chuyên gia tư vấn chuyên triệt phá công đoàn."
+ },
+ {
+  "w": "boreout",
+  "p": "n",
+  "i": "/ˈbɔːraʊt/",
+  "m": "hội chứng kiệt quệ vì việc quá nhàm",
+  "e": "Psychologists warn that boreout can be as damaging as burnout.",
+  "t": "Các nhà tâm lý cảnh báo hội chứng chán việc có thể tai hại như kiệt sức vì làm việc."
+ },
+ {
+  "w": "frictional",
+  "p": "adj",
+  "i": "/ˈfrɪkʃənəl/",
+  "m": "(thất nghiệp) tạm thời khi chuyển việc",
+  "e": "Economists regard some frictional unemployment as a sign of a healthy market.",
+  "t": "Các nhà kinh tế coi một mức thất nghiệp tạm thời do chuyển việc là dấu hiệu thị trường lành mạnh."
+ },
+ {
+  "w": "seasonally",
+  "p": "adv",
+  "i": "/ˈsiːzənəli/",
+  "m": "theo mùa vụ",
+  "e": "The seasonally adjusted figures show a modest fall in joblessness.",
+  "t": "Số liệu đã điều chỉnh theo mùa vụ cho thấy thất nghiệp giảm nhẹ."
+ },
+ {
+  "w": "employee-owned",
+  "p": "adj",
+  "i": "/ɪmˌplɔɪiː ˈoʊnd/",
+  "m": "do nhân viên làm chủ",
+  "e": "Studies suggest employee-owned firms are more resilient in downturns.",
+  "t": "Nghiên cứu cho thấy doanh nghiệp do nhân viên làm chủ vững vàng hơn khi kinh tế đi xuống."
+ },
+ {
+  "w": "auto-enrollment",
+  "p": "n",
+  "i": "/ˌɔːtoʊ ɪnˈroʊlmənt/",
+  "m": "cơ chế tự động đăng ký quỹ hưu",
+  "e": "Since auto-enrollment began, far more workers save for retirement.",
+  "t": "Từ khi có cơ chế tự động đăng ký quỹ hưu, nhiều người lao động tiết kiệm cho tuổi già hơn hẳn."
+ },
+ {
+  "w": "returner",
+  "p": "n",
+  "i": "/rɪˈtɝːnər/",
+  "m": "người đi làm lại sau thời gian dài nghỉ",
+  "e": "The scheme supports each returner who has spent years caring for relatives.",
+  "t": "Chương trình hỗ trợ từng người đi làm lại sau nhiều năm chăm sóc người thân."
+ },
+ {
+  "w": "wage-led",
+  "p": "adj",
+  "i": "/ˈweɪdʒ ˌled/",
+  "m": "dựa trên tăng lương",
+  "e": "Some economists advocate wage-led growth instead of credit-fueled booms.",
+  "t": "Một số nhà kinh tế ủng hộ tăng trưởng dựa trên tăng lương thay vì bùng nổ nhờ tín dụng."
+ },
+ {
+  "w": "slacking",
+  "p": "n",
+  "i": "/ˈslækɪŋ/",
+  "m": "sự lười biếng, lơ là công việc",
+  "e": "Remote monitoring software is marketed as a cure for slacking.",
+  "t": "Phần mềm giám sát từ xa được quảng cáo như liều thuốc chữa thói lơ là công việc."
+ },
+ {
+  "w": "job-killing",
+  "p": "adj",
+  "i": "/ˈdʒɑːb ˌkɪlɪŋ/",
+  "m": "xóa sổ việc làm",
+  "e": "Business groups condemned the tax as a job-killing burden on employers.",
+  "t": "Các hiệp hội doanh nghiệp lên án sắc thuế là gánh nặng xóa sổ việc làm cho chủ doanh nghiệp."
+ },
+ {
+  "w": "unwaged",
+  "p": "adj",
+  "i": "/ʌnˈweɪdʒd/",
+  "m": "không được trả lương",
+  "e": "Much of the care economy relies on unwaged work done by women.",
+  "t": "Phần lớn nền kinh tế chăm sóc dựa vào công việc không lương do phụ nữ đảm nhận."
+ },
+ {
+  "w": "unretire",
+  "p": "v",
+  "i": "/ˌʌnrɪˈtaɪər/",
+  "m": "đi làm lại sau khi đã nghỉ hưu",
+  "e": "Rising living costs have forced many pensioners to unretire.",
+  "t": "Chi phí sinh hoạt tăng buộc nhiều người hưu trí phải đi làm lại."
+ },
+ {
+  "w": "workism",
+  "p": "n",
+  "i": "/ˈwɝːkɪzəm/",
+  "m": "sự tôn sùng công việc",
+  "e": "Critics of workism argue that a job should not define a person.",
+  "t": "Những người phản đối sự tôn sùng công việc cho rằng nghề nghiệp không nên định nghĩa một con người."
+ },
+ {
+  "w": "multi-jobbing",
+  "p": "n",
+  "i": "/ˌmʌlti ˈdʒɑːbɪŋ/",
+  "m": "việc làm nhiều việc cùng lúc",
+  "e": "Low hourly pay has fueled a rise in multi-jobbing among young adults.",
+  "t": "Lương theo giờ thấp đã làm gia tăng tình trạng làm nhiều việc cùng lúc ở người trẻ."
+ },
+ {
+  "w": "flexibilization",
+  "p": "n",
+  "i": "/ˌfleksəbələˈzeɪʃən/",
+  "m": "sự linh hoạt hóa thị trường lao động",
+  "e": "Labor market flexibilization has made hiring easier but jobs less secure.",
+  "t": "Việc linh hoạt hóa thị trường lao động khiến tuyển dụng dễ hơn nhưng việc làm kém ổn định hơn."
+ },
+ {
+  "w": "jobless recovery",
+  "p": "n",
+  "i": "/ˌdʒɑːbləs rɪˈkʌvəri/",
+  "m": "sự phục hồi kinh tế không tạo việc làm",
+  "e": "Output rebounded quickly, but economists called it a jobless recovery.",
+  "t": "Sản lượng phục hồi nhanh, nhưng các nhà kinh tế gọi đó là phục hồi không tạo việc làm."
+ },
+ {
+  "w": "labor hoarding",
+  "p": "n",
+  "i": "/ˈleɪbər ˌhɔːrdɪŋ/",
+  "m": "việc giữ chân lao động dù thiếu việc",
+  "e": "Widespread labor hoarding kept unemployment surprisingly low during the slump.",
+  "t": "Việc doanh nghiệp giữ chân lao động phổ biến khiến thất nghiệp thấp bất ngờ trong thời kỳ suy thoái."
+ },
+ {
+  "w": "motherhood penalty",
+  "p": "n",
+  "i": "/ˈmʌðərhʊd ˌpenəlti/",
+  "m": "thiệt thòi về lương khi làm mẹ",
+  "e": "The motherhood penalty widens the pay gap after a first child.",
+  "t": "Thiệt thòi về lương khi làm mẹ nới rộng khoảng cách thu nhập sau đứa con đầu lòng."
+ },
+ {
+  "w": "sticky floor",
+  "p": "n",
+  "i": "/ˌstɪki ˈflɔːr/",
+  "m": "sàn dính, kẹt ở công việc lương thấp",
+  "e": "The sticky floor keeps many women trapped in low-paid roles.",
+  "t": "Hiện tượng sàn dính khiến nhiều phụ nữ mắc kẹt ở các vị trí lương thấp."
+ },
+ {
+  "w": "social loafing",
+  "p": "n",
+  "i": "/ˌsoʊʃəl ˈloʊfɪŋ/",
+  "m": "hiện tượng ỷ lại khi làm việc nhóm",
+  "e": "Large teams often suffer from social loafing as effort becomes invisible.",
+  "t": "Các nhóm lớn thường gặp hiện tượng ỷ lại vì nỗ lực cá nhân trở nên khó thấy."
+ },
+ {
+  "w": "wage theft",
+  "p": "n",
+  "i": "/ˈweɪdʒ ˌθeft/",
+  "m": "hành vi ăn chặn, quỵt lương",
+  "e": "Unpaid breaks and missing overtime are common forms of wage theft.",
+  "t": "Giờ nghỉ không lương và tiền làm thêm bị bỏ sót là những hình thức ăn chặn lương phổ biến."
+ },
+ {
+  "w": "job guarantee",
+  "p": "n",
+  "i": "/ˈdʒɑːb ɡerənˌtiː/",
+  "m": "chính sách bảo đảm việc làm",
+  "e": "A job guarantee would offer public work to anyone willing to take it.",
+  "t": "Chính sách bảo đảm việc làm sẽ cung cấp việc công cho bất kỳ ai sẵn sàng nhận."
+ },
+ {
+  "w": "wage subsidy",
+  "p": "n",
+  "i": "/ˈweɪdʒ ˌsʌbsədi/",
+  "m": "trợ cấp tiền lương",
+  "e": "A temporary wage subsidy helped firms keep staff during the crisis.",
+  "t": "Khoản trợ cấp tiền lương tạm thời giúp doanh nghiệp giữ nhân viên trong khủng hoảng."
+ },
+ {
+  "w": "wildcat strike",
+  "p": "n",
+  "i": "/ˈwaɪldkæt ˌstraɪk/",
+  "m": "cuộc đình công tự phát",
+  "e": "Dock workers staged a wildcat strike without union approval.",
+  "t": "Công nhân bến cảng tổ chức một cuộc đình công tự phát mà không có sự chấp thuận của công đoàn."
+ },
+ {
+  "w": "down tools",
+  "p": "phr",
+  "i": "/ˌdaʊn ˈtuːlz/",
+  "m": "ngừng làm việc để phản đối",
+  "e": "Workers threatened to down tools unless safety rules were enforced.",
+  "t": "Công nhân đe dọa ngừng làm việc nếu quy định an toàn không được thực thi."
+ },
+ {
+  "w": "benefit trap",
+  "p": "n",
+  "i": "/ˈbenɪfɪt ˌtræp/",
+  "m": "bẫy trợ cấp",
+  "e": "Reformers want to end the benefit trap that discourages part-time work.",
+  "t": "Những người cải cách muốn chấm dứt bẫy trợ cấp vốn làm nản lòng việc làm bán thời gian."
+ },
+ {
+  "w": "real wages",
+  "p": "n",
+  "i": "/ˌriːəl ˈweɪdʒɪz/",
+  "m": "tiền lương thực tế",
+  "e": "High inflation means real wages have fallen for three years.",
+  "t": "Lạm phát cao khiến tiền lương thực tế giảm suốt ba năm."
+ },
+ {
+  "w": "tertiary sector",
+  "p": "n",
+  "i": "/ˈtɝːʃieri ˌsektər/",
+  "m": "khu vực dịch vụ (ngành thứ ba)",
+  "e": "Most new jobs are being created in the tertiary sector.",
+  "t": "Phần lớn việc làm mới đang được tạo ra trong khu vực dịch vụ."
+ },
+ {
+  "w": "encore career",
+  "p": "n",
+  "i": "/ˈɑːnkɔːr kəˌrɪr/",
+  "m": "sự nghiệp thứ hai ở tuổi xế chiều",
+  "e": "Many retirees pursue an encore career in teaching or charity work.",
+  "t": "Nhiều người nghỉ hưu theo đuổi sự nghiệp thứ hai trong nghề dạy học hoặc từ thiện."
  }
 ]

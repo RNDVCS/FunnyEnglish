@@ -375,5 +375,59 @@
     "m": "ấm đun nước"
    }
   ]
+ },
+ {
+  "title": "Should Brothers and Sisters Share a Bedroom?",
+  "vi": "Anh chị em có nên ở chung phòng ngủ?",
+  "type": "debate",
+  "sp": [
+   {
+    "n": "Huong",
+    "g": "f"
+   },
+   {
+    "n": "Peter",
+    "g": "m"
+   }
+  ],
+  "text": "A: Tonight's question is whether brothers and sisters should share a bedroom. I believe sharing is good for children. It teaches them to be patient and to [respect] each other's things. B: I see your point, but I disagree. Every child needs some [privacy], especially teenagers. A: But space is expensive in big cities. Many families simply can't afford an [extra] room. B: True, but even a tiny room of your own makes a difference. If a younger brother goes to sleep at eight, his older sister can't switch on the [light] to do her homework. A: That's easy to fix with a small desk [lamp]. Besides, lots of parents say young children sleep better when they're not alone. B: Young children, maybe. But by the age of twelve, most kids want to [decorate] their own space and invite friends over. A: So perhaps sharing works best while children are small. B: Yes, I can [accept] that.",
+  "tr": "A: Câu hỏi tối nay là anh chị em có nên ở chung một phòng ngủ hay không. Tôi tin rằng ở chung là tốt cho trẻ. Nó dạy các em biết kiên nhẫn và tôn trọng đồ đạc của nhau. B: Tôi hiểu ý chị, nhưng tôi không đồng ý. Đứa trẻ nào cũng cần có chút riêng tư, nhất là tuổi mới lớn. A: Nhưng ở các thành phố lớn, không gian rất đắt đỏ. Nhiều gia đình đơn giản là không đủ tiền có thêm một phòng. B: Đúng vậy, nhưng ngay cả một căn phòng nhỏ xíu của riêng mình cũng tạo ra khác biệt. Nếu cậu em trai đi ngủ lúc tám giờ, cô chị gái không thể bật đèn để làm bài tập. A: Chuyện đó dễ giải quyết bằng một chiếc đèn bàn nhỏ. Hơn nữa, nhiều phụ huynh nói trẻ nhỏ ngủ ngon hơn khi không ở một mình. B: Trẻ nhỏ thì có thể. Nhưng đến khoảng mười hai tuổi, phần lớn các em muốn tự trang trí không gian của mình và mời bạn bè đến chơi. A: Vậy có lẽ ở chung phòng là phù hợp nhất khi các con còn nhỏ. B: Vâng, điều đó thì tôi có thể chấp nhận.",
+  "g": [
+   {
+    "p": "v",
+    "i": "/rɪˈspɛkt/",
+    "m": "tôn trọng"
+   },
+   {
+    "p": "n",
+    "i": "/ˈpraɪvəsi/",
+    "m": "sự riêng tư"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈɛkstrə/",
+    "m": "thêm, phụ"
+   },
+   {
+    "p": "n",
+    "i": "/laɪt/",
+    "m": "đèn"
+   },
+   {
+    "p": "n",
+    "i": "/læmp/",
+    "m": "đèn (bàn)"
+   },
+   {
+    "p": "v",
+    "i": "/ˈdɛkəˌreɪt/",
+    "m": "trang trí"
+   },
+   {
+    "p": "v",
+    "i": "/əkˈsɛpt/",
+    "m": "chấp nhận"
+   }
+  ]
  }
 ]

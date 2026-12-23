@@ -208,5 +208,59 @@
     "m": "tuyệt vời, xuất sắc"
    }
   ]
+ },
+ {
+  "title": "Dear Diary: The Surprise That Nearly Went Wrong",
+  "vi": "Nhật ký: Bất ngờ suýt hỏng",
+  "type": "diary",
+  "text": "Dear Diary, today was Mum's birthday, and we planned a [surprise] party for her. In the morning, Dad took her to the market. My brother and I hid the cake [somewhere] safe, behind the rice cooker. At five o'clock, our cousins arrived. Mum's bus was [delayed], so we waited in the dark for almost an hour. Everybody had to [whisper]. Then [suddenly] the door opened, and we all shouted happy birthday! But it was only our neighbor with a bag of mangoes. What a [shame]! Ten minutes later, Mum came home. This time, [luckily], the surprise worked. She [nearly] cried! It was an [excellent] day.",
+  "tr": "Nhật ký thân mến, hôm nay là sinh nhật mẹ, và cả nhà đã lên kế hoạch tổ chức một bữa tiệc bất ngờ cho mẹ. Buổi sáng, bố đưa mẹ đi chợ. Em trai và mình giấu bánh ở một chỗ an toàn, phía sau nồi cơm điện. Lúc năm giờ, các anh chị em họ đến. Xe buýt của mẹ bị trễ, nên cả bọn ngồi chờ trong bóng tối gần một tiếng. Ai cũng phải nói thì thầm. Rồi đột nhiên cửa mở, và tất cả cùng hét lên chúc mừng sinh nhật! Nhưng đó chỉ là bác hàng xóm mang sang một túi xoài. Tiếc ghê! Mười phút sau, mẹ về đến nhà. Lần này, may mắn là màn bất ngờ đã thành công. Mẹ suýt khóc! Đó là một ngày tuyệt vời.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/sərˈpraɪz/",
+    "m": "sự bất ngờ"
+   },
+   {
+    "p": "adv",
+    "i": "/ˈsʌmwer/",
+    "m": "ở một nơi nào đó"
+   },
+   {
+    "p": "adj",
+    "i": "/dɪˈleɪd/",
+    "m": "bị trễ, bị hoãn"
+   },
+   {
+    "p": "v",
+    "i": "/ˈwɪspər/",
+    "m": "nói thì thầm"
+   },
+   {
+    "p": "adv",
+    "i": "/ˈsʌdənli/",
+    "m": "đột nhiên"
+   },
+   {
+    "p": "n",
+    "i": "/ʃeɪm/",
+    "m": "điều đáng tiếc"
+   },
+   {
+    "p": "adv",
+    "i": "/ˈlʌkɪli/",
+    "m": "may mắn thay"
+   },
+   {
+    "p": "adv",
+    "i": "/ˈnɪrli/",
+    "m": "suýt, gần như"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈeksələnt/",
+    "m": "xuất sắc, tuyệt vời"
+   }
+  ]
  }
 ]

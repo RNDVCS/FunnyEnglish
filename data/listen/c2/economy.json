@@ -385,5 +385,112 @@
     "m": "sự cùng đường, tuyệt vọng"
    }
   ]
+ },
+ {
+  "title": "The Solar Factory Running at Half Speed",
+  "vi": "Nhà máy pin mặt trời chạy một nửa công suất",
+  "type": "documentary",
+  "text": "On the edge of an industrial park in Bac Ninh, the assembly lines of a solar panel factory are running at barely half speed. Five years ago, it was celebrated as proof that the region could move beyond stitching garments. It is a [capital-intensive] business. Each line cost tens of millions of dollars, and pays for itself only if it runs around the clock. Then came the investigation. Regulators in the largest export market ruled that panels assembled here were being sold below fair value, and imposed [anti-dumping] duties, together with [countervailing] tariffs designed to offset alleged subsidies. Almost overnight, orders fell by two thirds. The managers we meet are [adamant] that their pricing reflects efficiency, not state support. But they also concede that the [first-mover] advantage they once enjoyed has evaporated, as rival plants spring up nearby chasing the same exemptions. Tariffs are only part of the story. Shifting certification rules and local content requirements, the [non-tariff] barriers that rarely make headlines, are proving just as [corrosive]. The night shift has already been sent home. Whether this is a temporary [trough] or the end of a boom, nobody here is willing to say.",
+  "tr": "Ở rìa một khu công nghiệp tại Bắc Ninh, các dây chuyền lắp ráp của một nhà máy pin mặt trời đang chạy chỉ được một nửa tốc độ. Năm năm trước, nhà máy này được ca ngợi như bằng chứng cho thấy khu vực có thể vượt qua giai đoạn chỉ biết may mặc. Đây là một ngành thâm dụng vốn. Mỗi dây chuyền tốn hàng chục triệu đô la, và chỉ hoàn vốn nếu chạy suốt ngày đêm. Rồi cuộc điều tra ập đến. Các cơ quan quản lý ở thị trường xuất khẩu lớn nhất kết luận rằng tấm pin lắp ráp ở đây được bán thấp hơn giá trị hợp lý, và áp thuế chống bán phá giá, cùng với thuế chống trợ cấp nhằm bù trừ cho các khoản trợ cấp bị cáo buộc. Gần như chỉ sau một đêm, đơn hàng giảm hai phần ba. Những người quản lý mà chúng tôi gặp khăng khăng rằng giá bán của họ phản ánh hiệu quả, chứ không phải sự hỗ trợ của nhà nước. Nhưng họ cũng thừa nhận lợi thế người đi đầu mà họ từng có đã tan biến, khi các nhà máy đối thủ mọc lên gần đó để săn cùng những ưu đãi miễn trừ. Thuế quan chỉ là một phần câu chuyện. Các quy định chứng nhận thay đổi liên tục và yêu cầu về hàm lượng nội địa, những rào cản phi thuế quan hiếm khi lên báo, cũng đang gây tổn hại không kém. Ca đêm đã bị cho nghỉ. Đây là một đáy suy thoái tạm thời hay hồi kết của một thời bùng nổ, không ai ở đây dám nói.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˌkæpɪtəlɪnˈtɛnsɪv/",
+    "m": "thâm dụng vốn"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌæntiˈdʌmpɪŋ/",
+    "m": "chống bán phá giá"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌkaʊntərˈveɪlɪŋ/",
+    "m": "chống trợ cấp, đối kháng"
+   },
+   {
+    "p": "adj",
+    "i": "/əˈdæmənt/",
+    "m": "khăng khăng, kiên quyết"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌfɜrstˈmuvər/",
+    "m": "của người đi đầu"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌnɑnˈtɛrɪf/",
+    "m": "phi thuế quan"
+   },
+   {
+    "p": "adj",
+    "i": "/kəˈroʊsɪv/",
+    "m": "gây tổn hại, ăn mòn"
+   },
+   {
+    "p": "n",
+    "i": "/trɔf/",
+    "m": "đáy, điểm thấp nhất của chu kỳ"
+   }
+  ]
+ },
+ {
+  "title": "Debate: Should Big Depositors Pay When a Bank Fails?",
+  "vi": "Tranh biện: Người gửi tiền lớn có nên chịu thiệt khi ngân hàng sụp đổ?",
+  "type": "debate",
+  "sp": [
+   {
+    "n": "Host",
+    "g": "f"
+   },
+   {
+    "n": "Long",
+    "g": "m"
+   },
+   {
+    "n": "Annika",
+    "g": "f"
+   }
+  ],
+  "text": "A: Tonight's question is whether large depositors should absorb the losses when a mid-sized bank collapses. Long, you say yes. B: I do. A [bail-in] converts deposits above the insured limit into shares, so the bank is rescued by those who chose to hold vast sums there, not by taxpayers. Every public bailout teaches bankers that risk is someone else's problem. C: In theory, that's elegant. In practice, those depositors are often small firms holding next month's wages. Wipe out their balances and you don't punish recklessness, you bankrupt a bakery. B: Hence the threshold. But the alternative is to [recapitalize] failing banks with public money, while their books fill up with [non-performing] loans nobody will admit to. C: I'm not defending bailouts. But a bail-in is no substitute for [prudential] supervision. Had regulators acted when loans first turned [delinquent], we wouldn't be choosing between two evils. A: Annika, what about [contagion]? C: That's my deepest fear. Once one bank imposes losses on depositors, every company treasurer moves money to the biggest banks overnight. The [interbank] market seizes up, and a local failure becomes a national panic. B: Any rule carries that risk. Credibility comes from applying it consistently. A: We'll leave it there.",
+  "tr": "A: Câu hỏi tối nay là liệu những người gửi tiền lớn có nên gánh chịu thua lỗ khi một ngân hàng cỡ vừa sụp đổ hay không. Anh Long, anh nói có. B: Đúng vậy. Cơ chế tự cứu chuyển đổi phần tiền gửi vượt hạn mức được bảo hiểm thành cổ phần, nên ngân hàng được cứu bởi chính những người đã chọn gửi những khoản tiền khổng lồ ở đó, chứ không phải người nộp thuế. Mỗi lần giải cứu bằng tiền công lại dạy cho giới ngân hàng rằng rủi ro là chuyện của người khác. C: Về lý thuyết thì rất gọn gàng. Trên thực tế, những người gửi tiền đó thường là các doanh nghiệp nhỏ đang giữ tiền lương tháng sau. Xóa sạch số dư của họ thì anh không trừng phạt sự liều lĩnh, mà làm phá sản một tiệm bánh. B: Vì thế mới cần ngưỡng. Nhưng lựa chọn còn lại là tái cấp vốn cho các ngân hàng yếu kém bằng tiền công, trong khi sổ sách của họ đầy những khoản nợ xấu mà không ai chịu thừa nhận. C: Tôi không bênh vực các gói giải cứu. Nhưng cơ chế tự cứu không thể thay thế cho sự giám sát an toàn. Nếu các nhà quản lý hành động ngay khi các khoản vay bắt đầu quá hạn, chúng ta đã không phải chọn giữa hai điều tồi tệ. A: Chị Annika, còn nguy cơ lây lan thì sao? C: Đó là nỗi lo lớn nhất của tôi. Một khi một ngân hàng bắt người gửi tiền chịu lỗ, mọi giám đốc tài chính doanh nghiệp sẽ chuyển tiền sang các ngân hàng lớn nhất chỉ sau một đêm. Thị trường liên ngân hàng tê liệt, và một vụ đổ vỡ cục bộ trở thành cơn hoảng loạn toàn quốc. B: Quy tắc nào cũng mang rủi ro đó. Uy tín đến từ việc áp dụng nó một cách nhất quán. A: Chúng ta dừng ở đây.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈbeɪlˌɪn/",
+    "m": "cơ chế tự cứu của ngân hàng"
+   },
+   {
+    "p": "v",
+    "i": "/riˈkæpɪtəˌlaɪz/",
+    "m": "tái cấp vốn"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌnɑnpərˈfɔrmɪŋ/",
+    "m": "không sinh lời, nợ xấu"
+   },
+   {
+    "p": "adj",
+    "i": "/pruˈdɛnʃəl/",
+    "m": "thuộc giám sát an toàn"
+   },
+   {
+    "p": "adj",
+    "i": "/dɪˈlɪŋkwənt/",
+    "m": "quá hạn thanh toán"
+   },
+   {
+    "p": "n",
+    "i": "/kənˈteɪdʒən/",
+    "m": "sự lây lan khủng hoảng"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈɪntərˌbæŋk/",
+    "m": "liên ngân hàng"
+   }
+  ]
  }
 ]

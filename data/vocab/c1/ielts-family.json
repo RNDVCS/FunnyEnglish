@@ -398,5 +398,405 @@
   "m": "sự tham gia của cha mẹ",
   "e": "Research shows that parental involvement improves children's academic results.",
   "t": "Nghiên cứu cho thấy sự tham gia của cha mẹ giúp cải thiện kết quả học tập của trẻ."
+ },
+ {
+  "w": "cohabiting",
+  "p": "adj",
+  "i": "/koʊˈhæbɪtɪŋ/",
+  "m": "sống chung như vợ chồng, không kết hôn",
+  "e": "Cohabiting couples now outnumber married ones in some age groups.",
+  "t": "Các cặp sống chung không kết hôn hiện đông hơn các cặp đã cưới ở một số nhóm tuổi."
+ },
+ {
+  "w": "common-law",
+  "p": "adj",
+  "i": "/ˈkɑːmənlɔː/",
+  "m": "sống như vợ chồng nhưng không đăng ký",
+  "e": "Her common-law husband had no legal right to the house.",
+  "t": "Người chồng không đăng ký kết hôn của cô ấy không có quyền hợp pháp đối với căn nhà."
+ },
+ {
+  "w": "indulgence",
+  "p": "n",
+  "i": "/ɪnˈdʌldʒəns/",
+  "m": "sự nuông chiều",
+  "e": "Constant indulgence may leave children unable to cope with disappointment.",
+  "t": "Sự nuông chiều liên tục có thể khiến trẻ không thể đối mặt với thất vọng."
+ },
+ {
+  "w": "permissiveness",
+  "p": "n",
+  "i": "/pɚˈmɪsɪvnəs/",
+  "m": "sự dễ dãi, buông lỏng",
+  "e": "Some teachers blame parental permissiveness for poor behavior in class.",
+  "t": "Một số giáo viên đổ lỗi cho sự dễ dãi của cha mẹ về hành vi kém của học sinh trong lớp."
+ },
+ {
+  "w": "overparenting",
+  "p": "n",
+  "i": "/ˌoʊvɚˈperəntɪŋ/",
+  "m": "sự bao bọc con thái quá",
+  "e": "Experts warn that overparenting can prevent children from developing resilience.",
+  "t": "Các chuyên gia cảnh báo rằng bao bọc con thái quá có thể cản trở trẻ phát triển sức bền tâm lý."
+ },
+ {
+  "w": "chastise",
+  "p": "v",
+  "i": "/tʃæˈstaɪz/",
+  "m": "trách mắng, quở phạt",
+  "e": "Parents who constantly chastise their children may damage their confidence.",
+  "t": "Những bậc cha mẹ liên tục trách mắng con có thể làm tổn hại sự tự tin của trẻ."
+ },
+ {
+  "w": "maltreatment",
+  "p": "n",
+  "i": "/mælˈtriːtmənt/",
+  "m": "sự ngược đãi",
+  "e": "Social workers investigate reports of maltreatment in vulnerable families.",
+  "t": "Nhân viên xã hội điều tra các báo cáo về ngược đãi trong những gia đình dễ tổn thương."
+ },
+ {
+  "w": "conception",
+  "p": "n",
+  "i": "/kənˈsepʃən/",
+  "m": "sự thụ thai",
+  "e": "Advances in medicine have made conception possible for many older women.",
+  "t": "Những tiến bộ y học đã giúp nhiều phụ nữ lớn tuổi có thể thụ thai."
+ },
+ {
+  "w": "ageist",
+  "p": "adj",
+  "i": "/ˈeɪdʒɪst/",
+  "m": "phân biệt đối xử vì tuổi tác",
+  "e": "Ageist attitudes make older relatives feel like a burden on the family.",
+  "t": "Thái độ phân biệt tuổi tác khiến người thân lớn tuổi cảm thấy mình là gánh nặng của gia đình."
+ },
+ {
+  "w": "duty-bound",
+  "p": "adj",
+  "i": "/ˈduːtiˌbaʊnd/",
+  "m": "có bổn phận phải làm",
+  "e": "Many adults feel duty-bound to care for their parents at home.",
+  "t": "Nhiều người trưởng thành cảm thấy có bổn phận phải chăm sóc cha mẹ tại nhà."
+ },
+ {
+  "w": "monogamous",
+  "p": "adj",
+  "i": "/məˈnɑːɡəməs/",
+  "m": "một vợ một chồng",
+  "e": "Most societies today expect marriage to be a monogamous relationship.",
+  "t": "Phần lớn xã hội ngày nay mong đợi hôn nhân là quan hệ một vợ một chồng."
+ },
+ {
+  "w": "commitment-phobic",
+  "p": "adj",
+  "i": "/kəˈmɪtməntˌfoʊbɪk/",
+  "m": "sợ ràng buộc, ngại cam kết",
+  "e": "Some commentators blame falling marriage rates on commitment-phobic young adults.",
+  "t": "Một số nhà bình luận đổ lỗi tỉ lệ kết hôn giảm cho những người trẻ ngại cam kết."
+ },
+ {
+  "w": "postponement",
+  "p": "n",
+  "i": "/poʊstˈpoʊnmənt/",
+  "m": "sự trì hoãn",
+  "e": "The postponement of parenthood has led to noticeably smaller families.",
+  "t": "Việc trì hoãn làm cha mẹ đã dẫn đến những gia đình ít con hơn rõ rệt."
+ },
+ {
+  "w": "maladjusted",
+  "p": "adj",
+  "i": "/ˌmæləˈdʒʌstɪd/",
+  "m": "kém thích nghi, rối loạn hành vi",
+  "e": "Neglected children are more likely to become maladjusted adolescents.",
+  "t": "Trẻ bị bỏ bê dễ trở thành những thiếu niên kém thích nghi hơn."
+ },
+ {
+  "w": "noncustodial",
+  "p": "adj",
+  "i": "/ˌnɑːnkʌˈstoʊdiəl/",
+  "m": "không được quyền nuôi con",
+  "e": "The noncustodial parent usually sees the children every other weekend.",
+  "t": "Người cha hoặc mẹ không được quyền nuôi con thường gặp con hai tuần một lần vào cuối tuần."
+ },
+ {
+  "w": "visitation",
+  "p": "n",
+  "i": "/ˌvɪzɪˈteɪʃən/",
+  "m": "quyền thăm nom con",
+  "e": "The court granted the father regular visitation after the divorce.",
+  "t": "Tòa án cho người cha quyền thăm nom con thường xuyên sau khi ly hôn."
+ },
+ {
+  "w": "willful",
+  "p": "adj",
+  "i": "/ˈwɪlfəl/",
+  "m": "bướng bỉnh, cứng đầu",
+  "e": "A willful toddler can test the patience of even calm parents.",
+  "t": "Một đứa trẻ bướng bỉnh có thể thử thách sự kiên nhẫn của cả những bậc cha mẹ điềm tĩnh."
+ },
+ {
+  "w": "disposition",
+  "p": "n",
+  "i": "/ˌdɪspəˈzɪʃən/",
+  "m": "tính khí, bản tính",
+  "e": "Siblings raised in the same home can have very different dispositions.",
+  "t": "Anh chị em lớn lên trong cùng một nhà có thể có tính khí rất khác nhau."
+ },
+ {
+  "w": "homebound",
+  "p": "adj",
+  "i": "/ˈhoʊmbaʊnd/",
+  "m": "phải ở nhà, không thể ra ngoài",
+  "e": "Volunteers deliver meals to homebound elderly people living alone.",
+  "t": "Tình nguyện viên giao bữa ăn cho những người già sống một mình không thể ra khỏi nhà."
+ },
+ {
+  "w": "widowhood",
+  "p": "n",
+  "i": "/ˈwɪdoʊhʊd/",
+  "m": "cảnh góa bụa",
+  "e": "Widowhood often leaves older women financially and socially isolated.",
+  "t": "Cảnh góa bụa thường khiến phụ nữ lớn tuổi bị cô lập cả về tài chính lẫn xã hội."
+ },
+ {
+  "w": "detachment",
+  "p": "n",
+  "i": "/dɪˈtætʃmənt/",
+  "m": "sự xa cách, lạnh nhạt",
+  "e": "Emotional detachment between parents and teenagers can grow unnoticed.",
+  "t": "Sự xa cách về cảm xúc giữa cha mẹ và con tuổi teen có thể lớn dần mà không ai nhận ra."
+ },
+ {
+  "w": "pivotal",
+  "p": "adj",
+  "i": "/ˈpɪvətəl/",
+  "m": "then chốt, quan trọng",
+  "e": "Grandparents play a pivotal role in raising children in many cultures.",
+  "t": "Ông bà đóng vai trò then chốt trong việc nuôi dạy trẻ ở nhiều nền văn hóa."
+ },
+ {
+  "w": "demography",
+  "p": "n",
+  "i": "/dɪˈmɑːɡrəfi/",
+  "m": "nhân khẩu học",
+  "e": "Shifts in demography are reshaping family life across the continent.",
+  "t": "Những thay đổi về nhân khẩu học đang định hình lại đời sống gia đình trên khắp châu lục."
+ },
+ {
+  "w": "unwed",
+  "p": "adj",
+  "i": "/ʌnˈwed/",
+  "m": "không kết hôn, chưa chồng",
+  "e": "Unwed mothers once faced severe social stigma in many communities.",
+  "t": "Những bà mẹ không chồng từng phải chịu sự kỳ thị nặng nề ở nhiều cộng đồng."
+ },
+ {
+  "w": "irreconcilable",
+  "p": "adj",
+  "i": "/ɪˌrekənˈsaɪləbəl/",
+  "m": "không thể hòa giải",
+  "e": "The couple divorced, citing irreconcilable differences over money and children.",
+  "t": "Cặp đôi ly hôn với lý do có những bất đồng không thể hòa giải về tiền bạc và con cái."
+ },
+ {
+  "w": "embittered",
+  "p": "adj",
+  "i": "/ɪmˈbɪtɚd/",
+  "m": "cay đắng, oán hận",
+  "e": "Embittered by the divorce, he refused to speak to his former wife.",
+  "t": "Cay đắng vì cuộc ly hôn, anh ta từ chối nói chuyện với vợ cũ."
+ },
+ {
+  "w": "intimacy",
+  "p": "n",
+  "i": "/ˈɪntəməsi/",
+  "m": "sự gần gũi, thân mật",
+  "e": "Long working hours can erode intimacy between married couples.",
+  "t": "Giờ làm việc kéo dài có thể bào mòn sự gần gũi giữa các cặp vợ chồng."
+ },
+ {
+  "w": "disinherit",
+  "p": "v",
+  "i": "/ˌdɪsɪnˈherɪt/",
+  "m": "truất quyền thừa kế",
+  "e": "The wealthy father threatened to disinherit his son over the marriage.",
+  "t": "Người cha giàu có dọa truất quyền thừa kế của con trai vì cuộc hôn nhân ấy."
+ },
+ {
+  "w": "matrimonial",
+  "p": "adj",
+  "i": "/ˌmætrɪˈmoʊniəl/",
+  "m": "thuộc về hôn nhân",
+  "e": "The judge divided the matrimonial home equally between the couple.",
+  "t": "Thẩm phán chia đôi căn nhà chung của hai vợ chồng."
+ },
+ {
+  "w": "adultery",
+  "p": "n",
+  "i": "/əˈdʌltɚi/",
+  "m": "sự ngoại tình",
+  "e": "In some countries, adultery is still treated as a criminal offense.",
+  "t": "Ở một số quốc gia, ngoại tình vẫn bị coi là hành vi phạm tội."
+ },
+ {
+  "w": "estrange",
+  "p": "v",
+  "i": "/ɪˈstreɪndʒ/",
+  "m": "làm xa cách, làm ghẻ lạnh",
+  "e": "A bitter dispute over the will estranged the brothers for years.",
+  "t": "Một cuộc tranh chấp gay gắt về di chúc đã khiến hai anh em xa cách nhiều năm."
+ },
+ {
+  "w": "grief-stricken",
+  "p": "adj",
+  "i": "/ˈɡriːfˌstrɪkən/",
+  "m": "đau buồn tột độ",
+  "e": "The grief-stricken family thanked neighbors for their kindness and support.",
+  "t": "Gia đình đang đau buồn tột độ cảm ơn hàng xóm vì sự tử tế và giúp đỡ."
+ },
+ {
+  "w": "overscheduled",
+  "p": "adj",
+  "i": "/ˌoʊvɚˈskedʒuːld/",
+  "m": "bị xếp lịch kín mít",
+  "e": "Overscheduled children have little time for free play or rest.",
+  "t": "Những đứa trẻ bị xếp lịch kín mít có rất ít thời gian để chơi tự do hay nghỉ ngơi."
+ },
+ {
+  "w": "intermarry",
+  "p": "v",
+  "i": "/ˌɪntɚˈmeri/",
+  "m": "kết hôn khác dân tộc, tôn giáo",
+  "e": "As communities mix, more young people intermarry across ethnic lines.",
+  "t": "Khi các cộng đồng hòa trộn, ngày càng nhiều người trẻ kết hôn khác dân tộc."
+ },
+ {
+  "w": "wedded",
+  "p": "adj",
+  "i": "/ˈwedɪd/",
+  "m": "gắn chặt, khăng khăng theo (ý tưởng)",
+  "e": "Older relatives often remain wedded to traditional ideas about gender roles.",
+  "t": "Người thân lớn tuổi thường vẫn khăng khăng giữ những quan niệm truyền thống về vai trò giới."
+ },
+ {
+  "w": "mental load",
+  "p": "n",
+  "i": "/ˌmentəl ˈloʊd/",
+  "m": "gánh nặng lo toan việc nhà",
+  "e": "Mothers often carry the mental load of planning family life.",
+  "t": "Các bà mẹ thường gánh nặng lo toan việc sắp xếp cuộc sống gia đình."
+ },
+ {
+  "w": "emotional labor",
+  "p": "n",
+  "i": "/ɪˌmoʊʃənəl ˈleɪbɚ/",
+  "m": "lao động cảm xúc",
+  "e": "Caring for a sick parent involves enormous emotional labor.",
+  "t": "Chăm sóc cha mẹ ốm đòi hỏi rất nhiều lao động cảm xúc."
+ },
+ {
+  "w": "intensive parenting",
+  "p": "n",
+  "i": "/ɪnˌtensɪv ˈperəntɪŋ/",
+  "m": "lối nuôi con đầu tư tối đa",
+  "e": "Intensive parenting demands huge amounts of time, money and attention.",
+  "t": "Lối nuôi con đầu tư tối đa đòi hỏi rất nhiều thời gian, tiền bạc và sự chú tâm."
+ },
+ {
+  "w": "caregiver burden",
+  "p": "n",
+  "i": "/ˈkerɡɪvɚ ˌbɝːdən/",
+  "m": "gánh nặng của người chăm sóc",
+  "e": "Support groups can ease the caregiver burden on exhausted relatives.",
+  "t": "Các nhóm hỗ trợ có thể giảm bớt gánh nặng cho những người thân chăm sóc đã kiệt sức."
+ },
+ {
+  "w": "respite care",
+  "p": "n",
+  "i": "/ˈrespɪt ˌker/",
+  "m": "dịch vụ chăm sóc thay tạm thời",
+  "e": "Respite care gives family carers a few days of much-needed rest.",
+  "t": "Dịch vụ chăm sóc thay tạm thời cho người chăm sóc trong gia đình vài ngày nghỉ ngơi rất cần thiết."
+ },
+ {
+  "w": "assisted living",
+  "p": "n",
+  "i": "/əˌsɪstɪd ˈlɪvɪŋ/",
+  "m": "nhà ở có hỗ trợ cho người già",
+  "e": "Assisted living allows older people to stay independent with some help.",
+  "t": "Mô hình nhà ở có hỗ trợ cho phép người già sống tự lập với một chút giúp đỡ."
+ },
+ {
+  "w": "household composition",
+  "p": "n",
+  "i": "/ˈhaʊshoʊld kɑːmpəˌzɪʃən/",
+  "m": "cơ cấu hộ gia đình",
+  "e": "Census data reveal major changes in household composition over time.",
+  "t": "Số liệu điều tra dân số cho thấy những thay đổi lớn về cơ cấu hộ gia đình theo thời gian."
+ },
+ {
+  "w": "demographic shift",
+  "p": "n",
+  "i": "/ˌdeməˈɡræfɪk ˈʃɪft/",
+  "m": "sự chuyển dịch nhân khẩu",
+  "e": "The demographic shift towards older populations will strain pension systems.",
+  "t": "Sự chuyển dịch nhân khẩu theo hướng già hóa sẽ gây sức ép lên hệ thống lương hưu."
+ },
+ {
+  "w": "end-of-life care",
+  "p": "n",
+  "i": "/ˌendəvˈlaɪf ˌker/",
+  "m": "chăm sóc cuối đời",
+  "e": "Many families struggle to discuss end-of-life care with dying relatives.",
+  "t": "Nhiều gia đình khó khăn khi bàn về việc chăm sóc cuối đời với người thân sắp mất."
+ },
+ {
+  "w": "childcare subsidy",
+  "p": "n",
+  "i": "/ˈtʃaɪldker ˌsʌbsədi/",
+  "m": "trợ cấp chi phí giữ trẻ",
+  "e": "A generous childcare subsidy could encourage more women to return to work.",
+  "t": "Một khoản trợ cấp giữ trẻ hào phóng có thể khuyến khích nhiều phụ nữ quay lại làm việc hơn."
+ },
+ {
+  "w": "young carer",
+  "p": "n",
+  "i": "/ˌjʌŋ ˈkerɚ/",
+  "m": "trẻ phải chăm sóc người thân",
+  "e": "Many young carers miss school to look after a disabled parent.",
+  "t": "Nhiều trẻ phải chăm sóc người thân nghỉ học để trông nom cha hoặc mẹ bị khuyết tật."
+ },
+ {
+  "w": "elder abuse",
+  "p": "n",
+  "i": "/ˈeldɚ əˌbjuːs/",
+  "m": "sự ngược đãi người cao tuổi",
+  "e": "Elder abuse often goes unreported because victims depend on their abusers.",
+  "t": "Ngược đãi người cao tuổi thường không được trình báo vì nạn nhân phụ thuộc vào kẻ ngược đãi."
+ },
+ {
+  "w": "left-behind children",
+  "p": "n",
+  "i": "/ˌleftbɪˈhaɪnd ˈtʃɪldrən/",
+  "m": "trẻ ở lại quê khi cha mẹ đi làm xa",
+  "e": "Left-behind children are often raised by grandparents while parents work in cities.",
+  "t": "Những đứa trẻ ở lại quê thường được ông bà nuôi trong khi cha mẹ làm việc ở thành phố."
+ },
+ {
+  "w": "positive reinforcement",
+  "p": "n",
+  "i": "/ˌpɑːzətɪv riːɪnˈfɔːrsmənt/",
+  "m": "sự khích lệ tích cực",
+  "e": "Positive reinforcement is usually more effective than punishment with young children.",
+  "t": "Khích lệ tích cực thường hiệu quả hơn trừng phạt đối với trẻ nhỏ."
+ },
+ {
+  "w": "single-person household",
+  "p": "n",
+  "i": "/ˌsɪŋɡəl ˈpɝːsən ˈhaʊshoʊld/",
+  "m": "hộ gia đình một người",
+  "e": "Single-person households are the fastest-growing type of home in many cities.",
+  "t": "Hộ gia đình một người là loại hộ tăng nhanh nhất ở nhiều thành phố."
  }
 ]

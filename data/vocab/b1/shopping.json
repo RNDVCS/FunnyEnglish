@@ -486,5 +486,125 @@
   "m": "nhân viên bán hàng",
   "e": "The sales assistant helped me find the right size.",
   "t": "Nhân viên bán hàng đã giúp tôi tìm đúng cỡ."
+ },
+ {
+  "w": "used",
+  "p": "adj",
+  "i": "/juːzd/",
+  "m": "đã qua sử dụng, cũ",
+  "e": "He bought a used car because new ones are expensive.",
+  "t": "Anh ấy mua một chiếc ô tô đã qua sử dụng vì xe mới đắt."
+ },
+ {
+  "w": "tag",
+  "p": "n",
+  "i": "/tæɡ/",
+  "m": "nhãn, mác (ghi giá, cỡ)",
+  "e": "Check the tag to see the price and size.",
+  "t": "Hãy xem nhãn để biết giá và kích cỡ."
+ },
+ {
+  "w": "hand-made",
+  "p": "adj",
+  "i": "/ˌhændˈmeɪd/",
+  "m": "làm bằng tay, thủ công",
+  "e": "She sells hand-made bags at the market.",
+  "t": "Cô ấy bán túi làm thủ công ở chợ."
+ },
+ {
+  "w": "ready-made",
+  "p": "adj",
+  "i": "/ˌrediˈmeɪd/",
+  "m": "làm sẵn, may sẵn",
+  "e": "I often buy ready-made meals from the supermarket.",
+  "t": "Tôi thường mua đồ ăn làm sẵn ở siêu thị."
+ },
+ {
+  "w": "top-selling",
+  "p": "adj",
+  "i": "/ˌtɑːp ˈselɪŋ/",
+  "m": "bán chạy nhất",
+  "e": "This phone is the top-selling model this year.",
+  "t": "Chiếc điện thoại này là mẫu bán chạy nhất năm nay."
+ },
+ {
+  "w": "high-priced",
+  "p": "adj",
+  "i": "/ˌhaɪ ˈpraɪst/",
+  "m": "giá cao, đắt đỏ",
+  "e": "The shops near the beach are very high-priced.",
+  "t": "Các cửa hàng gần bãi biển bán rất đắt."
+ },
+ {
+  "w": "replacement",
+  "p": "n",
+  "i": "/rɪˈpleɪsmənt/",
+  "m": "đồ thay thế, sự đổi hàng",
+  "e": "The shop gave me a replacement for my broken kettle.",
+  "t": "Cửa hàng đã đổi cho tôi một chiếc ấm khác thay cho cái bị hỏng."
+ },
+ {
+  "w": "reduction",
+  "p": "n",
+  "i": "/rɪˈdʌkʃən/",
+  "m": "sự giảm (giá)",
+  "e": "There is a big price reduction on winter coats.",
+  "t": "Áo khoác mùa đông đang được giảm giá mạnh."
+ },
+ {
+  "w": "rating",
+  "p": "n",
+  "i": "/ˈreɪtɪŋ/",
+  "m": "điểm đánh giá, xếp hạng",
+  "e": "Always check the customer rating before you buy online.",
+  "t": "Hãy luôn xem điểm đánh giá của khách hàng trước khi mua hàng trực tuyến."
+ },
+ {
+  "w": "cheaply",
+  "p": "adv",
+  "i": "/ˈtʃiːpli/",
+  "m": "với giá rẻ",
+  "e": "You can buy fruit cheaply at the evening market.",
+  "t": "Bạn có thể mua trái cây giá rẻ ở chợ buổi tối."
+ },
+ {
+  "w": "full-price",
+  "p": "adj",
+  "i": "/ˌfʊl ˈpraɪs/",
+  "m": "nguyên giá, không giảm giá",
+  "e": "I never buy full-price clothes because I wait for sales.",
+  "t": "Tôi không bao giờ mua quần áo nguyên giá vì tôi chờ đợt giảm giá."
+ },
+ {
+  "w": "poor-quality",
+  "p": "adj",
+  "i": "/ˌpʊr ˈkwɑːləti/",
+  "m": "kém chất lượng",
+  "e": "These poor-quality shoes broke after a week.",
+  "t": "Đôi giày kém chất lượng này hỏng sau một tuần."
+ },
+ {
+  "w": "out-of-stock",
+  "p": "adj",
+  "i": "/ˌaʊt əv ˈstɑːk/",
+  "m": "hết hàng",
+  "e": "We will email you when out-of-stock items arrive.",
+  "t": "Chúng tôi sẽ gửi email cho bạn khi các mặt hàng đang hết có hàng trở lại."
+ },
+ {
+  "w": "customer service",
+  "p": "n",
+  "i": "/ˌkʌstəmər ˈsɜːrvɪs/",
+  "m": "dịch vụ chăm sóc khách hàng",
+  "e": "I called customer service about my missing parcel.",
+  "t": "Tôi đã gọi bộ phận chăm sóc khách hàng về bưu kiện bị thất lạc."
+ },
+ {
+  "w": "for free",
+  "p": "phr",
+  "i": "/fər ˈfriː/",
+  "m": "miễn phí",
+  "e": "You can get a second coffee for free today.",
+  "t": "Hôm nay bạn được tặng miễn phí ly cà phê thứ hai."
  }
 ]

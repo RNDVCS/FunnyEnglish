@@ -385,5 +385,49 @@
     "m": "cứu hộ"
    }
   ]
+ },
+ {
+  "title": "When the Storks Come Home",
+  "vi": "Khi đàn cò về tổ",
+  "type": "documentary",
+  "text": "As the sun goes down over a quiet village near Can Tho, the sky begins to fill with white birds. These are storks, and every evening thousands of them fly home to this small family garden. They spend the day [hunting] for fish and frogs in the rice fields and [canals] nearby. Now they land in the bamboo, and the tall [branches] bend under their weight. Listen to the noise! Parents call to their young, and they all fight for the best place to sleep. Forty years ago, the family who owns this land decided not to cut down the trees. Instead, they chose to [protect] the birds. Today, more than ten [species] live here, including some [rare] night herons. Visitors climb a wooden tower to watch them. As the last light disappears behind the [horizon], the garden finally becomes quiet, and the storks go to sleep.",
+  "tr": "Khi mặt trời lặn xuống trên một ngôi làng yên bình gần Cần Thơ, bầu trời bắt đầu đầy những cánh chim trắng. Đó là những con cò, và mỗi buổi chiều, hàng nghìn con bay về khu vườn nhỏ của một gia đình này. Chúng dành cả ngày săn cá và ếch trên những cánh đồng lúa và kênh rạch gần đó. Giờ đây chúng đáp xuống rặng tre, và những cành cao oằn xuống dưới sức nặng của chúng. Hãy nghe tiếng ồn kìa! Chim bố mẹ gọi con, và tất cả tranh nhau chỗ ngủ tốt nhất. Bốn mươi năm trước, gia đình chủ mảnh đất này đã quyết định không chặt cây. Thay vào đó, họ chọn bảo vệ những chú chim. Ngày nay, hơn mười loài chim sống ở đây, trong đó có cả một số loài vạc quý hiếm. Du khách leo lên một tháp gỗ để ngắm chúng. Khi tia sáng cuối cùng biến mất sau đường chân trời, khu vườn cuối cùng cũng trở nên yên tĩnh, và đàn cò đi ngủ.",
+  "g": [
+   {
+    "p": "v",
+    "i": "/ˈhʌntɪŋ/",
+    "m": "săn mồi"
+   },
+   {
+    "p": "n",
+    "i": "/kəˈnælz/",
+    "m": "kênh rạch"
+   },
+   {
+    "p": "n",
+    "i": "/ˈbræntʃɪz/",
+    "m": "cành cây"
+   },
+   {
+    "p": "v",
+    "i": "/prəˈtɛkt/",
+    "m": "bảo vệ"
+   },
+   {
+    "p": "n",
+    "i": "/ˈspiʃiz/",
+    "m": "loài"
+   },
+   {
+    "p": "adj",
+    "i": "/rɛr/",
+    "m": "quý hiếm"
+   },
+   {
+    "p": "n",
+    "i": "/həˈraɪzən/",
+    "m": "đường chân trời"
+   }
+  ]
  }
 ]

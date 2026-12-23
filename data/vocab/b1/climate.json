@@ -518,5 +518,173 @@
   "m": "(thuộc) phía bắc",
   "e": "Northern areas often get snow in winter.",
   "t": "Các vùng phía bắc thường có tuyết vào mùa đông."
+ },
+ {
+  "w": "arctic",
+  "p": "adj",
+  "i": "/ˈɑːrktɪk/",
+  "m": "cực lạnh, giá buốt",
+  "e": "We were not ready for the arctic weather that week.",
+  "t": "Chúng tôi không chuẩn bị cho thời tiết giá buốt tuần đó."
+ },
+ {
+  "w": "heavily",
+  "p": "adv",
+  "i": "/ˈhevɪli/",
+  "m": "(mưa) nặng hạt, nhiều",
+  "e": "It rained heavily all night and the streets flooded.",
+  "t": "Trời mưa rất to suốt đêm và đường phố bị ngập."
+ },
+ {
+  "w": "deadly",
+  "p": "adj",
+  "i": "/ˈdedli/",
+  "m": "gây chết người",
+  "e": "The deadly storm destroyed many homes along the coast.",
+  "t": "Cơn bão gây chết người đã phá hủy nhiều ngôi nhà dọc bờ biển."
+ },
+ {
+  "w": "rapidly",
+  "p": "adv",
+  "i": "/ˈræpɪdli/",
+  "m": "một cách nhanh chóng",
+  "e": "The ice at the poles is melting rapidly.",
+  "t": "Băng ở hai cực đang tan chảy nhanh chóng."
+ },
+ {
+  "w": "impact",
+  "p": "n",
+  "i": "/ˈɪmpækt/",
+  "m": "tác động, ảnh hưởng",
+  "e": "Climate change has a huge impact on farmers.",
+  "t": "Biến đổi khí hậu có tác động rất lớn đến nông dân."
+ },
+ {
+  "w": "massive",
+  "p": "adj",
+  "i": "/ˈmæsɪv/",
+  "m": "rất lớn, khổng lồ",
+  "e": "A massive wave hit the small fishing village.",
+  "t": "Một con sóng khổng lồ đã ập vào làng chài nhỏ."
+ },
+ {
+  "w": "severely",
+  "p": "adv",
+  "i": "/sɪˈvɪrli/",
+  "m": "một cách nghiêm trọng",
+  "e": "Several bridges were severely damaged by the flood.",
+  "t": "Một số cây cầu đã bị lũ làm hư hại nghiêm trọng."
+ },
+ {
+  "w": "temporarily",
+  "p": "adv",
+  "i": "/ˌtempəˈrerəli/",
+  "m": "tạm thời",
+  "e": "The road is temporarily closed because of snow.",
+  "t": "Con đường tạm thời bị đóng vì tuyết."
+ },
+ {
+  "w": "weather-related",
+  "p": "adj",
+  "i": "/ˈweðər rɪˌleɪtɪd/",
+  "m": "liên quan đến thời tiết",
+  "e": "There are more weather-related accidents in winter.",
+  "t": "Có nhiều tai nạn liên quan đến thời tiết hơn vào mùa đông."
+ },
+ {
+  "w": "plastic-free",
+  "p": "adj",
+  "i": "/ˈplæstɪk friː/",
+  "m": "không dùng đồ nhựa",
+  "e": "Our school wants to become plastic-free next year.",
+  "t": "Trường chúng tôi muốn trở thành trường không dùng đồ nhựa vào năm tới."
+ },
+ {
+  "w": "low-energy",
+  "p": "adj",
+  "i": "/ˌloʊ ˈenərdʒi/",
+  "m": "tiết kiệm điện năng",
+  "e": "We changed all our lights to low-energy bulbs.",
+  "t": "Chúng tôi đã thay tất cả đèn bằng bóng đèn tiết kiệm điện."
+ },
+ {
+  "w": "all-time",
+  "p": "adj",
+  "i": "/ˈɔːl taɪm/",
+  "m": "(mức) chưa từng có, kỷ lục",
+  "e": "Temperatures reached an all-time high last summer.",
+  "t": "Nhiệt độ đã đạt mức cao kỷ lục vào mùa hè năm ngoái."
+ },
+ {
+  "w": "worst-hit",
+  "p": "adj",
+  "i": "/ˌwɜːrst ˈhɪt/",
+  "m": "bị ảnh hưởng nặng nhất",
+  "e": "Food and water were sent to the worst-hit areas.",
+  "t": "Lương thực và nước đã được gửi tới những vùng bị ảnh hưởng nặng nhất."
+ },
+ {
+  "w": "burst",
+  "p": "v",
+  "i": "/bɜːrst/",
+  "m": "vỡ, tràn (bờ)",
+  "e": "After days of rain, the river burst its banks.",
+  "t": "Sau nhiều ngày mưa, nước sông đã tràn bờ."
+ },
+ {
+  "w": "constant",
+  "p": "adj",
+  "i": "/ˈkɑːnstənt/",
+  "m": "liên tục, không ngừng",
+  "e": "The constant rain made everyone feel tired and sad.",
+  "t": "Mưa liên tục khiến ai cũng thấy mệt mỏi và buồn bã."
+ },
+ {
+  "w": "unusually",
+  "p": "adv",
+  "i": "/ʌnˈjuːʒuəli/",
+  "m": "khác thường, bất thường",
+  "e": "It was unusually warm for the middle of winter.",
+  "t": "Trời ấm một cách bất thường vào giữa mùa đông."
+ },
+ {
+  "w": "dangerously",
+  "p": "adv",
+  "i": "/ˈdeɪndʒərəsli/",
+  "m": "một cách nguy hiểm",
+  "e": "The water in the river rose dangerously high.",
+  "t": "Nước sông dâng cao đến mức nguy hiểm."
+ },
+ {
+  "w": "well-prepared",
+  "p": "adj",
+  "i": "/ˌwel prɪˈperd/",
+  "m": "được chuẩn bị kỹ",
+  "e": "Villages near the sea must be well-prepared for storms.",
+  "t": "Các làng gần biển phải được chuẩn bị kỹ cho bão."
+ },
+ {
+  "w": "wind power",
+  "p": "n",
+  "i": "/ˈwɪnd ˌpaʊər/",
+  "m": "năng lượng gió",
+  "e": "Wind power provides electricity for many towns here.",
+  "t": "Năng lượng gió cung cấp điện cho nhiều thị trấn ở đây."
+ },
+ {
+  "w": "save energy",
+  "p": "phr",
+  "i": "/seɪv ˈenərdʒi/",
+  "m": "tiết kiệm năng lượng",
+  "e": "Turn off the lights when you leave to save energy.",
+  "t": "Hãy tắt đèn khi bạn ra ngoài để tiết kiệm năng lượng."
+ },
+ {
+  "w": "take shelter",
+  "p": "phr",
+  "i": "/teɪk ˈʃeltər/",
+  "m": "tìm chỗ trú ẩn",
+  "e": "We had to take shelter in the school during the storm.",
+  "t": "Chúng tôi phải trú ẩn trong trường học suốt cơn bão."
  }
 ]

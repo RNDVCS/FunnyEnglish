@@ -390,5 +390,63 @@
     "m": "thử nghiệm"
    }
   ]
+ },
+ {
+  "title": "Science Spark Quiz: From Ice to Galaxies",
+  "vi": "Đố vui Tia Lửa Khoa Học: Từ băng đá đến thiên hà",
+  "type": "quiz",
+  "sp": [
+   {
+    "n": "Host",
+    "g": "f"
+   },
+   {
+    "n": "An",
+    "g": "m"
+   },
+   {
+    "n": "Sophie",
+    "g": "f"
+   }
+  ],
+  "text": "A: Good afternoon and welcome to Science Spark! Our players are An and Sophie, and they're both on zero points. An, here's your first question. Plants take in carbon dioxide. Which gas do they give out that humans need to breathe? B: Is it [oxygen]? A: Correct! Sophie, water is a [liquid]. When it freezes, what does it become? C: A [solid]. We call it ice. A: Well done! An, what [force] pulls everything toward the [surface] of the Earth? B: Is that [gravity]? A: That's right! Sophie, our Sun is just one star in a huge group called the Milky Way. What do we call a group of stars like that? C: A [galaxy]. A: Correct again! Final question, for both of you. Which planet is closest to the Sun? B: Venus? A: Ooh, close, but no. Sophie? C: Mercury! A: Yes! That means Sophie wins, with three points to two.",
+  "tr": "A: Chào buổi chiều và chào mừng đến với Tia Lửa Khoa Học! Hai người chơi của chúng ta là An và Sophie, và cả hai đều đang có không điểm. An, đây là câu hỏi đầu tiên của em. Cây xanh hấp thụ khí các-bô-níc. Vậy chúng thải ra khí gì mà con người cần để thở? B: Có phải là khí ô-xy không ạ? A: Chính xác! Sophie, nước là một chất lỏng. Khi nó đóng băng, nó trở thành gì? C: Một chất rắn ạ. Chúng ta gọi đó là nước đá. A: Giỏi lắm! An, lực nào kéo mọi vật về phía bề mặt Trái Đất? B: Có phải là trọng lực không ạ? A: Đúng rồi! Sophie, Mặt Trời của chúng ta chỉ là một ngôi sao trong một nhóm khổng lồ gọi là Dải Ngân Hà. Chúng ta gọi một nhóm sao như vậy là gì? C: Một thiên hà ạ. A: Lại chính xác! Câu hỏi cuối cùng, dành cho cả hai em. Hành tinh nào gần Mặt Trời nhất? B: Sao Kim ạ? A: Ồ, gần đúng, nhưng không phải. Sophie? C: Sao Thủy ạ! A: Đúng! Vậy là Sophie chiến thắng với ba điểm so với hai.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈɑksɪdʒən/",
+    "m": "khí ô-xy"
+   },
+   {
+    "p": "n",
+    "i": "/ˈlɪkwɪd/",
+    "m": "chất lỏng"
+   },
+   {
+    "p": "n",
+    "i": "/ˈsɑlɪd/",
+    "m": "chất rắn"
+   },
+   {
+    "p": "n",
+    "i": "/fɔrs/",
+    "m": "lực"
+   },
+   {
+    "p": "n",
+    "i": "/ˈsɝfəs/",
+    "m": "bề mặt"
+   },
+   {
+    "p": "n",
+    "i": "/ˈɡrævəti/",
+    "m": "trọng lực"
+   },
+   {
+    "p": "n",
+    "i": "/ˈɡæləksi/",
+    "m": "thiên hà"
+   }
+  ]
  }
 ]

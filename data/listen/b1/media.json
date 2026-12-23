@@ -395,5 +395,58 @@
     "m": "quảng bá"
    }
   ]
+ },
+ {
+  "title": "Media Time Machine Quiz",
+  "vi": "Đố vui Cỗ máy thời gian truyền thông",
+  "type": "quiz",
+  "sp": [
+   {
+    "n": "Host",
+    "g": "m"
+   },
+   {
+    "n": "Kim",
+    "g": "f"
+   },
+   {
+    "n": "Marcus",
+    "g": "m"
+   }
+  ],
+  "text": "A: Good evening, and welcome to Media Time Machine, the quiz about the history of news and entertainment! Kim and Marcus, let's start. Kim, which was [invented] first, radio or television? B: Radio, I think. A: Correct! Radio stations began to [broadcast] about a hundred years ago. Marcus, the first photograph was taken almost two hundred years ago. In which country? C: England? A: Ooh, close, but no. It was France. Next question, Marcus. In the word email, what does the letter e stand for? C: It stands for [electronic]. A: Right! Kim, before telephones, people sent short, urgent messages along [wires]. What were these messages called? B: Were they telegrams? A: Correct! Last question, for two points. Which is the oldest, cinema, radio or [printed] newspapers? C: Newspapers! A: Yes! The first weekly newspapers [appeared] in Europe over four hundred years ago. So Marcus wins with three points to two!",
+  "tr": "A: Chào buổi tối, và chào mừng đến với Cỗ Máy Thời Gian Truyền Thông, cuộc thi đố vui về lịch sử tin tức và giải trí! Kim và Marcus, chúng ta bắt đầu nhé. Kim, thứ gì được phát minh trước, đài phát thanh hay truyền hình? B: Em nghĩ là đài phát thanh. A: Chính xác! Các đài phát thanh bắt đầu phát sóng khoảng một trăm năm trước. Marcus, bức ảnh đầu tiên được chụp cách đây gần hai trăm năm. Ở nước nào? C: Anh ạ? A: Ồ, gần đúng, nhưng không phải. Đó là Pháp. Câu tiếp theo, Marcus. Trong từ email, chữ e là viết tắt của từ gì? C: Nó là viết tắt của từ điện tử. A: Đúng rồi! Kim, trước khi có điện thoại, người ta gửi những tin nhắn ngắn và khẩn cấp qua dây điện. Những tin nhắn đó được gọi là gì? B: Có phải là điện tín không ạ? A: Chính xác! Câu hỏi cuối cùng, trị giá hai điểm. Cái nào lâu đời nhất: điện ảnh, đài phát thanh hay báo in? C: Báo in ạ! A: Đúng! Những tờ báo tuần đầu tiên xuất hiện ở châu Âu cách đây hơn bốn trăm năm. Vậy Marcus chiến thắng với ba điểm so với hai!",
+  "g": [
+   {
+    "p": "v",
+    "i": "/ɪnˈvɛntɪd/",
+    "m": "được phát minh"
+   },
+   {
+    "p": "v",
+    "i": "/ˈbrɔdˌkæst/",
+    "m": "phát sóng"
+   },
+   {
+    "p": "adj",
+    "i": "/ɪˌlɛkˈtrɑnɪk/",
+    "m": "điện tử"
+   },
+   {
+    "p": "n",
+    "i": "/waɪərz/",
+    "m": "dây điện"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈprɪntɪd/",
+    "m": "được in"
+   },
+   {
+    "p": "v",
+    "i": "/əˈpɪrd/",
+    "m": "xuất hiện"
+   }
+  ]
  }
 ]

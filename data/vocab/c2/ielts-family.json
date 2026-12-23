@@ -398,5 +398,397 @@
   "m": "việc làm cha mẹ muộn",
   "e": "Rising housing costs are a major cause of delayed parenthood.",
   "t": "Chi phí nhà ở tăng cao là nguyên nhân chính khiến người ta làm cha mẹ muộn."
+ },
+ {
+  "w": "coresidence",
+  "p": "n",
+  "i": "/koʊˈrezɪdəns/",
+  "m": "sự cùng chung sống dưới một mái nhà",
+  "e": "Intergenerational coresidence remains common where housing is prohibitively expensive.",
+  "t": "Việc nhiều thế hệ chung sống vẫn phổ biến ở những nơi nhà ở đắt đỏ quá mức."
+ },
+ {
+  "w": "nuptial",
+  "p": "adj",
+  "i": "/ˈnʌpʃəl/",
+  "m": "thuộc lễ cưới, hôn nhân",
+  "e": "Elaborate nuptial celebrations can leave young couples heavily in debt.",
+  "t": "Những lễ cưới cầu kỳ có thể khiến các cặp đôi trẻ nợ nần chồng chất."
+ },
+ {
+  "w": "marriageable",
+  "p": "adj",
+  "i": "/ˈmerɪdʒəbəl/",
+  "m": "đủ điều kiện, đến tuổi lập gia đình",
+  "e": "Economic insecurity has reduced the pool of marriageable young men.",
+  "t": "Sự bấp bênh kinh tế đã làm giảm số nam thanh niên đủ điều kiện lập gia đình."
+ },
+ {
+  "w": "nurturance",
+  "p": "n",
+  "i": "/ˈnɝːtʃərəns/",
+  "m": "sự nuôi dưỡng về tình cảm",
+  "e": "Infants require consistent nurturance to form secure emotional bonds.",
+  "t": "Trẻ sơ sinh cần được nuôi dưỡng tình cảm nhất quán để hình thành gắn bó an toàn."
+ },
+ {
+  "w": "toddlerhood",
+  "p": "n",
+  "i": "/ˈtɑːdlɚhʊd/",
+  "m": "giai đoạn trẻ mới biết đi",
+  "e": "Language develops at astonishing speed during toddlerhood.",
+  "t": "Ngôn ngữ phát triển với tốc độ đáng kinh ngạc trong giai đoạn trẻ mới biết đi."
+ },
+ {
+  "w": "polygamous",
+  "p": "adj",
+  "i": "/pəˈlɪɡəməs/",
+  "m": "đa thê, nhiều vợ hoặc chồng",
+  "e": "Polygamous unions are still legally recognized in a minority of countries.",
+  "t": "Hôn nhân đa thê vẫn được công nhận hợp pháp ở một số ít quốc gia."
+ },
+ {
+  "w": "elopement",
+  "p": "n",
+  "i": "/ɪˈloʊpmənt/",
+  "m": "sự bỏ trốn để cưới nhau",
+  "e": "Their elopement scandalized both families, who had opposed the match.",
+  "t": "Việc họ bỏ trốn để cưới nhau gây chấn động cả hai gia đình, vốn phản đối mối lương duyên."
+ },
+ {
+  "w": "betrothed",
+  "p": "adj",
+  "i": "/bɪˈtroʊðd/",
+  "m": "đã được hứa hôn",
+  "e": "In the past, children were sometimes betrothed before they could even walk.",
+  "t": "Ngày xưa, trẻ em đôi khi đã được hứa hôn từ khi còn chưa biết đi."
+ },
+ {
+  "w": "remarriage",
+  "p": "n",
+  "i": "/riːˈmerɪdʒ/",
+  "m": "sự tái hôn",
+  "e": "Remarriage after divorce often creates complex networks of step-relatives.",
+  "t": "Tái hôn sau ly hôn thường tạo ra những mạng lưới họ hàng kế phức tạp."
+ },
+ {
+  "w": "breadwinning",
+  "p": "n",
+  "i": "/ˈbredˌwɪnɪŋ/",
+  "m": "việc kiếm tiền nuôi gia đình",
+  "e": "Traditional notions of male breadwinning are steadily losing their hold.",
+  "t": "Quan niệm truyền thống về đàn ông là trụ cột kinh tế đang dần mất chỗ đứng."
+ },
+ {
+  "w": "grandparenthood",
+  "p": "n",
+  "i": "/ˈɡrænperəntˌhʊd/",
+  "m": "thiên chức làm ông bà",
+  "e": "Longer lifespans mean that grandparenthood now lasts for several decades.",
+  "t": "Tuổi thọ dài hơn đồng nghĩa với việc vai trò làm ông bà nay kéo dài vài thập kỷ."
+ },
+ {
+  "w": "repartner",
+  "p": "v",
+  "i": "/riːˈpɑːrtnɚ/",
+  "m": "tìm bạn đời mới, tái kết đôi",
+  "e": "Divorced women are less likely than men to repartner later in life.",
+  "t": "Phụ nữ đã ly hôn ít có khả năng tìm bạn đời mới về sau hơn nam giới."
+ },
+ {
+  "w": "bigamy",
+  "p": "n",
+  "i": "/ˈbɪɡəmi/",
+  "m": "tội song hôn",
+  "e": "He was charged with bigamy after marrying a second woman abroad.",
+  "t": "Ông ta bị buộc tội song hôn sau khi cưới người vợ thứ hai ở nước ngoài."
+ },
+ {
+  "w": "uncoupling",
+  "p": "n",
+  "i": "/ʌnˈkʌplɪŋ/",
+  "m": "sự chia tay êm thấm",
+  "e": "Celebrity divorces are now often presented as a gentle uncoupling.",
+  "t": "Các vụ ly hôn của người nổi tiếng nay thường được trình bày như một cuộc chia tay êm thấm."
+ },
+ {
+  "w": "senility",
+  "p": "n",
+  "i": "/sɪˈnɪləti/",
+  "m": "chứng lú lẫn tuổi già",
+  "e": "Families once dismissed early dementia as ordinary senility.",
+  "t": "Các gia đình từng coi chứng sa sút trí tuệ giai đoạn đầu chỉ là lú lẫn tuổi già thông thường."
+ },
+ {
+  "w": "nonagenarian",
+  "p": "n",
+  "i": "/ˌnɑːnədʒəˈneriən/",
+  "m": "người ở độ tuổi chín mươi",
+  "e": "The number of nonagenarians living independently has grown remarkably.",
+  "t": "Số người ở độ tuổi chín mươi sống tự lập đã tăng đáng kể."
+ },
+ {
+  "w": "orphanhood",
+  "p": "n",
+  "i": "/ˈɔːrfənhʊd/",
+  "m": "cảnh mồ côi",
+  "e": "Epidemics can leave whole communities struggling with widespread orphanhood.",
+  "t": "Dịch bệnh có thể khiến cả cộng đồng phải vật lộn với tình trạng mồ côi tràn lan."
+ },
+ {
+  "w": "nuptiality",
+  "p": "n",
+  "i": "/ˌnʌpʃiˈæləti/",
+  "m": "tỉ suất kết hôn (nhân khẩu học)",
+  "e": "Demographers track nuptiality alongside fertility to predict population trends.",
+  "t": "Các nhà nhân khẩu học theo dõi tỉ suất kết hôn cùng mức sinh để dự đoán xu hướng dân số."
+ },
+ {
+  "w": "antinatalist",
+  "p": "adj",
+  "i": "/ˌæntiˈneɪtəlɪst/",
+  "m": "hạn chế sinh đẻ",
+  "e": "Antinatalist policies once restricted many families to a single child.",
+  "t": "Các chính sách hạn chế sinh đẻ từng buộc nhiều gia đình chỉ được có một con."
+ },
+ {
+  "w": "consanguinity",
+  "p": "n",
+  "i": "/ˌkɑːnsæŋˈɡwɪnəti/",
+  "m": "quan hệ cùng huyết thống",
+  "e": "Marriage laws in many countries prohibit unions within close consanguinity.",
+  "t": "Luật hôn nhân ở nhiều nước cấm kết hôn giữa những người có quan hệ huyết thống gần."
+ },
+ {
+  "w": "individualization",
+  "p": "n",
+  "i": "/ˌɪndɪˌvɪdʒuələˈzeɪʃən/",
+  "m": "quá trình cá nhân hóa (xã hội)",
+  "e": "Sociologists link rising divorce rates to the individualization of modern life.",
+  "t": "Các nhà xã hội học liên hệ tỉ lệ ly hôn tăng với quá trình cá nhân hóa của đời sống hiện đại."
+ },
+ {
+  "w": "binuclear",
+  "p": "adj",
+  "i": "/baɪˈnuːkliɚ/",
+  "m": "(gia đình) chia thành hai hộ sau ly hôn",
+  "e": "After divorce, children may grow up in a binuclear family spanning two homes.",
+  "t": "Sau ly hôn, trẻ có thể lớn lên trong một gia đình chia thành hai hộ ở hai nơi."
+ },
+ {
+  "w": "adultescent",
+  "p": "n",
+  "i": "/ˌædəlˈtesənt/",
+  "m": "người trưởng thành sống như thiếu niên",
+  "e": "Adultescents living with their parents into their thirties are increasingly common.",
+  "t": "Những người trưởng thành sống như thiếu niên, ở cùng cha mẹ đến ngoài ba mươi, ngày càng phổ biến."
+ },
+ {
+  "w": "codependency",
+  "p": "n",
+  "i": "/ˌkoʊdɪˈpendənsi/",
+  "m": "sự lệ thuộc lẫn nhau không lành mạnh",
+  "e": "Therapists help families break patterns of codependency and control.",
+  "t": "Các nhà trị liệu giúp gia đình phá vỡ những khuôn mẫu lệ thuộc lẫn nhau và kiểm soát."
+ },
+ {
+  "w": "enmeshment",
+  "p": "n",
+  "i": "/ɪnˈmeʃmənt/",
+  "m": "sự gắn kết quá mức, thiếu ranh giới",
+  "e": "Family enmeshment can prevent teenagers from developing a separate identity.",
+  "t": "Sự gắn kết quá mức trong gia đình có thể ngăn thiếu niên phát triển bản sắc riêng."
+ },
+ {
+  "w": "kin-based",
+  "p": "adj",
+  "i": "/ˈkɪnbeɪst/",
+  "m": "dựa trên quan hệ họ hàng",
+  "e": "Kin-based support networks are weakening as families scatter geographically.",
+  "t": "Mạng lưới hỗ trợ dựa trên họ hàng đang suy yếu khi các gia đình sống phân tán."
+ },
+ {
+  "w": "traditionalism",
+  "p": "n",
+  "i": "/trəˈdɪʃənəlɪzəm/",
+  "m": "chủ nghĩa truyền thống",
+  "e": "Rural traditionalism still shapes expectations about marriage and children.",
+  "t": "Tư tưởng truyền thống ở nông thôn vẫn định hình kỳ vọng về hôn nhân và con cái."
+ },
+ {
+  "w": "dysfunction",
+  "p": "n",
+  "i": "/dɪsˈfʌŋkʃən/",
+  "m": "sự bất ổn, rối loạn (trong gia đình)",
+  "e": "Cycles of family dysfunction can repeat across several generations.",
+  "t": "Những vòng lặp bất ổn trong gia đình có thể lặp lại qua nhiều thế hệ."
+ },
+ {
+  "w": "step-parenting",
+  "p": "n",
+  "i": "/ˈstepˌperəntɪŋ/",
+  "m": "việc làm cha mẹ kế",
+  "e": "Step-parenting requires patience, as children may resent a new authority figure.",
+  "t": "Làm cha mẹ kế đòi hỏi sự kiên nhẫn, vì trẻ có thể oán giận người có quyền mới."
+ },
+ {
+  "w": "fostering",
+  "p": "n",
+  "i": "/ˈfɑːstɚɪŋ/",
+  "m": "việc nhận nuôi dưỡng tạm thời",
+  "e": "Long-term fostering can offer stability when adoption is not possible.",
+  "t": "Việc nhận nuôi dưỡng lâu dài có thể mang lại sự ổn định khi không thể nhận con nuôi."
+ },
+ {
+  "w": "parentification",
+  "p": "n",
+  "i": "/pəˌrentɪfɪˈkeɪʃən/",
+  "m": "tình trạng con phải đóng vai cha mẹ",
+  "e": "Parentification occurs when children must care for their own parents emotionally.",
+  "t": "Tình trạng con đóng vai cha mẹ xảy ra khi trẻ phải chăm lo cảm xúc cho chính cha mẹ mình."
+ },
+ {
+  "w": "kinkeeper",
+  "p": "n",
+  "i": "/ˈkɪnˌkiːpɚ/",
+  "m": "người duy trì gắn kết họ hàng",
+  "e": "In many families, an older woman acts as the kinkeeper who organizes gatherings.",
+  "t": "Trong nhiều gia đình, một người phụ nữ lớn tuổi đóng vai trò gắn kết họ hàng và tổ chức các buổi sum họp."
+ },
+ {
+  "w": "endogamy",
+  "p": "n",
+  "i": "/enˈdɑːɡəmi/",
+  "m": "tục nội hôn",
+  "e": "Strict endogamy required members to marry within their own caste.",
+  "t": "Tục nội hôn nghiêm ngặt buộc các thành viên phải kết hôn trong cùng đẳng cấp."
+ },
+ {
+  "w": "patrilocal",
+  "p": "adj",
+  "i": "/ˌpætrɪˈloʊkəl/",
+  "m": "(cư trú) theo nhà chồng",
+  "e": "In patrilocal societies, brides traditionally move into their husband's family home.",
+  "t": "Trong các xã hội cư trú theo nhà chồng, cô dâu theo truyền thống về sống ở nhà chồng."
+ },
+ {
+  "w": "smothering",
+  "p": "adj",
+  "i": "/ˈsmʌðɚɪŋ/",
+  "m": "bao bọc đến ngột ngạt",
+  "e": "Smothering affection can leave adolescents anxious and overly dependent.",
+  "t": "Sự yêu thương bao bọc đến ngột ngạt có thể khiến thiếu niên lo âu và quá phụ thuộc."
+ },
+ {
+  "w": "generational wealth",
+  "p": "n",
+  "i": "/ˌdʒenəˈreɪʃənəl ˈwelθ/",
+  "m": "của cải truyền qua các thế hệ",
+  "e": "Home ownership remains the main source of generational wealth for ordinary families.",
+  "t": "Sở hữu nhà vẫn là nguồn của cải truyền đời chính của các gia đình bình thường."
+ },
+ {
+  "w": "generational divide",
+  "p": "n",
+  "i": "/ˌdʒenəˈreɪʃənəl dɪˈvaɪd/",
+  "m": "hố chia rẽ giữa các thế hệ",
+  "e": "A generational divide over housing and pensions is fueling resentment.",
+  "t": "Hố chia rẽ giữa các thế hệ về nhà ở và lương hưu đang làm gia tăng sự bất mãn."
+ },
+ {
+  "w": "baby bust",
+  "p": "n",
+  "i": "/ˈbeɪbi ˌbʌst/",
+  "m": "sự sụt giảm mạnh số trẻ sinh ra",
+  "e": "Economists fear that the current baby bust will shrink future workforces.",
+  "t": "Các nhà kinh tế lo rằng tình trạng sụt giảm sinh hiện nay sẽ thu hẹp lực lượng lao động tương lai."
+ },
+ {
+  "w": "silver economy",
+  "p": "n",
+  "i": "/ˈsɪlvɚ ɪˌkɑːnəmi/",
+  "m": "kinh tế phục vụ người cao tuổi",
+  "e": "Businesses are investing heavily in the silver economy as populations age.",
+  "t": "Các doanh nghiệp đầu tư mạnh vào kinh tế phục vụ người cao tuổi khi dân số già đi."
+ },
+ {
+  "w": "care deficit",
+  "p": "n",
+  "i": "/ˈker ˌdefəsɪt/",
+  "m": "sự thiếu hụt người chăm sóc",
+  "e": "Smaller families and working women have created a growing care deficit.",
+  "t": "Gia đình ít con và phụ nữ đi làm đã tạo ra sự thiếu hụt người chăm sóc ngày càng lớn."
+ },
+ {
+  "w": "demographic dividend",
+  "p": "n",
+  "i": "/ˌdeməˈɡræfɪk ˈdɪvɪdend/",
+  "m": "lợi tức dân số, thời kỳ dân số vàng",
+  "e": "A large working-age population can produce a temporary demographic dividend.",
+  "t": "Một dân số trong độ tuổi lao động đông đảo có thể tạo ra thời kỳ dân số vàng tạm thời."
+ },
+ {
+  "w": "marriage squeeze",
+  "p": "n",
+  "i": "/ˈmerɪdʒ ˌskwiːz/",
+  "m": "mất cân bằng giới trong độ tuổi kết hôn",
+  "e": "Skewed sex ratios have produced a severe marriage squeeze for rural men.",
+  "t": "Tỉ số giới tính lệch đã gây ra tình trạng khó lấy vợ nghiêm trọng cho nam giới nông thôn."
+ },
+ {
+  "w": "assortative mating",
+  "p": "n",
+  "i": "/əˈsɔːrtətɪv ˈmeɪtɪŋ/",
+  "m": "xu hướng kết hôn với người tương đồng",
+  "e": "Assortative mating, where graduates marry graduates, may widen income inequality.",
+  "t": "Xu hướng kết hôn với người tương đồng, như cử nhân cưới cử nhân, có thể nới rộng bất bình đẳng thu nhập."
+ },
+ {
+  "w": "gray divorce",
+  "p": "n",
+  "i": "/ˈɡreɪ dɪˌvɔːrs/",
+  "m": "ly hôn ở tuổi xế chiều",
+  "e": "Gray divorce has risen as couples live longer after their children leave.",
+  "t": "Ly hôn ở tuổi xế chiều gia tăng khi các cặp vợ chồng sống lâu hơn sau khi con cái rời nhà."
+ },
+ {
+  "w": "living apart together",
+  "p": "n",
+  "i": "/ˈlɪvɪŋ əˈpɑːrt təˈɡeðɚ/",
+  "m": "gắn bó như vợ chồng nhưng ở riêng",
+  "e": "Some older couples choose living apart together to keep their independence.",
+  "t": "Một số cặp đôi lớn tuổi chọn gắn bó nhưng ở riêng để giữ sự độc lập."
+ },
+ {
+  "w": "replacement rate",
+  "p": "n",
+  "i": "/rɪˈpleɪsmənt ˌreɪt/",
+  "m": "mức sinh thay thế",
+  "e": "Fertility has remained below the replacement rate for over a decade.",
+  "t": "Mức sinh đã duy trì dưới mức sinh thay thế suốt hơn một thập kỷ."
+ },
+ {
+  "w": "emerging adulthood",
+  "p": "n",
+  "i": "/ɪˌmɝːdʒɪŋ əˈdʌlthʊd/",
+  "m": "giai đoạn chớm trưởng thành",
+  "e": "Psychologists describe the late teens and twenties as emerging adulthood.",
+  "t": "Các nhà tâm lý học gọi giai đoạn cuối tuổi teen và tuổi hai mươi là thời kỳ chớm trưởng thành."
+ },
+ {
+  "w": "kinship care",
+  "p": "n",
+  "i": "/ˈkɪnʃɪp ˌker/",
+  "m": "sự chăm sóc trẻ bởi họ hàng",
+  "e": "Kinship care allows children to stay with relatives rather than strangers.",
+  "t": "Hình thức họ hàng nuôi dưỡng cho phép trẻ ở với người thân thay vì người lạ."
+ },
+ {
+  "w": "decrepitude",
+  "p": "n",
+  "i": "/dɪˈkrepɪtuːd/",
+  "m": "sự già yếu, suy kiệt",
+  "e": "Fear of decrepitude and dependence haunts many people approaching old age.",
+  "t": "Nỗi sợ già yếu và phụ thuộc ám ảnh nhiều người sắp bước vào tuổi già."
  }
 ]

@@ -398,5 +398,405 @@
   "m": "sở hữu trí tuệ",
   "e": "Strong intellectual property laws encourage companies to invest in research.",
   "t": "Luật sở hữu trí tuệ chặt chẽ khuyến khích các công ty đầu tư vào nghiên cứu."
+ },
+ {
+  "w": "empirically",
+  "p": "adv",
+  "i": "/ɪmˈpɪrɪkli/",
+  "m": "bằng thực nghiệm",
+  "e": "Such claims must be tested empirically before they are accepted.",
+  "t": "Những tuyên bố như vậy phải được kiểm chứng bằng thực nghiệm trước khi được chấp nhận."
+ },
+ {
+  "w": "methodological",
+  "p": "adj",
+  "i": "/ˌmeθədəˈlɑːdʒɪkəl/",
+  "m": "thuộc phương pháp luận",
+  "e": "Reviewers identified serious methodological weaknesses in the study.",
+  "t": "Những người phản biện đã chỉ ra các điểm yếu nghiêm trọng về phương pháp trong nghiên cứu."
+ },
+ {
+  "w": "validation",
+  "p": "n",
+  "i": "/ˌvælɪˈdeɪʃən/",
+  "m": "sự thẩm định, xác nhận tính đúng",
+  "e": "The new test still requires independent validation before hospitals can use it.",
+  "t": "Xét nghiệm mới vẫn cần thẩm định độc lập trước khi bệnh viện có thể sử dụng."
+ },
+ {
+  "w": "correlate",
+  "p": "v",
+  "i": "/ˈkɔːrəleɪt/",
+  "m": "có tương quan với",
+  "e": "Higher levels of education correlate with greater trust in science.",
+  "t": "Trình độ học vấn cao hơn có tương quan với niềm tin lớn hơn vào khoa học."
+ },
+ {
+  "w": "qualitative",
+  "p": "adj",
+  "i": "/ˈkwɑːlɪteɪtɪv/",
+  "m": "định tính",
+  "e": "Qualitative interviews revealed why some patients refused the vaccine.",
+  "t": "Các cuộc phỏng vấn định tính cho thấy lý do một số bệnh nhân từ chối vắc xin."
+ },
+ {
+  "w": "astronautics",
+  "p": "n",
+  "i": "/ˌæstrəˈnɔːtɪks/",
+  "m": "ngành du hành vũ trụ",
+  "e": "Many graduates in astronautics now work for private space companies.",
+  "t": "Nhiều người tốt nghiệp ngành du hành vũ trụ hiện làm việc cho các công ty vũ trụ tư nhân."
+ },
+ {
+  "w": "cosmologist",
+  "p": "n",
+  "i": "/kɑːzˈmɑːlədʒɪst/",
+  "m": "nhà vũ trụ học",
+  "e": "Cosmologists are still debating exactly how the universe began.",
+  "t": "Các nhà vũ trụ học vẫn đang tranh luận chính xác vũ trụ đã bắt đầu như thế nào."
+ },
+ {
+  "w": "permissible",
+  "p": "adj",
+  "i": "/pɚˈmɪsəbəl/",
+  "m": "được phép, chấp nhận được",
+  "e": "Philosophers disagree about whether editing human embryos is ever permissible.",
+  "t": "Các triết gia bất đồng về việc chỉnh sửa phôi người có bao giờ được chấp nhận hay không."
+ },
+ {
+  "w": "objectionable",
+  "p": "adj",
+  "i": "/əbˈdʒekʃənəbəl/",
+  "m": "đáng phản đối, khó chấp nhận",
+  "e": "Many people find the use of primates in research deeply objectionable.",
+  "t": "Nhiều người thấy việc dùng linh trưởng trong nghiên cứu là hoàn toàn khó chấp nhận."
+ },
+ {
+  "w": "euthanize",
+  "p": "v",
+  "i": "/ˈjuːθənaɪz/",
+  "m": "làm chết nhân đạo (động vật)",
+  "e": "Laboratory mice are usually euthanized once an experiment has ended.",
+  "t": "Chuột thí nghiệm thường được làm chết nhân đạo khi thí nghiệm kết thúc."
+ },
+ {
+  "w": "embryonic",
+  "p": "adj",
+  "i": "/ˌembriˈɑːnɪk/",
+  "m": "thuộc phôi",
+  "e": "Research using embryonic cells remains controversial in many countries.",
+  "t": "Nghiên cứu sử dụng tế bào phôi vẫn gây tranh cãi ở nhiều quốc gia."
+ },
+ {
+  "w": "genomic",
+  "p": "adj",
+  "i": "/dʒəˈnoʊmɪk/",
+  "m": "thuộc hệ gen",
+  "e": "Genomic data could transform how doctors predict and prevent disease.",
+  "t": "Dữ liệu hệ gen có thể thay đổi cách bác sĩ dự đoán và phòng ngừa bệnh tật."
+ },
+ {
+  "w": "bioengineering",
+  "p": "n",
+  "i": "/ˌbaɪoʊˌendʒɪˈnɪrɪŋ/",
+  "m": "kỹ thuật sinh học",
+  "e": "Bioengineering may one day allow us to grow replacement organs.",
+  "t": "Kỹ thuật sinh học một ngày nào đó có thể cho phép chúng ta nuôi cấy nội tạng thay thế."
+ },
+ {
+  "w": "augmentation",
+  "p": "n",
+  "i": "/ˌɔːɡmenˈteɪʃən/",
+  "m": "sự tăng cường năng lực (con người)",
+  "e": "Brain implants raise questions about the ethics of human augmentation.",
+  "t": "Thiết bị cấy vào não đặt ra câu hỏi về đạo đức của việc tăng cường năng lực con người."
+ },
+ {
+  "w": "biosafety",
+  "p": "n",
+  "i": "/ˌbaɪoʊˈseɪfti/",
+  "m": "an toàn sinh học",
+  "e": "Laboratories handling dangerous viruses must meet the highest biosafety standards.",
+  "t": "Các phòng thí nghiệm xử lý virus nguy hiểm phải đạt tiêu chuẩn an toàn sinh học cao nhất."
+ },
+ {
+  "w": "coerce",
+  "p": "v",
+  "i": "/koʊˈɝːs/",
+  "m": "ép buộc, cưỡng ép",
+  "e": "Poor patients must never be coerced into joining medical trials.",
+  "t": "Bệnh nhân nghèo không bao giờ được bị ép buộc tham gia thử nghiệm y khoa."
+ },
+ {
+  "w": "endow",
+  "p": "v",
+  "i": "/ɪnˈdaʊ/",
+  "m": "hiến tặng quỹ lâu dài",
+  "e": "A wealthy donor endowed a research institute devoted to rare diseases.",
+  "t": "Một nhà hảo tâm giàu có đã hiến quỹ cho một viện nghiên cứu chuyên về bệnh hiếm."
+ },
+ {
+  "w": "earmarked",
+  "p": "adj",
+  "i": "/ˈɪrmɑːrkt/",
+  "m": "được dành riêng (ngân sách)",
+  "e": "Funds earmarked for space exploration were redirected to healthcare.",
+  "t": "Ngân sách được dành riêng cho thám hiểm vũ trụ đã được chuyển sang y tế."
+ },
+ {
+  "w": "industry-funded",
+  "p": "adj",
+  "i": "/ˌɪndəstriˈfʌndɪd/",
+  "m": "do doanh nghiệp tài trợ",
+  "e": "Industry-funded studies are more likely to report favorable results.",
+  "t": "Các nghiên cứu do doanh nghiệp tài trợ có nhiều khả năng báo cáo kết quả có lợi hơn."
+ },
+ {
+  "w": "observational",
+  "p": "adj",
+  "i": "/ˌɑːbzɚˈveɪʃənəl/",
+  "m": "(nghiên cứu) quan sát",
+  "e": "Observational studies can reveal links but cannot prove causes.",
+  "t": "Nghiên cứu quan sát có thể cho thấy mối liên hệ nhưng không chứng minh được nguyên nhân."
+ },
+ {
+  "w": "unrepresentative",
+  "p": "adj",
+  "i": "/ˌʌnreprɪˈzentətɪv/",
+  "m": "không mang tính đại diện",
+  "e": "The survey used an unrepresentative sample of wealthy volunteers.",
+  "t": "Cuộc khảo sát dùng một mẫu không mang tính đại diện gồm các tình nguyện viên giàu có."
+ },
+ {
+  "w": "politicized",
+  "p": "adj",
+  "i": "/pəˈlɪtɪsaɪzd/",
+  "m": "bị chính trị hóa",
+  "e": "Climate research has become highly politicized in recent years.",
+  "t": "Nghiên cứu khí hậu đã bị chính trị hóa nặng nề trong những năm gần đây."
+ },
+ {
+  "w": "misreporting",
+  "p": "n",
+  "i": "/ˌmɪsrɪˈpɔːrtɪŋ/",
+  "m": "sự đưa tin sai lệch",
+  "e": "Misreporting of the study caused unnecessary panic among parents.",
+  "t": "Việc đưa tin sai lệch về nghiên cứu đã gây hoảng loạn không cần thiết cho các bậc cha mẹ."
+ },
+ {
+  "w": "imperative",
+  "p": "adj",
+  "i": "/ɪmˈperətɪv/",
+  "m": "cấp thiết, bắt buộc",
+  "e": "It is imperative that research findings are shared openly.",
+  "t": "Việc chia sẻ công khai kết quả nghiên cứu là điều cấp thiết."
+ },
+ {
+  "w": "unjustifiable",
+  "p": "adj",
+  "i": "/ʌnˌdʒʌstɪˈfaɪəbəl/",
+  "m": "không thể biện minh",
+  "e": "Critics argue that spending billions on space tourism is unjustifiable.",
+  "t": "Giới phê bình cho rằng chi hàng tỉ đô cho du lịch vũ trụ là không thể biện minh."
+ },
+ {
+  "w": "recklessness",
+  "p": "n",
+  "i": "/ˈrekləsnəs/",
+  "m": "sự liều lĩnh, thiếu thận trọng",
+  "e": "The scientist was criticized for the recklessness of his gene experiments.",
+  "t": "Nhà khoa học bị chỉ trích vì sự liều lĩnh trong các thí nghiệm gen của ông."
+ },
+ {
+  "w": "foreseeable",
+  "p": "adj",
+  "i": "/fɔːrˈsiːəbəl/",
+  "m": "có thể thấy trước",
+  "e": "Humans will not live on Mars in the foreseeable future.",
+  "t": "Con người sẽ không sống trên sao Hỏa trong tương lai gần có thể thấy trước."
+ },
+ {
+  "w": "double-edged",
+  "p": "adj",
+  "i": "/ˌdʌbəlˈedʒd/",
+  "m": "hai mặt, như con dao hai lưỡi",
+  "e": "Genetic testing is double-edged, offering knowledge but also anxiety.",
+  "t": "Xét nghiệm di truyền là con dao hai lưỡi, mang lại hiểu biết nhưng cũng gây lo âu."
+ },
+ {
+  "w": "abhorrent",
+  "p": "adj",
+  "i": "/əbˈhɔːrənt/",
+  "m": "ghê tởm, không thể chấp nhận",
+  "e": "Most societies regard experiments on unwilling humans as abhorrent.",
+  "t": "Phần lớn xã hội coi thí nghiệm trên người không tự nguyện là điều ghê tởm."
+ },
+ {
+  "w": "oversimplification",
+  "p": "n",
+  "i": "/ˌoʊvɚˌsɪmplɪfɪˈkeɪʃən/",
+  "m": "sự đơn giản hóa quá mức",
+  "e": "Calling genes good or bad is a gross oversimplification of biology.",
+  "t": "Gọi gen là tốt hay xấu là sự đơn giản hóa sinh học một cách thô thiển."
+ },
+ {
+  "w": "hesitancy",
+  "p": "n",
+  "i": "/ˈhezɪtənsi/",
+  "m": "sự do dự, ngần ngại",
+  "e": "Public hesitancy about new technologies often reflects a lack of clear information.",
+  "t": "Sự ngần ngại của công chúng với công nghệ mới thường phản ánh việc thiếu thông tin rõ ràng."
+ },
+ {
+  "w": "dissenting",
+  "p": "adj",
+  "i": "/dɪˈsentɪŋ/",
+  "m": "bất đồng, mang ý kiến trái chiều",
+  "e": "Dissenting voices within the scientific community deserve a fair hearing.",
+  "t": "Những tiếng nói trái chiều trong cộng đồng khoa học xứng đáng được lắng nghe công bằng."
+ },
+ {
+  "w": "microgravity",
+  "p": "n",
+  "i": "/ˈmaɪkroʊˌɡrævəti/",
+  "m": "môi trường vi trọng lực",
+  "e": "Experiments in microgravity help scientists understand how cells behave.",
+  "t": "Các thí nghiệm trong môi trường vi trọng lực giúp nhà khoa học hiểu tế bào hoạt động ra sao."
+ },
+ {
+  "w": "crewed",
+  "p": "adj",
+  "i": "/kruːd/",
+  "m": "có phi hành đoàn",
+  "e": "The agency is planning a crewed flight around the moon.",
+  "t": "Cơ quan này đang lên kế hoạch cho một chuyến bay có phi hành đoàn vòng quanh mặt trăng."
+ },
+ {
+  "w": "unorthodox",
+  "p": "adj",
+  "i": "/ʌnˈɔːrθədɑːks/",
+  "m": "khác thường, phi chính thống",
+  "e": "His unorthodox methods were mocked before they produced remarkable results.",
+  "t": "Những phương pháp khác thường của ông từng bị chế giễu trước khi tạo ra kết quả đáng kinh ngạc."
+ },
+ {
+  "w": "research integrity",
+  "p": "n",
+  "i": "/ˈriːsɝːtʃ ɪnˌteɡrəti/",
+  "m": "sự liêm chính trong nghiên cứu",
+  "e": "Universities must train young scientists in research integrity from the start.",
+  "t": "Các trường đại học phải đào tạo nhà khoa học trẻ về liêm chính nghiên cứu ngay từ đầu."
+ },
+ {
+  "w": "scientific misconduct",
+  "p": "n",
+  "i": "/saɪənˌtɪfɪk mɪsˈkɑːndʌkt/",
+  "m": "hành vi sai phạm trong khoa học",
+  "e": "Fabricating data is the most serious form of scientific misconduct.",
+  "t": "Bịa đặt dữ liệu là hình thức sai phạm khoa học nghiêm trọng nhất."
+ },
+ {
+  "w": "funding body",
+  "p": "n",
+  "i": "/ˈfʌndɪŋ ˌbɑːdi/",
+  "m": "cơ quan cấp kinh phí",
+  "e": "The funding body rejected the proposal as far too risky.",
+  "t": "Cơ quan cấp kinh phí đã bác bỏ đề xuất vì quá rủi ro."
+ },
+ {
+  "w": "commercial interests",
+  "p": "n",
+  "i": "/kəˌmɝːʃəl ˈɪntrəsts/",
+  "m": "lợi ích thương mại",
+  "e": "Commercial interests should never influence the publication of medical results.",
+  "t": "Lợi ích thương mại không bao giờ được chi phối việc công bố kết quả y học."
+ },
+ {
+  "w": "basic research",
+  "p": "n",
+  "i": "/ˌbeɪsɪk ˈriːsɝːtʃ/",
+  "m": "nghiên cứu cơ bản",
+  "e": "Basic research often leads to unexpected practical applications decades later.",
+  "t": "Nghiên cứu cơ bản thường dẫn đến những ứng dụng thực tiễn bất ngờ nhiều thập kỷ sau."
+ },
+ {
+  "w": "systematic review",
+  "p": "n",
+  "i": "/ˌsɪstəˌmætɪk rɪˈvjuː/",
+  "m": "tổng quan hệ thống",
+  "e": "A systematic review combines the results of many earlier studies.",
+  "t": "Một tổng quan hệ thống kết hợp kết quả của nhiều nghiên cứu trước đó."
+ },
+ {
+  "w": "commercial spaceflight",
+  "p": "n",
+  "i": "/kəˌmɝːʃəl ˈspeɪsflaɪt/",
+  "m": "bay vũ trụ thương mại",
+  "e": "Commercial spaceflight has turned space from a government monopoly into a market.",
+  "t": "Bay vũ trụ thương mại đã biến không gian từ độc quyền của nhà nước thành một thị trường."
+ },
+ {
+  "w": "mission control",
+  "p": "n",
+  "i": "/ˈmɪʃən kənˌtroʊl/",
+  "m": "trung tâm điều khiển sứ mệnh",
+  "e": "Engineers at mission control monitored the spacecraft throughout its journey.",
+  "t": "Các kỹ sư tại trung tâm điều khiển theo dõi tàu vũ trụ suốt hành trình."
+ },
+ {
+  "w": "ethical approval",
+  "p": "n",
+  "i": "/ˌeθɪkəl əˈpruːvəl/",
+  "m": "sự phê duyệt về mặt đạo đức",
+  "e": "The researchers began the study without obtaining ethical approval.",
+  "t": "Các nhà nghiên cứu bắt đầu nghiên cứu mà không xin phê duyệt về mặt đạo đức."
+ },
+ {
+  "w": "human dignity",
+  "p": "n",
+  "i": "/ˌhjuːmən ˈdɪɡnəti/",
+  "m": "phẩm giá con người",
+  "e": "Opponents argue that reproductive cloning violates human dignity.",
+  "t": "Những người phản đối cho rằng nhân bản sinh sản vi phạm phẩm giá con người."
+ },
+ {
+  "w": "rogue scientist",
+  "p": "n",
+  "i": "/ˌroʊɡ ˈsaɪəntɪst/",
+  "m": "nhà khoa học bất chấp quy tắc",
+  "e": "A rogue scientist could misuse gene editing without proper oversight.",
+  "t": "Một nhà khoa học bất chấp quy tắc có thể lạm dụng chỉnh sửa gen nếu thiếu giám sát."
+ },
+ {
+  "w": "science communication",
+  "p": "n",
+  "i": "/ˈsaɪəns kəˌmjuːnɪˈkeɪʃən/",
+  "m": "truyền thông khoa học",
+  "e": "Effective science communication can counter the spread of misinformation.",
+  "t": "Truyền thông khoa học hiệu quả có thể ngăn chặn sự lan truyền thông tin sai lệch."
+ },
+ {
+  "w": "hard evidence",
+  "p": "n",
+  "i": "/ˌhɑːrd ˈevɪdəns/",
+  "m": "bằng chứng xác thực",
+  "e": "There is still no hard evidence that the supplement actually works.",
+  "t": "Vẫn chưa có bằng chứng xác thực nào cho thấy thực phẩm bổ sung đó thực sự hiệu quả."
+ },
+ {
+  "w": "anecdotal evidence",
+  "p": "n",
+  "i": "/ˌænɪkˌdoʊtəl ˈevɪdəns/",
+  "m": "bằng chứng truyền miệng, cá biệt",
+  "e": "Anecdotal evidence from a few patients cannot replace a proper trial.",
+  "t": "Bằng chứng truyền miệng từ vài bệnh nhân không thể thay thế một thử nghiệm đúng chuẩn."
+ },
+ {
+  "w": "momentous",
+  "p": "adj",
+  "i": "/moʊˈmentəs/",
+  "m": "trọng đại, có ý nghĩa lịch sử",
+  "e": "The discovery of antibiotics was a momentous step in modern medicine.",
+  "t": "Việc phát hiện ra kháng sinh là một bước tiến trọng đại của y học hiện đại."
  }
 ]

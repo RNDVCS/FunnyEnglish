@@ -398,5 +398,245 @@
   "m": "trình duyệt web",
   "e": "The site works in every modern web browser.",
   "t": "Trang web chạy được trên mọi trình duyệt web hiện đại."
+ },
+ {
+  "w": "low-code",
+  "p": "adj",
+  "i": "/ˌloʊ ˈkoʊd/",
+  "m": "ít cần viết mã",
+  "e": "Low-code tools let office workers build simple apps.",
+  "t": "Các công cụ ít cần viết mã giúp nhân viên văn phòng tự tạo ứng dụng đơn giản."
+ },
+ {
+  "w": "no-code",
+  "p": "adj",
+  "i": "/ˌnoʊ ˈkoʊd/",
+  "m": "không cần viết mã",
+  "e": "She built a chatbot with a no-code platform in one afternoon.",
+  "t": "Cô ấy tạo một chatbot bằng nền tảng không cần viết mã chỉ trong một buổi chiều."
+ },
+ {
+  "w": "scripting",
+  "p": "n",
+  "i": "/ˈskrɪptɪŋ/",
+  "m": "việc viết kịch bản lệnh (mã tự động hóa)",
+  "e": "A little scripting can save hours of boring manual work.",
+  "t": "Một chút viết kịch bản lệnh có thể tiết kiệm hàng giờ làm thủ công nhàm chán."
+ },
+ {
+  "w": "template",
+  "p": "n",
+  "i": "/ˈtɛmplɪt/",
+  "m": "mẫu dựng sẵn",
+  "e": "Start with a template and change only the parts you need.",
+  "t": "Hãy bắt đầu từ một mẫu dựng sẵn rồi chỉ sửa những phần bạn cần."
+ },
+ {
+  "w": "full-stack",
+  "p": "adj",
+  "i": "/ˌfʊl ˈstæk/",
+  "m": "toàn diện (cả giao diện lẫn máy chủ)",
+  "e": "A full-stack developer works on both the website and the server.",
+  "t": "Lập trình viên toàn diện làm cả phần trang web lẫn phần máy chủ."
+ },
+ {
+  "w": "snippet",
+  "p": "n",
+  "i": "/ˈsnɪpɪt/",
+  "m": "đoạn mã ngắn",
+  "e": "He copied a short snippet of code from the documentation.",
+  "t": "Anh ấy chép một đoạn mã ngắn từ tài liệu hướng dẫn."
+ },
+ {
+  "w": "maintainer",
+  "p": "n",
+  "i": "/meɪnˈteɪnɚ/",
+  "m": "người duy trì (dự án phần mềm)",
+  "e": "The maintainer reviews every change before it is accepted.",
+  "t": "Người duy trì dự án xem xét mọi thay đổi trước khi chấp nhận."
+ },
+ {
+  "w": "customizable",
+  "p": "adj",
+  "i": "/ˈkʌstəˌmaɪzəbəl/",
+  "m": "có thể tùy chỉnh",
+  "e": "The assistant has customizable settings for tone and length.",
+  "t": "Trợ lý có các thiết lập tùy chỉnh được về giọng điệu và độ dài."
+ },
+ {
+  "w": "cross-platform",
+  "p": "adj",
+  "i": "/ˌkrɔːs ˈplætfɔːrm/",
+  "m": "đa nền tảng",
+  "e": "Our cross-platform app works on phones and computers alike.",
+  "t": "Ứng dụng đa nền tảng của chúng tôi chạy được cả trên điện thoại lẫn máy tính."
+ },
+ {
+  "w": "debugger",
+  "p": "n",
+  "i": "/diːˈbʌɡɚ/",
+  "m": "trình gỡ lỗi",
+  "e": "The debugger lets you pause the program line by line.",
+  "t": "Trình gỡ lỗi cho phép bạn tạm dừng chương trình từng dòng một."
+ },
+ {
+  "w": "wireframe",
+  "p": "n",
+  "i": "/ˈwaɪɚˌfreɪm/",
+  "m": "bản phác khung giao diện",
+  "e": "The designer drew a wireframe before anyone wrote code.",
+  "t": "Nhà thiết kế vẽ bản phác khung giao diện trước khi ai đó viết mã."
+ },
+ {
+  "w": "prototyping",
+  "p": "n",
+  "i": "/ˈproʊtəˌtaɪpɪŋ/",
+  "m": "việc làm mẫu thử",
+  "e": "Rapid prototyping helps teams test ideas with real users.",
+  "t": "Làm mẫu thử nhanh giúp các nhóm thử nghiệm ý tưởng với người dùng thật."
+ },
+ {
+  "w": "widget",
+  "p": "n",
+  "i": "/ˈwɪdʒɪt/",
+  "m": "tiện ích nhỏ (trên màn hình, trang web)",
+  "e": "A weather widget sits at the top of the home screen.",
+  "t": "Một tiện ích thời tiết nằm ở đầu màn hình chính."
+ },
+ {
+  "w": "beta-test",
+  "p": "v",
+  "i": "/ˈbeɪtə ˌtɛst/",
+  "m": "thử nghiệm bản beta",
+  "e": "Thousands of volunteers helped beta-test the new voice feature.",
+  "t": "Hàng nghìn tình nguyện viên đã giúp thử nghiệm bản beta của tính năng giọng nói mới."
+ },
+ {
+  "w": "data engineer",
+  "p": "n",
+  "i": "/ˈdeɪtə ˌɛndʒɪˈnɪr/",
+  "m": "kỹ sư dữ liệu",
+  "e": "A data engineer builds the systems that collect and clean data.",
+  "t": "Kỹ sư dữ liệu xây dựng các hệ thống thu thập và làm sạch dữ liệu."
+ },
+ {
+  "w": "coding assistant",
+  "p": "n",
+  "i": "/ˈkoʊdɪŋ əˌsɪstənt/",
+  "m": "trợ lý lập trình",
+  "e": "A coding assistant can suggest whole functions as you type.",
+  "t": "Trợ lý lập trình có thể gợi ý cả một hàm khi bạn đang gõ."
+ },
+ {
+  "w": "commit message",
+  "p": "n",
+  "i": "/kəˈmɪt ˌmɛsɪdʒ/",
+  "m": "thông điệp mô tả lần lưu mã (commit)",
+  "e": "Write a clear commit message so others understand the change.",
+  "t": "Hãy viết thông điệp commit rõ ràng để người khác hiểu thay đổi."
+ },
+ {
+  "w": "browser extension",
+  "p": "n",
+  "i": "/ˈbraʊzɚ ɪkˌstɛnʃən/",
+  "m": "tiện ích mở rộng trình duyệt",
+  "e": "This browser extension summarizes any page you are reading.",
+  "t": "Tiện ích mở rộng trình duyệt này tóm tắt bất kỳ trang nào bạn đang đọc."
+ },
+ {
+  "w": "user feedback",
+  "p": "n",
+  "i": "/ˈjuːzɚ ˌfiːdbæk/",
+  "m": "phản hồi của người dùng",
+  "e": "The team changed the design after strong user feedback.",
+  "t": "Nhóm đã thay đổi thiết kế sau những phản hồi mạnh mẽ từ người dùng."
+ },
+ {
+  "w": "release notes",
+  "p": "n",
+  "i": "/rɪˈliːs ˌnoʊts/",
+  "m": "ghi chú phát hành",
+  "e": "The release notes list every new feature and fixed bug.",
+  "t": "Ghi chú phát hành liệt kê mọi tính năng mới và lỗi đã sửa."
+ },
+ {
+  "w": "search results",
+  "p": "n",
+  "i": "/ˈsɝːtʃ rɪˌzʌlts/",
+  "m": "kết quả tìm kiếm",
+  "e": "The new ranking puts the most useful pages first in search results.",
+  "t": "Cách xếp hạng mới đưa các trang hữu ích nhất lên đầu kết quả tìm kiếm."
+ },
+ {
+  "w": "web app",
+  "p": "n",
+  "i": "/ˈwɛb ˌæp/",
+  "m": "ứng dụng web",
+  "e": "You can use the web app without installing anything.",
+  "t": "Bạn có thể dùng ứng dụng web mà không cần cài đặt gì."
+ },
+ {
+  "w": "code editor",
+  "p": "n",
+  "i": "/ˈkoʊd ˌɛdɪtɚ/",
+  "m": "trình soạn thảo mã",
+  "e": "Most programmers spend all day inside a code editor.",
+  "t": "Hầu hết lập trình viên dành cả ngày bên trong trình soạn thảo mã."
+ },
+ {
+  "w": "command line",
+  "p": "n",
+  "i": "/kəˈmænd ˌlaɪn/",
+  "m": "dòng lệnh",
+  "e": "Type this word at the command line to start the server.",
+  "t": "Gõ từ này ở dòng lệnh để khởi động máy chủ."
+ },
+ {
+  "w": "crash report",
+  "p": "n",
+  "i": "/ˈkræʃ rɪˌpɔːrt/",
+  "m": "báo cáo sự cố (ứng dụng bị sập)",
+  "e": "Each crash report helps developers find the cause of the problem.",
+  "t": "Mỗi báo cáo sự cố giúp nhà phát triển tìm ra nguyên nhân vấn đề."
+ },
+ {
+  "w": "test case",
+  "p": "n",
+  "i": "/ˈtɛst ˌkeɪs/",
+  "m": "ca kiểm thử",
+  "e": "Every new feature needs at least one test case.",
+  "t": "Mỗi tính năng mới cần ít nhất một ca kiểm thử."
+ },
+ {
+  "w": "machine learning engineer",
+  "p": "n",
+  "i": "/məˈʃiːn ˈlɝːnɪŋ ˌɛndʒɪˈnɪr/",
+  "m": "kỹ sư học máy",
+  "e": "The startup hired a machine learning engineer to improve its recommendations.",
+  "t": "Công ty khởi nghiệp đã tuyển một kỹ sư học máy để cải thiện các gợi ý."
+ },
+ {
+  "w": "quality assurance",
+  "p": "n",
+  "i": "/ˈkwɑːləti əˌʃʊrəns/",
+  "m": "đảm bảo chất lượng",
+  "e": "Quality assurance checks the app before every release.",
+  "t": "Bộ phận đảm bảo chất lượng kiểm tra ứng dụng trước mỗi lần phát hành."
+ },
+ {
+  "w": "issue tracker",
+  "p": "n",
+  "i": "/ˈɪʃuː ˌtrækɚ/",
+  "m": "hệ thống theo dõi lỗi và công việc",
+  "e": "Please report the bug in the issue tracker.",
+  "t": "Vui lòng báo lỗi trong hệ thống theo dõi lỗi."
+ },
+ {
+  "w": "user profile",
+  "p": "n",
+  "i": "/ˈjuːzɚ ˌproʊfaɪl/",
+  "m": "hồ sơ người dùng",
+  "e": "The app builds a user profile from what you watch.",
+  "t": "Ứng dụng xây dựng hồ sơ người dùng từ những gì bạn xem."
  }
 ]

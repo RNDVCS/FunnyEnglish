@@ -385,5 +385,103 @@
     "m": "xem xét lại"
    }
   ]
+ },
+ {
+  "title": "Vlog: Drilling into a Village Legend",
+  "vi": "Vlog: Khoan vào truyền thuyết của một ngôi làng",
+  "type": "vlog",
+  "text": "Hey everyone, welcome back to the channel. Today I'm somewhere rather special, inside a village communal house in Phu Tho. Look at these pillars. Every one is a single trunk of ironwood, and according to the elders, they were raised in the early sixteen hundreds. That's the legend, anyway. The team I'm tagging along with wants to test its [historicity]. Quynh, the lead researcher, is using a tiny hollow drill to pull out a core no thicker than a pencil. The method is [dendrochronology], matching tree rings against a known sequence. But here's the catch, and I had no idea. Tropical trees often don't lay down neat annual rings, so the technique is far less [reliable] here than in, say, northern Europe. So they're cross-checking with radiocarbon dating and with [epigraphy], the inscriptions carved into this beam above me. If the carving and the timber turn out to be [contemporaneous], the legend holds up. If not, the hall may have been rebuilt with [salvaged] wood. Either way, Quynh says, a [premodern] village rarely kept written records, so this is how you recover its past. I'll update you when the results come back.",
+  "tr": "Chào mọi người, chào mừng quay lại kênh. Hôm nay mình đang ở một nơi khá đặc biệt, bên trong một ngôi đình làng ở Phú Thọ. Nhìn những cây cột này xem. Mỗi cây là một thân gỗ lim nguyên khối, và theo các cụ cao niên, chúng được dựng lên vào đầu những năm mười sáu trăm. Đó là truyền thuyết thôi. Nhóm nghiên cứu mà mình đi theo muốn kiểm chứng tính xác thực lịch sử của nó. Chị Quỳnh, trưởng nhóm, đang dùng một mũi khoan rỗng nhỏ xíu để lấy ra một lõi gỗ không to hơn cây bút chì. Phương pháp này là niên đại học vòng cây, đối chiếu các vòng gỗ với một chuỗi đã biết. Nhưng có một điểm mấu chốt mà mình hoàn toàn không biết. Cây nhiệt đới thường không tạo ra những vòng năm đều đặn, nên kỹ thuật này kém đáng tin cậy hơn nhiều so với, chẳng hạn, ở Bắc Âu. Vì vậy họ kiểm tra chéo bằng phương pháp định tuổi các-bon phóng xạ và bằng văn khắc học, tức là những dòng chữ khắc trên cây xà phía trên đầu mình. Nếu hóa ra nét chạm khắc và thớ gỗ cùng thời với nhau, truyền thuyết sẽ đứng vững. Nếu không, ngôi đình có thể đã được dựng lại bằng gỗ tận dụng. Dù thế nào, theo chị Quỳnh, một ngôi làng thời tiền hiện đại hiếm khi lưu giữ ghi chép bằng văn bản, nên đây là cách để khôi phục quá khứ của nó. Mình sẽ cập nhật cho các bạn khi có kết quả.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˌhɪstəˈrɪsəti/",
+    "m": "tính xác thực lịch sử"
+   },
+   {
+    "p": "n",
+    "i": "/ˌdɛndroʊkrəˈnɑlədʒi/",
+    "m": "niên đại học vòng cây"
+   },
+   {
+    "p": "adj",
+    "i": "/rɪˈlaɪəbəl/",
+    "m": "đáng tin cậy"
+   },
+   {
+    "p": "n",
+    "i": "/ɛˈpɪɡrəfi/",
+    "m": "văn khắc học"
+   },
+   {
+    "p": "adj",
+    "i": "/kənˌtɛmpəˈreɪniəs/",
+    "m": "cùng thời"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈsælvɪdʒd/",
+    "m": "được tận dụng lại"
+   },
+   {
+    "p": "adj",
+    "i": "/priˈmɑdərn/",
+    "m": "tiền hiện đại"
+   }
+  ]
+ },
+ {
+  "title": "Phone: A Wordlist Too Tidy to Be True",
+  "vi": "Điện thoại: Cuốn từ vựng quá ngăn nắp để là thật",
+  "type": "phone",
+  "sp": [
+   {
+    "n": "Gerard",
+    "g": "m"
+   },
+   {
+    "n": "Professor Mai",
+    "g": "f"
+   }
+  ],
+  "text": "A: Hello, is that Professor Mai? It's Gerard, from the [antiquarian] bookshop on Trang Tien Street. B: Speaking. You sound very faint, Gerard. A: Sorry, I'm on the ferry. Listen, a customer has brought in a handwritten wordlist, Latin and Vietnamese in the Roman alphabet, dated sixteen fifty. If it's genuine, it's extraordinary. B: If. What makes you hesitate? A: The paper looks right, and the ink has corroded it the way old iron-gall ink does. But the spelling bothers me. B: Trust that instinct. Frankly, [paleography] is often more [decisive] than chemistry. Forgers can source old paper, but they rarely reproduce the handwriting of a period. How do the tone marks look? A: Remarkably consistent. Almost textbook. B: That's precisely the problem. Missionary writing of that era was messy and experimental. A tidy, standardised system doesn't fit the date, and its [typology] suggests at least a century later. A: So, a [forgery]? B: Not necessarily. A later copy made in good faith would still matter for [philology]. But be careful. Collectors adore a [teleological] story, a straight line from one manuscript to the alphabet on every phone today. A: I'll text you the photos tonight. B: Please do, and don't let anyone name a price until I've seen them.",
+  "tr": "A: Alô, có phải giáo sư Mai không ạ? Tôi là Gerard, ở hiệu sách cổ trên phố Tràng Tiền. B: Tôi đây. Giọng anh nghe nhỏ quá, Gerard. A: Xin lỗi, tôi đang trên phà. Chị nghe này, một khách hàng vừa mang đến một cuốn từ vựng viết tay, tiếng La-tinh và tiếng Việt bằng chữ cái La Mã, ghi năm mười sáu năm mươi. Nếu là thật thì đây là điều phi thường. B: Nếu. Điều gì khiến anh lưỡng lự? A: Giấy trông có vẻ đúng, mực đã ăn mòn giấy đúng kiểu mực sắt cổ. Nhưng cách viết chính tả làm tôi băn khoăn. B: Hãy tin vào trực giác đó. Thẳng thắn mà nói, cổ tự học thường mang tính quyết định hơn hóa học. Kẻ làm giả có thể kiếm được giấy cũ, nhưng hiếm khi tái tạo được nét chữ của một thời kỳ. Các dấu thanh trông thế nào? A: Nhất quán đến kinh ngạc. Gần như sách giáo khoa. B: Đó chính là vấn đề. Lối viết của các nhà truyền giáo thời đó lộn xộn và còn mang tính thử nghiệm. Một hệ thống ngăn nắp, chuẩn hóa không khớp với niên đại, và đặc điểm loại hình của nó cho thấy ít nhất một thế kỷ sau. A: Vậy là đồ giả à? B: Chưa chắc. Một bản sao chép muộn hơn được làm với thiện ý vẫn có giá trị đối với ngữ văn học. Nhưng hãy cẩn thận. Giới sưu tầm rất thích một câu chuyện mang tính mục đích luận, một đường thẳng từ một bản thảo duy nhất đến bảng chữ cái trên mọi chiếc điện thoại ngày nay. A: Tối nay tôi sẽ nhắn tin gửi chị ảnh. B: Anh gửi nhé, và đừng để ai ra giá cho đến khi tôi xem được ảnh.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˌæntɪˈkwɛriən/",
+    "m": "chuyên về đồ cổ, sách cổ"
+   },
+   {
+    "p": "n",
+    "i": "/ˌpeɪliˈɑɡrəfi/",
+    "m": "cổ tự học"
+   },
+   {
+    "p": "adj",
+    "i": "/dɪˈsaɪsɪv/",
+    "m": "mang tính quyết định"
+   },
+   {
+    "p": "n",
+    "i": "/taɪˈpɑlədʒi/",
+    "m": "đặc điểm loại hình"
+   },
+   {
+    "p": "n",
+    "i": "/ˈfɔrdʒəri/",
+    "m": "đồ giả mạo"
+   },
+   {
+    "p": "n",
+    "i": "/fɪˈlɑlədʒi/",
+    "m": "ngữ văn học"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌtiliəˈlɑdʒɪkəl/",
+    "m": "mang tính mục đích luận"
+   }
+  ]
  }
 ]

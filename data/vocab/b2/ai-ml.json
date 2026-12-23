@@ -414,5 +414,245 @@
   "m": "dự báo",
   "e": "Sales forecasting improved after the shop added weather data.",
   "t": "Dự báo doanh số đã cải thiện sau khi cửa hàng bổ sung dữ liệu thời tiết."
+ },
+ {
+  "w": "regression",
+  "p": "n",
+  "i": "/rɪˈɡrɛʃən/",
+  "m": "hồi quy (dự đoán giá trị số)",
+  "e": "We used regression to predict house prices from their size.",
+  "t": "Chúng tôi dùng hồi quy để dự đoán giá nhà dựa trên diện tích."
+ },
+ {
+  "w": "labeled",
+  "p": "adj",
+  "i": "/ˈleɪbəld/",
+  "m": "đã gán nhãn",
+  "e": "The model learns from thousands of labeled photos of cats and dogs.",
+  "t": "Mô hình học từ hàng nghìn bức ảnh chó mèo đã gán nhãn."
+ },
+ {
+  "w": "recommendation",
+  "p": "n",
+  "i": "/ˌrɛkəmɛnˈdeɪʃən/",
+  "m": "gợi ý, đề xuất",
+  "e": "The app made a recommendation based on the songs I liked.",
+  "t": "Ứng dụng đưa ra một gợi ý dựa trên những bài hát tôi thích."
+ },
+ {
+  "w": "trained",
+  "p": "adj",
+  "i": "/treɪnd/",
+  "m": "đã được huấn luyện",
+  "e": "A trained model can sort emails in a fraction of a second.",
+  "t": "Một mô hình đã được huấn luyện có thể phân loại email trong tích tắc."
+ },
+ {
+  "w": "estimation",
+  "p": "n",
+  "i": "/ˌɛstəˈmeɪʃən/",
+  "m": "sự ước lượng",
+  "e": "The system gives a rough estimation of how long the trip takes.",
+  "t": "Hệ thống đưa ra ước lượng sơ bộ về thời gian của chuyến đi."
+ },
+ {
+  "w": "approximation",
+  "p": "n",
+  "i": "/əˌprɑksəˈmeɪʃən/",
+  "m": "sự xấp xỉ, giá trị gần đúng",
+  "e": "A model is only an approximation of the real world.",
+  "t": "Một mô hình chỉ là sự xấp xỉ của thế giới thực."
+ },
+ {
+  "w": "filtering",
+  "p": "n",
+  "i": "/ˈfɪltərɪŋ/",
+  "m": "sự lọc (thư rác, dữ liệu)",
+  "e": "Smart filtering keeps most junk mail out of your inbox.",
+  "t": "Tính năng lọc thông minh giữ phần lớn thư rác ngoài hộp thư của bạn."
+ },
+ {
+  "w": "crunch",
+  "p": "v",
+  "i": "/krʌntʃ/",
+  "m": "xử lý, tính toán (lượng số liệu lớn)",
+  "e": "Powerful computers crunch huge amounts of data every second.",
+  "t": "Những máy tính mạnh xử lý lượng dữ liệu khổng lồ mỗi giây."
+ },
+ {
+  "w": "histogram",
+  "p": "n",
+  "i": "/ˈhɪstəˌɡræm/",
+  "m": "biểu đồ tần suất",
+  "e": "The histogram shows how many customers fall into each age group.",
+  "t": "Biểu đồ tần suất cho thấy có bao nhiêu khách hàng thuộc mỗi nhóm tuổi."
+ },
+ {
+  "w": "learnable",
+  "p": "adj",
+  "i": "/ˈlɝnəbəl/",
+  "m": "có thể học được (tham số)",
+  "e": "Every weight in the network is a learnable value.",
+  "t": "Mỗi trọng số trong mạng là một giá trị có thể học được."
+ },
+ {
+  "w": "data-intensive",
+  "p": "adj",
+  "i": "/ˈdeɪtə ɪnˌtɛnsɪv/",
+  "m": "cần rất nhiều dữ liệu",
+  "e": "Training a speech system is a data-intensive task.",
+  "t": "Huấn luyện một hệ thống giọng nói là công việc cần rất nhiều dữ liệu."
+ },
+ {
+  "w": "tagging",
+  "p": "n",
+  "i": "/ˈtæɡɪŋ/",
+  "m": "sự gắn thẻ (tự động)",
+  "e": "Automatic tagging sorts your photos by the people in them.",
+  "t": "Tính năng gắn thẻ tự động sắp xếp ảnh của bạn theo những người trong ảnh."
+ },
+ {
+  "w": "weighting",
+  "p": "n",
+  "i": "/ˈweɪtɪŋ/",
+  "m": "trọng số, mức độ ưu tiên",
+  "e": "The model gives a higher weighting to recent sales data.",
+  "t": "Mô hình đặt trọng số cao hơn cho dữ liệu bán hàng gần đây."
+ },
+ {
+  "w": "input layer",
+  "p": "n",
+  "i": "/ˈɪnˌpʊt ˌleɪɚ/",
+  "m": "lớp đầu vào",
+  "e": "The input layer receives the raw pixels of the image.",
+  "t": "Lớp đầu vào nhận các điểm ảnh thô của bức ảnh."
+ },
+ {
+  "w": "output layer",
+  "p": "n",
+  "i": "/ˈaʊtˌpʊt ˌleɪɚ/",
+  "m": "lớp đầu ra",
+  "e": "The output layer gives one score for each possible answer.",
+  "t": "Lớp đầu ra cho một điểm số cho mỗi câu trả lời khả dĩ."
+ },
+ {
+  "w": "training example",
+  "p": "n",
+  "i": "/ˈtreɪnɪŋ ɪɡˌzæmpəl/",
+  "m": "mẫu huấn luyện",
+  "e": "Each training example pairs a photo with its correct label.",
+  "t": "Mỗi mẫu huấn luyện ghép một bức ảnh với nhãn đúng của nó."
+ },
+ {
+  "w": "predictive analytics",
+  "p": "n",
+  "i": "/prɪˈdɪktɪv ˌænəˈlɪtɪks/",
+  "m": "phân tích dự đoán",
+  "e": "Shops use predictive analytics to decide how much stock to order.",
+  "t": "Các cửa hàng dùng phân tích dự đoán để quyết định nhập bao nhiêu hàng."
+ },
+ {
+  "w": "gesture recognition",
+  "p": "n",
+  "i": "/ˈdʒɛstʃɚ ˌrɛkəɡˈnɪʃən/",
+  "m": "nhận dạng cử chỉ",
+  "e": "Gesture recognition lets you skip a song with a wave.",
+  "t": "Nhận dạng cử chỉ cho phép bạn chuyển bài hát chỉ bằng một cái vẫy tay."
+ },
+ {
+  "w": "credit scoring",
+  "p": "n",
+  "i": "/ˈkrɛdɪt ˌskɔrɪŋ/",
+  "m": "chấm điểm tín dụng",
+  "e": "Banks rely on credit scoring to judge who can repay a loan.",
+  "t": "Ngân hàng dựa vào chấm điểm tín dụng để đánh giá ai có thể trả nợ."
+ },
+ {
+  "w": "predictive maintenance",
+  "p": "n",
+  "i": "/prɪˈdɪktɪv ˈmeɪntənəns/",
+  "m": "bảo trì dự đoán",
+  "e": "Predictive maintenance warns engineers before a machine breaks down.",
+  "t": "Bảo trì dự đoán cảnh báo kỹ sư trước khi máy móc hỏng hóc."
+ },
+ {
+  "w": "image classification",
+  "p": "n",
+  "i": "/ˈɪmɪdʒ ˌklæsəfəˈkeɪʃən/",
+  "m": "phân loại hình ảnh",
+  "e": "Image classification decides whether a photo shows a cat.",
+  "t": "Phân loại hình ảnh xác định một bức ảnh có chụp con mèo hay không."
+ },
+ {
+  "w": "data labeling",
+  "p": "n",
+  "i": "/ˈdeɪtə ˌleɪbəlɪŋ/",
+  "m": "gán nhãn dữ liệu",
+  "e": "Data labeling is often done by people working from home.",
+  "t": "Việc gán nhãn dữ liệu thường do những người làm việc tại nhà thực hiện."
+ },
+ {
+  "w": "historical data",
+  "p": "n",
+  "i": "/hɪˈstɔrɪkəl ˈdeɪtə/",
+  "m": "dữ liệu lịch sử, dữ liệu quá khứ",
+  "e": "The model learns from ten years of historical data.",
+  "t": "Mô hình học từ mười năm dữ liệu lịch sử."
+ },
+ {
+  "w": "churn prediction",
+  "p": "n",
+  "i": "/ˈtʃɝn prɪˌdɪkʃən/",
+  "m": "dự đoán khách hàng rời bỏ",
+  "e": "Churn prediction helps a phone company keep unhappy customers.",
+  "t": "Dự đoán khách hàng rời bỏ giúp công ty điện thoại giữ chân khách hàng không hài lòng."
+ },
+ {
+  "w": "voice recognition",
+  "p": "n",
+  "i": "/ˈvɔɪs ˌrɛkəɡˈnɪʃən/",
+  "m": "nhận dạng giọng nói (người nói)",
+  "e": "Voice recognition unlocks the phone only for its owner.",
+  "t": "Nhận dạng giọng nói chỉ mở khóa điện thoại cho chủ nhân của nó."
+ },
+ {
+  "w": "raw data",
+  "p": "n",
+  "i": "/ˈrɔ ˈdeɪtə/",
+  "m": "dữ liệu thô",
+  "e": "Raw data must be cleaned before it can train a model.",
+  "t": "Dữ liệu thô phải được làm sạch trước khi dùng để huấn luyện mô hình."
+ },
+ {
+  "w": "missing data",
+  "p": "n",
+  "i": "/ˈmɪsɪŋ ˈdeɪtə/",
+  "m": "dữ liệu bị thiếu",
+  "e": "Too much missing data makes the predictions unreliable.",
+  "t": "Quá nhiều dữ liệu bị thiếu khiến các dự đoán không đáng tin cậy."
+ },
+ {
+  "w": "time series",
+  "p": "n",
+  "i": "/ˈtaɪm ˌsɪriz/",
+  "m": "chuỗi thời gian",
+  "e": "A time series records the temperature every hour for a year.",
+  "t": "Một chuỗi thời gian ghi lại nhiệt độ mỗi giờ trong suốt một năm."
+ },
+ {
+  "w": "unstructured data",
+  "p": "n",
+  "i": "/ʌnˈstrʌktʃɚd ˈdeɪtə/",
+  "m": "dữ liệu phi cấu trúc",
+  "e": "Emails, photos and videos are all unstructured data.",
+  "t": "Email, ảnh và video đều là dữ liệu phi cấu trúc."
+ },
+ {
+  "w": "expert system",
+  "p": "n",
+  "i": "/ˈɛkspɝt ˌsɪstəm/",
+  "m": "hệ chuyên gia",
+  "e": "An expert system follows rules written by human specialists.",
+  "t": "Hệ chuyên gia tuân theo các quy tắc do chuyên gia con người viết ra."
  }
 ]

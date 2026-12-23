@@ -400,5 +400,49 @@
     "m": "cuộc triển lãm"
    }
   ]
+ },
+ {
+  "title": "The Family Book in the Village Temple",
+  "vi": "Cuốn gia phả trong nhà thờ họ",
+  "type": "documentary",
+  "text": "In a quiet village near Nam Dinh, the family temple is open today. Inside, an old man is opening a wooden box. This is Mister Bao, and the box holds his family history book. It lists every generation of the family for more than three hundred years. The oldest pages are so [ancient] that they break when you touch them. The book tells us that the first member of the family was a rice [merchant] who [settled] here after a journey by river. Later came farmers, teachers and a [soldier] who died far from home. For [decades], Mister Bao has copied the old pages into new books by hand. Now his eyes are tired, so his granddaughter Ngoc is learning the old [characters]. She moves her brush slowly, just like him. In this way, the family story is [passed] down from one generation to the next.",
+  "tr": "Ở một ngôi làng yên tĩnh gần Nam Định, hôm nay nhà thờ họ mở cửa. Bên trong, một cụ ông đang mở một chiếc hộp gỗ. Đây là cụ Bảo, và chiếc hộp đựng cuốn gia phả của dòng họ cụ. Cuốn sách ghi lại mọi thế hệ của dòng họ trong hơn ba trăm năm. Những trang cổ nhất cũ đến mức chạm vào là vỡ. Cuốn sách cho chúng ta biết người đầu tiên của dòng họ là một thương nhân buôn gạo đã đến định cư ở đây sau một chuyến đi bằng đường sông. Sau đó là những người nông dân, những thầy giáo và một người lính đã hy sinh nơi xa quê. Suốt nhiều thập kỷ, cụ Bảo đã tự tay chép lại những trang cũ sang những cuốn sách mới. Giờ mắt cụ đã mỏi, nên cháu gái của cụ là Ngọc đang học những con chữ cổ. Cô đưa ngọn bút thật chậm rãi, giống hệt như ông. Bằng cách này, câu chuyện của dòng họ được truyền lại từ thế hệ này sang thế hệ khác.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˈeɪnʃənt/",
+    "m": "cổ xưa"
+   },
+   {
+    "p": "n",
+    "i": "/ˈmɝtʃənt/",
+    "m": "thương nhân, lái buôn"
+   },
+   {
+    "p": "v",
+    "i": "/ˈsɛtəld/",
+    "m": "định cư"
+   },
+   {
+    "p": "n",
+    "i": "/ˈsoʊldʒər/",
+    "m": "người lính"
+   },
+   {
+    "p": "n",
+    "i": "/ˈdɛkeɪdz/",
+    "m": "nhiều thập kỷ"
+   },
+   {
+    "p": "n",
+    "i": "/ˈkærɪktərz/",
+    "m": "chữ viết (chữ Hán Nôm)"
+   },
+   {
+    "p": "v",
+    "i": "/pæst/",
+    "m": "truyền lại (pass down)"
+   }
+  ]
  }
 ]

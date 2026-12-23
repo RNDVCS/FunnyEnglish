@@ -282,5 +282,44 @@
     "m": "tin nhắn điện thoại"
    }
   ]
+ },
+ {
+  "title": "A Little Hanoi in Berlin",
+  "vi": "Một Hà Nội nhỏ giữa Berlin",
+  "type": "documentary",
+  "text": "Behind a row of grey warehouses in east Berlin, there is a surprise. Step inside, and you could be in Hanoi. This is a huge Asian market, and many of its traders are Vietnamese. They sell everything from noodles to wedding dresses. Many families came here in the nineteen eighties as workers. They had to [adjust] to cold winters, a new language and very different food. Mister Thanh, who runs a noodle stall, remembers terrible [homesickness] in his first year. Today, the market is a meeting place for Germans and Vietnamese alike, and a good example of a [multicultural] city. However, keeping a cultural [identity] is a challenge. Thanh's children speak perfect German, but they are less confident in their [mother] tongue. So, at weekends, the market hosts Vietnamese classes. As the teacher says, you can [integrate] into a new country without forgetting where you came from.",
+  "tr": "Phía sau một dãy nhà kho xám xịt ở phía đông Berlin, có một điều bất ngờ. Bước vào bên trong, bạn sẽ tưởng như mình đang ở Hà Nội. Đây là một khu chợ châu Á khổng lồ, và nhiều tiểu thương ở đây là người Việt. Họ bán đủ thứ, từ bún phở đến váy cưới. Nhiều gia đình đến đây vào những năm tám mươi để làm công nhân. Họ phải thích nghi với mùa đông lạnh giá, một ngôn ngữ mới và đồ ăn rất khác lạ. Ông Thanh, chủ một quầy bún, vẫn nhớ nỗi nhớ nhà khủng khiếp trong năm đầu tiên. Ngày nay, khu chợ là nơi gặp gỡ của cả người Đức lẫn người Việt, và là một ví dụ tiêu biểu về một thành phố đa văn hóa. Tuy nhiên, giữ gìn bản sắc văn hóa là một thách thức. Các con của ông Thanh nói tiếng Đức hoàn hảo, nhưng lại kém tự tin hơn với tiếng mẹ đẻ. Vì thế, vào cuối tuần, khu chợ tổ chức các lớp tiếng Việt. Như cô giáo nói, bạn có thể hòa nhập vào một đất nước mới mà không quên mình đến từ đâu.",
+  "g": [
+   {
+    "p": "v",
+    "i": "/əˈdʒʌst/",
+    "m": "thích nghi"
+   },
+   {
+    "p": "n",
+    "i": "/ˈhoʊmˌsɪknəs/",
+    "m": "nỗi nhớ nhà"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌmʌltiˈkʌltʃərəl/",
+    "m": "đa văn hóa"
+   },
+   {
+    "p": "n",
+    "i": "/aɪˈdɛntəti/",
+    "m": "bản sắc"
+   },
+   {
+    "p": "n",
+    "i": "/ˈmʌðər/",
+    "m": "mẹ (mother tongue: tiếng mẹ đẻ)"
+   },
+   {
+    "p": "v",
+    "i": "/ˈɪntəˌɡreɪt/",
+    "m": "hòa nhập"
+   }
+  ]
  }
 ]

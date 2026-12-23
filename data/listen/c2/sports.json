@@ -390,5 +390,117 @@
     "m": "tạm thời, thoáng qua"
    }
   ]
+ },
+ {
+  "title": "Vlog: My First Saber Tournament",
+  "vi": "Vlog: Giải đấu kiếm chém đầu tiên của tôi",
+  "type": "vlog",
+  "text": "Hey everyone, welcome back. So, six months ago I picked up a [saber] for the first time, and today I fenced my first proper tournament here in Da Nang. Let me show you the hall. Twelve strips, each [piste] wired up to its own scoring box, all buzzing and flashing at once. Okay, the pool round. I lost three bouts out of five, mainly because I kept falling for the same trick. My opponent would [feint] towards my head, I'd lift my arm to block, and she'd simply cut underneath it. Classic beginner mistake. My coach reckons my [parry] is decent, I just commit to it far too early. The good news is that I scraped into the [repechage], basically a second-chance bracket, and won two bouts there. Saber is brutally quick, so it rewards [fast-twitch] muscle, which explains why we do [plyometrics] three times a week. I did tweak my knee, though. It's only a [niggling] ache, nothing serious, but I'll ice it tonight. Overall? Exhausted, bruised and completely hooked. See you next week.",
+  "tr": "Chào mọi người, chào mừng các bạn quay lại. Sáu tháng trước mình lần đầu cầm một thanh kiếm chém, và hôm nay mình đã thi đấu giải chính thức đầu tiên ở Đà Nẵng. Để mình cho các bạn xem nhà thi đấu. Mười hai đường đấu, mỗi sàn đấu kiếm được nối dây với hộp tính điểm riêng, tất cả cùng kêu bíp bíp và nhấp nháy một lúc. Được rồi, vòng bảng. Mình thua ba trên năm trận, chủ yếu vì cứ mắc đi mắc lại cùng một mánh. Đối thủ làm động tác giả nhắm vào đầu mình, mình giơ tay lên đỡ, thế là cô ấy chỉ việc chém luồn bên dưới. Lỗi kinh điển của người mới. Huấn luyện viên bảo đòn đỡ gạt của mình cũng khá, chỉ là mình tung ra quá sớm. Tin tốt là mình đã len được vào vòng đấu vớt, về cơ bản là một nhánh đấu cơ hội thứ hai, và thắng hai trận ở đó. Kiếm chém nhanh khủng khiếp, nên nó ưu ái sợi cơ co rút nhanh, điều đó giải thích vì sao bọn mình tập các bài bật nhảy ba lần một tuần. Có điều mình bị trẹo đầu gối nhẹ. Chỉ là cơn đau âm ỉ thôi, không có gì nghiêm trọng, nhưng tối nay mình sẽ chườm đá. Tóm lại thế nào? Kiệt sức, bầm tím và mê tít luôn rồi. Hẹn gặp các bạn tuần sau.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈseɪbər/",
+    "m": "kiếm chém (môn đấu kiếm)"
+   },
+   {
+    "p": "n",
+    "i": "/pist/",
+    "m": "sàn đấu kiếm"
+   },
+   {
+    "p": "v",
+    "i": "/feɪnt/",
+    "m": "làm động tác giả"
+   },
+   {
+    "p": "n",
+    "i": "/ˈpɛri/",
+    "m": "đòn đỡ gạt"
+   },
+   {
+    "p": "n",
+    "i": "/ˈrɛpəˌʃɑʒ/",
+    "m": "vòng đấu vớt"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈfæstˌtwɪtʃ/",
+    "m": "(sợi cơ) co rút nhanh"
+   },
+   {
+    "p": "n",
+    "i": "/ˌplaɪəˈmɛtrɪks/",
+    "m": "các bài tập bật nhảy"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈnɪɡlɪŋ/",
+    "m": "âm ỉ, dai dẳng"
+   }
+  ]
+ },
+ {
+  "title": "Debate: Should a Struggling Club Accept a Sportswashing Takeover?",
+  "vi": "Tranh luận: Câu lạc bộ khó khăn có nên chấp nhận chủ mới muốn tẩy trắng hình ảnh?",
+  "type": "debate",
+  "sp": [
+   {
+    "n": "Moderator",
+    "g": "m"
+   },
+   {
+    "n": "Thu",
+    "g": "f"
+   },
+   {
+    "n": "Rafael",
+    "g": "m"
+   }
+  ],
+  "text": "A: Tonight's question: should a struggling club accept a takeover by a wealthy state accused of [sportswashing]? Rafael, you argue yes. C: Bluntly, the alternative is bankruptcy. Our [academy] would close and two hundred staff would lose their jobs. Moral purity is a luxury a club in our position can't afford. B: That's precisely the reasoning such owners count on. They buy a club, fund a [showpiece] stadium and let the trophies distract the world from what happens back home. Our entire [fandom] becomes part of their public relations. C: But cheering a goal isn't endorsing a government. And a higher profile means more journalists asking awkward questions. B: Does it, though? The coverage soon drifts to transfers and the title race. A: Thu, what about the [ultras] on the [terraces]? They've been vocal. B: They unfurled protest banners and were threatened with bans for it. That tells you everything. C: I'd call that a [flagrant] overreaction by the stewards, and I'd oppose it. But you can't judge an entire takeover on one incident. B: It isn't one incident. It's a pattern. A: Final thoughts, Rafael? C: Survival first. Principles are far easier to defend as a [powerhouse] than as a club that no longer exists.",
+  "tr": "A: Câu hỏi tối nay: một câu lạc bộ đang gặp khó khăn có nên chấp nhận bị thâu tóm bởi một quốc gia giàu có bị cáo buộc dùng thể thao để tẩy trắng hình ảnh không? Rafael, anh ủng hộ. C: Nói thẳng ra, phương án còn lại là phá sản. Lò đào tạo trẻ của chúng tôi sẽ đóng cửa và hai trăm nhân viên sẽ mất việc. Sự trong sạch về đạo đức là thứ xa xỉ mà một câu lạc bộ ở hoàn cảnh như chúng tôi không thể có được. B: Đó chính xác là lập luận mà những ông chủ như vậy trông cậy vào. Họ mua một câu lạc bộ, rót tiền xây một sân vận động làm điểm nhấn và để những chiếc cúp làm thế giới xao nhãng khỏi những gì đang diễn ra ở quê nhà họ. Toàn bộ cộng đồng người hâm mộ của chúng ta trở thành một phần trong chiến dịch quan hệ công chúng của họ. C: Nhưng cổ vũ một bàn thắng đâu phải là ủng hộ một chính phủ. Và danh tiếng lớn hơn đồng nghĩa với việc có nhiều nhà báo đặt những câu hỏi khó hơn. B: Liệu có thật vậy không? Tin tức chẳng mấy chốc sẽ chuyển sang chuyện chuyển nhượng và cuộc đua vô địch. A: Chị Thu, còn nhóm cổ động viên cuồng nhiệt trên khán đài đứng thì sao? Họ đã lên tiếng rất mạnh mẽ. B: Họ giương biểu ngữ phản đối và bị đe dọa cấm vào sân vì điều đó. Như thế là đủ hiểu mọi chuyện. C: Tôi cho đó là một phản ứng thái quá trắng trợn của đội an ninh sân, và tôi phản đối điều đó. Nhưng không thể đánh giá cả một thương vụ thâu tóm chỉ dựa trên một sự việc. B: Đó không phải một sự việc đơn lẻ. Đó là cả một khuôn mẫu. A: Lời kết của anh, Rafael? C: Tồn tại trước đã. Bảo vệ các nguyên tắc khi là một thế lực hùng mạnh dễ hơn nhiều so với khi là một câu lạc bộ không còn tồn tại.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈspɔrtsˌwɑʃɪŋ/",
+    "m": "dùng thể thao để tẩy trắng hình ảnh"
+   },
+   {
+    "p": "n",
+    "i": "/əˈkædəmi/",
+    "m": "lò đào tạo trẻ của câu lạc bộ"
+   },
+   {
+    "p": "n",
+    "i": "/ˈʃoʊˌpis/",
+    "m": "công trình, sự kiện tâm điểm"
+   },
+   {
+    "p": "n",
+    "i": "/ˈfændəm/",
+    "m": "cộng đồng người hâm mộ"
+   },
+   {
+    "p": "n",
+    "i": "/ˈʌltrəz/",
+    "m": "nhóm cổ động viên cuồng nhiệt"
+   },
+   {
+    "p": "n",
+    "i": "/ˈtɛrəsɪz/",
+    "m": "khán đài đứng"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈfleɪɡrənt/",
+    "m": "trắng trợn, lộ liễu"
+   },
+   {
+    "p": "n",
+    "i": "/ˈpaʊərˌhaʊs/",
+    "m": "thế lực hùng mạnh"
+   }
+  ]
  }
 ]

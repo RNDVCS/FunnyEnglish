@@ -312,5 +312,54 @@
     "m": "bí mật, kín"
    }
   ]
+ },
+ {
+  "title": "The Dashcam Detectives of Saigon",
+  "vi": "Những thám tử camera hành trình ở Sài Gòn",
+  "type": "documentary",
+  "text": "It is just after midnight on a wide road in Ho Chi Minh City. This film follows a small group of volunteers who collect dashcam footage to solve [hit-and-run] cases. Their leader, a retired taxi driver called Tuan, estimates that nearly half of minor crashes go [unreported], because victims assume the driver will never be found. First, the team posts the time and place of a crash online. Then drivers who were nearby send in their recordings. Volunteers study each clip frame by frame, looking for a number plate or a dented bumper, and they must stay [vigilant] for hours. Tuan insists on acting [lawfully], so every clip goes straight to the police, never onto social media. Public shaming, he believes, only spreads [distrust] and can punish the wrong person. Last year the group helped identify eleven drivers, and several decided to [plead] guilty once they saw the evidence. For Tuan, the [severity] of the sentence matters less than the message that no [wrongdoer] can disappear into the night.",
+  "tr": "Lúc này vừa quá nửa đêm trên một con đường rộng ở Thành phố Hồ Chí Minh. Bộ phim này theo chân một nhóm nhỏ tình nguyện viên thu thập đoạn ghi hình từ camera hành trình để làm sáng tỏ các vụ gây tai nạn rồi bỏ chạy. Trưởng nhóm, một tài xế taxi đã nghỉ hưu tên Tuấn, ước tính gần một nửa số vụ va chạm nhỏ không được trình báo, vì nạn nhân cho rằng sẽ chẳng bao giờ tìm ra tài xế. Trước tiên, nhóm đăng thời gian và địa điểm vụ va chạm lên mạng. Sau đó, những tài xế có mặt gần đó gửi đoạn ghi hình của họ. Các tình nguyện viên xem từng đoạn phim theo từng khung hình, tìm biển số xe hay một cái cản xe bị móp, và họ phải luôn cảnh giác hàng giờ liền. Ông Tuấn kiên quyết làm đúng pháp luật, vì vậy mọi đoạn phim đều được chuyển thẳng cho cảnh sát, không bao giờ đưa lên mạng xã hội. Theo ông, việc bêu riếu công khai chỉ làm lan rộng sự ngờ vực và có thể trừng phạt nhầm người. Năm ngoái, nhóm đã giúp xác định mười một tài xế, và vài người đã quyết định nhận tội khi thấy bằng chứng. Với ông Tuấn, mức độ nặng nhẹ của bản án không quan trọng bằng thông điệp rằng không kẻ làm sai nào có thể biến mất vào màn đêm.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˌhɪt ən ˈrʌn/",
+    "m": "vụ gây tai nạn rồi bỏ chạy"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌʌnrɪˈpɔːrtɪd/",
+    "m": "không được trình báo"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈvɪdʒələnt/",
+    "m": "cảnh giác"
+   },
+   {
+    "p": "adv",
+    "i": "/ˈlɔːfəli/",
+    "m": "đúng pháp luật"
+   },
+   {
+    "p": "n",
+    "i": "/dɪsˈtrʌst/",
+    "m": "sự ngờ vực"
+   },
+   {
+    "p": "v",
+    "i": "/pliːd/",
+    "m": "nhận tội"
+   },
+   {
+    "p": "n",
+    "i": "/səˈverəti/",
+    "m": "mức độ nặng nhẹ"
+   },
+   {
+    "p": "n",
+    "i": "/ˈrɔːŋˌduːɚ/",
+    "m": "kẻ làm sai, kẻ phạm tội"
+   }
+  ]
  }
 ]

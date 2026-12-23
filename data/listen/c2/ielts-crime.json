@@ -306,5 +306,58 @@
     "m": "cụ thể, hữu hình"
    }
   ]
+ },
+ {
+  "title": "Debate: Should Silence Count Against a Suspect?",
+  "vi": "Tranh luận: Có nên coi sự im lặng là bất lợi cho nghi phạm?",
+  "type": "debate",
+  "sp": [
+   {
+    "n": "Moderator",
+    "g": "f"
+   },
+   {
+    "n": "Daniel",
+    "g": "m"
+   },
+   {
+    "n": "Thu Trang",
+    "g": "f"
+   }
+  ],
+  "text": "A: Should a jury be allowed to draw conclusions when a suspect refuses to answer police questions? Daniel, you say yes. B: I do. The privilege against [self-incrimination] was meant to stop confessions being beaten out of people, not to let the guilty sit back and wait. If someone has an innocent explanation, it's hardly unreasonable to expect it at the earliest opportunity. C: Except that the earliest opportunity is often a cell at three in the morning, without a lawyer, facing an officer dangling some [inducement] to talk. Silence is frequently the only rational response. B: Then the jury can weigh that context. What we shouldn't tolerate is a defendant who produces [exculpatory] evidence only at trial and ambushes the prosecution. C: That's an argument for tighter disclosure rules, not for penalising silence. And research on false confessions is sobering: vulnerable suspects talk precisely because they expect speaking to bring [vindication]. B: Granted, but watching someone walk free on a [technicality] corrodes public confidence just as badly. A: So the dispute turns on which error the system ought to fear more. C: Exactly, and I'd rather risk a [remorseless] offender escaping than an innocent teenager condemned for keeping quiet.",
+  "tr": "A: Bồi thẩm đoàn có nên được phép đưa ra kết luận khi nghi phạm từ chối trả lời câu hỏi của cảnh sát không? Daniel, anh cho là có. B: Đúng vậy. Đặc quyền không tự buộc tội mình ra đời để ngăn việc dùng nhục hình ép cung, chứ không phải để kẻ có tội ngồi yên chờ đợi. Nếu ai đó có lời giải thích vô tội, thì việc mong lời giải thích ấy xuất hiện ngay từ cơ hội sớm nhất khó mà gọi là vô lý. C: Có điều cơ hội sớm nhất ấy thường là một phòng tạm giam lúc ba giờ sáng, không có luật sư, đối diện một cán bộ đang nhử một lời hứa hẹn nào đó để họ khai. Im lặng thường là phản ứng hợp lý duy nhất. B: Vậy thì bồi thẩm đoàn có thể cân nhắc bối cảnh đó. Điều chúng ta không nên dung thứ là một bị cáo chỉ đưa ra bằng chứng gỡ tội tại phiên tòa và đánh úp bên công tố. C: Đó là lý lẽ để siết chặt quy định công khai chứng cứ, chứ không phải để trừng phạt sự im lặng. Và các nghiên cứu về nhận tội sai thật đáng suy ngẫm: những nghi phạm dễ tổn thương lên tiếng chính vì họ trông đợi rằng nói ra sẽ giúp họ được minh oan. B: Tôi thừa nhận, nhưng chứng kiến ai đó được thả tự do nhờ một lỗi thủ tục cũng làm xói mòn lòng tin của công chúng không kém. A: Vậy tranh cãi xoay quanh việc hệ thống nên sợ loại sai lầm nào hơn. C: Chính xác, và tôi thà chấp nhận rủi ro một kẻ phạm tội không chút hối hận thoát tội còn hơn một thiếu niên vô tội bị kết án chỉ vì giữ im lặng.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˌself ɪnˌkrɪmɪˈneɪʃən/",
+    "m": "sự tự buộc tội mình"
+   },
+   {
+    "p": "n",
+    "i": "/ɪnˈduːsmənt/",
+    "m": "sự dụ dỗ, lời hứa hẹn"
+   },
+   {
+    "p": "adj",
+    "i": "/ɪkˈskʌlpətɔːri/",
+    "m": "có tính chất gỡ tội"
+   },
+   {
+    "p": "n",
+    "i": "/ˌvɪndɪˈkeɪʃən/",
+    "m": "sự minh oan"
+   },
+   {
+    "p": "n",
+    "i": "/ˌteknɪˈkæləti/",
+    "m": "lỗi thủ tục, chi tiết kỹ thuật"
+   },
+   {
+    "p": "adj",
+    "i": "/rɪˈmɔːrsləs/",
+    "m": "không chút hối hận"
+   }
+  ]
  }
 ]

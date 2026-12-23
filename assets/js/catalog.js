@@ -98,10 +98,13 @@
       weather: ['🌦️', 'Dự báo thời tiết'], review: ['⭐', 'Bài nhận xét'], speech: ['🎤', 'Bài phát biểu'],
       lecture: ['🎓', 'Bài giảng (IELTS Listening 4)'], essay: ['✍️', 'Bài luận mẫu (IELTS Writing 2)'],
       longturn: ['🗨️', 'Bài nói mẫu (IELTS Speaking 2)'], tour: ['🏛️', 'Giới thiệu địa điểm (IELTS Listening 2)'],
-      // hội thoại nhiều giọng (cần trường "sp")
+      documentary: ['🎞️', 'Lời bình phim tài liệu'], vlog: ['📹', 'Vlog'], diary: ['📔', 'Nhật ký'],
+      // hội thoại nhiều giọng (cần trường "sp") — danh sách ở dialogueGenres
       conversation: ['💬', 'Hội thoại'], interview: ['🎙️', 'Phỏng vấn'],
-      enquiry: ['☎️', 'Hỏi thông tin (IELTS Listening 1)'], discussion: ['👥', 'Thảo luận (IELTS Listening 3)']
+      enquiry: ['☎️', 'Hỏi thông tin (IELTS Listening 1)'], discussion: ['👥', 'Thảo luận (IELTS Listening 3)'],
+      debate: ['⚖️', 'Tranh luận'], phone: ['📱', 'Cuộc gọi điện thoại'], quiz: ['❓', 'Đố vui (gameshow)']
     },
+    dialogueGenres: ['conversation', 'interview', 'enquiry', 'discussion', 'debate', 'phone', 'quiz'],
     // Dạng bài Giọng thật: trường "fmt" của bài (mặc định theo "kind": news → bản tin, conf → phát biểu)
     clipFmts: {
       news: ['📻', 'Bản tin'], conf: ['🎤', 'Phát biểu · họp báo'], podcast: ['🎧', 'Podcast'],

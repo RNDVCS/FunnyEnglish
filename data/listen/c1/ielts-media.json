@@ -306,5 +306,64 @@
     "m": "lời đính chính"
    }
   ]
+ },
+ {
+  "title": "Debate: Should Cameras Film in Emergency Wards?",
+  "vi": "Tranh luận: Có nên quay phim trong phòng cấp cứu?",
+  "type": "debate",
+  "sp": [
+   {
+    "n": "Leo",
+    "g": "m"
+   },
+   {
+    "n": "Thu",
+    "g": "f"
+   }
+  ],
+  "text": "A: My argument is that [fly-on-the-wall] series filmed in emergency wards are a public service. Viewers see what nurses really face, and that builds support for health funding. B: I'm not convinced. These programmes are [ratings-driven]. Editors pick the most dramatic cases, so the [depiction] of hospital life is anything but typical. A: Every documentary selects. That doesn't make it a [distortion]. One survey found that after a series aired, viewers became noticeably more patient in waiting rooms. B: Possibly, but think about the patients. Someone arriving after a car crash is in no state to give real consent, and even with a blurred face, neighbours may recognise a voice. A: Producers now ask again once patients recover, and footage is cut if they refuse. B: That helps, but the pressure to agree is enormous when a crew has been kind to you. And there's a wider risk of [overexposure]. Audiences who watch suffering as entertainment may slide into [cynicism] about it. A: Or they may develop empathy. I think you [overstate] how passive viewers are. B: Perhaps. Let's agree the format can inform, but only if editors resist [glitzy] music and cliffhangers.",
+  "tr": "A: Lập luận của tớ là những loạt phim quan sát thực tế quay trong phòng cấp cứu là một dịch vụ công. Người xem thấy được những gì y tá thực sự phải đối mặt, và điều đó tạo thêm sự ủng hộ cho ngân sách y tế. B: Tớ không bị thuyết phục. Những chương trình này chạy theo tỷ suất người xem. Biên tập viên chọn những ca kịch tính nhất, nên hình ảnh khắc họa đời sống bệnh viện chẳng hề điển hình chút nào. A: Phim tài liệu nào cũng chọn lọc. Điều đó không biến nó thành sự bóp méo. Một khảo sát cho thấy sau khi một loạt phim lên sóng, người xem trở nên kiên nhẫn hơn hẳn trong phòng chờ. B: Có thể, nhưng hãy nghĩ đến bệnh nhân. Một người vừa bị tai nạn xe hơi không ở trạng thái có thể thực sự đồng ý, và ngay cả khi mặt đã được làm mờ, hàng xóm vẫn có thể nhận ra giọng nói. A: Nhà sản xuất giờ đây hỏi lại khi bệnh nhân đã hồi phục, và cảnh quay sẽ bị cắt nếu họ từ chối. B: Điều đó có ích, nhưng áp lực phải đồng ý là rất lớn khi đoàn làm phim đã đối xử tử tế với mình. Và còn có một nguy cơ rộng hơn là sự phơi bày quá mức. Khán giả xem nỗi đau như một trò giải trí có thể dần trở nên hoài nghi, chai sạn với nó. A: Hoặc họ có thể phát triển sự đồng cảm. Tớ nghĩ cậu đang phóng đại mức độ thụ động của người xem. B: Có lẽ vậy. Hãy đồng ý rằng thể loại này có thể cung cấp thông tin, nhưng chỉ khi biên tập viên cưỡng lại được thứ nhạc hào nhoáng và những đoạn kết treo lửng lơ.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˌflaɪ ɑːn ðə ˈwɔːl/",
+    "m": "quan sát thực tế, không can thiệp"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈreɪtɪŋzˌdrɪvən/",
+    "m": "chạy theo tỷ suất người xem"
+   },
+   {
+    "p": "n",
+    "i": "/dɪˈpɪkʃən/",
+    "m": "sự khắc họa, miêu tả"
+   },
+   {
+    "p": "n",
+    "i": "/dɪˈstɔːrʃən/",
+    "m": "sự bóp méo"
+   },
+   {
+    "p": "n",
+    "i": "/ˌoʊvɚɪkˈspoʊʒɚ/",
+    "m": "sự phơi bày quá mức"
+   },
+   {
+    "p": "n",
+    "i": "/ˈsɪnɪsɪzəm/",
+    "m": "sự hoài nghi, chai sạn"
+   },
+   {
+    "p": "v",
+    "i": "/ˌoʊvɚˈsteɪt/",
+    "m": "phóng đại"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈɡlɪtsi/",
+    "m": "hào nhoáng"
+   }
+  ]
  }
 ]

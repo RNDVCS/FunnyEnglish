@@ -144,5 +144,44 @@
     "m": "phản xạ, phản ứng"
    }
   ]
+ },
+ {
+  "title": "Documentary: A Robot in the Dragon Fruit Fields",
+  "vi": "Phim tài liệu: Chú robot trên cánh đồng thanh long",
+  "type": "documentary",
+  "text": "Before dawn in Binh Thuan, the dragon fruit fields glow under countless bulbs, which farmers use to coax the plants into flowering out of season. Between the rows, something unusual is moving: a squat robot with a single arm. It learned most of its skills in a virtual orchard, practising millions of picks overnight. But the [sim-to-real] gap is brutal. Real stems are thorny, the light keeps shifting, and no simulated fruit ever had a spider living on it. Its [dexterous] gripper must twist the fruit free without bruising the skin or snapping the branch. A wrist camera gives the system an [egocentric] view, much like the eyes of a picker. Each harvest is broken into steps, and every [subtask] has its own small network: locate, grasp, cut, place. When a worker steps into the row, the robot pauses and must [replan] its route. Wheel slip in sandy soil throws off its [odometry], so it checks its position against the concrete posts that hold up every plant. On a good night it picks a third as fast as a skilled human. But it never tires at four in the morning.",
+  "tr": "Trước bình minh ở Bình Thuận, những cánh đồng thanh long rực sáng dưới vô số bóng đèn mà nông dân dùng để kích cây ra hoa trái vụ. Giữa các hàng cây, một thứ khác thường đang di chuyển: một chú robot thấp lùn với một cánh tay duy nhất. Nó học phần lớn kỹ năng trong một vườn cây ảo, luyện tập hàng triệu lần hái suốt đêm. Nhưng khoảng cách từ mô phỏng sang thực tế thật khắc nghiệt. Cành thật thì đầy gai, ánh sáng liên tục thay đổi, và chẳng có trái cây mô phỏng nào từng có một con nhện sống trên đó. Bộ kẹp khéo léo của nó phải vặn trái ra mà không làm dập vỏ hay gãy cành. Một camera gắn ở cổ tay cho hệ thống góc nhìn thứ nhất, giống như đôi mắt của người hái. Mỗi lần thu hoạch được chia thành nhiều bước, và mỗi nhiệm vụ con có một mạng nơ-ron nhỏ riêng: định vị, nắm, cắt, đặt. Khi một công nhân bước vào hàng cây, robot dừng lại và phải lập lại kế hoạch di chuyển. Bánh xe trượt trên đất cát làm sai lệch phép đo hành trình của nó, nên nó kiểm tra lại vị trí bằng các trụ bê tông đỡ từng gốc cây. Vào một đêm suôn sẻ, nó hái nhanh bằng một phần ba so với một người lành nghề. Nhưng bù lại, nó chẳng bao giờ mệt lúc bốn giờ sáng.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˌsɪm tə ˈril/",
+    "m": "từ mô phỏng sang thực tế"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈdɛkstərəs/",
+    "m": "khéo léo (đôi tay)"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌiɡoʊˈsɛntrɪk/",
+    "m": "từ góc nhìn thứ nhất"
+   },
+   {
+    "p": "n",
+    "i": "/ˈsʌbˌtæsk/",
+    "m": "nhiệm vụ con"
+   },
+   {
+    "p": "v",
+    "i": "/riˈplæn/",
+    "m": "lập lại kế hoạch"
+   },
+   {
+    "p": "n",
+    "i": "/oʊˈdɑmətri/",
+    "m": "phép đo hành trình"
+   }
+  ]
  }
 ]

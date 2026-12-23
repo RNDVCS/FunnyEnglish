@@ -598,5 +598,69 @@
   "m": "tiếp tục",
   "e": "Please carry on with your work while I'm out.",
   "t": "Hãy cứ tiếp tục làm việc trong lúc tôi ra ngoài."
+ },
+ {
+  "w": "employed",
+  "p": "adj",
+  "i": "/ɪmˈplɔɪd/",
+  "m": "có việc làm",
+  "e": "Are you employed at the moment, or still looking?",
+  "t": "Hiện giờ bạn đang có việc làm hay vẫn đang tìm?"
+ },
+ {
+  "w": "paid",
+  "p": "adj",
+  "i": "/peɪd/",
+  "m": "được trả lương, có lương",
+  "e": "Workers here get four weeks of paid holiday.",
+  "t": "Người lao động ở đây được bốn tuần nghỉ phép có lương."
+ },
+ {
+  "w": "short-term",
+  "p": "adj",
+  "i": "/ˌʃɔːrt ˈtɜːrm/",
+  "m": "ngắn hạn",
+  "e": "He only has a short-term contract with the company.",
+  "t": "Anh ấy chỉ có hợp đồng ngắn hạn với công ty."
+ },
+ {
+  "w": "filing",
+  "p": "n",
+  "i": "/ˈfaɪlɪŋ/",
+  "m": "việc sắp xếp, lưu trữ hồ sơ",
+  "e": "My first job in the office was doing the filing.",
+  "t": "Công việc đầu tiên của tôi ở văn phòng là sắp xếp hồ sơ."
+ },
+ {
+  "w": "office-based",
+  "p": "adj",
+  "i": "/ˌɔːfɪs ˈbeɪst/",
+  "m": "làm việc tại văn phòng",
+  "e": "I prefer an office-based job to working outdoors.",
+  "t": "Tôi thích công việc văn phòng hơn làm việc ngoài trời."
+ },
+ {
+  "w": "after-work",
+  "p": "adj",
+  "i": "/ˌæftər ˈwɜːrk/",
+  "m": "sau giờ làm",
+  "e": "We often have after-work drinks on Fridays.",
+  "t": "Chúng tôi thường đi uống sau giờ làm vào các ngày thứ Sáu."
+ },
+ {
+  "w": "businesspeople",
+  "p": "n",
+  "i": "/ˈbɪznəsˌpiːpəl/",
+  "m": "giới doanh nhân",
+  "e": "The hotel is popular with businesspeople from abroad.",
+  "t": "Khách sạn này được các doanh nhân nước ngoài ưa chuộng."
+ },
+ {
+  "w": "work from home",
+  "p": "phr",
+  "i": "/ˌwɜːrk frəm ˈhoʊm/",
+  "m": "làm việc tại nhà",
+  "e": "Many people now work from home two days a week.",
+  "t": "Nhiều người hiện nay làm việc tại nhà hai ngày mỗi tuần."
  }
 ]

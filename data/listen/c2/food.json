@@ -400,5 +400,113 @@
     "m": "sành sỏi, tinh tường"
    }
   ]
+ },
+ {
+  "title": "Vlog: Nose-to-Tail Week, Day Three",
+  "vi": "Vlog: Tuần lễ nấu từ đầu đến đuôi, ngày thứ ba",
+  "type": "vlog",
+  "text": "Hey everyone, welcome back to the channel, and welcome to day three of nose-to-tail week, where I cook nothing but the bits most supermarkets throw away. Today it's [offal] in its least glamorous form: tripe and pig trotters. First, the tripe. I'm going to [parboil] it for ten minutes, because otherwise the smell is, shall we say, assertive. Right, drained and cooled. Now I [julienne] it into thin strips and [dredge] them in seasoned rice flour before frying. Meanwhile, the trotters have been simmering for four hours, and look at this stock. It's so [gelatinous] that it practically wobbles when I tilt the pan. That's pure collagen. Next, I [deglaze] the frying pan with a splash of rice wine to rescue all these caramelised bits, and in they go. Taste test. Mm. The tripe is faintly [gamey], but in a good way, and honestly, two spoonfuls of this broth deliver more [satiety] than an entire bowl of instant noodles. Tomorrow, chicken feet. Wish me luck.",
+  "tr": "Chào mọi người, chào mừng các bạn quay lại kênh, và chào mừng đến ngày thứ ba của tuần lễ nấu từ đầu đến đuôi, khi mình chỉ nấu những phần mà hầu hết các siêu thị vứt đi. Hôm nay là nội tạng ở dạng kém hào nhoáng nhất: lá sách và chân giò heo. Đầu tiên là lá sách. Mình sẽ luộc sơ nó trong mười phút, vì nếu không thì cái mùi phải nói là, ừm, khá nồng nặc. Rồi, đã để ráo và nguội. Giờ mình thái sợi nhỏ như que diêm rồi lăn qua bột gạo đã nêm gia vị trước khi chiên. Trong khi đó, chân giò đã ninh được bốn tiếng, và nhìn nồi nước dùng này xem. Nó sền sệt như thạch đến mức gần như rung rinh khi mình nghiêng nồi. Đó là collagen nguyên chất. Tiếp theo, mình đổ một chút rượu gạo vào chảo chiên để hòa tan hết chỗ cặn caramel này, rồi đổ tất cả vào. Nếm thử nào. Ừm. Lá sách thoang thoảng mùi gây, nhưng theo nghĩa tích cực, và thật lòng mà nói, hai thìa nước dùng này mang lại cảm giác no hơn cả một bát mì gói. Ngày mai là chân gà. Chúc mình may mắn nhé.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈɔfəl/",
+    "m": "nội tạng động vật"
+   },
+   {
+    "p": "v",
+    "i": "/ˈpɑrˌbɔɪl/",
+    "m": "luộc sơ, chần qua"
+   },
+   {
+    "p": "v",
+    "i": "/ˌdʒuliˈɛn/",
+    "m": "thái sợi nhỏ như que diêm"
+   },
+   {
+    "p": "v",
+    "i": "/drɛdʒ/",
+    "m": "lăn qua bột khô"
+   },
+   {
+    "p": "adj",
+    "i": "/dʒəˈlætənəs/",
+    "m": "sền sệt như thạch"
+   },
+   {
+    "p": "v",
+    "i": "/diˈɡleɪz/",
+    "m": "đổ chất lỏng vào chảo để hòa cặn"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈɡeɪmi/",
+    "m": "có mùi gây"
+   },
+   {
+    "p": "n",
+    "i": "/səˈtaɪəti/",
+    "m": "cảm giác no"
+   }
+  ]
+ },
+ {
+  "title": "Debate: Should We Learn to Love Irradiated Food?",
+  "vi": "Tranh luận: Có nên chấp nhận thực phẩm chiếu xạ?",
+  "type": "debate",
+  "sp": [
+   {
+    "n": "Ingrid",
+    "g": "f"
+   },
+   {
+    "n": "Hai",
+    "g": "m"
+   }
+  ],
+  "text": "A: The case is simple. A low dose of [irradiation] kills [listeria] and salmonella on spices, fruit and frozen seafood without cooking the food at all. It's been studied for decades. B: My objection isn't toxicity. It's that it lets processors paper over poor hygiene. If you can zap away contamination at the end of the line, why invest in cleaner factories? A: By that logic we should have resisted [pasteurization] too. Nobody calls it a licence for filthy dairies. B: Milk is one product with one clear risk. Irradiation is being proposed for everything, and the label is minuscule. A: Then label it prominently. But consider the alternative. Some exporters fumigate dragon fruit with chemicals that can [leach] into the flesh. Irradiation leaves no residue. B: Why not invest in [traceability] instead, so that after an outbreak we can pinpoint the farm within hours rather than weeks? A: Those aren't mutually exclusive. And paperwork alone won't stop the deadliest hazards, [botulism] among them. B: Granted. But making food [shelf-stable] for months encourages ever longer supply chains, which is precisely where fraudsters [adulterate] products. A: So your quarrel is really with globalisation, not the technology. B: Perhaps. But no technology is neutral about the system it serves.",
+  "tr": "A: Lập luận rất đơn giản. Một liều chiếu xạ thấp tiêu diệt vi khuẩn listeria và salmonella trên gia vị, trái cây và hải sản đông lạnh mà hoàn toàn không làm chín thực phẩm. Điều này đã được nghiên cứu hàng chục năm. B: Tôi phản đối không phải vì độc tính. Mà vì nó cho phép các nhà chế biến che lấp tình trạng vệ sinh kém. Nếu có thể diệt sạch sự nhiễm bẩn ở cuối dây chuyền, thì việc gì phải đầu tư cho nhà máy sạch hơn? A: Theo lý lẽ đó thì lẽ ra chúng ta cũng phải phản đối việc tiệt trùng kiểu Pasteur. Có ai gọi đó là giấy phép cho những trại bò sữa bẩn thỉu đâu. B: Sữa là một sản phẩm với một rủi ro rõ ràng. Chiếu xạ thì đang được đề xuất cho mọi thứ, và nhãn ghi thì bé tí. A: Vậy thì ghi nhãn thật nổi bật. Nhưng hãy xem phương án thay thế. Một số nhà xuất khẩu xông thanh long bằng hóa chất có thể ngấm vào thịt quả. Chiếu xạ không để lại dư lượng. B: Sao không đầu tư vào khả năng truy xuất nguồn gốc thay vào đó, để khi có ổ dịch, chúng ta xác định được trang trại trong vài giờ thay vì vài tuần? A: Hai việc đó đâu loại trừ nhau. Và chỉ giấy tờ thôi thì không ngăn được những mối nguy chết người nhất, trong đó có ngộ độc botulinum. B: Đồng ý. Nhưng làm cho thực phẩm để được ở nhiệt độ phòng hàng tháng trời sẽ khuyến khích chuỗi cung ứng ngày càng dài, và đó chính là chỗ những kẻ gian lận pha tạp chất vào sản phẩm. A: Vậy thực ra anh bất bình với toàn cầu hóa, chứ không phải với công nghệ. B: Có lẽ vậy. Nhưng không công nghệ nào trung lập đối với hệ thống mà nó phục vụ.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ɪˌreɪdiˈeɪʃən/",
+    "m": "sự chiếu xạ khử khuẩn"
+   },
+   {
+    "p": "n",
+    "i": "/lɪˈstɪriə/",
+    "m": "vi khuẩn listeria"
+   },
+   {
+    "p": "n",
+    "i": "/ˌpæstʃərəˈzeɪʃən/",
+    "m": "sự tiệt trùng kiểu Pasteur"
+   },
+   {
+    "p": "v",
+    "i": "/litʃ/",
+    "m": "thôi ra, ngấm vào"
+   },
+   {
+    "p": "n",
+    "i": "/ˌtreɪsəˈbɪləti/",
+    "m": "khả năng truy xuất nguồn gốc"
+   },
+   {
+    "p": "n",
+    "i": "/ˈbɑtʃəˌlɪzəm/",
+    "m": "ngộ độc botulinum"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈʃɛlfˌsteɪbəl/",
+    "m": "để được lâu ở nhiệt độ phòng"
+   },
+   {
+    "p": "v",
+    "i": "/əˈdʌltəˌreɪt/",
+    "m": "pha tạp chất vào"
+   }
+  ]
  }
 ]

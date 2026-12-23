@@ -169,5 +169,64 @@
     "m": "chuyên môn hóa"
    }
   ]
+ },
+ {
+  "title": "Debate: One Giant Wafer or Many Small Chiplets?",
+  "vi": "Tranh luận: Một tấm wafer khổng lồ hay nhiều chiplet nhỏ?",
+  "type": "debate",
+  "sp": [
+   {
+    "n": "Ayumi",
+    "g": "f"
+   },
+   {
+    "n": "Bao",
+    "g": "m"
+   }
+  ],
+  "text": "A: I'll argue that the next generation of training hardware should be [wafer-scale]. Instead of cutting a wafer into hundreds of dies and wiring them back together, you keep the whole thing as one enormous processor. Traffic that would normally cross a network stays [on-chip], at a fraction of the energy. B: The physics is seductive, but the economics aren't. Every wafer has defects. A [chiplet] approach tests each small die first and packages only the good ones. A: Spare cores route around defects, and that problem is largely solved. Meanwhile your chiplets still talk across an [interposer], which beats a cable but is far slower than wiring inside one die. B: Fast enough, and the real bottleneck is elsewhere. Large models are [memory-bound], and a wafer can't hold enough high-bandwidth memory beside the compute. A: So we stream weights from external memory and overlap it with computation. That's hardware and software [co-design], not a flaw. B: Then consider risk. A single [tape-out] for a design that size costs a fortune, and one mistake sinks a whole generation. Chiplets let you reuse proven dies. A: And once [photonics] matures, optical links may make this whole debate obsolete. B: On that, at least, we agree.",
+  "tr": "A: Tôi sẽ lập luận rằng thế hệ phần cứng huấn luyện tiếp theo nên có kích cỡ cả tấm wafer. Thay vì cắt một tấm wafer thành hàng trăm đế chip rồi nối dây chúng lại với nhau, ta giữ nguyên cả tấm như một bộ xử lý khổng lồ. Lưu lượng vốn phải đi qua mạng giờ nằm ngay trên chip, chỉ tốn một phần nhỏ năng lượng. B: Về vật lý thì rất hấp dẫn, nhưng về kinh tế thì không. Tấm wafer nào cũng có khuyết tật. Cách tiếp cận chiplet kiểm tra từng đế chip nhỏ trước và chỉ đóng gói những cái tốt. A: Các lõi dự phòng sẽ đi vòng qua chỗ khuyết tật, và vấn đề đó phần lớn đã được giải quyết. Trong khi đó các chiplet của anh vẫn phải giao tiếp qua một lớp đệm trung gian, nhanh hơn cáp nhưng chậm hơn nhiều so với dây dẫn bên trong một đế chip. B: Thế là đủ nhanh, và nút thắt thật sự nằm ở chỗ khác. Các mô hình lớn bị giới hạn bởi bộ nhớ, và một tấm wafer không thể chứa đủ bộ nhớ băng thông cao bên cạnh phần tính toán. A: Vì vậy chúng tôi truyền trọng số từ bộ nhớ ngoài và cho nó chạy chồng lên quá trình tính toán. Đó là đồng thiết kế phần cứng và phần mềm, chứ không phải một khiếm khuyết. B: Vậy hãy xét đến rủi ro. Chỉ một lần chốt thiết kế để đưa đi sản xuất cho một thiết kế cỡ đó đã tốn cả gia tài, và một sai sót có thể nhấn chìm cả một thế hệ. Chiplet cho phép tái sử dụng những đế chip đã được kiểm chứng. A: Và khi quang tử học trưởng thành, các liên kết quang có thể khiến toàn bộ cuộc tranh luận này trở nên lỗi thời. B: Ít nhất thì về điểm đó, chúng ta đồng ý với nhau.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˈweɪfɚ ˌskeɪl/",
+    "m": "cỡ cả tấm wafer (một chip khổng lồ)"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌɑn ˈtʃɪp/",
+    "m": "trên chip (nằm ngay trong chip)"
+   },
+   {
+    "p": "n",
+    "i": "/ˈtʃɪplət/",
+    "m": "chiplet (khối chip nhỏ ghép lại)"
+   },
+   {
+    "p": "n",
+    "i": "/ˌɪntɚˈpoʊzɚ/",
+    "m": "lớp đệm trung gian nối các chip"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈmɛməri ˌbaʊnd/",
+    "m": "bị giới hạn bởi bộ nhớ"
+   },
+   {
+    "p": "n",
+    "i": "/ˈkoʊ dɪˌzaɪn/",
+    "m": "đồng thiết kế (phần cứng và phần mềm)"
+   },
+   {
+    "p": "n",
+    "i": "/ˈteɪp ˌaʊt/",
+    "m": "chốt thiết kế chip để sản xuất"
+   },
+   {
+    "p": "n",
+    "i": "/foʊˈtɑnɪks/",
+    "m": "quang tử học"
+   }
+  ]
  }
 ]

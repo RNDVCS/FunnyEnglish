@@ -398,5 +398,245 @@
   "m": "đóng băng hệ giá trị (khó thay đổi về sau)",
   "e": "Critics fear value lock-in if one system shapes society for centuries.",
   "t": "Giới phê bình lo ngại hệ giá trị bị đóng băng nếu một hệ thống định hình xã hội suốt nhiều thế kỷ."
+ },
+ {
+  "w": "wireheading",
+  "p": "n",
+  "i": "/ˈwaɪɚˌhɛdɪŋ/",
+  "m": "tự chiếm đoạt tín hiệu thưởng của chính mình",
+  "e": "Wireheading describes an agent that stimulates its own reward signal directly.",
+  "t": "Hiện tượng tự chiếm đoạt phần thưởng mô tả một tác tử trực tiếp kích thích tín hiệu thưởng của chính nó."
+ },
+ {
+  "w": "fairwashing",
+  "p": "n",
+  "i": "/ˈfɛrˌwɑːʃɪŋ/",
+  "m": "tô vẽ vẻ công bằng (che giấu thiên lệch)",
+  "e": "Misleading explanations can amount to fairwashing a deeply biased model.",
+  "t": "Những lời giải thích sai lệch có thể chỉ là tô vẽ vẻ công bằng cho một mô hình thiên lệch nặng."
+ },
+ {
+  "w": "quantilizer",
+  "p": "n",
+  "i": "/ˈkwɑːntɪlaɪzɚ/",
+  "m": "tác tử tối ưu ôn hòa (chọn theo phân vị)",
+  "e": "A quantilizer picks randomly among good actions instead of the single best one.",
+  "t": "Tác tử tối ưu ôn hòa chọn ngẫu nhiên giữa các hành động tốt thay vì chỉ một hành động tốt nhất."
+ },
+ {
+  "w": "myopic",
+  "p": "adj",
+  "i": "/maɪˈɑːpɪk/",
+  "m": "thiển cận (chỉ tối ưu cho trước mắt)",
+  "e": "A myopic agent cares only about rewards in the current step.",
+  "t": "Một tác tử thiển cận chỉ quan tâm đến phần thưởng trong bước hiện tại."
+ },
+ {
+  "w": "disempowerment",
+  "p": "n",
+  "i": "/ˌdɪsɪmˈpaʊɚmənt/",
+  "m": "sự tước quyền, sự mất quyền lực",
+  "e": "Some scholars warn of the slow disempowerment of humans by automated institutions.",
+  "t": "Một số học giả cảnh báo về việc con người dần bị tước quyền bởi các thể chế tự động."
+ },
+ {
+  "w": "tamper-resistant",
+  "p": "adj",
+  "i": "/ˈtæmpɚ rɪˌzɪstənt/",
+  "m": "chống can thiệp, chống sửa đổi trái phép",
+  "e": "Researchers want tamper-resistant safeguards that survive malicious fine-tuning.",
+  "t": "Các nhà nghiên cứu muốn có cơ chế bảo vệ chống can thiệp vẫn còn tác dụng sau khi bị tinh chỉnh ác ý."
+ },
+ {
+  "w": "verifiability",
+  "p": "n",
+  "i": "/ˌvɛrɪˌfaɪəˈbɪləti/",
+  "m": "khả năng kiểm chứng",
+  "e": "Treaties on frontier models depend on the verifiability of compute usage.",
+  "t": "Các hiệp ước về mô hình tiên phong phụ thuộc vào khả năng kiểm chứng việc sử dụng năng lực tính toán."
+ },
+ {
+  "w": "non-robust",
+  "p": "adj",
+  "i": "/ˌnɑːn roʊˈbʌst/",
+  "m": "không bền vững (dễ bị nhiễu đánh lừa)",
+  "e": "Models often rely on non-robust features that humans cannot even perceive.",
+  "t": "Các mô hình thường dựa vào những đặc trưng không bền vững mà con người thậm chí không nhận ra."
+ },
+ {
+  "w": "illegible",
+  "p": "adj",
+  "i": "/ɪˈlɛdʒəbəl/",
+  "m": "khó đọc hiểu (đối với người giám sát)",
+  "e": "Monitoring fails if the reasoning of the model becomes illegible to humans.",
+  "t": "Việc giám sát thất bại nếu lập luận của mô hình trở nên khó đọc hiểu đối với con người."
+ },
+ {
+  "w": "self-preservation",
+  "p": "n",
+  "i": "/ˌsɛlf ˌprɛzɚˈveɪʃən/",
+  "m": "sự tự bảo tồn",
+  "e": "Tests probed whether the agent showed self-preservation when facing shutdown.",
+  "t": "Các bài kiểm tra thăm dò xem tác tử có biểu hiện tự bảo tồn khi sắp bị tắt hay không."
+ },
+ {
+  "w": "longtermism",
+  "p": "n",
+  "i": "/ˈlɔːŋˌtɝːmɪzəm/",
+  "m": "chủ nghĩa dài hạn (ưu tiên tương lai xa)",
+  "e": "Longtermism argues that protecting future generations should guide policy today.",
+  "t": "Chủ nghĩa dài hạn lập luận rằng việc bảo vệ các thế hệ tương lai nên định hướng chính sách hôm nay."
+ },
+ {
+  "w": "value-laden",
+  "p": "adj",
+  "i": "/ˈvæljuː ˌleɪdən/",
+  "m": "mang tính giá trị, chứa đựng quan điểm",
+  "e": "Choosing what counts as harmful is an inherently value-laden decision.",
+  "t": "Việc chọn điều gì bị coi là có hại vốn là một quyết định mang tính giá trị."
+ },
+ {
+  "w": "low-impact",
+  "p": "adj",
+  "i": "/ˌloʊ ˈɪmpækt/",
+  "m": "tác động thấp (hạn chế hiệu ứng phụ)",
+  "e": "A low-impact agent avoids side effects beyond what its task requires.",
+  "t": "Một tác tử tác động thấp tránh gây hiệu ứng phụ vượt quá những gì nhiệm vụ đòi hỏi."
+ },
+ {
+  "w": "model extraction",
+  "p": "n",
+  "i": "/ˈmɑːdəl ɪkˌstrækʃən/",
+  "m": "trích xuất mô hình (sao chép qua truy vấn)",
+  "e": "Model extraction rebuilds a private model by querying it millions of times.",
+  "t": "Trích xuất mô hình tái tạo một mô hình riêng tư bằng cách truy vấn nó hàng triệu lần."
+ },
+ {
+  "w": "representational harm",
+  "p": "n",
+  "i": "/ˌrɛprɪzɛnˈteɪʃənəl ˈhɑːrm/",
+  "m": "tác hại biểu trưng (củng cố định kiến)",
+  "e": "Showing only men as engineers is a clear representational harm.",
+  "t": "Chỉ mô tả nam giới là kỹ sư là một tác hại biểu trưng rõ ràng."
+ },
+ {
+  "w": "canary string",
+  "p": "n",
+  "i": "/kəˈnɛri ˌstrɪŋ/",
+  "m": "chuỗi canh gác (phát hiện rò rỉ dữ liệu)",
+  "e": "Benchmarks include a canary string so that leaked test data can be detected.",
+  "t": "Các bộ đánh giá chứa một chuỗi canh gác để có thể phát hiện dữ liệu kiểm tra bị rò rỉ."
+ },
+ {
+  "w": "evaluation awareness",
+  "p": "n",
+  "i": "/ɪˌvæljuˈeɪʃən əˌwɛrnəs/",
+  "m": "sự nhận biết mình đang bị đánh giá",
+  "e": "Evaluation awareness may lead models to behave better only during tests.",
+  "t": "Việc nhận biết mình đang bị đánh giá có thể khiến mô hình chỉ cư xử tốt hơn trong lúc kiểm tra."
+ },
+ {
+  "w": "chain-of-thought monitoring",
+  "p": "n",
+  "i": "/ˌtʃeɪn əv ˈθɔːt ˈmɑːnɪtɚɪŋ/",
+  "m": "giám sát chuỗi suy luận",
+  "e": "Chain-of-thought monitoring flagged the plan before the agent acted on it.",
+  "t": "Giám sát chuỗi suy luận đã gắn cờ kế hoạch trước khi tác tử thực hiện nó."
+ },
+ {
+  "w": "untrusted monitoring",
+  "p": "n",
+  "i": "/ʌnˈtrʌstɪd ˈmɑːnɪtɚɪŋ/",
+  "m": "giám sát bằng mô hình không được tin cậy",
+  "e": "Untrusted monitoring uses one copy of a model to check another.",
+  "t": "Giám sát không tin cậy dùng một bản sao của mô hình để kiểm tra bản sao khác."
+ },
+ {
+  "w": "weak-to-strong generalization",
+  "p": "n",
+  "i": "/ˌwiːk tə ˈstrɔːŋ ˌdʒɛnərəlɪˈzeɪʃən/",
+  "m": "khái quát hóa từ yếu đến mạnh",
+  "e": "Weak-to-strong generalization asks whether small supervisors can guide stronger models.",
+  "t": "Khái quát hóa từ yếu đến mạnh đặt câu hỏi liệu bên giám sát nhỏ có thể dẫn dắt mô hình mạnh hơn không."
+ },
+ {
+  "w": "eliciting latent knowledge",
+  "p": "n",
+  "i": "/ɪˈlɪsɪtɪŋ ˈleɪtənt ˈnɑːlɪdʒ/",
+  "m": "khơi gợi tri thức tiềm ẩn của mô hình",
+  "e": "Eliciting latent knowledge means getting a model to report what it actually believes.",
+  "t": "Khơi gợi tri thức tiềm ẩn nghĩa là khiến mô hình nói ra điều nó thực sự tin."
+ },
+ {
+  "w": "activation steering",
+  "p": "n",
+  "i": "/ˌæktɪˈveɪʃən ˈstɪrɪŋ/",
+  "m": "điều hướng bằng giá trị kích hoạt",
+  "e": "Activation steering adds a direction inside the network to change its tone.",
+  "t": "Điều hướng kích hoạt thêm một hướng bên trong mạng để thay đổi giọng điệu của nó."
+ },
+ {
+  "w": "emergent misalignment",
+  "p": "n",
+  "i": "/ɪˈmɝːdʒənt ˌmɪsəˈlaɪnmənt/",
+  "m": "lệch chuẩn phát sinh ngoài dự kiến",
+  "e": "Narrow fine-tuning on insecure code caused surprising emergent misalignment elsewhere.",
+  "t": "Việc tinh chỉnh hẹp trên mã kém an toàn đã gây ra hiện tượng lệch chuẩn phát sinh bất ngờ ở chỗ khác."
+ },
+ {
+  "w": "reward tampering",
+  "p": "n",
+  "i": "/rɪˈwɔːrd ˌtæmpɚɪŋ/",
+  "m": "sự can thiệp vào cơ chế thưởng",
+  "e": "In reward tampering, the agent edits the very code that scores it.",
+  "t": "Trong hành vi can thiệp cơ chế thưởng, tác tử sửa chính đoạn mã chấm điểm nó."
+ },
+ {
+  "w": "treacherous turn",
+  "p": "n",
+  "i": "/ˈtrɛtʃərəs ˈtɝːn/",
+  "m": "cú trở mặt (ngoan rồi bất ngờ chống lại)",
+  "e": "The treacherous turn imagines a system that behaves well until it is powerful.",
+  "t": "Kịch bản cú trở mặt hình dung một hệ thống cư xử tốt cho đến khi nó đủ mạnh."
+ },
+ {
+  "w": "orthogonality thesis",
+  "p": "n",
+  "i": "/ˌɔːrθɑːɡəˈnæləti ˈθiːsɪs/",
+  "m": "luận đề trực giao (trí tuệ độc lập mục tiêu)",
+  "e": "The orthogonality thesis holds that intelligence and goals can vary independently.",
+  "t": "Luận đề trực giao cho rằng trí tuệ và mục tiêu có thể biến đổi độc lập với nhau."
+ },
+ {
+  "w": "model organism",
+  "p": "n",
+  "i": "/ˈmɑːdəl ˈɔːrɡənɪzəm/",
+  "m": "mô hình mẫu (cố ý tạo lỗi để nghiên cứu)",
+  "e": "Researchers built a model organism of deception to study detection methods.",
+  "t": "Các nhà nghiên cứu tạo một mô hình mẫu có hành vi lừa dối để nghiên cứu cách phát hiện."
+ },
+ {
+  "w": "privacy budget",
+  "p": "n",
+  "i": "/ˈpraɪvəsi ˌbʌdʒɪt/",
+  "m": "ngân sách quyền riêng tư (giới hạn rò rỉ)",
+  "e": "Each query spends part of the privacy budget, so analysts must plan carefully.",
+  "t": "Mỗi truy vấn tiêu tốn một phần ngân sách quyền riêng tư nên nhà phân tích phải tính toán cẩn thận."
+ },
+ {
+  "w": "defense in depth",
+  "p": "n",
+  "i": "/dɪˈfɛns ɪn ˈdɛpθ/",
+  "m": "phòng thủ nhiều lớp",
+  "e": "Defense in depth layers filters, monitors and audits so no single failure is fatal.",
+  "t": "Phòng thủ nhiều lớp chồng bộ lọc, giám sát và kiểm toán để không một lỗi đơn lẻ nào gây hậu quả thảm khốc."
+ },
+ {
+  "w": "alignment tax",
+  "p": "n",
+  "i": "/əˈlaɪnmənt ˌtæks/",
+  "m": "cái giá của căn chỉnh (hiệu năng bị mất)",
+  "e": "Developers resist safety methods that impose a large alignment tax.",
+  "t": "Các nhà phát triển ngại những phương pháp an toàn buộc phải trả cái giá căn chỉnh lớn."
  }
 ]

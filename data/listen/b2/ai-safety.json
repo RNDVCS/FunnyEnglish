@@ -150,5 +150,44 @@
     "m": "sự tối thiểu hóa"
    }
   ]
+ },
+ {
+  "title": "I Let an AI Guess Where I Live",
+  "vi": "Tôi để AI đoán nơi mình sống",
+  "type": "vlog",
+  "text": "Hey everyone, Trang here, and today's experiment scared me. I picked ten ordinary photos from my own social media: coffee, my cat, a selfie on a balcony. Then I gave them to a free AI tool that does photo [geolocation], which means it guesses where a picture was taken. I'd removed the location data first, so this should be impossible, right? Wrong. From a shop sign and the shape of a bridge in the background, it named my neighbourhood in Hai Phong. Seven of its ten guesses were within a kilometre. I never meant to share any of that, but [unintended] clues add up. That's how [profiling] works. One photo says little, yet together they make me easily [identifiable], and a stranger could use them for [tracking] me. So what am I changing? I now blur signs before posting, and I share travel photos only after I get home. Maybe that's overreacting, but [privacy-invasive] tools get cheaper every month. Would you try this? Tell me in the comments!",
+  "tr": "Chào mọi người, Trang đây, và thí nghiệm hôm nay đã làm mình sợ. Mình chọn mười bức ảnh bình thường trên mạng xã hội của chính mình: cà phê, con mèo, một tấm ảnh tự chụp ngoài ban công. Rồi mình đưa chúng cho một công cụ AI miễn phí chuyên định vị ảnh, nghĩa là nó đoán xem bức ảnh được chụp ở đâu. Mình đã xóa dữ liệu vị trí trước rồi, nên việc này lẽ ra là không thể, đúng không? Sai rồi. Từ một tấm biển cửa hàng và hình dáng một cây cầu ở phía sau, nó gọi đúng tên khu phố của mình ở Hải Phòng. Bảy trong mười lần đoán của nó nằm trong phạm vi một cây số. Mình chưa bao giờ định chia sẻ những điều đó, nhưng những manh mối ngoài ý muốn cứ cộng dồn lại. Đó chính là cách lập hồ sơ người dùng hoạt động. Một bức ảnh thì chẳng nói lên bao nhiêu, nhưng gộp lại chúng khiến mình dễ dàng bị nhận dạng, và một người lạ có thể dùng chúng để theo dõi mình. Vậy mình sẽ thay đổi gì? Giờ mình làm mờ các tấm biển trước khi đăng, và chỉ chia sẻ ảnh du lịch sau khi đã về nhà. Có thể như vậy là phản ứng thái quá, nhưng các công cụ xâm phạm quyền riêng tư cứ mỗi tháng lại rẻ hơn. Bạn có muốn thử không? Hãy nói cho mình biết trong phần bình luận nhé!",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˌdʒiːoʊloʊˈkeɪʃən/",
+    "m": "định vị địa lý"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌʌnɪnˈtɛndɪd/",
+    "m": "ngoài ý muốn"
+   },
+   {
+    "p": "n",
+    "i": "/ˈproʊˌfaɪlɪŋ/",
+    "m": "lập hồ sơ người dùng (từ dữ liệu)"
+   },
+   {
+    "p": "adj",
+    "i": "/aɪˌdɛntəˈfaɪəbəl/",
+    "m": "có thể nhận dạng được"
+   },
+   {
+    "p": "n",
+    "i": "/ˈtrækɪŋ/",
+    "m": "theo dõi"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈpraɪvəsi ɪnˌveɪsɪv/",
+    "m": "xâm phạm quyền riêng tư"
+   }
+  ]
  }
 ]

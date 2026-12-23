@@ -306,5 +306,64 @@
     "m": "có sức thuyết phục"
    }
   ]
+ },
+ {
+  "title": "Debate: Should Street Vendors Leave the Pavements?",
+  "vi": "Tranh luận: Có nên dẹp hàng rong khỏi vỉa hè?",
+  "type": "debate",
+  "sp": [
+   {
+    "n": "Khanh",
+    "g": "f"
+   },
+   {
+    "n": "Tom",
+    "g": "m"
+   }
+  ],
+  "text": "A: I'll argue that the city should move street vendors into covered markets. Walk through the Old Quarter and you'll see why. Pedestrians are pushed into [traffic-choked] roads because every metre of pavement is taken. B: I see the problem, but banning [hawking] would wipe out thousands of livelihoods. Most vendors are migrants from poorer provinces who can't afford a market stall. A: Nobody's suggesting they disappear. A covered market would give them water, toilets and shelter, and some corners wouldn't end up [litter-strewn] every evening. B: Covered markets have been tried. Customers didn't follow, and the vendors drifted back within months. A: Then the design was wrong, not the principle. We have to [decongest] these streets, if only so that ambulances can get through. B: Agreed on ambulances, but the answer could be more modest. Allow vendors in each [locality] at fixed hours and keep the narrowest lanes clear. Many vendors are deeply [community-minded]. They watch children and notice when an elderly neighbour is unwell. Without them, the streets would feel [characterless]. A: I could accept licensing, provided it's enforced. Otherwise some lanes will stay [no-go] areas for anyone with a pushchair.",
+  "tr": "A: Tớ sẽ lập luận rằng thành phố nên chuyển những người bán hàng rong vào các khu chợ có mái che. Cứ đi bộ qua Phố Cổ là cậu sẽ thấy tại sao. Người đi bộ bị đẩy xuống những con đường tắc nghẽn xe cộ vì từng mét vỉa hè đều đã bị chiếm. B: Tớ hiểu vấn đề, nhưng cấm bán hàng rong sẽ xóa sổ sinh kế của hàng nghìn người. Phần lớn người bán hàng là dân di cư từ các tỉnh nghèo hơn, không đủ tiền thuê một sạp trong chợ. A: Có ai bảo họ phải biến mất đâu. Một khu chợ có mái che sẽ cho họ nước, nhà vệ sinh và chỗ trú, và một số góc phố sẽ không còn rác rưởi ngổn ngang mỗi tối. B: Chợ có mái che đã được thử rồi. Khách hàng không theo vào, và người bán lại dần quay ra chỉ trong vài tháng. A: Vậy thì thiết kế sai, chứ không phải nguyên tắc sai. Chúng ta phải giảm ùn tắc cho những con phố này, dù chỉ để xe cứu thương có thể đi qua. B: Đồng ý về chuyện xe cứu thương, nhưng giải pháp có thể khiêm tốn hơn. Cho phép người bán hàng ở mỗi khu vực hoạt động vào giờ cố định và giữ thông thoáng những ngõ hẹp nhất. Nhiều người bán hàng rất có tinh thần cộng đồng. Họ trông chừng trẻ con và để ý khi một người hàng xóm lớn tuổi không khỏe. Không có họ, phố xá sẽ trở nên vô hồn. A: Tớ có thể chấp nhận việc cấp phép, miễn là nó được thực thi. Nếu không, một số con ngõ sẽ mãi là nơi không thể đi lại với bất kỳ ai đẩy xe nôi.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˈtræfɪk ˌtʃoʊkt/",
+    "m": "tắc nghẽn xe cộ"
+   },
+   {
+    "p": "n",
+    "i": "/ˈhɔːkɪŋ/",
+    "m": "việc bán hàng rong"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈlɪtər ˌstruːn/",
+    "m": "rác rưởi ngổn ngang"
+   },
+   {
+    "p": "v",
+    "i": "/ˌdiːkənˈdʒest/",
+    "m": "giảm ùn tắc"
+   },
+   {
+    "p": "n",
+    "i": "/loʊˈkæləti/",
+    "m": "khu vực, địa phương"
+   },
+   {
+    "p": "adj",
+    "i": "/kəˌmjuːnəti ˈmaɪndɪd/",
+    "m": "có tinh thần cộng đồng"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈkerəktərləs/",
+    "m": "vô hồn, không có bản sắc"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌnoʊ ˈɡoʊ/",
+    "m": "không thể lui tới"
+   }
+  ]
  }
 ]

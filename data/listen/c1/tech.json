@@ -390,5 +390,113 @@
     "m": "lỗi thời"
    }
   ]
+ },
+ {
+  "title": "I Bought the Cheapest Phone on the Internet",
+  "vi": "Tôi đã mua chiếc điện thoại rẻ nhất trên mạng",
+  "type": "vlog",
+  "text": "Hey everyone, welcome back! A few of you dared me to buy the cheapest smartphone I could find online, and here it is. It cost less than a pizza. First impressions: it's lighter than I expected, and the [bezel] around the screen is about as thick as my finger. The buttons aren't [backlit], so good luck finding them in the dark. The box promises an AI camera, which turns out to be a [gimmicky] filter that turns everyone pink. But here's the real problem. When I switched it on, there were thirty-four [preinstalled] apps, and most of them can't be removed. That's [bloatware] on a whole new level. Within five minutes, full-screen ads were popping up on the home screen, which is classic [adware]. Then one of the games asked for permission to read everything I type. That's exactly how a [keylogger] works. I'm not saying it's definitely [malicious], but I wouldn't let my bank details anywhere near this thing. The verdict? It's going straight back. Sometimes cheap really does cost you more. Hit subscribe if you want me to test the second cheapest!",
+  "tr": "Chào mọi người, chào mừng quay lại! Vài bạn đã thách mình mua chiếc điện thoại thông minh rẻ nhất mà mình tìm được trên mạng, và nó đây. Nó còn rẻ hơn một chiếc pizza. Ấn tượng đầu tiên: nó nhẹ hơn mình tưởng, và viền quanh màn hình dày cỡ ngón tay mình. Các nút bấm không có đèn nền, nên chúc may mắn khi tìm chúng trong bóng tối. Hộp hứa hẹn có camera AI, hóa ra chỉ là một bộ lọc màu mè biến ai cũng thành hồng hào. Nhưng đây mới là vấn đề thực sự. Khi mình bật máy, có tới ba mươi tư ứng dụng cài sẵn, và hầu hết không gỡ được. Đó là phần mềm rác ở một đẳng cấp hoàn toàn mới. Chỉ trong năm phút, quảng cáo toàn màn hình đã bật lên ngay trên màn hình chính, đúng kiểu phần mềm quảng cáo. Rồi một trò chơi xin quyền đọc mọi thứ mình gõ. Đó chính xác là cách một phần mềm ghi lại thao tác bàn phím hoạt động. Mình không nói chắc chắn nó độc hại, nhưng mình sẽ không để thông tin ngân hàng của mình lại gần thứ này. Kết luận là gì? Nó sẽ được trả lại ngay. Đôi khi đồ rẻ thực ra lại khiến bạn tốn hơn. Nhấn đăng ký nếu các bạn muốn mình thử chiếc rẻ thứ hai nhé!",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈbezəl/",
+    "m": "viền màn hình"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈbæklɪt/",
+    "m": "có đèn nền"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈɡɪmɪki/",
+    "m": "mang tính chiêu trò, màu mè"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌpriːɪnˈstɔːld/",
+    "m": "được cài đặt sẵn"
+   },
+   {
+    "p": "n",
+    "i": "/ˈbloʊtwer/",
+    "m": "phần mềm rác cài sẵn"
+   },
+   {
+    "p": "n",
+    "i": "/ˈædwer/",
+    "m": "phần mềm quảng cáo"
+   },
+   {
+    "p": "n",
+    "i": "/ˈkiːˌlɑːɡər/",
+    "m": "phần mềm ghi lại thao tác phím"
+   },
+   {
+    "p": "adj",
+    "i": "/məˈlɪʃəs/",
+    "m": "độc hại, có ác ý (phần mềm)"
+   }
+  ]
+ },
+ {
+  "title": "Should Good-Faith Hackers Be Protected?",
+  "vi": "Có nên bảo vệ những tin tặc thiện chí?",
+  "type": "debate",
+  "sp": [
+   {
+    "n": "Thu",
+    "g": "f"
+   },
+   {
+    "n": "Robert",
+    "g": "m"
+   }
+  ],
+  "text": "A: Last month, a student found that the city parking app was leaking the addresses of thousands of drivers. She reported it, and the company called the police. No system is completely [tamper-proof], so people who expose flaws in good faith deserve protection, not prosecution. B: I understand, but she didn't stumble on it. She chose to [infiltrate] a private system without permission. Finding your front door unlocked doesn't entitle me to walk around your house. A: That analogy doesn't hold. She took nothing. A [cybercriminal] could have found the same hole and sold the data, and nobody would ever have known the servers were [compromised]. B: Then she should have contacted their [sysadmin] before testing anything. Plenty of firms now reward exactly that. A: Small firms rarely do, and many ignore emails from strangers. B: But anyone can claim good faith afterwards. A skilled thief stays [untraceable], and one who gets caught will always say he was only testing. A: Which is why we need clear rules. Report within days, take no data, keep everything [confidential]. B: Clear rules I could accept. Blanket [immunity], no. A: Then we agree more than it seems.",
+  "tr": "A: Tháng trước, một sinh viên phát hiện ứng dụng đỗ xe của thành phố làm lộ địa chỉ của hàng nghìn tài xế. Cô ấy đã báo cáo, và công ty gọi công an. Không hệ thống nào chống xâm nhập tuyệt đối, nên những người thiện chí vạch ra lỗ hổng xứng đáng được bảo vệ chứ không phải bị truy tố. B: Tôi hiểu, nhưng cô ấy đâu có tình cờ phát hiện. Cô ấy đã chủ động xâm nhập một hệ thống riêng mà không được phép. Thấy cửa trước nhà chị không khóa đâu cho tôi quyền đi lại khắp nhà chị. A: Phép so sánh đó không đúng. Cô ấy không lấy gì cả. Một tội phạm mạng có thể đã tìm ra cùng lỗ hổng đó và bán dữ liệu, và sẽ không ai biết máy chủ đã bị xâm phạm. B: Vậy thì lẽ ra cô ấy phải liên hệ với quản trị viên hệ thống của họ trước khi thử bất cứ điều gì. Giờ nhiều công ty sẵn sàng thưởng cho đúng việc đó. A: Các công ty nhỏ hiếm khi làm vậy, và nhiều nơi phớt lờ email của người lạ. B: Nhưng ai cũng có thể nhận mình thiện chí sau khi sự việc xảy ra. Một kẻ trộm lành nghề thì không thể truy ra, còn kẻ bị bắt thì lúc nào cũng nói mình chỉ đang thử nghiệm. A: Chính vì thế chúng ta cần quy tắc rõ ràng. Báo cáo trong vài ngày, không lấy dữ liệu, giữ bí mật mọi thứ. B: Quy tắc rõ ràng thì tôi có thể chấp nhận. Miễn trừ hoàn toàn thì không. A: Vậy là chúng ta đồng ý với nhau nhiều hơn vẻ ngoài.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˈtæmpər pruːf/",
+    "m": "chống can thiệp, chống giả mạo"
+   },
+   {
+    "p": "v",
+    "i": "/ˈɪnfɪltreɪt/",
+    "m": "xâm nhập (trái phép)"
+   },
+   {
+    "p": "n",
+    "i": "/ˌsaɪbərˈkrɪmɪnəl/",
+    "m": "tội phạm mạng"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈkɑːmprəmaɪzd/",
+    "m": "bị xâm phạm, bị chiếm quyền"
+   },
+   {
+    "p": "n",
+    "i": "/ˈsɪsædmɪn/",
+    "m": "quản trị viên hệ thống"
+   },
+   {
+    "p": "adj",
+    "i": "/ʌnˈtreɪsəbəl/",
+    "m": "không thể truy vết"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌkɑnfəˈdɛnʃəl/",
+    "m": "bí mật, kín"
+   },
+   {
+    "p": "n",
+    "i": "/ɪˈmjunəti/",
+    "m": "sự miễn trừ (trách nhiệm pháp lý)"
+   }
+  ]
  }
 ]

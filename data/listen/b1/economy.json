@@ -395,5 +395,59 @@
     "m": "sự bảo đảm, tài sản bảo đảm"
    }
   ]
+ },
+ {
+  "title": "Should Tipping Become Normal Here?",
+  "vi": "Có nên biến tiền boa thành thói quen?",
+  "type": "debate",
+  "sp": [
+   {
+    "n": "Mai",
+    "g": "f"
+   },
+   {
+    "n": "Tom",
+    "g": "m"
+   }
+  ],
+  "text": "A: Today's question is whether tipping should become normal in Vietnamese restaurants. I believe it should. Waiters here earn low [wages], and tips would give them a real [increase] in income. B: I understand that, but I disagree. If customers start paying tips, owners may keep salaries low and let customers pay the difference. A: That's why I'd also like a higher [minimum] wage. Then a tip is a reward for good [service], not a replacement for pay. B: But think about the [consumer]. A family meal would cost ten or fifteen percent more, and many people already find eating out expensive. A: Tourists tip anyway, so restaurants in busy areas already gain from it. B: Exactly, and that creates another problem. Staff in tourist areas [earn] far more than staff in small towns. A: So what's your solution? B: Better pay, included in the [price] of the food. It's clearer, and it's fairer for everyone.",
+  "tr": "A: Câu hỏi hôm nay là có nên biến việc boa tiền thành điều bình thường ở các nhà hàng Việt Nam hay không. Tôi tin là nên. Bồi bàn ở đây được trả lương thấp, và tiền boa sẽ giúp thu nhập của họ tăng thực sự. B: Tôi hiểu điều đó, nhưng tôi không đồng ý. Nếu khách bắt đầu trả tiền boa, chủ quán có thể giữ lương thấp và để khách hàng trả phần chênh lệch. A: Vì thế tôi cũng muốn có mức lương tối thiểu cao hơn. Khi đó tiền boa là phần thưởng cho dịch vụ tốt, chứ không thay thế cho tiền lương. B: Nhưng hãy nghĩ đến người tiêu dùng. Một bữa ăn gia đình sẽ đắt hơn mười hay mười lăm phần trăm, và nhiều người vốn đã thấy đi ăn ngoài là tốn kém. A: Đằng nào khách du lịch cũng boa, nên các nhà hàng ở khu đông đúc đã được hưởng lợi rồi. B: Đúng thế, và điều đó tạo ra một vấn đề khác. Nhân viên ở khu du lịch kiếm được nhiều hơn hẳn nhân viên ở các thị trấn nhỏ. A: Vậy giải pháp của anh là gì? B: Trả lương cao hơn, tính luôn vào giá món ăn. Như vậy rõ ràng hơn, và công bằng hơn cho tất cả mọi người.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈweɪdʒɪz/",
+    "m": "tiền lương"
+   },
+   {
+    "p": "n",
+    "i": "/ˈɪnkris/",
+    "m": "sự tăng lên"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈmɪnəməm/",
+    "m": "tối thiểu"
+   },
+   {
+    "p": "n",
+    "i": "/ˈsɝvɪs/",
+    "m": "dịch vụ, sự phục vụ"
+   },
+   {
+    "p": "n",
+    "i": "/kənˈsumər/",
+    "m": "người tiêu dùng"
+   },
+   {
+    "p": "v",
+    "i": "/ɝn/",
+    "m": "kiếm được (tiền)"
+   },
+   {
+    "p": "n",
+    "i": "/praɪs/",
+    "m": "giá"
+   }
+  ]
  }
 ]

@@ -398,5 +398,389 @@
   "m": "dịch vụ chăm sóc xã hội",
   "e": "An aging population needs more funding for social care.",
   "t": "Dân số già hóa cần thêm kinh phí cho dịch vụ chăm sóc xã hội."
+ },
+ {
+  "w": "publicly funded",
+  "p": "adj",
+  "i": "/ˌpʌblɪkli ˈfʌndɪd/",
+  "m": "do nhà nước cấp kinh phí",
+  "e": "Should publicly funded museums be free for everyone to visit?",
+  "t": "Các bảo tàng do nhà nước cấp kinh phí có nên miễn phí cho mọi người tham quan không?"
+ },
+ {
+  "w": "government-run",
+  "p": "adj",
+  "i": "/ˌɡʌvərnmənt ˈrʌn/",
+  "m": "do nhà nước điều hành",
+  "e": "Many people still trust government-run hospitals more than private clinics.",
+  "t": "Nhiều người vẫn tin bệnh viện nhà nước hơn phòng khám tư."
+ },
+ {
+  "w": "government-backed",
+  "p": "adj",
+  "i": "/ˌɡʌvərnmənt ˈbækt/",
+  "m": "được chính phủ bảo lãnh",
+  "e": "Students can apply for government-backed loans to cover tuition.",
+  "t": "Sinh viên có thể đăng ký khoản vay được chính phủ bảo lãnh để trả học phí."
+ },
+ {
+  "w": "overtaxed",
+  "p": "adj",
+  "i": "/ˌoʊvərˈtækst/",
+  "m": "bị đánh thuế quá nặng",
+  "e": "Small business owners often complain that they are overtaxed.",
+  "t": "Chủ doanh nghiệp nhỏ thường phàn nàn rằng họ bị đánh thuế quá nặng."
+ },
+ {
+  "w": "restrictive",
+  "p": "adj",
+  "i": "/rɪˈstrɪktɪv/",
+  "m": "hạn chế, khắt khe",
+  "e": "Critics say the new rules on street protests are too restrictive.",
+  "t": "Những người phản đối cho rằng quy định mới về biểu tình đường phố quá khắt khe."
+ },
+ {
+  "w": "bylaw",
+  "p": "n",
+  "i": "/ˈbaɪlɔː/",
+  "m": "quy định của chính quyền địa phương",
+  "e": "A local bylaw bans drinking alcohol in public parks.",
+  "t": "Một quy định địa phương cấm uống rượu bia trong công viên."
+ },
+ {
+  "w": "legislator",
+  "p": "n",
+  "i": "/ˈledʒɪsleɪtər/",
+  "m": "nhà lập pháp",
+  "e": "Each legislator voted on the new road safety bill.",
+  "t": "Mỗi nhà lập pháp đã bỏ phiếu cho dự luật an toàn giao thông mới."
+ },
+ {
+  "w": "cross-party",
+  "p": "adj",
+  "i": "/ˌkrɔːs ˈpɑːrti/",
+  "m": "liên đảng, được nhiều đảng ủng hộ",
+  "e": "The plan to tackle child poverty has cross-party support.",
+  "t": "Kế hoạch giải quyết nghèo đói ở trẻ em được nhiều đảng ủng hộ."
+ },
+ {
+  "w": "well-intentioned",
+  "p": "adj",
+  "i": "/ˌwel ɪnˈtenʃənd/",
+  "m": "có ý tốt, xuất phát từ thiện chí",
+  "e": "The ban was well-intentioned but very difficult to enforce.",
+  "t": "Lệnh cấm xuất phát từ ý tốt nhưng rất khó thực thi."
+ },
+ {
+  "w": "far-sighted",
+  "p": "adj",
+  "i": "/ˌfɑːr ˈsaɪtɪd/",
+  "m": "có tầm nhìn xa",
+  "e": "The country needs far-sighted leaders who plan for future generations.",
+  "t": "Đất nước cần những nhà lãnh đạo có tầm nhìn xa, biết lo cho thế hệ sau."
+ },
+ {
+  "w": "forward-looking",
+  "p": "adj",
+  "i": "/ˌfɔːrwərd ˈlʊkɪŋ/",
+  "m": "hướng tới tương lai",
+  "e": "The minister promised a forward-looking strategy for public transport.",
+  "t": "Bộ trưởng hứa một chiến lược hướng tới tương lai cho giao thông công cộng."
+ },
+ {
+  "w": "unpopular",
+  "p": "adj",
+  "i": "/ʌnˈpɑːpjələr/",
+  "m": "không được lòng dân",
+  "e": "Raising fuel taxes is always unpopular with voters.",
+  "t": "Tăng thuế nhiên liệu luôn không được lòng cử tri."
+ },
+ {
+  "w": "justifiable",
+  "p": "adj",
+  "i": "/ˌdʒʌstɪˈfaɪəbəl/",
+  "m": "chính đáng, có thể biện minh",
+  "e": "Is spending money on space research justifiable when people are poor?",
+  "t": "Chi tiền cho nghiên cứu vũ trụ có chính đáng không khi người dân còn nghèo?"
+ },
+ {
+  "w": "wastage",
+  "p": "n",
+  "i": "/ˈweɪstɪdʒ/",
+  "m": "sự lãng phí, hao hụt",
+  "e": "An audit revealed huge wastage in the road-building budget.",
+  "t": "Một cuộc kiểm toán phát hiện sự lãng phí lớn trong ngân sách làm đường."
+ },
+ {
+  "w": "untaxed",
+  "p": "adj",
+  "i": "/ʌnˈtækst/",
+  "m": "không bị đánh thuế",
+  "e": "Much of the income from online sales remains untaxed.",
+  "t": "Phần lớn thu nhập từ bán hàng trực tuyến vẫn chưa bị đánh thuế."
+ },
+ {
+  "w": "lottery-funded",
+  "p": "adj",
+  "i": "/ˈlɑːtəri ˌfʌndɪd/",
+  "m": "được tài trợ từ tiền xổ số",
+  "e": "The new sports center in town is entirely lottery-funded.",
+  "t": "Trung tâm thể thao mới trong thị trấn hoàn toàn được tài trợ từ tiền xổ số."
+ },
+ {
+  "w": "state-subsidized",
+  "p": "adj",
+  "i": "/ˌsteɪt ˈsʌbsədaɪzd/",
+  "m": "được nhà nước trợ giá",
+  "e": "Cheap state-subsidized bus fares help pensioners stay active.",
+  "t": "Giá vé xe buýt rẻ được nhà nước trợ giá giúp người hưu trí năng động hơn."
+ },
+ {
+  "w": "one-stop",
+  "p": "adj",
+  "i": "/ˌwʌn ˈstɑːp/",
+  "m": "(dịch vụ) một cửa",
+  "e": "The new one-stop office lets residents renew documents in minutes.",
+  "t": "Văn phòng một cửa mới giúp cư dân gia hạn giấy tờ chỉ trong vài phút."
+ },
+ {
+  "w": "advisory",
+  "p": "adj",
+  "i": "/ədˈvaɪzəri/",
+  "m": "tư vấn, cố vấn",
+  "e": "An advisory panel of doctors recommended the sugar tax.",
+  "t": "Một hội đồng tư vấn gồm các bác sĩ đã đề xuất thuế đường."
+ },
+ {
+  "w": "shake-up",
+  "p": "n",
+  "i": "/ˈʃeɪk ˌʌp/",
+  "m": "cuộc cải tổ mạnh",
+  "e": "The prime minister announced a major shake-up of the tax system.",
+  "t": "Thủ tướng công bố một cuộc cải tổ lớn hệ thống thuế."
+ },
+ {
+  "w": "cost-benefit",
+  "p": "adj",
+  "i": "/ˌkɔːst ˈbenɪfɪt/",
+  "m": "(phân tích) chi phí và lợi ích",
+  "e": "A cost-benefit analysis showed the bridge was worth building.",
+  "t": "Phân tích chi phí và lợi ích cho thấy cây cầu đáng được xây."
+ },
+ {
+  "w": "enforcer",
+  "p": "n",
+  "i": "/ɪnˈfɔːrsər/",
+  "m": "cơ quan, người thực thi",
+  "e": "The agency acts as the main enforcer of food safety rules.",
+  "t": "Cơ quan này đóng vai trò thực thi chính các quy định an toàn thực phẩm."
+ },
+ {
+  "w": "community-led",
+  "p": "adj",
+  "i": "/kəˈmjuːnəti ˌled/",
+  "m": "do cộng đồng dẫn dắt",
+  "e": "The council supports community-led projects to clean up local rivers.",
+  "t": "Hội đồng hỗ trợ các dự án do cộng đồng dẫn dắt nhằm làm sạch sông địa phương."
+ },
+ {
+  "w": "quick-fix",
+  "p": "adj",
+  "i": "/ˌkwɪk ˈfɪks/",
+  "m": "chữa cháy, tạm thời",
+  "e": "Experts warn that quick-fix solutions will not solve the housing crisis.",
+  "t": "Các chuyên gia cảnh báo giải pháp chữa cháy sẽ không giải quyết được khủng hoảng nhà ở."
+ },
+ {
+  "w": "openness",
+  "p": "n",
+  "i": "/ˈoʊpənnəs/",
+  "m": "sự cởi mở, công khai",
+  "e": "Voters expect greater openness about how decisions are made.",
+  "t": "Cử tri mong đợi sự công khai hơn về cách các quyết định được đưa ra."
+ },
+ {
+  "w": "secrecy",
+  "p": "n",
+  "i": "/ˈsiːkrəsi/",
+  "m": "sự bí mật, giữ kín",
+  "e": "The deal was negotiated in complete secrecy, angering many citizens.",
+  "t": "Thỏa thuận được đàm phán hoàn toàn bí mật, khiến nhiều người dân tức giận."
+ },
+ {
+  "w": "beneficiary",
+  "p": "n",
+  "i": "/ˌbenɪˈfɪʃieri/",
+  "m": "người được hưởng lợi",
+  "e": "Each beneficiary of the scheme receives a monthly payment.",
+  "t": "Mỗi người hưởng lợi từ chương trình nhận một khoản tiền hằng tháng."
+ },
+ {
+  "w": "privately",
+  "p": "adv",
+  "i": "/ˈpraɪvətli/",
+  "m": "bởi tư nhân",
+  "e": "Should prisons be run privately or by the state?",
+  "t": "Nhà tù nên do tư nhân hay nhà nước điều hành?"
+ },
+ {
+  "w": "inaction",
+  "p": "n",
+  "i": "/ɪnˈækʃən/",
+  "m": "sự không hành động, thờ ơ",
+  "e": "Protesters blamed government inaction for the rising cost of housing.",
+  "t": "Người biểu tình đổ lỗi cho sự thờ ơ của chính phủ khiến giá nhà tăng."
+ },
+ {
+  "w": "out-of-touch",
+  "p": "adj",
+  "i": "/ˌaʊt əv ˈtʌtʃ/",
+  "m": "xa rời thực tế",
+  "e": "Young voters are tired of out-of-touch politicians in the capital.",
+  "t": "Cử tri trẻ đã chán những chính trị gia xa rời thực tế ở thủ đô."
+ },
+ {
+  "w": "illegitimate",
+  "p": "adj",
+  "i": "/ˌɪlɪˈdʒɪtəmət/",
+  "m": "không chính danh, không hợp pháp",
+  "e": "Protesters called the election result illegitimate.",
+  "t": "Người biểu tình gọi kết quả bầu cử là không chính danh."
+ },
+ {
+  "w": "statewide",
+  "p": "adj",
+  "i": "/ˌsteɪtˈwaɪd/",
+  "m": "trên toàn bang",
+  "e": "A statewide ban on smoking in restaurants takes effect today.",
+  "t": "Lệnh cấm hút thuốc trong nhà hàng trên toàn bang có hiệu lực từ hôm nay."
+ },
+ {
+  "w": "vote-winning",
+  "p": "adj",
+  "i": "/ˈvoʊt ˌwɪnɪŋ/",
+  "m": "để lấy phiếu, lấy lòng cử tri",
+  "e": "Cutting income tax is a classic vote-winning promise.",
+  "t": "Giảm thuế thu nhập là lời hứa lấy lòng cử tri kinh điển."
+ },
+ {
+  "w": "government-imposed",
+  "p": "adj",
+  "i": "/ˌɡʌvərnmənt ɪmˈpoʊzd/",
+  "m": "do chính phủ áp đặt",
+  "e": "Many farmers oppose government-imposed limits on water use.",
+  "t": "Nhiều nông dân phản đối giới hạn sử dụng nước do chính phủ áp đặt."
+ },
+ {
+  "w": "government funding",
+  "p": "n",
+  "i": "/ˈɡʌvərnmənt ˌfʌndɪŋ/",
+  "m": "kinh phí từ chính phủ",
+  "e": "The theater would close without government funding.",
+  "t": "Nhà hát sẽ phải đóng cửa nếu không có kinh phí từ chính phủ."
+ },
+ {
+  "w": "budget cuts",
+  "p": "n",
+  "i": "/ˈbʌdʒɪt ˌkʌts/",
+  "m": "sự cắt giảm ngân sách",
+  "e": "Libraries have closed across the country because of budget cuts.",
+  "t": "Các thư viện trên cả nước đã đóng cửa vì cắt giảm ngân sách."
+ },
+ {
+  "w": "public money",
+  "p": "n",
+  "i": "/ˌpʌblɪk ˈmʌni/",
+  "m": "tiền công, tiền ngân sách",
+  "e": "Wasting public money on unused buildings angers taxpayers.",
+  "t": "Lãng phí tiền công vào những tòa nhà bỏ không khiến người đóng thuế phẫn nộ."
+ },
+ {
+  "w": "tax cut",
+  "p": "n",
+  "i": "/ˈtæks ˌkʌt/",
+  "m": "sự giảm thuế",
+  "e": "The government promised a tax cut for low-income families.",
+  "t": "Chính phủ hứa giảm thuế cho các gia đình thu nhập thấp."
+ },
+ {
+  "w": "tax rise",
+  "p": "n",
+  "i": "/ˈtæks ˌraɪz/",
+  "m": "sự tăng thuế",
+  "e": "A tax rise on cigarettes is meant to discourage smoking.",
+  "t": "Việc tăng thuế thuốc lá nhằm hạn chế hút thuốc."
+ },
+ {
+  "w": "wealth tax",
+  "p": "n",
+  "i": "/ˈwelθ ˌtæks/",
+  "m": "thuế tài sản đánh vào người giàu",
+  "e": "Supporters argue a wealth tax would reduce inequality.",
+  "t": "Những người ủng hộ cho rằng thuế tài sản sẽ giảm bất bình đẳng."
+ },
+ {
+  "w": "sales tax",
+  "p": "n",
+  "i": "/ˈseɪlz ˌtæks/",
+  "m": "thuế bán hàng",
+  "e": "A higher sales tax hits poorer shoppers the hardest.",
+  "t": "Thuế bán hàng cao hơn tác động nặng nhất đến người mua nghèo."
+ },
+ {
+  "w": "tax relief",
+  "p": "n",
+  "i": "/ˈtæks rɪˌliːf/",
+  "m": "sự giảm, miễn thuế",
+  "e": "Couples can claim tax relief on childcare costs.",
+  "t": "Các cặp vợ chồng có thể xin giảm thuế cho chi phí trông trẻ."
+ },
+ {
+  "w": "child benefit",
+  "p": "n",
+  "i": "/ˈtʃaɪld ˌbenɪfɪt/",
+  "m": "trợ cấp nuôi con",
+  "e": "Parents receive child benefit until their children finish school.",
+  "t": "Cha mẹ nhận trợ cấp nuôi con cho đến khi con học xong phổ thông."
+ },
+ {
+  "w": "health warning",
+  "p": "n",
+  "i": "/ˈhelθ ˌwɔːrnɪŋ/",
+  "m": "lời cảnh báo sức khỏe",
+  "e": "Every cigarette packet must carry a large health warning.",
+  "t": "Mọi bao thuốc lá phải in lời cảnh báo sức khỏe cỡ lớn."
+ },
+ {
+  "w": "speed camera",
+  "p": "n",
+  "i": "/ˈspiːd ˌkæmərə/",
+  "m": "camera phạt tốc độ",
+  "e": "A new speed camera has been installed outside the school.",
+  "t": "Một camera phạt tốc độ mới đã được lắp trước cổng trường."
+ },
+ {
+  "w": "compulsory voting",
+  "p": "n",
+  "i": "/kəmˌpʌlsəri ˈvoʊtɪŋ/",
+  "m": "chế độ bỏ phiếu bắt buộc",
+  "e": "Some countries use compulsory voting to increase turnout.",
+  "t": "Một số nước áp dụng bỏ phiếu bắt buộc để tăng tỷ lệ đi bầu."
+ },
+ {
+  "w": "public servant",
+  "p": "n",
+  "i": "/ˌpʌblɪk ˈsɝːvənt/",
+  "m": "công chức, người phục vụ công",
+  "e": "A good public servant puts citizens before personal interest.",
+  "t": "Một công chức tốt đặt người dân lên trên lợi ích cá nhân."
+ },
+ {
+  "w": "outright ban",
+  "p": "n",
+  "i": "/ˌaʊtraɪt ˈbæn/",
+  "m": "lệnh cấm hoàn toàn",
+  "e": "Campaigners want an outright ban on plastic bags.",
+  "t": "Các nhà vận động muốn có lệnh cấm hoàn toàn túi ni lông."
  }
 ]

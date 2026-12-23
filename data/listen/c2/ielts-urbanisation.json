@@ -306,5 +306,64 @@
     "m": "bổ trợ, bổ sung"
    }
   ]
+ },
+ {
+  "title": "Debate: Should Cities Cap Student Lets in Historic Streets?",
+  "vi": "Tranh luận: Có nên giới hạn nhà cho sinh viên thuê ở phố cổ?",
+  "type": "debate",
+  "sp": [
+   {
+    "n": "Tuan",
+    "g": "m"
+   },
+   {
+    "n": "Hannah",
+    "g": "f"
+   }
+  ],
+  "text": "A: Near the university, every second terraced house in the old quarter is now a shared student let. The council should cap such properties on any street. On this scale, [studentification] hollows out a neighbourhood. The bakery and the primary school close, and for four months a year the streets are deserted. B: A cap merely displaces demand. A [burgeoning] student population has to live somewhere, and if it's squeezed out of the centre it'll spill into cheaper districts where families are already [rent-burdened]. A: So universities should build proper halls, rather than landlords carving family homes into bedsits. Unchecked [subdivision] also scars the [townscape], paving front gardens for bins and swapping period windows for plastic. B: Many of those houses had fallen into [dilapidation] before students arrived, and student rents paid for their restoration. Students also bring spending, volunteering and a certain energy. A: They bring late-night noise too. Complaints about [incivility] have tripled in five years. B: Noise is a policing matter. A cap targets a group rather than a behaviour. If the real problem is [overconcentration], spread new housing across the city instead of fencing young people out of its historic core. A: Which is, in effect, a cap by another name.",
+  "tr": "A: Gần trường đại học, cứ hai căn nhà liền kề ở khu phố cổ thì có một căn giờ là nhà cho sinh viên thuê chung. Chính quyền nên giới hạn số căn như vậy trên mỗi con phố. Ở quy mô này, hiện tượng sinh viên tràn vào khu dân cư đang khoét rỗng cả một khu phố. Tiệm bánh và trường tiểu học đóng cửa, và bốn tháng mỗi năm đường phố vắng tanh. B: Giới hạn chỉ đẩy nhu cầu đi nơi khác. Một lượng sinh viên đang tăng nhanh thì phải sống ở đâu đó, và nếu bị đẩy khỏi trung tâm, họ sẽ tràn sang những quận rẻ hơn, nơi các gia đình vốn đã oằn mình vì tiền thuê nhà. A: Vậy thì các trường đại học nên xây ký túc xá đàng hoàng, thay vì để chủ nhà chia nhỏ nhà của các gia đình thành phòng trọ. Việc chia nhỏ nhà không kiểm soát còn làm xấu cảnh quan đô thị, lát kín vườn trước nhà để đặt thùng rác và thay cửa sổ cổ bằng cửa nhựa. B: Nhiều căn nhà trong số đó đã xuống cấp trước khi sinh viên đến, và chính tiền thuê của sinh viên đã chi trả cho việc tu sửa. Sinh viên còn mang đến chi tiêu, hoạt động tình nguyện và một nguồn sinh khí nhất định. A: Họ cũng mang đến tiếng ồn đêm khuya. Số lời phàn nàn về sự thiếu văn minh đã tăng gấp ba trong năm năm. B: Tiếng ồn là chuyện của cảnh sát. Giới hạn như vậy nhắm vào một nhóm người chứ không phải một hành vi. Nếu vấn đề thực sự là sự tập trung quá mức, hãy phân bổ nhà ở mới khắp thành phố thay vì rào chắn người trẻ khỏi khu lõi lịch sử. A: Mà thực chất đó cũng là một kiểu giới hạn dưới tên gọi khác.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˌstuːdəntɪfɪˈkeɪʃən/",
+    "m": "sinh viên tràn vào khu dân cư"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈbɝːdʒənɪŋ/",
+    "m": "đang phát triển nhanh"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈrent ˌbɝːdənd/",
+    "m": "oằn mình vì tiền thuê nhà"
+   },
+   {
+    "p": "n",
+    "i": "/ˈsʌbdɪˌvɪʒən/",
+    "m": "việc chia nhỏ nhà thành phòng trọ"
+   },
+   {
+    "p": "n",
+    "i": "/ˈtaʊnskeɪp/",
+    "m": "cảnh quan đô thị"
+   },
+   {
+    "p": "n",
+    "i": "/dɪˌlæpɪˈdeɪʃən/",
+    "m": "tình trạng xuống cấp, đổ nát"
+   },
+   {
+    "p": "n",
+    "i": "/ˌɪnsəˈvɪləti/",
+    "m": "sự thiếu văn minh, khiếm nhã"
+   },
+   {
+    "p": "n",
+    "i": "/ˌoʊvərˌkɑːnsənˈtreɪʃən/",
+    "m": "sự tập trung quá mức"
+   }
+  ]
  }
 ]

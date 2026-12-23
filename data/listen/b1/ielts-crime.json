@@ -282,5 +282,49 @@
     "m": "kỹ thuật viên"
    }
   ]
+ },
+ {
+  "title": "Brighter Streets, Safer Lanes",
+  "vi": "Phố sáng hơn, hẻm an toàn hơn",
+  "type": "documentary",
+  "text": "It is nine o'clock at night in a narrow lane in Da Nang. Two years ago, residents say this street felt dark and [unsafe]. Bags were stolen from motorbikes, and there were several [break-ins] every month. Then the city replaced the old yellow lamps with bright white ones. Now look. Children are playing badminton, and older neighbours are chatting outside their homes. So, did the new street [lighting] reduce crime? According to local police, reports of [theft] here fell by about a third in the first year. Researchers give two main reasons. First, [criminals] do not like to be seen, so a bright street makes them feel watched. Second, when more people spend time outside, there are more eyes on the street, and anyone [suspicious] is noticed quickly. However, experts warn that lights alone are not enough. Next, we will see how [security] cameras and local groups can help.",
+  "tr": "Bây giờ là chín giờ tối tại một con hẻm nhỏ ở Đà Nẵng. Người dân kể rằng hai năm trước, con phố này tối tăm và không an toàn. Túi xách bị trộm khỏi xe máy, và tháng nào cũng có vài vụ đột nhập. Rồi thành phố thay những chiếc đèn vàng cũ bằng đèn trắng sáng. Giờ hãy nhìn xem. Trẻ em đang chơi cầu lông, còn những người hàng xóm lớn tuổi đang trò chuyện trước nhà. Vậy hệ thống đèn đường mới có làm giảm tội phạm không? Theo công an địa phương, số vụ trộm cắp được báo cáo ở đây đã giảm khoảng một phần ba trong năm đầu tiên. Các nhà nghiên cứu đưa ra hai lý do chính. Thứ nhất, kẻ phạm tội không muốn bị nhìn thấy, nên một con phố sáng sủa khiến chúng cảm thấy bị theo dõi. Thứ hai, khi nhiều người ở ngoài trời hơn, sẽ có nhiều con mắt dõi theo con phố hơn, và bất kỳ ai khả nghi cũng bị phát hiện nhanh chóng. Tuy nhiên, các chuyên gia cảnh báo rằng chỉ có đèn thôi là chưa đủ. Tiếp theo, chúng ta sẽ xem camera an ninh và các nhóm dân phố có thể giúp ích như thế nào.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ʌnˈseɪf/",
+    "m": "không an toàn"
+   },
+   {
+    "p": "n",
+    "i": "/ˈbreɪkˌɪnz/",
+    "m": "vụ đột nhập"
+   },
+   {
+    "p": "n",
+    "i": "/ˈlaɪtɪŋ/",
+    "m": "hệ thống chiếu sáng"
+   },
+   {
+    "p": "n",
+    "i": "/θɛft/",
+    "m": "sự trộm cắp"
+   },
+   {
+    "p": "n",
+    "i": "/ˈkrɪmənəlz/",
+    "m": "kẻ phạm tội"
+   },
+   {
+    "p": "adj",
+    "i": "/səˈspɪʃəs/",
+    "m": "khả nghi, đáng ngờ"
+   },
+   {
+    "p": "n",
+    "i": "/sɪˈkjʊrəti/",
+    "m": "an ninh"
+   }
+  ]
  }
 ]

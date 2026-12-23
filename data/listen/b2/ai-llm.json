@@ -125,5 +125,54 @@
     "m": "kiểm chứng"
    }
   ]
+ },
+ {
+  "title": "Vlog: My Cooking Channel Learns to Speak English",
+  "vi": "Vlog: Kênh nấu ăn của tôi học nói tiếng Anh",
+  "type": "vlog",
+  "text": "Hi everyone, it's Thao, and welcome back to my kitchen! Today's video is a bit different. Lots of you watch from abroad, so I'm testing a new tool that does automatic [dubbing]. I upload a video in Vietnamese, and it creates an English version in a voice that sounds just like mine. Let's watch the first try together. Okay, the voice is honestly quite [convincing], and the [lip-sync] is better than I expected. My mouth actually matches the words! But wait, listen to this bit. I said fish sauce, and somehow it became complete [gibberish]. Even worse, it added a [made-up] ingredient that I never mentioned! So, lesson one: never trust a [machine-translated] recipe without checking it. Now I'm going to [re-prompt] the tool with a short list of cooking terms and run it again. If it still sounds strange, my cousin in Melbourne has promised to check the script. Comment below if you want me to [auto-translate] my older videos too!",
+  "tr": "Chào mọi người, Thảo đây, chào mừng các bạn trở lại căn bếp của mình! Video hôm nay hơi khác một chút. Nhiều bạn xem từ nước ngoài, nên mình đang thử một công cụ mới có thể lồng tiếng tự động. Mình tải lên một video tiếng Việt, và nó tạo ra một phiên bản tiếng Anh bằng một giọng nói nghe y hệt giọng mình. Cùng xem lần thử đầu tiên nhé. Được rồi, thật lòng mà nói giọng nói khá giống thật, và phần khớp khẩu hình tốt hơn mình nghĩ. Miệng mình thật sự khớp với lời nói luôn! Nhưng khoan, nghe đoạn này đi. Mình nói nước mắm, vậy mà không hiểu sao nó biến thành một tràng vô nghĩa. Tệ hơn nữa, nó còn thêm vào một nguyên liệu bịa ra mà mình chưa từng nhắc đến! Vậy bài học thứ nhất: đừng bao giờ tin một công thức được dịch bằng máy mà không kiểm tra lại. Bây giờ mình sẽ gửi lại câu lệnh cho công cụ kèm một danh sách ngắn các thuật ngữ nấu ăn rồi chạy lại. Nếu nghe vẫn lạ, cô em họ của mình ở Melbourne đã hứa sẽ kiểm tra kịch bản. Hãy bình luận bên dưới nếu bạn muốn mình tự động dịch cả những video cũ nữa nhé!",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈdʌbɪŋ/",
+    "m": "lồng tiếng (tự động)"
+   },
+   {
+    "p": "adj",
+    "i": "/kənˈvɪnsɪŋ/",
+    "m": "giống như thật, thuyết phục"
+   },
+   {
+    "p": "n",
+    "i": "/ˈlɪp ˌsɪŋk/",
+    "m": "khớp khẩu hình"
+   },
+   {
+    "p": "n",
+    "i": "/ˈdʒɪbərɪʃ/",
+    "m": "câu chữ vô nghĩa, lộn xộn"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈmeɪd ˌʌp/",
+    "m": "bịa ra, không có thật"
+   },
+   {
+    "p": "adj",
+    "i": "/məˈʃin trænzˌleɪtɪd/",
+    "m": "được dịch bằng máy"
+   },
+   {
+    "p": "v",
+    "i": "/riˈprɑmpt/",
+    "m": "gửi lại câu lệnh (cho mô hình)"
+   },
+   {
+    "p": "v",
+    "i": "/ˌɔtoʊ trænzˈleɪt/",
+    "m": "tự động dịch"
+   }
+  ]
  }
 ]

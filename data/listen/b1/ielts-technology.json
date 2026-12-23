@@ -287,5 +287,44 @@
     "m": "sự xác nhận"
    }
   ]
+ },
+ {
+  "title": "A Week Without Phones in the Hills",
+  "vi": "Một tuần không điện thoại trên đồi",
+  "type": "documentary",
+  "text": "High in the hills outside Da Lat, thirty teenagers are building a fire. When they arrived on Monday, every camper handed in their devices, and they will not get them back until Sunday. For many, this is the first week they have been completely [offline] since childhood. Look at these girls as they cook dinner together. On the first day, they say, they felt bored and nervous. Some even admitted they were a little [addicted] to scrolling. But by day three, things began to change. The camp leader explains that without screens, young people have more [face-to-face] conversations and sleep better. Some studies suggest that heavy screen use can harm our [attention] span. It may also affect our [eyesight] and [posture]. Of course, technology has many advantages, and the campers will soon return to it. The question is how to find a healthy balance.",
+  "tr": "Trên những ngọn đồi cao ngoại ô Đà Lạt, ba mươi thiếu niên đang nhóm lửa. Khi đến nơi vào thứ Hai, mỗi trại sinh đều đã nộp lại thiết bị của mình, và các em sẽ không được nhận lại cho đến Chủ nhật. Với nhiều em, đây là tuần đầu tiên các em hoàn toàn không dùng mạng kể từ thuở nhỏ. Hãy nhìn những cô bé này khi các em cùng nhau nấu bữa tối. Các em kể rằng ngày đầu tiên, các em thấy buồn chán và bồn chồn. Một số em còn thừa nhận mình hơi nghiện lướt điện thoại. Nhưng đến ngày thứ ba, mọi thứ bắt đầu thay đổi. Người phụ trách trại giải thích rằng khi không có màn hình, các bạn trẻ trò chuyện trực tiếp với nhau nhiều hơn và ngủ ngon hơn. Một số nghiên cứu cho thấy việc dùng màn hình quá nhiều có thể làm giảm khả năng tập trung của chúng ta. Nó cũng có thể ảnh hưởng đến thị lực và tư thế. Tất nhiên, công nghệ có nhiều ưu điểm, và các trại sinh sẽ sớm quay lại với nó. Câu hỏi là làm sao tìm được sự cân bằng lành mạnh.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˌɔfˈlaɪn/",
+    "m": "ngoại tuyến, không dùng mạng"
+   },
+   {
+    "p": "adj",
+    "i": "/əˈdɪktɪd/",
+    "m": "nghiện"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌfeɪstəˈfeɪs/",
+    "m": "trực tiếp, mặt đối mặt"
+   },
+   {
+    "p": "n",
+    "i": "/əˈtɛnʃən/",
+    "m": "sự chú ý (attention span)"
+   },
+   {
+    "p": "n",
+    "i": "/ˈaɪˌsaɪt/",
+    "m": "thị lực"
+   },
+   {
+    "p": "n",
+    "i": "/ˈpɑstʃər/",
+    "m": "tư thế (ngồi, đứng)"
+   }
+  ]
  }
 ]

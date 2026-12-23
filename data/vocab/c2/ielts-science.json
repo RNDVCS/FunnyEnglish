@@ -398,5 +398,405 @@
   "m": "hiểu biết khoa học phổ thông",
   "e": "Improving scientific literacy helps citizens resist misleading health claims.",
   "t": "Nâng cao hiểu biết khoa học giúp người dân cưỡng lại những tuyên bố sức khỏe gây hiểu lầm."
+ },
+ {
+  "w": "confounding",
+  "p": "adj",
+  "i": "/kənˈfaʊndɪŋ/",
+  "m": "gây nhiễu (biến số trong nghiên cứu)",
+  "e": "Diet may be a confounding factor in studies linking coffee to longevity.",
+  "t": "Chế độ ăn có thể là yếu tố gây nhiễu trong các nghiên cứu liên hệ cà phê với tuổi thọ."
+ },
+ {
+  "w": "precautionary",
+  "p": "adj",
+  "i": "/prɪˈkɔːʃəneri/",
+  "m": "mang tính phòng ngừa",
+  "e": "Regulators adopted a precautionary approach to releasing engineered mosquitoes.",
+  "t": "Các cơ quan quản lý áp dụng cách tiếp cận phòng ngừa đối với việc thả muỗi biến đổi gen."
+ },
+ {
+  "w": "utilitarianism",
+  "p": "n",
+  "i": "/juːˌtɪlɪˈteriənɪzəm/",
+  "m": "chủ nghĩa vị lợi",
+  "e": "Defenders of animal research often appeal to a crude form of utilitarianism.",
+  "t": "Những người bảo vệ nghiên cứu trên động vật thường viện dẫn một dạng chủ nghĩa vị lợi thô sơ."
+ },
+ {
+  "w": "deontological",
+  "p": "adj",
+  "i": "/ˌdiːɑːntəˈlɑːdʒɪkəl/",
+  "m": "thuộc đạo đức học nghĩa vụ",
+  "e": "A deontological view holds that some experiments are wrong whatever their benefits.",
+  "t": "Quan điểm đạo đức nghĩa vụ cho rằng một số thí nghiệm là sai bất kể lợi ích của chúng."
+ },
+ {
+  "w": "speciesism",
+  "p": "n",
+  "i": "/ˈspiːʃiːzɪzəm/",
+  "m": "sự phân biệt đối xử giữa các loài",
+  "e": "Animal rights activists condemn laboratory testing as a form of speciesism.",
+  "t": "Các nhà hoạt động vì quyền động vật lên án thử nghiệm trong phòng lab là một dạng phân biệt giống loài."
+ },
+ {
+  "w": "nonhuman",
+  "p": "adj",
+  "i": "/nɑːnˈhjuːmən/",
+  "m": "không phải con người",
+  "e": "The use of nonhuman primates in research is increasingly restricted.",
+  "t": "Việc sử dụng linh trưởng không phải người trong nghiên cứu ngày càng bị hạn chế."
+ },
+ {
+  "w": "somatic",
+  "p": "adj",
+  "i": "/soʊˈmætɪk/",
+  "m": "(tế bào) sinh dưỡng, thuộc cơ thể",
+  "e": "Somatic gene therapy affects only the patient, not future generations.",
+  "t": "Liệu pháp gen trên tế bào sinh dưỡng chỉ tác động đến bệnh nhân, không ảnh hưởng thế hệ sau."
+ },
+ {
+  "w": "biopiracy",
+  "p": "n",
+  "i": "/ˌbaɪoʊˈpaɪrəsi/",
+  "m": "nạn chiếm đoạt tài nguyên sinh học",
+  "e": "Indigenous groups accuse drug companies of biopiracy when they patent traditional remedies.",
+  "t": "Các nhóm bản địa cáo buộc công ty dược chiếm đoạt tài nguyên sinh học khi đăng ký bằng sáng chế bài thuốc cổ truyền."
+ },
+ {
+  "w": "patentable",
+  "p": "adj",
+  "i": "/ˈpætəntəbəl/",
+  "m": "có thể được cấp bằng sáng chế",
+  "e": "Courts have ruled that naturally occurring genes are not patentable.",
+  "t": "Tòa án đã phán quyết rằng các gen tự nhiên không thể được cấp bằng sáng chế."
+ },
+ {
+  "w": "preregistration",
+  "p": "n",
+  "i": "/ˌpriːredʒɪˈstreɪʃən/",
+  "m": "việc đăng ký trước đề cương nghiên cứu",
+  "e": "Preregistration of trials makes it harder to hide unfavorable outcomes.",
+  "t": "Việc đăng ký trước các thử nghiệm khiến việc che giấu kết quả bất lợi trở nên khó hơn."
+ },
+ {
+  "w": "grantsmanship",
+  "p": "n",
+  "i": "/ˈɡræntsmənʃɪp/",
+  "m": "kỹ năng xin tài trợ nghiên cứu",
+  "e": "Success in modern science depends as much on grantsmanship as on talent.",
+  "t": "Thành công trong khoa học hiện đại phụ thuộc vào kỹ năng xin tài trợ không kém tài năng."
+ },
+ {
+  "w": "underpowered",
+  "p": "adj",
+  "i": "/ˌʌndɚˈpaʊɚd/",
+  "m": "(nghiên cứu) cỡ mẫu quá nhỏ",
+  "e": "Many underpowered studies produce exaggerated and unreliable effects.",
+  "t": "Nhiều nghiên cứu có cỡ mẫu quá nhỏ cho ra những hiệu ứng phóng đại và thiếu tin cậy."
+ },
+ {
+  "w": "spacefaring",
+  "p": "adj",
+  "i": "/ˈspeɪsˌferɪŋ/",
+  "m": "có năng lực du hành vũ trụ",
+  "e": "The number of spacefaring nations has grown rapidly this century.",
+  "t": "Số quốc gia có năng lực du hành vũ trụ đã tăng nhanh trong thế kỷ này."
+ },
+ {
+  "w": "megaconstellation",
+  "p": "n",
+  "i": "/ˌmeɡəˌkɑːnstəˈleɪʃən/",
+  "m": "chòm vệ tinh khổng lồ",
+  "e": "Astronomers fear that satellite megaconstellations will spoil views of the night sky.",
+  "t": "Các nhà thiên văn lo ngại các chòm vệ tinh khổng lồ sẽ làm hỏng tầm quan sát bầu trời đêm."
+ },
+ {
+  "w": "popularizer",
+  "p": "n",
+  "i": "/ˈpɑːpjələraɪzɚ/",
+  "m": "người phổ biến tri thức khoa học",
+  "e": "Gifted popularizers can make cosmology thrilling for teenage audiences.",
+  "t": "Những người phổ biến khoa học tài năng có thể khiến vũ trụ học trở nên hấp dẫn với khán giả tuổi teen."
+ },
+ {
+  "w": "path-breaking",
+  "p": "adj",
+  "i": "/ˈpæθˌbreɪkɪŋ/",
+  "m": "mở đường, đột phá",
+  "e": "Her path-breaking work on viruses transformed vaccine development.",
+  "t": "Công trình mở đường của bà về virus đã thay đổi việc phát triển vắc xin."
+ },
+ {
+  "w": "ring-fenced",
+  "p": "adj",
+  "i": "/ˈrɪŋfenst/",
+  "m": "được bảo vệ riêng, không bị cắt giảm",
+  "e": "Campaigners want science budgets ring-fenced from future spending cuts.",
+  "t": "Các nhà vận động muốn ngân sách khoa học được bảo vệ khỏi những đợt cắt giảm chi tiêu sau này."
+ },
+ {
+  "w": "blinded",
+  "p": "adj",
+  "i": "/ˈblaɪndɪd/",
+  "m": "(thử nghiệm) giấu thông tin điều trị",
+  "e": "In a blinded trial, patients do not know which treatment they receive.",
+  "t": "Trong thử nghiệm giấu thông tin, bệnh nhân không biết mình nhận phương pháp điều trị nào."
+ },
+ {
+  "w": "generalizable",
+  "p": "adj",
+  "i": "/ˈdʒenərəlaɪzəbəl/",
+  "m": "có thể khái quát hóa",
+  "e": "Findings from a single village may not be generalizable to whole nations.",
+  "t": "Kết quả từ một ngôi làng có thể không khái quát được cho cả một quốc gia."
+ },
+ {
+  "w": "p-hacking",
+  "p": "n",
+  "i": "/ˈpiːˌhækɪŋ/",
+  "m": "thao túng thống kê để có kết quả đẹp",
+  "e": "P-hacking allows researchers to find significant results almost anywhere.",
+  "t": "Thao túng thống kê cho phép nhà nghiên cứu tìm ra kết quả có ý nghĩa ở hầu như bất cứ đâu."
+ },
+ {
+  "w": "organoid",
+  "p": "n",
+  "i": "/ˈɔːrɡənɔɪd/",
+  "m": "cơ quan thu nhỏ nuôi cấy trong lab",
+  "e": "Brain organoids grown in labs raise unsettling questions about consciousness.",
+  "t": "Những bộ não thu nhỏ nuôi cấy trong phòng thí nghiệm đặt ra câu hỏi đáng lo ngại về ý thức."
+ },
+ {
+  "w": "chimera",
+  "p": "n",
+  "i": "/kaɪˈmɪrə/",
+  "m": "sinh vật khảm lai giữa các loài",
+  "e": "Creating human and animal chimeras for organ transplants divides ethicists.",
+  "t": "Việc tạo ra sinh vật khảm giữa người và động vật để ghép tạng khiến giới đạo đức học chia rẽ."
+ },
+ {
+  "w": "xenotransplantation",
+  "p": "n",
+  "i": "/ˌzenoʊˌtrænsplænˈteɪʃən/",
+  "m": "cấy ghép tạng dị loài",
+  "e": "Xenotransplantation using pig hearts could ease the shortage of donor organs.",
+  "t": "Cấy ghép dị loài bằng tim lợn có thể giảm bớt tình trạng thiếu tạng hiến."
+ },
+ {
+  "w": "biobank",
+  "p": "n",
+  "i": "/ˈbaɪoʊbæŋk/",
+  "m": "ngân hàng mẫu sinh học",
+  "e": "Volunteers donate blood samples to a national biobank for future research.",
+  "t": "Tình nguyện viên hiến mẫu máu cho ngân hàng sinh học quốc gia phục vụ nghiên cứu sau này."
+ },
+ {
+  "w": "cryonics",
+  "p": "n",
+  "i": "/kraɪˈɑːnɪks/",
+  "m": "thuật đông lạnh cơ thể chờ hồi sinh",
+  "e": "Most scientists regard cryonics as an expensive gamble with little evidence.",
+  "t": "Phần lớn nhà khoa học coi thuật đông lạnh chờ hồi sinh là canh bạc tốn kém ít bằng chứng."
+ },
+ {
+  "w": "amoral",
+  "p": "adj",
+  "i": "/eɪˈmɔːrəl/",
+  "m": "phi đạo đức, không phân biệt đúng sai",
+  "e": "Science itself is amoral, so responsibility lies with those who use it.",
+  "t": "Bản thân khoa học không mang tính đạo đức, nên trách nhiệm thuộc về người sử dụng nó."
+ },
+ {
+  "w": "repugnant",
+  "p": "adj",
+  "i": "/rɪˈpʌɡnənt/",
+  "m": "đáng ghê tởm",
+  "e": "Many find the idea of selecting embryos for intelligence morally repugnant.",
+  "t": "Nhiều người thấy ý tưởng chọn phôi theo trí thông minh là đáng ghê tởm về mặt đạo đức."
+ },
+ {
+  "w": "sanctity",
+  "p": "n",
+  "i": "/ˈsæŋktəti/",
+  "m": "tính thiêng liêng",
+  "e": "Religious critics invoke the sanctity of life to oppose embryo research.",
+  "t": "Các nhà phê bình tôn giáo viện dẫn tính thiêng liêng của sự sống để phản đối nghiên cứu phôi."
+ },
+ {
+  "w": "heretic",
+  "p": "n",
+  "i": "/ˈherətɪk/",
+  "m": "kẻ dị giáo, người đi ngược số đông",
+  "e": "Scientists who challenged the consensus were once dismissed as heretics.",
+  "t": "Những nhà khoa học thách thức quan điểm chung từng bị gạt đi như kẻ dị giáo."
+ },
+ {
+  "w": "scientism",
+  "p": "n",
+  "i": "/ˈsaɪəntɪzəm/",
+  "m": "chủ nghĩa duy khoa học",
+  "e": "Critics of scientism argue that science cannot answer every moral question.",
+  "t": "Những người phê phán chủ nghĩa duy khoa học cho rằng khoa học không thể trả lời mọi câu hỏi đạo đức."
+ },
+ {
+  "w": "anti-intellectual",
+  "p": "adj",
+  "i": "/ˌæntiˌɪntəˈlektʃuəl/",
+  "m": "bài trí thức",
+  "e": "A growing anti-intellectual mood fuels public suspicion of experts.",
+  "t": "Tâm lý bài trí thức ngày càng tăng làm gia tăng sự nghi ngờ của công chúng với chuyên gia."
+ },
+ {
+  "w": "earthbound",
+  "p": "adj",
+  "i": "/ˈɝːθbaʊnd/",
+  "m": "thuộc về trái đất, trên mặt đất",
+  "e": "Critics say the money would be better spent solving earthbound problems.",
+  "t": "Giới phê bình nói rằng số tiền ấy nên dùng để giải quyết các vấn đề trên trái đất thì tốt hơn."
+ },
+ {
+  "w": "fetal",
+  "p": "adj",
+  "i": "/ˈfiːtəl/",
+  "m": "thuộc bào thai",
+  "e": "Research on fetal tissue is tightly regulated in many countries.",
+  "t": "Nghiên cứu trên mô bào thai bị quản lý chặt chẽ ở nhiều quốc gia."
+ },
+ {
+  "w": "probabilistic",
+  "p": "adj",
+  "i": "/ˌprɑːbəbəˈlɪstɪk/",
+  "m": "mang tính xác suất",
+  "e": "Scientific forecasts are probabilistic, a point the public often misunderstands.",
+  "t": "Các dự báo khoa học mang tính xác suất, điều mà công chúng thường hiểu sai."
+ },
+ {
+  "w": "overclaim",
+  "p": "v",
+  "i": "/ˌoʊvɚˈkleɪm/",
+  "m": "tuyên bố vượt quá bằng chứng",
+  "e": "Press releases often overclaim what a small study has actually shown.",
+  "t": "Thông cáo báo chí thường tuyên bố vượt quá những gì một nghiên cứu nhỏ thực sự chứng minh."
+ },
+ {
+  "w": "warranted",
+  "p": "adj",
+  "i": "/ˈwɔːrəntɪd/",
+  "m": "có cơ sở, chính đáng",
+  "e": "Some skepticism about industry-funded research is entirely warranted.",
+  "t": "Một chút hoài nghi về nghiên cứu do doanh nghiệp tài trợ là hoàn toàn chính đáng."
+ },
+ {
+  "w": "publication bias",
+  "p": "n",
+  "i": "/ˌpʌblɪˈkeɪʃən ˌbaɪəs/",
+  "m": "thiên lệch trong xuất bản",
+  "e": "Publication bias means positive results are far more likely to be printed.",
+  "t": "Thiên lệch xuất bản khiến các kết quả tích cực có khả năng được đăng hơn hẳn."
+ },
+ {
+  "w": "selective reporting",
+  "p": "n",
+  "i": "/sɪˌlektɪv rɪˈpɔːrtɪŋ/",
+  "m": "sự báo cáo có chọn lọc",
+  "e": "Selective reporting of outcomes can make an ineffective drug look promising.",
+  "t": "Báo cáo kết quả có chọn lọc có thể khiến một loại thuốc kém hiệu quả trông đầy hứa hẹn."
+ },
+ {
+  "w": "null result",
+  "p": "n",
+  "i": "/ˌnʌl rɪˈzʌlt/",
+  "m": "kết quả không cho thấy hiệu ứng",
+  "e": "A null result still tells other researchers what does not work.",
+  "t": "Một kết quả không cho thấy hiệu ứng vẫn cho các nhà nghiên cứu khác biết điều gì không hiệu quả."
+ },
+ {
+  "w": "impact factor",
+  "p": "n",
+  "i": "/ˈɪmpækt ˌfæktɚ/",
+  "m": "chỉ số ảnh hưởng của tạp chí",
+  "e": "Young researchers feel pressure to publish in journals with a high impact factor.",
+  "t": "Các nhà nghiên cứu trẻ chịu áp lực phải đăng bài trên tạp chí có chỉ số ảnh hưởng cao."
+ },
+ {
+  "w": "data manipulation",
+  "p": "n",
+  "i": "/ˈdeɪtə məˌnɪpjəˈleɪʃən/",
+  "m": "sự thao túng dữ liệu",
+  "e": "An investigation uncovered years of data manipulation in the cancer laboratory.",
+  "t": "Một cuộc điều tra đã phát hiện nhiều năm thao túng dữ liệu tại phòng thí nghiệm ung thư."
+ },
+ {
+  "w": "synthetic biology",
+  "p": "n",
+  "i": "/sɪnˌθetɪk baɪˈɑːlədʒi/",
+  "m": "sinh học tổng hợp",
+  "e": "Synthetic biology could produce fuels and medicines from engineered microbes.",
+  "t": "Sinh học tổng hợp có thể tạo ra nhiên liệu và thuốc từ vi sinh vật được biến đổi."
+ },
+ {
+  "w": "cognitive enhancement",
+  "p": "n",
+  "i": "/ˌkɑːɡnətɪv ɪnˈhænsmənt/",
+  "m": "sự tăng cường năng lực nhận thức",
+  "e": "Students using drugs for cognitive enhancement raise difficult questions of fairness.",
+  "t": "Sinh viên dùng thuốc để tăng cường nhận thức đặt ra những câu hỏi khó về sự công bằng."
+ },
+ {
+  "w": "open science",
+  "p": "n",
+  "i": "/ˌoʊpən ˈsaɪəns/",
+  "m": "khoa học mở",
+  "e": "Advocates of open science want data and papers freely available to all.",
+  "t": "Những người ủng hộ khoa học mở muốn dữ liệu và bài báo được truy cập miễn phí cho mọi người."
+ },
+ {
+  "w": "hype cycle",
+  "p": "n",
+  "i": "/ˈhaɪp ˌsaɪkəl/",
+  "m": "chu kỳ thổi phồng kỳ vọng",
+  "e": "Gene therapy has passed through several hype cycles of excitement and disappointment.",
+  "t": "Liệu pháp gen đã trải qua nhiều chu kỳ thổi phồng giữa hào hứng và thất vọng."
+ },
+ {
+  "w": "return on investment",
+  "p": "n",
+  "i": "/rɪˌtɝːn ɑːn ɪnˈvestmənt/",
+  "m": "tỉ suất hoàn vốn, lợi ích thu về",
+  "e": "Governments increasingly judge research by its short-term return on investment.",
+  "t": "Các chính phủ ngày càng đánh giá nghiên cứu dựa trên lợi ích thu về ngắn hạn."
+ },
+ {
+  "w": "predatory journal",
+  "p": "n",
+  "i": "/ˌpredətɔːri ˈdʒɝːnəl/",
+  "m": "tạp chí săn mồi thu phí không phản biện",
+  "e": "Predatory journals publish almost anything in exchange for a fee.",
+  "t": "Các tạp chí săn mồi đăng gần như mọi thứ để đổi lấy một khoản phí."
+ },
+ {
+  "w": "planetary protection",
+  "p": "n",
+  "i": "/ˌplænəteri prəˈtekʃən/",
+  "m": "bảo vệ hành tinh khỏi nhiễm bẩn sinh học",
+  "e": "Planetary protection rules aim to keep microbes from Earth off Mars.",
+  "t": "Các quy tắc bảo vệ hành tinh nhằm ngăn vi sinh vật từ Trái Đất lan sang sao Hỏa."
+ },
+ {
+  "w": "profit motive",
+  "p": "n",
+  "i": "/ˈprɑːfɪt ˌmoʊtɪv/",
+  "m": "động cơ lợi nhuận",
+  "e": "The profit motive can push drug companies to neglect rare diseases.",
+  "t": "Động cơ lợi nhuận có thể khiến các công ty dược bỏ qua những căn bệnh hiếm."
+ },
+ {
+  "w": "space colony",
+  "p": "n",
+  "i": "/ˈspeɪs ˌkɑːləni/",
+  "m": "thuộc địa ngoài không gian",
+  "e": "Building a permanent space colony would require recycling almost everything.",
+  "t": "Xây dựng một thuộc địa lâu dài ngoài không gian sẽ đòi hỏi tái chế gần như mọi thứ."
  }
 ]

@@ -395,5 +395,113 @@
     "m": "một cách thận trọng"
    }
   ]
+ },
+ {
+  "title": "A Morning at a Mountain Weather Station",
+  "vi": "Một buổi sáng ở trạm khí tượng trên núi",
+  "type": "vlog",
+  "text": "Hey everyone, welcome back to the channel! It's six in the morning, it's freezing, and I'm standing outside a tiny [meteorological] station above Sa Pa. This is Hoa, who has been taking readings here for twenty-six years. Every three hours, rain or shine, she checks this spinning thing on the roof. It's called an [anemometer], and it measures wind speed. Right now the [prevailing] wind is from the west, so this is the [windward] side, which is why it's so misty. Over on the [leeward] side, the valley is much drier. Okay, look up. See those fluffy white clouds building over the ridge? Those are [cumulus] clouds. Hoa says that as the sun warms the slopes, [convection] lifts warm air, and by afternoon they'll become storms. But here's what really got me. She showed me her handwritten logbooks from the nineteen nineties. Back then, frost was recorded on about thirty mornings a year. Last winter? Just four. She didn't need a computer model to [detect] the climate shifting. Let me know in the comments what you think. See you next time!",
+  "tr": "Chào mọi người, chào mừng các bạn quay lại kênh! Bây giờ là sáu giờ sáng, trời lạnh cóng, và mình đang đứng bên ngoài một trạm khí tượng bé xíu phía trên Sa Pa. Đây là cô Hoa, người đã đo đạc ở đây suốt hai mươi sáu năm. Cứ ba tiếng một lần, dù mưa hay nắng, cô lại kiểm tra cái vật quay quay này trên mái. Nó gọi là phong tốc kế, dùng để đo tốc độ gió. Lúc này gió chủ đạo thổi từ phía tây, nên đây là sườn đón gió, đó là lý do nó nhiều sương mù như vậy. Còn ở sườn khuất gió bên kia, thung lũng khô hơn nhiều. Nào, nhìn lên đi. Thấy những đám mây trắng bông xốp đang dồn lên trên sườn núi không? Đó là mây tích. Cô Hoa nói khi mặt trời sưởi ấm các sườn dốc, sự đối lưu nâng không khí ấm lên, và đến chiều chúng sẽ thành giông. Nhưng điều khiến mình thực sự ấn tượng là thế này. Cô cho mình xem những cuốn sổ ghi chép viết tay từ những năm chín mươi. Hồi đó, mỗi năm có khoảng ba mươi buổi sáng ghi nhận sương muối. Mùa đông năm ngoái ư? Chỉ có bốn. Cô chẳng cần mô hình máy tính nào để nhận ra khí hậu đang thay đổi. Hãy cho mình biết trong phần bình luận các bạn nghĩ gì nhé. Hẹn gặp lại lần sau!",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˌmiːtiərəˈlɑːdʒɪkəl/",
+    "m": "thuộc khí tượng"
+   },
+   {
+    "p": "n",
+    "i": "/ˌænəˈmɑːmɪtər/",
+    "m": "máy đo gió"
+   },
+   {
+    "p": "adj",
+    "i": "/prɪˈveɪlɪŋ/",
+    "m": "(gió) thịnh hành"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈwɪndwərd/",
+    "m": "đón gió"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈliːwərd/",
+    "m": "khuất gió"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈkjuːmjələs/",
+    "m": "thuộc mây tích (mây bông)"
+   },
+   {
+    "p": "n",
+    "i": "/kənˈvekʃən/",
+    "m": "sự đối lưu"
+   },
+   {
+    "p": "v",
+    "i": "/dɪˈtɛkt/",
+    "m": "nhận ra, phát hiện"
+   }
+  ]
+ },
+ {
+  "title": "Power Cuts on the Twelfth Floor",
+  "vi": "Cắt điện ở tầng mười hai",
+  "type": "phone",
+  "sp": [
+   {
+    "n": "Mai",
+    "g": "f"
+   },
+   {
+    "n": "Building Manager",
+    "g": "m"
+   }
+  ],
+  "text": "A: Hello, is that the building management office? This is Mai from apartment twelve-oh-four. B: Yes, Khoa speaking. Sorry, you're breaking up a little. Could you say that again? A: Is that better? I've just read that the power company is planning [load-shedding] in our district from tomorrow. Is that true? B: I'm afraid so. With this [oppressive] heat, everyone's running air conditioners and the grid can't [cope]. We expect cuts of about two hours each afternoon. A: That's what worries me. My elderly father can't manage the stairs. What if he's stuck up here? B: We do have a [contingency] plan. The generator will keep one lift and the corridor lights running. A: That's a relief. Is there anything residents can do to help? B: Avoid using [energy-hungry] appliances like electric ovens at peak times. And the board is finally discussing [photovoltaic] panels for the roof. A: Wouldn't solar be rather [intermittent], though? B: Not on afternoons like these. The sunnier it is, the more power they'd [generate], and that's exactly when demand peaks. A: Good point. Could you send me the schedule? B: Of course. I'll text it to all residents tonight.",
+  "tr": "A: Alô, có phải văn phòng ban quản lý tòa nhà không ạ? Tôi là Mai ở căn hộ mười hai không bốn. B: Vâng, Khoa nghe đây. Xin lỗi, tiếng chị hơi chập chờn. Chị nói lại được không? A: Giờ nghe rõ hơn chưa ạ? Tôi vừa đọc tin công ty điện lực định cắt điện luân phiên ở quận mình từ ngày mai. Có đúng không anh? B: Rất tiếc là đúng vậy. Trời nóng ngột ngạt thế này, nhà nào cũng bật điều hòa và lưới điện không chịu nổi. Chúng tôi dự kiến mỗi chiều sẽ cắt khoảng hai tiếng. A: Đó chính là điều tôi lo. Bố tôi đã già, không leo cầu thang được. Nếu ông bị kẹt trên này thì sao? B: Chúng tôi có phương án dự phòng. Máy phát điện sẽ duy trì một thang máy và đèn hành lang. A: Vậy thì yên tâm rồi. Cư dân có thể làm gì để giúp không anh? B: Chị tránh dùng các thiết bị ngốn điện như lò nướng điện vào giờ cao điểm. Và ban quản trị cuối cùng cũng đang bàn chuyện lắp tấm quang điện trên mái. A: Nhưng điện mặt trời chẳng phải hơi thất thường sao? B: Không phải vào những buổi chiều thế này. Trời càng nắng, chúng càng tạo ra nhiều điện, mà đó chính là lúc nhu cầu lên đỉnh điểm. A: Có lý. Anh gửi lịch cho tôi được không? B: Tất nhiên. Tối nay tôi sẽ nhắn tin cho tất cả cư dân.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈloʊd ˌʃedɪŋ/",
+    "m": "cắt điện luân phiên"
+   },
+   {
+    "p": "adj",
+    "i": "/əˈpresɪv/",
+    "m": "oi bức, ngột ngạt"
+   },
+   {
+    "p": "v",
+    "i": "/koʊp/",
+    "m": "chịu đựng, đáp ứng nổi"
+   },
+   {
+    "p": "n",
+    "i": "/kənˈtɪndʒənsi/",
+    "m": "tình huống bất trắc"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈenərdʒi ˌhʌŋɡri/",
+    "m": "ngốn nhiều năng lượng"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌfoʊtoʊvɑːlˈteɪɪk/",
+    "m": "quang điện"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌɪntərˈmɪtənt/",
+    "m": "không liên tục, gián đoạn"
+   },
+   {
+    "p": "v",
+    "i": "/ˈdʒɛnəˌreɪt/",
+    "m": "tạo ra, sản xuất (điện)"
+   }
+  ]
  }
 ]

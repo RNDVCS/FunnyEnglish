@@ -405,5 +405,108 @@
     "m": "khó chịu, bực mình"
    }
   ]
+ },
+ {
+  "title": "Vlog: Half Rent, Six Hours a Week",
+  "vi": "Vlog: Nửa tiền thuê, sáu giờ mỗi tuần",
+  "type": "vlog",
+  "text": "Hey everyone, welcome back, and welcome to my new home. So, three months ago I swapped my shoebox rental for something rather unusual, a [co-housing] block in Da Nang where students live alongside retired people. The deal is simple. My rent is about half the market rate, and in return I spend six hours a week with my neighbors. This is Lan, from next door. She's an [octogenarian], she taught literature for forty years, and she corrects my essays far more [ruthlessly] than any lecturer. Downstairs is the shared kitchen, which is where the real [conviviality] happens, usually around eight in the evening when someone has made far too much soup. I'll be honest, though. It isn't a [utopia]. Some residents resent the schedule, and a few students treat it as a [transient] arrangement, one cheap year before they move on. The organizers worry about that, because the model relies on people staying long enough to build trust. Still, in a [graying] city where so many older people live alone, I think it's worth defending. Old-fashioned [neighborliness], it turns out, can be designed. Let me know what you think in the comments.",
+  "tr": "Chào mọi người, chào mừng quay lại, và chào mừng đến ngôi nhà mới của mình. Ba tháng trước, mình đã đổi căn phòng thuê bé như hộp diêm lấy một thứ khá lạ, một tòa nhà ở chung tại Đà Nẵng, nơi sinh viên sống cùng với những người đã nghỉ hưu. Thỏa thuận rất đơn giản. Tiền thuê của mình chỉ bằng khoảng một nửa giá thị trường, và đổi lại mình dành sáu giờ mỗi tuần với hàng xóm. Đây là bà Lan, nhà bên cạnh. Bà đã ngoài tám mươi, dạy văn suốt bốn mươi năm, và bà sửa bài luận của mình còn không khoan nhượng hơn bất kỳ giảng viên nào. Ở tầng dưới là bếp chung, nơi diễn ra không khí sum vầy thật sự, thường vào khoảng tám giờ tối khi ai đó lỡ nấu quá nhiều canh. Nhưng nói thật nhé. Đây không phải là thiên đường. Một số cư dân không thích lịch phân công, và vài bạn sinh viên coi đây là một sắp xếp tạm thời, một năm giá rẻ trước khi chuyển đi. Ban tổ chức lo ngại điều đó, vì mô hình này dựa vào việc mọi người ở đủ lâu để xây dựng lòng tin. Dù vậy, trong một thành phố đang già đi, nơi rất nhiều người cao tuổi sống một mình, mình nghĩ nó đáng được bảo vệ. Hóa ra tình làng nghĩa xóm kiểu xưa cũng có thể được thiết kế. Hãy cho mình biết suy nghĩ của các bạn trong phần bình luận nhé.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/koʊˈhaʊzɪŋ/",
+    "m": "nhà ở chung, cùng chia sẻ"
+   },
+   {
+    "p": "n",
+    "i": "/ˌɑktədʒəˈnɛriən/",
+    "m": "người ở độ tuổi tám mươi"
+   },
+   {
+    "p": "adv",
+    "i": "/ˈruθləsli/",
+    "m": "một cách không khoan nhượng"
+   },
+   {
+    "p": "n",
+    "i": "/kənˌvɪviˈæləti/",
+    "m": "không khí sum vầy, vui vẻ"
+   },
+   {
+    "p": "n",
+    "i": "/juˈtoʊpiə/",
+    "m": "thiên đường, xã hội lý tưởng"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈtrænʃənt/",
+    "m": "tạm thời, nhất thời"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈɡreɪɪŋ/",
+    "m": "đang già hóa"
+   },
+   {
+    "p": "n",
+    "i": "/ˈneɪbərlinəs/",
+    "m": "tình làng nghĩa xóm"
+   }
+  ]
+ },
+ {
+  "title": "Debate: Should Giving to Beggars Be Fined?",
+  "vi": "Tranh biện: Có nên phạt người cho tiền ăn xin?",
+  "type": "debate",
+  "sp": [
+   {
+    "n": "Khoa",
+    "g": "m"
+   },
+   {
+    "n": "Ruth",
+    "g": "f"
+   }
+  ],
+  "text": "A: Under this proposal, begging in the old quarter would be banned, and giving money there would carry a small fine. I'll defend it, because many of those approaching tourists aren't acting freely. They're managed by gangs, and the [racketeering] behind it is well documented. B: Some are, certainly. But a ban punishes the person at the bottom of the chain, not the [kingpin]. We'd fine a grandmother with a cup while the organizers move elsewhere. I'd argue for [decriminalization], paired with genuine outreach. A: Outreach hasn't worked. Fining donors cuts off revenue, the only thing these networks care about. Every coin of [alms] handed over sustains the business. B: In some cases, yes. But that framing quietly turns every [mendicant] into a fraud or a [scrounger]. Many are elderly, disabled or newly arrived without papers. A: Then they belong in the welfare system, not on the pavement. B: Agreed, provided that system actually reaches them. Otherwise we're reinventing the [workhouse] under another name, removing poverty from view without reducing it. A: That's a fair challenge. I'd accept a ban only alongside funded shelters. B: Then we're closer than our openings suggested. My worry is that the fines will arrive long before the shelters.",
+  "tr": "A: Theo đề xuất này, việc ăn xin ở khu phố cổ sẽ bị cấm, và cho tiền ở đó sẽ bị phạt một khoản nhỏ. Tôi sẽ bảo vệ nó, bởi nhiều người tiếp cận du khách không hề hành động tự nguyện. Họ bị các băng nhóm quản lý, và hoạt động bảo kê tống tiền đằng sau đã được ghi nhận rõ. B: Một số thì đúng vậy. Nhưng lệnh cấm trừng phạt người ở đáy chuỗi, chứ không phải tên trùm. Chúng ta sẽ phạt một bà cụ cầm chiếc cốc, trong khi những kẻ tổ chức chỉ việc chuyển đi nơi khác. Tôi ủng hộ việc phi hình sự hóa, đi kèm với các hoạt động tiếp cận hỗ trợ thực chất. A: Tiếp cận hỗ trợ đã không hiệu quả. Phạt người cho tiền sẽ cắt nguồn thu, thứ duy nhất mà các đường dây này quan tâm. Mỗi đồng tiền bố thí trao tay đều nuôi sống việc làm ăn đó. B: Trong một số trường hợp thì đúng. Nhưng cách nhìn ấy âm thầm biến mọi người hành khất thành kẻ lừa đảo hoặc kẻ ăn bám. Nhiều người là người già, người khuyết tật hoặc mới đến mà không có giấy tờ. A: Vậy thì chỗ của họ là trong hệ thống phúc lợi, chứ không phải trên vỉa hè. B: Đồng ý, với điều kiện hệ thống đó thực sự đến được với họ. Nếu không, chúng ta đang tái tạo nhà tế bần dưới một cái tên khác, đưa cái nghèo ra khỏi tầm mắt mà không làm nó giảm đi. A: Đó là một thách thức hợp lý. Tôi chỉ chấp nhận lệnh cấm nếu đi kèm các nhà tạm lánh được cấp kinh phí. B: Vậy là chúng ta gần nhau hơn những gì phần mở đầu cho thấy. Tôi chỉ lo rằng tiền phạt sẽ đến từ lâu trước khi có nhà tạm lánh.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˌrækəˈtɪrɪŋ/",
+    "m": "hoạt động bảo kê, tống tiền"
+   },
+   {
+    "p": "n",
+    "i": "/ˈkɪŋˌpɪn/",
+    "m": "tên trùm"
+   },
+   {
+    "p": "n",
+    "i": "/diˌkrɪmənələˈzeɪʃən/",
+    "m": "sự phi hình sự hóa"
+   },
+   {
+    "p": "n",
+    "i": "/ɑmz/",
+    "m": "của bố thí"
+   },
+   {
+    "p": "n",
+    "i": "/ˈmɛndɪkənt/",
+    "m": "người hành khất"
+   },
+   {
+    "p": "n",
+    "i": "/ˈskraʊndʒər/",
+    "m": "kẻ ăn bám"
+   },
+   {
+    "p": "n",
+    "i": "/ˈwɜrkˌhaʊs/",
+    "m": "nhà tế bần, trại lao động"
+   }
+  ]
  }
 ]

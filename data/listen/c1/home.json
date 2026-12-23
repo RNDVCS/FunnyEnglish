@@ -380,5 +380,112 @@
     "m": "miễn cưỡng, ngần ngại"
    }
   ]
+ },
+ {
+  "title": "The Terrazzo Mender of Cholon",
+  "vi": "Người thợ vá sàn đá mài ở Chợ Lớn",
+  "type": "documentary",
+  "text": "In a narrow shophouse in Cholon, the morning light falls across a floor that has seen almost a century of footsteps. This is [terrazzo], chips of marble and glass set in cement, and it is cracked from wall to wall. Kneeling in the corner is Sau, a [tradesperson] who has spent forty years repairing such floors. He begins by lifting the broken sections to inspect the [subfloor] beneath. The culprit is moisture. Without proper [damp-proofing], water has crept up through the old bricks and loosened everything above. Sau mixes a fresh batch of [mortar] by hand, adding a pinch of lime, as his teacher once showed him. Then comes the patient part. Using [reclaimed] marble chips, salvaged from demolished buildings, he matches the original colors almost perfectly. He spreads the mixture with a small [trowel] and leaves it to cure for a week. Finally, the whole floor is ground and polished until the patches vanish. The finish is not glossy but softly [matte], as the original builders intended. In a city racing to replace the old with the new, Sau is quietly proving that some things are worth mending.",
+  "tr": "Trong một căn nhà phố hẹp ở Chợ Lớn, ánh nắng ban mai trải dài trên một mặt sàn đã chứng kiến gần một thế kỷ bước chân qua lại. Đây là sàn đá mài, những mảnh đá cẩm thạch và thủy tinh gắn trong xi măng, và nó đã nứt từ tường bên này sang tường bên kia. Quỳ ở góc phòng là ông Sáu, một người thợ đã dành bốn mươi năm sửa những mặt sàn như vậy. Ông bắt đầu bằng việc nhấc những mảng vỡ lên để kiểm tra lớp nền bên dưới. Thủ phạm là hơi ẩm. Do không có lớp chống ẩm đúng cách, nước đã ngấm ngược lên qua những viên gạch cũ và làm mọi thứ phía trên bong ra. Ông Sáu tự tay trộn một mẻ vữa mới, thêm một chút vôi, như người thầy của ông từng chỉ dạy. Rồi đến phần đòi hỏi sự kiên nhẫn. Dùng những mảnh đá cẩm thạch tái sử dụng, nhặt nhạnh từ các công trình bị phá dỡ, ông phối màu gần như giống hệt bản gốc. Ông trải hỗn hợp bằng một chiếc bay nhỏ và để nó đông kết trong một tuần. Cuối cùng, toàn bộ mặt sàn được mài và đánh bóng cho đến khi những chỗ vá biến mất. Bề mặt không bóng loáng mà mờ dịu, như ý định của những người thợ xây ban đầu. Trong một thành phố đang hối hả thay cái cũ bằng cái mới, ông Sáu lặng lẽ chứng minh rằng có những thứ đáng được sửa chữa.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/təˈrɑtsoʊ/",
+    "m": "đá mài (granito)"
+   },
+   {
+    "p": "n",
+    "i": "/ˈtreɪdzˌpɝsən/",
+    "m": "thợ lành nghề"
+   },
+   {
+    "p": "n",
+    "i": "/ˈsʌbˌflɔr/",
+    "m": "lớp nền dưới sàn"
+   },
+   {
+    "p": "n",
+    "i": "/ˈdæmpˌprufɪŋ/",
+    "m": "lớp chống ẩm"
+   },
+   {
+    "p": "n",
+    "i": "/ˈmɔrtər/",
+    "m": "vữa"
+   },
+   {
+    "p": "adj",
+    "i": "/rɪˈkleɪmd/",
+    "m": "tái sử dụng, thu hồi lại"
+   },
+   {
+    "p": "n",
+    "i": "/ˈtraʊəl/",
+    "m": "cái bay (của thợ hồ)"
+   },
+   {
+    "p": "adj",
+    "i": "/mæt/",
+    "m": "mờ, không bóng"
+   }
+  ]
+ },
+ {
+  "title": "Should Buy-to-Let Landlords Pay More Tax?",
+  "vi": "Chủ nhà mua để cho thuê có nên đóng thuế cao hơn?",
+  "type": "debate",
+  "sp": [
+   {
+    "n": "Moderator",
+    "g": "f"
+   },
+   {
+    "n": "Tuan",
+    "g": "m"
+   },
+   {
+    "n": "Rebecca",
+    "g": "f"
+   }
+  ],
+  "text": "A: Tonight's motion is that investors who buy homes to rent out should pay a much higher property tax. Tuan, you're for the motion. B: Thank you. In my district, nearly a third of new apartments are sold as [buy-to-let] investments before they're even finished. First-time buyers simply can't compete with someone purchasing their fifth unit. A: Rebecca, your response? C: I understand the frustration, but renters need somewhere to live. Tax landlords heavily and many will sell up, and rents will [soar] for everyone left behind. B: That assumes they'd sell to other landlords. Many would sell to families, who'd finally own the [freehold] instead of paying rent forever. C: But most of those families would need a parent as a [co-signer] just to get a mortgage. And when interest rates rise, it's those stretched owners who face [repossession], not the investors. A: Rebecca, briefly, what would you do instead? C: Build more. Large [condominium] projects near metro stations, with a share reserved for first-time buyers. A: Tuan, a final word? B: Building takes years. Meanwhile, owners who [remortgage] their homes to buy a second one are pushing prices up today.",
+  "tr": "A: Kiến nghị tối nay là các nhà đầu tư mua nhà để cho thuê nên đóng thuế bất động sản cao hơn nhiều. Tuấn, anh ủng hộ kiến nghị. B: Cảm ơn chị. Ở quận tôi, gần một phần ba số căn hộ mới được bán dưới dạng đầu tư mua để cho thuê trước khi chúng kịp hoàn thiện. Người mua nhà lần đầu đơn giản là không thể cạnh tranh với một người đang mua căn thứ năm. A: Rebecca, chị phản hồi thế nào? C: Tôi hiểu sự bức xúc đó, nhưng người thuê nhà cần có chỗ ở. Đánh thuế nặng chủ nhà thì nhiều người sẽ bán hết, và giá thuê sẽ tăng vọt với tất cả những người còn lại. B: Điều đó giả định họ sẽ bán cho các chủ nhà khác. Nhiều người sẽ bán cho các gia đình, những người cuối cùng cũng được sở hữu vĩnh viễn thay vì trả tiền thuê mãi mãi. C: Nhưng hầu hết những gia đình đó sẽ cần bố mẹ đứng ra đồng ký chỉ để vay được tiền mua nhà. Và khi lãi suất tăng, chính những chủ nhà đang chật vật ấy mới bị thu hồi nhà, chứ không phải các nhà đầu tư. A: Rebecca, nói ngắn gọn, chị sẽ làm gì thay thế? C: Xây thêm. Những dự án chung cư lớn gần các ga tàu điện, dành riêng một phần cho người mua nhà lần đầu. A: Tuấn, lời cuối của anh? B: Xây dựng mất nhiều năm. Trong khi đó, những chủ nhà thế chấp lại nhà mình để mua căn thứ hai đang đẩy giá lên ngay hôm nay.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˌbaɪ tə ˈlɛt/",
+    "m": "mua nhà để cho thuê"
+   },
+   {
+    "p": "v",
+    "i": "/sɔr/",
+    "m": "tăng vọt"
+   },
+   {
+    "p": "n",
+    "i": "/ˈfriˌhoʊld/",
+    "m": "quyền sở hữu vĩnh viễn"
+   },
+   {
+    "p": "n",
+    "i": "/ˈkoʊˌsaɪnər/",
+    "m": "người đồng ký bảo lãnh"
+   },
+   {
+    "p": "n",
+    "i": "/ˌripəˈzɛʃən/",
+    "m": "việc bị thu hồi nhà"
+   },
+   {
+    "p": "n",
+    "i": "/ˌkɑndəˈmɪniəm/",
+    "m": "chung cư (sở hữu từng căn)"
+   },
+   {
+    "p": "v",
+    "i": "/riˈmɔrɡɪdʒ/",
+    "m": "thế chấp lại"
+   }
+  ]
  }
 ]

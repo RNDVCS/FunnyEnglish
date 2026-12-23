@@ -502,5 +502,157 @@
   "m": "bằng đường hàng không",
   "e": "Fresh flowers are usually sent by air.",
   "t": "Hoa tươi thường được gửi bằng đường hàng không."
+ },
+ {
+  "w": "resource",
+  "p": "n",
+  "i": "/ˈriːsɔːrs/",
+  "m": "tài nguyên, nguồn lực",
+  "e": "Oil is the most important resource of the country.",
+  "t": "Dầu mỏ là tài nguyên quan trọng nhất của đất nước."
+ },
+ {
+  "w": "annually",
+  "p": "adv",
+  "i": "/ˈænjuəli/",
+  "m": "hằng năm",
+  "e": "The company publishes its sales figures annually.",
+  "t": "Công ty công bố số liệu bán hàng hằng năm."
+ },
+ {
+  "w": "triple",
+  "p": "v",
+  "i": "/ˈtrɪpəl/",
+  "m": "tăng gấp ba",
+  "e": "The price of coffee may triple in the next few years.",
+  "t": "Giá cà phê có thể tăng gấp ba trong vài năm tới."
+ },
+ {
+  "w": "rate",
+  "p": "n",
+  "i": "/reɪt/",
+  "m": "tỷ lệ, mức",
+  "e": "The unemployment rate fell again last year.",
+  "t": "Tỷ lệ thất nghiệp lại giảm vào năm ngoái."
+ },
+ {
+  "w": "slight",
+  "p": "adj",
+  "i": "/slaɪt/",
+  "m": "nhẹ, không đáng kể",
+  "e": "There was a slight increase in prices last month.",
+  "t": "Giá cả tăng nhẹ vào tháng trước."
+ },
+ {
+  "w": "significant",
+  "p": "adj",
+  "i": "/sɪɡˈnɪfɪkənt/",
+  "m": "đáng kể, quan trọng",
+  "e": "The factory made a significant profit this year.",
+  "t": "Nhà máy đã thu được lợi nhuận đáng kể trong năm nay."
+ },
+ {
+  "w": "analyst",
+  "p": "n",
+  "i": "/ˈænəlɪst/",
+  "m": "nhà phân tích",
+  "e": "Analysts expect house prices to rise next year.",
+  "t": "Các nhà phân tích dự đoán giá nhà sẽ tăng vào năm tới."
+ },
+ {
+  "w": "secure",
+  "p": "adj",
+  "i": "/sɪˈkjʊr/",
+  "m": "ổn định, chắc chắn",
+  "e": "He wants a secure job with a good salary.",
+  "t": "Anh ấy muốn có một công việc ổn định với mức lương tốt."
+ },
+ {
+  "w": "satisfaction",
+  "p": "n",
+  "i": "/ˌsætɪsˈfækʃən/",
+  "m": "sự hài lòng",
+  "e": "Customer satisfaction is very important for any business.",
+  "t": "Sự hài lòng của khách hàng rất quan trọng với mọi doanh nghiệp."
+ },
+ {
+  "w": "consecutive",
+  "p": "adj",
+  "i": "/kənˈsekjətɪv/",
+  "m": "liên tiếp",
+  "e": "Sales have gone up for three consecutive years.",
+  "t": "Doanh số đã tăng trong ba năm liên tiếp."
+ },
+ {
+  "w": "greatly",
+  "p": "adv",
+  "i": "/ˈɡreɪtli/",
+  "m": "rất nhiều, đáng kể",
+  "e": "Tourism has greatly helped the local economy.",
+  "t": "Du lịch đã giúp ích rất nhiều cho nền kinh tế địa phương."
+ },
+ {
+  "w": "decent",
+  "p": "adj",
+  "i": "/ˈdiːsənt/",
+  "m": "tử tế, khá (đủ tốt)",
+  "e": "Everyone deserves to earn a decent wage.",
+  "t": "Ai cũng xứng đáng được nhận một mức lương tử tế."
+ },
+ {
+  "w": "close down",
+  "p": "phr",
+  "i": "/kloʊz ˈdaʊn/",
+  "m": "đóng cửa (vĩnh viễn)",
+  "e": "Many small shops had to close down last year.",
+  "t": "Nhiều cửa hàng nhỏ đã phải đóng cửa vào năm ngoái."
+ },
+ {
+  "w": "make a profit",
+  "p": "phr",
+  "i": "/meɪk ə ˈprɑːfɪt/",
+  "m": "có lãi, thu lợi nhuận",
+  "e": "New businesses rarely make a profit in their first year.",
+  "t": "Doanh nghiệp mới hiếm khi có lãi trong năm đầu tiên."
+ },
+ {
+  "w": "cut costs",
+  "p": "phr",
+  "i": "/kʌt ˈkɔːsts/",
+  "m": "cắt giảm chi phí",
+  "e": "The company closed two offices to cut costs.",
+  "t": "Công ty đã đóng cửa hai văn phòng để cắt giảm chi phí."
+ },
+ {
+  "w": "price rise",
+  "p": "n",
+  "i": "/ˈpraɪs raɪz/",
+  "m": "sự tăng giá",
+  "e": "The price rise made life harder for poor families.",
+  "t": "Việc tăng giá khiến cuộc sống của các gia đình nghèo khó khăn hơn."
+ },
+ {
+  "w": "bank loan",
+  "p": "n",
+  "i": "/ˈbæŋk loʊn/",
+  "m": "khoản vay ngân hàng",
+  "e": "They got a bank loan to start their own restaurant.",
+  "t": "Họ đã vay ngân hàng để mở nhà hàng riêng."
+ },
+ {
+  "w": "economic crisis",
+  "p": "n",
+  "i": "/ˌekəˌnɑːmɪk ˈkraɪsɪs/",
+  "m": "khủng hoảng kinh tế",
+  "e": "Many people lost their jobs during the economic crisis.",
+  "t": "Nhiều người đã mất việc trong cuộc khủng hoảng kinh tế."
+ },
+ {
+  "w": "locally",
+  "p": "adv",
+  "i": "/ˈloʊkəli/",
+  "m": "tại địa phương",
+  "e": "Most of the vegetables in the market are grown locally.",
+  "t": "Phần lớn rau ở chợ được trồng tại địa phương."
  }
 ]

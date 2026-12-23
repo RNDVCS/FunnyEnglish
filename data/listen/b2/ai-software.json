@@ -145,5 +145,54 @@
     "m": "tách nhánh (dự án)"
    }
   ]
+ },
+ {
+  "title": "Thirty-Six Hours to Build a Market App",
+  "vi": "Ba mươi sáu tiếng để làm một ứng dụng cho chợ",
+  "type": "vlog",
+  "text": "Good morning from hour two of the [hackathon]! It's Kenji, and my team has thirty-six hours to build an app for the vendors at Hom Market here in Hanoi. The idea is simple: sellers post what's fresh each morning, and nearby customers get an alert. Here's our [wireframe], just boxes and arrows on paper, but it shows every screen. We're skipping the beautiful design for now and going straight to [prototyping]. My teammate Huong is building the [frontend], and I'm using an AI assistant to write the boring parts. It suggests a [snippet], I read it carefully, and then I decide whether to keep it. Honestly, it saves time, but last night it gave me code that crashed on every older phone. That cost us an hour of [debugging]. Because the app has to be [cross-platform], we test on three different phones at once. Tomorrow, five real fish sellers have agreed to [beta-test] it. Fingers crossed!",
+  "tr": "Chào buổi sáng từ giờ thứ hai của cuộc thi hackathon! Kenji đây, và đội mình có ba mươi sáu tiếng để làm một ứng dụng cho các tiểu thương ở chợ Hôm, Hà Nội. Ý tưởng rất đơn giản: mỗi sáng người bán đăng những món hàng tươi, và khách hàng ở gần sẽ nhận được thông báo. Đây là bản phác khung giao diện của bọn mình, chỉ là những ô vuông và mũi tên trên giấy thôi, nhưng nó thể hiện mọi màn hình. Tạm thời bọn mình bỏ qua phần thiết kế đẹp đẽ và chuyển thẳng sang làm mẫu thử. Đồng đội của mình là Hương đang làm phần giao diện người dùng, còn mình dùng một trợ lý AI để viết những phần nhàm chán. Nó gợi ý một đoạn mã ngắn, mình đọc kỹ, rồi mới quyết định có giữ lại hay không. Thật lòng mà nói, nó giúp tiết kiệm thời gian, nhưng tối qua nó đưa cho mình đoạn mã làm sập ứng dụng trên mọi chiếc điện thoại đời cũ. Việc đó khiến bọn mình mất một tiếng gỡ lỗi. Vì ứng dụng phải chạy đa nền tảng, bọn mình thử trên ba chiếc điện thoại khác nhau cùng lúc. Ngày mai, năm người bán cá thật đã đồng ý thử nghiệm bản beta. Cầu mong mọi chuyện suôn sẻ!",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈhækəˌθɑːn/",
+    "m": "cuộc thi lập trình cấp tốc"
+   },
+   {
+    "p": "n",
+    "i": "/ˈwaɪɚˌfreɪm/",
+    "m": "bản phác khung giao diện"
+   },
+   {
+    "p": "n",
+    "i": "/ˈproʊtəˌtaɪpɪŋ/",
+    "m": "việc làm mẫu thử"
+   },
+   {
+    "p": "n",
+    "i": "/ˈfrʌntˌɛnd/",
+    "m": "phần giao diện người dùng"
+   },
+   {
+    "p": "n",
+    "i": "/ˈsnɪpɪt/",
+    "m": "đoạn mã ngắn"
+   },
+   {
+    "p": "n",
+    "i": "/diˈbʌɡɪŋ/",
+    "m": "gỡ lỗi"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌkrɔːs ˈplætfɔːrm/",
+    "m": "đa nền tảng"
+   },
+   {
+    "p": "v",
+    "i": "/ˈbeɪtə ˌtɛst/",
+    "m": "thử nghiệm bản beta"
+   }
+  ]
  }
 ]

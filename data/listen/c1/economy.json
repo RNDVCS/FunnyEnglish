@@ -395,5 +395,117 @@
     "m": "ngân sách, kế hoạch chi tiêu"
    }
   ]
+ },
+ {
+  "title": "Twelve Kilometers of Dragon Fruit",
+  "vi": "Mười hai cây số thanh long",
+  "type": "documentary",
+  "text": "It is two in the morning at a border gate in Lang Son, and the queue of trucks stretches for twelve kilometers. Most are carrying dragon fruit from the far south. For the [haulage] firms, every hour of waiting costs money, and for the fruit, every hour in the heat brings it closer to rotting. Watch this driver, Tuấn. He has been here for three days, sleeping in his cab and peeling back the cover every few hours to check for soft spots. Customs officers move slowly along the line, searching for [contraband]. Across the border, wholesale buyers are highly [price-sensitive], and they know exactly how [desperate] the drivers are. The longer the queue, the lower the price they offer. Large [agribusiness] firms have begun avoiding this crossing altogether. They are [stockpiling] fruit in cold stores and shipping it by sea instead. Small farmers cannot afford that. A single delay here has a [knock-on] effect that reaches all the way back to the orchards, where prices can [collapse] within days. Tuấn reaches the gate at dawn. Next week, he will do it all again.",
+  "tr": "Bây giờ là hai giờ sáng tại một cửa khẩu biên giới ở Lạng Sơn, và hàng xe tải xếp hàng dài mười hai cây số. Phần lớn đang chở thanh long từ tận miền Nam. Với các công ty vận tải, mỗi giờ chờ đợi là tốn tiền, còn với trái cây, mỗi giờ dưới cái nóng lại đưa nó đến gần hơn với việc thối hỏng. Hãy xem người tài xế này, anh Tuấn. Anh đã ở đây ba ngày, ngủ trong cabin và cứ vài tiếng lại vén tấm bạt lên kiểm tra xem có quả nào bị mềm không. Nhân viên hải quan di chuyển chậm rãi dọc hàng xe, tìm kiếm hàng lậu. Bên kia biên giới, những người mua sỉ rất nhạy cảm về giá, và họ biết rõ các tài xế đang tuyệt vọng đến mức nào. Hàng xe càng dài, giá họ trả càng thấp. Các doanh nghiệp nông nghiệp lớn đã bắt đầu tránh hẳn cửa khẩu này. Họ tích trữ trái cây trong kho lạnh và chuyển sang vận chuyển bằng đường biển. Nông dân nhỏ không đủ khả năng làm vậy. Chỉ một lần chậm trễ ở đây cũng gây ra hiệu ứng dây chuyền lan ngược về tận các vườn cây, nơi giá cả có thể sụp đổ chỉ trong vài ngày. Anh Tuấn đến được cửa khẩu lúc bình minh. Tuần sau, anh sẽ lại làm tất cả những việc này một lần nữa.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈhɔlɪdʒ/",
+    "m": "vận tải hàng hóa đường bộ"
+   },
+   {
+    "p": "n",
+    "i": "/ˈkɑntrəˌbænd/",
+    "m": "hàng lậu"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈpraɪs ˌsɛnsətɪv/",
+    "m": "nhạy cảm về giá"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈdɛspərət/",
+    "m": "tuyệt vọng, cùng đường"
+   },
+   {
+    "p": "n",
+    "i": "/ˈæɡrəˌbɪznəs/",
+    "m": "doanh nghiệp nông nghiệp lớn"
+   },
+   {
+    "p": "v",
+    "i": "/ˈstɑkˌpaɪlɪŋ/",
+    "m": "tích trữ"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈnɑkˌɑn/",
+    "m": "dây chuyền, kéo theo"
+   },
+   {
+    "p": "v",
+    "i": "/kəˈlæps/",
+    "m": "sụp đổ, giảm mạnh"
+   }
+  ]
+ },
+ {
+  "title": "Should the Two Ride-Hailing Apps Merge?",
+  "vi": "Hai ứng dụng gọi xe có nên sáp nhập?",
+  "type": "debate",
+  "sp": [
+   {
+    "n": "Moderator",
+    "g": "m"
+   },
+   {
+    "n": "Linh",
+    "g": "f"
+   },
+   {
+    "n": "Hassan",
+    "g": "m"
+   }
+  ],
+  "text": "A: Tonight we ask whether the city's two biggest ride-hailing apps, Zip and Rova, should be allowed to merge. Linh, you advise Zip. Why is this good for passengers? B: Because both companies are losing money. The [synergy] between our networks would cut costs, shorten waiting times and finally bring us [profitability]. A company that keeps losing money helps nobody in the long run. C: Shorter waits, perhaps. But one firm with nine out of ten rides would [monopolize] the market overnight. Once competition disappears, fares go up. B: Passengers can still take taxis or buses. We'd be competing across the whole transport [segment], not just with each other. C: Be realistic. Students and night-shift workers are the most [vulnerable]. They have no alternatives at midnight. A: Hassan, should regulators block the deal completely? C: Not necessarily. A looser [tie-up], sharing maps or payment systems, would bring the savings without the risk. B: That's half a solution. Investors won't [bankroll] two struggling apps forever. Without full [consolidation], one of us may simply collapse. C: Then let it fail, and let a new competitor take its place. That's how markets should work. A: Strong words. Let's take some calls.",
+  "tr": "A: Tối nay chúng ta đặt câu hỏi liệu hai ứng dụng gọi xe lớn nhất thành phố, Zip và Rova, có nên được phép sáp nhập hay không. Linh, chị là cố vấn cho Zip. Vì sao việc này có lợi cho hành khách? B: Vì cả hai công ty đều đang thua lỗ. Sức mạnh cộng hưởng giữa hai mạng lưới sẽ giúp cắt giảm chi phí, rút ngắn thời gian chờ và cuối cùng mang lại lợi nhuận cho chúng tôi. Một công ty cứ thua lỗ mãi thì về lâu dài chẳng giúp được ai. C: Chờ ít hơn, có thể. Nhưng một công ty nắm chín trên mười chuyến xe sẽ độc chiếm thị trường chỉ sau một đêm. Khi cạnh tranh biến mất, giá cước sẽ tăng. B: Hành khách vẫn có thể đi taxi hoặc xe buýt. Chúng tôi sẽ cạnh tranh trên toàn bộ phân khúc vận tải, chứ không chỉ với nhau. C: Thực tế đi chị. Sinh viên và người làm ca đêm là những người dễ bị tổn thương nhất. Lúc nửa đêm họ chẳng có lựa chọn nào khác. A: Anh Hassan, cơ quan quản lý có nên chặn hẳn thương vụ này không? C: Không nhất thiết. Một sự liên kết lỏng hơn, như dùng chung bản đồ hay hệ thống thanh toán, sẽ mang lại khoản tiết kiệm mà không có rủi ro. B: Đó mới là một nửa giải pháp. Nhà đầu tư sẽ không bỏ vốn mãi cho hai ứng dụng đang chật vật. Không sáp nhập hoàn toàn, một trong hai bên có thể sụp đổ. C: Vậy thì cứ để nó thất bại, và để một đối thủ mới thế chỗ. Thị trường vốn phải vận hành như thế. A: Những lời lẽ mạnh mẽ. Giờ xin mời các cuộc gọi của khán giả.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈsɪnərdʒi/",
+    "m": "sức mạnh cộng hưởng"
+   },
+   {
+    "p": "n",
+    "i": "/ˌprɑfətəˈbɪləti/",
+    "m": "khả năng sinh lời, lợi nhuận"
+   },
+   {
+    "p": "v",
+    "i": "/məˈnɑpəˌlaɪz/",
+    "m": "độc chiếm, lũng đoạn"
+   },
+   {
+    "p": "n",
+    "i": "/ˈsɛɡmənt/",
+    "m": "phân khúc (thị trường)"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈvʌlnərəbəl/",
+    "m": "dễ bị tổn thương"
+   },
+   {
+    "p": "n",
+    "i": "/ˈtaɪˌʌp/",
+    "m": "sự liên kết hợp tác kinh doanh"
+   },
+   {
+    "p": "v",
+    "i": "/ˈbæŋkˌroʊl/",
+    "m": "bỏ vốn, chu cấp tiền cho"
+   },
+   {
+    "p": "n",
+    "i": "/kənˌsɑləˈdeɪʃən/",
+    "m": "sự hợp nhất, sáp nhập"
+   }
+  ]
  }
 ]

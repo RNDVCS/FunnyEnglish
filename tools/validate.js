@@ -21,7 +21,7 @@ const POS = Object.keys(CATALOG.pos);
 const WORD_RE = /^[A-Za-z](?:[A-Za-z'\- ]*[A-Za-z])?$/;
 const TOKEN_RE = /^[A-Za-z](?:[A-Za-z'\-]*[A-Za-z])?$/;
 const EX_LIMITS = { a1: [3, 9], a2: [4, 10], b1: [5, 12], b2: [5, 12], c1: [6, 14], c2: [6, 14] };
-const DIALOGUE = ['conversation', 'interview', 'enquiry', 'discussion'];
+const DIALOGUE = CATALOG.dialogueGenres;
 const TAG_RE = /(^|\s)([A-Z]):\s+/g;
 const PASSAGE_WORDS = { a1: [40, 100], a2: [50, 120], b1: [70, 150], b2: [90, 170], c1: [100, 190], c2: [110, 200] };
 // Số từ mỗi file chủ đề: tối thiểu (mục tiêu: A1 28, A2 32, B1–C2 44, IELTS 32)

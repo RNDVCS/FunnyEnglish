@@ -398,5 +398,397 @@
   "m": "khai thác gỗ trái phép",
   "e": "Illegal logging is destroying the habitat of many rare animals.",
   "t": "Khai thác gỗ trái phép đang phá hủy môi trường sống của nhiều loài động vật quý hiếm."
+ },
+ {
+  "w": "extraction",
+  "p": "n",
+  "i": "/ɪkˈstrækʃən/",
+  "m": "sự khai thác (tài nguyên)",
+  "e": "The extraction of oil from tar sands consumes vast amounts of water.",
+  "t": "Việc khai thác dầu từ cát dầu tiêu tốn một lượng nước khổng lồ."
+ },
+ {
+  "w": "peatland",
+  "p": "n",
+  "i": "/ˈpiːtlænd/",
+  "m": "vùng đất than bùn",
+  "e": "Draining peatland releases huge quantities of stored carbon.",
+  "t": "Việc tháo nước vùng đất than bùn giải phóng lượng lớn các-bon tích trữ."
+ },
+ {
+  "w": "overharvesting",
+  "p": "n",
+  "i": "/ˌoʊvərˈhɑːrvɪstɪŋ/",
+  "m": "sự khai thác quá mức",
+  "e": "Overharvesting of wild plants has made some traditional medicines scarce.",
+  "t": "Khai thác quá mức cây hoang dã đã khiến một số vị thuốc truyền thống trở nên khan hiếm."
+ },
+ {
+  "w": "waste-to-energy",
+  "p": "adj",
+  "i": "/ˌweɪst tə ˈenərdʒi/",
+  "m": "biến rác thành năng lượng",
+  "e": "The city opened a waste-to-energy plant to reduce landfill.",
+  "t": "Thành phố mở một nhà máy biến rác thành năng lượng để giảm chôn lấp."
+ },
+ {
+  "w": "cap-and-trade",
+  "p": "n",
+  "i": "/ˌkæp ən ˈtreɪd/",
+  "m": "cơ chế hạn ngạch và mua bán phát thải",
+  "e": "Under cap-and-trade, firms can buy permits to pollute from cleaner rivals.",
+  "t": "Theo cơ chế hạn ngạch và mua bán phát thải, doanh nghiệp có thể mua giấy phép xả thải từ đối thủ sạch hơn."
+ },
+ {
+  "w": "directive",
+  "p": "n",
+  "i": "/dəˈrektɪv/",
+  "m": "chỉ thị",
+  "e": "A new directive requires all member states to cut packaging waste.",
+  "t": "Một chỉ thị mới yêu cầu tất cả các nước thành viên cắt giảm rác thải bao bì."
+ },
+ {
+  "w": "idling",
+  "p": "n",
+  "i": "/ˈaɪdlɪŋ/",
+  "m": "việc để xe nổ máy khi đứng yên",
+  "e": "Engine idling outside schools is now banned in many cities.",
+  "t": "Việc để xe nổ máy khi đỗ trước cổng trường hiện bị cấm ở nhiều thành phố."
+ },
+ {
+  "w": "pedestrianization",
+  "p": "n",
+  "i": "/pəˌdestriənəˈzeɪʃən/",
+  "m": "việc biến thành phố đi bộ",
+  "e": "The pedestrianization of the old town has greatly improved air quality.",
+  "t": "Việc biến khu phố cổ thành phố đi bộ đã cải thiện đáng kể chất lượng không khí."
+ },
+ {
+  "w": "clear-cut",
+  "p": "v",
+  "i": "/ˌklɪr ˈkʌt/",
+  "m": "chặt trắng (rừng)",
+  "e": "Loggers clear-cut vast areas of ancient forest every year.",
+  "t": "Lâm tặc chặt trắng những vùng rừng nguyên sinh rộng lớn mỗi năm."
+ },
+ {
+  "w": "nimby",
+  "p": "n",
+  "i": "/ˈnɪmbi/",
+  "m": "người phản đối dự án gần nhà mình",
+  "e": "Critics called him a nimby for opposing the wind farm near his house.",
+  "t": "Người ta chỉ trích ông là kẻ chỉ lo sân nhà mình vì phản đối trang trại gió gần nhà."
+ },
+ {
+  "w": "species-rich",
+  "p": "adj",
+  "i": "/ˈspiːʃiːz rɪtʃ/",
+  "m": "giàu loài, đa dạng loài",
+  "e": "Tropical rainforests are the most species-rich habitats on land.",
+  "t": "Rừng mưa nhiệt đới là môi trường sống giàu loài nhất trên cạn."
+ },
+ {
+  "w": "leakage",
+  "p": "n",
+  "i": "/ˈliːkɪdʒ/",
+  "m": "sự rò rỉ",
+  "e": "Methane leakage from old gas pipes is a hidden source of emissions.",
+  "t": "Rò rỉ khí mê-tan từ các đường ống khí cũ là một nguồn phát thải bị che giấu."
+ },
+ {
+  "w": "damming",
+  "p": "n",
+  "i": "/ˈdæmɪŋ/",
+  "m": "việc xây đập ngăn sông",
+  "e": "The damming of the river has destroyed fish migration routes.",
+  "t": "Việc xây đập ngăn sông đã phá hủy đường di cư của cá."
+ },
+ {
+  "w": "downcycle",
+  "p": "v",
+  "i": "/ˈdaʊnˌsaɪkəl/",
+  "m": "tái chế thành sản phẩm kém giá trị hơn",
+  "e": "Many recyclers downcycle plastic bottles into cheap fibers.",
+  "t": "Nhiều cơ sở tái chế biến chai nhựa thành sợi giá rẻ, kém giá trị hơn."
+ },
+ {
+  "w": "landfilling",
+  "p": "n",
+  "i": "/ˈlændfɪlɪŋ/",
+  "m": "việc chôn lấp rác",
+  "e": "Landfilling remains the cheapest but least sustainable way to handle waste.",
+  "t": "Chôn lấp vẫn là cách xử lý rác rẻ nhất nhưng kém bền vững nhất."
+ },
+ {
+  "w": "semi-arid",
+  "p": "adj",
+  "i": "/ˌsemiˈærɪd/",
+  "m": "bán khô hạn",
+  "e": "Overgrazing has turned much semi-arid land into desert.",
+  "t": "Chăn thả quá mức đã biến nhiều vùng đất bán khô hạn thành sa mạc."
+ },
+ {
+  "w": "irreversibly",
+  "p": "adv",
+  "i": "/ˌɪrɪˈvɝːsəbli/",
+  "m": "một cách không thể đảo ngược",
+  "e": "Some coral reefs have already been irreversibly damaged.",
+  "t": "Một số rạn san hô đã bị tổn hại không thể đảo ngược."
+ },
+ {
+  "w": "unsustainably",
+  "p": "adv",
+  "i": "/ˌʌnsəˈsteɪnəbli/",
+  "m": "một cách không bền vững",
+  "e": "The aquifer is being drained unsustainably to irrigate crops.",
+  "t": "Tầng ngậm nước đang bị khai thác không bền vững để tưới cây trồng."
+ },
+ {
+  "w": "biodiversity loss",
+  "p": "n",
+  "i": "/ˌbaɪoʊdaɪˈvɝːsəti lɔːs/",
+  "m": "sự suy giảm đa dạng sinh học",
+  "e": "Biodiversity loss threatens the food systems that humans depend on.",
+  "t": "Suy giảm đa dạng sinh học đe dọa các hệ thống lương thực mà con người phụ thuộc."
+ },
+ {
+  "w": "energy security",
+  "p": "n",
+  "i": "/ˈenərdʒi sɪˌkjʊrəti/",
+  "m": "an ninh năng lượng",
+  "e": "Investing in renewables also strengthens national energy security.",
+  "t": "Đầu tư vào năng lượng tái tạo cũng củng cố an ninh năng lượng quốc gia."
+ },
+ {
+  "w": "emissions target",
+  "p": "n",
+  "i": "/ɪˈmɪʃənz ˌtɑːrɡɪt/",
+  "m": "mục tiêu giảm phát thải",
+  "e": "Few countries are on track to meet their emissions target.",
+  "t": "Ít quốc gia đang đi đúng hướng để đạt mục tiêu giảm phát thải."
+ },
+ {
+  "w": "sustainable development",
+  "p": "n",
+  "i": "/səˌsteɪnəbəl dɪˈveləpmənt/",
+  "m": "phát triển bền vững",
+  "e": "Sustainable development meets present needs without harming future generations.",
+  "t": "Phát triển bền vững đáp ứng nhu cầu hiện tại mà không gây hại cho các thế hệ tương lai."
+ },
+ {
+  "w": "particulate matter",
+  "p": "n",
+  "i": "/pɑːrˌtɪkjələt ˈmætər/",
+  "m": "bụi mịn, bụi hạt",
+  "e": "Diesel engines release particulate matter that damages the lungs.",
+  "t": "Động cơ diesel thải ra bụi mịn gây hại cho phổi."
+ },
+ {
+  "w": "hazardous waste",
+  "p": "n",
+  "i": "/ˌhæzərdəs ˈweɪst/",
+  "m": "chất thải nguy hại",
+  "e": "Hospitals must dispose of hazardous waste under strict rules.",
+  "t": "Bệnh viện phải xử lý chất thải nguy hại theo quy định nghiêm ngặt."
+ },
+ {
+  "w": "lip service",
+  "p": "n",
+  "i": "/ˈlɪp ˌsɝːvɪs/",
+  "m": "lời nói suông, hứa hão",
+  "e": "Many corporations merely pay lip service to sustainability.",
+  "t": "Nhiều tập đoàn chỉ nói suông về tính bền vững."
+ },
+ {
+  "w": "ruinous",
+  "p": "adj",
+  "i": "/ˈruːɪnəs/",
+  "m": "tai hại, gây thiệt hại nặng nề",
+  "e": "Prolonged drought could prove ruinous for farmers in the region.",
+  "t": "Hạn hán kéo dài có thể gây hậu quả tai hại cho nông dân trong vùng."
+ },
+ {
+  "w": "counterbalance",
+  "p": "v",
+  "i": "/ˌkaʊntərˈbæləns/",
+  "m": "bù đắp, cân bằng lại",
+  "e": "Planting new forests alone cannot counterbalance rising industrial emissions.",
+  "t": "Chỉ trồng rừng mới thì không thể bù đắp lượng khí thải công nghiệp đang tăng."
+ },
+ {
+  "w": "incremental",
+  "p": "adj",
+  "i": "/ˌɪŋkrəˈmentəl/",
+  "m": "từng bước, dần dần",
+  "e": "Incremental changes will not be enough to avert a climate disaster.",
+  "t": "Những thay đổi từng bước sẽ không đủ để ngăn chặn thảm họa khí hậu."
+ },
+ {
+  "w": "stopgap",
+  "p": "n",
+  "i": "/ˈstɑːpɡæp/",
+  "m": "biện pháp tạm thời",
+  "e": "Sea walls are merely a stopgap against rising waters.",
+  "t": "Đê chắn sóng chỉ là biện pháp tạm thời chống lại nước biển dâng."
+ },
+ {
+  "w": "half-measure",
+  "p": "n",
+  "i": "/ˈhæf ˌmeʒər/",
+  "m": "biện pháp nửa vời",
+  "e": "Environmental groups dismissed the new plan as a half-measure.",
+  "t": "Các nhóm môi trường bác bỏ kế hoạch mới vì cho rằng đó là biện pháp nửa vời."
+ },
+ {
+  "w": "graywater",
+  "p": "n",
+  "i": "/ˈɡreɪˌwɔːtər/",
+  "m": "nước xám (nước thải sinh hoạt nhẹ)",
+  "e": "Recycled graywater from showers can be used to flush toilets.",
+  "t": "Nước xám tái chế từ vòi sen có thể dùng để xả bồn cầu."
+ },
+ {
+  "w": "rewild",
+  "p": "v",
+  "i": "/riːˈwaɪld/",
+  "m": "tái hoang dã hóa",
+  "e": "The charity plans to rewild former farmland with native trees and beavers.",
+  "t": "Tổ chức từ thiện dự định tái hoang dã hóa đất nông nghiệp cũ bằng cây bản địa và hải ly."
+ },
+ {
+  "w": "water-stressed",
+  "p": "adj",
+  "i": "/ˈwɔːtər strest/",
+  "m": "thiếu nước, chịu áp lực về nước",
+  "e": "Water-stressed regions will struggle to feed their growing populations.",
+  "t": "Các vùng thiếu nước sẽ gặp khó khăn trong việc nuôi sống dân số ngày càng tăng."
+ },
+ {
+  "w": "ozone-depleting",
+  "p": "adj",
+  "i": "/ˈoʊzoʊn dɪˌpliːtɪŋ/",
+  "m": "làm suy giảm tầng ô-dôn",
+  "e": "Ozone-depleting chemicals were phased out under an international agreement.",
+  "t": "Các hóa chất làm suy giảm tầng ô-dôn đã bị loại bỏ dần theo một hiệp định quốc tế."
+ },
+ {
+  "w": "irreversibility",
+  "p": "n",
+  "i": "/ˌɪrɪˌvɝːsəˈbɪləti/",
+  "m": "tính không thể đảo ngược",
+  "e": "The irreversibility of extinction makes conservation especially urgent.",
+  "t": "Tính không thể đảo ngược của sự tuyệt chủng khiến việc bảo tồn đặc biệt cấp bách."
+ },
+ {
+  "w": "remanufacturing",
+  "p": "n",
+  "i": "/ˌriːmænjəˈfæktʃərɪŋ/",
+  "m": "việc tái sản xuất",
+  "e": "Remanufacturing old engines saves both energy and raw materials.",
+  "t": "Tái sản xuất động cơ cũ tiết kiệm cả năng lượng lẫn nguyên liệu thô."
+ },
+ {
+  "w": "reintroduction",
+  "p": "n",
+  "i": "/ˌriːɪntrəˈdʌkʃən/",
+  "m": "việc tái thả loài về tự nhiên",
+  "e": "The reintroduction of wolves has helped restore the valley ecosystem.",
+  "t": "Việc tái thả sói đã giúp phục hồi hệ sinh thái của thung lũng."
+ },
+ {
+  "w": "biodegrade",
+  "p": "v",
+  "i": "/ˌbaɪoʊdɪˈɡreɪd/",
+  "m": "phân hủy sinh học",
+  "e": "Food scraps biodegrade quickly, whereas plastic can last for centuries.",
+  "t": "Thức ăn thừa phân hủy sinh học nhanh, trong khi nhựa có thể tồn tại hàng thế kỷ."
+ },
+ {
+  "w": "eco-efficiency",
+  "p": "n",
+  "i": "/ˌiːkoʊ ɪˈfɪʃənsi/",
+  "m": "hiệu quả sinh thái",
+  "e": "Firms that improve eco-efficiency produce more while using fewer resources.",
+  "t": "Các doanh nghiệp cải thiện hiệu quả sinh thái sản xuất nhiều hơn nhưng dùng ít tài nguyên hơn."
+ },
+ {
+  "w": "leaching",
+  "p": "n",
+  "i": "/ˈliːtʃɪŋ/",
+  "m": "sự rửa trôi, thấm lọc",
+  "e": "The leaching of nitrates from farmland pollutes drinking water.",
+  "t": "Sự rửa trôi nitrat từ đất nông nghiệp làm ô nhiễm nước uống."
+ },
+ {
+  "w": "hydrological",
+  "p": "adj",
+  "i": "/ˌhaɪdrəˈlɑːdʒɪkəl/",
+  "m": "thuộc thủy văn",
+  "e": "Deforestation disrupts the hydrological cycle of the whole region.",
+  "t": "Nạn phá rừng làm rối loạn chu trình thủy văn của cả khu vực."
+ },
+ {
+  "w": "wildlife trafficking",
+  "p": "n",
+  "i": "/ˈwaɪldlaɪf ˌtræfɪkɪŋ/",
+  "m": "buôn bán động vật hoang dã trái phép",
+  "e": "Wildlife trafficking is driving pangolins toward extinction.",
+  "t": "Nạn buôn bán động vật hoang dã trái phép đang đẩy loài tê tê đến bờ tuyệt chủng."
+ },
+ {
+  "w": "plant-based diet",
+  "p": "n",
+  "i": "/ˌplænt beɪst ˈdaɪət/",
+  "m": "chế độ ăn thực vật",
+  "e": "Switching to a plant-based diet can shrink your carbon footprint.",
+  "t": "Chuyển sang chế độ ăn thực vật có thể giảm dấu chân các-bon của bạn."
+ },
+ {
+  "w": "agricultural runoff",
+  "p": "n",
+  "i": "/ˌæɡrɪˈkʌltʃərəl ˈrʌnɔːf/",
+  "m": "nước chảy tràn từ đồng ruộng",
+  "e": "Agricultural runoff carries fertilizers into rivers and lakes.",
+  "t": "Nước chảy tràn từ đồng ruộng cuốn phân bón vào sông hồ."
+ },
+ {
+  "w": "economically viable",
+  "p": "adj",
+  "i": "/ˌekəˈnɑːmɪkli ˈvaɪəbəl/",
+  "m": "khả thi về kinh tế",
+  "e": "Solar power has finally become economically viable without subsidies.",
+  "t": "Điện mặt trời cuối cùng đã trở nên khả thi về kinh tế mà không cần trợ cấp."
+ },
+ {
+  "w": "collective action",
+  "p": "n",
+  "i": "/kəˌlektɪv ˈækʃən/",
+  "m": "hành động tập thể",
+  "e": "Global warming can only be tackled through collective action.",
+  "t": "Sự nóng lên toàn cầu chỉ có thể được giải quyết bằng hành động tập thể."
+ },
+ {
+  "w": "clamp down on",
+  "p": "v",
+  "i": "/ˌklæmp ˈdaʊn ɑːn/",
+  "m": "trấn áp, siết chặt",
+  "e": "Authorities have promised to clamp down on illegal dumping.",
+  "t": "Chính quyền đã hứa sẽ mạnh tay trấn áp nạn đổ rác trái phép."
+ },
+ {
+  "w": "rainwater harvesting",
+  "p": "n",
+  "i": "/ˈreɪnwɔːtər ˌhɑːrvɪstɪŋ/",
+  "m": "việc thu gom nước mưa",
+  "e": "Rainwater harvesting can ease water shortages in dry villages.",
+  "t": "Thu gom nước mưa có thể giảm bớt tình trạng thiếu nước ở các làng khô hạn."
+ },
+ {
+  "w": "worst-case scenario",
+  "p": "n",
+  "i": "/ˌwɝːst keɪs səˈnerioʊ/",
+  "m": "kịch bản xấu nhất",
+  "e": "In the worst-case scenario, many coastal cities could be flooded.",
+  "t": "Trong kịch bản xấu nhất, nhiều thành phố ven biển có thể bị ngập."
  }
 ]

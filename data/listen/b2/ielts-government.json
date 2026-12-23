@@ -297,5 +297,54 @@
     "m": "bãi chôn lấp rác"
    }
   ]
+ },
+ {
+  "title": "Counting Every Household in Ha Giang",
+  "vi": "Đếm từng hộ dân ở Hà Giang",
+  "type": "documentary",
+  "text": "It is a cold morning in the mountains of Ha Giang, and a young census officer named Vi is climbing a muddy path. Every ten years, the government counts every person in the country, and taking part is [mandatory]. This week Vi must visit forty households, some of them three hours apart on foot. Why does the count matter so much? Without accurate figures, a [policymaker] in Hanoi cannot know where to build a school or a clinic. The data shapes the [provision] of services for the next decade, and it reveals which communities are the most [disadvantaged]. In the past, many remote families were missed, so [poverty-stricken] villages received less support than they needed. This time, the [implementation] is digital. Answers are uploaded by satellite each evening, and the process is kept [transparent], with results published online. At the last house, an elderly man asks whether his grandchildren are [eligible] for a new school bus. Vi explains that the answer depends partly on today's numbers.",
+  "tr": "Đó là một buổi sáng lạnh giá giữa vùng núi Hà Giang, và một cán bộ điều tra dân số trẻ tên Vi đang leo lên một con dốc lầy lội. Cứ mười năm một lần, nhà nước lại đếm từng người dân trong cả nước, và việc tham gia là bắt buộc. Tuần này Vi phải đến bốn mươi hộ gia đình, có những nhà cách nhau ba tiếng đi bộ. Tại sao cuộc điều tra lại quan trọng đến vậy? Nếu không có số liệu chính xác, một nhà hoạch định chính sách ở Hà Nội không thể biết nên xây trường học hay trạm y tế ở đâu. Dữ liệu định hình việc cung cấp dịch vụ trong mười năm tới, và nó cho thấy những cộng đồng nào thiệt thòi nhất. Trước đây, nhiều gia đình ở vùng sâu vùng xa bị bỏ sót, nên những bản làng nghèo khó nhận được ít hỗ trợ hơn mức họ cần. Lần này, việc triển khai được thực hiện bằng công nghệ số. Câu trả lời được tải lên qua vệ tinh mỗi tối, và quy trình được giữ minh bạch, với kết quả công bố trên mạng. Tại ngôi nhà cuối cùng, một ông cụ hỏi liệu các cháu của ông có đủ điều kiện đi chuyến xe buýt đưa đón học sinh mới không. Vi giải thích rằng câu trả lời phụ thuộc một phần vào những con số của ngày hôm nay.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˈmændətɔːri/",
+    "m": "bắt buộc"
+   },
+   {
+    "p": "n",
+    "i": "/ˈpɑːləsimeɪkər/",
+    "m": "nhà hoạch định chính sách"
+   },
+   {
+    "p": "n",
+    "i": "/prəˈvɪʒən/",
+    "m": "sự cung cấp"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌdɪsədˈvæntɪdʒd/",
+    "m": "thiệt thòi"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈpɑːvərti ˌstrɪkən/",
+    "m": "nghèo khó"
+   },
+   {
+    "p": "n",
+    "i": "/ˌɪmpləmenˈteɪʃən/",
+    "m": "việc triển khai, thực hiện"
+   },
+   {
+    "p": "adj",
+    "i": "/trænsˈpærənt/",
+    "m": "minh bạch"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈelɪdʒəbl/",
+    "m": "đủ điều kiện"
+   }
+  ]
  }
 ]

@@ -140,5 +140,44 @@
     "m": "trích dẫn"
    }
   ]
+ },
+ {
+  "title": "Documentary: Teaching a Machine the Language of the Highlands",
+  "vi": "Phim tài liệu: Dạy máy hiểu ngôn ngữ của Tây Nguyên",
+  "type": "documentary",
+  "text": "In a converted coffee warehouse in Buon Ma Thuot, six people sit around a long table. They are native speakers of Ede, a language of the Central Highlands, and they are teaching a machine to understand it. The obstacle is scarcity. Vietnamese has billions of words online, while Ede has a modest shelf of textbooks, folk tales and radio scripts. So the team relies on [cross-lingual] transfer, hoping a model fluent in Vietnamese will carry some of that knowledge across. To stretch their meagre data, they use [back-translation]: the model turns Vietnamese sentences into Ede, and people keep only the versions that sound natural. Here, a [rater] named H'Linh scores the latest batch. Many Ede words were [out-of-vocabulary] for the original system, which chopped them into meaningless fragments. Automatic [lexical] overlap scores proved misleading too, rewarding the right words in the wrong order. Hardest of all is [disambiguation], since everyday words often carry several meanings, and only the elders at the far end of the table can reliably tell which is intended. For a language with so little written down, every approved sentence counts.",
+  "tr": "Trong một nhà kho cà phê được cải tạo ở Buôn Ma Thuột, sáu người ngồi quanh một chiếc bàn dài. Họ là người bản ngữ tiếng Ê Đê, một ngôn ngữ của vùng Tây Nguyên, và họ đang dạy một cỗ máy hiểu ngôn ngữ ấy. Trở ngại lớn nhất là sự khan hiếm. Tiếng Việt có hàng tỷ từ trên mạng, trong khi tiếng Ê Đê chỉ có một kệ sách khiêm tốn gồm sách giáo khoa, truyện dân gian và kịch bản phát thanh. Vì vậy nhóm dựa vào phương pháp chuyển giao xuyên ngôn ngữ, với hy vọng một mô hình thông thạo tiếng Việt sẽ mang một phần kiến thức ấy sang. Để tận dụng tối đa lượng dữ liệu ít ỏi, họ dùng kỹ thuật dịch ngược: mô hình chuyển các câu tiếng Việt sang tiếng Ê Đê, và con người chỉ giữ lại những phiên bản nghe tự nhiên. Đây là một người chấm điểm tên H'Linh đang đánh giá lô câu mới nhất. Nhiều từ tiếng Ê Đê từng nằm ngoài bộ từ vựng của hệ thống ban đầu, khiến nó băm chúng thành những mảnh vô nghĩa. Các điểm số tự động dựa trên mức trùng khớp từ vựng cũng tỏ ra gây hiểu lầm, khi chấm cao cho những từ đúng nhưng sai trật tự. Khó nhất là khử nhập nhằng, vì các từ thông dụng thường mang nhiều nghĩa, và chỉ những người cao tuổi ngồi ở đầu bàn bên kia mới phân biệt chắc chắn được nghĩa nào là nghĩa được dùng. Với một ngôn ngữ có quá ít văn bản viết, mỗi câu được duyệt đều quý giá.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˌkrɔs ˈlɪŋɡwəl/",
+    "m": "xuyên ngôn ngữ"
+   },
+   {
+    "p": "n",
+    "i": "/ˈbæk trænzˌleɪʃən/",
+    "m": "dịch ngược (để tạo thêm dữ liệu)"
+   },
+   {
+    "p": "n",
+    "i": "/ˈreɪtɚ/",
+    "m": "người chấm điểm, người đánh giá"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌaʊt əv voʊˈkæbjəˌlɛri/",
+    "m": "nằm ngoài bộ từ vựng"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈlɛksɪkəl/",
+    "m": "thuộc từ vựng, theo mặt chữ"
+   },
+   {
+    "p": "n",
+    "i": "/ˌdɪsæmˌbɪɡjuˈeɪʃən/",
+    "m": "khử nhập nhằng (nghĩa của từ)"
+   }
+  ]
  }
 ]

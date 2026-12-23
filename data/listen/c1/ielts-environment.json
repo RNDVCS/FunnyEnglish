@@ -301,5 +301,64 @@
     "m": "nhất quán"
    }
   ]
+ },
+ {
+  "title": "Debate: Should Beavers Return to the Valley?",
+  "vi": "Tranh luận: Có nên đưa hải ly trở lại thung lũng?",
+  "type": "debate",
+  "sp": [
+   {
+    "n": "Ella",
+    "g": "f"
+   },
+   {
+    "n": "Duc",
+    "g": "m"
+   }
+  ],
+  "text": "A: My position is that we should [rewild] the upper valley, starting with the [reintroduction] of beavers. B: I'm not against beavers as such. My problem is releasing them next to working farms. A: But beavers are brilliant engineers. Their [damming] slows floodwater, so towns downstream get more warning. Their ponds become [species-rich] habitats within a few years. B: On hillsides, yes. On flat farmland, though, a single dam can flood a field and drown a whole harvest. It's unfair to dismiss every farmer who objects as a [nimby]. They're worried about their income. A: Compensation can cover those losses, and dams can be lowered if they cause real damage. B: Lowering a dam is a [stopgap], not a solution. Once beavers spread, there's no easy way back. A: I'd turn that round. A century of draining has damaged the [peatland] up there almost [irreversibly]. Beavers are one of the few cheap ways of putting the water back. B: So we disagree less about the goal than about the pace. I'd start with a fenced trial, not a free release. A: A trial would give us data, so I could live with that.",
+  "tr": "A: Quan điểm của tớ là chúng ta nên tái hoang dã hóa vùng thượng thung lũng, bắt đầu bằng việc tái thả hải ly. B: Tớ không phản đối bản thân loài hải ly. Vấn đề của tớ là thả chúng cạnh những trang trại đang canh tác. A: Nhưng hải ly là những kỹ sư tài ba. Việc chúng đắp đập làm chậm dòng nước lũ, nên các thị trấn ở hạ lưu có thêm thời gian cảnh báo. Ao của chúng trở thành môi trường sống giàu loài chỉ trong vài năm. B: Ở sườn đồi thì đúng vậy. Nhưng trên đất nông nghiệp bằng phẳng, chỉ một con đập cũng có thể làm ngập một cánh đồng và nhấn chìm cả một vụ mùa. Thật không công bằng khi gạt đi mọi nông dân phản đối như thể họ chỉ là kẻ ích kỷ kiểu miễn không phải sân nhà tôi. Họ lo cho thu nhập của mình. A: Tiền bồi thường có thể bù đắp những thiệt hại đó, và đập có thể được hạ thấp nếu gây thiệt hại thực sự. B: Hạ thấp một con đập chỉ là giải pháp tạm thời, không phải lời giải. Một khi hải ly đã lan rộng, không có cách nào dễ dàng để quay lại. A: Tớ lại nhìn theo hướng ngược lại. Một thế kỷ tháo nước đã tàn phá vùng đất than bùn trên đó gần như không thể đảo ngược. Hải ly là một trong số ít cách rẻ tiền để đưa nước trở lại. B: Vậy là chúng ta bất đồng về tốc độ hơn là về mục tiêu. Tớ sẽ bắt đầu bằng một thử nghiệm có rào chắn, chứ không thả tự do. A: Một thử nghiệm sẽ cho chúng ta dữ liệu, nên tớ có thể chấp nhận điều đó.",
+  "g": [
+   {
+    "p": "v",
+    "i": "/riːˈwaɪld/",
+    "m": "tái hoang dã hóa"
+   },
+   {
+    "p": "n",
+    "i": "/ˌriːɪntrəˈdʌkʃən/",
+    "m": "việc tái thả, đưa trở lại"
+   },
+   {
+    "p": "n",
+    "i": "/ˈdæmɪŋ/",
+    "m": "việc đắp đập"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈspiːʃiːz rɪtʃ/",
+    "m": "giàu loài, đa dạng loài"
+   },
+   {
+    "p": "n",
+    "i": "/ˈnɪmbi/",
+    "m": "người phản đối dự án gần nhà mình"
+   },
+   {
+    "p": "n",
+    "i": "/ˈstɑːpɡæp/",
+    "m": "giải pháp tạm thời"
+   },
+   {
+    "p": "n",
+    "i": "/ˈpiːtlænd/",
+    "m": "vùng đất than bùn"
+   },
+   {
+    "p": "adv",
+    "i": "/ˌɪrɪˈvɝːsəbli/",
+    "m": "không thể đảo ngược"
+   }
+  ]
  }
 ]

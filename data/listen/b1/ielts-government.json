@@ -287,5 +287,49 @@
     "m": "sự cho phép"
    }
   ]
+ },
+ {
+  "title": "A Bridge to Replace the River Ferry",
+  "vi": "Cây cầu thay cho chuyến đò ngang",
+  "type": "documentary",
+  "text": "Early in the morning, a small ferry crosses a wide river in Dong Thap province. It carries students, farmers and motorbikes. In the rainy season, the ferry often stops, and children cannot get to school. That is why the [local] government decided to build a bridge here. Look upstream, and you can see the work. Cranes are lifting huge pieces of concrete into place. The project is costly, so how is it paid for? Most of the [funding] comes from the national budget, which means from [taxpayers] across the country. The provincial authorities then [allocate] the money to different stages of the work. Some people say it is [wasteful] to spend so much on one small community. However, supporters argue that safe roads and bridges are [essential] public services. They help farmers sell their crops, and they make it easier to [provide] healthcare.",
+  "tr": "Sáng sớm, một chiếc phà nhỏ băng qua con sông rộng ở tỉnh Đồng Tháp. Nó chở học sinh, nông dân và xe máy. Vào mùa mưa, phà thường ngừng chạy, và trẻ em không thể đến trường. Đó là lý do chính quyền địa phương quyết định xây một cây cầu ở đây. Hãy nhìn về phía thượng nguồn, bạn sẽ thấy công trình đang thi công. Những chiếc cần cẩu đang nâng các khối bê tông khổng lồ vào vị trí. Dự án này rất tốn kém, vậy tiền đến từ đâu? Phần lớn kinh phí đến từ ngân sách quốc gia, nghĩa là từ những người nộp thuế trên khắp cả nước. Chính quyền tỉnh sau đó phân bổ số tiền cho các giai đoạn khác nhau của công trình. Một số người cho rằng chi nhiều tiền như vậy cho một cộng đồng nhỏ là lãng phí. Tuy nhiên, những người ủng hộ lập luận rằng đường sá và cầu cống an toàn là những dịch vụ công thiết yếu. Chúng giúp nông dân bán nông sản, và giúp việc cung cấp dịch vụ y tế dễ dàng hơn.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˈloʊkəl/",
+    "m": "địa phương"
+   },
+   {
+    "p": "n",
+    "i": "/ˈfʌndɪŋ/",
+    "m": "kinh phí, nguồn vốn"
+   },
+   {
+    "p": "n",
+    "i": "/ˈtæksˌpeɪərz/",
+    "m": "người nộp thuế"
+   },
+   {
+    "p": "v",
+    "i": "/ˈæləˌkeɪt/",
+    "m": "phân bổ"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈweɪstfəl/",
+    "m": "lãng phí"
+   },
+   {
+    "p": "adj",
+    "i": "/ɪˈsɛnʃəl/",
+    "m": "thiết yếu"
+   },
+   {
+    "p": "v",
+    "i": "/prəˈvaɪd/",
+    "m": "cung cấp"
+   }
+  ]
  }
 ]

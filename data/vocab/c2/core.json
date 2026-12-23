@@ -478,5 +478,485 @@
   "m": "song song, cùng nhau",
   "e": "The two teams worked in tandem to finish the project.",
   "t": "Hai đội làm việc song song với nhau để hoàn thành dự án."
+ },
+ {
+  "w": "surmise",
+  "p": "v",
+  "i": "/sɚˈmaɪz/",
+  "m": "phỏng đoán, đoán chừng",
+  "e": "From his silence, we surmised that the talks had failed.",
+  "t": "Từ sự im lặng của ông ấy, chúng tôi đoán rằng cuộc đàm phán đã thất bại."
+ },
+ {
+  "w": "delineate",
+  "p": "v",
+  "i": "/dɪˈlɪnieɪt/",
+  "m": "vạch rõ, phác họa",
+  "e": "The contract clearly delineates the duties of each partner.",
+  "t": "Hợp đồng vạch rõ nghĩa vụ của từng đối tác."
+ },
+ {
+  "w": "allude",
+  "p": "v",
+  "i": "/əˈluːd/",
+  "m": "ám chỉ, nói bóng gió",
+  "e": "She alluded to problems at home without giving any details.",
+  "t": "Cô ấy ám chỉ những rắc rối trong gia đình mà không nêu chi tiết nào."
+ },
+ {
+  "w": "adduce",
+  "p": "v",
+  "i": "/əˈduːs/",
+  "m": "viện dẫn (làm bằng chứng)",
+  "e": "The author adduces several historical examples to support her claim.",
+  "t": "Tác giả viện dẫn một số ví dụ lịch sử để củng cố luận điểm của mình."
+ },
+ {
+  "w": "preclude",
+  "p": "v",
+  "i": "/prɪˈkluːd/",
+  "m": "ngăn ngừa, loại trừ khả năng",
+  "e": "His injury does not preclude a return to professional football.",
+  "t": "Chấn thương không loại trừ khả năng anh ấy trở lại bóng đá chuyên nghiệp."
+ },
+ {
+  "w": "subsume",
+  "p": "v",
+  "i": "/səbˈsuːm/",
+  "m": "gộp vào, xếp vào nhóm lớn hơn",
+  "e": "These small departments were subsumed into a single new ministry.",
+  "t": "Các phòng ban nhỏ này đã được gộp vào một bộ mới duy nhất."
+ },
+ {
+  "w": "transcend",
+  "p": "v",
+  "i": "/trænˈsɛnd/",
+  "m": "vượt lên trên, vượt qua giới hạn",
+  "e": "Great music transcends the barriers of language and culture.",
+  "t": "Âm nhạc tuyệt vời vượt qua rào cản của ngôn ngữ và văn hóa."
+ },
+ {
+  "w": "negate",
+  "p": "v",
+  "i": "/nɪˈɡeɪt/",
+  "m": "làm mất tác dụng, vô hiệu hóa",
+  "e": "The rising costs could negate any benefits of the merger.",
+  "t": "Chi phí tăng có thể làm mất hết lợi ích của vụ sáp nhập."
+ },
+ {
+  "w": "attenuate",
+  "p": "v",
+  "i": "/əˈtɛnjueɪt/",
+  "m": "làm suy giảm, làm yếu đi",
+  "e": "Strong social ties can attenuate the effects of stress.",
+  "t": "Các mối quan hệ xã hội bền chặt có thể làm giảm tác động của căng thẳng."
+ },
+ {
+  "w": "discern",
+  "p": "v",
+  "i": "/dɪˈsɝːn/",
+  "m": "nhận ra, phân biệt được",
+  "e": "It is hard to discern any clear pattern in the data.",
+  "t": "Thật khó nhận ra một quy luật rõ ràng nào trong dữ liệu."
+ },
+ {
+  "w": "encapsulate",
+  "p": "v",
+  "i": "/ɪnˈkæpsəleɪt/",
+  "m": "tóm lược, gói gọn",
+  "e": "Her speech encapsulated the mood of the entire nation.",
+  "t": "Bài phát biểu của bà đã gói gọn tâm trạng của cả quốc gia."
+ },
+ {
+  "w": "explicate",
+  "p": "v",
+  "i": "/ˈɛksplɪkeɪt/",
+  "m": "giải thích cặn kẽ, phân tích",
+  "e": "The lecturer took an hour to explicate a single short poem.",
+  "t": "Giảng viên mất cả tiếng để phân tích cặn kẽ một bài thơ ngắn."
+ },
+ {
+  "w": "militate",
+  "p": "v",
+  "i": "/ˈmɪlɪteɪt/",
+  "m": "gây trở ngại (militate against)",
+  "e": "Several factors militate against a quick recovery of the economy.",
+  "t": "Một số yếu tố cản trở sự phục hồi nhanh chóng của nền kinh tế."
+ },
+ {
+  "w": "stipulate",
+  "p": "v",
+  "i": "/ˈstɪpjəleɪt/",
+  "m": "quy định, đặt điều kiện",
+  "e": "The agreement stipulates that payment must be made within thirty days.",
+  "t": "Thỏa thuận quy định rằng việc thanh toán phải được thực hiện trong vòng ba mươi ngày."
+ },
+ {
+  "w": "axiomatic",
+  "p": "adj",
+  "i": "/ˌæksiəˈmætɪk/",
+  "m": "hiển nhiên, không cần chứng minh",
+  "e": "It is almost axiomatic that good teachers improve results.",
+  "t": "Gần như là điều hiển nhiên rằng giáo viên giỏi giúp cải thiện kết quả."
+ },
+ {
+  "w": "concomitant",
+  "p": "adj",
+  "i": "/kənˈkɑːmɪtənt/",
+  "m": "đi kèm, đồng thời xảy ra",
+  "e": "Rapid growth brought concomitant problems of pollution and traffic.",
+  "t": "Tăng trưởng nhanh kéo theo các vấn đề đi kèm về ô nhiễm và giao thông."
+ },
+ {
+  "w": "demonstrable",
+  "p": "adj",
+  "i": "/dɪˈmɑːnstrəbəl/",
+  "m": "có thể chứng minh, rõ ràng",
+  "e": "The program has produced demonstrable improvements in reading skills.",
+  "t": "Chương trình đã mang lại những cải thiện rõ ràng về kỹ năng đọc."
+ },
+ {
+  "w": "extraneous",
+  "p": "adj",
+  "i": "/ɪkˈstreɪniəs/",
+  "m": "không liên quan, thừa",
+  "e": "Remove any extraneous details that distract from your main point.",
+  "t": "Hãy bỏ những chi tiết thừa làm phân tán ý chính của bạn."
+ },
+ {
+  "w": "fallacious",
+  "p": "adj",
+  "i": "/fəˈleɪʃəs/",
+  "m": "sai lầm, ngụy biện",
+  "e": "The argument is fallacious because it confuses correlation with cause.",
+  "t": "Lập luận đó là ngụy biện vì nó nhầm lẫn tương quan với nguyên nhân."
+ },
+ {
+  "w": "immutable",
+  "p": "adj",
+  "i": "/ɪˈmjuːtəbəl/",
+  "m": "bất biến, không thể thay đổi",
+  "e": "Few social rules are truly immutable over the centuries.",
+  "t": "Rất ít quy tắc xã hội thực sự bất biến qua nhiều thế kỷ."
+ },
+ {
+  "w": "incipient",
+  "p": "adj",
+  "i": "/ɪnˈsɪpiənt/",
+  "m": "chớm nở, mới bắt đầu",
+  "e": "Doctors noticed the incipient signs of the disease early.",
+  "t": "Các bác sĩ đã sớm nhận ra những dấu hiệu chớm phát của căn bệnh."
+ },
+ {
+  "w": "nebulous",
+  "p": "adj",
+  "i": "/ˈnɛbjələs/",
+  "m": "mơ hồ, không rõ ràng",
+  "e": "The concept of national identity remains rather nebulous.",
+  "t": "Khái niệm bản sắc dân tộc vẫn còn khá mơ hồ."
+ },
+ {
+  "w": "normative",
+  "p": "adj",
+  "i": "/ˈnɔːrmətɪv/",
+  "m": "mang tính chuẩn tắc, quy chuẩn",
+  "e": "Ethics asks normative questions about how people ought to behave.",
+  "t": "Đạo đức học đặt ra những câu hỏi chuẩn tắc về cách con người nên hành xử."
+ },
+ {
+  "w": "overarching",
+  "p": "adj",
+  "i": "/ˌoʊvɚˈɑːrtʃɪŋ/",
+  "m": "bao trùm, tổng quát",
+  "e": "The overarching goal of the reform is to reduce poverty.",
+  "t": "Mục tiêu bao trùm của cuộc cải cách là giảm nghèo."
+ },
+ {
+  "w": "reductive",
+  "p": "adj",
+  "i": "/rɪˈdʌktɪv/",
+  "m": "giản lược quá mức",
+  "e": "Describing the war as a simple fight over oil is reductive.",
+  "t": "Mô tả cuộc chiến như một cuộc tranh giành dầu mỏ đơn thuần là quá giản lược."
+ },
+ {
+  "w": "superfluous",
+  "p": "adj",
+  "i": "/suːˈpɝːfluəs/",
+  "m": "thừa, không cần thiết",
+  "e": "Cut every superfluous word from your final draft.",
+  "t": "Hãy cắt bỏ mọi từ thừa trong bản nháp cuối cùng của bạn."
+ },
+ {
+  "w": "tangential",
+  "p": "adj",
+  "i": "/tænˈdʒɛnʃəl/",
+  "m": "lạc đề, chỉ liên quan bên lề",
+  "e": "His comments were only tangential to the main debate.",
+  "t": "Những bình luận của anh ấy chỉ liên quan bên lề đến cuộc tranh luận chính."
+ },
+ {
+  "w": "dichotomy",
+  "p": "n",
+  "i": "/daɪˈkɑːtəmi/",
+  "m": "sự phân đôi, sự đối lập rạch ròi",
+  "e": "The book challenges the dichotomy between nature and nurture.",
+  "t": "Cuốn sách thách thức sự phân đôi giữa bẩm sinh và giáo dưỡng."
+ },
+ {
+  "w": "juncture",
+  "p": "n",
+  "i": "/ˈdʒʌŋktʃɚ/",
+  "m": "thời điểm, bước ngoặt",
+  "e": "At this juncture, it would be unwise to raise taxes.",
+  "t": "Vào thời điểm này, tăng thuế sẽ là không khôn ngoan."
+ },
+ {
+  "w": "ramification",
+  "p": "n",
+  "i": "/ˌræməfɪˈkeɪʃən/",
+  "m": "hệ quả (phức tạp, khó lường)",
+  "e": "Few people understood the full ramifications of the decision.",
+  "t": "Rất ít người hiểu hết những hệ quả của quyết định đó."
+ },
+ {
+  "w": "tenet",
+  "p": "n",
+  "i": "/ˈtɛnɪt/",
+  "m": "nguyên lý, tín điều cơ bản",
+  "e": "Equality before the law is a central tenet of democracy.",
+  "t": "Bình đẳng trước pháp luật là một nguyên lý cốt lõi của nền dân chủ."
+ },
+ {
+  "w": "antithesis",
+  "p": "n",
+  "i": "/ænˈtɪθəsɪs/",
+  "m": "sự đối lập hoàn toàn",
+  "e": "His calm manner was the antithesis of his brother's temper.",
+  "t": "Phong thái điềm tĩnh của anh ấy hoàn toàn trái ngược với tính nóng nảy của anh trai."
+ },
+ {
+  "w": "lacuna",
+  "p": "n",
+  "i": "/ləˈkuːnə/",
+  "m": "khoảng trống, lỗ hổng (kiến thức)",
+  "e": "The study fills an important lacuna in our knowledge of sleep.",
+  "t": "Nghiên cứu này lấp đầy một khoảng trống quan trọng trong hiểu biết của chúng ta về giấc ngủ."
+ },
+ {
+  "w": "modicum",
+  "p": "n",
+  "i": "/ˈmɑːdɪkəm/",
+  "m": "một chút, một lượng nhỏ",
+  "e": "Anyone with a modicum of common sense would have refused.",
+  "t": "Bất kỳ ai có chút hiểu biết thông thường đều đã từ chối."
+ },
+ {
+  "w": "semblance",
+  "p": "n",
+  "i": "/ˈsɛmbləns/",
+  "m": "vẻ bề ngoài, chút dáng dấp",
+  "e": "After the war, life slowly returned to some semblance of normality.",
+  "t": "Sau chiến tranh, cuộc sống dần trở lại với chút dáng dấp bình thường."
+ },
+ {
+  "w": "tautology",
+  "p": "n",
+  "i": "/tɔːˈtɑːlədʒi/",
+  "m": "sự lặp ý, phép lặp thừa",
+  "e": "Saying that a widow has lost her husband is a tautology.",
+  "t": "Nói rằng một góa phụ đã mất chồng là lặp ý."
+ },
+ {
+  "w": "gamut",
+  "p": "n",
+  "i": "/ˈɡæmət/",
+  "m": "toàn bộ phạm vi, đủ mọi cung bậc",
+  "e": "The actors ran the whole gamut of emotions in a single scene.",
+  "t": "Các diễn viên thể hiện đủ mọi cung bậc cảm xúc chỉ trong một cảnh."
+ },
+ {
+  "w": "nexus",
+  "p": "n",
+  "i": "/ˈnɛksəs/",
+  "m": "mối liên hệ, điểm giao nhau",
+  "e": "The report examines the nexus between poverty and poor health.",
+  "t": "Báo cáo xem xét mối liên hệ giữa nghèo đói và sức khỏe kém."
+ },
+ {
+  "w": "proclivity",
+  "p": "n",
+  "i": "/proʊˈklɪvəti/",
+  "m": "khuynh hướng, thiên hướng",
+  "e": "He has a proclivity for taking unnecessary risks.",
+  "t": "Anh ta có khuynh hướng chấp nhận những rủi ro không cần thiết."
+ },
+ {
+  "w": "intrinsically",
+  "p": "adv",
+  "i": "/ɪnˈtrɪnzɪkli/",
+  "m": "về bản chất, tự thân",
+  "e": "Money is not intrinsically good or bad.",
+  "t": "Bản thân đồng tiền không tốt cũng không xấu."
+ },
+ {
+  "w": "unquestionably",
+  "p": "adv",
+  "i": "/ʌnˈkwɛstʃənəbli/",
+  "m": "không còn nghi ngờ gì, hiển nhiên",
+  "e": "She is unquestionably one of the finest writers of her generation.",
+  "t": "Không còn nghi ngờ gì, bà là một trong những nhà văn xuất sắc nhất thế hệ mình."
+ },
+ {
+  "w": "incontrovertibly",
+  "p": "adv",
+  "i": "/ˌɪnkɑːntrəˈvɝːtəbli/",
+  "m": "không thể chối cãi",
+  "e": "The new evidence proves incontrovertibly that he was innocent.",
+  "t": "Bằng chứng mới chứng minh không thể chối cãi rằng anh ta vô tội."
+ },
+ {
+  "w": "categorically",
+  "p": "adv",
+  "i": "/ˌkætəˈɡɔːrɪkli/",
+  "m": "dứt khoát, thẳng thừng",
+  "e": "The company categorically denied any involvement in the scandal.",
+  "t": "Công ty dứt khoát phủ nhận mọi liên quan đến vụ bê bối."
+ },
+ {
+  "w": "emphatically",
+  "p": "adv",
+  "i": "/ɪmˈfætɪkli/",
+  "m": "dứt khoát, quả quyết",
+  "e": "The voters emphatically rejected the proposed changes.",
+  "t": "Cử tri đã dứt khoát bác bỏ những thay đổi được đề xuất."
+ },
+ {
+  "w": "inextricably",
+  "p": "adv",
+  "i": "/ˌɪnɪkˈstrɪkəbli/",
+  "m": "chặt chẽ, không thể tách rời",
+  "e": "Economic growth and education are inextricably linked.",
+  "t": "Tăng trưởng kinh tế và giáo dục gắn bó chặt chẽ, không thể tách rời."
+ },
+ {
+  "w": "nominally",
+  "p": "adv",
+  "i": "/ˈnɑːmɪnəli/",
+  "m": "trên danh nghĩa",
+  "e": "The king is nominally in charge, but parliament holds real power.",
+  "t": "Nhà vua nắm quyền trên danh nghĩa, nhưng quốc hội mới giữ quyền lực thực sự."
+ },
+ {
+  "w": "patently",
+  "p": "adv",
+  "i": "/ˈpeɪtəntli/",
+  "m": "rõ rành rành, hiển nhiên",
+  "e": "The excuse he gave was patently untrue.",
+  "t": "Lời bào chữa anh ta đưa ra rõ ràng là không đúng sự thật."
+ },
+ {
+  "w": "conspicuously",
+  "p": "adv",
+  "i": "/kənˈspɪkjuəsli/",
+  "m": "một cách dễ thấy, lộ liễu",
+  "e": "The minister was conspicuously absent from the ceremony.",
+  "t": "Sự vắng mặt của bộ trưởng tại buổi lễ rất dễ nhận thấy."
+ },
+ {
+  "w": "qua",
+  "p": "prep",
+  "i": "/kweɪ/",
+  "m": "với tư cách là, xét như là",
+  "e": "Art qua art should not be judged by its market price.",
+  "t": "Nghệ thuật, xét như là nghệ thuật, không nên bị đánh giá qua giá thị trường."
+ },
+ {
+  "w": "barring",
+  "p": "prep",
+  "i": "/ˈbɑːrɪŋ/",
+  "m": "trừ phi, nếu không có (sự cố)",
+  "e": "Barring any delays, the train should arrive at noon.",
+  "t": "Trừ phi bị chậm trễ, tàu sẽ đến vào buổi trưa."
+ },
+ {
+  "w": "vis-a-vis",
+  "p": "prep",
+  "i": "/ˌviːz ə ˈviː/",
+  "m": "đối với, so với",
+  "e": "The bank has strengthened its position vis-a-vis its competitors.",
+  "t": "Ngân hàng đã củng cố vị thế của mình so với các đối thủ cạnh tranh."
+ },
+ {
+  "w": "inter alia",
+  "p": "phr",
+  "i": "/ˌɪntɚ ˈeɪliə/",
+  "m": "ngoài những thứ khác, cùng nhiều điều khác",
+  "e": "The report discusses, inter alia, housing, transport and health.",
+  "t": "Bản báo cáo đề cập đến nhà ở, giao thông và y tế, cùng nhiều vấn đề khác."
+ },
+ {
+  "w": "prima facie",
+  "p": "phr",
+  "i": "/ˌpraɪmə ˈfeɪʃi/",
+  "m": "thoạt nhìn, đủ căn cứ ban đầu",
+  "e": "There is prima facie evidence that the rules were broken.",
+  "t": "Có bằng chứng ban đầu cho thấy các quy định đã bị vi phạm."
+ },
+ {
+  "w": "by dint of",
+  "p": "phr",
+  "i": "/baɪ ˈdɪnt əv/",
+  "m": "nhờ vào, bằng (nỗ lực)",
+  "e": "She succeeded by dint of sheer hard work.",
+  "t": "Cô ấy thành công hoàn toàn nhờ sự chăm chỉ."
+ },
+ {
+  "w": "in lieu of",
+  "p": "phr",
+  "i": "/ɪn ˈluː əv/",
+  "m": "thay cho",
+  "e": "Staff may take extra holidays in lieu of overtime pay.",
+  "t": "Nhân viên có thể nghỉ thêm ngày phép thay cho tiền làm thêm giờ."
+ },
+ {
+  "w": "as it were",
+  "p": "phr",
+  "i": "/æz ɪt ˈwɝː/",
+  "m": "có thể nói là, tạm gọi là",
+  "e": "He became, as it were, a stranger in his own country.",
+  "t": "Có thể nói anh ấy đã trở thành người xa lạ trên chính đất nước mình."
+ },
+ {
+  "w": "by virtue of",
+  "p": "phr",
+  "i": "/baɪ ˈvɝːtʃuː əv/",
+  "m": "nhờ vào, do (có được điều gì)",
+  "e": "She was chosen by virtue of her long experience abroad.",
+  "t": "Cô ấy được chọn nhờ có nhiều năm kinh nghiệm ở nước ngoài."
+ },
+ {
+  "w": "sine qua non",
+  "p": "n",
+  "i": "/ˌsɪneɪ kwɑː ˈnoʊn/",
+  "m": "điều kiện tiên quyết, điều không thể thiếu",
+  "e": "Trust is the sine qua non of any lasting partnership.",
+  "t": "Lòng tin là điều kiện tiên quyết của mọi mối quan hệ hợp tác bền lâu."
+ },
+ {
+  "w": "litmus test",
+  "p": "n",
+  "i": "/ˈlɪtməs ˌtɛst/",
+  "m": "phép thử quyết định",
+  "e": "The election will be a litmus test of the government's popularity.",
+  "t": "Cuộc bầu cử sẽ là phép thử quyết định đối với mức độ được lòng dân của chính phủ."
+ },
+ {
+  "w": "if anything",
+  "p": "phr",
+  "i": "/ɪf ˈɛniθɪŋ/",
+  "m": "nếu có thì (thậm chí còn ngược lại)",
+  "e": "The situation has, if anything, become worse since last year.",
+  "t": "Nếu có thay đổi thì tình hình thậm chí còn tệ hơn kể từ năm ngoái."
  }
 ]

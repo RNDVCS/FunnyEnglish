@@ -390,5 +390,59 @@
     "m": "mục tiêu"
    }
   ]
+ },
+ {
+  "title": "Salty River Water at Grandma's",
+  "vi": "Nước sông nhiễm mặn ở nhà bà",
+  "type": "phone",
+  "sp": [
+   {
+    "n": "Minh",
+    "g": "m"
+   },
+   {
+    "n": "Grandma",
+    "g": "f"
+   }
+  ],
+  "text": "A: Hello, Grandma? It's Minh. Can you hear me? B: Only just, dear. You're breaking up. Hang on, I'll go outside. A: That's better. Mum says the river near your house is salty again. Is that true? B: Yes. It's the [dry] season and there's been almost no [rainfall], so seawater is coming up the river. A: Is it [affecting] your rice? B: Badly. Half of the [crop] has turned brown already, and we can't even wash vegetables in the water. A: So where do you get drinking water? B: A boat comes every three days to sell it, but it's quite expensive. A: Let me help. I could order a big plastic [tank] online, so you can [collect] rainwater. B: That would be wonderful. The old clay jars are too small. A: Great. I'll text Uncle Hai to clear a space behind the kitchen. B: Thank you, Minh. People here say it gets more [severe] every year.",
+  "tr": "A: A lô, bà ơi? Cháu Minh đây. Bà có nghe rõ không ạ? B: Nghe loáng thoáng thôi cháu. Tiếng cháu bị ngắt quãng. Đợi bà ra ngoài đã. A: Rõ hơn rồi ạ. Mẹ cháu bảo con sông gần nhà bà lại bị nhiễm mặn. Có đúng không bà? B: Ừ. Đang mùa khô mà gần như không có mưa, nên nước biển đang tràn ngược lên sông. A: Nó có ảnh hưởng đến lúa của bà không ạ? B: Nặng lắm. Một nửa vụ lúa đã chuyển màu nâu rồi, và bà thậm chí không rửa rau bằng nước đó được. A: Vậy bà lấy nước uống ở đâu ạ? B: Cứ ba ngày lại có một chiếc thuyền đến bán, nhưng giá khá đắt. A: Để cháu giúp bà. Cháu có thể đặt mua trên mạng một cái bồn nhựa lớn, để bà hứng nước mưa. B: Thế thì tốt quá. Mấy cái chum đất cũ nhỏ quá rồi. A: Tuyệt ạ. Cháu sẽ nhắn tin nhờ chú Hai dọn một chỗ phía sau bếp. B: Cảm ơn cháu Minh. Người ở đây bảo năm nào tình hình cũng nghiêm trọng hơn.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/draɪ/",
+    "m": "khô"
+   },
+   {
+    "p": "n",
+    "i": "/ˈreɪnfɔl/",
+    "m": "lượng mưa"
+   },
+   {
+    "p": "v",
+    "i": "/əˈfɛktɪŋ/",
+    "m": "ảnh hưởng đến"
+   },
+   {
+    "p": "n",
+    "i": "/krɑp/",
+    "m": "vụ mùa"
+   },
+   {
+    "p": "n",
+    "i": "/tæŋk/",
+    "m": "bồn chứa"
+   },
+   {
+    "p": "v",
+    "i": "/kəˈlɛkt/",
+    "m": "hứng, thu gom"
+   },
+   {
+    "p": "adj",
+    "i": "/səˈvɪr/",
+    "m": "nghiêm trọng"
+   }
+  ]
  }
 ]

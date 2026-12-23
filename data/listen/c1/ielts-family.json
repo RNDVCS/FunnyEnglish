@@ -306,5 +306,68 @@
     "m": "sắc thái"
    }
   ]
+ },
+ {
+  "title": "Debate: Should the Caring Child Inherit More?",
+  "vi": "Tranh luận: Người con chăm sóc cha mẹ có nên được thừa kế nhiều hơn?",
+  "type": "debate",
+  "sp": [
+   {
+    "n": "Host",
+    "g": "m"
+   },
+   {
+    "n": "Hana",
+    "g": "f"
+   },
+   {
+    "n": "Rafael",
+    "g": "m"
+   }
+  ],
+  "text": "A: Tonight's question: should an [inheritance] be divided equally, or should the child who cared for the parents get more? Hana, you favour equal shares. B: I do. Equal division protects family [cohesion]. The moment one sibling gets more, the others feel judged, and decades of [discord] can follow. C: But equal isn't the same as fair. Picture a daughter who gives up her career to nurse a [widowed] mother for ten years, while her brothers rarely visit. Treating them identically ignores that sacrifice. B: Then her mother can thank her while she's alive. A will shouldn't turn love into a transaction. C: In theory. In practice, carers lose pension rights and savings, so a larger share is compensation, not payment. A: Hana, isn't the equal rule rather [traditionalist]? B: Actually, tradition was the opposite. The eldest son, as the future [patriarch], often took almost everything. Equal shares were a modern reform. C: Fair point, but equal shares can still reward [entitlement] rather than effort. B: Perhaps, but after a [bereavement], even a small difference in a will can feel like rejection. A: So it comes down to whether fairness means identical rules or recognising effort.",
+  "tr": "A: Câu hỏi tối nay: tài sản thừa kế nên được chia đều, hay người con đã chăm sóc cha mẹ nên được nhận nhiều hơn? Hana, chị ủng hộ chia đều. B: Đúng vậy. Chia đều giúp bảo vệ sự gắn kết gia đình. Ngay khi một người con được nhiều hơn, những người khác cảm thấy mình bị phán xét, và mối bất hòa có thể kéo dài hàng chục năm. C: Nhưng chia đều không đồng nghĩa với công bằng. Hãy hình dung một người con gái từ bỏ sự nghiệp để chăm sóc người mẹ góa suốt mười năm, trong khi các anh em trai hiếm khi về thăm. Đối xử với họ y hệt nhau là phớt lờ sự hy sinh đó. B: Vậy thì người mẹ có thể cảm ơn cô ấy khi bà còn sống. Di chúc không nên biến tình yêu thành một cuộc giao dịch. C: Trên lý thuyết thì vậy. Trên thực tế, người chăm sóc mất quyền lương hưu và tiền tiết kiệm, nên phần chia lớn hơn là sự bù đắp, không phải tiền công. A: Hana, chẳng phải quy tắc chia đều hơi mang tính bảo thủ sao? B: Thực ra, truyền thống lại ngược lại. Người con trai cả, với tư cách gia trưởng tương lai, thường được hưởng gần như toàn bộ. Chia đều là một cải cách hiện đại. C: Đúng là vậy, nhưng chia đều vẫn có thể tưởng thưởng cho thói ỷ lại vào quyền lợi thay vì công sức. B: Có thể, nhưng sau khi mất người thân, ngay cả một khác biệt nhỏ trong di chúc cũng có thể bị cảm nhận như sự chối bỏ. A: Vậy rốt cuộc vấn đề là công bằng nghĩa là quy tắc giống hệt nhau, hay là ghi nhận công sức.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ɪnˈherɪtəns/",
+    "m": "tài sản thừa kế"
+   },
+   {
+    "p": "n",
+    "i": "/koʊˈhiːʒən/",
+    "m": "sự gắn kết"
+   },
+   {
+    "p": "n",
+    "i": "/ˈdɪskɔːrd/",
+    "m": "mối bất hòa"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈwɪdoʊd/",
+    "m": "góa bụa"
+   },
+   {
+    "p": "adj",
+    "i": "/trəˈdɪʃənəlɪst/",
+    "m": "bảo thủ, theo truyền thống"
+   },
+   {
+    "p": "n",
+    "i": "/ˈpeɪtriˌɑrk/",
+    "m": "người gia trưởng"
+   },
+   {
+    "p": "n",
+    "i": "/ɪnˈtaɪtəlmənt/",
+    "m": "tâm lý cho mình có quyền hưởng"
+   },
+   {
+    "p": "n",
+    "i": "/bɪˈrivmənt/",
+    "m": "sự mất người thân"
+   }
+  ]
  }
 ]

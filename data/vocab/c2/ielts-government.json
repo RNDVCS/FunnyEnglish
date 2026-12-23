@@ -398,5 +398,405 @@
   "m": "kẻ hưởng lợi mà không đóng góp",
   "e": "A free rider enjoys public services without paying any taxes toward them.",
   "t": "Kẻ ăn theo hưởng các dịch vụ công mà không đóng chút thuế nào cho chúng."
+ },
+ {
+  "w": "joined-up",
+  "p": "adj",
+  "i": "/ˌdʒɔɪnd ˈʌp/",
+  "m": "phối hợp đồng bộ giữa các ngành",
+  "e": "Tackling homelessness requires joined-up government across health, housing and welfare.",
+  "t": "Giải quyết tình trạng vô gia cư đòi hỏi chính phủ phối hợp đồng bộ giữa y tế, nhà ở và phúc lợi."
+ },
+ {
+  "w": "whole-of-government",
+  "p": "adj",
+  "i": "/ˌhoʊl əv ˈɡʌvərnmənt/",
+  "m": "phối hợp toàn bộ chính phủ",
+  "e": "Climate adaptation demands a whole-of-government approach rather than isolated schemes.",
+  "t": "Thích ứng khí hậu đòi hỏi cách tiếp cận phối hợp toàn bộ chính phủ thay vì các chương trình rời rạc."
+ },
+ {
+  "w": "supply-side",
+  "p": "adj",
+  "i": "/səˈplaɪ ˌsaɪd/",
+  "m": "trọng cung (kinh tế học)",
+  "e": "Advocates of supply-side economics believe lower taxes stimulate investment.",
+  "t": "Những người ủng hộ kinh tế học trọng cung tin rằng thuế thấp hơn kích thích đầu tư."
+ },
+ {
+  "w": "short-termist",
+  "p": "adj",
+  "i": "/ˌʃɔːrt ˈtɝːmɪst/",
+  "m": "chỉ nhìn lợi ích trước mắt",
+  "e": "Electoral cycles encourage short-termist policies that neglect future generations.",
+  "t": "Chu kỳ bầu cử khuyến khích chính sách chỉ nhìn trước mắt, bỏ quên thế hệ tương lai."
+ },
+ {
+  "w": "light-touch",
+  "p": "adj",
+  "i": "/ˌlaɪt ˈtʌtʃ/",
+  "m": "(quản lý) nhẹ tay, lỏng lẻo",
+  "e": "Many blamed light-touch regulation of banks for the financial crash.",
+  "t": "Nhiều người đổ lỗi cho việc quản lý ngân hàng lỏng lẻo đã gây ra khủng hoảng tài chính."
+ },
+ {
+  "w": "rule-making",
+  "p": "n",
+  "i": "/ˈruːl ˌmeɪkɪŋ/",
+  "m": "việc ban hành quy định",
+  "e": "Agencies often bypass parliament through technical rule-making.",
+  "t": "Các cơ quan thường lách qua quốc hội bằng việc ban hành quy định kỹ thuật."
+ },
+ {
+  "w": "tokenistic",
+  "p": "adj",
+  "i": "/ˌtoʊkəˈnɪstɪk/",
+  "m": "mang tính hình thức, cho có",
+  "e": "Residents dismissed the consultation as tokenistic, since decisions had already been made.",
+  "t": "Cư dân gạt bỏ buổi tham vấn vì cho là hình thức, bởi quyết định đã được đưa ra từ trước."
+ },
+ {
+  "w": "statist",
+  "p": "adj",
+  "i": "/ˈsteɪtɪst/",
+  "m": "đề cao vai trò kiểm soát của nhà nước",
+  "e": "Critics accuse the party of a statist instinct to control every industry.",
+  "t": "Giới phê bình cáo buộc đảng này có bản năng muốn nhà nước kiểm soát mọi ngành."
+ },
+ {
+  "w": "small-state",
+  "p": "adj",
+  "i": "/ˌsmɔːl ˈsteɪt/",
+  "m": "chủ trương nhà nước tối thiểu",
+  "e": "The small-state wing of the party wants deep cuts to public spending.",
+  "t": "Cánh chủ trương nhà nước tối thiểu trong đảng muốn cắt sâu chi tiêu công."
+ },
+ {
+  "w": "user-pays",
+  "p": "adj",
+  "i": "/ˌjuːzər ˈpeɪz/",
+  "m": "người sử dụng trả phí",
+  "e": "A user-pays model for roads would make drivers bear the real costs.",
+  "t": "Mô hình người sử dụng trả phí cho đường sá sẽ buộc tài xế gánh chi phí thực."
+ },
+ {
+  "w": "arm's-length",
+  "p": "adj",
+  "i": "/ˌɑːrmz ˈleŋkθ/",
+  "m": "độc lập, tách khỏi sự can thiệp",
+  "e": "Arts grants are awarded by an arm's-length body, not by ministers.",
+  "t": "Tài trợ nghệ thuật do một cơ quan độc lập trao, không phải do các bộ trưởng."
+ },
+ {
+  "w": "officialese",
+  "p": "n",
+  "i": "/əˌfɪʃəˈliːz/",
+  "m": "văn phong hành chính rườm rà",
+  "e": "The letter was written in such dense officialese that nobody understood it.",
+  "t": "Lá thư viết bằng văn phong hành chính rườm rà đến mức chẳng ai hiểu nổi."
+ },
+ {
+  "w": "gobbledygook",
+  "p": "n",
+  "i": "/ˈɡɑːbəldiˌɡʊk/",
+  "m": "lời lẽ rối rắm khó hiểu",
+  "e": "Citizens should not have to decode bureaucratic gobbledygook to claim benefits.",
+  "t": "Người dân không nên phải giải mã những lời lẽ hành chính rối rắm mới xin được trợ cấp."
+ },
+ {
+  "w": "ineffectual",
+  "p": "adj",
+  "i": "/ˌɪnɪˈfektʃuəl/",
+  "m": "kém hiệu lực, bất lực",
+  "e": "The watchdog proved ineffectual against powerful corporate lobbies.",
+  "t": "Cơ quan giám sát tỏ ra bất lực trước các nhóm vận động hành lang hùng mạnh."
+ },
+ {
+  "w": "toothless",
+  "p": "adj",
+  "i": "/ˈtuːθləs/",
+  "m": "không có thực quyền",
+  "e": "Without the power to fine, the regulator remains toothless.",
+  "t": "Không có quyền xử phạt, cơ quan quản lý vẫn chỉ là hổ giấy."
+ },
+ {
+  "w": "rudderless",
+  "p": "adj",
+  "i": "/ˈrʌdərləs/",
+  "m": "mất phương hướng, không người lèo lái",
+  "e": "After the scandal, the government seemed rudderless and divided.",
+  "t": "Sau vụ bê bối, chính phủ có vẻ mất phương hướng và chia rẽ."
+ },
+ {
+  "w": "statesmanlike",
+  "p": "adj",
+  "i": "/ˈsteɪtsmənlaɪk/",
+  "m": "có phong thái chính khách",
+  "e": "Her calm, statesmanlike response to the crisis reassured the public.",
+  "t": "Phản ứng điềm tĩnh, đầy phong thái chính khách của bà trước khủng hoảng đã trấn an công chúng."
+ },
+ {
+  "w": "politicization",
+  "p": "n",
+  "i": "/pəˌlɪtɪsəˈzeɪʃən/",
+  "m": "sự chính trị hóa",
+  "e": "Scientists warned against the politicization of public health advice.",
+  "t": "Các nhà khoa học cảnh báo việc chính trị hóa khuyến nghị y tế công cộng."
+ },
+ {
+  "w": "tax-and-spend",
+  "p": "adj",
+  "i": "/ˌtæks ən ˈspend/",
+  "m": "tăng thuế để tăng chi tiêu",
+  "e": "Opponents attacked the budget as a return to tax-and-spend policies.",
+  "t": "Phe đối lập công kích ngân sách là sự quay lại chính sách tăng thuế để tăng chi."
+ },
+ {
+  "w": "buck-passing",
+  "p": "n",
+  "i": "/ˈbʌk ˌpæsɪŋ/",
+  "m": "sự đùn đẩy trách nhiệm",
+  "e": "Endless buck-passing between departments delayed the flood defenses for years.",
+  "t": "Sự đùn đẩy trách nhiệm không dứt giữa các bộ ngành khiến công trình chống lũ chậm trễ nhiều năm."
+ },
+ {
+  "w": "centralism",
+  "p": "n",
+  "i": "/ˈsentrəlɪzəm/",
+  "m": "chủ nghĩa tập quyền trung ương",
+  "e": "Regional leaders resent the centralism of a capital that controls every budget.",
+  "t": "Lãnh đạo các vùng bất bình với sự tập quyền của thủ đô vốn kiểm soát mọi ngân sách."
+ },
+ {
+  "w": "tendering",
+  "p": "n",
+  "i": "/ˈtendərɪŋ/",
+  "m": "việc đấu thầu",
+  "e": "Open tendering is meant to stop contracts going to friends of ministers.",
+  "t": "Đấu thầu công khai nhằm ngăn hợp đồng rơi vào tay bạn bè của các bộ trưởng."
+ },
+ {
+  "w": "knee-jerk",
+  "p": "adj",
+  "i": "/ˈniː ˌdʒɝːk/",
+  "m": "phản xạ vội vàng, thiếu suy nghĩ",
+  "e": "Banning the game after one incident was a knee-jerk reaction.",
+  "t": "Cấm trò chơi chỉ sau một sự cố là phản ứng vội vàng thiếu suy nghĩ."
+ },
+ {
+  "w": "aid-dependent",
+  "p": "adj",
+  "i": "/ˈeɪd dɪˌpendənt/",
+  "m": "phụ thuộc vào viện trợ",
+  "e": "Some economists argue that aid-dependent states have little incentive to reform.",
+  "t": "Một số nhà kinh tế cho rằng các nước phụ thuộc viện trợ ít có động lực cải cách."
+ },
+ {
+  "w": "undertaxed",
+  "p": "adj",
+  "i": "/ˌʌndərˈtækst/",
+  "m": "bị đánh thuế quá thấp",
+  "e": "Many argue that wealth from property remains seriously undertaxed.",
+  "t": "Nhiều người cho rằng của cải từ bất động sản vẫn bị đánh thuế quá thấp."
+ },
+ {
+  "w": "underregulated",
+  "p": "adj",
+  "i": "/ˌʌndərˈreɡjəleɪtɪd/",
+  "m": "thiếu sự quản lý chặt chẽ",
+  "e": "The underregulated private rental sector leaves tenants with few protections.",
+  "t": "Thị trường cho thuê tư nhân thiếu quản lý khiến người thuê ít được bảo vệ."
+ },
+ {
+  "w": "ungovernable",
+  "p": "adj",
+  "i": "/ʌnˈɡʌvərnəbəl/",
+  "m": "không thể cai quản nổi",
+  "e": "Years of division had made the country almost ungovernable.",
+  "t": "Nhiều năm chia rẽ đã khiến đất nước gần như không thể cai quản."
+ },
+ {
+  "w": "impracticable",
+  "p": "adj",
+  "i": "/ɪmˈpræktɪkəbəl/",
+  "m": "không thể thực hiện được",
+  "e": "Monitoring every online post would be costly and impracticable.",
+  "t": "Giám sát mọi bài đăng trên mạng sẽ tốn kém và không thể thực hiện được."
+ },
+ {
+  "w": "wrong-headed",
+  "p": "adj",
+  "i": "/ˌrɔːŋ ˈhedɪd/",
+  "m": "sai lầm từ gốc, hồ đồ",
+  "e": "Economists called the decision to freeze all public investment wrong-headed.",
+  "t": "Các nhà kinh tế gọi quyết định đóng băng mọi đầu tư công là sai lầm từ gốc."
+ },
+ {
+  "w": "grandstanding",
+  "p": "n",
+  "i": "/ˈɡrændˌstændɪŋ/",
+  "m": "sự phô trương, làm màu",
+  "e": "The debate descended into grandstanding rather than serious discussion of policy.",
+  "t": "Cuộc tranh luận biến thành màn làm màu thay vì bàn bạc nghiêm túc về chính sách."
+ },
+ {
+  "w": "fudge",
+  "p": "n",
+  "i": "/fʌdʒ/",
+  "m": "sự thỏa hiệp lấp liếm, nửa vời",
+  "e": "The final agreement was a fudge that satisfied no one.",
+  "t": "Thỏa thuận cuối cùng là một sự thỏa hiệp nửa vời chẳng làm ai hài lòng."
+ },
+ {
+  "w": "prevaricate",
+  "p": "v",
+  "i": "/prɪˈverɪkeɪt/",
+  "m": "nói quanh co, lảng tránh",
+  "e": "Ministers continued to prevaricate when asked about the cost overruns.",
+  "t": "Các bộ trưởng tiếp tục nói quanh co khi bị hỏi về chi phí vượt dự toán."
+ },
+ {
+  "w": "foot-dragging",
+  "p": "n",
+  "i": "/ˈfʊt ˌdræɡɪŋ/",
+  "m": "sự chần chừ, dây dưa",
+  "e": "Years of official foot-dragging delayed compensation for the victims.",
+  "t": "Nhiều năm giới chức dây dưa đã làm chậm việc bồi thường cho nạn nhân."
+ },
+ {
+  "w": "bureaucratization",
+  "p": "n",
+  "i": "/bjʊˌrɑːkrətəˈzeɪʃən/",
+  "m": "sự quan liêu hóa",
+  "e": "The growing bureaucratization of schools leaves teachers buried in paperwork.",
+  "t": "Sự quan liêu hóa ngày càng tăng ở trường học khiến giáo viên ngập trong giấy tờ."
+ },
+ {
+  "w": "universalist",
+  "p": "adj",
+  "i": "/ˌjuːnɪˈvɝːsəlɪst/",
+  "m": "(phúc lợi) phổ quát cho mọi người",
+  "e": "Supporters of universalist welfare say benefits for all build public trust.",
+  "t": "Những người ủng hộ phúc lợi phổ quát cho rằng trợ cấp cho mọi người xây dựng lòng tin của công chúng."
+ },
+ {
+  "w": "clawback",
+  "p": "n",
+  "i": "/ˈklɔːbæk/",
+  "m": "sự thu hồi lại tiền đã chi",
+  "e": "A clawback clause lets the state recover subsidies if jobs are not created.",
+  "t": "Điều khoản thu hồi cho phép nhà nước lấy lại trợ cấp nếu không tạo ra việc làm."
+ },
+ {
+  "w": "tax base",
+  "p": "n",
+  "i": "/ˈtæks ˌbeɪs/",
+  "m": "cơ sở thuế, nguồn thu thuế",
+  "e": "An aging population is steadily eroding the tax base.",
+  "t": "Dân số già hóa đang dần bào mòn cơ sở thuế."
+ },
+ {
+  "w": "flat tax",
+  "p": "n",
+  "i": "/ˌflæt ˈtæks/",
+  "m": "thuế suất đồng nhất",
+  "e": "A flat tax would charge rich and poor the same rate.",
+  "t": "Thuế suất đồng nhất sẽ đánh người giàu và người nghèo cùng một mức."
+ },
+ {
+  "w": "cash transfer",
+  "p": "n",
+  "i": "/ˈkæʃ ˌtrænsfɝː/",
+  "m": "khoản trợ cấp tiền mặt trực tiếp",
+  "e": "A monthly cash transfer to poor mothers improved school attendance.",
+  "t": "Khoản trợ cấp tiền mặt hằng tháng cho các bà mẹ nghèo đã cải thiện tỷ lệ đi học."
+ },
+ {
+  "w": "surveillance state",
+  "p": "n",
+  "i": "/sərˈveɪləns ˌsteɪt/",
+  "m": "nhà nước giám sát công dân",
+  "e": "Civil liberties groups fear the creation of a surveillance state.",
+  "t": "Các nhóm bảo vệ quyền tự do dân sự lo ngại việc hình thành một nhà nước giám sát."
+ },
+ {
+  "w": "choice architecture",
+  "p": "n",
+  "i": "/ˈtʃɔɪs ˌɑːrkɪtektʃər/",
+  "m": "kiến trúc lựa chọn, cách sắp đặt lựa chọn",
+  "e": "Through careful choice architecture, canteens nudge pupils toward healthier food.",
+  "t": "Nhờ sắp đặt lựa chọn khéo léo, nhà ăn khéo hướng học sinh tới đồ ăn lành mạnh hơn."
+ },
+ {
+  "w": "minimum pricing",
+  "p": "n",
+  "i": "/ˌmɪnɪməm ˈpraɪsɪŋ/",
+  "m": "chính sách giá sàn tối thiểu",
+  "e": "Health experts credit minimum pricing with reducing heavy drinking.",
+  "t": "Các chuyên gia y tế ghi nhận chính sách giá sàn đã giúp giảm uống rượu quá mức."
+ },
+ {
+  "w": "vanity project",
+  "p": "n",
+  "i": "/ˈvænəti ˌprɑːdʒekt/",
+  "m": "dự án phô trương thanh thế",
+  "e": "Critics condemned the new stadium as the mayor's vanity project.",
+  "t": "Giới phê bình lên án sân vận động mới là dự án phô trương của thị trưởng."
+ },
+ {
+  "w": "money pit",
+  "p": "n",
+  "i": "/ˈmʌni ˌpɪt/",
+  "m": "hố đen ngốn tiền",
+  "e": "The unfinished railway has become a money pit for taxpayers.",
+  "t": "Tuyến đường sắt dang dở đã thành hố đen ngốn tiền của người đóng thuế."
+ },
+ {
+  "w": "emergency powers",
+  "p": "n",
+  "i": "/ɪˈmɝːdʒənsi ˌpaʊərz/",
+  "m": "quyền hạn khẩn cấp",
+  "e": "Lawyers warned that the emergency powers must not become permanent.",
+  "t": "Các luật sư cảnh báo quyền hạn khẩn cấp không được trở thành vĩnh viễn."
+ },
+ {
+  "w": "spoils system",
+  "p": "n",
+  "i": "/ˈspɔɪlz ˌsɪstəm/",
+  "m": "chế độ ban phát chức vụ cho phe cánh",
+  "e": "Under the spoils system, loyal supporters were rewarded with public jobs.",
+  "t": "Dưới chế độ ban phát chức vụ, những người ủng hộ trung thành được thưởng ghế trong bộ máy nhà nước."
+ },
+ {
+  "w": "window dressing",
+  "p": "n",
+  "i": "/ˈwɪndoʊ ˌdresɪŋ/",
+  "m": "sự tô vẽ bề ngoài",
+  "e": "Campaigners dismissed the anti-corruption pledge as mere window dressing.",
+  "t": "Các nhà vận động gạt bỏ cam kết chống tham nhũng là chỉ tô vẽ bề ngoài."
+ },
+ {
+  "w": "fiscal drag",
+  "p": "n",
+  "i": "/ˌfɪskəl ˈdræɡ/",
+  "m": "lực cản tài khóa do ngưỡng thuế đứng yên",
+  "e": "Freezing tax thresholds creates fiscal drag as wages rise with inflation.",
+  "t": "Đóng băng ngưỡng thuế tạo ra lực cản tài khóa khi lương tăng theo lạm phát."
+ },
+ {
+  "w": "bracket creep",
+  "p": "n",
+  "i": "/ˈbrækɪt ˌkriːp/",
+  "m": "hiện tượng trượt lên bậc thuế cao hơn",
+  "e": "Inflation causes bracket creep, quietly pushing ordinary earners into higher tax bands.",
+  "t": "Lạm phát gây ra hiện tượng trượt bậc thuế, lặng lẽ đẩy người có thu nhập bình thường lên bậc thuế cao hơn."
+ },
+ {
+  "w": "balanced budget",
+  "p": "n",
+  "i": "/ˌbælənst ˈbʌdʒɪt/",
+  "m": "ngân sách cân bằng",
+  "e": "The constitution requires the state to run a balanced budget.",
+  "t": "Hiến pháp yêu cầu nhà nước duy trì ngân sách cân bằng."
  }
 ]

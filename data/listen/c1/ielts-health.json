@@ -306,5 +306,68 @@
     "m": "kỳ thị"
    }
   ]
+ },
+ {
+  "title": "Debate: Antibiotics Without a Prescription?",
+  "vi": "Tranh luận: Bán kháng sinh không cần đơn?",
+  "type": "debate",
+  "sp": [
+   {
+    "n": "Moderator",
+    "g": "f"
+   },
+   {
+    "n": "Quang",
+    "g": "m"
+   },
+   {
+    "n": "Ingrid",
+    "g": "f"
+   }
+  ],
+  "text": "A: Our motion is that pharmacies should be allowed to [dispense] antibiotics without a prescription. Quang, you're defending it. B: I am. In rural districts, the nearest doctor may be two hours away. Why [overburden] small clinics with patients a trained pharmacist could easily help? Making a sick farmer lose a day of work for a piece of paper helps nobody. C: I see the access problem, but the evidence on resistance is alarming. When antibiotics are sold over the counter, people take them for colds and flu, which they can't treat. Every unnecessary dose helps breed [drug-resistant] bacteria. B: Prescriptions don't stop that. Doctors overprescribe too, often under pressure from patients. C: True, but far less often. And pharmacies selling a few tablets at a time make poor [adherence] worse, because people stop as soon as they feel better. B: So require pharmacists to record every sale, and add a quick [telehealth] consultation that approves the course in minutes. C: That's a compromise I'd consider, provided it's [clinically] supervised. Resistance is becoming a global [scourge], and poorer countries suffer [disproportionately]. A: So you both accept a middle path, but disagree on who should make the final decision.",
+  "tr": "A: Kiến nghị của chúng ta là các nhà thuốc nên được phép bán kháng sinh mà không cần đơn. Quang, anh là bên bảo vệ. B: Đúng vậy. Ở các huyện nông thôn, bác sĩ gần nhất có thể cách hai tiếng đi đường. Tại sao lại bắt các phòng khám nhỏ quá tải thêm với những bệnh nhân mà một dược sĩ được đào tạo có thể dễ dàng giúp đỡ? Bắt một người nông dân đang ốm mất một ngày công chỉ vì một tờ giấy chẳng giúp được ai. C: Tôi thấy vấn đề tiếp cận, nhưng bằng chứng về tình trạng kháng thuốc rất đáng báo động. Khi kháng sinh được bán tự do, người ta dùng chúng cho cảm lạnh và cúm, những bệnh mà kháng sinh không chữa được. Mỗi liều không cần thiết đều góp phần sinh ra vi khuẩn kháng thuốc. B: Kê đơn cũng không ngăn được chuyện đó. Bác sĩ cũng kê quá nhiều, thường là do áp lực từ bệnh nhân. C: Đúng, nhưng ít hơn nhiều. Và việc nhà thuốc bán lẻ vài viên một lần càng làm việc tuân thủ điều trị kém đi, vì người ta ngừng thuốc ngay khi thấy đỡ. B: Vậy hãy yêu cầu dược sĩ ghi lại mọi lần bán, và thêm một buổi tư vấn y tế từ xa nhanh chóng để duyệt liệu trình trong vài phút. C: Đó là một sự thỏa hiệp tôi có thể cân nhắc, miễn là nó được giám sát về mặt lâm sàng. Kháng thuốc đang trở thành tai họa toàn cầu, và các nước nghèo hơn chịu ảnh hưởng nặng nề không cân xứng. A: Vậy cả hai đều chấp nhận một con đường trung dung, nhưng bất đồng về việc ai nên đưa ra quyết định cuối cùng.",
+  "g": [
+   {
+    "p": "v",
+    "i": "/dɪˈspens/",
+    "m": "cấp phát, bán thuốc"
+   },
+   {
+    "p": "v",
+    "i": "/ˌoʊvɚˈbɝːdən/",
+    "m": "làm quá tải"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌdrʌɡ rɪˈzɪstənt/",
+    "m": "kháng thuốc"
+   },
+   {
+    "p": "n",
+    "i": "/ədˈhɪrəns/",
+    "m": "sự tuân thủ điều trị"
+   },
+   {
+    "p": "n",
+    "i": "/ˈtelɪhelθ/",
+    "m": "y tế từ xa"
+   },
+   {
+    "p": "adv",
+    "i": "/ˈklɪnɪkli/",
+    "m": "về mặt lâm sàng"
+   },
+   {
+    "p": "n",
+    "i": "/skɝːdʒ/",
+    "m": "tai họa"
+   },
+   {
+    "p": "adv",
+    "i": "/ˌdɪsprəˈpɔːrʃənətli/",
+    "m": "một cách không cân xứng"
+   }
+  ]
  }
 ]

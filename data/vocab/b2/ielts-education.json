@@ -398,5 +398,397 @@
   "m": "áp lực học tập",
   "e": "Intense academic pressure can harm the mental health of teenagers.",
   "t": "Áp lực học tập quá lớn có thể gây hại cho sức khỏe tinh thần của thanh thiếu niên."
+ },
+ {
+  "w": "rowdy",
+  "p": "adj",
+  "i": "/ˈraʊdi/",
+  "m": "ồn ào, mất trật tự",
+  "e": "The new teacher struggled to control a rowdy class of teenagers.",
+  "t": "Giáo viên mới chật vật kiểm soát một lớp thiếu niên ồn ào mất trật tự."
+ },
+ {
+  "w": "flair",
+  "p": "n",
+  "i": "/fler/",
+  "m": "năng khiếu",
+  "e": "She has a real flair for learning foreign languages.",
+  "t": "Cô ấy có năng khiếu thực sự trong việc học ngoại ngữ."
+ },
+ {
+  "w": "self-educated",
+  "p": "adj",
+  "i": "/ˌself ˈedʒəkeɪtɪd/",
+  "m": "tự học mà thành",
+  "e": "Many successful entrepreneurs are largely self-educated.",
+  "t": "Nhiều doanh nhân thành đạt phần lớn là nhờ tự học."
+ },
+ {
+  "w": "postgrad",
+  "p": "n",
+  "i": "/ˈpoʊstɡræd/",
+  "m": "học viên sau đại học",
+  "e": "As a postgrad, he spends most of his time on research.",
+  "t": "Là học viên sau đại học, anh ấy dành phần lớn thời gian cho nghiên cứu."
+ },
+ {
+  "w": "dorm",
+  "p": "n",
+  "i": "/dɔːrm/",
+  "m": "ký túc xá",
+  "e": "First-year students usually live in a dorm on campus.",
+  "t": "Sinh viên năm nhất thường sống trong ký túc xá ở khuôn viên trường."
+ },
+ {
+  "w": "adviser",
+  "p": "n",
+  "i": "/ədˈvaɪzər/",
+  "m": "cố vấn",
+  "e": "Her academic adviser helped her choose the right courses.",
+  "t": "Cố vấn học tập đã giúp cô ấy chọn đúng các khóa học."
+ },
+ {
+  "w": "job-ready",
+  "p": "adj",
+  "i": "/ˌdʒɑːb ˈredi/",
+  "m": "sẵn sàng đi làm",
+  "e": "Employers want universities to produce job-ready graduates.",
+  "t": "Nhà tuyển dụng muốn các trường đại học đào tạo ra sinh viên sẵn sàng đi làm."
+ },
+ {
+  "w": "all-girls",
+  "p": "adj",
+  "i": "/ˌɔːl ˈɡɝːlz/",
+  "m": "chỉ dành cho nữ sinh",
+  "e": "She attended an all-girls school until the age of sixteen.",
+  "t": "Cô ấy học ở một trường nữ sinh cho đến năm mười sáu tuổi."
+ },
+ {
+  "w": "individuality",
+  "p": "n",
+  "i": "/ˌɪndəˌvɪdʒuˈæləti/",
+  "m": "cá tính, tính cá nhân",
+  "e": "Strict school uniforms may suppress the individuality of students.",
+  "t": "Đồng phục học sinh quá nghiêm ngặt có thể kìm hãm cá tính của học sinh."
+ },
+ {
+  "w": "self-expression",
+  "p": "n",
+  "i": "/ˌself ɪkˈspreʃən/",
+  "m": "sự thể hiện bản thân",
+  "e": "Art classes give children an outlet for self-expression.",
+  "t": "Các lớp mỹ thuật cho trẻ em một kênh để thể hiện bản thân."
+ },
+ {
+  "w": "speed-reading",
+  "p": "n",
+  "i": "/ˈspiːd ˌriːdɪŋ/",
+  "m": "kỹ thuật đọc nhanh",
+  "e": "Speed-reading may help with revision, but understanding often suffers.",
+  "t": "Đọc nhanh có thể giúp ôn tập, nhưng khả năng hiểu thường bị ảnh hưởng."
+ },
+ {
+  "w": "nerve-racking",
+  "p": "adj",
+  "i": "/ˈnɝːv ˌrækɪŋ/",
+  "m": "căng thẳng, hồi hộp",
+  "e": "Waiting for exam results can be a nerve-racking experience.",
+  "t": "Chờ đợi kết quả thi có thể là một trải nghiệm căng thẳng."
+ },
+ {
+  "w": "student-led",
+  "p": "adj",
+  "i": "/ˌstuːdənt ˈled/",
+  "m": "do học sinh chủ động dẫn dắt",
+  "e": "Student-led projects encourage pupils to take charge of their learning.",
+  "t": "Các dự án do học sinh dẫn dắt khuyến khích các em làm chủ việc học của mình."
+ },
+ {
+  "w": "cutoff",
+  "p": "n",
+  "i": "/ˈkʌtɔːf/",
+  "m": "điểm chuẩn, mức giới hạn",
+  "e": "The cutoff for the medical school rose again this year.",
+  "t": "Điểm chuẩn vào trường y lại tăng trong năm nay."
+ },
+ {
+  "w": "unsatisfactory",
+  "p": "adj",
+  "i": "/ˌʌnsætɪsˈfæktəri/",
+  "m": "không đạt yêu cầu",
+  "e": "The inspectors rated the teaching at the school as unsatisfactory.",
+  "t": "Thanh tra đánh giá việc giảng dạy ở trường là không đạt yêu cầu."
+ },
+ {
+  "w": "mediocre",
+  "p": "adj",
+  "i": "/ˌmiːdiˈoʊkər/",
+  "m": "tầm thường, xoàng",
+  "e": "Students who receive mediocre teaching rarely reach their potential.",
+  "t": "Học sinh được dạy dỗ tầm thường hiếm khi phát huy hết tiềm năng."
+ },
+ {
+  "w": "underperforming",
+  "p": "adj",
+  "i": "/ˌʌndərpərˈfɔːrmɪŋ/",
+  "m": "kém hiệu quả, dưới mức kỳ vọng",
+  "e": "The government plans to take over underperforming schools.",
+  "t": "Chính phủ dự định tiếp quản các trường hoạt động kém hiệu quả."
+ },
+ {
+  "w": "continuous assessment",
+  "p": "n",
+  "i": "/kənˌtɪnjuəs əˈsesmənt/",
+  "m": "đánh giá thường xuyên",
+  "e": "Continuous assessment reduces the pressure of a single final exam.",
+  "t": "Đánh giá thường xuyên giảm áp lực của một kỳ thi cuối duy nhất."
+ },
+ {
+  "w": "exam results",
+  "p": "n",
+  "i": "/ɪɡˈzæm rɪˌzʌlts/",
+  "m": "kết quả thi",
+  "e": "Schools are often judged only by their exam results.",
+  "t": "Các trường thường chỉ bị đánh giá qua kết quả thi."
+ },
+ {
+  "w": "state school",
+  "p": "n",
+  "i": "/ˈsteɪt skuːl/",
+  "m": "trường công lập",
+  "e": "Most children in the country attend a state school.",
+  "t": "Phần lớn trẻ em trong nước học ở trường công lập."
+ },
+ {
+  "w": "secondary education",
+  "p": "n",
+  "i": "/ˌsekənderi ˌedʒəˈkeɪʃən/",
+  "m": "giáo dục trung học",
+  "e": "Free secondary education has raised literacy across the country.",
+  "t": "Giáo dục trung học miễn phí đã nâng cao tỷ lệ biết chữ trên cả nước."
+ },
+ {
+  "w": "core subjects",
+  "p": "n",
+  "i": "/ˈkɔːr ˌsʌbdʒɪkts/",
+  "m": "các môn học chính",
+  "e": "English, math and science are core subjects in most schools.",
+  "t": "Tiếng Anh, toán và khoa học là các môn chính ở hầu hết các trường."
+ },
+ {
+  "w": "practical skills",
+  "p": "n",
+  "i": "/ˌpræktɪkəl ˈskɪlz/",
+  "m": "kỹ năng thực hành",
+  "e": "Vocational courses focus on practical skills rather than theory.",
+  "t": "Các khóa học nghề tập trung vào kỹ năng thực hành hơn là lý thuyết."
+ },
+ {
+  "w": "online course",
+  "p": "n",
+  "i": "/ˌɑːnlaɪn ˈkɔːrs/",
+  "m": "khóa học trực tuyến",
+  "e": "He took an online course to improve his coding skills.",
+  "t": "Anh ấy tham gia một khóa học trực tuyến để cải thiện kỹ năng lập trình."
+ },
+ {
+  "w": "earning potential",
+  "p": "n",
+  "i": "/ˈɝːnɪŋ pəˌtenʃəl/",
+  "m": "khả năng kiếm thu nhập",
+  "e": "A university degree can greatly increase your earning potential.",
+  "t": "Bằng đại học có thể tăng đáng kể khả năng kiếm thu nhập của bạn."
+ },
+ {
+  "w": "self-motivation",
+  "p": "n",
+  "i": "/ˌself moʊtɪˈveɪʃən/",
+  "m": "động lực tự thân",
+  "e": "Online learning requires a great deal of self-motivation.",
+  "t": "Học trực tuyến đòi hỏi rất nhiều động lực tự thân."
+ },
+ {
+  "w": "self-belief",
+  "p": "n",
+  "i": "/ˌself bɪˈliːf/",
+  "m": "niềm tin vào bản thân",
+  "e": "Praise from teachers can boost the self-belief of shy children.",
+  "t": "Lời khen của giáo viên có thể nâng cao niềm tin vào bản thân của những đứa trẻ nhút nhát."
+ },
+ {
+  "w": "daydreaming",
+  "p": "n",
+  "i": "/ˈdeɪˌdriːmɪŋ/",
+  "m": "sự mơ mộng, lơ đễnh",
+  "e": "He was often punished for daydreaming in class.",
+  "t": "Cậu ấy thường bị phạt vì mơ màng trong lớp."
+ },
+ {
+  "w": "eagerness",
+  "p": "n",
+  "i": "/ˈiːɡərnəs/",
+  "m": "sự háo hức, hăng hái",
+  "e": "Young children show a natural eagerness to learn new things.",
+  "t": "Trẻ nhỏ thể hiện sự háo hức tự nhiên với việc học điều mới."
+ },
+ {
+  "w": "aspiration",
+  "p": "n",
+  "i": "/ˌæspəˈreɪʃən/",
+  "m": "khát vọng, hoài bão",
+  "e": "Her aspiration is to become the first doctor in her family.",
+  "t": "Khát vọng của cô ấy là trở thành bác sĩ đầu tiên trong gia đình."
+ },
+ {
+  "w": "equip",
+  "p": "v",
+  "i": "/ɪˈkwɪp/",
+  "m": "trang bị (kỹ năng, kiến thức)",
+  "e": "Schools should equip students with skills for the modern workplace.",
+  "t": "Nhà trường nên trang bị cho học sinh những kỹ năng cho môi trường làm việc hiện đại."
+ },
+ {
+  "w": "unmotivated",
+  "p": "adj",
+  "i": "/ʌnˈmoʊtɪveɪtɪd/",
+  "m": "thiếu động lực",
+  "e": "Dull lessons leave many teenagers bored and unmotivated.",
+  "t": "Những bài học tẻ nhạt khiến nhiều thiếu niên chán nản và thiếu động lực."
+ },
+ {
+  "w": "fee-free",
+  "p": "adj",
+  "i": "/ˌfiː ˈfriː/",
+  "m": "miễn học phí",
+  "e": "Some countries offer fee-free university education to all citizens.",
+  "t": "Một số quốc gia cung cấp giáo dục đại học miễn học phí cho mọi công dân."
+ },
+ {
+  "w": "kindergartner",
+  "p": "n",
+  "i": "/ˈkɪndərˌɡɑːrtnər/",
+  "m": "trẻ mẫu giáo",
+  "e": "Each kindergartner learns basic counting through songs and games.",
+  "t": "Mỗi trẻ mẫu giáo học đếm cơ bản qua các bài hát và trò chơi."
+ },
+ {
+  "w": "e-textbook",
+  "p": "n",
+  "i": "/ˈiː ˌtekstbʊk/",
+  "m": "sách giáo khoa điện tử",
+  "e": "An e-textbook is lighter and often cheaper than a printed one.",
+  "t": "Sách giáo khoa điện tử nhẹ hơn và thường rẻ hơn sách in."
+ },
+ {
+  "w": "bootcamp",
+  "p": "n",
+  "i": "/ˈbuːtkæmp/",
+  "m": "khóa học cấp tốc chuyên sâu",
+  "e": "She learned to code at a twelve-week bootcamp.",
+  "t": "Cô ấy học lập trình ở một khóa cấp tốc kéo dài mười hai tuần."
+ },
+ {
+  "w": "test-taker",
+  "p": "n",
+  "i": "/ˈtest ˌteɪkər/",
+  "m": "thí sinh",
+  "e": "Every test-taker must show photo identification before the exam.",
+  "t": "Mọi thí sinh phải xuất trình giấy tờ tùy thân có ảnh trước kỳ thi."
+ },
+ {
+  "w": "skills-based",
+  "p": "adj",
+  "i": "/ˈskɪlz beɪst/",
+  "m": "chú trọng kỹ năng",
+  "e": "Many educators want a more skills-based curriculum.",
+  "t": "Nhiều nhà giáo dục muốn một chương trình học chú trọng kỹ năng hơn."
+ },
+ {
+  "w": "paraphrasing",
+  "p": "n",
+  "i": "/ˈperəˌfreɪzɪŋ/",
+  "m": "việc diễn đạt lại bằng lời khác",
+  "e": "Good paraphrasing helps students avoid copying the original text.",
+  "t": "Diễn đạt lại tốt giúp học sinh tránh sao chép văn bản gốc."
+ },
+ {
+  "w": "cutbacks",
+  "p": "n",
+  "i": "/ˈkʌtbæks/",
+  "m": "sự cắt giảm (ngân sách)",
+  "e": "Funding cutbacks have forced schools to cancel music lessons.",
+  "t": "Việc cắt giảm ngân sách buộc các trường phải hủy các lớp âm nhạc."
+ },
+ {
+  "w": "self-paced",
+  "p": "adj",
+  "i": "/ˌself ˈpeɪst/",
+  "m": "tự điều chỉnh tốc độ học",
+  "e": "Self-paced courses let learners study whenever it suits them.",
+  "t": "Các khóa học tự điều chỉnh tốc độ cho phép người học học bất cứ khi nào phù hợp."
+ },
+ {
+  "w": "well-qualified",
+  "p": "adj",
+  "i": "/ˌwel ˈkwɑːlɪfaɪd/",
+  "m": "có trình độ chuyên môn cao",
+  "e": "Rural schools find it hard to attract well-qualified teachers.",
+  "t": "Các trường nông thôn khó thu hút giáo viên có trình độ cao."
+ },
+ {
+  "w": "outshine",
+  "p": "v",
+  "i": "/ˌaʊtˈʃaɪn/",
+  "m": "vượt trội hơn, làm lu mờ",
+  "e": "She soon began to outshine her classmates in every subject.",
+  "t": "Cô ấy sớm bắt đầu vượt trội hơn các bạn cùng lớp ở mọi môn học."
+ },
+ {
+  "w": "literacy rate",
+  "p": "n",
+  "i": "/ˈlɪtərəsi ˌreɪt/",
+  "m": "tỷ lệ biết chữ",
+  "e": "The literacy rate among women has doubled in two decades.",
+  "t": "Tỷ lệ biết chữ ở phụ nữ đã tăng gấp đôi trong hai thập kỷ."
+ },
+ {
+  "w": "peer group",
+  "p": "n",
+  "i": "/ˈpɪr ɡruːp/",
+  "m": "nhóm bạn đồng trang lứa",
+  "e": "Teenagers are strongly influenced by their peer group.",
+  "t": "Thanh thiếu niên chịu ảnh hưởng mạnh mẽ từ nhóm bạn đồng trang lứa."
+ },
+ {
+  "w": "international student",
+  "p": "n",
+  "i": "/ˌɪntərˌnæʃənəl ˈstuːdənt/",
+  "m": "du học sinh",
+  "e": "Every international student must adapt to a new culture.",
+  "t": "Mỗi du học sinh đều phải thích nghi với một nền văn hóa mới."
+ },
+ {
+  "w": "study skills",
+  "p": "n",
+  "i": "/ˈstʌdi skɪlz/",
+  "m": "kỹ năng học tập",
+  "e": "The course teaches study skills such as note-taking and planning.",
+  "t": "Khóa học dạy các kỹ năng học tập như ghi chép và lập kế hoạch."
+ },
+ {
+  "w": "exam stress",
+  "p": "n",
+  "i": "/ɪɡˈzæm stres/",
+  "m": "căng thẳng thi cử",
+  "e": "Exam stress can affect both sleep and appetite.",
+  "t": "Căng thẳng thi cử có thể ảnh hưởng đến cả giấc ngủ lẫn khẩu vị."
+ },
+ {
+  "w": "brush up",
+  "p": "v",
+  "i": "/ˌbrʌʃ ˈʌp/",
+  "m": "ôn lại, trau dồi lại",
+  "e": "I need to brush up on my grammar before the test.",
+  "t": "Tôi cần ôn lại ngữ pháp trước bài kiểm tra."
  }
 ]

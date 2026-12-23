@@ -385,5 +385,103 @@
     "m": "(bài) bôi nhọ, đánh hội đồng"
    }
   ]
+ },
+ {
+  "title": "The Fixer Whose Name Is Never Read Out",
+  "vi": "Người dẫn đường không bao giờ được xướng tên",
+  "type": "documentary",
+  "text": "It is five in the morning in a flooded district of central Vietnam, and Tram is already on her second phone call. She is a [fixer], one of the local journalists who make foreign coverage possible and whose names almost never appear on screen. Within the hour she has found a boat, a driver who knows which roads are still passable, and a family willing to speak on camera. The crew she works for is not [embedded] with any rescue unit, so its access depends entirely on her contacts and judgment. Watch her translate. She softens a question here, adds a word of courtesy there. Strictly speaking, this is [gatekeeping], and she is [candid] about it. A foreign reporter, she says, often arrives with the story already written, guided by a sense of [newsworthiness] formed thousands of kilometres away. Part of her job is to complicate that story, steering the crew towards a teacher rebuilding a school rather than yet another shot of [submerged] rooftops. Whether that amounts to a [counter-narrative] or simply to accuracy is a question she leaves open. By nightfall, the footage is on its way to an editing suite on another continent.",
+  "tr": "Lúc này là năm giờ sáng tại một huyện ngập lụt ở miền Trung Việt Nam, và Trâm đã đang ở cuộc gọi thứ hai. Cô là một người dẫn đường cho báo chí, một trong những nhà báo địa phương giúp việc đưa tin của nước ngoài trở nên khả thi nhưng tên tuổi hầu như không bao giờ xuất hiện trên màn hình. Chỉ trong vòng một giờ, cô đã tìm được một chiếc thuyền, một tài xế biết những con đường nào còn đi được, và một gia đình sẵn lòng nói chuyện trước ống kính. Đoàn làm phim cô làm việc cùng không đi theo bất kỳ đội cứu hộ nào, nên khả năng tiếp cận của họ hoàn toàn phụ thuộc vào các mối quan hệ và óc phán đoán của cô. Hãy quan sát cô khi phiên dịch. Chỗ này cô làm mềm một câu hỏi, chỗ kia cô thêm một lời lịch sự. Nói cho chính xác, đây là sự sàng lọc thông tin, và cô thẳng thắn thừa nhận điều đó. Theo cô, một phóng viên nước ngoài thường đến với câu chuyện đã viết sẵn, dẫn dắt bởi một cảm nhận về giá trị tin tức được hình thành từ cách xa hàng nghìn cây số. Một phần công việc của cô là làm cho câu chuyện ấy phức tạp hơn, hướng đoàn làm phim đến một thầy giáo đang xây lại trường học thay vì thêm một cảnh quay những mái nhà chìm trong nước. Đó là một câu chuyện phản biện hay chỉ đơn giản là sự chính xác, cô để ngỏ câu hỏi ấy. Khi màn đêm buông xuống, những thước phim đã trên đường đến một phòng dựng ở một châu lục khác.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈfɪksər/",
+    "m": "người dẫn đường cho phóng viên"
+   },
+   {
+    "p": "adj",
+    "i": "/ɛmˈbɛdɪd/",
+    "m": "đi theo, gắn với một đơn vị"
+   },
+   {
+    "p": "n",
+    "i": "/ˈɡeɪtˌkipɪŋ/",
+    "m": "sự sàng lọc thông tin"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈkændɪd/",
+    "m": "thẳng thắn"
+   },
+   {
+    "p": "n",
+    "i": "/ˈnuzˌwɜrðinəs/",
+    "m": "giá trị tin tức"
+   },
+   {
+    "p": "adj",
+    "i": "/səbˈmɜrdʒd/",
+    "m": "bị nhấn chìm"
+   },
+   {
+    "p": "n",
+    "i": "/ˈkaʊntərˌnærətɪv/",
+    "m": "câu chuyện đối lập, phản biện"
+   }
+  ]
+ },
+ {
+  "title": "Phone: Off the Record About the Memo",
+  "vi": "Điện thoại: Không chính thức về bản ghi nhớ",
+  "type": "phone",
+  "sp": [
+   {
+    "n": "Duy",
+    "g": "m"
+   },
+   {
+    "n": "Clara",
+    "g": "f"
+   }
+  ],
+  "text": "A: Clara, it's Duy from the Coastal Herald. Have you got a minute? B: For you, a minute and a half. Is this about the memo? A: It is. We've obtained a copy, and it suggests your company knew about the cracked hull weeks before the spill. I'd like a response before we publish. B: I can give you something [unattributable], from a source familiar with the matter. A: I'd rather have it on the record. My editor won't run an anonymous denial against a named document. B: Then the official line is what we said at yesterday's [presser]. Safety was never [compromised]. A: That's very [on-message], but it doesn't address the memo. Did your chief engineer write it or not? B: Sorry, you're breaking up. Are you still there? A: Clear as a bell, Clara. B: Fine. Off the record, it's genuine, but he was overruled. A: That's exactly what someone needs to say publicly. Otherwise we'll be [doorstepping] your chief executive tomorrow morning. B: Please don't. Can you hold the piece until noon? A: I can ask, but it isn't my call. And [editorially], the memo stands on its own. Nobody's going to [spike] a story this solid.",
+  "tr": "A: Clara, Duy ở báo Coastal Herald đây. Chị có một phút không? B: Với anh thì một phút rưỡi. Về bản ghi nhớ phải không? A: Đúng vậy. Chúng tôi đã có được một bản sao, và nó cho thấy công ty chị đã biết về vết nứt thân tàu nhiều tuần trước vụ tràn dầu. Tôi muốn có phản hồi trước khi đăng bài. B: Tôi có thể cho anh một bình luận không nêu danh, từ một nguồn am hiểu vấn đề. A: Tôi muốn được trích dẫn chính thức hơn. Biên tập viên của tôi sẽ không đăng một lời phủ nhận nặc danh để đối chọi với một tài liệu có tên tuổi rõ ràng. B: Vậy thì quan điểm chính thức là những gì chúng tôi đã nói tại buổi họp báo hôm qua. An toàn chưa bao giờ bị xem nhẹ. A: Nói thế thì rất đúng thông điệp, nhưng không trả lời về bản ghi nhớ. Kỹ sư trưởng của các chị có viết nó hay không? B: Xin lỗi, tín hiệu chập chờn quá. Anh còn đó không? A: Rõ mồn một, Clara ạ. B: Được rồi. Không chính thức thì nó là thật, nhưng ý kiến của ông ấy đã bị bác bỏ. A: Đó chính xác là điều cần có người nói công khai. Nếu không, sáng mai chúng tôi sẽ chờ sẵn trước cửa nhà tổng giám đốc của chị. B: Xin đừng. Anh có thể giữ bài đến trưa không? A: Tôi có thể hỏi, nhưng tôi không quyết được. Và về mặt biên tập, bản ghi nhớ tự nó đã đủ sức nặng. Sẽ không ai gác lại một bài chắc chắn như thế này.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˌʌnəˈtrɪbjətəbəl/",
+    "m": "không nêu danh nguồn tin"
+   },
+   {
+    "p": "n",
+    "i": "/ˈprɛsər/",
+    "m": "buổi họp báo"
+   },
+   {
+    "p": "v",
+    "i": "/ˈkɑmprəˌmaɪzd/",
+    "m": "bị xem nhẹ, bị tổn hại"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌɑnˈmɛsɪdʒ/",
+    "m": "đúng thông điệp đã định"
+   },
+   {
+    "p": "v",
+    "i": "/ˈdɔrˌstɛpɪŋ/",
+    "m": "chặn trước cửa để phỏng vấn"
+   },
+   {
+    "p": "adv",
+    "i": "/ˌɛdɪˈtɔriəli/",
+    "m": "về mặt biên tập"
+   },
+   {
+    "p": "v",
+    "i": "/spaɪk/",
+    "m": "gác lại, không đăng bài"
+   }
+  ]
  }
 ]

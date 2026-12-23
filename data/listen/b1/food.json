@@ -370,5 +370,58 @@
     "m": "bánh pudding"
    }
   ]
+ },
+ {
+  "title": "Kitchen Brain Quiz: Where Did It Come From?",
+  "vi": "Đố vui Bếp Thông Thái: Món này từ đâu đến?",
+  "type": "quiz",
+  "sp": [
+   {
+    "n": "Host",
+    "g": "f"
+   },
+   {
+    "n": "Hana",
+    "g": "f"
+   },
+   {
+    "n": "Bao",
+    "g": "m"
+   }
+  ],
+  "text": "A: Good evening and welcome to Kitchen Brain, the food quiz! Our players tonight are Hana and Bao. Let's begin. Hana, chili peppers make many Vietnamese dishes [spicy]. But which part of the world did they first come from? B: Um, India? A: Ooh, close, but no. Bao, can you answer? C: South America? A: Correct! One point to Bao. Next question, Hana. Which sweet [spice] comes from the bark of a tree? B: That's cinnamon. A: Well done! It's one all. Bao, which popular [nut] isn't really a nut at all, because it grows under the ground? C: Is it a [peanut]? A: Right! Two points to Bao. Now the last question, for two points. Hana, which [grain] do people use to make most of the bread in Europe? B: I'm sure it's [wheat]. A: Correct! That gives you three points, Hana, so you're tonight's winner. Bao, thanks for playing!",
+  "tr": "A: Chào buổi tối và chào mừng đến với Bếp Thông Thái, cuộc thi đố vui về ẩm thực! Hai người chơi tối nay là Hana và Bảo. Chúng ta bắt đầu nhé. Hana, ớt làm cho nhiều món ăn Việt Nam có vị cay. Nhưng ban đầu chúng đến từ khu vực nào trên thế giới? B: Ừm, Ấn Độ ạ? A: Ồ, gần đúng, nhưng không phải. Bảo, em trả lời được không? C: Nam Mỹ ạ? A: Chính xác! Một điểm cho Bảo. Câu tiếp theo, Hana. Loại gia vị ngọt nào được lấy từ vỏ cây? B: Đó là quế. A: Giỏi lắm! Giờ là một đều. Bảo, loại hạt phổ biến nào thực ra không phải là hạt, vì nó mọc dưới đất? C: Có phải là đậu phộng không ạ? A: Đúng rồi! Hai điểm cho Bảo. Giờ là câu hỏi cuối cùng, trị giá hai điểm. Hana, người ta dùng loại ngũ cốc nào để làm phần lớn bánh mì ở châu Âu? B: Em chắc chắn là lúa mì. A: Chính xác! Vậy em có ba điểm, Hana, và em là người chiến thắng tối nay. Bảo, cảm ơn em đã tham gia!",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˈspaɪsi/",
+    "m": "cay"
+   },
+   {
+    "p": "n",
+    "i": "/spaɪs/",
+    "m": "gia vị"
+   },
+   {
+    "p": "n",
+    "i": "/nʌt/",
+    "m": "hạt (quả hạch)"
+   },
+   {
+    "p": "n",
+    "i": "/ˈpiˌnʌt/",
+    "m": "đậu phộng"
+   },
+   {
+    "p": "n",
+    "i": "/ɡreɪn/",
+    "m": "ngũ cốc"
+   },
+   {
+    "p": "n",
+    "i": "/wit/",
+    "m": "lúa mì"
+   }
+  ]
  }
 ]

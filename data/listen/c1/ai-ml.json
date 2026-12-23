@@ -144,5 +144,44 @@
     "m": "các chỉ số đánh giá"
    }
   ]
+ },
+ {
+  "title": "Documentary: The Night Cameras of Cuc Phuong",
+  "vi": "Phim tài liệu: Những chiếc camera ban đêm ở Cúc Phương",
+  "type": "documentary",
+  "text": "Dusk falls over Cuc Phuong National Park, and in the limestone forest a camera clicks. A pangolin pauses, its scales glinting in the infrared flash. This is one of two hundred motion-triggered cameras, which together capture almost a million images a year, most showing nothing but swaying leaves. Today a simple [binary] filter discards the empty frames. The rest flow through a [multiclass] classifier that assigns each image to one of forty species. Training it posed a familiar problem. Wild boar appear thousands of times, the endangered langur barely a dozen. To keep the rare animals from being drowned out, the team relied on [undersampling] the common classes. The decisive test came from a [held-out] group of cameras on the far side of the park, with backgrounds the model had never seen. Strong [generalization] there mattered more than any score on familiar ground. The biologists also demanded a [calibrated] model: when it claims ninety percent confidence, it should be right nine times in ten. Anything less certain goes to a human reviewer, and last spring one such frame revealed a species unrecorded here for decades.",
+  "tr": "Hoàng hôn buông xuống Vườn quốc gia Cúc Phương, và trong khu rừng đá vôi, một chiếc camera bấm máy. Một con tê tê dừng lại, lớp vảy ánh lên dưới ánh đèn hồng ngoại. Đây là một trong hai trăm chiếc camera kích hoạt bằng chuyển động, cùng nhau ghi lại gần một triệu bức ảnh mỗi năm, phần lớn chẳng có gì ngoài những tán lá đung đưa. Ngày nay, một bộ lọc nhị phân đơn giản loại bỏ những khung hình trống. Phần còn lại đi qua một bộ phân loại đa lớp, gán mỗi bức ảnh vào một trong bốn mươi loài. Việc huấn luyện nó đặt ra một vấn đề quen thuộc. Lợn rừng xuất hiện hàng nghìn lần, còn loài voọc đang nguy cấp thì chỉ khoảng một tá. Để các loài hiếm không bị lấn át, nhóm nghiên cứu dựa vào kỹ thuật lấy mẫu giảm đối với các lớp phổ biến. Phép thử quyết định đến từ một nhóm camera được giữ riêng ở phía bên kia vườn quốc gia, với những khung cảnh mà mô hình chưa từng thấy. Khả năng khái quát hóa tốt ở đó quan trọng hơn bất kỳ điểm số nào trên địa hình quen thuộc. Các nhà sinh học cũng đòi hỏi một mô hình được hiệu chỉnh: khi nó tuyên bố độ tin cậy chín mươi phần trăm, thì nó phải đúng chín lần trong mười. Bất cứ ảnh nào kém chắc chắn hơn sẽ được chuyển cho người duyệt, và mùa xuân năm ngoái, một khung hình như vậy đã hé lộ một loài không được ghi nhận ở đây suốt nhiều thập kỷ.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˈbaɪnəri/",
+    "m": "nhị phân (chỉ hai lớp)"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈmʌltiˌklæs/",
+    "m": "đa lớp (nhiều nhãn để chọn)"
+   },
+   {
+    "p": "n",
+    "i": "/ˌʌndɚˈsæmplɪŋ/",
+    "m": "lấy mẫu giảm (undersampling)"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈhɛld ˌaʊt/",
+    "m": "được giữ riêng (để đánh giá)"
+   },
+   {
+    "p": "n",
+    "i": "/ˌdʒɛnərələˈzeɪʃən/",
+    "m": "khả năng khái quát hóa"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈkæləˌbreɪtɪd/",
+    "m": "được hiệu chỉnh (xác suất)"
+   }
+  ]
  }
 ]

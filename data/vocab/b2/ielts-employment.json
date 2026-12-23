@@ -398,5 +398,397 @@
   "m": "môi trường làm việc",
   "e": "A friendly working environment makes staff more productive.",
   "t": "Một môi trường làm việc thân thiện giúp nhân viên làm việc hiệu quả hơn."
+ },
+ {
+  "w": "out-of-work",
+  "p": "adj",
+  "i": "/ˌaʊt əv ˈwɝːk/",
+  "m": "thất nghiệp",
+  "e": "The scheme helps out-of-work adults return to education.",
+  "t": "Chương trình giúp người trưởng thành thất nghiệp quay lại học tập."
+ },
+ {
+  "w": "unfilled",
+  "p": "adj",
+  "i": "/ʌnˈfɪld/",
+  "m": "(vị trí) còn trống, chưa tuyển được",
+  "e": "Hundreds of nursing jobs remain unfilled across the country.",
+  "t": "Hàng trăm vị trí điều dưỡng vẫn còn trống trên cả nước."
+ },
+ {
+  "w": "hard-to-fill",
+  "p": "adj",
+  "i": "/ˌhɑːrd tə ˈfɪl/",
+  "m": "khó tuyển người",
+  "e": "Engineering firms struggle with hard-to-fill technical positions.",
+  "t": "Các công ty kỹ thuật chật vật với những vị trí kỹ thuật khó tuyển người."
+ },
+ {
+  "w": "fixed-term",
+  "p": "adj",
+  "i": "/ˌfɪkst ˈtɝːm/",
+  "m": "có thời hạn (hợp đồng)",
+  "e": "She was offered a fixed-term contract lasting one year.",
+  "t": "Cô được đề nghị một hợp đồng có thời hạn một năm."
+ },
+ {
+  "w": "four-day",
+  "p": "adj",
+  "i": "/ˌfɔːr ˈdeɪ/",
+  "m": "(tuần làm việc) bốn ngày",
+  "e": "Some companies are testing a four-day week without cutting pay.",
+  "t": "Một số công ty đang thử nghiệm tuần làm việc bốn ngày mà không giảm lương."
+ },
+ {
+  "w": "homeworking",
+  "p": "n",
+  "i": "/ˈhoʊmˌwɝːkɪŋ/",
+  "m": "việc làm việc tại nhà",
+  "e": "The rise of homeworking has saved employees hours of commuting.",
+  "t": "Sự phổ biến của làm việc tại nhà giúp nhân viên tiết kiệm hàng giờ đi lại."
+ },
+ {
+  "w": "high-wage",
+  "p": "adj",
+  "i": "/ˌhaɪ ˈweɪdʒ/",
+  "m": "lương cao",
+  "e": "Governments hope new industries will bring more high-wage jobs.",
+  "t": "Các chính phủ hy vọng ngành công nghiệp mới sẽ mang lại nhiều việc làm lương cao hơn."
+ },
+ {
+  "w": "high-skilled",
+  "p": "adj",
+  "i": "/ˌhaɪ ˈskɪld/",
+  "m": "tay nghề cao",
+  "e": "Demand for high-skilled workers is rising in every sector.",
+  "t": "Nhu cầu về lao động tay nghề cao đang tăng ở mọi ngành."
+ },
+ {
+  "w": "companywide",
+  "p": "adj",
+  "i": "/ˌkʌmpəniˈwaɪd/",
+  "m": "trên toàn công ty",
+  "e": "Management announced a companywide pay rise after a profitable year.",
+  "t": "Ban lãnh đạo công bố tăng lương toàn công ty sau một năm có lãi."
+ },
+ {
+  "w": "single-income",
+  "p": "adj",
+  "i": "/ˌsɪŋɡəl ˈɪnkʌm/",
+  "m": "chỉ có một nguồn thu nhập",
+  "e": "Rising costs put huge pressure on single-income households.",
+  "t": "Chi phí tăng gây áp lực rất lớn lên các hộ chỉ có một nguồn thu nhập."
+ },
+ {
+  "w": "hireable",
+  "p": "adj",
+  "i": "/ˈhaɪərəbəl/",
+  "m": "dễ được tuyển dụng",
+  "e": "Volunteering abroad made her far more hireable after graduation.",
+  "t": "Hoạt động tình nguyện ở nước ngoài khiến cô dễ được tuyển dụng hơn nhiều sau khi tốt nghiệp."
+ },
+ {
+  "w": "job-seeking",
+  "p": "adj",
+  "i": "/ˈdʒɑːb ˌsiːkɪŋ/",
+  "m": "(thuộc) việc tìm việc",
+  "e": "The center offers job-seeking advice to recent graduates.",
+  "t": "Trung tâm đưa ra lời khuyên tìm việc cho sinh viên mới tốt nghiệp."
+ },
+ {
+  "w": "job-related",
+  "p": "adj",
+  "i": "/ˈdʒɑːb rɪˌleɪtɪd/",
+  "m": "liên quan đến công việc",
+  "e": "Doctors report a sharp rise in job-related stress among teachers.",
+  "t": "Bác sĩ ghi nhận căng thẳng liên quan đến công việc ở giáo viên tăng mạnh."
+ },
+ {
+  "w": "tireless",
+  "p": "adj",
+  "i": "/ˈtaɪərləs/",
+  "m": "không biết mệt mỏi",
+  "e": "She earned promotion through years of tireless effort.",
+  "t": "Cô được thăng chức nhờ nhiều năm nỗ lực không biết mệt mỏi."
+ },
+ {
+  "w": "results-driven",
+  "p": "adj",
+  "i": "/rɪˈzʌlts ˌdrɪvən/",
+  "m": "định hướng kết quả",
+  "e": "Employers increasingly want results-driven staff who can work independently.",
+  "t": "Nhà tuyển dụng ngày càng muốn nhân viên định hướng kết quả, có thể làm việc độc lập."
+ },
+ {
+  "w": "detail-oriented",
+  "p": "adj",
+  "i": "/ˈdiːteɪl ˌɔːrientɪd/",
+  "m": "tỉ mỉ, chú trọng chi tiết",
+  "e": "Accountants need to be patient and detail-oriented.",
+  "t": "Kế toán viên cần kiên nhẫn và tỉ mỉ."
+ },
+ {
+  "w": "motivator",
+  "p": "n",
+  "i": "/ˈmoʊtəveɪtər/",
+  "m": "yếu tố tạo động lực",
+  "e": "For many workers, recognition is a stronger motivator than money.",
+  "t": "Với nhiều người lao động, sự ghi nhận là động lực mạnh hơn tiền bạc."
+ },
+ {
+  "w": "demotivating",
+  "p": "adj",
+  "i": "/diːˈmoʊtəveɪtɪŋ/",
+  "m": "làm mất động lực",
+  "e": "Being ignored by managers can be deeply demotivating.",
+  "t": "Bị quản lý phớt lờ có thể khiến người ta mất hết động lực."
+ },
+ {
+  "w": "protective",
+  "p": "adj",
+  "i": "/prəˈtektɪv/",
+  "m": "bảo hộ, để bảo vệ",
+  "e": "Construction workers must wear protective clothing at all times.",
+  "t": "Công nhân xây dựng phải luôn mặc đồ bảo hộ."
+ },
+ {
+  "w": "irregular",
+  "p": "adj",
+  "i": "/ɪˈreɡjələr/",
+  "m": "thất thường, không cố định",
+  "e": "Delivery drivers often work long and irregular hours.",
+  "t": "Tài xế giao hàng thường làm việc nhiều giờ và thất thường."
+ },
+ {
+  "w": "traineeship",
+  "p": "n",
+  "i": "/ˌtreɪˈniːʃɪp/",
+  "m": "chương trình học việc có hướng dẫn",
+  "e": "He completed a paid traineeship at a local bank.",
+  "t": "Anh đã hoàn thành một chương trình học việc có lương tại một ngân hàng địa phương."
+ },
+ {
+  "w": "commission-based",
+  "p": "adj",
+  "i": "/kəˈmɪʃən ˌbeɪst/",
+  "m": "hưởng lương theo hoa hồng",
+  "e": "Many sales jobs are commission-based, so income can vary.",
+  "t": "Nhiều công việc bán hàng hưởng hoa hồng nên thu nhập có thể thay đổi."
+ },
+ {
+  "w": "mid-career",
+  "p": "adj",
+  "i": "/ˌmɪd kəˈrɪr/",
+  "m": "ở giữa sự nghiệp",
+  "e": "Retraining schemes help mid-career workers move into new industries.",
+  "t": "Các chương trình đào tạo lại giúp người lao động giữa sự nghiệp chuyển sang ngành mới."
+ },
+ {
+  "w": "early-career",
+  "p": "adj",
+  "i": "/ˌɝːli kəˈrɪr/",
+  "m": "ở giai đoạn đầu sự nghiệp",
+  "e": "Mentoring is especially valuable for early-career employees.",
+  "t": "Việc được kèm cặp đặc biệt quý giá với nhân viên mới vào nghề."
+ },
+ {
+  "w": "semi-retired",
+  "p": "adj",
+  "i": "/ˌsemi rɪˈtaɪərd/",
+  "m": "bán nghỉ hưu, chỉ làm ít ngày",
+  "e": "My father is semi-retired and works two days a week.",
+  "t": "Bố tôi đã bán nghỉ hưu và làm việc hai ngày một tuần."
+ },
+ {
+  "w": "lifelong",
+  "p": "adj",
+  "i": "/ˈlaɪflɔːŋ/",
+  "m": "suốt đời",
+  "e": "Rapid change makes lifelong learning essential for every worker.",
+  "t": "Thay đổi nhanh chóng khiến việc học suốt đời trở nên thiết yếu với mọi người lao động."
+ },
+ {
+  "w": "fruit-picking",
+  "p": "n",
+  "i": "/ˈfruːt ˌpɪkɪŋ/",
+  "m": "việc hái trái cây thời vụ",
+  "e": "Students often take fruit-picking jobs during the summer.",
+  "t": "Sinh viên thường nhận việc hái trái cây vào mùa hè."
+ },
+ {
+  "w": "hourly-paid",
+  "p": "adj",
+  "i": "/ˌaʊərli ˈpeɪd/",
+  "m": "được trả lương theo giờ",
+  "e": "Canceled shifts hit hourly-paid staff the hardest.",
+  "t": "Việc hủy ca ảnh hưởng nặng nhất đến nhân viên hưởng lương theo giờ."
+ },
+ {
+  "w": "firing",
+  "p": "n",
+  "i": "/ˈfaɪərɪŋ/",
+  "m": "sự sa thải",
+  "e": "The sudden firing of the manager shocked the whole team.",
+  "t": "Việc quản lý bất ngờ bị sa thải khiến cả nhóm sốc."
+ },
+ {
+  "w": "word-of-mouth",
+  "p": "adj",
+  "i": "/ˌwɝːd əv ˈmaʊθ/",
+  "m": "truyền miệng",
+  "e": "Many small firms still recruit through word-of-mouth recommendations.",
+  "t": "Nhiều công ty nhỏ vẫn tuyển người qua giới thiệu truyền miệng."
+ },
+ {
+  "w": "job-creating",
+  "p": "adj",
+  "i": "/ˈdʒɑːb kriˌeɪtɪŋ/",
+  "m": "tạo ra việc làm",
+  "e": "Politicians promised job-creating investment in the poorer regions.",
+  "t": "Các chính trị gia hứa hẹn đầu tư tạo việc làm ở những vùng nghèo hơn."
+ },
+ {
+  "w": "underworked",
+  "p": "adj",
+  "i": "/ˌʌndərˈwɝːkt/",
+  "m": "không được giao đủ việc",
+  "e": "Some staff feel bored and underworked while others are overloaded.",
+  "t": "Một số nhân viên thấy chán vì ít việc trong khi người khác bị quá tải."
+ },
+ {
+  "w": "non-union",
+  "p": "adj",
+  "i": "/ˌnɑːn ˈjuːnjən/",
+  "m": "không thuộc công đoàn",
+  "e": "Wages tend to be lower in non-union workplaces.",
+  "t": "Lương thường thấp hơn ở những nơi làm việc không có công đoàn."
+ },
+ {
+  "w": "high-flying",
+  "p": "adj",
+  "i": "/ˌhaɪ ˈflaɪɪŋ/",
+  "m": "thành đạt, thăng tiến nhanh",
+  "e": "She gave up a high-flying career in finance to teach.",
+  "t": "Cô từ bỏ sự nghiệp tài chính thành đạt để đi dạy học."
+ },
+ {
+  "w": "clock-watching",
+  "p": "n",
+  "i": "/ˈklɑːk ˌwɑːtʃɪŋ/",
+  "m": "việc canh đồng hồ chờ hết giờ",
+  "e": "Boring tasks lead to clock-watching and low productivity.",
+  "t": "Công việc nhàm chán dẫn đến cảnh canh đồng hồ chờ hết giờ và năng suất thấp."
+ },
+ {
+  "w": "job-for-life",
+  "p": "adj",
+  "i": "/ˌdʒɑːb fər ˈlaɪf/",
+  "m": "(văn hóa) làm một việc suốt đời",
+  "e": "The job-for-life culture of the past has largely disappeared.",
+  "t": "Văn hóa làm một việc suốt đời của quá khứ phần lớn đã biến mất."
+ },
+ {
+  "w": "unemployment rate",
+  "p": "n",
+  "i": "/ˌʌnɪmˈplɔɪmənt ˌreɪt/",
+  "m": "tỷ lệ thất nghiệp",
+  "e": "The unemployment rate fell steadily over the last decade.",
+  "t": "Tỷ lệ thất nghiệp giảm đều trong thập kỷ qua."
+ },
+ {
+  "w": "job application",
+  "p": "n",
+  "i": "/ˈdʒɑːb æplɪˌkeɪʃən/",
+  "m": "đơn xin việc",
+  "e": "Every job application now asks for a list of digital skills.",
+  "t": "Mọi đơn xin việc hiện nay đều yêu cầu liệt kê kỹ năng số."
+ },
+ {
+  "w": "small business",
+  "p": "n",
+  "i": "/ˌsmɔːl ˈbɪznəs/",
+  "m": "doanh nghiệp nhỏ",
+  "e": "Each small business in the area employs only a handful of people.",
+  "t": "Mỗi doanh nghiệp nhỏ trong vùng chỉ thuê vài người."
+ },
+ {
+  "w": "paid leave",
+  "p": "n",
+  "i": "/ˌpeɪd ˈliːv/",
+  "m": "nghỉ phép có lương",
+  "e": "Workers are entitled to several weeks of paid leave each year.",
+  "t": "Người lao động được hưởng vài tuần nghỉ phép có lương mỗi năm."
+ },
+ {
+  "w": "production line",
+  "p": "n",
+  "i": "/prəˈdʌkʃən ˌlaɪn/",
+  "m": "dây chuyền sản xuất",
+  "e": "Robots now do most of the work on the production line.",
+  "t": "Rô bốt hiện làm phần lớn công việc trên dây chuyền sản xuất."
+ },
+ {
+  "w": "seasonal worker",
+  "p": "n",
+  "i": "/ˌsiːzənəl ˈwɝːkər/",
+  "m": "lao động thời vụ",
+  "e": "Every seasonal worker on the farm is paid by the hour.",
+  "t": "Mọi lao động thời vụ ở trang trại đều được trả lương theo giờ."
+ },
+ {
+  "w": "skills shortage",
+  "p": "n",
+  "i": "/ˈskɪlz ˌʃɔːrtɪdʒ/",
+  "m": "sự thiếu hụt lao động có kỹ năng",
+  "e": "A serious skills shortage is slowing the building industry.",
+  "t": "Sự thiếu hụt nghiêm trọng lao động có kỹ năng đang làm chậm ngành xây dựng."
+ },
+ {
+  "w": "flexible working",
+  "p": "n",
+  "i": "/ˌfleksəbəl ˈwɝːkɪŋ/",
+  "m": "chế độ làm việc linh hoạt",
+  "e": "Parents often value flexible working more than a higher salary.",
+  "t": "Các bậc cha mẹ thường coi trọng làm việc linh hoạt hơn lương cao."
+ },
+ {
+  "w": "job fair",
+  "p": "n",
+  "i": "/ˈdʒɑːb ˌfer/",
+  "m": "hội chợ việc làm",
+  "e": "Hundreds of students attended the job fair at the university.",
+  "t": "Hàng trăm sinh viên đã tham dự hội chợ việc làm ở trường đại học."
+ },
+ {
+  "w": "employment agency",
+  "p": "n",
+  "i": "/ɪmˈplɔɪmənt ˌeɪdʒənsi/",
+  "m": "công ty giới thiệu việc làm",
+  "e": "She found her first office job through an employment agency.",
+  "t": "Cô tìm được công việc văn phòng đầu tiên qua một công ty giới thiệu việc làm."
+ },
+ {
+  "w": "job creation",
+  "p": "n",
+  "i": "/ˈdʒɑːb kriˌeɪʃən/",
+  "m": "sự tạo việc làm",
+  "e": "The new factory is expected to boost job creation in the region.",
+  "t": "Nhà máy mới được kỳ vọng thúc đẩy việc tạo việc làm trong vùng."
+ },
+ {
+  "w": "second job",
+  "p": "n",
+  "i": "/ˌsekənd ˈdʒɑːb/",
+  "m": "công việc làm thêm thứ hai",
+  "e": "Many teachers take a second job to pay their bills.",
+  "t": "Nhiều giáo viên làm thêm một công việc thứ hai để trả các hóa đơn."
+ },
+ {
+  "w": "unpaid overtime",
+  "p": "n",
+  "i": "/ʌnˌpeɪd ˈoʊvərtaɪm/",
+  "m": "làm thêm giờ không lương",
+  "e": "Junior staff often feel pressured into doing unpaid overtime.",
+  "t": "Nhân viên cấp dưới thường bị ép phải làm thêm giờ không lương."
  }
 ]

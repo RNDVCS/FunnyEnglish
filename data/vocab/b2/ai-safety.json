@@ -398,5 +398,245 @@
   "m": "phần mềm theo dõi lén (stalkerware)",
   "e": "Stalkerware secretly sends a person's messages to someone else.",
   "t": "Phần mềm theo dõi lén bí mật gửi tin nhắn của một người cho kẻ khác."
+ },
+ {
+  "w": "low-risk",
+  "p": "adj",
+  "i": "/ˌloʊ ˈrɪsk/",
+  "m": "ít rủi ro",
+  "e": "Spam filters are considered a low-risk use of the technology.",
+  "t": "Bộ lọc thư rác được xem là một ứng dụng ít rủi ro của công nghệ này."
+ },
+ {
+  "w": "age-appropriate",
+  "p": "adj",
+  "i": "/ˌeɪdʒ əˈproʊpriət/",
+  "m": "phù hợp với lứa tuổi",
+  "e": "The chatbot for children only gives age-appropriate answers.",
+  "t": "Chatbot dành cho trẻ em chỉ đưa ra câu trả lời phù hợp với lứa tuổi."
+ },
+ {
+  "w": "unmoderated",
+  "p": "adj",
+  "i": "/ʌnˈmɑːdəreɪtɪd/",
+  "m": "không được kiểm duyệt",
+  "e": "Unmoderated forums quickly fill with spam and abuse.",
+  "t": "Các diễn đàn không được kiểm duyệt nhanh chóng tràn ngập thư rác và lời lẽ lăng mạ."
+ },
+ {
+  "w": "manipulated",
+  "p": "adj",
+  "i": "/məˈnɪpjəleɪtɪd/",
+  "m": "bị chỉnh sửa, bị thao túng",
+  "e": "Experts proved that the viral photo had been manipulated.",
+  "t": "Các chuyên gia đã chứng minh bức ảnh lan truyền đó đã bị chỉnh sửa."
+ },
+ {
+  "w": "privacy-invasive",
+  "p": "adj",
+  "i": "/ˈpraɪvəsi ɪnˌveɪsɪv/",
+  "m": "xâm phạm quyền riêng tư",
+  "e": "Critics say the new camera system is deeply privacy-invasive.",
+  "t": "Những người chỉ trích cho rằng hệ thống camera mới xâm phạm nghiêm trọng quyền riêng tư."
+ },
+ {
+  "w": "non-consensual",
+  "p": "adj",
+  "i": "/ˌnɑːn kənˈsɛnʃuəl/",
+  "m": "không có sự đồng ý",
+  "e": "Sharing non-consensual fake images is now a crime in many countries.",
+  "t": "Chia sẻ ảnh giả khi chưa có sự đồng ý giờ là tội phạm ở nhiều nước."
+ },
+ {
+  "w": "unintended",
+  "p": "adj",
+  "i": "/ˌʌnɪnˈtɛndɪd/",
+  "m": "ngoài ý muốn",
+  "e": "The new filter had unintended effects on harmless posts.",
+  "t": "Bộ lọc mới gây ra những tác động ngoài ý muốn lên các bài đăng vô hại."
+ },
+ {
+  "w": "identifiable",
+  "p": "adj",
+  "i": "/aɪˌdɛntəˈfaɪəbəl/",
+  "m": "có thể nhận dạng được",
+  "e": "Remove identifiable details before you share the data.",
+  "t": "Hãy xóa các chi tiết có thể nhận dạng trước khi chia sẻ dữ liệu."
+ },
+ {
+  "w": "hackable",
+  "p": "adj",
+  "i": "/ˈhækəbəl/",
+  "m": "dễ bị tấn công, có thể bị hack",
+  "e": "Cheap smart cameras are often easily hackable.",
+  "t": "Camera thông minh giá rẻ thường rất dễ bị tấn công."
+ },
+ {
+  "w": "impostor",
+  "p": "n",
+  "i": "/ɪmˈpɑːstɚ/",
+  "m": "kẻ mạo danh",
+  "e": "The impostor used a cloned voice to call the bank.",
+  "t": "Kẻ mạo danh đã dùng giọng nói nhân bản để gọi cho ngân hàng."
+ },
+ {
+  "w": "voiceprint",
+  "p": "n",
+  "i": "/ˈvɔɪsˌprɪnt/",
+  "m": "dấu vân giọng nói",
+  "e": "Some banks check your voiceprint before allowing payments.",
+  "t": "Một số ngân hàng kiểm tra dấu vân giọng nói của bạn trước khi cho phép thanh toán."
+ },
+ {
+  "w": "unfiltered",
+  "p": "adj",
+  "i": "/ʌnˈfɪltɚd/",
+  "m": "không qua bộ lọc",
+  "e": "An unfiltered model may produce rude or dangerous answers.",
+  "t": "Một mô hình không qua bộ lọc có thể đưa ra câu trả lời thô lỗ hoặc nguy hiểm."
+ },
+ {
+  "w": "human-made",
+  "p": "adj",
+  "i": "/ˌhjuːmən ˈmeɪd/",
+  "m": "do con người làm ra",
+  "e": "It is getting harder to tell human-made art from generated images.",
+  "t": "Ngày càng khó phân biệt tranh do con người vẽ với hình ảnh do máy tạo ra."
+ },
+ {
+  "w": "child safety",
+  "p": "n",
+  "i": "/ˈtʃaɪld ˌseɪfti/",
+  "m": "an toàn cho trẻ em",
+  "e": "Child safety groups want stricter rules for chatbots.",
+  "t": "Các tổ chức bảo vệ an toàn trẻ em muốn có quy định chặt chẽ hơn cho chatbot."
+ },
+ {
+  "w": "safety testing",
+  "p": "n",
+  "i": "/ˈseɪfti ˌtɛstɪŋ/",
+  "m": "kiểm thử an toàn",
+  "e": "The model went through months of safety testing before release.",
+  "t": "Mô hình đã trải qua nhiều tháng kiểm thử an toàn trước khi phát hành."
+ },
+ {
+  "w": "online scam",
+  "p": "n",
+  "i": "/ˌɑːnlaɪn ˈskæm/",
+  "m": "vụ lừa đảo trực tuyến",
+  "e": "Fake voices are making online scams more convincing.",
+  "t": "Giọng nói giả đang khiến các vụ lừa đảo trực tuyến thuyết phục hơn."
+ },
+ {
+  "w": "graphic content",
+  "p": "n",
+  "i": "/ˈɡræfɪk ˈkɑːntɛnt/",
+  "m": "nội dung bạo lực, ghê rợn",
+  "e": "The system blurs graphic content until the user chooses to view it.",
+  "t": "Hệ thống làm mờ nội dung ghê rợn cho đến khi người dùng chọn xem."
+ },
+ {
+  "w": "content warning",
+  "p": "n",
+  "i": "/ˈkɑːntɛnt ˌwɔːrnɪŋ/",
+  "m": "cảnh báo nội dung",
+  "e": "A content warning appears before the disturbing video starts.",
+  "t": "Một cảnh báo nội dung xuất hiện trước khi đoạn video gây khó chịu bắt đầu."
+ },
+ {
+  "w": "human reviewer",
+  "p": "n",
+  "i": "/ˈhjuːmən rɪˌvjuːɚ/",
+  "m": "người kiểm duyệt (con người)",
+  "e": "A human reviewer checks every post that the system flags.",
+  "t": "Một người kiểm duyệt xem lại mọi bài đăng bị hệ thống gắn cờ."
+ },
+ {
+  "w": "public trust",
+  "p": "n",
+  "i": "/ˌpʌblɪk ˈtrʌst/",
+  "m": "lòng tin của công chúng",
+  "e": "One major scandal can damage public trust in the whole industry.",
+  "t": "Một vụ bê bối lớn có thể làm tổn hại lòng tin của công chúng vào cả ngành."
+ },
+ {
+  "w": "ethics board",
+  "p": "n",
+  "i": "/ˈɛθɪks ˌbɔːrd/",
+  "m": "hội đồng đạo đức",
+  "e": "An independent ethics board reviews risky projects before launch.",
+  "t": "Một hội đồng đạo đức độc lập xem xét các dự án rủi ro trước khi ra mắt."
+ },
+ {
+  "w": "job loss",
+  "p": "n",
+  "i": "/ˈdʒɑːb ˌlɔːs/",
+  "m": "sự mất việc làm",
+  "e": "Many workers fear job loss as automation spreads.",
+  "t": "Nhiều người lao động lo sợ mất việc khi tự động hóa lan rộng."
+ },
+ {
+  "w": "sensitive data",
+  "p": "n",
+  "i": "/ˈsɛnsɪtɪv ˈdeɪtə/",
+  "m": "dữ liệu nhạy cảm",
+  "e": "Never paste sensitive data such as passwords into a chatbot.",
+  "t": "Đừng bao giờ dán dữ liệu nhạy cảm như mật khẩu vào chatbot."
+ },
+ {
+  "w": "bad actor",
+  "p": "n",
+  "i": "/ˈbæd ˌæktɚ/",
+  "m": "kẻ xấu, đối tượng có ý đồ xấu",
+  "e": "Bad actors could use the tool to write convincing scams.",
+  "t": "Kẻ xấu có thể dùng công cụ này để viết các trò lừa đảo thuyết phục."
+ },
+ {
+  "w": "election interference",
+  "p": "n",
+  "i": "/ɪˈlɛkʃən ˌɪntɚˈfɪrəns/",
+  "m": "sự can thiệp bầu cử",
+  "e": "Officials warned of election interference using fake videos.",
+  "t": "Giới chức cảnh báo về việc can thiệp bầu cử bằng video giả."
+ },
+ {
+  "w": "unauthorized access",
+  "p": "n",
+  "i": "/ʌnˈɔːθəraɪzd ˈæksɛs/",
+  "m": "truy cập trái phép",
+  "e": "Strong passwords help prevent unauthorized access to your account.",
+  "t": "Mật khẩu mạnh giúp ngăn chặn truy cập trái phép vào tài khoản của bạn."
+ },
+ {
+  "w": "face swap",
+  "p": "n",
+  "i": "/ˈfeɪs ˌswɑːp/",
+  "m": "hoán đổi khuôn mặt (trong ảnh, video)",
+  "e": "A face swap put the singer's face on someone else's body.",
+  "t": "Một màn hoán đổi khuôn mặt đã ghép gương mặt ca sĩ lên cơ thể người khác."
+ },
+ {
+  "w": "security flaw",
+  "p": "n",
+  "i": "/sɪˈkjʊrəti ˌflɔː/",
+  "m": "lỗ hổng bảo mật",
+  "e": "Researchers found a security flaw that exposed private chats.",
+  "t": "Các nhà nghiên cứu phát hiện một lỗ hổng bảo mật làm lộ các cuộc trò chuyện riêng tư."
+ },
+ {
+  "w": "safety researcher",
+  "p": "n",
+  "i": "/ˈseɪfti rɪˌsɝːtʃɚ/",
+  "m": "nhà nghiên cứu an toàn",
+  "e": "Safety researchers test how models behave in difficult situations.",
+  "t": "Các nhà nghiên cứu an toàn kiểm tra cách mô hình hành xử trong tình huống khó."
+ },
+ {
+  "w": "bot farm",
+  "p": "n",
+  "i": "/ˈbɑːt ˌfɑːrm/",
+  "m": "trại bot (mạng tài khoản giả)",
+  "e": "A bot farm posted thousands of fake comments in one night.",
+  "t": "Một trại bot đã đăng hàng nghìn bình luận giả chỉ trong một đêm."
  }
 ]

@@ -375,5 +375,103 @@
     "m": "phản tác dụng"
    }
   ]
+ },
+ {
+  "title": "Vlog: An Election Decided by Bubble Tea",
+  "vi": "Vlog: Một cuộc bầu cử được quyết định bằng trà sữa",
+  "type": "vlog",
+  "text": "Hey everyone, welcome back to the channel. Today's experiment involves forty customers, three flavours of bubble tea and one deeply flawed voting system. Here's the setup. Everyone in this café votes for a single favourite, brown sugar, taro or mango, and the most votes wins. That's [first-past-the-post], the system many countries use to elect their parliaments. And the winner, with fifteen votes, is brown sugar. Congratulations. But watch what happens when I ask people to rank all three. Almost everyone who picked taro or mango put brown sugar dead last. So the winning flavour is actually the one most people like least. That's not a [quirk] of tea. Experts in [psephology] have been warning about it for decades. Under a purely [majoritarian] logic, a candidate can win with barely a third of the vote, as long as the opposition is split. Now, I'm not claiming ranked voting is perfect. It's slower to count, and critics argue it can [entrench] a cautious centre at the expense of bold ideas. But if a [polity] wants its winners to reflect broad consent rather than a [fragmented] field, it's worth considering. Mango, for the record, got my vote.",
+  "tr": "Chào mọi người, chào mừng quay lại kênh. Thí nghiệm hôm nay có bốn mươi khách hàng, ba vị trà sữa và một hệ thống bầu cử đầy khiếm khuyết. Cách làm thế này. Mọi người trong quán cà phê này bỏ phiếu cho một vị yêu thích duy nhất, đường đen, khoai môn hoặc xoài, và vị nào nhiều phiếu nhất sẽ thắng. Đó là chế độ đa số tương đối, hệ thống mà nhiều nước dùng để bầu quốc hội. Và người chiến thắng, với mười lăm phiếu, là đường đen. Xin chúc mừng. Nhưng hãy xem điều gì xảy ra khi mình nhờ mọi người xếp hạng cả ba vị. Gần như tất cả những ai chọn khoai môn hoặc xoài đều xếp đường đen ở vị trí bét. Vậy vị chiến thắng thực ra lại là vị mà đa số mọi người thích ít nhất. Đó không phải là chuyện kỳ quặc riêng của trà sữa. Các chuyên gia nghiên cứu bầu cử đã cảnh báo về điều này hàng chục năm nay. Theo một logic thuần túy đa số, một ứng viên có thể thắng chỉ với khoảng một phần ba số phiếu, miễn là phe đối lập bị chia rẽ. Mình không nói rằng bỏ phiếu xếp hạng là hoàn hảo. Nó đếm chậm hơn, và những người phản đối cho rằng nó có thể củng cố một phe trung dung thận trọng mà hy sinh những ý tưởng táo bạo. Nhưng nếu một cộng đồng chính trị muốn người thắng cử phản ánh sự đồng thuận rộng rãi thay vì một cục diện manh mún, thì điều này đáng để cân nhắc. Nói cho rõ, xoài được mình bỏ phiếu.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˌfɜrstpæstðəˈpoʊst/",
+    "m": "chế độ bầu cử đa số tương đối"
+   },
+   {
+    "p": "n",
+    "i": "/kwɜrk/",
+    "m": "điều kỳ quặc, ngẫu nhiên"
+   },
+   {
+    "p": "n",
+    "i": "/saɪˈfɑlədʒi/",
+    "m": "khoa nghiên cứu bầu cử"
+   },
+   {
+    "p": "adj",
+    "i": "/məˌdʒɔrɪˈtɛriən/",
+    "m": "theo nguyên tắc đa số"
+   },
+   {
+    "p": "v",
+    "i": "/ɪnˈtrɛntʃ/",
+    "m": "củng cố vững chắc"
+   },
+   {
+    "p": "n",
+    "i": "/ˈpɑləti/",
+    "m": "cộng đồng chính trị, chính thể"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈfræɡˌmɛntɪd/",
+    "m": "manh mún, bị chia nhỏ"
+   }
+  ]
+ },
+ {
+  "title": "Phone: The Offer from the Prosecutor",
+  "vi": "Điện thoại: Lời đề nghị từ công tố viên",
+  "type": "phone",
+  "sp": [
+   {
+    "n": "Sarah",
+    "g": "f"
+   },
+   {
+    "n": "Minh",
+    "g": "m"
+   }
+  ],
+  "text": "A: Hello, is that Minh? It's Sarah, your brother's lawyer. Is now a good time? B: Hang on, let me step outside. Right, go ahead. A: The prosecution has offered a [plea-bargain]. If Tuan pleads guilty to the lesser charge, they'll drop the fraud count and recommend eighteen months instead of six years. B: But he didn't do it. You said yourself the evidence was thin. A: I still believe that. But last week the key witness gave a [deposition] far more [damaging] than we expected. And this office is notorious for [prosecutorial] zeal. B: So you think he should take it? A: I think he should decide with his eyes open. If we [litigate] and win, he walks out with his name cleared. If we lose, he serves the full term. B: And a guilty plea stays on his record forever. What if new evidence turns up later? A: Winning [exoneration] after a plea is possible, but courts give a confession enormous weight. B: Sorry, you cut out. Enormous what? A: Weight. And one more thing. A new sentencing law takes effect in March, but it isn't [retroactive], so it won't help him. B: I'll talk to him tonight. A: I'll email you the terms within the hour.",
+  "tr": "A: Alô, có phải anh Minh không? Tôi là Sarah, luật sư của em trai anh. Bây giờ anh nói chuyện được không? B: Chờ chút, để tôi ra ngoài. Được rồi, chị nói đi. A: Bên công tố đã đề nghị một thỏa thuận nhận tội. Nếu Tuấn nhận tội danh nhẹ hơn, họ sẽ bỏ tội danh lừa đảo và đề xuất mức án mười tám tháng thay vì sáu năm. B: Nhưng nó không làm chuyện đó. Chính chị đã nói chứng cứ rất yếu. A: Tôi vẫn tin như vậy. Nhưng tuần trước nhân chứng chủ chốt đã đưa ra một lời khai có tuyên thệ gây bất lợi hơn nhiều so với chúng tôi dự đoán. Và văn phòng này nổi tiếng về sự quyết liệt trong truy tố. B: Vậy chị nghĩ nó nên chấp nhận à? A: Tôi nghĩ cậu ấy nên quyết định khi đã hiểu rõ mọi chuyện. Nếu chúng ta theo kiện và thắng, cậu ấy sẽ ra về với danh dự được rửa sạch. Nếu thua, cậu ấy phải chịu toàn bộ mức án. B: Còn nhận tội thì sẽ nằm trong lý lịch của nó mãi mãi. Nếu sau này có chứng cứ mới thì sao? A: Được minh oan sau khi đã nhận tội là có thể, nhưng tòa án coi lời thú tội có sức nặng rất lớn. B: Xin lỗi, tín hiệu bị mất. Rất lớn cái gì cơ? A: Sức nặng. Và còn một điều nữa. Một luật mới về lượng hình sẽ có hiệu lực vào tháng Ba, nhưng nó không có hiệu lực hồi tố, nên sẽ không giúp được cậu ấy. B: Tối nay tôi sẽ nói chuyện với nó. A: Trong vòng một giờ tôi sẽ gửi email các điều khoản cho anh.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈpliˌbɑrɡən/",
+    "m": "thỏa thuận nhận tội"
+   },
+   {
+    "p": "n",
+    "i": "/ˌdɛpəˈzɪʃən/",
+    "m": "lời khai có tuyên thệ"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈdæmɪdʒɪŋ/",
+    "m": "gây bất lợi, gây tổn hại"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌprɑsɪˈkjuʃənəl/",
+    "m": "thuộc việc truy tố"
+   },
+   {
+    "p": "v",
+    "i": "/ˈlɪtəˌɡeɪt/",
+    "m": "theo kiện, tranh tụng"
+   },
+   {
+    "p": "n",
+    "i": "/ɪɡˌzɑnəˈreɪʃən/",
+    "m": "sự minh oan"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌrɛtroʊˈæktɪv/",
+    "m": "có hiệu lực hồi tố"
+   }
+  ]
  }
 ]

@@ -282,5 +282,49 @@
     "m": "biên lai"
    }
   ]
+ },
+ {
+  "title": "Wind Turbines in the Shallow Sea",
+  "vi": "Tua bin gió giữa vùng biển nông",
+  "type": "documentary",
+  "text": "Along the coast of Bac Lieu, a line of tall white towers stands in the shallow sea. These are wind [turbines], and each one is taller than a twenty-storey building. Watch the huge blades turning in the breeze. Together, they [generate] enough electricity for tens of thousands of homes. For many years, Vietnam has depended on [fossil] fuels, especially coal. Burning coal releases harmful [emissions] that make the air dirty and add to climate change. Wind power, by contrast, is a form of [clean] energy. Once a turbine is built, it produces almost no pollution. However, there are some drawbacks. Building turbines in the sea is expensive, and the wind does not blow at the same speed every day. Some [environmentalists] are also worried about birds that fly along the coast. Even so, many experts believe that wind and [solar] power will play a much bigger role.",
+  "tr": "Dọc bờ biển Bạc Liêu, một hàng tháp trắng cao lớn đứng giữa vùng biển nông. Đó là những tua bin gió, và mỗi chiếc cao hơn một tòa nhà hai mươi tầng. Hãy nhìn những cánh quạt khổng lồ đang quay trong gió. Cùng nhau, chúng tạo ra đủ điện cho hàng chục nghìn hộ gia đình. Trong nhiều năm, Việt Nam đã phụ thuộc vào nhiên liệu hóa thạch, đặc biệt là than đá. Đốt than thải ra những khí thải độc hại làm bẩn không khí và góp phần gây biến đổi khí hậu. Ngược lại, điện gió là một dạng năng lượng sạch. Một khi tua bin đã được xây xong, nó hầu như không gây ô nhiễm. Tuy nhiên, vẫn có một số hạn chế. Xây tua bin trên biển rất tốn kém, và gió không phải ngày nào cũng thổi với cùng một tốc độ. Một số nhà hoạt động môi trường cũng lo ngại cho những đàn chim bay dọc bờ biển. Dù vậy, nhiều chuyên gia tin rằng điện gió và điện mặt trời sẽ đóng vai trò lớn hơn nhiều.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈtɝbaɪnz/",
+    "m": "tua bin"
+   },
+   {
+    "p": "v",
+    "i": "/ˈdʒɛnəˌreɪt/",
+    "m": "tạo ra, sản sinh"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈfɑsəl/",
+    "m": "hóa thạch"
+   },
+   {
+    "p": "n",
+    "i": "/ɪˈmɪʃənz/",
+    "m": "khí thải"
+   },
+   {
+    "p": "adj",
+    "i": "/klin/",
+    "m": "sạch"
+   },
+   {
+    "p": "n",
+    "i": "/ɪnˌvaɪrənˈmɛntəlɪsts/",
+    "m": "nhà hoạt động môi trường"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈsoʊlər/",
+    "m": "thuộc mặt trời"
+   }
+  ]
  }
 ]

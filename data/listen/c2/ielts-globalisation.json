@@ -307,5 +307,63 @@
     "m": "có thể bảo vệ được"
    }
   ]
+ },
+ {
+  "title": "Debate: Should Streaming Platforms Face Local-Content Quotas?",
+  "vi": "Tranh luận: Có nên áp hạn ngạch nội dung trong nước cho nền tảng phát trực tuyến?",
+  "type": "debate",
+  "sp": [
+   {
+    "n": "Moderator",
+    "g": "f"
+   },
+   {
+    "n": "Minh Chau",
+    "g": "f"
+   },
+   {
+    "n": "Kenji",
+    "g": "m"
+   }
+  ],
+  "text": "A: Several countries now require global streaming platforms to fund or carry a fixed share of locally made content. Minh Chau, you're in favour. B: Without quotas, a handful of platforms decide what an entire generation watches, and their algorithms reward whatever already travels well. Local storytelling, with its own humour, dialects and [folkways], gets squeezed out. A quota is a modest defence of cultural [rootedness]. C: I'd challenge the premise that audiences need protecting from their own choices. Quotas tend to breed [provincialism], inward-looking productions made to tick a box rather than to be watched. B: Yet many of the dramas now conquering the world grew out of decades of screen quotas at home. C: Perhaps, but there's a risk that creators begin to [exoticize] their own culture, packaging it for global consumption to satisfy investment rules. B: That happens without quotas too. Quotas also fund [transcreation], adapting global formats so they genuinely speak to local viewers rather than merely dubbing imports. A: Kenji, isn't there a tension between cultural [particularism] and the [universality] that lets great drama travel? C: Precisely. The finest local stories find a global audience because they speak beyond their borders, not because a regulator demanded them.",
+  "tr": "A: Hiện nay nhiều quốc gia yêu cầu các nền tảng phát trực tuyến toàn cầu phải tài trợ hoặc phát một tỷ lệ cố định nội dung sản xuất trong nước. Minh Châu, chị ủng hộ điều này. B: Không có hạn ngạch, một nhóm nhỏ nền tảng sẽ quyết định cả một thế hệ xem gì, và thuật toán của họ ưu tiên bất cứ thứ gì vốn đã dễ lan tỏa. Lối kể chuyện địa phương, với sự hài hước, phương ngữ và phong tục dân gian riêng, bị chèn ép. Hạn ngạch là một cách khiêm tốn để bảo vệ sự gắn bó với cội nguồn văn hóa. C: Tôi muốn phản bác tiền đề cho rằng khán giả cần được bảo vệ khỏi chính lựa chọn của họ. Hạn ngạch thường nuôi dưỡng đầu óc tỉnh lẻ, những tác phẩm hướng nội được làm ra cho đủ chỉ tiêu chứ không phải để người ta xem. B: Thế nhưng nhiều bộ phim truyền hình đang chinh phục thế giới lại lớn lên từ hàng chục năm áp hạn ngạch chiếu phim trong nước. C: Có thể, nhưng có nguy cơ các nhà làm phim bắt đầu tô vẽ văn hóa của chính mình như điều xa lạ, kỳ thú, đóng gói nó cho thị trường toàn cầu chỉ để đáp ứng quy định đầu tư. B: Chuyện đó vẫn xảy ra dù không có hạn ngạch. Hạn ngạch còn tài trợ cho việc chuyển ngữ sáng tạo, chuyển thể các định dạng toàn cầu để chúng thực sự nói được với khán giả trong nước thay vì chỉ lồng tiếng hàng nhập. A: Kenji, chẳng phải có một sự giằng co giữa chủ nghĩa đặc thù văn hóa và tính phổ quát giúp những bộ phim hay vươn xa sao? C: Chính xác. Những câu chuyện địa phương xuất sắc nhất tìm được khán giả toàn cầu vì chúng nói được những điều vượt ra ngoài biên giới, chứ không phải vì nhà quản lý đòi hỏi.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈfoʊkweɪz/",
+    "m": "phong tục dân gian"
+   },
+   {
+    "p": "n",
+    "i": "/ˈruːtɪdnəs/",
+    "m": "sự gắn bó với cội nguồn"
+   },
+   {
+    "p": "n",
+    "i": "/prəˈvɪnʃəlɪzəm/",
+    "m": "đầu óc tỉnh lẻ, hẹp hòi"
+   },
+   {
+    "p": "v",
+    "i": "/ɪɡˈzɑːtɪsaɪz/",
+    "m": "tô vẽ như điều kỳ lạ"
+   },
+   {
+    "p": "n",
+    "i": "/ˌtrænzkriˈeɪʃən/",
+    "m": "chuyển thể sáng tạo theo văn hóa"
+   },
+   {
+    "p": "n",
+    "i": "/pɚˈtɪkjəlɚɪzəm/",
+    "m": "chủ nghĩa đặc thù"
+   },
+   {
+    "p": "n",
+    "i": "/ˌjuːnɪvɝːˈsæləti/",
+    "m": "tính phổ quát"
+   }
+  ]
  }
 ]

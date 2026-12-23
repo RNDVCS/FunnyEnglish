@@ -306,5 +306,64 @@
     "m": "không thể thiếu"
    }
   ]
+ },
+ {
+  "title": "Debate: Should Human Organs Be Grown Inside Pigs?",
+  "vi": "Tranh luận: Có nên nuôi nội tạng người bên trong cơ thể lợn?",
+  "type": "debate",
+  "sp": [
+   {
+    "n": "Lien",
+    "g": "f"
+   },
+   {
+    "n": "Ibrahim",
+    "g": "m"
+   }
+  ],
+  "text": "A: Thousands of patients die each year waiting for a kidney or a liver. If we can grow a human-compatible organ inside a pig, then from the standpoint of [utilitarianism] the case is overwhelming. B: That calculation conceals much. Creating a [chimera], an animal carrying human cells, is not the same as farming pigs for bacon. If those cells migrate into the brain, we may produce a creature whose moral status nobody can define. A: Researchers can confine human cells to one organ and monitor for exactly that. Besides, a limited form of [xenotransplantation], using pig heart valves, has been routine for decades. B: Valves are chemically treated tissue. This differs in kind. Many people find the idea [repugnant], and that shouldn't be dismissed as squeamishness. It may track something real about the [sanctity] of the boundary between species. A: Disgust has a poor record as a moral guide. It was once directed at blood transfusions and heart transplants. B: Fair, but a [precautionary] stance seems [warranted] when the risks include viruses jumping from pig to patient. And lab-grown [organoid] research might eventually reach the same goal without any animal at all. A: Eventually, perhaps. Patients on waiting lists don't have decades.",
+  "tr": "A: Mỗi năm có hàng nghìn bệnh nhân qua đời trong lúc chờ một quả thận hay lá gan. Nếu chúng ta có thể nuôi một cơ quan tương thích với người bên trong con lợn, thì xét từ góc độ chủ nghĩa vị lợi, lý lẽ ủng hộ là quá rõ ràng. B: Phép tính đó che giấu nhiều điều. Tạo ra một sinh vật khảm lai, tức một con vật mang tế bào người, không giống với việc nuôi lợn lấy thịt. Nếu những tế bào đó di chuyển lên não, chúng ta có thể tạo ra một sinh vật mà không ai xác định được vị thế đạo đức của nó. A: Các nhà nghiên cứu có thể giới hạn tế bào người trong một cơ quan và theo dõi chính xác điều đó. Hơn nữa, một dạng cấy ghép dị loài hạn chế, dùng van tim lợn, đã trở thành thường quy hàng chục năm nay. B: Van tim là mô đã qua xử lý hóa học. Chuyện này khác về bản chất. Nhiều người thấy ý tưởng này thật ghê tởm, và điều đó không nên bị gạt đi như sự yếu bóng vía. Có thể nó phản ánh điều gì đó có thật về tính thiêng liêng của ranh giới giữa các loài. A: Sự ghê tởm vốn là kim chỉ nam đạo đức tồi. Từng có thời nó nhắm vào truyền máu và ghép tim. B: Đúng vậy, nhưng một lập trường phòng ngừa có vẻ là chính đáng khi rủi ro bao gồm cả vi rút lây từ lợn sang bệnh nhân. Và nghiên cứu cơ quan thu nhỏ nuôi trong phòng thí nghiệm rốt cuộc có thể đạt cùng mục tiêu mà chẳng cần đến con vật nào. A: Rốt cuộc, có lẽ vậy. Nhưng bệnh nhân trong danh sách chờ không có hàng chục năm.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/juːˌtɪlɪˈteriənɪzəm/",
+    "m": "chủ nghĩa vị lợi"
+   },
+   {
+    "p": "n",
+    "i": "/kaɪˈmɪrə/",
+    "m": "sinh vật khảm lai giữa các loài"
+   },
+   {
+    "p": "n",
+    "i": "/ˌzenoʊˌtrænsplænˈteɪʃən/",
+    "m": "cấy ghép dị loài"
+   },
+   {
+    "p": "adj",
+    "i": "/rɪˈpʌɡnənt/",
+    "m": "đáng ghê tởm"
+   },
+   {
+    "p": "n",
+    "i": "/ˈsæŋktəti/",
+    "m": "tính thiêng liêng"
+   },
+   {
+    "p": "adj",
+    "i": "/prɪˈkɔːʃəneri/",
+    "m": "mang tính phòng ngừa"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈwɔːrəntɪd/",
+    "m": "có cơ sở, chính đáng"
+   },
+   {
+    "p": "n",
+    "i": "/ˈɔːrɡənɔɪd/",
+    "m": "cơ quan thu nhỏ nuôi cấy trong lab"
+   }
+  ]
  }
 ]

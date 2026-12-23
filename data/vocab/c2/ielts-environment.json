@@ -398,5 +398,389 @@
   "m": "việc đổ rác trái phép",
   "e": "Local councils are struggling to tackle the rise in fly-tipping.",
   "t": "Chính quyền địa phương đang chật vật đối phó với tình trạng đổ rác trái phép gia tăng."
+ },
+ {
+  "w": "commons",
+  "p": "n",
+  "i": "/ˈkɑːmənz/",
+  "m": "tài nguyên chung",
+  "e": "The oceans are a shared commons that no single nation owns.",
+  "t": "Đại dương là tài nguyên chung mà không quốc gia nào sở hữu riêng."
+ },
+ {
+  "w": "extirpation",
+  "p": "n",
+  "i": "/ˌekstərˈpeɪʃən/",
+  "m": "sự biến mất cục bộ của một loài",
+  "e": "Hunting led to the extirpation of tigers from much of their range.",
+  "t": "Săn bắn đã khiến loài hổ biến mất khỏi phần lớn vùng phân bố của chúng."
+ },
+ {
+  "w": "defaunation",
+  "p": "n",
+  "i": "/ˌdiːfɔːˈneɪʃən/",
+  "m": "sự suy kiệt động vật hoang dã",
+  "e": "Defaunation can leave forests standing but eerily silent and empty.",
+  "t": "Sự suy kiệt động vật có thể khiến rừng vẫn còn cây nhưng im lặng và trống rỗng đến rợn người."
+ },
+ {
+  "w": "depredation",
+  "p": "n",
+  "i": "/ˌdeprəˈdeɪʃən/",
+  "m": "sự tàn phá, cướp bóc",
+  "e": "Decades of depredation by industrial fleets have emptied once rich waters.",
+  "t": "Hàng thập kỷ bị các đội tàu công nghiệp tàn phá đã làm cạn kiệt những vùng biển từng trù phú."
+ },
+ {
+  "w": "rapacious",
+  "p": "adj",
+  "i": "/rəˈpeɪʃəs/",
+  "m": "tham lam, vơ vét",
+  "e": "Rapacious logging companies have stripped the hills of their trees.",
+  "t": "Các công ty khai thác gỗ tham lam đã chặt trụi cây trên những ngọn đồi."
+ },
+ {
+  "w": "desecrate",
+  "p": "v",
+  "i": "/ˈdesɪkreɪt/",
+  "m": "làm ô uế, xúc phạm (nơi linh thiêng)",
+  "e": "Activists argue that mining would desecrate land sacred to local communities.",
+  "t": "Các nhà hoạt động cho rằng khai mỏ sẽ làm ô uế vùng đất linh thiêng của cộng đồng địa phương."
+ },
+ {
+  "w": "biomimicry",
+  "p": "n",
+  "i": "/ˌbaɪoʊˈmɪmɪkri/",
+  "m": "phỏng sinh học",
+  "e": "Through biomimicry, engineers copied termite mounds to cool buildings naturally.",
+  "t": "Nhờ phỏng sinh học, các kỹ sư mô phỏng tổ mối để làm mát tòa nhà một cách tự nhiên."
+ },
+ {
+  "w": "ecomodernism",
+  "p": "n",
+  "i": "/ˌiːkoʊˈmɑːdərnɪzəm/",
+  "m": "chủ nghĩa sinh thái hiện đại",
+  "e": "Ecomodernism holds that technology can decouple growth from environmental harm.",
+  "t": "Chủ nghĩa sinh thái hiện đại cho rằng công nghệ có thể tách tăng trưởng khỏi tác hại môi trường."
+ },
+ {
+  "w": "ecocentric",
+  "p": "adj",
+  "i": "/ˌiːkoʊˈsentrɪk/",
+  "m": "lấy sinh thái làm trung tâm",
+  "e": "An ecocentric view values nature for its own sake, not for human use.",
+  "t": "Quan điểm lấy sinh thái làm trung tâm coi trọng thiên nhiên vì chính nó, không vì lợi ích con người."
+ },
+ {
+  "w": "biocapacity",
+  "p": "n",
+  "i": "/ˌbaɪoʊkəˈpæsəti/",
+  "m": "năng lực sinh học",
+  "e": "Humanity now consumes resources faster than the biocapacity of the planet allows.",
+  "t": "Nhân loại hiện tiêu thụ tài nguyên nhanh hơn năng lực sinh học của hành tinh cho phép."
+ },
+ {
+  "w": "leachate",
+  "p": "n",
+  "i": "/ˈliːtʃeɪt/",
+  "m": "nước rỉ rác",
+  "e": "Toxic leachate from the dump has seeped into the groundwater.",
+  "t": "Nước rỉ rác độc hại từ bãi rác đã thấm vào mạch nước ngầm."
+ },
+ {
+  "w": "extractivism",
+  "p": "n",
+  "i": "/ɪkˈstræktɪvɪzəm/",
+  "m": "mô hình kinh tế dựa vào khai thác",
+  "e": "Critics blame extractivism for leaving mining regions poor and polluted.",
+  "t": "Giới phê bình đổ lỗi cho mô hình kinh tế khai thác khiến các vùng mỏ nghèo nàn và ô nhiễm."
+ },
+ {
+  "w": "dematerialization",
+  "p": "n",
+  "i": "/ˌdiːməˌtɪriələˈzeɪʃən/",
+  "m": "sự giảm tiêu hao vật chất",
+  "e": "Digital services have driven some dematerialization of the economy.",
+  "t": "Các dịch vụ số đã thúc đẩy phần nào sự giảm tiêu hao vật chất của nền kinh tế."
+ },
+ {
+  "w": "sufficiency",
+  "p": "n",
+  "i": "/səˈfɪʃənsi/",
+  "m": "sự đủ dùng, lối sống tri túc",
+  "e": "Some economists argue for sufficiency rather than endless growth.",
+  "t": "Một số nhà kinh tế ủng hộ lối sống đủ dùng thay vì tăng trưởng vô tận."
+ },
+ {
+  "w": "custodianship",
+  "p": "n",
+  "i": "/kʌˈstoʊdiənʃɪp/",
+  "m": "trách nhiệm gìn giữ, trông nom",
+  "e": "Indigenous communities have long exercised custodianship over these forests.",
+  "t": "Các cộng đồng bản địa từ lâu đã gánh vác trách nhiệm gìn giữ những khu rừng này."
+ },
+ {
+  "w": "carbon budget",
+  "p": "n",
+  "i": "/ˈkɑːrbən ˌbʌdʒɪt/",
+  "m": "ngân sách các-bon",
+  "e": "At current rates, the remaining carbon budget will be exhausted within a decade.",
+  "t": "Với tốc độ hiện nay, ngân sách các-bon còn lại sẽ cạn kiệt trong vòng một thập kỷ."
+ },
+ {
+  "w": "per capita emissions",
+  "p": "n",
+  "i": "/pər ˈkæpɪtə ɪˈmɪʃənz/",
+  "m": "phát thải bình quân đầu người",
+  "e": "Wealthy nations still have far higher per capita emissions than poorer ones.",
+  "t": "Các quốc gia giàu vẫn có lượng phát thải bình quân đầu người cao hơn nhiều so với nước nghèo."
+ },
+ {
+  "w": "token gesture",
+  "p": "n",
+  "i": "/ˈtoʊkən ˌdʒestʃər/",
+  "m": "hành động lấy lệ",
+  "e": "Banning plastic straws is little more than a token gesture.",
+  "t": "Cấm ống hút nhựa chẳng hơn gì một hành động lấy lệ."
+ },
+ {
+  "w": "rein in",
+  "p": "v",
+  "i": "/ˌreɪn ˈɪn/",
+  "m": "kiềm chế, kìm hãm",
+  "e": "Governments must rein in emissions from heavy industry without delay.",
+  "t": "Các chính phủ phải kiềm chế ngay khí thải từ ngành công nghiệp nặng."
+ },
+ {
+  "w": "militate against",
+  "p": "v",
+  "i": "/ˈmɪlɪteɪt əˌɡenst/",
+  "m": "cản trở, gây bất lợi cho",
+  "e": "Short electoral cycles militate against long-term environmental planning.",
+  "t": "Các nhiệm kỳ bầu cử ngắn cản trở việc hoạch định môi trường dài hạn."
+ },
+ {
+  "w": "regenerative agriculture",
+  "p": "n",
+  "i": "/rɪˈdʒenərətɪv ˈæɡrɪkʌltʃər/",
+  "m": "nông nghiệp tái sinh",
+  "e": "Regenerative agriculture aims to rebuild soil while still producing food.",
+  "t": "Nông nghiệp tái sinh hướng đến việc phục hồi đất trong khi vẫn sản xuất lương thực."
+ },
+ {
+  "w": "vested interest",
+  "p": "n",
+  "i": "/ˌvestɪd ˈɪntrəst/",
+  "m": "lợi ích riêng, lợi ích nhóm",
+  "e": "Firms with a vested interest in coal have lobbied hard against reform.",
+  "t": "Các công ty có lợi ích gắn với than đá đã vận động hành lang mạnh mẽ chống lại cải cách."
+ },
+ {
+  "w": "existential threat",
+  "p": "n",
+  "i": "/ˌeɡzɪˈstenʃəl ˈθret/",
+  "m": "mối đe dọa sống còn",
+  "e": "For low-lying island states, rising seas pose an existential threat.",
+  "t": "Với các quốc đảo thấp, nước biển dâng là mối đe dọa sống còn."
+ },
+ {
+  "w": "revenue-neutral",
+  "p": "adj",
+  "i": "/ˈrevənuː ˌnuːtrəl/",
+  "m": "trung tính về ngân sách",
+  "e": "A revenue-neutral carbon tax returns all its income to households.",
+  "t": "Thuế các-bon trung tính về ngân sách hoàn trả toàn bộ nguồn thu cho các hộ gia đình."
+ },
+ {
+  "w": "exacerbation",
+  "p": "n",
+  "i": "/ɪɡˌzæsərˈbeɪʃən/",
+  "m": "sự làm trầm trọng thêm",
+  "e": "Scientists warn of a dangerous exacerbation of droughts across the region.",
+  "t": "Các nhà khoa học cảnh báo hạn hán trên toàn khu vực sẽ trầm trọng thêm một cách nguy hiểm."
+ },
+ {
+  "w": "denialism",
+  "p": "n",
+  "i": "/dɪˈnaɪəlɪzəm/",
+  "m": "chủ nghĩa phủ nhận sự thật khoa học",
+  "e": "Climate denialism has delayed meaningful policy for several decades.",
+  "t": "Chủ nghĩa phủ nhận biến đổi khí hậu đã trì hoãn các chính sách thực chất suốt nhiều thập kỷ."
+ },
+ {
+  "w": "bioindicator",
+  "p": "n",
+  "i": "/ˌbaɪoʊˈɪndɪkeɪtər/",
+  "m": "sinh vật chỉ thị",
+  "e": "Lichens serve as a reliable bioindicator of air quality.",
+  "t": "Địa y là sinh vật chỉ thị đáng tin cậy cho chất lượng không khí."
+ },
+ {
+  "w": "zoonosis",
+  "p": "n",
+  "i": "/ˌzoʊəˈnoʊsɪs/",
+  "m": "bệnh lây từ động vật sang người",
+  "e": "Habitat destruction raises the risk of a new zoonosis emerging.",
+  "t": "Việc phá hủy môi trường sống làm tăng nguy cơ xuất hiện một bệnh mới lây từ động vật sang người."
+ },
+ {
+  "w": "performative",
+  "p": "adj",
+  "i": "/pərˈfɔːrmətɪv/",
+  "m": "mang tính trình diễn, làm màu",
+  "e": "Critics dismissed the green pledge as performative rather than genuine.",
+  "t": "Giới phê bình bác bỏ cam kết xanh đó vì cho rằng nó mang tính trình diễn hơn là thật lòng."
+ },
+ {
+  "w": "biophilia",
+  "p": "n",
+  "i": "/ˌbaɪoʊˈfɪliə/",
+  "m": "tình yêu bẩm sinh với thiên nhiên",
+  "e": "Biophilia may explain why green spaces improve our mood.",
+  "t": "Tình yêu bẩm sinh với thiên nhiên có thể giải thích vì sao không gian xanh cải thiện tâm trạng."
+ },
+ {
+  "w": "ecoliteracy",
+  "p": "n",
+  "i": "/ˌiːkoʊˈlɪtərəsi/",
+  "m": "hiểu biết về sinh thái",
+  "e": "Schools should foster ecoliteracy from the earliest grades.",
+  "t": "Trường học nên bồi dưỡng hiểu biết sinh thái ngay từ những lớp đầu tiên."
+ },
+ {
+  "w": "permaculture",
+  "p": "n",
+  "i": "/ˈpɝːməˌkʌltʃər/",
+  "m": "nông nghiệp tự duy trì (permaculture)",
+  "e": "Permaculture designs farms that mimic the patterns of natural ecosystems.",
+  "t": "Nông nghiệp tự duy trì thiết kế trang trại mô phỏng cấu trúc của hệ sinh thái tự nhiên."
+ },
+ {
+  "w": "agroecology",
+  "p": "n",
+  "i": "/ˌæɡroʊiˈkɑːlədʒi/",
+  "m": "nông nghiệp sinh thái",
+  "e": "Agroecology applies ecological principles to the design of farming systems.",
+  "t": "Nông nghiệp sinh thái áp dụng các nguyên lý sinh thái vào việc thiết kế hệ thống canh tác."
+ },
+ {
+  "w": "intercropping",
+  "p": "n",
+  "i": "/ˈɪntərˌkrɑːpɪŋ/",
+  "m": "việc trồng xen canh",
+  "e": "Intercropping maize with beans naturally enriches the soil.",
+  "t": "Trồng xen ngô với đậu giúp làm giàu đất một cách tự nhiên."
+ },
+ {
+  "w": "overcapacity",
+  "p": "n",
+  "i": "/ˌoʊvərkəˈpæsəti/",
+  "m": "năng lực dư thừa (đội tàu, nhà máy)",
+  "e": "Fleet overcapacity is a root cause of the collapse in fish populations.",
+  "t": "Đội tàu dư thừa năng lực là nguyên nhân gốc rễ khiến quần thể cá sụp đổ."
+ },
+ {
+  "w": "piecemeal",
+  "p": "adj",
+  "i": "/ˈpiːsmiːl/",
+  "m": "chắp vá, manh mún",
+  "e": "A piecemeal approach to conservation has failed to protect migratory species.",
+  "t": "Cách tiếp cận chắp vá trong bảo tồn đã không bảo vệ được các loài di cư."
+ },
+ {
+  "w": "cradle-to-grave",
+  "p": "adj",
+  "i": "/ˌkreɪdəl tə ˈɡreɪv/",
+  "m": "trọn vòng đời, từ sản xuất đến thải bỏ",
+  "e": "A cradle-to-grave analysis reveals the true environmental cost of a smartphone.",
+  "t": "Phân tích trọn vòng đời cho thấy chi phí môi trường thực sự của một chiếc điện thoại thông minh."
+ },
+ {
+  "w": "nanoplastics",
+  "p": "n",
+  "i": "/ˈnænoʊˌplæstɪks/",
+  "m": "hạt nano nhựa",
+  "e": "Nanoplastics are small enough to pass into human blood and organs.",
+  "t": "Hạt nano nhựa đủ nhỏ để đi vào máu và các cơ quan của con người."
+ },
+ {
+  "w": "flaring",
+  "p": "n",
+  "i": "/ˈflerɪŋ/",
+  "m": "việc đốt bỏ khí thừa",
+  "e": "Gas flaring at oil fields wastes energy and pollutes the air.",
+  "t": "Việc đốt bỏ khí thừa tại các mỏ dầu gây lãng phí năng lượng và ô nhiễm không khí."
+ },
+ {
+  "w": "alarmism",
+  "p": "n",
+  "i": "/əˈlɑːrmɪzəm/",
+  "m": "sự gây hoang mang thái quá",
+  "e": "Skeptics accuse climate scientists of alarmism, yet the data keep getting worse.",
+  "t": "Những người hoài nghi cáo buộc các nhà khoa học khí hậu gây hoang mang, nhưng số liệu ngày càng tệ hơn."
+ },
+ {
+  "w": "productivism",
+  "p": "n",
+  "i": "/prəˈdʌktɪvɪzəm/",
+  "m": "chủ nghĩa đề cao sản lượng",
+  "e": "Postwar productivism encouraged farmers to maximize yields at any cost.",
+  "t": "Chủ nghĩa đề cao sản lượng thời hậu chiến khuyến khích nông dân tối đa hóa năng suất bằng mọi giá."
+ },
+ {
+  "w": "natural capital",
+  "p": "n",
+  "i": "/ˌnætʃərəl ˈkæpɪtəl/",
+  "m": "vốn tự nhiên",
+  "e": "Forests and wetlands are forms of natural capital that support the economy.",
+  "t": "Rừng và đất ngập nước là những dạng vốn tự nhiên nâng đỡ nền kinh tế."
+ },
+ {
+  "w": "climate justice",
+  "p": "n",
+  "i": "/ˈklaɪmət ˌdʒʌstɪs/",
+  "m": "công bằng khí hậu",
+  "e": "Climate justice demands that the biggest polluters bear the greatest costs.",
+  "t": "Công bằng khí hậu đòi hỏi những bên gây ô nhiễm lớn nhất phải gánh chi phí lớn nhất."
+ },
+ {
+  "w": "stranded assets",
+  "p": "n",
+  "i": "/ˌstrændɪd ˈæsets/",
+  "m": "tài sản mắc kẹt, mất giá trị",
+  "e": "Coal mines may soon become stranded assets as demand collapses.",
+  "t": "Các mỏ than có thể sớm trở thành tài sản mắc kẹt khi nhu cầu sụp đổ."
+ },
+ {
+  "w": "rebound effect",
+  "p": "n",
+  "i": "/ˈriːbaʊnd ɪˌfekt/",
+  "m": "hiệu ứng dội ngược",
+  "e": "Because of the rebound effect, efficient cars may encourage more driving.",
+  "t": "Do hiệu ứng dội ngược, xe tiết kiệm nhiên liệu có thể khiến người ta lái xe nhiều hơn."
+ },
+ {
+  "w": "perverse incentive",
+  "p": "n",
+  "i": "/pərˌvɝːs ɪnˈsentɪv/",
+  "m": "động cơ khuyến khích trái chiều",
+  "e": "Fuel subsidies create a perverse incentive to waste energy.",
+  "t": "Trợ giá nhiên liệu tạo ra động cơ trái chiều khiến người ta lãng phí năng lượng."
+ },
+ {
+  "w": "wicked problem",
+  "p": "n",
+  "i": "/ˌwɪkɪd ˈprɑːbləm/",
+  "m": "vấn đề nan giải, phức tạp",
+  "e": "Climate change is a wicked problem with no single, simple solution.",
+  "t": "Biến đổi khí hậu là một vấn đề nan giải không có giải pháp đơn giản duy nhất."
+ },
+ {
+  "w": "planetary boundaries",
+  "p": "n",
+  "i": "/ˌplænəteri ˈbaʊndəriz/",
+  "m": "các giới hạn an toàn của hành tinh",
+  "e": "Humanity has already crossed several planetary boundaries, scientists warn.",
+  "t": "Các nhà khoa học cảnh báo nhân loại đã vượt qua một số giới hạn an toàn của hành tinh."
  }
 ]

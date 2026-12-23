@@ -370,5 +370,49 @@
     "m": "thanh bình, yên ả"
    }
   ]
+ },
+ {
+  "title": "Diary: The Night the Gas Ran Out",
+  "vi": "Nhật ký: Buổi tối hết ga",
+  "type": "diary",
+  "text": "Dear Diary, what an evening! My cousins were coming for dinner at seven, so I hurried home from work and started cooking. Just as the soup began to boil, the flame went out. We had [run] out of gas! Normally the gas shop delivers in twenty minutes, but tonight it was closed. Meanwhile my cousins were already [parking] their motorbikes outside. Then I remembered old Mister Lam on the third floor, who goes camping every weekend. I [knocked] on his door and asked to borrow his camping stove. He laughed and lent me two. We cooked on the balcony in the dark, and I [spilled] fish sauce all over my shirt. It was so [embarrassing]! But everyone said it was the best meal ever. Now I'm completely [exhausted], and I've put a note on the fridge to [remind] me to check the gas every month.",
+  "tr": "Nhật ký thân mến, một buổi tối kinh khủng! Mấy anh chị họ sẽ đến ăn tối lúc bảy giờ, nên mình vội vã đi làm về và bắt đầu nấu nướng. Đúng lúc nồi canh bắt đầu sôi thì lửa tắt ngấm. Nhà mình hết ga rồi! Bình thường cửa hàng ga giao trong hai mươi phút, nhưng tối nay họ đóng cửa. Trong lúc đó các anh chị họ đã đang dựng xe máy ở bên ngoài. Rồi mình nhớ ra ông Lâm già ở tầng ba, người cuối tuần nào cũng đi cắm trại. Mình gõ cửa nhà ông và hỏi mượn cái bếp cắm trại. Ông bật cười và cho mình mượn luôn hai cái. Mọi người nấu ăn ngoài ban công trong bóng tối, và mình làm đổ nước mắm lên khắp áo. Thật là xấu hổ! Nhưng ai cũng bảo đó là bữa ăn ngon nhất từ trước đến giờ. Giờ mình mệt rã rời, và mình đã dán một mẩu giấy lên tủ lạnh để nhắc bản thân kiểm tra bình ga hằng tháng.",
+  "g": [
+   {
+    "p": "v",
+    "i": "/rʌn/",
+    "m": "hết (run out of)"
+   },
+   {
+    "p": "v",
+    "i": "/ˈpɑrkɪŋ/",
+    "m": "đỗ, dựng xe"
+   },
+   {
+    "p": "v",
+    "i": "/nɑkt/",
+    "m": "gõ cửa"
+   },
+   {
+    "p": "v",
+    "i": "/spɪld/",
+    "m": "làm đổ, làm tràn"
+   },
+   {
+    "p": "adj",
+    "i": "/ɪmˈbærəsɪŋ/",
+    "m": "xấu hổ, ngượng"
+   },
+   {
+    "p": "adj",
+    "i": "/ɪɡˈzɔstɪd/",
+    "m": "kiệt sức"
+   },
+   {
+    "p": "v",
+    "i": "/rɪˈmaɪnd/",
+    "m": "nhắc nhở"
+   }
+  ]
  }
 ]

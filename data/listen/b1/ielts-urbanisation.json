@@ -307,5 +307,49 @@
     "m": "lối vào"
    }
   ]
+ },
+ {
+  "title": "Rented Rooms by the Industrial Park",
+  "vi": "Những phòng trọ cạnh khu công nghiệp",
+  "type": "documentary",
+  "text": "On the outskirts of Binh Duong, near a huge industrial park, a row of small rooms stands along a narrow lane. It is six in the morning, and young workers are already leaving for work. Most of them are [migrants] from rural provinces in the north and centre of the country. Each room is about ten square metres, and often three people share one. The [living] conditions are basic, but the rent is low. Why do so many young people move here? The main reason is job [opportunities]. Factory wages are much higher than what they could earn on farms in their [hometown]. However, this fast growth has created problems. There is a serious [shortage] of affordable housing, and many areas are badly [overcrowded]. Schools and hospitals struggle too. To solve this, the local government is now building new [apartment] blocks for workers, with green spaces and a nursery.",
+  "tr": "Ở vùng ven Bình Dương, gần một khu công nghiệp khổng lồ, một dãy phòng nhỏ nằm dọc theo con hẻm hẹp. Bây giờ là sáu giờ sáng, và những người công nhân trẻ đã lên đường đi làm. Phần lớn họ là người di cư từ các tỉnh nông thôn ở miền Bắc và miền Trung. Mỗi phòng rộng khoảng mười mét vuông, và thường có ba người ở chung một phòng. Điều kiện sinh hoạt khá đơn sơ, nhưng giá thuê rẻ. Vì sao nhiều người trẻ chuyển đến đây như vậy? Lý do chính là cơ hội việc làm. Lương nhà máy cao hơn nhiều so với những gì họ có thể kiếm được từ ruộng đồng ở quê nhà. Tuy nhiên, sự phát triển nhanh chóng này đã tạo ra nhiều vấn đề. Nhà ở giá phải chăng đang thiếu trầm trọng, và nhiều khu vực quá đông đúc. Trường học và bệnh viện cũng quá tải. Để giải quyết vấn đề này, chính quyền địa phương đang xây các khu chung cư mới cho công nhân, có không gian xanh và nhà trẻ.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈmaɪɡrənts/",
+    "m": "người di cư"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈlɪvɪŋ/",
+    "m": "sinh hoạt (living conditions)"
+   },
+   {
+    "p": "n",
+    "i": "/ˌɑpərˈtunətiz/",
+    "m": "cơ hội"
+   },
+   {
+    "p": "n",
+    "i": "/ˈhoʊmˌtaʊn/",
+    "m": "quê nhà"
+   },
+   {
+    "p": "n",
+    "i": "/ˈʃɔrtɪdʒ/",
+    "m": "sự thiếu hụt"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌoʊvərˈkraʊdɪd/",
+    "m": "quá đông đúc"
+   },
+   {
+    "p": "n",
+    "i": "/əˈpɑrtmənt/",
+    "m": "căn hộ (apartment block: chung cư)"
+   }
+  ]
  }
 ]

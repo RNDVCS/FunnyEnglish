@@ -398,5 +398,405 @@
   "m": "truyền thông truyền thống",
   "e": "Legacy media outlets are struggling to compete with social platforms for advertising.",
   "t": "Các cơ quan truyền thông truyền thống đang chật vật cạnh tranh quảng cáo với mạng xã hội."
+ },
+ {
+  "w": "allure",
+  "p": "n",
+  "i": "/əˈlʊr/",
+  "m": "sức quyến rũ, sức cám dỗ",
+  "e": "Advertisers exploit the allure of fame to sell ordinary products.",
+  "t": "Các nhà quảng cáo khai thác sức cám dỗ của danh tiếng để bán những sản phẩm bình thường."
+ },
+ {
+  "w": "obtrusive",
+  "p": "adj",
+  "i": "/əbˈtruːsɪv/",
+  "m": "lộ liễu, chướng mắt",
+  "e": "Readers abandon websites cluttered with obtrusive pop-up advertisements.",
+  "t": "Người đọc bỏ đi khỏi những trang web ngập tràn quảng cáo bật lên chướng mắt."
+ },
+ {
+  "w": "saturate",
+  "p": "v",
+  "i": "/ˈsætʃəreɪt/",
+  "m": "làm tràn ngập, phủ kín",
+  "e": "Election coverage saturated every channel for weeks before the vote.",
+  "t": "Tin tức bầu cử phủ kín mọi kênh trong nhiều tuần trước ngày bỏ phiếu."
+ },
+ {
+  "w": "triviality",
+  "p": "n",
+  "i": "/ˌtrɪviˈæləti/",
+  "m": "chuyện vặt vãnh, sự tầm thường",
+  "e": "Serious news is increasingly drowned out by celebrity trivialities.",
+  "t": "Tin tức nghiêm túc ngày càng bị lấn át bởi những chuyện vặt vãnh về người nổi tiếng."
+ },
+ {
+  "w": "vapid",
+  "p": "adj",
+  "i": "/ˈvæpɪd/",
+  "m": "nhạt nhẽo, rỗng tuếch",
+  "e": "The talk show was criticized for its vapid conversations with celebrities.",
+  "t": "Chương trình trò chuyện bị chỉ trích vì những cuộc nói chuyện rỗng tuếch với người nổi tiếng."
+ },
+ {
+  "w": "idolatry",
+  "p": "n",
+  "i": "/aɪˈdɑːlətri/",
+  "m": "sự sùng bái mù quáng",
+  "e": "The idolatry surrounding pop stars can distort young people's values.",
+  "t": "Sự sùng bái mù quáng xung quanh các ngôi sao nhạc pop có thể làm lệch lạc giá trị của giới trẻ."
+ },
+ {
+  "w": "indecency",
+  "p": "n",
+  "i": "/ɪnˈdiːsənsi/",
+  "m": "sự khiếm nhã, tục tĩu",
+  "e": "The regulator received hundreds of complaints about indecency in the broadcast.",
+  "t": "Cơ quan quản lý nhận hàng trăm khiếu nại về sự khiếm nhã trong chương trình phát sóng."
+ },
+ {
+  "w": "censorious",
+  "p": "adj",
+  "i": "/senˈsɔːriəs/",
+  "m": "khắt khe, hay chỉ trích cấm đoán",
+  "e": "A censorious attitude towards satire is a warning sign for democracy.",
+  "t": "Thái độ khắt khe, cấm đoán đối với châm biếm là một dấu hiệu cảnh báo cho nền dân chủ."
+ },
+ {
+  "w": "red-top",
+  "p": "n",
+  "i": "/ˈredtɑːp/",
+  "m": "báo lá cải khổ nhỏ",
+  "e": "The red-tops devoted their front pages to the footballer's divorce.",
+  "t": "Các tờ báo lá cải dành trọn trang nhất cho vụ ly hôn của cầu thủ bóng đá."
+ },
+ {
+  "w": "middlebrow",
+  "p": "adj",
+  "i": "/ˈmɪdəlbraʊ/",
+  "m": "hợp thị hiếu trung bình, không sâu sắc",
+  "e": "The channel offers safe, middlebrow dramas designed to please everyone.",
+  "t": "Kênh này cung cấp những bộ phim an toàn, hợp thị hiếu trung bình, nhằm làm hài lòng mọi người."
+ },
+ {
+  "w": "titillating",
+  "p": "adj",
+  "i": "/ˈtɪtəleɪtɪŋ/",
+  "m": "khêu gợi, kích thích tò mò",
+  "e": "Editors know that titillating headlines sell far more copies.",
+  "t": "Các biên tập viên biết rằng những tiêu đề khêu gợi bán được nhiều bản hơn hẳn."
+ },
+ {
+  "w": "kiss-and-tell",
+  "p": "adj",
+  "i": "/ˌkɪsənˈtel/",
+  "m": "tiết lộ chuyện tình riêng để kiếm tiền",
+  "e": "The tabloid paid a fortune for a kiss-and-tell story about the actor.",
+  "t": "Tờ báo lá cải đã trả một khoản tiền lớn cho câu chuyện tiết lộ tình riêng về nam diễn viên."
+ },
+ {
+  "w": "topicality",
+  "p": "n",
+  "i": "/ˌtɑːpɪˈkæləti/",
+  "m": "tính thời sự",
+  "e": "Editors weigh the topicality of a story against its long-term importance.",
+  "t": "Các biên tập viên cân nhắc tính thời sự của một câu chuyện so với tầm quan trọng lâu dài của nó."
+ },
+ {
+  "w": "decontextualize",
+  "p": "v",
+  "i": "/ˌdiːkənˈtekstʃuəlaɪz/",
+  "m": "tách khỏi ngữ cảnh",
+  "e": "Short video clips can decontextualize remarks and make them sound offensive.",
+  "t": "Những đoạn video ngắn có thể tách lời nói khỏi ngữ cảnh và khiến chúng nghe có vẻ xúc phạm."
+ },
+ {
+  "w": "gaslighting",
+  "p": "n",
+  "i": "/ˈɡæslaɪtɪŋ/",
+  "m": "sự thao túng khiến người khác tự nghi ngờ",
+  "e": "Critics accused the spokesman of gaslighting the public about the crisis.",
+  "t": "Giới phê bình cáo buộc người phát ngôn thao túng khiến công chúng tự nghi ngờ nhận thức về cuộc khủng hoảng."
+ },
+ {
+  "w": "deify",
+  "p": "v",
+  "i": "/ˈdiːɪfaɪ/",
+  "m": "thần thánh hóa",
+  "e": "Fans tend to deify sports stars and ignore their failings.",
+  "t": "Người hâm mộ có xu hướng thần thánh hóa các ngôi sao thể thao và bỏ qua khuyết điểm của họ."
+ },
+ {
+  "w": "silencing",
+  "p": "n",
+  "i": "/ˈsaɪlənsɪŋ/",
+  "m": "sự bịt miệng, dập tắt tiếng nói",
+  "e": "The silencing of critical journalists alarmed human rights groups.",
+  "t": "Việc bịt miệng các nhà báo có tiếng nói phản biện khiến các nhóm nhân quyền lo ngại."
+ },
+ {
+  "w": "self-censor",
+  "p": "v",
+  "i": "/ˌselfˈsensɚ/",
+  "m": "tự kiểm duyệt",
+  "e": "Fearing prosecution, many writers began to self-censor their work.",
+  "t": "Vì sợ bị truy tố, nhiều nhà văn bắt đầu tự kiểm duyệt tác phẩm của mình."
+ },
+ {
+  "w": "propagandistic",
+  "p": "adj",
+  "i": "/ˌprɑːpəɡænˈdɪstɪk/",
+  "m": "mang tính tuyên truyền",
+  "e": "The documentary was dismissed as a propagandistic portrait of the regime.",
+  "t": "Bộ phim tài liệu bị gạt đi như một bức chân dung mang tính tuyên truyền về chế độ."
+ },
+ {
+  "w": "pre-watershed",
+  "p": "adj",
+  "i": "/ˌpriːˈwɑːtɚʃed/",
+  "m": "phát trước khung giờ cho người lớn",
+  "e": "Swearing is strictly limited in pre-watershed programs for families.",
+  "t": "Lời lẽ thô tục bị hạn chế nghiêm ngặt trong các chương trình gia đình phát trước khung giờ cho người lớn."
+ },
+ {
+  "w": "adspend",
+  "p": "n",
+  "i": "/ˈædspend/",
+  "m": "tổng chi tiêu quảng cáo",
+  "e": "Global adspend has shifted decisively from print to digital platforms.",
+  "t": "Chi tiêu quảng cáo toàn cầu đã dứt khoát chuyển từ báo in sang nền tảng số."
+ },
+ {
+  "w": "understate",
+  "p": "v",
+  "i": "/ˌʌndɚˈsteɪt/",
+  "m": "nói giảm, đánh giá thấp",
+  "e": "Official reports may understate the true scale of online harassment.",
+  "t": "Các báo cáo chính thức có thể đánh giá thấp quy mô thực sự của nạn quấy rối trên mạng."
+ },
+ {
+  "w": "hyper-consumerism",
+  "p": "n",
+  "i": "/ˌhaɪpɚkənˈsuːmərɪzəm/",
+  "m": "chủ nghĩa tiêu dùng thái quá",
+  "e": "Relentless advertising is often blamed for the rise of hyper-consumerism.",
+  "t": "Quảng cáo dồn dập thường bị đổ lỗi cho sự trỗi dậy của chủ nghĩa tiêu dùng thái quá."
+ },
+ {
+  "w": "embellishment",
+  "p": "n",
+  "i": "/ɪmˈbelɪʃmənt/",
+  "m": "sự thêm thắt, tô vẽ",
+  "e": "The memoir was full of embellishments that later proved false.",
+  "t": "Cuốn hồi ký đầy những chi tiết thêm thắt mà sau này bị chứng minh là sai."
+ },
+ {
+  "w": "muckraker",
+  "p": "n",
+  "i": "/ˈmʌkreɪkɚ/",
+  "m": "nhà báo chuyên phanh phui bê bối",
+  "e": "Muckrakers of the past exposed appalling conditions in factories.",
+  "t": "Những nhà báo phanh phui thời trước đã vạch trần điều kiện tồi tệ trong các nhà máy."
+ },
+ {
+  "w": "amplification",
+  "p": "n",
+  "i": "/ˌæmplɪfɪˈkeɪʃən/",
+  "m": "sự khuếch đại",
+  "e": "Algorithmic amplification of outrage rewards the most divisive voices online.",
+  "t": "Việc thuật toán khuếch đại sự phẫn nộ tưởng thưởng cho những tiếng nói gây chia rẽ nhất trên mạng."
+ },
+ {
+  "w": "incendiary",
+  "p": "adj",
+  "i": "/ɪnˈsendieri/",
+  "m": "kích động, đổ thêm dầu vào lửa",
+  "e": "The commentator built a large following through incendiary attacks on immigrants.",
+  "t": "Nhà bình luận xây dựng lượng người theo dõi lớn nhờ những đòn công kích mang tính kích động nhắm vào người nhập cư."
+ },
+ {
+  "w": "untruth",
+  "p": "n",
+  "i": "/ʌnˈtruːθ/",
+  "m": "điều sai sự thật",
+  "e": "The spokesman was forced to apologize for repeating a blatant untruth.",
+  "t": "Người phát ngôn buộc phải xin lỗi vì lặp lại một điều sai sự thật trắng trợn."
+ },
+ {
+  "w": "falsified",
+  "p": "adj",
+  "i": "/ˈfɔːlsɪfaɪd/",
+  "m": "bị làm giả, bị xuyên tạc",
+  "e": "Falsified images of the protest circulated widely within hours.",
+  "t": "Những hình ảnh bị làm giả về cuộc biểu tình lan truyền rộng rãi chỉ trong vài giờ."
+ },
+ {
+  "w": "superstardom",
+  "p": "n",
+  "i": "/ˌsuːpɚˈstɑːrdəm/",
+  "m": "địa vị siêu sao",
+  "e": "Few contestants on talent shows ever achieve lasting superstardom.",
+  "t": "Rất ít thí sinh của các chương trình tài năng đạt được địa vị siêu sao lâu dài."
+ },
+ {
+  "w": "self-styled",
+  "p": "adj",
+  "i": "/ˌselfˈstaɪld/",
+  "m": "tự xưng",
+  "e": "A self-styled health expert spread dangerous advice to thousands of followers.",
+  "t": "Một kẻ tự xưng là chuyên gia sức khỏe đã lan truyền lời khuyên nguy hiểm tới hàng nghìn người theo dõi."
+ },
+ {
+  "w": "sham",
+  "p": "n",
+  "i": "/ʃæm/",
+  "m": "trò giả dối, màn kịch",
+  "e": "Critics called the televised debate a sham designed purely to boost ratings.",
+  "t": "Giới phê bình gọi cuộc tranh luận trên truyền hình là một màn kịch chỉ nhằm tăng tỉ suất người xem."
+ },
+ {
+  "w": "docusoap",
+  "p": "n",
+  "i": "/ˈdɑːkjuːsoʊp/",
+  "m": "phim tài liệu thực tế dài tập",
+  "e": "The docusoap turned ordinary hotel staff into minor celebrities.",
+  "t": "Bộ phim tài liệu thực tế dài tập đã biến các nhân viên khách sạn bình thường thành người nổi tiếng nho nhỏ."
+ },
+ {
+  "w": "emulation",
+  "p": "n",
+  "i": "/ˌemjəˈleɪʃən/",
+  "m": "sự noi theo, bắt chước",
+  "e": "Teenagers often adopt risky diets in emulation of slim celebrities.",
+  "t": "Thiếu niên thường áp dụng những chế độ ăn mạo hiểm để bắt chước những người nổi tiếng mảnh mai."
+ },
+ {
+  "w": "passivity",
+  "p": "n",
+  "i": "/pæˈsɪvəti/",
+  "m": "sự thụ động",
+  "e": "Heavy television viewing is often associated with intellectual passivity.",
+  "t": "Việc xem truyền hình quá nhiều thường gắn liền với sự thụ động về trí tuệ."
+ },
+ {
+  "w": "underrepresentation",
+  "p": "n",
+  "i": "/ˌʌndɚˌreprɪzenˈteɪʃən/",
+  "m": "sự thiếu hiện diện, thiếu đại diện",
+  "e": "The underrepresentation of older women on screen remains striking.",
+  "t": "Sự thiếu vắng phụ nữ lớn tuổi trên màn ảnh vẫn còn rất rõ rệt."
+ },
+ {
+  "w": "subjectivity",
+  "p": "n",
+  "i": "/ˌsʌbdʒekˈtɪvəti/",
+  "m": "tính chủ quan",
+  "e": "No journalist can entirely escape the subjectivity of personal experience.",
+  "t": "Không nhà báo nào có thể hoàn toàn thoát khỏi tính chủ quan của trải nghiệm cá nhân."
+ },
+ {
+  "w": "soft sell",
+  "p": "n",
+  "i": "/ˌsɔːft ˈsel/",
+  "m": "lối quảng cáo nhẹ nhàng, tinh tế",
+  "e": "Luxury brands prefer the soft sell to aggressive price promotions.",
+  "t": "Các thương hiệu xa xỉ ưa lối quảng cáo tinh tế hơn là khuyến mãi giá ồ ạt."
+ },
+ {
+  "w": "column inches",
+  "p": "n",
+  "i": "/ˈkɑːləm ˌɪntʃɪz/",
+  "m": "dung lượng báo chí dành cho một chủ đề",
+  "e": "The celebrity wedding generated endless column inches in the popular press.",
+  "t": "Đám cưới của người nổi tiếng chiếm vô số trang trên báo chí đại chúng."
+ },
+ {
+  "w": "information warfare",
+  "p": "n",
+  "i": "/ɪnfɚˈmeɪʃən ˌwɔːrfer/",
+  "m": "chiến tranh thông tin",
+  "e": "Hostile states increasingly use social media as a tool of information warfare.",
+  "t": "Các quốc gia thù địch ngày càng dùng mạng xã hội làm công cụ chiến tranh thông tin."
+ },
+ {
+  "w": "news desert",
+  "p": "n",
+  "i": "/ˈnuːz ˌdezɚt/",
+  "m": "vùng không còn báo chí địa phương",
+  "e": "The closure of the local paper turned the town into a news desert.",
+  "t": "Việc tờ báo địa phương đóng cửa đã biến thị trấn thành một vùng trắng tin tức."
+ },
+ {
+  "w": "concentration of ownership",
+  "p": "n",
+  "i": "/ˌkɑːnsənˈtreɪʃən əv ˈoʊnɚʃɪp/",
+  "m": "sự tập trung quyền sở hữu",
+  "e": "The concentration of ownership in a few hands threatens media diversity.",
+  "t": "Sự tập trung quyền sở hữu vào tay một số ít người đe dọa tính đa dạng của truyền thông."
+ },
+ {
+  "w": "watchdog journalism",
+  "p": "n",
+  "i": "/ˈwɑːtʃdɑːɡ ˌdʒɝːnəlɪzəm/",
+  "m": "báo chí giám sát quyền lực",
+  "e": "Watchdog journalism depends on long, expensive investigations that few outlets can fund.",
+  "t": "Báo chí giám sát quyền lực phụ thuộc vào những cuộc điều tra dài và tốn kém mà ít cơ quan báo chí đủ sức chi trả."
+ },
+ {
+  "w": "source protection",
+  "p": "n",
+  "i": "/ˈsɔːrs prəˌtekʃən/",
+  "m": "sự bảo vệ nguồn tin",
+  "e": "Strong source protection encourages whistleblowers to come forward.",
+  "t": "Việc bảo vệ nguồn tin chặt chẽ khuyến khích người tố giác lên tiếng."
+ },
+ {
+  "w": "embedded journalist",
+  "p": "n",
+  "i": "/ɪmˌbedɪd ˈdʒɝːnəlɪst/",
+  "m": "nhà báo tác nghiệp cùng quân đội",
+  "e": "Embedded journalists may find it hard to report critically on the troops.",
+  "t": "Các nhà báo tác nghiệp cùng quân đội có thể thấy khó đưa tin một cách phê phán về binh lính."
+ },
+ {
+  "w": "outrage culture",
+  "p": "n",
+  "i": "/ˈaʊtreɪdʒ ˌkʌltʃɚ/",
+  "m": "văn hóa phẫn nộ tập thể",
+  "e": "Outrage culture rewards quick condemnation rather than careful reflection.",
+  "t": "Văn hóa phẫn nộ tập thể tưởng thưởng cho sự lên án vội vàng hơn là suy ngẫm thận trọng."
+ },
+ {
+  "w": "rabbit hole",
+  "p": "n",
+  "i": "/ˈræbɪt hoʊl/",
+  "m": "vòng xoáy nội dung khó thoát ra",
+  "e": "Recommendation engines can lead viewers down a rabbit hole of conspiracy videos.",
+  "t": "Các công cụ đề xuất có thể kéo người xem vào vòng xoáy video thuyết âm mưu."
+ },
+ {
+  "w": "public service broadcasting",
+  "p": "n",
+  "i": "/ˌpʌblɪk ˈsɝːvɪs ˈbrɔːdkæstɪŋ/",
+  "m": "phát thanh truyền hình công ích",
+  "e": "Supporters argue that public service broadcasting protects quality and impartiality.",
+  "t": "Những người ủng hộ cho rằng phát thanh truyền hình công ích bảo vệ chất lượng và tính khách quan."
+ },
+ {
+  "w": "linear television",
+  "p": "n",
+  "i": "/ˌlɪniɚ ˈtelɪvɪʒən/",
+  "m": "truyền hình phát theo lịch cố định",
+  "e": "Younger audiences are abandoning linear television in favor of streaming.",
+  "t": "Khán giả trẻ đang từ bỏ truyền hình phát theo lịch để chuyển sang xem trực tuyến."
+ },
+ {
+  "w": "ratings war",
+  "p": "n",
+  "i": "/ˈreɪtɪŋz ˌwɔːr/",
+  "m": "cuộc chiến giành tỉ suất người xem",
+  "e": "The ratings war between rival channels has lowered standards of taste.",
+  "t": "Cuộc chiến giành tỉ suất người xem giữa các kênh đối thủ đã hạ thấp chuẩn mực thẩm mỹ."
  }
 ]

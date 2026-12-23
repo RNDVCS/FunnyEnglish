@@ -301,5 +301,59 @@
     "m": "lướt qua, che lấp (gloss over)"
    }
   ]
+ },
+ {
+  "title": "Debate: Does the Television Watershed Still Make Sense?",
+  "vi": "Tranh luận: Khung giờ phân định cho người lớn trên truyền hình còn hợp lý?",
+  "type": "debate",
+  "sp": [
+   {
+    "n": "Chloe",
+    "g": "f"
+   },
+   {
+    "n": "Duc Anh",
+    "g": "m"
+   }
+  ],
+  "text": "A: The watershed, the rule that adult material airs only after nine at night, was designed for one-television households and fixed schedules. Today a twelve-year-old can stream anything at any hour, so policing the [pre-watershed] slot is largely symbolic. B: Symbolic isn't the same as useless. The watershed sets a shared expectation that early evening viewing on public channels is broadly safe. Without it, broadcasters chasing ratings would [saturate] family time with [titillating] content. A: But that very expectation makes parents complacent. It breeds [passivity], trusting a schedule instead of setting controls on the devices children actually use. Meanwhile writers [self-censor] serious dramas about abuse or addiction to fit an arbitrary clock. And frankly its defence often sounds [censorious], an unease with any honest portrayal of sex or drugs. B: There's nothing prudish about shielding younger viewers from graphic violence and [indecency]. Serious drama isn't banned. It simply airs later. A: Which pushes it into a slot where the teenagers who'd benefit most never see it. I want ratings that travel with the programme rather than the hour. B: Ratings matter. Yet scrapping the one rule everyone understands for labels few parents read would leave the most vulnerable households with nothing.",
+  "tr": "A: Khung giờ phân định, tức quy định nội dung dành cho người lớn chỉ được phát sau chín giờ tối, được thiết kế cho thời mỗi nhà chỉ có một chiếc ti vi và lịch phát sóng cố định. Ngày nay một đứa trẻ mười hai tuổi có thể xem trực tuyến bất cứ thứ gì vào bất kỳ giờ nào, nên việc kiểm soát khung giờ phát trước giờ người lớn phần lớn chỉ mang tính biểu tượng. B: Biểu tượng không có nghĩa là vô dụng. Khung giờ này tạo ra một kỳ vọng chung rằng chương trình đầu buổi tối trên các kênh công cộng nhìn chung là an toàn. Không có nó, các đài chạy theo tỷ suất người xem sẽ phủ kín giờ xem của gia đình bằng những nội dung khêu gợi. A: Nhưng chính kỳ vọng đó khiến phụ huynh chủ quan. Nó nuôi dưỡng sự thụ động, tin vào lịch phát sóng thay vì cài đặt kiểm soát trên những thiết bị mà trẻ thực sự dùng. Trong khi đó, các biên kịch tự kiểm duyệt những bộ phim nghiêm túc về bạo hành hay nghiện ngập cho vừa một chiếc đồng hồ tùy tiện. Và nói thẳng, những lời bênh vực nó nhiều khi nghe rất khắt khe, như một sự khó chịu trước mọi cách thể hiện trung thực về tình dục hay ma túy. B: Chẳng có gì là cổ hủ khi bảo vệ khán giả nhỏ tuổi khỏi bạo lực trần trụi và sự tục tĩu. Phim nghiêm túc đâu có bị cấm. Chúng chỉ phát muộn hơn thôi. A: Điều đó đẩy chúng vào khung giờ mà những thiếu niên được lợi nhiều nhất lại không bao giờ xem. Tôi muốn hệ thống phân loại đi theo chương trình chứ không theo giờ. B: Phân loại là quan trọng. Nhưng bỏ đi quy tắc duy nhất ai cũng hiểu để đổi lấy những nhãn mác mà ít phụ huynh đọc sẽ khiến những gia đình dễ tổn thương nhất chẳng còn gì cả.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˌpriːˈwɑːtɚʃed/",
+    "m": "phát trước khung giờ cho người lớn"
+   },
+   {
+    "p": "v",
+    "i": "/ˈsætʃəreɪt/",
+    "m": "làm tràn ngập, phủ kín"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈtɪtəleɪtɪŋ/",
+    "m": "khêu gợi, kích thích tò mò"
+   },
+   {
+    "p": "n",
+    "i": "/pæˈsɪvəti/",
+    "m": "sự thụ động"
+   },
+   {
+    "p": "v",
+    "i": "/ˌselfˈsensɚ/",
+    "m": "tự kiểm duyệt"
+   },
+   {
+    "p": "adj",
+    "i": "/senˈsɔːriəs/",
+    "m": "khắt khe, hay chỉ trích cấm đoán"
+   },
+   {
+    "p": "n",
+    "i": "/ɪnˈdiːsənsi/",
+    "m": "sự khiếm nhã, tục tĩu"
+   }
+  ]
  }
 ]

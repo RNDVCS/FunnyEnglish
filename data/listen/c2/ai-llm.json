@@ -154,5 +154,59 @@
     "m": "hiệu quả, hiệu suất"
    }
   ]
+ },
+ {
+  "title": "Debate: Can a Model Learn from Its Own Output?",
+  "vi": "Tranh luận: Mô hình có thể học từ chính đầu ra của mình?",
+  "type": "debate",
+  "sp": [
+   {
+    "n": "Marcus",
+    "g": "m"
+   },
+   {
+    "n": "Thu Ha",
+    "g": "f"
+   }
+  ],
+  "text": "A: My position is simple. Synthetic data is how language models keep improving once human text runs out. The [self-instruct] approach showed that a model can write its own training tasks, with surprisingly strong results. B: Strong on benchmarks resembling the generated tasks, perhaps. But a model trained repeatedly on its own output drifts toward [degeneration]. Rare phrasings vanish, the tails of the distribution get clipped, and each generation is blander than the last. A: Only if you train on everything it produces. Add a [verifier] that runs the tests for code or checks the final answer in mathematics, and you're filtering for quality, not recycling noise. B: That works where correctness is checkable, and most language isn't. Besides, [best-of-n] selection is inherently [mode-seeking]. You keep the most typical good answer and discard the unusual ones that carried the diversity. A: Diversity can be engineered through varied prompts. And human data has its own flaws, including the [regurgitation] of copyrighted passages. B: Granted, but an [instruction-tuned] model learning from itself is a closed loop. Without fresh human signal, I'd expect it to polish old habits rather than acquire new ones.",
+  "tr": "A: Quan điểm của tôi rất đơn giản. Dữ liệu tổng hợp là cách để các mô hình ngôn ngữ tiếp tục tiến bộ khi văn bản do con người viết cạn kiệt. Phương pháp tự sinh dữ liệu hướng dẫn đã cho thấy một mô hình có thể tự viết các nhiệm vụ huấn luyện cho mình, với kết quả mạnh đến bất ngờ. B: Mạnh trên những bộ đánh giá giống với các nhiệm vụ được sinh ra thì có lẽ đúng. Nhưng một mô hình được huấn luyện lặp đi lặp lại trên chính đầu ra của nó sẽ trôi dần đến sự thoái hóa. Những cách diễn đạt hiếm biến mất, phần đuôi của phân phối bị cắt cụt, và mỗi thế hệ lại nhạt nhẽo hơn thế hệ trước. A: Chỉ khi ta huấn luyện trên mọi thứ nó tạo ra thôi. Hãy thêm một bộ kiểm chứng chạy kiểm thử đối với mã hoặc kiểm tra đáp án cuối cùng đối với toán học, và ta sẽ lọc theo chất lượng chứ không phải tái chế nhiễu. B: Cách đó hiệu quả ở những nơi tính đúng sai có thể kiểm tra được, mà phần lớn ngôn ngữ thì không. Hơn nữa, việc chọn mẫu tốt nhất trong n mẫu vốn dĩ có xu hướng bám đỉnh phân phối. Ta giữ lại câu trả lời tốt điển hình nhất và loại bỏ những câu khác thường, vốn là những câu mang lại sự đa dạng. A: Sự đa dạng có thể được thiết kế bằng các câu lệnh phong phú. Và dữ liệu của con người cũng có khuyết điểm riêng, trong đó có việc lặp lại nguyên văn những đoạn văn có bản quyền. B: Tôi thừa nhận, nhưng một mô hình đã tinh chỉnh theo chỉ dẫn mà học từ chính nó thì là một vòng khép kín. Không có tín hiệu mới từ con người, tôi đoán nó sẽ chỉ trau chuốt những thói quen cũ chứ không học được thói quen mới.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˌsɛlf ɪnˈstrʌkt/",
+    "m": "tự sinh dữ liệu hướng dẫn"
+   },
+   {
+    "p": "n",
+    "i": "/dɪˌdʒɛnəˈreɪʃən/",
+    "m": "sự thoái hóa văn bản (lặp, nhạt)"
+   },
+   {
+    "p": "n",
+    "i": "/ˈvɛrəˌfaɪɚ/",
+    "m": "bộ kiểm chứng (chấm lời giải)"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌbɛst əv ˈɛn/",
+    "m": "chọn mẫu tốt nhất trong n mẫu"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈmoʊd ˌsikɪŋ/",
+    "m": "bám đỉnh phân phối"
+   },
+   {
+    "p": "n",
+    "i": "/riˌɡɝdʒəˈteɪʃən/",
+    "m": "sự lặp lại nguyên văn dữ liệu"
+   },
+   {
+    "p": "adj",
+    "i": "/ɪnˈstrʌkʃən ˌtund/",
+    "m": "đã tinh chỉnh theo chỉ dẫn"
+   }
+  ]
  }
 ]

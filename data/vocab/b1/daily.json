@@ -550,5 +550,133 @@
   "m": "chỗ đỗ xe",
   "e": "It's hard to find a parking space downtown.",
   "t": "Rất khó tìm chỗ đỗ xe ở trung tâm thành phố."
+ },
+ {
+  "w": "annoying",
+  "p": "adj",
+  "i": "/əˈnɔɪɪŋ/",
+  "m": "khó chịu, gây bực mình",
+  "e": "The noise from next door is really annoying.",
+  "t": "Tiếng ồn từ nhà bên cạnh thật sự rất khó chịu."
+ },
+ {
+  "w": "upcoming",
+  "p": "adj",
+  "i": "/ˈʌpˌkʌmɪŋ/",
+  "m": "sắp tới, sắp diễn ra",
+  "e": "I wrote all my upcoming appointments in my diary.",
+  "t": "Tôi đã ghi tất cả các cuộc hẹn sắp tới vào sổ."
+ },
+ {
+  "w": "endless",
+  "p": "adj",
+  "i": "/ˈendləs/",
+  "m": "bất tận, không bao giờ hết",
+  "e": "Looking after three kids means endless washing.",
+  "t": "Chăm sóc ba đứa trẻ nghĩa là giặt giũ không bao giờ hết."
+ },
+ {
+  "w": "pointless",
+  "p": "adj",
+  "i": "/ˈpɔɪntləs/",
+  "m": "vô ích, chẳng để làm gì",
+  "e": "It's pointless to clean the floor before the party.",
+  "t": "Lau sàn trước bữa tiệc thì chẳng để làm gì."
+ },
+ {
+  "w": "wide-awake",
+  "p": "adj",
+  "i": "/ˌwaɪd əˈweɪk/",
+  "m": "hoàn toàn tỉnh táo, tỉnh như sáo",
+  "e": "It was midnight, but the baby was still wide-awake.",
+  "t": "Đã nửa đêm nhưng em bé vẫn tỉnh như sáo."
+ },
+ {
+  "w": "non-stop",
+  "p": "adj",
+  "i": "/ˌnɑːnˈstɑːp/",
+  "m": "liên tục, không ngừng",
+  "e": "I had a non-stop day of meetings and phone calls.",
+  "t": "Tôi có một ngày họp hành và gọi điện liên tục."
+ },
+ {
+  "w": "laziness",
+  "p": "n",
+  "i": "/ˈleɪzinəs/",
+  "m": "sự lười biếng",
+  "e": "His laziness means the dishes are never done.",
+  "t": "Vì anh ấy lười nên bát đĩa chẳng bao giờ được rửa."
+ },
+ {
+  "w": "tidiness",
+  "p": "n",
+  "i": "/ˈtaɪdinəs/",
+  "m": "sự gọn gàng, ngăn nắp",
+  "e": "My mother cares a lot about tidiness at home.",
+  "t": "Mẹ tôi rất coi trọng sự gọn gàng trong nhà."
+ },
+ {
+  "w": "sleeper",
+  "p": "n",
+  "i": "/ˈsliːpər/",
+  "m": "người ngủ (ngủ say, ngủ tỉnh…)",
+  "e": "I'm a light sleeper, so any noise wakes me up.",
+  "t": "Tôi ngủ rất tỉnh nên tiếng động nào cũng làm tôi thức giấc."
+ },
+ {
+  "w": "cloth",
+  "p": "n",
+  "i": "/klɔːθ/",
+  "m": "khăn lau, miếng vải",
+  "e": "Wipe the kitchen table with a wet cloth.",
+  "t": "Hãy lau bàn bếp bằng một chiếc khăn ướt."
+ },
+ {
+  "w": "beforehand",
+  "p": "adv",
+  "i": "/bɪˈfɔːrhænd/",
+  "m": "trước, từ trước",
+  "e": "Call the dentist beforehand to check the time.",
+  "t": "Hãy gọi cho nha sĩ trước để kiểm tra giờ hẹn."
+ },
+ {
+  "w": "halfway",
+  "p": "adv",
+  "i": "/ˌhæfˈweɪ/",
+  "m": "nửa chừng, giữa đường",
+  "e": "I was halfway to work when I realized I forgot my phone.",
+  "t": "Tôi đi được nửa đường đến chỗ làm thì nhận ra mình quên điện thoại."
+ },
+ {
+  "w": "mix-up",
+  "p": "n",
+  "i": "/ˈmɪks ʌp/",
+  "m": "sự nhầm lẫn",
+  "e": "There was a mix-up with the dates of our appointment.",
+  "t": "Đã có sự nhầm lẫn về ngày hẹn của chúng tôi."
+ },
+ {
+  "w": "smelly",
+  "p": "adj",
+  "i": "/ˈsmeli/",
+  "m": "bốc mùi, hôi",
+  "e": "Please put your smelly socks in the washing machine.",
+  "t": "Làm ơn bỏ đôi tất bốc mùi của con vào máy giặt."
+ },
+ {
+  "w": "fall asleep",
+  "p": "phr",
+  "i": "/fɔːl əˈsliːp/",
+  "m": "ngủ thiếp đi",
+  "e": "I often fall asleep on the sofa after dinner.",
+  "t": "Tôi thường ngủ thiếp đi trên ghế sofa sau bữa tối."
+ },
+ {
+  "w": "do the dishes",
+  "p": "phr",
+  "i": "/duː ðə ˈdɪʃɪz/",
+  "m": "rửa bát đĩa",
+  "e": "It's your turn to do the dishes tonight.",
+  "t": "Tối nay đến lượt bạn rửa bát."
  }
 ]

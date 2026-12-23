@@ -398,5 +398,245 @@
   "m": "nguồn gốc dữ liệu (truy xuất xuất xứ)",
   "e": "Data provenance records where every document in the corpus came from.",
   "t": "Hồ sơ nguồn gốc dữ liệu ghi lại xuất xứ của từng tài liệu trong kho ngữ liệu."
+ },
+ {
+  "w": "dequantization",
+  "p": "n",
+  "i": "/diːˌkwɑːntɪˈzeɪʃən/",
+  "m": "giải lượng tử hóa (khôi phục giá trị)",
+  "e": "Dequantization happens on the fly just before each matrix multiplication.",
+  "t": "Việc giải lượng tử hóa diễn ra tức thời ngay trước mỗi phép nhân ma trận."
+ },
+ {
+  "w": "reduce-scatter",
+  "p": "n",
+  "i": "/rɪˈduːs ˌskætɚ/",
+  "m": "phép rút gọn và phân tán (giữa các chip)",
+  "e": "A reduce-scatter leaves each device holding one slice of the summed gradients.",
+  "t": "Phép rút gọn và phân tán khiến mỗi thiết bị giữ một phần của gradient đã cộng dồn."
+ },
+ {
+  "w": "fat-tree",
+  "p": "n",
+  "i": "/ˈfæt ˌtriː/",
+  "m": "mạng cây béo (cấu trúc mạng máy chủ)",
+  "e": "A fat-tree network gives every pair of servers similar bandwidth.",
+  "t": "Mạng cây béo cung cấp băng thông tương đương cho mọi cặp máy chủ."
+ },
+ {
+  "w": "oversubscription",
+  "p": "n",
+  "i": "/ˌoʊvɚsəbˈskrɪpʃən/",
+  "m": "đăng ký vượt mức (băng thông, tài nguyên)",
+  "e": "Network oversubscription causes slowdowns when every node communicates at once.",
+  "t": "Việc đăng ký vượt mức băng thông mạng gây chậm khi mọi nút cùng giao tiếp."
+ },
+ {
+  "w": "gate-all-around",
+  "p": "adj",
+  "i": "/ˌɡeɪt ɔːl əˈraʊnd/",
+  "m": "cổng bao quanh (cấu trúc bóng bán dẫn)",
+  "e": "Gate-all-around transistors reduce current leakage at the smallest process nodes.",
+  "t": "Bóng bán dẫn cổng bao quanh giảm rò dòng điện ở các tiến trình nhỏ nhất."
+ },
+ {
+  "w": "autotuning",
+  "p": "n",
+  "i": "/ˈɔːtoʊˌtuːnɪŋ/",
+  "m": "tự dò cấu hình tối ưu cho nhân tính toán",
+  "e": "Autotuning searches thousands of kernel settings to find the fastest one.",
+  "t": "Tự dò cấu hình thử hàng nghìn thiết lập nhân để tìm ra thiết lập nhanh nhất."
+ },
+ {
+  "w": "tiling",
+  "p": "n",
+  "i": "/ˈtaɪlɪŋ/",
+  "m": "chia khối (ma trận cho vừa bộ nhớ nhanh)",
+  "e": "Careful tiling keeps each block of the matrix inside fast memory.",
+  "t": "Việc chia khối cẩn thận giữ từng khối ma trận nằm trong bộ nhớ nhanh."
+ },
+ {
+  "w": "overprovisioning",
+  "p": "n",
+  "i": "/ˌoʊvɚprəˈvɪʒənɪŋ/",
+  "m": "cấp phát dư thừa tài nguyên",
+  "e": "Overprovisioning wastes money, yet too little capacity risks outages.",
+  "t": "Cấp phát dư thừa gây lãng phí tiền, nhưng quá ít năng lực lại dễ gây sự cố."
+ },
+ {
+  "w": "hardware-aware",
+  "p": "adj",
+  "i": "/ˈhɑːrdwɛr əˌwɛr/",
+  "m": "tính đến đặc điểm phần cứng",
+  "e": "Hardware-aware design matches the shape of the model to the chip.",
+  "t": "Thiết kế tính đến phần cứng giúp hình dạng mô hình khớp với con chip."
+ },
+ {
+  "w": "carbon-aware",
+  "p": "adj",
+  "i": "/ˈkɑːrbən əˌwɛr/",
+  "m": "tính đến lượng phát thải carbon",
+  "e": "Carbon-aware scheduling runs flexible jobs when the grid is cleanest.",
+  "t": "Lập lịch tính đến carbon chạy các tác vụ linh hoạt khi lưới điện sạch nhất."
+ },
+ {
+  "w": "wafer-scale",
+  "p": "adj",
+  "i": "/ˈweɪfɚ ˌskeɪl/",
+  "m": "cỡ cả tấm wafer (một chip khổng lồ)",
+  "e": "A wafer-scale processor avoids slow links between separate chips.",
+  "t": "Bộ xử lý cỡ cả tấm wafer tránh được các liên kết chậm giữa những chip rời."
+ },
+ {
+  "w": "tape-out",
+  "p": "n",
+  "i": "/ˈteɪp ˌaʊt/",
+  "m": "chốt thiết kế chip để đưa đi sản xuất",
+  "e": "Any bug found after tape-out can cost months of delay.",
+  "t": "Bất kỳ lỗi nào phát hiện sau khi chốt thiết kế đều có thể gây trễ hàng tháng."
+ },
+ {
+  "w": "binarization",
+  "p": "n",
+  "i": "/ˌbaɪnəraɪˈzeɪʃən/",
+  "m": "nhị phân hóa (trọng số chỉ còn hai giá trị)",
+  "e": "Full binarization saves memory but usually hurts accuracy badly.",
+  "t": "Nhị phân hóa hoàn toàn tiết kiệm bộ nhớ nhưng thường làm giảm độ chính xác nghiêm trọng."
+ },
+ {
+  "w": "quantization-aware training",
+  "p": "n",
+  "i": "/ˌkwɑːntɪˈzeɪʃən əˌwɛr ˈtreɪnɪŋ/",
+  "m": "huấn luyện có tính đến lượng tử hóa",
+  "e": "Quantization-aware training simulates low precision during training to preserve accuracy.",
+  "t": "Huấn luyện có tính đến lượng tử hóa mô phỏng độ chính xác thấp ngay khi huấn luyện để giữ độ chính xác."
+ },
+ {
+  "w": "activation quantization",
+  "p": "n",
+  "i": "/ˌæktɪˈveɪʃən ˌkwɑːntɪˈzeɪʃən/",
+  "m": "lượng tử hóa giá trị kích hoạt",
+  "e": "Activation quantization is harder because a few channels hold extreme values.",
+  "t": "Lượng tử hóa giá trị kích hoạt khó hơn vì một vài kênh chứa giá trị cực lớn."
+ },
+ {
+  "w": "outlier features",
+  "p": "n",
+  "i": "/ˈaʊtˌlaɪɚ ˌfiːtʃɚz/",
+  "m": "đặc trưng ngoại lai (giá trị cực lớn)",
+  "e": "Outlier features in large models make naive rounding fail.",
+  "t": "Các đặc trưng ngoại lai trong mô hình lớn khiến cách làm tròn đơn giản thất bại."
+ },
+ {
+  "w": "stochastic rounding",
+  "p": "n",
+  "i": "/stəˈkæstɪk ˈraʊndɪŋ/",
+  "m": "làm tròn ngẫu nhiên",
+  "e": "Stochastic rounding keeps tiny updates from vanishing in low precision.",
+  "t": "Làm tròn ngẫu nhiên giúp các cập nhật rất nhỏ không bị mất đi ở độ chính xác thấp."
+ },
+ {
+  "w": "loss scaling",
+  "p": "n",
+  "i": "/ˈlɔːs ˌskeɪlɪŋ/",
+  "m": "phóng đại hàm mất mát (tránh tràn dưới)",
+  "e": "Loss scaling prevents small gradients from underflowing to zero.",
+  "t": "Phóng đại hàm mất mát ngăn các gradient nhỏ bị tràn dưới thành số không."
+ },
+ {
+  "w": "paged attention",
+  "p": "n",
+  "i": "/ˈpeɪdʒd əˈtɛnʃən/",
+  "m": "chú ý phân trang (quản lý bộ nhớ đệm)",
+  "e": "Paged attention stores the cache in small blocks, much like virtual memory.",
+  "t": "Chú ý phân trang lưu bộ nhớ đệm thành các khối nhỏ, giống như bộ nhớ ảo."
+ },
+ {
+  "w": "prefix caching",
+  "p": "n",
+  "i": "/ˈpriːfɪks ˌkæʃɪŋ/",
+  "m": "lưu đệm tiền tố (dùng lại phần đầu chung)",
+  "e": "Prefix caching lets many users share the work on one system prompt.",
+  "t": "Lưu đệm tiền tố cho phép nhiều người dùng chia sẻ phần xử lý của một lời nhắc hệ thống."
+ },
+ {
+  "w": "cache eviction",
+  "p": "n",
+  "i": "/ˈkæʃ ɪˌvɪkʃən/",
+  "m": "sự loại bỏ dữ liệu khỏi bộ đệm",
+  "e": "A poor cache eviction policy throws away entries that are needed soon.",
+  "t": "Chính sách loại bỏ bộ đệm kém sẽ vứt đi những mục sắp cần dùng."
+ },
+ {
+  "w": "head-of-line blocking",
+  "p": "n",
+  "i": "/ˌhɛd əv ˈlaɪn ˈblɑːkɪŋ/",
+  "m": "nghẽn đầu hàng (yêu cầu chậm chặn cả hàng)",
+  "e": "One huge request caused head-of-line blocking for everyone queued behind it.",
+  "t": "Một yêu cầu khổng lồ gây nghẽn đầu hàng cho tất cả những yêu cầu xếp sau."
+ },
+ {
+  "w": "sequence parallelism",
+  "p": "n",
+  "i": "/ˈsiːkwəns ˈpærəlɛˌlɪzəm/",
+  "m": "song song theo chuỗi (chia chuỗi dài)",
+  "e": "Sequence parallelism splits very long inputs across several devices.",
+  "t": "Song song theo chuỗi chia các đầu vào rất dài cho nhiều thiết bị."
+ },
+ {
+  "w": "pipeline bubble",
+  "p": "n",
+  "i": "/ˈpaɪplaɪn ˌbʌbəl/",
+  "m": "bong bóng đường ống (thời gian chip nhàn rỗi)",
+  "e": "Smaller micro-batches shrink the pipeline bubble at the start of each step.",
+  "t": "Các vi lô nhỏ hơn thu hẹp bong bóng đường ống ở đầu mỗi bước."
+ },
+ {
+  "w": "bisection bandwidth",
+  "p": "n",
+  "i": "/baɪˈsɛkʃən ˈbændwɪdθ/",
+  "m": "băng thông chia đôi (giữa hai nửa mạng)",
+  "e": "High bisection bandwidth matters when every chip talks to every other chip.",
+  "t": "Băng thông chia đôi cao rất quan trọng khi mọi chip đều giao tiếp với nhau."
+ },
+ {
+  "w": "hybrid bonding",
+  "p": "n",
+  "i": "/ˈhaɪbrɪd ˈbɑːndɪŋ/",
+  "m": "liên kết lai (xếp chồng chip)",
+  "e": "Hybrid bonding stacks chips with extremely dense vertical connections.",
+  "t": "Liên kết lai xếp chồng các chip với kết nối dọc cực kỳ dày đặc."
+ },
+ {
+  "w": "dark silicon",
+  "p": "n",
+  "i": "/ˌdɑːrk ˈsɪlɪkən/",
+  "m": "silicon tối (phần chip phải tắt vì nhiệt)",
+  "e": "Strict power limits create dark silicon that cannot all run at once.",
+  "t": "Giới hạn công suất nghiêm ngặt tạo ra silicon tối, tức phần chip không thể chạy cùng lúc."
+ },
+ {
+  "w": "roofline model",
+  "p": "n",
+  "i": "/ˈruːfˌlaɪn ˌmɑːdəl/",
+  "m": "mô hình mái nhà (giới hạn hiệu năng)",
+  "e": "The roofline model shows whether a kernel is limited by memory or compute.",
+  "t": "Mô hình mái nhà cho thấy một nhân bị giới hạn bởi bộ nhớ hay khả năng tính toán."
+ },
+ {
+  "w": "embodied carbon",
+  "p": "n",
+  "i": "/ɪmˈbɑːdid ˈkɑːrbən/",
+  "m": "carbon hàm chứa (phát thải khi sản xuất)",
+  "e": "The embodied carbon of making chips rivals the emissions from running them.",
+  "t": "Lượng carbon hàm chứa khi sản xuất chip ngang với lượng phát thải khi vận hành chúng."
+ },
+ {
+  "w": "hardware lottery",
+  "p": "n",
+  "i": "/ˈhɑːrdwɛr ˌlɑːtəri/",
+  "m": "xổ số phần cứng (ý tưởng hợp chip thì thắng)",
+  "e": "The hardware lottery suggests some ideas won simply because they suited existing chips.",
+  "t": "Thuyết xổ số phần cứng cho rằng một số ý tưởng thắng thế chỉ vì hợp với chip sẵn có."
  }
 ]

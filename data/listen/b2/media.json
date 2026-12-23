@@ -395,5 +395,122 @@
     "m": "tiêu đề chính"
    }
   ]
+ },
+ {
+  "title": "Boxes of My First Novel",
+  "vi": "Những thùng sách đầu tay của tôi",
+  "type": "vlog",
+  "text": "Hey everyone, welcome back! So, look behind me. These boxes are full of my very first novel! Two years ago, every [publishing] house I contacted said no, so I decided to [self-publish]. Today I want to share what that actually involved. First, I paid a professional [proofreader], because I was still finding typos after my tenth reading. Worth every dong. Then I wrote a short [preface] about my grandmother, whose village inspired the story. Next, the formats. The [ebook] was quick and cheap. The [hardback] was not, but look how beautiful it is! I also recorded an [audiobook] inside my wardrobe, surrounded by clothes to stop the echo. Seriously, it works. The hardest part is selling it. A local [bookseller] agreed to put ten copies near her front door, and one online [reviewer] described it as gentle and funny. So if you've got a story hiding in a drawer, don't wait for permission. The link is below if you'd like a copy!",
+  "tr": "Chào cả nhà, chào mừng mọi người quay lại! Nào, nhìn phía sau mình này. Mấy thùng này toàn là cuốn tiểu thuyết đầu tay của mình đấy! Hai năm trước, nhà xuất bản nào mình liên hệ cũng từ chối, nên mình quyết định tự xuất bản. Hôm nay mình muốn chia sẻ chuyện đó thực sự gồm những gì. Đầu tiên, mình thuê một người hiệu đính chuyên nghiệp, vì đọc lại đến lần thứ mười mà mình vẫn còn tìm thấy lỗi đánh máy. Đáng từng đồng. Sau đó mình viết một lời nói đầu ngắn về bà mình, người có ngôi làng đã truyền cảm hứng cho câu chuyện. Tiếp theo là các định dạng. Bản sách điện tử thì nhanh và rẻ. Bản bìa cứng thì không, nhưng nhìn xem nó đẹp chưa này! Mình còn thu âm cả sách nói ngay trong tủ quần áo, xung quanh toàn quần áo để chặn tiếng vang. Thật đấy, hiệu quả lắm. Phần khó nhất là bán sách. Một cô chủ hiệu sách gần nhà đồng ý bày mười cuốn gần cửa ra vào, và một người điểm sách trên mạng nhận xét nó nhẹ nhàng và hài hước. Vậy nên nếu bạn có một câu chuyện đang nằm trong ngăn kéo, đừng chờ ai cho phép. Đường link ở bên dưới nếu bạn muốn có một cuốn nhé!",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈpʌblɪʃɪŋ/",
+    "m": "(ngành) xuất bản"
+   },
+   {
+    "p": "v",
+    "i": "/ˌsɛlfˈpʌblɪʃ/",
+    "m": "tự xuất bản"
+   },
+   {
+    "p": "n",
+    "i": "/ˈprufˌridər/",
+    "m": "người hiệu đính, đọc bông"
+   },
+   {
+    "p": "n",
+    "i": "/ˈprɛfəs/",
+    "m": "lời nói đầu"
+   },
+   {
+    "p": "n",
+    "i": "/ˈiˌbʊk/",
+    "m": "sách điện tử"
+   },
+   {
+    "p": "n",
+    "i": "/ˈhɑrdˌbæk/",
+    "m": "sách bìa cứng"
+   },
+   {
+    "p": "n",
+    "i": "/ˈɔdioʊˌbʊk/",
+    "m": "sách nói"
+   },
+   {
+    "p": "n",
+    "i": "/ˈbʊkˌsɛlər/",
+    "m": "người bán sách"
+   },
+   {
+    "p": "n",
+    "i": "/rɪˈvjuər/",
+    "m": "người điểm sách, nhận xét"
+   }
+  ]
+ },
+ {
+  "title": "Should Every Sponsored Post Be Labeled?",
+  "vi": "Mọi bài đăng được tài trợ có nên được gắn nhãn?",
+  "type": "debate",
+  "sp": [
+   {
+    "n": "Host",
+    "g": "f"
+   },
+   {
+    "n": "Duc",
+    "g": "m"
+   },
+   {
+    "n": "Amira",
+    "g": "f"
+   }
+  ],
+  "text": "A: Welcome to Media Matters. Tonight's motion is that every [sponsored] post on social media must carry a clear label. Amira, you're for the motion. C: Thanks. When a famous creator posts an [unboxing] video and says she loves a product, many young viewers don't realize she was paid. That's [misleading]. A short [disclaimer] at the start would fix it. A: Duc, you're against. B: I'm all for honesty, but strict rules would hurt small creators. A student with a few thousand followers might get a free lipstick and post one [reel] about it. Should she be fined for forgetting a label? C: Yes, if she's earning from it. Viewers deserve to know. B: But viewers aren't stupid. Most can tell an ad from a real opinion, and if they feel tricked, they simply [unfollow]. C: By then the money has been spent. Every [marketer] knows that a friendly face sells far better than a traditional [promo]. B: Which is exactly why brands should be responsible, not creators. A: So, who carries the blame? Let's vote.",
+  "tr": "A: Chào mừng quý vị đến với chương trình Chuyện Truyền thông. Kiến nghị tối nay là mọi bài đăng được tài trợ trên mạng xã hội đều phải gắn nhãn rõ ràng. Amira, chị ủng hộ kiến nghị này. C: Cảm ơn chị. Khi một nhà sáng tạo nội dung nổi tiếng đăng video đập hộp và nói rằng cô ấy rất thích một sản phẩm, nhiều khán giả trẻ không nhận ra cô ấy đã được trả tiền. Như vậy là gây hiểu lầm. Một lời thông báo miễn trừ ngắn ở đầu video là giải quyết được. A: Anh Đức, anh phản đối. B: Tôi hoàn toàn ủng hộ sự trung thực, nhưng quy định khắt khe sẽ gây hại cho những nhà sáng tạo nhỏ. Một sinh viên có vài nghìn người theo dõi có thể được tặng một thỏi son và đăng một video ngắn về nó. Cô ấy có nên bị phạt vì quên gắn nhãn không? C: Có, nếu cô ấy kiếm tiền từ việc đó. Người xem có quyền được biết. B: Nhưng người xem đâu có ngốc. Phần lớn họ phân biệt được quảng cáo với ý kiến thật, và nếu thấy bị lừa, họ chỉ cần bỏ theo dõi. C: Đến lúc đó thì tiền đã tiêu rồi. Nhà tiếp thị nào cũng biết một gương mặt thân thiện bán hàng hiệu quả hơn nhiều so với một quảng cáo truyền thống. B: Đó chính là lý do các nhãn hàng phải chịu trách nhiệm, chứ không phải nhà sáng tạo. A: Vậy ai phải chịu lỗi đây? Mời quý vị biểu quyết.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˈspɑnsərd/",
+    "m": "được tài trợ"
+   },
+   {
+    "p": "n",
+    "i": "/ʌnˈbɑksɪŋ/",
+    "m": "việc đập hộp, mở hộp"
+   },
+   {
+    "p": "adj",
+    "i": "/mɪsˈlidɪŋ/",
+    "m": "gây hiểu lầm"
+   },
+   {
+    "p": "n",
+    "i": "/dɪsˈkleɪmər/",
+    "m": "lời thông báo miễn trừ"
+   },
+   {
+    "p": "n",
+    "i": "/ril/",
+    "m": "video ngắn (mạng xã hội)"
+   },
+   {
+    "p": "v",
+    "i": "/ʌnˈfɑloʊ/",
+    "m": "bỏ theo dõi"
+   },
+   {
+    "p": "n",
+    "i": "/ˈmɑrkətər/",
+    "m": "người làm tiếp thị"
+   },
+   {
+    "p": "n",
+    "i": "/ˈproʊmoʊ/",
+    "m": "quảng cáo, đoạn giới thiệu"
+   }
+  ]
  }
 ]

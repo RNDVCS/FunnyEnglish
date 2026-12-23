@@ -390,5 +390,58 @@
     "m": "gửi email"
    }
   ]
+ },
+ {
+  "title": "World Wise Quiz: Gifts Between Nations",
+  "vi": "Đố vui Thế giới: Quà tặng giữa các quốc gia",
+  "type": "quiz",
+  "sp": [
+   {
+    "n": "Host",
+    "g": "m"
+   },
+   {
+    "n": "Linh",
+    "g": "f"
+   },
+   {
+    "n": "Daniel",
+    "g": "m"
+   }
+  ],
+  "text": "A: Welcome back to World Wise, the quiz about how [nations] get along. Tonight's round is all about gifts between countries. Linh has two points and Daniel has one. First question, Linh. Which country gave the Statue of Liberty to the United States as a [symbol] of friendship? B: Was it France? A: Correct! That's three points. Daniel, which animal does China often [lend] to zoos abroad to build better [relations]? C: Easy. The giant panda. A: Right again! Now, for two points. In nineteen twelve, Japan sent about three thousand cherry trees to which [capital] city? C: Um, London? A: Ooh, close, but no. Linh, can you steal it? B: I think it was Washington. A: Well done! Last question. What do we call the building where an ambassador and his or her team work? B: An [embassy]. A: Exactly! So Linh wins tonight with six points. Thank you both!",
+  "tr": "A: Chào mừng trở lại với Thế giới Thông thái, cuộc thi đố vui về cách các quốc gia hòa hợp với nhau. Vòng thi tối nay xoay quanh những món quà giữa các nước. Linh đang có hai điểm và Daniel có một điểm. Câu hỏi đầu tiên dành cho Linh. Nước nào đã tặng Tượng Nữ thần Tự do cho Hoa Kỳ như một biểu tượng của tình hữu nghị? B: Có phải là Pháp không ạ? A: Chính xác! Vậy là ba điểm. Daniel, Trung Quốc thường cho các vườn thú ở nước ngoài mượn loài vật nào để xây dựng quan hệ tốt đẹp hơn? C: Dễ thôi. Gấu trúc khổng lồ. A: Lại đúng nữa! Giờ là câu hai điểm. Năm một nghìn chín trăm mười hai, Nhật Bản đã gửi khoảng ba nghìn cây anh đào đến thủ đô nào? C: Ừm, Luân Đôn ạ? A: Ồ, gần đúng, nhưng không phải. Linh, em có muốn giành quyền trả lời không? B: Em nghĩ là Washington. A: Giỏi lắm! Câu hỏi cuối cùng. Chúng ta gọi tòa nhà nơi một đại sứ và đội ngũ của mình làm việc là gì? B: Đại sứ quán. A: Chính xác! Vậy Linh chiến thắng tối nay với sáu điểm. Cảm ơn cả hai bạn!",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈneɪʃənz/",
+    "m": "các quốc gia"
+   },
+   {
+    "p": "n",
+    "i": "/ˈsɪmbəl/",
+    "m": "biểu tượng"
+   },
+   {
+    "p": "v",
+    "i": "/lɛnd/",
+    "m": "cho mượn"
+   },
+   {
+    "p": "n",
+    "i": "/rɪˈleɪʃənz/",
+    "m": "quan hệ (giữa các nước)"
+   },
+   {
+    "p": "n",
+    "i": "/ˈkæpɪtəl/",
+    "m": "thủ đô"
+   },
+   {
+    "p": "n",
+    "i": "/ˈɛmbəsi/",
+    "m": "đại sứ quán"
+   }
+  ]
  }
 ]

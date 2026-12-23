@@ -297,5 +297,63 @@
     "m": "sắc thái"
    }
   ]
+ },
+ {
+  "title": "Debate: Has City Twinning Outlived Its Purpose?",
+  "vi": "Tranh luận: Kết nghĩa thành phố đã lỗi thời chưa?",
+  "type": "debate",
+  "sp": [
+   {
+    "n": "Moderator",
+    "g": "f"
+   },
+   {
+    "n": "Nam",
+    "g": "m"
+   },
+   {
+    "n": "Sophie",
+    "g": "f"
+   }
+  ],
+  "text": "A: Our motion is that city [twinning] has outlived its purpose. Nam, you're proposing it. B: Yes. These partnerships were born after the Second World War, when ordinary contact between nations was rare. Today anyone can video-call a stranger abroad, so spending public money on delegations and banquets looks dated. C: I'd argue the opposite. Video calls don't build trust between institutions. Twinning gives schools and hospitals a [cross-national] partner they can visit and learn from. B: In practice, most visits are made by councillors. How many residents even know their city has a twin? C: More than you'd think, especially in [export-driven] towns, where twinning has opened doors for local firms. And for a teenager on an exchange, it may be the first time [foreignness] stops feeling threatening. B: That's lovely, but it's a small, rather [worldly] minority who benefit. Meanwhile, families struggling with rent see a council that seems more [internationalist] than local. C: Then reform it, don't abolish it. At a time of rising nationalism, twinning keeps a city [outward-looking]. A: Nam, is your objection to twinning itself or to how it's run? B: Mostly how it's run, I admit. C: I'll happily take that concession.",
+  "tr": "A: Kiến nghị của chúng ta là việc kết nghĩa thành phố đã lỗi thời. Nam, anh là bên đề xuất. B: Vâng. Các mối quan hệ đối tác này ra đời sau Chiến tranh thế giới thứ hai, khi sự giao lưu thông thường giữa các quốc gia còn hiếm hoi. Ngày nay ai cũng có thể gọi video cho một người lạ ở nước ngoài, nên việc chi tiền công cho các đoàn đại biểu và tiệc chiêu đãi có vẻ lỗi thời. C: Tôi sẽ phản biện. Các cuộc gọi video không xây dựng được lòng tin giữa các thiết chế. Kết nghĩa mang lại cho trường học và bệnh viện một đối tác xuyên quốc gia mà họ có thể đến thăm và học hỏi. B: Trên thực tế, hầu hết các chuyến thăm là của các ủy viên hội đồng. Có bao nhiêu cư dân thực sự biết thành phố mình có một thành phố kết nghĩa? C: Nhiều hơn anh nghĩ đấy, nhất là ở những thị trấn dựa vào xuất khẩu, nơi việc kết nghĩa đã mở cửa cho các doanh nghiệp địa phương. Và với một thiếu niên đi trao đổi, đó có thể là lần đầu tiên sự xa lạ của nước ngoài thôi gây cảm giác đe dọa. B: Điều đó thật đẹp, nhưng chỉ một thiểu số nhỏ, khá từng trải, được hưởng lợi. Trong khi đó, những gia đình chật vật với tiền thuê nhà lại thấy một hội đồng thành phố có vẻ thiên về quốc tế hơn là địa phương. C: Vậy thì hãy cải tổ nó, đừng bãi bỏ. Trong thời buổi chủ nghĩa dân tộc trỗi dậy, kết nghĩa giúp một thành phố luôn hướng ngoại. A: Nam, anh phản đối bản thân việc kết nghĩa hay cách nó được vận hành? B: Phần lớn là cách vận hành, tôi thừa nhận. C: Tôi vui lòng đón nhận sự nhượng bộ đó.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈtwɪnɪŋ/",
+    "m": "việc kết nghĩa thành phố"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌkrɔːs ˈnæʃənəl/",
+    "m": "xuyên quốc gia"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈekspɔːrt ˌdrɪvən/",
+    "m": "dựa vào xuất khẩu"
+   },
+   {
+    "p": "n",
+    "i": "/ˈfɔːrənnəs/",
+    "m": "sự xa lạ, tính ngoại lai"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈwɝːldli/",
+    "m": "từng trải, hiểu đời"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌɪntɚˈnæʃənəlɪst/",
+    "m": "theo chủ nghĩa quốc tế"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌaʊtwɚd ˈlʊkɪŋ/",
+    "m": "hướng ngoại, cởi mở"
+   }
+  ]
  }
 ]

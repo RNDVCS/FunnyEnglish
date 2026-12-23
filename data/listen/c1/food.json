@@ -410,5 +410,108 @@
     "m": "vị giác"
    }
   ]
+ },
+ {
+  "title": "Grapes in the Driest Corner of Vietnam",
+  "vi": "Nho ở vùng đất khô hạn nhất Việt Nam",
+  "type": "documentary",
+  "text": "Under a fierce sun in Ninh Thuan, rows of grapevines stretch towards the bare hills. This is one of the driest corners of Vietnam, and for generations the land here was barely [arable]. Today, thanks to drip irrigation, it produces grapes almost all year round. Hoa is a [smallholder] who farms a single hectare with her two sons. She checks every bunch by hand, because one split grape can attract insects and cause [rot] across the whole vine. At harvest, the fruit goes straight to a small family [winery] down the road. Here the grapes are crushed, and the room fills with a sweet, [fragrant] smell. Most of the juice becomes a light red wine, but the owner is proudest of something stronger. Some batches are [fortified] with grape brandy, which stops fermentation and keeps the wine rich and sweet. It then rests in an oak [cask] for two years. The result is dark and [full-bodied], with a hint of dried fruit. Visitors drive for hours to taste it. For Hoa, though, the real reward is simpler. Land that once grew little but cactus now feeds her family.",
+  "tr": "Dưới cái nắng gay gắt ở Ninh Thuận, những hàng nho trải dài về phía những ngọn đồi trơ trọi. Đây là một trong những vùng khô hạn nhất Việt Nam, và qua nhiều thế hệ, đất đai ở đây hầu như không canh tác được. Ngày nay, nhờ tưới nhỏ giọt, nơi này cho ra nho gần như quanh năm. Chị Hoa là một tiểu nông canh tác vỏn vẹn một héc-ta cùng hai con trai. Chị kiểm tra từng chùm bằng tay, vì chỉ một quả nho bị nứt cũng có thể thu hút côn trùng và làm thối cả giàn. Đến mùa thu hoạch, trái nho được chở thẳng đến một xưởng rượu vang nhỏ của một gia đình cuối đường. Ở đây, nho được ép, và căn phòng ngập tràn mùi hương ngọt ngào, thơm nức. Phần lớn nước ép trở thành một loại vang đỏ nhẹ, nhưng người chủ tự hào nhất về một thứ mạnh hơn. Một số mẻ được pha thêm rượu mạnh chưng cất từ nho, giúp dừng quá trình lên men và giữ cho rượu đậm đà, ngọt ngào. Sau đó rượu được ủ trong thùng gỗ sồi suốt hai năm. Thành quả là một loại vang sẫm màu, đậm vị, phảng phất hương trái cây khô. Du khách lái xe hàng giờ để được nếm thử. Nhưng với chị Hoa, phần thưởng thực sự giản dị hơn. Mảnh đất xưa kia chỉ mọc toàn xương rồng giờ đây nuôi sống gia đình chị.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˈærəbəl/",
+    "m": "canh tác được, trồng trọt được"
+   },
+   {
+    "p": "n",
+    "i": "/ˈsmɔlˌhoʊldər/",
+    "m": "tiểu nông, hộ nông nhỏ"
+   },
+   {
+    "p": "n",
+    "i": "/rɑt/",
+    "m": "sự thối rữa"
+   },
+   {
+    "p": "n",
+    "i": "/ˈwaɪnəri/",
+    "m": "xưởng làm rượu vang"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈfreɪɡrənt/",
+    "m": "thơm ngát"
+   },
+   {
+    "p": "v",
+    "i": "/ˈfɔrtəˌfaɪd/",
+    "m": "được pha thêm rượu mạnh"
+   },
+   {
+    "p": "n",
+    "i": "/kæsk/",
+    "m": "thùng gỗ ủ rượu"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌfʊlˈbɑdid/",
+    "m": "đậm đà, đậm vị (rượu)"
+   }
+  ]
+ },
+ {
+  "title": "A Chef Calls Her Egg Farmer",
+  "vi": "Nữ đầu bếp gọi cho người nuôi gà lấy trứng",
+  "type": "phone",
+  "sp": [
+   {
+    "n": "Thao",
+    "g": "f"
+   },
+   {
+    "n": "Tu",
+    "g": "m"
+   }
+  ],
+  "text": "A: Hello, is that Tu? It's Thao from Mango Tree. B: Thao, hi! I was about to call you. Is this about the eggs? A: It is. We ordered twenty dozen and only got eight. We're a [farm-to-table] restaurant, so I can't just pop to the supermarket. B: I'm really sorry. The heatwave has hit us hard. Our hens are [cage-free], so they roam outside, and in this heat they've almost stopped laying. A: Oh no, are they all right? B: They're fine, just stressed. We've put up shade nets. Sorry, you're breaking up. Are you in the kitchen? A: Yes, it's noisy. Is that better? B: Much better. There's another problem, too. The [refrigeration] unit in my van broke down on Tuesday, and I won't risk [spoilage] in this weather. A: Fair enough. What about the beef for Saturday? B: The [grass-fed] beef is safe. My cousin delivers it in his own cold truck. A: Good. I'll ask my [sous-chef] to rework the desserts so they use fewer eggs. Honestly, as a [restaurateur], I'd rather tell guests the truth than serve them supermarket eggs. B: That's exactly why I like working with you. I'll text you when the van's fixed.",
+  "tr": "A: Alô, anh Tư phải không? Thảo ở nhà hàng Mango Tree đây. B: Thảo à, chào em! Anh đang định gọi cho em. Chuyện trứng phải không? A: Đúng rồi. Bên em đặt hai mươi tá mà chỉ nhận được tám. Nhà hàng em theo mô hình từ nông trại đến bàn ăn, nên em không thể cứ thế chạy ra siêu thị mua được. B: Anh thật sự xin lỗi. Đợt nắng nóng ảnh hưởng nặng đến bên anh. Gà nhà anh nuôi thả, không nhốt chuồng, nên chúng đi lại ngoài trời, mà trời nóng thế này thì chúng gần như ngừng đẻ. A: Ôi trời, chúng có sao không anh? B: Chúng ổn, chỉ bị căng thẳng thôi. Bọn anh đã căng lưới che nắng. Xin lỗi, tín hiệu của em bị ngắt quãng. Em đang ở trong bếp à? A: Vâng, ở đây ồn lắm. Giờ đỡ hơn chưa anh? B: Đỡ hơn nhiều rồi. Còn một vấn đề nữa. Bộ làm lạnh trên xe tải của anh bị hỏng hôm thứ Ba, và anh không dám liều để hàng bị hỏng trong thời tiết này. A: Cũng phải thôi. Còn thịt bò cho thứ Bảy thì sao anh? B: Thịt bò nuôi bằng cỏ thì không sao. Anh họ anh tự giao bằng xe tải lạnh riêng của cậu ấy. A: Tốt quá. Em sẽ nhờ bếp phó làm lại các món tráng miệng để dùng ít trứng hơn. Thật lòng mà nói, là chủ nhà hàng, em thà nói thật với khách còn hơn dọn cho họ trứng mua ở siêu thị. B: Chính vì thế mà anh thích làm việc với em. Khi nào sửa xong xe anh sẽ nhắn cho em.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˌfɑrm tə ˈteɪbəl/",
+    "m": "từ nông trại đến bàn ăn"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌkeɪdʒ ˈfri/",
+    "m": "nuôi thả, không nhốt chuồng"
+   },
+   {
+    "p": "n",
+    "i": "/rɪˌfrɪdʒəˈreɪʃən/",
+    "m": "sự làm lạnh, bảo quản lạnh"
+   },
+   {
+    "p": "n",
+    "i": "/ˈspɔɪlɪdʒ/",
+    "m": "sự hư hỏng (thực phẩm)"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈɡræsˌfɛd/",
+    "m": "được nuôi bằng cỏ"
+   },
+   {
+    "p": "n",
+    "i": "/ˈsu ˌʃɛf/",
+    "m": "bếp phó"
+   },
+   {
+    "p": "n",
+    "i": "/ˌrɛstərəˈtɝ/",
+    "m": "chủ nhà hàng"
+   }
+  ]
  }
 ]

@@ -297,5 +297,49 @@
     "m": "sự đồng ý"
    }
   ]
+ },
+ {
+  "title": "Growing Coral in Glass Tanks",
+  "vi": "Nuôi san hô trong bể kính",
+  "type": "documentary",
+  "text": "In a laboratory in Nha Trang, rows of glass tanks glow with blue light. Inside them, baby corals are growing. As sea temperatures rise, many coral reefs are turning white and dying. So a team of young scientists is trying an [innovative] solution. First, divers collect small pieces of healthy coral from the sea. In the lab, the scientists use a special [technique] to cut them into tiny parts. Surprisingly, these grow much faster than whole corals. Six months later, they are returned to the reef. Is this kind of work [worthwhile]? Supporters say it is extremely [beneficial], because reefs protect the coast and provide homes for thousands of fish. However, critics say the work is slow and depends on [research] funding that may not last. They also say it is [risky] to rely on science alone. The real [mission], they argue, is to stop the sea getting warmer.",
+  "tr": "Trong một phòng thí nghiệm ở Nha Trang, những dãy bể kính tỏa ánh sáng xanh lam. Bên trong, những cá thể san hô non đang lớn lên. Khi nhiệt độ nước biển tăng, nhiều rạn san hô đang bạc trắng và chết dần. Vì vậy, một nhóm nhà khoa học trẻ đang thử một giải pháp sáng tạo. Đầu tiên, thợ lặn thu thập những mảnh nhỏ san hô khỏe mạnh từ biển. Trong phòng thí nghiệm, các nhà khoa học dùng một kỹ thuật đặc biệt để cắt chúng thành những phần nhỏ xíu. Thật bất ngờ, những phần này lớn nhanh hơn nhiều so với san hô nguyên khối. Sáu tháng sau, chúng được đưa trở lại rạn. Công việc này có đáng làm không? Những người ủng hộ nói nó cực kỳ có lợi, vì các rạn san hô bảo vệ bờ biển và là nơi sinh sống của hàng nghìn loài cá. Tuy nhiên, những người phản đối nói công việc này chậm và phụ thuộc vào nguồn kinh phí nghiên cứu có thể không kéo dài. Họ cũng cho rằng chỉ dựa vào khoa học là mạo hiểm. Theo họ, nhiệm vụ thực sự là ngăn nước biển nóng lên.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˈɪnəˌveɪtɪv/",
+    "m": "sáng tạo, đổi mới"
+   },
+   {
+    "p": "n",
+    "i": "/tɛkˈnik/",
+    "m": "kỹ thuật"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌwɝθˈwaɪl/",
+    "m": "đáng làm, xứng đáng"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌbɛnəˈfɪʃəl/",
+    "m": "có lợi"
+   },
+   {
+    "p": "n",
+    "i": "/ˈrisɝtʃ/",
+    "m": "nghiên cứu"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈrɪski/",
+    "m": "mạo hiểm, rủi ro"
+   },
+   {
+    "p": "n",
+    "i": "/ˈmɪʃən/",
+    "m": "nhiệm vụ, sứ mệnh"
+   }
+  ]
  }
 ]

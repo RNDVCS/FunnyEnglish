@@ -420,5 +420,113 @@
     "m": "người phê bình"
    }
   ]
+ },
+ {
+  "title": "Bringing a Dead E-Scooter Back to Life",
+  "vi": "Hồi sinh chiếc xe scooter điện chết máy",
+  "type": "vlog",
+  "text": "Hey guys, welcome back to the workshop! Today's project is this [e-scooter]. My neighbor was about to throw it away because it suddenly died, so let's see if we can save it. First, I'm opening the deck, which is where the [lithium] battery lives. The battery looks fine, and my meter says it's still holding a charge. So the problem must be somewhere else. Let's check the [controller], the little box that tells the motor how fast to go. And there it is, see that? One of the wires has come loose. Rain probably got in, because this model isn't fully [waterproof]. I'm going to [solder] it back on. Careful, the iron is really hot. Next, the back wheel wobbles, so I'm tightening the [bolt] that holds it to the [axle]. Finally, the tire is flat, so I'll pump it up through the [valve]. Moment of truth. And it works! Not bad! Tell me in the comments what I should fix next.",
+  "tr": "Chào các bạn, chào mừng quay lại xưởng của mình! Dự án hôm nay là chiếc xe scooter điện này. Ông hàng xóm của mình định vứt nó đi vì nó tự dưng chết máy, nên mình thử xem có cứu được không nhé. Đầu tiên, mình mở phần sàn xe, nơi đặt pin li-ti. Pin trông vẫn ổn, và đồng hồ đo của mình cho thấy nó vẫn còn giữ điện. Vậy thì lỗi phải nằm ở chỗ khác. Hãy kiểm tra bộ điều khiển, cái hộp nhỏ ra lệnh cho động cơ chạy nhanh hay chậm. Đây rồi, thấy không? Một sợi dây bị lỏng ra. Chắc là nước mưa lọt vào, vì mẫu xe này không chống nước hoàn toàn. Mình sẽ hàn nó lại. Cẩn thận nhé, mỏ hàn nóng lắm. Tiếp theo, bánh sau bị lắc, nên mình đang siết lại chiếc bu-lông giữ bánh vào trục xe. Cuối cùng, lốp bị xẹp, nên mình sẽ bơm hơi qua van. Khoảnh khắc quyết định đây. Và nó chạy rồi! Không tệ chút nào! Hãy bình luận cho mình biết lần tới nên sửa gì nhé.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈiˌskutər/",
+    "m": "xe scooter điện"
+   },
+   {
+    "p": "n",
+    "i": "/ˈlɪθiəm/",
+    "m": "li-ti (pin li-ti)"
+   },
+   {
+    "p": "n",
+    "i": "/kənˈtroʊlər/",
+    "m": "bộ điều khiển"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈwɔtərˌprup/",
+    "m": "chống nước"
+   },
+   {
+    "p": "v",
+    "i": "/ˈsɑdər/",
+    "m": "hàn (bằng thiếc)"
+   },
+   {
+    "p": "n",
+    "i": "/boʊlt/",
+    "m": "bu-lông"
+   },
+   {
+    "p": "n",
+    "i": "/ˈæksəl/",
+    "m": "trục bánh xe"
+   },
+   {
+    "p": "n",
+    "i": "/vælv/",
+    "m": "van (bơm hơi)"
+   }
+  ]
+ },
+ {
+  "title": "A Huge Phone Bill After a Trip Abroad",
+  "vi": "Hóa đơn điện thoại khổng lồ sau chuyến đi nước ngoài",
+  "type": "phone",
+  "sp": [
+   {
+    "n": "Thao",
+    "g": "f"
+   },
+   {
+    "n": "Marcus",
+    "g": "m"
+   }
+  ],
+  "text": "A: Thank you for calling Skyline Mobile, this is Thao. How can I help? B: Hi. I've just got back from Japan and my bill is enormous. Almost four million dong! A: Sorry to hear that. First, can you confirm the [passcode] on your account? B: Sure, it's eight, four, one, nine. A: Thank you. Most of them are for data [roaming]. Your phone was downloading videos while you were abroad. B: But I only used the hotel [wi-fi]! A: Your [handset] may have switched to mobile data when the signal was weak. There are also three calls to your [voicemail], and those are charged abroad too. B: Nobody told me that! Can you help? A: As it's your first time, I can remove half the charges. Next time, buy a [prepaid] travel package before you go. B: That's fair. Hang on, there's another charge I don't recognize. A: Let me check. That's a game purchase. If you didn't make it, it may be [unauthorized]. I'll block it and reset your [login] for the app. B: Thanks so much.",
+  "tr": "A: Cảm ơn anh đã gọi đến Skyline Mobile, Thảo xin nghe. Em có thể giúp gì ạ? B: Chào em. Anh vừa đi Nhật về và hóa đơn của anh cao khủng khiếp. Gần bốn triệu đồng! A: Em rất tiếc về chuyện đó. Trước tiên, anh xác nhận giúp em mật mã của tài khoản được không ạ? B: Được, là tám, bốn, một, chín. A: Cảm ơn anh. Phần lớn là phí chuyển vùng dữ liệu quốc tế. Điện thoại của anh đã tải video trong lúc anh ở nước ngoài. B: Nhưng anh chỉ dùng wi-fi của khách sạn thôi mà! A: Có thể máy của anh đã tự chuyển sang dữ liệu di động khi sóng wi-fi yếu. Ngoài ra còn có ba cuộc gọi vào hộp thư thoại, và những cuộc đó ở nước ngoài cũng bị tính phí. B: Chẳng ai nói với anh chuyện đó cả! Em giúp anh được không? A: Vì đây là lần đầu, em có thể xóa một nửa số phí. Lần sau anh nên mua gói du lịch trả trước trước khi đi nhé. B: Thế là công bằng. Khoan đã, còn một khoản phí nữa mà anh không nhận ra. A: Để em kiểm tra. Đó là một khoản mua trò chơi. Nếu anh không thực hiện thì có thể đó là giao dịch trái phép. Em sẽ chặn nó và đặt lại thông tin đăng nhập ứng dụng cho anh. B: Cảm ơn em nhiều lắm.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈpæsˌkoʊd/",
+    "m": "mật mã (tài khoản)"
+   },
+   {
+    "p": "n",
+    "i": "/ˈroʊmɪŋ/",
+    "m": "chuyển vùng quốc tế"
+   },
+   {
+    "p": "n",
+    "i": "/ˈwaɪˌfaɪ/",
+    "m": "mạng wi-fi"
+   },
+   {
+    "p": "n",
+    "i": "/ˈhændˌsɛt/",
+    "m": "máy điện thoại"
+   },
+   {
+    "p": "n",
+    "i": "/ˈvɔɪsˌmeɪl/",
+    "m": "hộp thư thoại"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈpriˌpeɪd/",
+    "m": "trả trước"
+   },
+   {
+    "p": "adj",
+    "i": "/ʌnˈɔθəˌraɪzd/",
+    "m": "trái phép, không được phép"
+   },
+   {
+    "p": "n",
+    "i": "/ˈlɔɡˌɪn/",
+    "m": "thông tin đăng nhập"
+   }
+  ]
  }
 ]

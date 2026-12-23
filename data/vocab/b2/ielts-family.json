@@ -398,5 +398,397 @@
   "m": "sự hỗ trợ tinh thần",
   "e": "Grandparents often provide emotional support to working families.",
   "t": "Ông bà thường hỗ trợ tinh thần cho các gia đình có cha mẹ đi làm."
+ },
+ {
+  "w": "smack",
+  "p": "v",
+  "i": "/smæk/",
+  "m": "phát, đánh (trẻ) bằng tay",
+  "e": "Many parents no longer believe it is right to smack children.",
+  "t": "Nhiều bậc cha mẹ không còn tin rằng đánh trẻ là đúng."
+ },
+ {
+  "w": "caregiving",
+  "p": "n",
+  "i": "/ˈkerˌɡɪvɪŋ/",
+  "m": "việc chăm sóc người thân",
+  "e": "Women still do most of the caregiving for elderly relatives.",
+  "t": "Phụ nữ vẫn đảm nhận phần lớn việc chăm sóc người thân lớn tuổi."
+ },
+ {
+  "w": "live-in",
+  "p": "adj",
+  "i": "/ˈlɪvɪn/",
+  "m": "sống cùng nhà (người giúp việc, y tá)",
+  "e": "They hired a live-in nurse to look after their grandmother.",
+  "t": "Họ thuê một y tá ở cùng nhà để chăm sóc bà."
+ },
+ {
+  "w": "strictness",
+  "p": "n",
+  "i": "/ˈstrɪktnəs/",
+  "m": "sự nghiêm khắc",
+  "e": "Too much strictness can make teenagers secretive and rebellious.",
+  "t": "Nghiêm khắc quá mức có thể khiến thiếu niên trở nên kín đáo và nổi loạn."
+ },
+ {
+  "w": "adoptee",
+  "p": "n",
+  "i": "/əˌdɑːpˈtiː/",
+  "m": "người được nhận làm con nuôi",
+  "e": "Many adoptees eventually want to find their birth parents.",
+  "t": "Nhiều người là con nuôi cuối cùng đều muốn tìm cha mẹ ruột của mình."
+ },
+ {
+  "w": "conceive",
+  "p": "v",
+  "i": "/kənˈsiːv/",
+  "m": "thụ thai, có thai",
+  "e": "Many couples now wait until their thirties to conceive.",
+  "t": "Nhiều cặp đôi hiện nay đợi đến ngoài ba mươi tuổi mới có con."
+ },
+ {
+  "w": "tween",
+  "p": "n",
+  "i": "/twiːn/",
+  "m": "trẻ tiền thiếu niên (chín đến mười hai tuổi)",
+  "e": "Many tweens now own a smartphone before starting secondary school.",
+  "t": "Nhiều trẻ tiền thiếu niên hiện nay có điện thoại thông minh trước khi vào cấp hai."
+ },
+ {
+  "w": "old-age",
+  "p": "adj",
+  "i": "/ˌoʊldˈeɪdʒ/",
+  "m": "thuộc tuổi già, dành cho tuổi già",
+  "e": "Many workers worry about having enough money for old-age care.",
+  "t": "Nhiều người lao động lo lắng về việc có đủ tiền chăm sóc khi về già."
+ },
+ {
+  "w": "dutiful",
+  "p": "adj",
+  "i": "/ˈduːtɪfəl/",
+  "m": "có hiếu, làm tròn bổn phận",
+  "e": "As a dutiful daughter, she visits her parents every weekend.",
+  "t": "Là một người con gái có hiếu, cô ấy về thăm cha mẹ mỗi cuối tuần."
+ },
+ {
+  "w": "wed",
+  "p": "v",
+  "i": "/wed/",
+  "m": "kết hôn, cưới",
+  "e": "Couples in cities tend to wed much later than before.",
+  "t": "Các cặp đôi ở thành phố có xu hướng kết hôn muộn hơn nhiều so với trước."
+ },
+ {
+  "w": "never-married",
+  "p": "adj",
+  "i": "/ˌnevɚˈmerid/",
+  "m": "chưa từng kết hôn",
+  "e": "The number of never-married adults has risen sharply.",
+  "t": "Số người trưởng thành chưa từng kết hôn đã tăng mạnh."
+ },
+ {
+  "w": "co-living",
+  "p": "n",
+  "i": "/ˌkoʊˈlɪvɪŋ/",
+  "m": "mô hình ở chung chia sẻ không gian",
+  "e": "Co-living spaces are popular with young professionals in big cities.",
+  "t": "Các không gian sống chung được giới trẻ đi làm ở thành phố lớn ưa chuộng."
+ },
+ {
+  "w": "homemaking",
+  "p": "n",
+  "i": "/ˈhoʊmˌmeɪkɪŋ/",
+  "m": "việc nội trợ, vun vén gia đình",
+  "e": "Homemaking was once seen as the main role of married women.",
+  "t": "Việc nội trợ từng được xem là vai trò chính của phụ nữ đã có gia đình."
+ },
+ {
+  "w": "one-child",
+  "p": "adj",
+  "i": "/ˌwʌnˈtʃaɪld/",
+  "m": "chỉ có một con",
+  "e": "One-child families are now common in many large cities.",
+  "t": "Các gia đình một con hiện nay phổ biến ở nhiều thành phố lớn."
+ },
+ {
+  "w": "well-adjusted",
+  "p": "adj",
+  "i": "/ˌweləˈdʒʌstɪd/",
+  "m": "phát triển hài hòa, thích nghi tốt",
+  "e": "Children with loving parents usually grow up well-adjusted and confident.",
+  "t": "Trẻ có cha mẹ yêu thương thường lớn lên hài hòa và tự tin."
+ },
+ {
+  "w": "instability",
+  "p": "n",
+  "i": "/ˌɪnstəˈbɪləti/",
+  "m": "sự bất ổn",
+  "e": "Frequent moves can create instability in a child's life.",
+  "t": "Việc chuyển nhà thường xuyên có thể tạo ra sự bất ổn trong cuộc sống của trẻ."
+ },
+ {
+  "w": "clingy",
+  "p": "adj",
+  "i": "/ˈklɪŋi/",
+  "m": "hay đeo bám, quấn người",
+  "e": "Some toddlers become clingy when they first start nursery.",
+  "t": "Một số trẻ mới biết đi trở nên quấn người khi mới bắt đầu đi nhà trẻ."
+ },
+ {
+  "w": "babysitting",
+  "p": "n",
+  "i": "/ˈbeɪbiˌsɪtɪŋ/",
+  "m": "việc trông trẻ",
+  "e": "Grandparents often provide free babysitting for working parents.",
+  "t": "Ông bà thường trông cháu miễn phí cho những bậc cha mẹ đi làm."
+ },
+ {
+  "w": "in-law",
+  "p": "n",
+  "i": "/ˈɪnlɔː/",
+  "m": "họ hàng bên vợ hoặc bên chồng",
+  "e": "Living with your in-laws can put a strain on a marriage.",
+  "t": "Sống chung với gia đình bên vợ hoặc bên chồng có thể gây căng thẳng cho hôn nhân."
+ },
+ {
+  "w": "stepsibling",
+  "p": "n",
+  "i": "/ˈstepˌsɪblɪŋ/",
+  "m": "anh chị em kế",
+  "e": "Children in blended families must learn to share with stepsiblings.",
+  "t": "Trẻ trong gia đình tái hợp phải học cách chia sẻ với anh chị em kế."
+ },
+ {
+  "w": "half-sibling",
+  "p": "n",
+  "i": "/ˈhæfˌsɪblɪŋ/",
+  "m": "anh chị em cùng cha hoặc cùng mẹ",
+  "e": "She discovered she had two half-siblings from her father's first marriage.",
+  "t": "Cô ấy phát hiện mình có hai người em cùng cha từ cuộc hôn nhân đầu của bố."
+ },
+ {
+  "w": "playdate",
+  "p": "n",
+  "i": "/ˈpleɪdeɪt/",
+  "m": "buổi hẹn cho trẻ chơi cùng nhau",
+  "e": "Busy parents organize playdates so their children can make friends.",
+  "t": "Các bậc cha mẹ bận rộn sắp xếp buổi chơi chung để con mình có thể kết bạn."
+ },
+ {
+  "w": "time-out",
+  "p": "n",
+  "i": "/ˌtaɪmˈaʊt/",
+  "m": "hình phạt cho trẻ ngồi riêng một lúc",
+  "e": "Instead of shouting, she gives her son a short time-out.",
+  "t": "Thay vì quát mắng, cô ấy cho con trai ngồi riêng một lúc để bình tĩnh."
+ },
+ {
+  "w": "motherless",
+  "p": "adj",
+  "i": "/ˈmʌðɚləs/",
+  "m": "mồ côi mẹ, không có mẹ",
+  "e": "The charity supports motherless children in rural areas.",
+  "t": "Tổ chức từ thiện hỗ trợ trẻ mồ côi mẹ ở vùng nông thôn."
+ },
+ {
+  "w": "tenderness",
+  "p": "n",
+  "i": "/ˈtendɚnəs/",
+  "m": "sự dịu dàng, trìu mến",
+  "e": "Grandparents often show great tenderness towards their young grandchildren.",
+  "t": "Ông bà thường thể hiện sự trìu mến lớn lao với những đứa cháu nhỏ."
+ },
+ {
+  "w": "invaluable",
+  "p": "adj",
+  "i": "/ɪnˈvæljuəbəl/",
+  "m": "vô giá, cực kỳ quý giá",
+  "e": "Grandparents give invaluable support to families with young children.",
+  "t": "Ông bà mang lại sự hỗ trợ vô giá cho các gia đình có con nhỏ."
+ },
+ {
+  "w": "heartache",
+  "p": "n",
+  "i": "/ˈhɑːrteɪk/",
+  "m": "nỗi đau lòng",
+  "e": "Divorce often brings years of heartache for the whole family.",
+  "t": "Ly hôn thường mang lại nhiều năm đau lòng cho cả gia đình."
+ },
+ {
+  "w": "grieve",
+  "p": "v",
+  "i": "/ɡriːv/",
+  "m": "đau buồn vì mất người thân",
+  "e": "Children need time and support to grieve for a lost parent.",
+  "t": "Trẻ em cần thời gian và sự hỗ trợ để vượt qua nỗi đau mất cha hoặc mẹ."
+ },
+ {
+  "w": "lovingly",
+  "p": "adv",
+  "i": "/ˈlʌvɪŋli/",
+  "m": "một cách trìu mến, đầy yêu thương",
+  "e": "Her grandmother lovingly raised her while her parents worked abroad.",
+  "t": "Bà cô ấy nuôi nấng cô đầy yêu thương trong khi cha mẹ làm việc ở nước ngoài."
+ },
+ {
+  "w": "empathetic",
+  "p": "adj",
+  "i": "/ˌempəˈθetɪk/",
+  "m": "biết đồng cảm, thấu cảm",
+  "e": "Empathetic parents listen carefully before judging their children.",
+  "t": "Những bậc cha mẹ biết thấu cảm lắng nghe kỹ trước khi phán xét con mình."
+ },
+ {
+  "w": "childbirth",
+  "p": "n",
+  "i": "/ˈtʃaɪldbɝːθ/",
+  "m": "việc sinh nở",
+  "e": "Many women return to work within a year of childbirth.",
+  "t": "Nhiều phụ nữ quay lại làm việc trong vòng một năm sau khi sinh con."
+ },
+ {
+  "w": "infertile",
+  "p": "adj",
+  "i": "/ɪnˈfɝːtəl/",
+  "m": "vô sinh, hiếm muộn",
+  "e": "Some infertile couples choose adoption instead of expensive treatment.",
+  "t": "Một số cặp vợ chồng hiếm muộn chọn nhận con nuôi thay vì điều trị tốn kém."
+ },
+ {
+  "w": "supermom",
+  "p": "n",
+  "i": "/ˈsuːpɚmɑːm/",
+  "m": "người mẹ giỏi việc nước, đảm việc nhà",
+  "e": "Many women feel pressure to be a supermom at home and work.",
+  "t": "Nhiều phụ nữ chịu áp lực phải là người mẹ giỏi giang cả ở nhà lẫn nơi làm việc."
+ },
+ {
+  "w": "midlife",
+  "p": "n",
+  "i": "/ˈmɪdlaɪf/",
+  "m": "tuổi trung niên",
+  "e": "Some people change careers or partners in midlife.",
+  "t": "Một số người thay đổi nghề nghiệp hoặc bạn đời ở tuổi trung niên."
+ },
+ {
+  "w": "matchmaking",
+  "p": "n",
+  "i": "/ˈmætʃˌmeɪkɪŋ/",
+  "m": "việc mai mối",
+  "e": "Online matchmaking has largely replaced introductions by relatives.",
+  "t": "Mai mối trực tuyến đã thay thế phần lớn việc được người thân giới thiệu."
+ },
+ {
+  "w": "stay-at-home dad",
+  "p": "n",
+  "i": "/ˌsteɪ ət hoʊm ˈdæd/",
+  "m": "người bố ở nhà chăm con",
+  "e": "The number of stay-at-home dads has grown steadily in recent years.",
+  "t": "Số người bố ở nhà chăm con đã tăng đều đặn trong những năm gần đây."
+ },
+ {
+  "w": "older generation",
+  "p": "n",
+  "i": "/ˌoʊldɚ dʒenəˈreɪʃən/",
+  "m": "thế hệ đi trước",
+  "e": "The older generation often values family duty more than personal freedom.",
+  "t": "Thế hệ đi trước thường coi trọng bổn phận gia đình hơn tự do cá nhân."
+ },
+ {
+  "w": "younger generation",
+  "p": "n",
+  "i": "/ˌjʌŋɡɚ dʒenəˈreɪʃən/",
+  "m": "thế hệ trẻ",
+  "e": "The younger generation is far more open to living alone.",
+  "t": "Thế hệ trẻ cởi mở hơn nhiều với việc sống một mình."
+ },
+ {
+  "w": "immediate family",
+  "p": "n",
+  "i": "/ɪˌmiːdiət ˈfæməli/",
+  "m": "gia đình ruột thịt gần nhất",
+  "e": "Only immediate family members were allowed to visit the patient.",
+  "t": "Chỉ những người thân ruột thịt gần nhất mới được phép thăm bệnh nhân."
+ },
+ {
+  "w": "financial burden",
+  "p": "n",
+  "i": "/faɪˌnænʃəl ˈbɝːdən/",
+  "m": "gánh nặng tài chính",
+  "e": "Raising children places a heavy financial burden on young couples.",
+  "t": "Nuôi con đặt một gánh nặng tài chính lớn lên vai các cặp đôi trẻ."
+ },
+ {
+  "w": "aging parents",
+  "p": "n",
+  "i": "/ˌeɪdʒɪŋ ˈperənts/",
+  "m": "cha mẹ đã già",
+  "e": "Many adults struggle to balance their jobs with caring for aging parents.",
+  "t": "Nhiều người trưởng thành chật vật cân bằng giữa công việc và chăm sóc cha mẹ già."
+ },
+ {
+  "w": "marriage rate",
+  "p": "n",
+  "i": "/ˈmerɪdʒ ˌreɪt/",
+  "m": "tỉ lệ kết hôn",
+  "e": "The marriage rate has fallen as more couples choose to live together.",
+  "t": "Tỉ lệ kết hôn đã giảm khi ngày càng nhiều cặp đôi chọn sống chung."
+ },
+ {
+  "w": "child support",
+  "p": "n",
+  "i": "/ˌtʃaɪld səˈpɔːrt/",
+  "m": "tiền cấp dưỡng nuôi con",
+  "e": "After the divorce, he was ordered to pay child support every month.",
+  "t": "Sau khi ly hôn, anh ấy bị yêu cầu trả tiền cấp dưỡng nuôi con hằng tháng."
+ },
+ {
+  "w": "unconditional love",
+  "p": "n",
+  "i": "/ˌʌnkənˌdɪʃənəl ˈlʌv/",
+  "m": "tình yêu vô điều kiện",
+  "e": "Every child needs the unconditional love of at least one adult.",
+  "t": "Mỗi đứa trẻ đều cần tình yêu vô điều kiện của ít nhất một người lớn."
+ },
+ {
+  "w": "affordable childcare",
+  "p": "n",
+  "i": "/əˌfɔːrdəbəl ˈtʃaɪldker/",
+  "m": "dịch vụ giữ trẻ giá phải chăng",
+  "e": "A lack of affordable childcare keeps many mothers out of work.",
+  "t": "Việc thiếu dịch vụ giữ trẻ giá phải chăng khiến nhiều bà mẹ không thể đi làm."
+ },
+ {
+  "w": "child abuse",
+  "p": "n",
+  "i": "/ˈtʃaɪld əˌbjuːs/",
+  "m": "sự ngược đãi trẻ em",
+  "e": "Teachers are trained to recognize the signs of child abuse.",
+  "t": "Giáo viên được đào tạo để nhận biết các dấu hiệu ngược đãi trẻ em."
+ },
+ {
+  "w": "same-sex marriage",
+  "p": "n",
+  "i": "/ˌseɪmseks ˈmerɪdʒ/",
+  "m": "hôn nhân đồng giới",
+  "e": "Many countries have legalized same-sex marriage in recent decades.",
+  "t": "Nhiều quốc gia đã hợp pháp hóa hôn nhân đồng giới trong những thập kỷ gần đây."
+ },
+ {
+  "w": "peer influence",
+  "p": "n",
+  "i": "/ˈpɪr ˌɪnfluəns/",
+  "m": "ảnh hưởng từ bạn bè đồng trang lứa",
+  "e": "As children grow older, peer influence often outweighs parental advice.",
+  "t": "Khi trẻ lớn lên, ảnh hưởng từ bạn bè thường lấn át lời khuyên của cha mẹ."
+ },
+ {
+  "w": "three-generation",
+  "p": "adj",
+  "i": "/ˌθriː dʒenəˈreɪʃən/",
+  "m": "gồm ba thế hệ",
+  "e": "Three-generation households are still common in the countryside.",
+  "t": "Các hộ gia đình ba thế hệ vẫn còn phổ biến ở nông thôn."
  }
 ]

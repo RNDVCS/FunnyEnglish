@@ -510,5 +510,157 @@
   "m": "vứt bỏ, loại bỏ",
   "e": "We need to get rid of these old chairs.",
   "t": "Chúng ta cần bỏ đi mấy cái ghế cũ này."
+ },
+ {
+  "w": "couch",
+  "p": "n",
+  "i": "/kaʊtʃ/",
+  "m": "ghế dài, ghế sofa",
+  "e": "The kids are watching cartoons on the couch.",
+  "t": "Bọn trẻ đang xem phim hoạt hình trên ghế sofa."
+ },
+ {
+  "w": "concrete",
+  "p": "n",
+  "i": "/ˈkɑːnkriːt/",
+  "m": "bê tông",
+  "e": "The new house has thick concrete walls.",
+  "t": "Ngôi nhà mới có những bức tường bê tông dày."
+ },
+ {
+  "w": "hook",
+  "p": "n",
+  "i": "/hʊk/",
+  "m": "cái móc (treo đồ)",
+  "e": "Hang your coat on the hook behind the door.",
+  "t": "Hãy treo áo khoác lên cái móc sau cánh cửa."
+ },
+ {
+  "w": "tape",
+  "p": "n",
+  "i": "/teɪp/",
+  "m": "băng dính",
+  "e": "I fixed the poster to the wall with some tape.",
+  "t": "Tôi dán tấm áp phích lên tường bằng một ít băng dính."
+ },
+ {
+  "w": "tool",
+  "p": "n",
+  "i": "/tuːl/",
+  "m": "dụng cụ, đồ nghề",
+  "e": "A hammer is the most useful tool in the house.",
+  "t": "Cái búa là dụng cụ hữu ích nhất trong nhà."
+ },
+ {
+  "w": "interior",
+  "p": "n",
+  "i": "/ɪnˈtɪriər/",
+  "m": "nội thất, phần bên trong",
+  "e": "The interior of the old house is very modern.",
+  "t": "Bên trong ngôi nhà cũ rất hiện đại."
+ },
+ {
+  "w": "bare",
+  "p": "adj",
+  "i": "/ber/",
+  "m": "trống trơn, trơ trụi",
+  "e": "The walls of my new room are still bare.",
+  "t": "Tường phòng mới của tôi vẫn còn trống trơn."
+ },
+ {
+  "w": "two-bedroom",
+  "p": "adj",
+  "i": "/ˌtuː ˈbedruːm/",
+  "m": "có hai phòng ngủ",
+  "e": "We rent a two-bedroom apartment near the station.",
+  "t": "Chúng tôi thuê một căn hộ hai phòng ngủ gần nhà ga."
+ },
+ {
+  "w": "flooring",
+  "p": "n",
+  "i": "/ˈflɔːrɪŋ/",
+  "m": "vật liệu lát sàn, sàn nhà",
+  "e": "We chose wooden flooring for the living room.",
+  "t": "Chúng tôi chọn sàn gỗ cho phòng khách."
+ },
+ {
+  "w": "repairman",
+  "p": "n",
+  "i": "/rɪˈpermæn/",
+  "m": "thợ sửa chữa",
+  "e": "The repairman came to fix our washing machine.",
+  "t": "Thợ sửa chữa đã đến sửa máy giặt cho chúng tôi."
+ },
+ {
+  "w": "pet-friendly",
+  "p": "adj",
+  "i": "/ˌpet ˈfrendli/",
+  "m": "cho phép nuôi thú cưng",
+  "e": "It's hard to find a pet-friendly apartment to rent.",
+  "t": "Rất khó tìm một căn hộ cho thuê cho phép nuôi thú cưng."
+ },
+ {
+  "w": "ex-husband",
+  "p": "n",
+  "i": "/ˌeks ˈhʌzbənd/",
+  "m": "chồng cũ",
+  "e": "She still talks to her ex-husband about the kids.",
+  "t": "Cô ấy vẫn nói chuyện với chồng cũ về bọn trẻ."
+ },
+ {
+  "w": "ex-wife",
+  "p": "n",
+  "i": "/ˌeks ˈwaɪf/",
+  "m": "vợ cũ",
+  "e": "He lives near his ex-wife so he can see his children.",
+  "t": "Anh ấy sống gần vợ cũ để có thể gặp các con."
+ },
+ {
+  "w": "great-grandparent",
+  "p": "n",
+  "i": "/ˌɡreɪt ˈɡrænperənt/",
+  "m": "cụ (ông cụ, bà cụ)",
+  "e": "Only one great-grandparent is still alive in our family.",
+  "t": "Gia đình tôi chỉ còn một cụ còn sống."
+ },
+ {
+  "w": "table-cloth",
+  "p": "n",
+  "i": "/ˈteɪbəl klɔːθ/",
+  "m": "khăn trải bàn",
+  "e": "Mum covered the dining table with a white table-cloth.",
+  "t": "Mẹ phủ một tấm khăn trải bàn màu trắng lên bàn ăn."
+ },
+ {
+  "w": "fridge-freezer",
+  "p": "n",
+  "i": "/ˌfrɪdʒ ˈfriːzər/",
+  "m": "tủ lạnh có ngăn đá",
+  "e": "Our new fridge-freezer is too big for the kitchen.",
+  "t": "Chiếc tủ lạnh mới của chúng tôi quá to so với căn bếp."
+ },
+ {
+  "w": "move house",
+  "p": "phr",
+  "i": "/ˌmuːv ˈhaʊs/",
+  "m": "chuyển nhà",
+  "e": "We have to move house because the rent is too high.",
+  "t": "Chúng tôi phải chuyển nhà vì tiền thuê quá cao."
+ },
+ {
+  "w": "spare room",
+  "p": "n",
+  "i": "/ˌsper ˈruːm/",
+  "m": "phòng trống, phòng cho khách",
+  "e": "You can sleep in our spare room this weekend.",
+  "t": "Cuối tuần này bạn có thể ngủ ở phòng trống nhà mình."
+ },
+ {
+  "w": "estate agent",
+  "p": "n",
+  "i": "/ɪˈsteɪt ˌeɪdʒənt/",
+  "m": "nhân viên môi giới nhà đất",
+  "e": "The estate agent showed us three flats today.",
+  "t": "Hôm nay người môi giới nhà đất đã cho chúng tôi xem ba căn hộ."
  }
 ]

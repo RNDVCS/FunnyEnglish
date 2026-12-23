@@ -370,5 +370,59 @@
     "m": "quầy, mua tự do không cần đơn"
    }
   ]
+ },
+ {
+  "title": "Calling My Sister About a Twisted Ankle",
+  "vi": "Gọi cho chị gái vì bị trật mắt cá chân",
+  "type": "phone",
+  "sp": [
+   {
+    "n": "Khoa",
+    "g": "m"
+   },
+   {
+    "n": "Linh",
+    "g": "f"
+   }
+  ],
+  "text": "A: Hi, Linh? It's Khoa. Have you got a minute? B: Sure. You sound strange. What's wrong? A: I [twisted] my ankle playing football this afternoon. It's really [painful] and it's getting bigger. B: Okay, don't panic. Can you move your toes? A: Yes, but it hurts. B: That's a good sign. It probably isn't a broken [bone]. First, stop walking and rest. Then put some ice on it, but wrap the ice in a towel so it doesn't hurt your [skin]. A: I've only got a bag of [frozen] peas. B: That's perfect. Keep it on for fifteen minutes, and lie down with your foot up on a [pillow]. A: Should I go to hospital? B: If it's still [swollen] tomorrow, or you can't stand on it, see a doctor. A: Thanks. You're a great nurse. B: Take care, and text me later.",
+  "tr": "A: Chào chị Linh? Em Khoa đây. Chị rảnh một phút không? B: Ừ. Giọng em nghe lạ thế. Có chuyện gì vậy? A: Em bị trật mắt cá chân lúc đá bóng chiều nay. Đau lắm chị ạ, mà nó cứ sưng to dần. B: Được rồi, đừng hoảng. Em cử động ngón chân được không? A: Được, nhưng đau. B: Thế là dấu hiệu tốt. Chắc là không gãy xương đâu. Trước tiên, đừng đi lại nữa và nghỉ ngơi. Sau đó chườm đá lên, nhưng bọc đá trong khăn để không làm hại da. A: Em chỉ có một túi đậu Hà Lan đông lạnh thôi. B: Thế là tốt rồi. Chườm trong mười lăm phút, rồi nằm xuống và kê chân lên gối. A: Em có nên đi bệnh viện không? B: Nếu mai mà vẫn còn sưng, hoặc em không đứng lên được, thì đi khám bác sĩ nhé. A: Cảm ơn chị. Chị đúng là một y tá tuyệt vời. B: Giữ gìn nhé, lát nữa nhắn tin cho chị.",
+  "g": [
+   {
+    "p": "v",
+    "i": "/ˈtwɪstɪd/",
+    "m": "bị trật, bị trẹo"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈpeɪnfəl/",
+    "m": "đau đớn"
+   },
+   {
+    "p": "n",
+    "i": "/boʊn/",
+    "m": "xương"
+   },
+   {
+    "p": "n",
+    "i": "/skɪn/",
+    "m": "da"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈfroʊzən/",
+    "m": "đông lạnh"
+   },
+   {
+    "p": "n",
+    "i": "/ˈpɪloʊ/",
+    "m": "cái gối"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈswoʊlən/",
+    "m": "sưng"
+   }
+  ]
  }
 ]

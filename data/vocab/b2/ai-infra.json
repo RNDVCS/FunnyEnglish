@@ -398,5 +398,245 @@
   "m": "tháp giải nhiệt",
   "e": "Steam rises from the cooling tower behind the server buildings.",
   "t": "Hơi nước bốc lên từ tháp giải nhiệt phía sau các tòa nhà máy chủ."
+ },
+ {
+  "w": "compression",
+  "p": "n",
+  "i": "/kəmˈprɛʃən/",
+  "m": "sự nén (dữ liệu, mô hình)",
+  "e": "Compression makes the model small enough for a phone.",
+  "t": "Việc nén giúp mô hình đủ nhỏ để chạy trên điện thoại."
+ },
+ {
+  "w": "overclocking",
+  "p": "n",
+  "i": "/ˈoʊvɚˌklɑːkɪŋ/",
+  "m": "ép xung (chạy chip nhanh hơn mức chuẩn)",
+  "e": "Overclocking makes the chip faster but also much hotter.",
+  "t": "Ép xung làm chip nhanh hơn nhưng cũng nóng hơn nhiều."
+ },
+ {
+  "w": "energy-intensive",
+  "p": "adj",
+  "i": "/ˈɛnɚdʒi ɪnˈtɛnsɪv/",
+  "m": "tiêu tốn nhiều năng lượng",
+  "e": "Training large models is an energy-intensive process.",
+  "t": "Huấn luyện các mô hình lớn là một quá trình tiêu tốn nhiều năng lượng."
+ },
+ {
+  "w": "water-intensive",
+  "p": "adj",
+  "i": "/ˈwɔːtɚ ɪnˈtɛnsɪv/",
+  "m": "tốn nhiều nước",
+  "e": "Some cooling methods are very water-intensive in hot regions.",
+  "t": "Một số phương pháp làm mát rất tốn nước ở những vùng nóng."
+ },
+ {
+  "w": "terawatt-hour",
+  "p": "n",
+  "i": "/ˈtɛrəˌwɑːt ˈaʊɚ/",
+  "m": "terawatt giờ (đơn vị điện năng)",
+  "e": "Data centers now use many terawatt-hours of electricity each year.",
+  "t": "Các trung tâm dữ liệu hiện dùng nhiều terawatt giờ điện mỗi năm."
+ },
+ {
+  "w": "chipmaking",
+  "p": "n",
+  "i": "/ˈtʃɪpˌmeɪkɪŋ/",
+  "m": "ngành sản xuất chip",
+  "e": "The country is investing heavily in chipmaking.",
+  "t": "Quốc gia này đang đầu tư mạnh vào ngành sản xuất chip."
+ },
+ {
+  "w": "gigahertz",
+  "p": "n",
+  "i": "/ˈɡɪɡəˌhɝːts/",
+  "m": "gigahertz (đơn vị tần số xung nhịp)",
+  "e": "The processor runs at nearly four gigahertz.",
+  "t": "Bộ xử lý chạy ở tần số gần bốn gigahertz."
+ },
+ {
+  "w": "speedup",
+  "p": "n",
+  "i": "/ˈspiːdˌʌp/",
+  "m": "mức tăng tốc",
+  "e": "The new chips gave us a huge speedup in training.",
+  "t": "Những con chip mới giúp chúng tôi tăng tốc huấn luyện rất nhiều."
+ },
+ {
+  "w": "resource-intensive",
+  "p": "adj",
+  "i": "/ˈriːsɔːrs ɪnˈtɛnsɪv/",
+  "m": "tốn nhiều tài nguyên",
+  "e": "Video generation is far more resource-intensive than text.",
+  "t": "Tạo video tốn tài nguyên hơn nhiều so với tạo văn bản."
+ },
+ {
+  "w": "lightweight",
+  "p": "adj",
+  "i": "/ˈlaɪtˌweɪt/",
+  "m": "gọn nhẹ (ít tốn tài nguyên)",
+  "e": "A lightweight model can run on a cheap laptop.",
+  "t": "Một mô hình gọn nhẹ có thể chạy trên máy tính xách tay rẻ tiền."
+ },
+ {
+  "w": "multi-core",
+  "p": "adj",
+  "i": "/ˌmʌltiˈkɔːr/",
+  "m": "đa nhân (bộ xử lý)",
+  "e": "Most modern phones have a multi-core processor.",
+  "t": "Hầu hết điện thoại hiện đại đều có bộ xử lý đa nhân."
+ },
+ {
+  "w": "low-power",
+  "p": "adj",
+  "i": "/ˌloʊ ˈpaʊɚ/",
+  "m": "công suất thấp, tiết kiệm điện",
+  "e": "Low-power chips help smart watches last all day.",
+  "t": "Chip công suất thấp giúp đồng hồ thông minh dùng được cả ngày."
+ },
+ {
+  "w": "high-performance",
+  "p": "adj",
+  "i": "/ˌhaɪ pɚˈfɔːrməns/",
+  "m": "hiệu năng cao",
+  "e": "The lab rents high-performance computers by the hour.",
+  "t": "Phòng thí nghiệm thuê máy tính hiệu năng cao theo giờ."
+ },
+ {
+  "w": "rack-mounted",
+  "p": "adj",
+  "i": "/ˈræk ˌmaʊntɪd/",
+  "m": "gắn trên giá (máy chủ)",
+  "e": "The engineers installed new rack-mounted servers last night.",
+  "t": "Các kỹ sư đã lắp đặt máy chủ gắn giá mới tối qua."
+ },
+ {
+  "w": "zettabyte",
+  "p": "n",
+  "i": "/ˈzɛtəˌbaɪt/",
+  "m": "zettabyte (một nghìn exabyte)",
+  "e": "The world now creates many zettabytes of data every year.",
+  "t": "Thế giới hiện tạo ra nhiều zettabyte dữ liệu mỗi năm."
+ },
+ {
+  "w": "water usage",
+  "p": "n",
+  "i": "/ˈwɔːtɚ ˌjuːsɪdʒ/",
+  "m": "lượng nước sử dụng",
+  "e": "Residents are worried about the water usage of the new data center.",
+  "t": "Người dân lo ngại về lượng nước mà trung tâm dữ liệu mới sử dụng."
+ },
+ {
+  "w": "backup generator",
+  "p": "n",
+  "i": "/ˈbækʌp ˌdʒɛnəreɪtɚ/",
+  "m": "máy phát điện dự phòng",
+  "e": "When the power failed, the backup generator started automatically.",
+  "t": "Khi mất điện, máy phát điện dự phòng tự động khởi động."
+ },
+ {
+  "w": "power outage",
+  "p": "n",
+  "i": "/ˈpaʊɚ ˌaʊtɪdʒ/",
+  "m": "sự cố mất điện",
+  "e": "A short power outage stopped the training run for hours.",
+  "t": "Một sự cố mất điện ngắn đã làm gián đoạn đợt huấn luyện hàng giờ."
+ },
+ {
+  "w": "data transfer",
+  "p": "n",
+  "i": "/ˈdeɪtə ˌtrænsfɝː/",
+  "m": "sự truyền dữ liệu",
+  "e": "Slow data transfer between servers can waste expensive chip time.",
+  "t": "Truyền dữ liệu chậm giữa các máy chủ có thể lãng phí thời gian chip đắt đỏ."
+ },
+ {
+  "w": "virtual machine",
+  "p": "n",
+  "i": "/ˈvɝːtʃuəl məˈʃiːn/",
+  "m": "máy ảo",
+  "e": "Each student gets a virtual machine with its own graphics card.",
+  "t": "Mỗi sinh viên được cấp một máy ảo có card đồ họa riêng."
+ },
+ {
+  "w": "waste heat",
+  "p": "n",
+  "i": "/ˌweɪst ˈhiːt/",
+  "m": "nhiệt thải",
+  "e": "The town uses waste heat from the servers to warm homes.",
+  "t": "Thị trấn dùng nhiệt thải từ máy chủ để sưởi ấm nhà dân."
+ },
+ {
+  "w": "memory chip",
+  "p": "n",
+  "i": "/ˈmɛməri ˌtʃɪp/",
+  "m": "chip nhớ",
+  "e": "Prices of memory chips rose sharply this year.",
+  "t": "Giá chip nhớ đã tăng mạnh trong năm nay."
+ },
+ {
+  "w": "computing power",
+  "p": "n",
+  "i": "/kəmˈpjuːtɪŋ ˌpaʊɚ/",
+  "m": "năng lực tính toán",
+  "e": "Small universities cannot afford the computing power they need.",
+  "t": "Các trường đại học nhỏ không đủ tiền mua năng lực tính toán họ cần."
+ },
+ {
+  "w": "model size",
+  "p": "n",
+  "i": "/ˈmɑːdəl ˌsaɪz/",
+  "m": "kích thước mô hình",
+  "e": "Model size is often measured in billions of parameters.",
+  "t": "Kích thước mô hình thường được đo bằng hàng tỷ tham số."
+ },
+ {
+  "w": "model weights",
+  "p": "n",
+  "i": "/ˈmɑːdəl ˌweɪts/",
+  "m": "trọng số mô hình",
+  "e": "The company keeps its model weights on secure servers.",
+  "t": "Công ty lưu trữ trọng số mô hình trên các máy chủ bảo mật."
+ },
+ {
+  "w": "inference chip",
+  "p": "n",
+  "i": "/ˈɪnfərəns ˌtʃɪp/",
+  "m": "chip suy luận (chạy mô hình đã huấn luyện)",
+  "e": "An inference chip runs trained models quickly and cheaply.",
+  "t": "Chip suy luận chạy các mô hình đã huấn luyện một cách nhanh và rẻ."
+ },
+ {
+  "w": "peak demand",
+  "p": "n",
+  "i": "/ˌpiːk dɪˈmænd/",
+  "m": "nhu cầu cao điểm",
+  "e": "Servers must handle peak demand on busy evenings.",
+  "t": "Máy chủ phải đáp ứng nhu cầu cao điểm vào những buổi tối đông người dùng."
+ },
+ {
+  "w": "response time",
+  "p": "n",
+  "i": "/rɪˈspɑːns ˌtaɪm/",
+  "m": "thời gian phản hồi",
+  "e": "Users leave quickly if the response time is too long.",
+  "t": "Người dùng nhanh chóng rời đi nếu thời gian phản hồi quá lâu."
+ },
+ {
+  "w": "data licensing",
+  "p": "n",
+  "i": "/ˈdeɪtə ˌlaɪsənsɪŋ/",
+  "m": "cấp phép dữ liệu",
+  "e": "Data licensing deals let developers train on news articles legally.",
+  "t": "Các thỏa thuận cấp phép dữ liệu cho phép nhà phát triển huấn luyện hợp pháp trên bài báo."
+ },
+ {
+  "w": "neural processing unit",
+  "p": "n",
+  "i": "/ˈnʊrəl ˈprɑːsɛsɪŋ ˌjuːnɪt/",
+  "m": "bộ xử lý thần kinh (chip chạy mô hình)",
+  "e": "The new laptop has a neural processing unit for local models.",
+  "t": "Chiếc máy tính xách tay mới có bộ xử lý thần kinh để chạy mô hình cục bộ."
  }
 ]

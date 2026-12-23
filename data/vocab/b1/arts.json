@@ -574,5 +574,205 @@
   "m": "kết thúc",
   "e": "The concert will be over before midnight.",
   "t": "Buổi hòa nhạc sẽ kết thúc trước nửa đêm."
+ },
+ {
+  "w": "tale",
+  "p": "n",
+  "i": "/teɪl/",
+  "m": "câu chuyện, truyện kể",
+  "e": "My grandmother told us a tale about a brave girl.",
+  "t": "Bà tôi kể cho chúng tôi nghe câu chuyện về một cô gái dũng cảm."
+ },
+ {
+  "w": "theme",
+  "p": "n",
+  "i": "/θiːm/",
+  "m": "chủ đề",
+  "e": "Love is the main theme of the novel.",
+  "t": "Tình yêu là chủ đề chính của cuốn tiểu thuyết."
+ },
+ {
+  "w": "classic",
+  "p": "adj",
+  "i": "/ˈklæsɪk/",
+  "m": "kinh điển",
+  "e": "It is a classic film that everyone should see.",
+  "t": "Đó là một bộ phim kinh điển mà ai cũng nên xem."
+ },
+ {
+  "w": "tone",
+  "p": "n",
+  "i": "/toʊn/",
+  "m": "giọng điệu, sắc thái",
+  "e": "The tone of the poem is sad and quiet.",
+  "t": "Giọng điệu của bài thơ buồn và trầm lặng."
+ },
+ {
+  "w": "visual",
+  "p": "adj",
+  "i": "/ˈvɪʒuəl/",
+  "m": "(thuộc) thị giác, hình ảnh",
+  "e": "Painting and sculpture are both visual arts.",
+  "t": "Hội họa và điêu khắc đều là nghệ thuật thị giác."
+ },
+ {
+  "w": "vocal",
+  "p": "adj",
+  "i": "/ˈvoʊkəl/",
+  "m": "(thuộc) giọng hát, thanh nhạc",
+  "e": "She takes vocal lessons every week.",
+  "t": "Cô ấy học thanh nhạc mỗi tuần."
+ },
+ {
+  "w": "duo",
+  "p": "n",
+  "i": "/ˈduːoʊ/",
+  "m": "bộ đôi, song ca",
+  "e": "The famous duo sang together for the last time.",
+  "t": "Bộ đôi nổi tiếng đã hát cùng nhau lần cuối."
+ },
+ {
+  "w": "creator",
+  "p": "n",
+  "i": "/kriˈeɪtər/",
+  "m": "người sáng tạo, tác giả",
+  "e": "The creator of the cartoon is a young woman.",
+  "t": "Tác giả của bộ phim hoạt hình là một phụ nữ trẻ."
+ },
+ {
+  "w": "stunning",
+  "p": "adj",
+  "i": "/ˈstʌnɪŋ/",
+  "m": "tuyệt đẹp, lộng lẫy",
+  "e": "The dancers wore stunning costumes on stage.",
+  "t": "Các vũ công mặc những bộ trang phục lộng lẫy trên sân khấu."
+ },
+ {
+  "w": "impressive",
+  "p": "adj",
+  "i": "/ɪmˈpresɪv/",
+  "m": "gây ấn tượng",
+  "e": "Her first novel was very impressive.",
+  "t": "Cuốn tiểu thuyết đầu tay của cô ấy rất ấn tượng."
+ },
+ {
+  "w": "fascinating",
+  "p": "adj",
+  "i": "/ˈfæsɪneɪtɪŋ/",
+  "m": "rất hấp dẫn, lôi cuốn",
+  "e": "The exhibition about ancient art was fascinating.",
+  "t": "Cuộc triển lãm về nghệ thuật cổ đại rất lôi cuốn."
+ },
+ {
+  "w": "magical",
+  "p": "adj",
+  "i": "/ˈmædʒɪkəl/",
+  "m": "kỳ diệu, huyền ảo",
+  "e": "The show was a magical experience for the children.",
+  "t": "Buổi diễn là một trải nghiệm kỳ diệu đối với bọn trẻ."
+ },
+ {
+  "w": "remarkable",
+  "p": "adj",
+  "i": "/rɪˈmɑːrkəbəl/",
+  "m": "phi thường, đáng chú ý",
+  "e": "The young pianist has a remarkable talent.",
+  "t": "Nghệ sĩ dương cầm trẻ có một tài năng phi thường."
+ },
+ {
+  "w": "symbol",
+  "p": "n",
+  "i": "/ˈsɪmbəl/",
+  "m": "biểu tượng",
+  "e": "In the painting, the white bird is a symbol of peace.",
+  "t": "Trong bức tranh, con chim trắng là biểu tượng của hòa bình."
+ },
+ {
+  "w": "tragic",
+  "p": "adj",
+  "i": "/ˈtrædʒɪk/",
+  "m": "bi thảm, bi kịch",
+  "e": "The play has a tragic ending.",
+  "t": "Vở kịch có một kết thúc bi thảm."
+ },
+ {
+  "w": "rapper",
+  "p": "n",
+  "i": "/ˈræpər/",
+  "m": "ca sĩ nhạc rap",
+  "e": "The young rapper writes all his own songs.",
+  "t": "Chàng ca sĩ nhạc rap trẻ tự viết tất cả các bài hát của mình."
+ },
+ {
+  "w": "black-and-white",
+  "p": "adj",
+  "i": "/ˌblæk ən ˈwaɪt/",
+  "m": "đen trắng",
+  "e": "We watched an old black-and-white film last night.",
+  "t": "Tối qua chúng tôi đã xem một bộ phim đen trắng cũ."
+ },
+ {
+  "w": "open-air",
+  "p": "adj",
+  "i": "/ˌoʊpən ˈer/",
+  "m": "ngoài trời",
+  "e": "There is an open-air concert in the park tonight.",
+  "t": "Tối nay có một buổi hòa nhạc ngoài trời trong công viên."
+ },
+ {
+  "w": "art gallery",
+  "p": "n",
+  "i": "/ˈɑːrt ˌɡæləri/",
+  "m": "phòng trưng bày nghệ thuật",
+  "e": "Her paintings are on show at the art gallery.",
+  "t": "Các bức tranh của cô ấy đang được trưng bày tại phòng tranh."
+ },
+ {
+  "w": "main character",
+  "p": "n",
+  "i": "/ˌmeɪn ˈkærəktər/",
+  "m": "nhân vật chính",
+  "e": "The main character of the book is a lonely boy.",
+  "t": "Nhân vật chính của cuốn sách là một cậu bé cô đơn."
+ },
+ {
+  "w": "work of art",
+  "p": "n",
+  "i": "/ˌwɜːrk əv ˈɑːrt/",
+  "m": "tác phẩm nghệ thuật",
+  "e": "This old church is a real work of art.",
+  "t": "Nhà thờ cổ này thật sự là một tác phẩm nghệ thuật."
+ },
+ {
+  "w": "live music",
+  "p": "n",
+  "i": "/ˌlaɪv ˈmjuːzɪk/",
+  "m": "nhạc sống",
+  "e": "The cafe has live music every Friday night.",
+  "t": "Quán cà phê có nhạc sống vào mỗi tối thứ Sáu."
+ },
+ {
+  "w": "street art",
+  "p": "n",
+  "i": "/ˈstriːt ɑːrt/",
+  "m": "nghệ thuật đường phố",
+  "e": "The old walls in this area are covered in street art.",
+  "t": "Những bức tường cũ ở khu này phủ đầy tranh nghệ thuật đường phố."
+ },
+ {
+  "w": "music video",
+  "p": "n",
+  "i": "/ˈmjuːzɪk ˌvɪdioʊ/",
+  "m": "video ca nhạc",
+  "e": "Their new music video was filmed on the beach.",
+  "t": "Video ca nhạc mới của họ được quay trên bãi biển."
+ },
+ {
+  "w": "behind the scenes",
+  "p": "phr",
+  "i": "/bɪˌhaɪnd ðə ˈsiːnz/",
+  "m": "ở hậu trường",
+  "e": "Many people work behind the scenes in a theater.",
+  "t": "Có rất nhiều người làm việc ở hậu trường của một nhà hát."
  }
 ]

@@ -150,5 +150,49 @@
     "m": "không đổ lỗi"
    }
   ]
+ },
+ {
+  "title": "Midnight on Lunar New Year's Eve",
+  "vi": "Nửa đêm giao thừa",
+  "type": "documentary",
+  "text": "It is eleven at night on Lunar New Year's Eve, and the operations room of an e-wallet company in Ho Chi Minh City is unusually full. Within an hour, millions will start sending lucky money to relatives, and last year that midnight surge took the service down for twenty minutes. Tonight six engineers are [on-call], with plates of sticky rice cake beside their keyboards. The team has spent months improving [observability], so any slow request can be followed through every service it touches. That [tracing] exposed last year's real culprit: not the payment database but the fraud-detection model, which scored every transfer and buckled under load. This year, small transfers between family members skip the full model, and repeated lookups are answered from memory, thanks to aggressive [caching]. The database has been split by region through [sharding], so no single machine carries the whole country. At eleven fifty-nine, the graphs climb steeply. A server in Hanoi fails, and automatic [failover] moves its traffic elsewhere within seconds. By one in the morning, the engineers are already drafting the [postmortem], an account of what went right and what nearly didn't.",
+  "tr": "Lúc này là mười một giờ đêm giao thừa Tết Nguyên đán, và phòng vận hành của một công ty ví điện tử ở Thành phố Hồ Chí Minh đông người khác thường. Chỉ trong vòng một giờ nữa, hàng triệu người sẽ bắt đầu gửi tiền lì xì cho người thân, và năm ngoái làn sóng lúc nửa đêm ấy đã làm sập dịch vụ suốt hai mươi phút. Đêm nay, sáu kỹ sư trực sự cố, với những đĩa bánh chưng đặt cạnh bàn phím. Cả nhóm đã mất nhiều tháng cải thiện khả năng quan sát hệ thống, để bất kỳ yêu cầu chậm nào cũng có thể được theo dõi qua từng dịch vụ mà nó đi qua. Việc truy vết đó đã vạch trần thủ phạm thật sự của năm ngoái: không phải cơ sở dữ liệu thanh toán mà là mô hình phát hiện gian lận, vốn chấm điểm mọi giao dịch chuyển tiền và đã gục ngã trước khối lượng tải. Năm nay, những khoản chuyển nhỏ giữa các thành viên trong gia đình được bỏ qua mô hình đầy đủ, và các lượt tra cứu lặp lại được trả lời từ bộ nhớ, nhờ cơ chế lưu đệm tích cực. Cơ sở dữ liệu đã được chia theo vùng bằng kỹ thuật phân mảnh, nên không có máy đơn lẻ nào phải gánh cả nước. Lúc mười một giờ năm mươi chín phút, các biểu đồ tăng vọt. Một máy chủ ở Hà Nội gặp sự cố, và cơ chế chuyển đổi dự phòng tự động chuyển lưu lượng của nó sang nơi khác chỉ trong vài giây. Đến một giờ sáng, các kỹ sư đã bắt đầu soạn báo cáo phân tích sau sự cố, ghi lại những gì đã diễn ra suôn sẻ và những gì suýt nữa thì hỏng.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˈɑːn ˌkɔːl/",
+    "m": "trực sự cố"
+   },
+   {
+    "p": "n",
+    "i": "/əbˌzɝːvəˈbɪləti/",
+    "m": "khả năng quan sát hệ thống"
+   },
+   {
+    "p": "n",
+    "i": "/ˈtreɪsɪŋ/",
+    "m": "truy vết (theo dõi yêu cầu)"
+   },
+   {
+    "p": "n",
+    "i": "/ˈkæʃɪŋ/",
+    "m": "lưu đệm (caching)"
+   },
+   {
+    "p": "n",
+    "i": "/ˈʃɑːrdɪŋ/",
+    "m": "phân mảnh cơ sở dữ liệu"
+   },
+   {
+    "p": "n",
+    "i": "/ˈfeɪlˌoʊvər/",
+    "m": "chuyển đổi dự phòng khi có sự cố"
+   },
+   {
+    "p": "n",
+    "i": "/ˌpoʊstˈmɔːrtəm/",
+    "m": "báo cáo phân tích sau sự cố"
+   }
+  ]
  }
 ]

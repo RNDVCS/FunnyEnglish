@@ -502,5 +502,197 @@
   "m": "in-sơ (đơn vị đo khoảng 2,5 cm)",
   "e": "The screen of this tablet is ten inches wide.",
   "t": "Màn hình của chiếc máy tính bảng này rộng mười in-sơ."
+ },
+ {
+  "w": "structure",
+  "p": "n",
+  "i": "/ˈstrʌktʃər/",
+  "m": "cấu trúc",
+  "e": "Scientists studied the structure of the leaf carefully.",
+  "t": "Các nhà khoa học đã nghiên cứu kỹ cấu trúc của chiếc lá."
+ },
+ {
+  "w": "category",
+  "p": "n",
+  "i": "/ˈkætəɡɔːri/",
+  "m": "loại, nhóm, hạng mục",
+  "e": "Whales and dolphins belong to the same category of animals.",
+  "t": "Cá voi và cá heo thuộc cùng một nhóm động vật."
+ },
+ {
+  "w": "definition",
+  "p": "n",
+  "i": "/ˌdefɪˈnɪʃən/",
+  "m": "định nghĩa",
+  "e": "The book gives a clear definition of energy.",
+  "t": "Cuốn sách đưa ra một định nghĩa rõ ràng về năng lượng."
+ },
+ {
+  "w": "comparison",
+  "p": "n",
+  "i": "/kəmˈpærɪsən/",
+  "m": "sự so sánh",
+  "e": "We made a comparison between the two results.",
+  "t": "Chúng tôi đã so sánh hai kết quả với nhau."
+ },
+ {
+  "w": "ratio",
+  "p": "n",
+  "i": "/ˈreɪʃioʊ/",
+  "m": "tỉ lệ",
+  "e": "The ratio of water to sugar is two to one.",
+  "t": "Tỉ lệ nước so với đường là hai trên một."
+ },
+ {
+  "w": "sequence",
+  "p": "n",
+  "i": "/ˈsiːkwəns/",
+  "m": "trình tự, chuỗi",
+  "e": "Put the steps of the experiment in the correct sequence.",
+  "t": "Hãy sắp xếp các bước của thí nghiệm theo đúng trình tự."
+ },
+ {
+  "w": "vertical",
+  "p": "adj",
+  "i": "/ˈvɜːrtɪkəl/",
+  "m": "thẳng đứng",
+  "e": "Draw a vertical line down the middle of the page.",
+  "t": "Hãy vẽ một đường thẳng đứng ở giữa trang giấy."
+ },
+ {
+  "w": "parallel",
+  "p": "adj",
+  "i": "/ˈpærəlel/",
+  "m": "song song",
+  "e": "The two lines on the diagram are parallel.",
+  "t": "Hai đường thẳng trên sơ đồ song song với nhau."
+ },
+ {
+  "w": "curve",
+  "p": "n",
+  "i": "/kɜːrv/",
+  "m": "đường cong",
+  "e": "The graph shows a smooth curve going upwards.",
+  "t": "Biểu đồ cho thấy một đường cong đều đặn đi lên."
+ },
+ {
+  "w": "fluid",
+  "p": "n",
+  "i": "/ˈfluːɪd/",
+  "m": "chất lỏng, chất lưu",
+  "e": "Blood is a fluid that carries oxygen around the body.",
+  "t": "Máu là một chất lỏng mang oxy đi khắp cơ thể."
+ },
+ {
+  "w": "logic",
+  "p": "n",
+  "i": "/ˈlɑːdʒɪk/",
+  "m": "lô-gic, lập luận hợp lý",
+  "e": "Good science is based on logic and evidence.",
+  "t": "Khoa học đúng đắn dựa trên lập luận hợp lý và bằng chứng."
+ },
+ {
+  "w": "genius",
+  "p": "n",
+  "i": "/ˈdʒiːniəs/",
+  "m": "thiên tài",
+  "e": "She was a genius at mathematics from a young age.",
+  "t": "Cô ấy là một thiên tài toán học từ khi còn nhỏ."
+ },
+ {
+  "w": "existence",
+  "p": "n",
+  "i": "/ɪɡˈzɪstəns/",
+  "m": "sự tồn tại",
+  "e": "There is no evidence for the existence of life on other planets.",
+  "t": "Không có bằng chứng nào về sự tồn tại của sự sống trên các hành tinh khác."
+ },
+ {
+  "w": "specific",
+  "p": "adj",
+  "i": "/spəˈsɪfɪk/",
+  "m": "cụ thể, nhất định",
+  "e": "Each plant needs a specific amount of light.",
+  "t": "Mỗi loại cây cần một lượng ánh sáng nhất định."
+ },
+ {
+  "w": "equivalent",
+  "p": "adj",
+  "i": "/ɪˈkwɪvələnt/",
+  "m": "tương đương",
+  "e": "One meter is equivalent to a hundred centimeters.",
+  "t": "Một mét tương đương với một trăm xăng-ti-mét."
+ },
+ {
+  "w": "dimension",
+  "p": "n",
+  "i": "/daɪˈmenʃən/",
+  "m": "chiều (không gian), kích thước",
+  "e": "A cube has three dimensions.",
+  "t": "Một hình lập phương có ba chiều."
+ },
+ {
+  "w": "globe",
+  "p": "n",
+  "i": "/ɡloʊb/",
+  "m": "quả địa cầu",
+  "e": "The teacher pointed to our country on the globe.",
+  "t": "Cô giáo chỉ vào đất nước chúng ta trên quả địa cầu."
+ },
+ {
+  "w": "creation",
+  "p": "n",
+  "i": "/kriˈeɪʃən/",
+  "m": "sự tạo ra, sự hình thành",
+  "e": "The film explains the creation of the universe.",
+  "t": "Bộ phim giải thích sự hình thành của vũ trụ."
+ },
+ {
+  "w": "human body",
+  "p": "n",
+  "i": "/ˌhjuːmən ˈbɑːdi/",
+  "m": "cơ thể con người",
+  "e": "The human body is mostly made of water.",
+  "t": "Cơ thể con người phần lớn được tạo thành từ nước."
+ },
+ {
+  "w": "living thing",
+  "p": "n",
+  "i": "/ˈlɪvɪŋ θɪŋ/",
+  "m": "sinh vật, vật sống",
+  "e": "Every living thing needs water to survive.",
+  "t": "Mọi sinh vật đều cần nước để tồn tại."
+ },
+ {
+  "w": "blood cell",
+  "p": "n",
+  "i": "/ˈblʌd sel/",
+  "m": "tế bào máu",
+  "e": "We looked at blood cells under the microscope.",
+  "t": "Chúng tôi quan sát tế bào máu dưới kính hiển vi."
+ },
+ {
+  "w": "come up with",
+  "p": "phr",
+  "i": "/kʌm ˈʌp wɪð/",
+  "m": "nghĩ ra, đưa ra (ý tưởng)",
+  "e": "The team will come up with a new theory soon.",
+  "t": "Nhóm nghiên cứu sẽ sớm đưa ra một lý thuyết mới."
+ },
+ {
+  "w": "look into",
+  "p": "phr",
+  "i": "/lʊk ˈɪntuː/",
+  "m": "xem xét, tìm hiểu kỹ",
+  "e": "Scientists will look into the causes of the problem.",
+  "t": "Các nhà khoa học sẽ tìm hiểu kỹ nguyên nhân của vấn đề."
+ },
+ {
+  "w": "solar energy",
+  "p": "n",
+  "i": "/ˌsoʊlər ˈenərdʒi/",
+  "m": "năng lượng mặt trời",
+  "e": "Solar energy comes from the light of the sun.",
+  "t": "Năng lượng mặt trời đến từ ánh sáng của Mặt Trời."
  }
 ]

@@ -398,5 +398,397 @@
   "m": "việc phó thác trí nhớ cho thiết bị",
   "e": "Relying on phones for every fact is a form of cognitive offloading.",
   "t": "Phụ thuộc vào điện thoại cho mọi thông tin là một hình thức phó thác trí nhớ cho thiết bị."
+ },
+ {
+  "w": "technophilia",
+  "p": "n",
+  "i": "/ˌteknəˈfɪliə/",
+  "m": "sự say mê công nghệ",
+  "e": "Uncritical technophilia can blind policymakers to the social costs of innovation.",
+  "t": "Sự say mê công nghệ thiếu phê phán có thể khiến nhà hoạch định chính sách không thấy cái giá xã hội của đổi mới."
+ },
+ {
+  "w": "solutionism",
+  "p": "n",
+  "i": "/səˈluːʃənɪzəm/",
+  "m": "chủ nghĩa giải pháp công nghệ",
+  "e": "Solutionism assumes every social problem has an app waiting to fix it.",
+  "t": "Chủ nghĩa giải pháp công nghệ cho rằng mọi vấn đề xã hội đều có sẵn một ứng dụng để giải quyết."
+ },
+ {
+  "w": "techno-pessimism",
+  "p": "n",
+  "i": "/ˌteknoʊ ˈpesɪmɪzəm/",
+  "m": "sự bi quan về công nghệ",
+  "e": "His techno-pessimism grew after automation closed the factories in his hometown.",
+  "t": "Sự bi quan về công nghệ của ông lớn dần sau khi tự động hóa khiến các nhà máy ở quê ông đóng cửa."
+ },
+ {
+  "w": "posthuman",
+  "p": "adj",
+  "i": "/ˌpoʊstˈhjuːmən/",
+  "m": "hậu nhân loại",
+  "e": "Some theorists imagine a posthuman future in which biology and machines merge.",
+  "t": "Một số nhà lý luận hình dung một tương lai hậu nhân loại nơi sinh học và máy móc hòa làm một."
+ },
+ {
+  "w": "emergent",
+  "p": "adj",
+  "i": "/ɪˈmɝːdʒənt/",
+  "m": "mới nổi, mới phát sinh",
+  "e": "Emergent technologies often outpace the laws meant to govern them.",
+  "t": "Các công nghệ mới nổi thường đi trước những đạo luật nhằm quản lý chúng."
+ },
+ {
+  "w": "complementarity",
+  "p": "n",
+  "i": "/ˌkɑːmpləmenˈtærəti/",
+  "m": "tính bổ trợ",
+  "e": "Optimists stress the complementarity between human workers and intelligent machines.",
+  "t": "Những người lạc quan nhấn mạnh tính bổ trợ giữa người lao động và máy móc thông minh."
+ },
+ {
+  "w": "techno-feudalism",
+  "p": "n",
+  "i": "/ˌteknoʊ ˈfjuːdəlɪzəm/",
+  "m": "chủ nghĩa phong kiến công nghệ",
+  "e": "Critics warn of a drift toward techno-feudalism controlled by a few platforms.",
+  "t": "Giới phê bình cảnh báo xu hướng trượt dần sang phong kiến công nghệ do vài nền tảng kiểm soát."
+ },
+ {
+  "w": "militarization",
+  "p": "n",
+  "i": "/ˌmɪlɪtərəˈzeɪʃən/",
+  "m": "sự quân sự hóa",
+  "e": "The militarization of space technology alarms many arms control experts.",
+  "t": "Việc quân sự hóa công nghệ vũ trụ khiến nhiều chuyên gia kiểm soát vũ khí lo ngại."
+ },
+ {
+  "w": "epoch-making",
+  "p": "adj",
+  "i": "/ˈepək ˌmeɪkɪŋ/",
+  "m": "mở ra kỷ nguyên mới",
+  "e": "The printing press was an epoch-making invention comparable to the internet.",
+  "t": "Máy in là một phát minh mở ra kỷ nguyên mới, có thể sánh với internet."
+ },
+ {
+  "w": "accelerationism",
+  "p": "n",
+  "i": "/əkˌseləˈreɪʃənɪzəm/",
+  "m": "chủ nghĩa tăng tốc",
+  "e": "Accelerationism holds that technological change should be pushed ever faster.",
+  "t": "Chủ nghĩa tăng tốc cho rằng thay đổi công nghệ nên được đẩy nhanh hơn nữa."
+ },
+ {
+  "w": "virtuality",
+  "p": "n",
+  "i": "/ˌvɝːtʃuˈæləti/",
+  "m": "tính ảo, thế giới ảo",
+  "e": "Young people increasingly move between reality and virtuality without noticing.",
+  "t": "Giới trẻ ngày càng di chuyển giữa thực tại và thế giới ảo mà không nhận ra."
+ },
+ {
+  "w": "disembodied",
+  "p": "adj",
+  "i": "/ˌdɪsɪmˈbɑːdid/",
+  "m": "vô hình, tách rời thân xác",
+  "e": "Disembodied voices from smart speakers now answer our everyday questions.",
+  "t": "Những giọng nói vô hình từ loa thông minh giờ trả lời các câu hỏi hằng ngày của chúng ta."
+ },
+ {
+  "w": "ambient",
+  "p": "adj",
+  "i": "/ˈæmbiənt/",
+  "m": "xung quanh, hiện diện thường trực",
+  "e": "Ambient computing embeds technology so deeply that we stop noticing it.",
+  "t": "Điện toán xung quanh nhúng công nghệ sâu đến mức chúng ta không còn để ý đến nó."
+ },
+ {
+  "w": "lifelogging",
+  "p": "n",
+  "i": "/ˈlaɪfˌlɔːɡɪŋ/",
+  "m": "việc ghi lại đời sống bằng thiết bị",
+  "e": "Lifelogging devices record every step, meal and conversation of their users.",
+  "t": "Thiết bị ghi chép đời sống ghi lại mọi bước đi, bữa ăn và cuộc trò chuyện của người dùng."
+ },
+ {
+  "w": "biohacking",
+  "p": "n",
+  "i": "/ˈbaɪoʊˌhækɪŋ/",
+  "m": "việc tự can thiệp sinh học cơ thể",
+  "e": "Biohacking enthusiasts implant chips under their skin to unlock doors.",
+  "t": "Những người mê tự can thiệp sinh học cấy chip dưới da để mở khóa cửa."
+ },
+ {
+  "w": "cyberchondria",
+  "p": "n",
+  "i": "/ˌsaɪbərˈkɑːndriə/",
+  "m": "chứng lo bệnh do tra cứu trên mạng",
+  "e": "Cyberchondria leads people to diagnose themselves with rare diseases after one search.",
+  "t": "Chứng lo bệnh do tra mạng khiến người ta tự chẩn đoán mình mắc bệnh hiếm chỉ sau một lần tìm kiếm."
+ },
+ {
+  "w": "sousveillance",
+  "p": "n",
+  "i": "/suːˈveɪləns/",
+  "m": "sự giám sát ngược từ dưới lên",
+  "e": "Citizens filming police officers is a form of sousveillance.",
+  "t": "Việc người dân quay phim cảnh sát là một hình thức giám sát ngược từ dưới lên."
+ },
+ {
+  "w": "digital authoritarianism",
+  "p": "n",
+  "i": "/ˌdɪdʒɪtəl əˌθɔːrəˈteriənɪzəm/",
+  "m": "chủ nghĩa độc đoán số",
+  "e": "Digital authoritarianism uses surveillance tools to silence dissent.",
+  "t": "Chủ nghĩa độc đoán số sử dụng công cụ giám sát để dập tắt bất đồng."
+ },
+ {
+  "w": "hollowing out",
+  "p": "n",
+  "i": "/ˌhɑːloʊɪŋ ˈaʊt/",
+  "m": "sự thu hẹp tầng việc làm trung bình",
+  "e": "Automation has driven a hollowing out of middle-skill jobs.",
+  "t": "Tự động hóa đã gây ra tình trạng thu hẹp các công việc đòi hỏi kỹ năng trung bình."
+ },
+ {
+  "w": "inflection point",
+  "p": "n",
+  "i": "/ɪnˈflekʃən ˌpɔɪnt/",
+  "m": "bước ngoặt",
+  "e": "The smartphone marked an inflection point in the history of computing.",
+  "t": "Điện thoại thông minh đánh dấu một bước ngoặt trong lịch sử điện toán."
+ },
+ {
+  "w": "digital amnesia",
+  "p": "n",
+  "i": "/ˌdɪdʒɪtəl æmˈniːʒə/",
+  "m": "chứng quên do phụ thuộc thiết bị",
+  "e": "Digital amnesia means we no longer bother to remember phone numbers.",
+  "t": "Chứng quên do phụ thuộc thiết bị khiến chúng ta không còn buồn nhớ số điện thoại."
+ },
+ {
+  "w": "link rot",
+  "p": "n",
+  "i": "/ˈlɪŋk rɑːt/",
+  "m": "hiện tượng liên kết chết",
+  "e": "Link rot means that many sources cited in older articles have vanished.",
+  "t": "Hiện tượng liên kết chết khiến nhiều nguồn được trích dẫn trong các bài viết cũ đã biến mất."
+ },
+ {
+  "w": "data deluge",
+  "p": "n",
+  "i": "/ˈdeɪtə ˌdeljuːdʒ/",
+  "m": "cơn lũ dữ liệu",
+  "e": "Scientists struggle to extract meaning from the data deluge produced by sensors.",
+  "t": "Các nhà khoa học vật lộn để rút ra ý nghĩa từ cơn lũ dữ liệu do cảm biến tạo ra."
+ },
+ {
+  "w": "network effects",
+  "p": "n",
+  "i": "/ˈnetwɝːk ɪˌfekts/",
+  "m": "hiệu ứng mạng lưới",
+  "e": "Network effects make it almost impossible for new rivals to compete.",
+  "t": "Hiệu ứng mạng lưới khiến các đối thủ mới gần như không thể cạnh tranh."
+ },
+ {
+  "w": "first-mover advantage",
+  "p": "n",
+  "i": "/ˌfɝːst ˌmuːvər ədˈvæntɪdʒ/",
+  "m": "lợi thế người đi đầu",
+  "e": "Early platforms enjoyed a first-mover advantage that later firms could not match.",
+  "t": "Các nền tảng đi đầu được hưởng lợi thế người đi trước mà các công ty sau không thể sánh kịp."
+ },
+ {
+  "w": "mediated",
+  "p": "adj",
+  "i": "/ˈmiːdieɪtɪd/",
+  "m": "qua trung gian (màn hình, truyền thông)",
+  "e": "Much of our social life is now mediated by screens and algorithms.",
+  "t": "Phần lớn đời sống xã hội của chúng ta giờ diễn ra qua trung gian màn hình và thuật toán."
+ },
+ {
+  "w": "memetic",
+  "p": "adj",
+  "i": "/məˈmetɪk/",
+  "m": "lan truyền theo kiểu meme",
+  "e": "Memetic content spreads because it is easy to copy and remix.",
+  "t": "Nội dung kiểu meme lan truyền vì nó dễ sao chép và phối lại."
+ },
+ {
+  "w": "platformization",
+  "p": "n",
+  "i": "/ˌplætfɔːrməˈzeɪʃən/",
+  "m": "sự nền tảng hóa",
+  "e": "The platformization of taxis has weakened traditional labor protections.",
+  "t": "Việc nền tảng hóa ngành taxi đã làm suy yếu các biện pháp bảo vệ lao động truyền thống."
+ },
+ {
+  "w": "algocracy",
+  "p": "n",
+  "i": "/ælˈɡɑːkrəsi/",
+  "m": "chế độ cai trị bằng thuật toán",
+  "e": "In an algocracy, decisions about welfare and policing are made by code.",
+  "t": "Trong chế độ cai trị bằng thuật toán, các quyết định về phúc lợi và an ninh do mã máy tính đưa ra."
+ },
+ {
+  "w": "routinization",
+  "p": "n",
+  "i": "/ruːˌtiːnəˈzeɪʃən/",
+  "m": "sự thường quy hóa công việc",
+  "e": "The routinization of office tasks made them easy targets for automation.",
+  "t": "Việc các công việc văn phòng bị thường quy hóa khiến chúng dễ bị tự động hóa."
+ },
+ {
+  "w": "skill-biased",
+  "p": "adj",
+  "i": "/ˈskɪl ˌbaɪəst/",
+  "m": "thiên về lao động có kỹ năng",
+  "e": "Skill-biased technological change has widened the wage gap between graduates and others.",
+  "t": "Thay đổi công nghệ thiên về lao động có kỹ năng đã nới rộng khoảng cách lương giữa người có bằng và những người khác."
+ },
+ {
+  "w": "labor-displacing",
+  "p": "adj",
+  "i": "/ˈleɪbər dɪsˌpleɪsɪŋ/",
+  "m": "thay thế sức lao động con người",
+  "e": "Unions fear that labor-displacing robots will arrive without any retraining schemes.",
+  "t": "Công đoàn lo ngại robot thay thế lao động sẽ xuất hiện mà không có chương trình đào tạo lại nào."
+ },
+ {
+  "w": "ephemerality",
+  "p": "n",
+  "i": "/ɪˌfeməˈræləti/",
+  "m": "tính phù du, chóng qua",
+  "e": "The ephemerality of digital trends leaves little time for reflection.",
+  "t": "Tính chóng qua của các xu hướng số để lại rất ít thời gian để suy ngẫm."
+ },
+ {
+  "w": "brigading",
+  "p": "n",
+  "i": "/brɪˈɡeɪdɪŋ/",
+  "m": "sự tấn công hội đồng trên mạng",
+  "e": "Coordinated brigading can bury a critic under thousands of hostile comments.",
+  "t": "Hành vi tấn công hội đồng có tổ chức có thể nhấn chìm một người phê bình dưới hàng nghìn bình luận thù địch."
+ },
+ {
+  "w": "cheapfake",
+  "p": "n",
+  "i": "/ˈtʃiːpfeɪk/",
+  "m": "video chỉnh sửa thô để đánh lừa",
+  "e": "A simple cheapfake, made by slowing down a clip, fooled millions of viewers.",
+  "t": "Một video chỉnh sửa thô, chỉ bằng cách làm chậm đoạn phim, đã đánh lừa hàng triệu người xem."
+ },
+ {
+  "w": "co-regulation",
+  "p": "n",
+  "i": "/ˌkoʊ ˌreɡjəˈleɪʃən/",
+  "m": "cơ chế đồng quản lý",
+  "e": "Co-regulation shares responsibility for online safety between states and platforms.",
+  "t": "Cơ chế đồng quản lý chia sẻ trách nhiệm về an toàn trực tuyến giữa nhà nước và các nền tảng."
+ },
+ {
+  "w": "contestable",
+  "p": "adj",
+  "i": "/kənˈtestəbəl/",
+  "m": "có thể khiếu nại, phản bác",
+  "e": "Automated decisions about loans should be transparent and contestable.",
+  "t": "Các quyết định tự động về khoản vay nên minh bạch và có thể khiếu nại."
+ },
+ {
+  "w": "neophobia",
+  "p": "n",
+  "i": "/ˌniːoʊˈfoʊbiə/",
+  "m": "tâm lý sợ cái mới",
+  "e": "Neophobia among older consumers slows the spread of digital banking.",
+  "t": "Tâm lý sợ cái mới ở người tiêu dùng lớn tuổi làm chậm sự phổ biến của ngân hàng số."
+ },
+ {
+  "w": "dopamine-driven",
+  "p": "adj",
+  "i": "/ˈdoʊpəmiːn ˌdrɪvən/",
+  "m": "bị chi phối bởi dopamine",
+  "e": "Dopamine-driven feedback loops keep users hooked on likes and notifications.",
+  "t": "Các vòng phản hồi do dopamine chi phối khiến người dùng nghiện lượt thích và thông báo."
+ },
+ {
+  "w": "auditable",
+  "p": "adj",
+  "i": "/ˈɔːdɪtəbəl/",
+  "m": "có thể kiểm tra, thẩm định",
+  "e": "Algorithms used by courts must be fully auditable by independent experts.",
+  "t": "Các thuật toán được tòa án sử dụng phải có thể được chuyên gia độc lập thẩm định đầy đủ."
+ },
+ {
+  "w": "obsolescent",
+  "p": "adj",
+  "i": "/ˌɑːbsəˈlesənt/",
+  "m": "đang dần lỗi thời",
+  "e": "Fax machines are obsolescent but still linger in some hospitals.",
+  "t": "Máy fax đang dần lỗi thời nhưng vẫn còn tồn tại ở một số bệnh viện."
+ },
+ {
+  "w": "stickiness",
+  "p": "n",
+  "i": "/ˈstɪkinəs/",
+  "m": "độ gắn bó của người dùng",
+  "e": "Designers measure the stickiness of an app by how often users return.",
+  "t": "Các nhà thiết kế đo độ gắn bó của một ứng dụng bằng tần suất người dùng quay lại."
+ },
+ {
+  "w": "compulsion loop",
+  "p": "n",
+  "i": "/kəmˈpʌlʃən luːp/",
+  "m": "vòng lặp gây nghiện",
+  "e": "Many mobile games are built around a compulsion loop of effort and reward.",
+  "t": "Nhiều trò chơi di động được xây dựng quanh một vòng lặp gây nghiện giữa nỗ lực và phần thưởng."
+ },
+ {
+  "w": "variable reward",
+  "p": "n",
+  "i": "/ˌveriəbəl rɪˈwɔːrd/",
+  "m": "phần thưởng ngẫu nhiên",
+  "e": "Social feeds exploit variable reward, much like a slot machine.",
+  "t": "Các bảng tin mạng xã hội khai thác cơ chế phần thưởng ngẫu nhiên, giống hệt máy đánh bạc."
+ },
+ {
+  "w": "persuasive design",
+  "p": "n",
+  "i": "/pərˌsweɪsɪv dɪˈzaɪn/",
+  "m": "thiết kế dẫn dắt hành vi",
+  "e": "Persuasive design nudges users to spend more time and money online.",
+  "t": "Thiết kế dẫn dắt hành vi khéo léo thúc đẩy người dùng tốn nhiều thời gian và tiền bạc hơn trên mạng."
+ },
+ {
+  "w": "digital minimalism",
+  "p": "n",
+  "i": "/ˌdɪdʒɪtəl ˈmɪnɪməlɪzəm/",
+  "m": "lối sống tối giản kỹ thuật số",
+  "e": "Digital minimalism encourages people to keep only the apps they truly value.",
+  "t": "Lối sống tối giản kỹ thuật số khuyến khích người ta chỉ giữ những ứng dụng thực sự có giá trị."
+ },
+ {
+  "w": "cyber hygiene",
+  "p": "n",
+  "i": "/ˈsaɪbər ˌhaɪdʒiːn/",
+  "m": "thói quen an toàn mạng",
+  "e": "Basic cyber hygiene, such as updating software, prevents most attacks.",
+  "t": "Những thói quen an toàn mạng cơ bản như cập nhật phần mềm ngăn chặn hầu hết các cuộc tấn công."
+ },
+ {
+  "w": "tech titan",
+  "p": "n",
+  "i": "/ˈtek ˌtaɪtən/",
+  "m": "ông trùm công nghệ",
+  "e": "A single tech titan can now wield more power than many governments.",
+  "t": "Một ông trùm công nghệ giờ đây có thể nắm nhiều quyền lực hơn nhiều chính phủ."
+ },
+ {
+  "w": "information literacy",
+  "p": "n",
+  "i": "/ˌɪnfərˈmeɪʃən ˌlɪtərəsi/",
+  "m": "năng lực thông tin",
+  "e": "Information literacy helps citizens tell credible sources from propaganda.",
+  "t": "Năng lực thông tin giúp công dân phân biệt nguồn đáng tin cậy với tuyên truyền."
  }
 ]

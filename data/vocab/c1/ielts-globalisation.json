@@ -398,5 +398,413 @@
   "m": "khoảng cách giàu nghèo Bắc Nam",
   "e": "Globalization has done little to close the north-south divide.",
   "t": "Toàn cầu hóa hầu như không giúp thu hẹp khoảng cách giàu nghèo giữa Bắc và Nam."
+ },
+ {
+  "w": "outward-looking",
+  "p": "adj",
+  "i": "/ˌaʊtwɚd ˈlʊkɪŋ/",
+  "m": "hướng ngoại, cởi mở với bên ngoài",
+  "e": "An outward-looking economy actively seeks trading partners abroad.",
+  "t": "Một nền kinh tế hướng ngoại chủ động tìm kiếm đối tác thương mại ở nước ngoài."
+ },
+ {
+  "w": "intermarriage",
+  "p": "n",
+  "i": "/ˌɪntɚˈmærɪdʒ/",
+  "m": "hôn nhân khác sắc tộc",
+  "e": "Rising intermarriage is gradually blurring old ethnic boundaries.",
+  "t": "Tỷ lệ hôn nhân khác sắc tộc tăng dần đang làm mờ đi những ranh giới sắc tộc cũ."
+ },
+ {
+  "w": "rootless",
+  "p": "adj",
+  "i": "/ˈruːtləs/",
+  "m": "không có cội nguồn, lênh đênh",
+  "e": "Frequent moves can leave expatriate children feeling rootless.",
+  "t": "Việc chuyển chỗ ở thường xuyên có thể khiến con cái người xa xứ cảm thấy không có cội nguồn."
+ },
+ {
+  "w": "export-driven",
+  "p": "adj",
+  "i": "/ˈekspɔːrt ˌdrɪvən/",
+  "m": "dựa vào xuất khẩu",
+  "e": "Export-driven growth lifted millions out of poverty in East Asia.",
+  "t": "Tăng trưởng dựa vào xuất khẩu đã giúp hàng triệu người ở Đông Á thoát nghèo."
+ },
+ {
+  "w": "quota-free",
+  "p": "adj",
+  "i": "/ˈkwoʊtə ˌfriː/",
+  "m": "không bị áp hạn ngạch",
+  "e": "The agreement grants poorer exporters quota-free access to wealthy markets.",
+  "t": "Hiệp định cho phép các nhà xuất khẩu nghèo hơn tiếp cận thị trường giàu có mà không bị áp hạn ngạch."
+ },
+ {
+  "w": "twinning",
+  "p": "n",
+  "i": "/ˈtwɪnɪŋ/",
+  "m": "việc kết nghĩa (thành phố)",
+  "e": "Town twinning encourages cultural links between communities in different countries.",
+  "t": "Việc kết nghĩa giữa các thị trấn khuyến khích sự gắn kết văn hóa giữa các cộng đồng ở các nước khác nhau."
+ },
+ {
+  "w": "foreignness",
+  "p": "n",
+  "i": "/ˈfɔːrənnəs/",
+  "m": "sự xa lạ, tính ngoại lai",
+  "e": "Newcomers often feel their foreignness most sharply in everyday encounters.",
+  "t": "Người mới đến thường cảm nhận rõ nhất sự xa lạ của mình trong những giao tiếp hằng ngày."
+ },
+ {
+  "w": "digitalization",
+  "p": "n",
+  "i": "/ˌdɪdʒɪtələˈzeɪʃən/",
+  "m": "sự số hóa",
+  "e": "Digitalization has allowed small firms to sell to customers worldwide.",
+  "t": "Số hóa đã cho phép các công ty nhỏ bán hàng cho khách hàng khắp thế giới."
+ },
+ {
+  "w": "deregulated",
+  "p": "adj",
+  "i": "/diːˈreɡjəleɪtɪd/",
+  "m": "được nới lỏng quy định",
+  "e": "Deregulated financial markets allowed capital to move freely across borders.",
+  "t": "Các thị trường tài chính được nới lỏng quy định cho phép dòng vốn di chuyển tự do qua biên giới."
+ },
+ {
+  "w": "globalist",
+  "p": "n",
+  "i": "/ˈɡloʊbəlɪst/",
+  "m": "người theo chủ nghĩa toàn cầu",
+  "e": "The populist candidate dismissed his rival as an out-of-touch globalist.",
+  "t": "Ứng viên dân túy gạt bỏ đối thủ như một kẻ theo chủ nghĩa toàn cầu xa rời thực tế."
+ },
+ {
+  "w": "internationalist",
+  "p": "adj",
+  "i": "/ˌɪntɚˈnæʃənəlɪst/",
+  "m": "theo chủ nghĩa quốc tế",
+  "e": "The party has traditionally taken an internationalist view of foreign policy.",
+  "t": "Đảng này theo truyền thống có quan điểm quốc tế chủ nghĩa về chính sách đối ngoại."
+ },
+ {
+  "w": "free-trader",
+  "p": "n",
+  "i": "/ˌfriː ˈtreɪdɚ/",
+  "m": "người ủng hộ tự do thương mại",
+  "e": "As a committed free-trader, the minister opposed any new tariffs.",
+  "t": "Là người kiên định ủng hộ tự do thương mại, bộ trưởng phản đối mọi mức thuế quan mới."
+ },
+ {
+  "w": "pidgin",
+  "p": "n",
+  "i": "/ˈpɪdʒɪn/",
+  "m": "tiếng bồi",
+  "e": "A pidgin often develops when traders share no common language.",
+  "t": "Tiếng bồi thường hình thành khi các thương nhân không có ngôn ngữ chung."
+ },
+ {
+  "w": "code-switching",
+  "p": "n",
+  "i": "/ˈkoʊd ˌswɪtʃɪŋ/",
+  "m": "sự chuyển đổi qua lại giữa hai ngôn ngữ",
+  "e": "Code-switching between English and their mother tongue is common among bilingual teenagers.",
+  "t": "Việc chuyển qua lại giữa tiếng Anh và tiếng mẹ đẻ là phổ biến ở thanh thiếu niên song ngữ."
+ },
+ {
+  "w": "loanword",
+  "p": "n",
+  "i": "/ˈloʊnwɝːd/",
+  "m": "từ vay mượn",
+  "e": "Linguists track each new loanword entering the language from English.",
+  "t": "Các nhà ngôn ngữ học theo dõi từng từ vay mượn mới từ tiếng Anh du nhập vào ngôn ngữ."
+ },
+ {
+  "w": "revitalization",
+  "p": "n",
+  "i": "/riːˌvaɪtələˈzeɪʃən/",
+  "m": "sự phục hồi, hồi sinh",
+  "e": "Language revitalization programs teach endangered languages to young children.",
+  "t": "Các chương trình phục hồi ngôn ngữ dạy những ngôn ngữ có nguy cơ biến mất cho trẻ nhỏ."
+ },
+ {
+  "w": "pluralistic",
+  "p": "adj",
+  "i": "/ˌplʊrəˈlɪstɪk/",
+  "m": "đa nguyên",
+  "e": "A pluralistic society accepts many different beliefs and lifestyles.",
+  "t": "Một xã hội đa nguyên chấp nhận nhiều niềm tin và lối sống khác nhau."
+ },
+ {
+  "w": "bigoted",
+  "p": "adj",
+  "i": "/ˈbɪɡətɪd/",
+  "m": "cố chấp, kỳ thị",
+  "e": "Bigoted attitudes toward newcomers can poison community relations.",
+  "t": "Thái độ kỳ thị đối với người mới đến có thể đầu độc quan hệ cộng đồng."
+ },
+ {
+  "w": "nationhood",
+  "p": "n",
+  "i": "/ˈneɪʃənhʊd/",
+  "m": "ý thức dân tộc, tư cách quốc gia",
+  "e": "A shared language is often seen as the foundation of nationhood.",
+  "t": "Ngôn ngữ chung thường được coi là nền tảng của ý thức dân tộc."
+ },
+ {
+  "w": "separatism",
+  "p": "n",
+  "i": "/ˈsepərətɪzəm/",
+  "m": "chủ nghĩa ly khai",
+  "e": "Economic grievances have fueled separatism in several wealthy regions.",
+  "t": "Những bất bình kinh tế đã thổi bùng chủ nghĩa ly khai ở một số vùng giàu có."
+ },
+ {
+  "w": "cross-national",
+  "p": "adj",
+  "i": "/ˌkrɔːs ˈnæʃənəl/",
+  "m": "liên quốc gia (so sánh)",
+  "e": "Cross-national surveys reveal sharp differences in attitudes to migration.",
+  "t": "Các khảo sát liên quốc gia cho thấy khác biệt rõ rệt trong thái độ đối với di cư."
+ },
+ {
+  "w": "culture-specific",
+  "p": "adj",
+  "i": "/ˈkʌltʃɚ spəˌsɪfɪk/",
+  "m": "đặc thù văn hóa",
+  "e": "Some gestures are culture-specific and easily misunderstood abroad.",
+  "t": "Một số cử chỉ mang tính đặc thù văn hóa và dễ bị hiểu lầm ở nước ngoài."
+ },
+ {
+  "w": "pro-immigration",
+  "p": "adj",
+  "i": "/ˌproʊ ˌɪmɪˈɡreɪʃən/",
+  "m": "ủng hộ nhập cư",
+  "e": "Business leaders tend to favor pro-immigration policies to fill labor shortages.",
+  "t": "Giới lãnh đạo doanh nghiệp có xu hướng ủng hộ chính sách nhập cư để bù đắp tình trạng thiếu lao động."
+ },
+ {
+  "w": "out-migration",
+  "p": "n",
+  "i": "/ˈaʊt maɪˌɡreɪʃən/",
+  "m": "sự di cư ra ngoài",
+  "e": "Rural out-migration has left many villages populated mainly by the elderly.",
+  "t": "Làn sóng di cư khỏi nông thôn khiến nhiều ngôi làng chủ yếu chỉ còn người già."
+ },
+ {
+  "w": "leapfrogging",
+  "p": "n",
+  "i": "/ˈliːpˌfrɑːɡɪŋ/",
+  "m": "sự đi tắt đón đầu",
+  "e": "Technological leapfrogging let some nations skip landlines entirely.",
+  "t": "Việc đi tắt đón đầu về công nghệ giúp một số quốc gia bỏ qua hoàn toàn điện thoại cố định."
+ },
+ {
+  "w": "boom-and-bust",
+  "p": "adj",
+  "i": "/ˌbuːm ən ˈbʌst/",
+  "m": "bùng nổ rồi suy sụp",
+  "e": "Commodity exporters are vulnerable to boom-and-bust cycles in world prices.",
+  "t": "Các nước xuất khẩu hàng hóa dễ tổn thương trước chu kỳ bùng nổ rồi suy sụp của giá thế giới."
+ },
+ {
+  "w": "linguistically",
+  "p": "adv",
+  "i": "/lɪŋˈɡwɪstɪkli/",
+  "m": "về mặt ngôn ngữ",
+  "e": "The region is linguistically diverse, with dozens of local languages.",
+  "t": "Khu vực này đa dạng về mặt ngôn ngữ, với hàng chục ngôn ngữ địa phương."
+ },
+ {
+  "w": "worldly",
+  "p": "adj",
+  "i": "/ˈwɝːldli/",
+  "m": "từng trải",
+  "e": "Years of working abroad had made her worldly and confident.",
+  "t": "Nhiều năm làm việc ở nước ngoài đã khiến cô ấy trở nên từng trải và tự tin."
+ },
+ {
+  "w": "importation",
+  "p": "n",
+  "i": "/ˌɪmpɔːrˈteɪʃən/",
+  "m": "sự du nhập, nhập khẩu",
+  "e": "The importation of foreign festivals has divided public opinion.",
+  "t": "Việc du nhập các lễ hội nước ngoài đã gây chia rẽ dư luận."
+ },
+ {
+  "w": "re-export",
+  "p": "v",
+  "i": "/ˌriː ɪkˈspɔːrt/",
+  "m": "tái xuất khẩu",
+  "e": "Some ports import goods only to re-export them at a profit.",
+  "t": "Một số cảng nhập hàng chỉ để tái xuất khẩu kiếm lời."
+ },
+ {
+  "w": "import-dependent",
+  "p": "adj",
+  "i": "/ˈɪmpɔːrt dɪˌpendənt/",
+  "m": "phụ thuộc vào nhập khẩu",
+  "e": "Import-dependent nations suffer most when global supply chains break down.",
+  "t": "Các quốc gia phụ thuộc vào nhập khẩu chịu thiệt nhiều nhất khi chuỗi cung ứng toàn cầu đứt gãy."
+ },
+ {
+  "w": "blandness",
+  "p": "n",
+  "i": "/ˈblændnəs/",
+  "m": "sự nhạt nhẽo, vô vị",
+  "e": "Critics lament the blandness of identical airports and hotel chains.",
+  "t": "Giới phê bình than phiền về sự nhạt nhẽo của các sân bay và chuỗi khách sạn giống hệt nhau."
+ },
+ {
+  "w": "biracial",
+  "p": "adj",
+  "i": "/baɪˈreɪʃəl/",
+  "m": "lai hai chủng tộc",
+  "e": "Biracial children may identify with both of their cultural backgrounds.",
+  "t": "Trẻ em lai hai chủng tộc có thể nhận mình thuộc cả hai nền văn hóa."
+ },
+ {
+  "w": "label-conscious",
+  "p": "adj",
+  "i": "/ˈleɪbəl ˌkɑːnʃəs/",
+  "m": "chuộng hàng hiệu",
+  "e": "Label-conscious shoppers in emerging markets fuel demand for luxury brands.",
+  "t": "Người mua sắm chuộng hàng hiệu ở các thị trường mới nổi thúc đẩy nhu cầu đối với các thương hiệu xa xỉ."
+ },
+ {
+  "w": "heterogeneity",
+  "p": "n",
+  "i": "/ˌhetərədʒəˈniːəti/",
+  "m": "tính không đồng nhất, đa dạng",
+  "e": "Cities gain creativity from the cultural heterogeneity of their populations.",
+  "t": "Các thành phố trở nên sáng tạo hơn nhờ sự đa dạng văn hóa của dân cư."
+ },
+ {
+  "w": "capital flows",
+  "p": "n",
+  "i": "/ˈkæpɪtəl ˌfloʊz/",
+  "m": "dòng vốn",
+  "e": "Sudden reversals in capital flows can destabilize smaller economies.",
+  "t": "Sự đảo chiều đột ngột của dòng vốn có thể gây bất ổn cho các nền kinh tế nhỏ hơn."
+ },
+ {
+  "w": "trading bloc",
+  "p": "n",
+  "i": "/ˈtreɪdɪŋ ˌblɑːk/",
+  "m": "khối thương mại",
+  "e": "Joining a regional trading bloc gave the country access to new markets.",
+  "t": "Gia nhập một khối thương mại khu vực đã giúp đất nước tiếp cận các thị trường mới."
+ },
+ {
+  "w": "economic integration",
+  "p": "n",
+  "i": "/ˌekəˈnɑːmɪk ˌɪntɪˈɡreɪʃən/",
+  "m": "hội nhập kinh tế",
+  "e": "Deeper economic integration has made the region more prosperous but less independent.",
+  "t": "Hội nhập kinh tế sâu rộng hơn đã giúp khu vực thịnh vượng hơn nhưng kém độc lập hơn."
+ },
+ {
+  "w": "knock-on effect",
+  "p": "n",
+  "i": "/ˈnɑːk ɑːn ɪˌfekt/",
+  "m": "hiệu ứng dây chuyền",
+  "e": "A factory closure abroad can have a knock-on effect on local suppliers.",
+  "t": "Việc đóng cửa một nhà máy ở nước ngoài có thể gây hiệu ứng dây chuyền lên các nhà cung cấp địa phương."
+ },
+ {
+  "w": "labor migration",
+  "p": "n",
+  "i": "/ˈleɪbɚ maɪˌɡreɪʃən/",
+  "m": "di cư lao động",
+  "e": "Labor migration from poorer regions fills gaps in wealthy economies.",
+  "t": "Di cư lao động từ các vùng nghèo lấp đầy khoảng trống trong các nền kinh tế giàu có."
+ },
+ {
+  "w": "labor rights",
+  "p": "n",
+  "i": "/ˈleɪbɚ ˌraɪts/",
+  "m": "quyền lợi người lao động",
+  "e": "Activists campaign for stronger labor rights in overseas factories.",
+  "t": "Các nhà hoạt động vận động đòi quyền lợi người lao động mạnh mẽ hơn tại các nhà máy ở nước ngoài."
+ },
+ {
+  "w": "global supply chain",
+  "p": "n",
+  "i": "/ˌɡloʊbəl səˈplaɪ ˌtʃeɪn/",
+  "m": "chuỗi cung ứng toàn cầu",
+  "e": "A single blocked canal can disrupt the entire global supply chain.",
+  "t": "Chỉ một con kênh bị tắc cũng có thể làm gián đoạn toàn bộ chuỗi cung ứng toàn cầu."
+ },
+ {
+  "w": "cultural preservation",
+  "p": "n",
+  "i": "/ˌkʌltʃərəl ˌprezɚˈveɪʃən/",
+  "m": "việc bảo tồn văn hóa",
+  "e": "Governments fund cultural preservation to protect traditional crafts and music.",
+  "t": "Các chính phủ tài trợ cho việc bảo tồn văn hóa nhằm bảo vệ nghề thủ công và âm nhạc truyền thống."
+ },
+ {
+  "w": "mutual understanding",
+  "p": "n",
+  "i": "/ˌmjuːtʃuəl ˌʌndɚˈstændɪŋ/",
+  "m": "sự hiểu biết lẫn nhau",
+  "e": "Student exchanges promote mutual understanding between nations.",
+  "t": "Các chương trình trao đổi sinh viên thúc đẩy sự hiểu biết lẫn nhau giữa các quốc gia."
+ },
+ {
+  "w": "clash of cultures",
+  "p": "n",
+  "i": "/ˌklæʃ əv ˈkʌltʃɚz/",
+  "m": "sự va chạm văn hóa",
+  "e": "Moving abroad can involve a painful clash of cultures.",
+  "t": "Việc chuyển ra nước ngoài có thể kéo theo sự va chạm văn hóa đau đớn."
+ },
+ {
+  "w": "brain gain",
+  "p": "n",
+  "i": "/ˈbreɪn ˌɡeɪn/",
+  "m": "sự thu hút chất xám",
+  "e": "Generous visas for scientists produced a significant brain gain.",
+  "t": "Chính sách thị thực hào phóng cho các nhà khoa học đã mang lại sự thu hút chất xám đáng kể."
+ },
+ {
+  "w": "guest worker",
+  "p": "n",
+  "i": "/ˈɡest ˌwɝːkɚ/",
+  "m": "lao động nhập cư tạm thời",
+  "e": "Each guest worker was expected to return home after a few years.",
+  "t": "Mỗi lao động nhập cư tạm thời được kỳ vọng sẽ về nước sau vài năm."
+ },
+ {
+  "w": "trade surplus",
+  "p": "n",
+  "i": "/ˈtreɪd ˌsɝːpləs/",
+  "m": "thặng dư thương mại",
+  "e": "The country runs a huge trade surplus with its largest partner.",
+  "t": "Đất nước có thặng dư thương mại khổng lồ với đối tác lớn nhất của mình."
+ },
+ {
+  "w": "competitive edge",
+  "p": "n",
+  "i": "/kəmˌpetətɪv ˈedʒ/",
+  "m": "lợi thế cạnh tranh",
+  "e": "Low labor costs gave the region a competitive edge in manufacturing.",
+  "t": "Chi phí lao động thấp mang lại cho khu vực lợi thế cạnh tranh trong sản xuất."
+ },
+ {
+  "w": "cultural sensitivity",
+  "p": "n",
+  "i": "/ˌkʌltʃərəl ˌsensəˈtɪvəti/",
+  "m": "sự nhạy cảm văn hóa",
+  "e": "Global firms train managers in cultural sensitivity before overseas postings.",
+  "t": "Các công ty toàn cầu đào tạo quản lý về sự nhạy cảm văn hóa trước khi cử đi công tác nước ngoài."
+ },
+ {
+  "w": "national sovereignty",
+  "p": "n",
+  "i": "/ˌnæʃənəl ˈsɑːvrənti/",
+  "m": "chủ quyền quốc gia",
+  "e": "Critics fear that trade deals undermine national sovereignty.",
+  "t": "Giới phê bình lo ngại rằng các thỏa thuận thương mại làm suy yếu chủ quyền quốc gia."
  }
 ]

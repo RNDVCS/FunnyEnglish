@@ -398,5 +398,405 @@
   "m": "bác sĩ đa khoa",
   "e": "You should see a general practitioner if the pain continues.",
   "t": "Bạn nên đi khám bác sĩ đa khoa nếu cơn đau tiếp diễn."
+ },
+ {
+  "w": "high-calorie",
+  "p": "adj",
+  "i": "/ˌhaɪ ˈkæləri/",
+  "m": "nhiều calo",
+  "e": "High-calorie snacks are a major cause of weight gain.",
+  "t": "Đồ ăn vặt nhiều calo là nguyên nhân chính gây tăng cân."
+ },
+ {
+  "w": "high-sugar",
+  "p": "adj",
+  "i": "/ˌhaɪ ˈʃʊɡɚ/",
+  "m": "nhiều đường",
+  "e": "Many schools have banned high-sugar drinks from their canteens.",
+  "t": "Nhiều trường học đã cấm đồ uống nhiều đường trong căng tin."
+ },
+ {
+  "w": "fat-free",
+  "p": "adj",
+  "i": "/ˌfæt ˈfriː/",
+  "m": "không chứa chất béo",
+  "e": "Fat-free products often contain extra sugar instead.",
+  "t": "Sản phẩm không chứa chất béo thường được thêm đường để thay thế."
+ },
+ {
+  "w": "nutrient-rich",
+  "p": "adj",
+  "i": "/ˌnuːtriənt ˈrɪtʃ/",
+  "m": "giàu dưỡng chất",
+  "e": "Children need nutrient-rich meals to grow properly.",
+  "t": "Trẻ em cần những bữa ăn giàu dưỡng chất để phát triển tốt."
+ },
+ {
+  "w": "age-related",
+  "p": "adj",
+  "i": "/ˌeɪdʒ rɪˈleɪtɪd/",
+  "m": "liên quan đến tuổi tác",
+  "e": "Age-related illnesses are rising as people live longer.",
+  "t": "Các bệnh liên quan đến tuổi tác đang gia tăng khi con người sống lâu hơn."
+ },
+ {
+  "w": "work-related",
+  "p": "adj",
+  "i": "/ˌwɝːk rɪˈleɪtɪd/",
+  "m": "liên quan đến công việc",
+  "e": "Work-related stress is a common reason for sick leave.",
+  "t": "Căng thẳng liên quan đến công việc là lý do phổ biến để nghỉ ốm."
+ },
+ {
+  "w": "drug-free",
+  "p": "adj",
+  "i": "/ˌdrʌɡ ˈfriː/",
+  "m": "không dính đến ma túy",
+  "e": "The campaign encourages young people to stay drug-free.",
+  "t": "Chiến dịch khuyến khích người trẻ tránh xa ma túy."
+ },
+ {
+  "w": "weight-conscious",
+  "p": "adj",
+  "i": "/ˈweɪt ˌkɑːnʃəs/",
+  "m": "chú ý giữ cân nặng",
+  "e": "Weight-conscious shoppers often check food labels carefully.",
+  "t": "Người mua hàng chú ý cân nặng thường kiểm tra kỹ nhãn thực phẩm."
+ },
+ {
+  "w": "unhealthily",
+  "p": "adv",
+  "i": "/ʌnˈhelθəli/",
+  "m": "một cách không lành mạnh",
+  "e": "Many students eat unhealthily during exam periods.",
+  "t": "Nhiều sinh viên ăn uống không lành mạnh trong mùa thi."
+ },
+ {
+  "w": "prolong",
+  "p": "v",
+  "i": "/prəˈlɔːŋ/",
+  "m": "kéo dài",
+  "e": "Regular exercise can prolong your life by several years.",
+  "t": "Tập thể dục đều đặn có thể kéo dài tuổi thọ của bạn thêm vài năm."
+ },
+ {
+  "w": "fatigued",
+  "p": "adj",
+  "i": "/fəˈtiːɡd/",
+  "m": "mệt mỏi, uể oải",
+  "e": "Shift workers often feel fatigued and unable to concentrate.",
+  "t": "Người làm việc theo ca thường cảm thấy mệt mỏi và không thể tập trung."
+ },
+ {
+  "w": "burnt-out",
+  "p": "adj",
+  "i": "/ˌbɝːnt ˈaʊt/",
+  "m": "kiệt sức vì làm việc quá sức",
+  "e": "Many nurses feel burnt-out after years of long shifts.",
+  "t": "Nhiều y tá cảm thấy kiệt sức sau nhiều năm làm ca dài."
+ },
+ {
+  "w": "stressed-out",
+  "p": "adj",
+  "i": "/ˌstrest ˈaʊt/",
+  "m": "căng thẳng cao độ",
+  "e": "Stressed-out teenagers may turn to junk food for comfort.",
+  "t": "Thanh thiếu niên căng thẳng có thể tìm đến đồ ăn vặt để khuây khỏa."
+ },
+ {
+  "w": "physically",
+  "p": "adv",
+  "i": "/ˈfɪzɪkli/",
+  "m": "về mặt thể chất",
+  "e": "Children should be physically active for an hour every day.",
+  "t": "Trẻ em nên vận động thể chất một giờ mỗi ngày."
+ },
+ {
+  "w": "mentally",
+  "p": "adv",
+  "i": "/ˈmentəli/",
+  "m": "về mặt tinh thần",
+  "e": "Long working hours can leave people mentally exhausted.",
+  "t": "Làm việc nhiều giờ có thể khiến con người kiệt quệ về tinh thần."
+ },
+ {
+  "w": "superfood",
+  "p": "n",
+  "i": "/ˈsuːpɚfuːd/",
+  "m": "siêu thực phẩm",
+  "e": "Blueberries are often promoted as a superfood.",
+  "t": "Việt quất thường được quảng bá như một siêu thực phẩm."
+ },
+ {
+  "w": "detox",
+  "p": "n",
+  "i": "/ˈdiːtɑːks/",
+  "m": "thải độc",
+  "e": "Doctors say most detox diets have no real benefit.",
+  "t": "Bác sĩ nói hầu hết các chế độ ăn thải độc không có lợi ích thực sự."
+ },
+ {
+  "w": "stretching",
+  "p": "n",
+  "i": "/ˈstretʃɪŋ/",
+  "m": "bài tập giãn cơ",
+  "e": "Gentle stretching before exercise helps prevent injuries.",
+  "t": "Giãn cơ nhẹ nhàng trước khi tập giúp phòng tránh chấn thương."
+ },
+ {
+  "w": "nourishing",
+  "p": "adj",
+  "i": "/ˈnɝːɪʃɪŋ/",
+  "m": "bổ dưỡng",
+  "e": "A nourishing breakfast helps pupils concentrate in class.",
+  "t": "Một bữa sáng bổ dưỡng giúp học sinh tập trung trong lớp."
+ },
+ {
+  "w": "breastfeeding",
+  "p": "n",
+  "i": "/ˈbrestˌfiːdɪŋ/",
+  "m": "nuôi con bằng sữa mẹ",
+  "e": "Breastfeeding protects babies against many common infections.",
+  "t": "Nuôi con bằng sữa mẹ bảo vệ trẻ khỏi nhiều bệnh nhiễm trùng thường gặp."
+ },
+ {
+  "w": "self-isolation",
+  "p": "n",
+  "i": "/ˌself ˌaɪsəˈleɪʃən/",
+  "m": "tự cách ly",
+  "e": "Patients with mild symptoms were asked to begin self-isolation.",
+  "t": "Bệnh nhân có triệu chứng nhẹ được yêu cầu bắt đầu tự cách ly."
+ },
+ {
+  "w": "effectiveness",
+  "p": "n",
+  "i": "/ɪˈfektɪvnəs/",
+  "m": "tính hiệu quả",
+  "e": "Scientists are testing the effectiveness of the new treatment.",
+  "t": "Các nhà khoa học đang kiểm tra tính hiệu quả của phương pháp điều trị mới."
+ },
+ {
+  "w": "preventative",
+  "p": "adj",
+  "i": "/prɪˈventətɪv/",
+  "m": "mang tính phòng ngừa",
+  "e": "Preventative care is cheaper than treating serious illness later.",
+  "t": "Chăm sóc phòng ngừa rẻ hơn việc điều trị bệnh nặng về sau."
+ },
+ {
+  "w": "anti-vaxxer",
+  "p": "n",
+  "i": "/ˌæntiˈvæksɚ/",
+  "m": "người chống tiêm vắc-xin",
+  "e": "An anti-vaxxer may spread false claims on social media.",
+  "t": "Một người chống tiêm vắc-xin có thể lan truyền thông tin sai trên mạng xã hội."
+ },
+ {
+  "w": "alcohol-related",
+  "p": "adj",
+  "i": "/ˌælkəhɑːl rɪˈleɪtɪd/",
+  "m": "liên quan đến rượu bia",
+  "e": "Hospitals treat many alcohol-related injuries at weekends.",
+  "t": "Bệnh viện điều trị nhiều chấn thương liên quan đến rượu bia vào cuối tuần."
+ },
+ {
+  "w": "obesity-related",
+  "p": "adj",
+  "i": "/oʊˈbiːsəti rɪˌleɪtɪd/",
+  "m": "liên quan đến béo phì",
+  "e": "Obesity-related diseases put huge pressure on hospitals.",
+  "t": "Các bệnh liên quan đến béo phì gây áp lực rất lớn lên bệnh viện."
+ },
+ {
+  "w": "tax-funded",
+  "p": "adj",
+  "i": "/ˌtæks ˈfʌndɪd/",
+  "m": "do tiền thuế chi trả",
+  "e": "Some countries offer tax-funded healthcare to every citizen.",
+  "t": "Một số nước cung cấp dịch vụ y tế do tiền thuế chi trả cho mọi công dân."
+ },
+ {
+  "w": "risk-taking",
+  "p": "n",
+  "i": "/ˈrɪsk ˌteɪkɪŋ/",
+  "m": "hành vi liều lĩnh",
+  "e": "Teenage risk-taking often includes smoking and drinking.",
+  "t": "Hành vi liều lĩnh của tuổi teen thường bao gồm hút thuốc và uống rượu."
+ },
+ {
+  "w": "unvaccinated",
+  "p": "adj",
+  "i": "/ʌnˈvæksɪneɪtɪd/",
+  "m": "chưa được tiêm vắc-xin",
+  "e": "Unvaccinated children are more likely to catch measles.",
+  "t": "Trẻ em chưa được tiêm vắc-xin dễ mắc bệnh sởi hơn."
+ },
+ {
+  "w": "handwashing",
+  "p": "n",
+  "i": "/ˈhændˌwɑːʃɪŋ/",
+  "m": "việc rửa tay",
+  "e": "Regular handwashing is one of the cheapest ways to prevent disease.",
+  "t": "Rửa tay thường xuyên là một trong những cách rẻ nhất để phòng bệnh."
+ },
+ {
+  "w": "waistline",
+  "p": "n",
+  "i": "/ˈweɪstlaɪn/",
+  "m": "vòng eo",
+  "e": "Too many sugary drinks will soon expand your waistline.",
+  "t": "Uống quá nhiều đồ ngọt sẽ sớm làm vòng eo của bạn to ra."
+ },
+ {
+  "w": "meditation",
+  "p": "n",
+  "i": "/ˌmedɪˈteɪʃən/",
+  "m": "thiền định",
+  "e": "Daily meditation can reduce stress and improve sleep.",
+  "t": "Thiền mỗi ngày có thể giảm căng thẳng và cải thiện giấc ngủ."
+ },
+ {
+  "w": "e-cigarette",
+  "p": "n",
+  "i": "/ˈiː ˌsɪɡəret/",
+  "m": "thuốc lá điện tử",
+  "e": "Some smokers switch to an e-cigarette to help them quit.",
+  "t": "Một số người hút thuốc chuyển sang thuốc lá điện tử để giúp họ bỏ thuốc."
+ },
+ {
+  "w": "medically",
+  "p": "adv",
+  "i": "/ˈmedɪkli/",
+  "m": "về mặt y khoa",
+  "e": "Not every popular diet is medically safe.",
+  "t": "Không phải chế độ ăn phổ biến nào cũng an toàn về mặt y khoa."
+ },
+ {
+  "w": "ill-health",
+  "p": "n",
+  "i": "/ˌɪl ˈhelθ/",
+  "m": "tình trạng sức khỏe kém",
+  "e": "Poor housing is closely linked to ill-health.",
+  "t": "Nhà ở tồi tàn có liên quan chặt chẽ đến tình trạng sức khỏe kém."
+ },
+ {
+  "w": "hospitalization",
+  "p": "n",
+  "i": "/ˌhɑːspɪtələˈzeɪʃən/",
+  "m": "việc nhập viện",
+  "e": "Vaccines greatly reduce the risk of hospitalization.",
+  "t": "Vắc-xin làm giảm đáng kể nguy cơ phải nhập viện."
+ },
+ {
+  "w": "ageing population",
+  "p": "n",
+  "i": "/ˌeɪdʒɪŋ ˌpɑːpjəˈleɪʃən/",
+  "m": "dân số già hóa",
+  "e": "An ageing population increases demand for medical care.",
+  "t": "Dân số già hóa làm tăng nhu cầu chăm sóc y tế."
+ },
+ {
+  "w": "health service",
+  "p": "n",
+  "i": "/ˈhelθ ˌsɝːvɪs/",
+  "m": "hệ thống dịch vụ y tế",
+  "e": "The national health service is under great pressure this winter.",
+  "t": "Hệ thống y tế quốc gia đang chịu áp lực lớn trong mùa đông này."
+ },
+ {
+  "w": "drug abuse",
+  "p": "n",
+  "i": "/ˈdrʌɡ əˌbjuːs/",
+  "m": "lạm dụng ma túy",
+  "e": "Drug abuse among teenagers has become a serious concern.",
+  "t": "Lạm dụng ma túy ở thanh thiếu niên đã trở thành mối lo ngại nghiêm trọng."
+ },
+ {
+  "w": "active lifestyle",
+  "p": "n",
+  "i": "/ˌæktɪv ˈlaɪfstaɪl/",
+  "m": "lối sống năng động",
+  "e": "An active lifestyle lowers the risk of heart problems.",
+  "t": "Lối sống năng động giúp giảm nguy cơ mắc bệnh tim."
+ },
+ {
+  "w": "gym membership",
+  "p": "n",
+  "i": "/ˈdʒɪm ˌmembɚʃɪp/",
+  "m": "thẻ hội viên phòng tập",
+  "e": "Some companies give their staff a free gym membership.",
+  "t": "Một số công ty tặng nhân viên thẻ hội viên phòng tập miễn phí."
+ },
+ {
+  "w": "childhood obesity",
+  "p": "n",
+  "i": "/ˌtʃaɪldhʊd oʊˈbiːsəti/",
+  "m": "béo phì ở trẻ em",
+  "e": "Childhood obesity has risen sharply in many cities.",
+  "t": "Béo phì ở trẻ em đã tăng mạnh ở nhiều thành phố."
+ },
+ {
+  "w": "health risk",
+  "p": "n",
+  "i": "/ˈhelθ ˌrɪsk/",
+  "m": "nguy cơ cho sức khỏe",
+  "e": "Sitting at a desk all day is a serious health risk.",
+  "t": "Ngồi bàn giấy cả ngày là một nguy cơ nghiêm trọng cho sức khỏe."
+ },
+ {
+  "w": "weight loss",
+  "p": "n",
+  "i": "/ˈweɪt ˌlɔːs/",
+  "m": "sự giảm cân",
+  "e": "Slow and steady weight loss is easier to maintain.",
+  "t": "Giảm cân chậm và đều đặn thì dễ duy trì hơn."
+ },
+ {
+  "w": "waiting time",
+  "p": "n",
+  "i": "/ˈweɪtɪŋ ˌtaɪm/",
+  "m": "thời gian chờ đợi",
+  "e": "The average waiting time for surgery has grown longer.",
+  "t": "Thời gian chờ phẫu thuật trung bình đã dài hơn."
+ },
+ {
+  "w": "private healthcare",
+  "p": "n",
+  "i": "/ˌpraɪvət ˈhelθker/",
+  "m": "y tế tư nhân",
+  "e": "Private healthcare is too expensive for many families.",
+  "t": "Y tế tư nhân quá đắt đối với nhiều gia đình."
+ },
+ {
+  "w": "crash diet",
+  "p": "n",
+  "i": "/ˈkræʃ ˌdaɪət/",
+  "m": "chế độ ăn kiêng cấp tốc",
+  "e": "A crash diet can leave you tired and weak.",
+  "t": "Ăn kiêng cấp tốc có thể khiến bạn mệt mỏi và yếu ớt."
+ },
+ {
+  "w": "refined sugar",
+  "p": "n",
+  "i": "/rɪˌfaɪnd ˈʃʊɡɚ/",
+  "m": "đường tinh luyện",
+  "e": "Experts advise people to eat less refined sugar.",
+  "t": "Các chuyên gia khuyên mọi người ăn ít đường tinh luyện hơn."
+ },
+ {
+  "w": "stay in shape",
+  "p": "phr",
+  "i": "/ˌsteɪ ɪn ˈʃeɪp/",
+  "m": "giữ dáng, giữ sức khỏe",
+  "e": "She cycles to work every day to stay in shape.",
+  "t": "Cô ấy đạp xe đi làm mỗi ngày để giữ dáng."
+ },
+ {
+  "w": "awareness campaign",
+  "p": "n",
+  "i": "/əˈwernəs kæmˌpeɪn/",
+  "m": "chiến dịch nâng cao nhận thức",
+  "e": "A new awareness campaign warns students about vaping.",
+  "t": "Một chiến dịch nâng cao nhận thức mới cảnh báo học sinh về thuốc lá điện tử."
  }
 ]

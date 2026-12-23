@@ -395,5 +395,59 @@
     "m": "tình nguyện"
    }
   ]
+ },
+ {
+  "title": "Should the City Lower the Speed Limit?",
+  "vi": "Thành phố có nên hạ giới hạn tốc độ?",
+  "type": "debate",
+  "sp": [
+   {
+    "n": "Lan",
+    "g": "f"
+   },
+   {
+    "n": "Duc",
+    "g": "m"
+   }
+  ],
+  "text": "A: The city wants to lower the speed limit in all housing areas to thirty kilometers an hour. I strongly [support] the plan. Slower traffic means fewer accidents, and children can walk to school in [safety]. B: I understand the aim, but I think the rule is [unfair] to people like delivery drivers. Our pay depends on how many trips we make. A: The difference is only a few minutes per trip. And when a car hits someone at thirty, the person usually survives. At fifty, they often don't. B: That's true, but the real problem is [control]. The police can't watch every street, so lots of drivers will simply [ignore] the new limit. A: That's why we need cameras and a clear [punishment], like a large fine. B: Then I'd [approve] only if the money from fines pays for safer crossings and better street lights. A: That sounds like a fair deal to me.",
+  "tr": "A: Thành phố muốn hạ giới hạn tốc độ ở tất cả các khu dân cư xuống ba mươi ki lô mét một giờ. Tôi hoàn toàn ủng hộ kế hoạch này. Xe chạy chậm hơn nghĩa là ít tai nạn hơn, và trẻ em có thể đi bộ đến trường an toàn. B: Tôi hiểu mục đích, nhưng tôi nghĩ quy định này không công bằng với những người như tài xế giao hàng. Thu nhập của chúng tôi phụ thuộc vào số chuyến chúng tôi chạy. A: Mỗi chuyến chỉ chênh lệch vài phút thôi. Hơn nữa, khi một chiếc xe đâm vào ai đó ở tốc độ ba mươi, người đó thường sống sót. Ở tốc độ năm mươi, họ thường không qua khỏi. B: Đúng vậy, nhưng vấn đề thật sự là việc kiểm soát. Cảnh sát không thể canh mọi con phố, nên nhiều tài xế sẽ đơn giản là phớt lờ giới hạn mới. A: Vì thế chúng ta cần camera và một hình phạt rõ ràng, như một khoản phạt lớn. B: Vậy thì tôi chỉ tán thành nếu tiền phạt được dùng để làm lối qua đường an toàn hơn và đèn đường tốt hơn. A: Với tôi, đó có vẻ là một thỏa thuận công bằng.",
+  "g": [
+   {
+    "p": "v",
+    "i": "/səˈpɔrt/",
+    "m": "ủng hộ"
+   },
+   {
+    "p": "n",
+    "i": "/ˈseɪfti/",
+    "m": "sự an toàn"
+   },
+   {
+    "p": "adj",
+    "i": "/ʌnˈfɛr/",
+    "m": "không công bằng"
+   },
+   {
+    "p": "n",
+    "i": "/kənˈtroʊl/",
+    "m": "sự kiểm soát"
+   },
+   {
+    "p": "v",
+    "i": "/ɪɡˈnɔr/",
+    "m": "phớt lờ"
+   },
+   {
+    "p": "n",
+    "i": "/ˈpʌnɪʃmənt/",
+    "m": "hình phạt"
+   },
+   {
+    "p": "v",
+    "i": "/əˈpruv/",
+    "m": "tán thành, chấp thuận"
+   }
+  ]
  }
 ]

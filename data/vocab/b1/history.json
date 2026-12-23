@@ -510,5 +510,189 @@
   "m": "trên biển, lênh đênh trên biển",
   "e": "The sailors spent many months at sea.",
   "t": "Các thủy thủ đã lênh đênh trên biển nhiều tháng."
+ },
+ {
+  "w": "holy",
+  "p": "adj",
+  "i": "/ˈhoʊli/",
+  "m": "linh thiêng, thần thánh",
+  "e": "Thousands of people visit this holy mountain every year.",
+  "t": "Hàng nghìn người đến thăm ngọn núi linh thiêng này mỗi năm."
+ },
+ {
+  "w": "saint",
+  "p": "n",
+  "i": "/seɪnt/",
+  "m": "vị thánh",
+  "e": "The old church was named after a saint.",
+  "t": "Nhà thờ cổ được đặt theo tên của một vị thánh."
+ },
+ {
+  "w": "slave",
+  "p": "n",
+  "i": "/sleɪv/",
+  "m": "nô lệ",
+  "e": "In ancient times, slaves built many of the great buildings.",
+  "t": "Thời cổ đại, nô lệ đã xây dựng nhiều công trình vĩ đại."
+ },
+ {
+  "w": "bronze",
+  "p": "n",
+  "i": "/brɑːnz/",
+  "m": "đồng thau, đồ đồng",
+  "e": "The museum has a collection of ancient bronze drums.",
+  "t": "Bảo tàng có một bộ sưu tập trống đồng cổ."
+ },
+ {
+  "w": "glory",
+  "p": "n",
+  "i": "/ˈɡlɔːri/",
+  "m": "vinh quang",
+  "e": "The soldiers returned home in glory after the battle.",
+  "t": "Những người lính trở về quê hương trong vinh quang sau trận chiến."
+ },
+ {
+  "w": "fate",
+  "p": "n",
+  "i": "/feɪt/",
+  "m": "số phận",
+  "e": "Nobody knows the fate of the lost ship.",
+  "t": "Không ai biết số phận của con tàu mất tích."
+ },
+ {
+  "w": "heaven",
+  "p": "n",
+  "i": "/ˈhevən/",
+  "m": "thiên đường, cõi trời",
+  "e": "People in the past believed that kings came from heaven.",
+  "t": "Người xưa tin rằng các vị vua đến từ cõi trời."
+ },
+ {
+  "w": "mighty",
+  "p": "adj",
+  "i": "/ˈmaɪti/",
+  "m": "hùng mạnh",
+  "e": "The mighty empire lasted for hundreds of years.",
+  "t": "Đế chế hùng mạnh đó đã tồn tại hàng trăm năm."
+ },
+ {
+  "w": "arrow",
+  "p": "n",
+  "i": "/ˈæroʊ/",
+  "m": "mũi tên",
+  "e": "The soldiers fought with bows and arrows.",
+  "t": "Những người lính chiến đấu bằng cung tên."
+ },
+ {
+  "w": "navy",
+  "p": "n",
+  "i": "/ˈneɪvi/",
+  "m": "hải quân",
+  "e": "The navy defended the coast against the enemy.",
+  "t": "Hải quân đã bảo vệ bờ biển trước kẻ thù."
+ },
+ {
+  "w": "bravery",
+  "p": "n",
+  "i": "/ˈbreɪvəri/",
+  "m": "lòng dũng cảm",
+  "e": "The young general was famous for his bravery.",
+  "t": "Vị tướng trẻ nổi tiếng vì lòng dũng cảm của mình."
+ },
+ {
+  "w": "present-day",
+  "p": "adj",
+  "i": "/ˌprezənt ˈdeɪ/",
+  "m": "ngày nay, hiện nay",
+  "e": "The old city was much smaller than the present-day capital.",
+  "t": "Thành phố cổ nhỏ hơn nhiều so với thủ đô ngày nay."
+ },
+ {
+  "w": "birthplace",
+  "p": "n",
+  "i": "/ˈbɜːrθpleɪs/",
+  "m": "nơi sinh, nơi khai sinh",
+  "e": "This small village is the birthplace of a famous poet.",
+  "t": "Ngôi làng nhỏ này là nơi sinh của một nhà thơ nổi tiếng."
+ },
+ {
+  "w": "well-preserved",
+  "p": "adj",
+  "i": "/ˌwel prɪˈzɜːrvd/",
+  "m": "được bảo tồn tốt",
+  "e": "The castle is one of the most well-preserved in Europe.",
+  "t": "Lâu đài này là một trong những lâu đài được bảo tồn tốt nhất ở châu Âu."
+ },
+ {
+  "w": "thousand-year-old",
+  "p": "adj",
+  "i": "/ˌθaʊzənd jɪr ˈoʊld/",
+  "m": "nghìn năm tuổi",
+  "e": "We visited a thousand-year-old temple in the mountains.",
+  "t": "Chúng tôi đã đến thăm một ngôi chùa nghìn năm tuổi trên núi."
+ },
+ {
+  "w": "break out",
+  "p": "phr",
+  "i": "/breɪk ˈaʊt/",
+  "m": "(chiến tranh) nổ ra, bùng nổ",
+  "e": "Nobody expected a war to break out so quickly.",
+  "t": "Không ai ngờ chiến tranh lại nổ ra nhanh đến vậy."
+ },
+ {
+  "w": "date from",
+  "p": "phr",
+  "i": "/ˈdeɪt frʌm/",
+  "m": "có từ (thời điểm nào)",
+  "e": "These old coins date from the twelfth century.",
+  "t": "Những đồng xu cổ này có từ thế kỷ mười hai."
+ },
+ {
+  "w": "back then",
+  "p": "phr",
+  "i": "/ˌbæk ˈðen/",
+  "m": "hồi đó, thời ấy",
+  "e": "Back then, most people worked on farms.",
+  "t": "Hồi đó, hầu hết mọi người làm việc trên các trang trại."
+ },
+ {
+  "w": "at that time",
+  "p": "phr",
+  "i": "/æt ˈðæt taɪm/",
+  "m": "vào thời điểm đó",
+  "e": "At that time, the city had no electricity.",
+  "t": "Vào thời điểm đó, thành phố chưa có điện."
+ },
+ {
+  "w": "royal family",
+  "p": "n",
+  "i": "/ˌrɔɪəl ˈfæməli/",
+  "m": "hoàng gia, hoàng tộc",
+  "e": "The royal family lived in the palace for centuries.",
+  "t": "Hoàng tộc đã sống trong cung điện suốt nhiều thế kỷ."
+ },
+ {
+  "w": "war hero",
+  "p": "n",
+  "i": "/ˈwɔːr ˌhɪroʊ/",
+  "m": "anh hùng thời chiến",
+  "e": "A statue of the war hero stands in the square.",
+  "t": "Một bức tượng của vị anh hùng thời chiến đứng ở quảng trường."
+ },
+ {
+  "w": "fight back",
+  "p": "phr",
+  "i": "/faɪt ˈbæk/",
+  "m": "chống trả, đánh trả",
+  "e": "The villagers decided to fight back against the invaders.",
+  "t": "Dân làng quyết định đánh trả quân xâm lược."
+ },
+ {
+  "w": "city walls",
+  "p": "n",
+  "i": "/ˌsɪti ˈwɔːlz/",
+  "m": "tường thành",
+  "e": "Parts of the old city walls can still be seen today.",
+  "t": "Ngày nay vẫn còn thấy được một số đoạn tường thành cổ."
  }
 ]

@@ -302,5 +302,54 @@
     "m": "đồng hồ đo điện"
    }
   ]
+ },
+ {
+  "title": "Second Life for the Fish Boxes of Hai Phong",
+  "vi": "Cuộc đời thứ hai của thùng xốp đựng cá ở Hải Phòng",
+  "type": "documentary",
+  "text": "It is four in the morning at a fish market in Hai Phong, and the floor is covered in white boxes. Each one is made of [polystyrene], a light plastic that keeps fish cold. Once the fish are sold, however, the boxes are thrown away. Some end up in an [incinerator], while others blow into the [murky] water of the harbour and break into tiny pieces. Because polystyrene resists [decomposition], those pieces can survive for centuries. This film follows a young engineer, Phuong, who decided to [salvage] them. Her team feeds the boxes into a machine that presses them into heavy blocks. The blocks are ninety times smaller, so transport is far cheaper. A factory then turns the blocks into [long-lasting] picture frames and coat hangers. Phuong admits the project cannot solve the problem alone. Using so much plastic for a single journey is, in her words, living [wastefully]. Still, the market has managed to [halve] the number of boxes it sends to landfill in two years.",
+  "tr": "Bây giờ là bốn giờ sáng tại một chợ cá ở Hải Phòng, và sàn chợ phủ đầy những chiếc thùng màu trắng. Mỗi chiếc được làm bằng xốp polystyrene, một loại nhựa nhẹ giúp giữ lạnh cho cá. Tuy nhiên, khi cá đã bán xong, những chiếc thùng bị vứt bỏ. Một số kết thúc trong lò đốt rác, số khác bị gió thổi xuống làn nước đục ngầu của bến cảng và vỡ thành những mảnh nhỏ li ti. Vì polystyrene khó bị phân hủy, những mảnh vụn ấy có thể tồn tại hàng thế kỷ. Bộ phim này theo chân một nữ kỹ sư trẻ tên Phương, người đã quyết định thu gom tận dụng chúng. Nhóm của cô đưa những chiếc thùng vào một chiếc máy ép chúng thành những khối nặng. Các khối này nhỏ hơn chín mươi lần, nên vận chuyển rẻ hơn rất nhiều. Sau đó, một nhà máy biến các khối này thành khung ảnh và móc treo quần áo bền lâu. Phương thừa nhận dự án không thể một mình giải quyết vấn đề. Theo lời cô, dùng nhiều nhựa đến thế chỉ cho một chuyến đi là sống một cách lãng phí. Dù vậy, chỉ trong hai năm, khu chợ đã giảm được một nửa số thùng xốp phải đưa ra bãi chôn lấp.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˌpɑːliˈstaɪriːn/",
+    "m": "xốp polystyrene"
+   },
+   {
+    "p": "n",
+    "i": "/ɪnˈsɪnəreɪtər/",
+    "m": "lò đốt rác"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈmɝːki/",
+    "m": "đục ngầu"
+   },
+   {
+    "p": "n",
+    "i": "/ˌdiːkɑːmpəˈzɪʃən/",
+    "m": "sự phân hủy"
+   },
+   {
+    "p": "v",
+    "i": "/ˈsælvɪdʒ/",
+    "m": "thu gom, tận dụng lại"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌlɔːŋˈlæstɪŋ/",
+    "m": "bền lâu"
+   },
+   {
+    "p": "adv",
+    "i": "/ˈweɪstfəli/",
+    "m": "một cách lãng phí"
+   },
+   {
+    "p": "v",
+    "i": "/hæv/",
+    "m": "giảm một nửa"
+   }
+  ]
  }
 ]

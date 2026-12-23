@@ -526,5 +526,133 @@
   "m": "nhân viên hải quan",
   "e": "The customs officer checked our bags carefully.",
   "t": "Nhân viên hải quan kiểm tra hành lý của chúng tôi rất kỹ."
+ },
+ {
+  "w": "involvement",
+  "p": "n",
+  "i": "/ɪnˈvɑːlvmənt/",
+  "m": "sự dính líu, sự tham gia",
+  "e": "The police are looking into his involvement in the crime.",
+  "t": "Cảnh sát đang điều tra sự dính líu của anh ta vào vụ án."
+ },
+ {
+  "w": "approval",
+  "p": "n",
+  "i": "/əˈpruːvəl/",
+  "m": "sự chấp thuận, phê duyệt",
+  "e": "The new law needs the approval of parliament.",
+  "t": "Luật mới cần sự phê duyệt của quốc hội."
+ },
+ {
+  "w": "opposed",
+  "p": "adj",
+  "i": "/əˈpoʊzd/",
+  "m": "phản đối, chống lại",
+  "e": "Many people are opposed to the new tax.",
+  "t": "Nhiều người phản đối loại thuế mới."
+ },
+ {
+  "w": "command",
+  "p": "n",
+  "i": "/kəˈmænd/",
+  "m": "quyền chỉ huy, mệnh lệnh",
+  "e": "The army was under the command of a young general.",
+  "t": "Quân đội nằm dưới quyền chỉ huy của một vị tướng trẻ."
+ },
+ {
+  "w": "tank",
+  "p": "n",
+  "i": "/tæŋk/",
+  "m": "xe tăng",
+  "e": "Soldiers and tanks moved into the city at night.",
+  "t": "Binh lính và xe tăng tiến vào thành phố vào ban đêm."
+ },
+ {
+  "w": "rifle",
+  "p": "n",
+  "i": "/ˈraɪfəl/",
+  "m": "súng trường",
+  "e": "The guard was carrying a rifle on his shoulder.",
+  "t": "Người lính gác đang vác một khẩu súng trường trên vai."
+ },
+ {
+  "w": "bullet",
+  "p": "n",
+  "i": "/ˈbʊlɪt/",
+  "m": "viên đạn",
+  "e": "The police found a bullet in the wall.",
+  "t": "Cảnh sát tìm thấy một viên đạn trong bức tường."
+ },
+ {
+  "w": "voting",
+  "p": "n",
+  "i": "/ˈvoʊtɪŋ/",
+  "m": "việc bỏ phiếu",
+  "e": "Voting starts at seven in the morning.",
+  "t": "Việc bỏ phiếu bắt đầu lúc bảy giờ sáng."
+ },
+ {
+  "w": "pro-government",
+  "p": "adj",
+  "i": "/ˌproʊ ˈɡʌvərnmənt/",
+  "m": "ủng hộ chính phủ",
+  "e": "A pro-government march took place in the capital.",
+  "t": "Một cuộc tuần hành ủng hộ chính phủ đã diễn ra ở thủ đô."
+ },
+ {
+  "w": "officially",
+  "p": "adv",
+  "i": "/əˈfɪʃəli/",
+  "m": "một cách chính thức",
+  "e": "The new law officially starts next month.",
+  "t": "Luật mới chính thức có hiệu lực từ tháng sau."
+ },
+ {
+  "w": "re-elect",
+  "p": "v",
+  "i": "/ˌriː ɪˈlekt/",
+  "m": "tái đắc cử, bầu lại",
+  "e": "The people voted to re-elect the mayor.",
+  "t": "Người dân đã bỏ phiếu bầu lại ông thị trưởng."
+ },
+ {
+  "w": "come to power",
+  "p": "phr",
+  "i": "/kʌm tə ˈpaʊər/",
+  "m": "lên nắm quyền",
+  "e": "The party hopes to come to power after the election.",
+  "t": "Đảng này hy vọng sẽ lên nắm quyền sau cuộc bầu cử."
+ },
+ {
+  "w": "vote for",
+  "p": "phr",
+  "i": "/ˈvoʊt fɔːr/",
+  "m": "bỏ phiếu cho, bầu cho",
+  "e": "Who are you going to vote for this time?",
+  "t": "Lần này bạn định bỏ phiếu cho ai?"
+ },
+ {
+  "w": "election campaign",
+  "p": "n",
+  "i": "/ɪˈlekʃən kæmˌpeɪn/",
+  "m": "chiến dịch tranh cử",
+  "e": "The election campaign lasted for three long months.",
+  "t": "Chiến dịch tranh cử kéo dài suốt ba tháng."
+ },
+ {
+  "w": "governing",
+  "p": "adj",
+  "i": "/ˈɡʌvərnɪŋ/",
+  "m": "cầm quyền, điều hành",
+  "e": "The governing party lost many seats in the election.",
+  "t": "Đảng cầm quyền đã mất nhiều ghế trong cuộc bầu cử."
+ },
+ {
+  "w": "chief",
+  "p": "n",
+  "i": "/tʃiːf/",
+  "m": "người đứng đầu, thủ lĩnh",
+  "e": "The chief of police spoke to reporters this morning.",
+  "t": "Người đứng đầu ngành cảnh sát đã nói chuyện với phóng viên sáng nay."
  }
 ]

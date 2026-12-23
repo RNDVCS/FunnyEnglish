@@ -380,5 +380,108 @@
     "m": "tát (nước)"
    }
   ]
+ },
+ {
+  "title": "Vlog: Asparagus Under Solar Panels in Ninh Thuan",
+  "vi": "Vlog: Trồng măng tây dưới tấm pin mặt trời ở Ninh Thuận",
+  "type": "vlog",
+  "text": "Hey everyone, welcome back to the channel. So, I'm standing on an asparagus farm in Ninh Thuan, where it barely rains for most of the year, and if you look up, instead of sky you'll see rows of solar panels. This is [agrivoltaics], and honestly, I came here half expecting a [gimmick]. Tuan, who runs the farm, swears it isn't. His point is that the shade cuts [evapotranspiration] so sharply that he now irrigates roughly a third less, which matters enormously in a region facing creeping [aridification]. The spears are more tender too, apparently, though I'll be the judge of that. Okay, that's genuinely good. So that's the [co-benefit] everyone keeps talking about. But here's the twist the glossy brochures leave out. At midday, when the panels produce the most, the grid operator often imposes [curtailment], because the local lines simply can't absorb it all. Tuan reckons he loses a fifth of his output that way. Solar [intermittency] gets the blame, but the real bottleneck is the lack of an [interconnector] to carry the power north. So, panels brilliant, wires still the weak link. Let me know in the comments whether you'd try this.",
+  "tr": "Chào mọi người, chào mừng quay lại kênh. Mình đang đứng giữa một trang trại măng tây ở Ninh Thuận, nơi gần như cả năm hiếm khi có mưa, và nếu các bạn nhìn lên, thay vì bầu trời các bạn sẽ thấy những hàng tấm pin mặt trời. Đây là mô hình nông nghiệp kết hợp điện mặt trời, và thật lòng mà nói, mình đến đây với ý nghĩ rằng đó chỉ là chiêu trò. Anh Tuấn, người điều hành trang trại, khẳng định là không phải. Theo anh ấy, bóng râm làm giảm mạnh lượng bốc thoát hơi nước đến mức giờ anh tưới ít hơn khoảng một phần ba, điều cực kỳ quan trọng ở một vùng đang dần bị khô hạn hóa. Nghe nói măng cũng mềm hơn, nhưng để mình tự đánh giá. Được rồi, ngon thật đấy. Vậy đó chính là lợi ích kép mà ai cũng nhắc tới. Nhưng đây mới là điểm ngoặt mà các tờ quảng cáo bóng bẩy bỏ qua. Vào giữa trưa, khi tấm pin sản xuất nhiều điện nhất, đơn vị vận hành lưới điện thường bắt cắt giảm công suất, vì đường dây địa phương đơn giản là không tải nổi. Anh Tuấn ước tính mình mất một phần năm sản lượng theo cách đó. Tính không ổn định của điện mặt trời thường bị đổ lỗi, nhưng nút thắt thật sự là thiếu một đường dây liên kết để truyền điện ra phía bắc. Tóm lại, tấm pin thì tuyệt vời, còn dây dẫn vẫn là mắt xích yếu. Hãy cho mình biết trong phần bình luận xem các bạn có muốn thử mô hình này không nhé.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˌæɡrəvoʊlˈteɪɪks/",
+    "m": "nông nghiệp kết hợp điện mặt trời"
+   },
+   {
+    "p": "n",
+    "i": "/ˈɡɪmɪk/",
+    "m": "chiêu trò, mánh lới"
+   },
+   {
+    "p": "n",
+    "i": "/ɪˌvæpoʊˌtrænspəˈreɪʃən/",
+    "m": "sự bốc thoát hơi nước"
+   },
+   {
+    "p": "n",
+    "i": "/əˌrɪdəfɪˈkeɪʃən/",
+    "m": "sự khô hạn hóa"
+   },
+   {
+    "p": "n",
+    "i": "/ˈkoʊˌbɛnəfɪt/",
+    "m": "lợi ích kèm theo"
+   },
+   {
+    "p": "n",
+    "i": "/kərˈteɪlmənt/",
+    "m": "sự cắt giảm công suất phát"
+   },
+   {
+    "p": "n",
+    "i": "/ˌɪntərˈmɪtənsi/",
+    "m": "tính không ổn định, gián đoạn"
+   },
+   {
+    "p": "n",
+    "i": "/ˌɪntərkəˈnɛktər/",
+    "m": "đường dây liên kết lưới điện"
+   }
+  ]
+ },
+ {
+  "title": "Phone: The Downburst the Weather Station Missed",
+  "vi": "Điện thoại: Luồng gió giật mà trạm khí tượng bỏ sót",
+  "type": "phone",
+  "sp": [
+   {
+    "n": "Hoa",
+    "g": "f"
+   },
+   {
+    "n": "Marcus",
+    "g": "m"
+   }
+  ],
+  "text": "A: Hello, is that the crop insurance claims line? This is Hoa, from the Dak Lak durian cooperative. B: Yes, Marcus speaking. How can I help? A: I'm calling about the claim you rejected last week. A storm flattened forty hectares of our orchards, yet your letter says the policy wasn't triggered. B: Let me pull up the file. Right, yours is a [parametric] policy, so it pays only when wind speed at the reference station crosses a set [threshold]. That night the station recorded gusts well below it. A: But the station is twelve kilometres away. What hit us was a [downburst], a column of air that slammed down over a few square kilometres and missed the station entirely. B: Sorry, you're breaking up. Did you say a downburst? A: Yes. The provincial [nowcasting] service even issued a warning. B: That helps. The trouble is, these [mesoscale] events often fall between stations. Insurers call it basis risk, the gap between what the index measures and what you lose. A: Which rather defeats the purpose of insuring against them. B: I take your point. Send me the warning and any radar images, and I'll [escalate] it for a discretionary review by our [hydrometeorological] team. A: I'll email everything tonight.",
+  "tr": "A: Alô, có phải đường dây bồi thường bảo hiểm cây trồng không ạ? Tôi là Hoa, ở hợp tác xã sầu riêng Đắk Lắk. B: Vâng, Marcus nghe đây. Tôi có thể giúp gì cho chị? A: Tôi gọi về yêu cầu bồi thường mà bên anh đã từ chối tuần trước. Một cơn bão đã quật đổ bốn mươi héc-ta vườn của chúng tôi, vậy mà thư của anh nói hợp đồng không được kích hoạt. B: Để tôi mở hồ sơ. Đúng rồi, hợp đồng của chị là loại bảo hiểm theo chỉ số, nên chỉ chi trả khi tốc độ gió tại trạm tham chiếu vượt một ngưỡng định sẵn. Đêm đó trạm ghi nhận những cơn gió giật thấp hơn ngưỡng nhiều. A: Nhưng trạm cách đây mười hai cây số. Thứ đánh vào chúng tôi là một luồng gió giật xuống, một cột không khí đập mạnh xuống vài cây số vuông và hoàn toàn không đi qua trạm. B: Xin lỗi, tín hiệu chập chờn quá. Chị nói là gió giật xuống à? A: Vâng. Cơ quan dự báo cực ngắn của tỉnh thậm chí còn phát cảnh báo. B: Thế thì có ích đấy. Vấn đề là những hiện tượng quy mô vừa này thường rơi vào khoảng trống giữa các trạm. Giới bảo hiểm gọi đó là rủi ro cơ sở, khoảng chênh giữa những gì chỉ số đo được và những gì chị mất. A: Mà như vậy thì mua bảo hiểm cho chúng còn ý nghĩa gì nữa. B: Tôi hiểu ý chị. Chị hãy gửi cho tôi bản cảnh báo và hình ảnh ra-đa, tôi sẽ chuyển lên cấp trên để nhóm khí tượng thủy văn của chúng tôi xem xét đặc cách. A: Tối nay tôi sẽ gửi email tất cả.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˌpærəˈmɛtrɪk/",
+    "m": "theo chỉ số, tham số"
+   },
+   {
+    "p": "n",
+    "i": "/ˈθrɛʃˌhoʊld/",
+    "m": "ngưỡng"
+   },
+   {
+    "p": "n",
+    "i": "/ˈdaʊnˌbɜrst/",
+    "m": "luồng gió giật xuống"
+   },
+   {
+    "p": "n",
+    "i": "/ˈnaʊˌkæstɪŋ/",
+    "m": "dự báo thời tiết cực ngắn"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈmɛzoʊˌskeɪl/",
+    "m": "quy mô vừa"
+   },
+   {
+    "p": "v",
+    "i": "/ˈɛskəˌleɪt/",
+    "m": "chuyển lên cấp trên"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌhaɪdroʊˌmitiərəˈlɑdʒɪkəl/",
+    "m": "thuộc khí tượng thủy văn"
+   }
+  ]
  }
 ]

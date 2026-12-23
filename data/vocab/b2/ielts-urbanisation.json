@@ -398,5 +398,405 @@
   "m": "tòa chung cư cao tầng",
   "e": "The family lives on the twentieth floor of a tower block.",
   "t": "Gia đình ấy sống ở tầng hai mươi của một tòa chung cư cao tầng."
+ },
+ {
+  "w": "township",
+  "p": "n",
+  "i": "/ˈtaʊnʃɪp/",
+  "m": "khu dân cư, thị trấn nhỏ",
+  "e": "Many migrant families settled in a crowded township outside the capital.",
+  "t": "Nhiều gia đình nhập cư đã định cư ở một khu dân cư đông đúc ngoài thủ đô."
+ },
+ {
+  "w": "borough",
+  "p": "n",
+  "i": "/ˈbɝːoʊ/",
+  "m": "quận (đơn vị hành chính đô thị)",
+  "e": "Each borough of the city runs its own libraries and parks.",
+  "t": "Mỗi quận của thành phố tự quản lý thư viện và công viên riêng."
+ },
+ {
+  "w": "dweller",
+  "p": "n",
+  "i": "/ˈdwelər/",
+  "m": "cư dân, người sống ở một nơi",
+  "e": "A typical urban dweller spends hours commuting every week.",
+  "t": "Một cư dân đô thị điển hình dành hàng giờ đi lại mỗi tuần."
+ },
+ {
+  "w": "footpath",
+  "p": "n",
+  "i": "/ˈfʊtpæθ/",
+  "m": "lối đi bộ",
+  "e": "The council widened the footpath so pedestrians feel safer.",
+  "t": "Hội đồng thành phố đã nới rộng lối đi bộ để người đi bộ thấy an toàn hơn."
+ },
+ {
+  "w": "plaza",
+  "p": "n",
+  "i": "/ˈplɑːzə/",
+  "m": "quảng trường",
+  "e": "The new plaza has become a popular meeting place for residents.",
+  "t": "Quảng trường mới đã trở thành nơi gặp gỡ được cư dân ưa chuộng."
+ },
+ {
+  "w": "recreational",
+  "p": "adj",
+  "i": "/ˌrekriˈeɪʃənəl/",
+  "m": "(thuộc) giải trí, vui chơi",
+  "e": "The town lacks recreational facilities for teenagers.",
+  "t": "Thị trấn thiếu cơ sở vui chơi giải trí cho thanh thiếu niên."
+ },
+ {
+  "w": "out-of-town",
+  "p": "adj",
+  "i": "/ˌaʊt əv ˈtaʊn/",
+  "m": "ở ngoại thành",
+  "e": "Large out-of-town shopping centers have taken customers from local shops.",
+  "t": "Các trung tâm mua sắm lớn ở ngoại thành đã lấy mất khách của cửa hàng địa phương."
+ },
+ {
+  "w": "rural-urban",
+  "p": "adj",
+  "i": "/ˌrʊrəl ˈɝːbən/",
+  "m": "từ nông thôn ra thành thị",
+  "e": "Poverty in villages is a major cause of rural-urban migration.",
+  "t": "Nghèo đói ở làng quê là nguyên nhân chính của di cư từ nông thôn ra thành thị."
+ },
+ {
+  "w": "pedestrian-friendly",
+  "p": "adj",
+  "i": "/pəˌdestriən ˈfrendli/",
+  "m": "thân thiện với người đi bộ",
+  "e": "Planners want to make the city center more pedestrian-friendly.",
+  "t": "Các nhà quy hoạch muốn trung tâm thành phố thân thiện hơn với người đi bộ."
+ },
+ {
+  "w": "redevelopment",
+  "p": "n",
+  "i": "/ˌriːdɪˈveləpmənt/",
+  "m": "sự tái phát triển, cải tạo khu vực",
+  "e": "The redevelopment of the old docks created thousands of new homes.",
+  "t": "Việc cải tạo khu bến cảng cũ đã tạo ra hàng nghìn ngôi nhà mới."
+ },
+ {
+  "w": "outlying",
+  "p": "adj",
+  "i": "/ˈaʊtlaɪɪŋ/",
+  "m": "xa trung tâm, ở vùng ven",
+  "e": "Buses rarely reach the outlying villages after dark.",
+  "t": "Xe buýt hiếm khi tới các làng vùng ven sau khi trời tối."
+ },
+ {
+  "w": "unsanitary",
+  "p": "adj",
+  "i": "/ʌnˈsænəteri/",
+  "m": "mất vệ sinh",
+  "e": "Many slum residents live in unsanitary conditions without clean water.",
+  "t": "Nhiều cư dân khu ổ chuột sống trong điều kiện mất vệ sinh, không có nước sạch."
+ },
+ {
+  "w": "satellite town",
+  "p": "n",
+  "i": "/ˈsætəlaɪt ˌtaʊn/",
+  "m": "đô thị vệ tinh",
+  "e": "The government built a satellite town to ease pressure on the capital.",
+  "t": "Chính phủ xây một đô thị vệ tinh để giảm áp lực cho thủ đô."
+ },
+ {
+  "w": "ring road",
+  "p": "n",
+  "i": "/ˈrɪŋ ˌroʊd/",
+  "m": "đường vành đai",
+  "e": "A new ring road keeps heavy trucks out of the center.",
+  "t": "Một đường vành đai mới giữ xe tải nặng tránh xa trung tâm."
+ },
+ {
+  "w": "renter",
+  "p": "n",
+  "i": "/ˈrentər/",
+  "m": "người thuê nhà",
+  "e": "Rising prices mean a young renter may never afford a house.",
+  "t": "Giá tăng khiến một người thuê nhà trẻ tuổi có thể không bao giờ mua nổi nhà."
+ },
+ {
+  "w": "inadequate",
+  "p": "adj",
+  "i": "/ɪnˈædɪkwət/",
+  "m": "không đủ, không đáp ứng được",
+  "e": "Many suburbs suffer from inadequate public transport and few shops.",
+  "t": "Nhiều vùng ngoại ô chịu cảnh giao thông công cộng không đáp ứng đủ và ít cửa hàng."
+ },
+ {
+  "w": "skyrocketing",
+  "p": "adj",
+  "i": "/ˈskaɪˌrɑːkɪtɪŋ/",
+  "m": "tăng vọt",
+  "e": "Young families are leaving the city because of skyrocketing rents.",
+  "t": "Các gia đình trẻ đang rời thành phố vì giá thuê nhà tăng vọt."
+ },
+ {
+  "w": "dwindling",
+  "p": "adj",
+  "i": "/ˈdwɪndlɪŋ/",
+  "m": "ngày càng giảm sút",
+  "e": "Village schools are closing because of dwindling numbers of children.",
+  "t": "Các trường làng đang đóng cửa vì số trẻ em ngày càng giảm."
+ },
+ {
+  "w": "greening",
+  "p": "n",
+  "i": "/ˈɡriːnɪŋ/",
+  "m": "việc phủ xanh",
+  "e": "The greening of rooftops can help keep buildings cool.",
+  "t": "Việc phủ xanh mái nhà có thể giúp các tòa nhà mát hơn."
+ },
+ {
+  "w": "tree-planting",
+  "p": "n",
+  "i": "/ˈtriː ˌplæntɪŋ/",
+  "m": "việc trồng cây",
+  "e": "The council launched a tree-planting scheme along busy streets.",
+  "t": "Hội đồng thành phố khởi động chương trình trồng cây dọc các tuyến phố đông đúc."
+ },
+ {
+  "w": "cycle-friendly",
+  "p": "adj",
+  "i": "/ˈsaɪkəl ˌfrendli/",
+  "m": "thuận tiện cho người đi xe đạp",
+  "e": "The city has become far more cycle-friendly in recent years.",
+  "t": "Thành phố đã trở nên thuận tiện hơn nhiều cho người đi xe đạp trong những năm gần đây."
+ },
+ {
+  "w": "shrinking",
+  "p": "adj",
+  "i": "/ˈʃrɪŋkɪŋ/",
+  "m": "đang thu hẹp, giảm dần",
+  "e": "Many mining towns now have a shrinking and aging population.",
+  "t": "Nhiều thị trấn mỏ hiện có dân số đang giảm và già đi."
+ },
+ {
+  "w": "fastest-growing",
+  "p": "adj",
+  "i": "/ˌfæstɪst ˈɡroʊɪŋ/",
+  "m": "phát triển nhanh nhất",
+  "e": "It is one of the fastest-growing cities in the region.",
+  "t": "Đây là một trong những thành phố phát triển nhanh nhất khu vực."
+ },
+ {
+  "w": "unwelcoming",
+  "p": "adj",
+  "i": "/ˌʌnˈwelkəmɪŋ/",
+  "m": "lạnh lẽo, không thân thiện",
+  "e": "Huge empty squares can feel cold and unwelcoming at night.",
+  "t": "Những quảng trường rộng mênh mông vắng người có thể trở nên lạnh lẽo vào ban đêm."
+ },
+ {
+  "w": "riverside",
+  "p": "n",
+  "i": "/ˈrɪvərsaɪd/",
+  "m": "khu ven sông",
+  "e": "Old warehouses on the riverside have become expensive apartments.",
+  "t": "Những nhà kho cũ ở khu ven sông đã thành các căn hộ đắt đỏ."
+ },
+ {
+  "w": "clogged",
+  "p": "adj",
+  "i": "/klɑːɡd/",
+  "m": "tắc nghẽn",
+  "e": "The roads into town are clogged with traffic every morning.",
+  "t": "Các con đường vào thị trấn bị tắc nghẽn xe cộ mỗi sáng."
+ },
+ {
+  "w": "low-crime",
+  "p": "adj",
+  "i": "/ˌloʊ ˈkraɪm/",
+  "m": "ít tội phạm",
+  "e": "Families often look for a quiet, low-crime neighborhood.",
+  "t": "Các gia đình thường tìm một khu phố yên tĩnh, ít tội phạm."
+ },
+ {
+  "w": "small-town",
+  "p": "adj",
+  "i": "/ˌsmɔːl ˈtaʊn/",
+  "m": "(thuộc) thị trấn nhỏ",
+  "e": "She missed the slow rhythm of small-town life.",
+  "t": "Cô nhớ nhịp sống chậm rãi của thị trấn nhỏ."
+ },
+ {
+  "w": "big-city",
+  "p": "adj",
+  "i": "/ˌbɪɡ ˈsɪti/",
+  "m": "(thuộc) thành phố lớn",
+  "e": "He was not prepared for the pressures of big-city life.",
+  "t": "Anh chưa sẵn sàng cho những áp lực của cuộc sống thành phố lớn."
+ },
+ {
+  "w": "outnumber",
+  "p": "v",
+  "i": "/ˌaʊtˈnʌmbər/",
+  "m": "đông hơn, vượt về số lượng",
+  "e": "Urban residents now outnumber rural residents in most countries.",
+  "t": "Cư dân thành thị hiện đông hơn cư dân nông thôn ở hầu hết các nước."
+ },
+ {
+  "w": "housing estate",
+  "p": "n",
+  "i": "/ˈhaʊzɪŋ ɪˌsteɪt/",
+  "m": "khu nhà ở quy hoạch",
+  "e": "She grew up on a large housing estate near the river.",
+  "t": "Cô lớn lên ở một khu nhà ở quy hoạch rộng lớn gần sông."
+ },
+ {
+  "w": "local authority",
+  "p": "n",
+  "i": "/ˌloʊkəl əˈθɔːrəti/",
+  "m": "chính quyền địa phương",
+  "e": "The local authority is responsible for collecting household waste.",
+  "t": "Chính quyền địa phương chịu trách nhiệm thu gom rác sinh hoạt."
+ },
+ {
+  "w": "unplanned",
+  "p": "adj",
+  "i": "/ʌnˈplænd/",
+  "m": "không theo quy hoạch",
+  "e": "Years of unplanned growth left the suburbs without schools.",
+  "t": "Nhiều năm phát triển không theo quy hoạch khiến vùng ngoại ô thiếu trường học."
+ },
+ {
+  "w": "uncontrolled",
+  "p": "adj",
+  "i": "/ˌʌnkənˈtroʊld/",
+  "m": "không được kiểm soát",
+  "e": "The uncontrolled expansion of the city has swallowed nearby farmland.",
+  "t": "Sự mở rộng không kiểm soát của thành phố đã nuốt chửng đất nông nghiệp lân cận."
+ },
+ {
+  "w": "buzzing",
+  "p": "adj",
+  "i": "/ˈbʌzɪŋ/",
+  "m": "sôi động, nhộn nhịp",
+  "e": "The old market district is buzzing with life on weekends.",
+  "t": "Khu chợ cũ nhộn nhịp sức sống vào cuối tuần."
+ },
+ {
+  "w": "desirable",
+  "p": "adj",
+  "i": "/dɪˈzaɪərəbəl/",
+  "m": "được ưa chuộng, đáng mơ ước",
+  "e": "Being close to good schools makes an area more desirable.",
+  "t": "Gần trường tốt khiến một khu vực được ưa chuộng hơn."
+ },
+ {
+  "w": "rideshare",
+  "p": "n",
+  "i": "/ˈraɪdʃer/",
+  "m": "dịch vụ đi chung xe",
+  "e": "Many commuters now take a rideshare instead of owning a car.",
+  "t": "Nhiều người đi làm hiện dùng dịch vụ đi chung xe thay vì sở hữu ô tô."
+ },
+ {
+  "w": "citywide",
+  "p": "adj",
+  "i": "/ˌsɪtiˈwaɪd/",
+  "m": "trên toàn thành phố",
+  "e": "The mayor announced a citywide ban on plastic bags.",
+  "t": "Thị trưởng công bố lệnh cấm túi ni lông trên toàn thành phố."
+ },
+ {
+  "w": "landowner",
+  "p": "n",
+  "i": "/ˈlændˌoʊnər/",
+  "m": "chủ đất",
+  "e": "A wealthy landowner sold his fields to a housing company.",
+  "t": "Một chủ đất giàu có đã bán ruộng của mình cho một công ty nhà ở."
+ },
+ {
+  "w": "shack",
+  "p": "n",
+  "i": "/ʃæk/",
+  "m": "lán, túp lều tạm bợ",
+  "e": "The family lived in a tiny shack beside the railway line.",
+  "t": "Gia đình ấy sống trong một túp lều nhỏ bên đường ray."
+ },
+ {
+  "w": "boarded-up",
+  "p": "adj",
+  "i": "/ˌbɔːrdɪd ˈʌp/",
+  "m": "bị đóng ván bịt kín, bỏ hoang",
+  "e": "The main street is full of boarded-up shops and empty offices.",
+  "t": "Con phố chính đầy những cửa hàng bị đóng ván bỏ hoang và văn phòng trống."
+ },
+ {
+  "w": "better-paid",
+  "p": "adj",
+  "i": "/ˌbetər ˈpeɪd/",
+  "m": "được trả lương cao hơn",
+  "e": "Young people move to cities in search of better-paid jobs.",
+  "t": "Người trẻ chuyển lên thành phố để tìm việc lương cao hơn."
+ },
+ {
+  "w": "well-connected",
+  "p": "adj",
+  "i": "/ˌwel kəˈnektɪd/",
+  "m": "kết nối giao thông tốt",
+  "e": "Homes in well-connected areas usually cost much more.",
+  "t": "Nhà ở những khu kết nối giao thông tốt thường đắt hơn nhiều."
+ },
+ {
+  "w": "property developer",
+  "p": "n",
+  "i": "/ˈprɑːpərti dɪˌveləpər/",
+  "m": "nhà phát triển bất động sản",
+  "e": "A property developer plans to turn the old factory into apartments.",
+  "t": "Một nhà phát triển bất động sản dự định biến nhà máy cũ thành căn hộ."
+ },
+ {
+  "w": "transport links",
+  "p": "n",
+  "i": "/ˈtrænspɔːrt ˌlɪŋks/",
+  "m": "kết nối giao thông",
+  "e": "The suburb is popular because of its excellent transport links.",
+  "t": "Vùng ngoại ô này được ưa chuộng nhờ kết nối giao thông tuyệt vời."
+ },
+ {
+  "w": "street vendor",
+  "p": "n",
+  "i": "/ˈstriːt ˌvendər/",
+  "m": "người bán hàng rong",
+  "e": "A street vendor sells noodles on the corner every morning.",
+  "t": "Một người bán hàng rong bán mì ở góc phố mỗi sáng."
+ },
+ {
+  "w": "public housing",
+  "p": "n",
+  "i": "/ˌpʌblɪk ˈhaʊzɪŋ/",
+  "m": "nhà ở công do nhà nước cấp",
+  "e": "The city needs more public housing for low-income families.",
+  "t": "Thành phố cần thêm nhà ở công cho các gia đình thu nhập thấp."
+ },
+ {
+  "w": "population boom",
+  "p": "n",
+  "i": "/ˌpɑːpjəˈleɪʃən ˌbuːm/",
+  "m": "sự bùng nổ dân số",
+  "e": "The population boom has put huge pressure on housing.",
+  "t": "Sự bùng nổ dân số đã gây áp lực rất lớn lên nhà ở."
+ },
+ {
+  "w": "first-time buyer",
+  "p": "n",
+  "i": "/ˌfɝːst taɪm ˈbaɪər/",
+  "m": "người mua nhà lần đầu",
+  "e": "House prices are now beyond the reach of a first-time buyer.",
+  "t": "Giá nhà hiện vượt quá khả năng của người mua nhà lần đầu."
+ },
+ {
+  "w": "community garden",
+  "p": "n",
+  "i": "/kəˈmjuːnəti ˌɡɑːrdən/",
+  "m": "vườn cộng đồng",
+  "e": "Neighbors grow vegetables together in the community garden.",
+  "t": "Hàng xóm cùng nhau trồng rau trong vườn cộng đồng."
  }
 ]

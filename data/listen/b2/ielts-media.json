@@ -297,5 +297,49 @@
     "m": "độc đáo, mới lạ"
    }
   ]
+ },
+ {
+  "title": "The Last Voice of the Neighbourhood Loudspeaker",
+  "vi": "Giọng đọc cuối cùng của chiếc loa phường",
+  "type": "documentary",
+  "text": "It is six in the morning in an old neighbourhood of Hanoi, and a voice crackles from a loudspeaker tied to an electricity pole. It belongs to Hai, a seventy-year-old announcer who has read the local news here for three decades. The loudspeakers are [state-controlled], and for years they were the main source of information for many families. Hai reads notices about vaccinations, water cuts and flooded streets. In the past, he admits, the news was rarely [up-to-the-minute], but people trusted it. Today most residents carry phones that [bombard] them with headlines all day, and some complain that the speakers are noisy and old-fashioned. Others, especially elderly people without smartphones, would be badly [misinformed] without them. Before every broadcast, he checks that each notice is [factually] correct, often by phoning the ward office. A young researcher, Quynh, followed him for a month to gain a [first-hand] view, and she calls it [eye-opening]. For her, the loudspeakers show that media is not only about technology but about trust.",
+  "tr": "Bây giờ là sáu giờ sáng tại một khu phố cổ ở Hà Nội, và một giọng nói rè rè phát ra từ chiếc loa buộc trên cột điện. Đó là giọng của ông Hải, một phát thanh viên bảy mươi tuổi đã đọc tin tức địa phương ở đây suốt ba mươi năm. Hệ thống loa do nhà nước quản lý, và trong nhiều năm, chúng là nguồn thông tin chính của nhiều gia đình. Ông Hải đọc các thông báo về tiêm chủng, lịch cắt nước và những con phố bị ngập. Ông thừa nhận rằng trước đây tin tức hiếm khi cập nhật từng phút, nhưng người dân tin tưởng nó. Ngày nay, hầu hết cư dân đều có điện thoại dồn dập đưa tin cho họ cả ngày, và một số người phàn nàn rằng loa ồn ào và lỗi thời. Những người khác, nhất là người cao tuổi không có điện thoại thông minh, sẽ bị thiếu thông tin trầm trọng nếu không có loa. Trước mỗi buổi phát thanh, ông kiểm tra xem từng thông báo có chính xác về mặt sự thật không, thường bằng cách gọi điện cho văn phòng phường. Một nhà nghiên cứu trẻ tên Quỳnh đã theo chân ông suốt một tháng để có cái nhìn trực tiếp, và cô gọi đó là trải nghiệm mở mang tầm mắt. Với cô, những chiếc loa cho thấy truyền thông không chỉ là chuyện công nghệ mà là chuyện niềm tin.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˌsteɪt kənˈtroʊld/",
+    "m": "do nhà nước quản lý"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌʌptəðəˈmɪnɪt/",
+    "m": "cập nhật từng phút"
+   },
+   {
+    "p": "v",
+    "i": "/bɑːmˈbɑːrd/",
+    "m": "dồn dập, tấn công tới tấp"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌmɪsɪnˈfɔːrmd/",
+    "m": "bị thông tin sai lệch, thiếu tin"
+   },
+   {
+    "p": "adv",
+    "i": "/ˈfæktʃuəli/",
+    "m": "về mặt sự thật"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌfɝːstˈhænd/",
+    "m": "trực tiếp, tận mắt"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈaɪˌoʊpənɪŋ/",
+    "m": "mở mang tầm mắt"
+   }
+  ]
  }
 ]

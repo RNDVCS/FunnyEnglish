@@ -297,5 +297,49 @@
     "m": "sự đồng ý"
    }
   ]
+ },
+ {
+  "title": "Hunting for a Meteorite in the Rice Fields",
+  "vi": "Truy tìm thiên thạch trên cánh đồng lúa",
+  "type": "documentary",
+  "text": "Two nights ago, a bright fireball crossed the sky over Quang Binh province, and hundreds of people filmed it. This morning, a team of scientists is walking through the rice fields, searching for fragments. Their leader, an astronomer named Lien, has used videos from different villages to calculate where they landed. It sounds [far-fetched], but the same method has found meteorites on several continents. Some elderly farmers believe the fireball was a warning of bad luck. Lien explains that such [superstition] is common after strange events, and offers a [rational] explanation: the rock is a piece of an asteroid, older than the Earth. By noon, a farmer's son finds a black stone the size of an egg. It will be sent to a laboratory for chemical [analysis]. Studied [scientifically], a meteorite can reveal what the early solar system was made of. For Lien, the search depends as much on local knowledge as on her [expertise]. Without the farmers, this window onto the [cosmos] might have stayed in the mud.",
+  "tr": "Hai đêm trước, một quả cầu lửa sáng rực vụt qua bầu trời tỉnh Quảng Bình, và hàng trăm người đã quay lại cảnh đó. Sáng nay, một nhóm nhà khoa học đang đi qua những cánh đồng lúa để tìm các mảnh vỡ. Trưởng nhóm, một nhà thiên văn học tên Liên, đã dùng các đoạn video từ nhiều làng khác nhau để tính toán nơi chúng đã rơi xuống. Nghe có vẻ viển vông, nhưng chính phương pháp này đã tìm thấy thiên thạch trên nhiều châu lục. Vài cụ nông dân tin rằng quả cầu lửa là điềm báo xui xẻo. Chị Liên giải thích rằng sự mê tín như vậy rất phổ biến sau những hiện tượng lạ, và đưa ra một lời giải thích hợp lý: hòn đá là một mảnh của tiểu hành tinh, còn già hơn cả Trái Đất. Đến trưa, con trai một người nông dân tìm thấy một hòn đá đen to bằng quả trứng. Nó sẽ được gửi đến phòng thí nghiệm để phân tích hóa học. Khi được nghiên cứu một cách khoa học, một thiên thạch có thể tiết lộ hệ mặt trời thuở sơ khai được cấu tạo từ những gì. Với chị Liên, cuộc tìm kiếm phụ thuộc vào hiểu biết của người dân địa phương không kém gì chuyên môn của chị. Nếu không có những người nông dân, ô cửa sổ nhìn ra vũ trụ này có lẽ đã mãi nằm trong bùn.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˌfɑːr ˈfetʃt/",
+    "m": "viển vông, khó tin"
+   },
+   {
+    "p": "n",
+    "i": "/ˌsuːpərˈstɪʃən/",
+    "m": "sự mê tín"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈræʃənəl/",
+    "m": "hợp lý, có lý trí"
+   },
+   {
+    "p": "n",
+    "i": "/əˈnæləsɪs/",
+    "m": "sự phân tích"
+   },
+   {
+    "p": "adv",
+    "i": "/ˌsaɪənˈtɪfɪkli/",
+    "m": "một cách khoa học"
+   },
+   {
+    "p": "n",
+    "i": "/ˌekspɜːrˈtiːz/",
+    "m": "chuyên môn"
+   },
+   {
+    "p": "n",
+    "i": "/ˈkɑːzmoʊs/",
+    "m": "vũ trụ"
+   }
+  ]
  }
 ]

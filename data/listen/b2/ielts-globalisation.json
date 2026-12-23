@@ -297,5 +297,49 @@
     "m": "lợi ích"
    }
   ]
+ },
+ {
+  "title": "Riding the Freight Train from Hanoi to Belgium",
+  "vi": "Theo chân chuyến tàu hàng từ Hà Nội đến Bỉ",
+  "type": "documentary",
+  "text": "At a rail yard outside Hanoi, a crane lifts the last container onto a freight train. Inside are laptops, rattan chairs and sacks of coffee, all heading for Belgium, more than ten thousand kilometres away. This [transcontinental] journey takes about three weeks, twice as fast as a ship and far cheaper than a plane. The route crosses China, Kazakhstan, Russia and Poland, showing how [interlinked] the world's economies have become. At two borders the tracks change width, so every container must be lifted onto a different train, and a delay at one crossing can stop factories on another continent. For [small-scale] producers, the train has changed everything. Lan runs a furniture workshop in Thanh Hoa and once sold only to local shops. Now her chairs appear in [brand-name] stores in Antwerp, and her decision to export was purely [market-driven]. Not everyone celebrates this. Critics argue that [large-scale] trade spreads a dull [sameness] across shopping streets. Lan replies that every chair is still woven by hand in her village.",
+  "tr": "Tại một bãi đường sắt ở ngoại thành Hà Nội, một cần cẩu nhấc chiếc container cuối cùng lên đoàn tàu chở hàng. Bên trong là máy tính xách tay, ghế mây và những bao cà phê, tất cả đều hướng đến nước Bỉ, cách đó hơn mười nghìn cây số. Hành trình xuyên lục địa này mất khoảng ba tuần, nhanh gấp đôi tàu biển và rẻ hơn nhiều so với máy bay. Tuyến đường băng qua Trung Quốc, Kazakhstan, Nga và Ba Lan, cho thấy các nền kinh tế thế giới đã gắn kết với nhau chặt chẽ đến mức nào. Ở hai biên giới, khổ đường ray thay đổi, nên mọi container đều phải được nhấc sang một đoàn tàu khác, và một sự chậm trễ ở một cửa khẩu có thể làm đình trệ các nhà máy ở một châu lục khác. Với các nhà sản xuất quy mô nhỏ, đoàn tàu đã thay đổi tất cả. Chị Lan điều hành một xưởng đồ gỗ ở Thanh Hóa và trước đây chỉ bán cho các cửa hàng địa phương. Giờ đây những chiếc ghế của chị xuất hiện trong các cửa hàng hàng hiệu ở Antwerp, và quyết định xuất khẩu của chị hoàn toàn do thị trường dẫn dắt. Không phải ai cũng hoan nghênh điều này. Các nhà phê bình cho rằng thương mại quy mô lớn trải một sự đơn điệu nhàm chán lên các con phố mua sắm. Chị Lan đáp lại rằng mỗi chiếc ghế vẫn được đan bằng tay tại làng của chị.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˌtrænskɑːntɪˈnentəl/",
+    "m": "xuyên lục địa"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌɪntɚˈlɪŋkt/",
+    "m": "gắn kết, liên kết với nhau"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌsmɔːl ˈskeɪl/",
+    "m": "quy mô nhỏ"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈbrænd ˌneɪm/",
+    "m": "hàng hiệu, có thương hiệu"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈmɑːrkɪt ˌdrɪvən/",
+    "m": "do thị trường dẫn dắt"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌlɑːrdʒ ˈskeɪl/",
+    "m": "quy mô lớn"
+   },
+   {
+    "p": "n",
+    "i": "/ˈseɪmnəs/",
+    "m": "sự đơn điệu, giống hệt nhau"
+   }
+  ]
  }
 ]

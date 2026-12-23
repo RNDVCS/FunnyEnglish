@@ -398,5 +398,405 @@
   "m": "hệ thống tư pháp hình sự",
   "e": "The criminal justice system should focus more on rehabilitation.",
   "t": "Hệ thống tư pháp hình sự nên chú trọng hơn vào việc cải tạo phạm nhân."
+ },
+ {
+  "w": "unreported",
+  "p": "adj",
+  "i": "/ˌʌnrɪˈpɔːrtɪd/",
+  "m": "không được trình báo",
+  "e": "Many cases of domestic violence go unreported every year.",
+  "t": "Nhiều vụ bạo lực gia đình không được trình báo mỗi năm."
+ },
+ {
+  "w": "jaywalking",
+  "p": "n",
+  "i": "/ˈdʒeɪˌwɔːkɪŋ/",
+  "m": "việc băng qua đường sai luật",
+  "e": "In some cities, jaywalking can result in a heavy fine.",
+  "t": "Ở một số thành phố, băng qua đường sai luật có thể bị phạt nặng."
+ },
+ {
+  "w": "hit-and-run",
+  "p": "n",
+  "i": "/ˌhɪt ən ˈrʌn/",
+  "m": "vụ gây tai nạn rồi bỏ chạy",
+  "e": "Police are still searching for the driver after the hit-and-run.",
+  "t": "Cảnh sát vẫn đang truy tìm tài xế sau vụ gây tai nạn rồi bỏ chạy."
+ },
+ {
+  "w": "stalking",
+  "p": "n",
+  "i": "/ˈstɔːkɪŋ/",
+  "m": "hành vi đeo bám, rình rập",
+  "e": "Online stalking is now treated as a serious offense.",
+  "t": "Đeo bám trên mạng giờ được coi là một hành vi phạm tội nghiêm trọng."
+ },
+ {
+  "w": "handgun",
+  "p": "n",
+  "i": "/ˈhændɡʌn/",
+  "m": "súng ngắn",
+  "e": "Owning a handgun is illegal for most citizens here.",
+  "t": "Sở hữu súng ngắn là bất hợp pháp đối với hầu hết công dân ở đây."
+ },
+ {
+  "w": "cannabis",
+  "p": "n",
+  "i": "/ˈkænəbɪs/",
+  "m": "cần sa",
+  "e": "Several countries have changed their laws on cannabis use.",
+  "t": "Một số quốc gia đã thay đổi luật về việc sử dụng cần sa."
+ },
+ {
+  "w": "plead",
+  "p": "v",
+  "i": "/pliːd/",
+  "m": "nhận (tội), khai trước tòa",
+  "e": "The young man decided to plead guilty to the theft.",
+  "t": "Chàng trai trẻ quyết định nhận tội trộm cắp."
+ },
+ {
+  "w": "execution",
+  "p": "n",
+  "i": "/ˌeksɪˈkjuːʃən/",
+  "m": "sự hành quyết",
+  "e": "Human rights groups strongly oppose public execution.",
+  "t": "Các tổ chức nhân quyền phản đối mạnh mẽ việc hành quyết công khai."
+ },
+ {
+  "w": "crime-fighting",
+  "p": "n",
+  "i": "/ˈkraɪm ˌfaɪtɪŋ/",
+  "m": "công tác phòng chống tội phạm",
+  "e": "New technology has made crime-fighting far more effective.",
+  "t": "Công nghệ mới đã giúp việc phòng chống tội phạm hiệu quả hơn nhiều."
+ },
+ {
+  "w": "temptation",
+  "p": "n",
+  "i": "/tempˈteɪʃən/",
+  "m": "sự cám dỗ",
+  "e": "For hungry teenagers, the temptation to steal can be strong.",
+  "t": "Với những thiếu niên đói khổ, sự cám dỗ trộm cắp có thể rất mạnh."
+ },
+ {
+  "w": "desperation",
+  "p": "n",
+  "i": "/ˌdespəˈreɪʃən/",
+  "m": "sự tuyệt vọng",
+  "e": "Some people turn to crime out of desperation.",
+  "t": "Một số người phạm tội vì tuyệt vọng."
+ },
+ {
+  "w": "ruthless",
+  "p": "adj",
+  "i": "/ˈruːθləs/",
+  "m": "tàn nhẫn, nhẫn tâm",
+  "e": "The gang was known for its ruthless treatment of rivals.",
+  "t": "Băng nhóm này nổi tiếng vì cách đối xử tàn nhẫn với đối thủ."
+ },
+ {
+  "w": "vicious",
+  "p": "adj",
+  "i": "/ˈvɪʃəs/",
+  "m": "hung bạo, dã man",
+  "e": "The victim suffered a vicious attack outside a nightclub.",
+  "t": "Nạn nhân bị tấn công dã man bên ngoài một hộp đêm."
+ },
+ {
+  "w": "brutality",
+  "p": "n",
+  "i": "/bruːˈtæləti/",
+  "m": "sự tàn bạo",
+  "e": "The brutality of the crime shocked the whole community.",
+  "t": "Sự tàn bạo của vụ án đã làm cả cộng đồng bàng hoàng."
+ },
+ {
+  "w": "abuser",
+  "p": "n",
+  "i": "/əˈbjuːzɚ/",
+  "m": "kẻ bạo hành",
+  "e": "Victims often feel too afraid to report their abuser.",
+  "t": "Nạn nhân thường quá sợ hãi để tố cáo kẻ bạo hành mình."
+ },
+ {
+  "w": "traumatized",
+  "p": "adj",
+  "i": "/ˈtrɔːmətaɪzd/",
+  "m": "bị sang chấn tâm lý",
+  "e": "Many burglary victims feel traumatized for months afterward.",
+  "t": "Nhiều nạn nhân bị trộm đột nhập bị sang chấn tâm lý nhiều tháng sau đó."
+ },
+ {
+  "w": "deface",
+  "p": "v",
+  "i": "/dɪˈfeɪs/",
+  "m": "bôi bẩn, làm hỏng bề mặt",
+  "e": "Anyone caught trying to deface public monuments will be fined.",
+  "t": "Bất kỳ ai bị bắt quả tang cố bôi bẩn tượng đài công cộng sẽ bị phạt."
+ },
+ {
+  "w": "mastermind",
+  "p": "n",
+  "i": "/ˈmæstɚmaɪnd/",
+  "m": "kẻ chủ mưu",
+  "e": "Police finally arrested the mastermind behind the bank robbery.",
+  "t": "Cảnh sát cuối cùng đã bắt được kẻ chủ mưu vụ cướp ngân hàng."
+ },
+ {
+  "w": "severity",
+  "p": "n",
+  "i": "/səˈverəti/",
+  "m": "mức độ nghiêm trọng",
+  "e": "Punishments should match the severity of the crime.",
+  "t": "Hình phạt nên tương xứng với mức độ nghiêm trọng của tội ác."
+ },
+ {
+  "w": "wrongdoer",
+  "p": "n",
+  "i": "/ˈrɔːŋˌduːɚ/",
+  "m": "kẻ làm điều sai trái",
+  "e": "Every wrongdoer should take responsibility for their actions.",
+  "t": "Mọi kẻ làm điều sai trái đều phải chịu trách nhiệm về hành động của mình."
+ },
+ {
+  "w": "escapee",
+  "p": "n",
+  "i": "/ɪˌskeɪˈpiː/",
+  "m": "kẻ vượt ngục, kẻ đào tẩu",
+  "e": "The escapee was caught two days later near the border.",
+  "t": "Kẻ đào tẩu bị bắt hai ngày sau đó gần biên giới."
+ },
+ {
+  "w": "avenge",
+  "p": "v",
+  "i": "/əˈvendʒ/",
+  "m": "báo thù cho",
+  "e": "He joined the gang to avenge his brother.",
+  "t": "Anh ta gia nhập băng đảng để báo thù cho anh trai."
+ },
+ {
+  "w": "idleness",
+  "p": "n",
+  "i": "/ˈaɪdəlnəs/",
+  "m": "sự nhàn rỗi, vô công rồi nghề",
+  "e": "Boredom and idleness can lead young people into trouble.",
+  "t": "Sự buồn chán và nhàn rỗi có thể đẩy người trẻ vào rắc rối."
+ },
+ {
+  "w": "hot-headed",
+  "p": "adj",
+  "i": "/ˌhɑːt ˈhedɪd/",
+  "m": "nóng nảy, bốc đồng",
+  "e": "A hot-headed argument outside the bar ended in a fight.",
+  "t": "Một cuộc cãi vã nóng nảy bên ngoài quán bar đã kết thúc bằng ẩu đả."
+ },
+ {
+  "w": "troubled",
+  "p": "adj",
+  "i": "/ˈtrʌbəld/",
+  "m": "có vấn đề, gặp khó khăn",
+  "e": "The program offers support to troubled teenagers.",
+  "t": "Chương trình hỗ trợ những thiếu niên có vấn đề."
+ },
+ {
+  "w": "defiant",
+  "p": "adj",
+  "i": "/dɪˈfaɪənt/",
+  "m": "ngang ngạnh, bất tuân",
+  "e": "The defiant teenager refused to apologize to his victims.",
+  "t": "Cậu thiếu niên ngang ngạnh từ chối xin lỗi các nạn nhân."
+ },
+ {
+  "w": "lax",
+  "p": "adj",
+  "i": "/læks/",
+  "m": "lỏng lẻo",
+  "e": "Lax security made the shop an easy target for thieves.",
+  "t": "An ninh lỏng lẻo khiến cửa hàng trở thành mục tiêu dễ dàng cho kẻ trộm."
+ },
+ {
+  "w": "fatherless",
+  "p": "adj",
+  "i": "/ˈfɑːðɚləs/",
+  "m": "không có cha",
+  "e": "Some studies link fatherless homes with higher youth crime.",
+  "t": "Một số nghiên cứu liên hệ gia đình không có cha với tỷ lệ tội phạm thanh thiếu niên cao hơn."
+ },
+ {
+  "w": "distrust",
+  "p": "n",
+  "i": "/dɪsˈtrʌst/",
+  "m": "sự mất lòng tin",
+  "e": "Police violence has created deep distrust in poorer neighborhoods.",
+  "t": "Bạo lực của cảnh sát đã tạo ra sự mất lòng tin sâu sắc ở các khu dân cư nghèo."
+ },
+ {
+  "w": "vigilant",
+  "p": "adj",
+  "i": "/ˈvɪdʒələnt/",
+  "m": "cảnh giác",
+  "e": "Residents are urged to stay vigilant after a series of burglaries.",
+  "t": "Người dân được khuyến cáo nâng cao cảnh giác sau hàng loạt vụ trộm."
+ },
+ {
+  "w": "trolling",
+  "p": "n",
+  "i": "/ˈtroʊlɪŋ/",
+  "m": "hành vi chọc phá, quấy rối trên mạng",
+  "e": "Online trolling can sometimes cross the line into crime.",
+  "t": "Quấy rối trên mạng đôi khi có thể vượt ranh giới thành tội phạm."
+ },
+ {
+  "w": "smuggled",
+  "p": "adj",
+  "i": "/ˈsmʌɡəld/",
+  "m": "nhập lậu, buôn lậu",
+  "e": "Customs officers found smuggled cigarettes in the truck.",
+  "t": "Nhân viên hải quan tìm thấy thuốc lá nhập lậu trong xe tải."
+ },
+ {
+  "w": "lawfully",
+  "p": "adv",
+  "i": "/ˈlɔːfəli/",
+  "m": "một cách hợp pháp",
+  "e": "Police officers must always act lawfully when making arrests.",
+  "t": "Cảnh sát luôn phải hành động hợp pháp khi bắt giữ."
+ },
+ {
+  "w": "wrongfully",
+  "p": "adv",
+  "i": "/ˈrɔːŋfəli/",
+  "m": "một cách oan sai",
+  "e": "He spent ten years in prison after being wrongfully convicted.",
+  "t": "Anh ấy đã ngồi tù mười năm sau khi bị kết án oan."
+ },
+ {
+  "w": "unanimous",
+  "p": "adj",
+  "i": "/juˈnænəməs/",
+  "m": "nhất trí",
+  "e": "The jury reached a unanimous verdict after three hours.",
+  "t": "Bồi thẩm đoàn đã đi đến phán quyết nhất trí sau ba giờ."
+ },
+ {
+  "w": "drug dealing",
+  "p": "n",
+  "i": "/ˈdrʌɡ ˌdiːlɪŋ/",
+  "m": "việc buôn bán ma túy",
+  "e": "Drug dealing is common in some run-down areas of the city.",
+  "t": "Buôn bán ma túy phổ biến ở một số khu vực xuống cấp của thành phố."
+ },
+ {
+  "w": "gang member",
+  "p": "n",
+  "i": "/ˈɡæŋ ˌmembɚ/",
+  "m": "thành viên băng đảng",
+  "e": "He became a gang member at the age of fourteen.",
+  "t": "Cậu ta trở thành thành viên băng đảng khi mới mười bốn tuổi."
+ },
+ {
+  "w": "crime wave",
+  "p": "n",
+  "i": "/ˈkraɪm ˌweɪv/",
+  "m": "làn sóng tội phạm",
+  "e": "The town experienced a crime wave after the factory closed.",
+  "t": "Thị trấn đã trải qua một làn sóng tội phạm sau khi nhà máy đóng cửa."
+ },
+ {
+  "w": "surveillance camera",
+  "p": "n",
+  "i": "/sɚˈveɪləns ˌkæmrə/",
+  "m": "camera giám sát",
+  "e": "A surveillance camera recorded the thief entering the shop.",
+  "t": "Một camera giám sát đã ghi lại cảnh kẻ trộm vào cửa hàng."
+ },
+ {
+  "w": "police force",
+  "p": "n",
+  "i": "/pəˈliːs ˌfɔːrs/",
+  "m": "lực lượng cảnh sát",
+  "e": "The city plans to expand its police force next year.",
+  "t": "Thành phố dự định mở rộng lực lượng cảnh sát vào năm tới."
+ },
+ {
+  "w": "fear of crime",
+  "p": "n",
+  "i": "/ˌfɪr əv ˈkraɪm/",
+  "m": "nỗi sợ tội phạm",
+  "e": "Fear of crime keeps many elderly people at home after dark.",
+  "t": "Nỗi sợ tội phạm khiến nhiều người cao tuổi ở nhà sau khi trời tối."
+ },
+ {
+  "w": "public safety",
+  "p": "n",
+  "i": "/ˌpʌblɪk ˈseɪfti/",
+  "m": "an toàn công cộng",
+  "e": "The new law aims to improve public safety on the streets.",
+  "t": "Luật mới nhằm cải thiện an toàn công cộng trên đường phố."
+ },
+ {
+  "w": "road rage",
+  "p": "n",
+  "i": "/ˈroʊd ˌreɪdʒ/",
+  "m": "cơn giận dữ khi lái xe",
+  "e": "A minor accident turned into a violent case of road rage.",
+  "t": "Một va chạm nhỏ đã biến thành một vụ nổi giận bạo lực khi lái xe."
+ },
+ {
+  "w": "stolen goods",
+  "p": "n",
+  "i": "/ˌstoʊlən ˈɡʊdz/",
+  "m": "hàng ăn cắp",
+  "e": "Buying stolen goods online is also a crime.",
+  "t": "Mua hàng ăn cắp trên mạng cũng là một tội."
+ },
+ {
+  "w": "armed robbery",
+  "p": "n",
+  "i": "/ˌɑːrmd ˈrɑːbəri/",
+  "m": "vụ cướp có vũ trang",
+  "e": "Two men were jailed for an armed robbery at a gas station.",
+  "t": "Hai người đàn ông bị bỏ tù vì vụ cướp có vũ trang tại một trạm xăng."
+ },
+ {
+  "w": "illegal drugs",
+  "p": "n",
+  "i": "/ɪˌliːɡəl ˈdrʌɡz/",
+  "m": "ma túy bất hợp pháp",
+  "e": "Most prisoners in the study had used illegal drugs.",
+  "t": "Hầu hết tù nhân trong nghiên cứu đã từng sử dụng ma túy bất hợp pháp."
+ },
+ {
+  "w": "life imprisonment",
+  "p": "n",
+  "i": "/ˌlaɪf ɪmˈprɪzənmənt/",
+  "m": "tù chung thân",
+  "e": "The killer was sentenced to life imprisonment.",
+  "t": "Kẻ sát nhân bị kết án tù chung thân."
+ },
+ {
+  "w": "second chance",
+  "p": "n",
+  "i": "/ˌsekənd ˈtʃæns/",
+  "m": "cơ hội thứ hai",
+  "e": "Many believe that young offenders deserve a second chance.",
+  "t": "Nhiều người tin rằng người phạm tội trẻ tuổi xứng đáng có cơ hội thứ hai."
+ },
+ {
+  "w": "domestic abuse",
+  "p": "n",
+  "i": "/dəˌmestɪk əˈbjuːs/",
+  "m": "bạo hành gia đình",
+  "e": "Charities provide safe housing for victims of domestic abuse.",
+  "t": "Các tổ chức từ thiện cung cấp nơi ở an toàn cho nạn nhân bạo hành gia đình."
+ },
+ {
+  "w": "fair trial",
+  "p": "n",
+  "i": "/ˌfer ˈtraɪəl/",
+  "m": "phiên xét xử công bằng",
+  "e": "Every accused person has the right to a fair trial.",
+  "t": "Mọi bị cáo đều có quyền được xét xử công bằng."
  }
 ]

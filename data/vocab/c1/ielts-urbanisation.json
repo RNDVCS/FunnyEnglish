@@ -398,5 +398,413 @@
   "m": "việc giải tỏa khu ổ chuột",
   "e": "Slum clearance programs often fail to provide adequate new housing.",
   "t": "Các chương trình giải tỏa khu ổ chuột thường không cung cấp đủ nhà ở mới phù hợp."
+ },
+ {
+  "w": "depopulate",
+  "p": "v",
+  "i": "/diˈpɑːpjəleɪt/",
+  "m": "làm giảm mạnh dân số một vùng",
+  "e": "Industrial decline threatens to depopulate entire regions of the north.",
+  "t": "Sự suy thoái công nghiệp đe dọa làm giảm mạnh dân số của cả những vùng phía bắc."
+ },
+ {
+  "w": "rehouse",
+  "p": "v",
+  "i": "/ˌriːˈhaʊz/",
+  "m": "bố trí nhà ở mới, tái định cư",
+  "e": "The council promised to rehouse every family from the demolished towers.",
+  "t": "Hội đồng hứa bố trí nhà ở mới cho mọi gia đình từ các tòa tháp bị phá dỡ."
+ },
+ {
+  "w": "mixed-income",
+  "p": "adj",
+  "i": "/ˌmɪkst ˈɪnkʌm/",
+  "m": "đa dạng mức thu nhập",
+  "e": "Planners favor mixed-income neighborhoods so that rich and poor do not live apart.",
+  "t": "Các nhà quy hoạch ưu tiên khu dân cư đa dạng thu nhập để người giàu và người nghèo không sống tách biệt."
+ },
+ {
+  "w": "car-centric",
+  "p": "adj",
+  "i": "/ˌkɑːr ˈsentrɪk/",
+  "m": "lấy ô tô làm trung tâm",
+  "e": "Decades of car-centric planning have left few safe routes for cyclists.",
+  "t": "Nhiều thập kỷ quy hoạch lấy ô tô làm trung tâm khiến người đi xe đạp có rất ít tuyến đường an toàn."
+ },
+ {
+  "w": "megaproject",
+  "p": "n",
+  "i": "/ˈmeɡəˌprɑːdʒekt/",
+  "m": "siêu dự án",
+  "e": "Critics argue the airport megaproject will displace thousands of farmers.",
+  "t": "Những người phản đối cho rằng siêu dự án sân bay sẽ khiến hàng nghìn nông dân mất chỗ ở."
+ },
+ {
+  "w": "overbuilt",
+  "p": "adj",
+  "i": "/ˌoʊvərˈbɪlt/",
+  "m": "bị xây dựng quá mức",
+  "e": "The coastline is so overbuilt that few beaches remain untouched.",
+  "t": "Bờ biển bị xây dựng quá mức đến nỗi hầu như không còn bãi biển nào nguyên sơ."
+ },
+ {
+  "w": "undersupply",
+  "p": "n",
+  "i": "/ˌʌndərsəˈplaɪ/",
+  "m": "sự thiếu hụt nguồn cung",
+  "e": "A chronic undersupply of homes keeps rents painfully high.",
+  "t": "Sự thiếu hụt nhà ở kéo dài khiến giá thuê luôn cao ngất."
+ },
+ {
+  "w": "traffic-choked",
+  "p": "adj",
+  "i": "/ˈtræfɪk ˌtʃoʊkt/",
+  "m": "nghẹt cứng xe cộ",
+  "e": "Commuters crawl along traffic-choked avenues for hours each day.",
+  "t": "Người đi làm nhích từng chút trên những đại lộ nghẹt cứng xe cộ hàng giờ mỗi ngày."
+ },
+ {
+  "w": "post-industrial",
+  "p": "adj",
+  "i": "/ˌpoʊst ɪnˈdʌstriəl/",
+  "m": "hậu công nghiệp",
+  "e": "Many post-industrial towns are struggling to attract new employers.",
+  "t": "Nhiều thị trấn hậu công nghiệp đang vật lộn để thu hút nhà tuyển dụng mới."
+ },
+ {
+  "w": "ridership",
+  "p": "n",
+  "i": "/ˈraɪdərʃɪp/",
+  "m": "lượng hành khách đi phương tiện công cộng",
+  "e": "Bus ridership rose sharply after fares were cut in half.",
+  "t": "Lượng hành khách đi xe buýt tăng mạnh sau khi giá vé giảm một nửa."
+ },
+ {
+  "w": "greenway",
+  "p": "n",
+  "i": "/ˈɡriːnweɪ/",
+  "m": "tuyến đường xanh cho đi bộ, xe đạp",
+  "e": "An old railway line was turned into a greenway for walkers and cyclists.",
+  "t": "Một tuyến đường sắt cũ được biến thành đường xanh cho người đi bộ và đi xe đạp."
+ },
+ {
+  "w": "self-built",
+  "p": "adj",
+  "i": "/ˌself ˈbɪlt/",
+  "m": "tự xây",
+  "e": "Most homes on the hillside are self-built from salvaged materials.",
+  "t": "Hầu hết nhà trên sườn đồi được tự xây từ vật liệu tận dụng."
+ },
+ {
+  "w": "push factor",
+  "p": "n",
+  "i": "/ˈpʊʃ ˌfæktər/",
+  "m": "yếu tố đẩy (trong di cư)",
+  "e": "Rural unemployment is the main push factor driving young people to cities.",
+  "t": "Thất nghiệp ở nông thôn là yếu tố đẩy chính khiến người trẻ lên thành phố."
+ },
+ {
+  "w": "pull factor",
+  "p": "n",
+  "i": "/ˈpʊl ˌfæktər/",
+  "m": "yếu tố kéo (trong di cư)",
+  "e": "Better healthcare is a powerful pull factor for families moving to town.",
+  "t": "Dịch vụ y tế tốt hơn là yếu tố kéo mạnh mẽ đối với các gia đình chuyển lên thị trấn."
+ },
+ {
+  "w": "urban fringe",
+  "p": "n",
+  "i": "/ˌɝːbən ˈfrɪndʒ/",
+  "m": "vùng rìa đô thị",
+  "e": "Cheap land on the urban fringe attracts warehouses and housing estates.",
+  "t": "Đất rẻ ở vùng rìa đô thị thu hút các nhà kho và khu nhà ở."
+ },
+ {
+  "w": "multistory",
+  "p": "adj",
+  "i": "/ˌmʌltiˈstɔːri/",
+  "m": "nhiều tầng",
+  "e": "The old market was replaced by a multistory parking garage.",
+  "t": "Khu chợ cũ đã bị thay bằng một nhà để xe nhiều tầng."
+ },
+ {
+  "w": "mid-rise",
+  "p": "adj",
+  "i": "/ˈmɪd ˌraɪz/",
+  "m": "(nhà) cao tầm trung",
+  "e": "Many planners prefer mid-rise buildings to towering skyscrapers.",
+  "t": "Nhiều nhà quy hoạch thích các tòa nhà cao tầm trung hơn những tòa chọc trời."
+ },
+ {
+  "w": "objector",
+  "p": "n",
+  "i": "/əbˈdʒektər/",
+  "m": "người phản đối",
+  "e": "The planning committee heard from a single objector who feared extra traffic.",
+  "t": "Ủy ban quy hoạch đã nghe ý kiến của một người phản đối lo ngại xe cộ tăng thêm."
+ },
+ {
+  "w": "micro-apartment",
+  "p": "n",
+  "i": "/ˌmaɪkroʊ əˈpɑːrtmənt/",
+  "m": "căn hộ siêu nhỏ",
+  "e": "She pays a fortune for a micro-apartment barely larger than a garage.",
+  "t": "Cô trả rất nhiều tiền cho một căn hộ siêu nhỏ chỉ lớn hơn cái ga ra một chút."
+ },
+ {
+  "w": "age-friendly",
+  "p": "adj",
+  "i": "/ˈeɪdʒ ˌfrendli/",
+  "m": "thân thiện với người cao tuổi",
+  "e": "An age-friendly city provides benches, ramps and frequent buses.",
+  "t": "Một thành phố thân thiện với người cao tuổi có ghế nghỉ, lối dốc và xe buýt thường xuyên."
+ },
+ {
+  "w": "rent-controlled",
+  "p": "adj",
+  "i": "/ˈrent kənˌtroʊld/",
+  "m": "được kiểm soát giá thuê",
+  "e": "She has lived in the same rent-controlled apartment for thirty years.",
+  "t": "Bà đã sống trong cùng một căn hộ được kiểm soát giá thuê suốt ba mươi năm."
+ },
+ {
+  "w": "characterless",
+  "p": "adj",
+  "i": "/ˈkerəktərləs/",
+  "m": "nhạt nhẽo, thiếu bản sắc",
+  "e": "Critics dismiss the new suburbs as bland and characterless.",
+  "t": "Giới phê bình gạt bỏ các vùng ngoại ô mới là nhạt nhẽo và thiếu bản sắc."
+ },
+ {
+  "w": "community-minded",
+  "p": "adj",
+  "i": "/kəˌmjuːnəti ˈmaɪndɪd/",
+  "m": "có tinh thần cộng đồng",
+  "e": "The village owes its revival to a few community-minded residents.",
+  "t": "Ngôi làng hồi sinh nhờ vài cư dân có tinh thần cộng đồng."
+ },
+ {
+  "w": "bikeable",
+  "p": "adj",
+  "i": "/ˈbaɪkəbəl/",
+  "m": "thuận lợi để đạp xe",
+  "e": "Flat, compact cities tend to be the most bikeable.",
+  "t": "Những thành phố bằng phẳng, nhỏ gọn thường thuận lợi nhất để đạp xe."
+ },
+ {
+  "w": "litter-strewn",
+  "p": "adj",
+  "i": "/ˈlɪtər ˌstruːn/",
+  "m": "đầy rác vương vãi",
+  "e": "Volunteers spent the weekend clearing litter-strewn alleys behind the market.",
+  "t": "Các tình nguyện viên dành cả cuối tuần dọn những con hẻm đầy rác sau chợ."
+ },
+ {
+  "w": "refurbishment",
+  "p": "n",
+  "i": "/ˌriːˈfɝːbɪʃmənt/",
+  "m": "sự tân trang, cải tạo",
+  "e": "The refurbishment of the station was finally completed after long delays.",
+  "t": "Việc cải tạo nhà ga cuối cùng đã hoàn thành sau nhiều lần trì hoãn."
+ },
+ {
+  "w": "hawking",
+  "p": "n",
+  "i": "/ˈhɔːkɪŋ/",
+  "m": "việc bán hàng rong",
+  "e": "The city has banned street hawking near the central station.",
+  "t": "Thành phố đã cấm bán hàng rong gần nhà ga trung tâm."
+ },
+ {
+  "w": "city-state",
+  "p": "n",
+  "i": "/ˈsɪti ˌsteɪt/",
+  "m": "thành bang, quốc gia thành phố",
+  "e": "As a crowded city-state, it must build upward rather than outward.",
+  "t": "Là một thành bang đông đúc, nơi này phải xây lên cao thay vì lan rộng ra."
+ },
+ {
+  "w": "land-use",
+  "p": "adj",
+  "i": "/ˈlænd ˌjuːs/",
+  "m": "(thuộc) sử dụng đất",
+  "e": "Strict land-use rules prevent factories from being built near homes.",
+  "t": "Quy định sử dụng đất nghiêm ngặt ngăn việc xây nhà máy gần khu dân cư."
+ },
+ {
+  "w": "no-go",
+  "p": "adj",
+  "i": "/ˌnoʊ ˈɡoʊ/",
+  "m": "(khu vực) nguy hiểm, không ai dám tới",
+  "e": "Some estates had become no-go areas after dark.",
+  "t": "Một số khu nhà đã thành nơi không ai dám tới sau khi trời tối."
+ },
+ {
+  "w": "up-and-coming",
+  "p": "adj",
+  "i": "/ˌʌp ən ˈkʌmɪŋ/",
+  "m": "đang lên, có triển vọng",
+  "e": "Artists moved into the cheap, up-and-coming district by the docks.",
+  "t": "Giới nghệ sĩ chuyển đến khu giá rẻ, đang lên cạnh bến cảng."
+ },
+ {
+  "w": "prefab",
+  "p": "n",
+  "i": "/ˈpriːfæb/",
+  "m": "nhà lắp ghép",
+  "e": "Each displaced family was given a temporary prefab on the edge of town.",
+  "t": "Mỗi gia đình mất nhà được cấp một căn nhà lắp ghép tạm ở rìa thị trấn."
+ },
+ {
+  "w": "light rail",
+  "p": "n",
+  "i": "/ˌlaɪt ˈreɪl/",
+  "m": "đường sắt nhẹ",
+  "e": "The new light rail line has cut journey times across the city.",
+  "t": "Tuyến đường sắt nhẹ mới đã rút ngắn thời gian di chuyển khắp thành phố."
+ },
+ {
+  "w": "transit hub",
+  "p": "n",
+  "i": "/ˈtrænzɪt ˌhʌb/",
+  "m": "đầu mối giao thông",
+  "e": "The station has grown into a busy transit hub for the whole region.",
+  "t": "Nhà ga đã trở thành một đầu mối giao thông nhộn nhịp cho cả vùng."
+ },
+ {
+  "w": "precinct",
+  "p": "n",
+  "i": "/ˈpriːsɪŋkt/",
+  "m": "khu vực riêng (đi bộ, mua sắm)",
+  "e": "The historic shopping precinct is closed to cars on weekends.",
+  "t": "Khu mua sắm lịch sử cấm ô tô vào cuối tuần."
+ },
+ {
+  "w": "locality",
+  "p": "n",
+  "i": "/loʊˈkæləti/",
+  "m": "địa phương, khu vực",
+  "e": "House prices vary enormously from one locality to another.",
+  "t": "Giá nhà chênh lệch rất lớn giữa khu vực này với khu vực khác."
+ },
+ {
+  "w": "upsurge",
+  "p": "n",
+  "i": "/ˈʌpsɝːdʒ/",
+  "m": "sự gia tăng đột biến",
+  "e": "The region has seen an upsurge in migration from the countryside.",
+  "t": "Khu vực đã chứng kiến sự gia tăng đột biến về di cư từ nông thôn."
+ },
+ {
+  "w": "decongest",
+  "p": "v",
+  "i": "/ˌdiːkənˈdʒest/",
+  "m": "giảm ùn tắc, giảm tải",
+  "e": "Moving government offices out of the capital could help decongest it.",
+  "t": "Chuyển các cơ quan chính phủ ra khỏi thủ đô có thể giúp giảm tải cho nơi này."
+ },
+ {
+  "w": "waterworks",
+  "p": "n",
+  "i": "/ˈwɔːtərwɝːks/",
+  "m": "nhà máy nước, hệ thống cấp nước",
+  "e": "The city expanded its waterworks to supply the growing suburbs.",
+  "t": "Thành phố mở rộng hệ thống cấp nước để phục vụ các vùng ngoại ô đang phát triển."
+ },
+ {
+  "w": "wasteland",
+  "p": "n",
+  "i": "/ˈweɪstlænd/",
+  "m": "vùng đất hoang bỏ phế",
+  "e": "The former steelworks site remained an urban wasteland for decades.",
+  "t": "Khu nhà máy thép cũ vẫn là một bãi đất hoang giữa đô thị suốt nhiều thập kỷ."
+ },
+ {
+  "w": "low-rent",
+  "p": "adj",
+  "i": "/ˌloʊ ˈrent/",
+  "m": "giá thuê rẻ",
+  "e": "Students and artists gather in the low-rent districts near the port.",
+  "t": "Sinh viên và nghệ sĩ tụ tập ở những khu giá thuê rẻ gần cảng."
+ },
+ {
+  "w": "condemned",
+  "p": "adj",
+  "i": "/kənˈdemd/",
+  "m": "bị tuyên bố không an toàn để ở",
+  "e": "Dozens of families still live in condemned buildings awaiting demolition.",
+  "t": "Hàng chục gia đình vẫn sống trong những tòa nhà bị tuyên bố không an toàn đang chờ phá dỡ."
+ },
+ {
+  "w": "green corridor",
+  "p": "n",
+  "i": "/ˌɡriːn ˈkɔːrɪdər/",
+  "m": "hành lang xanh",
+  "e": "A green corridor links the city parks and lets wildlife move freely.",
+  "t": "Một hành lang xanh nối các công viên thành phố và giúp động vật hoang dã di chuyển tự do."
+ },
+ {
+  "w": "forced eviction",
+  "p": "n",
+  "i": "/ˌfɔːrst ɪˈvɪkʃən/",
+  "m": "sự cưỡng chế di dời",
+  "e": "Residents protested against the forced eviction of their riverside community.",
+  "t": "Cư dân phản đối việc cưỡng chế di dời cộng đồng ven sông của họ."
+ },
+ {
+  "w": "housing bubble",
+  "p": "n",
+  "i": "/ˈhaʊzɪŋ ˌbʌbəl/",
+  "m": "bong bóng nhà đất",
+  "e": "Economists warn that cheap credit is inflating a housing bubble.",
+  "t": "Các nhà kinh tế cảnh báo tín dụng rẻ đang thổi phồng bong bóng nhà đất."
+ },
+ {
+  "w": "built environment",
+  "p": "n",
+  "i": "/ˌbɪlt ɪnˈvaɪrənmənt/",
+  "m": "môi trường xây dựng nhân tạo",
+  "e": "Architects shape the built environment in which we spend most of our lives.",
+  "t": "Kiến trúc sư định hình môi trường xây dựng nơi chúng ta sống phần lớn cuộc đời."
+ },
+ {
+  "w": "conservation area",
+  "p": "n",
+  "i": "/ˌkɑːnsərˈveɪʃən ˌeriə/",
+  "m": "khu bảo tồn kiến trúc",
+  "e": "New buildings in the conservation area must match the historic streets.",
+  "t": "Các công trình mới trong khu bảo tồn phải hài hòa với những con phố cổ."
+ },
+ {
+  "w": "civic pride",
+  "p": "n",
+  "i": "/ˌsɪvɪk ˈpraɪd/",
+  "m": "niềm tự hào về thành phố mình",
+  "e": "Restoring the old town hall boosted civic pride among residents.",
+  "t": "Việc trùng tu tòa thị chính cũ đã nâng cao niềm tự hào của cư dân về thành phố."
+ },
+ {
+  "w": "urban poor",
+  "p": "n",
+  "i": "/ˌɝːbən ˈpʊr/",
+  "m": "người nghèo đô thị",
+  "e": "Rising food prices hit the urban poor hardest of all.",
+  "t": "Giá lương thực tăng tác động nặng nề nhất đến người nghèo đô thị."
+ },
+ {
+  "w": "rough sleeper",
+  "p": "n",
+  "i": "/ˌrʌf ˈsliːpər/",
+  "m": "người ngủ ngoài đường",
+  "e": "Volunteers offer a hot meal to every rough sleeper in the center.",
+  "t": "Các tình nguyện viên tặng bữa ăn nóng cho mọi người ngủ ngoài đường ở trung tâm."
+ },
+ {
+  "w": "informal economy",
+  "p": "n",
+  "i": "/ɪnˌfɔːrməl ɪˈkɑːnəmi/",
+  "m": "khu vực kinh tế phi chính thức",
+  "e": "Many new arrivals scrape a living in the informal economy.",
+  "t": "Nhiều người mới đến kiếm sống chật vật trong khu vực kinh tế phi chính thức."
  }
 ]

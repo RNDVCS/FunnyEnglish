@@ -385,5 +385,108 @@
     "m": "tốn kém khủng khiếp"
    }
   ]
+ },
+ {
+  "title": "Documentary: The Overnight Queue for a Limited-Run Sneaker",
+  "vi": "Phim tài liệu: Hàng người xếp qua đêm chờ đôi giày phiên bản giới hạn",
+  "type": "documentary",
+  "text": "It is two in the morning on Le Thanh Ton Street, and the queue already snakes past three shopfronts. These people are waiting for a [limited-run] sneaker, just eight hundred pairs, which goes on sale at ten. Some are genuine collectors. Many more, the camera soon reveals, are hired hands. Tuan, a student, admits he is being paid to hold a place for a man who runs a [scalping] operation from his flat. By lunchtime, he says, the shoes will reappear online at four times the price, alongside [gray-market] pairs smuggled in from Bangkok. The brand, for its part, seems untroubled. Every sold-out drop guarantees flawless [sell-through] and a fresh wave of headlines, fuelling the steady [premiumization] of what was once a humble canvas shoe. Economists call this manufactured scarcity. The young woman next to Tuan, clutching a flask of iced coffee, has a blunter verdict. The whole thing is [overhyped], she says, and she will wear her pair once before selling it on. In this queue, a sneaker is less a shoe than a [resalable] asset with laces.",
+  "tr": "Bây giờ là hai giờ sáng trên đường Lê Thánh Tôn, và hàng người đã uốn lượn qua ba mặt tiền cửa hàng. Những người này đang chờ một mẫu giày thể thao sản xuất số lượng giới hạn, chỉ tám trăm đôi, sẽ mở bán lúc mười giờ. Một số là nhà sưu tầm thực thụ. Nhưng như máy quay sớm cho thấy, nhiều người hơn hẳn là người được thuê. Tuấn, một sinh viên, thừa nhận anh được trả tiền để giữ chỗ cho một người đàn ông điều hành đường dây đầu cơ bán lại ngay tại căn hộ của mình. Anh nói đến giờ trưa, những đôi giày này sẽ xuất hiện trở lại trên mạng với giá gấp bốn, bên cạnh những đôi hàng xách tay không chính hãng được tuồn vào từ Bangkok. Về phần mình, thương hiệu có vẻ chẳng bận tâm. Mỗi đợt mở bán cháy hàng đảm bảo tỷ lệ bán ra hoàn hảo và một làn sóng tin tức mới, thúc đẩy quá trình cao cấp hóa đều đặn của thứ từng chỉ là một đôi giày vải bình dân. Các nhà kinh tế gọi đây là sự khan hiếm được dàn dựng. Cô gái trẻ đứng cạnh Tuấn, tay ôm bình cà phê đá, có nhận xét thẳng thừng hơn. Cô nói cả chuyện này được thổi phồng quá mức, và cô sẽ đi đôi giày của mình một lần trước khi bán lại. Trong hàng người này, một đôi giày không hẳn là giày, mà là một món tài sản có thể bán lại, có kèm dây buộc.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˈlɪmɪtɪdˌrʌn/",
+    "m": "sản xuất số lượng giới hạn"
+   },
+   {
+    "p": "n",
+    "i": "/ˈskælpɪŋ/",
+    "m": "việc đầu cơ bán lại hàng hiếm"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈɡreɪˌmɑrkɪt/",
+    "m": "hàng xách tay không chính hãng"
+   },
+   {
+    "p": "n",
+    "i": "/ˈsɛlˌθru/",
+    "m": "tỷ lệ bán ra so với hàng nhập"
+   },
+   {
+    "p": "n",
+    "i": "/ˌprimiəmɪˈzeɪʃən/",
+    "m": "xu hướng cao cấp hóa sản phẩm"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌoʊvərˈhaɪpt/",
+    "m": "được thổi phồng quá mức"
+   },
+   {
+    "p": "adj",
+    "i": "/riˈseɪləbəl/",
+    "m": "có thể bán lại"
+   }
+  ]
+ },
+ {
+  "title": "Phone Call: The Piano That Went to the Wrong District",
+  "vi": "Cuộc gọi: Cây đàn piano bị giao nhầm quận",
+  "type": "phone",
+  "sp": [
+   {
+    "n": "Phong",
+    "g": "m"
+   },
+   {
+    "n": "Harriet",
+    "g": "f"
+   }
+  ],
+  "text": "A: Good morning, Southern Star Freight, Phong speaking. B: Hello. I'm calling about a piano due yesterday. I paid extra for your [white-glove] service, and nobody turned up. A: I'm sorry to hear that. Could you give me the reference on your [waybill]? B: I've just emailed it over. My name's Harriet Lam, and I'm the [consignee]. A: Got it. Ah. I can see what's happened, and I'm afraid it isn't good news. The piano was [misdelivered] to an address in District Seven rather than District Eleven. B: You're joking. Who signed for it? A: A neighbour at the wrong address, apparently. The driver should never have accepted that. We'll collect it this afternoon. B: Sorry, you're breaking up. This afternoon? And who checks it hasn't been damaged? It's a restored instrument from nineteen thirty. A: The crate carries [tamper-evident] seals, so we'll know at once if it's been opened. If there's any damage, our policy is to [indemnify] you in full. B: Including the retuning? A: Including the retuning. I'm also logging you formally as the [complainant], which fast-tracks any claim, and you'll receive a [no-quibble] refund of the delivery charge. B: Well, that's something. Please text me when the van sets off. A: Of course. My sincere apologies.",
+  "tr": "A: Chào buổi sáng, Công ty Vận tải Southern Star, Phong xin nghe. B: Chào anh. Tôi gọi về một cây đàn piano đáng lẽ được giao hôm qua. Tôi đã trả thêm tiền cho dịch vụ giao hàng cao cấp tận tình của bên anh, vậy mà chẳng ai đến cả. A: Tôi rất tiếc khi nghe vậy. Chị có thể đọc cho tôi mã tham chiếu trên phiếu vận chuyển được không? B: Tôi vừa gửi email cho anh rồi. Tôi tên là Harriet Lâm, và tôi là người nhận hàng. A: Tôi thấy rồi. À. Tôi thấy chuyện gì đã xảy ra, và e rằng không phải tin tốt. Cây đàn đã bị giao nhầm đến một địa chỉ ở Quận Bảy thay vì Quận Mười Một. B: Anh đùa à. Ai đã ký nhận nó? A: Hình như là một người hàng xóm ở địa chỉ sai đó. Lẽ ra tài xế không bao giờ được chấp nhận như thế. Chiều nay chúng tôi sẽ đến lấy lại. B: Xin lỗi, tiếng anh bị ngắt quãng. Chiều nay à? Thế ai sẽ kiểm tra xem nó có bị hỏng không? Đó là một cây đàn đã được phục chế từ năm một nghìn chín trăm ba mươi. A: Thùng gỗ có niêm phong lộ dấu nếu bị mở, nên chúng tôi sẽ biết ngay nếu nó đã bị mở ra. Nếu có bất kỳ hư hỏng nào, chính sách của chúng tôi là bồi thường cho chị toàn bộ. B: Kể cả chi phí lên dây lại đàn chứ? A: Kể cả chi phí lên dây lại đàn. Tôi cũng đang ghi nhận chị chính thức là người khiếu nại, điều này giúp xử lý mọi yêu cầu bồi thường nhanh hơn, và chị sẽ được hoàn lại phí giao hàng mà không phiền hà gì. B: Chà, thế cũng đỡ. Làm ơn nhắn tin cho tôi khi xe tải xuất phát nhé. A: Tất nhiên rồi. Tôi thành thật xin lỗi chị.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˌwaɪtˈɡlʌv/",
+    "m": "tận tình, cao cấp (dịch vụ giao)"
+   },
+   {
+    "p": "n",
+    "i": "/ˈweɪˌbɪl/",
+    "m": "phiếu vận chuyển, vận đơn"
+   },
+   {
+    "p": "n",
+    "i": "/ˌkɑnsaɪˈni/",
+    "m": "người nhận hàng"
+   },
+   {
+    "p": "v",
+    "i": "/ˌmɪsdɪˈlɪvərd/",
+    "m": "bị giao nhầm địa chỉ"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈtæmpərɪˌvɛdənt/",
+    "m": "có niêm phong lộ dấu nếu bị mở"
+   },
+   {
+    "p": "v",
+    "i": "/ɪnˈdɛmnəˌfaɪ/",
+    "m": "bồi thường, bảo đảm bồi hoàn"
+   },
+   {
+    "p": "n",
+    "i": "/kəmˈpleɪnənt/",
+    "m": "người khiếu nại"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌnoʊˈkwɪbəl/",
+    "m": "không kỳ kèo, không phiền hà"
+   }
+  ]
  }
 ]

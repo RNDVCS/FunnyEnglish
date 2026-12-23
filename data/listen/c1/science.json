@@ -380,5 +380,113 @@
     "m": "họ hàng, người thân"
    }
   ]
+ },
+ {
+  "title": "A Typhoon in the Wind Tunnel",
+  "vi": "Cơn bão trong hầm gió",
+  "type": "documentary",
+  "text": "Inside a long, roaring tunnel at a university laboratory, a bridge just four meters long is about to face a typhoon. It is a scale model of a bridge planned for the central coast. The engineers switch on the fans, and threads of white smoke stream past, revealing how the air curls around the deck. At first the model barely moves. Then, as the wind speed climbs, the deck begins to [twist] gently from side to side. This is exactly what the team fears. More than eighty years ago, a famous suspension bridge in America tore itself apart in moderate wind because its shape was not [aerodynamic] enough. Every wire has been chosen for its [elasticity], so the model bends and recovers like real steel. Sensors on each tower measure the [torque] as the deck turns, and the team is searching for the point where the structure loses its [equilibrium]. The work is slow and [methodical]. A camera tracks dozens of tiny [reflective] dots, making even the smallest movement [observable]. Tomorrow, they will add a thin fin along the deck and start again.",
+  "tr": "Bên trong một đường hầm dài ầm ầm tiếng gió ở phòng thí nghiệm của một trường đại học, một cây cầu chỉ dài bốn mét sắp phải đối mặt với một cơn bão. Đó là mô hình thu nhỏ của một cây cầu dự kiến xây ở miền Trung. Các kỹ sư bật quạt, và những sợi khói trắng lướt qua, cho thấy không khí cuộn quanh mặt cầu như thế nào. Lúc đầu mô hình hầu như không động đậy. Rồi khi tốc độ gió tăng dần, mặt cầu bắt đầu xoắn nhẹ từ bên này sang bên kia. Đây chính là điều cả nhóm lo ngại. Hơn tám mươi năm trước, một cây cầu treo nổi tiếng ở Mỹ đã tự xé toạc mình trong một cơn gió vừa phải vì hình dáng của nó không đủ khí động học. Từng sợi dây được chọn vì độ đàn hồi, để mô hình uốn cong rồi phục hồi như thép thật. Các cảm biến trên mỗi trụ tháp đo mô-men xoắn khi mặt cầu xoay, và cả nhóm đang tìm điểm mà kết cấu mất trạng thái cân bằng. Công việc chậm rãi và bài bản. Một máy quay theo dõi hàng chục chấm phản quang nhỏ xíu, giúp quan sát được cả chuyển động nhỏ nhất. Ngày mai, họ sẽ gắn thêm một chiếc vây mỏng dọc mặt cầu và làm lại từ đầu.",
+  "g": [
+   {
+    "p": "v",
+    "i": "/twɪst/",
+    "m": "xoắn, vặn"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌeroʊdaɪˈnæmɪk/",
+    "m": "(có tính) khí động học"
+   },
+   {
+    "p": "n",
+    "i": "/ˌiːlæˈstɪsəti/",
+    "m": "tính đàn hồi"
+   },
+   {
+    "p": "n",
+    "i": "/tɔːrk/",
+    "m": "mô-men xoắn"
+   },
+   {
+    "p": "n",
+    "i": "/ˌiːkwəˈlɪbriəm/",
+    "m": "trạng thái cân bằng"
+   },
+   {
+    "p": "adj",
+    "i": "/məˈθɑːdɪkəl/",
+    "m": "có phương pháp, cẩn thận"
+   },
+   {
+    "p": "adj",
+    "i": "/rɪˈflɛktɪv/",
+    "m": "phản quang"
+   },
+   {
+    "p": "adj",
+    "i": "/əbˈzɝːvəbəl/",
+    "m": "quan sát được"
+   }
+  ]
+ },
+ {
+  "title": "The Incubator Alarm at Midnight",
+  "vi": "Chuông báo tủ ấm lúc nửa đêm",
+  "type": "phone",
+  "sp": [
+   {
+    "n": "Linh",
+    "g": "f"
+   },
+   {
+    "n": "Lab Manager",
+    "g": "m"
+   }
+  ],
+  "text": "A: Pavel, hi, it's Linh. Sorry to ring so late. B: That's all right. What's wrong? You sound out of breath. A: The alarm on incubator three just went off. It's reading forty-five degrees, and everything I put in to [incubate] on Monday is in there. B: Okay, don't panic. Are you in the lab? A: I'm ten minutes away. Should I just switch it off? B: Not until you're wearing gloves and a gown. Those plates are full of [microbial] cultures. And check the [reagent] fridge next to it, because it's on the same circuit. A: Right. What do I do with the plates? B: Anything cooked like that goes straight into a [biohazard] bag. Don't try to rescue it. A: But that's three weeks of work! My results were only [preliminary], but they looked so promising. B: I know it hurts. But if the temperature wasn't controlled, the data aren't [reliable] anyway. A: I suppose you're right. Should I tell Ana? She's a [co-author] on the paper. B: Yes, email her tonight. And photograph the display so we can [document] the fault. A: Sorry, you're breaking up. Photograph what? B: The display. I'll meet you there in twenty minutes.",
+  "tr": "A: Pavel, chào anh, em Linh đây. Xin lỗi vì gọi muộn thế này. B: Không sao. Có chuyện gì vậy? Nghe em thở hổn hển. A: Chuông báo của tủ ấm số ba vừa kêu. Nó đang hiển thị bốn mươi lăm độ, mà toàn bộ mẫu em cho vào ủ hôm thứ Hai đều ở trong đó. B: Được rồi, đừng hoảng. Em đang ở phòng thí nghiệm à? A: Em còn cách mười phút nữa. Em có nên tắt nó luôn không? B: Chưa được, đợi đến khi em đeo găng và mặc áo choàng đã. Mấy đĩa đó đầy mẫu cấy vi sinh vật. Và kiểm tra cả tủ lạnh đựng thuốc thử bên cạnh, vì nó dùng chung mạch điện. A: Vâng. Còn mấy đĩa đó em xử lý thế nào? B: Thứ gì bị nung như vậy thì cho thẳng vào túi chất thải nguy hại sinh học. Đừng cố cứu. A: Nhưng đó là công sức ba tuần của em! Kết quả mới chỉ là sơ bộ, nhưng trông rất hứa hẹn. B: Anh biết là đau lòng. Nhưng nếu nhiệt độ không được kiểm soát thì dữ liệu cũng chẳng đáng tin cậy. A: Chắc anh nói đúng. Em có nên báo cho chị Ana không? Chị ấy là đồng tác giả của bài báo. B: Có, tối nay em gửi email cho chị ấy đi. Và chụp ảnh màn hình hiển thị để chúng ta ghi lại sự cố. A: Xin lỗi, tiếng anh bị ngắt quãng. Chụp ảnh cái gì ạ? B: Màn hình hiển thị. Hai mươi phút nữa anh gặp em ở đó.",
+  "g": [
+   {
+    "p": "v",
+    "i": "/ˈɪŋkjəbeɪt/",
+    "m": "ủ (mẫu vi sinh)"
+   },
+   {
+    "p": "adj",
+    "i": "/maɪˈkroʊbiəl/",
+    "m": "(thuộc) vi sinh vật"
+   },
+   {
+    "p": "n",
+    "i": "/riˈeɪdʒənt/",
+    "m": "thuốc thử (hóa học)"
+   },
+   {
+    "p": "n",
+    "i": "/ˈbaɪoʊˌhæzərd/",
+    "m": "mối nguy sinh học"
+   },
+   {
+    "p": "adj",
+    "i": "/prɪˈlɪmɪneri/",
+    "m": "sơ bộ, ban đầu"
+   },
+   {
+    "p": "adj",
+    "i": "/rɪˈlaɪəbəl/",
+    "m": "đáng tin cậy"
+   },
+   {
+    "p": "n",
+    "i": "/ˈkoʊˌɑːθər/",
+    "m": "đồng tác giả"
+   },
+   {
+    "p": "v",
+    "i": "/ˈdɑkjəˌmɛnt/",
+    "m": "ghi lại, lập hồ sơ"
+   }
+  ]
  }
 ]

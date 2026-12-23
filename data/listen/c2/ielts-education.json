@@ -316,5 +316,68 @@
     "m": "triển vọng, đầy hứa hẹn"
    }
   ]
+ },
+ {
+  "title": "Debate: Should Home Education Require a Licence?",
+  "vi": "Tranh luận: Dạy con tại nhà có cần giấy phép không?",
+  "type": "debate",
+  "sp": [
+   {
+    "n": "Tutor",
+    "g": "m"
+   },
+   {
+    "n": "Ngoc Anh",
+    "g": "f"
+   },
+   {
+    "n": "Felix",
+    "g": "m"
+   }
+  ],
+  "text": "A: Today's motion is that home-educating parents should need a state licence. Ngoc Anh, you're proposing it. B: Yes. Most home educators are conscientious, but a minority use it to shield children from any idea they dislike. Without some [curricular] minimum, a child can reach sixteen never having encountered evolution, simply because a parent wished to [proselytize]. C: Yet licensing assumes the state knows what a good education looks like. Plenty of families leave precisely because classrooms have become [ossified], fixated on tests rather than curiosity. The [deschooling] tradition holds that children learn best when directing their own inquiry. B: That's a romantic picture. A genuinely [autodidactic] teenager is rare, and the children most at risk of isolation are exactly the ones nobody inspects. C: But a licence would be [exclusionary] in practice. Working-class parents would drown in paperwork while wealthy ones hire a tutor to tick the boxes. B: Then make the process free and light. I'm not defending state [didacticism], merely a child's right to an [epistemic] toolkit broad enough to disagree with their parents. A: So the real question is who safeguards that right. C: And whether inspection can do so without imposing one model of learning on everyone.",
+  "tr": "A: Kiến nghị hôm nay là phụ huynh tự dạy con tại nhà phải có giấy phép của nhà nước. Ngọc Anh, em là bên đề xuất. B: Vâng. Phần lớn phụ huynh dạy con tại nhà đều rất tận tâm, nhưng một số ít lợi dụng hình thức này để che chắn con khỏi bất kỳ tư tưởng nào họ không ưa. Nếu không có một mức tối thiểu về chương trình học, một đứa trẻ có thể đến mười sáu tuổi mà chưa từng biết đến thuyết tiến hóa, chỉ vì cha mẹ muốn lôi kéo con theo quan điểm của mình. C: Nhưng cấp phép thì mặc định rằng nhà nước biết thế nào là một nền giáo dục tốt. Rất nhiều gia đình rời trường chính vì lớp học đã trở nên xơ cứng, chỉ chăm chăm vào thi cử thay vì sự tò mò. Trường phái xóa bỏ trường học chính quy cho rằng trẻ học tốt nhất khi tự định hướng việc tìm tòi của mình. B: Đó là một bức tranh lãng mạn. Một thiếu niên thực sự tự học được là rất hiếm, và những đứa trẻ có nguy cơ bị cô lập cao nhất lại chính là những em không ai kiểm tra. C: Nhưng trên thực tế giấy phép sẽ mang tính loại trừ. Phụ huynh lao động sẽ ngập trong giấy tờ, còn những gia đình giàu có thì thuê gia sư để đánh dấu cho đủ các mục. B: Vậy thì hãy làm cho thủ tục miễn phí và gọn nhẹ. Em không bênh vực lối giáo huấn của nhà nước, mà chỉ bảo vệ quyền của trẻ được có một bộ công cụ tri thức đủ rộng để có thể bất đồng với cha mẹ mình. A: Vậy câu hỏi thực sự là ai sẽ bảo vệ quyền đó. C: Và liệu việc kiểm tra có làm được điều đó mà không áp đặt một mô hình học tập duy nhất lên tất cả mọi người hay không.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/kəˈrɪkjələr/",
+    "m": "thuộc chương trình học"
+   },
+   {
+    "p": "v",
+    "i": "/ˈprɑːsələtaɪz/",
+    "m": "lôi kéo theo quan điểm, truyền đạo"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈɑːsɪfaɪd/",
+    "m": "xơ cứng, trì trệ"
+   },
+   {
+    "p": "n",
+    "i": "/diːˈskuːlɪŋ/",
+    "m": "chủ trương xóa bỏ trường học chính quy"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌɔːtoʊdaɪˈdæktɪk/",
+    "m": "tự học"
+   },
+   {
+    "p": "adj",
+    "i": "/ɪkˈskluːʒəneri/",
+    "m": "mang tính loại trừ"
+   },
+   {
+    "p": "n",
+    "i": "/daɪˈdæktɪsɪzəm/",
+    "m": "lối giáo huấn, dạy đời"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌepɪˈstiːmɪk/",
+    "m": "thuộc tri thức, nhận thức luận"
+   }
+  ]
  }
 ]

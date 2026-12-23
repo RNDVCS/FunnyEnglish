@@ -502,5 +502,149 @@
   "m": "chuyển lời, chuyển tiếp (tin)",
   "e": "I'll pass on your message to the manager.",
   "t": "Tôi sẽ chuyển lời nhắn của bạn tới quản lý."
+ },
+ {
+  "w": "summary",
+  "p": "n",
+  "i": "/ˈsʌməri/",
+  "m": "bản tóm tắt",
+  "e": "The website gives a short summary of the day's news.",
+  "t": "Trang web đưa ra bản tóm tắt ngắn về tin tức trong ngày."
+ },
+ {
+  "w": "overview",
+  "p": "n",
+  "i": "/ˈoʊvərvjuː/",
+  "m": "cái nhìn tổng quan",
+  "e": "The first chapter gives an overview of the topic.",
+  "t": "Chương đầu tiên đưa ra cái nhìn tổng quan về chủ đề."
+ },
+ {
+  "w": "criticism",
+  "p": "n",
+  "i": "/ˈkrɪtɪsɪzəm/",
+  "m": "sự chỉ trích, phê bình",
+  "e": "The new advert received a lot of criticism online.",
+  "t": "Quảng cáo mới đã nhận nhiều chỉ trích trên mạng."
+ },
+ {
+  "w": "reputation",
+  "p": "n",
+  "i": "/ˌrepjəˈteɪʃən/",
+  "m": "danh tiếng, tiếng tăm",
+  "e": "The newspaper has a reputation for honest reporting.",
+  "t": "Tờ báo nổi tiếng là đưa tin trung thực."
+ },
+ {
+  "w": "response",
+  "p": "n",
+  "i": "/rɪˈspɑːns/",
+  "m": "sự phản hồi, hồi đáp",
+  "e": "The video got a huge response from young viewers.",
+  "t": "Đoạn video nhận được phản hồi rất lớn từ khán giả trẻ."
+ },
+ {
+  "w": "nonsense",
+  "p": "n",
+  "i": "/ˈnɑːnsens/",
+  "m": "điều vô lý, chuyện nhảm nhí",
+  "e": "That story about the singer is complete nonsense.",
+  "t": "Câu chuyện về ca sĩ đó hoàn toàn vô lý."
+ },
+ {
+  "w": "pic",
+  "p": "n",
+  "i": "/pɪk/",
+  "m": "bức ảnh (thân mật)",
+  "e": "She posted a pic of her new puppy.",
+  "t": "Cô ấy đăng một bức ảnh chú cún mới của mình."
+ },
+ {
+  "w": "claim",
+  "p": "v",
+  "i": "/kleɪm/",
+  "m": "tuyên bố, khẳng định",
+  "e": "The magazine claimed that the actor was getting married.",
+  "t": "Tạp chí khẳng định rằng nam diễn viên sắp kết hôn."
+ },
+ {
+  "w": "reporting",
+  "p": "n",
+  "i": "/rɪˈpɔːrtɪŋ/",
+  "m": "việc đưa tin",
+  "e": "Good reporting must be fair and accurate.",
+  "t": "Việc đưa tin tốt phải công bằng và chính xác."
+ },
+ {
+  "w": "long-running",
+  "p": "adj",
+  "i": "/ˌlɔːŋ ˈrʌnɪŋ/",
+  "m": "kéo dài, phát sóng nhiều năm",
+  "e": "My parents still watch that long-running comedy series.",
+  "t": "Bố mẹ tôi vẫn xem bộ phim hài đã phát sóng nhiều năm đó."
+ },
+ {
+  "w": "full-page",
+  "p": "adj",
+  "i": "/ˌfʊl ˈpeɪdʒ/",
+  "m": "chiếm trọn một trang",
+  "e": "The company paid for a full-page advert in the newspaper.",
+  "t": "Công ty đã trả tiền cho một quảng cáo chiếm trọn một trang báo."
+ },
+ {
+  "w": "must-read",
+  "p": "adj",
+  "i": "/ˈmʌst riːd/",
+  "m": "nhất định phải đọc",
+  "e": "This is a must-read article for all parents.",
+  "t": "Đây là bài báo mà mọi phụ huynh nhất định phải đọc."
+ },
+ {
+  "w": "on air",
+  "p": "phr",
+  "i": "/ɑːn ˈer/",
+  "m": "đang phát sóng",
+  "e": "The red light means that we are on air.",
+  "t": "Đèn đỏ có nghĩa là chúng ta đang phát sóng."
+ },
+ {
+  "w": "opinion poll",
+  "p": "n",
+  "i": "/əˈpɪnjən poʊl/",
+  "m": "cuộc thăm dò ý kiến",
+  "e": "An opinion poll showed that most people liked the plan.",
+  "t": "Một cuộc thăm dò ý kiến cho thấy phần lớn mọi người thích kế hoạch này."
+ },
+ {
+  "w": "presence",
+  "p": "n",
+  "i": "/ˈprezəns/",
+  "m": "sự hiện diện",
+  "e": "Every business today needs a strong online presence.",
+  "t": "Ngày nay mọi doanh nghiệp đều cần có sự hiện diện mạnh mẽ trên mạng."
+ },
+ {
+  "w": "well-written",
+  "p": "adj",
+  "i": "/ˌwel ˈrɪtən/",
+  "m": "được viết hay",
+  "e": "It was a well-written article about life in the city.",
+  "t": "Đó là một bài báo được viết hay về cuộc sống ở thành phố."
+ },
+ {
+  "w": "banned",
+  "p": "adj",
+  "i": "/bænd/",
+  "m": "bị cấm",
+  "e": "The banned book was soon sold out everywhere.",
+  "t": "Cuốn sách bị cấm nhanh chóng bán hết khắp nơi."
+ },
+ {
+  "w": "current events",
+  "p": "n",
+  "i": "/ˌkɜːrənt ɪˈvents/",
+  "m": "tin thời sự, sự kiện hiện nay",
+  "e": "Our teacher asks us to read about current events every week.",
+  "t": "Thầy giáo yêu cầu chúng tôi đọc tin thời sự mỗi tuần."
  }
 ]

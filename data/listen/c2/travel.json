@@ -420,5 +420,108 @@
     "m": "tình cờ bắt gặp"
    }
   ]
+ },
+ {
+  "title": "Documentary: Five Days as a Freighter Passenger",
+  "vi": "Phim tài liệu: Năm ngày làm hành khách trên tàu chở hàng",
+  "type": "documentary",
+  "text": "At first light in the port of Hai Phong, a lone traveller with a rucksack climbs the steep [gangplank] of a container ship bound for Singapore. Mira, a retired mapmaker from Lyon, has swapped a short flight for a five-day voyage. A handful of [oceangoing] freighters still sell cabins to the public, and for those willing to forgo wifi and room service, the appeal is hard to articulate yet easy to see. The formalities of [embarkation] take minutes. The ship's [purser], a cheerful officer from Manila, shows her a spartan cabin tucked behind a steel [bulkhead]. Then he leads her up to the bridge, where the [helmsman] is easing the vessel past the breakwater. There is no entertainment programme. Mira reads, watches flying fish skim the swell, and eats with the crew, who are tickled by her endless questions. On the third evening, the ship lies at [anchorage] off the Malaysian coast, waiting for a berth to come free, its deck lights trembling on the black water. Much of the cargo around her is destined for [transshipment] onward to Europe. Mira, by contrast, is going nowhere in particular, and that, she says, is precisely the point.",
+  "tr": "Lúc rạng đông ở cảng Hải Phòng, một du khách đơn độc đeo ba lô leo lên tấm ván dốc bắc lên một con tàu container đi Singapore. Mira, một người vẽ bản đồ đã nghỉ hưu đến từ Lyon, đã đổi một chuyến bay ngắn lấy một hành trình năm ngày trên biển. Vẫn còn một số ít tàu chở hàng đi biển khơi bán khoang cho khách, và với những ai sẵn lòng bỏ qua wifi và dịch vụ phòng, sức hút của nó khó diễn tả thành lời nhưng lại dễ nhìn thấy. Thủ tục lên tàu chỉ mất vài phút. Tiếp viên trưởng của tàu, một sĩ quan vui tính đến từ Manila, chỉ cho bà một khoang ngủ đơn sơ nằm khuất sau một vách ngăn bằng thép. Rồi anh dẫn bà lên buồng lái, nơi người lái tàu đang nhẹ nhàng đưa con tàu vượt qua đê chắn sóng. Không có chương trình giải trí nào cả. Mira đọc sách, ngắm cá chuồn lướt trên những con sóng lừng, và ăn cùng thủy thủ đoàn, những người thấy thích thú trước vô số câu hỏi của bà. Vào buổi tối thứ ba, con tàu nằm ở nơi thả neo ngoài khơi bờ biển Malaysia, chờ một bến trống, những ngọn đèn trên boong run rẩy trên mặt nước đen. Phần lớn hàng hóa quanh bà sẽ được chuyển tải tiếp sang châu Âu. Còn Mira, ngược lại, chẳng đi đâu cụ thể cả, và bà nói, đó chính là ý nghĩa của chuyến đi.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈɡæŋˌplæŋk/",
+    "m": "tấm ván bắc lên tàu"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈoʊʃənˌɡoʊɪŋ/",
+    "m": "đi biển khơi được"
+   },
+   {
+    "p": "n",
+    "i": "/ˌɛmbɑrˈkeɪʃən/",
+    "m": "sự lên tàu"
+   },
+   {
+    "p": "n",
+    "i": "/ˈpɝsər/",
+    "m": "tiếp viên trưởng trên tàu"
+   },
+   {
+    "p": "n",
+    "i": "/ˈbʌlkˌhɛd/",
+    "m": "vách ngăn khoang tàu"
+   },
+   {
+    "p": "n",
+    "i": "/ˈhɛlmzmən/",
+    "m": "người lái tàu"
+   },
+   {
+    "p": "n",
+    "i": "/ˈæŋkərɪdʒ/",
+    "m": "nơi thả neo"
+   },
+   {
+    "p": "n",
+    "i": "/trænsˈʃɪpmənt/",
+    "m": "sự chuyển tải hàng hóa"
+   }
+  ]
+ },
+ {
+  "title": "Debate: Does Voluntourism Do More Harm Than Good?",
+  "vi": "Tranh luận: Du lịch tình nguyện có hại nhiều hơn lợi?",
+  "type": "debate",
+  "sp": [
+   {
+    "n": "Nadia",
+    "g": "f"
+   },
+   {
+    "n": "Tuan",
+    "g": "m"
+   }
+  ],
+  "text": "A: Picture a teenager on a gap year, teaching English in a village school for a fortnight with no training. That, to me, is [voluntourism] in a nutshell. It serves the volunteer far more than the community. B: That [caricature] exists, I won't deny it. But well-run programmes look nothing like it. Ours places qualified nurses for at least six months, and villages set the agenda. A: Granted. Yet the money still flows mainly to agencies, and the community comes to depend on a [touristic] version of poverty that visitors want to photograph. B: Compare that with mass tourism. A cruise ship disgorges thousands of passengers who buy a [curio] or two and leave. Volunteers at least stay, spend locally and build relationships. A: Relationships with children who are abandoned every term. Orphanage tourism has even seen children separated from their families to attract donors. B: Which is why we refuse to work with orphanages. And consider [seasonality]. In the rainy months, when tourists vanish, our volunteers keep homestays afloat. A: Then call it [agritourism] or paid labour, not charity. The problem is the halo. B: Fair point. But scrapping it wouldn't halt the [touristification] of these villages. It would simply hand them to the cruise ships.",
+  "tr": "A: Hãy hình dung một thiếu niên trong năm nghỉ trước khi vào đại học, dạy tiếng Anh ở một trường làng trong hai tuần mà chưa qua đào tạo. Với tôi, đó chính là du lịch tình nguyện nói gọn lại. Nó phục vụ người tình nguyện nhiều hơn hẳn là cộng đồng. B: Hình ảnh cường điệu đó có tồn tại, tôi không phủ nhận. Nhưng những chương trình được điều hành tốt hoàn toàn không giống vậy. Chương trình của chúng tôi cử y tá có trình độ đến làm ít nhất sáu tháng, và các làng tự đặt ra chương trình nghị sự. A: Tôi công nhận. Thế nhưng tiền vẫn chủ yếu chảy về các công ty môi giới, và cộng đồng dần phụ thuộc vào một phiên bản nghèo đói mang tính du lịch mà du khách muốn chụp ảnh. B: Hãy so sánh điều đó với du lịch đại trà. Một con tàu du lịch đổ xuống hàng nghìn hành khách, họ mua một hai món đồ lưu niệm rồi đi. Ít nhất thì người tình nguyện ở lại, chi tiêu tại chỗ và xây dựng các mối quan hệ. A: Những mối quan hệ với những đứa trẻ bị bỏ rơi sau mỗi học kỳ. Du lịch trại trẻ mồ côi thậm chí đã khiến trẻ em bị tách khỏi gia đình để thu hút nhà tài trợ. B: Đó là lý do chúng tôi từ chối hợp tác với các trại trẻ mồ côi. Và hãy xem xét tính thời vụ. Vào những tháng mùa mưa, khi du khách biến mất, những người tình nguyện của chúng tôi giúp các nhà dân nhận khách trụ vững. A: Vậy thì hãy gọi đó là du lịch nông nghiệp hay lao động được trả công, chứ đừng gọi là từ thiện. Vấn đề nằm ở vầng hào quang. B: Ý đó có lý. Nhưng xóa bỏ nó cũng không ngăn được việc du lịch hóa những ngôi làng này. Nó chỉ đơn giản là trao các ngôi làng cho những con tàu du lịch mà thôi.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˌvɑlənˈtʊrɪzəm/",
+    "m": "du lịch kết hợp tình nguyện"
+   },
+   {
+    "p": "n",
+    "i": "/ˈkɛrɪkətʃər/",
+    "m": "hình ảnh cường điệu, biếm họa"
+   },
+   {
+    "p": "adj",
+    "i": "/tʊˈrɪstɪk/",
+    "m": "mang tính du lịch"
+   },
+   {
+    "p": "n",
+    "i": "/ˈkjʊrioʊ/",
+    "m": "đồ lưu niệm lạ, đồ cổ nhỏ"
+   },
+   {
+    "p": "n",
+    "i": "/ˌsizəˈnæləti/",
+    "m": "tính thời vụ"
+   },
+   {
+    "p": "n",
+    "i": "/ˈæɡrɪˌtʊrɪzəm/",
+    "m": "du lịch nông nghiệp"
+   },
+   {
+    "p": "n",
+    "i": "/ˌtʊrɪstɪfɪˈkeɪʃən/",
+    "m": "sự du lịch hóa khu dân cư"
+   }
+  ]
  }
 ]

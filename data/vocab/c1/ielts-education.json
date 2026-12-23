@@ -398,5 +398,397 @@
   "m": "khoảng cách thành tích học tập",
   "e": "Free school meals may help narrow the achievement gap between rich and poor.",
   "t": "Bữa ăn miễn phí ở trường có thể giúp thu hẹp khoảng cách thành tích giữa học sinh giàu và nghèo."
+ },
+ {
+  "w": "invigilate",
+  "p": "v",
+  "i": "/ɪnˈvɪdʒəleɪt/",
+  "m": "coi thi",
+  "e": "Two teachers will invigilate the final examination in the main hall.",
+  "t": "Hai giáo viên sẽ coi kỳ thi cuối kỳ tại hội trường chính."
+ },
+ {
+  "w": "proficient",
+  "p": "adj",
+  "i": "/prəˈfɪʃənt/",
+  "m": "thành thạo",
+  "e": "By graduation, students should be proficient in at least two languages.",
+  "t": "Đến khi tốt nghiệp, sinh viên phải thành thạo ít nhất hai ngôn ngữ."
+ },
+ {
+  "w": "driven",
+  "p": "adj",
+  "i": "/ˈdrɪvən/",
+  "m": "đầy quyết tâm, có chí tiến thủ",
+  "e": "Highly driven students sometimes push themselves to the point of burnout.",
+  "t": "Những học sinh quá quyết tâm đôi khi ép bản thân đến mức kiệt sức."
+ },
+ {
+  "w": "courseware",
+  "p": "n",
+  "i": "/ˈkɔːrswer/",
+  "m": "học liệu điện tử",
+  "e": "The university licenses interactive courseware for its introductory modules.",
+  "t": "Trường đại học mua bản quyền học liệu điện tử tương tác cho các học phần nhập môn."
+ },
+ {
+  "w": "research-based",
+  "p": "adj",
+  "i": "/rɪˈsɝːtʃ beɪst/",
+  "m": "dựa trên nghiên cứu",
+  "e": "Teachers are encouraged to adopt research-based methods of instruction.",
+  "t": "Giáo viên được khuyến khích áp dụng các phương pháp giảng dạy dựa trên nghiên cứu."
+ },
+ {
+  "w": "one-size-fits-all",
+  "p": "adj",
+  "i": "/ˌwʌn saɪz fɪts ˈɔːl/",
+  "m": "rập khuôn, áp dụng đồng loạt",
+  "e": "A one-size-fits-all curriculum ignores the diverse needs of learners.",
+  "t": "Chương trình học rập khuôn bỏ qua nhu cầu đa dạng của người học."
+ },
+ {
+  "w": "doctoral",
+  "p": "adj",
+  "i": "/ˈdɑːktərəl/",
+  "m": "thuộc bậc tiến sĩ",
+  "e": "She is writing her doctoral thesis on early childhood literacy.",
+  "t": "Cô ấy đang viết luận án tiến sĩ về khả năng đọc viết ở trẻ nhỏ."
+ },
+ {
+  "w": "over-educated",
+  "p": "adj",
+  "i": "/ˌoʊvər ˈedʒəkeɪtɪd/",
+  "m": "có học vấn cao hơn mức công việc cần",
+  "e": "Some over-educated graduates end up in jobs that require no degree.",
+  "t": "Một số cử nhân có học vấn cao hơn mức cần thiết rốt cuộc làm những việc không cần bằng cấp."
+ },
+ {
+  "w": "multilingualism",
+  "p": "n",
+  "i": "/ˌmʌltiˈlɪŋɡwəlɪzəm/",
+  "m": "sự đa ngôn ngữ",
+  "e": "Research suggests that multilingualism may delay cognitive decline.",
+  "t": "Nghiên cứu cho thấy khả năng nói nhiều ngôn ngữ có thể làm chậm suy giảm nhận thức."
+ },
+ {
+  "w": "innumeracy",
+  "p": "n",
+  "i": "/ɪˈnuːmərəsi/",
+  "m": "sự yếu kém về tính toán",
+  "e": "Widespread innumeracy makes people vulnerable to misleading statistics.",
+  "t": "Tình trạng yếu kém về tính toán phổ biến khiến người ta dễ bị số liệu sai lệch đánh lừa."
+ },
+ {
+  "w": "recitation",
+  "p": "n",
+  "i": "/ˌresɪˈteɪʃən/",
+  "m": "sự đọc thuộc lòng",
+  "e": "Traditional lessons relied heavily on the recitation of texts.",
+  "t": "Các bài học truyền thống phụ thuộc nhiều vào việc đọc thuộc lòng văn bản."
+ },
+ {
+  "w": "outcome-based",
+  "p": "adj",
+  "i": "/ˈaʊtkʌm beɪst/",
+  "m": "dựa trên kết quả đầu ra",
+  "e": "Outcome-based education defines what students must achieve by the end.",
+  "t": "Giáo dục dựa trên kết quả đầu ra xác định những gì học sinh phải đạt được vào cuối khóa."
+ },
+ {
+  "w": "competency-based",
+  "p": "adj",
+  "i": "/ˈkɑːmpɪtənsi beɪst/",
+  "m": "dựa trên năng lực",
+  "e": "In competency-based programs, learners progress once they master each skill.",
+  "t": "Trong các chương trình dựa trên năng lực, người học tiến lên khi đã thành thạo từng kỹ năng."
+ },
+ {
+  "w": "teacher-centered",
+  "p": "adj",
+  "i": "/ˌtiːtʃər ˈsentərd/",
+  "m": "lấy giáo viên làm trung tâm",
+  "e": "Critics say teacher-centered lessons leave pupils passive and bored.",
+  "t": "Giới phê bình cho rằng các bài học lấy giáo viên làm trung tâm khiến học sinh thụ động và chán nản."
+ },
+ {
+  "w": "individualized",
+  "p": "adj",
+  "i": "/ˌɪndɪˈvɪdʒuəlaɪzd/",
+  "m": "được cá nhân hóa",
+  "e": "Children with special needs often require an individualized learning plan.",
+  "t": "Trẻ có nhu cầu đặc biệt thường cần một kế hoạch học tập được cá nhân hóa."
+ },
+ {
+  "w": "ghostwriting",
+  "p": "n",
+  "i": "/ˈɡoʊstˌraɪtɪŋ/",
+  "m": "việc viết thuê",
+  "e": "Online ghostwriting services allow students to buy entire essays.",
+  "t": "Các dịch vụ viết thuê trực tuyến cho phép sinh viên mua trọn bài luận."
+ },
+ {
+  "w": "educational attainment",
+  "p": "n",
+  "i": "/ˌedʒəˈkeɪʃənəl əˈteɪnmənt/",
+  "m": "trình độ học vấn đạt được",
+  "e": "Educational attainment is closely linked to future income and health.",
+  "t": "Trình độ học vấn có liên hệ chặt chẽ với thu nhập và sức khỏe tương lai."
+ },
+ {
+  "w": "socioeconomic background",
+  "p": "n",
+  "i": "/ˌsoʊsioʊˌekəˈnɑːmɪk ˈbækɡraʊnd/",
+  "m": "hoàn cảnh kinh tế xã hội",
+  "e": "The socioeconomic background of pupils still strongly predicts their grades.",
+  "t": "Hoàn cảnh kinh tế xã hội của học sinh vẫn dự báo mạnh mẽ điểm số của các em."
+ },
+ {
+  "w": "level playing field",
+  "p": "n",
+  "i": "/ˌlevəl ˈpleɪɪŋ fiːld/",
+  "m": "sân chơi bình đẳng",
+  "e": "Free tutoring aims to create a level playing field for poorer students.",
+  "t": "Gia sư miễn phí nhằm tạo sân chơi bình đẳng cho học sinh nghèo."
+ },
+ {
+  "w": "equality of opportunity",
+  "p": "n",
+  "i": "/iˌkwɑːləti əv ˌɑːpərˈtuːnəti/",
+  "m": "sự bình đẳng về cơ hội",
+  "e": "Selective schools are accused of undermining equality of opportunity.",
+  "t": "Các trường tuyển chọn bị cáo buộc làm suy yếu sự bình đẳng về cơ hội."
+ },
+ {
+  "w": "early childhood education",
+  "p": "n",
+  "i": "/ˌɝːli ˈtʃaɪldhʊd ˌedʒəˈkeɪʃən/",
+  "m": "giáo dục mầm non",
+  "e": "Investment in early childhood education yields lasting social benefits.",
+  "t": "Đầu tư vào giáo dục mầm non mang lại lợi ích xã hội lâu dài."
+ },
+ {
+  "w": "emotional intelligence",
+  "p": "n",
+  "i": "/ɪˌmoʊʃənəl ɪnˈtelɪdʒəns/",
+  "m": "trí tuệ cảm xúc",
+  "e": "Schools now try to develop emotional intelligence alongside academic skills.",
+  "t": "Các trường hiện cố gắng phát triển trí tuệ cảm xúc song song với kỹ năng học thuật."
+ },
+ {
+  "w": "student debt",
+  "p": "n",
+  "i": "/ˌstuːdənt ˈdet/",
+  "m": "nợ vay học tập",
+  "e": "Many graduates spend decades paying off their student debt.",
+  "t": "Nhiều cử nhân mất hàng chục năm để trả hết khoản nợ vay học tập."
+ },
+ {
+  "w": "professorship",
+  "p": "n",
+  "i": "/prəˈfesərʃɪp/",
+  "m": "chức danh giáo sư",
+  "e": "After years of research, she was awarded a professorship in linguistics.",
+  "t": "Sau nhiều năm nghiên cứu, bà được phong chức danh giáo sư ngôn ngữ học."
+ },
+ {
+  "w": "self-reliance",
+  "p": "n",
+  "i": "/ˌself rɪˈlaɪəns/",
+  "m": "tính tự lực",
+  "e": "Boarding schools claim to foster self-reliance in young people.",
+  "t": "Các trường nội trú cho rằng họ bồi dưỡng tính tự lực cho người trẻ."
+ },
+ {
+  "w": "tenacity",
+  "p": "n",
+  "i": "/təˈnæsəti/",
+  "m": "sự kiên trì bền bỉ",
+  "e": "Learning a language to a high level demands patience and tenacity.",
+  "t": "Học một ngôn ngữ đến trình độ cao đòi hỏi sự kiên nhẫn và bền bỉ."
+ },
+ {
+  "w": "mediocrity",
+  "p": "n",
+  "i": "/ˌmiːdiˈɑːkrəti/",
+  "m": "sự tầm thường",
+  "e": "Low expectations can trap a school in a culture of mediocrity.",
+  "t": "Kỳ vọng thấp có thể khiến một ngôi trường mắc kẹt trong văn hóa tầm thường."
+ },
+ {
+  "w": "intellect",
+  "p": "n",
+  "i": "/ˈɪntəlekt/",
+  "m": "trí tuệ, trí năng",
+  "e": "A broad curriculum nurtures the intellect as well as practical skills.",
+  "t": "Một chương trình học rộng nuôi dưỡng trí tuệ cũng như kỹ năng thực hành."
+ },
+ {
+  "w": "reinforcement",
+  "p": "n",
+  "i": "/ˌriːɪnˈfɔːrsmənt/",
+  "m": "sự củng cố, sự khích lệ",
+  "e": "Positive reinforcement works better than punishment in the classroom.",
+  "t": "Sự khích lệ tích cực hiệu quả hơn hình phạt trong lớp học."
+ },
+ {
+  "w": "impede",
+  "p": "v",
+  "i": "/ɪmˈpiːd/",
+  "m": "cản trở",
+  "e": "Overcrowded classrooms impede both teaching and learning.",
+  "t": "Lớp học quá đông cản trở cả việc dạy lẫn việc học."
+ },
+ {
+  "w": "overachieve",
+  "p": "v",
+  "i": "/ˌoʊvərəˈtʃiːv/",
+  "m": "đạt thành tích vượt kỳ vọng",
+  "e": "Some pupils feel constant pressure to overachieve at school.",
+  "t": "Một số học sinh luôn cảm thấy áp lực phải đạt thành tích vượt trội ở trường."
+ },
+ {
+  "w": "well-versed",
+  "p": "adj",
+  "i": "/ˌwel ˈvɝːst/",
+  "m": "thông thạo, am hiểu",
+  "e": "Young people are well-versed in technology but weak at reading long texts.",
+  "t": "Giới trẻ thông thạo công nghệ nhưng yếu kém khi đọc văn bản dài."
+ },
+ {
+  "w": "apathetic",
+  "p": "adj",
+  "i": "/ˌæpəˈθetɪk/",
+  "m": "thờ ơ, lãnh đạm",
+  "e": "Apathetic students rarely take part in class discussions.",
+  "t": "Những học sinh thờ ơ hiếm khi tham gia thảo luận trên lớp."
+ },
+ {
+  "w": "compliant",
+  "p": "adj",
+  "i": "/kəmˈplaɪənt/",
+  "m": "ngoan ngoãn, phục tùng",
+  "e": "Some argue that schools reward compliant pupils over creative ones.",
+  "t": "Một số người cho rằng nhà trường khen thưởng học sinh phục tùng hơn học sinh sáng tạo."
+ },
+ {
+  "w": "needs-based",
+  "p": "adj",
+  "i": "/ˈniːdz beɪst/",
+  "m": "dựa trên nhu cầu (tài chính)",
+  "e": "Needs-based grants help low-income students cover their living costs.",
+  "t": "Các khoản trợ cấp dựa trên nhu cầu giúp sinh viên thu nhập thấp trang trải chi phí sinh hoạt."
+ },
+ {
+  "w": "performance-based",
+  "p": "adj",
+  "i": "/pərˈfɔːrməns beɪst/",
+  "m": "dựa trên thành tích",
+  "e": "Performance-based pay for teachers remains a controversial policy.",
+  "t": "Trả lương giáo viên dựa trên thành tích vẫn là một chính sách gây tranh cãi."
+ },
+ {
+  "w": "edtech",
+  "p": "n",
+  "i": "/ˈedtek/",
+  "m": "công nghệ giáo dục",
+  "e": "Edtech companies promise to transform learning, but results are mixed.",
+  "t": "Các công ty công nghệ giáo dục hứa hẹn thay đổi việc học, nhưng kết quả còn lẫn lộn."
+ },
+ {
+  "w": "gamified",
+  "p": "adj",
+  "i": "/ˈɡeɪmɪfaɪd/",
+  "m": "được trò chơi hóa",
+  "e": "Gamified apps make vocabulary practice feel more like play.",
+  "t": "Các ứng dụng được trò chơi hóa khiến việc luyện từ vựng giống như đang chơi."
+ },
+ {
+  "w": "out-of-school",
+  "p": "adj",
+  "i": "/ˌaʊt əv ˈskuːl/",
+  "m": "không được đến trường",
+  "e": "Millions of out-of-school children live in conflict zones.",
+  "t": "Hàng triệu trẻ em không được đến trường đang sống ở các vùng xung đột."
+ },
+ {
+  "w": "multidisciplinary",
+  "p": "adj",
+  "i": "/ˌmʌltiˈdɪsəpləneri/",
+  "m": "đa ngành",
+  "e": "The course takes a multidisciplinary approach to urban problems.",
+  "t": "Khóa học tiếp cận các vấn đề đô thị theo hướng đa ngành."
+ },
+ {
+  "w": "intellectually",
+  "p": "adv",
+  "i": "/ˌɪntəˈlektʃuəli/",
+  "m": "về mặt trí tuệ",
+  "e": "Good teachers challenge students intellectually as well as emotionally.",
+  "t": "Giáo viên giỏi thử thách học sinh cả về mặt trí tuệ lẫn cảm xúc."
+ },
+ {
+  "w": "academic misconduct",
+  "p": "n",
+  "i": "/ˌækəˈdemɪk mɪsˈkɑːndʌkt/",
+  "m": "hành vi sai phạm học thuật",
+  "e": "Submitting purchased essays counts as serious academic misconduct.",
+  "t": "Nộp bài luận mua sẵn bị coi là hành vi sai phạm học thuật nghiêm trọng."
+ },
+ {
+  "w": "constructive feedback",
+  "p": "n",
+  "i": "/kənˌstrʌktɪv ˈfiːdbæk/",
+  "m": "nhận xét mang tính xây dựng",
+  "e": "Constructive feedback shows learners exactly how to improve.",
+  "t": "Nhận xét mang tính xây dựng chỉ cho người học cách cải thiện cụ thể."
+ },
+ {
+  "w": "school choice",
+  "p": "n",
+  "i": "/ˌskuːl ˈtʃɔɪs/",
+  "m": "quyền tự chọn trường",
+  "e": "Supporters of school choice say competition raises standards.",
+  "t": "Những người ủng hộ quyền tự chọn trường cho rằng cạnh tranh giúp nâng cao chất lượng."
+ },
+ {
+  "w": "teacher retention",
+  "p": "n",
+  "i": "/ˌtiːtʃər rɪˈtenʃən/",
+  "m": "việc giữ chân giáo viên",
+  "e": "Low pay and heavy workloads have damaged teacher retention.",
+  "t": "Lương thấp và khối lượng công việc nặng nề đã ảnh hưởng đến việc giữ chân giáo viên."
+ },
+ {
+  "w": "disruptive behavior",
+  "p": "n",
+  "i": "/dɪsˌrʌptɪv bɪˈheɪvjər/",
+  "m": "hành vi gây rối",
+  "e": "Disruptive behavior by a few pupils can ruin a lesson for everyone.",
+  "t": "Hành vi gây rối của vài học sinh có thể phá hỏng buổi học của cả lớp."
+ },
+ {
+  "w": "pupil-teacher ratio",
+  "p": "n",
+  "i": "/ˌpjuːpəl ˈtiːtʃər ˌreɪʃioʊ/",
+  "m": "tỷ lệ học sinh trên giáo viên",
+  "e": "The pupil-teacher ratio in rural areas is often twice the national average.",
+  "t": "Tỷ lệ học sinh trên giáo viên ở nông thôn thường gấp đôi mức trung bình cả nước."
+ },
+ {
+  "w": "lag behind",
+  "p": "v",
+  "i": "/ˌlæɡ bɪˈhaɪnd/",
+  "m": "tụt hậu, tụt lại phía sau",
+  "e": "Boys continue to lag behind girls in reading at every age.",
+  "t": "Học sinh nam tiếp tục tụt lại sau học sinh nữ về khả năng đọc ở mọi lứa tuổi."
+ },
+ {
+  "w": "catchment area",
+  "p": "n",
+  "i": "/ˈkætʃmənt ˌeriə/",
+  "m": "khu vực tuyển sinh",
+  "e": "House prices soar within the catchment area of top schools.",
+  "t": "Giá nhà tăng vọt trong khu vực tuyển sinh của các trường hàng đầu."
  }
 ]

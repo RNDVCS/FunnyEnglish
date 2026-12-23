@@ -307,5 +307,49 @@
     "m": "nhật ký"
    }
   ]
+ },
+ {
+  "title": "A Thousand Trays a Day in a Hospital Kitchen",
+  "vi": "Một nghìn khay cơm mỗi ngày trong bếp bệnh viện",
+  "type": "documentary",
+  "text": "At four in the morning, the kitchen of a large hospital in Hue is already full of steam. By noon, its twenty cooks will have prepared more than a thousand meals, and hardly any two trays are the same. A patient with diabetes cannot have [high-sugar] desserts, while someone recovering from surgery needs [nutrient-rich] food to heal. Each tray therefore carries a coloured card. The head cook, Thao, remembers when hospital food meant plain rice soup for everyone. Today the menu is treated as part of the treatment. Studies show that poorly fed patients recover more slowly, and their [hospitalization] can last several days longer. Good food may even [prolong] the lives of elderly patients. Many patients feel [fatigued] and have little appetite, so meals must be small, soft and [nourishing]. Every afternoon, a dietitian visits the wards to judge the [effectiveness] of each menu by checking what has been left uneaten. Thao likes to call her kitchen a pharmacy without pills.",
+  "tr": "Lúc bốn giờ sáng, gian bếp của một bệnh viện lớn ở Huế đã nghi ngút hơi nước. Đến trưa, hai mươi đầu bếp ở đây sẽ chuẩn bị hơn một nghìn suất ăn, và hầu như không có hai khay nào giống nhau. Một bệnh nhân tiểu đường không thể ăn món tráng miệng nhiều đường, trong khi người đang hồi phục sau phẫu thuật cần thức ăn giàu dinh dưỡng để vết thương lành lại. Vì vậy, mỗi khay đều kèm một tấm thẻ màu. Bếp trưởng Thảo còn nhớ thời đồ ăn bệnh viện chỉ là cháo trắng cho tất cả mọi người. Ngày nay, thực đơn được coi là một phần của việc điều trị. Các nghiên cứu cho thấy bệnh nhân ăn uống kém hồi phục chậm hơn, và thời gian nằm viện của họ có thể kéo dài thêm vài ngày. Thức ăn tốt thậm chí có thể kéo dài tuổi thọ của các bệnh nhân cao tuổi. Nhiều bệnh nhân cảm thấy mệt mỏi và ăn không ngon miệng, nên các bữa ăn phải ít, mềm và bổ dưỡng. Mỗi buổi chiều, một chuyên gia dinh dưỡng đi các khoa phòng để đánh giá hiệu quả của từng thực đơn bằng cách xem những gì bệnh nhân còn bỏ lại. Chị Thảo thích gọi gian bếp của mình là một hiệu thuốc không cần viên thuốc.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˌhaɪ ˈʃʊɡɚ/",
+    "m": "nhiều đường"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌnuːtriənt ˈrɪtʃ/",
+    "m": "giàu dinh dưỡng"
+   },
+   {
+    "p": "n",
+    "i": "/ˌhɑːspɪtələˈzeɪʃən/",
+    "m": "việc nằm viện"
+   },
+   {
+    "p": "v",
+    "i": "/prəˈlɔːŋ/",
+    "m": "kéo dài"
+   },
+   {
+    "p": "adj",
+    "i": "/fəˈtiːɡd/",
+    "m": "mệt mỏi"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈnɝːɪʃɪŋ/",
+    "m": "bổ dưỡng"
+   },
+   {
+    "p": "n",
+    "i": "/ɪˈfektɪvnəs/",
+    "m": "hiệu quả"
+   }
+  ]
  }
 ]

@@ -414,5 +414,245 @@
   "m": "lấy mẫu (khi sinh văn bản)",
   "e": "Random sampling makes each answer slightly different from the last.",
   "t": "Lấy mẫu ngẫu nhiên khiến mỗi câu trả lời hơi khác câu trước."
+ },
+ {
+  "w": "encoder-decoder",
+  "p": "adj",
+  "i": "/ɪnˈkoʊdɚ diˈkoʊdɚ/",
+  "m": "mã hóa và giải mã (kiến trúc)",
+  "e": "An encoder-decoder design suits translation, where input and output differ.",
+  "t": "Thiết kế mã hóa và giải mã phù hợp với dịch thuật, nơi đầu vào và đầu ra khác nhau."
+ },
+ {
+  "w": "abstractive",
+  "p": "adj",
+  "i": "/æbˈstræktɪv/",
+  "m": "diễn giải lại (kiểu tóm tắt)",
+  "e": "An abstractive summary uses new words instead of copying whole sentences.",
+  "t": "Bản tóm tắt diễn giải dùng từ ngữ mới thay vì sao chép nguyên câu."
+ },
+ {
+  "w": "exemplar",
+  "p": "n",
+  "i": "/ɪɡˈzæmplɚ/",
+  "m": "ví dụ mẫu (trong câu lệnh)",
+  "e": "Each exemplar in the prompt shows the format we expect.",
+  "t": "Mỗi ví dụ mẫu trong câu lệnh thể hiện định dạng mà chúng ta mong muốn."
+ },
+ {
+  "w": "rater",
+  "p": "n",
+  "i": "/ˈreɪtɚ/",
+  "m": "người chấm điểm, người đánh giá",
+  "e": "Each rater compared two answers and picked the more helpful one.",
+  "t": "Mỗi người đánh giá so sánh hai câu trả lời và chọn câu hữu ích hơn."
+ },
+ {
+  "w": "cross-lingual",
+  "p": "adj",
+  "i": "/ˌkrɔs ˈlɪŋɡwəl/",
+  "m": "xuyên ngôn ngữ",
+  "e": "Cross-lingual transfer lets a model learn Thai from mostly English data.",
+  "t": "Chuyển giao xuyên ngôn ngữ giúp mô hình học tiếng Thái từ dữ liệu phần lớn là tiếng Anh."
+ },
+ {
+  "w": "lexical",
+  "p": "adj",
+  "i": "/ˈlɛksɪkəl/",
+  "m": "thuộc từ vựng, theo mặt chữ",
+  "e": "Lexical search matches exact words, while semantic search matches meaning.",
+  "t": "Tìm kiếm theo mặt chữ khớp đúng từ ngữ, còn tìm kiếm ngữ nghĩa khớp theo ý nghĩa."
+ },
+ {
+  "w": "syntactic",
+  "p": "adj",
+  "i": "/sɪnˈtæktɪk/",
+  "m": "thuộc cú pháp",
+  "e": "The model rarely makes syntactic errors, but its facts can be wrong.",
+  "t": "Mô hình hiếm khi mắc lỗi cú pháp, nhưng các dữ kiện của nó có thể sai."
+ },
+ {
+  "w": "parser",
+  "p": "n",
+  "i": "/ˈpɑrsɚ/",
+  "m": "bộ phân tích cú pháp",
+  "e": "A parser breaks each sentence into its grammatical parts.",
+  "t": "Bộ phân tích cú pháp tách mỗi câu thành các thành phần ngữ pháp."
+ },
+ {
+  "w": "lemmatization",
+  "p": "n",
+  "i": "/ˌlɛmətəˈzeɪʃən/",
+  "m": "đưa từ về dạng gốc (lemma)",
+  "e": "Lemmatization reduces words such as running and ran to one dictionary form.",
+  "t": "Việc đưa về dạng gốc rút gọn các từ như running và ran về một dạng trong từ điển."
+ },
+ {
+  "w": "n-gram",
+  "p": "n",
+  "i": "/ˈɛn ˌɡræm/",
+  "m": "chuỗi n từ liên tiếp (n-gram)",
+  "e": "An n-gram model predicts the next word from the few words before it.",
+  "t": "Mô hình n-gram dự đoán từ tiếp theo dựa trên vài từ đứng trước nó."
+ },
+ {
+  "w": "disambiguation",
+  "p": "n",
+  "i": "/ˌdɪsæmˌbɪɡjuˈeɪʃən/",
+  "m": "khử nhập nhằng (nghĩa của từ)",
+  "e": "Disambiguation decides whether bank means the side of a river or a lender.",
+  "t": "Khử nhập nhằng quyết định bank nghĩa là bờ sông hay nơi cho vay tiền."
+ },
+ {
+  "w": "coreference",
+  "p": "n",
+  "i": "/koʊˈrɛfərəns/",
+  "m": "đồng tham chiếu",
+  "e": "Coreference links the pronoun she to the doctor mentioned earlier.",
+  "t": "Đồng tham chiếu liên kết đại từ cô ấy với vị bác sĩ được nhắc đến trước đó."
+ },
+ {
+  "w": "out-of-vocabulary",
+  "p": "adj",
+  "i": "/ˌaʊt əv voʊˈkæbjəˌlɛri/",
+  "m": "nằm ngoài bộ từ vựng",
+  "e": "With subword tokens, out-of-vocabulary words are rarely a problem.",
+  "t": "Với các token từ con, những từ nằm ngoài bộ từ vựng hiếm khi là vấn đề."
+ },
+ {
+  "w": "super-resolution",
+  "p": "n",
+  "i": "/ˌsupɚ ˌrɛzəˈluʃən/",
+  "m": "siêu phân giải (làm nét ảnh)",
+  "e": "Super-resolution turned the blurry old photo into a sharp picture.",
+  "t": "Kỹ thuật siêu phân giải đã biến tấm ảnh cũ mờ thành một bức ảnh sắc nét."
+ },
+ {
+  "w": "back-translation",
+  "p": "n",
+  "i": "/ˈbæk trænzˌleɪʃən/",
+  "m": "dịch ngược (để tạo thêm dữ liệu)",
+  "e": "Back-translation creates extra training pairs by translating sentences there and back.",
+  "t": "Dịch ngược tạo thêm các cặp huấn luyện bằng cách dịch câu sang ngôn ngữ khác rồi dịch lại."
+ },
+ {
+  "w": "sampling temperature",
+  "p": "n",
+  "i": "/ˈsæmplɪŋ ˈtɛmpɚətʃɚ/",
+  "m": "nhiệt độ lấy mẫu",
+  "e": "A higher sampling temperature makes the replies more varied and surprising.",
+  "t": "Nhiệt độ lấy mẫu cao hơn khiến các câu trả lời đa dạng và bất ngờ hơn."
+ },
+ {
+  "w": "top-k sampling",
+  "p": "n",
+  "i": "/ˈtɑp ˌkeɪ ˈsæmplɪŋ/",
+  "m": "lấy mẫu top-k",
+  "e": "Top-k sampling picks the next token from only the most likely few.",
+  "t": "Lấy mẫu top-k chọn token tiếp theo chỉ trong số ít token có khả năng cao nhất."
+ },
+ {
+  "w": "stop sequence",
+  "p": "n",
+  "i": "/ˈstɑp ˌsikwəns/",
+  "m": "chuỗi dừng",
+  "e": "Generation ends as soon as the model writes the stop sequence.",
+  "t": "Quá trình sinh văn bản kết thúc ngay khi mô hình viết ra chuỗi dừng."
+ },
+ {
+  "w": "causal language model",
+  "p": "n",
+  "i": "/ˈkɔzəl ˈlæŋɡwɪdʒ ˈmɑdəl/",
+  "m": "mô hình ngôn ngữ nhân quả",
+  "e": "A causal language model only looks at the words that came before.",
+  "t": "Mô hình ngôn ngữ nhân quả chỉ nhìn vào những từ đứng trước."
+ },
+ {
+  "w": "embedding model",
+  "p": "n",
+  "i": "/ɪmˈbɛdɪŋ ˌmɑdəl/",
+  "m": "mô hình nhúng",
+  "e": "The embedding model turns every document into a list of numbers.",
+  "t": "Mô hình nhúng biến mỗi tài liệu thành một dãy số."
+ },
+ {
+  "w": "semantic search",
+  "p": "n",
+  "i": "/sɪˈmæntɪk ˈsɝtʃ/",
+  "m": "tìm kiếm ngữ nghĩa",
+  "e": "Semantic search found the right article even without matching keywords.",
+  "t": "Tìm kiếm ngữ nghĩa đã tìm ra đúng bài viết dù không khớp từ khóa nào."
+ },
+ {
+  "w": "knowledge graph",
+  "p": "n",
+  "i": "/ˈnɑlɪdʒ ˌɡræf/",
+  "m": "đồ thị tri thức",
+  "e": "A knowledge graph links people, places and events through labeled relations.",
+  "t": "Đồ thị tri thức liên kết con người, địa điểm và sự kiện qua các quan hệ được gán nhãn."
+ },
+ {
+  "w": "code generation",
+  "p": "n",
+  "i": "/ˈkoʊd ˌdʒɛnəˈreɪʃən/",
+  "m": "sinh mã tự động",
+  "e": "Code generation tools now write much of the routine boilerplate.",
+  "t": "Các công cụ sinh mã giờ đây viết phần lớn đoạn mã khuôn mẫu thường ngày."
+ },
+ {
+  "w": "named entity recognition",
+  "p": "n",
+  "i": "/ˈneɪmd ˈɛntəti ˌrɛkəɡˈnɪʃən/",
+  "m": "nhận dạng thực thể có tên",
+  "e": "Named entity recognition picks out names of people, cities and companies.",
+  "t": "Nhận dạng thực thể có tên tìm ra tên người, thành phố và công ty."
+ },
+ {
+  "w": "structured output",
+  "p": "n",
+  "i": "/ˈstrʌktʃɚd ˈaʊtˌpʊt/",
+  "m": "đầu ra có cấu trúc",
+  "e": "Structured output lets other programs read the answer without errors.",
+  "t": "Đầu ra có cấu trúc giúp các chương trình khác đọc câu trả lời mà không lỗi."
+ },
+ {
+  "w": "negative prompt",
+  "p": "n",
+  "i": "/ˈnɛɡətɪv ˈprɑmpt/",
+  "m": "câu lệnh phủ định (điều cần tránh)",
+  "e": "A negative prompt tells the image model what to leave out.",
+  "t": "Câu lệnh phủ định cho mô hình tạo ảnh biết cần bỏ đi những gì."
+ },
+ {
+  "w": "prompt chaining",
+  "p": "n",
+  "i": "/ˈprɑmpt ˌtʃeɪnɪŋ/",
+  "m": "nối chuỗi câu lệnh",
+  "e": "Prompt chaining feeds the output of one step into the next prompt.",
+  "t": "Nối chuỗi câu lệnh đưa đầu ra của bước này vào câu lệnh tiếp theo."
+ },
+ {
+  "w": "reasoning model",
+  "p": "n",
+  "i": "/ˈrizənɪŋ ˌmɑdəl/",
+  "m": "mô hình suy luận",
+  "e": "A reasoning model spends extra time thinking before it answers.",
+  "t": "Mô hình suy luận dành thêm thời gian suy nghĩ trước khi trả lời."
+ },
+ {
+  "w": "low-resource language",
+  "p": "n",
+  "i": "/ˌloʊ ˈrisɔrs ˈlæŋɡwɪdʒ/",
+  "m": "ngôn ngữ ít tài nguyên",
+  "e": "Translation quality drops sharply for a low-resource language with little text online.",
+  "t": "Chất lượng dịch giảm mạnh với một ngôn ngữ ít tài nguyên có rất ít văn bản trên mạng."
+ },
+ {
+  "w": "bag of words",
+  "p": "n",
+  "i": "/ˈbæɡ əv ˈwɝdz/",
+  "m": "túi từ (bỏ qua trật tự từ)",
+  "e": "A bag of words model ignores word order completely.",
+  "t": "Mô hình túi từ hoàn toàn bỏ qua trật tự của các từ."
  }
 ]

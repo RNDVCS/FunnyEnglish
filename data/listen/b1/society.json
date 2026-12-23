@@ -390,5 +390,59 @@
     "m": "sự cố gắng"
    }
   ]
+ },
+ {
+  "title": "Should Every Street Have a Community Fridge?",
+  "vi": "Mỗi khu phố có nên có một tủ lạnh cộng đồng?",
+  "type": "debate",
+  "sp": [
+   {
+    "n": "Ngoc",
+    "g": "f"
+   },
+   {
+    "n": "Sam",
+    "g": "m"
+   }
+  ],
+  "text": "A: Today's question is whether every street should have a community fridge, where anyone can leave or take free food. I'm for it. Too many families live in [poverty], while shops throw away good food every night. B: I agree that waste is a problem, but what about health? Who checks that the food is still safe to eat? A: Each fridge has a team of [volunteers]. They clean it every day and remove anything old. B: But what if some people take too much? A: That happens sometimes, but it isn't a big [concern]. Most people only take what they need. A fridge also raises [awareness] about food waste. B: Even so, a [charity] food bank is better, because it can check who needs help most. A: But a food bank has forms and opening hours. A fridge is open all day, and nobody has to feel [ashamed]. B: Fair point. Maybe our [community] needs both.",
+  "tr": "A: Câu hỏi hôm nay là mỗi con phố có nên có một chiếc tủ lạnh cộng đồng, nơi bất kỳ ai cũng có thể để lại hoặc lấy đồ ăn miễn phí hay không. Tôi ủng hộ. Có quá nhiều gia đình sống trong nghèo đói, trong khi các cửa hàng vứt bỏ đồ ăn còn tốt mỗi tối. B: Tôi đồng ý lãng phí là một vấn đề, nhưng còn sức khỏe thì sao? Ai kiểm tra xem đồ ăn còn an toàn để ăn không? A: Mỗi tủ lạnh có một nhóm tình nguyện viên. Họ lau dọn hằng ngày và bỏ đi mọi thứ đã cũ. B: Nhưng nếu có người lấy quá nhiều thì sao? A: Chuyện đó thỉnh thoảng có xảy ra, nhưng không phải là mối lo lớn. Phần lớn mọi người chỉ lấy những gì họ cần. Tủ lạnh còn giúp nâng cao nhận thức về lãng phí thực phẩm. B: Dù vậy, một ngân hàng thực phẩm từ thiện vẫn tốt hơn, vì nó có thể kiểm tra xem ai cần giúp đỡ nhất. A: Nhưng ngân hàng thực phẩm thì có giấy tờ và giờ mở cửa. Tủ lạnh thì mở cả ngày, và không ai phải cảm thấy xấu hổ. B: Ý hay đấy. Có lẽ cộng đồng của chúng ta cần cả hai.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈpɑvərti/",
+    "m": "sự nghèo đói"
+   },
+   {
+    "p": "n",
+    "i": "/ˌvɑlənˈtɪrz/",
+    "m": "tình nguyện viên"
+   },
+   {
+    "p": "n",
+    "i": "/kənˈsɝn/",
+    "m": "mối lo ngại"
+   },
+   {
+    "p": "n",
+    "i": "/əˈwɛrnəs/",
+    "m": "nhận thức"
+   },
+   {
+    "p": "n",
+    "i": "/ˈtʃærəti/",
+    "m": "từ thiện"
+   },
+   {
+    "p": "adj",
+    "i": "/əˈʃeɪmd/",
+    "m": "xấu hổ"
+   },
+   {
+    "p": "n",
+    "i": "/kəˈmjunəti/",
+    "m": "cộng đồng"
+   }
+  ]
  }
 ]

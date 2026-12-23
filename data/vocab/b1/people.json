@@ -766,5 +766,205 @@
   "m": "cứ tiếp tục",
   "e": "If you keep on trying, you will succeed.",
   "t": "Nếu bạn cứ tiếp tục cố gắng, bạn sẽ thành công."
+ },
+ {
+  "w": "adorable",
+  "p": "adj",
+  "i": "/əˈdɔːrəbəl/",
+  "m": "đáng yêu, dễ thương",
+  "e": "Her baby daughter is absolutely adorable.",
+  "t": "Cô con gái nhỏ của chị ấy thật đáng yêu."
+ },
+ {
+  "w": "warm-hearted",
+  "p": "adj",
+  "i": "/ˌwɔːrm ˈhɑːrtɪd/",
+  "m": "tốt bụng, nhân hậu",
+  "e": "My grandmother is a warm-hearted woman who helps everyone.",
+  "t": "Bà tôi là một người phụ nữ nhân hậu, luôn giúp đỡ mọi người."
+ },
+ {
+  "w": "light-hearted",
+  "p": "adj",
+  "i": "/ˌlaɪt ˈhɑːrtɪd/",
+  "m": "vui vẻ, nhẹ nhàng",
+  "e": "We had a light-hearted chat about our school days.",
+  "t": "Chúng tôi đã có một cuộc trò chuyện vui vẻ về thời đi học."
+ },
+ {
+  "w": "fun-loving",
+  "p": "adj",
+  "i": "/ˈfʌn ˌlʌvɪŋ/",
+  "m": "ham vui, yêu đời",
+  "e": "Tom is a fun-loving guy who enjoys parties.",
+  "t": "Tom là một chàng trai yêu đời, thích tiệc tùng."
+ },
+ {
+  "w": "broken-hearted",
+  "p": "adj",
+  "i": "/ˌbroʊkən ˈhɑːrtɪd/",
+  "m": "đau khổ, tan nát cõi lòng",
+  "e": "She was broken-hearted when her boyfriend left her.",
+  "t": "Cô ấy đau khổ tột cùng khi bạn trai rời bỏ cô."
+ },
+ {
+  "w": "chatty",
+  "p": "adj",
+  "i": "/ˈtʃæti/",
+  "m": "hay chuyện, thích nói chuyện",
+  "e": "Our new neighbor is very chatty and friendly.",
+  "t": "Người hàng xóm mới của chúng tôi rất hay chuyện và thân thiện."
+ },
+ {
+  "w": "likeable",
+  "p": "adj",
+  "i": "/ˈlaɪkəbəl/",
+  "m": "dễ mến",
+  "e": "He is a likeable boy, so he has many friends.",
+  "t": "Cậu ấy là một cậu bé dễ mến nên có nhiều bạn."
+ },
+ {
+  "w": "hurtful",
+  "p": "adj",
+  "i": "/ˈhɜːrtfəl/",
+  "m": "gây tổn thương (lời nói, việc làm)",
+  "e": "His hurtful words made her cry.",
+  "t": "Những lời nói gây tổn thương của anh ấy khiến cô ấy khóc."
+ },
+ {
+  "w": "shyness",
+  "p": "n",
+  "i": "/ˈʃaɪnəs/",
+  "m": "sự nhút nhát, rụt rè",
+  "e": "Her shyness makes it hard for her to make friends.",
+  "t": "Tính nhút nhát khiến cô ấy khó kết bạn."
+ },
+ {
+  "w": "patience",
+  "p": "n",
+  "i": "/ˈpeɪʃəns/",
+  "m": "sự kiên nhẫn",
+  "e": "You need a lot of patience to work with young children.",
+  "t": "Bạn cần rất nhiều kiên nhẫn để làm việc với trẻ nhỏ."
+ },
+ {
+  "w": "laughter",
+  "p": "n",
+  "i": "/ˈlæftər/",
+  "m": "tiếng cười",
+  "e": "The room was full of laughter during the party.",
+  "t": "Căn phòng tràn ngập tiếng cười trong suốt bữa tiệc."
+ },
+ {
+  "w": "anger",
+  "p": "n",
+  "i": "/ˈæŋɡər/",
+  "m": "sự tức giận, cơn giận",
+  "e": "He couldn't hide his anger when he heard the news.",
+  "t": "Anh ấy không giấu nổi cơn giận khi nghe tin."
+ },
+ {
+  "w": "joy",
+  "p": "n",
+  "i": "/dʒɔɪ/",
+  "m": "niềm vui, sự vui sướng",
+  "e": "The children jumped with joy when they saw the snow.",
+  "t": "Bọn trẻ nhảy cẫng lên vì vui sướng khi thấy tuyết."
+ },
+ {
+  "w": "retired",
+  "p": "adj",
+  "i": "/rɪˈtaɪərd/",
+  "m": "đã nghỉ hưu",
+  "e": "My retired parents spend a lot of time gardening.",
+  "t": "Bố mẹ tôi đã nghỉ hưu, dành nhiều thời gian làm vườn."
+ },
+ {
+  "w": "politely",
+  "p": "adv",
+  "i": "/pəˈlaɪtli/",
+  "m": "một cách lịch sự",
+  "e": "She politely asked the man to stop smoking.",
+  "t": "Cô ấy lịch sự đề nghị người đàn ông ngừng hút thuốc."
+ },
+ {
+  "w": "nervously",
+  "p": "adv",
+  "i": "/ˈnɜːrvəsli/",
+  "m": "một cách lo lắng, bồn chồn",
+  "e": "He smiled nervously before his first date.",
+  "t": "Anh ấy mỉm cười bồn chồn trước buổi hẹn đầu tiên."
+ },
+ {
+  "w": "flatmate",
+  "p": "n",
+  "i": "/ˈflætmeɪt/",
+  "m": "bạn ở chung căn hộ",
+  "e": "My flatmate and I take turns cooking dinner.",
+  "t": "Tôi và bạn ở chung căn hộ thay phiên nhau nấu bữa tối."
+ },
+ {
+  "w": "get to know",
+  "p": "phr",
+  "i": "/ɡet tə ˈnoʊ/",
+  "m": "làm quen, tìm hiểu (ai)",
+  "e": "It takes time to get to know new people.",
+  "t": "Cần có thời gian để làm quen với người mới."
+ },
+ {
+  "w": "cheer up",
+  "p": "phr",
+  "i": "/ˌtʃɪr ˈʌp/",
+  "m": "vui lên, làm cho vui lên",
+  "e": "A funny film always helps me cheer up.",
+  "t": "Một bộ phim hài luôn giúp tôi vui lên."
+ },
+ {
+  "w": "calm down",
+  "p": "phr",
+  "i": "/ˌkɑːm ˈdaʊn/",
+  "m": "bình tĩnh lại",
+  "e": "Please calm down and tell me what happened.",
+  "t": "Hãy bình tĩnh lại và kể cho tôi chuyện gì đã xảy ra."
+ },
+ {
+  "w": "make fun of",
+  "p": "phr",
+  "i": "/meɪk ˈfʌn əv/",
+  "m": "chế giễu, trêu chọc",
+  "e": "It's not kind to make fun of other people.",
+  "t": "Chế giễu người khác là không tử tế."
+ },
+ {
+  "w": "lose touch",
+  "p": "phr",
+  "i": "/luːz ˈtʌtʃ/",
+  "m": "mất liên lạc",
+  "e": "Many people lose touch with old friends after school.",
+  "t": "Nhiều người mất liên lạc với bạn cũ sau khi ra trường."
+ },
+ {
+  "w": "get engaged",
+  "p": "phr",
+  "i": "/ɡet ɪnˈɡeɪdʒd/",
+  "m": "đính hôn",
+  "e": "They plan to get engaged next summer.",
+  "t": "Họ dự định đính hôn vào mùa hè tới."
+ },
+ {
+  "w": "get divorced",
+  "p": "phr",
+  "i": "/ɡet dɪˈvɔːrst/",
+  "m": "ly hôn",
+  "e": "His parents decided to get divorced last year.",
+  "t": "Bố mẹ anh ấy đã quyết định ly hôn năm ngoái."
+ },
+ {
+  "w": "old age",
+  "p": "n",
+  "i": "/ˌoʊld ˈeɪdʒ/",
+  "m": "tuổi già",
+  "e": "My grandfather stayed healthy and active into old age.",
+  "t": "Ông tôi vẫn khỏe mạnh và năng động đến tuổi già."
  }
 ]

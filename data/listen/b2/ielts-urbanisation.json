@@ -302,5 +302,54 @@
     "m": "tư cách hội viên"
    }
   ]
+ },
+ {
+  "title": "The Mountain Town That Gives Away Houses",
+  "vi": "Thị trấn miền núi tặng nhà miễn phí",
+  "type": "documentary",
+  "text": "The main street of this mountain town in central Japan is quiet, even at midday. Half the shops are [boarded-up], and the primary school has just twelve pupils. Like many rural places, the town is [shrinking], as young people move to Tokyo and Osaka for [better-paid] jobs. Its population has fallen by a third in twenty years, and the [dwindling] number of residents is mostly elderly. This film looks at an unusual solution. The council offers empty houses to young families for almost nothing, on one condition: they must stay for at least ten years. One newcomer is Aiko, a designer who left a cramped [big-city] apartment with her husband and two children. Aiko works online, so she does not need to be [well-connected] by train. She admits that [small-town] life has its challenges. The nearest hospital is forty minutes away, and some neighbours were suspicious at first. Still, eleven families have arrived so far, and the council hopes the town will soon feel [desirable] again.",
+  "tr": "Con phố chính của thị trấn miền núi ở miền trung Nhật Bản này vắng lặng, ngay cả vào giữa trưa. Một nửa số cửa hàng đã bị đóng ván bịt kín, và trường tiểu học chỉ còn mười hai học sinh. Giống như nhiều vùng nông thôn khác, thị trấn đang teo tóp dần, khi người trẻ chuyển đến Tokyo và Osaka để tìm những công việc lương cao hơn. Dân số ở đây đã giảm một phần ba trong hai mươi năm, và số cư dân ngày càng ít ỏi phần lớn là người cao tuổi. Bộ phim này tìm hiểu một giải pháp khác thường. Chính quyền thị trấn tặng những ngôi nhà bỏ trống cho các gia đình trẻ gần như miễn phí, với một điều kiện: họ phải ở lại ít nhất mười năm. Một trong những người mới đến là Aiko, một nhà thiết kế đã cùng chồng và hai con rời bỏ căn hộ chật chội ở thành phố lớn. Aiko làm việc trực tuyến, nên chị không cần nơi ở thuận tiện đi tàu. Chị thừa nhận cuộc sống ở thị trấn nhỏ cũng có những thử thách. Bệnh viện gần nhất cách bốn mươi phút, và một số hàng xóm ban đầu tỏ ra nghi ngại. Dù vậy, đến nay đã có mười một gia đình chuyển đến, và chính quyền hy vọng thị trấn sẽ sớm lại trở thành nơi đáng sống.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˌbɔːrdɪd ˈʌp/",
+    "m": "bị đóng ván bịt kín"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈʃrɪŋkɪŋ/",
+    "m": "teo tóp dần, thu hẹp"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌbetər ˈpeɪd/",
+    "m": "lương cao hơn"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈdwɪndlɪŋ/",
+    "m": "ngày càng ít ỏi"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌbɪɡ ˈsɪti/",
+    "m": "thuộc thành phố lớn"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌwel kəˈnektɪd/",
+    "m": "có giao thông thuận tiện"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌsmɔːl ˈtaʊn/",
+    "m": "thuộc thị trấn nhỏ"
+   },
+   {
+    "p": "adj",
+    "i": "/dɪˈzaɪərəbəl/",
+    "m": "đáng sống, đáng mong muốn"
+   }
+  ]
  }
 ]

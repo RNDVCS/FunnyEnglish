@@ -470,5 +470,493 @@
   "m": "hoàn toàn không, không hề",
   "e": "The problem is by no means solved.",
   "t": "Vấn đề hoàn toàn chưa được giải quyết."
+ },
+ {
+  "w": "undoubtedly",
+  "p": "adv",
+  "i": "/ʌnˈdaʊtɪdli/",
+  "m": "chắc chắn, không còn nghi ngờ gì",
+  "e": "She is undoubtedly the best player on the team.",
+  "t": "Cô ấy chắc chắn là cầu thủ giỏi nhất đội."
+ },
+ {
+  "w": "potentially",
+  "p": "adv",
+  "i": "/pəˈtɛnʃəli/",
+  "m": "có khả năng, tiềm tàng",
+  "e": "This mistake could potentially cost the company millions.",
+  "t": "Sai lầm này có khả năng khiến công ty thiệt hại hàng triệu."
+ },
+ {
+  "w": "precisely",
+  "p": "adv",
+  "i": "/prɪˈsaɪsli/",
+  "m": "chính xác, đúng là",
+  "e": "That is precisely why we need more time.",
+  "t": "Đó chính xác là lý do chúng ta cần thêm thời gian."
+ },
+ {
+  "w": "effectively",
+  "p": "adv",
+  "i": "/ɪˈfɛktɪvli/",
+  "m": "trên thực tế, coi như là",
+  "e": "The new rule effectively bans cars from the city center.",
+  "t": "Quy định mới trên thực tế cấm ô tô vào trung tâm thành phố."
+ },
+ {
+  "w": "steadily",
+  "p": "adv",
+  "i": "/ˈstɛdəli/",
+  "m": "đều đặn, đều đều",
+  "e": "The number of students has risen steadily since last year.",
+  "t": "Số học sinh đã tăng đều đặn kể từ năm ngoái."
+ },
+ {
+  "w": "dramatically",
+  "p": "adv",
+  "i": "/drəˈmætɪkli/",
+  "m": "mạnh mẽ, đáng kể (thay đổi lớn)",
+  "e": "Prices have fallen dramatically over the past month.",
+  "t": "Giá cả đã giảm mạnh trong tháng vừa qua."
+ },
+ {
+  "w": "seldom",
+  "p": "adv",
+  "i": "/ˈsɛldəm/",
+  "m": "hiếm khi",
+  "e": "He seldom speaks about his time in the army.",
+  "t": "Anh ấy hiếm khi nói về quãng thời gian trong quân ngũ."
+ },
+ {
+  "w": "additionally",
+  "p": "adv",
+  "i": "/əˈdɪʃənəli/",
+  "m": "ngoài ra, thêm vào đó",
+  "e": "Additionally, the hotel offers free breakfast to all guests.",
+  "t": "Ngoài ra, khách sạn còn phục vụ bữa sáng miễn phí cho mọi khách."
+ },
+ {
+  "w": "similarly",
+  "p": "adv",
+  "i": "/ˈsɪmələrli/",
+  "m": "tương tự, cũng vậy",
+  "e": "Similarly, older workers also need training in new skills.",
+  "t": "Tương tự, người lao động lớn tuổi cũng cần được đào tạo kỹ năng mới."
+ },
+ {
+  "w": "ideally",
+  "p": "adv",
+  "i": "/aɪˈdiːəli/",
+  "m": "lý tưởng nhất là",
+  "e": "Ideally, you should sleep for at least seven hours.",
+  "t": "Lý tưởng nhất là bạn nên ngủ ít nhất bảy tiếng."
+ },
+ {
+  "w": "necessarily",
+  "p": "adv",
+  "i": "/ˌnɛsəˈsɛrəli/",
+  "m": "nhất thiết, tất yếu",
+  "e": "Expensive products are not necessarily better than cheap ones.",
+  "t": "Sản phẩm đắt tiền không nhất thiết tốt hơn sản phẩm rẻ."
+ },
+ {
+  "w": "technically",
+  "p": "adv",
+  "i": "/ˈtɛknɪkli/",
+  "m": "xét theo quy định, đúng ra thì",
+  "e": "Technically, the shop is closed, but the owner let us in.",
+  "t": "Đúng ra thì cửa hàng đã đóng cửa, nhưng chủ tiệm vẫn cho chúng tôi vào."
+ },
+ {
+  "w": "practically",
+  "p": "adv",
+  "i": "/ˈpræktɪkli/",
+  "m": "gần như, hầu như",
+  "e": "The stadium was practically empty when the match began.",
+  "t": "Sân vận động gần như trống trơn khi trận đấu bắt đầu."
+ },
+ {
+  "w": "widely",
+  "p": "adv",
+  "i": "/ˈwaɪdli/",
+  "m": "rộng rãi",
+  "e": "This method is now widely used in schools.",
+  "t": "Phương pháp này hiện được sử dụng rộng rãi trong các trường học."
+ },
+ {
+  "w": "namely",
+  "p": "adv",
+  "i": "/ˈneɪmli/",
+  "m": "cụ thể là, đó là",
+  "e": "Only one thing really matters to him, namely money.",
+  "t": "Chỉ có một điều thực sự quan trọng với anh ta, đó là tiền."
+ },
+ {
+  "w": "conclude",
+  "p": "v",
+  "i": "/kənˈkluːd/",
+  "m": "kết luận",
+  "e": "The report concluded that the plan was too expensive.",
+  "t": "Bản báo cáo kết luận rằng kế hoạch quá tốn kém."
+ },
+ {
+  "w": "demonstrate",
+  "p": "v",
+  "i": "/ˈdɛmənstreɪt/",
+  "m": "chứng minh, cho thấy",
+  "e": "The study demonstrates a clear link between sleep and mood.",
+  "t": "Nghiên cứu cho thấy mối liên hệ rõ ràng giữa giấc ngủ và tâm trạng."
+ },
+ {
+  "w": "determine",
+  "p": "v",
+  "i": "/dɪˈtɝːmɪn/",
+  "m": "xác định; quyết định",
+  "e": "Tests will determine the cause of the fire.",
+  "t": "Các cuộc kiểm tra sẽ xác định nguyên nhân vụ cháy."
+ },
+ {
+  "w": "distinguish",
+  "p": "v",
+  "i": "/dɪˈstɪŋɡwɪʃ/",
+  "m": "phân biệt",
+  "e": "Young children cannot always distinguish fact from fiction.",
+  "t": "Trẻ nhỏ không phải lúc nào cũng phân biệt được sự thật với hư cấu."
+ },
+ {
+  "w": "emerge",
+  "p": "v",
+  "i": "/ɪˈmɝːdʒ/",
+  "m": "nổi lên, lộ ra",
+  "e": "New details emerged after the police interviewed the witnesses.",
+  "t": "Những chi tiết mới lộ ra sau khi cảnh sát thẩm vấn các nhân chứng."
+ },
+ {
+  "w": "enable",
+  "p": "v",
+  "i": "/ɪˈneɪbəl/",
+  "m": "giúp (ai) có thể, tạo điều kiện",
+  "e": "The scholarship enabled her to study abroad.",
+  "t": "Học bổng đã giúp cô ấy có thể đi du học."
+ },
+ {
+  "w": "establish",
+  "p": "v",
+  "i": "/ɪˈstæblɪʃ/",
+  "m": "thành lập, thiết lập",
+  "e": "The school was established more than a century ago.",
+  "t": "Ngôi trường được thành lập cách đây hơn một thế kỷ."
+ },
+ {
+  "w": "obtain",
+  "p": "v",
+  "i": "/əbˈteɪn/",
+  "m": "có được, xin được",
+  "e": "You must obtain permission before taking photos here.",
+  "t": "Bạn phải xin được phép trước khi chụp ảnh ở đây."
+ },
+ {
+  "w": "occur",
+  "p": "v",
+  "i": "/əˈkɝː/",
+  "m": "xảy ra",
+  "e": "Most accidents occur within a few miles of home.",
+  "t": "Phần lớn tai nạn xảy ra trong phạm vi vài dặm quanh nhà."
+ },
+ {
+  "w": "restrict",
+  "p": "v",
+  "i": "/rɪˈstrɪkt/",
+  "m": "hạn chế, giới hạn",
+  "e": "The city restricts parking near the hospital.",
+  "t": "Thành phố hạn chế đỗ xe gần bệnh viện."
+ },
+ {
+  "w": "vary",
+  "p": "v",
+  "i": "/ˈvɛri/",
+  "m": "thay đổi, khác nhau",
+  "e": "Hotel prices vary depending on the season.",
+  "t": "Giá khách sạn thay đổi tùy theo mùa."
+ },
+ {
+  "w": "differ",
+  "p": "v",
+  "i": "/ˈdɪfɚ/",
+  "m": "khác nhau, bất đồng",
+  "e": "Our opinions differ on this important issue.",
+  "t": "Quan điểm của chúng tôi khác nhau về vấn đề quan trọng này."
+ },
+ {
+  "w": "underestimate",
+  "p": "v",
+  "i": "/ˌʌndɚˈɛstɪmeɪt/",
+  "m": "đánh giá thấp",
+  "e": "Never underestimate how long a project will take.",
+  "t": "Đừng bao giờ đánh giá thấp thời gian một dự án sẽ tốn."
+ },
+ {
+  "w": "arise",
+  "p": "v",
+  "i": "/əˈraɪz/",
+  "m": "nảy sinh, phát sinh",
+  "e": "Problems may arise if the instructions are unclear.",
+  "t": "Vấn đề có thể nảy sinh nếu hướng dẫn không rõ ràng."
+ },
+ {
+  "w": "extensive",
+  "p": "adj",
+  "i": "/ɪkˈstɛnsɪv/",
+  "m": "rộng, trên diện rộng, quy mô lớn",
+  "e": "The storm caused extensive damage to the coast.",
+  "t": "Cơn bão gây thiệt hại trên diện rộng cho vùng ven biển."
+ },
+ {
+  "w": "fundamental",
+  "p": "adj",
+  "i": "/ˌfʌndəˈmɛntəl/",
+  "m": "cơ bản, nền tảng",
+  "e": "Free speech is a fundamental right in a democracy.",
+  "t": "Tự do ngôn luận là một quyền cơ bản trong một nền dân chủ."
+ },
+ {
+  "w": "vast",
+  "p": "adj",
+  "i": "/væst/",
+  "m": "rộng lớn, khổng lồ",
+  "e": "The vast majority of people support the new law.",
+  "t": "Đại đa số người dân ủng hộ luật mới."
+ },
+ {
+  "w": "so-called",
+  "p": "adj",
+  "i": "/ˌsoʊˈkɔːld/",
+  "m": "cái gọi là",
+  "e": "The so-called experts were wrong about everything.",
+  "t": "Những cái gọi là chuyên gia đã sai về mọi thứ."
+ },
+ {
+  "w": "numerous",
+  "p": "adj",
+  "i": "/ˈnuːmərəs/",
+  "m": "nhiều, đông đảo",
+  "e": "The singer has won numerous awards for her work.",
+  "t": "Nữ ca sĩ đã giành được nhiều giải thưởng cho các tác phẩm của mình."
+ },
+ {
+  "w": "identical",
+  "p": "adj",
+  "i": "/aɪˈdɛntɪkəl/",
+  "m": "giống hệt nhau",
+  "e": "The two houses look almost identical from the street.",
+  "t": "Hai ngôi nhà trông gần như giống hệt nhau khi nhìn từ ngoài phố."
+ },
+ {
+  "w": "gradual",
+  "p": "adj",
+  "i": "/ˈɡrædʒuəl/",
+  "m": "dần dần, từ từ",
+  "e": "There has been a gradual improvement in her health.",
+  "t": "Sức khỏe của bà ấy đã cải thiện dần dần."
+ },
+ {
+  "w": "ongoing",
+  "p": "adj",
+  "i": "/ˈɑːnˌɡoʊɪŋ/",
+  "m": "đang diễn ra, vẫn tiếp diễn",
+  "e": "The police investigation is still ongoing.",
+  "t": "Cuộc điều tra của cảnh sát vẫn đang diễn ra."
+ },
+ {
+  "w": "latter",
+  "p": "adj",
+  "i": "/ˈlætɚ/",
+  "m": "sau, cuối (trong hai phần, hai thứ)",
+  "e": "He spent the latter part of his career teaching.",
+  "t": "Ông ấy dành giai đoạn sau của sự nghiệp để giảng dạy."
+ },
+ {
+  "w": "vague",
+  "p": "adj",
+  "i": "/veɪɡ/",
+  "m": "mơ hồ, không rõ ràng",
+  "e": "His answer was too vague to be useful.",
+  "t": "Câu trả lời của anh ấy quá mơ hồ nên chẳng có ích gì."
+ },
+ {
+  "w": "concept",
+  "p": "n",
+  "i": "/ˈkɑːnsɛpt/",
+  "m": "khái niệm",
+  "e": "The concept of time is hard to explain to children.",
+  "t": "Khái niệm thời gian rất khó giải thích cho trẻ em."
+ },
+ {
+  "w": "basis",
+  "p": "n",
+  "i": "/ˈbeɪsɪs/",
+  "m": "cơ sở, nền tảng",
+  "e": "Decisions should be made on the basis of evidence.",
+  "t": "Các quyết định nên được đưa ra trên cơ sở bằng chứng."
+ },
+ {
+  "w": "principle",
+  "p": "n",
+  "i": "/ˈprɪnsəpəl/",
+  "m": "nguyên tắc",
+  "e": "She refused the money as a matter of principle.",
+  "t": "Cô ấy từ chối số tiền vì nguyên tắc."
+ },
+ {
+  "w": "context",
+  "p": "n",
+  "i": "/ˈkɑːntɛkst/",
+  "m": "ngữ cảnh, bối cảnh",
+  "e": "You can often guess a word from its context.",
+  "t": "Bạn thường có thể đoán nghĩa của một từ từ ngữ cảnh."
+ },
+ {
+  "w": "alternative",
+  "p": "n",
+  "i": "/ɔːlˈtɝːnətɪv/",
+  "m": "lựa chọn khác, phương án thay thế",
+  "e": "Cycling is a healthy alternative to driving.",
+  "t": "Đi xe đạp là một lựa chọn thay thế lành mạnh cho việc lái xe."
+ },
+ {
+  "w": "limitation",
+  "p": "n",
+  "i": "/ˌlɪmɪˈteɪʃən/",
+  "m": "hạn chế, giới hạn",
+  "e": "Every research method has its own limitations.",
+  "t": "Phương pháp nghiên cứu nào cũng có những hạn chế riêng."
+ },
+ {
+  "w": "exception",
+  "p": "n",
+  "i": "/ɪkˈsɛpʃən/",
+  "m": "ngoại lệ",
+  "e": "Everyone must wear a uniform, and teachers are no exception.",
+  "t": "Mọi người đều phải mặc đồng phục, và giáo viên cũng không phải ngoại lệ."
+ },
+ {
+  "w": "circumstance",
+  "p": "n",
+  "i": "/ˈsɝːkəmstæns/",
+  "m": "hoàn cảnh, tình huống",
+  "e": "Under no circumstances should you open this door.",
+  "t": "Trong bất kỳ hoàn cảnh nào bạn cũng không được mở cánh cửa này."
+ },
+ {
+  "w": "finding",
+  "p": "n",
+  "i": "/ˈfaɪndɪŋ/",
+  "m": "phát hiện, kết quả nghiên cứu",
+  "e": "The findings of the study surprised many scientists.",
+  "t": "Những phát hiện của nghiên cứu khiến nhiều nhà khoa học bất ngờ."
+ },
+ {
+  "w": "in contrast",
+  "p": "phr",
+  "i": "/ɪn ˈkɑːntræst/",
+  "m": "trái lại, ngược lại",
+  "e": "In contrast to his brother, he is very quiet.",
+  "t": "Trái ngược với anh trai, cậu ấy rất ít nói."
+ },
+ {
+  "w": "on the contrary",
+  "p": "phr",
+  "i": "/ɑːn ðə ˈkɑːntrɛri/",
+  "m": "trái lại (bác bỏ ý vừa nêu)",
+  "e": "On the contrary, the results were better than we expected.",
+  "t": "Trái lại, kết quả còn tốt hơn chúng tôi mong đợi."
+ },
+ {
+  "w": "in comparison",
+  "p": "phr",
+  "i": "/ɪn kəmˈpærɪsən/",
+  "m": "so với, khi so sánh",
+  "e": "Our problems seem small in comparison with theirs.",
+  "t": "Các vấn đề của chúng ta có vẻ nhỏ khi so với của họ."
+ },
+ {
+  "w": "in particular",
+  "p": "phr",
+  "i": "/ɪn pɚˈtɪkjəlɚ/",
+  "m": "đặc biệt là",
+  "e": "Young people in particular are affected by rising rents.",
+  "t": "Đặc biệt là người trẻ bị ảnh hưởng bởi giá thuê nhà tăng."
+ },
+ {
+  "w": "above all",
+  "p": "phr",
+  "i": "/əˈbʌv ɔːl/",
+  "m": "trên hết, quan trọng nhất",
+  "e": "Above all, a good teacher must be patient.",
+  "t": "Trên hết, một giáo viên giỏi phải kiên nhẫn."
+ },
+ {
+  "w": "to begin with",
+  "p": "phr",
+  "i": "/tə bɪˈɡɪn wɪð/",
+  "m": "trước hết, ban đầu",
+  "e": "To begin with, we need to agree on a budget.",
+  "t": "Trước hết, chúng ta cần thống nhất về ngân sách."
+ },
+ {
+  "w": "to sum up",
+  "p": "phr",
+  "i": "/tə ˈsʌm ʌp/",
+  "m": "tóm lại",
+  "e": "To sum up, the benefits clearly outweigh the costs.",
+  "t": "Tóm lại, lợi ích rõ ràng lớn hơn chi phí."
+ },
+ {
+  "w": "all in all",
+  "p": "phr",
+  "i": "/ˌɔːl ɪn ˈɔːl/",
+  "m": "nhìn chung, xét tổng thể",
+  "e": "All in all, it was a pleasant evening.",
+  "t": "Nhìn chung, đó là một buổi tối dễ chịu."
+ },
+ {
+  "w": "in practice",
+  "p": "phr",
+  "i": "/ɪn ˈpræktɪs/",
+  "m": "trên thực tế",
+  "e": "The idea sounds simple, but in practice it is very difficult.",
+  "t": "Ý tưởng nghe có vẻ đơn giản, nhưng trên thực tế lại rất khó."
+ },
+ {
+  "w": "even so",
+  "p": "phr",
+  "i": "/ˈiːvən soʊ/",
+  "m": "dù vậy, mặc dù thế",
+  "e": "The hotel was expensive, but even so we enjoyed our stay.",
+  "t": "Khách sạn đắt đỏ, nhưng dù vậy chúng tôi vẫn hài lòng với kỳ nghỉ."
+ },
+ {
+  "w": "not to mention",
+  "p": "phr",
+  "i": "/nɑːt tə ˈmɛnʃən/",
+  "m": "chưa kể đến",
+  "e": "The flat is too small, not to mention very noisy.",
+  "t": "Căn hộ quá nhỏ, chưa kể còn rất ồn ào."
+ },
+ {
+  "w": "more or less",
+  "p": "phr",
+  "i": "/ˌmɔːr ɔːr ˈlɛs/",
+  "m": "gần như, đại khái",
+  "e": "The work is more or less finished now.",
+  "t": "Công việc giờ đã gần như hoàn thành."
+ },
+ {
+  "w": "as a whole",
+  "p": "phr",
+  "i": "/æz ə ˈhoʊl/",
+  "m": "nói chung, như một tổng thể",
+  "e": "The decision will benefit the community as a whole.",
+  "t": "Quyết định này sẽ mang lại lợi ích cho cả cộng đồng nói chung."
  }
 ]

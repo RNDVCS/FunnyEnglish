@@ -405,5 +405,122 @@
     "m": "thỏa hiệp"
    }
   ]
+ },
+ {
+  "title": "A Week Off the Grid in Ha Giang",
+  "vi": "Một tuần sống không điện lưới ở Hà Giang",
+  "type": "vlog",
+  "text": "Hey everyone, welcome back to the channel! This week I'm trying something a bit crazy. I'm staying in a completely [off-grid] cabin in the mountains of Ha Giang, with no connection to the national power network. So where does the electricity come from? Let me show you. Up on the roof there are six panels, so the whole place is [solar-powered]. And behind the cabin there's this little [windmill]. On [gusty] afternoons like today, it spins really fast. On a sunny day the panels produce just over one [kilowatt], which is enough for the lights, my laptop and a tiny fridge. There's also an old [diesel] generator for emergencies, but the owner hates the smell and the noise. The hardest part is the [chill] at night, so the owner used rice straw and clay to [insulate] the walls. Honestly, it works better than I expected. Would I leave the [grid] forever? Probably not. But tell me in the comments if you'd try it!",
+  "tr": "Chào cả nhà, chào mừng mọi người quay lại kênh! Tuần này mình thử một việc hơi điên rồ. Mình đang ở trong một căn nhà gỗ hoàn toàn không nối lưới điện trên núi Hà Giang, không hề kết nối với mạng lưới điện quốc gia. Vậy điện lấy từ đâu ra? Để mình chỉ cho các bạn xem. Trên mái có sáu tấm pin, nên cả căn nhà chạy bằng năng lượng mặt trời. Còn phía sau nhà có chiếc tua-bin gió nhỏ xíu này. Vào những buổi chiều gió giật như hôm nay, nó quay nhanh lắm. Ngày nắng thì các tấm pin tạo ra hơn một ki-lô-oát một chút, đủ cho đèn, máy tính xách tay và một cái tủ lạnh tí hon. Ngoài ra còn có một máy phát điện chạy dầu diesel cũ để dùng khi khẩn cấp, nhưng chủ nhà rất ghét mùi và tiếng ồn của nó. Khó khăn nhất là cái lạnh về đêm, nên chủ nhà đã dùng rơm và đất sét để cách nhiệt cho tường. Thật lòng mà nói, nó hiệu quả hơn mình tưởng. Liệu mình có rời bỏ lưới điện mãi mãi không? Chắc là không. Nhưng hãy bình luận cho mình biết nếu các bạn muốn thử nhé!",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˌɔfˈɡrɪd/",
+    "m": "không nối lưới điện"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌsoʊlərˈpaʊərd/",
+    "m": "chạy bằng năng lượng mặt trời"
+   },
+   {
+    "p": "n",
+    "i": "/ˈwɪndˌmɪl/",
+    "m": "cối xay gió, tua-bin gió nhỏ"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈɡʌsti/",
+    "m": "có gió giật"
+   },
+   {
+    "p": "n",
+    "i": "/ˈkɪləˌwɑt/",
+    "m": "ki-lô-oát (đơn vị công suất)"
+   },
+   {
+    "p": "n",
+    "i": "/ˈdizəl/",
+    "m": "dầu diesel (chạy dầu)"
+   },
+   {
+    "p": "n",
+    "i": "/tʃɪl/",
+    "m": "cái lạnh"
+   },
+   {
+    "p": "v",
+    "i": "/ˈɪnsəˌleɪt/",
+    "m": "cách nhiệt"
+   },
+   {
+    "p": "n",
+    "i": "/ɡrɪd/",
+    "m": "lưới điện"
+   }
+  ]
+ },
+ {
+  "title": "Should the Coal Plant Close Early?",
+  "vi": "Có nên đóng cửa sớm nhà máy nhiệt điện than?",
+  "type": "debate",
+  "sp": [
+   {
+    "n": "Moderator",
+    "g": "m"
+   },
+   {
+    "n": "Lan",
+    "g": "f"
+   },
+   {
+    "n": "Peter",
+    "g": "m"
+   }
+  ],
+  "text": "A: Welcome to Town Hall Debate. Tonight we ask whether our province should close its [coal-fired] power plant ten years early. Lan, you go first. B: Thank you. Anyone who lives near that [smokestack] knows the answer. Every morning there's black [soot] on our windows, and asthma rates here are twice the national average. We could replace that power with [onshore] wind farms on the hills. C: I understand the health worries. I'm not a climate [skeptic], but wind simply isn't [reliable] yet. When the air is still, who keeps the hospitals running? A: Lan, how would you answer that? B: With batteries, and a small [low-emission] gas plant as backup. Several provinces already do this. C: But two thousand people work at the coal plant. Closing it early would destroy this town. B: Not if we retrain them. Wind farms create jobs too, and far healthier ones. C: Maybe, but not here. And think of every [pylon] we'd have to put up across our rice fields. A: Strong points on both sides. Now, questions from the audience.",
+  "tr": "A: Chào mừng quý vị đến với chương trình Tranh luận tại Hội trường. Tối nay chúng ta đặt câu hỏi liệu tỉnh ta có nên đóng cửa nhà máy nhiệt điện chạy than sớm mười năm hay không. Chị Lan, mời chị nói trước. B: Cảm ơn anh. Ai sống gần ống khói nhà máy đó cũng biết câu trả lời. Sáng nào cửa sổ nhà chúng tôi cũng phủ một lớp bồ hóng đen, và tỷ lệ hen suyễn ở đây cao gấp đôi mức trung bình cả nước. Chúng ta có thể thay nguồn điện đó bằng các trang trại điện gió trên đất liền ở vùng đồi. C: Tôi hiểu những lo ngại về sức khỏe. Tôi không phải người hoài nghi về biến đổi khí hậu, nhưng điện gió đơn giản là chưa ổn định. Khi trời lặng gió, ai sẽ giữ cho các bệnh viện hoạt động? A: Chị Lan, chị trả lời thế nào? B: Bằng pin lưu trữ, và một nhà máy khí nhỏ ít phát thải để dự phòng. Nhiều tỉnh đã làm như vậy rồi. C: Nhưng có hai nghìn người làm việc ở nhà máy than. Đóng cửa sớm sẽ hủy hoại thị trấn này. B: Không đâu, nếu chúng ta đào tạo lại họ. Điện gió cũng tạo ra việc làm, mà là những công việc lành mạnh hơn nhiều. C: Có thể, nhưng không phải ở đây. Và hãy nghĩ đến từng cột điện cao thế mà chúng ta sẽ phải dựng khắp ruộng lúa. A: Cả hai bên đều có những lập luận mạnh mẽ. Giờ là phần câu hỏi từ khán giả.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˈkoʊlˌfaɪərd/",
+    "m": "chạy bằng than"
+   },
+   {
+    "p": "n",
+    "i": "/ˈsmoʊkˌstæk/",
+    "m": "ống khói nhà máy"
+   },
+   {
+    "p": "n",
+    "i": "/sʊt/",
+    "m": "bồ hóng, muội than"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈɑnˌʃɔr/",
+    "m": "trên đất liền"
+   },
+   {
+    "p": "n",
+    "i": "/ˈskɛptɪk/",
+    "m": "người hoài nghi"
+   },
+   {
+    "p": "adj",
+    "i": "/rɪˈlaɪəbəl/",
+    "m": "đáng tin cậy, ổn định"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌloʊɪˈmɪʃən/",
+    "m": "ít phát thải"
+   },
+   {
+    "p": "n",
+    "i": "/ˈpaɪˌlɑn/",
+    "m": "cột điện cao thế"
+   }
+  ]
  }
 ]

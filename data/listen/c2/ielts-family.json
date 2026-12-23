@@ -302,5 +302,59 @@
     "m": "áp dụng sang, chuyển giao"
    }
   ]
+ },
+ {
+  "title": "Debate: Should Courts Presume Equal Custody After Divorce?",
+  "vi": "Tranh luận: Tòa có nên mặc định chia đều quyền nuôi con sau ly hôn?",
+  "type": "debate",
+  "sp": [
+   {
+    "n": "Sofia",
+    "g": "f"
+   },
+   {
+    "n": "Hieu",
+    "g": "m"
+   }
+  ],
+  "text": "A: I'd argue that after divorce the law should start from a presumption of equal shared parenting. Children in [binuclear] families fare best when they keep a substantial relationship with both parents, and a default of fifty-fifty stops custody becoming the prize in a bitter [uncoupling]. B: The research is far murkier than that. What predicts a child's wellbeing is the quality of [nurturance] and the level of conflict, not a precise division of nights. A rigid presumption shuttles children between homes to satisfy an abstract notion of fairness between adults. A: But the current system quietly assumes that mothers do the caring while fathers do the [breadwinning]. Willing fathers are routinely sidelined. B: Granted, but equal time can be exploited by a controlling parent. Courts already see children trapped in [enmeshment] with one parent or, worse, pushed into [parentification], looking after a parent who's falling apart. A: Then those are exceptions a judge can make. A presumption isn't a mandate. B: In theory. In practice presumptions harden into rules, and the moment either parent decides to [repartner] and move cities, a fifty-fifty arrangement simply collapses. A: Which is an argument for skilled mediation, not for demoting one parent by default.",
+  "tr": "A: Tôi cho rằng sau ly hôn, pháp luật nên xuất phát từ giả định cha mẹ cùng chia đều việc nuôi dạy con. Trẻ trong những gia đình chia thành hai hộ phát triển tốt nhất khi vẫn giữ được mối quan hệ gắn bó với cả cha lẫn mẹ, và mặc định chia đôi giúp quyền nuôi con không trở thành chiến lợi phẩm trong một cuộc chia tay cay đắng. B: Nghiên cứu mập mờ hơn thế nhiều. Điều dự báo hạnh phúc của trẻ là chất lượng sự nuôi dưỡng về tình cảm và mức độ xung đột, chứ không phải cách chia chính xác từng đêm. Một giả định cứng nhắc sẽ bắt trẻ đi đi về về giữa hai nhà chỉ để thỏa mãn một khái niệm trừu tượng về công bằng giữa người lớn. A: Nhưng hệ thống hiện nay ngầm mặc định rằng mẹ lo chăm con còn cha lo kiếm tiền nuôi gia đình. Những ông bố sẵn lòng chăm con thường xuyên bị gạt sang một bên. B: Tôi đồng ý, nhưng thời gian chia đều có thể bị một phụ huynh thích kiểm soát lợi dụng. Tòa án đã gặp những đứa trẻ mắc kẹt trong sự gắn kết quá mức với một bên cha mẹ, hoặc tệ hơn, bị đẩy vào tình trạng phải đóng vai cha mẹ, chăm sóc chính cha hoặc mẹ đang suy sụp. A: Vậy đó là những ngoại lệ mà thẩm phán có thể đưa ra. Một giả định đâu phải là mệnh lệnh. B: Trên lý thuyết thì vậy. Trên thực tế, giả định dần cứng lại thành quy tắc, và ngay khi một trong hai người quyết định tìm bạn đời mới rồi chuyển đến thành phố khác, thỏa thuận chia đôi sẽ sụp đổ. A: Điều đó chỉ cho thấy cần hòa giải giỏi, chứ không phải mặc định hạ vai trò của một bên cha mẹ.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/baɪˈnuːkliɚ/",
+    "m": "chia thành hai hộ sau ly hôn"
+   },
+   {
+    "p": "n",
+    "i": "/ʌnˈkʌplɪŋ/",
+    "m": "sự chia tay, ly thân"
+   },
+   {
+    "p": "n",
+    "i": "/ˈnɝːtʃərəns/",
+    "m": "sự nuôi dưỡng về tình cảm"
+   },
+   {
+    "p": "n",
+    "i": "/ˈbredˌwɪnɪŋ/",
+    "m": "việc kiếm tiền nuôi gia đình"
+   },
+   {
+    "p": "n",
+    "i": "/ɪnˈmeʃmənt/",
+    "m": "sự gắn kết quá mức, thiếu ranh giới"
+   },
+   {
+    "p": "n",
+    "i": "/pəˌrentɪfɪˈkeɪʃən/",
+    "m": "tình trạng con phải đóng vai cha mẹ"
+   },
+   {
+    "p": "v",
+    "i": "/riːˈpɑːrtnɚ/",
+    "m": "tìm bạn đời mới, tái kết đôi"
+   }
+  ]
  }
 ]

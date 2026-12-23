@@ -302,5 +302,63 @@
     "m": "biện pháp bảo vệ"
    }
   ]
+ },
+ {
+  "title": "Debate: Should Social Media Users Lose Their Anonymity?",
+  "vi": "Tranh luận: Người dùng mạng xã hội có nên mất quyền ẩn danh?",
+  "type": "debate",
+  "sp": [
+   {
+    "n": "Tutor",
+    "g": "f"
+   },
+   {
+    "n": "Rafael",
+    "g": "m"
+   },
+   {
+    "n": "Kim Ngan",
+    "g": "f"
+   }
+  ],
+  "text": "A: The motion is that platforms should verify the real identity of every account holder. Rafael, you're proposing it. B: Anonymity has become the infrastructure of online abuse. One person can run dozens of accounts, each a [sockpuppet] posing as an ordinary citizen, coordinate [brigading] against a journalist and vanish overnight. Verification wouldn't force anyone to post under their real name, merely ensure a court could identify them if they broke the law. C: That sounds reassuring, but the data has to sit somewhere, and a database linking every account to a passport is a gift to hackers and authoritarian governments alike. Those who most need anonymity are survivors of abuse and dissidents. B: They could apply for protected pseudonyms through an independent body. C: Which assumes that body is trustworthy. Besides, plenty of people abuse others cheerfully under their own names. Treating identity checks as the cure is classic [solutionism], a technical fix for a cultural problem. B: A necessary condition, not a cure. A crudely edited [cheapfake] spreads fastest when nobody has to answer for it. A: Kim Ngan, your alternative? C: Enforceable [co-regulation]. Platforms should publish [auditable] data on how they handle harassment, so that their decisions become [contestable] in public.",
+  "tr": "A: Kiến nghị là các nền tảng phải xác minh danh tính thật của mọi chủ tài khoản. Rafael, em là bên đề xuất. B: Ẩn danh đã trở thành hạ tầng của nạn bạo hành trên mạng. Một người có thể điều hành hàng chục tài khoản, mỗi tài khoản là một tài khoản giả đội lốt công dân bình thường, phối hợp tấn công hội đồng một nhà báo rồi biến mất chỉ sau một đêm. Xác minh danh tính không buộc ai phải đăng bài bằng tên thật, mà chỉ bảo đảm tòa án có thể xác định được họ nếu họ phạm luật. C: Nghe thì yên tâm, nhưng dữ liệu phải được lưu ở đâu đó, và một cơ sở dữ liệu gắn mọi tài khoản với một hộ chiếu là món quà cho cả tin tặc lẫn các chính quyền độc đoán. Những người cần ẩn danh nhất là nạn nhân sống sót sau bạo hành và những người bất đồng chính kiến. B: Họ có thể đăng ký bút danh được bảo vệ thông qua một cơ quan độc lập. C: Tức là mặc định cơ quan đó đáng tin. Hơn nữa, rất nhiều người vẫn thản nhiên lăng mạ người khác dưới tên thật của mình. Coi việc kiểm tra danh tính là phương thuốc chữa bệnh là biểu hiện điển hình của chủ nghĩa giải pháp công nghệ, một cách sửa kỹ thuật cho một vấn đề văn hóa. B: Đó là điều kiện cần, chứ không phải phương thuốc. Một video chỉnh sửa thô để đánh lừa lan nhanh nhất khi không ai phải chịu trách nhiệm về nó. A: Kim Ngân, phương án thay thế của em là gì? C: Cơ chế đồng quản lý có tính ràng buộc. Các nền tảng phải công bố dữ liệu có thể kiểm tra về cách họ xử lý quấy rối, để các quyết định của họ có thể bị phản bác công khai.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈsɑːkˌpʌpɪt/",
+    "m": "tài khoản giả để thao túng dư luận"
+   },
+   {
+    "p": "n",
+    "i": "/brɪˈɡeɪdɪŋ/",
+    "m": "sự tấn công hội đồng trên mạng"
+   },
+   {
+    "p": "n",
+    "i": "/səˈluːʃənɪzəm/",
+    "m": "chủ nghĩa giải pháp công nghệ"
+   },
+   {
+    "p": "n",
+    "i": "/ˈtʃiːpfeɪk/",
+    "m": "video chỉnh sửa thô để đánh lừa"
+   },
+   {
+    "p": "n",
+    "i": "/ˌkoʊ ˌreɡjəˈleɪʃən/",
+    "m": "cơ chế đồng quản lý"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈɔːdɪtəbəl/",
+    "m": "có thể kiểm tra, thẩm định"
+   },
+   {
+    "p": "adj",
+    "i": "/kənˈtestəbəl/",
+    "m": "có thể khiếu nại, phản bác"
+   }
+  ]
  }
 ]

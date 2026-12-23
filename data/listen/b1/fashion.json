@@ -375,5 +375,54 @@
     "m": "dòng sản phẩm"
    }
   ]
+ },
+ {
+  "title": "Vlog: My First Knitted Hat",
+  "vi": "Vlog: Chiếc mũ len đầu tiên mình tự đan",
+  "type": "vlog",
+  "text": "Hi guys, welcome back! It's getting cold in Hanoi, so this weekend I'm going to [knit] my very first winter hat. I bought this [thick] wool yesterday. It's dark green, my favorite color. And here's the [pattern] I found online. It says beginners can finish it in two days, so let's see! Okay, it's Saturday morning, and my first rows are terrible. Some stitches are too [loose] and some are really [tight]. I keep watching the video lesson again and again. Now it's Sunday afternoon, and look, it's actually starting to look like a hat! For the top, I'm adding a [colorful] pom-pom in red and yellow. And here it is, finished! Let me try it on. Hmm, it's a little big, but it's so [cute]. I'm wearing it to the cafe tomorrow to [show] it off. Let me know in the comments if you want me to teach you!",
+  "tr": "Chào các bạn, chào mừng quay lại! Hà Nội đang trở lạnh, nên cuối tuần này mình sẽ đan chiếc mũ mùa đông đầu tiên của mình. Mình mua cuộn len dày này hôm qua. Nó màu xanh lá sẫm, màu mình thích nhất. Và đây là mẫu đan mình tìm thấy trên mạng. Người ta bảo người mới học có thể đan xong trong hai ngày, để xem nào! Được rồi, giờ là sáng thứ Bảy, và mấy hàng đầu tiên của mình tệ kinh khủng. Có mũi thì lỏng quá, có mũi lại chặt quá. Mình cứ xem đi xem lại video hướng dẫn. Giờ là chiều Chủ nhật, và nhìn này, nó bắt đầu ra dáng một chiếc mũ rồi! Trên đỉnh mũ, mình gắn thêm một quả bông nhiều màu đỏ và vàng. Và đây, xong rồi! Để mình đội thử nhé. Ừm, hơi rộng một chút, nhưng mà dễ thương quá. Mai mình sẽ đội nó ra quán cà phê để khoe. Hãy cho mình biết trong phần bình luận nếu các bạn muốn mình dạy nhé!",
+  "g": [
+   {
+    "p": "v",
+    "i": "/nɪt/",
+    "m": "đan (len)"
+   },
+   {
+    "p": "adj",
+    "i": "/θɪk/",
+    "m": "dày"
+   },
+   {
+    "p": "n",
+    "i": "/ˈpætərn/",
+    "m": "mẫu (đan, may)"
+   },
+   {
+    "p": "adj",
+    "i": "/lus/",
+    "m": "lỏng"
+   },
+   {
+    "p": "adj",
+    "i": "/taɪt/",
+    "m": "chặt"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈkʌlərfəl/",
+    "m": "nhiều màu sắc"
+   },
+   {
+    "p": "adj",
+    "i": "/kjut/",
+    "m": "dễ thương"
+   },
+   {
+    "p": "v",
+    "i": "/ʃoʊ/",
+    "m": "khoe (show off)"
+   }
+  ]
  }
 ]

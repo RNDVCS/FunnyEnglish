@@ -140,5 +140,49 @@
     "m": "triển khai"
    }
   ]
+ },
+ {
+  "title": "Vlog: Predicting Tomorrow's Bubble Tea Orders",
+  "vi": "Vlog: Dự đoán số cốc trà sữa ngày mai",
+  "type": "vlog",
+  "text": "Hey everyone, welcome back to the channel! I'm Mai, a second-year computer science student, and this month I'm building something for my aunt's bubble tea shop in Da Nang. Every evening she guesses how much milk and tapioca to buy for the next day, and her guesses are pretty [error-prone]. So I'm trying sales [forecasting] with a simple model. I've got two years of receipts, and tonight I'm letting my laptop [crunch] them. First, look at this [histogram]. Most days we sell around two hundred cups, but there are huge spikes on weekends and after exams. Next, I'm training a basic [regression] model that predicts the number of cups from the weather, the day of the week and holidays. Interesting result: it gives a heavy [weighting] to temperature, which makes sense, because nobody wants iced tea on a cold, rainy day. It's only an [approximation], but if it stops my aunt from throwing away milk, I'm calling it a win. Hit subscribe to see if it works!",
+  "tr": "Chào mọi người, chào mừng trở lại với kênh! Mình là Mai, sinh viên năm hai ngành khoa học máy tính, và tháng này mình đang làm một thứ cho quán trà sữa của dì mình ở Đà Nẵng. Tối nào dì cũng đoán xem cần mua bao nhiêu sữa và trân châu cho ngày hôm sau, và mấy lần đoán đó khá là dễ sai. Vì vậy mình đang thử dự báo doanh số bằng một mô hình đơn giản. Mình có hai năm hóa đơn, và tối nay mình để chiếc laptop xử lý chúng. Đầu tiên, hãy nhìn biểu đồ tần suất này. Phần lớn các ngày quán bán khoảng hai trăm cốc, nhưng có những đợt tăng vọt vào cuối tuần và sau mùa thi. Tiếp theo, mình huấn luyện một mô hình hồi quy cơ bản để dự đoán số cốc dựa vào thời tiết, ngày trong tuần và các ngày lễ. Kết quả thú vị là: nó gán trọng số lớn cho nhiệt độ, điều này hợp lý thôi, vì chẳng ai muốn uống trà đá vào một ngày mưa lạnh. Đây chỉ là giá trị gần đúng, nhưng nếu nó giúp dì mình không phải đổ sữa đi nữa thì mình coi như thành công. Nhấn đăng ký để xem nó có hiệu quả không nhé!",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˈɛrɚ ˌproʊn/",
+    "m": "dễ mắc lỗi, dễ sai"
+   },
+   {
+    "p": "n",
+    "i": "/ˈfɔrˌkæstɪŋ/",
+    "m": "dự báo"
+   },
+   {
+    "p": "v",
+    "i": "/krʌntʃ/",
+    "m": "xử lý, tính toán số liệu lớn"
+   },
+   {
+    "p": "n",
+    "i": "/ˈhɪstəˌɡræm/",
+    "m": "biểu đồ tần suất"
+   },
+   {
+    "p": "n",
+    "i": "/rɪˈɡrɛʃən/",
+    "m": "hồi quy (dự đoán giá trị số)"
+   },
+   {
+    "p": "n",
+    "i": "/ˈweɪtɪŋ/",
+    "m": "trọng số, mức độ ưu tiên"
+   },
+   {
+    "p": "n",
+    "i": "/əˌprɑksəˈmeɪʃən/",
+    "m": "giá trị gần đúng, sự xấp xỉ"
+   }
+  ]
  }
 ]

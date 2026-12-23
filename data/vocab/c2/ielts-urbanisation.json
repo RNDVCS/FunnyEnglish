@@ -398,5 +398,413 @@
   "m": "biện pháp buộc xe giảm tốc độ",
   "e": "Speed bumps and narrower lanes are common traffic calming measures.",
   "t": "Gờ giảm tốc và làn đường hẹp hơn là những biện pháp buộc xe giảm tốc độ phổ biến."
+ },
+ {
+  "w": "reurbanization",
+  "p": "n",
+  "i": "/riˌɝːbənəˈzeɪʃən/",
+  "m": "sự tái đô thị hóa",
+  "e": "After decades of flight to the suburbs, reurbanization is drawing young professionals back downtown.",
+  "t": "Sau nhiều thập kỷ dân chuyển ra ngoại ô, quá trình tái đô thị hóa đang kéo người trẻ quay về trung tâm."
+ },
+ {
+  "w": "overurbanization",
+  "p": "n",
+  "i": "/ˌoʊvərˌɝːbənəˈzeɪʃən/",
+  "m": "đô thị hóa quá mức so với việc làm",
+  "e": "Economists speak of overurbanization when cities grow faster than their job markets.",
+  "t": "Các nhà kinh tế nói đến đô thị hóa quá mức khi thành phố tăng trưởng nhanh hơn thị trường việc làm."
+ },
+ {
+  "w": "informality",
+  "p": "n",
+  "i": "/ˌɪnfɔːrˈmæləti/",
+  "m": "tính phi chính thức (nhà ở, việc làm)",
+  "e": "Urban informality shapes how millions find housing and work in poorer countries.",
+  "t": "Tính phi chính thức ở đô thị quyết định cách hàng triệu người tìm nhà ở và việc làm tại các nước nghèo."
+ },
+ {
+  "w": "tumbledown",
+  "p": "adj",
+  "i": "/ˈtʌmbəldaʊn/",
+  "m": "xiêu vẹo, đổ nát",
+  "e": "The abandoned mining village is full of tumbledown cottages.",
+  "t": "Ngôi làng mỏ bị bỏ hoang đầy những căn nhà nhỏ xiêu vẹo."
+ },
+ {
+  "w": "motorization",
+  "p": "n",
+  "i": "/ˌmoʊtərəˈzeɪʃən/",
+  "m": "sự gia tăng xe cơ giới",
+  "e": "Rapid motorization has turned once quiet streets into roaring highways.",
+  "t": "Sự gia tăng nhanh xe cơ giới đã biến những con phố từng yên tĩnh thành xa lộ ầm ĩ."
+ },
+ {
+  "w": "incivility",
+  "p": "n",
+  "i": "/ˌɪnsəˈvɪləti/",
+  "m": "sự thiếu văn minh, khiếm nhã",
+  "e": "Crowded trains can breed everyday incivility among exhausted commuters.",
+  "t": "Những chuyến tàu chật chội có thể sinh ra thói khiếm nhã thường ngày giữa những người đi làm mệt mỏi."
+ },
+ {
+  "w": "infrastructural",
+  "p": "adj",
+  "i": "/ˌɪnfrəˈstrʌktʃərəl/",
+  "m": "(thuộc) cơ sở hạ tầng",
+  "e": "The city faces severe infrastructural strain as its population doubles.",
+  "t": "Thành phố chịu áp lực hạ tầng nghiêm trọng khi dân số tăng gấp đôi."
+ },
+ {
+  "w": "urbanity",
+  "p": "n",
+  "i": "/ɝːˈbænəti/",
+  "m": "phong thái đô thị, vẻ lịch lãm",
+  "e": "The old quarter has a relaxed urbanity that newer suburbs lack.",
+  "t": "Khu phố cổ có phong thái đô thị thư thái mà các vùng ngoại ô mới không có."
+ },
+ {
+  "w": "upzoning",
+  "p": "n",
+  "i": "/ˈʌpˌzoʊnɪŋ/",
+  "m": "nới quy hoạch cho phép mật độ cao hơn",
+  "e": "Advocates argue that upzoning would allow more homes on existing land.",
+  "t": "Những người ủng hộ cho rằng nới quy hoạch sẽ cho phép xây thêm nhà trên quỹ đất hiện có."
+ },
+ {
+  "w": "inclusionary",
+  "p": "adj",
+  "i": "/ɪnˈkluːʒəneri/",
+  "m": "bao trùm, buộc dành suất nhà giá rẻ",
+  "e": "Under inclusionary zoning, developers must set aside affordable units in every project.",
+  "t": "Theo quy hoạch bao trùm, chủ đầu tư phải dành ra các căn hộ giá phải chăng trong mỗi dự án."
+ },
+ {
+  "w": "dispossession",
+  "p": "n",
+  "i": "/ˌdɪspəˈzeʃən/",
+  "m": "sự tước đoạt đất đai, nhà cửa",
+  "e": "For many villagers, the new expressway meant dispossession rather than progress.",
+  "t": "Với nhiều dân làng, đường cao tốc mới đồng nghĩa với bị tước đoạt đất đai chứ không phải tiến bộ."
+ },
+ {
+  "w": "encampment",
+  "p": "n",
+  "i": "/ɪnˈkæmpmənt/",
+  "m": "khu lều trại tạm",
+  "e": "A homeless encampment has grown up beneath the highway bridge.",
+  "t": "Một khu lều trại của người vô gia cư đã mọc lên dưới gầm cầu cao tốc."
+ },
+ {
+  "w": "primate city",
+  "p": "n",
+  "i": "/ˈpraɪmət ˌsɪti/",
+  "m": "thành phố áp đảo về quy mô trong nước",
+  "e": "As a primate city, the capital dwarfs every other town in the country.",
+  "t": "Là thành phố áp đảo về quy mô, thủ đô lấn át mọi đô thị khác trong nước."
+ },
+ {
+  "w": "chain migration",
+  "p": "n",
+  "i": "/ˈtʃeɪn maɪˌɡreɪʃən/",
+  "m": "di cư dây chuyền theo người thân",
+  "e": "Through chain migration, whole villages end up in one city district.",
+  "t": "Thông qua di cư dây chuyền, cả những ngôi làng rốt cuộc tụ lại ở một quận của thành phố."
+ },
+ {
+  "w": "edge city",
+  "p": "n",
+  "i": "/ˈedʒ ˌsɪti/",
+  "m": "đô thị rìa, trung tâm mới ở ngoại vi",
+  "e": "Office parks near the airport have grown into a sprawling edge city.",
+  "t": "Các khu văn phòng gần sân bay đã phát triển thành một đô thị rìa trải rộng."
+ },
+ {
+  "w": "leapfrog development",
+  "p": "n",
+  "i": "/ˈliːpfrɑːɡ dɪˌveləpmənt/",
+  "m": "sự phát triển nhảy cóc",
+  "e": "Planners criticize leapfrog development for leaving empty farmland between estates.",
+  "t": "Các nhà quy hoạch chỉ trích kiểu phát triển nhảy cóc vì để lại đất nông nghiệp trống giữa các khu nhà."
+ },
+ {
+  "w": "modal shift",
+  "p": "n",
+  "i": "/ˈmoʊdəl ˌʃɪft/",
+  "m": "sự chuyển dịch phương thức đi lại",
+  "e": "The congestion charge triggered a modal shift from cars to buses.",
+  "t": "Phí chống ùn tắc đã tạo ra sự chuyển dịch từ ô tô sang xe buýt."
+ },
+ {
+  "w": "superdiversity",
+  "p": "n",
+  "i": "/ˌsuːpərdaɪˈvɝːsəti/",
+  "m": "tính siêu đa dạng (dân cư)",
+  "e": "Sociologists use the term superdiversity for cities with hundreds of nationalities.",
+  "t": "Các nhà xã hội học dùng thuật ngữ siêu đa dạng cho những thành phố có hàng trăm quốc tịch."
+ },
+ {
+  "w": "spatial",
+  "p": "adj",
+  "i": "/ˈspeɪʃəl/",
+  "m": "(thuộc) không gian, phân bố theo vùng",
+  "e": "Spatial inequality means the poorest districts also have the worst services.",
+  "t": "Bất bình đẳng không gian nghĩa là những quận nghèo nhất cũng có dịch vụ tệ nhất."
+ },
+ {
+  "w": "densify",
+  "p": "v",
+  "i": "/ˈdensəfaɪ/",
+  "m": "làm tăng mật độ xây dựng",
+  "e": "Rather than sprawl outward, the city plans to densify around stations.",
+  "t": "Thay vì lan rộng ra ngoài, thành phố dự định tăng mật độ quanh các nhà ga."
+ },
+ {
+  "w": "townscape",
+  "p": "n",
+  "i": "/ˈtaʊnskeɪp/",
+  "m": "cảnh quan đô thị",
+  "e": "Ugly tower blocks have ruined the historic townscape of the old port.",
+  "t": "Những khối nhà tháp xấu xí đã phá hỏng cảnh quan lịch sử của thành phố cảng cũ."
+ },
+ {
+  "w": "studentification",
+  "p": "n",
+  "i": "/ˌstuːdəntɪfɪˈkeɪʃən/",
+  "m": "hiện tượng sinh viên tràn vào khu dân cư",
+  "e": "Locals blame studentification for turning family streets into rows of shared houses.",
+  "t": "Người dân địa phương đổ lỗi cho làn sóng sinh viên đã biến phố gia đình thành dãy nhà ở ghép."
+ },
+ {
+  "w": "exurbanite",
+  "p": "n",
+  "i": "/eksˈɝːbənaɪt/",
+  "m": "cư dân vùng ven xa đô thị",
+  "e": "The typical exurbanite drives an hour each way to the office.",
+  "t": "Một cư dân vùng ven xa điển hình lái xe một tiếng mỗi chiều đến văn phòng."
+ },
+ {
+  "w": "megaregion",
+  "p": "n",
+  "i": "/ˈmeɡəˌriːdʒən/",
+  "m": "siêu vùng đô thị",
+  "e": "Several neighboring cities have merged into a single economic megaregion.",
+  "t": "Nhiều thành phố lân cận đã hợp lại thành một siêu vùng kinh tế duy nhất."
+ },
+ {
+  "w": "rurality",
+  "p": "n",
+  "i": "/rʊˈræləti/",
+  "m": "tính nông thôn, mức độ nông thôn",
+  "e": "Measures of rurality help governments target funding at remote communities.",
+  "t": "Các thước đo mức độ nông thôn giúp chính phủ hướng nguồn vốn tới cộng đồng xa xôi."
+ },
+ {
+  "w": "soul-destroying",
+  "p": "adj",
+  "i": "/ˈsoʊl dɪˌstrɔɪɪŋ/",
+  "m": "làm thui chột tinh thần",
+  "e": "He found the long daily commute utterly soul-destroying.",
+  "t": "Anh thấy quãng đường đi làm dài hằng ngày thật sự làm thui chột tinh thần."
+ },
+ {
+  "w": "superblock",
+  "p": "n",
+  "i": "/ˈsuːpərblɑːk/",
+  "m": "siêu khối phố hạn chế xe qua lại",
+  "e": "Each superblock keeps through traffic out and turns inner streets into public space.",
+  "t": "Mỗi siêu khối phố chặn xe đi xuyên qua và biến các phố bên trong thành không gian công cộng."
+ },
+ {
+  "w": "micromobility",
+  "p": "n",
+  "i": "/ˌmaɪkroʊmoʊˈbɪləti/",
+  "m": "phương tiện di chuyển cá nhân cỡ nhỏ",
+  "e": "Shared scooters and bikes are the backbone of urban micromobility.",
+  "t": "Xe trượt và xe đạp dùng chung là xương sống của mạng lưới phương tiện cỡ nhỏ ở đô thị."
+ },
+ {
+  "w": "burgeoning",
+  "p": "adj",
+  "i": "/ˈbɝːdʒənɪŋ/",
+  "m": "đang phát triển nhanh",
+  "e": "The burgeoning slums on the hillsides lack roads and drainage.",
+  "t": "Những khu ổ chuột đang phình nhanh trên sườn đồi thiếu đường sá và hệ thống thoát nước."
+ },
+ {
+  "w": "seedy",
+  "p": "adj",
+  "i": "/ˈsiːdi/",
+  "m": "nhếch nhác, tai tiếng",
+  "e": "The once seedy dockside quarter is now full of galleries and cafes.",
+  "t": "Khu bến cảng từng nhếch nhác nay đầy phòng tranh và quán cà phê."
+ },
+ {
+  "w": "gritty",
+  "p": "adj",
+  "i": "/ˈɡrɪti/",
+  "m": "trần trụi, khắc nghiệt (đời thực)",
+  "e": "The novel paints a gritty portrait of life on the inner-city estates.",
+  "t": "Cuốn tiểu thuyết khắc họa trần trụi cuộc sống ở các khu nhà nội đô."
+ },
+ {
+  "w": "throng",
+  "p": "n",
+  "i": "/θrɔːŋ/",
+  "m": "đám đông",
+  "e": "A throng of shoppers filled the narrow lanes of the old bazaar.",
+  "t": "Một đám đông người mua sắm tràn ngập những lối hẹp của khu chợ cũ."
+ },
+ {
+  "w": "unhoused",
+  "p": "adj",
+  "i": "/ʌnˈhaʊzd/",
+  "m": "không có nhà ở",
+  "e": "Outreach workers try to connect unhoused residents with shelters and clinics.",
+  "t": "Nhân viên tiếp cận cộng đồng cố kết nối người không nhà với nơi tạm trú và phòng khám."
+ },
+ {
+  "w": "sewerage",
+  "p": "n",
+  "i": "/ˈsuːərɪdʒ/",
+  "m": "hệ thống cống thoát nước thải",
+  "e": "Half of the informal settlements still have no sewerage at all.",
+  "t": "Một nửa số khu định cư tự phát vẫn hoàn toàn không có hệ thống cống thoát nước thải."
+ },
+ {
+  "w": "slum upgrading",
+  "p": "n",
+  "i": "/ˈslʌm ʌpˌɡreɪdɪŋ/",
+  "m": "nâng cấp khu ổ chuột tại chỗ",
+  "e": "Many experts favor slum upgrading over bulldozing entire communities.",
+  "t": "Nhiều chuyên gia ủng hộ nâng cấp khu ổ chuột tại chỗ thay vì san phẳng cả cộng đồng."
+ },
+ {
+  "w": "sponge city",
+  "p": "n",
+  "i": "/ˈspʌndʒ ˌsɪti/",
+  "m": "thành phố bọt biển, thấm hút nước mưa",
+  "e": "A sponge city absorbs rainfall through parks, wetlands and permeable pavements.",
+  "t": "Một thành phố bọt biển hấp thụ nước mưa qua công viên, đất ngập nước và mặt đường thấm nước."
+ },
+ {
+  "w": "in-migration",
+  "p": "n",
+  "i": "/ˈɪn maɪˌɡreɪʃən/",
+  "m": "dòng người nhập cư vào một vùng",
+  "e": "Steady in-migration from rural provinces keeps the capital growing.",
+  "t": "Dòng người nhập cư đều đặn từ các tỉnh nông thôn khiến thủ đô không ngừng phình ra."
+ },
+ {
+  "w": "rent-burdened",
+  "p": "adj",
+  "i": "/ˈrent ˌbɝːdənd/",
+  "m": "oằn mình vì tiền thuê nhà",
+  "e": "Households spending over half their income on housing are severely rent-burdened.",
+  "t": "Những hộ chi hơn một nửa thu nhập cho nhà ở đang oằn mình vì tiền thuê."
+ },
+ {
+  "w": "urbanism",
+  "p": "n",
+  "i": "/ˈɝːbənɪzəm/",
+  "m": "đô thị học, lối quy hoạch đô thị",
+  "e": "Her book champions an urbanism built around walking rather than driving.",
+  "t": "Cuốn sách của bà cổ vũ lối quy hoạch đô thị xoay quanh đi bộ thay vì lái xe."
+ },
+ {
+  "w": "expropriation",
+  "p": "n",
+  "i": "/ekˌsproʊpriˈeɪʃən/",
+  "m": "sự trưng thu, thu hồi đất",
+  "e": "The expropriation of farmland for the new airport sparked angry protests.",
+  "t": "Việc thu hồi đất nông nghiệp làm sân bay mới đã gây ra những cuộc biểu tình giận dữ."
+ },
+ {
+  "w": "impermeable",
+  "p": "adj",
+  "i": "/ɪmˈpɝːmiəbəl/",
+  "m": "không thấm nước",
+  "e": "Vast impermeable surfaces send stormwater rushing straight into the drains.",
+  "t": "Những bề mặt không thấm nước rộng lớn khiến nước mưa dồn thẳng xuống cống."
+ },
+ {
+  "w": "corrugated",
+  "p": "adj",
+  "i": "/ˈkɔːrəɡeɪtɪd/",
+  "m": "lượn sóng (tôn, bìa)",
+  "e": "The shacks are built from scrap timber and corrugated iron.",
+  "t": "Những túp lều được dựng từ gỗ vụn và tôn lượn sóng."
+ },
+ {
+  "w": "human-scale",
+  "p": "adj",
+  "i": "/ˈhjuːmən ˌskeɪl/",
+  "m": "vừa tầm con người",
+  "e": "Narrow streets and low buildings give the old quarter a human-scale feel.",
+  "t": "Phố hẹp và nhà thấp mang lại cho khu phố cổ cảm giác vừa tầm con người."
+ },
+ {
+  "w": "overconcentration",
+  "p": "n",
+  "i": "/ˌoʊvərˌkɑːnsənˈtreɪʃən/",
+  "m": "sự tập trung quá mức",
+  "e": "The overconcentration of jobs in the capital drains talent from the provinces.",
+  "t": "Việc tập trung quá mức việc làm ở thủ đô hút cạn nhân tài từ các tỉnh."
+ },
+ {
+  "w": "dilapidation",
+  "p": "n",
+  "i": "/dɪˌlæpɪˈdeɪʃən/",
+  "m": "tình trạng xuống cấp, đổ nát",
+  "e": "Years of neglect have left the station in a state of dilapidation.",
+  "t": "Nhiều năm bỏ bê đã khiến nhà ga rơi vào tình trạng xuống cấp."
+ },
+ {
+  "w": "subdivision",
+  "p": "n",
+  "i": "/ˈsʌbdɪˌvɪʒən/",
+  "m": "khu đất chia lô xây nhà",
+  "e": "Identical houses fill every street of the new suburban subdivision.",
+  "t": "Những ngôi nhà giống hệt nhau lấp kín mọi con phố của khu chia lô ngoại ô mới."
+ },
+ {
+  "w": "land tenure",
+  "p": "n",
+  "i": "/ˈlænd ˌtenjər/",
+  "m": "quyền sử dụng, chiếm hữu đất",
+  "e": "Without secure land tenure, slum dwellers rarely invest in their homes.",
+  "t": "Không có quyền sử dụng đất ổn định, cư dân khu ổ chuột hiếm khi đầu tư vào nhà mình."
+ },
+ {
+  "w": "urban fabric",
+  "p": "n",
+  "i": "/ˌɝːbən ˈfæbrɪk/",
+  "m": "kết cấu đô thị",
+  "e": "The expressway tore through the urban fabric of the old neighborhood.",
+  "t": "Đường cao tốc xé toạc kết cấu đô thị của khu phố cũ."
+ },
+ {
+  "w": "public realm",
+  "p": "n",
+  "i": "/ˌpʌblɪk ˈrelm/",
+  "m": "không gian công cộng",
+  "e": "Investment in the public realm makes streets safer and more inviting.",
+  "t": "Đầu tư vào không gian công cộng khiến đường phố an toàn và hấp dẫn hơn."
+ },
+ {
+  "w": "compulsory purchase",
+  "p": "n",
+  "i": "/kəmˌpʌlsəri ˈpɝːtʃəs/",
+  "m": "sự trưng mua bắt buộc",
+  "e": "The authorities used compulsory purchase to clear land for the railway.",
+  "t": "Chính quyền đã dùng biện pháp trưng mua bắt buộc để giải phóng mặt bằng cho đường sắt."
+ },
+ {
+  "w": "agglomeration economies",
+  "p": "n",
+  "i": "/əˌɡlɑːməˈreɪʃən iˈkɑːnəmiz/",
+  "m": "lợi thế kinh tế nhờ tập trung",
+  "e": "Economists cite agglomeration economies to explain why firms cluster in crowded cities.",
+  "t": "Các nhà kinh tế viện dẫn lợi thế tập trung để giải thích vì sao doanh nghiệp tụ về các thành phố đông đúc."
  }
 ]

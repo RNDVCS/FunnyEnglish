@@ -11,7 +11,7 @@ Game bắn cá để học tiếng Anh. Chạy hoàn toàn trên trình duyệt 
 | ⌨️ **Gõ theo từ** | Chữ hiện dưới con cá. Gõ đúng chữ thì súng bắn từng phát. Gõ hết từ thì bắt được cá: **thẻ xanh hiện ngay chỗ con cá** với **nghĩa, phiên âm IPA, loại từ, câu ví dụ** và đọc to từ đó. Cá bơi mất thì **thẻ đỏ bên trái** nhắc lại từ bị lỡ. |
 | 🔍 **Đoán từ ẩn** | Dưới cá chỉ có **chữ cái đầu + loại từ (danh từ / động từ / tính từ…) + nghĩa tiếng Việt**. Nhớ ra từ thì gõ rồi nhấn Enter; bắt được cá thì **thẻ xanh hiện ngay chỗ con cá** với nghĩa, phiên âm và câu ví dụ. Phím `Tab` hoặc 💡 hiện thêm một chữ cái (điểm của từ đó bị giảm). |
 | 🧩 **Ghép câu** | Cho câu tiếng Việt. Bắn các con cá theo đúng thứ tự từ để ghép thành câu tiếng Anh: bấm vào cá, hoặc gõ từ rồi **Dấu cách / Enter**. Gõ **liền cả câu** cũng được: từng từ đúng được bắn ngay, **dừng ở từ sai** (từ sai được bôi đen để sửa), từ đúng mà chưa có cá thì **tự bắn khi cá bơi ra**. Có nút 🔊 nghe câu mẫu và 💡 chỉ ra con cá đúng. |
-| 🎧 **Nghe điền từ** | Máy đọc bài nghe theo **dạng bài của đề Cambridge/IELTS**: bản tin, thông báo, tin nhắn thoại, bài nói, radio, podcast, câu chuyện, hướng dẫn viên, quảng cáo, dự báo thời tiết, bài nhận xét, bài phát biểu; riêng IELTS có bài giảng, giới thiệu địa điểm, bài luận mẫu và bài nói mẫu. Có cả **hội thoại 2–3 người** (hội thoại, phỏng vấn; IELTS có hỏi thông tin kiểu Listening Section 1 và thảo luận kiểu Section 3): mỗi người đọc bằng một giọng nam/nữ riêng, tên người nói hiện trước từng lượt lời. Bắn con cá mang từ đúng để điền vào ô trống đang sáng; điền đúng thì **thẻ xanh hiện ngay chỗ con cá** với nghĩa của từ. Có nút nghe lại câu, nghe cả bài, đổi tốc độ. |
+| 🎧 **Nghe điền từ** | Máy đọc bài nghe theo **dạng bài của đề Cambridge/IELTS**: bản tin, thông báo, tin nhắn thoại, bài nói, radio, podcast, câu chuyện, hướng dẫn viên, quảng cáo, dự báo thời tiết, bài nhận xét, bài phát biểu, lời bình phim tài liệu, vlog, nhật ký; riêng IELTS có bài giảng, giới thiệu địa điểm, bài luận mẫu và bài nói mẫu. Có cả **hội thoại 2–3 người** (hội thoại, phỏng vấn, tranh luận, cuộc gọi điện thoại, đố vui kiểu gameshow; IELTS có hỏi thông tin kiểu Listening Section 1 và thảo luận, tranh luận kiểu Section 3): mỗi người đọc bằng một giọng nam/nữ riêng, tên người nói hiện trước từng lượt lời. Bắn con cá mang từ đúng để điền vào ô trống đang sáng; điền đúng thì **thẻ xanh hiện ngay chỗ con cá** với nghĩa của từ. Có nút nghe lại câu, nghe cả bài, đổi tốc độ. |
 | 🎙️ **Giọng thật** | Như Nghe điền từ, nhưng là **bản ghi âm thật**: bản tin VOA, podcast và phỏng vấn của NASA và NOAA, truyện đọc LibriVox (truyện cổ tích, ngụ ngôn Aesop), diễn văn lịch sử của các Tổng thống Kennedy, Eisenhower và Reagan, phát biểu tại Hội nghị Thượng đỉnh về Khí hậu 2021 và Đại hội đồng Liên Hợp Quốc 2015. Mỗi bài có nhãn dạng bài (📻 bản tin, 🎧 podcast, 🎙️ phỏng vấn, 📖 truyện đọc, 🏛️ diễn văn lịch sử…). Chữ đang được nói sẽ sáng lên theo giọng đọc. Có ghi nguồn và giấy phép của từng bài. |
 
 **Tự phát bài nghe:** vào bài nghe, game đếm ngược 3 giây rồi tự bắt đầu và đọc bài; bấm *Bài tiếp theo* thì cũng đếm 3 giây rồi tự phát. Trình duyệt chỉ cho phát tiếng khi bạn đã bấm vào trang, nên nếu mở thẳng đường dẫn (không qua trang chủ) game sẽ chờ bạn bấm **Bắt đầu** một lần.
@@ -46,17 +46,17 @@ Giao diện **dùng tốt trên điện thoại**: trang chủ gọn (mỗi ch�
 
 ## Nội dung có sẵn
 
-* **18.068 từ vựng**, không trùng giữa các cấp và các chủ đề:
-  * 14.858 từ chung (23 chủ đề ở mỗi cấp, kể cả Từ cốt lõi): A1 1.082, A2 1.051, B1 1.722, B2 3.647, C1 3.691, C2 3.665. Ở B2–C2 mỗi chủ đề có khoảng 160–180 từ, gồm cả thuật ngữ chuyên ngành của lĩnh vực đó (ví dụ Sức khỏe có giải phẫu, bệnh, thuốc, phẫu thuật, y tế công cộng; Kinh tế có ngân hàng, đầu tư, thương mại, kế toán). Tên thuật ngữ có tham khảo các bảng thuật ngữ công khai, còn nghĩa và câu ví dụ đều tự viết;
-  * 2.302 từ IELTS (12 chủ đề): B1 502, B2 600, C1 600, C2 600;
-  * 908 từ Công nghệ & AI (6 chủ đề, mỗi chủ đề khoảng 50 từ ở mỗi cấp): B2 304, C1 304, C2 300.
+* **20.984 từ vựng**, không trùng giữa các cấp và các chủ đề:
+  * 15.450 từ chung (23 chủ đề ở mỗi cấp, kể cả Từ cốt lõi): A1 1.082, A2 1.051, B1 2.133, B2 3.708, C1 3.751, C2 3.725. Ở B2–C2 mỗi chủ đề có khoảng 160–180 từ (Từ cốt lõi B2–C2 khoảng 120), gồm cả thuật ngữ chuyên ngành của lĩnh vực đó (ví dụ Sức khỏe có giải phẫu, bệnh, thuốc, phẫu thuật, y tế công cộng; Kinh tế có ngân hàng, đầu tư, thương mại, kế toán). Tên thuật ngữ có tham khảo các bảng thuật ngữ công khai, còn nghĩa và câu ví dụ đều tự viết;
+  * 4.087 từ IELTS (12 chủ đề; mỗi chủ đề: B1 khoảng 40–49 từ, B2–C2 khoảng 100 từ): B1 502, B2 1.191, C1 1.198, C2 1.196;
+  * 1.447 từ Công nghệ & AI (6 chủ đề, mỗi chủ đề B2–C2 khoảng 80 từ): B2 483, C1 484, C2 480.
 
   Mỗi từ có phiên âm IPA (Anh-Mỹ), loại từ, nghĩa tiếng Việt, câu ví dụ và bản dịch. Câu ví dụ cũng là đề của chế độ Ghép câu. Mỗi lượt chơi bốc ngẫu nhiên từ kho của tổ hợp đó, ưu tiên từ bạn hay bắn trượt.
-* **1.428 bài nghe đọc bằng giọng máy**, 10.584 chỗ trống, chỗ trống nào cũng có nghĩa tiếng Việt:
-  * mỗi chủ đề chung có 8 bài ở mỗi cấp (Từ cốt lõi có 5), mỗi chủ đề IELTS có 6 bài, mỗi chủ đề Công nghệ & AI có 3 bài. Trong mỗi file, các bài thuộc nhiều dạng khác nhau. Một vài đề tài của đợt đầu được viết lại ở vài cấp với độ khó khác nhau, còn các bài bổ sung sau không trùng cốt truyện với bài nào khác;
-  * theo nhóm: chủ đề chung 1.086 bài (A1 181, A2 181, B1 181, B2 181, C1 181, C2 181), IELTS 288 bài (B1 72, B2 72, C1 72, C2 72), Công nghệ & AI 54 bài (B2 18, C1 18, C2 18);
-  * bài một giọng: bản tin 233, thông báo 44, tin nhắn thoại 42, bài nói 71, chương trình radio 64, podcast 78, câu chuyện 73, hướng dẫn viên 48, quảng cáo 33, dự báo thời tiết 14, bài nhận xét 46, bài phát biểu 58, bài giảng 124, bài luận mẫu 48, bài nói mẫu 32, giới thiệu địa điểm 42;
-  * **378 bài hội thoại 2–3 giọng**: hội thoại 186, phỏng vấn 86, hỏi thông tin 48, thảo luận 58.
+* **1.695 bài nghe đọc bằng giọng máy**, 12.598 chỗ trống, chỗ trống nào cũng có nghĩa tiếng Việt:
+  * mỗi chủ đề chung có A1–B1 9 bài, B2–C2 10 bài (Từ cốt lõi: A1–B1 6 bài, B2–C2 5 bài); mỗi chủ đề IELTS: B1–C2 7 bài; mỗi chủ đề Công nghệ & AI: B2–C2 4 bài. Trong mỗi file, các bài thuộc nhiều dạng khác nhau. Ở B2–C2, mỗi chủ đề chung có 2 bài (phim tài liệu hoặc vlog, tranh luận hoặc cuộc gọi) lấy ít nhất 5 chỗ trống từ phần thuật ngữ chuyên ngành của chủ đề đó, để vừa nghe vừa ôn đúng các từ ấy. Một vài đề tài của đợt đầu được viết lại ở vài cấp với độ khó khác nhau, còn các bài bổ sung sau không trùng cốt truyện với bài nào khác;
+  * theo nhóm: chủ đề chung 1.287 bài (A1 204, A2 204, B1 204, B2 225, C1 225, C2 225), IELTS 336 bài (B1 84, B2 84, C1 84, C2 84), Công nghệ & AI 72 bài (B2 24, C1 24, C2 24);
+  * bài một giọng: bản tin 233, thông báo 44, tin nhắn thoại 42, bài nói 71, chương trình radio 64, podcast 78, câu chuyện 73, hướng dẫn viên 48, quảng cáo 33, dự báo thời tiết 14, bài nhận xét 46, bài phát biểu 58, bài giảng 124, bài luận mẫu 48, bài nói mẫu 32, giới thiệu địa điểm 42, lời bình phim tài liệu 69, vlog 51, nhật ký 16;
+  * **509 bài hội thoại 2–3 giọng**: hội thoại 186, phỏng vấn 86, hỏi thông tin 48, thảo luận 58, tranh luận 68, cuộc gọi điện thoại 48, đố vui 15.
 * **93 bài Giọng thật** từ 46 đoạn ghi âm (khoảng 18 MB). Cùng một đoạn ghi âm được dùng ở 2–3 cấp, mỗi cấp có bộ chỗ trống riêng theo độ khó. Số bài theo cấp: A1 10, A2 16, B1 18, B2 21, C1 19, C2 9. Theo dạng: bản tin 38, phát biểu 19, truyện đọc 18, diễn văn lịch sử 6, phỏng vấn 6, podcast 4, phóng sự 2.
 
 > Các bài nghe bằng giọng máy là **bài mới viết theo dạng bài của đề thi**, không chép lời của kênh nào. Bài Giọng thật chỉ dùng nguồn được phép phát lại (xem [Nguồn ghi âm thật](#nguồn-ghi-âm-thật-và-bản-quyền)).
@@ -108,7 +108,7 @@ Có tổng cộng **945 trang**:
 * 4 chế độ chơi × 217 tổ hợp cấp–chủ đề = 868 trang;
 * 77 trang Giọng thật, chỉ tạo cho những tổ hợp có bài ghi âm.
 
-Mỗi trang đã **nhúng sẵn đúng phần dữ liệu nó cần** (trang chủ đề đơn của chế độ từ vựng nhúng cả từ của cấp liền dưới và liền trên) (trung bình khoảng 61 KB; trang Hỗn hợp của C2 lớn nhất, khoảng 1180 KB), không phải tải thêm file JSON. Phần JS/CSS dùng chung chỉ tải một lần rồi được trình duyệt cache, nên mở trang rất nhanh. Trang chủ làm mờ các tổ hợp chưa có dữ liệu, ví dụ IELTS ở A1 hoặc Giọng thật ở chủ đề chưa có bài.
+Mỗi trang đã **nhúng sẵn đúng phần dữ liệu nó cần** (trang chủ đề đơn của chế độ từ vựng nhúng cả từ của cấp liền dưới và liền trên) (trung bình khoảng 74 KB; trang Hỗn hợp của C2 lớn nhất, khoảng 1420 KB), không phải tải thêm file JSON. Phần JS/CSS dùng chung chỉ tải một lần rồi được trình duyệt cache, nên mở trang rất nhanh. Trang chủ làm mờ các tổ hợp chưa có dữ liệu, ví dụ IELTS ở A1 hoặc Giọng thật ở chủ đề chưa có bài.
 
 ## Đưa lên GitHub Pages (miễn phí)
 
@@ -167,11 +167,11 @@ Mỗi file có tối thiểu A1 16, A2 24, B1–C2 32 từ (IELTS 28), tối đa
 ]
 ```
 * Từ nằm trong `[ngoặc vuông]` sẽ thành chỗ trống. Mỗi bài có 5–10 chỗ trống, mỗi chỗ trống là một từ.
-* `type`: dạng bài, một trong `news announce message talk radio podcast story guide ad weather review speech lecture essay longturn tour`, hoặc dạng hội thoại `conversation interview enquiry discussion` (nhãn và biểu tượng nằm ở `genres` trong `assets/js/catalog.js`).
+* `type`: dạng bài, một trong `news announce message talk radio podcast story guide ad weather review speech lecture essay longturn tour documentary vlog diary`, hoặc dạng hội thoại `conversation interview enquiry discussion debate phone quiz` (nhãn và biểu tượng nằm ở `genres`, danh sách dạng hội thoại ở `dialogueGenres` trong `assets/js/catalog.js`).
 * `g`: nghĩa của từng chỗ trống, **đúng thứ tự** chỗ trống trong bài: `p` loại từ, `i` IPA của đúng dạng từ trong ô (ví dụ *opened*, *cities*), `m` nghĩa tiếng Việt ngắn (nên ≤ 40 ký tự). Dùng cho thẻ xanh khi điền đúng và danh sách từ ở màn tổng kết.
 * Mỗi file chủ đề chung cần ít nhất 4 bài, file IELTS ít nhất 3 bài; tên bài không trùng trong một file.
 
-**Hội thoại** (`type` là `conversation`, `interview`, `enquiry` hoặc `discussion`) có thêm trường `sp` liệt kê người nói, và mỗi lượt lời trong `text` mở đầu bằng nhãn `A:`, `B:`, `C:`:
+**Hội thoại** (`type` là `conversation`, `interview`, `enquiry`, `discussion`, `debate`, `phone` hoặc `quiz`) có thêm trường `sp` liệt kê người nói, và mỗi lượt lời trong `text` mở đầu bằng nhãn `A:`, `B:`, `C:`:
 ```json
 {"title": "Booking a Table", "vi": "Đặt bàn ở nhà hàng", "type": "conversation",
  "sp": [{"n": "Waiter", "g": "m"}, {"n": "Linh", "g": "f"}],

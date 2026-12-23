@@ -297,5 +297,49 @@
     "m": "thông tin chi tiết"
    }
   ]
+ },
+ {
+  "title": "A Nursery Inside a Nursing Home",
+  "vi": "Nhà trẻ bên trong viện dưỡng lão",
+  "type": "documentary",
+  "text": "This looks like an ordinary nursing home in the suburbs of Hanoi, but listen. You can hear children laughing. Every weekday morning, a small [childcare] centre opens inside the building, and twenty young children spend the day here. After breakfast, the children and the [elderly] residents meet in the garden. Today they are planting herbs together. Mrs Tuyet is eighty-five, and her own grandchildren live abroad. Now she is showing a four-year-old boy how to water the plants. Why is this idea becoming popular? First, our society is [aging], and many older people feel lonely. Spending time with [youngsters] helps them stay active and happy. Second, working parents need affordable childcare. Finally, the children learn to be patient and [caring]. Researchers say such programmes can also reduce the [generation] gap, because young and old learn to [communicate] with each other.",
+  "tr": "Nơi này trông giống một viện dưỡng lão bình thường ở ngoại ô Hà Nội, nhưng hãy lắng nghe. Bạn có thể nghe thấy tiếng trẻ con cười đùa. Mỗi sáng các ngày trong tuần, một nhà trẻ nhỏ mở cửa ngay bên trong tòa nhà, và hai mươi em nhỏ dành cả ngày ở đây. Sau bữa sáng, các em và những cụ già sống ở đây gặp nhau ngoài vườn. Hôm nay họ cùng nhau trồng rau thơm. Bà Tuyết tám mươi lăm tuổi, và các cháu của bà đều sống ở nước ngoài. Giờ bà đang chỉ cho một cậu bé bốn tuổi cách tưới cây. Vì sao ý tưởng này ngày càng được ưa chuộng? Thứ nhất, xã hội chúng ta đang già đi, và nhiều người lớn tuổi cảm thấy cô đơn. Dành thời gian bên trẻ nhỏ giúp họ năng động và vui vẻ. Thứ hai, các bậc cha mẹ đi làm cần dịch vụ trông trẻ với giá phải chăng. Cuối cùng, các em học được tính kiên nhẫn và biết quan tâm đến người khác. Các nhà nghiên cứu nói những chương trình như vậy còn có thể thu hẹp khoảng cách thế hệ, vì người trẻ và người già học cách giao tiếp với nhau.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈtʃaɪldˌkɛr/",
+    "m": "việc trông trẻ"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈɛldərli/",
+    "m": "cao tuổi"
+   },
+   {
+    "p": "v",
+    "i": "/ˈeɪdʒɪŋ/",
+    "m": "già đi"
+   },
+   {
+    "p": "n",
+    "i": "/ˈjʌŋstərz/",
+    "m": "trẻ nhỏ, người trẻ"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈkɛrɪŋ/",
+    "m": "biết quan tâm, chu đáo"
+   },
+   {
+    "p": "n",
+    "i": "/ˌdʒɛnəˈreɪʃən/",
+    "m": "thế hệ"
+   },
+   {
+    "p": "v",
+    "i": "/kəˈmjunəˌkeɪt/",
+    "m": "giao tiếp"
+   }
+  ]
  }
 ]

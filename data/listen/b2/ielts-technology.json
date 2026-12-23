@@ -297,5 +297,54 @@
     "m": "xác nhận"
    }
   ]
+ },
+ {
+  "title": "The Drone Pilots of the Rice Fields",
+  "vi": "Những phi công lái drone trên cánh đồng lúa",
+  "type": "documentary",
+  "text": "Just after sunrise in An Giang, a low buzzing sound rises above the rice fields. A drone the size of a small table is spraying fertiliser in neat lines, guided by a young pilot named Khang. Five years ago, farmers here carried heavy tanks on their backs and waded through the water for hours. Now a [remote-controlled] machine covers a hectare in about ten minutes. Khang works for a local [start-up] that rents drones to farmers by the hour. Each flight is planned with [cloud-based] maps, and a [tracker] records exactly which areas have been treated, so no chemicals are wasted. The technology is not perfect. Early models were [buggy] and sometimes crashed into trees, and [low-end] drones still struggle in strong wind. Older farmers were suspicious at first and called the machines a [gimmick]. Yet attitudes have changed quickly. With fewer young people willing to work in the fields, many families now describe the drones as [indispensable].",
+  "tr": "Ngay sau lúc mặt trời mọc ở An Giang, một tiếng vo ve trầm vang lên phía trên những cánh đồng lúa. Một chiếc drone to bằng chiếc bàn nhỏ đang phun phân bón thành những đường thẳng tắp, do một phi công trẻ tên Khang điều khiển. Năm năm trước, nông dân ở đây phải đeo những bình nặng trên lưng và lội nước hàng giờ liền. Giờ đây, một cỗ máy điều khiển từ xa phủ xong một héc-ta chỉ trong khoảng mười phút. Khang làm việc cho một công ty khởi nghiệp địa phương chuyên cho nông dân thuê drone theo giờ. Mỗi chuyến bay được lên kế hoạch bằng bản đồ trên nền tảng đám mây, và một thiết bị định vị ghi lại chính xác những khu vực đã được phun, nên không lãng phí chút hóa chất nào. Công nghệ này chưa hoàn hảo. Những mẫu đầu tiên hay lỗi và đôi khi đâm vào cây, còn những chiếc drone cấp thấp vẫn chật vật khi gió mạnh. Ban đầu, những nông dân lớn tuổi tỏ ra nghi ngờ và gọi những cỗ máy này là trò mánh lới. Thế nhưng thái độ đã thay đổi nhanh chóng. Khi ngày càng ít người trẻ chịu làm việc ngoài đồng, nhiều gia đình giờ đây coi drone là thứ không thể thiếu.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/rɪˌmoʊt kənˈtroʊld/",
+    "m": "điều khiển từ xa"
+   },
+   {
+    "p": "n",
+    "i": "/ˈstɑːrt ʌp/",
+    "m": "công ty khởi nghiệp"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈklaʊd beɪst/",
+    "m": "trên nền tảng đám mây"
+   },
+   {
+    "p": "n",
+    "i": "/ˈtrækər/",
+    "m": "thiết bị định vị, theo dõi"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈbʌɡi/",
+    "m": "nhiều lỗi"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌloʊ ˈend/",
+    "m": "cấp thấp, giá rẻ"
+   },
+   {
+    "p": "n",
+    "i": "/ˈɡɪmɪk/",
+    "m": "trò mánh lới, chiêu trò"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌɪndɪˈspensəbəl/",
+    "m": "không thể thiếu"
+   }
+  ]
  }
 ]

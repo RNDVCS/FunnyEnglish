@@ -292,5 +292,49 @@
     "m": "nhắc đến, ghi rõ"
    }
   ]
+ },
+ {
+  "title": "Three Minutes of Adverts at Eight O'Clock",
+  "vi": "Ba phút quảng cáo lúc tám giờ tối",
+  "type": "documentary",
+  "text": "It is eight o'clock in the evening, and the control room of a television channel in Ho Chi Minh City is busy. On the screens, the most popular drama of the year is reaching its final scene. Suddenly, the story stops, and a [commercial] break begins. In the next three minutes, viewers will see adverts for noodles, shampoo and mobile phones. Why does the channel stop the drama at such an exciting moment? The answer is money, because [advertisers] pay much more for a break during a show with high [popularity]. Each advert is designed to [target] a particular group. In the afternoon, for example, many adverts are aimed at children, which some parents find [damaging]. The most successful adverts are short and [eye-catching], and they try to [persuade] us that we need something new. Without them, however, most free channels could not afford to make programmes.",
+  "tr": "Bây giờ là tám giờ tối, và phòng điều khiển của một kênh truyền hình ở Thành phố Hồ Chí Minh đang rất bận rộn. Trên các màn hình, bộ phim truyền hình ăn khách nhất năm đang đến cảnh cuối. Đột nhiên, câu chuyện dừng lại, và giờ quảng cáo bắt đầu. Trong ba phút tới, khán giả sẽ xem quảng cáo mì gói, dầu gội và điện thoại di động. Tại sao kênh lại dừng bộ phim vào một thời điểm hấp dẫn như vậy? Câu trả lời là tiền, vì các nhà quảng cáo trả nhiều tiền hơn hẳn cho một quãng nghỉ trong một chương trình được yêu thích. Mỗi quảng cáo được thiết kế để nhắm tới một nhóm người xem cụ thể. Chẳng hạn vào buổi chiều, nhiều quảng cáo hướng đến trẻ em, điều mà một số phụ huynh cho là có hại. Những quảng cáo thành công nhất thường ngắn và bắt mắt, và chúng cố thuyết phục chúng ta rằng mình cần một thứ gì đó mới. Tuy nhiên, nếu không có quảng cáo, phần lớn các kênh miễn phí sẽ không đủ tiền để sản xuất chương trình.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/kəˈmɝʃəl/",
+    "m": "thương mại (giờ quảng cáo)"
+   },
+   {
+    "p": "n",
+    "i": "/ˈædvərˌtaɪzərz/",
+    "m": "nhà quảng cáo"
+   },
+   {
+    "p": "n",
+    "i": "/ˌpɑpjəˈlærəti/",
+    "m": "sự ưa chuộng"
+   },
+   {
+    "p": "v",
+    "i": "/ˈtɑrɡɪt/",
+    "m": "nhắm tới"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈdæmɪdʒɪŋ/",
+    "m": "có hại"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈaɪˌkætʃɪŋ/",
+    "m": "bắt mắt"
+   },
+   {
+    "p": "v",
+    "i": "/pərˈsweɪd/",
+    "m": "thuyết phục"
+   }
+  ]
  }
 ]

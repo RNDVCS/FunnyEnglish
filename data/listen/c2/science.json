@@ -385,5 +385,108 @@
     "m": "theo thói quen, quen"
    }
   ]
+ },
+ {
+  "title": "Phone: A Halo on the Plate",
+  "vi": "Điện thoại: Một quầng sáng trên đĩa thạch",
+  "type": "phone",
+  "sp": [
+   {
+    "n": "Ngoc",
+    "g": "f"
+   },
+   {
+    "n": "Lars",
+    "g": "m"
+   }
+  ],
+  "text": "A: Lars, it's Ngoc. Can you hear me? I'm at the mouth of the cave, so the signal comes and goes. B: Just about. How did the sampling go? A: Better than expected, possibly. One of the soil cultures from the bat roost has produced a clear halo on the [agar], right where we'd streaked the [pathogenic] strain. B: Sorry, you're breaking up. Did you say a halo? A zone of inhibition? That's [remarkable], if it holds up. A: That's the catch. The portable [autoclave] broke down on the second day, so I sterilised the tools over a gas burner. I followed [aseptic] technique as best I could, but I can't rule out contamination. B: Then we treat it as [tentative] until we've repeated it here. What does the colony look like? A: Chalky white, with branching filaments. The [morphology] suggests a soil actinomycete, the group most of our antibiotics came from. B: Intriguing. Bring it back on ice and I'll set up a proper [assay]. And Ngoc, let's not mention this to anyone yet. A: Agreed. Nothing is more humiliating than a breakthrough that turns out to be a dirty spatula.",
+  "tr": "A: Lars, Ngọc đây. Anh có nghe rõ không? Em đang ở cửa hang nên sóng lúc có lúc mất. B: Tạm nghe được. Việc lấy mẫu thế nào rồi? A: Có lẽ tốt hơn mong đợi. Một mẫu cấy đất lấy từ chỗ dơi đậu đã tạo ra một quầng trong trên đĩa thạch, ngay chỗ bọn mình đã cấy vạch chủng gây bệnh. B: Xin lỗi, tiếng em bị ngắt quãng. Em nói là một quầng à? Một vùng ức chế ư? Nếu kết quả đứng vững thì thật đáng kinh ngạc. A: Vấn đề là ở đó. Nồi hấp tiệt trùng xách tay bị hỏng từ ngày thứ hai, nên em phải khử trùng dụng cụ trên bếp ga. Em đã tuân thủ kỹ thuật vô trùng hết mức có thể, nhưng không thể loại trừ khả năng nhiễm bẩn. B: Vậy thì cứ coi đó là kết quả tạm thời cho đến khi làm lại ở đây. Khuẩn lạc trông thế nào? A: Trắng như phấn, có những sợi phân nhánh. Hình thái của nó gợi ý một loài xạ khuẩn trong đất, nhóm vi sinh mà phần lớn kháng sinh của chúng ta có nguồn gốc từ đó. B: Thú vị đấy. Mang nó về trong đá lạnh nhé, anh sẽ chuẩn bị một phép thử nghiệm đàng hoàng. Và Ngọc này, tạm thời đừng nói với ai cả. A: Đồng ý. Không có gì xấu hổ hơn một phát hiện đột phá hóa ra chỉ là do cái thìa bẩn.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈɑɡər/",
+    "m": "thạch nuôi cấy vi sinh"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌpæθəˈdʒɛnɪk/",
+    "m": "gây bệnh"
+   },
+   {
+    "p": "adj",
+    "i": "/rɪˈmɑrkəbəl/",
+    "m": "đáng kinh ngạc"
+   },
+   {
+    "p": "n",
+    "i": "/ˈɔtoʊˌkleɪv/",
+    "m": "nồi hấp tiệt trùng"
+   },
+   {
+    "p": "adj",
+    "i": "/eɪˈsɛptɪk/",
+    "m": "vô trùng"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈtɛntətɪv/",
+    "m": "tạm thời, chưa chắc chắn"
+   },
+   {
+    "p": "n",
+    "i": "/mɔrˈfɑlədʒi/",
+    "m": "hình thái"
+   },
+   {
+    "p": "n",
+    "i": "/ˈæseɪ/",
+    "m": "phép thử nghiệm, xét nghiệm"
+   }
+  ]
+ },
+ {
+  "title": "Two Sisters, One Genome",
+  "vi": "Hai chị em, một bộ gen",
+  "type": "documentary",
+  "text": "In a Red River Delta village, two women sit side by side, and for a moment the camera cannot tell them apart. Hien and Hoa are identical twins, and they share every [allele] they inherited. Yet twenty years ago their lives diverged. Hien stayed to farm rice. Hoa moved south to work night shifts in an electronics plant. Today, researchers are taking a drop of blood from each sister. They belong to a [cohort] of more than two hundred twin pairs, recruited to explore one of the most intriguing questions in biology. If the genetic code is identical, why does the [phenotype] begin to drift apart? The answer, increasingly, lies in [epigenetics], chemical tags that switch genes on or off without altering the code itself. Certain patterns of these tags appear to serve as a [biomarker] of ageing, and early results suggest the twin who worked nights is biologically a few years older. The scientists remain cautious. Diet, pollution and stress all differ between the two lives, and any one of them could be a [confounder]. Still, the [implication] is hard to ignore. Our genes may be a script, but how we live decides how it is performed.",
+  "tr": "Ở một ngôi làng thuộc đồng bằng sông Hồng, hai người phụ nữ ngồi cạnh nhau, và trong giây lát máy quay không thể phân biệt được họ. Hiền và Hoa là chị em sinh đôi cùng trứng, và họ có chung mọi alen được di truyền. Thế nhưng hai mươi năm trước, cuộc đời họ rẽ sang hai hướng. Hiền ở lại làm ruộng. Hoa vào Nam làm ca đêm ở một nhà máy điện tử. Hôm nay, các nhà nghiên cứu đang lấy một giọt máu của mỗi chị em. Họ thuộc một nhóm nghiên cứu gồm hơn hai trăm cặp song sinh, được tuyển chọn để tìm hiểu một trong những câu hỏi hấp dẫn nhất của sinh học. Nếu mã di truyền giống hệt nhau, tại sao kiểu hình lại bắt đầu khác dần đi? Câu trả lời ngày càng nằm ở di truyền học biểu sinh, những dấu hóa học bật hoặc tắt gen mà không làm thay đổi bản thân mã gen. Một số kiểu dấu như vậy dường như đóng vai trò chỉ dấu sinh học của sự lão hóa, và kết quả ban đầu cho thấy người chị em làm ca đêm, xét về mặt sinh học, già hơn vài tuổi. Các nhà khoa học vẫn thận trọng. Chế độ ăn, ô nhiễm và căng thẳng đều khác nhau giữa hai cuộc đời, và bất kỳ yếu tố nào trong số đó cũng có thể là yếu tố gây nhiễu. Dù vậy, hàm ý ở đây thật khó bỏ qua. Gen của chúng ta có thể là một kịch bản, nhưng cách ta sống quyết định kịch bản ấy được diễn ra như thế nào.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/əˈlil/",
+    "m": "alen, biến thể của gen"
+   },
+   {
+    "p": "n",
+    "i": "/ˈkoʊˌhɔrt/",
+    "m": "nhóm đối tượng nghiên cứu"
+   },
+   {
+    "p": "n",
+    "i": "/ˈfinəˌtaɪp/",
+    "m": "kiểu hình"
+   },
+   {
+    "p": "n",
+    "i": "/ˌɛpɪdʒəˈnɛtɪks/",
+    "m": "di truyền học biểu sinh"
+   },
+   {
+    "p": "n",
+    "i": "/ˈbaɪoʊˌmɑrkər/",
+    "m": "chỉ dấu sinh học"
+   },
+   {
+    "p": "n",
+    "i": "/kənˈfaʊndər/",
+    "m": "yếu tố gây nhiễu"
+   },
+   {
+    "p": "n",
+    "i": "/ˌɪmplɪˈkeɪʃən/",
+    "m": "hàm ý"
+   }
+  ]
  }
 ]

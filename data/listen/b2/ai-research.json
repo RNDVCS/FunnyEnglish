@@ -125,5 +125,49 @@
     "m": "hiện thân (có cơ thể vật lý)"
    }
   ]
+ },
+ {
+  "title": "Vlog: Teaching My Laptop an Old Village Game",
+  "vi": "Vlog: Dạy laptop chơi một trò chơi làng quê",
+  "type": "vlog",
+  "text": "Hey guys, Duc here, and welcome back to my lab, which is really just my bedroom desk. For my final project, I'm teaching a computer to play O An Quan, the stone game I played with my grandma as a kid. I didn't give it any tips on strategy. Instead, it learns through [self-play]: two copies of the same program play each other thousands of times a night. At first it was pure [trial-and-error], and the moves were terrible. But after a week, look at this. It's planning [multi-step] captures, giving away a few stones now to win a big square later. My laptop can [simulate] about ten thousand games an hour, so it improves fast. Is it [superintelligent]? Definitely not. It still can't explain a single move. Next week I'm comparing it with a classic [solver] that checks every possible move. Then I'll record a [demo] where it plays against my grandma. Honestly, my money's on grandma!",
+  "tr": "Chào các bạn, Đức đây, chào mừng trở lại phòng thí nghiệm của mình, mà thật ra chỉ là cái bàn trong phòng ngủ thôi. Cho đồ án cuối khóa, mình đang dạy máy tính chơi ô ăn quan, trò chơi với những viên sỏi mà hồi nhỏ mình hay chơi với bà. Mình không chỉ cho nó mẹo chiến thuật nào cả. Thay vào đó, nó học bằng cách tự chơi với chính mình: hai bản sao của cùng một chương trình đấu với nhau hàng nghìn ván mỗi đêm. Lúc đầu nó hoàn toàn là thử và sai, và các nước đi tệ kinh khủng. Nhưng sau một tuần, nhìn này. Nó đang lên kế hoạch ăn quân qua nhiều bước, chịu mất vài viên sỏi bây giờ để ăn được một ô lớn về sau. Laptop của mình có thể mô phỏng khoảng mười nghìn ván mỗi giờ, nên nó tiến bộ rất nhanh. Nó có siêu thông minh không? Chắc chắn là không. Nó vẫn không giải thích được dù chỉ một nước đi. Tuần tới mình sẽ so sánh nó với một bộ giải cổ điển kiểm tra mọi nước đi có thể. Sau đó mình sẽ quay một bản trình diễn cho nó đấu với bà mình. Thật lòng mà nói, mình đặt cược vào bà!",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˌsɛlf ˈpleɪ/",
+    "m": "tự chơi với chính mình (để học)"
+   },
+   {
+    "p": "n",
+    "i": "/ˌtraɪəl ən ˈɛrɚ/",
+    "m": "thử và sai"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌmʌlti ˈstɛp/",
+    "m": "gồm nhiều bước"
+   },
+   {
+    "p": "v",
+    "i": "/ˈsɪmjəˌleɪt/",
+    "m": "mô phỏng"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌsupɚɪnˈtɛlɪdʒənt/",
+    "m": "siêu thông minh"
+   },
+   {
+    "p": "n",
+    "i": "/ˈsɑlvɚ/",
+    "m": "bộ giải (bài toán, trò chơi)"
+   },
+   {
+    "p": "n",
+    "i": "/ˈdɛmoʊ/",
+    "m": "bản trình diễn (demo)"
+   }
+  ]
  }
 ]

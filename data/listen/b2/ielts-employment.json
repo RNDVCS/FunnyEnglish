@@ -297,5 +297,54 @@
     "m": "sự đăng ký, đơn xin"
    }
   ]
+ },
+ {
+  "title": "Six Weeks in the Plum Orchards of Moc Chau",
+  "vi": "Sáu tuần trong vườn mận Mộc Châu",
+  "type": "documentary",
+  "text": "Dawn is breaking over the Moc Chau plateau, and the plum orchards are already full of voices. For six weeks every summer, this valley depends on [fruit-picking], and this film asks who does the work and why. Most pickers are recruited through [word-of-mouth] networks rather than advertisements. A grower tells a neighbour, the neighbour calls a cousin, and within days a team arrives. The contracts are [fixed-term], lasting only until the last tree is bare. Some workers are [hourly-paid], but many prefer to earn by the basket, because a fast picker can double her income. The hours are long and [irregular], since rain can stop the harvest at any moment. Among the pickers are students, young mothers and [semi-retired] farmers such as Lo Van Pao, a [tireless] seventy-year-old. Growers, however, face a problem. As young people leave for factory jobs in the cities, more places remain [unfilled] each year. One grower, Hanh, now offers free meals to attract workers. Without them, she warns, the fruit falls and rots.",
+  "tr": "Bình minh đang ló rạng trên cao nguyên Mộc Châu, và những vườn mận đã rộn ràng tiếng người. Suốt sáu tuần mỗi mùa hè, thung lũng này phụ thuộc vào việc hái quả, và bộ phim này đặt câu hỏi ai là người làm công việc ấy và vì sao. Phần lớn người hái quả được tuyển qua mạng lưới truyền miệng chứ không phải qua quảng cáo. Một chủ vườn bảo người hàng xóm, người hàng xóm gọi cho một người anh họ, và chỉ trong vài ngày đã có một đội đến. Hợp đồng là loại có thời hạn, chỉ kéo dài đến khi cây cuối cùng được hái sạch. Một số người được trả lương theo giờ, nhưng nhiều người thích được trả theo sọt hơn, vì một người hái nhanh có thể tăng gấp đôi thu nhập. Giờ làm dài và thất thường, vì mưa có thể làm gián đoạn vụ thu hoạch bất cứ lúc nào. Trong số những người hái quả có sinh viên, các bà mẹ trẻ và những nông dân đã bán nghỉ hưu như Lò Văn Páo, một ông cụ bảy mươi tuổi không biết mệt mỏi. Tuy nhiên, các chủ vườn đang gặp một vấn đề. Khi người trẻ rời đi làm ở các nhà máy trong thành phố, mỗi năm lại có thêm nhiều chỗ làm bị bỏ trống. Một chủ vườn tên Hạnh nay phải bao ăn miễn phí để thu hút người làm. Bà cảnh báo, nếu không có họ, quả sẽ rụng xuống và thối rữa.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈfruːt ˌpɪkɪŋ/",
+    "m": "việc hái quả"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌwɝːd əv ˈmaʊθ/",
+    "m": "truyền miệng"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌfɪkst ˈtɝːm/",
+    "m": "có thời hạn"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌaʊərli ˈpeɪd/",
+    "m": "được trả lương theo giờ"
+   },
+   {
+    "p": "adj",
+    "i": "/ɪˈreɡjələr/",
+    "m": "thất thường"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌsemi rɪˈtaɪərd/",
+    "m": "bán nghỉ hưu"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈtaɪərləs/",
+    "m": "không biết mệt mỏi"
+   },
+   {
+    "p": "adj",
+    "i": "/ʌnˈfɪld/",
+    "m": "bị bỏ trống, chưa có người làm"
+   }
+  ]
  }
 ]

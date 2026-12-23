@@ -365,5 +365,54 @@
     "m": "đặt mua"
    }
   ]
+ },
+ {
+  "title": "Vlog: Work Experience Day at a Vet Clinic",
+  "vi": "Vlog: Một ngày trải nghiệm ở phòng khám thú y",
+  "type": "vlog",
+  "text": "Hi everyone, it's Lily! Today I'm doing a work experience day at Happy Paws, a small animal clinic near my school. I want to become a [vet] one day, so I'm super excited. It's eight in the morning, and Doctor Thu is showing me today's [schedule]. Wow, twelve animals before lunch! My first [task] is to clean the cages and give the cats fresh water. Easy. Now I'm allowed to [assist] in the examination room. This is Bingo, a dog who ate a sock! Doctor Thu is very [experienced], so she stays calm and checks him gently. I just hold his head and talk to him. It's a big [responsibility]! Okay, it's five o'clock and I'm exhausted. This job [requires] a lot of patience, not just a love of animals. But I'm more sure than ever that this is the right [profession] for me. See you next time!",
+  "tr": "Chào mọi người, Lily đây! Hôm nay mình có một ngày trải nghiệm công việc ở Happy Paws, một phòng khám thú cưng nhỏ gần trường mình. Mình muốn sau này trở thành bác sĩ thú y, nên mình háo hức lắm. Bây giờ là tám giờ sáng, và bác sĩ Thu đang cho mình xem lịch làm việc hôm nay. Trời, mười hai con vật trước bữa trưa! Nhiệm vụ đầu tiên của mình là dọn chuồng và cho mấy chú mèo uống nước sạch. Dễ thôi. Giờ mình được phép hỗ trợ trong phòng khám bệnh. Đây là Bingo, một chú chó đã nuốt một chiếc tất! Bác sĩ Thu rất giàu kinh nghiệm, nên chị ấy vẫn bình tĩnh và nhẹ nhàng kiểm tra cho nó. Mình chỉ giữ đầu nó và nói chuyện với nó thôi. Đó là một trách nhiệm lớn đấy! Được rồi, bây giờ là năm giờ chiều và mình mệt rã rời. Công việc này đòi hỏi rất nhiều kiên nhẫn, chứ không chỉ là tình yêu với động vật. Nhưng mình càng chắc chắn hơn bao giờ hết rằng đây là nghề phù hợp với mình. Hẹn gặp lại lần sau nhé!",
+  "g": [
+   {
+    "p": "n",
+    "i": "/vɛt/",
+    "m": "bác sĩ thú y"
+   },
+   {
+    "p": "n",
+    "i": "/ˈskɛdʒul/",
+    "m": "lịch làm việc"
+   },
+   {
+    "p": "n",
+    "i": "/tæsk/",
+    "m": "nhiệm vụ"
+   },
+   {
+    "p": "v",
+    "i": "/əˈsɪst/",
+    "m": "hỗ trợ, phụ giúp"
+   },
+   {
+    "p": "adj",
+    "i": "/ɪkˈspɪriənst/",
+    "m": "giàu kinh nghiệm"
+   },
+   {
+    "p": "n",
+    "i": "/rɪˌspɑnsəˈbɪləti/",
+    "m": "trách nhiệm"
+   },
+   {
+    "p": "v",
+    "i": "/rɪˈkwaɪərz/",
+    "m": "đòi hỏi"
+   },
+   {
+    "p": "n",
+    "i": "/prəˈfɛʃən/",
+    "m": "nghề nghiệp"
+   }
+  ]
  }
 ]

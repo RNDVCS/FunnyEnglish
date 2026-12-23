@@ -420,5 +420,103 @@
     "m": "khéo léo, tế nhị"
    }
   ]
+ },
+ {
+  "title": "Documentary: Three Hours in the Viva Room",
+  "vi": "Phim tài liệu: Ba giờ trong phòng bảo vệ luận án",
+  "type": "documentary",
+  "text": "Behind this heavy wooden door, in a small seminar room in Hanoi, Phuong is about to defend four years of work. Her thesis, a close [exegesis] of eighteenth-century Nom poetry, runs to three hundred pages. Facing her are two examiners: an elderly [academician] with a reputation for ferocious questioning, and a younger external reader who flew in from Leiden this morning. In much of the world this ordeal is simply called the [viva], and no two are alike. Some last forty minutes. This one will last nearly three hours. Watch her hands. When the older examiner dismisses her central argument as [jejune], she grips the edge of the table, then answers calmly, citing a manuscript he has evidently never seen. The mood shifts. By the second hour they are sparring like colleagues, two [learned] minds and one nervous one. Finally the candidate is asked to step outside. Ten minutes later she is called back and congratulated. Next month she begins a [postdoctoral] fellowship, and in June she will wear the [mortarboard], though she admits that today, not graduation day, is the one she will remember.",
+  "tr": "Sau cánh cửa gỗ nặng nề này, trong một phòng hội thảo nhỏ ở Hà Nội, Phương sắp bảo vệ thành quả của bốn năm làm việc. Luận án của chị, một công trình chú giải tỉ mỉ thơ Nôm thế kỷ mười tám, dài tới ba trăm trang. Đối diện chị là hai giám khảo: một viện sĩ cao tuổi nổi tiếng với những câu hỏi dữ dội, và một người phản biện độc lập trẻ hơn vừa bay từ Leiden sang sáng nay. Ở nhiều nơi trên thế giới, thử thách này đơn giản được gọi là buổi bảo vệ vấn đáp, và không buổi nào giống buổi nào. Có buổi kéo dài bốn mươi phút. Buổi này sẽ kéo dài gần ba tiếng. Hãy để ý đôi tay chị. Khi vị giám khảo lớn tuổi gạt đi lập luận trung tâm của chị là ngây ngô, nông cạn, chị siết chặt mép bàn, rồi bình tĩnh trả lời, dẫn ra một bản thảo mà rõ ràng ông chưa từng thấy. Không khí thay đổi. Đến giờ thứ hai, họ tranh luận như những đồng nghiệp, hai bộ óc uyên bác và một bộ óc đang hồi hộp. Cuối cùng, nghiên cứu sinh được mời ra ngoài. Mười phút sau, chị được gọi vào lại và nhận lời chúc mừng. Tháng sau chị sẽ bắt đầu một suất nghiên cứu sau tiến sĩ, và vào tháng Sáu chị sẽ đội chiếc mũ tốt nghiệp vuông, dù chị thừa nhận rằng chính hôm nay, chứ không phải ngày tốt nghiệp, mới là ngày chị sẽ nhớ mãi.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˌɛksəˈdʒisɪs/",
+    "m": "sự chú giải, diễn giải văn bản"
+   },
+   {
+    "p": "n",
+    "i": "/ˌækədəˈmɪʃən/",
+    "m": "viện sĩ"
+   },
+   {
+    "p": "n",
+    "i": "/ˈvaɪvə/",
+    "m": "buổi bảo vệ luận án vấn đáp"
+   },
+   {
+    "p": "adj",
+    "i": "/dʒɪˈdʒun/",
+    "m": "ngây ngô, nông cạn"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈlɝnɪd/",
+    "m": "uyên bác, thông thái"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌpoʊstˈdɑktərəl/",
+    "m": "sau tiến sĩ"
+   },
+   {
+    "p": "n",
+    "i": "/ˈmɔrtərˌbɔrd/",
+    "m": "mũ tốt nghiệp vuông"
+   }
+  ]
+ },
+ {
+  "title": "Phone Call: Screening for Dyscalculia",
+  "vi": "Cuộc gọi: Sàng lọc chứng khó học toán",
+  "type": "phone",
+  "sp": [
+   {
+    "n": "Lan",
+    "g": "f"
+   },
+   {
+    "n": "Owen",
+    "g": "m"
+   }
+  ],
+  "text": "A: Hello, is that Owen from learning support? It's Lan, Bao Chau's mum. B: Hi Lan, thanks for ringing. We've noticed Bao Chau struggling with numbers in a way that doesn't match her reading, which is excellent. We'd like to screen her for [dyscalculia]. A: Sorry, the line's terrible. Screen her for what? B: Dyscalculia. It's a specific difficulty with number sense, a bit like dyslexia but for maths. It has nothing to do with intelligence. A: That's a relief, honestly. She's started calling herself stupid, and it breaks my heart. B: That's exactly what worries us. Her [self-efficacy] in maths is collapsing, and once a child decides she's hopeless at something, it becomes self-fulfilling. A: What would support actually look like? B: Plenty of [multisensory] work, like counting beads or walking number lines on the floor. Some children are strongly [kinesthetic] learners and need to move to understand. We'd also [scaffold] each task in small steps. A: She's rather clumsy too. Is that connected? B: Possibly. It sometimes overlaps with [dyspraxia], so we'll check coordination too. Many families find it helpful to think of a child as [neurodivergent] rather than behind. A: I like that. When can she be assessed? B: Next Tuesday. I'll text you the consent form tonight.",
+  "tr": "A: A lô, có phải anh Owen bên bộ phận hỗ trợ học tập không ạ? Tôi là Lan, mẹ của Bảo Châu. B: Chào chị Lan, cảm ơn chị đã gọi. Chúng tôi nhận thấy Bảo Châu gặp khó khăn với các con số theo cách không tương xứng với khả năng đọc của cháu, vốn rất xuất sắc. Chúng tôi muốn sàng lọc xem cháu có mắc chứng khó học toán không. A: Xin lỗi, đường dây tệ quá. Sàng lọc cháu về cái gì ạ? B: Chứng khó học toán. Đó là một khó khăn đặc thù về cảm nhận con số, hơi giống chứng khó đọc nhưng là với môn toán. Nó không liên quan gì đến trí thông minh cả. A: Thật lòng mà nói thì tôi nhẹ cả người. Cháu bắt đầu tự gọi mình là đồ ngốc, và điều đó làm tôi đau lòng lắm. B: Đó chính là điều chúng tôi lo. Niềm tin vào năng lực bản thân của cháu trong môn toán đang sụp đổ, và một khi đứa trẻ đã tự cho rằng mình hết thuốc chữa ở môn nào đó, điều đó sẽ thành sự thật. A: Vậy việc hỗ trợ thực tế sẽ như thế nào ạ? B: Nhiều hoạt động đa giác quan, như đếm hạt hay đi dọc theo trục số vẽ trên sàn. Một số trẻ học rất thiên về vận động và cần cử động mới hiểu được. Chúng tôi cũng sẽ hỗ trợ từng bước cho mỗi nhiệm vụ. A: Cháu cũng khá vụng về. Chuyện đó có liên quan không? B: Có thể. Đôi khi nó trùng lặp với chứng rối loạn phối hợp vận động, nên chúng tôi cũng sẽ xem xét khả năng phối hợp. Nhiều gia đình thấy hữu ích khi nghĩ về con mình như một đứa trẻ có thần kinh khác biệt thay vì chậm hơn bạn bè. A: Tôi thích cách nghĩ đó. Khi nào cháu có thể được đánh giá ạ? B: Thứ Ba tới. Tối nay tôi sẽ nhắn cho chị mẫu đơn đồng ý.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˌdɪskælˈkjuliə/",
+    "m": "chứng khó học toán"
+   },
+   {
+    "p": "n",
+    "i": "/ˌsɛlfˈɛfɪkəsi/",
+    "m": "niềm tin vào năng lực bản thân"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌmʌltiˈsɛnsəri/",
+    "m": "đa giác quan"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌkɪnəsˈθɛtɪk/",
+    "m": "(học) qua vận động cơ thể"
+   },
+   {
+    "p": "v",
+    "i": "/ˈskæfəld/",
+    "m": "hỗ trợ từng bước trong dạy học"
+   },
+   {
+    "p": "n",
+    "i": "/dɪsˈpræksiə/",
+    "m": "chứng rối loạn phối hợp vận động"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌnʊroʊdaɪˈvɝdʒənt/",
+    "m": "có thần kinh khác biệt"
+   }
+  ]
  }
 ]

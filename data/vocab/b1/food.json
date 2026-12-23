@@ -574,5 +574,205 @@
   "m": "ăn no, làm đầy",
   "e": "Don't fill up on bread before the main course.",
   "t": "Đừng ăn no bánh mì trước khi dùng món chính."
+ },
+ {
+  "w": "pork",
+  "p": "n",
+  "i": "/pɔːrk/",
+  "m": "thịt lợn",
+  "e": "We had grilled pork with rice for lunch.",
+  "t": "Chúng tôi ăn thịt lợn nướng với cơm vào bữa trưa."
+ },
+ {
+  "w": "bacon",
+  "p": "n",
+  "i": "/ˈbeɪkən/",
+  "m": "thịt xông khói",
+  "e": "He eats bacon and eggs every Sunday morning.",
+  "t": "Sáng Chủ nhật nào anh ấy cũng ăn thịt xông khói với trứng."
+ },
+ {
+  "w": "ham",
+  "p": "n",
+  "i": "/hæm/",
+  "m": "giăm bông",
+  "e": "I'd like a ham and cheese sandwich, please.",
+  "t": "Cho tôi một chiếc bánh mì kẹp giăm bông và phô mai."
+ },
+ {
+  "w": "cherry",
+  "p": "n",
+  "i": "/ˈtʃeri/",
+  "m": "quả anh đào",
+  "e": "She put a red cherry on top of the cake.",
+  "t": "Cô ấy đặt một quả anh đào đỏ lên trên chiếc bánh."
+ },
+ {
+  "w": "soda",
+  "p": "n",
+  "i": "/ˈsoʊdə/",
+  "m": "nước ngọt có ga",
+  "e": "Too much soda is bad for your teeth.",
+  "t": "Uống quá nhiều nước ngọt có ga không tốt cho răng."
+ },
+ {
+  "w": "wine",
+  "p": "n",
+  "i": "/waɪn/",
+  "m": "rượu vang",
+  "e": "They ordered a bottle of red wine with dinner.",
+  "t": "Họ gọi một chai rượu vang đỏ cho bữa tối."
+ },
+ {
+  "w": "starter",
+  "p": "n",
+  "i": "/ˈstɑːrtər/",
+  "m": "món khai vị",
+  "e": "For a starter, I'll have the tomato soup.",
+  "t": "Món khai vị thì tôi sẽ dùng súp cà chua."
+ },
+ {
+  "w": "cookbook",
+  "p": "n",
+  "i": "/ˈkʊkbʊk/",
+  "m": "sách dạy nấu ăn",
+  "e": "I found this recipe in my mother's old cookbook.",
+  "t": "Tôi tìm thấy công thức này trong cuốn sách nấu ăn cũ của mẹ."
+ },
+ {
+  "w": "freshly",
+  "p": "adv",
+  "i": "/ˈfreʃli/",
+  "m": "vừa mới (làm, nướng…)",
+  "e": "The kitchen smells of freshly baked bread.",
+  "t": "Căn bếp thơm mùi bánh mì vừa mới nướng."
+ },
+ {
+  "w": "overcook",
+  "p": "v",
+  "i": "/ˌoʊvərˈkʊk/",
+  "m": "nấu quá chín, nấu quá lâu",
+  "e": "Don't overcook the vegetables or they will go soft.",
+  "t": "Đừng nấu rau quá lâu kẻo rau bị nhũn."
+ },
+ {
+  "w": "oven-baked",
+  "p": "adj",
+  "i": "/ˈʌvən beɪkt/",
+  "m": "nướng bằng lò",
+  "e": "We had oven-baked chicken with potatoes.",
+  "t": "Chúng tôi ăn gà nướng lò với khoai tây."
+ },
+ {
+  "w": "home-grown",
+  "p": "adj",
+  "i": "/ˌhoʊm ˈɡroʊn/",
+  "m": "nhà tự trồng",
+  "e": "These home-grown tomatoes taste much better.",
+  "t": "Những quả cà chua nhà tự trồng này ngon hơn nhiều."
+ },
+ {
+  "w": "meaty",
+  "p": "adj",
+  "i": "/ˈmiːti/",
+  "m": "nhiều thịt",
+  "e": "This meaty soup is perfect on a cold day.",
+  "t": "Món súp nhiều thịt này thật hợp cho ngày lạnh."
+ },
+ {
+  "w": "watery",
+  "p": "adj",
+  "i": "/ˈwɔːtəri/",
+  "m": "loãng, nhiều nước",
+  "e": "The soup was watery and had no flavor.",
+  "t": "Món súp loãng và chẳng có vị gì."
+ },
+ {
+  "w": "smoked",
+  "p": "adj",
+  "i": "/smoʊkt/",
+  "m": "hun khói, xông khói",
+  "e": "My uncle loves smoked fish with bread.",
+  "t": "Chú tôi rất thích cá hun khói ăn với bánh mì."
+ },
+ {
+  "w": "dried",
+  "p": "adj",
+  "i": "/draɪd/",
+  "m": "khô, sấy khô",
+  "e": "I like to eat dried fruit as a snack.",
+  "t": "Tôi thích ăn trái cây sấy khô làm món ăn vặt."
+ },
+ {
+  "w": "tough",
+  "p": "adj",
+  "i": "/tʌf/",
+  "m": "dai (thịt)",
+  "e": "The steak was so tough that I couldn't cut it.",
+  "t": "Miếng bít tết dai đến mức tôi không cắt nổi."
+ },
+ {
+  "w": "handful",
+  "p": "n",
+  "i": "/ˈhændfʊl/",
+  "m": "một nắm",
+  "e": "Add a handful of nuts to your salad.",
+  "t": "Hãy thêm một nắm hạt vào món salad của bạn."
+ },
+ {
+  "w": "meatball",
+  "p": "n",
+  "i": "/ˈmiːtbɔːl/",
+  "m": "thịt viên",
+  "e": "He dropped a meatball on his white shirt.",
+  "t": "Anh ấy làm rơi một viên thịt lên áo sơ mi trắng."
+ },
+ {
+  "w": "meat-eater",
+  "p": "n",
+  "i": "/ˈmiːt ˌiːtər/",
+  "m": "người ăn thịt",
+  "e": "My brother is a vegetarian, but I'm a meat-eater.",
+  "t": "Anh tôi ăn chay, còn tôi thì ăn thịt."
+ },
+ {
+  "w": "tap water",
+  "p": "n",
+  "i": "/ˈtæp ˌwɔːtər/",
+  "m": "nước máy",
+  "e": "Is it safe to drink the tap water here?",
+  "t": "Uống nước máy ở đây có an toàn không?"
+ },
+ {
+  "w": "hot chocolate",
+  "p": "n",
+  "i": "/ˌhɑːt ˈtʃɑːklət/",
+  "m": "sô-cô-la nóng",
+  "e": "A cup of hot chocolate warms you up in winter.",
+  "t": "Một cốc sô-cô-la nóng làm bạn ấm người vào mùa đông."
+ },
+ {
+  "w": "set menu",
+  "p": "n",
+  "i": "/ˌset ˈmenjuː/",
+  "m": "thực đơn cố định theo suất",
+  "e": "The restaurant offers a cheap set menu at lunchtime.",
+  "t": "Nhà hàng có thực đơn cố định giá rẻ vào giờ trưa."
+ },
+ {
+  "w": "book a table",
+  "p": "phr",
+  "i": "/ˌbʊk ə ˈteɪbəl/",
+  "m": "đặt bàn (nhà hàng)",
+  "e": "Let's book a table at the new restaurant tonight.",
+  "t": "Tối nay mình đặt bàn ở nhà hàng mới nhé."
+ },
+ {
+  "w": "fried rice",
+  "p": "n",
+  "i": "/ˌfraɪd ˈraɪs/",
+  "m": "cơm rang",
+  "e": "I ordered fried rice with seafood.",
+  "t": "Tôi gọi cơm rang hải sản."
  }
 ]

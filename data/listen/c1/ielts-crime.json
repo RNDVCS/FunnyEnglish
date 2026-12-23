@@ -301,5 +301,68 @@
     "m": "hợp lý"
    }
   ]
+ },
+ {
+  "title": "Debate: Who Should Keep the Proceeds of Crime?",
+  "vi": "Tranh luận: Ai nên giữ tài sản thu được từ tội phạm?",
+  "type": "debate",
+  "sp": [
+   {
+    "n": "Tutor",
+    "g": "f"
+   },
+   {
+    "n": "Oliver",
+    "g": "m"
+   },
+   {
+    "n": "Mai",
+    "g": "f"
+   }
+  ],
+  "text": "A: When courts seize money that was made [illicitly], who should receive it? Oliver, you're arguing for the police. B: Yes. Asset [confiscation] is slow and expensive, so the forces that do the work should keep a share. That money pays for financial investigators who trace people who [defraud] pensioners or sell [black-market] cigarettes. C: But that turns policing into a [for-profit] business. If a force earns money from seizures, it'll chase cases with valuable assets rather than the most harmful ones. B: Where's the evidence that officers choose cases that way? C: One study found seizures rose sharply wherever forces kept the proceeds, while [offending] rates stayed flat. And in some countries property can be taken on purely [circumstantial] evidence, without any conviction. B: Those are abuses of the system, not arguments against it. Proper oversight would deal with them. A: So, Mai, where would the money go under your plan? C: Into a fund for victims and youth projects in the neighbourhoods crime hits hardest. B: Generous, but that fund would shrink the moment investigators lost their [incentive] to pursue complex cases. A: So the real disagreement is about incentives, and whether they motivate or distort.",
+  "tr": "A: Khi tòa án tịch thu số tiền kiếm được một cách bất hợp pháp, ai nên nhận số tiền đó? Oliver, em bảo vệ quan điểm dành cho cảnh sát. B: Vâng. Việc tịch thu tài sản vừa chậm vừa tốn kém, nên lực lượng làm công việc đó nên được giữ một phần. Khoản tiền ấy trả lương cho các điều tra viên tài chính, những người lần theo dấu vết kẻ lừa đảo người hưu trí hay bán thuốc lá chợ đen. C: Nhưng như thế là biến công tác cảnh sát thành một ngành kinh doanh vì lợi nhuận. Nếu một lực lượng kiếm được tiền từ việc tịch thu, họ sẽ chạy theo những vụ có tài sản giá trị thay vì những vụ gây hại nặng nhất. B: Bằng chứng nào cho thấy cảnh sát chọn vụ án theo cách đó? C: Một nghiên cứu phát hiện số vụ tịch thu tăng vọt ở bất cứ nơi nào lực lượng được giữ lại số tiền thu được, trong khi tỷ lệ phạm tội vẫn không đổi. Và ở một số nước, tài sản có thể bị tịch thu chỉ dựa trên chứng cứ gián tiếp, không cần bản án nào. B: Đó là sự lạm dụng hệ thống, chứ không phải lý lẽ chống lại nó. Cơ chế giám sát đúng đắn sẽ xử lý được chuyện đó. A: Vậy Mai, theo kế hoạch của em thì số tiền sẽ đi đâu? C: Vào một quỹ cho nạn nhân và các dự án thanh thiếu niên ở những khu dân cư bị tội phạm tác động nặng nề nhất. B: Hào phóng đấy, nhưng quỹ đó sẽ teo lại ngay khi các điều tra viên mất đi động lực theo đuổi những vụ án phức tạp. A: Vậy bất đồng thực sự nằm ở động lực, và việc động lực thúc đẩy hay làm méo mó công việc.",
+  "g": [
+   {
+    "p": "adv",
+    "i": "/ɪˈlɪsɪtli/",
+    "m": "một cách bất hợp pháp"
+   },
+   {
+    "p": "n",
+    "i": "/ˌkɑːnfɪˈskeɪʃən/",
+    "m": "sự tịch thu"
+   },
+   {
+    "p": "v",
+    "i": "/dɪˈfrɔːd/",
+    "m": "lừa đảo"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌblæk ˈmɑːrkɪt/",
+    "m": "chợ đen"
+   },
+   {
+    "p": "adj",
+    "i": "/fɚ ˈprɑːfɪt/",
+    "m": "vì lợi nhuận"
+   },
+   {
+    "p": "n",
+    "i": "/əˈfendɪŋ/",
+    "m": "việc phạm tội"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌsɝːkəmˈstænʃəl/",
+    "m": "gián tiếp, chứng cứ gián tiếp"
+   },
+   {
+    "p": "n",
+    "i": "/ɪnˈsɛntɪv/",
+    "m": "động lực, sự khuyến khích"
+   }
+  ]
  }
 ]

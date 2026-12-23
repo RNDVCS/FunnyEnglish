@@ -390,5 +390,44 @@
     "m": "lễ kỷ niệm"
    }
   ]
+ },
+ {
+  "title": "The Last Hand-Painted Cinema Posters",
+  "vi": "Những tấm áp phích phim vẽ tay cuối cùng",
+  "type": "documentary",
+  "text": "In a narrow lane in Ho Chi Minh City, an old man climbs a ladder with a brush. His name is Tam, and he is one of the last artists who still paints cinema posters by hand. Forty years ago, every cinema here had a huge painted poster above its doors. Today, machines print them in minutes. But Tam still works the old way. First, he draws a [sketch] in pencil. Then he copies it, square by square, onto a board as tall as a bus. With a few quick lines, the face of the [actress] comes alive. This week he is finishing a poster for a [horror] film, so he chooses dark greens and deep reds. From across the street, the finished board looks [spectacular]. Behind him, his [collection] of old posters covers a whole wall. Young art students visit to [admire] his work and learn his skills.",
+  "tr": "Trong một con hẻm nhỏ ở Thành phố Hồ Chí Minh, một ông lão cầm cây cọ trèo lên chiếc thang. Ông tên là Tâm, và ông là một trong những họa sĩ cuối cùng vẫn còn vẽ áp phích phim bằng tay. Bốn mươi năm trước, rạp chiếu phim nào ở đây cũng có một tấm áp phích vẽ khổng lồ phía trên cửa ra vào. Ngày nay, máy móc in chúng chỉ trong vài phút. Nhưng ông Tâm vẫn làm theo cách cũ. Đầu tiên, ông vẽ một bản phác thảo bằng bút chì. Sau đó ông chép lại nó, từng ô một, lên một tấm bảng cao bằng chiếc xe buýt. Chỉ với vài nét cọ nhanh, gương mặt của nữ diễn viên hiện lên sống động. Tuần này ông đang hoàn thành áp phích cho một bộ phim kinh dị, nên ông chọn màu xanh lá sẫm và đỏ thẫm. Nhìn từ bên kia đường, tấm bảng đã hoàn thành trông thật hoành tráng. Phía sau ông, bộ sưu tập áp phích cũ phủ kín cả một bức tường. Các sinh viên mỹ thuật trẻ đến thăm để chiêm ngưỡng tác phẩm của ông và học tay nghề.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/skɛtʃ/",
+    "m": "bản phác thảo"
+   },
+   {
+    "p": "n",
+    "i": "/ˈæktrəs/",
+    "m": "nữ diễn viên"
+   },
+   {
+    "p": "n",
+    "i": "/ˈhɔrər/",
+    "m": "thể loại kinh dị"
+   },
+   {
+    "p": "adj",
+    "i": "/spɛkˈtækjələr/",
+    "m": "hoành tráng, ngoạn mục"
+   },
+   {
+    "p": "n",
+    "i": "/kəˈlɛkʃən/",
+    "m": "bộ sưu tập"
+   },
+   {
+    "p": "v",
+    "i": "/ədˈmaɪər/",
+    "m": "chiêm ngưỡng, ngưỡng mộ"
+   }
+  ]
  }
 ]

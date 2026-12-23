@@ -139,5 +139,58 @@
     "m": "kiểm soát được"
    }
   ]
+ },
+ {
+  "title": "Debate: Should Research Abandon the Leaderboard?",
+  "vi": "Tranh luận: Nghiên cứu có nên từ bỏ bảng xếp hạng?",
+  "type": "debate",
+  "sp": [
+   {
+    "n": "Moderator",
+    "g": "m"
+   },
+   {
+    "n": "Lan",
+    "g": "f"
+   },
+   {
+    "n": "Tomas",
+    "g": "m"
+   }
+  ],
+  "text": "A: The motion tonight is that the field should stop chasing benchmarks and make [open-endedness] its central goal. Lan, for the motion. B: Every benchmark is saturated eventually, and then we build a harder one. Evolution never had a leaderboard, yet it produced eyes, wings and us. Methods in the [quality-diversity] family already show the payoff. By collecting many different good solutions rather than one optimum, they find stepping stones that greedy search never reaches. C: Lovely biology, but evolution took billions of years. Without a target, progress cannot be measured, and research that cannot be measured cannot be falsified. B: We can measure novelty. One proposal scores an artifact by its [compressibility]: something genuinely new resists prediction until a learner discovers its pattern. C: Novelty is cheap. Static noise is endlessly novel. And early [neuroevolution] work, for all its charm, rarely scaled beyond toy problems. B: Every paradigm starts with toy problems. C: Then I'll offer a [satisficing] compromise. Keep benchmarks, but reward systems that pass them while inventing new tasks, and test [systematicity] on those tasks to show genuine recombination rather than memorization. A: Two strikingly different visions. Let's open the floor.",
+  "tr": "A: Kiến nghị tối nay là lĩnh vực này nên thôi chạy theo các bộ đánh giá và lấy tính mở vô tận làm mục tiêu trung tâm. Lan, mời chị phát biểu ủng hộ kiến nghị. B: Bộ đánh giá nào rồi cũng sẽ bão hòa, và khi đó chúng ta lại xây một bộ khó hơn. Quá trình tiến hóa chưa bao giờ có bảng xếp hạng, vậy mà nó đã tạo ra mắt, cánh và cả chúng ta. Các phương pháp thuộc họ thuật toán chất lượng và đa dạng đã cho thấy lợi ích. Bằng cách thu thập nhiều lời giải tốt khác nhau thay vì một điểm tối ưu duy nhất, chúng tìm ra những bước đệm mà tìm kiếm tham lam không bao giờ chạm tới. C: Sinh học thật đẹp, nhưng tiến hóa đã mất hàng tỷ năm. Không có mục tiêu thì không thể đo lường tiến bộ, và nghiên cứu không thể đo lường thì cũng không thể bác bỏ. B: Chúng ta có thể đo sự mới lạ. Một đề xuất chấm điểm một sản phẩm theo tính khả nén của nó: thứ thực sự mới sẽ khó dự đoán cho đến khi một hệ học khám phá ra quy luật của nó. C: Sự mới lạ thì rẻ. Nhiễu tĩnh thì mới lạ vô tận. Và những công trình tiến hóa mạng nơ-ron thời kỳ đầu, dù hấp dẫn đến đâu, hiếm khi mở rộng được ra ngoài các bài toán đồ chơi. B: Mọi mô hình tư duy đều bắt đầu từ những bài toán đồ chơi. C: Vậy tôi xin đưa ra một thỏa hiệp kiểu chọn phương án đủ tốt. Giữ lại các bộ đánh giá, nhưng thưởng cho những hệ thống vượt qua chúng trong khi tự sáng tạo ra nhiệm vụ mới, và kiểm tra tính hệ thống trên những nhiệm vụ đó để chứng tỏ khả năng kết hợp lại thật sự chứ không phải ghi nhớ. A: Hai tầm nhìn khác nhau rõ rệt. Xin mời khán giả đặt câu hỏi.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˌoʊpən ˈɛndɪdnəs/",
+    "m": "tính mở vô tận (liên tục tạo mới)"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈkwɑləti daɪˈvɝsəti/",
+    "m": "chất lượng và đa dạng (họ thuật toán)"
+   },
+   {
+    "p": "n",
+    "i": "/kəmˌprɛsəˈbɪləti/",
+    "m": "tính khả nén"
+   },
+   {
+    "p": "n",
+    "i": "/ˌnʊroʊˌɛvəˈluʃən/",
+    "m": "tiến hóa mạng nơ-ron"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈsætɪsˌfaɪsɪŋ/",
+    "m": "chọn phương án đủ tốt"
+   },
+   {
+    "p": "n",
+    "i": "/ˌsɪstəməˈtɪsəti/",
+    "m": "tính hệ thống (của tư duy)"
+   }
+  ]
  }
 ]

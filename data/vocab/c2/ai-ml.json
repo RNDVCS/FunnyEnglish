@@ -398,5 +398,245 @@
   "m": "có phân phối đuôi nặng",
   "e": "Gradient noise in deep networks is often heavy-tailed rather than Gaussian.",
   "t": "Nhiễu gradient trong mạng sâu thường có phân phối đuôi nặng thay vì phân phối Gauss."
+ },
+ {
+  "w": "hessian",
+  "p": "n",
+  "i": "/ˈhɛʃən/",
+  "m": "ma trận Hessian (đạo hàm bậc hai)",
+  "e": "The Hessian tells us how sharply the loss bends in each direction.",
+  "t": "Ma trận Hessian cho biết hàm mất mát cong gắt đến mức nào theo mỗi hướng."
+ },
+ {
+  "w": "second-order",
+  "p": "adj",
+  "i": "/ˌsɛkənd ˈɔrdɚ/",
+  "m": "bậc hai (dùng đạo hàm bậc hai)",
+  "e": "Second-order optimizers use curvature information but demand far more memory.",
+  "t": "Các bộ tối ưu bậc hai dùng thông tin độ cong nhưng đòi hỏi nhiều bộ nhớ hơn hẳn."
+ },
+ {
+  "w": "mean-field",
+  "p": "adj",
+  "i": "/ˈmin ˌfild/",
+  "m": "trường trung bình",
+  "e": "A mean-field analysis treats an infinitely wide network as a smooth distribution.",
+  "t": "Phân tích trường trung bình coi một mạng rộng vô hạn như một phân phối trơn."
+ },
+ {
+  "w": "mixup",
+  "p": "n",
+  "i": "/ˈmɪksˌʌp/",
+  "m": "trộn mẫu (kỹ thuật mixup)",
+  "e": "Mixup blends pairs of images and their labels into new training examples.",
+  "t": "Mixup trộn từng cặp ảnh cùng nhãn của chúng thành các mẫu huấn luyện mới."
+ },
+ {
+  "w": "sharpness",
+  "p": "n",
+  "i": "/ˈʃɑrpnəs/",
+  "m": "độ nhọn (của cực tiểu)",
+  "e": "Low sharpness around a minimum is often linked to better generalization.",
+  "t": "Độ nhọn thấp quanh một cực tiểu thường gắn với khả năng khái quát hóa tốt hơn."
+ },
+ {
+  "w": "expressivity",
+  "p": "n",
+  "i": "/ˌɛksprɛˈsɪvəti/",
+  "m": "năng lực biểu đạt (của mạng)",
+  "e": "Adding depth raises expressivity far more cheaply than adding width.",
+  "t": "Thêm độ sâu nâng năng lực biểu đạt rẻ hơn nhiều so với thêm độ rộng."
+ },
+ {
+  "w": "invertible",
+  "p": "adj",
+  "i": "/ɪnˈvɝtəbəl/",
+  "m": "khả nghịch",
+  "e": "Every layer of a normalizing flow must be invertible and cheap to compute.",
+  "t": "Mỗi lớp của một dòng chuẩn hóa phải khả nghịch và rẻ về tính toán."
+ },
+ {
+  "w": "actor-critic",
+  "p": "adj",
+  "i": "/ˈæktɚ ˈkrɪtɪk/",
+  "m": "tác nhân và phê bình (actor-critic)",
+  "e": "In an actor-critic method, one network acts while another judges each action.",
+  "t": "Trong phương pháp actor-critic, một mạng hành động còn mạng kia đánh giá từng hành động."
+ },
+ {
+  "w": "on-policy",
+  "p": "adj",
+  "i": "/ˈɑn ˌpɑləsi/",
+  "m": "theo chính sách hiện hành (on-policy)",
+  "e": "On-policy methods learn only from data gathered by the current policy.",
+  "t": "Các phương pháp on-policy chỉ học từ dữ liệu do chính sách hiện hành thu thập."
+ },
+ {
+  "w": "anisotropic",
+  "p": "adj",
+  "i": "/ˌænaɪsəˈtrɑpɪk/",
+  "m": "bất đẳng hướng",
+  "e": "The embeddings were highly anisotropic, crowding into a narrow cone.",
+  "t": "Các vectơ nhúng rất bất đẳng hướng, dồn cụm vào một hình nón hẹp."
+ },
+ {
+  "w": "orthogonal",
+  "p": "adj",
+  "i": "/ɔrˈθɑɡənəl/",
+  "m": "trực giao",
+  "e": "Orthogonal weight matrices stop the signal from shrinking or exploding.",
+  "t": "Ma trận trọng số trực giao ngăn tín hiệu bị co lại hoặc bùng nổ."
+ },
+ {
+  "w": "nonparametric",
+  "p": "adj",
+  "i": "/ˌnɑnpærəˈmɛtrɪk/",
+  "m": "phi tham số",
+  "e": "Nonparametric methods let the data itself decide the complexity of the model.",
+  "t": "Các phương pháp phi tham số để chính dữ liệu quyết định độ phức tạp của mô hình."
+ },
+ {
+  "w": "estimator",
+  "p": "n",
+  "i": "/ˈɛstəˌmeɪtɚ/",
+  "m": "hàm ước lượng",
+  "e": "An unbiased estimator still needs low variance to be useful.",
+  "t": "Một hàm ước lượng không chệch vẫn cần phương sai thấp mới hữu ích."
+ },
+ {
+  "w": "ensembling",
+  "p": "n",
+  "i": "/ɑnˈsɑmbəlɪŋ/",
+  "m": "kết hợp nhiều mô hình (ensembling)",
+  "e": "Ensembling five independently trained networks reduced the error noticeably.",
+  "t": "Việc kết hợp năm mạng được huấn luyện độc lập đã giảm lỗi rõ rệt."
+ },
+ {
+  "w": "semi-supervised",
+  "p": "adj",
+  "i": "/ˌsɛmi ˈsupɚˌvaɪzd/",
+  "m": "bán giám sát",
+  "e": "Semi-supervised training combines a few labeled examples with many unlabeled ones.",
+  "t": "Huấn luyện bán giám sát kết hợp một ít mẫu có nhãn với rất nhiều mẫu không nhãn."
+ },
+ {
+  "w": "minimax",
+  "p": "adj",
+  "i": "/ˈmɪniˌmæks/",
+  "m": "cực tiểu cực đại (minimax)",
+  "e": "Training a generative adversarial network is a minimax game between two players.",
+  "t": "Huấn luyện mạng đối sinh là một trò chơi minimax giữa hai người chơi."
+ },
+ {
+  "w": "gaussian process",
+  "p": "n",
+  "i": "/ˈɡaʊsiən ˈprɑsɛs/",
+  "m": "quá trình Gauss",
+  "e": "A Gaussian process gives both a prediction and an honest error bar.",
+  "t": "Quá trình Gauss cho cả dự đoán lẫn một thanh sai số trung thực."
+ },
+ {
+  "w": "expectation maximization",
+  "p": "n",
+  "i": "/ˌɛkspɛkˈteɪʃən ˌmæksəməˈzeɪʃən/",
+  "m": "thuật toán kỳ vọng cực đại",
+  "e": "Expectation maximization alternates between guessing hidden labels and refitting the model.",
+  "t": "Thuật toán kỳ vọng cực đại luân phiên giữa đoán nhãn ẩn và khớp lại mô hình."
+ },
+ {
+  "w": "neural tangent kernel",
+  "p": "n",
+  "i": "/ˈnʊrəl ˈtændʒənt ˈkɝnəl/",
+  "m": "hạt nhân tiếp tuyến nơ-ron",
+  "e": "The neural tangent kernel describes very wide networks as simple kernel machines.",
+  "t": "Hạt nhân tiếp tuyến nơ-ron mô tả các mạng rất rộng như những máy hạt nhân đơn giản."
+ },
+ {
+  "w": "generalization gap",
+  "p": "n",
+  "i": "/ˌdʒɛnərələˈzeɪʃən ˌɡæp/",
+  "m": "khoảng cách khái quát hóa",
+  "e": "The generalization gap widened as training accuracy kept rising.",
+  "t": "Khoảng cách khái quát hóa nới rộng khi độ chính xác huấn luyện tiếp tục tăng."
+ },
+ {
+  "w": "benign overfitting",
+  "p": "n",
+  "i": "/bɪˈnaɪn ˌoʊvɚˈfɪtɪŋ/",
+  "m": "quá khớp lành tính",
+  "e": "Benign overfitting means memorizing noise without hurting accuracy on new data.",
+  "t": "Quá khớp lành tính nghĩa là ghi nhớ cả nhiễu mà không làm giảm độ chính xác trên dữ liệu mới."
+ },
+ {
+  "w": "sample complexity",
+  "p": "n",
+  "i": "/ˈsæmpəl kəmˈplɛksəti/",
+  "m": "độ phức tạp mẫu",
+  "e": "Sample complexity measures how many examples a learner needs to succeed.",
+  "t": "Độ phức tạp mẫu đo lường số ví dụ mà một thuật toán học cần để thành công."
+ },
+ {
+  "w": "graph neural network",
+  "p": "n",
+  "i": "/ˈɡræf ˈnʊrəl ˈnɛtˌwɝk/",
+  "m": "mạng nơ-ron đồ thị",
+  "e": "A graph neural network predicts molecular properties from atoms and bonds.",
+  "t": "Mạng nơ-ron đồ thị dự đoán tính chất phân tử dựa trên nguyên tử và liên kết."
+ },
+ {
+  "w": "message passing",
+  "p": "n",
+  "i": "/ˈmɛsɪdʒ ˌpæsɪŋ/",
+  "m": "truyền thông điệp (giữa các nút)",
+  "e": "During message passing, each node gathers information from its neighbors.",
+  "t": "Trong quá trình truyền thông điệp, mỗi nút thu thập thông tin từ các nút lân cận."
+ },
+ {
+  "w": "normalizing flow",
+  "p": "n",
+  "i": "/ˈnɔrməˌlaɪzɪŋ ˈfloʊ/",
+  "m": "dòng chuẩn hóa (mô hình sinh)",
+  "e": "A normalizing flow reshapes simple noise into a complex distribution step by step.",
+  "t": "Dòng chuẩn hóa biến đổi nhiễu đơn giản thành một phân phối phức tạp qua từng bước."
+ },
+ {
+  "w": "reparameterization trick",
+  "p": "n",
+  "i": "/ˌripəˌræmətərəˈzeɪʃən ˌtrɪk/",
+  "m": "thủ thuật tái tham số hóa",
+  "e": "The reparameterization trick lets gradients flow through random sampling.",
+  "t": "Thủ thuật tái tham số hóa cho phép gradient truyền qua bước lấy mẫu ngẫu nhiên."
+ },
+ {
+  "w": "evidence lower bound",
+  "p": "n",
+  "i": "/ˈɛvədəns ˈloʊɚ ˈbaʊnd/",
+  "m": "cận dưới của bằng chứng",
+  "e": "Maximizing the evidence lower bound trains the encoder and decoder together.",
+  "t": "Cực đại hóa cận dưới của bằng chứng giúp huấn luyện đồng thời bộ mã hóa và bộ giải mã."
+ },
+ {
+  "w": "mode collapse",
+  "p": "n",
+  "i": "/ˈmoʊd kəˌlæps/",
+  "m": "sụp đổ chế độ (sinh mẫu đơn điệu)",
+  "e": "Mode collapse left the generator producing nearly identical faces.",
+  "t": "Hiện tượng sụp đổ chế độ khiến bộ sinh chỉ tạo ra những khuôn mặt gần như giống hệt nhau."
+ },
+ {
+  "w": "temporal difference",
+  "p": "n",
+  "i": "/ˈtɛmpərəl ˈdɪfərəns/",
+  "m": "sai phân thời gian (học tăng cường)",
+  "e": "Temporal difference learning updates one guess using another, later guess.",
+  "t": "Học sai phân thời gian cập nhật một ước đoán bằng một ước đoán khác ở thời điểm sau."
+ },
+ {
+  "w": "credit assignment",
+  "p": "n",
+  "i": "/ˈkrɛdɪt əˌsaɪnmənt/",
+  "m": "phân bổ công trạng (cho hành động)",
+  "e": "Credit assignment asks which earlier move actually caused the final win.",
+  "t": "Bài toán phân bổ công trạng hỏi nước đi nào trước đó thực sự dẫn đến chiến thắng cuối cùng."
  }
 ]

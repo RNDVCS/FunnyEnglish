@@ -415,5 +415,103 @@
     "m": "sự minh oan, chứng minh đúng"
    }
   ]
+ },
+ {
+  "title": "Vlog: Pitching My Side Project to the Board",
+  "vi": "Vlog: Thuyết trình dự án riêng của tôi trước ban lãnh đạo",
+  "type": "vlog",
+  "text": "Hey everyone, welcome back. A slightly nervous vlog today, because at three o'clock I'm pitching my idea to the leadership team. Quick recap for new viewers: I work in operations at a big insurance firm, but for the past six months I've been an unofficial [intrapreneur], building a tool that lets drivers file accident claims straight from their phones. The hardest part hasn't been the code. It's been getting [buy-in] from people who've never heard of me. Every department here is its own [silo], so claims didn't talk to the tech team, and the tech team certainly didn't talk to legal. I've had plenty of [pushback], mostly polite, some less so. Okay, it's quarter past two. Here's the deck. I've done some [benchmarking] against three competitors, and I've mapped out exactly which [workstream] each team would own. My manager warned me to avoid any whiff of [micromanagement], so I've left people room to shape their part. Right, wish me luck. Back in an hour. And I'm back. They said yes. Six months of funding and two developers. I genuinely can't stop grinning.",
+  "tr": "Chào mọi người, chào mừng các bạn quay lại. Vlog hôm nay hơi hồi hộp một chút, vì ba giờ chiều nay mình sẽ thuyết trình ý tưởng của mình trước ban lãnh đạo. Tóm tắt nhanh cho các bạn mới: mình làm bộ phận vận hành ở một công ty bảo hiểm lớn, nhưng sáu tháng qua mình đã là một người khởi nghiệp trong lòng công ty không chính thức, xây dựng một công cụ cho phép tài xế nộp hồ sơ bồi thường tai nạn ngay trên điện thoại. Phần khó nhất không phải là viết mã. Mà là có được sự ủng hộ từ những người chưa từng nghe tên mình. Mỗi phòng ban ở đây là một ốc đảo khép kín, nên phòng bồi thường không nói chuyện với đội công nghệ, và đội công nghệ chắc chắn không nói chuyện với phòng pháp chế. Mình đã gặp không ít sự phản đối, phần lớn là lịch sự, một số thì không. Được rồi, giờ là hai giờ mười lăm. Đây là bản trình chiếu. Mình đã đối sánh với ba đối thủ cạnh tranh, và đã vạch ra chính xác mỗi đội sẽ phụ trách mảng công việc nào. Quản lý của mình đã dặn phải tránh mọi dấu hiệu của kiểu quản lý vụn vặt, nên mình để mọi người có chỗ tự định hình phần việc của họ. Rồi, chúc mình may mắn nhé. Một tiếng nữa gặp lại. Và mình đã quay lại. Họ đồng ý rồi. Sáu tháng kinh phí và hai lập trình viên. Mình thật sự không nhịn được cười.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˌɪntrəprəˈnɝ/",
+    "m": "người khởi nghiệp trong lòng công ty"
+   },
+   {
+    "p": "n",
+    "i": "/ˈbaɪˌɪn/",
+    "m": "sự ủng hộ, đồng thuận"
+   },
+   {
+    "p": "n",
+    "i": "/ˈsaɪloʊ/",
+    "m": "bộ phận làm việc khép kín"
+   },
+   {
+    "p": "n",
+    "i": "/ˈpʊʃˌbæk/",
+    "m": "sự phản đối, kháng cự"
+   },
+   {
+    "p": "n",
+    "i": "/ˈbɛntʃˌmɑrkɪŋ/",
+    "m": "việc đối sánh với chuẩn"
+   },
+   {
+    "p": "n",
+    "i": "/ˈwɝkˌstrim/",
+    "m": "mảng công việc trong dự án"
+   },
+   {
+    "p": "n",
+    "i": "/ˌmaɪkroʊˈmænɪdʒmənt/",
+    "m": "sự quản lý vụn vặt"
+   }
+  ]
+ },
+ {
+  "title": "Debate: Should Workers Have Seats on the Board?",
+  "vi": "Tranh luận: Người lao động có nên có ghế trong hội đồng quản trị?",
+  "type": "debate",
+  "sp": [
+   {
+    "n": "Henrik",
+    "g": "m"
+   },
+   {
+    "n": "Quynh",
+    "g": "f"
+   }
+  ],
+  "text": "A: My case rests on a simple observation. The people who know a company most intimately are usually the furthest from the boardroom. Giving [rank-and-file] employees a third of the board seats corrects that. B: I admire the principle, but boards need people who can read a balance sheet. A forklift driver, however wise, isn't trained to evaluate a merger. A: Neither are many directors. And the countries that practise [co-determination] have hardly collapsed. Their manufacturers are among the most productive anywhere. B: Productive, yes, but slow. Every decision becomes a negotiation, and in a fast-moving market a [dilatory] board is a liability. A: Slowness can be a virtue. Worker directors puncture [groupthink]. They ask the awkward question a room of identical executives never would. B: Or they become the [lackey] of whichever union got them elected, which merely swaps one kind of conformity for another. A: That risk exists with any director. Shareholders appoint plenty of loyalists too. B: Fair enough. My deeper worry is that it entrenches [managerialism] by another name, with endless committees, minutes and consultations. A: I'd argue the reverse. When staff help shape a decision, even [middle-ranking] managers stop quietly resisting it. B: Perhaps. I'd want to see it trialled in smaller firms first.",
+  "tr": "A: Lập luận của tôi dựa trên một nhận xét đơn giản. Những người hiểu rõ một công ty nhất thường lại là những người ở xa phòng họp hội đồng quản trị nhất. Trao cho nhân viên bình thường một phần ba số ghế trong hội đồng sẽ khắc phục điều đó. B: Tôi ngưỡng mộ nguyên tắc ấy, nhưng hội đồng quản trị cần những người đọc được bảng cân đối kế toán. Một người lái xe nâng, dù khôn ngoan đến đâu, cũng không được đào tạo để đánh giá một thương vụ sáp nhập. A: Nhiều thành viên hội đồng cũng vậy thôi. Và những quốc gia áp dụng cơ chế người lao động cùng quyết định đâu có sụp đổ. Các nhà sản xuất của họ thuộc hàng năng suất nhất thế giới. B: Năng suất thì đúng, nhưng chậm chạp. Mọi quyết định đều thành một cuộc thương lượng, và trong một thị trường biến động nhanh, một hội đồng quản trị lề mề là một gánh nặng. A: Chậm đôi khi lại là một đức tính. Các thành viên hội đồng đại diện người lao động phá vỡ tư duy bầy đàn. Họ đặt ra câu hỏi khó mà một phòng đầy những giám đốc giống hệt nhau sẽ không bao giờ hỏi. B: Hoặc họ trở thành tay sai của bất kỳ công đoàn nào đã bầu họ lên, điều đó chỉ đơn giản là đổi kiểu a dua này lấy kiểu a dua khác. A: Rủi ro đó tồn tại với bất kỳ thành viên hội đồng nào. Cổ đông cũng bổ nhiệm vô số người trung thành với mình. B: Cũng đúng. Mối lo sâu xa hơn của tôi là nó củng cố chủ nghĩa quản trị dưới một cái tên khác, với vô vàn ủy ban, biên bản và các cuộc tham vấn. A: Tôi lại cho rằng ngược lại. Khi nhân viên cùng định hình một quyết định, ngay cả các quản lý cấp trung cũng thôi ngấm ngầm chống lại nó. B: Có thể. Tôi muốn thấy nó được thử nghiệm ở các công ty nhỏ hơn trước đã.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˌræŋkənˈfaɪl/",
+    "m": "thuộc thành viên bình thường"
+   },
+   {
+    "p": "n",
+    "i": "/ˌkoʊdɪˌtɝməˈneɪʃən/",
+    "m": "cơ chế người lao động cùng quyết định"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈdɪləˌtɔri/",
+    "m": "chậm chạp, lề mề"
+   },
+   {
+    "p": "n",
+    "i": "/ˈɡrupˌθɪŋk/",
+    "m": "tư duy bầy đàn trong nhóm"
+   },
+   {
+    "p": "n",
+    "i": "/ˈlæki/",
+    "m": "tay sai, kẻ xu nịnh"
+   },
+   {
+    "p": "n",
+    "i": "/ˌmænɪˈdʒɪriəˌlɪzəm/",
+    "m": "chủ nghĩa quản trị"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈmɪdəlˌræŋkɪŋ/",
+    "m": "cấp trung, tầm trung"
+   }
+  ]
  }
 ]

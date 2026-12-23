@@ -370,5 +370,49 @@
     "m": "nộp"
    }
   ]
+ },
+ {
+  "title": "Vlog: Can I Pass My Mum's Old Maths Exam?",
+  "vi": "Vlog: Mình có qua nổi bài thi toán cũ của mẹ?",
+  "type": "vlog",
+  "text": "Hey everyone, welcome back to the channel! Last week my mum found her old school exam papers in a box. They're thirty years old, and the [handwriting] on the cover is beautiful. So today I'm trying her final maths exam. No phone, no [calculator], just a pen and ninety minutes. Okay, the first page is all [arithmetic]. I have to [multiply] long numbers by hand, which I haven't done since primary school. Right, I'm starting the timer now, so I need to [concentrate]. Okay, finished, and my hand really hurts! Mum is going to be the [examiner], and of course she's using a red pen. So, the results. I got sixty-eight out of a hundred. Mum got eighty-five back then, so she wins. She says my answers are [satisfactory], but my writing is terrible. Would you pass the exams your parents took? Tell me in the comments!",
+  "tr": "Chào mọi người, chào mừng quay lại kênh của mình! Tuần trước mẹ mình tìm thấy mấy bài thi hồi đi học của mẹ trong một cái hộp. Chúng đã ba mươi năm tuổi, và nét chữ viết tay trên bìa đẹp lắm. Vậy nên hôm nay mình sẽ thử làm bài thi toán cuối cấp của mẹ. Không điện thoại, không máy tính bỏ túi, chỉ một cây bút và chín mươi phút. Được rồi, trang đầu toàn là số học. Mình phải nhân những con số dài bằng tay, việc mà mình chưa làm từ hồi tiểu học. Rồi, giờ mình bấm giờ đây, nên mình cần tập trung. Xong rồi, tay mình đau quá! Mẹ sẽ là giám khảo, và tất nhiên mẹ dùng bút đỏ. Giờ là kết quả. Mình được sáu mươi tám trên một trăm điểm. Hồi đó mẹ được tám mươi lăm, nên mẹ thắng. Mẹ bảo bài làm của mình đạt yêu cầu, nhưng chữ thì xấu kinh khủng. Liệu các bạn có qua được những bài thi mà bố mẹ mình từng làm không? Hãy nói cho mình biết trong phần bình luận nhé!",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈhændˌraɪtɪŋ/",
+    "m": "chữ viết tay"
+   },
+   {
+    "p": "n",
+    "i": "/ˈkælkjəˌleɪtər/",
+    "m": "máy tính bỏ túi"
+   },
+   {
+    "p": "n",
+    "i": "/əˈrɪθmətɪk/",
+    "m": "số học, tính toán"
+   },
+   {
+    "p": "v",
+    "i": "/ˈmʌltəˌplaɪ/",
+    "m": "nhân (phép nhân)"
+   },
+   {
+    "p": "v",
+    "i": "/ˈkɑnsənˌtreɪt/",
+    "m": "tập trung"
+   },
+   {
+    "p": "n",
+    "i": "/ɪɡˈzæmɪnər/",
+    "m": "giám khảo"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌsætɪsˈfæktəri/",
+    "m": "đạt yêu cầu"
+   }
+  ]
  }
 ]

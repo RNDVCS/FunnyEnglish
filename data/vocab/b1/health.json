@@ -542,5 +542,117 @@
   "m": "gọi điện báo (nghỉ ốm)",
   "e": "If you have a fever, call in sick.",
   "t": "Nếu bị sốt, hãy gọi điện báo nghỉ ốm."
+ },
+ {
+  "w": "massage",
+  "p": "n",
+  "i": "/məˈsɑːʒ/",
+  "m": "mát-xa, xoa bóp",
+  "e": "A back massage can help you relax after work.",
+  "t": "Mát-xa lưng có thể giúp bạn thư giãn sau giờ làm."
+ },
+ {
+  "w": "nursing",
+  "p": "n",
+  "i": "/ˈnɜːrsɪŋ/",
+  "m": "nghề điều dưỡng",
+  "e": "She decided to study nursing at university.",
+  "t": "Cô ấy quyết định học ngành điều dưỡng ở đại học."
+ },
+ {
+  "w": "treat",
+  "p": "v",
+  "i": "/triːt/",
+  "m": "điều trị, chữa (bệnh)",
+  "e": "Doctors use special medicine to treat this illness.",
+  "t": "Các bác sĩ dùng thuốc đặc trị để chữa căn bệnh này."
+ },
+ {
+  "w": "non-smoker",
+  "p": "n",
+  "i": "/ˌnɑːnˈsmoʊkər/",
+  "m": "người không hút thuốc",
+  "e": "My father has been a non-smoker for ten years.",
+  "t": "Bố tôi đã không hút thuốc được mười năm nay."
+ },
+ {
+  "w": "pain-free",
+  "p": "adj",
+  "i": "/ˌpeɪn ˈfriː/",
+  "m": "không còn đau, không đau",
+  "e": "After the operation, she was finally pain-free.",
+  "t": "Sau ca phẫu thuật, cuối cùng cô ấy đã hết đau."
+ },
+ {
+  "w": "breathing",
+  "p": "n",
+  "i": "/ˈbriːðɪŋ/",
+  "m": "sự thở, hơi thở",
+  "e": "Slow, deep breathing can help you feel calm.",
+  "t": "Thở chậm và sâu có thể giúp bạn cảm thấy bình tĩnh."
+ },
+ {
+  "w": "bleeding",
+  "p": "n",
+  "i": "/ˈbliːdɪŋ/",
+  "m": "sự chảy máu",
+  "e": "Press hard on the cut to stop the bleeding.",
+  "t": "Ấn mạnh vào vết cắt để cầm máu."
+ },
+ {
+  "w": "belly",
+  "p": "n",
+  "i": "/ˈbeli/",
+  "m": "bụng",
+  "e": "My belly hurts after eating too much.",
+  "t": "Bụng tôi đau sau khi ăn quá nhiều."
+ },
+ {
+  "w": "runny nose",
+  "p": "n",
+  "i": "/ˌrʌni ˈnoʊz/",
+  "m": "sổ mũi",
+  "e": "I have a runny nose and a sore throat.",
+  "t": "Tôi bị sổ mũi và đau họng."
+ },
+ {
+  "w": "fall ill",
+  "p": "phr",
+  "i": "/ˌfɔːl ˈɪl/",
+  "m": "bị ốm, đổ bệnh",
+  "e": "Many people fall ill during the cold season.",
+  "t": "Nhiều người bị ốm vào mùa lạnh."
+ },
+ {
+  "w": "make an appointment",
+  "p": "phr",
+  "i": "/meɪk ən əˈpɔɪntmənt/",
+  "m": "đặt lịch hẹn (khám bệnh)",
+  "e": "I need to make an appointment with the dentist.",
+  "t": "Tôi cần đặt lịch hẹn với nha sĩ."
+ },
+ {
+  "w": "keep-fit",
+  "p": "n",
+  "i": "/ˌkiːp ˈfɪt/",
+  "m": "thể dục rèn luyện sức khỏe",
+  "e": "My mother goes to a keep-fit class twice a week.",
+  "t": "Mẹ tôi đi lớp thể dục rèn luyện sức khỏe hai lần một tuần."
+ },
+ {
+  "w": "low-salt",
+  "p": "adj",
+  "i": "/ˌloʊ ˈsɔːlt/",
+  "m": "ít muối",
+  "e": "The doctor told my grandfather to follow a low-salt diet.",
+  "t": "Bác sĩ dặn ông tôi theo chế độ ăn ít muối."
+ },
+ {
+  "w": "feel sick",
+  "p": "phr",
+  "i": "/ˌfiːl ˈsɪk/",
+  "m": "buồn nôn, thấy khó chịu",
+  "e": "I always feel sick when I travel by bus.",
+  "t": "Tôi luôn thấy buồn nôn khi đi xe buýt."
  }
 ]

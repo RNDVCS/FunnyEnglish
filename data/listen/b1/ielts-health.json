@@ -287,5 +287,49 @@
     "m": "nhẹ nhàng"
    }
   ]
+ },
+ {
+  "title": "Two Hundred Toothbrushes at Ten O'Clock",
+  "vi": "Hai trăm bàn chải lúc mười giờ",
+  "type": "documentary",
+  "text": "It is ten o'clock at a primary school in Nghe An, and two hundred children are standing in rows with toothbrushes. A nurse counts to three, and everyone starts brushing. This daily routine is part of a local programme to fight [tooth] decay. Dentists say it is now one of the most common health problems among young children. So what is causing it? The main reason is diet. Children today drink more [fizzy] drinks and eat more [sugary] snacks than their parents did. Frequent [snacking] means that teeth are attacked by sugar all day long. Treatment is expensive, and many families live far from a dental [clinic]. That is why the programme focuses on [prevention]. As well as daily brushing, the school has stopped selling sweets and soft drinks. After one year, early results are [encouraging]. Teachers report that fewer children are missing lessons because of toothache.",
+  "tr": "Bây giờ là mười giờ sáng tại một trường tiểu học ở Nghệ An, và hai trăm em nhỏ đang đứng xếp hàng với bàn chải đánh răng. Một cô y tá đếm đến ba, và tất cả bắt đầu đánh răng. Thói quen hằng ngày này là một phần của chương trình địa phương nhằm chống sâu răng. Các nha sĩ nói rằng đây hiện là một trong những vấn đề sức khỏe phổ biến nhất ở trẻ nhỏ. Vậy nguyên nhân là gì? Lý do chính là chế độ ăn uống. Trẻ em ngày nay uống nhiều đồ uống có ga và ăn nhiều đồ ăn vặt có đường hơn thế hệ cha mẹ chúng. Việc ăn vặt thường xuyên khiến răng bị đường tấn công suốt cả ngày. Chữa trị thì tốn kém, và nhiều gia đình sống xa phòng khám nha khoa. Vì thế chương trình tập trung vào việc phòng ngừa. Bên cạnh việc đánh răng hằng ngày, nhà trường đã ngừng bán kẹo và nước ngọt. Sau một năm, kết quả ban đầu rất đáng khích lệ. Giáo viên cho biết số học sinh phải nghỉ học vì đau răng đã giảm.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/tuθ/",
+    "m": "răng (tooth decay: sâu răng)"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈfɪzi/",
+    "m": "có ga"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈʃʊɡəri/",
+    "m": "có nhiều đường"
+   },
+   {
+    "p": "n",
+    "i": "/ˈsnækɪŋ/",
+    "m": "việc ăn vặt"
+   },
+   {
+    "p": "n",
+    "i": "/ˈklɪnɪk/",
+    "m": "phòng khám"
+   },
+   {
+    "p": "n",
+    "i": "/priˈvɛnʃən/",
+    "m": "sự phòng ngừa"
+   },
+   {
+    "p": "adj",
+    "i": "/ɪnˈkɝɪdʒɪŋ/",
+    "m": "đáng khích lệ"
+   }
+  ]
  }
 ]

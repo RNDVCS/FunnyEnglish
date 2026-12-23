@@ -398,5 +398,245 @@
   "m": "sụp đổ chiều (biểu diễn chỉ dùng ít chiều)",
   "e": "Dimensional collapse leaves most embedding directions unused and wasted.",
   "t": "Sụp đổ chiều khiến phần lớn các hướng của vectơ nhúng bị bỏ phí, không được dùng đến."
+ },
+ {
+  "w": "bisimulation",
+  "p": "n",
+  "i": "/ˌbaɪˌsɪmjəˈleɪʃən/",
+  "m": "song mô phỏng (tương đương hành vi)",
+  "e": "Bisimulation groups together states that behave identically under every possible action.",
+  "t": "Song mô phỏng gom các trạng thái hành xử giống hệt nhau dưới mọi hành động khả dĩ."
+ },
+ {
+  "w": "open-endedness",
+  "p": "n",
+  "i": "/ˌoʊpən ˈɛndɪdnəs/",
+  "m": "tính mở vô tận (liên tục tạo cái mới)",
+  "e": "True open-endedness means a system keeps inventing new challenges without end.",
+  "t": "Tính mở vô tận thực sự nghĩa là một hệ thống không ngừng tạo ra thử thách mới."
+ },
+ {
+  "w": "neuroevolution",
+  "p": "n",
+  "i": "/ˌnʊroʊˌɛvəˈluʃən/",
+  "m": "tiến hóa mạng nơ-ron",
+  "e": "Neuroevolution breeds network weights instead of training them with gradients.",
+  "t": "Tiến hóa mạng nơ-ron lai tạo trọng số của mạng thay vì huấn luyện chúng bằng gradient."
+ },
+ {
+  "w": "kinematics",
+  "p": "n",
+  "i": "/ˌkɪnəˈmætɪks/",
+  "m": "động học (chuyển động của khớp)",
+  "e": "Accurate kinematics let the planner predict exactly where the hand will end up.",
+  "t": "Động học chính xác giúp bộ lập kế hoạch dự đoán chính xác bàn tay sẽ dừng ở đâu."
+ },
+ {
+  "w": "interventional",
+  "p": "adj",
+  "i": "/ˌɪntɚˈvɛnʃənəl/",
+  "m": "có can thiệp (dữ liệu thí nghiệm)",
+  "e": "Interventional data reveals causes that passive observation alone cannot uncover.",
+  "t": "Dữ liệu có can thiệp tiết lộ những nguyên nhân mà chỉ quan sát thụ động không thể phát hiện."
+ },
+ {
+  "w": "identifiability",
+  "p": "n",
+  "i": "/aɪˌdɛntəˌfaɪəˈbɪləti/",
+  "m": "tính khả định danh",
+  "e": "Without extra assumptions, identifiability of the hidden factors cannot be guaranteed.",
+  "t": "Nếu không có giả định bổ sung, không thể bảo đảm tính khả định danh của các nhân tố ẩn."
+ },
+ {
+  "w": "systematicity",
+  "p": "n",
+  "i": "/ˌsɪstəməˈtɪsəti/",
+  "m": "tính hệ thống (của tư duy, ngôn ngữ)",
+  "e": "Systematicity means that understanding one sentence implies understanding its rearrangements.",
+  "t": "Tính hệ thống nghĩa là hiểu một câu thì cũng hiểu được các cách sắp xếp lại của nó."
+ },
+ {
+  "w": "compressibility",
+  "p": "n",
+  "i": "/kəmˌprɛsəˈbɪləti/",
+  "m": "tính khả nén",
+  "e": "Some theorists treat intelligence as a hunt for compressibility in experience.",
+  "t": "Một số nhà lý thuyết coi trí thông minh là cuộc săn tìm tính khả nén trong trải nghiệm."
+ },
+ {
+  "w": "satisficing",
+  "p": "adj",
+  "i": "/ˈsætɪsˌfaɪsɪŋ/",
+  "m": "chọn phương án đủ tốt (satisficing)",
+  "e": "Satisficing agents stop searching as soon as a plan is good enough.",
+  "t": "Các tác tử chọn phương án đủ tốt sẽ ngừng tìm kiếm ngay khi có một kế hoạch đủ ổn."
+ },
+ {
+  "w": "introspection",
+  "p": "n",
+  "i": "/ˌɪntrəˈspɛkʃən/",
+  "m": "sự tự soi xét nội tâm",
+  "e": "Researchers test whether models can describe their inner states through introspection.",
+  "t": "Các nhà nghiên cứu kiểm tra xem mô hình có thể mô tả trạng thái bên trong qua tự soi xét hay không."
+ },
+ {
+  "w": "self-model",
+  "p": "n",
+  "i": "/ˈsɛlf ˌmɑdəl/",
+  "m": "mô hình về chính bản thân",
+  "e": "A robot with a self-model can predict how a damaged leg will move.",
+  "t": "Một robot có mô hình về bản thân có thể dự đoán một chân bị hỏng sẽ chuyển động thế nào."
+ },
+ {
+  "w": "quality-diversity",
+  "p": "adj",
+  "i": "/ˈkwɑləti daɪˈvɝsəti/",
+  "m": "chất lượng và đa dạng (họ thuật toán)",
+  "e": "Quality-diversity algorithms collect many different solutions that each perform well.",
+  "t": "Các thuật toán chất lượng và đa dạng thu thập nhiều lời giải khác nhau mà mỗi cái đều hoạt động tốt."
+ },
+ {
+  "w": "hierarchical reinforcement learning",
+  "p": "n",
+  "i": "/ˌhaɪɚˈɑrkɪkəl ˌriɪnˈfɔrsmənt ˈlɝnɪŋ/",
+  "m": "học tăng cường phân cấp",
+  "e": "Hierarchical reinforcement learning lets a high-level policy choose skills for a low-level one.",
+  "t": "Học tăng cường phân cấp cho phép chính sách cấp cao chọn kỹ năng cho chính sách cấp thấp."
+ },
+ {
+  "w": "temporal abstraction",
+  "p": "n",
+  "i": "/ˈtɛmpərəl æbˈstrækʃən/",
+  "m": "trừu tượng hóa theo thời gian",
+  "e": "Temporal abstraction treats a whole skill, like opening a door, as one action.",
+  "t": "Trừu tượng hóa theo thời gian coi cả một kỹ năng, như mở cửa, là một hành động."
+ },
+ {
+  "w": "successor representation",
+  "p": "n",
+  "i": "/səkˈsɛsɚ ˌrɛprɪzɛnˈteɪʃən/",
+  "m": "biểu diễn kế tiếp",
+  "e": "The successor representation predicts which states an agent will visit in future.",
+  "t": "Biểu diễn kế tiếp dự đoán những trạng thái mà tác tử sẽ ghé qua trong tương lai."
+ },
+ {
+  "w": "belief state",
+  "p": "n",
+  "i": "/bɪˈlif ˌsteɪt/",
+  "m": "trạng thái niềm tin",
+  "e": "With hidden information, the agent plans over a belief state instead.",
+  "t": "Khi có thông tin bị ẩn, tác tử lập kế hoạch dựa trên trạng thái niềm tin."
+ },
+ {
+  "w": "count-based exploration",
+  "p": "n",
+  "i": "/ˈkaʊnt ˌbeɪst ˌɛkspləˈreɪʃən/",
+  "m": "khám phá dựa trên số lần ghé thăm",
+  "e": "Count-based exploration rewards visits to states the agent has rarely seen.",
+  "t": "Khám phá dựa trên số lần ghé thăm thưởng cho việc đến những trạng thái tác tử hiếm khi thấy."
+ },
+ {
+  "w": "diffusion policy",
+  "p": "n",
+  "i": "/dɪˈfjuʒən ˌpɑləsi/",
+  "m": "chính sách khuếch tán",
+  "e": "A diffusion policy generates smooth robot motions by gradually denoising random actions.",
+  "t": "Chính sách khuếch tán tạo chuyển động robot mượt mà bằng cách khử nhiễu dần các hành động ngẫu nhiên."
+ },
+ {
+  "w": "compounding error",
+  "p": "n",
+  "i": "/kəmˈpaʊndɪŋ ˈɛrɚ/",
+  "m": "sai số tích lũy",
+  "e": "In behavior cloning, compounding error pushes the robot ever further from familiar states.",
+  "t": "Trong sao chép hành vi, sai số tích lũy đẩy robot ngày càng xa khỏi các trạng thái quen thuộc."
+ },
+ {
+  "w": "structural causal model",
+  "p": "n",
+  "i": "/ˈstrʌktʃərəl ˈkɔzəl ˈmɑdəl/",
+  "m": "mô hình nhân quả cấu trúc",
+  "e": "A structural causal model encodes which variables directly cause which others.",
+  "t": "Mô hình nhân quả cấu trúc mã hóa biến nào trực tiếp gây ra biến nào."
+ },
+ {
+  "w": "neural radiance field",
+  "p": "n",
+  "i": "/ˈnʊrəl ˈreɪdiəns ˌfild/",
+  "m": "trường bức xạ nơ-ron",
+  "e": "A neural radiance field renders new views of a scene from a few photos.",
+  "t": "Trường bức xạ nơ-ron dựng các góc nhìn mới của một cảnh từ vài bức ảnh."
+ },
+ {
+  "w": "gaussian splatting",
+  "p": "n",
+  "i": "/ˈɡaʊsiən ˈsplætɪŋ/",
+  "m": "kỹ thuật phủ đốm Gauss (dựng cảnh 3 chiều)",
+  "e": "Gaussian splatting represents a scene with millions of tiny colored blobs.",
+  "t": "Kỹ thuật phủ đốm Gauss biểu diễn một cảnh bằng hàng triệu đốm màu nhỏ li ti."
+ },
+ {
+  "w": "slot attention",
+  "p": "n",
+  "i": "/ˈslɑt əˌtɛnʃən/",
+  "m": "chú ý theo khe (tách từng vật thể)",
+  "e": "Slot attention assigns each object in an image to its own slot.",
+  "t": "Chú ý theo khe gán mỗi vật thể trong ảnh vào một khe riêng."
+ },
+ {
+  "w": "stability-plasticity dilemma",
+  "p": "n",
+  "i": "/stəˈbɪləti plæˈstɪsəti dɪˈlɛmə/",
+  "m": "thế lưỡng nan ổn định và mềm dẻo",
+  "e": "The stability-plasticity dilemma pits retaining old skills against learning new ones.",
+  "t": "Thế lưỡng nan ổn định và mềm dẻo đặt việc giữ kỹ năng cũ đối lập với việc học kỹ năng mới."
+ },
+ {
+  "w": "test-time training",
+  "p": "n",
+  "i": "/ˈtɛst ˌtaɪm ˈtreɪnɪŋ/",
+  "m": "huấn luyện ngay lúc suy luận",
+  "e": "Test-time training adapts the model briefly on each new input before predicting.",
+  "t": "Huấn luyện ngay lúc suy luận điều chỉnh mô hình chốc lát trên mỗi đầu vào mới trước khi dự đoán."
+ },
+ {
+  "w": "active inference",
+  "p": "n",
+  "i": "/ˈæktɪv ˈɪnfərəns/",
+  "m": "suy luận chủ động",
+  "e": "Active inference casts action as a way to make observations match predictions.",
+  "t": "Suy luận chủ động coi hành động là cách khiến quan sát khớp với dự đoán."
+ },
+ {
+  "w": "efference copy",
+  "p": "n",
+  "i": "/ˈɛfərəns ˌkɑpi/",
+  "m": "bản sao lệnh vận động",
+  "e": "An efference copy lets the brain predict the feeling of its own movements.",
+  "t": "Bản sao lệnh vận động giúp não dự đoán cảm giác do chính chuyển động của mình tạo ra."
+ },
+ {
+  "w": "cognitive map",
+  "p": "n",
+  "i": "/ˈkɑɡnətɪv ˈmæp/",
+  "m": "bản đồ nhận thức",
+  "e": "Rats build a cognitive map that lets them take shortcuts through a maze.",
+  "t": "Chuột xây dựng một bản đồ nhận thức giúp chúng đi tắt qua mê cung."
+ },
+ {
+  "w": "frame problem",
+  "p": "n",
+  "i": "/ˈfreɪm ˌprɑbləm/",
+  "m": "vấn đề khung (trong trí tuệ nhân tạo)",
+  "e": "The frame problem asks how an agent knows which facts an action leaves unchanged.",
+  "t": "Vấn đề khung đặt câu hỏi làm sao tác tử biết dữ kiện nào không bị một hành động làm thay đổi."
+ },
+ {
+  "w": "minimum description length",
+  "p": "n",
+  "i": "/ˈmɪnəməm dɪˈskrɪpʃən ˌlɛŋkθ/",
+  "m": "độ dài mô tả tối thiểu",
+  "e": "The minimum description length principle prefers the model that compresses data best.",
+  "t": "Nguyên lý độ dài mô tả tối thiểu ưu tiên mô hình nén dữ liệu tốt nhất."
  }
 ]

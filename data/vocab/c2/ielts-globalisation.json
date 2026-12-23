@@ -398,5 +398,413 @@
   "m": "tận dụng chênh lệch giá nhân công",
   "e": "Moving call centers abroad is a classic example of labor arbitrage.",
   "t": "Chuyển các trung tâm chăm sóc khách hàng ra nước ngoài là ví dụ điển hình của việc tận dụng chênh lệch giá nhân công."
+ },
+ {
+  "w": "enculturation",
+  "p": "n",
+  "i": "/ɪnˌkʌltʃəˈreɪʃən/",
+  "m": "quá trình thấm nhuần văn hóa của mình",
+  "e": "Enculturation begins in early childhood through family, language and ritual.",
+  "t": "Quá trình thấm nhuần văn hóa bắt đầu từ thuở nhỏ qua gia đình, ngôn ngữ và nghi lễ."
+ },
+ {
+  "w": "extraterritoriality",
+  "p": "n",
+  "i": "/ˌekstrəˌterɪˌtɔːriˈæləti/",
+  "m": "tính áp dụng ngoài lãnh thổ (luật)",
+  "e": "The extraterritoriality of some national laws angers foreign governments.",
+  "t": "Tính áp dụng ngoài lãnh thổ của một số luật quốc gia khiến chính phủ nước ngoài tức giận."
+ },
+ {
+  "w": "countercultural",
+  "p": "adj",
+  "i": "/ˌkaʊntɚˈkʌltʃərəl/",
+  "m": "phản văn hóa chính thống",
+  "e": "Countercultural movements often reject the consumerism that globalization spreads.",
+  "t": "Các phong trào phản văn hóa thường bác bỏ chủ nghĩa tiêu dùng mà toàn cầu hóa lan truyền."
+ },
+ {
+  "w": "transcreation",
+  "p": "n",
+  "i": "/ˌtrænzkriˈeɪʃən/",
+  "m": "chuyển ngữ sáng tạo",
+  "e": "Global advertisers rely on transcreation rather than literal translation of slogans.",
+  "t": "Các nhà quảng cáo toàn cầu dựa vào chuyển ngữ sáng tạo thay vì dịch sát nghĩa khẩu hiệu."
+ },
+ {
+  "w": "transcultural",
+  "p": "adj",
+  "i": "/trænzˈkʌltʃərəl/",
+  "m": "xuyên văn hóa",
+  "e": "Diaspora artists often produce work with a distinctly transcultural sensibility.",
+  "t": "Nghệ sĩ cộng đồng hải ngoại thường tạo ra tác phẩm mang cảm quan xuyên văn hóa rõ rệt."
+ },
+ {
+  "w": "provincialism",
+  "p": "n",
+  "i": "/prəˈvɪnʃəlɪzəm/",
+  "m": "đầu óc tỉnh lẻ, hẹp hòi",
+  "e": "Exposure to other cultures is the surest antidote to provincialism.",
+  "t": "Tiếp xúc với các nền văn hóa khác là liều thuốc giải chắc chắn nhất cho đầu óc hẹp hòi."
+ },
+ {
+  "w": "universality",
+  "p": "n",
+  "i": "/ˌjuːnɪvɝːˈsæləti/",
+  "m": "tính phổ quát",
+  "e": "Critics question the universality of human rights as defined by wealthy nations.",
+  "t": "Giới phê bình đặt câu hỏi về tính phổ quát của nhân quyền theo định nghĩa của các nước giàu."
+ },
+ {
+  "w": "particularism",
+  "p": "n",
+  "i": "/pɚˈtɪkjəlɚɪzəm/",
+  "m": "chủ nghĩa đặc thù",
+  "e": "Cultural particularism resists the idea of one global standard for values.",
+  "t": "Chủ nghĩa đặc thù văn hóa chống lại ý tưởng về một chuẩn mực giá trị toàn cầu duy nhất."
+ },
+ {
+  "w": "indigenization",
+  "p": "n",
+  "i": "/ɪnˌdɪdʒənəˈzeɪʃən/",
+  "m": "sự bản địa hóa (văn hóa ngoại nhập)",
+  "e": "The indigenization of imported pop music has produced vibrant local genres.",
+  "t": "Việc bản địa hóa nhạc pop ngoại nhập đã sinh ra những thể loại địa phương sôi động."
+ },
+ {
+  "w": "offshorable",
+  "p": "adj",
+  "i": "/ˌɔːfˈʃɔːrəbəl/",
+  "m": "có thể chuyển ra nước ngoài",
+  "e": "Routine office tasks are highly offshorable to lower-wage economies.",
+  "t": "Những công việc văn phòng thường ngày rất dễ bị chuyển sang các nền kinh tế có lương thấp hơn."
+ },
+ {
+  "w": "friend-shoring",
+  "p": "n",
+  "i": "/ˈfrend ˌʃɔːrɪŋ/",
+  "m": "chuyển sản xuất sang nước đồng minh",
+  "e": "Friend-shoring moves supply chains to politically allied countries.",
+  "t": "Chiến lược chuyển sản xuất sang nước thân thiện đưa chuỗi cung ứng về các quốc gia đồng minh chính trị."
+ },
+ {
+  "w": "de-risking",
+  "p": "n",
+  "i": "/ˌdiː ˈrɪskɪŋ/",
+  "m": "giảm rủi ro do phụ thuộc",
+  "e": "Officials prefer de-risking to a complete break in trade ties.",
+  "t": "Các quan chức ưu tiên giảm rủi ro hơn là cắt đứt hoàn toàn quan hệ thương mại."
+ },
+ {
+  "w": "weaponization",
+  "p": "n",
+  "i": "/ˌwepənəˈzeɪʃən/",
+  "m": "sự vũ khí hóa",
+  "e": "The weaponization of trade has made supply security a political priority.",
+  "t": "Việc vũ khí hóa thương mại đã khiến an ninh nguồn cung trở thành ưu tiên chính trị."
+ },
+ {
+  "w": "cosmopolite",
+  "p": "n",
+  "i": "/kɑːzˈmɑːpəlaɪt/",
+  "m": "công dân thế giới",
+  "e": "A true cosmopolite feels equally at home in many cities.",
+  "t": "Một công dân thế giới thực thụ cảm thấy thoải mái như nhau ở nhiều thành phố."
+ },
+ {
+  "w": "mercantilist",
+  "p": "adj",
+  "i": "/ˈmɝːkəntɪlɪst/",
+  "m": "theo chủ nghĩa trọng thương",
+  "e": "Mercantilist policies treat trade as a contest to accumulate surpluses.",
+  "t": "Các chính sách trọng thương coi thương mại như một cuộc đua tích lũy thặng dư."
+ },
+ {
+  "w": "hyperglobalization",
+  "p": "n",
+  "i": "/ˌhaɪpɚˌɡloʊbələˈzeɪʃən/",
+  "m": "sự siêu toàn cầu hóa",
+  "e": "The era of hyperglobalization saw trade grow far faster than output.",
+  "t": "Thời kỳ siêu toàn cầu hóa chứng kiến thương mại tăng nhanh hơn nhiều so với sản lượng."
+ },
+ {
+  "w": "exoticize",
+  "p": "v",
+  "i": "/ɪɡˈzɑːtɪsaɪz/",
+  "m": "tô vẽ như điều xa lạ, kỳ thú",
+  "e": "Travel brochures tend to exoticize local people as colorful curiosities.",
+  "t": "Các tờ quảng cáo du lịch có xu hướng tô vẽ người bản địa như những điều kỳ lạ đầy màu sắc."
+ },
+ {
+  "w": "enmeshed",
+  "p": "adj",
+  "i": "/enˈmeʃt/",
+  "m": "bị cuốn chặt vào",
+  "e": "Small economies are now deeply enmeshed in global financial networks.",
+  "t": "Các nền kinh tế nhỏ giờ bị cuốn sâu vào các mạng lưới tài chính toàn cầu."
+ },
+ {
+  "w": "assimilationist",
+  "p": "adj",
+  "i": "/əˌsɪməˈleɪʃənɪst/",
+  "m": "theo chủ trương đồng hóa",
+  "e": "Assimilationist policies expected migrants to abandon their native customs.",
+  "t": "Các chính sách đồng hóa kỳ vọng người di cư từ bỏ phong tục bản địa của họ."
+ },
+ {
+  "w": "interculturalism",
+  "p": "n",
+  "i": "/ˌɪntɚˈkʌltʃərəlɪzəm/",
+  "m": "chủ nghĩa liên văn hóa",
+  "e": "Interculturalism stresses dialogue between communities rather than separate coexistence.",
+  "t": "Chủ nghĩa liên văn hóa nhấn mạnh đối thoại giữa các cộng đồng thay vì cùng tồn tại tách biệt."
+ },
+ {
+  "w": "folkways",
+  "p": "n",
+  "i": "/ˈfoʊkweɪz/",
+  "m": "phong tục dân gian",
+  "e": "Rapid urbanization is eroding the folkways of rural communities.",
+  "t": "Đô thị hóa nhanh đang làm xói mòn phong tục dân gian của cộng đồng nông thôn."
+ },
+ {
+  "w": "xenophilia",
+  "p": "n",
+  "i": "/ˌzenəˈfɪliə/",
+  "m": "sự sùng ngoại",
+  "e": "Some critics see the craze for foreign brands as a form of xenophilia.",
+  "t": "Một số nhà phê bình coi cơn sốt hàng hiệu nước ngoài là một dạng sùng ngoại."
+ },
+ {
+  "w": "deterritorialization",
+  "p": "n",
+  "i": "/diːˌterɪˌtɔːriələˈzeɪʃən/",
+  "m": "sự phi lãnh thổ hóa",
+  "e": "Digital media accelerate the deterritorialization of culture from specific places.",
+  "t": "Truyền thông số đẩy nhanh quá trình phi lãnh thổ hóa văn hóa khỏi những nơi chốn cụ thể."
+ },
+ {
+  "w": "denationalize",
+  "p": "v",
+  "i": "/diːˈnæʃənəlaɪz/",
+  "m": "tư nhân hóa (doanh nghiệp nhà nước)",
+  "e": "The government plans to denationalize the state airline and railways.",
+  "t": "Chính phủ dự định tư nhân hóa hãng hàng không và đường sắt quốc doanh."
+ },
+ {
+  "w": "post-national",
+  "p": "adj",
+  "i": "/ˌpoʊst ˈnæʃənəl/",
+  "m": "hậu quốc gia",
+  "e": "Some theorists foresee a post-national order built on regional blocs.",
+  "t": "Một số nhà lý luận dự đoán một trật tự hậu quốc gia dựa trên các khối khu vực."
+ },
+ {
+  "w": "core-periphery",
+  "p": "adj",
+  "i": "/ˌkɔːr pəˈrɪfəri/",
+  "m": "trung tâm và ngoại vi",
+  "e": "Core-periphery models explain why wealth concentrates in a few regions.",
+  "t": "Các mô hình trung tâm và ngoại vi giải thích vì sao của cải tập trung ở một vài khu vực."
+ },
+ {
+  "w": "regionalization",
+  "p": "n",
+  "i": "/ˌriːdʒənələˈzeɪʃən/",
+  "m": "sự khu vực hóa",
+  "e": "Trade is shifting toward regionalization as firms shorten their supply chains.",
+  "t": "Thương mại đang chuyển dịch theo hướng khu vực hóa khi các doanh nghiệp rút ngắn chuỗi cung ứng."
+ },
+ {
+  "w": "slowbalization",
+  "p": "n",
+  "i": "/ˌsloʊbələˈzeɪʃən/",
+  "m": "sự toàn cầu hóa chậm lại",
+  "e": "Economists describe the recent stagnation in world trade as slowbalization.",
+  "t": "Các nhà kinh tế mô tả sự trì trệ gần đây của thương mại thế giới là toàn cầu hóa chậm lại."
+ },
+ {
+  "w": "techno-nationalism",
+  "p": "n",
+  "i": "/ˌteknoʊ ˈnæʃənəlɪzəm/",
+  "m": "chủ nghĩa dân tộc công nghệ",
+  "e": "Techno-nationalism drives states to protect strategic industries such as chipmaking.",
+  "t": "Chủ nghĩa dân tộc công nghệ thúc đẩy các nước bảo hộ ngành chiến lược như sản xuất chip."
+ },
+ {
+  "w": "race-to-the-bottom",
+  "p": "adj",
+  "i": "/ˌreɪs tə ðə ˈbɑːtəm/",
+  "m": "kiểu đua xuống đáy",
+  "e": "Race-to-the-bottom competition drives down wages and environmental standards.",
+  "t": "Cạnh tranh kiểu đua xuống đáy kéo giảm tiền lương và các tiêu chuẩn môi trường."
+ },
+ {
+  "w": "overdependence",
+  "p": "n",
+  "i": "/ˌoʊvɚdɪˈpendəns/",
+  "m": "sự phụ thuộc quá mức",
+  "e": "Overdependence on a single supplier left the industry dangerously exposed.",
+  "t": "Sự phụ thuộc quá mức vào một nhà cung cấp duy nhất khiến ngành này đối mặt rủi ro nghiêm trọng."
+ },
+ {
+  "w": "rootedness",
+  "p": "n",
+  "i": "/ˈruːtɪdnəs/",
+  "m": "sự gắn bó với cội nguồn",
+  "e": "Constant mobility can erode the sense of rootedness that communities need.",
+  "t": "Sự di chuyển liên tục có thể làm xói mòn cảm giác gắn bó với cội nguồn mà cộng đồng cần."
+ },
+ {
+  "w": "civilizational",
+  "p": "adj",
+  "i": "/ˌsɪvələˈzeɪʃənəl/",
+  "m": "thuộc về nền văn minh",
+  "e": "Some commentators frame global tensions as a civilizational struggle.",
+  "t": "Một số nhà bình luận mô tả căng thẳng toàn cầu như một cuộc đấu tranh giữa các nền văn minh."
+ },
+ {
+  "w": "localist",
+  "p": "adj",
+  "i": "/ˈloʊkəlɪst/",
+  "m": "ủng hộ sản xuất địa phương",
+  "e": "Localist movements urge consumers to buy from nearby producers.",
+  "t": "Các phong trào ủng hộ địa phương kêu gọi người tiêu dùng mua hàng từ nhà sản xuất gần nhà."
+ },
+ {
+  "w": "hyperconnectivity",
+  "p": "n",
+  "i": "/ˌhaɪpɚˌkɑːnekˈtɪvəti/",
+  "m": "sự siêu kết nối",
+  "e": "Global hyperconnectivity means a local rumor can circle the world within hours.",
+  "t": "Sự siêu kết nối toàn cầu khiến một tin đồn địa phương có thể lan khắp thế giới trong vài giờ."
+ },
+ {
+  "w": "time-space compression",
+  "p": "n",
+  "i": "/ˈtaɪm ˌspeɪs kəmˌpreʃən/",
+  "m": "sự nén không gian và thời gian",
+  "e": "Jet travel and instant messaging produce a profound time-space compression.",
+  "t": "Du lịch bằng máy bay phản lực và tin nhắn tức thời tạo ra sự nén không gian và thời gian sâu sắc."
+ },
+ {
+  "w": "economic nationalism",
+  "p": "n",
+  "i": "/ˌekəˌnɑːmɪk ˈnæʃənəlɪzəm/",
+  "m": "chủ nghĩa dân tộc kinh tế",
+  "e": "A wave of economic nationalism has revived tariffs and subsidies for domestic firms.",
+  "t": "Làn sóng chủ nghĩa dân tộc kinh tế đã làm sống lại thuế quan và trợ cấp cho doanh nghiệp trong nước."
+ },
+ {
+  "w": "digital sovereignty",
+  "p": "n",
+  "i": "/ˌdɪdʒɪtəl ˈsɑːvrənti/",
+  "m": "chủ quyền số",
+  "e": "Governments invoke digital sovereignty to require that citizen data stay at home.",
+  "t": "Các chính phủ viện dẫn chủ quyền số để yêu cầu dữ liệu công dân phải được lưu trữ trong nước."
+ },
+ {
+  "w": "circular migration",
+  "p": "n",
+  "i": "/ˌsɝːkjəlɚ maɪˈɡreɪʃən/",
+  "m": "di cư vòng tròn (đi rồi về)",
+  "e": "Circular migration lets workers move back and forth between home and host countries.",
+  "t": "Di cư vòng tròn cho phép người lao động qua lại giữa quê nhà và nước sở tại."
+ },
+ {
+  "w": "brain circulation",
+  "p": "n",
+  "i": "/ˈbreɪn ˌsɝːkjəˈleɪʃən/",
+  "m": "sự luân chuyển chất xám",
+  "e": "Brain circulation suggests that emigrants eventually return home with valuable expertise.",
+  "t": "Khái niệm luân chuyển chất xám cho thấy người di cư cuối cùng sẽ trở về với chuyên môn quý giá."
+ },
+ {
+  "w": "value chain",
+  "p": "n",
+  "i": "/ˈvæljuː ˌtʃeɪn/",
+  "m": "chuỗi giá trị",
+  "e": "Poorer economies hope to move up the value chain beyond simple assembly.",
+  "t": "Các nền kinh tế nghèo hơn hy vọng tiến lên trong chuỗi giá trị, vượt qua khâu lắp ráp đơn giản."
+ },
+ {
+  "w": "global elite",
+  "p": "n",
+  "i": "/ˌɡloʊbəl eɪˈliːt/",
+  "m": "giới tinh hoa toàn cầu",
+  "e": "Populists portray the global elite as indifferent to ordinary workers.",
+  "t": "Những người theo chủ nghĩa dân túy mô tả giới tinh hoa toàn cầu là thờ ơ với người lao động bình thường."
+ },
+ {
+  "w": "cultural hegemony",
+  "p": "n",
+  "i": "/ˌkʌltʃərəl hɪˈdʒeməni/",
+  "m": "bá quyền văn hóa",
+  "e": "Critics argue that streaming platforms entrench the cultural hegemony of a few nations.",
+  "t": "Giới phê bình cho rằng các nền tảng phát trực tuyến củng cố bá quyền văn hóa của một vài quốc gia."
+ },
+ {
+  "w": "linguistic imperialism",
+  "p": "n",
+  "i": "/lɪŋˌɡwɪstɪk ɪmˈpɪriəlɪzəm/",
+  "m": "chủ nghĩa đế quốc ngôn ngữ",
+  "e": "Some scholars regard the global dominance of English as linguistic imperialism.",
+  "t": "Một số học giả coi sự thống trị toàn cầu của tiếng Anh là chủ nghĩa đế quốc ngôn ngữ."
+ },
+ {
+  "w": "language shift",
+  "p": "n",
+  "i": "/ˈlæŋɡwɪdʒ ˌʃɪft/",
+  "m": "sự chuyển dịch ngôn ngữ",
+  "e": "Language shift occurs when younger generations abandon their ancestral tongue.",
+  "t": "Sự chuyển dịch ngôn ngữ xảy ra khi thế hệ trẻ từ bỏ tiếng nói của tổ tiên."
+ },
+ {
+  "w": "global commons",
+  "p": "n",
+  "i": "/ˌɡloʊbəl ˈkɑːmənz/",
+  "m": "tài sản chung toàn cầu",
+  "e": "The oceans and the atmosphere form part of the global commons.",
+  "t": "Đại dương và khí quyển là một phần của tài sản chung toàn cầu."
+ },
+ {
+  "w": "structural adjustment",
+  "p": "n",
+  "i": "/ˌstrʌktʃərəl əˈdʒʌstmənt/",
+  "m": "điều chỉnh cơ cấu",
+  "e": "Structural adjustment programs forced indebted nations to cut public spending.",
+  "t": "Các chương trình điều chỉnh cơ cấu buộc các quốc gia mắc nợ cắt giảm chi tiêu công."
+ },
+ {
+  "w": "debt trap",
+  "p": "n",
+  "i": "/ˈdet ˌtræp/",
+  "m": "bẫy nợ",
+  "e": "Critics warn that large infrastructure loans may become a debt trap.",
+  "t": "Giới phê bình cảnh báo rằng các khoản vay hạ tầng lớn có thể trở thành bẫy nợ."
+ },
+ {
+  "w": "terms of trade",
+  "p": "n",
+  "i": "/ˌtɝːmz əv ˈtreɪd/",
+  "m": "tỷ lệ trao đổi thương mại",
+  "e": "Falling commodity prices worsened the terms of trade for many exporters.",
+  "t": "Giá hàng hóa giảm đã làm xấu đi tỷ lệ trao đổi thương mại của nhiều nước xuất khẩu."
+ },
+ {
+  "w": "profit shifting",
+  "p": "n",
+  "i": "/ˈprɑːfɪt ˌʃɪftɪŋ/",
+  "m": "thủ thuật chuyển lợi nhuận né thuế",
+  "e": "Multinationals use profit shifting to book earnings in low-tax jurisdictions.",
+  "t": "Các tập đoàn đa quốc gia dùng thủ thuật chuyển lợi nhuận để ghi nhận thu nhập ở những nơi thuế thấp."
+ },
+ {
+  "w": "nation branding",
+  "p": "n",
+  "i": "/ˈneɪʃən ˌbrændɪŋ/",
+  "m": "xây dựng thương hiệu quốc gia",
+  "e": "Hosting global sporting events is a popular form of nation branding.",
+  "t": "Đăng cai các sự kiện thể thao toàn cầu là một hình thức xây dựng thương hiệu quốc gia phổ biến."
  }
 ]

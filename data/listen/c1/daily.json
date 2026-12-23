@@ -400,5 +400,108 @@
     "m": "khoảng nghỉ, sự tạm nghỉ"
    }
   ]
+ },
+ {
+  "title": "Admin Sunday: Taming My Paperwork Pile",
+  "vi": "Chủ nhật giấy tờ: thuần phục đống giấy tờ của tôi",
+  "type": "vlog",
+  "text": "Hey everyone, welcome back to the channel. Today is what I call Admin Sunday, the one day a month I stop ignoring the pile of envelopes on my desk. Be honest, how many of you deal with paperwork in a completely [haphazard] way? Same. So here's my system. First, I sort every piece of [correspondence] into three trays: urgent, waiting and done. Anything [time-sensitive] goes straight to the top. Now look at this electricity bill. I asked for an [itemized] version, and guess what? They charged me twice for the same week. And this letter warns me about the [disconnection] of my internet, which is odd, because I pay by direct debit. It turns out the bank had the wrong [payee] details, so nothing went through. Next, I go through my [recurring] payments and cancel two streaming services I forgot existed. It's not glamorous, but working through it all [methodically] means I actually sleep at night. Share your own tips in the comments.",
+  "tr": "Chào mọi người, chào mừng các bạn quay lại kênh. Hôm nay là ngày mà mình gọi là Chủ nhật giấy tờ, ngày duy nhất trong tháng mình thôi lờ đi chồng phong bì trên bàn. Thành thật đi, bao nhiêu bạn xử lý giấy tờ một cách hoàn toàn tùy tiện? Mình cũng vậy. Vậy đây là hệ thống của mình. Đầu tiên, mình phân loại mọi thư từ vào ba khay: khẩn cấp, đang chờ và đã xong. Thứ gì có hạn chót gấp thì lên thẳng trên cùng. Giờ nhìn hóa đơn tiền điện này nhé. Mình đã yêu cầu bản liệt kê chi tiết từng khoản, và đoán xem? Họ tính tiền mình hai lần cho cùng một tuần. Còn lá thư này cảnh báo rằng internet của mình sắp bị cắt, điều này thật lạ, vì mình thanh toán bằng ghi nợ tự động. Hóa ra ngân hàng lưu sai thông tin bên nhận tiền, nên chẳng khoản nào được chuyển đi. Tiếp theo, mình rà lại các khoản thanh toán định kỳ và hủy hai dịch vụ xem phim trực tuyến mà mình quên mất là có tồn tại. Việc này chẳng hào nhoáng gì, nhưng xử lý mọi thứ một cách có phương pháp giúp mình thực sự ngủ ngon. Hãy chia sẻ mẹo của các bạn ở phần bình luận nhé.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/hæpˈhæzərd/",
+    "m": "tùy tiện, lộn xộn"
+   },
+   {
+    "p": "n",
+    "i": "/ˌkɔrəˈspɑndəns/",
+    "m": "thư từ, giấy tờ gửi đến"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈtaɪm ˌsɛnsətɪv/",
+    "m": "cần xử lý gấp, có hạn chót"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈaɪtəˌmaɪzd/",
+    "m": "liệt kê chi tiết từng khoản"
+   },
+   {
+    "p": "n",
+    "i": "/ˌdɪskəˈnɛkʃən/",
+    "m": "việc bị cắt dịch vụ"
+   },
+   {
+    "p": "n",
+    "i": "/peɪˈi/",
+    "m": "bên nhận tiền"
+   },
+   {
+    "p": "adj",
+    "i": "/rɪˈkɝɪŋ/",
+    "m": "định kỳ, lặp lại"
+   },
+   {
+    "p": "adv",
+    "i": "/məˈθɑdɪkli/",
+    "m": "một cách có phương pháp"
+   }
+  ]
+ },
+ {
+  "title": "Calling the Registry Office About a Misspelled Name",
+  "vi": "Gọi phòng hộ tịch về cái tên bị viết sai",
+  "type": "phone",
+  "sp": [
+   {
+    "n": "Registry Clerk",
+    "g": "f"
+   },
+   {
+    "n": "Khoa",
+    "g": "m"
+   }
+  ],
+  "text": "A: Good morning, District Three Registry Office, Ha speaking. How can I help? B: Hi, is that the birth certificate department? A: It is. What seems to be the problem? B: My name is misspelled on my birth certificate, and I need a corrected copy for a visa appointment in three weeks. Is there any way to [expedite] it? A: Normally the [timeframe] is a month, but I can mark it as urgent. Have you filled in the correction form? B: I tried, but the handwriting on my old copy is barely [legible], so I wasn't sure what to write. A: Just use the spelling on your ID card. Sorry, you're breaking up. B: Sorry, I'm on the bus. Is that better? A: Much better. One more thing. If your old copy is [laminated], we can't accept it, because the plastic makes it [void] for official use. B: Oh no, my dad laminated it years ago to protect it. A: Don't worry, the [registrar] can issue a fresh one from the archive. Just leave yourself a [buffer] of a few days before the appointment. B: Great. Could you text me the list of documents? A: Of course, I'll send it now.",
+  "tr": "A: Xin chào, Phòng Hộ tịch Quận Ba, Hà nghe đây. Tôi có thể giúp gì ạ? B: Chào chị, đây có phải bộ phận giấy khai sinh không ạ? A: Đúng rồi. Anh gặp vấn đề gì vậy? B: Tên tôi bị viết sai trên giấy khai sinh, và tôi cần bản đã sửa cho buổi hẹn xin thị thực trong ba tuần nữa. Có cách nào làm nhanh hơn không ạ? A: Thông thường khung thời gian là một tháng, nhưng tôi có thể đánh dấu là khẩn. Anh đã điền đơn xin đính chính chưa? B: Tôi đã thử, nhưng chữ viết tay trên bản cũ của tôi gần như không đọc được, nên tôi không chắc phải ghi gì. A: Anh cứ dùng cách viết như trên căn cước. Xin lỗi, tín hiệu của anh bị chập chờn. B: Xin lỗi, tôi đang trên xe buýt. Giờ đã rõ hơn chưa ạ? A: Rõ hơn nhiều rồi. Còn một điều nữa. Nếu bản cũ của anh đã bị ép plastic thì chúng tôi không nhận được, vì lớp nhựa làm nó mất giá trị sử dụng chính thức. B: Ôi không, bố tôi ép nó từ nhiều năm trước để giữ cho khỏi hỏng. A: Đừng lo, cán bộ hộ tịch có thể cấp một bản mới từ sổ lưu trữ. Anh chỉ cần chừa ra vài ngày dự phòng trước buổi hẹn. B: Tuyệt quá. Chị nhắn cho tôi danh sách giấy tờ được không ạ? A: Tất nhiên, tôi gửi ngay đây.",
+  "g": [
+   {
+    "p": "v",
+    "i": "/ˈɛkspəˌdaɪt/",
+    "m": "xúc tiến, làm nhanh hơn"
+   },
+   {
+    "p": "n",
+    "i": "/ˈtaɪmˌfreɪm/",
+    "m": "khung thời gian"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈlɛdʒəbəl/",
+    "m": "đọc được (chữ viết)"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈlæməˌneɪtɪd/",
+    "m": "được ép plastic"
+   },
+   {
+    "p": "adj",
+    "i": "/vɔɪd/",
+    "m": "vô hiệu, mất giá trị"
+   },
+   {
+    "p": "n",
+    "i": "/ˈrɛdʒəˌstrɑr/",
+    "m": "cán bộ hộ tịch"
+   },
+   {
+    "p": "n",
+    "i": "/ˈbʌfər/",
+    "m": "khoảng thời gian dự phòng"
+   }
+  ]
  }
 ]

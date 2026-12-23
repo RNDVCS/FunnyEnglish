@@ -398,5 +398,245 @@
   "m": "hệ thống phân tán",
   "e": "In a distributed system, any machine can fail at any time.",
   "t": "Trong một hệ thống phân tán, máy nào cũng có thể hỏng vào bất cứ lúc nào."
+ },
+ {
+  "w": "webhook",
+  "p": "n",
+  "i": "/ˈwɛbˌhʊk/",
+  "m": "webhook (thông báo tự động qua web)",
+  "e": "A webhook alerts our server whenever a payment is completed.",
+  "t": "Webhook báo cho máy chủ của chúng tôi mỗi khi một khoản thanh toán hoàn tất."
+ },
+ {
+  "w": "callback",
+  "p": "n",
+  "i": "/ˈkɔːlˌbæk/",
+  "m": "hàm gọi lại",
+  "e": "The callback runs only after the file has finished downloading.",
+  "t": "Hàm gọi lại chỉ chạy sau khi tệp đã tải xong."
+ },
+ {
+  "w": "event-driven",
+  "p": "adj",
+  "i": "/ɪˈvɛnt ˌdrɪvən/",
+  "m": "hướng sự kiện",
+  "e": "In an event-driven design, each service reacts to messages from others.",
+  "t": "Trong thiết kế hướng sự kiện, mỗi dịch vụ phản ứng với thông điệp từ dịch vụ khác."
+ },
+ {
+  "w": "publish-subscribe",
+  "p": "n",
+  "i": "/ˈpʌblɪʃ səbˈskraɪb/",
+  "m": "mô hình xuất bản và đăng ký nhận tin",
+  "e": "With publish-subscribe, senders never need to know who receives their messages.",
+  "t": "Với mô hình xuất bản và đăng ký, bên gửi không cần biết ai nhận thông điệp."
+ },
+ {
+  "w": "tracing",
+  "p": "n",
+  "i": "/ˈtreɪsɪŋ/",
+  "m": "truy vết (theo dõi yêu cầu qua hệ thống)",
+  "e": "Tracing showed that one slow database call delayed every request.",
+  "t": "Việc truy vết cho thấy một lệnh gọi cơ sở dữ liệu chậm đã làm trễ mọi yêu cầu."
+ },
+ {
+  "w": "modularity",
+  "p": "n",
+  "i": "/ˌmɑːdʒəˈlærəti/",
+  "m": "tính mô-đun",
+  "e": "Good modularity lets teams replace one component without breaking others.",
+  "t": "Tính mô-đun tốt cho phép các nhóm thay một thành phần mà không làm hỏng phần khác."
+ },
+ {
+  "w": "encapsulation",
+  "p": "n",
+  "i": "/ɪnˌkæpsəˈleɪʃən/",
+  "m": "tính đóng gói (che giấu chi tiết bên trong)",
+  "e": "Encapsulation hides internal details behind a simple public interface.",
+  "t": "Tính đóng gói che giấu chi tiết bên trong sau một giao diện công khai đơn giản."
+ },
+ {
+  "w": "toolchain",
+  "p": "n",
+  "i": "/ˈtuːlˌtʃeɪn/",
+  "m": "chuỗi công cụ (biên dịch, kiểm thử, đóng gói)",
+  "e": "Updating the whole toolchain at once broke several older projects.",
+  "t": "Việc cập nhật cả chuỗi công cụ cùng lúc đã làm hỏng một số dự án cũ."
+ },
+ {
+  "w": "breakpoint",
+  "p": "n",
+  "i": "/ˈbreɪkˌpɔɪnt/",
+  "m": "điểm dừng (khi gỡ lỗi)",
+  "e": "Set a breakpoint here to inspect the variables before the crash.",
+  "t": "Hãy đặt một điểm dừng ở đây để kiểm tra các biến trước khi chương trình bị sập."
+ },
+ {
+  "w": "profiler",
+  "p": "n",
+  "i": "/ˈproʊfaɪlɚ/",
+  "m": "công cụ phân tích hiệu năng mã",
+  "e": "The profiler revealed that most of the time went into parsing text.",
+  "t": "Công cụ phân tích hiệu năng cho thấy phần lớn thời gian dồn vào việc phân tích văn bản."
+ },
+ {
+  "w": "server-side",
+  "p": "adj",
+  "i": "/ˈsɝːvɚ ˌsaɪd/",
+  "m": "phía máy chủ",
+  "e": "Server-side checks stop users from bypassing the limits in the app.",
+  "t": "Các bước kiểm tra phía máy chủ ngăn người dùng vượt qua giới hạn trong ứng dụng."
+ },
+ {
+  "w": "stateful",
+  "p": "adj",
+  "i": "/ˈsteɪtfəl/",
+  "m": "có lưu trạng thái",
+  "e": "Stateful services are harder to scale because each one remembers sessions.",
+  "t": "Các dịch vụ có lưu trạng thái khó mở rộng hơn vì mỗi dịch vụ phải nhớ phiên làm việc."
+ },
+ {
+  "w": "model registry",
+  "p": "n",
+  "i": "/ˈmɑːdəl ˌrɛdʒɪstri/",
+  "m": "kho đăng ký mô hình",
+  "e": "Every approved model is stored in the model registry with its metrics.",
+  "t": "Mỗi mô hình được duyệt đều được lưu trong kho đăng ký mô hình cùng các chỉ số."
+ },
+ {
+  "w": "feature store",
+  "p": "n",
+  "i": "/ˈfiːtʃɚ ˌstɔːr/",
+  "m": "kho đặc trưng dùng chung cho mô hình",
+  "e": "A feature store keeps training and serving features exactly the same.",
+  "t": "Kho đặc trưng giữ cho đặc trưng lúc huấn luyện và lúc phục vụ hoàn toàn giống nhau."
+ },
+ {
+  "w": "experiment tracking",
+  "p": "n",
+  "i": "/ɪkˈspɛrɪmənt ˌtrækɪŋ/",
+  "m": "theo dõi thí nghiệm (huấn luyện mô hình)",
+  "e": "Experiment tracking records every setting, so results can be reproduced.",
+  "t": "Theo dõi thí nghiệm ghi lại mọi thiết lập để có thể tái tạo kết quả."
+ },
+ {
+  "w": "data drift",
+  "p": "n",
+  "i": "/ˈdeɪtə ˌdrɪft/",
+  "m": "trôi dữ liệu (đầu vào thay đổi dần)",
+  "e": "Data drift slowly made the fraud model less accurate.",
+  "t": "Hiện tượng trôi dữ liệu dần khiến mô hình phát hiện gian lận kém chính xác."
+ },
+ {
+  "w": "shadow deployment",
+  "p": "n",
+  "i": "/ˈʃædoʊ dɪˌplɔɪmənt/",
+  "m": "triển khai ẩn (chạy thử song song)",
+  "e": "In a shadow deployment, the new model sees real traffic but answers nobody.",
+  "t": "Trong triển khai ẩn, mô hình mới nhận lưu lượng thật nhưng không trả lời ai."
+ },
+ {
+  "w": "rate limit",
+  "p": "n",
+  "i": "/ˈreɪt ˌlɪmɪt/",
+  "m": "giới hạn tần suất (số yêu cầu)",
+  "e": "Free users hit the rate limit after a few dozen requests.",
+  "t": "Người dùng miễn phí chạm giới hạn tần suất sau vài chục yêu cầu."
+ },
+ {
+  "w": "message queue",
+  "p": "n",
+  "i": "/ˈmɛsɪdʒ ˌkjuː/",
+  "m": "hàng đợi thông điệp",
+  "e": "Orders wait in a message queue until a worker is free.",
+  "t": "Các đơn hàng chờ trong hàng đợi thông điệp cho đến khi có tiến trình rảnh."
+ },
+ {
+  "w": "infrastructure as code",
+  "p": "n",
+  "i": "/ˈɪnfrəˌstrʌktʃɚ əz ˈkoʊd/",
+  "m": "hạ tầng dưới dạng mã",
+  "e": "With infrastructure as code, servers are created from reviewed files.",
+  "t": "Với hạ tầng dưới dạng mã, máy chủ được tạo từ các tệp đã được duyệt."
+ },
+ {
+  "w": "environment variable",
+  "p": "n",
+  "i": "/ɪnˈvaɪrənmənt ˌvɛriəbəl/",
+  "m": "biến môi trường",
+  "e": "Store the secret key in an environment variable, not in the code.",
+  "t": "Hãy lưu khóa bí mật trong biến môi trường, không phải trong mã nguồn."
+ },
+ {
+  "w": "code smell",
+  "p": "n",
+  "i": "/ˈkoʊd ˌsmɛl/",
+  "m": "dấu hiệu mã có vấn đề",
+  "e": "A function with twenty arguments is a classic code smell.",
+  "t": "Một hàm có hai mươi tham số là dấu hiệu mã có vấn đề điển hình."
+ },
+ {
+  "w": "design pattern",
+  "p": "n",
+  "i": "/dɪˈzaɪn ˌpætɚn/",
+  "m": "mẫu thiết kế (giải pháp dùng lại được)",
+  "e": "The observer design pattern is common in user interface code.",
+  "t": "Mẫu thiết kế quan sát viên rất phổ biến trong mã giao diện người dùng."
+ },
+ {
+  "w": "breaking change",
+  "p": "n",
+  "i": "/ˈbreɪkɪŋ ˌtʃeɪndʒ/",
+  "m": "thay đổi phá vỡ tương thích",
+  "e": "The library announced a breaking change, so every client must update.",
+  "t": "Thư viện thông báo một thay đổi phá vỡ tương thích nên mọi ứng dụng khách phải cập nhật."
+ },
+ {
+  "w": "backward compatibility",
+  "p": "n",
+  "i": "/ˈbækwɚd kəmˌpætəˈbɪləti/",
+  "m": "khả năng tương thích ngược",
+  "e": "Keeping backward compatibility means old apps still work after the upgrade.",
+  "t": "Giữ tương thích ngược nghĩa là các ứng dụng cũ vẫn chạy sau khi nâng cấp."
+ },
+ {
+  "w": "candidate generation",
+  "p": "n",
+  "i": "/ˈkændɪdət ˌdʒɛnəˈreɪʃən/",
+  "m": "tạo tập ứng viên (bước đầu hệ gợi ý)",
+  "e": "Candidate generation narrows millions of videos down to a few hundred.",
+  "t": "Bước tạo tập ứng viên thu hẹp hàng triệu video xuống còn vài trăm."
+ },
+ {
+  "w": "implicit feedback",
+  "p": "n",
+  "i": "/ɪmˈplɪsɪt ˈfiːdbæk/",
+  "m": "phản hồi ngầm (nhấp, xem, bỏ qua)",
+  "e": "Clicks and skips are implicit feedback about what users really want.",
+  "t": "Các lượt nhấp và bỏ qua là phản hồi ngầm về điều người dùng thực sự muốn."
+ },
+ {
+  "w": "dwell time",
+  "p": "n",
+  "i": "/ˈdwɛl ˌtaɪm/",
+  "m": "thời gian dừng lại (trên trang, mục)",
+  "e": "Longer dwell time suggests the article actually matched the search.",
+  "t": "Thời gian dừng lại lâu hơn cho thấy bài viết thực sự khớp với tìm kiếm."
+ },
+ {
+  "w": "evaluation harness",
+  "p": "n",
+  "i": "/ɪˌvæljuˈeɪʃən ˌhɑːrnɪs/",
+  "m": "bộ khung chạy đánh giá mô hình",
+  "e": "The evaluation harness runs the same tests on every new model version.",
+  "t": "Bộ khung đánh giá chạy cùng các bài kiểm tra trên mọi phiên bản mô hình mới."
+ },
+ {
+  "w": "memory leak",
+  "p": "n",
+  "i": "/ˈmɛməri ˌliːk/",
+  "m": "rò rỉ bộ nhớ",
+  "e": "A memory leak made the service crash every few days.",
+  "t": "Một lỗi rò rỉ bộ nhớ khiến dịch vụ bị sập vài ngày một lần."
  }
 ]

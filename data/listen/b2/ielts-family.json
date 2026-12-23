@@ -302,5 +302,59 @@
     "m": "khiến yên tâm"
    }
   ]
+ },
+ {
+  "title": "A Lakeside Camp for Blended Families",
+  "vi": "Trại hè bên hồ cho các gia đình tái hôn",
+  "type": "documentary",
+  "text": "On the shore of a lake in northern Thailand, twenty families are unpacking their tents. Each is a blended family, formed when divorced or widowed parents [wed] again. For many children here, this week is the first time they have spent whole days with a new [stepsibling]. Activities are designed so that children must cooperate. A [tween] from Bangkok and her younger stepbrother have to build a raft together, and they argue loudly before finally laughing. Counsellors also run evening sessions for adults. Parents learn that children often hide their [heartache] after a [break-up], and that a new partner should not rush to act as a parent. Research suggests that the [instability] of moving between two homes is harder on children than the divorce itself. Clear routines and patience, the camp founder explains, help them grow up [well-adjusted]. On the final night, a boy is teaching his new [half-sibling] to clap along to the campfire songs. It is a small moment, but the parents call it [invaluable].",
+  "tr": "Trên bờ một hồ nước ở miền bắc Thái Lan, hai mươi gia đình đang dỡ lều trại. Mỗi gia đình đều là gia đình ghép, được hình thành khi những người cha mẹ đã ly hôn hoặc góa bụa kết hôn lần nữa. Với nhiều đứa trẻ ở đây, tuần này là lần đầu tiên chúng ở trọn nhiều ngày bên một người anh chị em kế mới. Các hoạt động được thiết kế để bọn trẻ buộc phải hợp tác. Một cô bé tuổi tiền thiếu niên đến từ Bangkok và cậu em kế nhỏ tuổi hơn phải cùng nhau đóng một chiếc bè, và hai đứa cãi nhau ầm ĩ rồi cuối cùng bật cười. Các chuyên viên tư vấn cũng tổ chức những buổi trò chuyện buổi tối cho người lớn. Các bậc cha mẹ được biết rằng trẻ thường giấu nỗi đau lòng sau một cuộc chia tay, và người bạn đời mới không nên vội vàng đóng vai cha mẹ. Nghiên cứu cho thấy sự bất ổn của việc di chuyển qua lại giữa hai mái nhà còn nặng nề với trẻ hơn cả bản thân cuộc ly hôn. Người sáng lập trại giải thích rằng nếp sinh hoạt rõ ràng và sự kiên nhẫn giúp trẻ lớn lên với tâm lý cân bằng. Vào đêm cuối cùng, một cậu bé đang dạy đứa em cùng cha khác mẹ mới có của mình vỗ tay theo những bài hát bên lửa trại. Đó chỉ là một khoảnh khắc nhỏ, nhưng các bậc cha mẹ gọi đó là vô giá.",
+  "g": [
+   {
+    "p": "v",
+    "i": "/wed/",
+    "m": "kết hôn"
+   },
+   {
+    "p": "n",
+    "i": "/ˈstepˌsɪblɪŋ/",
+    "m": "anh chị em kế"
+   },
+   {
+    "p": "n",
+    "i": "/twiːn/",
+    "m": "trẻ tuổi tiền thiếu niên"
+   },
+   {
+    "p": "n",
+    "i": "/ˈhɑːrteɪk/",
+    "m": "nỗi đau lòng"
+   },
+   {
+    "p": "n",
+    "i": "/ˈbreɪkʌp/",
+    "m": "cuộc chia tay, đổ vỡ"
+   },
+   {
+    "p": "n",
+    "i": "/ˌɪnstəˈbɪləti/",
+    "m": "sự bất ổn"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌweləˈdʒʌstɪd/",
+    "m": "cân bằng, thích nghi tốt"
+   },
+   {
+    "p": "n",
+    "i": "/ˈhæfˌsɪblɪŋ/",
+    "m": "anh chị em cùng cha hoặc cùng mẹ"
+   },
+   {
+    "p": "adj",
+    "i": "/ɪnˈvæljuəbəl/",
+    "m": "vô giá"
+   }
+  ]
  }
 ]

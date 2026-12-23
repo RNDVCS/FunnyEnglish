@@ -297,5 +297,68 @@
     "m": "tính toán"
    }
   ]
+ },
+ {
+  "title": "Debate: Should Faking Research Data Be a Crime?",
+  "vi": "Tranh luận: Làm giả dữ liệu nghiên cứu có nên bị coi là tội phạm?",
+  "type": "debate",
+  "sp": [
+   {
+    "n": "Moderator",
+    "g": "f"
+   },
+   {
+    "n": "Arjun",
+    "g": "m"
+   },
+   {
+    "n": "Chloe",
+    "g": "f"
+   }
+  ],
+  "text": "A: Tonight's motion is that scientists who [falsify] their data should face criminal charges. Arjun, you're proposing it. B: Thank you. Fraud in medical research isn't a private matter. If a fake study claims a drug is safe, patients can be harmed, and the consequences can be [far-reaching]. Other kinds of fraud are crimes, so why should science be different? C: Because the boundary is blurry. Most bad research isn't deliberate. It's sloppy statistics, or [inconclusive] results presented too confidently. If prosecutors get involved, researchers will be afraid to publish anything uncertain. B: I'm only talking about deliberate fabrication, like inventing patients who never existed. That's hardly a grey area. C: But intent is extremely hard to prove. Science already has its own defence, which is [replication]. When other labs can't reproduce a result, its [validity] collapses. B: That process can take a decade. Meanwhile the [misconception] spreads, and a [layperson] has no way of knowing which studies to trust. C: Then fund replication properly. Prison won't restore public trust. It'll only feed the [skepticism] that already surrounds science. A: Arjun, would you accept tougher professional bans instead? B: Only as a first step.",
+  "tr": "A: Kiến nghị tối nay là các nhà khoa học làm giả dữ liệu nên bị truy cứu trách nhiệm hình sự. Arjun, anh là bên đề xuất. B: Cảm ơn chị. Gian lận trong nghiên cứu y khoa không phải chuyện riêng tư. Nếu một nghiên cứu giả mạo khẳng định một loại thuốc là an toàn, bệnh nhân có thể bị tổn hại, và hậu quả có thể rất sâu rộng. Các hình thức gian lận khác đều là tội phạm, vậy tại sao khoa học lại khác? C: Bởi vì ranh giới rất mờ nhạt. Phần lớn nghiên cứu kém chất lượng không phải là cố ý. Đó là thống kê cẩu thả, hoặc những kết quả chưa đủ kết luận được trình bày quá tự tin. Nếu công tố viên vào cuộc, các nhà nghiên cứu sẽ sợ công bố bất cứ điều gì chưa chắc chắn. B: Tôi chỉ nói đến việc bịa đặt có chủ ý, như bịa ra những bệnh nhân chưa từng tồn tại. Đó khó có thể là vùng xám. C: Nhưng ý đồ thì cực kỳ khó chứng minh. Khoa học đã có cơ chế tự vệ riêng, đó là việc lặp lại nghiên cứu. Khi các phòng thí nghiệm khác không tái tạo được một kết quả, giá trị của nó sụp đổ. B: Quá trình đó có thể mất cả thập kỷ. Trong khi đó, quan niệm sai lầm lan rộng, và một người không chuyên chẳng có cách nào biết nên tin nghiên cứu nào. C: Vậy thì hãy cấp kinh phí đầy đủ cho việc lặp lại nghiên cứu. Nhà tù sẽ không khôi phục được lòng tin của công chúng. Nó chỉ nuôi thêm sự hoài nghi vốn đã bao quanh khoa học. A: Arjun, anh có chấp nhận các lệnh cấm hành nghề nghiêm khắc hơn thay thế không? B: Chỉ như một bước đầu tiên.",
+  "g": [
+   {
+    "p": "v",
+    "i": "/ˈfɔːlsɪfaɪ/",
+    "m": "làm giả, xuyên tạc"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌfɑːr ˈriːtʃɪŋ/",
+    "m": "sâu rộng"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌɪnkənˈkluːsɪv/",
+    "m": "chưa đủ để kết luận"
+   },
+   {
+    "p": "n",
+    "i": "/ˌrɛpləˈkeɪʃən/",
+    "m": "việc lặp lại nghiên cứu"
+   },
+   {
+    "p": "n",
+    "i": "/vəˈlɪdəti/",
+    "m": "giá trị, tính xác thực"
+   },
+   {
+    "p": "n",
+    "i": "/ˌmɪskənˈsɛpʃən/",
+    "m": "quan niệm sai lầm"
+   },
+   {
+    "p": "n",
+    "i": "/ˈleɪˌpɜːrsən/",
+    "m": "người không chuyên"
+   },
+   {
+    "p": "n",
+    "i": "/ˈskɛptəˌsɪzəm/",
+    "m": "sự hoài nghi"
+   }
+  ]
  }
 ]

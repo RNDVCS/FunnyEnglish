@@ -398,5 +398,405 @@
   "m": "mở rộng cơ hội tiếp cận đại học",
   "e": "Scholarships for poorer students are central to widening participation in universities.",
   "t": "Học bổng cho sinh viên nghèo là trọng tâm của việc mở rộng cơ hội vào đại học."
+ },
+ {
+  "w": "epistemic",
+  "p": "adj",
+  "i": "/ˌepɪˈstiːmɪk/",
+  "m": "thuộc tri thức, nhận thức luận",
+  "e": "Students must learn the epistemic standards that separate evidence from opinion.",
+  "t": "Học sinh phải học các chuẩn mực tri thức phân biệt bằng chứng với ý kiến."
+ },
+ {
+  "w": "praxis",
+  "p": "n",
+  "i": "/ˈpræksɪs/",
+  "m": "thực tiễn gắn với lý thuyết",
+  "e": "Teacher training should bridge the gap between theory and praxis.",
+  "t": "Đào tạo giáo viên nên thu hẹp khoảng cách giữa lý thuyết và thực tiễn."
+ },
+ {
+  "w": "didacticism",
+  "p": "n",
+  "i": "/daɪˈdæktɪsɪzəm/",
+  "m": "lối giáo huấn, dạy đời",
+  "e": "Children often resist the heavy didacticism of moral education classes.",
+  "t": "Trẻ em thường phản kháng lối giáo huấn nặng nề của các giờ giáo dục đạo đức."
+ },
+ {
+  "w": "overqualification",
+  "p": "n",
+  "i": "/ˌoʊvərˌkwɑːlɪfɪˈkeɪʃən/",
+  "m": "tình trạng thừa trình độ",
+  "e": "Graduate overqualification is now common in many service industries.",
+  "t": "Tình trạng cử nhân thừa trình độ hiện phổ biến trong nhiều ngành dịch vụ."
+ },
+ {
+  "w": "performativity",
+  "p": "n",
+  "i": "/pərˌfɔːrməˈtɪvəti/",
+  "m": "văn hóa chạy theo chỉ số thành tích",
+  "e": "A culture of performativity forces teachers to chase measurable targets.",
+  "t": "Văn hóa chạy theo chỉ số buộc giáo viên phải đuổi theo các mục tiêu đo đếm được."
+ },
+ {
+  "w": "washback",
+  "p": "n",
+  "i": "/ˈwɑːʃbæk/",
+  "m": "tác động ngược của kỳ thi lên việc dạy",
+  "e": "Negative washback occurs when teachers narrow lessons to match the exam.",
+  "t": "Tác động ngược tiêu cực xảy ra khi giáo viên thu hẹp bài giảng cho khớp với kỳ thi."
+ },
+ {
+  "w": "pedantry",
+  "p": "n",
+  "i": "/ˈpedəntri/",
+  "m": "thói câu nệ, bắt bẻ tiểu tiết",
+  "e": "Excessive pedantry about grammar can discourage young writers.",
+  "t": "Thói câu nệ ngữ pháp quá mức có thể làm nản lòng những người viết trẻ."
+ },
+ {
+  "w": "philistinism",
+  "p": "n",
+  "i": "/ˈfɪlɪstiːnɪzəm/",
+  "m": "thói coi thường văn hóa nghệ thuật",
+  "e": "Cutting arts funding was condemned as an act of philistinism.",
+  "t": "Việc cắt giảm ngân sách cho nghệ thuật bị lên án là hành động coi thường văn hóa."
+ },
+ {
+  "w": "transdisciplinary",
+  "p": "adj",
+  "i": "/ˌtrænzˈdɪsəpləneri/",
+  "m": "xuyên ngành",
+  "e": "Climate research increasingly demands transdisciplinary collaboration between fields.",
+  "t": "Nghiên cứu khí hậu ngày càng đòi hỏi sự hợp tác xuyên ngành giữa các lĩnh vực."
+ },
+ {
+  "w": "siloed",
+  "p": "adj",
+  "i": "/ˈsaɪloʊd/",
+  "m": "bị tách biệt, cô lập",
+  "e": "Siloed subjects prevent pupils from seeing connections between ideas.",
+  "t": "Các môn học bị tách biệt khiến học sinh không thấy được mối liên hệ giữa các ý tưởng."
+ },
+ {
+  "w": "pedagogue",
+  "p": "n",
+  "i": "/ˈpedəɡɑːɡ/",
+  "m": "nhà sư phạm",
+  "e": "He was a gifted pedagogue who made complex ideas accessible.",
+  "t": "Ông là một nhà sư phạm tài năng, người làm cho những ý tưởng phức tạp trở nên dễ hiểu."
+ },
+ {
+  "w": "pedagogically",
+  "p": "adv",
+  "i": "/ˌpedəˈɡɑːdʒɪkli/",
+  "m": "về mặt sư phạm",
+  "e": "The app is hugely popular but pedagogically weak.",
+  "t": "Ứng dụng này cực kỳ được ưa chuộng nhưng yếu về mặt sư phạm."
+ },
+ {
+  "w": "rote-learned",
+  "p": "adj",
+  "i": "/ˈroʊt ˌlɝːnd/",
+  "m": "học thuộc lòng máy móc",
+  "e": "Rote-learned facts are quickly forgotten once the exam is over.",
+  "t": "Những kiến thức học thuộc máy móc nhanh chóng bị quên khi kỳ thi kết thúc."
+ },
+ {
+  "w": "ossified",
+  "p": "adj",
+  "i": "/ˈɑːsɪfaɪd/",
+  "m": "xơ cứng, trì trệ",
+  "e": "Reformers attacked the ossified curriculum as hopelessly out of date.",
+  "t": "Các nhà cải cách công kích chương trình học xơ cứng vì đã lỗi thời trầm trọng."
+ },
+ {
+  "w": "obscurantism",
+  "p": "n",
+  "i": "/ˌɑːbskjʊˈræntɪzəm/",
+  "m": "chủ trương ngu dân, che giấu tri thức",
+  "e": "Banning books from school libraries smacks of obscurantism.",
+  "t": "Việc cấm sách trong thư viện trường mang hơi hướng chủ trương ngu dân."
+ },
+ {
+  "w": "intellectualism",
+  "p": "n",
+  "i": "/ˌɪntəˈlektʃuəlɪzəm/",
+  "m": "lối trí thức, sự đề cao lý trí",
+  "e": "Some accuse elite universities of a detached and arid intellectualism.",
+  "t": "Một số người cáo buộc các trường đại học tinh hoa theo đuổi lối trí thức khô khan, xa rời thực tế."
+ },
+ {
+  "w": "autodidactic",
+  "p": "adj",
+  "i": "/ˌɔːtoʊdaɪˈdæktɪk/",
+  "m": "tự học",
+  "e": "The internet has made autodidactic learning easier than ever before.",
+  "t": "Internet đã khiến việc tự học dễ dàng hơn bao giờ hết."
+ },
+ {
+  "w": "credential inflation",
+  "p": "n",
+  "i": "/krəˈdenʃəl ɪnˌfleɪʃən/",
+  "m": "lạm phát bằng cấp",
+  "e": "Credential inflation means many jobs now demand degrees they once did not.",
+  "t": "Lạm phát bằng cấp nghĩa là nhiều công việc nay đòi hỏi bằng đại học mà trước kia không cần."
+ },
+ {
+  "w": "positional good",
+  "p": "n",
+  "i": "/pəˌzɪʃənəl ˈɡʊd/",
+  "m": "hàng hóa vị thế",
+  "e": "A degree is partly a positional good whose value depends on scarcity.",
+  "t": "Bằng đại học phần nào là hàng hóa vị thế, giá trị của nó phụ thuộc vào sự khan hiếm."
+ },
+ {
+  "w": "diploma disease",
+  "p": "n",
+  "i": "/dɪˈploʊmə dɪˌziːz/",
+  "m": "bệnh sính bằng cấp",
+  "e": "Critics warn that diploma disease turns schooling into a paper chase.",
+  "t": "Giới phê bình cảnh báo bệnh sính bằng cấp biến việc học thành cuộc chạy đua giấy tờ."
+ },
+ {
+  "w": "social reproduction",
+  "p": "n",
+  "i": "/ˌsoʊʃəl ˌriːprəˈdʌkʃən/",
+  "m": "sự tái tạo tầng lớp xã hội",
+  "e": "Elite schools are often accused of fostering social reproduction.",
+  "t": "Các trường tinh hoa thường bị cáo buộc góp phần tái tạo sự phân tầng xã hội."
+ },
+ {
+  "w": "intergenerational mobility",
+  "p": "n",
+  "i": "/ˌɪntərˌdʒenəˈreɪʃənəl moʊˈbɪləti/",
+  "m": "dịch chuyển xã hội giữa các thế hệ",
+  "e": "Expanding access to university can boost intergenerational mobility.",
+  "t": "Mở rộng cơ hội vào đại học có thể thúc đẩy sự dịch chuyển xã hội giữa các thế hệ."
+ },
+ {
+  "w": "ability grouping",
+  "p": "n",
+  "i": "/əˈbɪləti ˌɡruːpɪŋ/",
+  "m": "việc phân nhóm theo năng lực",
+  "e": "Ability grouping may benefit strong pupils while discouraging weaker ones.",
+  "t": "Phân nhóm theo năng lực có thể có lợi cho học sinh giỏi nhưng làm nản lòng học sinh yếu."
+ },
+ {
+  "w": "grade retention",
+  "p": "n",
+  "i": "/ˈɡreɪd rɪˌtenʃən/",
+  "m": "việc lưu ban",
+  "e": "Research casts doubt on whether grade retention actually helps struggling pupils.",
+  "t": "Nghiên cứu đặt nghi vấn liệu việc lưu ban có thực sự giúp học sinh yếu kém."
+ },
+ {
+  "w": "prodigious",
+  "p": "adj",
+  "i": "/prəˈdɪdʒəs/",
+  "m": "phi thường, kỳ tài",
+  "e": "The boy showed a prodigious talent for mathematics at an early age.",
+  "t": "Cậu bé thể hiện tài năng toán học phi thường từ khi còn nhỏ."
+ },
+ {
+  "w": "precocity",
+  "p": "n",
+  "i": "/prɪˈkɑːsəti/",
+  "m": "sự phát triển sớm vượt tuổi",
+  "e": "Intellectual precocity does not always lead to success in adulthood.",
+  "t": "Sự phát triển trí tuệ sớm không phải lúc nào cũng dẫn đến thành công khi trưởng thành."
+ },
+ {
+  "w": "neurotypical",
+  "p": "adj",
+  "i": "/ˌnʊroʊˈtɪpɪkəl/",
+  "m": "có thần kinh phát triển điển hình",
+  "e": "Classrooms are usually designed with neurotypical learners in mind.",
+  "t": "Lớp học thường được thiết kế dành cho người học có thần kinh phát triển điển hình."
+ },
+ {
+  "w": "deschooling",
+  "p": "n",
+  "i": "/diːˈskuːlɪŋ/",
+  "m": "chủ trương xóa bỏ trường học chính quy",
+  "e": "Advocates of deschooling argue that institutions stifle natural curiosity.",
+  "t": "Những người ủng hộ việc xóa bỏ trường học chính quy cho rằng các thiết chế kìm hãm sự tò mò tự nhiên."
+ },
+ {
+  "w": "grade-grubbing",
+  "p": "n",
+  "i": "/ˈɡreɪd ˌɡrʌbɪŋ/",
+  "m": "thói xin xỏ, chạy điểm",
+  "e": "Professors complain that grade-grubbing has become a routine part of every semester.",
+  "t": "Các giáo sư than phiền rằng việc xin xỏ điểm đã thành chuyện thường lệ mỗi học kỳ."
+ },
+ {
+  "w": "proselytize",
+  "p": "v",
+  "i": "/ˈprɑːsələtaɪz/",
+  "m": "truyền bá, lôi kéo theo quan điểm",
+  "e": "Teachers should inform pupils rather than proselytize in the classroom.",
+  "t": "Giáo viên nên cung cấp thông tin cho học sinh thay vì truyền bá quan điểm trong lớp học."
+ },
+ {
+  "w": "curricular",
+  "p": "adj",
+  "i": "/kəˈrɪkjələr/",
+  "m": "thuộc chương trình học",
+  "e": "The ministry announced sweeping curricular changes for primary schools.",
+  "t": "Bộ đã công bố những thay đổi sâu rộng về chương trình học cho các trường tiểu học."
+ },
+ {
+  "w": "collegiality",
+  "p": "n",
+  "i": "/kəˌliːdʒiˈæləti/",
+  "m": "tinh thần hợp tác đồng nghiệp",
+  "e": "Collegiality among staff is essential to a healthy school culture.",
+  "t": "Tinh thần hợp tác giữa đồng nghiệp là thiết yếu cho một văn hóa trường học lành mạnh."
+ },
+ {
+  "w": "edify",
+  "p": "v",
+  "i": "/ˈedɪfaɪ/",
+  "m": "khai sáng, giáo hóa",
+  "e": "Museums aim to edify visitors as well as entertain them.",
+  "t": "Bảo tàng nhằm khai sáng khách tham quan chứ không chỉ giải trí cho họ."
+ },
+ {
+  "w": "internalization",
+  "p": "n",
+  "i": "/ɪnˌtɝːnələˈzeɪʃən/",
+  "m": "sự thấm nhuần, nội tâm hóa",
+  "e": "Genuine learning requires the internalization of ideas, not mere memorization.",
+  "t": "Học thực sự đòi hỏi thấm nhuần ý tưởng, không chỉ ghi nhớ đơn thuần."
+ },
+ {
+  "w": "corporatization",
+  "p": "n",
+  "i": "/ˌkɔːrpərətəˈzeɪʃən/",
+  "m": "sự doanh nghiệp hóa",
+  "e": "Academics have protested against the corporatization of public universities.",
+  "t": "Giới học thuật đã phản đối việc doanh nghiệp hóa các trường đại học công."
+ },
+ {
+  "w": "internationalization",
+  "p": "n",
+  "i": "/ˌɪntərˌnæʃənələˈzeɪʃən/",
+  "m": "sự quốc tế hóa",
+  "e": "The internationalization of higher education has brought both revenue and tension.",
+  "t": "Quốc tế hóa giáo dục đại học đã mang lại cả nguồn thu lẫn căng thẳng."
+ },
+ {
+  "w": "egalitarianism",
+  "p": "n",
+  "i": "/ɪˌɡælɪˈteriənɪzəm/",
+  "m": "chủ nghĩa bình đẳng",
+  "e": "Comprehensive schooling was founded on a spirit of egalitarianism.",
+  "t": "Mô hình trường phổ thông đại trà được xây dựng trên tinh thần bình đẳng."
+ },
+ {
+  "w": "exclusionary",
+  "p": "adj",
+  "i": "/ɪkˈskluːʒəneri/",
+  "m": "mang tính loại trừ",
+  "e": "Exclusionary admissions policies keep poorer families out of top schools.",
+  "t": "Các chính sách tuyển sinh mang tính loại trừ khiến gia đình nghèo không thể vào trường hàng đầu."
+ },
+ {
+  "w": "micro-credential",
+  "p": "n",
+  "i": "/ˈmaɪkroʊ krəˌdenʃəl/",
+  "m": "chứng chỉ vi mô",
+  "e": "Each micro-credential certifies a single, narrowly defined skill.",
+  "t": "Mỗi chứng chỉ vi mô xác nhận một kỹ năng duy nhất, được xác định hẹp."
+ },
+ {
+  "w": "constructivist",
+  "p": "adj",
+  "i": "/kənˈstrʌktɪvɪst/",
+  "m": "theo thuyết kiến tạo",
+  "e": "Constructivist teaching lets pupils build knowledge through exploration.",
+  "t": "Dạy học theo thuyết kiến tạo để học sinh tự xây dựng kiến thức qua khám phá."
+ },
+ {
+  "w": "andragogy",
+  "p": "n",
+  "i": "/ˈændrəɡoʊdʒi/",
+  "m": "giáo dục học người lớn",
+  "e": "Andragogy recognizes that adults learn best when lessons feel relevant.",
+  "t": "Giáo dục học người lớn thừa nhận rằng người lớn học tốt nhất khi bài học thiết thực."
+ },
+ {
+  "w": "signaling",
+  "p": "n",
+  "i": "/ˈsɪɡnəlɪŋ/",
+  "m": "sự phát tín hiệu năng lực qua bằng cấp",
+  "e": "Economists argue a degree works partly through signaling rather than skills.",
+  "t": "Các nhà kinh tế cho rằng bằng đại học có giá trị phần nào nhờ phát tín hiệu năng lực chứ không phải nhờ kỹ năng."
+ },
+ {
+  "w": "social promotion",
+  "p": "n",
+  "i": "/ˌsoʊʃəl prəˈmoʊʃən/",
+  "m": "việc cho lên lớp bất kể học lực",
+  "e": "Social promotion moves pupils up a year even when they fail.",
+  "t": "Việc cho lên lớp bất kể học lực đưa học sinh lên lớp trên ngay cả khi các em không đạt."
+ },
+ {
+  "w": "contextual admissions",
+  "p": "n",
+  "i": "/kənˌtekstʃuəl ədˈmɪʃənz/",
+  "m": "tuyển sinh có xét hoàn cảnh",
+  "e": "Contextual admissions lower entry grades for applicants from deprived areas.",
+  "t": "Tuyển sinh có xét hoàn cảnh hạ điểm đầu vào cho thí sinh đến từ vùng khó khăn."
+ },
+ {
+  "w": "bell curve",
+  "p": "n",
+  "i": "/ˈbel kɝːv/",
+  "m": "đường cong phân phối chuẩn",
+  "e": "Grading on a bell curve forces students to compete against one another.",
+  "t": "Chấm điểm theo đường cong phân phối chuẩn buộc sinh viên phải cạnh tranh lẫn nhau."
+ },
+ {
+  "w": "stereotype threat",
+  "p": "n",
+  "i": "/ˈsteriətaɪp ˌθret/",
+  "m": "mối đe dọa từ định kiến",
+  "e": "Stereotype threat can depress the test scores of capable students.",
+  "t": "Mối đe dọa từ định kiến có thể kéo điểm thi của những học sinh có năng lực đi xuống."
+ },
+ {
+  "w": "desirable difficulty",
+  "p": "n",
+  "i": "/dɪˌzaɪrəbəl ˈdɪfɪkəlti/",
+  "m": "độ khó có lợi cho việc học",
+  "e": "Spacing out revision creates a desirable difficulty that strengthens memory.",
+  "t": "Giãn cách việc ôn tập tạo ra độ khó có lợi giúp củng cố trí nhớ."
+ },
+ {
+  "w": "intellectual snobbery",
+  "p": "n",
+  "i": "/ˌɪntəˌlektʃuəl ˈsnɑːbəri/",
+  "m": "thói kiêu ngạo trí thức",
+  "e": "Dismissing vocational degrees often reflects mere intellectual snobbery.",
+  "t": "Việc coi thường bằng cấp nghề thường chỉ phản ánh thói kiêu ngạo trí thức."
+ },
+ {
+  "w": "two-tier system",
+  "p": "n",
+  "i": "/ˌtuː tɪr ˈsɪstəm/",
+  "m": "hệ thống hai tầng, phân hóa",
+  "e": "Private tutoring has created a two-tier system in state education.",
+  "t": "Học thêm tư nhân đã tạo ra một hệ thống hai tầng trong giáo dục công."
+ },
+ {
+  "w": "assistive technology",
+  "p": "n",
+  "i": "/əˈsɪstɪv tekˌnɑːlədʒi/",
+  "m": "công nghệ hỗ trợ người khuyết tật",
+  "e": "Assistive technology allows blind students to access digital textbooks.",
+  "t": "Công nghệ hỗ trợ giúp học sinh khiếm thị tiếp cận sách giáo khoa điện tử."
  }
 ]

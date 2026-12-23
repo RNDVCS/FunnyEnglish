@@ -390,5 +390,113 @@
     "m": "giúp tự chủ, trao sức mạnh"
    }
   ]
+ },
+ {
+  "title": "I Bought a House for One Euro",
+  "vi": "Tôi đã mua một căn nhà giá một euro",
+  "type": "vlog",
+  "text": "Hi everyone, welcome to a very different episode. I'm in a tiny mountain village in southern Italy, and I've just bought a house here for one euro. Yes, really. Like many places here, the village is badly [underpopulated]. Sixty years ago, four thousand people lived here. Today there are barely three hundred, mostly over seventy. A [demographer] I spoke to says the young left for the cities and never came back. So the council is selling empty houses for almost nothing, on one condition: you have to [renovate] them within three years. Here's the catch, though. My house has no roof. As a [twentysomething] from Da Nang, I'm easily the youngest person on my street. But the welcome has been amazing. Last night the whole [parish] came out for a candlelit [procession] through the lanes, and a stranger pressed a loaf of bread into my hands. The bakery is run as a [cooperative], so the profits stay in the village. Some [native-born] residents worry that newcomers will turn it into a resort, and that's fair. Subscribe so you don't miss the roof!",
+  "tr": "Chào mọi người, chào mừng đến với một tập rất khác thường. Mình đang ở một ngôi làng miền núi nhỏ xíu ở miền nam nước Ý, và mình vừa mua một căn nhà ở đây với giá một euro. Vâng, thật đấy. Giống nhiều nơi ở đây, ngôi làng thiếu dân trầm trọng. Sáu mươi năm trước, bốn nghìn người sống ở đây. Ngày nay chỉ còn chưa đầy ba trăm, phần lớn đã ngoài bảy mươi. Một nhà nhân khẩu học mình trò chuyện cho biết người trẻ đã bỏ lên thành phố và không bao giờ quay lại. Vì thế hội đồng làng bán những căn nhà bỏ trống với giá gần như cho không, với một điều kiện: bạn phải cải tạo chúng trong vòng ba năm. Nhưng cái khó là ở đây. Nhà mình không có mái. Là một người ngoài hai mươi đến từ Đà Nẵng, mình hẳn là người trẻ nhất trên con phố. Nhưng sự chào đón thật tuyệt vời. Tối qua cả giáo xứ đã ra đường tham gia một đám rước nến qua những con ngõ, và một người lạ đã dúi vào tay mình một ổ bánh mì. Tiệm bánh được điều hành như một hợp tác xã, nên lợi nhuận ở lại trong làng. Một số cư dân sinh ra ở đây lo rằng người mới đến sẽ biến làng thành khu nghỉ dưỡng, và điều đó cũng có lý. Hãy đăng ký để không bỏ lỡ cái mái nhà nhé!",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˌʌndɚˈpɑːpjəleɪtɪd/",
+    "m": "thưa dân, thiếu dân"
+   },
+   {
+    "p": "n",
+    "i": "/dɪˈmɑːɡrəfɚ/",
+    "m": "nhà nhân khẩu học"
+   },
+   {
+    "p": "v",
+    "i": "/ˈrɛnəˌveɪt/",
+    "m": "cải tạo, sửa sang"
+   },
+   {
+    "p": "n",
+    "i": "/ˈtwentiˌsʌmθɪŋ/",
+    "m": "người ở độ tuổi hai mươi"
+   },
+   {
+    "p": "n",
+    "i": "/ˈperɪʃ/",
+    "m": "giáo xứ, xã (đơn vị cộng đồng)"
+   },
+   {
+    "p": "n",
+    "i": "/prəˈseʃən/",
+    "m": "đám rước, đoàn diễu hành"
+   },
+   {
+    "p": "n",
+    "i": "/koʊˈɑːpərətɪv/",
+    "m": "hợp tác xã"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌneɪtɪv ˈbɔːrn/",
+    "m": "sinh ra tại bản địa"
+   }
+  ]
+ },
+ {
+  "title": "Should Employers Ask About Criminal Records?",
+  "vi": "Nhà tuyển dụng có nên hỏi về tiền án?",
+  "type": "debate",
+  "sp": [
+   {
+    "n": "Sophie",
+    "g": "f"
+   },
+   {
+    "n": "Đức",
+    "g": "m"
+   }
+  ],
+  "text": "A: Every year, thousands of people leave prison hoping to start again, and most application forms ask straight away whether you have a criminal record. Tick yes, and you're rejected. Employers shouldn't ask until they've made an offer. B: I sympathize, but an employer has a right to know who they're hiring. A bank wouldn't want someone convicted of fraud handling cash. A: They'd still find out, before the contract is signed. The point is that an [ex-convict] is judged on skills first. Every [caseworker] I've interviewed says stable work is the best protection against [reoffending]. B: That may be true for minor offenses. But some [hardened] criminals will simply hide their past until the last moment. A: And a [parolee] who can't find work is under enormous pressure to return to old habits. Research in [criminology] shows that again and again. B: Then fund training programs instead. Don't force small businesses to carry the risk. A: Training is pointless if nobody hires the trainees. Any prison [reformer] will tell you that. B: I'm not against second chances. I just think honesty belongs at the start, not the end. A: And I think [dignity] does.",
+  "tr": "A: Mỗi năm có hàng nghìn người ra tù với mong muốn làm lại cuộc đời, và hầu hết các mẫu đơn xin việc hỏi ngay bạn có tiền án hay không. Đánh dấu có, và bạn bị loại. Nhà tuyển dụng không nên hỏi cho đến khi họ đã đưa ra lời mời làm việc. B: Tôi thông cảm, nhưng nhà tuyển dụng có quyền biết mình đang thuê ai. Một ngân hàng sẽ không muốn một người từng bị kết tội gian lận cầm tiền mặt. A: Họ vẫn sẽ biết, trước khi ký hợp đồng. Vấn đề là một người từng ngồi tù được đánh giá theo kỹ năng trước đã. Mọi cán bộ xã hội tôi từng phỏng vấn đều nói công việc ổn định là cách bảo vệ tốt nhất khỏi tái phạm. B: Điều đó có thể đúng với tội nhẹ. Nhưng một số tội phạm chai lì sẽ cứ thế giấu quá khứ đến phút cuối. A: Còn một người được tạm tha mà không tìm được việc sẽ chịu áp lực khủng khiếp phải quay lại thói cũ. Nghiên cứu tội phạm học chứng minh điều đó hết lần này đến lần khác. B: Vậy thì hãy tài trợ cho các chương trình đào tạo. Đừng bắt các doanh nghiệp nhỏ gánh rủi ro. A: Đào tạo cũng vô ích nếu không ai thuê người đã qua đào tạo. Bất kỳ nhà cải cách nhà tù nào cũng sẽ nói với anh như vậy. B: Tôi không phản đối cơ hội thứ hai. Tôi chỉ nghĩ sự trung thực phải đến từ đầu, chứ không phải lúc cuối. A: Còn tôi nghĩ phẩm giá mới phải đến trước.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˌeks ˈkɑːnvɪkt/",
+    "m": "người từng ngồi tù"
+   },
+   {
+    "p": "n",
+    "i": "/ˈkeɪsˌwɝːkɚ/",
+    "m": "cán bộ xã hội phụ trách hồ sơ"
+   },
+   {
+    "p": "n",
+    "i": "/ˌriəˈfɛndɪŋ/",
+    "m": "sự tái phạm"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈhɑːrdənd/",
+    "m": "chai lì, khó cải tạo (tội phạm)"
+   },
+   {
+    "p": "n",
+    "i": "/pəˌroʊˈliː/",
+    "m": "người được tạm tha"
+   },
+   {
+    "p": "n",
+    "i": "/ˌkrɪmɪˈnɑːlədʒi/",
+    "m": "tội phạm học"
+   },
+   {
+    "p": "n",
+    "i": "/rɪˈfɔːrmɚ/",
+    "m": "nhà cải cách (nhà tù)"
+   },
+   {
+    "p": "n",
+    "i": "/ˈdɪɡnəti/",
+    "m": "phẩm giá"
+   }
+  ]
  }
 ]

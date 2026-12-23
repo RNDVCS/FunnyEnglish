@@ -301,5 +301,68 @@
     "m": "nhấn mạnh"
    }
   ]
+ },
+ {
+  "title": "Debate: Should Children Learn Poems by Heart?",
+  "vi": "Tranh luận: Trẻ em có nên học thuộc lòng thơ?",
+  "type": "debate",
+  "sp": [
+   {
+    "n": "Moderator",
+    "g": "m"
+   },
+   {
+    "n": "Linh",
+    "g": "f"
+   },
+   {
+    "n": "Marcus",
+    "g": "m"
+   }
+  ],
+  "text": "A: Tonight's motion is that primary schools should bring back poetry [recitation]. Linh, you're proposing it. B: Thank you. Learning a poem by heart builds memory, rhythm and confidence. Repetition is a powerful form of [reinforcement], and there's [research-based] evidence that children who memorize verse develop a richer vocabulary. C: I don't doubt the vocabulary gains. My concern is the kind of classroom it produces. Recitation is inherently [teacher-centered], so pupils learn to be [compliant], to repeat rather than question. B: That's a caricature. Nobody's proposing a whole day of chanting. Ten minutes a week can sit alongside discussion and creative writing. C: But it rarely stays at ten minutes. Once it's assessed, it becomes a [one-size-fits-all] test, and the shy child who freezes in front of the class is labelled a failure. B: Then don't grade it. Anxiety is a reason to teach it gently, not to abandon it. A: Marcus, does memorizing have any place in your ideal classroom? C: Of course, but I'd want it [individualized], with children choosing poems that actually mean something to them. Otherwise we risk turning curious kids [apathetic]. B: Funnily enough, letting them choose is exactly what I'd recommend.",
+  "tr": "A: Kiến nghị tối nay là các trường tiểu học nên đưa việc đọc thuộc lòng thơ trở lại. Linh, em là bên đề xuất. B: Cảm ơn anh. Học thuộc một bài thơ giúp rèn trí nhớ, cảm nhận nhịp điệu và sự tự tin. Lặp lại là một hình thức củng cố hiệu quả, và có bằng chứng dựa trên nghiên cứu cho thấy trẻ học thuộc thơ phát triển vốn từ phong phú hơn. C: Tôi không nghi ngờ lợi ích về từ vựng. Điều tôi lo ngại là kiểu lớp học mà nó tạo ra. Đọc thuộc lòng vốn dĩ lấy giáo viên làm trung tâm, nên học sinh học cách phục tùng, lặp lại thay vì đặt câu hỏi. B: Đó là sự cường điệu. Không ai đề xuất cả ngày chỉ đọc đồng thanh. Mười phút mỗi tuần hoàn toàn có thể song hành với thảo luận và viết sáng tạo. C: Nhưng hiếm khi nó dừng ở mười phút. Một khi đã bị chấm điểm, nó trở thành một bài kiểm tra rập khuôn cho tất cả, và đứa trẻ nhút nhát cứng đờ trước lớp sẽ bị gắn mác thất bại. B: Vậy thì đừng chấm điểm. Sự lo âu là lý do để dạy nó một cách nhẹ nhàng, chứ không phải để bỏ hẳn. A: Marcus, việc học thuộc có chỗ đứng nào trong lớp học lý tưởng của anh không? C: Tất nhiên là có, nhưng tôi muốn nó được cá nhân hóa, để trẻ tự chọn những bài thơ thực sự có ý nghĩa với chúng. Nếu không, chúng ta có nguy cơ biến những đứa trẻ tò mò thành thờ ơ. B: Buồn cười là, để trẻ tự chọn chính là điều tôi sẽ khuyến nghị.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˌresɪˈteɪʃən/",
+    "m": "việc đọc thuộc lòng"
+   },
+   {
+    "p": "n",
+    "i": "/ˌriːɪnˈfɔːrsmənt/",
+    "m": "sự củng cố"
+   },
+   {
+    "p": "adj",
+    "i": "/rɪˈsɝːtʃ beɪst/",
+    "m": "dựa trên nghiên cứu"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌtiːtʃər ˈsentərd/",
+    "m": "lấy giáo viên làm trung tâm"
+   },
+   {
+    "p": "adj",
+    "i": "/kəmˈplaɪənt/",
+    "m": "phục tùng, ngoan ngoãn"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌwʌn saɪz fɪts ˈɔːl/",
+    "m": "rập khuôn, áp dụng chung cho tất cả"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌɪndɪˈvɪdʒuəlaɪzd/",
+    "m": "được cá nhân hóa"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌæpəˈθetɪk/",
+    "m": "thờ ơ, lãnh đạm"
+   }
+  ]
  }
 ]

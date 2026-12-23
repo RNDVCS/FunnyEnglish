@@ -297,5 +297,54 @@
     "m": "đơn đăng ký"
    }
   ]
+ },
+ {
+  "title": "The Car Park Night School for Delivery Riders",
+  "vi": "Lớp học đêm trong bãi đỗ xe cho tài xế giao hàng",
+  "type": "documentary",
+  "text": "In the basement car park of a shopping centre in Da Nang, motorbikes stand in neat rows while their riders sit on plastic stools with notebooks. This is a night school for food delivery riders, and it opens at ten, after the dinner rush. Most students left school early, and many call themselves [self-educated]. The lessons are [skills-based]: English for chatting with tourists, simple bookkeeping and writing job applications. The riders follow a [self-paced] course on a free [e-textbook], which they read on their phones while waiting for orders. Their teacher, a retired headmistress named Hoa, says the hardest part is not ability but energy. After twelve hours on the road, staying awake demands real [self-motivation]. Yet attendance is remarkably high, and Hoa believes the [aspiration] comes from the students themselves. Last spring, the first group faced a [nerve-racking] interview at a beach hotel, and four were offered jobs. The aim, Hoa explains, is to [equip] riders for work that will still exist when the delivery apps change.",
+  "tr": "Trong bãi đỗ xe dưới tầng hầm của một trung tâm mua sắm ở Đà Nẵng, những chiếc xe máy xếp thành hàng ngay ngắn trong khi chủ của chúng ngồi trên ghế nhựa với cuốn sổ tay. Đây là một lớp học đêm dành cho tài xế giao đồ ăn, và lớp mở cửa lúc mười giờ, sau giờ cao điểm bữa tối. Phần lớn học viên bỏ học sớm, và nhiều người tự gọi mình là người tự học. Các bài học tập trung vào kỹ năng: tiếng Anh để trò chuyện với khách du lịch, ghi chép sổ sách đơn giản và viết đơn xin việc. Các tài xế theo một khóa học tự điều chỉnh tiến độ trên một cuốn sách giáo khoa điện tử miễn phí, mà họ đọc trên điện thoại trong lúc chờ đơn hàng. Cô giáo của họ, một hiệu trưởng đã nghỉ hưu tên Hoa, nói rằng điều khó nhất không phải là năng lực mà là sức lực. Sau mười hai tiếng chạy ngoài đường, việc giữ cho mình tỉnh táo đòi hỏi động lực tự thân thực sự. Thế nhưng tỷ lệ đi học lại cao đáng kể, và cô Hoa tin rằng khát vọng ấy đến từ chính các học viên. Mùa xuân năm ngoái, nhóm học viên đầu tiên trải qua một buổi phỏng vấn căng thẳng tại một khách sạn ven biển, và bốn người đã được nhận vào làm. Cô Hoa giải thích, mục tiêu là trang bị cho các tài xế khả năng làm những công việc vẫn còn tồn tại khi các ứng dụng giao hàng thay đổi.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˌself ˈedʒəkeɪtɪd/",
+    "m": "tự học"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈskɪlz beɪst/",
+    "m": "dựa trên kỹ năng"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌself ˈpeɪst/",
+    "m": "tự điều chỉnh tiến độ"
+   },
+   {
+    "p": "n",
+    "i": "/ˈiː ˌtekstbʊk/",
+    "m": "sách giáo khoa điện tử"
+   },
+   {
+    "p": "n",
+    "i": "/ˌself moʊtɪˈveɪʃən/",
+    "m": "động lực tự thân"
+   },
+   {
+    "p": "n",
+    "i": "/ˌæspəˈreɪʃən/",
+    "m": "khát vọng"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈnɝːv ˌrækɪŋ/",
+    "m": "căng thẳng, hồi hộp"
+   },
+   {
+    "p": "v",
+    "i": "/ɪˈkwɪp/",
+    "m": "trang bị"
+   }
+  ]
  }
 ]

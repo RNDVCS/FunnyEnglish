@@ -398,5 +398,405 @@
   "m": "các nhóm lợi ích",
   "e": "Reform has been blocked by powerful vested interests.",
   "t": "Cải cách đã bị ngăn cản bởi các nhóm lợi ích quyền lực."
+ },
+ {
+  "w": "about-turn",
+  "p": "n",
+  "i": "/ˌəbaʊt ˈtɝːn/",
+  "m": "sự quay ngoắt (chính sách)",
+  "e": "The minister made a sudden about-turn on university tuition fees.",
+  "t": "Bộ trưởng bất ngờ quay ngoắt về chính sách học phí đại học."
+ },
+ {
+  "w": "ill-conceived",
+  "p": "adj",
+  "i": "/ˌɪl kənˈsiːvd/",
+  "m": "thiếu cân nhắc, tính toán tồi",
+  "e": "Critics described the new parking charges as ill-conceived and unfair.",
+  "t": "Những người phản đối gọi phí đỗ xe mới là thiếu cân nhắc và bất công."
+ },
+ {
+  "w": "prudent",
+  "p": "adj",
+  "i": "/ˈpruːdənt/",
+  "m": "thận trọng, khôn ngoan",
+  "e": "A prudent government saves money during periods of strong growth.",
+  "t": "Một chính phủ thận trọng tích lũy tiền trong giai đoạn tăng trưởng mạnh."
+ },
+ {
+  "w": "fiscally",
+  "p": "adv",
+  "i": "/ˈfɪskəli/",
+  "m": "về mặt tài khóa, ngân sách",
+  "e": "Cutting taxes while raising spending is hardly fiscally responsible.",
+  "t": "Vừa giảm thuế vừa tăng chi khó có thể gọi là có trách nhiệm về tài khóa."
+ },
+ {
+  "w": "underspend",
+  "p": "v",
+  "i": "/ˌʌndərˈspend/",
+  "m": "chi tiêu ít hơn ngân sách được cấp",
+  "e": "Departments that underspend often lose funding the following year.",
+  "t": "Các bộ ngành chi tiêu ít hơn ngân sách thường bị cắt kinh phí năm sau."
+ },
+ {
+  "w": "shelve",
+  "p": "v",
+  "i": "/ʃelv/",
+  "m": "gác lại, hoãn (kế hoạch)",
+  "e": "The government decided to shelve plans for a new airport.",
+  "t": "Chính phủ quyết định gác lại kế hoạch xây sân bay mới."
+ },
+ {
+  "w": "watered-down",
+  "p": "adj",
+  "i": "/ˌwɔːtərd ˈdaʊn/",
+  "m": "bị làm nhẹ đi, giảm bớt",
+  "e": "Campaigners were disappointed by the watered-down version of the climate bill.",
+  "t": "Các nhà vận động thất vọng trước phiên bản đã bị làm nhẹ đi của dự luật khí hậu."
+ },
+ {
+  "w": "climbdown",
+  "p": "n",
+  "i": "/ˈklaɪmdaʊn/",
+  "m": "sự nhượng bộ, rút lui",
+  "e": "The decision to scrap the tax was seen as a humiliating climbdown.",
+  "t": "Quyết định bãi bỏ sắc thuế bị xem là một sự nhượng bộ nhục nhã."
+ },
+ {
+  "w": "misspend",
+  "p": "v",
+  "i": "/ˌmɪsˈspend/",
+  "m": "chi tiêu sai mục đích",
+  "e": "Auditors found that officials continued to misspend disaster relief funds.",
+  "t": "Kiểm toán viên phát hiện quan chức tiếp tục chi sai mục đích quỹ cứu trợ thiên tai."
+ },
+ {
+  "w": "interagency",
+  "p": "adj",
+  "i": "/ˌɪntərˈeɪdʒənsi/",
+  "m": "liên cơ quan",
+  "e": "Better interagency cooperation could have prevented the failures.",
+  "t": "Phối hợp liên cơ quan tốt hơn lẽ ra đã ngăn được những thất bại đó."
+ },
+ {
+  "w": "ratepayer",
+  "p": "n",
+  "i": "/ˈreɪtˌpeɪər/",
+  "m": "người đóng thuế, phí địa phương",
+  "e": "Every ratepayer in the district will pay more for waste collection.",
+  "t": "Mọi người đóng phí trong quận sẽ phải trả nhiều hơn cho việc thu gom rác."
+ },
+ {
+  "w": "evader",
+  "p": "n",
+  "i": "/ɪˈveɪdər/",
+  "m": "kẻ trốn tránh (thuế, nghĩa vụ)",
+  "e": "Each tax evader caught by the scheme faces heavy fines.",
+  "t": "Mỗi kẻ trốn thuế bị chương trình phát hiện sẽ đối mặt mức phạt nặng."
+ },
+ {
+  "w": "underinvest",
+  "p": "v",
+  "i": "/ˌʌndərɪnˈvest/",
+  "m": "đầu tư không đủ",
+  "e": "Successive governments chose to underinvest in rural railways.",
+  "t": "Các chính phủ kế tiếp nhau đều đầu tư không đủ cho đường sắt nông thôn."
+ },
+ {
+  "w": "prohibitive",
+  "p": "adj",
+  "i": "/proʊˈhɪbətɪv/",
+  "m": "quá đắt đỏ đến mức cản trở",
+  "e": "The prohibitive cost of childcare keeps many parents out of work.",
+  "t": "Chi phí trông trẻ đắt đỏ khiến nhiều cha mẹ không thể đi làm."
+ },
+ {
+  "w": "consultative",
+  "p": "adj",
+  "i": "/kənˈsʌltətɪv/",
+  "m": "mang tính tham vấn",
+  "e": "The council set up a consultative body of local residents.",
+  "t": "Hội đồng thành lập một cơ quan tham vấn gồm cư dân địa phương."
+ },
+ {
+  "w": "semi-autonomous",
+  "p": "adj",
+  "i": "/ˌsemi ɔːˈtɑːnəməs/",
+  "m": "bán tự trị",
+  "e": "The region is governed by a semi-autonomous local assembly.",
+  "t": "Khu vực được quản lý bởi một hội đồng địa phương bán tự trị."
+ },
+ {
+  "w": "pro-market",
+  "p": "adj",
+  "i": "/ˌproʊ ˈmɑːrkɪt/",
+  "m": "ủng hộ kinh tế thị trường",
+  "e": "The new government introduced a series of pro-market reforms.",
+  "t": "Chính phủ mới đưa ra một loạt cải cách ủng hộ kinh tế thị trường."
+ },
+ {
+  "w": "self-regulate",
+  "p": "v",
+  "i": "/ˌself ˈreɡjəleɪt/",
+  "m": "tự điều chỉnh, tự quản lý",
+  "e": "Should the advertising industry be allowed to self-regulate?",
+  "t": "Có nên để ngành quảng cáo tự quản lý không?"
+ },
+ {
+  "w": "discretionary",
+  "p": "adj",
+  "i": "/dɪˈskreʃəneri/",
+  "m": "tùy ý, không bắt buộc",
+  "e": "Arts funding is usually the first discretionary spending to be cut.",
+  "t": "Kinh phí nghệ thuật thường là khoản chi không bắt buộc bị cắt đầu tiên."
+ },
+ {
+  "w": "grant-funded",
+  "p": "adj",
+  "i": "/ˈɡrænt ˌfʌndɪd/",
+  "m": "được tài trợ bằng trợ cấp",
+  "e": "The grant-funded program offers free meals to schoolchildren.",
+  "t": "Chương trình được tài trợ bằng trợ cấp cung cấp bữa ăn miễn phí cho học sinh."
+ },
+ {
+  "w": "reform-minded",
+  "p": "adj",
+  "i": "/rɪˈfɔːrm ˌmaɪndɪd/",
+  "m": "có tư tưởng cải cách",
+  "e": "A reform-minded mayor cut waiting times at city offices.",
+  "t": "Một thị trưởng có tư tưởng cải cách đã rút ngắn thời gian chờ ở các văn phòng thành phố."
+ },
+ {
+  "w": "modernizer",
+  "p": "n",
+  "i": "/ˈmɑːdərnaɪzər/",
+  "m": "người chủ trương hiện đại hóa",
+  "e": "She built a reputation as a modernizer of the civil service.",
+  "t": "Bà nổi tiếng là người hiện đại hóa bộ máy công vụ."
+ },
+ {
+  "w": "renationalize",
+  "p": "v",
+  "i": "/riːˈnæʃənəlaɪz/",
+  "m": "quốc hữu hóa trở lại",
+  "e": "Opposition leaders have promised to renationalize the railways.",
+  "t": "Các lãnh đạo phe đối lập hứa sẽ quốc hữu hóa trở lại ngành đường sắt."
+ },
+ {
+  "w": "unwarranted",
+  "p": "adj",
+  "i": "/ʌnˈwɔːrəntɪd/",
+  "m": "vô cớ, không chính đáng",
+  "e": "Many residents viewed the new surveillance cameras as an unwarranted intrusion.",
+  "t": "Nhiều cư dân coi các camera giám sát mới là sự xâm phạm vô cớ."
+ },
+ {
+  "w": "indefensible",
+  "p": "adj",
+  "i": "/ˌɪndɪˈfensəbəl/",
+  "m": "không thể bào chữa",
+  "e": "Cutting support for disabled people is morally indefensible.",
+  "t": "Cắt hỗ trợ cho người khuyết tật là không thể bào chữa về mặt đạo đức."
+ },
+ {
+  "w": "devolved",
+  "p": "adj",
+  "i": "/dɪˈvɑːlvd/",
+  "m": "được phân quyền cho địa phương",
+  "e": "Health policy is a devolved matter handled by regional governments.",
+  "t": "Chính sách y tế là lĩnh vực được phân quyền cho chính quyền vùng."
+ },
+ {
+  "w": "targeted",
+  "p": "adj",
+  "i": "/ˈtɑːrɡɪtɪd/",
+  "m": "nhắm đúng đối tượng",
+  "e": "Economists favor targeted help for the poor over universal handouts.",
+  "t": "Các nhà kinh tế ưu tiên hỗ trợ nhắm đúng người nghèo hơn là trợ cấp đại trà."
+ },
+ {
+  "w": "revenue-raising",
+  "p": "adj",
+  "i": "/ˈrevənuː ˌreɪzɪŋ/",
+  "m": "nhằm tăng nguồn thu ngân sách",
+  "e": "The fuel duty is one of the main revenue-raising tools of the state.",
+  "t": "Thuế nhiên liệu là một trong những công cụ tăng thu chính của nhà nước."
+ },
+ {
+  "w": "centralization",
+  "p": "n",
+  "i": "/ˌsentrələˈzeɪʃən/",
+  "m": "sự tập trung hóa quyền lực",
+  "e": "Excessive centralization leaves local leaders with little real power.",
+  "t": "Tập trung quyền lực quá mức khiến lãnh đạo địa phương có rất ít thực quyền."
+ },
+ {
+  "w": "unworkable",
+  "p": "adj",
+  "i": "/ʌnˈwɝːkəbəl/",
+  "m": "không khả thi",
+  "e": "Business groups warned that the new rules were simply unworkable.",
+  "t": "Các hiệp hội doanh nghiệp cảnh báo quy định mới đơn giản là không khả thi."
+ },
+ {
+  "w": "ill-advised",
+  "p": "adj",
+  "i": "/ˌɪl ədˈvaɪzd/",
+  "m": "thiếu khôn ngoan, dại dột",
+  "e": "Raising taxes during a recession would be ill-advised.",
+  "t": "Tăng thuế giữa thời kỳ suy thoái là thiếu khôn ngoan."
+ },
+ {
+  "w": "self-government",
+  "p": "n",
+  "i": "/ˌself ˈɡʌvərnmənt/",
+  "m": "sự tự quản, tự trị",
+  "e": "The islands were granted greater self-government after the referendum.",
+  "t": "Các hòn đảo được trao quyền tự trị lớn hơn sau cuộc trưng cầu dân ý."
+ },
+ {
+  "w": "overzealous",
+  "p": "adj",
+  "i": "/ˌoʊvərˈzeləs/",
+  "m": "quá hăng hái, thái quá",
+  "e": "Shop owners complained about overzealous inspectors issuing fines for minor errors.",
+  "t": "Chủ cửa hàng phàn nàn về những thanh tra quá hăng hái phạt cả lỗi nhỏ."
+ },
+ {
+  "w": "self-serving",
+  "p": "adj",
+  "i": "/ˌself ˈsɝːvɪŋ/",
+  "m": "vụ lợi",
+  "e": "Voters are tired of self-serving politicians who ignore ordinary people.",
+  "t": "Cử tri đã chán những chính trị gia vụ lợi phớt lờ người dân thường."
+ },
+ {
+  "w": "contracted-out",
+  "p": "adj",
+  "i": "/kənˌtræktɪd ˈaʊt/",
+  "m": "được giao cho bên ngoài làm",
+  "e": "Many contracted-out cleaning services were brought back under council control.",
+  "t": "Nhiều dịch vụ vệ sinh từng giao cho bên ngoài đã được hội đồng thu về tự quản lý."
+ },
+ {
+  "w": "fiscal policy",
+  "p": "n",
+  "i": "/ˌfɪskəl ˈpɑːləsi/",
+  "m": "chính sách tài khóa",
+  "e": "The central bank cannot fix the economy without help from fiscal policy.",
+  "t": "Ngân hàng trung ương không thể cứu nền kinh tế nếu thiếu sự hỗ trợ của chính sách tài khóa."
+ },
+ {
+  "w": "stimulus package",
+  "p": "n",
+  "i": "/ˈstɪmjələs ˌpækɪdʒ/",
+  "m": "gói kích thích kinh tế",
+  "e": "The government unveiled a huge stimulus package to prevent mass unemployment.",
+  "t": "Chính phủ công bố gói kích thích kinh tế khổng lồ để ngăn thất nghiệp hàng loạt."
+ },
+ {
+  "w": "public works",
+  "p": "n",
+  "i": "/ˌpʌblɪk ˈwɝːks/",
+  "m": "công trình công cộng",
+  "e": "Large public works such as dams and roads create thousands of jobs.",
+  "t": "Các công trình công cộng lớn như đập và đường sá tạo ra hàng nghìn việc làm."
+ },
+ {
+  "w": "tax bracket",
+  "p": "n",
+  "i": "/ˈtæks ˌbrækɪt/",
+  "m": "khung thuế, bậc thuế",
+  "e": "A small pay rise pushed her into a higher tax bracket.",
+  "t": "Một lần tăng lương nhỏ đã đẩy cô lên bậc thuế cao hơn."
+ },
+ {
+  "w": "tax exemption",
+  "p": "n",
+  "i": "/ˈtæks ɪɡˌzempʃən/",
+  "m": "sự miễn thuế",
+  "e": "Charities enjoy a tax exemption on most of their income.",
+  "t": "Các tổ chức từ thiện được miễn thuế trên phần lớn thu nhập."
+ },
+ {
+  "w": "inheritance tax",
+  "p": "n",
+  "i": "/ɪnˈherɪtəns ˌtæks/",
+  "m": "thuế thừa kế",
+  "e": "Critics say inheritance tax punishes families who have saved all their lives.",
+  "t": "Những người phản đối cho rằng thuế thừa kế trừng phạt những gia đình tiết kiệm cả đời."
+ },
+ {
+  "w": "windfall tax",
+  "p": "n",
+  "i": "/ˈwɪndfɔːl ˌtæks/",
+  "m": "thuế đánh vào lợi nhuận bất thường",
+  "e": "Ministers imposed a windfall tax on the record profits of energy firms.",
+  "t": "Các bộ trưởng áp thuế lợi nhuận bất thường lên lợi nhuận kỷ lục của các công ty năng lượng."
+ },
+ {
+  "w": "welfare reform",
+  "p": "n",
+  "i": "/ˈwelfer rɪˌfɔːrm/",
+  "m": "cải cách phúc lợi xã hội",
+  "e": "The party campaigned on welfare reform to make work pay better than benefits.",
+  "t": "Đảng này vận động cải cách phúc lợi để đi làm có lợi hơn hưởng trợ cấp."
+ },
+ {
+  "w": "housing benefit",
+  "p": "n",
+  "i": "/ˈhaʊzɪŋ ˌbenɪfɪt/",
+  "m": "trợ cấp tiền nhà",
+  "e": "Thousands of low-paid workers depend on housing benefit to pay rent.",
+  "t": "Hàng nghìn lao động lương thấp trông vào trợ cấp tiền nhà để trả tiền thuê."
+ },
+ {
+  "w": "blanket ban",
+  "p": "n",
+  "i": "/ˌblæŋkɪt ˈbæn/",
+  "m": "lệnh cấm toàn diện",
+  "e": "A blanket ban on cars in the old town proved surprisingly popular.",
+  "t": "Lệnh cấm toàn diện ô tô trong phố cổ hóa ra được ủng hộ bất ngờ."
+ },
+ {
+  "w": "national service",
+  "p": "n",
+  "i": "/ˌnæʃənəl ˈsɝːvɪs/",
+  "m": "nghĩa vụ quân sự bắt buộc",
+  "e": "Some politicians want to bring back national service for school leavers.",
+  "t": "Một số chính trị gia muốn khôi phục nghĩa vụ quân sự cho người vừa học xong phổ thông."
+ },
+ {
+  "w": "white paper",
+  "p": "n",
+  "i": "/ˌwaɪt ˈpeɪpər/",
+  "m": "sách trắng, văn bản đề xuất chính sách",
+  "e": "The ministry published a white paper setting out its plans for prisons.",
+  "t": "Bộ công bố sách trắng trình bày kế hoạch về nhà tù."
+ },
+ {
+  "w": "freedom of information",
+  "p": "n",
+  "i": "/ˌfriːdəm əv ˌɪnfərˈmeɪʃən/",
+  "m": "quyền tiếp cận thông tin công",
+  "e": "Journalists used freedom of information requests to expose wasteful spending.",
+  "t": "Các nhà báo dùng yêu cầu tiếp cận thông tin công để phơi bày chi tiêu lãng phí."
+ },
+ {
+  "w": "benefit fraud",
+  "p": "n",
+  "i": "/ˈbenɪfɪt ˌfrɔːd/",
+  "m": "gian lận trợ cấp",
+  "e": "Officials claim that benefit fraud costs taxpayers millions every year.",
+  "t": "Giới chức cho rằng gian lận trợ cấp khiến người đóng thuế mất hàng triệu mỗi năm."
+ },
+ {
+  "w": "common good",
+  "p": "n",
+  "i": "/ˌkɑːmən ˈɡʊd/",
+  "m": "lợi ích chung",
+  "e": "Taxes are the price we pay for the common good.",
+  "t": "Thuế là cái giá chúng ta trả cho lợi ích chung."
  }
 ]

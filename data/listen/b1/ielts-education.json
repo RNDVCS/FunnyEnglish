@@ -282,5 +282,44 @@
     "m": "việc xếp lớp"
    }
   ]
+ },
+ {
+  "title": "Learning to Read at Sixty",
+  "vi": "Học đọc ở tuổi sáu mươi",
+  "type": "documentary",
+  "text": "In a mountain village in Ha Giang, the evening class is about to begin. The students are not children. Most are women over forty, and many are learning to read for the first time. When they were young, school was too far away, or they had to work on the family farm. In some mountain areas, many adults are still not fully [literate]. The teacher, Miss Hoa, uses simple, [practical] materials, such as medicine labels, bus timetables and shopping lists. She says adult [learners] need to see a reason for every lesson. Look at Mrs Mai. Six months ago, she could not write her name. Tonight she is reading a short story aloud, and everyone claps. Research shows that this kind of [achievement] has wider benefits. Parents who can read are more likely to [encourage] their children to stay in school. One [educated] adult can change a whole family.",
+  "tr": "Ở một ngôi làng vùng núi Hà Giang, lớp học buổi tối sắp bắt đầu. Học viên không phải là trẻ em. Phần lớn là phụ nữ trên bốn mươi tuổi, và nhiều người lần đầu tiên học đọc. Hồi còn nhỏ, trường học quá xa, hoặc họ phải làm việc trên nương rẫy của gia đình. Ở một số vùng núi, nhiều người lớn vẫn chưa biết đọc biết viết thành thạo. Cô giáo Hoa dùng những tài liệu đơn giản, thiết thực, như nhãn thuốc, lịch xe buýt và danh sách đồ cần mua. Cô nói người học lớn tuổi cần thấy được lý do của từng bài học. Hãy nhìn bà Mai. Sáu tháng trước, bà còn chưa viết được tên mình. Tối nay bà đang đọc to một câu chuyện ngắn, và mọi người đều vỗ tay. Nghiên cứu cho thấy thành tích kiểu này mang lại lợi ích rộng hơn. Những bậc cha mẹ biết đọc thường có xu hướng khuyến khích con cái tiếp tục đi học hơn. Một người lớn có học có thể thay đổi cả một gia đình.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˈlɪtərət/",
+    "m": "biết đọc biết viết"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈpræktɪkəl/",
+    "m": "thiết thực"
+   },
+   {
+    "p": "n",
+    "i": "/ˈlɝnərz/",
+    "m": "người học"
+   },
+   {
+    "p": "n",
+    "i": "/əˈtʃivmənt/",
+    "m": "thành tích, thành tựu"
+   },
+   {
+    "p": "v",
+    "i": "/ɪnˈkɝɪdʒ/",
+    "m": "khuyến khích"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈɛdʒəˌkeɪtɪd/",
+    "m": "có học"
+   }
+  ]
  }
 ]

@@ -694,5 +694,101 @@
   "m": "biển báo giao thông",
   "e": "Drivers must obey every road sign.",
   "t": "Tài xế phải tuân theo mọi biển báo giao thông."
+ },
+ {
+  "w": "vacation",
+  "p": "n",
+  "i": "/veɪˈkeɪʃən/",
+  "m": "kỳ nghỉ",
+  "e": "We spent our summer vacation by the sea.",
+  "t": "Chúng tôi đã trải qua kỳ nghỉ hè bên bờ biển."
+ },
+ {
+  "w": "traveling",
+  "p": "n",
+  "i": "/ˈtrævəlɪŋ/",
+  "m": "việc đi lại, đi du lịch",
+  "e": "I love traveling because I meet new people.",
+  "t": "Tôi thích đi du lịch vì được gặp gỡ những người mới."
+ },
+ {
+  "w": "campfire",
+  "p": "n",
+  "i": "/ˈkæmpfaɪər/",
+  "m": "lửa trại",
+  "e": "We sang songs around the campfire at night.",
+  "t": "Chúng tôi hát quanh đống lửa trại vào buổi tối."
+ },
+ {
+  "w": "aircraft",
+  "p": "n",
+  "i": "/ˈerkræft/",
+  "m": "máy bay, phi cơ",
+  "e": "The aircraft landed safely despite the storm.",
+  "t": "Chiếc máy bay hạ cánh an toàn dù có bão."
+ },
+ {
+  "w": "round-the-world",
+  "p": "adj",
+  "i": "/ˌraʊnd ðə ˈwɜːrld/",
+  "m": "vòng quanh thế giới",
+  "e": "They are saving money for a round-the-world trip.",
+  "t": "Họ đang tiết kiệm tiền cho một chuyến đi vòng quanh thế giới."
+ },
+ {
+  "w": "cross-country",
+  "p": "adj",
+  "i": "/ˌkrɔːs ˈkʌntri/",
+  "m": "xuyên quốc gia, băng qua cả nước",
+  "e": "We took a cross-country train from east to west.",
+  "t": "Chúng tôi đi tàu xuyên quốc gia từ đông sang tây."
+ },
+ {
+  "w": "far-off",
+  "p": "adj",
+  "i": "/ˌfɑːr ˈɔːf/",
+  "m": "xa xôi",
+  "e": "She dreams of visiting far-off countries.",
+  "t": "Cô ấy mơ được đến thăm những đất nước xa xôi."
+ },
+ {
+  "w": "packing",
+  "p": "n",
+  "i": "/ˈpækɪŋ/",
+  "m": "việc xếp hành lý",
+  "e": "I always leave my packing until the last minute.",
+  "t": "Tôi luôn để đến phút cuối mới xếp hành lý."
+ },
+ {
+  "w": "camper",
+  "p": "n",
+  "i": "/ˈkæmpər/",
+  "m": "người cắm trại",
+  "e": "Every camper must bring a sleeping bag.",
+  "t": "Mỗi người cắm trại phải mang theo túi ngủ."
+ },
+ {
+  "w": "sandcastle",
+  "p": "n",
+  "i": "/ˈsændˌkæsəl/",
+  "m": "lâu đài cát",
+  "e": "The children built a huge sandcastle on the beach.",
+  "t": "Bọn trẻ xây một lâu đài cát khổng lồ trên bãi biển."
+ },
+ {
+  "w": "mountaintop",
+  "p": "n",
+  "i": "/ˈmaʊntənˌtɑːp/",
+  "m": "đỉnh núi",
+  "e": "We watched the sunrise from the mountaintop.",
+  "t": "Chúng tôi ngắm bình minh từ đỉnh núi."
+ },
+ {
+  "w": "traffic lights",
+  "p": "n",
+  "i": "/ˈtræfɪk laɪts/",
+  "m": "đèn giao thông",
+  "e": "Turn left at the next traffic lights.",
+  "t": "Rẽ trái ở cột đèn giao thông tiếp theo."
  }
 ]

@@ -398,5 +398,405 @@
   "m": "tình trạng nhà tù quá tải",
   "e": "Prison overcrowding has led to calls for more non-custodial sentences.",
   "t": "Tình trạng nhà tù quá tải đã dẫn đến những lời kêu gọi áp dụng nhiều hình phạt không giam giữ hơn."
+ },
+ {
+  "w": "radicalization",
+  "p": "n",
+  "i": "/ˌrædɪkələˈzeɪʃən/",
+  "m": "sự cực đoan hóa",
+  "e": "Online radicalization of young people is a growing security concern.",
+  "t": "Việc cực đoan hóa giới trẻ trên mạng là mối lo ngại an ninh ngày càng tăng."
+ },
+ {
+  "w": "narcotics",
+  "p": "n",
+  "i": "/nɑːrˈkɑːtɪks/",
+  "m": "các chất ma túy",
+  "e": "Customs officers seized a large shipment of narcotics at the port.",
+  "t": "Hải quan đã thu giữ một lô hàng ma túy lớn tại cảng."
+ },
+ {
+  "w": "mediation",
+  "p": "n",
+  "i": "/ˌmiːdiˈeɪʃən/",
+  "m": "sự hòa giải",
+  "e": "Mediation between victim and offender can help both sides find closure.",
+  "t": "Hòa giải giữa nạn nhân và người phạm tội có thể giúp cả hai bên khép lại quá khứ."
+ },
+ {
+  "w": "opportunistic",
+  "p": "adj",
+  "i": "/ˌɑːpɚtuːˈnɪstɪk/",
+  "m": "mang tính cơ hội",
+  "e": "Most burglaries are opportunistic rather than carefully planned.",
+  "t": "Hầu hết các vụ trộm mang tính cơ hội hơn là được lên kế hoạch kỹ lưỡng."
+ },
+ {
+  "w": "insanity",
+  "p": "n",
+  "i": "/ɪnˈsænəti/",
+  "m": "tình trạng mất trí",
+  "e": "The defense argued that the accused was not guilty by reason of insanity.",
+  "t": "Bên bào chữa lập luận rằng bị cáo vô tội vì lý do mất năng lực tâm thần."
+ },
+ {
+  "w": "institutionalized",
+  "p": "adj",
+  "i": "/ˌɪnstɪˈtuːʃənəlaɪzd/",
+  "m": "quen lối sống trại giam, mất tự lập",
+  "e": "Long-term prisoners can become so institutionalized that freedom feels frightening.",
+  "t": "Tù nhân dài hạn có thể quen lối sống trại giam đến mức tự do trở nên đáng sợ."
+ },
+ {
+  "w": "maximum-security",
+  "p": "adj",
+  "i": "/ˌmæksɪməm sɪˈkjʊrəti/",
+  "m": "an ninh tối đa",
+  "e": "The most dangerous inmates are held in a maximum-security prison.",
+  "t": "Những tù nhân nguy hiểm nhất bị giam trong nhà tù an ninh tối đa."
+ },
+ {
+  "w": "confiscation",
+  "p": "n",
+  "i": "/ˌkɑːnfɪˈskeɪʃən/",
+  "m": "sự tịch thu",
+  "e": "The confiscation of criminal assets removes the profit from crime.",
+  "t": "Việc tịch thu tài sản phạm pháp loại bỏ lợi nhuận từ tội phạm."
+ },
+ {
+  "w": "criminologist",
+  "p": "n",
+  "i": "/ˌkrɪmɪˈnɑːlədʒɪst/",
+  "m": "nhà tội phạm học",
+  "e": "One criminologist argues that longer sentences rarely reduce reoffending.",
+  "t": "Một nhà tội phạm học cho rằng án tù dài hơn hiếm khi làm giảm tái phạm."
+ },
+ {
+  "w": "deviant",
+  "p": "adj",
+  "i": "/ˈdiːviənt/",
+  "m": "lệch chuẩn",
+  "e": "Sociologists study why societies label certain behavior as deviant.",
+  "t": "Các nhà xã hội học nghiên cứu lý do xã hội gắn nhãn lệch chuẩn cho một số hành vi."
+ },
+ {
+  "w": "disenfranchised",
+  "p": "adj",
+  "i": "/ˌdɪsɪnˈfræntʃaɪzd/",
+  "m": "bị gạt ra lề xã hội",
+  "e": "Disenfranchised youths may see gangs as their only source of belonging.",
+  "t": "Thanh niên bị gạt ra lề xã hội có thể coi băng đảng là nơi duy nhất để thuộc về."
+ },
+ {
+  "w": "abduct",
+  "p": "v",
+  "i": "/æbˈdʌkt/",
+  "m": "bắt cóc",
+  "e": "The gang planned to abduct a wealthy businessman for ransom.",
+  "t": "Băng nhóm lên kế hoạch bắt cóc một doanh nhân giàu có để đòi tiền chuộc."
+ },
+ {
+  "w": "desensitization",
+  "p": "n",
+  "i": "/diːˌsensətəˈzeɪʃən/",
+  "m": "sự chai sạn, mất nhạy cảm",
+  "e": "Critics blame violent media for the desensitization of young viewers.",
+  "t": "Giới phê bình đổ lỗi cho truyền thông bạo lực đã khiến khán giả trẻ trở nên chai sạn."
+ },
+ {
+  "w": "offending",
+  "p": "n",
+  "i": "/əˈfendɪŋ/",
+  "m": "hành vi phạm tội",
+  "e": "Poor literacy is closely linked to offending among young men.",
+  "t": "Khả năng đọc viết kém có liên quan chặt chẽ đến hành vi phạm tội ở nam thanh niên."
+ },
+ {
+  "w": "breakout",
+  "p": "n",
+  "i": "/ˈbreɪkaʊt/",
+  "m": "vụ vượt ngục",
+  "e": "The prison breakout exposed serious failures in staffing and security.",
+  "t": "Vụ vượt ngục đã phơi bày những thất bại nghiêm trọng về nhân sự và an ninh."
+ },
+ {
+  "w": "reconviction",
+  "p": "n",
+  "i": "/ˌriːkənˈvɪkʃən/",
+  "m": "sự tái kết án",
+  "e": "Reconviction rates are lower among prisoners who find stable work.",
+  "t": "Tỷ lệ tái kết án thấp hơn ở những tù nhân tìm được việc làm ổn định."
+ },
+ {
+  "w": "vengeance",
+  "p": "n",
+  "i": "/ˈvendʒəns/",
+  "m": "sự báo thù",
+  "e": "The death penalty is sometimes criticized as state-sanctioned vengeance.",
+  "t": "Án tử hình đôi khi bị chỉ trích là sự báo thù được nhà nước hợp thức hóa."
+ },
+ {
+  "w": "plainclothes",
+  "p": "adj",
+  "i": "/ˈpleɪnkloʊðz/",
+  "m": "mặc thường phục",
+  "e": "Plainclothes officers mingled with the crowd to catch pickpockets.",
+  "t": "Các cảnh sát mặc thường phục trà trộn vào đám đông để bắt kẻ móc túi."
+ },
+ {
+  "w": "alcohol-fueled",
+  "p": "adj",
+  "i": "/ˈælkəhɑːl ˌfjuːəld/",
+  "m": "do rượu bia kích động",
+  "e": "Alcohol-fueled violence peaks late on weekend nights.",
+  "t": "Bạo lực do rượu bia kích động lên đến đỉnh điểm vào đêm khuya cuối tuần."
+ },
+ {
+  "w": "impulsivity",
+  "p": "n",
+  "i": "/ˌɪmpʌlˈsɪvəti/",
+  "m": "tính bốc đồng",
+  "e": "Adolescent impulsivity helps explain why teenagers take criminal risks.",
+  "t": "Tính bốc đồng tuổi vị thành niên giúp giải thích vì sao thanh thiếu niên liều lĩnh phạm tội."
+ },
+ {
+  "w": "thrill-seeking",
+  "p": "n",
+  "i": "/ˈθrɪl ˌsiːkɪŋ/",
+  "m": "sự tìm kiếm cảm giác mạnh",
+  "e": "Joyriding is often driven by boredom and thrill-seeking rather than profit.",
+  "t": "Việc trộm xe đi chơi thường xuất phát từ sự buồn chán và thích cảm giác mạnh hơn là vì lợi nhuận."
+ },
+ {
+  "w": "defraud",
+  "p": "v",
+  "i": "/dɪˈfrɔːd/",
+  "m": "lừa đảo chiếm đoạt",
+  "e": "The pair used fake websites to defraud elderly customers.",
+  "t": "Cặp đôi đã dùng trang web giả để lừa đảo khách hàng cao tuổi."
+ },
+ {
+  "w": "tax-dodging",
+  "p": "n",
+  "i": "/ˈtæks ˌdɑːdʒɪŋ/",
+  "m": "việc né thuế, trốn thuế",
+  "e": "Public anger over corporate tax-dodging has pushed governments to act.",
+  "t": "Sự phẫn nộ của công chúng về việc các tập đoàn né thuế đã buộc chính phủ hành động."
+ },
+ {
+  "w": "black-market",
+  "p": "adj",
+  "i": "/ˌblæk ˈmɑːrkɪt/",
+  "m": "thuộc chợ đen",
+  "e": "Banning the product may simply create a black-market trade.",
+  "t": "Cấm sản phẩm này có thể chỉ tạo ra hoạt động buôn bán chợ đen."
+ },
+ {
+  "w": "illicitly",
+  "p": "adv",
+  "i": "/ɪˈlɪsɪtli/",
+  "m": "một cách bất chính",
+  "e": "Much of the wealth had been illicitly obtained through bribery.",
+  "t": "Phần lớn của cải đã được thu bất chính thông qua hối lộ."
+ },
+ {
+  "w": "incriminate",
+  "p": "v",
+  "i": "/ɪnˈkrɪmɪneɪt/",
+  "m": "buộc tội, làm liên lụy",
+  "e": "Suspects may refuse to answer questions that could incriminate them.",
+  "t": "Nghi phạm có thể từ chối trả lời những câu hỏi có thể khiến họ bị buộc tội."
+ },
+ {
+  "w": "circumstantial",
+  "p": "adj",
+  "i": "/ˌsɝːkəmˈstænʃəl/",
+  "m": "gián tiếp (bằng chứng)",
+  "e": "The case against the accused was largely circumstantial.",
+  "t": "Vụ án chống lại bị cáo phần lớn dựa trên bằng chứng gián tiếp."
+ },
+ {
+  "w": "cross-examination",
+  "p": "n",
+  "i": "/ˌkrɔːs ɪɡˌzæmɪˈneɪʃən/",
+  "m": "sự thẩm vấn đối chất",
+  "e": "The witness changed her story under cross-examination.",
+  "t": "Nhân chứng đã thay đổi lời khai khi bị thẩm vấn đối chất."
+ },
+ {
+  "w": "for-profit",
+  "p": "adj",
+  "i": "/fɚ ˈprɑːfɪt/",
+  "m": "vì lợi nhuận",
+  "e": "Critics argue that for-profit prisons have no incentive to reduce reoffending.",
+  "t": "Giới phê bình cho rằng nhà tù vì lợi nhuận không có động lực giảm tái phạm."
+ },
+ {
+  "w": "degrading",
+  "p": "adj",
+  "i": "/dɪˈɡreɪdɪŋ/",
+  "m": "hạ nhục, làm mất nhân phẩm",
+  "e": "Prisoners should never be subjected to cruel or degrading treatment.",
+  "t": "Tù nhân không bao giờ nên bị đối xử tàn ác hoặc hạ nhục."
+ },
+ {
+  "w": "glamorization",
+  "p": "n",
+  "i": "/ˌɡlæmərəˈzeɪʃən/",
+  "m": "sự tô vẽ hào nhoáng",
+  "e": "Some blame the glamorization of gang life in music videos.",
+  "t": "Một số người đổ lỗi cho việc tô vẽ hào nhoáng cuộc sống băng đảng trong video ca nhạc."
+ },
+ {
+  "w": "imprisonable",
+  "p": "adj",
+  "i": "/ɪmˈprɪzənəbəl/",
+  "m": "có thể bị phạt tù",
+  "e": "Possession of the drug is now an imprisonable offense.",
+  "t": "Tàng trữ loại ma túy này nay là một tội có thể bị phạt tù."
+ },
+ {
+  "w": "incite",
+  "p": "v",
+  "i": "/ɪnˈsaɪt/",
+  "m": "kích động",
+  "e": "Posting messages that incite violence is a criminal offense.",
+  "t": "Đăng tin nhắn kích động bạo lực là một hành vi phạm tội."
+ },
+ {
+  "w": "unrepentant",
+  "p": "adj",
+  "i": "/ˌʌnrɪˈpentənt/",
+  "m": "không hối cải",
+  "e": "The judge noted that the offender remained completely unrepentant.",
+  "t": "Thẩm phán lưu ý rằng người phạm tội vẫn hoàn toàn không hối cải."
+ },
+ {
+  "w": "self-reported",
+  "p": "adj",
+  "i": "/ˌself rɪˈpɔːrtɪd/",
+  "m": "tự khai báo",
+  "e": "Self-reported crime surveys reveal far more offenses than police records.",
+  "t": "Các khảo sát tội phạm tự khai báo cho thấy nhiều vụ phạm tội hơn hẳn hồ sơ cảnh sát."
+ },
+ {
+  "w": "gun ownership",
+  "p": "n",
+  "i": "/ˈɡʌn ˌoʊnɚʃɪp/",
+  "m": "việc sở hữu súng",
+  "e": "Strict rules on gun ownership have reduced shootings in some countries.",
+  "t": "Các quy định nghiêm ngặt về sở hữu súng đã giảm các vụ nổ súng ở một số quốc gia."
+ },
+ {
+  "w": "drug possession",
+  "p": "n",
+  "i": "/ˈdrʌɡ pəˌzeʃən/",
+  "m": "tội tàng trữ ma túy",
+  "e": "Many young people are jailed for minor drug possession offenses.",
+  "t": "Nhiều người trẻ bị bỏ tù vì các tội tàng trữ ma túy nhỏ."
+ },
+ {
+  "w": "wrongful conviction",
+  "p": "n",
+  "i": "/ˌrɔːŋfəl kənˈvɪkʃən/",
+  "m": "sự kết án oan",
+  "e": "New forensic evidence finally exposed the wrongful conviction of an innocent man.",
+  "t": "Bằng chứng pháp y mới cuối cùng đã phơi bày vụ kết án oan một người vô tội."
+ },
+ {
+  "w": "community sentence",
+  "p": "n",
+  "i": "/kəˈmjuːnəti ˌsentəns/",
+  "m": "án phạt cải tạo tại cộng đồng",
+  "e": "For minor offenses, a community sentence may work better than prison.",
+  "t": "Với những tội nhẹ, án phạt cải tạo tại cộng đồng có thể hiệu quả hơn nhà tù."
+ },
+ {
+  "w": "police brutality",
+  "p": "n",
+  "i": "/pəˈliːs bruːˌtæləti/",
+  "m": "sự tàn bạo của cảnh sát",
+  "e": "Protests against police brutality spread rapidly across the country.",
+  "t": "Các cuộc biểu tình phản đối sự tàn bạo của cảnh sát lan nhanh khắp cả nước."
+ },
+ {
+  "w": "mass surveillance",
+  "p": "n",
+  "i": "/ˌmæs sɚˈveɪləns/",
+  "m": "giám sát đại trà",
+  "e": "Civil rights groups warn that mass surveillance threatens personal privacy.",
+  "t": "Các nhóm dân quyền cảnh báo rằng giám sát đại trà đe dọa quyền riêng tư cá nhân."
+ },
+ {
+  "w": "deterrent effect",
+  "p": "n",
+  "i": "/dɪˈtɝːənt ɪˌfekt/",
+  "m": "tác dụng răn đe",
+  "e": "There is little proof that executions have a stronger deterrent effect.",
+  "t": "Có rất ít bằng chứng cho thấy án tử hình có tác dụng răn đe mạnh hơn."
+ },
+ {
+  "w": "criminal responsibility",
+  "p": "n",
+  "i": "/ˌkrɪmɪnəl rɪˌspɑːnsəˈbɪləti/",
+  "m": "trách nhiệm hình sự",
+  "e": "The age of criminal responsibility differs widely between countries.",
+  "t": "Độ tuổi chịu trách nhiệm hình sự khác nhau rất nhiều giữa các quốc gia."
+ },
+ {
+  "w": "at-risk youth",
+  "p": "n",
+  "i": "/ət ˌrɪsk ˈjuːθ/",
+  "m": "thanh thiếu niên có nguy cơ",
+  "e": "Sports programs keep at-risk youth away from gangs and drugs.",
+  "t": "Các chương trình thể thao giúp thanh thiếu niên có nguy cơ tránh xa băng đảng và ma túy."
+ },
+ {
+  "w": "cycle of crime",
+  "p": "n",
+  "i": "/ˌsaɪkəl əv ˈkraɪm/",
+  "m": "vòng luẩn quẩn của tội phạm",
+  "e": "Education in prison can help break the cycle of crime.",
+  "t": "Giáo dục trong tù có thể giúp phá vỡ vòng luẩn quẩn của tội phạm."
+ },
+ {
+  "w": "career criminal",
+  "p": "n",
+  "i": "/kəˈrɪr ˌkrɪmɪnəl/",
+  "m": "tội phạm chuyên nghiệp",
+  "e": "By thirty, he had become a career criminal with dozens of convictions.",
+  "t": "Đến ba mươi tuổi, hắn đã trở thành tội phạm chuyên nghiệp với hàng chục tiền án."
+ },
+ {
+  "w": "corporate crime",
+  "p": "n",
+  "i": "/ˌkɔːrpərət ˈkraɪm/",
+  "m": "tội phạm doanh nghiệp",
+  "e": "Corporate crime often causes more harm than street crime, yet receives less attention.",
+  "t": "Tội phạm doanh nghiệp thường gây hại nhiều hơn tội phạm đường phố, nhưng lại ít được chú ý hơn."
+ },
+ {
+  "w": "social exclusion",
+  "p": "n",
+  "i": "/ˌsoʊʃəl ɪkˈskluːʒən/",
+  "m": "sự loại trừ xã hội",
+  "e": "Social exclusion and unemployment are often cited as root causes of crime.",
+  "t": "Sự loại trừ xã hội và thất nghiệp thường được nêu là nguyên nhân gốc rễ của tội phạm."
+ },
+ {
+  "w": "tough on crime",
+  "p": "phr",
+  "i": "/ˌtʌf ɑːn ˈkraɪm/",
+  "m": "cứng rắn với tội phạm",
+  "e": "Politicians often promise to be tough on crime before elections.",
+  "t": "Các chính trị gia thường hứa sẽ cứng rắn với tội phạm trước bầu cử."
+ },
+ {
+  "w": "parole board",
+  "p": "n",
+  "i": "/pəˈroʊl ˌbɔːrd/",
+  "m": "hội đồng xét tạm tha",
+  "e": "The parole board decided he was no longer a danger to society.",
+  "t": "Hội đồng xét tạm tha quyết định rằng anh ta không còn nguy hiểm cho xã hội."
  }
 ]

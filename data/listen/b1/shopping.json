@@ -370,5 +370,59 @@
     "m": "chữ ký"
    }
   ]
+ },
+ {
+  "title": "Calling About a Second-Hand Bike",
+  "vi": "Gọi hỏi mua chiếc xe đạp cũ",
+  "type": "phone",
+  "sp": [
+   {
+    "n": "Jake",
+    "g": "m"
+   },
+   {
+    "n": "Mrs Hanh",
+    "g": "f"
+   }
+  ],
+  "text": "A: Hello, is that Mrs Hanh? I'm calling about the bike you advertised online. Is it still for sale? B: Yes, it is. A: Great. Is it [damaged] at all? It looks new in the photo. B: It's in very good [condition]. My son only rode it for one summer. There's a small scratch on the back, that's all. A: And does it come with the [original] lights? B: Yes, and a lock too. A: You're asking two million dong. Would you take one and a half? B: Hmm, that's a bit low. It cost five million when it was brand-new, so two million is [reasonable]. A: Okay, how about one million eight hundred thousand? B: Fine, it's a deal. Can you pay a small [deposit] today, so I can keep it? A: Sure, I'll send it now. Could you text me your address? B: Of course. You can [pick] it up after six. A: Perfect. It's a real [bargain]!",
+  "tr": "A: A lô, có phải cô Hạnh không ạ? Cháu gọi về chiếc xe đạp cô đăng bán trên mạng. Nó còn bán không ạ? B: Còn cháu ạ. A: Tuyệt quá. Xe có bị hư hỏng gì không ạ? Trong ảnh trông nó còn mới. B: Xe còn rất tốt. Con trai cô mới đi có một mùa hè. Chỉ có một vết xước nhỏ ở phía sau, thế thôi. A: Thế xe có kèm đèn nguyên bản không ạ? B: Có, và cả một cái khóa nữa. A: Cô đang để giá hai triệu đồng. Một triệu rưỡi cô có bán không ạ? B: Ừm, thế hơi thấp. Lúc mới mua nó giá năm triệu, nên hai triệu là hợp lý rồi. A: Vậy một triệu tám trăm nghìn thì sao ạ? B: Được, chốt nhé. Cháu có thể đặt cọc một ít hôm nay để cô giữ xe không? A: Vâng, cháu chuyển ngay bây giờ. Cô nhắn địa chỉ cho cháu được không ạ? B: Tất nhiên rồi. Cháu có thể đến lấy sau sáu giờ. A: Tuyệt quá. Đúng là một món hời!",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˈdæmɪdʒd/",
+    "m": "bị hư hỏng"
+   },
+   {
+    "p": "n",
+    "i": "/kənˈdɪʃən/",
+    "m": "tình trạng"
+   },
+   {
+    "p": "adj",
+    "i": "/əˈrɪdʒənəl/",
+    "m": "nguyên bản, gốc"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈrizənəbəl/",
+    "m": "hợp lý (giá cả)"
+   },
+   {
+    "p": "n",
+    "i": "/dɪˈpɑzɪt/",
+    "m": "tiền đặt cọc"
+   },
+   {
+    "p": "v",
+    "i": "/pɪk/",
+    "m": "lấy (pick up)"
+   },
+   {
+    "p": "n",
+    "i": "/ˈbɑrɡən/",
+    "m": "món hời"
+   }
+  ]
  }
 ]

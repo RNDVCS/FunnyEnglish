@@ -405,5 +405,107 @@
     "m": "có sức thuyết phục"
    }
   ]
+ },
+ {
+  "title": "A Classroom Full of Silent Conversation",
+  "vi": "Lớp học đầy những cuộc trò chuyện không lời",
+  "type": "documentary",
+  "text": "In a bright classroom in Da Nang, fifteen children are deep in conversation, and yet the room is almost silent. Every child here is deaf, and they are talking with their hands. For many, this school is the first place they have ever been fully understood. Most arrived with almost no language at all, because their hearing families could not sign. Here, the approach is total [immersion]. Teachers, cooks and even the bus driver use sign language all day long. For the youngest pupils, lessons are [play-based], built around puppets, picture cards and games. Older students also practice reading speech, though it is far harder than people imagine. Even the most skilled can [lip-read] only part of what is said. In the corner, a girl uses an [assistive] tablet that turns spoken words into text. The teacher does not lecture. Instead, she moves from group to group to [facilitate] each activity, adapting tasks as she goes. Progress is measured in small steps, through regular [formative] checks rather than exams. It takes great [perseverance] from everyone. But watch the faces of these children, and you can see it working.",
+  "tr": "Trong một lớp học sáng sủa ở Đà Nẵng, mười lăm đứa trẻ đang say sưa trò chuyện, vậy mà căn phòng gần như im lặng. Mọi đứa trẻ ở đây đều khiếm thính, và các em đang nói chuyện bằng đôi tay. Với nhiều em, ngôi trường này là nơi đầu tiên các em được thấu hiểu trọn vẹn. Phần lớn các em đến đây gần như chưa có ngôn ngữ nào, vì gia đình vốn nghe được bình thường của các em không biết ngôn ngữ ký hiệu. Ở đây, phương pháp là đắm mình hoàn toàn trong môi trường ngôn ngữ. Giáo viên, cô cấp dưỡng và cả bác tài xế xe buýt đều dùng ngôn ngữ ký hiệu suốt cả ngày. Với các em nhỏ nhất, bài học lấy trò chơi làm nền tảng, xoay quanh con rối, thẻ hình và các trò chơi. Các em lớn hơn còn tập đọc lời nói, dù việc này khó hơn người ta tưởng rất nhiều. Ngay cả những em giỏi nhất cũng chỉ đọc khẩu hình môi được một phần những gì người khác nói. Ở góc phòng, một bé gái dùng chiếc máy tính bảng hỗ trợ chuyển lời nói thành chữ viết. Cô giáo không giảng bài. Thay vào đó, cô đi từ nhóm này sang nhóm khác để dẫn dắt từng hoạt động, điều chỉnh nhiệm vụ ngay trong lúc dạy. Sự tiến bộ được đo bằng những bước nhỏ, qua các lần đánh giá thường xuyên thay vì các kỳ thi. Việc này đòi hỏi sự kiên trì lớn từ tất cả mọi người. Nhưng hãy nhìn gương mặt của những đứa trẻ này, và bạn sẽ thấy nó đang có hiệu quả.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ɪˈmɝʒən/",
+    "m": "sự đắm mình trong môi trường"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈpleɪ ˌbeɪst/",
+    "m": "lấy trò chơi làm nền tảng"
+   },
+   {
+    "p": "v",
+    "i": "/ˈlɪp ˌrid/",
+    "m": "đọc khẩu hình môi"
+   },
+   {
+    "p": "adj",
+    "i": "/əˈsɪstɪv/",
+    "m": "hỗ trợ (người khuyết tật)"
+   },
+   {
+    "p": "v",
+    "i": "/fəˈsɪləˌteɪt/",
+    "m": "dẫn dắt, tạo điều kiện"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈfɔrmətɪv/",
+    "m": "(đánh giá) thường xuyên, quá trình"
+   },
+   {
+    "p": "n",
+    "i": "/ˌpɝsəˈvɪrəns/",
+    "m": "sự kiên trì"
+   }
+  ]
+ },
+ {
+  "title": "Should the Brightest Pupils Be Taught Separately?",
+  "vi": "Có nên dạy riêng những học sinh giỏi nhất?",
+  "type": "debate",
+  "sp": [
+   {
+    "n": "Chair",
+    "g": "m"
+   },
+   {
+    "n": "Ha Linh",
+    "g": "f"
+   },
+   {
+    "n": "Oliver",
+    "g": "m"
+   }
+  ],
+  "text": "A: Our motion tonight is that schools should place their brightest pupils in separate classes. Ha Linh, please open. B: Thank you. Bright children who are bored drift off and misbehave. A [gifted-and-talented] program lets them work at an [accelerated] pace alongside peers who challenge them. A: Oliver, your response. C: Those children would probably succeed anywhere. Meanwhile, labeling pupils at the age of ten is deeply unfair. Early tests mostly measure [developmental] speed, not ability. A child in the bottom [percentile] at nine can be top of the class at fifteen. B: Then retest them regularly. The selection [criteria] don't have to be fixed for life. C: In theory. In practice, wealthy families pay for private tutoring to get through the entrance exam, and [selective] schools fill up with their children. B: That's an argument for fairer admissions, not for abolishing them. C: I'd go further. A skilled teacher can [differentiate] tasks within one mixed class, so quick learners are stretched and nobody is left behind. A: One final sentence each, please. B: Talent ignored is talent wasted. C: And children labeled too early often stop trying.",
+  "tr": "A: Kiến nghị tối nay là các trường nên xếp những học sinh giỏi nhất vào lớp riêng. Hà Linh, mời chị mở đầu. B: Cảm ơn anh. Những đứa trẻ thông minh mà thấy chán thường mất tập trung và nghịch ngợm. Một chương trình dành cho học sinh năng khiếu cho phép các em học với tốc độ nhanh hơn bên cạnh những bạn cùng lứa có thể thử thách các em. A: Oliver, mời anh phản hồi. C: Những đứa trẻ đó có lẽ ở đâu cũng sẽ thành công. Trong khi đó, dán nhãn học sinh ở tuổi lên mười là vô cùng bất công. Các bài kiểm tra sớm chủ yếu đo tốc độ phát triển, chứ không phải năng lực. Một đứa trẻ nằm trong nhóm bách phân vị thấp nhất lúc chín tuổi có thể đứng đầu lớp lúc mười lăm tuổi. B: Vậy thì hãy kiểm tra lại các em thường xuyên. Các tiêu chí tuyển chọn không nhất thiết phải cố định suốt đời. C: Về lý thuyết thôi. Trên thực tế, các gia đình khá giả bỏ tiền thuê gia sư để con vượt qua kỳ thi đầu vào, và các trường chuyên chật kín con em của họ. B: Đó là lập luận cho việc tuyển sinh công bằng hơn, chứ không phải để xóa bỏ nó. C: Tôi còn muốn đi xa hơn. Một giáo viên giỏi có thể phân hóa nhiệm vụ ngay trong một lớp học hỗn hợp, để những em học nhanh được thử thách và không ai bị bỏ lại phía sau. A: Mời mỗi người một câu cuối. B: Tài năng bị bỏ qua là tài năng bị lãng phí. C: Và những đứa trẻ bị dán nhãn quá sớm thường thôi cố gắng.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˌɡɪftɪd ən ˈtæləntɪd/",
+    "m": "dành cho học sinh năng khiếu"
+   },
+   {
+    "p": "adj",
+    "i": "/ækˈsɛləˌreɪtɪd/",
+    "m": "được đẩy nhanh"
+   },
+   {
+    "p": "adj",
+    "i": "/dɪˌvɛləpˈmɛntəl/",
+    "m": "thuộc về sự phát triển"
+   },
+   {
+    "p": "n",
+    "i": "/pərˈsɛnˌtaɪl/",
+    "m": "bách phân vị"
+   },
+   {
+    "p": "n",
+    "i": "/kraɪˈtɪriə/",
+    "m": "các tiêu chí"
+   },
+   {
+    "p": "adj",
+    "i": "/səˈlɛktɪv/",
+    "m": "tuyển chọn, chuyên"
+   },
+   {
+    "p": "v",
+    "i": "/ˌdɪfəˈrɛnʃiˌeɪt/",
+    "m": "phân hóa theo trình độ"
+   }
+  ]
  }
 ]

@@ -297,5 +297,64 @@
     "m": "tiềm năng"
    }
   ]
+ },
+ {
+  "title": "Debate: Should Shops Be Forced to Accept Cash?",
+  "vi": "Tranh luận: Cửa hàng có nên bị bắt buộc nhận tiền mặt?",
+  "type": "debate",
+  "sp": [
+   {
+    "n": "Yuki",
+    "g": "f"
+   },
+   {
+    "n": "Bao",
+    "g": "m"
+   }
+  ],
+  "text": "A: My position is that every shop should be legally required to accept cash. As more stores become [cashier-less], people without smartphones are locked out. B: I'd argue the reverse. Cash is slow and [cumbersome], it attracts theft, and staff waste hours counting coins. Forcing small shops to serve a shrinking minority is unfair. A: It isn't that small. It includes elderly people, tourists without local apps, and anyone whose battery has died. It's easy to call an elderly shopper a [laggard], but she still has a right to buy bread. B: Fair, but the [diffusion] of e-wallets here has been astonishing, and in a [mobile-first] economy those groups shrink yearly. Once wallets are [interoperable] across banks, even a basic phone can pay. A: There's also privacy. Every digital payment leaves a record, and many [privacy-conscious] customers don't want a bank knowing where they buy medicine. B: That's a fair worry, but it argues for stronger data laws, not banknotes. A: Laws can change. Cash works even when the network goes down, and given how [networked] everything is, outages hit everyone at once. B: So we agree on protecting vulnerable people, not on whether cash is the tool.",
+  "tr": "A: Quan điểm của tớ là mọi cửa hàng nên bị luật bắt buộc nhận tiền mặt. Khi ngày càng nhiều cửa hàng không có thu ngân, những người không có điện thoại thông minh bị gạt ra ngoài. B: Tớ thì nghĩ ngược lại. Tiền mặt vừa chậm vừa cồng kềnh, dễ thu hút trộm cắp, và nhân viên mất hàng giờ để đếm tiền xu. Bắt các cửa hàng nhỏ phục vụ một thiểu số ngày càng thu hẹp là không công bằng. A: Nó không nhỏ đến vậy đâu. Nó bao gồm người cao tuổi, khách du lịch không có ứng dụng địa phương, và bất kỳ ai bị hết pin điện thoại. Thật dễ để gọi một bà cụ đi mua hàng là người tụt hậu, nhưng bà vẫn có quyền được mua bánh mì. B: Cũng đúng, nhưng sự lan tỏa của ví điện tử ở đây thật đáng kinh ngạc, và trong một nền kinh tế ưu tiên điện thoại di động, những nhóm đó thu hẹp lại theo từng năm. Một khi ví điện tử có thể liên thông giữa các ngân hàng, ngay cả một chiếc điện thoại cơ bản cũng có thể thanh toán. A: Còn có chuyện quyền riêng tư nữa. Mỗi giao dịch số đều để lại dấu vết, và nhiều khách hàng coi trọng quyền riêng tư không muốn ngân hàng biết họ mua thuốc ở đâu. B: Đó là một mối lo có lý, nhưng nó là lý lẽ cho luật dữ liệu chặt chẽ hơn, chứ không phải cho tiền giấy. A: Luật có thể thay đổi. Tiền mặt vẫn dùng được ngay cả khi mạng bị sập, và khi mọi thứ đều kết nối mạng như hiện nay, sự cố sẽ ảnh hưởng đến tất cả mọi người cùng lúc. B: Vậy là chúng ta đồng ý về việc bảo vệ người yếu thế, chứ không đồng ý về việc tiền mặt có phải là công cụ hay không.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/kæˈʃɪr ləs/",
+    "m": "không có thu ngân"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈkʌmbərsəm/",
+    "m": "cồng kềnh, rườm rà"
+   },
+   {
+    "p": "n",
+    "i": "/ˈlæɡərd/",
+    "m": "người tụt hậu"
+   },
+   {
+    "p": "n",
+    "i": "/dɪˈfjuːʒən/",
+    "m": "sự lan tỏa, phổ biến"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌmoʊbəl ˈfɝːst/",
+    "m": "ưu tiên điện thoại di động"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌɪntərˈɑːpərəbəl/",
+    "m": "có thể liên thông, tương thích"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈpraɪvəsi ˌkɑːnʃəs/",
+    "m": "coi trọng quyền riêng tư"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈnetwɝːkt/",
+    "m": "được kết nối mạng"
+   }
+  ]
  }
 ]

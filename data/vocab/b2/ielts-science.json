@@ -398,5 +398,405 @@
   "m": "công ty dược phẩm",
   "e": "A pharmaceutical company may charge high prices for new medicines.",
   "t": "Một công ty dược phẩm có thể đặt giá cao cho các loại thuốc mới."
+ },
+ {
+  "w": "patented",
+  "p": "adj",
+  "i": "/ˈpætəntɪd/",
+  "m": "đã được cấp bằng sáng chế",
+  "e": "The company sells its patented drug at a very high price.",
+  "t": "Công ty bán loại thuốc đã được cấp bằng sáng chế của mình với giá rất cao."
+ },
+ {
+  "w": "payoff",
+  "p": "n",
+  "i": "/ˈpeɪɔːf/",
+  "m": "lợi ích thu về, thành quả",
+  "e": "Space research can have a huge payoff for everyday technology.",
+  "t": "Nghiên cứu vũ trụ có thể mang lại lợi ích to lớn cho công nghệ thường ngày."
+ },
+ {
+  "w": "justification",
+  "p": "n",
+  "i": "/ˌdʒʌstɪfɪˈkeɪʃən/",
+  "m": "lý lẽ biện minh, sự chính đáng",
+  "e": "There is no justification for causing animals unnecessary pain.",
+  "t": "Không có lý lẽ nào biện minh cho việc gây đau đớn không cần thiết cho động vật."
+ },
+ {
+  "w": "flawed",
+  "p": "adj",
+  "i": "/flɔːd/",
+  "m": "có sai sót, khiếm khuyết",
+  "e": "The study was flawed because the sample was far too small.",
+  "t": "Nghiên cứu có sai sót vì mẫu quá nhỏ."
+ },
+ {
+  "w": "skeptical",
+  "p": "adj",
+  "i": "/ˈskeptɪkəl/",
+  "m": "hoài nghi",
+  "e": "Many people remain skeptical about genetically modified food.",
+  "t": "Nhiều người vẫn hoài nghi về thực phẩm biến đổi gen."
+ },
+ {
+  "w": "distrustful",
+  "p": "adj",
+  "i": "/dɪsˈtrʌstfəl/",
+  "m": "thiếu tin tưởng, ngờ vực",
+  "e": "Some communities have become distrustful of scientists and doctors.",
+  "t": "Một số cộng đồng đã trở nên ngờ vực các nhà khoa học và bác sĩ."
+ },
+ {
+  "w": "non-expert",
+  "p": "n",
+  "i": "/ˌnɑːnˈekspɝːt/",
+  "m": "người không chuyên",
+  "e": "Scientists should explain their work in terms a non-expert can follow.",
+  "t": "Các nhà khoa học nên giải thích công việc của mình theo cách người không chuyên có thể hiểu."
+ },
+ {
+  "w": "communicator",
+  "p": "n",
+  "i": "/kəˈmjuːnɪkeɪtɚ/",
+  "m": "người truyền đạt, truyền thông",
+  "e": "A good science communicator makes complex ideas easy to understand.",
+  "t": "Một người truyền thông khoa học giỏi khiến những ý tưởng phức tạp trở nên dễ hiểu."
+ },
+ {
+  "w": "jargon",
+  "p": "n",
+  "i": "/ˈdʒɑːrɡən/",
+  "m": "thuật ngữ chuyên môn khó hiểu",
+  "e": "Research papers are often full of jargon that confuses ordinary readers.",
+  "t": "Các bài báo nghiên cứu thường đầy thuật ngữ chuyên môn khiến độc giả bình thường bối rối."
+ },
+ {
+  "w": "incomprehensible",
+  "p": "adj",
+  "i": "/ɪnˌkɑːmprɪˈhensəbəl/",
+  "m": "không thể hiểu nổi",
+  "e": "Many scientific reports are incomprehensible to the general public.",
+  "t": "Nhiều báo cáo khoa học là không thể hiểu nổi đối với công chúng."
+ },
+ {
+  "w": "overstated",
+  "p": "adj",
+  "i": "/ˌoʊvɚˈsteɪtɪd/",
+  "m": "bị phóng đại, nói quá",
+  "e": "The benefits of the new treatment may have been overstated.",
+  "t": "Lợi ích của phương pháp điều trị mới có thể đã bị phóng đại."
+ },
+ {
+  "w": "prize-winning",
+  "p": "adj",
+  "i": "/ˈpraɪzˌwɪnɪŋ/",
+  "m": "đoạt giải",
+  "e": "Her prize-winning research led to a cheaper test for cancer.",
+  "t": "Nghiên cứu đoạt giải của bà đã dẫn tới một xét nghiệm ung thư rẻ hơn."
+ },
+ {
+  "w": "enhancement",
+  "p": "n",
+  "i": "/ɪnˈhænsmənt/",
+  "m": "sự nâng cao, cải tiến (năng lực)",
+  "e": "Some people see genetic enhancement as a threat to human equality.",
+  "t": "Một số người coi việc cải tiến gen là mối đe dọa đối với sự bình đẳng của con người."
+ },
+ {
+  "w": "immortality",
+  "p": "n",
+  "i": "/ˌɪmɔːrˈtæləti/",
+  "m": "sự bất tử",
+  "e": "Some wealthy investors fund research into human immortality.",
+  "t": "Một số nhà đầu tư giàu có tài trợ cho nghiên cứu về sự bất tử của con người."
+ },
+ {
+  "w": "manned",
+  "p": "adj",
+  "i": "/mænd/",
+  "m": "có người điều khiển (tàu vũ trụ)",
+  "e": "A manned mission to Mars could take several years.",
+  "t": "Một sứ mệnh có người lên sao Hỏa có thể kéo dài vài năm."
+ },
+ {
+  "w": "weightlessness",
+  "p": "n",
+  "i": "/ˈweɪtləsnəs/",
+  "m": "tình trạng không trọng lượng",
+  "e": "Long periods of weightlessness can weaken the bones of astronauts.",
+  "t": "Thời gian dài trong trạng thái không trọng lượng có thể làm yếu xương của phi hành gia."
+ },
+ {
+  "w": "orbital",
+  "p": "adj",
+  "i": "/ˈɔːrbɪtəl/",
+  "m": "thuộc quỹ đạo",
+  "e": "Private companies now offer short orbital flights to wealthy tourists.",
+  "t": "Các công ty tư nhân nay cung cấp những chuyến bay quỹ đạo ngắn cho du khách giàu có."
+ },
+ {
+  "w": "spaceport",
+  "p": "n",
+  "i": "/ˈspeɪspɔːrt/",
+  "m": "sân bay vũ trụ",
+  "e": "The new spaceport will launch both satellites and tourist flights.",
+  "t": "Sân bay vũ trụ mới sẽ phóng cả vệ tinh lẫn các chuyến bay du lịch."
+ },
+ {
+  "w": "space-based",
+  "p": "adj",
+  "i": "/ˈspeɪsbeɪst/",
+  "m": "đặt ngoài không gian",
+  "e": "Space-based telescopes give clearer images than those on the ground.",
+  "t": "Kính viễn vọng đặt ngoài không gian cho hình ảnh rõ nét hơn kính trên mặt đất."
+ },
+ {
+  "w": "participant",
+  "p": "n",
+  "i": "/pɑːrˈtɪsɪpənt/",
+  "m": "người tham gia (nghiên cứu)",
+  "e": "Each participant in the trial was paid a small fee.",
+  "t": "Mỗi người tham gia thử nghiệm được trả một khoản phí nhỏ."
+ },
+ {
+  "w": "morally",
+  "p": "adv",
+  "i": "/ˈmɔːrəli/",
+  "m": "về mặt đạo đức",
+  "e": "Many people believe that cloning humans is morally wrong.",
+  "t": "Nhiều người tin rằng nhân bản con người là sai trái về mặt đạo đức."
+ },
+ {
+  "w": "assumption",
+  "p": "n",
+  "i": "/əˈsʌmpʃən/",
+  "m": "giả định",
+  "e": "The theory was based on a false assumption about the climate.",
+  "t": "Lý thuyết đó dựa trên một giả định sai về khí hậu."
+ },
+ {
+  "w": "modeling",
+  "p": "n",
+  "i": "/ˈmɑːdəlɪŋ/",
+  "m": "việc lập mô hình (mô phỏng)",
+  "e": "Computer modeling helps scientists predict how diseases will spread.",
+  "t": "Mô hình hóa trên máy tính giúp các nhà khoa học dự đoán dịch bệnh sẽ lây lan ra sao."
+ },
+ {
+  "w": "prematurely",
+  "p": "adv",
+  "i": "/ˌpriːməˈtʃʊrli/",
+  "m": "quá sớm, vội vàng",
+  "e": "The drug was released prematurely before all the tests were finished.",
+  "t": "Loại thuốc được tung ra quá sớm trước khi mọi thử nghiệm hoàn tất."
+ },
+ {
+  "w": "genetically",
+  "p": "adv",
+  "i": "/dʒəˈnetɪkli/",
+  "m": "về mặt di truyền, bằng kỹ thuật gen",
+  "e": "Scientists can now genetically alter crops to resist disease.",
+  "t": "Các nhà khoa học nay có thể biến đổi gen cây trồng để kháng bệnh."
+ },
+ {
+  "w": "unscientific",
+  "p": "adj",
+  "i": "/ˌʌnsaɪənˈtɪfɪk/",
+  "m": "phản khoa học, thiếu cơ sở khoa học",
+  "e": "Many popular diets are based on unscientific claims.",
+  "t": "Nhiều chế độ ăn phổ biến dựa trên những tuyên bố thiếu cơ sở khoa học."
+ },
+ {
+  "w": "unanswered",
+  "p": "adj",
+  "i": "/ʌnˈænsɚd/",
+  "m": "chưa có lời giải đáp",
+  "e": "Many questions about the origins of life remain unanswered.",
+  "t": "Nhiều câu hỏi về nguồn gốc sự sống vẫn chưa có lời giải đáp."
+ },
+ {
+  "w": "unexplained",
+  "p": "adj",
+  "i": "/ˌʌnɪkˈspleɪnd/",
+  "m": "chưa được giải thích",
+  "e": "Scientists are studying unexplained signals from deep space.",
+  "t": "Các nhà khoa học đang nghiên cứu những tín hiệu chưa giải thích được từ không gian sâu thẳm."
+ },
+ {
+  "w": "undiscovered",
+  "p": "adj",
+  "i": "/ˌʌndɪˈskʌvɚd/",
+  "m": "chưa được khám phá",
+  "e": "Millions of species in the ocean are still undiscovered.",
+  "t": "Hàng triệu loài trong đại dương vẫn chưa được khám phá."
+ },
+ {
+  "w": "lab-based",
+  "p": "adj",
+  "i": "/ˈlæbbeɪst/",
+  "m": "tiến hành trong phòng thí nghiệm",
+  "e": "Lab-based studies do not always reflect real-life conditions.",
+  "t": "Các nghiên cứu trong phòng thí nghiệm không phải lúc nào cũng phản ánh điều kiện thực tế."
+ },
+ {
+  "w": "world-leading",
+  "p": "adj",
+  "i": "/ˌwɝːldˈliːdɪŋ/",
+  "m": "dẫn đầu thế giới",
+  "e": "The university is famous for its world-leading research in genetics.",
+  "t": "Trường đại học nổi tiếng với nghiên cứu di truyền học dẫn đầu thế giới."
+ },
+ {
+  "w": "cure-all",
+  "p": "n",
+  "i": "/ˈkjʊrɔːl/",
+  "m": "thuốc chữa bách bệnh, giải pháp vạn năng",
+  "e": "Technology is not a cure-all for every social problem.",
+  "t": "Công nghệ không phải là giải pháp vạn năng cho mọi vấn đề xã hội."
+ },
+ {
+  "w": "anti-vaccine",
+  "p": "adj",
+  "i": "/ˌæntiˈvæksiːn/",
+  "m": "chống vắc xin",
+  "e": "Anti-vaccine messages spread quickly on social media.",
+  "t": "Những thông điệp chống vắc xin lan truyền nhanh trên mạng xã hội."
+ },
+ {
+  "w": "life-extending",
+  "p": "adj",
+  "i": "/ˌlaɪfɪkˈstendɪŋ/",
+  "m": "giúp kéo dài sự sống",
+  "e": "Patients often wait years for new life-extending treatments to be approved.",
+  "t": "Bệnh nhân thường phải chờ nhiều năm để các phương pháp điều trị kéo dài sự sống được phê duyệt."
+ },
+ {
+  "w": "rocketry",
+  "p": "n",
+  "i": "/ˈrɑːkɪtri/",
+  "m": "kỹ thuật tên lửa",
+  "e": "Advances in rocketry have made space travel far cheaper.",
+  "t": "Những tiến bộ trong kỹ thuật tên lửa đã khiến du hành vũ trụ rẻ hơn nhiều."
+ },
+ {
+  "w": "biologically",
+  "p": "adv",
+  "i": "/ˌbaɪəˈlɑːdʒɪkli/",
+  "m": "về mặt sinh học",
+  "e": "Humans are not biologically designed to live in space.",
+  "t": "Về mặt sinh học, con người không được tạo ra để sống ngoài không gian."
+ },
+ {
+  "w": "space agency",
+  "p": "n",
+  "i": "/ˈspeɪs ˌeɪdʒənsi/",
+  "m": "cơ quan vũ trụ",
+  "e": "The national space agency plans to send a robot to the moon.",
+  "t": "Cơ quan vũ trụ quốc gia dự định đưa một robot lên mặt trăng."
+ },
+ {
+  "w": "space mission",
+  "p": "n",
+  "i": "/ˈspeɪs ˌmɪʃən/",
+  "m": "sứ mệnh không gian",
+  "e": "Every space mission costs billions of dollars of public money.",
+  "t": "Mỗi sứ mệnh không gian tiêu tốn hàng tỉ đô la tiền công."
+ },
+ {
+  "w": "moon landing",
+  "p": "n",
+  "i": "/ˈmuːn ˌlændɪŋ/",
+  "m": "cuộc đổ bộ lên mặt trăng",
+  "e": "The first moon landing inspired a generation of young scientists.",
+  "t": "Cuộc đổ bộ lên mặt trăng đầu tiên đã truyền cảm hứng cho cả một thế hệ nhà khoa học trẻ."
+ },
+ {
+  "w": "alien life",
+  "p": "n",
+  "i": "/ˌeɪliən ˈlaɪf/",
+  "m": "sự sống ngoài trái đất",
+  "e": "Scientists continue to search for signs of alien life.",
+  "t": "Các nhà khoa học tiếp tục tìm kiếm dấu hiệu của sự sống ngoài trái đất."
+ },
+ {
+  "w": "reusable rocket",
+  "p": "n",
+  "i": "/riˌjuːzəbəl ˈrɑːkɪt/",
+  "m": "tên lửa tái sử dụng",
+  "e": "Reusable rockets have greatly reduced the cost of launching satellites.",
+  "t": "Tên lửa tái sử dụng đã giảm mạnh chi phí phóng vệ tinh."
+ },
+ {
+  "w": "laboratory animal",
+  "p": "n",
+  "i": "/ˈlæbrətɔːri ˌænɪməl/",
+  "m": "động vật thí nghiệm",
+  "e": "Strict rules protect the welfare of laboratory animals.",
+  "t": "Các quy định nghiêm ngặt bảo vệ phúc lợi của động vật thí nghiệm."
+ },
+ {
+  "w": "test-tube baby",
+  "p": "n",
+  "i": "/ˈtestˌtuːb ˈbeɪbi/",
+  "m": "em bé thụ tinh trong ống nghiệm",
+  "e": "The first test-tube baby was born after years of research.",
+  "t": "Em bé thụ tinh trong ống nghiệm đầu tiên ra đời sau nhiều năm nghiên cứu."
+ },
+ {
+  "w": "human trials",
+  "p": "n",
+  "i": "/ˌhjuːmən ˈtraɪəlz/",
+  "m": "thử nghiệm trên người",
+  "e": "The vaccine will enter human trials after successful tests on animals.",
+  "t": "Vắc xin sẽ bước vào thử nghiệm trên người sau khi thử thành công trên động vật."
+ },
+ {
+  "w": "scientific evidence",
+  "p": "n",
+  "i": "/saɪənˌtɪfɪk ˈevɪdəns/",
+  "m": "bằng chứng khoa học",
+  "e": "There is strong scientific evidence that smoking causes cancer.",
+  "t": "Có bằng chứng khoa học vững chắc rằng hút thuốc gây ung thư."
+ },
+ {
+  "w": "expert advice",
+  "p": "n",
+  "i": "/ˌekspɝːt ədˈvaɪs/",
+  "m": "lời khuyên của chuyên gia",
+  "e": "Governments should follow expert advice during a health crisis.",
+  "t": "Chính phủ nên làm theo lời khuyên của chuyên gia trong khủng hoảng y tế."
+ },
+ {
+  "w": "popular science",
+  "p": "n",
+  "i": "/ˌpɑːpjəlɚ ˈsaɪəns/",
+  "m": "khoa học phổ thông",
+  "e": "Popular science books help ordinary readers understand new discoveries.",
+  "t": "Sách khoa học phổ thông giúp độc giả bình thường hiểu những khám phá mới."
+ },
+ {
+  "w": "trust in science",
+  "p": "n",
+  "i": "/ˈtrʌst ɪn ˈsaɪəns/",
+  "m": "niềm tin vào khoa học",
+  "e": "Clear communication can help rebuild public trust in science.",
+  "t": "Truyền thông rõ ràng có thể giúp xây dựng lại niềm tin của công chúng vào khoa học."
+ },
+ {
+  "w": "ethics committee",
+  "p": "n",
+  "i": "/ˈeθɪks kəˌmɪti/",
+  "m": "hội đồng đạo đức (nghiên cứu)",
+  "e": "Every study involving people must be approved by an ethics committee.",
+  "t": "Mọi nghiên cứu có sự tham gia của con người phải được hội đồng đạo đức phê duyệt."
+ },
+ {
+  "w": "science funding",
+  "p": "n",
+  "i": "/ˈsaɪəns ˌfʌndɪŋ/",
+  "m": "kinh phí cho khoa học",
+  "e": "Cuts to science funding could slow medical progress for years.",
+  "t": "Việc cắt giảm kinh phí khoa học có thể làm chậm tiến bộ y học trong nhiều năm."
  }
 ]

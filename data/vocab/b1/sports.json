@@ -550,5 +550,109 @@
   "m": "đường đua",
   "e": "The cars sped around the race track.",
   "t": "Những chiếc xe lao vút quanh đường đua."
+ },
+ {
+  "w": "winning",
+  "p": "adj",
+  "i": "/ˈwɪnɪŋ/",
+  "m": "chiến thắng, quyết định thắng",
+  "e": "She scored the winning goal in the last minute.",
+  "t": "Cô ấy ghi bàn thắng quyết định ở phút cuối."
+ },
+ {
+  "w": "losing",
+  "p": "adj",
+  "i": "/ˈluːzɪŋ/",
+  "m": "thua cuộc",
+  "e": "Nobody likes being on the losing team.",
+  "t": "Chẳng ai thích ở trong đội thua cả."
+ },
+ {
+  "w": "recreation",
+  "p": "n",
+  "i": "/ˌrekriˈeɪʃən/",
+  "m": "sự giải trí, tiêu khiển",
+  "e": "The park is a popular place for recreation at weekends.",
+  "t": "Công viên là nơi giải trí được ưa chuộng vào cuối tuần."
+ },
+ {
+  "w": "enjoyment",
+  "p": "n",
+  "i": "/ɪnˈdʒɔɪmənt/",
+  "m": "sự thích thú, niềm vui",
+  "e": "I play tennis just for enjoyment, not to win.",
+  "t": "Tôi chơi quần vợt chỉ để vui chứ không phải để thắng."
+ },
+ {
+  "w": "skipping",
+  "p": "n",
+  "i": "/ˈskɪpɪŋ/",
+  "m": "môn nhảy dây",
+  "e": "Boxers use skipping as part of their training.",
+  "t": "Các võ sĩ quyền anh tập nhảy dây như một phần của buổi tập."
+ },
+ {
+  "w": "skateboarder",
+  "p": "n",
+  "i": "/ˈskeɪtbɔːrdər/",
+  "m": "người trượt ván",
+  "e": "The young skateboarder did an amazing jump.",
+  "t": "Cậu bé trượt ván đã thực hiện một cú nhảy tuyệt vời."
+ },
+ {
+  "w": "racer",
+  "p": "n",
+  "i": "/ˈreɪsər/",
+  "m": "tay đua",
+  "e": "The fastest racer crossed the line first.",
+  "t": "Tay đua nhanh nhất đã về đích đầu tiên."
+ },
+ {
+  "w": "goalless",
+  "p": "adj",
+  "i": "/ˈɡoʊlləs/",
+  "m": "không có bàn thắng",
+  "e": "The match ended in a goalless draw.",
+  "t": "Trận đấu kết thúc với tỉ số hòa không bàn thắng."
+ },
+ {
+  "w": "cricketer",
+  "p": "n",
+  "i": "/ˈkrɪkɪtər/",
+  "m": "cầu thủ cricket",
+  "e": "He became a professional cricketer at eighteen.",
+  "t": "Anh ấy trở thành cầu thủ cricket chuyên nghiệp năm mười tám tuổi."
+ },
+ {
+  "w": "biker",
+  "p": "n",
+  "i": "/ˈbaɪkər/",
+  "m": "người đi xe đạp, xe máy",
+  "e": "The biker stopped to fix his flat tire.",
+  "t": "Người đi xe dừng lại để sửa chiếc lốp bị xẹp."
+ },
+ {
+  "w": "cool-down",
+  "p": "n",
+  "i": "/ˈkuːl daʊn/",
+  "m": "bài tập thả lỏng sau khi tập",
+  "e": "Always do a short cool-down after running.",
+  "t": "Luôn tập thả lỏng một chút sau khi chạy."
+ },
+ {
+  "w": "gold medal",
+  "p": "n",
+  "i": "/ˌɡoʊld ˈmedəl/",
+  "m": "huy chương vàng",
+  "e": "She won a gold medal in swimming.",
+  "t": "Cô ấy giành huy chương vàng môn bơi."
+ },
+ {
+  "w": "prize money",
+  "p": "n",
+  "i": "/ˈpraɪz ˌmʌni/",
+  "m": "tiền thưởng",
+  "e": "The winner will receive the prize money tonight.",
+  "t": "Người chiến thắng sẽ nhận tiền thưởng vào tối nay."
  }
 ]

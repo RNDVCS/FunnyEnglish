@@ -150,5 +150,54 @@
     "m": "độ trễ"
    }
   ]
+ },
+ {
+  "title": "A Chatbot on My Six-Year-Old Laptop",
+  "vi": "Chạy chatbot trên chiếc laptop sáu tuổi của tôi",
+  "type": "vlog",
+  "text": "Hey everyone, Linh here! Quick question: do you really need a giant data center to use a chatbot? Today I'm finding out, because I'm running one on this six-year-old laptop. Everything stays [on-device], so nothing I type ever leaves my desk. The biggest models are far too [power-hungry] for a machine like this, so I've downloaded a [lightweight] version with about three billion parameters. It's been through [compression], which means each number is stored with fewer bits. Okay, first question. And it's typing about five words a second. Not bad! My [multi-core] processor is doing all the work, but listen to that fan. Let me check the temperature. Yikes, eighty-five degrees. I'm worried about [overheating], so I'm putting the laptop on a cooling stand. Next week, I'll plug in an external graphics card and measure the [speedup]. Funny thing is, my new phone, with its tiny [low-power] chip, already answers faster. See you next time!",
+  "tr": "Chào mọi người, Linh đây! Hỏi nhanh nhé: bạn có thật sự cần một trung tâm dữ liệu khổng lồ để dùng chatbot không? Hôm nay mình sẽ tìm hiểu, vì mình đang chạy một chatbot trên chiếc laptop sáu tuổi này. Mọi thứ đều chạy ngay trên thiết bị, nên không có chữ nào mình gõ rời khỏi bàn làm việc. Những mô hình lớn nhất thì quá ngốn điện đối với một chiếc máy như thế này, nên mình đã tải về một phiên bản gọn nhẹ với khoảng ba tỷ tham số. Nó đã được nén, nghĩa là mỗi con số được lưu bằng ít bit hơn. Được rồi, câu hỏi đầu tiên. Và nó đang gõ khoảng năm từ mỗi giây. Không tệ! Bộ xử lý đa nhân của mình đang gánh toàn bộ công việc, nhưng nghe tiếng quạt kìa. Để mình kiểm tra nhiệt độ. Trời ơi, tám mươi lăm độ. Mình lo bị quá nhiệt, nên mình đặt laptop lên một đế tản nhiệt. Tuần sau, mình sẽ cắm thêm một card đồ họa rời và đo mức tăng tốc. Buồn cười là chiếc điện thoại mới của mình, với con chip nhỏ xíu tiết kiệm điện, lại trả lời nhanh hơn rồi. Hẹn gặp lại lần sau nhé!",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˌɑn dɪˈvaɪs/",
+    "m": "chạy ngay trên thiết bị"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈpaʊɚ ˌhʌŋɡri/",
+    "m": "ngốn điện"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈlaɪtˌweɪt/",
+    "m": "gọn nhẹ (ít tốn tài nguyên)"
+   },
+   {
+    "p": "n",
+    "i": "/kəmˈprɛʃən/",
+    "m": "sự nén (mô hình)"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌmʌltiˈkɔːr/",
+    "m": "đa nhân (bộ xử lý)"
+   },
+   {
+    "p": "n",
+    "i": "/ˌoʊvɚˈhitɪŋ/",
+    "m": "sự quá nhiệt"
+   },
+   {
+    "p": "n",
+    "i": "/ˈspiːdˌʌp/",
+    "m": "mức tăng tốc"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌloʊ ˈpaʊɚ/",
+    "m": "công suất thấp, tiết kiệm điện"
+   }
+  ]
  }
 ]

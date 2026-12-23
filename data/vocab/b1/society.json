@@ -510,5 +510,173 @@
   "m": "(thuộc) xã hội",
   "e": "Poverty is a serious social problem.",
   "t": "Nghèo đói là một vấn đề xã hội nghiêm trọng."
+ },
+ {
+  "w": "civil",
+  "p": "adj",
+  "i": "/ˈsɪvəl/",
+  "m": "(thuộc) công dân, dân sự",
+  "e": "Every person should have the same civil rights.",
+  "t": "Mọi người đều nên có quyền công dân như nhau."
+ },
+ {
+  "w": "religious",
+  "p": "adj",
+  "i": "/rɪˈlɪdʒəs/",
+  "m": "(thuộc) tôn giáo; sùng đạo",
+  "e": "The town has many religious festivals during the year.",
+  "t": "Thị trấn có nhiều lễ hội tôn giáo trong năm."
+ },
+ {
+  "w": "movement",
+  "p": "n",
+  "i": "/ˈmuːvmənt/",
+  "m": "phong trào",
+  "e": "The movement fought for equal pay for women.",
+  "t": "Phong trào đã đấu tranh đòi trả lương bình đẳng cho phụ nữ."
+ },
+ {
+  "w": "association",
+  "p": "n",
+  "i": "/əˌsoʊsiˈeɪʃən/",
+  "m": "hội, hiệp hội",
+  "e": "My father is a member of the local sports association.",
+  "t": "Bố tôi là hội viên của hiệp hội thể thao địa phương."
+ },
+ {
+  "w": "participation",
+  "p": "n",
+  "i": "/pɑːrˌtɪsɪˈpeɪʃən/",
+  "m": "sự tham gia",
+  "e": "The project needs the participation of everyone in the village.",
+  "t": "Dự án cần sự tham gia của mọi người trong làng."
+ },
+ {
+  "w": "contribution",
+  "p": "n",
+  "i": "/ˌkɑːntrɪˈbjuːʃən/",
+  "m": "sự đóng góp",
+  "e": "She was thanked for her contribution to the community.",
+  "t": "Bà ấy được cảm ơn vì những đóng góp cho cộng đồng."
+ },
+ {
+  "w": "high-income",
+  "p": "adj",
+  "i": "/ˌhaɪ ˈɪnkʌm/",
+  "m": "có thu nhập cao",
+  "e": "High-income families often live in the city center.",
+  "t": "Các gia đình có thu nhập cao thường sống ở trung tâm thành phố."
+ },
+ {
+  "w": "racist",
+  "p": "adj",
+  "i": "/ˈreɪsɪst/",
+  "m": "phân biệt chủng tộc",
+  "e": "Racist comments are not accepted at our school.",
+  "t": "Những lời bình luận phân biệt chủng tộc không được chấp nhận ở trường chúng tôi."
+ },
+ {
+  "w": "cop",
+  "p": "n",
+  "i": "/kɑːp/",
+  "m": "cảnh sát (thân mật)",
+  "e": "A cop stopped the car at the end of the street.",
+  "t": "Một cảnh sát đã chặn chiếc xe ở cuối phố."
+ },
+ {
+  "w": "raise money",
+  "p": "phr",
+  "i": "/reɪz ˈmʌni/",
+  "m": "quyên góp tiền, gây quỹ",
+  "e": "The students sold cakes to raise money for the hospital.",
+  "t": "Các học sinh bán bánh để gây quỹ cho bệnh viện."
+ },
+ {
+  "w": "working class",
+  "p": "n",
+  "i": "/ˌwɜːrkɪŋ ˈklæs/",
+  "m": "giai cấp công nhân, tầng lớp lao động",
+  "e": "Most people in this part of town are working class.",
+  "t": "Phần lớn người dân ở khu này thuộc tầng lớp lao động."
+ },
+ {
+  "w": "social problem",
+  "p": "n",
+  "i": "/ˌsoʊʃəl ˈprɑːbləm/",
+  "m": "vấn đề xã hội",
+  "e": "Unemployment is a serious social problem in many countries.",
+  "t": "Thất nghiệp là một vấn đề xã hội nghiêm trọng ở nhiều quốc gia."
+ },
+ {
+  "w": "public service",
+  "p": "n",
+  "i": "/ˌpʌblɪk ˈsɜːrvɪs/",
+  "m": "dịch vụ công",
+  "e": "Hospitals and schools are important public services.",
+  "t": "Bệnh viện và trường học là những dịch vụ công quan trọng."
+ },
+ {
+  "w": "local community",
+  "p": "n",
+  "i": "/ˌloʊkəl kəˈmjuːnəti/",
+  "m": "cộng đồng địa phương",
+  "e": "The new park was built by the local community.",
+  "t": "Công viên mới được cộng đồng địa phương xây dựng."
+ },
+ {
+  "w": "volunteer work",
+  "p": "n",
+  "i": "/ˌvɑːlənˈtɪr wɜːrk/",
+  "m": "công việc tình nguyện",
+  "e": "She does volunteer work at the hospital on weekends.",
+  "t": "Cô ấy làm công việc tình nguyện ở bệnh viện vào cuối tuần."
+ },
+ {
+  "w": "youth club",
+  "p": "n",
+  "i": "/ˈjuːθ klʌb/",
+  "m": "câu lạc bộ thanh niên",
+  "e": "Teenagers meet at the youth club after school.",
+  "t": "Thanh thiếu niên gặp nhau ở câu lạc bộ thanh niên sau giờ học."
+ },
+ {
+  "w": "rich and poor",
+  "p": "n",
+  "i": "/ˌrɪtʃ ən ˈpʊr/",
+  "m": "người giàu và người nghèo",
+  "e": "The gap between rich and poor is getting bigger.",
+  "t": "Khoảng cách giữa người giàu và người nghèo ngày càng lớn."
+ },
+ {
+  "w": "care worker",
+  "p": "n",
+  "i": "/ˈker ˌwɜːrkər/",
+  "m": "nhân viên chăm sóc",
+  "e": "A care worker visits my grandmother every morning.",
+  "t": "Một nhân viên chăm sóc đến thăm bà tôi mỗi sáng."
+ },
+ {
+  "w": "street children",
+  "p": "n",
+  "i": "/ˈstriːt ˌtʃɪldrən/",
+  "m": "trẻ em đường phố",
+  "e": "The charity gives food and lessons to street children.",
+  "t": "Tổ chức từ thiện cung cấp thức ăn và lớp học cho trẻ em đường phố."
+ },
+ {
+  "w": "sign a petition",
+  "p": "phr",
+  "i": "/saɪn ə pəˈtɪʃən/",
+  "m": "ký đơn kiến nghị",
+  "e": "You can sign a petition online to save the old library.",
+  "t": "Bạn có thể ký đơn kiến nghị trực tuyến để cứu thư viện cũ."
+ },
+ {
+  "w": "middle-class",
+  "p": "adj",
+  "i": "/ˌmɪdəl ˈklæs/",
+  "m": "(thuộc) tầng lớp trung lưu",
+  "e": "Most middle-class families in the city own a car.",
+  "t": "Hầu hết các gia đình trung lưu trong thành phố đều có ô tô."
  }
 ]

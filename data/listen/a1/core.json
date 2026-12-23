@@ -233,5 +233,59 @@
     "m": "cho đến (khi)"
    }
   ]
+ },
+ {
+  "title": "Ben Can't Find the Party",
+  "vi": "Ben không tìm thấy bữa tiệc",
+  "type": "phone",
+  "sp": [
+   {
+    "n": "Ben",
+    "g": "m"
+   },
+   {
+    "n": "Mai",
+    "g": "f"
+   }
+  ],
+  "text": "A: Hello, Mai? It's Ben. I'm [already] near your house, but I can't find it. B: Hi, Ben! Where are you now? A: I'm in front of a big yellow school. B: OK. Walk [along] the river. Then turn [into] Lotus Street. A: Wait a [bit]. The birthday cake is in my hands. OK, I'm in Lotus Street now. B: Great! Now walk [around] the corner and look for a green door. A: I can see [something] green. Is that your house? B: Yes! I can see you from my window. Come in. We can't start the party [without] you! A: Ha ha! I'm coming!",
+  "tr": "A: A lô, Mai à? Ben đây. Mình đến gần nhà bạn rồi, nhưng không tìm thấy nhà. B: Chào Ben! Giờ bạn đang ở đâu? A: Mình đang đứng trước một trường học to màu vàng. B: Được rồi. Bạn đi dọc bờ sông. Rồi rẽ vào phố Lotus. A: Chờ một chút. Mình đang cầm bánh sinh nhật trên tay. Được rồi, giờ mình đang ở phố Lotus. B: Tốt lắm! Giờ bạn đi vòng qua góc phố và tìm một cánh cửa màu xanh lá. A: Mình thấy cái gì đó màu xanh lá. Đó có phải nhà bạn không? B: Đúng rồi! Mình nhìn thấy bạn từ cửa sổ. Vào đi. Không có bạn thì bọn mình không bắt đầu tiệc được! A: Haha! Mình vào đây!",
+  "g": [
+   {
+    "p": "adv",
+    "i": "/ɔːlˈredi/",
+    "m": "đã... rồi"
+   },
+   {
+    "p": "prep",
+    "i": "/əˈlɔːŋ/",
+    "m": "dọc theo"
+   },
+   {
+    "p": "prep",
+    "i": "/ˈɪntuː/",
+    "m": "vào (rẽ vào phố)"
+   },
+   {
+    "p": "n",
+    "i": "/bɪt/",
+    "m": "một chút, một lát"
+   },
+   {
+    "p": "prep",
+    "i": "/əˈraʊnd/",
+    "m": "vòng qua, quanh"
+   },
+   {
+    "p": "pron",
+    "i": "/ˈsʌmθɪŋ/",
+    "m": "cái gì đó"
+   },
+   {
+    "p": "prep",
+    "i": "/wɪˈðaʊt/",
+    "m": "không có, thiếu"
+   }
+  ]
  }
 ]

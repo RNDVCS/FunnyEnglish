@@ -405,5 +405,103 @@
     "m": "sự chẩn đoán"
    }
   ]
+ },
+ {
+  "title": "Following the Red Pins",
+  "vi": "Lần theo những chiếc ghim đỏ",
+  "type": "documentary",
+  "text": "Three days after the floodwaters receded, the first patients reached the district hospital with severe diarrhea. Within a week there were forty. Tests confirmed the worst fear: [cholera]. This is Lan Anh, a government [epidemiologist], and her job is to find out where the [outbreak] is coming from. She begins with a map, marking the home of every patient with a red pin. A pattern quickly emerges. Almost every case lives downstream of the same market. Her team collects samples from wells, ice factories and street stalls, and interviews patients and their families. Some people carry the bacteria without feeling ill at all. Such a [carrier] can spread the disease for weeks without knowing it, so the team tests even relatives who are not [symptomatic]. On day nine, the lab calls. Ice from a single fish stall has tested positive. The stall is closed and the well behind it is sealed. Thanks to rapid treatment with clean fluids, [mortality] stays remarkably low, and a mass [immunization] campaign follows. Within a month, no new red pins appear on the map.",
+  "tr": "Ba ngày sau khi nước lũ rút, những bệnh nhân đầu tiên đến bệnh viện huyện với tình trạng tiêu chảy nặng. Trong vòng một tuần, con số đã lên bốn mươi. Xét nghiệm xác nhận nỗi lo tồi tệ nhất: bệnh tả. Đây là chị Lan Anh, một nhà dịch tễ học của nhà nước, và nhiệm vụ của chị là tìm ra ổ dịch bắt nguồn từ đâu. Chị bắt đầu với một tấm bản đồ, đánh dấu nhà của từng bệnh nhân bằng một chiếc ghim đỏ. Một quy luật nhanh chóng hiện ra. Gần như mọi ca bệnh đều sống ở hạ lưu của cùng một khu chợ. Nhóm của chị lấy mẫu từ giếng nước, xưởng làm đá và các quầy hàng rong, đồng thời phỏng vấn bệnh nhân và gia đình họ. Có những người mang vi khuẩn mà hoàn toàn không thấy ốm. Một người mang mầm bệnh như vậy có thể lây bệnh suốt nhiều tuần mà không hề biết, nên nhóm xét nghiệm cả những người thân không có triệu chứng. Đến ngày thứ chín, phòng thí nghiệm gọi điện. Đá lạnh từ một sạp cá duy nhất cho kết quả dương tính. Sạp cá bị đóng cửa và chiếc giếng phía sau bị niêm phong. Nhờ điều trị nhanh bằng dịch truyền sạch, tỷ lệ tử vong được giữ ở mức thấp đáng kể, và sau đó là một chiến dịch tiêm chủng đại trà. Trong vòng một tháng, không còn chiếc ghim đỏ mới nào xuất hiện trên bản đồ.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈkɑlərə/",
+    "m": "bệnh tả"
+   },
+   {
+    "p": "n",
+    "i": "/ˌɛpəˌdimiˈɑlədʒɪst/",
+    "m": "nhà dịch tễ học"
+   },
+   {
+    "p": "n",
+    "i": "/ˈaʊtˌbreɪk/",
+    "m": "sự bùng phát dịch, ổ dịch"
+   },
+   {
+    "p": "n",
+    "i": "/ˈkæriər/",
+    "m": "người mang mầm bệnh"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌsɪmptəˈmætɪk/",
+    "m": "có triệu chứng"
+   },
+   {
+    "p": "n",
+    "i": "/mɔrˈtæləti/",
+    "m": "tỷ lệ tử vong"
+   },
+   {
+    "p": "n",
+    "i": "/ˌɪmjənəˈzeɪʃən/",
+    "m": "sự tiêm chủng"
+   }
+  ]
+ },
+ {
+  "title": "A Call to the Prenatal Clinic",
+  "vi": "Cuộc gọi đến phòng khám thai",
+  "type": "phone",
+  "sp": [
+   {
+    "n": "Nurse Long",
+    "g": "m"
+   },
+   {
+    "n": "Sophie",
+    "g": "f"
+   }
+  ],
+  "text": "A: Good morning, Lotus Women's Clinic, Long speaking. B: Hello, is that the [prenatal] department? A: It is. How can I help? B: My name's Sophie Tran. I'm about twenty-eight weeks pregnant, and I've had a dull [abdominal] pain since last night. I'm not sure if I'm worrying over nothing. A: You did the right thing by calling. Is the pain constant, or does it come and go? B: It comes and goes, and I've also had awful [heartburn] after meals. A: That's very common at your stage. Pregnancy relaxes the muscle at the top of the stomach, so [gastric] acid can rise. Have you been eating anything spicy? B: Well, my mother-in-law cooks everything with chili. A: Chili can [aggravate] it, so try milder food for a while. Sorry, I lost you for a second. Are you still there? B: Yes, sorry, my signal's terrible here. A: That's fine. I'd like your [obstetrician] to see you this afternoon, just to be safe. The heartburn is probably [hormonal], but abdominal pain should always be checked, along with the baby's heartbeat. B: Thank you. Should I come straight away? A: Come at two. I'll text you the room number.",
+  "tr": "A: Chào buổi sáng, Phòng khám Phụ sản Hoa Sen, Long nghe đây. B: Xin chào, đây có phải khoa khám thai không ạ? A: Đúng rồi. Tôi có thể giúp gì cho chị? B: Tôi tên là Sophie Trần. Tôi đang mang thai khoảng hai mươi tám tuần, và từ tối qua tôi bị đau âm ỉ ở bụng. Tôi không chắc có phải mình đang lo hão không. A: Chị gọi điện là đúng rồi. Cơn đau kéo dài liên tục hay lúc có lúc không? B: Lúc có lúc không, và tôi còn bị ợ nóng khủng khiếp sau các bữa ăn. A: Chuyện đó rất phổ biến ở giai đoạn của chị. Khi mang thai, cơ ở phần trên dạ dày giãn ra, nên axit dạ dày có thể trào ngược lên. Dạo này chị có ăn gì cay không? B: À, mẹ chồng tôi nấu món gì cũng cho ớt. A: Ớt có thể làm nó nặng thêm, nên chị hãy thử ăn nhạt hơn một thời gian. Xin lỗi, tôi bị mất tín hiệu một chút. Chị vẫn còn đó chứ? B: Vâng, xin lỗi, sóng ở đây tệ quá. A: Không sao. Tôi muốn bác sĩ sản khoa của chị khám cho chị chiều nay, cho chắc chắn. Chứng ợ nóng có lẽ là do nội tiết tố, nhưng đau bụng thì luôn cần được kiểm tra, cùng với nhịp tim của em bé. B: Cảm ơn anh. Tôi có nên đến ngay không? A: Chị đến lúc hai giờ nhé. Tôi sẽ nhắn số phòng cho chị.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/priˈneɪtəl/",
+    "m": "tiền sản, khám thai"
+   },
+   {
+    "p": "adj",
+    "i": "/æbˈdɑmənəl/",
+    "m": "thuộc vùng bụng"
+   },
+   {
+    "p": "n",
+    "i": "/ˈhɑrtˌbɝn/",
+    "m": "chứng ợ nóng"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈɡæstrɪk/",
+    "m": "thuộc dạ dày"
+   },
+   {
+    "p": "v",
+    "i": "/ˈæɡrəˌveɪt/",
+    "m": "làm trầm trọng thêm"
+   },
+   {
+    "p": "n",
+    "i": "/ˌɑbstəˈtrɪʃən/",
+    "m": "bác sĩ sản khoa"
+   },
+   {
+    "p": "adj",
+    "i": "/hɔrˈmoʊnəl/",
+    "m": "do nội tiết tố"
+   }
+  ]
  }
 ]

@@ -400,5 +400,117 @@
     "m": "loài thụ phấn"
    }
   ]
+ },
+ {
+  "title": "The Bubble Net",
+  "vi": "Tấm lưới bong bóng",
+  "type": "documentary",
+  "text": "Off the Antarctic Peninsula, the icy surface suddenly begins to boil. A ring of silver bubbles rises, and through its center three humpback whales burst upward, mouths wide open. They are feeding on [krill], tiny shrimp-like creatures that gather in swarms so dense they tint the sea pink. Below the surface, the whales have been swimming in a slow spiral, releasing a curtain of bubbles that traps their prey like a net. In other oceans, humpbacks use the same trick to round up a [shoal] of herring. It is a remarkably [sophisticated] technique, apparently passed from one whale to the next. Watch the whale on the left roll onto its side and raise an enormous [flipper], almost five meters long. All summer it will feed like this, building up enough [blubber] to carry it through a long [migration] to warmer waters. But the feast is under threat. An [oceanographer] on board the research ship explains that shrinking sea ice leaves young krill fewer places to shelter in winter. And on the horizon, a factory [trawler] is already scooping up krill to make fish feed.",
+  "tr": "Ngoài khơi bán đảo Nam Cực, mặt nước băng giá bỗng nhiên sôi sục. Một vòng bong bóng bạc nổi lên, và từ chính giữa vòng ấy, ba con cá voi lưng gù lao vọt lên, miệng há rộng. Chúng đang ăn nhuyễn thể, những sinh vật nhỏ xíu giống tôm tụ tập thành đàn dày đặc đến mức nhuộm hồng cả mặt biển. Dưới mặt nước, những con cá voi đã bơi theo một vòng xoắn chậm rãi, nhả ra một bức màn bong bóng giam con mồi lại như một tấm lưới. Ở các đại dương khác, cá voi lưng gù dùng cùng mánh này để dồn một đàn cá trích. Đó là một kỹ thuật tinh vi đáng kinh ngạc, dường như được truyền từ con cá voi này sang con khác. Hãy xem con cá voi bên trái lăn nghiêng người và giơ lên một chiếc vây chèo khổng lồ, dài gần năm mét. Suốt mùa hè nó sẽ kiếm ăn như thế, tích đủ mỡ để giúp nó vượt qua chuyến di cư dài đến vùng nước ấm hơn. Nhưng bữa tiệc này đang bị đe dọa. Một nhà hải dương học trên tàu nghiên cứu giải thích rằng băng biển thu hẹp khiến nhuyễn thể non có ít chỗ trú ẩn hơn vào mùa đông. Và ở phía chân trời, một tàu đánh cá chế biến đã bắt đầu vớt nhuyễn thể để làm thức ăn cho cá.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/krɪl/",
+    "m": "moi biển (giáp xác nhỏ)"
+   },
+   {
+    "p": "n",
+    "i": "/ʃoʊl/",
+    "m": "đàn cá"
+   },
+   {
+    "p": "adj",
+    "i": "/səˈfɪstəˌkeɪtɪd/",
+    "m": "tinh vi, phức tạp"
+   },
+   {
+    "p": "n",
+    "i": "/ˈflɪpər/",
+    "m": "vây chèo (cá voi)"
+   },
+   {
+    "p": "n",
+    "i": "/ˈblʌbər/",
+    "m": "lớp mỡ (cá voi)"
+   },
+   {
+    "p": "n",
+    "i": "/maɪˈɡreɪʃən/",
+    "m": "chuyến di cư"
+   },
+   {
+    "p": "n",
+    "i": "/ˌoʊʃəˈnɑːɡrəfər/",
+    "m": "nhà hải dương học"
+   },
+   {
+    "p": "n",
+    "i": "/ˈtrɔːlər/",
+    "m": "tàu đánh cá lưới kéo"
+   }
+  ]
+ },
+ {
+  "title": "Should the Island's Wild Goats Be Culled?",
+  "vi": "Có nên tiêu hủy bớt đàn dê hoang trên đảo?",
+  "type": "debate",
+  "sp": [
+   {
+    "n": "Moderator",
+    "g": "f"
+   },
+   {
+    "n": "Quân",
+    "g": "m"
+   },
+   {
+    "n": "Ingrid",
+    "g": "f"
+   }
+  ],
+  "text": "A: Tonight's motion is that the wild goats on Cat Island should be culled. Quân, you're in favor. B: Thank you. A fisherman left six goats there forty years ago. Now there are two thousand. They [overgraze] every slope they can reach, and once the plants are gone, the rain washes the [topsoil] into the sea. A: Ingrid, you disagree. C: I do. Nobody disputes the damage, but shooting animals we brought there feels like punishing them for our mistake. Sterilizing the females would be far more [humane]. B: With respect, sterilization takes decades, and the island doesn't have decades. Two orchids found nowhere else have already vanished from a once wonderfully [biodiverse] island. C: But a [cull] rarely ends with one round of shooting. A few always survive, numbers bounce back, and you kill year after year. A: Quân, is that a [legitimate] concern? B: It is, so we'd combine it with fencing. Volunteers are ready to [reforest] the worst slopes once the goats are gone. C: Then fence them into one valley and let the rest recover. Long-term [coexistence] is possible with careful management. A: Two very different visions. Let's take questions.",
+  "tr": "A: Kiến nghị tối nay là đàn dê hoang trên đảo Cát nên được tiêu hủy bớt. Quân, anh là bên ủng hộ. B: Cảm ơn chị. Bốn mươi năm trước, một ngư dân bỏ lại sáu con dê ở đó. Giờ đã có hai nghìn con. Chúng gặm trụi mọi sườn đồi mà chúng leo tới được, và khi cây cỏ không còn, mưa cuốn lớp đất mặt xuống biển. A: Ingrid, chị không đồng ý. C: Đúng vậy. Không ai phủ nhận thiệt hại, nhưng bắn những con vật do chính chúng ta mang đến đó chẳng khác gì trừng phạt chúng vì lỗi của mình. Triệt sản dê cái sẽ nhân đạo hơn nhiều. B: Xin phép nói thẳng, triệt sản phải mất hàng chục năm, mà hòn đảo thì không còn hàng chục năm. Hai loài lan không nơi nào khác có đã biến mất khỏi hòn đảo từng có đa dạng sinh học tuyệt vời này. C: Nhưng một đợt tiêu hủy hiếm khi kết thúc chỉ sau một lần bắn. Luôn có vài con sống sót, số lượng lại tăng trở lại, và năm nào cũng phải giết. A: Quân, đó có phải là mối lo chính đáng không? B: Có, nên chúng tôi sẽ kết hợp với việc rào chắn. Các tình nguyện viên đã sẵn sàng trồng lại rừng trên những sườn đồi tệ nhất ngay khi dê không còn. C: Vậy thì hãy rào chúng vào một thung lũng và để phần còn lại hồi phục. Việc chung sống lâu dài là hoàn toàn có thể nếu quản lý cẩn thận. A: Hai tầm nhìn rất khác nhau. Giờ xin mời khán giả đặt câu hỏi.",
+  "g": [
+   {
+    "p": "v",
+    "i": "/ˌoʊvərˈɡreɪz/",
+    "m": "/ˌoʊvərˈɡreɪz/"
+   },
+   {
+    "p": "n",
+    "i": "/ˈtɑːpsɔɪl/",
+    "m": "lớp đất mặt"
+   },
+   {
+    "p": "adj",
+    "i": "/hjuˈmeɪn/",
+    "m": "nhân đạo"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌbaɪoʊdaɪˈvɝːs/",
+    "m": "có đa dạng sinh học cao"
+   },
+   {
+    "p": "n",
+    "i": "/kʌl/",
+    "m": "đợt tiêu hủy bớt (thú)"
+   },
+   {
+    "p": "adj",
+    "i": "/lɪˈdʒɪtəmət/",
+    "m": "chính đáng"
+   },
+   {
+    "p": "v",
+    "i": "/ˌriːˈfɔːrɪst/",
+    "m": "trồng lại rừng"
+   },
+   {
+    "p": "n",
+    "i": "/ˌkoʊɪɡˈzɪstəns/",
+    "m": "sự cùng chung sống"
+   }
+  ]
  }
 ]

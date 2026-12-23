@@ -478,5 +478,485 @@
   "m": "làm sáng tỏ",
   "e": "The study may shed light on how memory works.",
   "t": "Nghiên cứu này có thể làm sáng tỏ cách trí nhớ hoạt động."
+ },
+ {
+  "w": "admittedly",
+  "p": "adv",
+  "i": "/ədˈmɪtɪdli/",
+  "m": "phải thừa nhận rằng",
+  "e": "Admittedly, the plan has some weaknesses, but it is still our best option.",
+  "t": "Phải thừa nhận rằng kế hoạch có vài điểm yếu, nhưng nó vẫn là lựa chọn tốt nhất của chúng ta."
+ },
+ {
+  "w": "undeniably",
+  "p": "adv",
+  "i": "/ˌʌndɪˈnaɪəbli/",
+  "m": "không thể phủ nhận",
+  "e": "The new bridge is undeniably beautiful, though very expensive.",
+  "t": "Không thể phủ nhận cây cầu mới rất đẹp, dù rất đắt đỏ."
+ },
+ {
+  "w": "conceivably",
+  "p": "adv",
+  "i": "/kənˈsiːvəbli/",
+  "m": "có thể hình dung là, rất có thể",
+  "e": "The project could conceivably be finished by the end of the year.",
+  "t": "Rất có thể dự án sẽ hoàn thành vào cuối năm."
+ },
+ {
+  "w": "tentatively",
+  "p": "adv",
+  "i": "/ˈtɛntətɪvli/",
+  "m": "tạm thời, dè dặt (chưa chắc chắn)",
+  "e": "The meeting has been tentatively scheduled for next Thursday.",
+  "t": "Cuộc họp đã được dự kiến tạm thời vào thứ Năm tới."
+ },
+ {
+  "w": "broadly",
+  "p": "adv",
+  "i": "/ˈbrɔːdli/",
+  "m": "nhìn chung, đại thể",
+  "e": "Broadly speaking, the public supports the new policy.",
+  "t": "Nói chung, công chúng ủng hộ chính sách mới."
+ },
+ {
+  "w": "chiefly",
+  "p": "adv",
+  "i": "/ˈtʃiːfli/",
+  "m": "chủ yếu",
+  "e": "The museum is visited chiefly by tourists and students.",
+  "t": "Bảo tàng chủ yếu được khách du lịch và sinh viên ghé thăm."
+ },
+ {
+  "w": "exclusively",
+  "p": "adv",
+  "i": "/ɪkˈskluːsɪvli/",
+  "m": "chỉ dành riêng, độc quyền",
+  "e": "The beach is reserved exclusively for hotel guests.",
+  "t": "Bãi biển chỉ dành riêng cho khách của khách sạn."
+ },
+ {
+  "w": "wholly",
+  "p": "adv",
+  "i": "/ˈhoʊlli/",
+  "m": "hoàn toàn",
+  "e": "The company is wholly owned by a single family.",
+  "t": "Công ty hoàn toàn thuộc sở hữu của một gia đình duy nhất."
+ },
+ {
+  "w": "fundamentally",
+  "p": "adv",
+  "i": "/ˌfʌndəˈmɛntəli/",
+  "m": "về cơ bản, tận gốc rễ",
+  "e": "The internet has fundamentally changed the way we communicate.",
+  "t": "Internet đã thay đổi tận gốc cách chúng ta giao tiếp."
+ },
+ {
+  "w": "simultaneously",
+  "p": "adv",
+  "i": "/ˌsaɪməlˈteɪniəsli/",
+  "m": "đồng thời, cùng lúc",
+  "e": "The two events took place simultaneously in different cities.",
+  "t": "Hai sự kiện diễn ra đồng thời ở các thành phố khác nhau."
+ },
+ {
+  "w": "formerly",
+  "p": "adv",
+  "i": "/ˈfɔːrmɚli/",
+  "m": "trước đây",
+  "e": "The hotel was formerly a royal palace.",
+  "t": "Khách sạn này trước đây là một cung điện hoàng gia."
+ },
+ {
+  "w": "incidentally",
+  "p": "adv",
+  "i": "/ˌɪnsɪˈdɛntəli/",
+  "m": "nhân tiện, tiện thể",
+  "e": "Incidentally, have you heard the news about the merger?",
+  "t": "Nhân tiện, bạn đã nghe tin về vụ sáp nhập chưa?"
+ },
+ {
+  "w": "paradoxically",
+  "p": "adv",
+  "i": "/ˌpærəˈdɑːksɪkli/",
+  "m": "nghịch lý thay",
+  "e": "Paradoxically, the more choices people have, the less satisfied they feel.",
+  "t": "Nghịch lý thay, càng có nhiều lựa chọn, con người càng cảm thấy kém hài lòng."
+ },
+ {
+  "w": "contend",
+  "p": "v",
+  "i": "/kənˈtɛnd/",
+  "m": "cho rằng, khẳng định (khi tranh luận)",
+  "e": "Some economists contend that the tax will hurt small businesses.",
+  "t": "Một số nhà kinh tế cho rằng loại thuế này sẽ gây hại cho doanh nghiệp nhỏ."
+ },
+ {
+  "w": "assert",
+  "p": "v",
+  "i": "/əˈsɝːt/",
+  "m": "khẳng định, quả quyết",
+  "e": "The minister asserted that the figures were completely accurate.",
+  "t": "Bộ trưởng khẳng định rằng các số liệu hoàn toàn chính xác."
+ },
+ {
+  "w": "reiterate",
+  "p": "v",
+  "i": "/riˈɪtəreɪt/",
+  "m": "nhắc lại, nhấn mạnh lại",
+  "e": "Let me reiterate that safety is our top priority.",
+  "t": "Tôi xin nhắc lại rằng an toàn là ưu tiên hàng đầu của chúng ta."
+ },
+ {
+  "w": "attribute",
+  "p": "v",
+  "i": "/əˈtrɪbjuːt/",
+  "m": "quy cho, cho là do",
+  "e": "Doctors attribute the rise in allergies partly to cleaner homes.",
+  "t": "Các bác sĩ cho rằng sự gia tăng dị ứng một phần là do nhà cửa sạch sẽ hơn."
+ },
+ {
+  "w": "coincide",
+  "p": "v",
+  "i": "/ˌkoʊɪnˈsaɪd/",
+  "m": "trùng với, trùng khớp (về thời gian)",
+  "e": "The festival coincides with the start of the school holidays.",
+  "t": "Lễ hội trùng với thời điểm bắt đầu kỳ nghỉ học."
+ },
+ {
+  "w": "comprise",
+  "p": "v",
+  "i": "/kəmˈpraɪz/",
+  "m": "bao gồm, gồm có",
+  "e": "The committee comprises ten members from different departments.",
+  "t": "Ủy ban gồm mười thành viên đến từ các phòng ban khác nhau."
+ },
+ {
+  "w": "formulate",
+  "p": "v",
+  "i": "/ˈfɔːrmjəleɪt/",
+  "m": "xây dựng, đưa ra (kế hoạch, lý thuyết)",
+  "e": "The government must formulate a clear plan for the crisis.",
+  "t": "Chính phủ phải xây dựng một kế hoạch rõ ràng để đối phó khủng hoảng."
+ },
+ {
+  "w": "necessitate",
+  "p": "v",
+  "i": "/nəˈsɛsɪteɪt/",
+  "m": "đòi hỏi, khiến trở nên cần thiết",
+  "e": "The growing population will necessitate the building of new schools.",
+  "t": "Dân số tăng sẽ đòi hỏi phải xây thêm trường học mới."
+ },
+ {
+  "w": "perceive",
+  "p": "v",
+  "i": "/pɚˈsiːv/",
+  "m": "nhận thức, coi là",
+  "e": "Many people perceive the city as dangerous, despite falling crime.",
+  "t": "Nhiều người coi thành phố là nguy hiểm, bất chấp tội phạm đang giảm."
+ },
+ {
+  "w": "precede",
+  "p": "v",
+  "i": "/prɪˈsiːd/",
+  "m": "đi trước, diễn ra trước",
+  "e": "A short speech will precede the opening ceremony.",
+  "t": "Một bài phát biểu ngắn sẽ diễn ra trước lễ khai mạc."
+ },
+ {
+  "w": "presume",
+  "p": "v",
+  "i": "/prɪˈzuːm/",
+  "m": "cho là, đoán chắc",
+  "e": "I presume you have already read the report.",
+  "t": "Tôi cho là anh đã đọc bản báo cáo rồi."
+ },
+ {
+  "w": "underscore",
+  "p": "v",
+  "i": "/ˌʌndɚˈskɔːr/",
+  "m": "nhấn mạnh, làm nổi bật",
+  "e": "The accident underscores the need for stricter safety rules.",
+  "t": "Vụ tai nạn càng nhấn mạnh sự cần thiết của các quy định an toàn chặt chẽ hơn."
+ },
+ {
+  "w": "derive",
+  "p": "v",
+  "i": "/dɪˈraɪv/",
+  "m": "bắt nguồn từ; thu được từ",
+  "e": "Many English words derive from Latin.",
+  "t": "Nhiều từ tiếng Anh bắt nguồn từ tiếng Latinh."
+ },
+ {
+  "w": "exemplify",
+  "p": "v",
+  "i": "/ɪɡˈzɛmplɪfaɪ/",
+  "m": "là ví dụ điển hình cho",
+  "e": "Few careers exemplify the value of hard work better than hers.",
+  "t": "Ít sự nghiệp nào minh họa giá trị của sự chăm chỉ rõ hơn sự nghiệp của cô ấy."
+ },
+ {
+  "w": "concur",
+  "p": "v",
+  "i": "/kənˈkɝː/",
+  "m": "đồng tình, nhất trí",
+  "e": "Most experts concur that the risks have been exaggerated.",
+  "t": "Hầu hết các chuyên gia đồng tình rằng rủi ro đã bị phóng đại."
+ },
+ {
+  "w": "envision",
+  "p": "v",
+  "i": "/ɪnˈvɪʒən/",
+  "m": "hình dung, mường tượng",
+  "e": "The architect envisions a city full of parks and bicycle lanes.",
+  "t": "Kiến trúc sư hình dung một thành phố đầy công viên và làn xe đạp."
+ },
+ {
+  "w": "ambiguous",
+  "p": "adj",
+  "i": "/æmˈbɪɡjuəs/",
+  "m": "mơ hồ, nước đôi",
+  "e": "The wording of the contract is deliberately ambiguous.",
+  "t": "Cách diễn đạt trong hợp đồng cố tình mơ hồ."
+ },
+ {
+  "w": "distinct",
+  "p": "adj",
+  "i": "/dɪˈstɪŋkt/",
+  "m": "riêng biệt, rõ rệt",
+  "e": "The region has three distinct seasons every year.",
+  "t": "Vùng này có ba mùa rõ rệt mỗi năm."
+ },
+ {
+  "w": "evident",
+  "p": "adj",
+  "i": "/ˈɛvɪdənt/",
+  "m": "rõ ràng, hiển nhiên",
+  "e": "It soon became evident that the plan would not work.",
+  "t": "Chẳng bao lâu đã thấy rõ là kế hoạch sẽ không hiệu quả."
+ },
+ {
+  "w": "indicative",
+  "p": "adj",
+  "i": "/ɪnˈdɪkətɪv/",
+  "m": "là dấu hiệu của, cho thấy",
+  "e": "Rising prices are indicative of a strong demand for housing.",
+  "t": "Giá tăng là dấu hiệu cho thấy nhu cầu nhà ở rất lớn."
+ },
+ {
+  "w": "integral",
+  "p": "adj",
+  "i": "/ˈɪntəɡrəl/",
+  "m": "không thể thiếu, gắn liền",
+  "e": "Music is an integral part of the school curriculum.",
+  "t": "Âm nhạc là một phần không thể thiếu của chương trình học."
+ },
+ {
+  "w": "pragmatic",
+  "p": "adj",
+  "i": "/præɡˈmætɪk/",
+  "m": "thực tế, thực dụng",
+  "e": "We need a pragmatic solution rather than a perfect one.",
+  "t": "Chúng ta cần một giải pháp thực tế thay vì một giải pháp hoàn hảo."
+ },
+ {
+  "w": "prevalent",
+  "p": "adj",
+  "i": "/ˈprɛvələnt/",
+  "m": "phổ biến, thịnh hành",
+  "e": "These attitudes are still prevalent among older voters.",
+  "t": "Những quan điểm này vẫn còn phổ biến trong số cử tri lớn tuổi."
+ },
+ {
+  "w": "problematic",
+  "p": "adj",
+  "i": "/ˌprɑːbləˈmætɪk/",
+  "m": "có vấn đề, gây khó khăn",
+  "e": "Relying on a single supplier could prove problematic.",
+  "t": "Phụ thuộc vào một nhà cung cấp duy nhất có thể gây ra rắc rối."
+ },
+ {
+  "w": "trivial",
+  "p": "adj",
+  "i": "/ˈtrɪviəl/",
+  "m": "tầm thường, vặt vãnh",
+  "e": "They argued for hours about something completely trivial.",
+  "t": "Họ cãi nhau hàng giờ về một chuyện hoàn toàn vặt vãnh."
+ },
+ {
+  "w": "intricate",
+  "p": "adj",
+  "i": "/ˈɪntrɪkət/",
+  "m": "phức tạp, tinh xảo",
+  "e": "The carpet has an intricate pattern of flowers and birds.",
+  "t": "Tấm thảm có hoa văn tinh xảo hình hoa và chim."
+ },
+ {
+  "w": "criterion",
+  "p": "n",
+  "i": "/kraɪˈtɪriən/",
+  "m": "tiêu chí",
+  "e": "Price is not the only criterion for choosing a school.",
+  "t": "Giá cả không phải là tiêu chí duy nhất để chọn trường."
+ },
+ {
+  "w": "deviation",
+  "p": "n",
+  "i": "/ˌdiːviˈeɪʃən/",
+  "m": "sự chệch hướng, sai lệch",
+  "e": "Any deviation from the plan must be approved by the manager.",
+  "t": "Mọi sự chệch khỏi kế hoạch đều phải được quản lý phê duyệt."
+ },
+ {
+  "w": "discourse",
+  "p": "n",
+  "i": "/ˈdɪskɔːrs/",
+  "m": "diễn ngôn, các cuộc thảo luận công khai",
+  "e": "Social media has changed the tone of political discourse.",
+  "t": "Mạng xã hội đã thay đổi giọng điệu của các cuộc thảo luận chính trị."
+ },
+ {
+  "w": "premise",
+  "p": "n",
+  "i": "/ˈprɛmɪs/",
+  "m": "tiền đề",
+  "e": "The whole argument rests on a false premise.",
+  "t": "Toàn bộ lập luận dựa trên một tiền đề sai."
+ },
+ {
+  "w": "proposition",
+  "p": "n",
+  "i": "/ˌprɑːpəˈzɪʃən/",
+  "m": "mệnh đề, luận điểm",
+  "e": "The proposition that wealth brings happiness is difficult to prove.",
+  "t": "Luận điểm cho rằng sự giàu có mang lại hạnh phúc rất khó chứng minh."
+ },
+ {
+  "w": "constraint",
+  "p": "n",
+  "i": "/kənˈstreɪnt/",
+  "m": "sự hạn chế, ràng buộc",
+  "e": "Budget constraints forced the school to cancel the trip.",
+  "t": "Những hạn chế về ngân sách buộc nhà trường phải hủy chuyến đi."
+ },
+ {
+  "w": "facet",
+  "p": "n",
+  "i": "/ˈfæsɪt/",
+  "m": "khía cạnh, mặt",
+  "e": "The book explores every facet of her complicated life.",
+  "t": "Cuốn sách khám phá mọi khía cạnh trong cuộc đời phức tạp của bà."
+ },
+ {
+  "w": "counterargument",
+  "p": "n",
+  "i": "/ˈkaʊntɚˌɑːrɡjəmənt/",
+  "m": "lập luận phản bác",
+  "e": "A strong essay should address the main counterargument.",
+  "t": "Một bài luận tốt nên đề cập đến lập luận phản bác chính."
+ },
+ {
+  "w": "in effect",
+  "p": "phr",
+  "i": "/ɪn ɪˈfɛkt/",
+  "m": "trên thực tế, thực chất",
+  "e": "The new fee is, in effect, a tax on students.",
+  "t": "Khoản phí mới thực chất là một loại thuế đánh vào sinh viên."
+ },
+ {
+  "w": "in essence",
+  "p": "phr",
+  "i": "/ɪn ˈɛsəns/",
+  "m": "về bản chất",
+  "e": "In essence, the two proposals are almost the same.",
+  "t": "Về bản chất, hai đề xuất gần như giống nhau."
+ },
+ {
+  "w": "as such",
+  "p": "phr",
+  "i": "/æz ˈsʌtʃ/",
+  "m": "với tư cách đó, vì thế",
+  "e": "She is the team leader and, as such, must approve every decision.",
+  "t": "Cô ấy là trưởng nhóm và vì thế phải phê duyệt mọi quyết định."
+ },
+ {
+  "w": "all the same",
+  "p": "phr",
+  "i": "/ˌɔːl ðə ˈseɪm/",
+  "m": "dù sao đi nữa, tuy vậy",
+  "e": "The risk is small, but all the same we should be careful.",
+  "t": "Rủi ro không lớn, nhưng dù sao chúng ta cũng nên cẩn thận."
+ },
+ {
+  "w": "at any rate",
+  "p": "phr",
+  "i": "/æt ˈɛni ˌreɪt/",
+  "m": "dù sao đi nữa, ít nhất thì",
+  "e": "The meeting went well, or at any rate nobody complained.",
+  "t": "Cuộc họp diễn ra tốt đẹp, hoặc ít nhất thì không ai phàn nàn."
+ },
+ {
+  "w": "in principle",
+  "p": "phr",
+  "i": "/ɪn ˈprɪnsəpəl/",
+  "m": "về nguyên tắc",
+  "e": "In principle, I agree, but the details still worry me.",
+  "t": "Về nguyên tắc tôi đồng ý, nhưng các chi tiết vẫn khiến tôi lo lắng."
+ },
+ {
+  "w": "on balance",
+  "p": "phr",
+  "i": "/ɑːn ˈbæləns/",
+  "m": "cân nhắc mọi mặt thì",
+  "e": "On balance, the advantages of the scheme outweigh its costs.",
+  "t": "Cân nhắc mọi mặt thì lợi ích của chương trình lớn hơn chi phí."
+ },
+ {
+  "w": "as opposed to",
+  "p": "phr",
+  "i": "/æz əˈpoʊzd tuː/",
+  "m": "trái với, chứ không phải",
+  "e": "We want real change, as opposed to empty promises.",
+  "t": "Chúng tôi muốn sự thay đổi thực sự, chứ không phải những lời hứa suông."
+ },
+ {
+  "w": "in turn",
+  "p": "phr",
+  "i": "/ɪn ˈtɝːn/",
+  "m": "đến lượt nó, rồi từ đó",
+  "e": "Higher wages raise costs, which in turn push up prices.",
+  "t": "Lương cao hơn làm tăng chi phí, và đến lượt nó lại đẩy giá lên."
+ },
+ {
+  "w": "given that",
+  "p": "phr",
+  "i": "/ˈɡɪvən ðæt/",
+  "m": "xét rằng, vì rằng",
+  "e": "Given that it was his first attempt, he did remarkably well.",
+  "t": "Xét rằng đây là lần thử đầu tiên, anh ấy đã làm rất tốt."
+ },
+ {
+  "w": "owing to",
+  "p": "phr",
+  "i": "/ˈoʊɪŋ tuː/",
+  "m": "do, bởi vì",
+  "e": "The match was postponed owing to heavy rain.",
+  "t": "Trận đấu bị hoãn do mưa lớn."
+ },
+ {
+  "w": "that said",
+  "p": "phr",
+  "i": "/ˈðæt ˌsɛd/",
+  "m": "dù nói vậy, tuy thế",
+  "e": "That said, there is still much work to be done.",
+  "t": "Dù vậy, vẫn còn rất nhiều việc phải làm."
+ },
+ {
+  "w": "let alone",
+  "p": "phr",
+  "i": "/ˌlɛt əˈloʊn/",
+  "m": "huống chi, nói gì đến",
+  "e": "He can barely walk, let alone run a marathon.",
+  "t": "Anh ấy còn khó đi lại, nói gì đến chạy marathon."
  }
 ]

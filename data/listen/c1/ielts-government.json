@@ -311,5 +311,68 @@
     "m": "cân bằng, khách quan"
    }
   ]
+ },
+ {
+  "title": "Debate: Should Lotteries Pay for Public Services?",
+  "vi": "Tranh luận: Có nên dùng xổ số để chi cho dịch vụ công?",
+  "type": "debate",
+  "sp": [
+   {
+    "n": "Chair",
+    "g": "m"
+   },
+   {
+    "n": "Minh",
+    "g": "m"
+   },
+   {
+    "n": "Aisha",
+    "g": "f"
+   }
+  ],
+  "text": "A: Today's question is whether a national lottery should pay for public services. Minh, you're in favour. B: I am. A lottery raises enormous sums without any new tax. Nobody is forced to play, so it's hardly an [imposition] on citizens. The money can [subsidize] sports clubs and heritage sites that would never win a share of the regular budget. C: But look at who actually buys the tickets. Spending on lotteries is highest in the poorest neighbourhoods, so in effect it's a voluntary tax on people who can least afford it. B: Adults are entitled to spend their money as they choose. Banning lotteries would be [heavy-handed]. C: I'm not proposing a [prohibition]. My concern is the [allocation] of the money. Grants tend to go to wealthier areas, because they have volunteers who know how to write applications. B: Then fix the application process. That's an administrative problem, not a reason to [scrap] the whole system. C: It's more than that. Once services depend on ticket sales, governments feel free to cut [state-funded] provision. A: So, Aisha, should lottery money replace taxes or simply top them up? C: Top them up, and only under strict legal [oversight].",
+  "tr": "A: Câu hỏi hôm nay là liệu xổ số quốc gia có nên chi trả cho các dịch vụ công hay không. Minh, anh ủng hộ. B: Đúng vậy. Xổ số huy động được những khoản tiền khổng lồ mà không cần đặt ra loại thuế mới nào. Không ai bị ép phải chơi, nên khó có thể coi đó là một gánh nặng áp đặt lên người dân. Số tiền này có thể trợ cấp cho các câu lạc bộ thể thao và di tích lịch sử, những nơi chẳng bao giờ giành được một phần ngân sách thông thường. C: Nhưng hãy nhìn xem ai thực sự mua vé. Chi tiêu cho xổ số cao nhất ở những khu dân cư nghèo nhất, nên thực chất đó là một thứ thuế tự nguyện đánh vào những người ít có khả năng chi trả nhất. B: Người trưởng thành có quyền tiêu tiền theo ý mình. Cấm xổ số thì quá nặng tay. C: Tôi không đề xuất lệnh cấm. Mối lo của tôi là việc phân bổ số tiền đó. Các khoản tài trợ thường chảy về những khu giàu có hơn, vì ở đó có những tình nguyện viên biết cách viết hồ sơ xin tài trợ. B: Vậy thì hãy sửa quy trình xét hồ sơ. Đó là vấn đề hành chính, chứ không phải lý do để bãi bỏ cả hệ thống. C: Không chỉ có vậy. Một khi các dịch vụ phụ thuộc vào doanh thu bán vé, chính phủ sẽ thoải mái cắt giảm phần cung cấp do nhà nước tài trợ. A: Vậy Aisha, tiền xổ số nên thay thế thuế hay chỉ bổ sung thêm? C: Chỉ bổ sung thêm, và phải dưới sự giám sát pháp lý chặt chẽ.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˌɪmpəˈzɪʃən/",
+    "m": "sự áp đặt, gánh nặng"
+   },
+   {
+    "p": "v",
+    "i": "/ˈsʌbsəˌdaɪz/",
+    "m": "trợ cấp"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌhevi ˈhændɪd/",
+    "m": "nặng tay, hà khắc"
+   },
+   {
+    "p": "n",
+    "i": "/ˌproʊəˈbɪʃən/",
+    "m": "lệnh cấm"
+   },
+   {
+    "p": "n",
+    "i": "/ˌæləˈkeɪʃən/",
+    "m": "sự phân bổ"
+   },
+   {
+    "p": "v",
+    "i": "/skræp/",
+    "m": "bãi bỏ"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌsteɪt ˈfʌndɪd/",
+    "m": "do nhà nước tài trợ"
+   },
+   {
+    "p": "n",
+    "i": "/ˈoʊvɚsaɪt/",
+    "m": "sự giám sát"
+   }
+  ]
  }
 ]

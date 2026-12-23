@@ -414,5 +414,237 @@
   "m": "kích hoạt bằng giọng nói",
   "e": "Voice-activated assistants can set timers and answer simple questions.",
   "t": "Các trợ lý kích hoạt bằng giọng nói có thể hẹn giờ và trả lời câu hỏi đơn giản."
+ },
+ {
+  "w": "lip-sync",
+  "p": "n",
+  "i": "/ˈlɪp ˌsɪŋk/",
+  "m": "khớp khẩu hình (đồng bộ môi)",
+  "e": "The lip-sync in the dubbed video looked natural.",
+  "t": "Phần khớp khẩu hình trong video lồng tiếng trông rất tự nhiên."
+ },
+ {
+  "w": "auto-translate",
+  "p": "v",
+  "i": "/ˌɔtoʊ trænzˈleɪt/",
+  "m": "tự động dịch",
+  "e": "The app can auto-translate comments into your own language.",
+  "t": "Ứng dụng có thể tự động dịch bình luận sang ngôn ngữ của bạn."
+ },
+ {
+  "w": "verbose",
+  "p": "adj",
+  "i": "/vɚˈboʊs/",
+  "m": "dài dòng, nhiều lời",
+  "e": "Ask for a short answer if the replies are too verbose.",
+  "t": "Hãy yêu cầu câu trả lời ngắn nếu các phản hồi quá dài dòng."
+ },
+ {
+  "w": "made-up",
+  "p": "adj",
+  "i": "/ˈmeɪd ˌʌp/",
+  "m": "bịa ra, không có thật",
+  "e": "The chatbot cited a made-up article that never existed.",
+  "t": "Chatbot đã trích dẫn một bài báo bịa ra, vốn chưa từng tồn tại."
+ },
+ {
+  "w": "gibberish",
+  "p": "n",
+  "i": "/ˈdʒɪbərɪʃ/",
+  "m": "câu chữ vô nghĩa, lộn xộn",
+  "e": "With a broken setting, the model produced pure gibberish.",
+  "t": "Khi cài đặt bị lỗi, mô hình chỉ tạo ra toàn những câu vô nghĩa."
+ },
+ {
+  "w": "text-based",
+  "p": "adj",
+  "i": "/ˈtɛkst ˌbeɪst/",
+  "m": "dựa trên văn bản",
+  "e": "Most chatbots are still mainly text-based.",
+  "t": "Hầu hết chatbot hiện vẫn chủ yếu dựa trên văn bản."
+ },
+ {
+  "w": "note-taker",
+  "p": "n",
+  "i": "/ˈnoʊt ˌteɪkɚ/",
+  "m": "công cụ ghi chú (cuộc họp)",
+  "e": "An automatic note-taker wrote down everything said in the meeting.",
+  "t": "Một công cụ ghi chú tự động đã ghi lại mọi điều được nói trong cuộc họp."
+ },
+ {
+  "w": "redraft",
+  "p": "v",
+  "i": "/riˈdræft/",
+  "m": "soạn lại (bản nháp)",
+  "e": "I asked the assistant to redraft the letter more politely.",
+  "t": "Tôi nhờ trợ lý soạn lại bức thư cho lịch sự hơn."
+ },
+ {
+  "w": "co-writer",
+  "p": "n",
+  "i": "/ˈkoʊˌraɪtɚ/",
+  "m": "người cùng viết, đồng tác giả",
+  "e": "She uses the chatbot as a co-writer for her short stories.",
+  "t": "Cô ấy dùng chatbot như một người cùng viết cho các truyện ngắn của mình."
+ },
+ {
+  "w": "re-prompt",
+  "p": "v",
+  "i": "/riˈprɑmpt/",
+  "m": "gửi lại câu lệnh (cho mô hình)",
+  "e": "If the answer is wrong, re-prompt the model with more detail.",
+  "t": "Nếu câu trả lời sai, hãy gửi lại câu lệnh cho mô hình kèm nhiều chi tiết hơn."
+ },
+ {
+  "w": "error-free",
+  "p": "adj",
+  "i": "/ˈɛrɚ ˌfri/",
+  "m": "không có lỗi",
+  "e": "No chatbot is completely error-free, so check important facts.",
+  "t": "Không chatbot nào hoàn toàn không có lỗi, vì vậy hãy kiểm tra các dữ kiện quan trọng."
+ },
+ {
+  "w": "convincing",
+  "p": "adj",
+  "i": "/kənˈvɪnsɪŋ/",
+  "m": "thuyết phục, giống như thật",
+  "e": "The fake voice was convincing enough to fool his family.",
+  "t": "Giọng nói giả thuyết phục đến mức lừa được cả gia đình anh ấy."
+ },
+ {
+  "w": "overconfident",
+  "p": "adj",
+  "i": "/ˌoʊvɚˈkɑnfɪdənt/",
+  "m": "quá tự tin",
+  "e": "The model sounds overconfident even when its answer is wrong.",
+  "t": "Mô hình nghe có vẻ quá tự tin ngay cả khi câu trả lời sai."
+ },
+ {
+  "w": "machine-translated",
+  "p": "adj",
+  "i": "/məˈʃin trænzˌleɪtɪd/",
+  "m": "được dịch bằng máy",
+  "e": "The machine-translated menu had some very funny mistakes.",
+  "t": "Thực đơn được dịch bằng máy có vài lỗi rất buồn cười."
+ },
+ {
+  "w": "voice mode",
+  "p": "n",
+  "i": "/ˈvɔɪs ˌmoʊd/",
+  "m": "chế độ giọng nói",
+  "e": "In voice mode, you can talk to the assistant while cooking.",
+  "t": "Ở chế độ giọng nói, bạn có thể trò chuyện với trợ lý trong khi nấu ăn."
+ },
+ {
+  "w": "background removal",
+  "p": "n",
+  "i": "/ˈbækˌɡraʊnd rɪˌmuvəl/",
+  "m": "xóa phông nền (ảnh)",
+  "e": "Background removal takes one click in the new photo app.",
+  "t": "Việc xóa phông nền chỉ mất một cú nhấp trong ứng dụng ảnh mới."
+ },
+ {
+  "w": "style transfer",
+  "p": "n",
+  "i": "/ˈstaɪl ˌtrænsfɚ/",
+  "m": "chuyển đổi phong cách (ảnh)",
+  "e": "Style transfer turned my holiday photo into a watercolor painting.",
+  "t": "Chuyển đổi phong cách đã biến ảnh kỳ nghỉ của tôi thành một bức tranh màu nước."
+ },
+ {
+  "w": "digital human",
+  "p": "n",
+  "i": "/ˈdɪdʒɪtəl ˈhjumən/",
+  "m": "người ảo kỹ thuật số",
+  "e": "A digital human now reads the evening news on that channel.",
+  "t": "Một người ảo kỹ thuật số giờ đọc bản tin buổi tối trên kênh đó."
+ },
+ {
+  "w": "music generator",
+  "p": "n",
+  "i": "/ˈmjuzɪk ˌdʒɛnəˌreɪtɚ/",
+  "m": "công cụ tạo nhạc",
+  "e": "The music generator wrote a calm tune for my video.",
+  "t": "Công cụ tạo nhạc đã sáng tác một giai điệu êm dịu cho video của tôi."
+ },
+ {
+  "w": "live captions",
+  "p": "n",
+  "i": "/ˈlaɪv ˈkæpʃənz/",
+  "m": "phụ đề trực tiếp",
+  "e": "Live captions help deaf viewers follow the online lecture.",
+  "t": "Phụ đề trực tiếp giúp người khiếm thính theo dõi bài giảng trực tuyến."
+ },
+ {
+  "w": "knowledge base",
+  "p": "n",
+  "i": "/ˈnɑlɪdʒ ˌbeɪs/",
+  "m": "cơ sở tri thức",
+  "e": "The support bot answers questions using the company knowledge base.",
+  "t": "Bot hỗ trợ trả lời câu hỏi bằng cơ sở tri thức của công ty."
+ },
+ {
+  "w": "usage limit",
+  "p": "n",
+  "i": "/ˈjusɪdʒ ˌlɪmɪt/",
+  "m": "giới hạn sử dụng",
+  "e": "Free users reach the daily usage limit quite quickly.",
+  "t": "Người dùng miễn phí chạm giới hạn sử dụng hằng ngày khá nhanh."
+ },
+ {
+  "w": "free tier",
+  "p": "n",
+  "i": "/ˈfri ˈtɪr/",
+  "m": "gói miễn phí",
+  "e": "The free tier lets you send a few dozen messages a day.",
+  "t": "Gói miễn phí cho phép bạn gửi vài chục tin nhắn mỗi ngày."
+ },
+ {
+  "w": "custom instructions",
+  "p": "n",
+  "i": "/ˈkʌstəm ɪnˈstrʌkʃənz/",
+  "m": "hướng dẫn tùy chỉnh (cho trợ lý)",
+  "e": "With custom instructions, the assistant always replies in Vietnamese.",
+  "t": "Nhờ hướng dẫn tùy chỉnh, trợ lý luôn trả lời bằng tiếng Việt."
+ },
+ {
+  "w": "writing style",
+  "p": "n",
+  "i": "/ˈraɪtɪŋ ˌstaɪl/",
+  "m": "văn phong",
+  "e": "You can ask the model to copy your writing style.",
+  "t": "Bạn có thể yêu cầu mô hình bắt chước văn phong của bạn."
+ },
+ {
+  "w": "first draft",
+  "p": "n",
+  "i": "/ˈfɝst ˈdræft/",
+  "m": "bản nháp đầu tiên",
+  "e": "Let the tool write a first draft, then improve it yourself.",
+  "t": "Hãy để công cụ viết bản nháp đầu tiên, rồi tự bạn chỉnh sửa cho hay hơn."
+ },
+ {
+  "w": "language tutor",
+  "p": "n",
+  "i": "/ˈlæŋɡwɪdʒ ˌtutɚ/",
+  "m": "gia sư ngôn ngữ",
+  "e": "The language tutor corrects my grammar while we chat.",
+  "t": "Gia sư ngôn ngữ sửa ngữ pháp cho tôi trong lúc chúng tôi trò chuyện."
+ },
+ {
+  "w": "user prompt",
+  "p": "n",
+  "i": "/ˈjuzɚ ˌprɑmpt/",
+  "m": "câu lệnh của người dùng",
+  "e": "The user prompt asked for a short poem about rain.",
+  "t": "Câu lệnh của người dùng yêu cầu một bài thơ ngắn về mưa."
+ },
+ {
+  "w": "meeting summary",
+  "p": "n",
+  "i": "/ˈmitɪŋ ˌsʌməri/",
+  "m": "bản tóm tắt cuộc họp",
+  "e": "The assistant sends a meeting summary to everyone afterwards.",
+  "t": "Trợ lý gửi bản tóm tắt cuộc họp cho mọi người sau đó."
  }
 ]

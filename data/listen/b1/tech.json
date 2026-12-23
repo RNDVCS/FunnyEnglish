@@ -390,5 +390,54 @@
     "m": "bộ nhớ lưu trữ"
    }
   ]
+ },
+ {
+  "title": "No Internet the Night Before the Exam",
+  "vi": "Mất mạng vào đêm trước kỳ thi",
+  "type": "phone",
+  "sp": [
+   {
+    "n": "Helpline",
+    "g": "m"
+   },
+   {
+    "n": "Vy",
+    "g": "f"
+   }
+  ],
+  "text": "A: Speed Net helpline, Kevin speaking. How can I help? B: Hi. My home internet stopped working an hour ago, and I've got an [online] exam tomorrow. A: Don't worry, we'll fix it. Can you see the router, the white box with the lights? B: Yes. The green light is [flashing], and the red one is on. A: Okay. Please check that the [cable] at the back is [connected] properly. B: Oh, it's a bit loose. I've pushed it back in. A: Good. Now turn the router off at the [switch], wait thirty seconds and turn it on again. B: It's starting up. A: While we wait, has anyone cleaned near the router today? B: Actually, yes. My brother was vacuuming there this afternoon. Oh look, the red light has gone off! A: Great. Try opening a web page. B: It's working! Thanks so much. A: You're welcome. Next time, you can also use your phone data as a [backup]. Good luck tomorrow!",
+  "tr": "A: Đường dây hỗ trợ Speed Net, Kevin xin nghe. Tôi có thể giúp gì cho chị? B: Chào anh. Mạng internet nhà em mất từ một tiếng trước, mà mai em có bài thi trực tuyến. A: Đừng lo, chúng ta sẽ sửa được. Chị có nhìn thấy cục phát wifi, cái hộp màu trắng có mấy đèn không? B: Có ạ. Đèn xanh đang nhấp nháy, còn đèn đỏ thì sáng. A: Được rồi. Chị kiểm tra giúp tôi xem dây cáp ở phía sau đã được cắm chắc chưa. B: Ồ, nó hơi lỏng. Em cắm lại vào rồi. A: Tốt. Giờ chị tắt cục phát bằng công tắc, chờ ba mươi giây rồi bật lại. B: Nó đang khởi động rồi. A: Trong lúc chờ, hôm nay có ai lau dọn gần cục phát không? B: Thật ra là có ạ. Chiều nay em trai em hút bụi ở đó. Ôi nhìn này, đèn đỏ tắt rồi! A: Tuyệt. Chị thử mở một trang web xem. B: Được rồi ạ! Cảm ơn anh nhiều lắm. A: Không có gì. Lần sau, chị cũng có thể dùng dữ liệu di động trên điện thoại để dự phòng. Chúc chị thi tốt ngày mai!",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˈɔnˌlaɪn/",
+    "m": "trực tuyến"
+   },
+   {
+    "p": "v",
+    "i": "/ˈflæʃɪŋ/",
+    "m": "nhấp nháy"
+   },
+   {
+    "p": "n",
+    "i": "/ˈkeɪbəl/",
+    "m": "dây cáp"
+   },
+   {
+    "p": "v",
+    "i": "/kəˈnɛktɪd/",
+    "m": "được kết nối, cắm vào"
+   },
+   {
+    "p": "n",
+    "i": "/swɪtʃ/",
+    "m": "công tắc"
+   },
+   {
+    "p": "n",
+    "i": "/ˈbækˌʌp/",
+    "m": "phương án dự phòng"
+   }
+  ]
  }
 ]

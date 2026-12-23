@@ -398,5 +398,413 @@
   "m": "kết quả sức khỏe",
   "e": "Poverty is closely linked to poor health outcomes.",
   "t": "Nghèo đói có liên hệ chặt chẽ với kết quả sức khỏe kém."
+ },
+ {
+  "w": "life-limiting",
+  "p": "adj",
+  "i": "/ˌlaɪf ˈlɪmɪtɪŋ/",
+  "m": "rút ngắn sự sống (bệnh)",
+  "e": "Children with life-limiting conditions need specialist support at home.",
+  "t": "Trẻ mắc các bệnh rút ngắn sự sống cần được hỗ trợ chuyên môn tại nhà."
+ },
+ {
+  "w": "predispose",
+  "p": "v",
+  "i": "/ˌpriːdɪˈspoʊz/",
+  "m": "khiến dễ mắc (bệnh)",
+  "e": "A diet high in salt may predispose people to strokes.",
+  "t": "Chế độ ăn nhiều muối có thể khiến con người dễ bị đột quỵ."
+ },
+ {
+  "w": "nourishment",
+  "p": "n",
+  "i": "/ˈnɝːɪʃmənt/",
+  "m": "sự nuôi dưỡng, dưỡng chất",
+  "e": "Many children in poor regions lack adequate nourishment.",
+  "t": "Nhiều trẻ em ở các vùng nghèo thiếu dưỡng chất đầy đủ."
+ },
+ {
+  "w": "readmission",
+  "p": "n",
+  "i": "/ˌriːədˈmɪʃən/",
+  "m": "việc tái nhập viện",
+  "e": "Better follow-up care can reduce hospital readmission rates.",
+  "t": "Chăm sóc theo dõi tốt hơn có thể giảm tỷ lệ tái nhập viện."
+ },
+ {
+  "w": "cost-effectiveness",
+  "p": "n",
+  "i": "/ˌkɔːst ɪˈfektɪvnəs/",
+  "m": "hiệu quả chi phí",
+  "e": "Policymakers must weigh the cost-effectiveness of each new drug.",
+  "t": "Các nhà hoạch định chính sách phải cân nhắc hiệu quả chi phí của từng loại thuốc mới."
+ },
+ {
+  "w": "antenatal",
+  "p": "adj",
+  "i": "/ˌæntiˈneɪtəl/",
+  "m": "tiền sản, trước khi sinh",
+  "e": "Free antenatal classes help first-time mothers prepare for birth.",
+  "t": "Các lớp tiền sản miễn phí giúp những người lần đầu làm mẹ chuẩn bị cho việc sinh nở."
+ },
+ {
+  "w": "postnatal",
+  "p": "adj",
+  "i": "/ˌpoʊstˈneɪtəl/",
+  "m": "sau sinh",
+  "e": "Postnatal depression affects many new mothers but often goes untreated.",
+  "t": "Trầm cảm sau sinh ảnh hưởng đến nhiều bà mẹ nhưng thường không được điều trị."
+ },
+ {
+  "w": "vaccine-preventable",
+  "p": "adj",
+  "i": "/ˈvæksiːn prɪˌventəbəl/",
+  "m": "phòng được bằng vắc-xin",
+  "e": "Vaccine-preventable diseases are returning where immunization rates have fallen.",
+  "t": "Các bệnh phòng được bằng vắc-xin đang quay lại ở những nơi tỷ lệ tiêm chủng giảm."
+ },
+ {
+  "w": "eradication",
+  "p": "n",
+  "i": "/ɪˌrædɪˈkeɪʃən/",
+  "m": "sự xóa sổ (dịch bệnh)",
+  "e": "The global eradication of smallpox remains a remarkable achievement.",
+  "t": "Việc xóa sổ bệnh đậu mùa trên toàn cầu vẫn là một thành tựu đáng kể."
+ },
+ {
+  "w": "stressor",
+  "p": "n",
+  "i": "/ˈstresɚ/",
+  "m": "tác nhân gây căng thẳng",
+  "e": "Financial worries are a major stressor for young adults.",
+  "t": "Lo lắng về tài chính là một tác nhân gây căng thẳng lớn đối với người trẻ."
+ },
+ {
+  "w": "help-seeking",
+  "p": "n",
+  "i": "/ˈhelp ˌsiːkɪŋ/",
+  "m": "việc chủ động tìm trợ giúp",
+  "e": "Stigma remains the biggest barrier to help-seeking among young men.",
+  "t": "Sự kỳ thị vẫn là rào cản lớn nhất khiến nam thanh niên ngại tìm kiếm trợ giúp."
+ },
+ {
+  "w": "musculoskeletal",
+  "p": "adj",
+  "i": "/ˌmʌskjəloʊˈskelətəl/",
+  "m": "thuộc cơ xương khớp",
+  "e": "Office workers often suffer from musculoskeletal problems such as back pain.",
+  "t": "Nhân viên văn phòng thường mắc các vấn đề cơ xương khớp như đau lưng."
+ },
+ {
+  "w": "telehealth",
+  "p": "n",
+  "i": "/ˈtelɪhelθ/",
+  "m": "y tế từ xa",
+  "e": "Telehealth allows rural patients to consult specialists without long journeys.",
+  "t": "Y tế từ xa cho phép bệnh nhân nông thôn hỏi ý kiến chuyên gia mà không phải đi xa."
+ },
+ {
+  "w": "complementary",
+  "p": "adj",
+  "i": "/ˌkɑːmpləˈmentəri/",
+  "m": "bổ trợ (liệu pháp)",
+  "e": "Some hospitals now offer complementary therapies alongside conventional treatment.",
+  "t": "Một số bệnh viện hiện cung cấp các liệu pháp bổ trợ bên cạnh điều trị thông thường."
+ },
+ {
+  "w": "clinically",
+  "p": "adv",
+  "i": "/ˈklɪnɪkli/",
+  "m": "về mặt lâm sàng",
+  "e": "Only treatments that are clinically proven should receive public funding.",
+  "t": "Chỉ những phương pháp điều trị đã được chứng minh lâm sàng mới nên nhận tài trợ công."
+ },
+ {
+  "w": "drug-resistant",
+  "p": "adj",
+  "i": "/ˌdrʌɡ rɪˈzɪstənt/",
+  "m": "kháng thuốc",
+  "e": "Drug-resistant infections could become a leading cause of death.",
+  "t": "Các bệnh nhiễm trùng kháng thuốc có thể trở thành nguyên nhân tử vong hàng đầu."
+ },
+ {
+  "w": "sobriety",
+  "p": "n",
+  "i": "/səˈbraɪəti/",
+  "m": "sự cai nghiện, tỉnh táo",
+  "e": "Support groups help former addicts maintain their sobriety.",
+  "t": "Các nhóm hỗ trợ giúp những người từng nghiện duy trì việc cai nghiện."
+ },
+ {
+  "w": "health-promoting",
+  "p": "adj",
+  "i": "/ˈhelθ prəˌmoʊtɪŋ/",
+  "m": "có lợi cho sức khỏe",
+  "e": "Schools should create health-promoting environments for their pupils.",
+  "t": "Trường học nên tạo ra môi trường có lợi cho sức khỏe của học sinh."
+ },
+ {
+  "w": "life-enhancing",
+  "p": "adj",
+  "i": "/ˈlaɪf ɪnˌhænsɪŋ/",
+  "m": "nâng cao chất lượng sống",
+  "e": "For many elderly people, regular social contact is truly life-enhancing.",
+  "t": "Với nhiều người cao tuổi, giao tiếp xã hội thường xuyên thực sự nâng cao chất lượng sống."
+ },
+ {
+  "w": "energy-dense",
+  "p": "adj",
+  "i": "/ˈenɚdʒi ˌdens/",
+  "m": "giàu năng lượng, nhiều calo",
+  "e": "Cheap energy-dense foods are often low in essential nutrients.",
+  "t": "Thực phẩm rẻ nhiều năng lượng thường ít chất dinh dưỡng thiết yếu."
+ },
+ {
+  "w": "overburden",
+  "p": "v",
+  "i": "/ˌoʊvɚˈbɝːdən/",
+  "m": "làm quá tải",
+  "e": "An ageing society may overburden an already stretched health system.",
+  "t": "Một xã hội già hóa có thể làm quá tải hệ thống y tế vốn đã căng thẳng."
+ },
+ {
+  "w": "underfund",
+  "p": "v",
+  "i": "/ˌʌndɚˈfʌnd/",
+  "m": "cấp vốn không đủ",
+  "e": "Governments that underfund mental health care often pay more later.",
+  "t": "Những chính phủ cấp vốn không đủ cho chăm sóc sức khỏe tâm thần thường phải trả giá đắt hơn về sau."
+ },
+ {
+  "w": "impair",
+  "p": "v",
+  "i": "/ɪmˈper/",
+  "m": "làm suy giảm",
+  "e": "Lack of sleep can seriously impair concentration and memory.",
+  "t": "Thiếu ngủ có thể làm suy giảm nghiêm trọng khả năng tập trung và trí nhớ."
+ },
+ {
+  "w": "chronically",
+  "p": "adv",
+  "i": "/ˈkrɑːnɪkli/",
+  "m": "một cách mãn tính",
+  "e": "Chronically ill patients account for most healthcare spending.",
+  "t": "Bệnh nhân mắc bệnh mãn tính chiếm phần lớn chi tiêu y tế."
+ },
+ {
+  "w": "morbidly",
+  "p": "adv",
+  "i": "/ˈmɔːrbɪdli/",
+  "m": "(béo phì) ở mức bệnh lý",
+  "e": "The number of morbidly obese adults has risen dramatically.",
+  "t": "Số người trưởng thành béo phì ở mức bệnh lý đã tăng đáng kể."
+ },
+ {
+  "w": "disproportionately",
+  "p": "adv",
+  "i": "/ˌdɪsprəˈpɔːrʃənətli/",
+  "m": "một cách không cân xứng",
+  "e": "Poor communities are disproportionately affected by diet-related illness.",
+  "t": "Các cộng đồng nghèo chịu ảnh hưởng nặng nề hơn hẳn bởi bệnh liên quan đến chế độ ăn."
+ },
+ {
+  "w": "psychologically",
+  "p": "adv",
+  "i": "/ˌsaɪkəˈlɑːdʒɪkli/",
+  "m": "về mặt tâm lý",
+  "e": "Long periods of isolation can be psychologically damaging.",
+  "t": "Những thời gian dài bị cô lập có thể gây tổn hại về mặt tâm lý."
+ },
+ {
+  "w": "scourge",
+  "p": "n",
+  "i": "/skɝːdʒ/",
+  "m": "tai họa, tai ương",
+  "e": "Tuberculosis remains a scourge in many developing nations.",
+  "t": "Bệnh lao vẫn là tai họa ở nhiều quốc gia đang phát triển."
+ },
+ {
+  "w": "image-conscious",
+  "p": "adj",
+  "i": "/ˈɪmɪdʒ ˌkɑːnʃəs/",
+  "m": "quan tâm đến ngoại hình",
+  "e": "Image-conscious teenagers are especially vulnerable to unrealistic beauty ideals.",
+  "t": "Thanh thiếu niên quan tâm đến ngoại hình đặc biệt dễ bị ảnh hưởng bởi chuẩn đẹp phi thực tế."
+ },
+ {
+  "w": "health-damaging",
+  "p": "adj",
+  "i": "/ˈhelθ ˌdæmɪdʒɪŋ/",
+  "m": "gây hại cho sức khỏe",
+  "e": "Heavy taxes can discourage health-damaging habits such as smoking.",
+  "t": "Thuế cao có thể ngăn cản những thói quen gây hại cho sức khỏe như hút thuốc."
+ },
+ {
+  "w": "terminally",
+  "p": "adv",
+  "i": "/ˈtɝːmɪnəli/",
+  "m": "ở giai đoạn cuối (bệnh)",
+  "e": "Hospices provide comfort and dignity for terminally ill patients.",
+  "t": "Các cơ sở chăm sóc cuối đời mang lại sự an ủi và phẩm giá cho bệnh nhân giai đoạn cuối."
+ },
+ {
+  "w": "adherence",
+  "p": "n",
+  "i": "/ədˈhɪrəns/",
+  "m": "sự tuân thủ (điều trị)",
+  "e": "Poor adherence to medication wastes huge sums of healthcare money.",
+  "t": "Việc không tuân thủ dùng thuốc gây lãng phí những khoản tiền y tế khổng lồ."
+ },
+ {
+  "w": "intoxication",
+  "p": "n",
+  "i": "/ɪnˌtɑːksɪˈkeɪʃən/",
+  "m": "tình trạng say xỉn",
+  "e": "Public intoxication is a common cause of violence in city centers.",
+  "t": "Say xỉn nơi công cộng là nguyên nhân phổ biến gây bạo lực ở trung tâm thành phố."
+ },
+ {
+  "w": "bulimia",
+  "p": "n",
+  "i": "/buˈlɪmiə/",
+  "m": "chứng cuồng ăn",
+  "e": "Bulimia often remains hidden from family and friends for years.",
+  "t": "Chứng cuồng ăn thường bị giấu kín với gia đình và bạn bè trong nhiều năm."
+ },
+ {
+  "w": "dispense",
+  "p": "v",
+  "i": "/dɪˈspens/",
+  "m": "cấp phát, bán (thuốc)",
+  "e": "Pharmacists may dispense some medicines without a prescription.",
+  "t": "Dược sĩ có thể bán một số loại thuốc mà không cần đơn."
+ },
+ {
+  "w": "mortality rate",
+  "p": "n",
+  "i": "/mɔːrˈtæləti ˌreɪt/",
+  "m": "tỷ lệ tử vong",
+  "e": "The mortality rate from heart disease has fallen steadily in recent decades.",
+  "t": "Tỷ lệ tử vong do bệnh tim đã giảm đều đặn trong những thập kỷ gần đây."
+ },
+ {
+  "w": "contributing factor",
+  "p": "n",
+  "i": "/kənˈtrɪbjətɪŋ ˌfæktɚ/",
+  "m": "yếu tố góp phần",
+  "e": "Long working hours are a contributing factor in rising rates of depression.",
+  "t": "Làm việc nhiều giờ là một yếu tố góp phần làm tăng tỷ lệ trầm cảm."
+ },
+ {
+  "w": "opioid crisis",
+  "p": "n",
+  "i": "/ˈoʊpiɔɪd ˌkraɪsɪs/",
+  "m": "khủng hoảng thuốc giảm đau gây nghiện",
+  "e": "Aggressive marketing of painkillers helped fuel the opioid crisis.",
+  "t": "Việc tiếp thị ồ ạt thuốc giảm đau đã góp phần châm ngòi cho cuộc khủng hoảng thuốc giảm đau gây nghiện."
+ },
+ {
+  "w": "staff shortages",
+  "p": "n",
+  "i": "/ˈstæf ˌʃɔːrtɪdʒɪz/",
+  "m": "tình trạng thiếu nhân lực",
+  "e": "Severe staff shortages have forced some rural clinics to close.",
+  "t": "Tình trạng thiếu nhân lực nghiêm trọng đã buộc một số phòng khám nông thôn đóng cửa."
+ },
+ {
+  "w": "pre-existing condition",
+  "p": "n",
+  "i": "/ˌpriːɪɡˈzɪstɪŋ kənˈdɪʃən/",
+  "m": "bệnh có từ trước",
+  "e": "Insurers sometimes refuse cover for a pre-existing condition.",
+  "t": "Các công ty bảo hiểm đôi khi từ chối chi trả cho bệnh có từ trước."
+ },
+ {
+  "w": "vaccine uptake",
+  "p": "n",
+  "i": "/ˈvæksiːn ˌʌpteɪk/",
+  "m": "tỷ lệ tiêm vắc-xin",
+  "e": "Misinformation online has lowered vaccine uptake in some communities.",
+  "t": "Thông tin sai lệch trên mạng đã làm giảm tỷ lệ tiêm vắc-xin ở một số cộng đồng."
+ },
+ {
+  "w": "coping strategy",
+  "p": "n",
+  "i": "/ˈkoʊpɪŋ ˌstrætədʒi/",
+  "m": "cách đối phó (căng thẳng)",
+  "e": "Exercise is a healthy coping strategy for stress and anxiety.",
+  "t": "Tập thể dục là một cách đối phó lành mạnh với căng thẳng và lo âu."
+ },
+ {
+  "w": "social isolation",
+  "p": "n",
+  "i": "/ˌsoʊʃəl ˌaɪsəˈleɪʃən/",
+  "m": "sự cô lập xã hội",
+  "e": "Social isolation among older people is now treated as a serious risk.",
+  "t": "Sự cô lập xã hội ở người cao tuổi giờ được coi là một nguy cơ nghiêm trọng."
+ },
+ {
+  "w": "smoking cessation",
+  "p": "n",
+  "i": "/ˈsmoʊkɪŋ seˌseɪʃən/",
+  "m": "việc cai thuốc lá",
+  "e": "Free smoking cessation programs save public money in the long run.",
+  "t": "Các chương trình cai thuốc lá miễn phí giúp tiết kiệm tiền công về lâu dài."
+ },
+ {
+  "w": "cognitive decline",
+  "p": "n",
+  "i": "/ˌkɑːɡnətɪv dɪˈklaɪn/",
+  "m": "suy giảm nhận thức",
+  "e": "Staying mentally active may slow cognitive decline in old age.",
+  "t": "Duy trì hoạt động trí óc có thể làm chậm suy giảm nhận thức khi về già."
+ },
+ {
+  "w": "long-term care",
+  "p": "n",
+  "i": "/ˌlɔːŋ tɝːm ˈker/",
+  "m": "chăm sóc dài hạn",
+  "e": "The cost of long-term care for the elderly is rising rapidly.",
+  "t": "Chi phí chăm sóc dài hạn cho người cao tuổi đang tăng nhanh."
+ },
+ {
+  "w": "stigmatization",
+  "p": "n",
+  "i": "/ˌstɪɡmətəˈzeɪʃən/",
+  "m": "sự kỳ thị, bêu xấu",
+  "e": "The stigmatization of mental illness stops many people seeking treatment.",
+  "t": "Sự kỳ thị bệnh tâm thần khiến nhiều người không tìm đến điều trị."
+ },
+ {
+  "w": "detoxification",
+  "p": "n",
+  "i": "/diːˌtɑːksɪfɪˈkeɪʃən/",
+  "m": "quá trình cai nghiện, giải độc",
+  "e": "Addicts usually need medical supervision during detoxification.",
+  "t": "Người nghiện thường cần được giám sát y tế trong quá trình cai nghiện."
+ },
+ {
+  "w": "biomedical",
+  "p": "adj",
+  "i": "/ˌbaɪoʊˈmedɪkəl/",
+  "m": "thuộc y sinh học",
+  "e": "Funding for biomedical research has led to major breakthroughs.",
+  "t": "Kinh phí cho nghiên cứu y sinh đã dẫn đến nhiều đột phá lớn."
+ },
+ {
+  "w": "mass vaccination",
+  "p": "n",
+  "i": "/ˌmæs ˌvæksɪˈneɪʃən/",
+  "m": "tiêm chủng đại trà",
+  "e": "A mass vaccination campaign brought the outbreak under control.",
+  "t": "Một chiến dịch tiêm chủng đại trà đã kiểm soát được đợt bùng phát."
+ },
+ {
+  "w": "survival rate",
+  "p": "n",
+  "i": "/sɚˈvaɪvəl ˌreɪt/",
+  "m": "tỷ lệ sống sót",
+  "e": "Early screening has greatly improved the survival rate for some cancers.",
+  "t": "Tầm soát sớm đã cải thiện đáng kể tỷ lệ sống sót đối với một số loại ung thư."
  }
 ]

@@ -365,5 +365,49 @@
     "m": "bản sao"
    }
   ]
+ },
+ {
+  "title": "Diary: A Night in a Tokyo Capsule Hotel",
+  "vi": "Nhật ký: Một đêm ở khách sạn con nhộng Tokyo",
+  "type": "diary",
+  "text": "Dear Diary, I'm writing this inside a capsule hotel in Tokyo, and it's the strangest place I've ever slept! I made the [booking] online because normal hotels near the station were too expensive. When I [checked] in, the receptionist gave me a key for a [locker], because there's no space for big bags in the capsule. My bed is like a tiny box, about one meter high, with a curtain instead of a door. There's a small light, a fan and a plug to [charge] my phone. At first I felt a bit nervous, but it's actually quite cozy. The bathroom is shared, but it's [incredibly] clean. The best thing is the [location]. It's only two minutes on [foot] from the train station. Tomorrow I'm setting off early for Mount Fuji, so I'd better sleep now. Goodnight!",
+  "tr": "Nhật ký thân mến, mình đang viết những dòng này bên trong một khách sạn con nhộng ở Tokyo, và đây là nơi kỳ lạ nhất mà mình từng ngủ! Mình đặt phòng trên mạng vì các khách sạn bình thường gần nhà ga đắt quá. Khi mình làm thủ tục nhận phòng, cô lễ tân đưa cho mình chìa khóa một cái tủ đồ, vì trong khoang ngủ không có chỗ để túi to. Giường của mình giống như một cái hộp nhỏ xíu, cao chừng một mét, có rèm thay cho cửa. Bên trong có một cái đèn nhỏ, một cái quạt và một ổ cắm để sạc điện thoại. Lúc đầu mình thấy hơi lo, nhưng thật ra ở đây khá ấm cúng. Phòng tắm dùng chung, nhưng sạch đến khó tin. Điều tuyệt nhất là vị trí. Chỉ mất hai phút đi bộ là tới ga tàu. Sáng mai mình sẽ khởi hành sớm đi núi Phú Sĩ, nên giờ mình phải đi ngủ thôi. Chúc ngủ ngon!",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈbʊkɪŋ/",
+    "m": "việc đặt phòng"
+   },
+   {
+    "p": "v",
+    "i": "/tʃɛkt/",
+    "m": "làm thủ tục (check in)"
+   },
+   {
+    "p": "n",
+    "i": "/ˈlɑkər/",
+    "m": "tủ đựng đồ có khóa"
+   },
+   {
+    "p": "v",
+    "i": "/tʃɑrdʒ/",
+    "m": "sạc (pin)"
+   },
+   {
+    "p": "adv",
+    "i": "/ɪnˈkrɛdəbli/",
+    "m": "vô cùng, đến khó tin"
+   },
+   {
+    "p": "n",
+    "i": "/loʊˈkeɪʃən/",
+    "m": "vị trí"
+   },
+   {
+    "p": "n",
+    "i": "/fʊt/",
+    "m": "bàn chân (on foot: đi bộ)"
+   }
+  ]
  }
 ]

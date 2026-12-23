@@ -398,5 +398,245 @@
   "m": "thiên lệch lấy mẫu",
   "e": "Sampling bias crept in because the survey reached only city residents.",
   "t": "Thiên lệch lấy mẫu xuất hiện vì cuộc khảo sát chỉ tiếp cận cư dân thành phố."
+ },
+ {
+  "w": "perturbation",
+  "p": "n",
+  "i": "/ˌpɝːtɚˈbeɪʃən/",
+  "m": "nhiễu loạn nhỏ (thay đổi nhỏ ở đầu vào)",
+  "e": "A tiny perturbation to the image fooled the classifier completely.",
+  "t": "Một nhiễu loạn rất nhỏ trên ảnh đã đánh lừa hoàn toàn bộ phân loại."
+ },
+ {
+  "w": "out-of-scope",
+  "p": "adj",
+  "i": "/ˌaʊt əv ˈskoʊp/",
+  "m": "nằm ngoài phạm vi cho phép",
+  "e": "The assistant politely declines out-of-scope requests such as medical diagnosis.",
+  "t": "Trợ lý lịch sự từ chối các yêu cầu ngoài phạm vi như chẩn đoán bệnh."
+ },
+ {
+  "w": "contestability",
+  "p": "n",
+  "i": "/kənˌtɛstəˈbɪləti/",
+  "m": "khả năng khiếu nại, phản bác quyết định",
+  "e": "Contestability means people can challenge an automated decision about them.",
+  "t": "Khả năng khiếu nại nghĩa là mọi người có thể phản bác một quyết định tự động về họ."
+ },
+ {
+  "w": "provable",
+  "p": "adj",
+  "i": "/ˈpruːvəbəl/",
+  "m": "có thể chứng minh được",
+  "e": "Few systems offer provable guarantees about how they will behave.",
+  "t": "Rất ít hệ thống đưa ra được những bảo đảm có thể chứng minh về cách chúng sẽ hành xử."
+ },
+ {
+  "w": "sandboxing",
+  "p": "n",
+  "i": "/ˈsændˌbɑːksɪŋ/",
+  "m": "cô lập trong môi trường thử (hộp cát)",
+  "e": "Sandboxing stops an agent from touching files outside its workspace.",
+  "t": "Việc cô lập trong hộp cát ngăn tác tử chạm vào các tệp ngoài vùng làm việc của nó."
+ },
+ {
+  "w": "misattribution",
+  "p": "n",
+  "i": "/ˌmɪsˌætrɪˈbjuːʃən/",
+  "m": "sự gán sai nguồn gốc, tác giả",
+  "e": "The constant misattribution of quotes by the chatbot misled many readers.",
+  "t": "Việc chatbot liên tục gán sai nguồn các câu trích dẫn đã khiến nhiều độc giả hiểu lầm."
+ },
+ {
+  "w": "brittleness",
+  "p": "n",
+  "i": "/ˈbrɪtəlnəs/",
+  "m": "tính dễ vỡ, kém bền trước thay đổi nhỏ",
+  "e": "The brittleness of the filter showed when users simply misspelled words.",
+  "t": "Sự kém bền của bộ lọc lộ ra khi người dùng chỉ cần viết sai chính tả."
+ },
+ {
+  "w": "enforceable",
+  "p": "adj",
+  "i": "/ɪnˈfɔːrsəbəl/",
+  "m": "có hiệu lực thi hành, có thể cưỡng chế",
+  "e": "Voluntary pledges are weaker than enforceable rules with real penalties.",
+  "t": "Những cam kết tự nguyện yếu hơn các quy định có hiệu lực thi hành với hình phạt thực sự."
+ },
+ {
+  "w": "deployer",
+  "p": "n",
+  "i": "/dɪˈplɔɪɚ/",
+  "m": "bên triển khai (đưa hệ thống vào dùng)",
+  "e": "The law places duties on both the developer and the deployer.",
+  "t": "Luật đặt ra nghĩa vụ cho cả bên phát triển lẫn bên triển khai."
+ },
+ {
+  "w": "controllability",
+  "p": "n",
+  "i": "/kənˌtroʊləˈbɪləti/",
+  "m": "khả năng kiểm soát",
+  "e": "Engineers worry about controllability as agents gain more autonomy.",
+  "t": "Các kỹ sư lo ngại về khả năng kiểm soát khi tác tử ngày càng tự chủ hơn."
+ },
+ {
+  "w": "persuasiveness",
+  "p": "n",
+  "i": "/pɚˈsweɪsɪvnəs/",
+  "m": "sức thuyết phục",
+  "e": "Researchers measured the persuasiveness of generated political messages.",
+  "t": "Các nhà nghiên cứu đo sức thuyết phục của những thông điệp chính trị do máy tạo ra."
+ },
+ {
+  "w": "record-keeping",
+  "p": "n",
+  "i": "/ˈrɛkɚd ˌkiːpɪŋ/",
+  "m": "việc lưu giữ hồ sơ",
+  "e": "High-risk systems require careful record-keeping of every major decision.",
+  "t": "Các hệ thống rủi ro cao đòi hỏi lưu giữ hồ sơ cẩn thận cho mọi quyết định lớn."
+ },
+ {
+  "w": "self-certification",
+  "p": "n",
+  "i": "/ˌsɛlf ˌsɝːtɪfɪˈkeɪʃən/",
+  "m": "sự tự chứng nhận tuân thủ",
+  "e": "Critics argue that self-certification lets companies mark their own homework.",
+  "t": "Giới phê bình cho rằng tự chứng nhận để các công ty tự chấm bài của chính mình."
+ },
+ {
+  "w": "safety case",
+  "p": "n",
+  "i": "/ˈseɪfti ˌkeɪs/",
+  "m": "hồ sơ lập luận an toàn",
+  "e": "The developer must present a safety case before deploying the model.",
+  "t": "Bên phát triển phải trình hồ sơ lập luận an toàn trước khi triển khai mô hình."
+ },
+ {
+  "w": "incident reporting",
+  "p": "n",
+  "i": "/ˈɪnsɪdənt rɪˌpɔːrtɪŋ/",
+  "m": "việc báo cáo sự cố",
+  "e": "Mandatory incident reporting helps regulators learn from serious failures.",
+  "t": "Báo cáo sự cố bắt buộc giúp cơ quan quản lý rút kinh nghiệm từ các thất bại nghiêm trọng."
+ },
+ {
+  "w": "model theft",
+  "p": "n",
+  "i": "/ˈmɑːdəl ˌθɛft/",
+  "m": "hành vi đánh cắp mô hình",
+  "e": "Strict access rules protect the weights against model theft.",
+  "t": "Các quy tắc truy cập nghiêm ngặt bảo vệ trọng số trước nguy cơ bị đánh cắp."
+ },
+ {
+  "w": "evasion attack",
+  "p": "n",
+  "i": "/ɪˈveɪʒən əˌtæk/",
+  "m": "tấn công né tránh (lừa bộ phát hiện)",
+  "e": "An evasion attack tweaks malware slightly so the detector misses it.",
+  "t": "Tấn công né tránh chỉnh nhẹ mã độc để bộ phát hiện bỏ sót."
+ },
+ {
+  "w": "transparency report",
+  "p": "n",
+  "i": "/trænsˈpærənsi rɪˌpɔːrt/",
+  "m": "báo cáo minh bạch",
+  "e": "The platform's transparency report lists how many posts were removed.",
+  "t": "Báo cáo minh bạch của nền tảng liệt kê số bài đăng đã bị gỡ."
+ },
+ {
+  "w": "algorithmic accountability",
+  "p": "n",
+  "i": "/ˌælɡəˈrɪðmɪk əˌkaʊntəˈbɪləti/",
+  "m": "trách nhiệm giải trình về thuật toán",
+  "e": "Algorithmic accountability requires someone to answer for automated harms.",
+  "t": "Trách nhiệm giải trình về thuật toán đòi hỏi phải có người chịu trách nhiệm cho tác hại tự động."
+ },
+ {
+  "w": "group fairness",
+  "p": "n",
+  "i": "/ˈɡruːp ˌfɛrnəs/",
+  "m": "công bằng theo nhóm",
+  "e": "Group fairness compares error rates across different demographic groups.",
+  "t": "Công bằng theo nhóm so sánh tỷ lệ lỗi giữa các nhóm nhân khẩu học khác nhau."
+ },
+ {
+  "w": "data minimization",
+  "p": "n",
+  "i": "/ˈdeɪtə ˌmɪnɪmɪˈzeɪʃən/",
+  "m": "tối thiểu hóa dữ liệu",
+  "e": "Data minimization means collecting only what the service truly needs.",
+  "t": "Tối thiểu hóa dữ liệu nghĩa là chỉ thu thập những gì dịch vụ thực sự cần."
+ },
+ {
+  "w": "purpose limitation",
+  "p": "n",
+  "i": "/ˈpɝːpəs ˌlɪmɪˈteɪʃən/",
+  "m": "giới hạn mục đích (sử dụng dữ liệu)",
+  "e": "Purpose limitation forbids reusing medical data for advertising.",
+  "t": "Nguyên tắc giới hạn mục đích cấm dùng lại dữ liệu y tế cho quảng cáo."
+ },
+ {
+  "w": "right to explanation",
+  "p": "n",
+  "i": "/ˌraɪt tə ˌɛkspləˈneɪʃən/",
+  "m": "quyền được giải thích",
+  "e": "Applicants rejected by software may claim a right to explanation.",
+  "t": "Người nộp đơn bị phần mềm từ chối có thể đòi quyền được giải thích."
+ },
+ {
+  "w": "liveness detection",
+  "p": "n",
+  "i": "/ˈlaɪvnəs dɪˌtɛkʃən/",
+  "m": "phát hiện người thật (chống giả mạo)",
+  "e": "Liveness detection checks that a real person, not a photo, is present.",
+  "t": "Phát hiện người thật kiểm tra rằng có một người thật đang hiện diện chứ không phải tấm ảnh."
+ },
+ {
+  "w": "compute governance",
+  "p": "n",
+  "i": "/kəmˈpjuːt ˌɡʌvɚnəns/",
+  "m": "quản trị năng lực tính toán",
+  "e": "Compute governance tracks who buys enough chips to train frontier models.",
+  "t": "Quản trị năng lực tính toán theo dõi ai mua đủ chip để huấn luyện các mô hình tiên phong."
+ },
+ {
+  "w": "acceptable use policy",
+  "p": "n",
+  "i": "/əkˈsɛptəbəl ˈjuːs ˌpɑːləsi/",
+  "m": "chính sách sử dụng được chấp nhận",
+  "e": "Generating malware clearly breaks the acceptable use policy.",
+  "t": "Việc tạo mã độc rõ ràng vi phạm chính sách sử dụng được chấp nhận."
+ },
+ {
+  "w": "catastrophic risk",
+  "p": "n",
+  "i": "/ˌkætəˈstrɑːfɪk ˈrɪsk/",
+  "m": "rủi ro thảm khốc",
+  "e": "The report ranks the creation of bioweapons among the most catastrophic risks.",
+  "t": "Báo cáo xếp việc tạo ra vũ khí sinh học vào nhóm rủi ro thảm khốc nhất."
+ },
+ {
+  "w": "loss of control",
+  "p": "n",
+  "i": "/ˌlɔːs əv kənˈtroʊl/",
+  "m": "sự mất kiểm soát",
+  "e": "Some experts fear a gradual loss of control over autonomous systems.",
+  "t": "Một số chuyên gia lo sợ sự mất kiểm soát dần dần đối với các hệ thống tự hành."
+ },
+ {
+  "w": "responsible disclosure",
+  "p": "n",
+  "i": "/rɪˈspɑːnsəbəl dɪsˈkloʊʒɚ/",
+  "m": "công bố lỗ hổng có trách nhiệm",
+  "e": "Under responsible disclosure, researchers warn the vendor before going public.",
+  "t": "Theo nguyên tắc công bố có trách nhiệm, nhà nghiên cứu báo cho nhà cung cấp trước khi công khai."
+ },
+ {
+  "w": "emotional dependence",
+  "p": "n",
+  "i": "/ɪˈmoʊʃənəl dɪˈpɛndəns/",
+  "m": "sự phụ thuộc về cảm xúc",
+  "e": "Companion chatbots can foster emotional dependence in lonely users.",
+  "t": "Chatbot bầu bạn có thể khiến người dùng cô đơn phụ thuộc về mặt cảm xúc."
  }
 ]

@@ -398,5 +398,397 @@
   "m": "vốn nhân lực",
   "e": "Investing in human capital is key to long-term economic growth.",
   "t": "Đầu tư vào vốn nhân lực là chìa khóa cho tăng trưởng kinh tế dài hạn."
+ },
+ {
+  "w": "labor-market",
+  "p": "adj",
+  "i": "/ˈleɪbər ˌmɑːrkɪt/",
+  "m": "(thuộc) thị trường lao động",
+  "e": "Governments use labor-market policies to help the long-term unemployed.",
+  "t": "Chính phủ dùng chính sách thị trường lao động để giúp người thất nghiệp dài hạn."
+ },
+ {
+  "w": "subcontract",
+  "p": "v",
+  "i": "/ˌsʌbkənˈtrækt/",
+  "m": "giao thầu lại, thuê ngoài",
+  "e": "Many firms now subcontract cleaning and security to cheaper agencies.",
+  "t": "Nhiều công ty hiện giao lại việc vệ sinh và bảo vệ cho các đơn vị rẻ hơn."
+ },
+ {
+  "w": "short-time",
+  "p": "adj",
+  "i": "/ˌʃɔːrt ˈtaɪm/",
+  "m": "(chế độ) giảm giờ làm",
+  "e": "During the recession, factory staff were put on short-time working.",
+  "t": "Trong thời kỳ suy thoái, công nhân nhà máy bị chuyển sang chế độ giảm giờ làm."
+ },
+ {
+  "w": "right-to-work",
+  "p": "adj",
+  "i": "/ˌraɪt tə ˈwɝːk/",
+  "m": "(luật) không bắt buộc vào công đoàn",
+  "e": "Unions argue that right-to-work laws weaken their bargaining position.",
+  "t": "Công đoàn cho rằng luật không bắt buộc gia nhập công đoàn làm suy yếu vị thế thương lượng của họ."
+ },
+ {
+  "w": "disengagement",
+  "p": "n",
+  "i": "/ˌdɪsɪnˈɡeɪdʒmənt/",
+  "m": "sự thờ ơ, thiếu gắn kết",
+  "e": "Poor leadership is a major cause of employee disengagement.",
+  "t": "Lãnh đạo kém là nguyên nhân chính khiến nhân viên thiếu gắn kết."
+ },
+ {
+  "w": "cross-train",
+  "p": "v",
+  "i": "/ˈkrɔːs ˌtreɪn/",
+  "m": "đào tạo chéo",
+  "e": "The hotel decided to cross-train receptionists to work in the restaurant.",
+  "t": "Khách sạn quyết định đào tạo chéo nhân viên lễ tân để làm cả ở nhà hàng."
+ },
+ {
+  "w": "industrywide",
+  "p": "adj",
+  "i": "/ˌɪndəstriˈwaɪd/",
+  "m": "trên toàn ngành",
+  "e": "The union is pushing for an industrywide agreement on minimum pay.",
+  "t": "Công đoàn đang thúc đẩy một thỏa thuận toàn ngành về mức lương tối thiểu."
+ },
+ {
+  "w": "upswing",
+  "p": "n",
+  "i": "/ˈʌpswɪŋ/",
+  "m": "sự đi lên, khởi sắc",
+  "e": "Hiring has picked up thanks to an upswing in consumer demand.",
+  "t": "Tuyển dụng đã khởi sắc nhờ nhu cầu tiêu dùng đi lên."
+ },
+ {
+  "w": "flatline",
+  "p": "v",
+  "i": "/ˈflætlaɪn/",
+  "m": "đi ngang, chững lại (số liệu)",
+  "e": "Wage growth has begun to flatline despite record profits.",
+  "t": "Tăng trưởng tiền lương đã bắt đầu chững lại dù lợi nhuận đạt kỷ lục."
+ },
+ {
+  "w": "mind-numbing",
+  "p": "adj",
+  "i": "/ˈmaɪnd ˌnʌmɪŋ/",
+  "m": "nhàm chán đến tê liệt đầu óc",
+  "e": "He quit after two years of mind-numbing data entry.",
+  "t": "Anh nghỉ việc sau hai năm nhập dữ liệu nhàm chán đến tê liệt đầu óc."
+ },
+ {
+  "w": "shopfloor",
+  "p": "n",
+  "i": "/ˈʃɑːpflɔːr/",
+  "m": "xưởng sản xuất, nơi công nhân làm việc",
+  "e": "The new manager spent her first week on the shopfloor talking to staff.",
+  "t": "Nữ quản lý mới dành tuần đầu tiên ở xưởng để trò chuyện với công nhân."
+ },
+ {
+  "w": "janitorial",
+  "p": "adj",
+  "i": "/ˌdʒænəˈtɔːriəl/",
+  "m": "(thuộc) dọn dẹp, vệ sinh tòa nhà",
+  "e": "Many migrants start out in janitorial and kitchen jobs.",
+  "t": "Nhiều người nhập cư khởi đầu bằng công việc dọn dẹp và phụ bếp."
+ },
+ {
+  "w": "streamlining",
+  "p": "n",
+  "i": "/ˈstriːmlaɪnɪŋ/",
+  "m": "sự tinh giản bộ máy",
+  "e": "The streamlining of the department led to dozens of job losses.",
+  "t": "Việc tinh giản phòng ban khiến hàng chục người mất việc."
+ },
+ {
+  "w": "axe",
+  "p": "v",
+  "i": "/æks/",
+  "m": "cắt giảm mạnh (việc làm, dự án)",
+  "e": "The airline plans to axe a thousand jobs next year.",
+  "t": "Hãng hàng không dự định cắt giảm một nghìn việc làm vào năm tới."
+ },
+ {
+  "w": "non-standard",
+  "p": "adj",
+  "i": "/ˌnɑːn ˈstændərd/",
+  "m": "phi truyền thống (hình thức việc làm)",
+  "e": "More young people are trapped in non-standard forms of employment.",
+  "t": "Ngày càng nhiều người trẻ mắc kẹt trong các hình thức việc làm phi truyền thống."
+ },
+ {
+  "w": "unsocial",
+  "p": "adj",
+  "i": "/ʌnˈsoʊʃəl/",
+  "m": "(giờ làm) ngoài giờ hành chính",
+  "e": "Nurses receive extra pay for working unsocial hours.",
+  "t": "Điều dưỡng được trả thêm khi làm việc ngoài giờ hành chính."
+ },
+ {
+  "w": "purposeful",
+  "p": "adj",
+  "i": "/ˈpɝːpəsfəl/",
+  "m": "có mục đích, có ý nghĩa",
+  "e": "Younger employees increasingly seek purposeful work over high pay.",
+  "t": "Nhân viên trẻ ngày càng tìm công việc có ý nghĩa hơn là lương cao."
+ },
+ {
+  "w": "dignified",
+  "p": "adj",
+  "i": "/ˈdɪɡnəfaɪd/",
+  "m": "đàng hoàng, giữ được phẩm giá",
+  "e": "Everyone deserves dignified work with fair pay and safe conditions.",
+  "t": "Ai cũng xứng đáng có công việc đàng hoàng, lương công bằng và điều kiện an toàn."
+ },
+ {
+  "w": "aimless",
+  "p": "adj",
+  "i": "/ˈeɪmləs/",
+  "m": "vô định, không mục đích",
+  "e": "Long-term unemployment can leave young people feeling aimless and isolated.",
+  "t": "Thất nghiệp kéo dài có thể khiến người trẻ thấy vô định và cô lập."
+ },
+ {
+  "w": "equal-opportunity",
+  "p": "adj",
+  "i": "/ˌiːkwəl ɑːpərˈtuːnəti/",
+  "m": "bảo đảm bình đẳng cơ hội",
+  "e": "The company describes itself as an equal-opportunity employer.",
+  "t": "Công ty tự giới thiệu là nhà tuyển dụng bảo đảm bình đẳng cơ hội."
+ },
+ {
+  "w": "replaceable",
+  "p": "adj",
+  "i": "/rɪˈpleɪsəbəl/",
+  "m": "có thể bị thay thế",
+  "e": "Workers who feel easily replaceable rarely speak up about problems.",
+  "t": "Người lao động cảm thấy mình dễ bị thay thế hiếm khi lên tiếng về vấn đề."
+ },
+ {
+  "w": "solopreneur",
+  "p": "n",
+  "i": "/ˌsoʊloʊprəˈnɝː/",
+  "m": "người tự kinh doanh một mình",
+  "e": "As a solopreneur, she handles marketing, sales and accounts herself.",
+  "t": "Là người tự kinh doanh một mình, cô tự lo tiếp thị, bán hàng và sổ sách."
+ },
+ {
+  "w": "unionist",
+  "p": "n",
+  "i": "/ˈjuːnjənɪst/",
+  "m": "nhà hoạt động công đoàn",
+  "e": "A veteran unionist led the negotiations with management.",
+  "t": "Một nhà hoạt động công đoàn kỳ cựu dẫn dắt cuộc đàm phán với ban giám đốc."
+ },
+ {
+  "w": "ergonomics",
+  "p": "n",
+  "i": "/ˌɝːɡəˈnɑːmɪks/",
+  "m": "công thái học",
+  "e": "Good office ergonomics can prevent back and wrist injuries.",
+  "t": "Thiết kế văn phòng hợp công thái học có thể ngăn chấn thương lưng và cổ tay."
+ },
+ {
+  "w": "re-employment",
+  "p": "n",
+  "i": "/ˌriː ɪmˈplɔɪmənt/",
+  "m": "sự có việc làm trở lại",
+  "e": "Retraining greatly improves the chances of re-employment after redundancy.",
+  "t": "Đào tạo lại giúp tăng đáng kể cơ hội có việc trở lại sau khi bị cắt giảm."
+ },
+ {
+  "w": "reinstate",
+  "p": "v",
+  "i": "/ˌriːɪnˈsteɪt/",
+  "m": "phục hồi chức vụ, nhận trở lại làm",
+  "e": "The tribunal ordered the company to reinstate the dismissed driver.",
+  "t": "Tòa án lao động yêu cầu công ty nhận lại người tài xế bị sa thải."
+ },
+ {
+  "w": "overcommitted",
+  "p": "adj",
+  "i": "/ˌoʊvərkəˈmɪtɪd/",
+  "m": "ôm đồm quá nhiều việc",
+  "e": "Many managers are so overcommitted that they neglect their teams.",
+  "t": "Nhiều quản lý ôm đồm quá nhiều việc đến mức bỏ bê đội ngũ của mình."
+ },
+ {
+  "w": "anti-union",
+  "p": "adj",
+  "i": "/ˌænti ˈjuːnjən/",
+  "m": "chống công đoàn",
+  "e": "The retailer was accused of anti-union tactics in its warehouses.",
+  "t": "Nhà bán lẻ bị cáo buộc dùng chiêu chống công đoàn tại các kho hàng."
+ },
+ {
+  "w": "pro-worker",
+  "p": "adj",
+  "i": "/ˌproʊ ˈwɝːkər/",
+  "m": "có lợi cho người lao động",
+  "e": "The new government promised a more pro-worker approach to labor law.",
+  "t": "Chính phủ mới hứa hẹn cách tiếp cận luật lao động có lợi hơn cho người lao động."
+ },
+ {
+  "w": "fluctuation",
+  "p": "n",
+  "i": "/ˌflʌktʃuˈeɪʃən/",
+  "m": "sự dao động, lên xuống",
+  "e": "There is considerable fluctuation in demand for seasonal labor.",
+  "t": "Nhu cầu lao động thời vụ dao động khá lớn."
+ },
+ {
+  "w": "downshift",
+  "p": "v",
+  "i": "/ˈdaʊnʃɪft/",
+  "m": "chuyển sang việc nhẹ nhàng, ít lương hơn",
+  "e": "Some stressed executives choose to downshift to calmer, lower-paid jobs.",
+  "t": "Một số giám đốc căng thẳng chọn chuyển sang công việc nhẹ nhàng, lương thấp hơn."
+ },
+ {
+  "w": "remote-first",
+  "p": "adj",
+  "i": "/rɪˌmoʊt ˈfɝːst/",
+  "m": "ưu tiên làm việc từ xa",
+  "e": "The startup adopted a remote-first policy and closed its office.",
+  "t": "Công ty khởi nghiệp áp dụng chính sách ưu tiên làm từ xa và đóng cửa văn phòng."
+ },
+ {
+  "w": "outworker",
+  "p": "n",
+  "i": "/ˈaʊtˌwɝːkər/",
+  "m": "người nhận việc về nhà làm",
+  "e": "An outworker assembles products at home and is paid per item.",
+  "t": "Người nhận việc về nhà làm lắp ráp sản phẩm tại nhà và được trả theo từng món."
+ },
+ {
+  "w": "labor force",
+  "p": "n",
+  "i": "/ˈleɪbər ˌfɔːrs/",
+  "m": "lực lượng lao động",
+  "e": "Women now make up almost half of the labor force.",
+  "t": "Phụ nữ hiện chiếm gần một nửa lực lượng lao động."
+ },
+ {
+  "w": "participation rate",
+  "p": "n",
+  "i": "/pɑːrˌtɪsɪˈpeɪʃən ˌreɪt/",
+  "m": "tỷ lệ tham gia lực lượng lao động",
+  "e": "The participation rate among older workers has risen steadily.",
+  "t": "Tỷ lệ tham gia lực lượng lao động của người lớn tuổi đã tăng đều."
+ },
+ {
+  "w": "recruitment drive",
+  "p": "n",
+  "i": "/rɪˈkruːtmənt ˌdraɪv/",
+  "m": "chiến dịch tuyển dụng",
+  "e": "The hospital launched a recruitment drive to attract foreign nurses.",
+  "t": "Bệnh viện mở chiến dịch tuyển dụng để thu hút điều dưỡng nước ngoài."
+ },
+ {
+  "w": "staff retention",
+  "p": "n",
+  "i": "/ˌstæf rɪˈtenʃən/",
+  "m": "việc giữ chân nhân viên",
+  "e": "Flexible hours have greatly improved staff retention at the firm.",
+  "t": "Giờ làm linh hoạt đã cải thiện đáng kể việc giữ chân nhân viên ở công ty."
+ },
+ {
+  "w": "casual worker",
+  "p": "n",
+  "i": "/ˌkæʒuəl ˈwɝːkər/",
+  "m": "lao động không thường xuyên",
+  "e": "A casual worker has no guaranteed hours and few legal protections.",
+  "t": "Lao động không thường xuyên không được bảo đảm giờ làm và ít được pháp luật bảo vệ."
+ },
+ {
+  "w": "agency worker",
+  "p": "n",
+  "i": "/ˈeɪdʒənsi ˌwɝːkər/",
+  "m": "lao động thuê qua công ty cung ứng",
+  "e": "Each agency worker earns less than permanent colleagues doing identical tasks.",
+  "t": "Mỗi lao động thuê qua công ty cung ứng kiếm ít hơn đồng nghiệp chính thức làm cùng việc."
+ },
+ {
+  "w": "pay grade",
+  "p": "n",
+  "i": "/ˈpeɪ ˌɡreɪd/",
+  "m": "bậc lương",
+  "e": "Promotion moves employees up to a higher pay grade.",
+  "t": "Thăng chức đưa nhân viên lên bậc lương cao hơn."
+ },
+ {
+  "w": "wage bill",
+  "p": "n",
+  "i": "/ˈweɪdʒ ˌbɪl/",
+  "m": "tổng quỹ lương",
+  "e": "Rising energy costs forced the firm to cut its wage bill.",
+  "t": "Chi phí năng lượng tăng buộc công ty phải cắt giảm tổng quỹ lương."
+ },
+ {
+  "w": "wrongful dismissal",
+  "p": "n",
+  "i": "/ˌrɔːŋfəl dɪsˈmɪsəl/",
+  "m": "sự sa thải trái luật",
+  "e": "She sued her former employer for wrongful dismissal and won.",
+  "t": "Cô kiện chủ cũ vì sa thải trái luật và đã thắng kiện."
+ },
+ {
+  "w": "employment tribunal",
+  "p": "n",
+  "i": "/ɪmˈplɔɪmənt traɪˌbjuːnəl/",
+  "m": "tòa án lao động",
+  "e": "The case was heard by an employment tribunal last spring.",
+  "t": "Vụ việc được tòa án lao động xét xử vào mùa xuân năm ngoái."
+ },
+ {
+  "w": "pension scheme",
+  "p": "n",
+  "i": "/ˈpenʃən ˌskiːm/",
+  "m": "chương trình hưu trí",
+  "e": "Staff are automatically enrolled in the company pension scheme.",
+  "t": "Nhân viên được tự động đăng ký vào chương trình hưu trí của công ty."
+ },
+ {
+  "w": "voluntary redundancy",
+  "p": "n",
+  "i": "/ˌvɑːlənteri rɪˈdʌndənsi/",
+  "m": "tự nguyện thôi việc nhận trợ cấp",
+  "e": "Hundreds of staff accepted voluntary redundancy rather than face compulsory cuts.",
+  "t": "Hàng trăm nhân viên chấp nhận tự nguyện thôi việc thay vì bị cắt giảm bắt buộc."
+ },
+ {
+  "w": "poverty trap",
+  "p": "n",
+  "i": "/ˈpɑːvərti ˌtræp/",
+  "m": "bẫy nghèo",
+  "e": "Losing benefits after taking low-paid work can create a poverty trap.",
+  "t": "Mất trợ cấp sau khi nhận việc lương thấp có thể tạo ra bẫy nghèo."
+ },
+ {
+  "w": "picket line",
+  "p": "n",
+  "i": "/ˈpɪkɪt ˌlaɪn/",
+  "m": "hàng người chặn cổng khi đình công",
+  "e": "Strikers formed a picket line outside the factory gates.",
+  "t": "Những người đình công lập hàng chặn bên ngoài cổng nhà máy."
+ },
+ {
+  "w": "bargaining power",
+  "p": "n",
+  "i": "/ˈbɑːrɡənɪŋ ˌpaʊər/",
+  "m": "sức mạnh thương lượng",
+  "e": "Weak unions have reduced the bargaining power of ordinary workers.",
+  "t": "Công đoàn yếu đã làm giảm sức mạnh thương lượng của người lao động bình thường."
+ },
+ {
+  "w": "full employment",
+  "p": "n",
+  "i": "/ˌfʊl ɪmˈplɔɪmənt/",
+  "m": "tình trạng toàn dụng lao động",
+  "e": "The economy is close to full employment, so wages are rising.",
+  "t": "Nền kinh tế gần đạt toàn dụng lao động nên tiền lương đang tăng."
  }
 ]

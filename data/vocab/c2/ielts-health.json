@@ -398,5 +398,397 @@
   "m": "y học dự phòng",
   "e": "Investing in preventive medicine saves money in the long run.",
   "t": "Đầu tư vào y học dự phòng giúp tiết kiệm tiền về lâu dài."
+ },
+ {
+  "w": "creaking",
+  "p": "adj",
+  "i": "/ˈkriːkɪŋ/",
+  "m": "cũ kỹ, xuống cấp (hệ thống)",
+  "e": "Critics warn that the creaking health system cannot cope with another pandemic.",
+  "t": "Giới phê bình cảnh báo rằng hệ thống y tế xuống cấp không thể đương đầu với thêm một đại dịch."
+ },
+ {
+  "w": "cash-starved",
+  "p": "adj",
+  "i": "/ˈkæʃ ˌstɑːrvd/",
+  "m": "thiếu tiền trầm trọng",
+  "e": "Cash-starved hospitals have been forced to cancel routine operations.",
+  "t": "Các bệnh viện thiếu tiền trầm trọng đã buộc phải hủy các ca phẫu thuật thông thường."
+ },
+ {
+  "w": "fat-shaming",
+  "p": "n",
+  "i": "/ˈfæt ˌʃeɪmɪŋ/",
+  "m": "sự chê bai người béo",
+  "e": "Research suggests that fat-shaming makes people less likely to lose weight.",
+  "t": "Nghiên cứu cho thấy việc chê bai người béo khiến họ ít có khả năng giảm cân hơn."
+ },
+ {
+  "w": "healthism",
+  "p": "n",
+  "i": "/ˈhelθɪzəm/",
+  "m": "chủ nghĩa đề cao sức khỏe cá nhân",
+  "e": "Critics of healthism argue that it blames individuals for structural problems.",
+  "t": "Những người phê phán chủ nghĩa đề cao sức khỏe cá nhân cho rằng nó đổ lỗi cho cá nhân về các vấn đề mang tính cơ cấu."
+ },
+ {
+  "w": "nutrient-poor",
+  "p": "adj",
+  "i": "/ˌnuːtriənt ˈpʊr/",
+  "m": "nghèo dưỡng chất",
+  "e": "Ultra-processed diets tend to be energy-rich but nutrient-poor.",
+  "t": "Chế độ ăn siêu chế biến thường giàu năng lượng nhưng nghèo dưỡng chất."
+ },
+ {
+  "w": "life-prolonging",
+  "p": "adj",
+  "i": "/ˈlaɪf prəˌlɔːŋɪŋ/",
+  "m": "kéo dài sự sống",
+  "e": "Patients may choose to refuse life-prolonging treatment in their final months.",
+  "t": "Bệnh nhân có thể chọn từ chối điều trị kéo dài sự sống trong những tháng cuối đời."
+ },
+ {
+  "w": "sedentariness",
+  "p": "n",
+  "i": "/ˈsedənˌterinəs/",
+  "m": "tình trạng ít vận động",
+  "e": "Screen-based leisure has fueled a culture of sedentariness among adolescents.",
+  "t": "Giải trí qua màn hình đã thúc đẩy văn hóa ít vận động ở thanh thiếu niên."
+ },
+ {
+  "w": "overnutrition",
+  "p": "n",
+  "i": "/ˌoʊvɚnuːˈtrɪʃən/",
+  "m": "tình trạng thừa dinh dưỡng",
+  "e": "Many middle-income nations now face overnutrition alongside persistent hunger.",
+  "t": "Nhiều quốc gia thu nhập trung bình nay đối mặt với thừa dinh dưỡng song song với nạn đói dai dẳng."
+ },
+ {
+  "w": "undernutrition",
+  "p": "n",
+  "i": "/ˌʌndɚnuːˈtrɪʃən/",
+  "m": "tình trạng thiếu dinh dưỡng",
+  "e": "Chronic undernutrition in early childhood can impair cognitive development.",
+  "t": "Thiếu dinh dưỡng kéo dài thời thơ ấu có thể làm suy giảm sự phát triển nhận thức."
+ },
+ {
+  "w": "overmedication",
+  "p": "n",
+  "i": "/ˌoʊvɚˌmedɪˈkeɪʃən/",
+  "m": "việc dùng thuốc quá mức",
+  "e": "Overmedication of care home residents is a growing safety concern.",
+  "t": "Việc dùng thuốc quá mức ở người sống tại viện dưỡng lão là mối lo ngại an toàn ngày càng tăng."
+ },
+ {
+  "w": "overtreatment",
+  "p": "n",
+  "i": "/ˌoʊvɚˈtriːtmənt/",
+  "m": "việc điều trị quá mức",
+  "e": "Overtreatment exposes patients to needless risks and wastes scarce resources.",
+  "t": "Điều trị quá mức khiến bệnh nhân chịu rủi ro không cần thiết và lãng phí nguồn lực khan hiếm."
+ },
+ {
+  "w": "infirmity",
+  "p": "n",
+  "i": "/ɪnˈfɝːməti/",
+  "m": "sự ốm yếu, suy nhược",
+  "e": "Old age need not be synonymous with infirmity and dependence.",
+  "t": "Tuổi già không nhất thiết đồng nghĩa với ốm yếu và phụ thuộc."
+ },
+ {
+  "w": "gerontology",
+  "p": "n",
+  "i": "/ˌdʒerənˈtɑːlədʒi/",
+  "m": "ngành lão khoa học",
+  "e": "Advances in gerontology are reshaping how societies plan for ageing.",
+  "t": "Những tiến bộ trong ngành lão khoa học đang định hình lại cách xã hội chuẩn bị cho sự già hóa."
+ },
+ {
+  "w": "naturopath",
+  "p": "n",
+  "i": "/ˈneɪtʃɚəˌpæθ/",
+  "m": "người chữa bệnh bằng liệu pháp tự nhiên",
+  "e": "Some patients consult a naturopath before seeing a qualified doctor.",
+  "t": "Một số bệnh nhân tìm đến người chữa bệnh bằng liệu pháp tự nhiên trước khi gặp bác sĩ có chuyên môn."
+ },
+ {
+  "w": "efficacious",
+  "p": "adj",
+  "i": "/ˌefɪˈkeɪʃəs/",
+  "m": "có hiệu quả (thuốc, liệu pháp)",
+  "e": "There is little evidence that such herbal remedies are efficacious.",
+  "t": "Có rất ít bằng chứng cho thấy các bài thuốc thảo dược như vậy có hiệu quả."
+ },
+ {
+  "w": "single-payer",
+  "p": "adj",
+  "i": "/ˌsɪŋɡəl ˈpeɪɚ/",
+  "m": "một bên chi trả (nhà nước)",
+  "e": "Advocates claim a single-payer system would cut administrative costs.",
+  "t": "Những người ủng hộ cho rằng hệ thống một bên chi trả sẽ cắt giảm chi phí hành chính."
+ },
+ {
+  "w": "co-payment",
+  "p": "n",
+  "i": "/ˈkoʊ ˌpeɪmənt/",
+  "m": "khoản đồng chi trả",
+  "e": "Even a small co-payment can deter poorer patients from seeking care.",
+  "t": "Ngay cả một khoản đồng chi trả nhỏ cũng có thể khiến bệnh nhân nghèo ngại đi khám."
+ },
+ {
+  "w": "convalescence",
+  "p": "n",
+  "i": "/ˌkɑːnvəˈlesəns/",
+  "m": "thời kỳ dưỡng bệnh",
+  "e": "A long convalescence followed the complex operation on her spine.",
+  "t": "Một thời kỳ dưỡng bệnh dài tiếp nối ca phẫu thuật cột sống phức tạp của cô."
+ },
+ {
+  "w": "comorbid",
+  "p": "adj",
+  "i": "/koʊˈmɔːrbɪd/",
+  "m": "mắc kèm (bệnh)",
+  "e": "Depression is frequently comorbid with chronic pain and anxiety.",
+  "t": "Trầm cảm thường xuất hiện kèm theo đau mãn tính và lo âu."
+ },
+ {
+  "w": "nutraceutical",
+  "p": "n",
+  "i": "/ˌnuːtrəˈsuːtɪkəl/",
+  "m": "thực phẩm chức năng",
+  "e": "Consumers often assume that any nutraceutical is safe because it is natural.",
+  "t": "Người tiêu dùng thường cho rằng mọi thực phẩm chức năng đều an toàn vì có nguồn gốc tự nhiên."
+ },
+ {
+  "w": "actuarial",
+  "p": "adj",
+  "i": "/ˌæktʃuˈeriəl/",
+  "m": "thuộc tính toán bảo hiểm",
+  "e": "Actuarial forecasts show pension and care costs rising sharply.",
+  "t": "Các dự báo tính toán bảo hiểm cho thấy chi phí lương hưu và chăm sóc tăng mạnh."
+ },
+ {
+  "w": "malingering",
+  "p": "n",
+  "i": "/məˈlɪŋɡɚɪŋ/",
+  "m": "sự giả ốm",
+  "e": "Employers sometimes wrongly suspect malingering when staff report stress.",
+  "t": "Chủ lao động đôi khi nghi oan nhân viên giả ốm khi họ báo cáo bị căng thẳng."
+ },
+ {
+  "w": "enervating",
+  "p": "adj",
+  "i": "/ˈenɚveɪtɪŋ/",
+  "m": "làm suy nhược",
+  "e": "Months of enervating night shifts took a heavy toll on her health.",
+  "t": "Nhiều tháng làm ca đêm suy nhược đã gây tổn hại nặng nề cho sức khỏe của cô."
+ },
+ {
+  "w": "self-stigma",
+  "p": "n",
+  "i": "/ˌself ˈstɪɡmə/",
+  "m": "sự tự kỳ thị",
+  "e": "Self-stigma can prevent people with mental illness from seeking support.",
+  "t": "Sự tự kỳ thị có thể ngăn người mắc bệnh tâm thần tìm kiếm sự hỗ trợ."
+ },
+ {
+  "w": "biopsychosocial",
+  "p": "adj",
+  "i": "/ˌbaɪoʊˌsaɪkoʊˈsoʊʃəl/",
+  "m": "thuộc sinh học, tâm lý và xã hội",
+  "e": "A biopsychosocial approach treats illness as more than a purely physical problem.",
+  "t": "Cách tiếp cận sinh học, tâm lý và xã hội xem bệnh tật không chỉ là vấn đề thể chất đơn thuần."
+ },
+ {
+  "w": "orthorexia",
+  "p": "n",
+  "i": "/ˌɔːrθəˈreksiə/",
+  "m": "chứng ám ảnh ăn uống lành mạnh",
+  "e": "Orthorexia describes an unhealthy obsession with eating only pure foods.",
+  "t": "Chứng ám ảnh ăn sạch mô tả nỗi ám ảnh không lành mạnh với việc chỉ ăn thực phẩm thuần khiết."
+ },
+ {
+  "w": "nocebo",
+  "p": "n",
+  "i": "/noʊˈsiːboʊ/",
+  "m": "phản ứng tiêu cực do kỳ vọng xấu",
+  "e": "Warning patients about side effects can trigger a nocebo response.",
+  "t": "Cảnh báo bệnh nhân về tác dụng phụ có thể gây ra phản ứng tiêu cực do kỳ vọng xấu."
+ },
+ {
+  "w": "anecdotally",
+  "p": "adv",
+  "i": "/ˌænɪkˈdoʊtəli/",
+  "m": "theo lời kể, chưa kiểm chứng",
+  "e": "Anecdotally, many users report better sleep, but trials show no benefit.",
+  "t": "Theo lời kể, nhiều người dùng cho biết ngủ ngon hơn, nhưng các thử nghiệm không cho thấy lợi ích."
+ },
+ {
+  "w": "presymptomatic",
+  "p": "adj",
+  "i": "/ˌpriːsɪmptəˈmætɪk/",
+  "m": "chưa xuất hiện triệu chứng",
+  "e": "Presymptomatic carriers made the virus extremely difficult to contain.",
+  "t": "Những người mang mầm bệnh chưa có triệu chứng khiến virus cực kỳ khó kiểm soát."
+ },
+ {
+  "w": "superspreader",
+  "p": "n",
+  "i": "/ˈsuːpɚˌspredɚ/",
+  "m": "người siêu lây nhiễm",
+  "e": "A single superspreader at a wedding infected dozens of guests.",
+  "t": "Chỉ một người siêu lây nhiễm tại đám cưới đã làm hàng chục khách mắc bệnh."
+ },
+ {
+  "w": "transmissibility",
+  "p": "n",
+  "i": "/trænzˌmɪsəˈbɪləti/",
+  "m": "khả năng lây truyền",
+  "e": "The new variant showed far greater transmissibility than earlier strains.",
+  "t": "Biến thể mới cho thấy khả năng lây truyền cao hơn nhiều so với các chủng trước."
+ },
+ {
+  "w": "lethality",
+  "p": "n",
+  "i": "/liːˈθæləti/",
+  "m": "mức độ gây tử vong",
+  "e": "High lethality can actually limit how far a virus spreads.",
+  "t": "Mức độ gây tử vong cao thực ra có thể hạn chế phạm vi lây lan của virus."
+ },
+ {
+  "w": "eradicable",
+  "p": "adj",
+  "i": "/ɪˈrædɪkəbəl/",
+  "m": "có thể bị xóa sổ",
+  "e": "Polio is considered eradicable because it has no animal reservoir.",
+  "t": "Bệnh bại liệt được coi là có thể xóa sổ vì nó không có ổ chứa ở động vật."
+ },
+ {
+  "w": "pathologize",
+  "p": "v",
+  "i": "/pəˈθɑːlədʒaɪz/",
+  "m": "bệnh lý hóa",
+  "e": "Critics fear we increasingly pathologize ordinary sadness and grief.",
+  "t": "Giới phê bình lo ngại rằng chúng ta ngày càng bệnh lý hóa nỗi buồn và đau thương bình thường."
+ },
+ {
+  "w": "social determinants",
+  "p": "n",
+  "i": "/ˌsoʊʃəl dɪˈtɝːmɪnənts/",
+  "m": "các yếu tố xã hội quyết định",
+  "e": "Housing, income and education are key social determinants of health.",
+  "t": "Nhà ở, thu nhập và giáo dục là những yếu tố xã hội then chốt quyết định sức khỏe."
+ },
+ {
+  "w": "social gradient",
+  "p": "n",
+  "i": "/ˌsoʊʃəl ˈɡreɪdiənt/",
+  "m": "chênh lệch sức khỏe theo tầng lớp",
+  "e": "A steep social gradient means the poorest die many years earlier.",
+  "t": "Chênh lệch lớn theo tầng lớp xã hội đồng nghĩa với việc người nghèo nhất chết sớm hơn nhiều năm."
+ },
+ {
+  "w": "health equity",
+  "p": "n",
+  "i": "/ˈhelθ ˌekwəti/",
+  "m": "công bằng trong y tế",
+  "e": "Achieving health equity requires tackling poverty as well as disease.",
+  "t": "Đạt được công bằng trong y tế đòi hỏi giải quyết cả nghèo đói lẫn bệnh tật."
+ },
+ {
+  "w": "parity of esteem",
+  "p": "n",
+  "i": "/ˌpærəti əv ɪˈstiːm/",
+  "m": "coi trọng tâm thần ngang thể chất",
+  "e": "Campaigners demand parity of esteem between mental and physical health.",
+  "t": "Các nhà vận động đòi hỏi sức khỏe tâm thần được coi trọng ngang bằng sức khỏe thể chất."
+ },
+ {
+  "w": "moral injury",
+  "p": "n",
+  "i": "/ˌmɔːrəl ˈɪndʒəri/",
+  "m": "tổn thương đạo đức",
+  "e": "Doctors forced to ration care often suffer lasting moral injury.",
+  "t": "Các bác sĩ buộc phải hạn chế việc chăm sóc thường chịu tổn thương đạo đức lâu dài."
+ },
+ {
+  "w": "case fatality rate",
+  "p": "n",
+  "i": "/ˌkeɪs fəˈtæləti ˌreɪt/",
+  "m": "tỷ lệ tử vong trên số ca bệnh",
+  "e": "Early estimates of the case fatality rate proved far too high.",
+  "t": "Các ước tính ban đầu về tỷ lệ tử vong trên số ca bệnh hóa ra quá cao."
+ },
+ {
+  "w": "surge capacity",
+  "p": "n",
+  "i": "/ˈsɝːdʒ kəˌpæsəti/",
+  "m": "năng lực ứng phó đột biến",
+  "e": "Hospitals lacked the surge capacity to absorb thousands of extra patients.",
+  "t": "Các bệnh viện thiếu năng lực ứng phó đột biến để tiếp nhận thêm hàng nghìn bệnh nhân."
+ },
+ {
+  "w": "defensive medicine",
+  "p": "n",
+  "i": "/dɪˌfensɪv ˈmedɪsən/",
+  "m": "hành nghề y phòng vệ (sợ kiện)",
+  "e": "Fear of lawsuits encourages defensive medicine and unnecessary tests.",
+  "t": "Nỗi sợ bị kiện khuyến khích lối hành nghề y phòng vệ và các xét nghiệm không cần thiết."
+ },
+ {
+  "w": "libertarian paternalism",
+  "p": "n",
+  "i": "/ˌlɪbɚˈteriən pəˈtɝːnəlɪzəm/",
+  "m": "chủ nghĩa gia trưởng tự do",
+  "e": "Libertarian paternalism relies on gentle nudges rather than outright bans.",
+  "t": "Chủ nghĩa gia trưởng tự do dựa vào những cú hích nhẹ nhàng thay vì lệnh cấm triệt để."
+ },
+ {
+  "w": "bodily autonomy",
+  "p": "n",
+  "i": "/ˌbɑːdəli ɔːˈtɑːnəmi/",
+  "m": "quyền tự quyết về thân thể",
+  "e": "Opponents of vaccine mandates frame their objection around bodily autonomy.",
+  "t": "Những người phản đối việc bắt buộc tiêm vắc-xin lập luận dựa trên quyền tự quyết về thân thể."
+ },
+ {
+  "w": "presumed consent",
+  "p": "n",
+  "i": "/prɪˌzuːmd kənˈsent/",
+  "m": "sự đồng ý mặc định",
+  "e": "Under presumed consent, every adult is a potential organ donor unless they opt out.",
+  "t": "Theo cơ chế đồng ý mặc định, mọi người trưởng thành đều là người hiến tạng tiềm năng trừ khi họ từ chối."
+ },
+ {
+  "w": "burden of disease",
+  "p": "n",
+  "i": "/ˌbɝːdən əv dɪˈziːz/",
+  "m": "gánh nặng bệnh tật",
+  "e": "Mental illness accounts for a large share of the global burden of disease.",
+  "t": "Bệnh tâm thần chiếm một phần lớn trong gánh nặng bệnh tật toàn cầu."
+ },
+ {
+  "w": "causal link",
+  "p": "n",
+  "i": "/ˈkɔːzəl ˌlɪŋk/",
+  "m": "mối liên hệ nhân quả",
+  "e": "Researchers have yet to establish a causal link between the two.",
+  "t": "Các nhà nghiên cứu vẫn chưa xác lập được mối liên hệ nhân quả giữa hai yếu tố này."
+ },
+ {
+  "w": "plain packaging",
+  "p": "n",
+  "i": "/ˌpleɪn ˈpækɪdʒɪŋ/",
+  "m": "bao bì trơn (thuốc lá)",
+  "e": "Plain packaging strips cigarette brands of their glamorous appeal.",
+  "t": "Bao bì trơn tước đi sức hấp dẫn hào nhoáng của các nhãn hiệu thuốc lá."
+ },
+ {
+  "w": "excess mortality",
+  "p": "n",
+  "i": "/ˌekses mɔːrˈtæləti/",
+  "m": "số ca tử vong vượt mức",
+  "e": "Excess mortality during heatwaves falls hardest on the elderly.",
+  "t": "Số ca tử vong vượt mức trong các đợt nắng nóng ảnh hưởng nặng nề nhất đến người cao tuổi."
  }
 ]

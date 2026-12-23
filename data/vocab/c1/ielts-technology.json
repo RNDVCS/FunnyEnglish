@@ -398,5 +398,397 @@
   "m": "điều vừa có lợi vừa có hại",
   "e": "For many workers, constant connectivity is a mixed blessing.",
   "t": "Với nhiều người lao động, việc luôn được kết nối vừa có lợi vừa có hại."
+ },
+ {
+  "w": "interconnectivity",
+  "p": "n",
+  "i": "/ˌɪntərˌkɑːnekˈtɪvəti/",
+  "m": "sự kết nối liên thông",
+  "e": "Global interconnectivity means a single cyberattack can spread worldwide within hours.",
+  "t": "Sự kết nối liên thông toàn cầu có nghĩa là một cuộc tấn công mạng có thể lan khắp thế giới trong vài giờ."
+ },
+ {
+  "w": "miniaturization",
+  "p": "n",
+  "i": "/ˌmɪniətʃərəˈzeɪʃən/",
+  "m": "sự thu nhỏ hóa",
+  "e": "The miniaturization of electronics has made powerful phones fit in a pocket.",
+  "t": "Sự thu nhỏ hóa linh kiện điện tử đã giúp những chiếc điện thoại mạnh mẽ vừa trong túi áo."
+ },
+ {
+  "w": "futurist",
+  "p": "n",
+  "i": "/ˈfjuːtʃərɪst/",
+  "m": "nhà tương lai học",
+  "e": "One futurist predicts that most homes will have robots within decades.",
+  "t": "Một nhà tương lai học dự đoán rằng hầu hết các gia đình sẽ có robot trong vài thập kỷ tới."
+ },
+ {
+  "w": "laggard",
+  "p": "n",
+  "i": "/ˈlæɡərd/",
+  "m": "kẻ tụt hậu, người chậm chân",
+  "e": "The country has become a laggard in adopting digital public services.",
+  "t": "Quốc gia này đã trở thành kẻ chậm chân trong việc áp dụng dịch vụ công số."
+ },
+ {
+  "w": "diffusion",
+  "p": "n",
+  "i": "/dɪˈfjuːʒən/",
+  "m": "sự lan tỏa, phổ biến",
+  "e": "The rapid diffusion of mobile phones transformed rural economies.",
+  "t": "Sự lan tỏa nhanh chóng của điện thoại di động đã thay đổi nền kinh tế nông thôn."
+ },
+ {
+  "w": "saturation",
+  "p": "n",
+  "i": "/ˌsætʃəˈreɪʃən/",
+  "m": "sự bão hòa",
+  "e": "Smartphone sales have slowed as markets approach saturation.",
+  "t": "Doanh số điện thoại thông minh chậm lại khi thị trường gần bão hòa."
+ },
+ {
+  "w": "outstrip",
+  "p": "v",
+  "i": "/ˌaʊtˈstrɪp/",
+  "m": "vượt xa",
+  "e": "Demand for skilled programmers continues to outstrip supply.",
+  "t": "Nhu cầu về lập trình viên lành nghề tiếp tục vượt xa nguồn cung."
+ },
+ {
+  "w": "cumbersome",
+  "p": "adj",
+  "i": "/ˈkʌmbərsəm/",
+  "m": "cồng kềnh, rườm rà",
+  "e": "Early computers were cumbersome machines that filled entire rooms.",
+  "t": "Những chiếc máy tính đời đầu là những cỗ máy cồng kềnh chiếm cả căn phòng."
+ },
+ {
+  "w": "networked",
+  "p": "adj",
+  "i": "/ˈnetwɝːkt/",
+  "m": "được nối mạng",
+  "e": "In a networked world, information travels faster than ever before.",
+  "t": "Trong một thế giới được nối mạng, thông tin lan truyền nhanh hơn bao giờ hết."
+ },
+ {
+  "w": "internet-enabled",
+  "p": "adj",
+  "i": "/ˈɪntərnet ɪˌneɪbəld/",
+  "m": "có khả năng kết nối internet",
+  "e": "Internet-enabled fridges can order groceries when supplies run low.",
+  "t": "Tủ lạnh kết nối internet có thể đặt mua thực phẩm khi đồ dự trữ sắp hết."
+ },
+ {
+  "w": "privacy-conscious",
+  "p": "adj",
+  "i": "/ˈpraɪvəsi ˌkɑːnʃəs/",
+  "m": "có ý thức bảo vệ quyền riêng tư",
+  "e": "Privacy-conscious users increasingly choose apps that encrypt their messages.",
+  "t": "Người dùng có ý thức bảo vệ quyền riêng tư ngày càng chọn ứng dụng mã hóa tin nhắn."
+ },
+ {
+  "w": "ephemeral",
+  "p": "adj",
+  "i": "/ɪˈfemərəl/",
+  "m": "phù du, tồn tại ngắn ngủi",
+  "e": "Messages on some platforms are ephemeral and vanish after viewing.",
+  "t": "Tin nhắn trên một số nền tảng chỉ tồn tại ngắn ngủi và biến mất sau khi xem."
+ },
+ {
+  "w": "pervasiveness",
+  "p": "n",
+  "i": "/pərˈveɪsɪvnəs/",
+  "m": "sự hiện diện khắp nơi",
+  "e": "The pervasiveness of screens in daily life worries many psychologists.",
+  "t": "Sự hiện diện khắp nơi của màn hình trong đời sống khiến nhiều nhà tâm lý lo ngại."
+ },
+ {
+  "w": "e-government",
+  "p": "n",
+  "i": "/ˌiː ˈɡʌvərnmənt/",
+  "m": "chính phủ điện tử",
+  "e": "E-government allows citizens to renew documents without queuing.",
+  "t": "Chính phủ điện tử cho phép công dân gia hạn giấy tờ mà không phải xếp hàng."
+ },
+ {
+  "w": "inventiveness",
+  "p": "n",
+  "i": "/ɪnˈventɪvnəs/",
+  "m": "óc sáng tạo, tài phát minh",
+  "e": "Human inventiveness has always outpaced our ability to regulate it.",
+  "t": "Óc sáng tạo của con người luôn vượt xa khả năng kiểm soát của chúng ta."
+ },
+ {
+  "w": "technostress",
+  "p": "n",
+  "i": "/ˈteknoʊˌstres/",
+  "m": "căng thẳng do công nghệ",
+  "e": "Constant notifications are a major cause of technostress at work.",
+  "t": "Thông báo liên tục là nguyên nhân chính gây căng thẳng do công nghệ nơi làm việc."
+ },
+ {
+  "w": "nomophobia",
+  "p": "n",
+  "i": "/ˌnoʊmoʊˈfoʊbiə/",
+  "m": "chứng sợ xa điện thoại",
+  "e": "Nomophobia describes the anxiety people feel without their phones.",
+  "t": "Chứng sợ xa điện thoại mô tả nỗi lo âu mà người ta cảm thấy khi không có điện thoại bên mình."
+ },
+ {
+  "w": "digital revolution",
+  "p": "n",
+  "i": "/ˌdɪdʒɪtəl ˌrevəˈluːʃən/",
+  "m": "cuộc cách mạng số",
+  "e": "The digital revolution has reshaped how we work, shop and communicate.",
+  "t": "Cuộc cách mạng số đã định hình lại cách chúng ta làm việc, mua sắm và giao tiếp."
+ },
+ {
+  "w": "adoption rate",
+  "p": "n",
+  "i": "/əˈdɑːpʃən ˌreɪt/",
+  "m": "tỷ lệ áp dụng, sử dụng",
+  "e": "The adoption rate of electric cars has risen steeply in recent years.",
+  "t": "Tỷ lệ sử dụng ô tô điện đã tăng vọt trong những năm gần đây."
+ },
+ {
+  "w": "digital infrastructure",
+  "p": "n",
+  "i": "/ˌdɪdʒɪtəl ˈɪnfrəˌstrʌktʃər/",
+  "m": "hạ tầng số",
+  "e": "Poor digital infrastructure prevents rural businesses from competing online.",
+  "t": "Hạ tầng số yếu kém khiến doanh nghiệp nông thôn không thể cạnh tranh trên mạng."
+ },
+ {
+  "w": "digital inclusion",
+  "p": "n",
+  "i": "/ˌdɪdʒɪtəl ɪnˈkluːʒən/",
+  "m": "hòa nhập số",
+  "e": "Libraries play a vital role in promoting digital inclusion for older people.",
+  "t": "Thư viện đóng vai trò quan trọng trong việc thúc đẩy hòa nhập số cho người cao tuổi."
+ },
+ {
+  "w": "cyber threat",
+  "p": "n",
+  "i": "/ˈsaɪbər θret/",
+  "m": "mối đe dọa an ninh mạng",
+  "e": "Hospitals face a growing cyber threat from criminal hackers.",
+  "t": "Các bệnh viện đối mặt với mối đe dọa an ninh mạng ngày càng tăng từ tin tặc tội phạm."
+ },
+ {
+  "w": "opt in",
+  "p": "v",
+  "i": "/ˌɑːpt ˈɪn/",
+  "m": "chủ động đồng ý tham gia",
+  "e": "Users should have to opt in before their data is shared.",
+  "t": "Người dùng nên phải chủ động đồng ý trước khi dữ liệu của họ bị chia sẻ."
+ },
+ {
+  "w": "terms and conditions",
+  "p": "n",
+  "i": "/ˌtɝːmz ən kənˈdɪʃənz/",
+  "m": "điều khoản và điều kiện",
+  "e": "Hardly anyone reads the terms and conditions before clicking accept.",
+  "t": "Hầu như không ai đọc điều khoản và điều kiện trước khi bấm chấp nhận."
+ },
+ {
+  "w": "user-generated content",
+  "p": "n",
+  "i": "/ˌjuːzər ˈdʒenəreɪtɪd ˈkɑːntent/",
+  "m": "nội dung do người dùng tạo",
+  "e": "Platforms profit enormously from user-generated content they do not pay for.",
+  "t": "Các nền tảng thu lợi khổng lồ từ nội dung do người dùng tạo mà họ không phải trả tiền."
+ },
+ {
+  "w": "foresight",
+  "p": "n",
+  "i": "/ˈfɔːrsaɪt/",
+  "m": "tầm nhìn xa",
+  "e": "Regulators showed little foresight about the risks of social media.",
+  "t": "Các cơ quan quản lý tỏ ra thiếu tầm nhìn xa về rủi ro của mạng xã hội."
+ },
+ {
+  "w": "cyberspace",
+  "p": "n",
+  "i": "/ˈsaɪbərspeɪs/",
+  "m": "không gian mạng",
+  "e": "Crimes committed in cyberspace are difficult to prosecute across borders.",
+  "t": "Tội phạm trong không gian mạng rất khó truy tố xuyên biên giới."
+ },
+ {
+  "w": "curation",
+  "p": "n",
+  "i": "/kjʊˈreɪʃən/",
+  "m": "sự tuyển chọn, sắp xếp nội dung",
+  "e": "Algorithms now handle the curation of most news we see online.",
+  "t": "Thuật toán hiện đảm nhận việc tuyển chọn phần lớn tin tức chúng ta xem trên mạng."
+ },
+ {
+  "w": "automatable",
+  "p": "adj",
+  "i": "/ˈɔːtəmeɪtəbəl/",
+  "m": "có thể tự động hóa",
+  "e": "Economists estimate that many clerical tasks are fully automatable.",
+  "t": "Các nhà kinh tế ước tính rằng nhiều công việc văn thư có thể được tự động hóa hoàn toàn."
+ },
+ {
+  "w": "oversharing",
+  "p": "n",
+  "i": "/ˌoʊvərˈʃerɪŋ/",
+  "m": "việc chia sẻ quá nhiều chuyện riêng",
+  "e": "Oversharing on social media can expose users to fraud and stalking.",
+  "t": "Chia sẻ quá nhiều chuyện riêng trên mạng xã hội có thể khiến người dùng bị lừa đảo và theo dõi."
+ },
+ {
+  "w": "clicktivism",
+  "p": "n",
+  "i": "/ˈklɪktɪvɪzəm/",
+  "m": "hoạt động xã hội chỉ bằng cú nhấp chuột",
+  "e": "Critics argue that clicktivism rarely leads to real political change.",
+  "t": "Giới phê bình cho rằng hoạt động xã hội chỉ bằng cú nhấp chuột hiếm khi tạo ra thay đổi chính trị thực sự."
+ },
+ {
+  "w": "impersonation",
+  "p": "n",
+  "i": "/ɪmˌpɝːsəˈneɪʃən/",
+  "m": "sự mạo danh",
+  "e": "Online impersonation of banks has tricked thousands into revealing passwords.",
+  "t": "Việc mạo danh ngân hàng trên mạng đã lừa hàng nghìn người tiết lộ mật khẩu."
+ },
+ {
+  "w": "interoperable",
+  "p": "adj",
+  "i": "/ˌɪntərˈɑːpərəbəl/",
+  "m": "tương thích, liên thông với nhau",
+  "e": "Hospital systems must be interoperable so that records can be shared.",
+  "t": "Hệ thống bệnh viện phải tương thích với nhau để hồ sơ có thể được chia sẻ."
+ },
+ {
+  "w": "ad-driven",
+  "p": "adj",
+  "i": "/ˈæd ˌdrɪvən/",
+  "m": "sống nhờ doanh thu quảng cáo",
+  "e": "Ad-driven platforms have every incentive to keep users scrolling.",
+  "t": "Các nền tảng sống nhờ quảng cáo có mọi động lực để giữ người dùng lướt mãi."
+ },
+ {
+  "w": "distractibility",
+  "p": "n",
+  "i": "/dɪˌstræktəˈbɪləti/",
+  "m": "tính dễ bị phân tâm",
+  "e": "Heavy smartphone use has been linked to greater distractibility in children.",
+  "t": "Việc dùng điện thoại thông minh nhiều có liên quan đến việc trẻ dễ bị phân tâm hơn."
+ },
+ {
+  "w": "interactivity",
+  "p": "n",
+  "i": "/ˌɪntərækˈtɪvəti/",
+  "m": "tính tương tác",
+  "e": "The interactivity of digital textbooks keeps students more engaged.",
+  "t": "Tính tương tác của sách giáo khoa số giúp học sinh tập trung hơn."
+ },
+ {
+  "w": "implant",
+  "p": "n",
+  "i": "/ˈɪmplænt/",
+  "m": "thiết bị cấy ghép",
+  "e": "A tiny brain implant allowed the paralyzed patient to move a cursor.",
+  "t": "Một thiết bị cấy ghép nhỏ trong não cho phép bệnh nhân bị liệt di chuyển con trỏ."
+ },
+ {
+  "w": "pilotless",
+  "p": "adj",
+  "i": "/ˈpaɪlətləs/",
+  "m": "không người lái",
+  "e": "Pilotless aircraft are already used to deliver medical supplies.",
+  "t": "Máy bay không người lái đã được dùng để vận chuyển vật tư y tế."
+ },
+ {
+  "w": "mobile-first",
+  "p": "adj",
+  "i": "/ˌmoʊbəl ˈfɝːst/",
+  "m": "ưu tiên thiết bị di động",
+  "e": "Most banks now follow a mobile-first strategy for new services.",
+  "t": "Hầu hết ngân hàng hiện theo chiến lược ưu tiên thiết bị di động cho các dịch vụ mới."
+ },
+ {
+  "w": "phubbing",
+  "p": "n",
+  "i": "/ˈfʌbɪŋ/",
+  "m": "thói mải điện thoại, phớt lờ người khác",
+  "e": "Phubbing during meals can damage relationships between partners.",
+  "t": "Mải mê điện thoại trong bữa ăn có thể làm tổn hại mối quan hệ giữa các cặp đôi."
+ },
+ {
+  "w": "sharenting",
+  "p": "n",
+  "i": "/ˈʃerəntɪŋ/",
+  "m": "cha mẹ đăng quá nhiều về con lên mạng",
+  "e": "Sharenting may expose children to risks they never agreed to.",
+  "t": "Việc cha mẹ đăng quá nhiều về con lên mạng có thể khiến trẻ gặp những rủi ro mà chúng chưa từng đồng ý."
+ },
+ {
+  "w": "digitally",
+  "p": "adv",
+  "i": "/ˈdɪdʒɪtəli/",
+  "m": "bằng kỹ thuật số",
+  "e": "Many photos in advertisements have been digitally altered.",
+  "t": "Nhiều bức ảnh trong quảng cáo đã được chỉnh sửa bằng kỹ thuật số."
+ },
+ {
+  "w": "infinite scroll",
+  "p": "n",
+  "i": "/ˌɪnfɪnət ˈskroʊl/",
+  "m": "tính năng cuộn vô tận",
+  "e": "Infinite scroll is designed to keep users on an app for longer.",
+  "t": "Tính năng cuộn vô tận được thiết kế để giữ người dùng ở lại ứng dụng lâu hơn."
+ },
+ {
+  "w": "hybrid working",
+  "p": "n",
+  "i": "/ˌhaɪbrɪd ˈwɝːkɪŋ/",
+  "m": "làm việc kết hợp",
+  "e": "Hybrid working lets staff split their week between home and office.",
+  "t": "Làm việc kết hợp cho phép nhân viên chia tuần làm việc giữa nhà và văn phòng."
+ },
+ {
+  "w": "platform economy",
+  "p": "n",
+  "i": "/ˈplætfɔːrm iˌkɑːnəmi/",
+  "m": "nền kinh tế nền tảng",
+  "e": "The platform economy connects drivers and customers through apps.",
+  "t": "Nền kinh tế nền tảng kết nối tài xế và khách hàng thông qua ứng dụng."
+ },
+ {
+  "w": "right to disconnect",
+  "p": "n",
+  "i": "/ˌraɪt tə ˌdɪskəˈnekt/",
+  "m": "quyền ngắt kết nối ngoài giờ làm",
+  "e": "Some countries have given workers a legal right to disconnect after hours.",
+  "t": "Một số quốc gia đã trao cho người lao động quyền hợp pháp ngắt kết nối ngoài giờ làm việc."
+ },
+ {
+  "w": "autonomous vehicle",
+  "p": "n",
+  "i": "/ɔːˌtɑːnəməs ˈviːəkəl/",
+  "m": "phương tiện tự hành",
+  "e": "Who is responsible when an autonomous vehicle causes an accident?",
+  "t": "Ai chịu trách nhiệm khi một phương tiện tự hành gây ra tai nạn?"
+ },
+ {
+  "w": "wearable technology",
+  "p": "n",
+  "i": "/ˌwerəbəl tekˈnɑːlədʒi/",
+  "m": "công nghệ đeo được",
+  "e": "Wearable technology allows doctors to monitor patients from a distance.",
+  "t": "Công nghệ đeo được cho phép bác sĩ theo dõi bệnh nhân từ xa."
+ },
+ {
+  "w": "gig worker",
+  "p": "n",
+  "i": "/ˈɡɪɡ ˌwɝːkər/",
+  "m": "lao động tự do làm theo việc",
+  "e": "A typical gig worker has no sick pay or pension.",
+  "t": "Một lao động tự do điển hình không có lương nghỉ ốm hay lương hưu."
  }
 ]

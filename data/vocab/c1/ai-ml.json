@@ -414,5 +414,245 @@
   "m": "được giữ riêng (để đánh giá)",
   "e": "Final scores were reported on a held-out set nobody had touched.",
   "t": "Điểm số cuối cùng được báo cáo trên một tập dữ liệu giữ riêng mà chưa ai động đến."
+ },
+ {
+  "w": "k-means",
+  "p": "n",
+  "i": "/ˌkeɪ ˈminz/",
+  "m": "thuật toán phân cụm k-means",
+  "e": "K-means splits customers into groups with similar shopping habits.",
+  "t": "K-means chia khách hàng thành các nhóm có thói quen mua sắm giống nhau."
+ },
+ {
+  "w": "bagging",
+  "p": "n",
+  "i": "/ˈbæɡɪŋ/",
+  "m": "kỹ thuật bagging (gộp nhiều mô hình)",
+  "e": "Bagging trains many trees on random samples and averages their votes.",
+  "t": "Bagging huấn luyện nhiều cây trên các mẫu ngẫu nhiên rồi lấy trung bình phiếu bầu của chúng."
+ },
+ {
+  "w": "specificity",
+  "p": "n",
+  "i": "/ˌspɛsəˈfɪsəti/",
+  "m": "độ đặc hiệu",
+  "e": "High specificity means the test rarely flags healthy patients as sick.",
+  "t": "Độ đặc hiệu cao nghĩa là phép thử hiếm khi đánh dấu người khỏe là có bệnh."
+ },
+ {
+  "w": "calibrated",
+  "p": "adj",
+  "i": "/ˈkæləˌbreɪtɪd/",
+  "m": "được hiệu chỉnh (xác suất khớp thực tế)",
+  "e": "A calibrated model gives probabilities that match real frequencies.",
+  "t": "Một mô hình được hiệu chỉnh cho ra xác suất khớp với tần suất thực tế."
+ },
+ {
+  "w": "generalization",
+  "p": "n",
+  "i": "/ˌdʒɛnərələˈzeɪʃən/",
+  "m": "khả năng khái quát hóa",
+  "e": "Good generalization means the model works on data it has never seen.",
+  "t": "Khả năng khái quát hóa tốt nghĩa là mô hình hoạt động tốt trên dữ liệu chưa từng thấy."
+ },
+ {
+  "w": "padding",
+  "p": "n",
+  "i": "/ˈpædɪŋ/",
+  "m": "phần đệm (viền thêm quanh ảnh)",
+  "e": "Padding adds zeros around the image so the edges are not lost.",
+  "t": "Phần đệm thêm các số không quanh ảnh để không bị mất phần viền."
+ },
+ {
+  "w": "centroid",
+  "p": "n",
+  "i": "/ˈsɛnˌtrɔɪd/",
+  "m": "tâm cụm",
+  "e": "Each point joins the cluster whose centroid is nearest.",
+  "t": "Mỗi điểm được gán vào cụm có tâm gần nó nhất."
+ },
+ {
+  "w": "keypoint",
+  "p": "n",
+  "i": "/ˈkiˌpɔɪnt/",
+  "m": "điểm mốc (khớp, góc nổi bật)",
+  "e": "Each keypoint marks a joint such as an elbow or a knee.",
+  "t": "Mỗi điểm mốc đánh dấu một khớp như khuỷu tay hay đầu gối."
+ },
+ {
+  "w": "q-learning",
+  "p": "n",
+  "i": "/ˈkju ˌlɝnɪŋ/",
+  "m": "học Q (học tăng cường theo giá trị)",
+  "e": "Q-learning estimates how good each action is in every state.",
+  "t": "Học Q ước lượng mức độ tốt của từng hành động trong mỗi trạng thái."
+ },
+ {
+  "w": "upsampling",
+  "p": "n",
+  "i": "/ˈʌpˌsæmplɪŋ/",
+  "m": "tăng mẫu (nâng độ phân giải)",
+  "e": "Upsampling brings the feature map back to the original image size.",
+  "t": "Tăng mẫu đưa bản đồ đặc trưng trở lại kích thước ảnh ban đầu."
+ },
+ {
+  "w": "multiclass",
+  "p": "adj",
+  "i": "/ˈmʌltiˌklæs/",
+  "m": "đa lớp (nhiều nhãn để chọn)",
+  "e": "Recognizing handwritten digits is a multiclass problem with ten classes.",
+  "t": "Nhận dạng chữ số viết tay là bài toán đa lớp với mười lớp."
+ },
+ {
+  "w": "binary",
+  "p": "adj",
+  "i": "/ˈbaɪnəri/",
+  "m": "nhị phân (chỉ hai lớp)",
+  "e": "Spam detection is a binary task with only two possible labels.",
+  "t": "Phát hiện thư rác là một nhiệm vụ nhị phân chỉ có hai nhãn khả dĩ."
+ },
+ {
+  "w": "likelihood",
+  "p": "n",
+  "i": "/ˈlaɪkliˌhʊd/",
+  "m": "độ hợp lý (likelihood)",
+  "e": "Training tries to raise the likelihood of the observed data.",
+  "t": "Quá trình huấn luyện cố gắng tăng độ hợp lý của dữ liệu quan sát được."
+ },
+ {
+  "w": "prior",
+  "p": "n",
+  "i": "/ˈpraɪɚ/",
+  "m": "phân phối tiên nghiệm",
+  "e": "The prior describes what we believe before seeing any data.",
+  "t": "Phân phối tiên nghiệm mô tả điều ta tin trước khi thấy bất kỳ dữ liệu nào."
+ },
+ {
+  "w": "support vector machine",
+  "p": "n",
+  "i": "/səˈpɔrt ˈvɛktɚ məˈʃin/",
+  "m": "máy vectơ hỗ trợ",
+  "e": "A support vector machine draws the widest possible gap between two classes.",
+  "t": "Máy vectơ hỗ trợ vạch ra khoảng cách rộng nhất có thể giữa hai lớp."
+ },
+ {
+  "w": "kernel trick",
+  "p": "n",
+  "i": "/ˈkɝnəl ˌtrɪk/",
+  "m": "thủ thuật hạt nhân (kernel)",
+  "e": "The kernel trick lets a linear method separate curved patterns.",
+  "t": "Thủ thuật hạt nhân cho phép một phương pháp tuyến tính tách được các mẫu hình cong."
+ },
+ {
+  "w": "nearest neighbor",
+  "p": "n",
+  "i": "/ˈnɪrəst ˈneɪbɚ/",
+  "m": "láng giềng gần nhất",
+  "e": "The nearest neighbor method labels a point like the examples closest to it.",
+  "t": "Phương pháp láng giềng gần nhất gán nhãn cho một điểm giống các ví dụ gần nó nhất."
+ },
+ {
+  "w": "principal component analysis",
+  "p": "n",
+  "i": "/ˈprɪnsəpəl kəmˈpoʊnənt əˈnæləsɪs/",
+  "m": "phân tích thành phần chính",
+  "e": "Principal component analysis squeezes many features into a few key directions.",
+  "t": "Phân tích thành phần chính nén nhiều đặc trưng vào vài hướng chủ chốt."
+ },
+ {
+  "w": "gradient boosting",
+  "p": "n",
+  "i": "/ˈɡreɪdiənt ˈbustɪŋ/",
+  "m": "tăng cường gradient",
+  "e": "Gradient boosting adds trees one by one to correct earlier mistakes.",
+  "t": "Tăng cường gradient thêm từng cây một để sửa các lỗi trước đó."
+ },
+ {
+  "w": "one-hot encoding",
+  "p": "n",
+  "i": "/ˌwʌn ˈhɑt ɪnˈkoʊdɪŋ/",
+  "m": "mã hóa one-hot",
+  "e": "One-hot encoding turns each color name into a column of zeros and ones.",
+  "t": "Mã hóa one-hot biến mỗi tên màu thành một cột gồm các số không và số một."
+ },
+ {
+  "w": "train-test split",
+  "p": "n",
+  "i": "/ˈtreɪn ˈtɛst ˌsplɪt/",
+  "m": "chia tập huấn luyện và tập kiểm tra",
+  "e": "A careless train-test split can hide serious problems with the model.",
+  "t": "Việc chia tập huấn luyện và kiểm tra cẩu thả có thể che giấu những vấn đề nghiêm trọng của mô hình."
+ },
+ {
+  "w": "class imbalance",
+  "p": "n",
+  "i": "/ˈklæs ɪmˈbæləns/",
+  "m": "mất cân bằng lớp",
+  "e": "Fraud data shows severe class imbalance, since most payments are honest.",
+  "t": "Dữ liệu gian lận mất cân bằng lớp nghiêm trọng, vì hầu hết các khoản thanh toán là trung thực."
+ },
+ {
+  "w": "data leakage",
+  "p": "n",
+  "i": "/ˈdeɪtə ˈlikɪdʒ/",
+  "m": "rò rỉ dữ liệu (lọt thông tin kiểm tra)",
+  "e": "Data leakage made the test scores look far better than reality.",
+  "t": "Rò rỉ dữ liệu khiến điểm kiểm tra trông tốt hơn nhiều so với thực tế."
+ },
+ {
+  "w": "fully connected layer",
+  "p": "n",
+  "i": "/ˈfʊli kəˈnɛktɪd ˈleɪɚ/",
+  "m": "lớp kết nối đầy đủ",
+  "e": "The final fully connected layer combines all the features into a decision.",
+  "t": "Lớp kết nối đầy đủ cuối cùng kết hợp mọi đặc trưng thành một quyết định."
+ },
+ {
+  "w": "feature map",
+  "p": "n",
+  "i": "/ˈfitʃɚ ˌmæp/",
+  "m": "bản đồ đặc trưng",
+  "e": "Each filter produces a feature map that highlights edges or textures.",
+  "t": "Mỗi bộ lọc tạo ra một bản đồ đặc trưng làm nổi bật các cạnh hoặc kết cấu."
+ },
+ {
+  "w": "long short-term memory",
+  "p": "n",
+  "i": "/ˈlɔŋ ˌʃɔrt ˈtɝm ˈmɛməri/",
+  "m": "mạng bộ nhớ dài ngắn hạn",
+  "e": "Long short-term memory networks once ruled speech and translation tasks.",
+  "t": "Mạng bộ nhớ dài ngắn hạn từng thống trị các tác vụ giọng nói và dịch thuật."
+ },
+ {
+  "w": "semantic segmentation",
+  "p": "n",
+  "i": "/sɪˈmæntɪk ˌsɛɡmɛnˈteɪʃən/",
+  "m": "phân vùng ngữ nghĩa",
+  "e": "Semantic segmentation labels every pixel as road, car or pedestrian.",
+  "t": "Phân vùng ngữ nghĩa gán nhãn mỗi điểm ảnh là đường, xe hay người đi bộ."
+ },
+ {
+  "w": "bounding box",
+  "p": "n",
+  "i": "/ˈbaʊndɪŋ ˌbɑks/",
+  "m": "khung bao (quanh vật thể)",
+  "e": "The detector draws a bounding box around each face in the photo.",
+  "t": "Bộ phát hiện vẽ một khung bao quanh mỗi khuôn mặt trong ảnh."
+ },
+ {
+  "w": "value function",
+  "p": "n",
+  "i": "/ˈvælju ˌfʌŋkʃən/",
+  "m": "hàm giá trị",
+  "e": "The value function estimates how much reward the agent can still collect.",
+  "t": "Hàm giá trị ước lượng tác tử còn có thể thu được bao nhiêu phần thưởng."
+ },
+ {
+  "w": "discount factor",
+  "p": "n",
+  "i": "/ˈdɪsˌkaʊnt ˌfæktɚ/",
+  "m": "hệ số chiết khấu",
+  "e": "A small discount factor makes the agent care mostly about immediate rewards.",
+  "t": "Hệ số chiết khấu nhỏ khiến tác tử chủ yếu quan tâm đến phần thưởng trước mắt."
  }
 ]

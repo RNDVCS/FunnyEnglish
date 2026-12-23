@@ -164,5 +164,49 @@
     "m": "kiểm chứng, xác minh"
    }
   ]
+ },
+ {
+  "title": "The Algorithm That Decided Who Got Flood Relief",
+  "vi": "Thuật toán quyết định ai được nhận cứu trợ lũ lụt",
+  "type": "documentary",
+  "text": "In a rented office in Hue, three independent auditors have spread printouts across the floor. Last autumn, after the worst floods in a decade, the local authorities used an automated system to decide which households received emergency payments. Hundreds of households, mostly in remote hill villages, were turned down, and many still do not know why. The [deployer], a regional welfare office, had bought the system from a vendor and assumed the vendor was accountable. Neither side kept proper logs, and that poor [record-keeping] makes every decision hard to reconstruct. Without [auditability], the team must probe the model from outside. They feed it the same application again and again, each time with a tiny [perturbation]: a misspelled street name, a field left blank. The results reveal alarming [brittleness]. One missing number on a land certificate could flip an approval into a rejection. Worse, the system offered no [recourse]. Rejected families received a text message and nothing more. The final report, due next month, will recommend a [human-in-the-loop] review of every refusal, and a right that, the auditors argue, should never have been optional: the right to ask why.",
+  "tr": "Trong một văn phòng thuê ở Huế, ba kiểm toán viên độc lập trải những tập tài liệu in ra khắp sàn nhà. Mùa thu năm ngoái, sau trận lũ tồi tệ nhất trong một thập kỷ, chính quyền địa phương đã dùng một hệ thống tự động để quyết định hộ gia đình nào được nhận tiền hỗ trợ khẩn cấp. Hàng trăm hộ, phần lớn ở những thôn miền núi hẻo lánh, bị từ chối, và nhiều người đến giờ vẫn không biết vì sao. Bên triển khai, một văn phòng phúc lợi khu vực, đã mua hệ thống từ một nhà cung cấp và mặc định rằng nhà cung cấp phải chịu trách nhiệm. Không bên nào lưu nhật ký đầy đủ, và việc lưu giữ hồ sơ kém cỏi đó khiến mọi quyết định đều khó tái dựng. Vì hệ thống không có khả năng kiểm toán, nhóm phải thăm dò mô hình từ bên ngoài. Họ đưa vào cùng một hồ sơ hết lần này đến lần khác, mỗi lần với một nhiễu loạn rất nhỏ: một tên đường viết sai chính tả, một ô bị bỏ trống. Kết quả cho thấy tính dễ vỡ đáng báo động. Chỉ một con số bị thiếu trên giấy chứng nhận quyền sử dụng đất cũng có thể biến một hồ sơ được duyệt thành bị từ chối. Tệ hơn, hệ thống không cung cấp cách khiếu nại nào. Các gia đình bị từ chối chỉ nhận được một tin nhắn và không gì hơn. Bản báo cáo cuối cùng, dự kiến công bố vào tháng tới, sẽ khuyến nghị có con người tham gia xem xét mọi trường hợp từ chối, cùng một quyền mà theo các kiểm toán viên lẽ ra không bao giờ được phép là tùy chọn: quyền được hỏi vì sao.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/dɪˈplɔɪɚ/",
+    "m": "bên triển khai hệ thống"
+   },
+   {
+    "p": "n",
+    "i": "/ˈrɛkɚd ˌkiːpɪŋ/",
+    "m": "việc lưu giữ hồ sơ"
+   },
+   {
+    "p": "n",
+    "i": "/ˌɔːdɪtəˈbɪləti/",
+    "m": "khả năng kiểm toán, kiểm tra lại"
+   },
+   {
+    "p": "n",
+    "i": "/ˌpɝːtɚˈbeɪʃən/",
+    "m": "nhiễu loạn nhỏ ở đầu vào"
+   },
+   {
+    "p": "n",
+    "i": "/ˈbrɪtəlnəs/",
+    "m": "tính dễ vỡ trước thay đổi nhỏ"
+   },
+   {
+    "p": "n",
+    "i": "/ˈriːˌkɔːrs/",
+    "m": "quyền khiếu nại, cách khắc phục"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌhjuːmən ɪn ðə ˈluːp/",
+    "m": "có con người tham gia xử lý"
+   }
+  ]
  }
 ]

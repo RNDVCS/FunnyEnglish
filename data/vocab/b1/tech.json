@@ -534,5 +534,173 @@
   "m": "hệ thống",
   "e": "The school installed a new computer system.",
   "t": "Nhà trường đã lắp đặt một hệ thống máy tính mới."
+ },
+ {
+  "w": "error",
+  "p": "n",
+  "i": "/ˈerər/",
+  "m": "lỗi",
+  "e": "An error message appeared on the screen.",
+  "t": "Một thông báo lỗi hiện lên trên màn hình."
+ },
+ {
+  "w": "mode",
+  "p": "n",
+  "i": "/moʊd/",
+  "m": "chế độ (máy)",
+  "e": "Please put your phone in silent mode during the film.",
+  "t": "Vui lòng để điện thoại ở chế độ im lặng trong khi xem phim."
+ },
+ {
+  "w": "setup",
+  "p": "n",
+  "i": "/ˈsetʌp/",
+  "m": "sự cài đặt, thiết lập",
+  "e": "The setup of the new printer was very easy.",
+  "t": "Việc cài đặt chiếc máy in mới rất dễ dàng."
+ },
+ {
+  "w": "random",
+  "p": "adj",
+  "i": "/ˈrændəm/",
+  "m": "ngẫu nhiên",
+  "e": "The computer chooses a random number for each player.",
+  "t": "Máy tính chọn một con số ngẫu nhiên cho mỗi người chơi."
+ },
+ {
+  "w": "info",
+  "p": "n",
+  "i": "/ˈɪnfoʊ/",
+  "m": "thông tin (thân mật)",
+  "e": "You can find more info on our website.",
+  "t": "Bạn có thể tìm thêm thông tin trên trang web của chúng tôi."
+ },
+ {
+  "w": "tech",
+  "p": "n",
+  "i": "/tek/",
+  "m": "công nghệ (thân mật)",
+  "e": "My brother loves reading about the latest tech.",
+  "t": "Anh trai tôi thích đọc về công nghệ mới nhất."
+ },
+ {
+  "w": "instant",
+  "p": "adj",
+  "i": "/ˈɪnstənt/",
+  "m": "tức thì, ngay lập tức",
+  "e": "Instant messages arrive in less than a second.",
+  "t": "Tin nhắn tức thời đến nơi trong chưa đầy một giây."
+ },
+ {
+  "w": "instantly",
+  "p": "adv",
+  "i": "/ˈɪnstəntli/",
+  "m": "ngay lập tức",
+  "e": "The photo was sent instantly to all my friends.",
+  "t": "Bức ảnh được gửi ngay lập tức tới tất cả bạn bè của tôi."
+ },
+ {
+  "w": "out-of-date",
+  "p": "adj",
+  "i": "/ˌaʊt əv ˈdeɪt/",
+  "m": "lỗi thời, đã cũ",
+  "e": "Please do not use this out-of-date software.",
+  "t": "Vui lòng không sử dụng phần mềm đã lỗi thời này."
+ },
+ {
+  "w": "drop-down",
+  "p": "adj",
+  "i": "/ˈdrɑːp daʊn/",
+  "m": "thả xuống (danh sách, menu)",
+  "e": "Choose your country from the drop-down list.",
+  "t": "Hãy chọn quốc gia của bạn từ danh sách thả xuống."
+ },
+ {
+  "w": "high-quality",
+  "p": "adj",
+  "i": "/ˌhaɪ ˈkwɑːləti/",
+  "m": "chất lượng cao",
+  "e": "This small camera takes high-quality photos.",
+  "t": "Chiếc máy ảnh nhỏ này chụp ảnh chất lượng cao."
+ },
+ {
+  "w": "fast-forward",
+  "p": "v",
+  "i": "/ˌfæst ˈfɔːrwərd/",
+  "m": "tua nhanh (video, băng)",
+  "e": "You can fast-forward through the boring parts.",
+  "t": "Bạn có thể tua nhanh qua những đoạn nhàm chán."
+ },
+ {
+  "w": "self-driving",
+  "p": "adj",
+  "i": "/ˌself ˈdraɪvɪŋ/",
+  "m": "tự lái",
+  "e": "Self-driving cars are being tested in some cities.",
+  "t": "Xe ô tô tự lái đang được thử nghiệm ở một số thành phố."
+ },
+ {
+  "w": "loudspeaker",
+  "p": "n",
+  "i": "/ˈlaʊdspiːkər/",
+  "m": "loa phóng thanh",
+  "e": "The news was announced over the loudspeaker.",
+  "t": "Tin tức được thông báo qua loa phóng thanh."
+ },
+ {
+  "w": "computing",
+  "p": "n",
+  "i": "/kəmˈpjuːtɪŋ/",
+  "m": "ngành tin học, điện toán",
+  "e": "She wants to study computing at university.",
+  "t": "Cô ấy muốn học ngành tin học ở trường đại học."
+ },
+ {
+  "w": "go online",
+  "p": "phr",
+  "i": "/ɡoʊ ˌɑːnˈlaɪn/",
+  "m": "lên mạng, truy cập Internet",
+  "e": "I usually go online to check the news.",
+  "t": "Tôi thường lên mạng để xem tin tức."
+ },
+ {
+  "w": "print out",
+  "p": "phr",
+  "i": "/prɪnt ˈaʊt/",
+  "m": "in ra (giấy)",
+  "e": "Can you print out the tickets for me?",
+  "t": "Bạn có thể in vé ra giúp tôi không?"
+ },
+ {
+  "w": "internet connection",
+  "p": "n",
+  "i": "/ˈɪntərnet kəˌnekʃən/",
+  "m": "kết nối Internet",
+  "e": "The internet connection in this hotel is very slow.",
+  "t": "Kết nối Internet ở khách sạn này rất chậm."
+ },
+ {
+  "w": "mobile data",
+  "p": "n",
+  "i": "/ˌmoʊbəl ˈdeɪtə/",
+  "m": "dữ liệu di động",
+  "e": "Turn off your mobile data to save battery.",
+  "t": "Hãy tắt dữ liệu di động để tiết kiệm pin."
+ },
+ {
+  "w": "group chat",
+  "p": "n",
+  "i": "/ˈɡruːp tʃæt/",
+  "m": "nhóm trò chuyện trực tuyến",
+  "e": "I shared the photos in our family group chat.",
+  "t": "Tôi đã chia sẻ những bức ảnh trong nhóm trò chuyện của gia đình."
+ },
+ {
+  "w": "missed call",
+  "p": "n",
+  "i": "/ˌmɪst ˈkɔːl/",
+  "m": "cuộc gọi nhỡ",
+  "e": "I had three missed calls from my mother.",
+  "t": "Tôi có ba cuộc gọi nhỡ từ mẹ."
  }
 ]

@@ -398,5 +398,397 @@
   "m": "bạo lực trên màn ảnh",
   "e": "Some studies link screen violence to aggressive behavior in children.",
   "t": "Một số nghiên cứu liên hệ bạo lực trên màn ảnh với hành vi hung hăng ở trẻ em."
+ },
+ {
+  "w": "bombard",
+  "p": "v",
+  "i": "/bɑːmˈbɑːrd/",
+  "m": "dồn dập đưa tới, tấn công tới tấp",
+  "e": "Advertisers bombard young viewers with messages about snacks.",
+  "t": "Các nhà quảng cáo dồn dập đưa thông điệp về đồ ăn vặt tới khán giả nhỏ tuổi."
+ },
+ {
+  "w": "exaggeration",
+  "p": "n",
+  "i": "/ɪɡˌzædʒəˈreɪʃən/",
+  "m": "sự phóng đại, cường điệu",
+  "e": "Many headlines contain a degree of exaggeration to attract readers.",
+  "t": "Nhiều tiêu đề chứa một mức độ phóng đại nhằm thu hút người đọc."
+ },
+ {
+  "w": "dramatize",
+  "p": "v",
+  "i": "/ˈdræməˌtaɪz/",
+  "m": "kịch tính hóa",
+  "e": "News channels often dramatize minor events to keep audiences watching.",
+  "t": "Các kênh tin tức thường kịch tính hóa những sự việc nhỏ để giữ chân khán giả."
+ },
+ {
+  "w": "uncover",
+  "p": "v",
+  "i": "/ʌnˈkʌvɚ/",
+  "m": "phát hiện, phanh phui",
+  "e": "The newspaper helped uncover a serious case of fraud.",
+  "t": "Tờ báo đã góp phần phanh phui một vụ gian lận nghiêm trọng."
+ },
+ {
+  "w": "leaked",
+  "p": "adj",
+  "i": "/liːkt/",
+  "m": "bị rò rỉ (tài liệu, thông tin)",
+  "e": "The leaked documents revealed secret plans to close the hospital.",
+  "t": "Những tài liệu bị rò rỉ đã tiết lộ kế hoạch bí mật đóng cửa bệnh viện."
+ },
+ {
+  "w": "outrage",
+  "p": "n",
+  "i": "/ˈaʊtreɪdʒ/",
+  "m": "sự phẫn nộ",
+  "e": "The advert caused public outrage and was quickly withdrawn.",
+  "t": "Mẩu quảng cáo gây phẫn nộ trong công chúng và nhanh chóng bị rút lại."
+ },
+ {
+  "w": "star-struck",
+  "p": "adj",
+  "i": "/ˈstɑːrstrʌk/",
+  "m": "choáng ngợp khi gặp người nổi tiếng",
+  "e": "Star-struck fans waited outside the hotel for hours.",
+  "t": "Những người hâm mộ choáng ngợp đã chờ bên ngoài khách sạn hàng giờ liền."
+ },
+ {
+  "w": "fame-hungry",
+  "p": "adj",
+  "i": "/ˈfeɪmˌhʌŋɡri/",
+  "m": "khao khát nổi tiếng",
+  "e": "Reality shows attract fame-hungry young people with little talent.",
+  "t": "Các chương trình thực tế thu hút những người trẻ khao khát nổi tiếng nhưng ít tài năng."
+ },
+ {
+  "w": "self-promotion",
+  "p": "n",
+  "i": "/ˌselfprəˈmoʊʃən/",
+  "m": "sự tự quảng bá bản thân",
+  "e": "Social media has turned self-promotion into an everyday activity.",
+  "t": "Mạng xã hội đã biến việc tự quảng bá bản thân thành một hoạt động thường ngày."
+ },
+ {
+  "w": "heartthrob",
+  "p": "n",
+  "i": "/ˈhɑːrtθrɑːb/",
+  "m": "thần tượng được say mê (thường là nam)",
+  "e": "The young actor became a teenage heartthrob overnight.",
+  "t": "Nam diễn viên trẻ trở thành thần tượng của giới tuổi teen chỉ sau một đêm."
+ },
+ {
+  "w": "megastar",
+  "p": "n",
+  "i": "/ˈmeɡəstɑːr/",
+  "m": "siêu sao",
+  "e": "Even megastars struggle to protect their privacy from photographers.",
+  "t": "Ngay cả các siêu sao cũng chật vật bảo vệ đời tư trước các tay máy ảnh."
+ },
+ {
+  "w": "infamous",
+  "p": "adj",
+  "i": "/ˈɪnfəməs/",
+  "m": "khét tiếng, tai tiếng",
+  "e": "The magazine became infamous for publishing private photographs.",
+  "t": "Tạp chí ấy trở nên tai tiếng vì đăng những bức ảnh riêng tư."
+ },
+ {
+  "w": "showbiz",
+  "p": "n",
+  "i": "/ˈʃoʊbɪz/",
+  "m": "giới giải trí, giới showbiz",
+  "e": "Many teenagers dream of a glamorous career in showbiz.",
+  "t": "Nhiều thiếu niên mơ về một sự nghiệp hào nhoáng trong giới giải trí."
+ },
+ {
+  "w": "fanatic",
+  "p": "n",
+  "i": "/fəˈnætɪk/",
+  "m": "người hâm mộ cuồng nhiệt",
+  "e": "Football fanatics follow every rumor about their favorite players.",
+  "t": "Những người hâm mộ bóng đá cuồng nhiệt theo dõi mọi tin đồn về cầu thủ yêu thích."
+ },
+ {
+  "w": "sponsored content",
+  "p": "n",
+  "i": "/ˌspɑːnsɚd ˈkɑːntent/",
+  "m": "nội dung được tài trợ",
+  "e": "Sponsored content should be clearly labeled so readers are not misled.",
+  "t": "Nội dung được tài trợ nên được ghi rõ để người đọc không bị đánh lừa."
+ },
+ {
+  "w": "ad blocker",
+  "p": "n",
+  "i": "/ˈæd ˌblɑːkɚ/",
+  "m": "phần mềm chặn quảng cáo",
+  "e": "Millions of users install an ad blocker to avoid annoying pop-ups.",
+  "t": "Hàng triệu người dùng cài phần mềm chặn quảng cáo để tránh những cửa sổ bật lên phiền toái."
+ },
+ {
+  "w": "beauty standards",
+  "p": "n",
+  "i": "/ˈbjuːti ˌstændɚdz/",
+  "m": "chuẩn mực về cái đẹp",
+  "e": "Magazines promote beauty standards that few women can actually meet.",
+  "t": "Các tạp chí cổ xúy những chuẩn mực về cái đẹp mà ít phụ nữ thực sự đạt được."
+ },
+ {
+  "w": "impulse buying",
+  "p": "n",
+  "i": "/ˈɪmpʌls ˌbaɪɪŋ/",
+  "m": "mua sắm bốc đồng",
+  "e": "Clever advertising encourages impulse buying among young shoppers.",
+  "t": "Quảng cáo khéo léo khuyến khích việc mua sắm bốc đồng ở người mua trẻ tuổi."
+ },
+ {
+  "w": "celebrity status",
+  "p": "n",
+  "i": "/səˈlebrəti ˌsteɪtəs/",
+  "m": "địa vị người nổi tiếng",
+  "e": "Winning the contest gave her instant celebrity status.",
+  "t": "Chiến thắng cuộc thi mang lại cho cô ấy địa vị người nổi tiếng ngay lập tức."
+ },
+ {
+  "w": "celebrity-obsessed",
+  "p": "adj",
+  "i": "/səˈlebrəti əbˌsest/",
+  "m": "bị ám ảnh bởi người nổi tiếng",
+  "e": "We live in a celebrity-obsessed culture that rewards appearance over talent.",
+  "t": "Chúng ta sống trong một nền văn hóa bị ám ảnh bởi người nổi tiếng, coi trọng vẻ ngoài hơn tài năng."
+ },
+ {
+  "w": "scandalous",
+  "p": "adj",
+  "i": "/ˈskændələs/",
+  "m": "gây tai tiếng, đáng hổ thẹn",
+  "e": "The tabloid printed scandalous stories about the singer's marriage.",
+  "t": "Tờ báo lá cải đăng những câu chuyện gây tai tiếng về cuộc hôn nhân của ca sĩ."
+ },
+ {
+  "w": "wannabe",
+  "p": "n",
+  "i": "/ˈwɑːnəbi/",
+  "m": "kẻ học đòi, người mong được nổi tiếng",
+  "e": "The talent show was full of wannabes hoping for quick fame.",
+  "t": "Chương trình tài năng đầy những kẻ học đòi mong nổi tiếng nhanh chóng."
+ },
+ {
+  "w": "bogus",
+  "p": "adj",
+  "i": "/ˈboʊɡəs/",
+  "m": "giả mạo, không có thật",
+  "e": "The website was spreading bogus health claims about vitamins.",
+  "t": "Trang web đang lan truyền những tuyên bố sức khỏe giả mạo về vitamin."
+ },
+ {
+  "w": "phony",
+  "p": "adj",
+  "i": "/ˈfoʊni/",
+  "m": "giả, rởm",
+  "e": "Many influencers buy phony followers to look more popular.",
+  "t": "Nhiều người có ảnh hưởng mua người theo dõi giả để trông nổi tiếng hơn."
+ },
+ {
+  "w": "misinformed",
+  "p": "adj",
+  "i": "/ˌmɪsɪnˈfɔːrmd/",
+  "m": "bị thông tin sai lệch",
+  "e": "Many voters were misinformed by false stories shared online.",
+  "t": "Nhiều cử tri bị thông tin sai lệch bởi những câu chuyện giả được chia sẻ trên mạng."
+ },
+ {
+  "w": "factually",
+  "p": "adv",
+  "i": "/ˈfæktʃuəli/",
+  "m": "về mặt sự thật, xét về dữ kiện",
+  "e": "The report was factually incorrect and had to be corrected.",
+  "t": "Bản tin sai về mặt sự thật và đã phải được đính chính."
+ },
+ {
+  "w": "fair-minded",
+  "p": "adj",
+  "i": "/ˌferˈmaɪndɪd/",
+  "m": "công tâm, công bằng",
+  "e": "A fair-minded journalist presents both sides of an argument.",
+  "t": "Một nhà báo công tâm trình bày cả hai phía của một cuộc tranh luận."
+ },
+ {
+  "w": "state-controlled",
+  "p": "adj",
+  "i": "/ˌsteɪt kənˈtroʊld/",
+  "m": "do nhà nước kiểm soát",
+  "e": "In some countries, television is entirely state-controlled.",
+  "t": "Ở một số quốc gia, truyền hình hoàn toàn do nhà nước kiểm soát."
+ },
+ {
+  "w": "mindless",
+  "p": "adj",
+  "i": "/ˈmaɪndləs/",
+  "m": "vô bổ, không cần động não",
+  "e": "Hours of mindless entertainment can harm children's concentration.",
+  "t": "Hàng giờ giải trí vô bổ có thể làm hại khả năng tập trung của trẻ."
+ },
+ {
+  "w": "eye-opening",
+  "p": "adj",
+  "i": "/ˈaɪˌoʊpənɪŋ/",
+  "m": "mở mang tầm mắt",
+  "e": "The documentary was an eye-opening look at factory farming.",
+  "t": "Bộ phim tài liệu là một cái nhìn mở mang tầm mắt về chăn nuôi công nghiệp."
+ },
+ {
+  "w": "enlightening",
+  "p": "adj",
+  "i": "/ɪnˈlaɪtənɪŋ/",
+  "m": "khai sáng, bổ ích",
+  "e": "Good documentaries can be both entertaining and enlightening.",
+  "t": "Phim tài liệu hay có thể vừa giải trí vừa mang tính khai sáng."
+ },
+ {
+  "w": "brainwashing",
+  "p": "n",
+  "i": "/ˈbreɪnˌwɑːʃɪŋ/",
+  "m": "sự tẩy não",
+  "e": "Critics see constant advertising as a form of brainwashing.",
+  "t": "Các nhà phê bình coi quảng cáo liên tục là một hình thức tẩy não."
+ },
+ {
+  "w": "commercially",
+  "p": "adv",
+  "i": "/kəˈmɝːʃəli/",
+  "m": "về mặt thương mại",
+  "e": "The film was commercially successful but criticized for its violence.",
+  "t": "Bộ phim thành công về mặt thương mại nhưng bị chỉ trích vì tính bạo lực."
+ },
+ {
+  "w": "advertising-funded",
+  "p": "adj",
+  "i": "/ˈædvɚtaɪzɪŋ ˌfʌndɪd/",
+  "m": "được tài trợ bằng tiền quảng cáo",
+  "e": "Advertising-funded websites offer free news to their readers.",
+  "t": "Các trang web sống nhờ quảng cáo cung cấp tin tức miễn phí cho độc giả."
+ },
+ {
+  "w": "up-to-the-minute",
+  "p": "adj",
+  "i": "/ˌʌptəðəˈmɪnɪt/",
+  "m": "cập nhật từng phút, mới nhất",
+  "e": "Smartphones give us up-to-the-minute news wherever we are.",
+  "t": "Điện thoại thông minh mang đến cho chúng ta tin tức mới nhất dù ở bất cứ đâu."
+ },
+ {
+  "w": "body-shaming",
+  "p": "n",
+  "i": "/ˈbɑːdiˌʃeɪmɪŋ/",
+  "m": "sự miệt thị ngoại hình",
+  "e": "Body-shaming in the media can damage young people's confidence.",
+  "t": "Việc miệt thị ngoại hình trên truyền thông có thể làm tổn hại sự tự tin của giới trẻ."
+ },
+ {
+  "w": "captivating",
+  "p": "adj",
+  "i": "/ˈkæptɪveɪtɪŋ/",
+  "m": "lôi cuốn, quyến rũ",
+  "e": "A captivating advert can stay in our minds for years.",
+  "t": "Một mẩu quảng cáo lôi cuốn có thể đọng lại trong tâm trí chúng ta nhiều năm."
+ },
+ {
+  "w": "sexist",
+  "p": "adj",
+  "i": "/ˈseksɪst/",
+  "m": "phân biệt giới tính",
+  "e": "The company apologized for a sexist advert on television.",
+  "t": "Công ty đã xin lỗi vì một mẩu quảng cáo phân biệt giới tính trên truyền hình."
+ },
+ {
+  "w": "brand awareness",
+  "p": "n",
+  "i": "/ˈbrænd əˌwernəs/",
+  "m": "mức độ nhận biết thương hiệu",
+  "e": "Sponsoring sports events helps companies build brand awareness.",
+  "t": "Tài trợ các sự kiện thể thao giúp các công ty xây dựng mức độ nhận biết thương hiệu."
+ },
+ {
+  "w": "spending habits",
+  "p": "n",
+  "i": "/ˈspendɪŋ ˌhæbɪts/",
+  "m": "thói quen chi tiêu",
+  "e": "Advertising has a strong influence on our spending habits.",
+  "t": "Quảng cáo có ảnh hưởng mạnh mẽ đến thói quen chi tiêu của chúng ta."
+ },
+ {
+  "w": "trusted source",
+  "p": "n",
+  "i": "/ˌtrʌstɪd ˈsɔːrs/",
+  "m": "nguồn tin đáng tin cậy",
+  "e": "Always check whether a story comes from a trusted source.",
+  "t": "Hãy luôn kiểm tra xem một câu chuyện có đến từ nguồn tin đáng tin cậy hay không."
+ },
+ {
+  "w": "war correspondent",
+  "p": "n",
+  "i": "/ˈwɔːr kɔːrəˌspɑːndənt/",
+  "m": "phóng viên chiến trường",
+  "e": "The war correspondent risked her life to report the truth.",
+  "t": "Nữ phóng viên chiến trường đã liều mạng để đưa tin sự thật."
+ },
+ {
+  "w": "false information",
+  "p": "n",
+  "i": "/ˌfɔːls ɪnfɚˈmeɪʃən/",
+  "m": "thông tin sai lệch",
+  "e": "False information spreads much faster than corrections online.",
+  "t": "Thông tin sai lệch lan truyền trên mạng nhanh hơn nhiều so với các lời đính chính."
+ },
+ {
+  "w": "online troll",
+  "p": "n",
+  "i": "/ˌɑːnlaɪn ˈtroʊl/",
+  "m": "kẻ chọc phá, gây hấn trên mạng",
+  "e": "The presenter quit social media after attacks from online trolls.",
+  "t": "Người dẫn chương trình rời mạng xã hội sau những đợt tấn công từ những kẻ chọc phá trên mạng."
+ },
+ {
+  "w": "talent show",
+  "p": "n",
+  "i": "/ˈtælənt ʃoʊ/",
+  "m": "chương trình tìm kiếm tài năng",
+  "e": "Television talent shows promise ordinary people overnight success.",
+  "t": "Các chương trình tìm kiếm tài năng trên truyền hình hứa hẹn thành công chớp nhoáng cho người bình thường."
+ },
+ {
+  "w": "household name",
+  "p": "n",
+  "i": "/ˌhaʊshoʊld ˈneɪm/",
+  "m": "cái tên quen thuộc với mọi nhà",
+  "e": "The chef became a household name after his cookery program.",
+  "t": "Người đầu bếp trở thành cái tên quen thuộc với mọi nhà sau chương trình nấu ăn của mình."
+ },
+ {
+  "w": "violent content",
+  "p": "n",
+  "i": "/ˌvaɪələnt ˈkɑːntent/",
+  "m": "nội dung bạo lực",
+  "e": "Children can easily find violent content on video sites.",
+  "t": "Trẻ em có thể dễ dàng tìm thấy nội dung bạo lực trên các trang video."
+ },
+ {
+  "w": "media consumption",
+  "p": "n",
+  "i": "/ˈmiːdiə kənˌsʌmpʃən/",
+  "m": "việc tiêu thụ nội dung truyền thông",
+  "e": "Teenage media consumption has shifted from television to phones.",
+  "t": "Việc tiêu thụ nội dung truyền thông của thiếu niên đã chuyển từ truyền hình sang điện thoại."
+ },
+ {
+  "w": "untrustworthy",
+  "p": "adj",
+  "i": "/ʌnˈtrʌstˌwɝːði/",
+  "m": "không đáng tin cậy",
+  "e": "Many young people regard traditional newspapers as untrustworthy.",
+  "t": "Nhiều người trẻ coi báo truyền thống là không đáng tin cậy."
  }
 ]

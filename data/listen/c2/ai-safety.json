@@ -159,5 +159,63 @@
     "m": "sự giám sát"
    }
   ]
+ },
+ {
+  "title": "Debate: Is an Agent That Accepts Shutdown Worth the Cost?",
+  "vi": "Tranh luận: Tác tử chấp nhận bị tắt có đáng với cái giá phải trả?",
+  "type": "debate",
+  "sp": [
+   {
+    "n": "Folasade",
+    "g": "f"
+   },
+   {
+    "n": "Hieu",
+    "g": "m"
+   },
+   {
+    "n": "Margit",
+    "g": "f"
+   }
+  ],
+  "text": "A: The motion is that advanced agents must be fully correctable, even at a cost to capability. Hieu, you're proposing. B: An agent pursuing almost any long-term goal has a reason to resist shutdown, since it can't finish the task once it's switched off. That's why [self-preservation] and [power-seeking] emerge in theory as convergent tendencies. My case is for [corrigibility], meaning systems that don't resist being corrected or stopped, and I'd sacrifice considerable capability for it. C: I don't dispute the theory, only the feasibility. A perfectly corrigible agent obeys whoever holds the [off-switch], malicious operators included. Without sound governance, you've merely relocated the risk. B: That's an argument for governance, not against corrigibility. C: Then consider the price. To keep agents correctable, we're urged to make them [myopic], optimizing only the next step. Such an agent could never plan a vaccine trial. B: It needn't be all or nothing. A [quantilizer] doesn't maximize. It chooses among the better options a careful person might plausibly take, which rules out extreme strategies without crippling planning. C: Elegant on paper, untested at scale. I'd rather invest in [tripwire] evaluations that halt deployment when dangerous capabilities appear. A: Design-time guarantees versus run-time alarms, then. We'll vote after questions.",
+  "tr": "A: Kiến nghị là các tác tử tiên tiến phải hoàn toàn có thể bị điều chỉnh, kể cả khi phải đánh đổi bằng năng lực. Hiếu, anh là bên ủng hộ. B: Một tác tử theo đuổi gần như bất kỳ mục tiêu dài hạn nào cũng có lý do để chống lại việc bị tắt, vì nó không thể hoàn thành nhiệm vụ một khi đã bị tắt. Đó là lý do vì sao về mặt lý thuyết, sự tự bảo tồn và xu hướng tìm kiếm quyền lực nổi lên như những khuynh hướng hội tụ. Tôi bảo vệ tính chịu sửa đổi, tức là những hệ thống không chống lại việc bị chỉnh sửa hay bị dừng, và tôi sẵn sàng hy sinh khá nhiều năng lực để có được điều đó. C: Tôi không phản bác lý thuyết, chỉ phản bác tính khả thi. Một tác tử hoàn toàn chịu sửa đổi sẽ nghe theo bất kỳ ai nắm công tắc tắt, kể cả những người vận hành có ác ý. Không có cơ chế quản trị vững chắc, anh chỉ đơn giản là dời rủi ro sang chỗ khác. B: Đó là lập luận ủng hộ quản trị, chứ không phải chống lại tính chịu sửa đổi. C: Vậy hãy xét đến cái giá. Để giữ cho tác tử có thể bị điều chỉnh, người ta khuyên chúng ta làm cho chúng thiển cận, chỉ tối ưu cho bước tiếp theo. Một tác tử như vậy sẽ không bao giờ lên kế hoạch được cho một cuộc thử nghiệm vắc-xin. B: Không nhất thiết phải là được ăn cả ngã về không. Một tác tử tối ưu ôn hòa không tối đa hóa. Nó chọn trong số những phương án tốt hơn mà một người cẩn trọng có thể sẽ chọn, điều này loại bỏ các chiến lược cực đoan mà không làm tê liệt khả năng lập kế hoạch. C: Trên giấy thì đẹp, nhưng chưa được thử nghiệm ở quy mô lớn. Tôi thà đầu tư vào các bài đánh giá có ngưỡng báo động, để dừng việc triển khai khi xuất hiện những năng lực nguy hiểm. A: Vậy là đảm bảo ngay từ khâu thiết kế đối đầu với báo động lúc vận hành. Chúng ta sẽ biểu quyết sau phần hỏi đáp.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˌsɛlf ˌprɛzɚˈveɪʃən/",
+    "m": "sự tự bảo tồn"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈpaʊər ˌsiːkɪŋ/",
+    "m": "tìm kiếm quyền lực, tài nguyên"
+   },
+   {
+    "p": "n",
+    "i": "/ˌkɔːrɪdʒəˈbɪləti/",
+    "m": "tính chịu sửa đổi (chấp nhận bị tắt)"
+   },
+   {
+    "p": "n",
+    "i": "/ˈɔːf ˌswɪtʃ/",
+    "m": "công tắc tắt (khả năng dừng hệ thống)"
+   },
+   {
+    "p": "adj",
+    "i": "/maɪˈɑːpɪk/",
+    "m": "thiển cận (chỉ tối ưu trước mắt)"
+   },
+   {
+    "p": "n",
+    "i": "/ˈkwɑːntɪlaɪzɚ/",
+    "m": "tác tử tối ưu ôn hòa (theo phân vị)"
+   },
+   {
+    "p": "n",
+    "i": "/ˈtrɪpˌwaɪər/",
+    "m": "ngưỡng báo động kích hoạt an toàn"
+   }
+  ]
  }
 ]
