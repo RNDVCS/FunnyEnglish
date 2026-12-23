@@ -41,9 +41,9 @@
     '<div id="fishCards" class="fishcards"></div>' +
     '<div id="dock" class="dock">' +
       '<button class="dbtn" id="bHint" title="Gợi ý (Tab)" aria-label="Gợi ý">💡</button>' +
-      // 2 ô gõ giống hệt nhau: một ô đang dùng (id="typer"), một ô dự phòng ẩn — xem freshTyper()
-      '<input id="typer" type="text" autocomplete="off" autocorrect="off" autocapitalize="none" spellcheck="false" enterkeyhint="send" aria-label="Ô gõ chữ">' +
-      '<input id="typer2" class="off" tabindex="-1" type="text" autocomplete="off" autocorrect="off" autocapitalize="none" spellcheck="false" enterkeyhint="send" aria-label="Ô gõ chữ">' +
+      // Gõ theo từ: chữ hiện trên ô là lớp #typerShow (chỉ phần chữ đã bắn), ô nhập thật bên dưới để chữ trong suốt
+      '<div class="tw"><input id="typer" type="text" autocomplete="off" autocorrect="off" autocapitalize="none" spellcheck="false" enterkeyhint="send" aria-label="Ô gõ chữ">' +
+      '<div id="typerShow" class="typer-show" aria-hidden="true"></div></div>' +
       '<button class="dbtn" id="bFire" title="Bắn (Enter)" aria-label="Bắn">🎯</button>' +
     '</div>' +
     '<div id="toast" class="toast"></div>' +
@@ -51,7 +51,7 @@
 
   var $ = function (s) { return document.querySelector(s); };
   var elScore = $('#score'), elTotal = $('#total'), elProg = $('#prog'), elTimer = $('#timer'), elCombo = $('#combo');
-  var elPanel = $('#panel'), elCards = $('#cards'), elCardsOk = $('#cardsOk'), elDock = $('#dock'), typer = $('#typer'), typerAlt = $('#typer2');
+  var elPanel = $('#panel'), elCards = $('#cards'), elCardsOk = $('#cardsOk'), elDock = $('#dock'), typer = $('#typer'), typerShow = $('#typerShow');
   var elFishCards = $('#fishCards');
   var elOverlay = $('#overlay'), elToast = $('#toast'), bSound = $('#bSound'), bPause = $('#bPause'), bHint = $('#bHint'), bFire = $('#bFire');
 
@@ -1297,37 +1297,24 @@
   // (bàn phím điện thoại như Gboard/Laban Key, bộ gõ tiếng Việt kiểu gạch chân…) thì KHÔNG được ghi đè ô gõ:
   // bàn phím sẽ chèn lại chữ cũ, tự khóa sang cá khác và không xóa được. Lúc đó chỉ đọc phần thay đổi so với
   // lần trước (seen), nhớ chữ nào đã được nhận (acc) để phím xóa gỡ đúng chữ đó.
-  // Muốn dọn ô gõ giữa lúc ghép chữ (vd vừa bắn xong một con cá) thì chuyển sang ô dự phòng: bàn phím chốt chữ
-  // ở ô cũ, ô mới chỉ chứa phần chữ đã nhận, bàn phím vẫn mở vì con trỏ đi thẳng từ ô này sang ô kia.
-  var buf = '', seen = '', acc = [], composing = false, freshT = 0;
+  // Vì vậy chữ người chơi nhìn thấy là lớp #typerShow, luôn chỉ gồm phần chữ đã bắn (buf): vừa bắn trúng là trống,
+  // chữ gõ sai không hiện — dù bàn phím vẫn còn giữ chữ cũ trong ô nhập thật (chữ trong suốt) cho tới khi chốt chữ.
+  var buf = '', seen = '', acc = [], composing = false;
   var imeWarned = false;
+  function showTyped() {
+    if (!mode || mode.kind !== 'char') return;
+    typerShow.innerHTML = buf ? U.esc(buf) + '<i class="cr"></i>' : '<i class="cr"></i><span class="ph">' + U.esc(typer.placeholder) + '</span>';
+  }
   function syncTyper() {
     if (!mode || mode.kind !== 'char') return;
     buf = mode.typedText();
-    if (composing) { if (typer.value !== buf && !freshT) freshT = setTimeout(freshTyper, 0); return; }
+    showTyped();
+    if (composing) return;
     if (typer.value !== buf) typer.value = buf;
     seen = typer.value;
     acc = seen.split('').map(function () { return true; });
   }
-  function freshTyper() {
-    freshT = 0;
-    if (!mode || mode.kind !== 'char') return;
-    if (!composing) { syncTyper(); return; }
-    buf = mode.typedText();
-    if (typer.value === buf) return;
-    var old = typer, nu = typerAlt;
-    old.id = 'typer2'; nu.id = 'typer';
-    nu.placeholder = old.placeholder;
-    nu.value = buf; seen = buf; acc = buf.split('').map(function () { return true; });
-    typer = nu; typerAlt = old;
-    composing = false;
-    nu.classList.remove('off'); nu.tabIndex = 0;
-    nu.focus();
-    try { nu.setSelectionRange(buf.length, buf.length); } catch (e) {}
-    old.classList.add('off'); old.tabIndex = -1;
-    old.value = '';
-  }
-  function clearTyper() { buf = ''; seen = ''; acc = []; typer.value = ''; }
+  function clearTyper() { buf = ''; seen = ''; acc = []; typer.value = ''; showTyped(); }
   function readChars() {
     var v = typer.value, i = 0;
     while (i < seen.length && i < v.length && seen[i] === v[i]) i++;
@@ -1346,11 +1333,7 @@
     toast('⚠️ Có vẻ bộ gõ tiếng Việt đang bật. Hãy tắt Unikey/EVKey (chuyển sang <b>E</b>) để gõ tiếng Anh.', 6000);
   }
 
-  function onTyper(type, fn) {
-    [typer, typerAlt].forEach(function (el) {
-      el.addEventListener(type, function (e) { if (e.target === typer) fn(e); });
-    });
-  }
+  function onTyper(type, fn) { typer.addEventListener(type, fn); }
   onTyper('input', function () {
     if (S.state !== 'playing') { seen = typer.value; acc = seen.split('').map(function () { return false; }); syncTyper(); return; }
     var v = typer.value;
@@ -1549,7 +1532,8 @@
     typer.placeholder = mode.placeholder;
     bHint.style.display = mode.hint ? '' : 'none';
     bFire.style.display = mode.onSubmit ? '' : 'none';
-    elDock.className = 'dock dock-' + G.mode;
+    elDock.className = 'dock dock-' + G.mode + (mode.kind === 'char' ? ' mask' : '');
+    showTyped();
   }
 
   /* =====================================================================
