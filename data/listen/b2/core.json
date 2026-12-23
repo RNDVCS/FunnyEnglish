@@ -194,5 +194,59 @@
     "m": "khía cạnh"
    }
   ]
+ },
+ {
+  "title": "Thank you to our river volunteers",
+  "vi": "Lời cảm ơn các tình nguyện viên làm sạch sông",
+  "type": "speech",
+  "text": "Good afternoon, everyone, and thank you for coming. When we launched this project two years ago, only twelve people turned up to clean the riverbank. [Initially], we wondered whether anyone really cared. Today there are over three hundred of you, which is a [considerable] achievement. I want to [emphasize] that none of this would have been possible without our volunteers. You gave up your weekends, whereas many people would simply have stayed at home. Moreover, local businesses donated a [substantial] sum, which paid for gloves, bags and two small boats. [Consequently], the river is cleaner than it has been for decades, and fish have returned to parts of it. I would also like to [acknowledge] the high school students who tested the water every month. Their work was [crucial], because it showed us where the pollution was coming from. Our next [priority] is to [ensure] that the river stays clean, so we will be running workshops for local families in the spring. Thank you all once again.",
+  "tr": "Chào buổi chiều mọi người, và cảm ơn các bạn đã đến. Khi chúng tôi khởi động dự án này hai năm trước, chỉ có mười hai người đến dọn dẹp bờ sông. Lúc đầu, chúng tôi đã tự hỏi liệu có ai thực sự quan tâm không. Hôm nay có hơn ba trăm người ở đây, đó là một thành tựu đáng kể. Tôi muốn nhấn mạnh rằng tất cả những điều này sẽ không thể thực hiện được nếu không có các tình nguyện viên. Các bạn đã hy sinh những ngày cuối tuần, trong khi nhiều người khác hẳn sẽ chỉ ở nhà. Hơn nữa, các doanh nghiệp địa phương đã quyên góp một khoản tiền lớn, đủ để mua găng tay, túi đựng rác và hai chiếc thuyền nhỏ. Nhờ vậy, dòng sông giờ sạch hơn bất cứ lúc nào trong nhiều thập kỷ qua, và cá đã quay trở lại một số đoạn sông. Tôi cũng muốn ghi nhận các em học sinh trung học đã kiểm tra nước sông hằng tháng. Công việc của các em vô cùng quan trọng, vì nó cho chúng ta thấy ô nhiễm đến từ đâu. Ưu tiên tiếp theo của chúng ta là đảm bảo dòng sông luôn sạch, vì vậy chúng tôi sẽ tổ chức các buổi hội thảo cho các gia đình trong vùng vào mùa xuân. Một lần nữa xin cảm ơn tất cả các bạn.",
+  "g": [
+   {
+    "p": "adv",
+    "i": "/ɪˈnɪʃəli/",
+    "m": "lúc đầu, ban đầu"
+   },
+   {
+    "p": "adj",
+    "i": "/kənˈsɪdərəbəl/",
+    "m": "đáng kể"
+   },
+   {
+    "p": "v",
+    "i": "/ˈemfəsaɪz/",
+    "m": "nhấn mạnh"
+   },
+   {
+    "p": "adj",
+    "i": "/səbˈstænʃəl/",
+    "m": "lớn, đáng kể"
+   },
+   {
+    "p": "adv",
+    "i": "/ˈkɑːnsəkwentli/",
+    "m": "do đó, vì vậy"
+   },
+   {
+    "p": "v",
+    "i": "/əkˈnɑːlɪdʒ/",
+    "m": "ghi nhận, công nhận"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈkruːʃəl/",
+    "m": "rất quan trọng, then chốt"
+   },
+   {
+    "p": "n",
+    "i": "/praɪˈɔːrəti/",
+    "m": "ưu tiên"
+   },
+   {
+    "p": "v",
+    "i": "/ɪnˈʃʊr/",
+    "m": "đảm bảo"
+   }
+  ]
  }
 ]

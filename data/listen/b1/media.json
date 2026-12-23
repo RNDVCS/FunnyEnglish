@@ -238,5 +238,162 @@
     "m": "đáng tin cậy"
    }
   ]
+ },
+ {
+  "title": "Advert: The City Pulse News App",
+  "vi": "Quảng cáo: Ứng dụng tin tức City Pulse",
+  "type": "ad",
+  "text": "Too busy to read the newspaper? Download City Pulse, the free news app that keeps you [informed] wherever you are. Every morning, our team of local [reporters] brings you the stories that matter most in your city, from traffic and weather to food and festivals. Just [choose] the topics you care about, and we'll send you only the news you want. Short on time? Listen to our five-minute audio [summary] on your way to work. Every article is checked by our [editors], so you can trust what you read. You can also [comment] on stories, share photos of events in your area and vote in our weekly [survey]. And there are no annoying pop-up [advertisements], ever. City Pulse. Your city, your news, in your pocket.",
+  "tr": "Quá bận để đọc báo? Hãy tải City Pulse, ứng dụng tin tức miễn phí giúp bạn luôn nắm bắt thông tin dù bạn ở đâu. Mỗi sáng, đội ngũ phóng viên địa phương của chúng tôi mang đến cho bạn những câu chuyện quan trọng nhất trong thành phố, từ giao thông, thời tiết đến ẩm thực và lễ hội. Bạn chỉ cần chọn những chủ đề mình quan tâm, và chúng tôi sẽ chỉ gửi những tin bạn muốn. Không có nhiều thời gian? Hãy nghe bản tóm tắt dạng âm thanh dài năm phút trên đường đi làm. Mọi bài báo đều được các biên tập viên của chúng tôi kiểm tra, nên bạn có thể tin tưởng những gì mình đọc. Bạn còn có thể bình luận về các câu chuyện, chia sẻ ảnh về các sự kiện trong khu vực của mình và bình chọn trong cuộc khảo sát hằng tuần. Và không bao giờ có những quảng cáo bật lên gây khó chịu. City Pulse. Thành phố của bạn, tin tức của bạn, trong túi của bạn.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ɪnˈfɔrmd/",
+    "m": "nắm được thông tin"
+   },
+   {
+    "p": "n",
+    "i": "/rɪˈpɔrtərz/",
+    "m": "phóng viên"
+   },
+   {
+    "p": "v",
+    "i": "/tʃuz/",
+    "m": "chọn"
+   },
+   {
+    "p": "n",
+    "i": "/ˈsʌməri/",
+    "m": "bản tóm tắt"
+   },
+   {
+    "p": "n",
+    "i": "/ˈɛdɪtərz/",
+    "m": "biên tập viên"
+   },
+   {
+    "p": "v",
+    "i": "/ˈkɑmɛnt/",
+    "m": "bình luận"
+   },
+   {
+    "p": "n",
+    "i": "/ˈsɜrˌveɪ/",
+    "m": "cuộc khảo sát"
+   },
+   {
+    "p": "n",
+    "i": "/ˌædvərˈtaɪzmənts/",
+    "m": "quảng cáo"
+   }
+  ]
+ },
+ {
+  "title": "Before the Live Recording",
+  "vi": "Trước giờ ghi hình trực tiếp",
+  "type": "announce",
+  "text": "Good evening, everyone, and welcome to Studio Two. In about ten minutes, we'll start recording tonight's [episode] of Saturday Night Talk. The show goes out [live], so there's no second chance. Please make sure your phones are switched off, not just on silent, because they can [interfere] with our microphones. During the show, please don't call out to the guests. When you see this red sign light up, that's your [signal] to clap. And please clap as loudly as you can, because it makes a huge difference on [screen]. If you need to leave, wait for the [break] and one of our staff will help you. Finally, our [cameras] will sometimes point at the audience, so remember to smile. You might [appear] on television tonight. Enjoy the show!",
+  "tr": "Chào buổi tối quý vị, chào mừng quý vị đến với Trường quay số Hai. Khoảng mười phút nữa, chúng tôi sẽ bắt đầu ghi hình tập tối nay của chương trình Saturday Night Talk. Chương trình được phát sóng trực tiếp, nên sẽ không có cơ hội thứ hai. Xin quý vị đảm bảo điện thoại đã được tắt hẳn, chứ không chỉ để chế độ im lặng, vì chúng có thể gây nhiễu cho micro của chúng tôi. Trong lúc chương trình diễn ra, xin đừng gọi to các khách mời. Khi quý vị thấy biển báo màu đỏ này sáng lên, đó là tín hiệu để vỗ tay. Và xin hãy vỗ tay thật to, vì điều đó tạo ra khác biệt rất lớn trên màn hình. Nếu cần ra ngoài, xin quý vị chờ đến giờ nghỉ và nhân viên của chúng tôi sẽ hỗ trợ. Cuối cùng, máy quay của chúng tôi thỉnh thoảng sẽ hướng về phía khán giả, vì vậy hãy nhớ mỉm cười nhé. Có thể tối nay quý vị sẽ xuất hiện trên truyền hình đấy. Chúc quý vị xem chương trình vui vẻ!",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈɛpəˌsoʊd/",
+    "m": "tập (chương trình)"
+   },
+   {
+    "p": "adv",
+    "i": "/laɪv/",
+    "m": "trực tiếp"
+   },
+   {
+    "p": "v",
+    "i": "/ˌɪntərˈfɪr/",
+    "m": "gây nhiễu, cản trở"
+   },
+   {
+    "p": "n",
+    "i": "/ˈsɪɡnəl/",
+    "m": "tín hiệu"
+   },
+   {
+    "p": "n",
+    "i": "/skrin/",
+    "m": "màn hình"
+   },
+   {
+    "p": "n",
+    "i": "/breɪk/",
+    "m": "giờ nghỉ giải lao"
+   },
+   {
+    "p": "n",
+    "i": "/ˈkæmərəz/",
+    "m": "máy quay"
+   },
+   {
+    "p": "v",
+    "i": "/əˈpɪr/",
+    "m": "xuất hiện"
+   }
+  ]
+ },
+ {
+  "title": "Starting Our Own Podcast",
+  "vi": "Tự làm podcast của riêng mình",
+  "type": "conversation",
+  "sp": [
+   {
+    "n": "Minh",
+    "g": "m"
+   },
+   {
+    "n": "Hana",
+    "g": "f"
+   }
+  ],
+  "text": "A: Hana, I've had an idea. Why don't we start a podcast about student life? B: A podcast? Do you really think anyone would [listen]? A: Why not? Lots of students want advice about exams, part-time jobs and living away from home. B: True. But we'd need proper [equipment], wouldn't we? A: Not really. Two decent [microphones] and a laptop are enough to begin with. We can [record] in my room. B: OK, but we'd have to [edit] every episode. That takes ages. A: I can do that. I've used editing software before. You're better at [interviewing] people. B: Fair enough. How often would we [upload] new episodes? A: Once a week, maybe every Friday. And we can [promote] it on the university's social media pages. B: Hmm, we'll need a catchy name first. A: How about Campus Talk? B: Too boring! Let's think about it over coffee.",
+  "tr": "A: Hana, tớ vừa nảy ra một ý. Sao bọn mình không làm một podcast về đời sống sinh viên nhỉ? B: Podcast á? Cậu nghĩ thật sự sẽ có người nghe à? A: Sao lại không? Nhiều sinh viên muốn được tư vấn về thi cử, việc làm thêm và cuộc sống xa nhà mà. B: Đúng. Nhưng bọn mình sẽ cần thiết bị tử tế, phải không? A: Không hẳn. Hai chiếc micro kha khá và một cái máy tính xách tay là đủ để bắt đầu rồi. Bọn mình có thể ghi âm trong phòng tớ. B: Được, nhưng bọn mình sẽ phải biên tập từng tập. Việc đó mất nhiều thời gian lắm. A: Tớ làm được. Tớ từng dùng phần mềm biên tập rồi. Cậu thì giỏi phỏng vấn người khác hơn. B: Cũng được. Bao lâu thì bọn mình đăng tập mới một lần? A: Mỗi tuần một lần, có thể vào thứ Sáu. Và bọn mình có thể quảng bá trên các trang mạng xã hội của trường. B: Hừm, trước hết bọn mình cần một cái tên thật bắt tai đã. A: Campus Talk thì sao? B: Nhàm quá! Vừa uống cà phê vừa nghĩ tiếp nhé.",
+  "g": [
+   {
+    "p": "v",
+    "i": "/ˈlɪsən/",
+    "m": "nghe"
+   },
+   {
+    "p": "n",
+    "i": "/ɪˈkwɪpmənt/",
+    "m": "thiết bị"
+   },
+   {
+    "p": "n",
+    "i": "/ˈmaɪkrəˌfoʊnz/",
+    "m": "micro"
+   },
+   {
+    "p": "v",
+    "i": "/rɪˈkɔrd/",
+    "m": "ghi âm"
+   },
+   {
+    "p": "v",
+    "i": "/ˈɛdɪt/",
+    "m": "biên tập, chỉnh sửa"
+   },
+   {
+    "p": "v",
+    "i": "/ˈɪntərˌvjuɪŋ/",
+    "m": "phỏng vấn"
+   },
+   {
+    "p": "v",
+    "i": "/ˈʌpˌloʊd/",
+    "m": "tải lên, đăng"
+   },
+   {
+    "p": "v",
+    "i": "/prəˈmoʊt/",
+    "m": "quảng bá"
+   }
+  ]
  }
 ]

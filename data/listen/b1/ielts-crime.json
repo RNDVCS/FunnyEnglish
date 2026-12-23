@@ -184,5 +184,103 @@
     "m": "bảo hiểm"
    }
   ]
+ },
+ {
+  "title": "Inside the Old Town Prison Museum",
+  "vi": "Bên trong Bảo tàng Nhà tù Phố Cổ",
+  "type": "tour",
+  "text": "Welcome to the Old Town Prison Museum. My name is Peter, and I'll be showing you around this morning. This building was a working prison for over a hundred years, until it closed in nineteen ninety-five. We'll start here in the main hall, where new [prisoners] were searched and given a uniform. Next, we'll go upstairs to see the [cells]. Each one is only two metres wide, and in the past, three men had to share it. After that, you'll visit a room about the history of [punishment]. You may be surprised to learn that people were once locked up for minor [theft], such as stealing bread. In the next room, there's an exhibition on how the police began to use [fingerprints] to catch [criminals]. Finally, we'll finish in the old kitchen, which is now our café. Please stay with the group, as some doors [lock] automatically.",
+  "tr": "Chào mừng các bạn đến với Bảo tàng Nhà tù Phố Cổ. Tôi tên là Peter, và sáng nay tôi sẽ dẫn các bạn đi tham quan. Tòa nhà này từng là một nhà tù hoạt động suốt hơn một trăm năm, cho đến khi đóng cửa vào năm một nghìn chín trăm chín mươi lăm. Chúng ta sẽ bắt đầu tại sảnh chính này, nơi các tù nhân mới đến bị khám xét và được phát đồng phục. Tiếp theo, chúng ta sẽ lên tầng trên để xem các phòng giam. Mỗi phòng chỉ rộng hai mét, và ngày xưa ba người đàn ông phải ở chung một phòng. Sau đó, các bạn sẽ tham quan một căn phòng về lịch sử của các hình phạt. Có thể các bạn sẽ ngạc nhiên khi biết rằng người ta từng bị bỏ tù vì những vụ trộm cắp nhỏ, chẳng hạn như ăn cắp bánh mì. Ở phòng tiếp theo có một cuộc triển lãm về việc cảnh sát bắt đầu sử dụng dấu vân tay để bắt tội phạm như thế nào. Cuối cùng, chúng ta sẽ kết thúc ở khu bếp cũ, nay là quán cà phê của bảo tàng. Xin hãy đi theo đoàn, vì một số cửa tự động khóa.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈprɪzənərz/",
+    "m": "tù nhân"
+   },
+   {
+    "p": "n",
+    "i": "/sɛlz/",
+    "m": "phòng giam"
+   },
+   {
+    "p": "n",
+    "i": "/ˈpʌnɪʃmənt/",
+    "m": "hình phạt"
+   },
+   {
+    "p": "n",
+    "i": "/θɛft/",
+    "m": "tội trộm cắp"
+   },
+   {
+    "p": "n",
+    "i": "/ˈfɪŋɡərˌprɪnts/",
+    "m": "dấu vân tay"
+   },
+   {
+    "p": "n",
+    "i": "/ˈkrɪmənəlz/",
+    "m": "tội phạm"
+   },
+   {
+    "p": "v",
+    "i": "/lɑk/",
+    "m": "khóa"
+   }
+  ]
+ },
+ {
+  "title": "Fitting a Burglar Alarm",
+  "vi": "Lắp hệ thống báo trộm",
+  "type": "enquiry",
+  "sp": [
+   {
+    "n": "Jack",
+    "g": "m"
+   },
+   {
+    "n": "Thu",
+    "g": "f"
+   }
+  ],
+  "text": "A: Good afternoon, SafeHome Security, Jack speaking. B: Hello. There have been several [burglaries] in my street recently, so I'm thinking of getting an alarm. A: That's a good idea. Do you live in a house or a flat? B: A small house. A: Then I'd recommend our basic system. It has a loud [siren] and two [sensors] that notice movement. B: And how much is that? A: Four million dong, including fitting. We can also add a security [camera] for one million more. B: Can I watch the camera on my phone? A: Yes, and you'll get a [warning] if someone tries to break in. B: Great. When could you [install] it? A: Next Thursday morning. What's your address? B: Thirty-five Hai Ba Trung Street. And my name's Nguyen Thi Thu. A: Thanks. Our [engineer] will arrive at nine.",
+  "tr": "A: Chào buổi chiều, Công ty An ninh SafeHome, Jack xin nghe. B: Chào anh. Gần đây trên phố nhà tôi đã xảy ra mấy vụ trộm đột nhập, nên tôi đang tính lắp hệ thống báo động. A: Ý hay đấy ạ. Chị sống ở nhà riêng hay căn hộ? B: Một ngôi nhà nhỏ. A: Vậy tôi khuyên chị dùng hệ thống cơ bản của chúng tôi. Nó có một còi báo động to và hai cảm biến phát hiện chuyển động. B: Giá bao nhiêu ạ? A: Bốn triệu đồng, đã gồm công lắp đặt. Chúng tôi cũng có thể lắp thêm một camera an ninh với giá thêm một triệu. B: Tôi có xem camera trên điện thoại được không? A: Được ạ, và chị sẽ nhận được cảnh báo nếu có ai cố đột nhập. B: Tuyệt. Khi nào các anh có thể lắp đặt? A: Sáng thứ Năm tuần sau. Địa chỉ của chị là gì ạ? B: Số ba mươi lăm phố Hai Bà Trưng. Tên tôi là Nguyễn Thị Thu. A: Cảm ơn chị. Kỹ thuật viên của chúng tôi sẽ đến lúc chín giờ.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈbɝɡləriz/",
+    "m": "vụ trộm đột nhập"
+   },
+   {
+    "p": "n",
+    "i": "/ˈsaɪrən/",
+    "m": "còi báo động"
+   },
+   {
+    "p": "n",
+    "i": "/ˈsɛnsərz/",
+    "m": "cảm biến"
+   },
+   {
+    "p": "n",
+    "i": "/ˈkæmərə/",
+    "m": "máy quay, camera"
+   },
+   {
+    "p": "n",
+    "i": "/ˈwɔrnɪŋ/",
+    "m": "lời cảnh báo"
+   },
+   {
+    "p": "v",
+    "i": "/ɪnˈstɔl/",
+    "m": "lắp đặt"
+   },
+   {
+    "p": "n",
+    "i": "/ˌɛndʒəˈnɪr/",
+    "m": "kỹ thuật viên"
+   }
+  ]
  }
 ]

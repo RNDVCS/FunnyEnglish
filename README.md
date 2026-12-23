@@ -51,10 +51,10 @@ Giao diện **dùng tốt trên điện thoại**: trang chủ gọn (mỗi ch�
   * 908 từ Công nghệ & AI (6 chủ đề, mỗi chủ đề khoảng 50 từ ở mỗi cấp): B2 304, C1 304, C2 300.
 
   Mỗi từ có phiên âm IPA (Anh-Mỹ), loại từ, nghĩa tiếng Việt, câu ví dụ và bản dịch. Câu ví dụ cũng là đề của chế độ Ghép câu. Mỗi lượt chơi bốc ngẫu nhiên từ kho của tổ hợp đó, ưu tiên từ bạn hay bắn trượt.
-* **1.092 bài nghe đọc bằng giọng máy**, 8.032 chỗ trống, chỗ trống nào cũng có nghĩa tiếng Việt:
-  * theo nhóm: chủ đề chung 846 bài (A1 181, A2 172, B1 151, B2 114, C1 114, C2 114), IELTS 192 bài (B1 48, B2 48, C1 48, C2 48), Công nghệ & AI 54 bài (B2 18, C1 18, C2 18);
-  * bài một giọng: bản tin 233, thông báo 29, tin nhắn thoại 32, bài nói 61, chương trình radio 54, podcast 59, câu chuyện 46, hướng dẫn viên 30, quảng cáo 23, dự báo thời tiết 8, bài nhận xét 39, bài phát biểu 51, bài giảng 80, bài luận mẫu 48, bài nói mẫu 24, giới thiệu địa điểm 24;
-  * **251 bài hội thoại 2–3 giọng**: hội thoại 143, phỏng vấn 50, hỏi thông tin 24, thảo luận 34.
+* **1.278 bài nghe đọc bằng giọng máy**, 9.438 chỗ trống, chỗ trống nào cũng có nghĩa tiếng Việt:
+  * theo nhóm: chủ đề chung 978 bài (A1 181, A2 181, B1 181, B2 175, C1 145, C2 115), IELTS 246 bài (B1 72, B2 72, C1 54, C2 48), Công nghệ & AI 54 bài (B2 18, C1 18, C2 18);
+  * bài một giọng: bản tin 233, thông báo 38, tin nhắn thoại 38, bài nói 67, chương trình radio 58, podcast 67, câu chuyện 62, hướng dẫn viên 42, quảng cáo 29, dự báo thời tiết 11, bài nhận xét 42, bài phát biểu 55, bài giảng 107, bài luận mẫu 48, bài nói mẫu 25, giới thiệu địa điểm 35;
+  * **321 bài hội thoại 2–3 giọng**: hội thoại 167, phỏng vấn 69, hỏi thông tin 48, thảo luận 37.
 * **93 bài Giọng thật** từ 46 đoạn ghi âm (khoảng 18 MB). Cùng một đoạn ghi âm được dùng ở 2–3 cấp, mỗi cấp có bộ chỗ trống riêng theo độ khó. Số bài theo cấp: A1 10, A2 16, B1 18, B2 21, C1 19, C2 9. Theo dạng: bản tin 38, phát biểu 19, truyện đọc 18, diễn văn lịch sử 6, phỏng vấn 6, podcast 4, phóng sự 2.
 
 > Các bài nghe bằng giọng máy là **bài mới viết theo dạng bài của đề thi**, không chép lời của kênh nào. Bài Giọng thật chỉ dùng nguồn được phép phát lại (xem [Nguồn ghi âm thật](#nguồn-ghi-âm-thật-và-bản-quyền)).
@@ -106,7 +106,7 @@ Có tổng cộng **945 trang**:
 * 4 chế độ chơi × 217 tổ hợp cấp–chủ đề = 868 trang;
 * 77 trang Giọng thật, chỉ tạo cho những tổ hợp có bài ghi âm.
 
-Mỗi trang đã **nhúng sẵn đúng phần dữ liệu nó cần** (trang chủ đề đơn của chế độ từ vựng nhúng cả từ của cấp liền dưới và liền trên) (trung bình khoảng 45 KB; trang Hỗn hợp của C2 lớn nhất, khoảng 760 KB), không phải tải thêm file JSON. Phần JS/CSS dùng chung chỉ tải một lần rồi được trình duyệt cache, nên mở trang rất nhanh. Trang chủ làm mờ các tổ hợp chưa có dữ liệu, ví dụ IELTS ở A1 hoặc Giọng thật ở chủ đề chưa có bài.
+Mỗi trang đã **nhúng sẵn đúng phần dữ liệu nó cần** (trang chủ đề đơn của chế độ từ vựng nhúng cả từ của cấp liền dưới và liền trên) (trung bình khoảng 46 KB; trang Hỗn hợp của C2 lớn nhất, khoảng 760 KB), không phải tải thêm file JSON. Phần JS/CSS dùng chung chỉ tải một lần rồi được trình duyệt cache, nên mở trang rất nhanh. Trang chủ làm mờ các tổ hợp chưa có dữ liệu, ví dụ IELTS ở A1 hoặc Giọng thật ở chủ đề chưa có bài.
 
 ## Đưa lên GitHub Pages (miễn phí)
 

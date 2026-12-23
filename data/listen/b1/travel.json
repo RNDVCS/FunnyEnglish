@@ -228,5 +228,142 @@
     "m": "sự chậm trễ"
    }
   ]
+ },
+ {
+  "title": "Review: Mountain View Hostel in Sa Pa",
+  "vi": "Đánh giá: Nhà nghỉ Mountain View ở Sa Pa",
+  "type": "review",
+  "text": "I spent three nights at Mountain View Hostel last month, and I'd happily stay there again. It's [located] just five minutes' walk from the town square, but it's quiet at night. I booked a private room with a balcony, and the [view] of the rice terraces in the morning was amazing. The room was small but [spotless], and the bed was very comfortable. The owner, Mrs Lien, gave us a map and [arranged] a trekking tour with a local guide. Breakfast was simple, just eggs, bread and fruit, but it was [included] in the price. My only complaint is that the walls are thin, so it can get [noisy] when other guests come back late. At twenty dollars a night, it's excellent [value] for money.",
+  "tr": "Tháng trước tôi đã ở nhà nghỉ Mountain View ba đêm, và tôi sẵn lòng quay lại đó lần nữa. Nhà nghỉ nằm cách quảng trường thị trấn chỉ năm phút đi bộ, nhưng ban đêm rất yên tĩnh. Tôi đặt một phòng riêng có ban công, và cảnh ruộng bậc thang vào buổi sáng thật tuyệt vời. Phòng nhỏ nhưng sạch bong, và giường rất êm. Chủ nhà, bà Liên, đưa cho chúng tôi một tấm bản đồ và sắp xếp một chuyến đi bộ đường dài với một hướng dẫn viên địa phương. Bữa sáng đơn giản, chỉ có trứng, bánh mì và trái cây, nhưng đã được tính trong giá phòng. Điều duy nhất tôi phàn nàn là tường khá mỏng, nên có thể ồn ào khi các vị khách khác về muộn. Với giá hai mươi đô la một đêm, nơi này thực sự đáng đồng tiền.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˈloʊˌkeɪtɪd/",
+    "m": "nằm ở, tọa lạc"
+   },
+   {
+    "p": "n",
+    "i": "/vju/",
+    "m": "quang cảnh"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈspɑtləs/",
+    "m": "sạch bong"
+   },
+   {
+    "p": "v",
+    "i": "/əˈreɪndʒd/",
+    "m": "sắp xếp"
+   },
+   {
+    "p": "adj",
+    "i": "/ɪnˈkludɪd/",
+    "m": "được bao gồm"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈnɔɪzi/",
+    "m": "ồn ào"
+   },
+   {
+    "p": "n",
+    "i": "/ˈvælju/",
+    "m": "giá trị, đáng đồng tiền"
+   }
+  ]
+ },
+ {
+  "title": "A Voicemail About Our Island Trip",
+  "vi": "Tin nhắn thoại về chuyến đi đảo",
+  "type": "message",
+  "text": "Hi, Tom, it's Ngoc. I've just heard some bad news about our trip to Phu Quoc. Because of the storm, all [ferries] from Rach Gia have been stopped until Thursday. Don't worry, though. I've managed to get a [refund] for our boat tickets, and I've found two cheap seats on a [direct] flight from Ho Chi Minh City on Wednesday morning. It leaves at seven, so we'll need to leave for the airport at five. I've also called the [resort], and they're happy to move our booking by one day. They'll even send a driver to [collect] us from the airport. Could you check that your ID card is still [valid]? Call me back when you get this. Bye!",
+  "tr": "Chào Tom, Ngọc đây. Tớ vừa nghe tin xấu về chuyến đi Phú Quốc của bọn mình. Vì cơn bão, tất cả các chuyến phà từ Rạch Giá đã bị dừng đến thứ Năm. Nhưng đừng lo nhé. Tớ đã xin được hoàn tiền vé tàu, và tớ đã tìm được hai ghế giá rẻ trên một chuyến bay thẳng từ Thành phố Hồ Chí Minh vào sáng thứ Tư. Máy bay cất cánh lúc bảy giờ, nên bọn mình cần đi ra sân bay lúc năm giờ. Tớ cũng đã gọi cho khu nghỉ dưỡng, và họ sẵn lòng dời đặt phòng của bọn mình thêm một ngày. Họ còn cử tài xế ra đón bọn mình ở sân bay nữa. Cậu kiểm tra giúp tớ xem căn cước của cậu còn hạn không nhé? Nghe được tin nhắn này thì gọi lại cho tớ. Tạm biệt!",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈfɛriz/",
+    "m": "những chuyến phà"
+   },
+   {
+    "p": "n",
+    "i": "/ˈriˌfʌnd/",
+    "m": "tiền hoàn lại"
+   },
+   {
+    "p": "adj",
+    "i": "/dɪˈrɛkt/",
+    "m": "thẳng, không quá cảnh"
+   },
+   {
+    "p": "n",
+    "i": "/rɪˈzɔrt/",
+    "m": "khu nghỉ dưỡng"
+   },
+   {
+    "p": "v",
+    "i": "/kəˈlɛkt/",
+    "m": "đón"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈvælɪd/",
+    "m": "còn hiệu lực"
+   }
+  ]
+ },
+ {
+  "title": "A Year on the Road",
+  "vi": "Một năm rong ruổi",
+  "type": "interview",
+  "sp": [
+   {
+    "n": "Host",
+    "g": "m"
+   },
+   {
+    "n": "An",
+    "g": "f"
+   }
+  ],
+  "text": "A: My guest today is An, who has just come back from a year of [backpacking] around Asia. Welcome home, An! B: Thanks! It's great to be back, but I miss the road already. A: How did you manage to travel for so long? B: I [budgeted] very carefully. I usually stayed in [hostels] and took buses or trains instead of flying. A: Which country surprised you most? B: Probably Nepal. The mountains were breathtaking, and the people were so friendly. A: Did anything go wrong? B: Of course! I missed a night bus in Laos and had to [hitchhike] to the next town. A: Weren't you scared? B: A little, but a kind family gave me a [lift] in their van. A: What's your advice for first-time travelers? B: Pack [light], and always carry a [copy] of your passport. And talk to local people. They know the best places to eat!",
+  "tr": "A: Khách mời của tôi hôm nay là An, người vừa trở về sau một năm du lịch bụi khắp châu Á. Chào mừng An về nhà! B: Cảm ơn anh! Được trở về thật tuyệt, nhưng tôi đã thấy nhớ những chuyến đi rồi. A: Làm thế nào mà chị có thể đi du lịch lâu như vậy? B: Tôi chi tiêu rất cẩn thận. Tôi thường ở nhà trọ giá rẻ và đi xe buýt hoặc tàu hỏa thay vì đi máy bay. A: Đất nước nào khiến chị bất ngờ nhất? B: Có lẽ là Nepal. Núi non đẹp ngoạn mục, và người dân thì rất thân thiện. A: Có chuyện gì không suôn sẻ không? B: Tất nhiên rồi! Tôi lỡ một chuyến xe buýt đêm ở Lào và phải đi nhờ xe đến thị trấn kế tiếp. A: Chị không sợ sao? B: Có một chút, nhưng một gia đình tốt bụng đã cho tôi đi nhờ trên chiếc xe tải nhỏ của họ. A: Lời khuyên của chị cho những người lần đầu đi du lịch là gì? B: Hãy mang hành lý gọn nhẹ, và luôn mang theo một bản sao hộ chiếu. Và hãy trò chuyện với người dân địa phương. Họ biết những chỗ ăn ngon nhất!",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈbækˌpækɪŋ/",
+    "m": "du lịch bụi"
+   },
+   {
+    "p": "v",
+    "i": "/ˈbʌdʒɪtɪd/",
+    "m": "chi tiêu theo ngân sách"
+   },
+   {
+    "p": "n",
+    "i": "/ˈhɑstəlz/",
+    "m": "nhà trọ giá rẻ"
+   },
+   {
+    "p": "v",
+    "i": "/ˈhɪtʃˌhaɪk/",
+    "m": "đi nhờ xe"
+   },
+   {
+    "p": "n",
+    "i": "/lɪft/",
+    "m": "chuyến đi nhờ xe"
+   },
+   {
+    "p": "adv",
+    "i": "/laɪt/",
+    "m": "gọn nhẹ"
+   },
+   {
+    "p": "n",
+    "i": "/ˈkɑpi/",
+    "m": "bản sao"
+   }
+  ]
  }
 ]

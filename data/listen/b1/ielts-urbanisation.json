@@ -199,5 +199,113 @@
     "m": "thẻ"
    }
   ]
+ },
+ {
+  "title": "A Walking Tour of the Old Quarter",
+  "vi": "Tour đi bộ khu Phố Cổ",
+  "type": "tour",
+  "text": "Good evening, everyone, and welcome to our walking tour of Hanoi's Old Quarter. I'm Hung, and I've lived here all my life. This area has thirty-six streets, and each one was once famous for a different trade, such as silk, silver or paper. As you can see, the streets are very narrow, and the houses are tall and thin. We call them tube houses. In the past, whole families lived and worked in one house, so it was often quite [crowded]. Today, many old buildings have been [replaced] by hotels and shops. Some local families have also [relocated] to modern [apartments] on the outskirts. However, the city is trying to [protect] the area's traditional [architecture]. At weekends, the streets around the lake become [pedestrian] zones, so you can walk without worrying about [traffic]. Please stay close to me, as it gets very busy.",
+  "tr": "Chào buổi tối mọi người, và chào mừng các bạn đến với tour đi bộ khu Phố Cổ Hà Nội. Tôi là Hùng, và tôi đã sống ở đây cả đời. Khu vực này có ba mươi sáu con phố, và mỗi phố từng nổi tiếng với một nghề khác nhau, như lụa, bạc hay giấy. Như các bạn thấy, các con phố rất hẹp, còn những ngôi nhà thì cao và hẹp ngang. Chúng tôi gọi chúng là nhà ống. Ngày xưa, cả gia đình sống và làm việc trong một ngôi nhà, nên thường khá chật chội. Ngày nay, nhiều tòa nhà cũ đã bị thay thế bằng khách sạn và cửa hàng. Một số gia đình địa phương cũng đã chuyển đến những căn hộ hiện đại ở ngoại ô. Tuy nhiên, thành phố đang cố gắng bảo vệ kiến trúc truyền thống của khu vực này. Vào cuối tuần, các con phố quanh hồ trở thành phố đi bộ, nên các bạn có thể dạo bước mà không lo xe cộ. Xin hãy đi sát tôi, vì ở đây rất đông đúc.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˈkraʊdɪd/",
+    "m": "chật chội, đông đúc"
+   },
+   {
+    "p": "v",
+    "i": "/rɪˈpleɪst/",
+    "m": "bị thay thế"
+   },
+   {
+    "p": "v",
+    "i": "/riˈloʊkeɪtɪd/",
+    "m": "chuyển chỗ ở"
+   },
+   {
+    "p": "n",
+    "i": "/əˈpɑrtmənts/",
+    "m": "căn hộ"
+   },
+   {
+    "p": "v",
+    "i": "/prəˈtɛkt/",
+    "m": "bảo vệ"
+   },
+   {
+    "p": "n",
+    "i": "/ˈɑrkəˌtɛktʃər/",
+    "m": "kiến trúc"
+   },
+   {
+    "p": "adj",
+    "i": "/pəˈdɛstriən/",
+    "m": "dành cho người đi bộ"
+   },
+   {
+    "p": "n",
+    "i": "/ˈtræfɪk/",
+    "m": "xe cộ, giao thông"
+   }
+  ]
+ },
+ {
+  "title": "Renting a Flat in the City",
+  "vi": "Thuê căn hộ trong thành phố",
+  "type": "enquiry",
+  "sp": [
+   {
+    "n": "Duc",
+    "g": "m"
+   },
+   {
+    "n": "Hannah",
+    "g": "f"
+   }
+  ],
+  "text": "A: Good morning, City Homes Agency, Duc speaking. B: Hi, I'm calling about the flat at eighty-two Lang Ha Street. I saw it on your website. Is it still [available]? A: Yes, it is. It's a one-bedroom flat on the ninth floor of a [modern] building. B: How much is the [rent]? A: Eight million dong a month. You also pay a [deposit] of one month's rent. B: Is it close to public transport? I don't have a car. A: Yes, the metro station is a five-minute walk away, so it's very [convenient] for commuters. B: And is it noisy? It's quite a busy road. A: The bedroom faces the back, so it's fairly [quiet]. There's also a small park nearby. B: That sounds good. Could I [view] it this week? A: How about Wednesday at five thirty? B: Perfect. My name's Hannah Moore. A: Thanks, Hannah. I'll meet you at the main [entrance].",
+  "tr": "A: Chào buổi sáng, Công ty Nhà đất City Homes, Đức xin nghe. B: Chào anh, tôi gọi về căn hộ ở số tám mươi hai phố Láng Hạ. Tôi thấy nó trên trang web của công ty. Căn đó còn trống không ạ? A: Vẫn còn ạ. Đó là căn hộ một phòng ngủ trên tầng chín của một tòa nhà hiện đại. B: Tiền thuê bao nhiêu ạ? A: Tám triệu đồng một tháng. Chị cũng phải trả tiền đặt cọc bằng một tháng tiền thuê. B: Có gần phương tiện công cộng không? Tôi không có ô tô. A: Có ạ, ga tàu điện chỉ cách năm phút đi bộ, nên rất thuận tiện cho người đi làm. B: Thế có ồn không? Đường đó khá đông xe. A: Phòng ngủ quay ra phía sau nên khá yên tĩnh. Gần đó còn có một công viên nhỏ. B: Nghe hay đấy. Tuần này tôi đến xem nhà được không? A: Thứ Tư lúc năm giờ rưỡi thì sao ạ? B: Được ạ. Tôi tên là Hannah Moore. A: Cảm ơn Hannah. Tôi sẽ gặp chị ở lối vào chính.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/əˈveɪləbəl/",
+    "m": "còn trống, có sẵn"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈmɑdərn/",
+    "m": "hiện đại"
+   },
+   {
+    "p": "n",
+    "i": "/rɛnt/",
+    "m": "tiền thuê nhà"
+   },
+   {
+    "p": "n",
+    "i": "/dɪˈpɑzɪt/",
+    "m": "tiền đặt cọc"
+   },
+   {
+    "p": "adj",
+    "i": "/kənˈvinjənt/",
+    "m": "thuận tiện"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈkwaɪət/",
+    "m": "yên tĩnh"
+   },
+   {
+    "p": "v",
+    "i": "/vju/",
+    "m": "xem (nhà)"
+   },
+   {
+    "p": "n",
+    "i": "/ˈɛntrəns/",
+    "m": "lối vào"
+   }
+  ]
  }
 ]

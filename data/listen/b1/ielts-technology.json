@@ -189,5 +189,103 @@
     "m": "gửi"
    }
   ]
+ },
+ {
+  "title": "A Guide to the Future Tech Exhibition",
+  "vi": "Hướng dẫn tham quan Triển lãm Công nghệ Tương lai",
+  "type": "tour",
+  "text": "Hello, everyone, and welcome to the Future Tech Exhibition here at the National Convention Centre. My name is Lan, and I'll explain how the exhibition is organised. On your left is Hall A, where you can see the latest [robots]. Some of them can cook, clean and even play chess. Hall B is all about [drones]. There's a short flight show at eleven, so don't miss it. Upstairs in Hall C, you'll find our smart home. Here the lights, doors and air conditioner work [automatically] when you speak to them. Next to it, you can try [wearable] technology, such as smartwatches that check your heart rate and sleep. You're welcome to take photos, but please don't touch the machines with a red label, as they're very [fragile]. Finally, our café offers free [wireless] internet, and there are places where you can [charge] your phone.",
+  "tr": "Xin chào mọi người, và chào mừng đến với Triển lãm Công nghệ Tương lai tại Trung tâm Hội nghị Quốc gia. Tôi tên là Lan, và tôi sẽ giới thiệu cách bố trí của triển lãm. Bên trái các bạn là Sảnh A, nơi các bạn có thể xem những rô-bốt mới nhất. Một số rô-bốt có thể nấu ăn, dọn dẹp và thậm chí chơi cờ vua. Sảnh B hoàn toàn dành cho máy bay không người lái. Có một màn trình diễn bay ngắn lúc mười một giờ, vì vậy đừng bỏ lỡ nhé. Ở tầng trên, trong Sảnh C, các bạn sẽ thấy ngôi nhà thông minh của chúng tôi. Ở đây đèn, cửa và máy điều hòa tự động hoạt động khi bạn ra lệnh bằng giọng nói. Bên cạnh đó, các bạn có thể thử công nghệ đeo trên người, chẳng hạn như đồng hồ thông minh đo nhịp tim và giấc ngủ. Các bạn được phép chụp ảnh, nhưng vui lòng không chạm vào những máy có nhãn đỏ, vì chúng rất dễ hỏng. Cuối cùng, quán cà phê của chúng tôi có internet không dây miễn phí, và có chỗ để các bạn sạc điện thoại.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈroʊbɑts/",
+    "m": "rô-bốt"
+   },
+   {
+    "p": "n",
+    "i": "/droʊnz/",
+    "m": "máy bay không người lái"
+   },
+   {
+    "p": "adv",
+    "i": "/ˌɔtəˈmætɪkli/",
+    "m": "một cách tự động"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈwɛrəbəl/",
+    "m": "đeo được trên người"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈfrædʒəl/",
+    "m": "dễ vỡ, dễ hỏng"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈwaɪərləs/",
+    "m": "không dây"
+   },
+   {
+    "p": "v",
+    "i": "/tʃɑrdʒ/",
+    "m": "sạc (pin)"
+   }
+  ]
+ },
+ {
+  "title": "Getting a Laptop Repaired",
+  "vi": "Mang máy tính xách tay đi sửa",
+  "type": "enquiry",
+  "sp": [
+   {
+    "n": "Khoa",
+    "g": "m"
+   },
+   {
+    "n": "Sophie",
+    "g": "f"
+   }
+  ],
+  "text": "A: Good morning, Fix-It Computer Repairs, Khoa speaking. B: Hi. My laptop stopped working yesterday. The screen just stays black. A: I'm sorry to hear that. Did you drop it or spill anything on it? B: No, but it got very hot last week. A: It might be the [battery] or the fan. We'll need to [examine] it first. B: How much does that cost? A: The check is free. If we need to [replace] a part, it's usually between five hundred thousand and one million dong. B: OK. Will I lose my files? All my university work is on it. A: Don't worry, we can [recover] most files. But you should always keep a [backup] online. B: You're right. Can I bring it in today? A: Of course. We're at ninety-one Le Loi Street, and we're open until seven. What's your name, please? B: Sophie Clark. A: Thanks, Sophie. Please bring your [charger] as well. It should be [repaired] by Friday.",
+  "tr": "A: Chào buổi sáng, Tiệm sửa máy tính Fix-It, Khoa xin nghe. B: Chào anh. Hôm qua máy tính xách tay của tôi bị hỏng. Màn hình cứ đen thui. A: Tiếc quá. Chị có làm rơi máy hay làm đổ gì lên máy không? B: Không, nhưng tuần trước máy bị nóng lắm. A: Có thể là do pin hoặc quạt. Trước tiên chúng tôi cần kiểm tra máy đã. B: Việc đó tốn bao nhiêu tiền? A: Kiểm tra thì miễn phí. Nếu cần thay linh kiện thì thường từ năm trăm nghìn đến một triệu đồng. B: Được. Tôi có bị mất dữ liệu không? Toàn bộ bài vở đại học của tôi ở trong đó. A: Chị đừng lo, chúng tôi có thể khôi phục hầu hết các tệp. Nhưng chị nên luôn giữ một bản sao lưu trên mạng. B: Anh nói đúng. Hôm nay tôi mang máy đến được không? A: Tất nhiên. Chúng tôi ở số chín mươi mốt đường Lê Lợi, mở cửa đến bảy giờ. Cho tôi xin tên chị? B: Sophie Clark. A: Cảm ơn Sophie. Chị nhớ mang theo cả bộ sạc nhé. Máy sẽ được sửa xong trước thứ Sáu.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈbætəri/",
+    "m": "pin"
+   },
+   {
+    "p": "v",
+    "i": "/ɪɡˈzæmɪn/",
+    "m": "kiểm tra kỹ"
+   },
+   {
+    "p": "v",
+    "i": "/rɪˈpleɪs/",
+    "m": "thay thế"
+   },
+   {
+    "p": "v",
+    "i": "/rɪˈkʌvər/",
+    "m": "khôi phục, lấy lại"
+   },
+   {
+    "p": "n",
+    "i": "/ˈbækˌʌp/",
+    "m": "bản sao lưu"
+   },
+   {
+    "p": "n",
+    "i": "/ˈtʃɑrdʒər/",
+    "m": "bộ sạc"
+   },
+   {
+    "p": "v",
+    "i": "/rɪˈpɛrd/",
+    "m": "được sửa chữa"
+   }
+  ]
  }
 ]

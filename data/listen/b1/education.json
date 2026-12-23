@@ -233,5 +233,142 @@
     "m": "kiểm tra"
    }
   ]
+ },
+ {
+  "title": "Welcome Week Campus Tour",
+  "vi": "Tham quan khuôn viên trường trong Tuần đón tân sinh viên",
+  "type": "guide",
+  "text": "Hello, everyone, and welcome to Thang Long University. I'm Hieu, a third-year student, and I'll be showing you around the [campus] this morning. On your left is the main building, where most of your [lectures] take place. The largest hall can [hold] four hundred students! Straight ahead is the library. During exam periods, it stays open until ten at night, so it's a great place to [concentrate]. Behind it, you'll find the [canteen]. Lunch there costs only twenty-five thousand dong, and the noodles are excellent. Please look at the notice board outside the main office every week, because any changes to your classes are [posted] there. Finally, don't forget to collect your student card before Friday. You'll need to bring a passport photo and your [acceptance] letter. Okay, let's move on to the sports hall.",
+  "tr": "Xin chào mọi người, chào mừng các bạn đến với Trường Đại học Thăng Long. Mình là Hiếu, sinh viên năm ba, và sáng nay mình sẽ dẫn các bạn đi tham quan khuôn viên trường. Bên trái các bạn là tòa nhà chính, nơi diễn ra phần lớn các buổi giảng của các bạn. Giảng đường lớn nhất có thể chứa bốn trăm sinh viên! Đi thẳng phía trước là thư viện. Trong mùa thi, thư viện mở cửa đến mười giờ tối, nên đó là nơi tuyệt vời để tập trung học. Phía sau thư viện, các bạn sẽ thấy căng tin. Bữa trưa ở đó chỉ hai mươi lăm nghìn đồng, và món mì rất ngon. Hãy xem bảng thông báo bên ngoài văn phòng chính mỗi tuần, vì mọi thay đổi về lớp học đều được dán ở đó. Cuối cùng, đừng quên nhận thẻ sinh viên trước thứ Sáu. Các bạn cần mang theo một ảnh hộ chiếu và giấy báo trúng tuyển. Được rồi, chúng ta cùng đi tiếp đến nhà thi đấu nhé.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈkæmpəs/",
+    "m": "khuôn viên trường"
+   },
+   {
+    "p": "n",
+    "i": "/ˈlɛktʃərz/",
+    "m": "buổi giảng, bài giảng"
+   },
+   {
+    "p": "v",
+    "i": "/hoʊld/",
+    "m": "chứa được"
+   },
+   {
+    "p": "v",
+    "i": "/ˈkɑnsənˌtreɪt/",
+    "m": "tập trung"
+   },
+   {
+    "p": "n",
+    "i": "/kænˈtin/",
+    "m": "căng tin"
+   },
+   {
+    "p": "v",
+    "i": "/ˈpoʊstɪd/",
+    "m": "được dán, đăng lên"
+   },
+   {
+    "p": "n",
+    "i": "/əkˈsɛptəns/",
+    "m": "sự chấp nhận, trúng tuyển"
+   }
+  ]
+ },
+ {
+  "title": "Study Smarter: Revising for Exams",
+  "vi": "Học thông minh: Ôn thi hiệu quả",
+  "type": "podcast",
+  "text": "Hello and welcome to Study Smarter, the podcast for busy students. With final exams only a month away, today we're talking about how to [revise] well. Tip number one is to make a plan. Divide your subjects into small [topics] and decide what to study each day. Tip number two is to test yourself. Don't just read your notes again and again. Close the book and try to write down everything you remember about a [chapter]. Then check what you missed. Tip three is to study in short blocks of about forty minutes, then take a ten-minute break. Your brain can't [focus] for hours without rest. Finally, get enough sleep, especially the night before an exam. Staying up all night to [cram] rarely helps. Good luck, and remember that [progress] matters more than perfection.",
+  "tr": "Xin chào và chào mừng các bạn đến với Học thông minh, podcast dành cho những sinh viên bận rộn. Khi kỳ thi cuối kỳ chỉ còn một tháng nữa, hôm nay chúng ta sẽ nói về cách ôn tập cho hiệu quả. Mẹo thứ nhất là lập kế hoạch. Hãy chia các môn học thành những chủ đề nhỏ và quyết định mỗi ngày học gì. Mẹo thứ hai là tự kiểm tra bản thân. Đừng chỉ đọc đi đọc lại vở ghi. Hãy gấp sách lại và thử viết ra mọi thứ bạn nhớ về một chương. Sau đó kiểm tra xem mình đã bỏ sót những gì. Mẹo thứ ba là học theo từng khối ngắn khoảng bốn mươi phút, rồi nghỉ mười phút. Não của bạn không thể tập trung hàng giờ liền mà không nghỉ. Cuối cùng, hãy ngủ đủ giấc, nhất là đêm trước khi thi. Thức trắng đêm để học nhồi nhét hiếm khi có ích. Chúc may mắn, và hãy nhớ rằng sự tiến bộ quan trọng hơn sự hoàn hảo.",
+  "g": [
+   {
+    "p": "v",
+    "i": "/rɪˈvaɪz/",
+    "m": "ôn tập"
+   },
+   {
+    "p": "n",
+    "i": "/ˈtɑpɪks/",
+    "m": "chủ đề"
+   },
+   {
+    "p": "n",
+    "i": "/ˈtʃæptər/",
+    "m": "chương sách"
+   },
+   {
+    "p": "v",
+    "i": "/ˈfoʊkəs/",
+    "m": "tập trung"
+   },
+   {
+    "p": "v",
+    "i": "/kræm/",
+    "m": "học nhồi nhét"
+   },
+   {
+    "p": "n",
+    "i": "/ˈprɑɡrɛs/",
+    "m": "sự tiến bộ"
+   }
+  ]
+ },
+ {
+  "title": "Feedback on My Writing",
+  "vi": "Nhận xét về bài viết của em",
+  "type": "conversation",
+  "sp": [
+   {
+    "n": "Linh",
+    "g": "f"
+   },
+   {
+    "n": "Mr Carter",
+    "g": "m"
+   }
+  ],
+  "text": "A: Excuse me, Mr Carter. Have you got a minute? I'd like to ask about my essay [mark]. B: Of course, Linh. Come in. You got sixty-five, which is a good start. A: Thanks, but I was hoping for more. Where did I lose points? B: Your ideas were interesting, but your [introduction] was too long. Try to get to the main point more quickly. A: Okay. What about my [grammar]? B: Generally good, but you made quite a few [careless] mistakes with verb tenses. Always read your work [carefully] before you hand it in. A: I will. Anything else? B: Yes. Each [paragraph] should focus on one main idea. A: That makes sense. Could I rewrite it? B: Sure. If you [submit] it by next Monday, I'll mark it again.",
+  "tr": "A: Thưa thầy Carter, thầy có rảnh một chút không ạ? Em muốn hỏi về điểm bài luận của em. B: Tất nhiên rồi, Linh. Em vào đi. Em được sáu mươi lăm điểm, như vậy là khởi đầu tốt. A: Em cảm ơn thầy, nhưng em đã hy vọng được cao hơn. Em bị trừ điểm ở đâu ạ? B: Ý tưởng của em thú vị, nhưng phần mở bài quá dài. Hãy cố đi vào ý chính nhanh hơn. A: Vâng ạ. Còn ngữ pháp của em thì sao ạ? B: Nhìn chung là tốt, nhưng em mắc khá nhiều lỗi bất cẩn về thì của động từ. Luôn đọc lại bài thật kỹ trước khi nộp nhé. A: Em sẽ làm vậy ạ. Còn gì nữa không thầy? B: Có. Mỗi đoạn văn nên tập trung vào một ý chính. A: Em hiểu rồi ạ. Em có thể viết lại bài được không ạ? B: Được chứ. Nếu em nộp trước thứ Hai tới, thầy sẽ chấm lại.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/mɑrk/",
+    "m": "điểm số"
+   },
+   {
+    "p": "n",
+    "i": "/ˌɪntrəˈdʌkʃən/",
+    "m": "phần mở bài"
+   },
+   {
+    "p": "n",
+    "i": "/ˈɡræmər/",
+    "m": "ngữ pháp"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈkɛrləs/",
+    "m": "bất cẩn"
+   },
+   {
+    "p": "adv",
+    "i": "/ˈkɛrfəli/",
+    "m": "cẩn thận, kỹ lưỡng"
+   },
+   {
+    "p": "n",
+    "i": "/ˈpærəˌɡræf/",
+    "m": "đoạn văn"
+   },
+   {
+    "p": "v",
+    "i": "/səbˈmɪt/",
+    "m": "nộp"
+   }
+  ]
  }
 ]

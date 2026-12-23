@@ -184,5 +184,103 @@
     "m": "môi trường"
    }
   ]
+ },
+ {
+  "title": "Air Pollution in Growing Cities",
+  "vi": "Ô nhiễm không khí ở các thành phố đang phát triển",
+  "type": "lecture",
+  "text": "Good afternoon, everyone. Today we're going to look at air pollution in large Asian cities such as Hanoi and Bangkok. On some winter days, the air quality in these cities is among the worst in the world. So where does the problem come from? The main source is traffic. Millions of motorbikes and cars produce [exhaust] fumes, which contain dangerous gases. Factories that burn [coal] also add to the problem. The effects on health are serious. Breathing [polluted] air every day can damage the lungs and the heart, especially in children and older people. What are the solutions? Some cities are now introducing [electric] buses and building metro lines. Others are planting trees, which help to [absorb] dust. Finally, it's important to [raise] awareness, so that people check the air quality before they go out. In our next session, we'll compare the [emissions] of different kinds of transport.",
+  "tr": "Chào buổi chiều mọi người. Hôm nay chúng ta sẽ tìm hiểu về ô nhiễm không khí ở các thành phố lớn của châu Á như Hà Nội và Bangkok. Vào một số ngày mùa đông, chất lượng không khí ở những thành phố này thuộc loại tệ nhất thế giới. Vậy vấn đề này đến từ đâu? Nguồn chính là giao thông. Hàng triệu xe máy và ô tô thải ra khói xe, trong đó có các loại khí nguy hiểm. Các nhà máy đốt than cũng làm vấn đề thêm trầm trọng. Tác động đến sức khỏe rất nghiêm trọng. Hít thở không khí ô nhiễm mỗi ngày có thể gây hại cho phổi và tim, đặc biệt là ở trẻ em và người lớn tuổi. Vậy giải pháp là gì? Một số thành phố hiện đang đưa xe buýt điện vào sử dụng và xây dựng các tuyến tàu điện. Những nơi khác thì trồng cây, vì cây giúp hấp thụ bụi. Cuối cùng, điều quan trọng là nâng cao nhận thức để mọi người kiểm tra chất lượng không khí trước khi ra ngoài. Trong buổi học tới, chúng ta sẽ so sánh lượng khí thải của các loại phương tiện giao thông khác nhau.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ɪɡˈzɔst/",
+    "m": "khí thải, khói xe"
+   },
+   {
+    "p": "n",
+    "i": "/koʊl/",
+    "m": "than đá"
+   },
+   {
+    "p": "adj",
+    "i": "/pəˈlutɪd/",
+    "m": "bị ô nhiễm"
+   },
+   {
+    "p": "adj",
+    "i": "/ɪˈlɛktrɪk/",
+    "m": "chạy bằng điện"
+   },
+   {
+    "p": "v",
+    "i": "/əbˈzɔrb/",
+    "m": "hấp thụ"
+   },
+   {
+    "p": "v",
+    "i": "/reɪz/",
+    "m": "nâng cao (nhận thức)"
+   },
+   {
+    "p": "n",
+    "i": "/ɪˈmɪʃənz/",
+    "m": "lượng khí thải"
+   }
+  ]
+ },
+ {
+  "title": "Volunteering for a Beach Clean-Up",
+  "vi": "Đăng ký tình nguyện dọn dẹp bãi biển",
+  "type": "enquiry",
+  "sp": [
+   {
+    "n": "Mai",
+    "g": "f"
+   },
+   {
+    "n": "Oliver",
+    "g": "m"
+   }
+  ],
+  "text": "A: Hello, Green Coast Volunteers, Mai speaking. B: Hi, I saw your poster about the beach clean-up. I'd like to [volunteer] with three friends. A: Wonderful! It's on Saturday the twelfth of April. Can I take your name? B: Yes, it's Oliver Grant. A: Thanks, Oliver. We'll meet at eight o'clock outside the Blue Sea Hotel, at fifteen Vo Nguyen Giap Street. B: Do we need to bring any [equipment]? A: No, we'll [provide] gloves and rubbish bags. Just bring a hat and a [reusable] water bottle. B: Is there a fee? A: It's free, but we ask for a [donation] of fifty thousand dong if you'd like a T-shirt. B: Sounds fair. What do you do with the rubbish? A: We [sort] it on the beach. Plastic bottles and cans go for [recycling]. B: Great. How long does it last? A: About three hours. We finish at eleven with a free lunch.",
+  "tr": "A: Xin chào, Tình nguyện viên Bờ biển Xanh, Mai xin nghe. B: Chào chị, tôi thấy tấm áp phích của các chị về buổi dọn dẹp bãi biển. Tôi muốn làm tình nguyện viên cùng ba người bạn. A: Tuyệt quá! Buổi đó diễn ra vào thứ Bảy, ngày mười hai tháng Tư. Cho tôi xin tên anh nhé? B: Vâng, tôi là Oliver Grant. A: Cảm ơn Oliver. Chúng ta sẽ gặp nhau lúc tám giờ trước khách sạn Blue Sea, số mười lăm đường Võ Nguyên Giáp. B: Chúng tôi có cần mang theo dụng cụ gì không? A: Không cần, chúng tôi sẽ cung cấp găng tay và túi đựng rác. Anh chỉ cần mang mũ và một chai nước dùng lại được. B: Có mất phí không ạ? A: Miễn phí, nhưng nếu anh muốn có áo phông thì chúng tôi xin một khoản quyên góp năm mươi nghìn đồng. B: Hợp lý đấy. Các chị làm gì với số rác đó? A: Chúng tôi phân loại ngay trên bãi biển. Chai nhựa và lon được đem đi tái chế. B: Tuyệt. Buổi đó kéo dài bao lâu? A: Khoảng ba tiếng. Chúng ta kết thúc lúc mười một giờ với bữa trưa miễn phí.",
+  "g": [
+   {
+    "p": "v",
+    "i": "/ˌvɑlənˈtɪr/",
+    "m": "làm tình nguyện"
+   },
+   {
+    "p": "n",
+    "i": "/ɪˈkwɪpmənt/",
+    "m": "dụng cụ, thiết bị"
+   },
+   {
+    "p": "v",
+    "i": "/prəˈvaɪd/",
+    "m": "cung cấp"
+   },
+   {
+    "p": "adj",
+    "i": "/riˈjuzəbəl/",
+    "m": "dùng lại được"
+   },
+   {
+    "p": "n",
+    "i": "/doʊˈneɪʃən/",
+    "m": "khoản quyên góp"
+   },
+   {
+    "p": "v",
+    "i": "/sɔrt/",
+    "m": "phân loại"
+   },
+   {
+    "p": "n",
+    "i": "/riˈsaɪklɪŋ/",
+    "m": "việc tái chế"
+   }
+  ]
  }
 ]

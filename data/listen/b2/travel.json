@@ -253,5 +253,152 @@
     "m": "nhà nghỉ"
    }
   ]
+ },
+ {
+  "title": "On board the night train to Lao Cai",
+  "vi": "Trên chuyến tàu đêm đi Lào Cai",
+  "type": "announce",
+  "text": "Good evening, ladies and gentlemen, and welcome aboard the overnight train from Hanoi to Lao Cai. This train will depart in five minutes and is [scheduled] to arrive in Lao Cai at a quarter past five tomorrow morning. Please check that you are in the correct [carriage] and [compartment], as shown on your ticket. Large suitcases should be stored under the lower bunks, not left in the [corridor]. The dining car is in the middle of the train and will be open until ten o'clock tonight. For your safety, please lock the compartment door while you sleep and keep your [valuables] with you at all times. Smoking is not permitted anywhere on board. Passengers traveling on to Sa Pa can catch a [shuttle] bus from the station square. When we reach Lao Cai, please wait until the train has come to a complete stop before you [disembark]. We wish you a pleasant journey and a good night's sleep.",
+  "tr": "Chào buổi tối quý hành khách, chào mừng quý khách lên chuyến tàu đêm từ Hà Nội đi Lào Cai. Tàu sẽ khởi hành sau năm phút nữa và theo lịch trình sẽ đến Lào Cai lúc năm giờ mười lăm sáng mai. Quý khách vui lòng kiểm tra xem mình đã ở đúng toa và đúng khoang như ghi trên vé chưa. Va li lớn nên được cất dưới giường tầng dưới, không để ngoài hành lang. Toa ăn nằm ở giữa đoàn tàu và mở cửa đến mười giờ tối nay. Vì sự an toàn của quý khách, xin vui lòng khóa cửa khoang khi ngủ và luôn giữ đồ có giá trị bên mình. Nghiêm cấm hút thuốc ở mọi nơi trên tàu. Hành khách đi tiếp lên Sa Pa có thể bắt xe buýt đưa đón tại quảng trường nhà ga. Khi đến Lào Cai, xin quý khách vui lòng chờ tàu dừng hẳn rồi mới xuống tàu. Chúc quý khách một chuyến đi vui vẻ và một đêm ngon giấc.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˈskedʒuːld/",
+    "m": "theo lịch trình"
+   },
+   {
+    "p": "n",
+    "i": "/ˈkærɪdʒ/",
+    "m": "toa tàu"
+   },
+   {
+    "p": "n",
+    "i": "/kəmˈpɑːrtmənt/",
+    "m": "khoang tàu"
+   },
+   {
+    "p": "n",
+    "i": "/ˈkɔːrɪdɔːr/",
+    "m": "hành lang"
+   },
+   {
+    "p": "n",
+    "i": "/ˈvæljuəbəlz/",
+    "m": "đồ có giá trị"
+   },
+   {
+    "p": "n",
+    "i": "/ˈʃʌtəl/",
+    "m": "xe đưa đón"
+   },
+   {
+    "p": "v",
+    "i": "/ˌdɪsɪmˈbɑːrk/",
+    "m": "xuống (tàu, xe)"
+   }
+  ]
+ },
+ {
+  "title": "Travel weather for the holiday weekend",
+  "vi": "Thời tiết cho chuyến đi dịp nghỉ lễ cuối tuần",
+  "type": "weather",
+  "text": "And now the travel weather for the long holiday weekend. If you're heading to the coast, there's good news and bad news. In the south, it will be mostly sunny and hot, with temperatures reaching thirty-five degrees in Vung Tau and Phan Thiet. Don't forget plenty of [sunscreen], and drink lots of water, as there's a high risk of [sunburn] in the middle of the day. Further north, however, a tropical storm is moving towards the central coast. Heavy rain and strong winds are expected from Saturday afternoon, and some flights to Da Nang may be [delayed] or [diverted]. Boat trips to the islands near Hoi An have already been [suspended] until Monday. If you're driving through the mountains, take extra care on [winding] roads, where thick fog will reduce [visibility] in the early morning. Before you set off, check with your airline or bus company and allow plenty of extra time. Have a safe and happy holiday.",
+  "tr": "Và bây giờ là bản tin thời tiết cho những chuyến đi trong kỳ nghỉ lễ cuối tuần dài. Nếu bạn đang đi biển, có tin tốt và cả tin xấu. Ở miền Nam, trời phần lớn nắng và nóng, nhiệt độ lên tới ba mươi lăm độ ở Vũng Tàu và Phan Thiết. Đừng quên mang nhiều kem chống nắng và uống thật nhiều nước, vì nguy cơ bị cháy nắng vào giữa trưa là rất cao. Tuy nhiên, xa hơn về phía bắc, một cơn bão nhiệt đới đang di chuyển về phía duyên hải miền Trung. Dự kiến có mưa to và gió mạnh từ chiều thứ Bảy, và một số chuyến bay đến Đà Nẵng có thể bị hoãn hoặc phải chuyển hướng. Các chuyến tàu ra đảo gần Hội An đã bị tạm dừng đến thứ Hai. Nếu bạn lái xe qua vùng núi, hãy hết sức cẩn thận trên những con đường quanh co, nơi sương mù dày đặc sẽ làm giảm tầm nhìn vào sáng sớm. Trước khi khởi hành, hãy liên hệ với hãng bay hoặc nhà xe và dành thêm nhiều thời gian dự phòng. Chúc bạn một kỳ nghỉ an toàn và vui vẻ.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈsʌnskriːn/",
+    "m": "kem chống nắng"
+   },
+   {
+    "p": "n",
+    "i": "/ˈsʌnbɜːrn/",
+    "m": "sự cháy nắng"
+   },
+   {
+    "p": "v",
+    "i": "/dɪˈleɪd/",
+    "m": "bị hoãn, bị trễ"
+   },
+   {
+    "p": "v",
+    "i": "/daɪˈvɜːrtɪd/",
+    "m": "bị chuyển hướng"
+   },
+   {
+    "p": "v",
+    "i": "/səˈspendɪd/",
+    "m": "tạm dừng"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈwaɪndɪŋ/",
+    "m": "quanh co, uốn khúc"
+   },
+   {
+    "p": "n",
+    "i": "/ˌvɪzəˈbɪləti/",
+    "m": "tầm nhìn"
+   }
+  ]
+ },
+ {
+  "title": "The Joy of Slow Travel",
+  "vi": "Niềm vui của du lịch chậm",
+  "type": "interview",
+  "sp": [
+   {
+    "n": "Duy",
+    "g": "m"
+   },
+   {
+    "n": "Isabel",
+    "g": "f"
+   }
+  ],
+  "text": "A: Isabel, your new book is about slow travel. What does that mean? B: Staying longer in fewer places. Instead of six countries in two weeks, you spend a month in one small town. A: Isn't that a bit boring? B: Not at all. When you're not rushing from one [landmark] to the next, you start noticing everyday life. The shopkeepers start to [recognize] you. A: So you don't plan a detailed [itinerary]? B: I book the first few nights and leave the rest open. Some of my best days began when I simply decided to [wander] without a map. A: What about people with only a week off work? B: Choose one region, stay in a family-run [guesthouse] and take local buses. Or try a [staycation] and explore your own city like a tourist. A: Is slow travel cheaper? B: Usually. Longer stays often come with a [discount], and you spend less on transport. A: And what should every traveler pack? B: Patience. Buses are late and plans go wrong, but that's often when the real [adventures] begin.",
+  "tr": "A: Isabel, cuốn sách mới của chị viết về du lịch chậm. Điều đó nghĩa là gì? B: Là ở lâu hơn tại ít nơi hơn. Thay vì đi sáu nước trong hai tuần, bạn dành một tháng ở một thị trấn nhỏ. A: Như thế không hơi chán sao? B: Hoàn toàn không. Khi không phải vội vã từ địa danh này sang địa danh khác, bạn bắt đầu để ý đến cuộc sống thường ngày. Những người bán hàng bắt đầu nhận ra bạn. A: Vậy là chị không lên lịch trình chi tiết à? B: Tôi đặt phòng cho vài đêm đầu rồi để ngỏ phần còn lại. Một vài ngày tuyệt nhất của tôi bắt đầu khi tôi chỉ đơn giản quyết định đi lang thang mà không cần bản đồ. A: Thế còn những người chỉ được nghỉ làm một tuần thì sao? B: Hãy chọn một vùng, ở một nhà nghỉ do gia đình tự quản lý và đi xe buýt địa phương. Hoặc thử một kỳ nghỉ tại chỗ và khám phá thành phố của chính mình như một du khách. A: Du lịch chậm có rẻ hơn không? B: Thường là có. Ở dài ngày thường được giảm giá, và bạn tốn ít tiền đi lại hơn. A: Vậy mọi du khách nên mang theo thứ gì? B: Sự kiên nhẫn. Xe buýt sẽ trễ và kế hoạch sẽ đổ bể, nhưng đó thường là lúc những cuộc phiêu lưu thực sự bắt đầu.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈlændmɑːrk/",
+    "m": "địa danh nổi tiếng"
+   },
+   {
+    "p": "v",
+    "i": "/ˈrekəɡnaɪz/",
+    "m": "nhận ra"
+   },
+   {
+    "p": "n",
+    "i": "/aɪˈtɪnəreri/",
+    "m": "lịch trình chuyến đi"
+   },
+   {
+    "p": "v",
+    "i": "/ˈwɑːndər/",
+    "m": "đi lang thang"
+   },
+   {
+    "p": "n",
+    "i": "/ˈɡesthaʊs/",
+    "m": "nhà nghỉ, nhà khách"
+   },
+   {
+    "p": "n",
+    "i": "/steɪˈkeɪʃən/",
+    "m": "kỳ nghỉ tại chỗ"
+   },
+   {
+    "p": "n",
+    "i": "/ˈdɪskaʊnt/",
+    "m": "sự giảm giá"
+   },
+   {
+    "p": "n",
+    "i": "/ædˈventʃərz/",
+    "m": "cuộc phiêu lưu"
+   }
+  ]
  }
 ]

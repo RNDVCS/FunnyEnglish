@@ -204,5 +204,108 @@
     "m": "vắc-xin"
    }
   ]
+ },
+ {
+  "title": "Lecture: The hidden cost of poor sleep",
+  "vi": "Bài giảng: Cái giá ẩn của việc ngủ kém",
+  "type": "lecture",
+  "text": "Good afternoon. Today I'd like to focus on a health problem that receives surprisingly little attention, which is lack of sleep. Experts recommend that adults sleep for seven to nine hours a night, yet surveys suggest that a third of us regularly get less than six. Why does this matter? In the short term, [sleep] deprivation affects concentration and memory, and tired drivers cause thousands of road accidents. Over longer periods, the effects are more serious. Poor sleep weakens the [immune] system, so we catch colds and infections more easily. It is also linked to [anxiety] and [depression]. Some studies even connect it with heart disease and [diabetes]. Interestingly, people who sleep badly tend to eat more, partly because [exhaustion] makes us crave sugary food. So what keeps us awake? The main causes are [stress-related] worries, long working hours and the habit of using phones late at night. In our next session, we'll look at some simple, [evidence-based] ways to improve sleep.",
+  "tr": "Chào buổi chiều. Hôm nay tôi muốn tập trung vào một vấn đề sức khỏe nhận được ít sự quan tâm đến bất ngờ, đó là tình trạng thiếu ngủ. Các chuyên gia khuyên người trưởng thành nên ngủ từ bảy đến chín tiếng mỗi đêm, nhưng các cuộc khảo sát cho thấy một phần ba chúng ta thường xuyên ngủ ít hơn sáu tiếng. Vì sao điều này quan trọng? Về ngắn hạn, thiếu ngủ ảnh hưởng đến khả năng tập trung và trí nhớ, và những tài xế mệt mỏi gây ra hàng nghìn vụ tai nạn giao thông. Về lâu dài, hậu quả còn nghiêm trọng hơn. Ngủ kém làm suy yếu hệ miễn dịch, nên chúng ta dễ bị cảm lạnh và nhiễm trùng hơn. Nó cũng có liên quan đến chứng lo âu và trầm cảm. Một số nghiên cứu thậm chí còn liên hệ nó với bệnh tim và bệnh tiểu đường. Điều thú vị là những người ngủ kém có xu hướng ăn nhiều hơn, một phần vì sự kiệt sức khiến chúng ta thèm đồ ngọt. Vậy điều gì khiến chúng ta thức? Nguyên nhân chính là những nỗi lo liên quan đến căng thẳng, giờ làm việc dài và thói quen dùng điện thoại vào đêm khuya. Trong buổi tới, chúng ta sẽ tìm hiểu một số cách đơn giản, dựa trên bằng chứng, để cải thiện giấc ngủ.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/slip/",
+    "m": "giấc ngủ (thiếu ngủ)"
+   },
+   {
+    "p": "adj",
+    "i": "/ɪˈmjun/",
+    "m": "miễn dịch"
+   },
+   {
+    "p": "n",
+    "i": "/æŋˈzaɪəti/",
+    "m": "chứng lo âu"
+   },
+   {
+    "p": "n",
+    "i": "/dɪˈprɛʃən/",
+    "m": "bệnh trầm cảm"
+   },
+   {
+    "p": "n",
+    "i": "/ˌdaɪəˈbitiz/",
+    "m": "bệnh tiểu đường"
+   },
+   {
+    "p": "n",
+    "i": "/ɪɡˈzɔstʃən/",
+    "m": "sự kiệt sức"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈstrɛsrɪˌleɪtɪd/",
+    "m": "liên quan đến căng thẳng"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈɛvɪdənsˌbeɪst/",
+    "m": "dựa trên bằng chứng"
+   }
+  ]
+ },
+ {
+  "title": "Booking a Session with a Nutritionist",
+  "vi": "Đặt lịch gặp chuyên gia dinh dưỡng",
+  "type": "enquiry",
+  "sp": [
+   {
+    "n": "Receptionist",
+    "g": "m"
+   },
+   {
+    "n": "Lan",
+    "g": "f"
+   }
+  ],
+  "text": "A: Good afternoon, Wellbeing Clinic. How can I help? B: Hello. My doctor suggested I see a [nutritionist]. I've put on weight since I started working from home, and my [cholesterol] is a bit high. A: I see. We can certainly help with that. The first [consultation] lasts an hour and costs sixty-five pounds. B: Is that covered by health [insurance]? A: Some plans cover it, so it's worth checking with your provider. B: OK. What happens in the first session? A: The nutritionist asks about your eating habits and daily routine, and then creates a [balanced] diet plan for you. B: Will I have to give up everything I like? A: Not at all. The aim is to make small, realistic changes, like cutting down on [processed] food. B: That sounds manageable. Do you have anything on Tuesday? A: There's a slot at half past five on Tuesday the fourteenth with Doctor Patel. B: Great. Should I bring anything? A: Please keep a food [diary] for three days before you come. B: Will do. My name's Lan Vu.",
+  "tr": "A: Chào buổi chiều, Phòng khám Wellbeing xin nghe. Tôi có thể giúp gì ạ? B: Xin chào. Bác sĩ của tôi khuyên tôi nên gặp chuyên gia dinh dưỡng. Tôi bị tăng cân từ khi bắt đầu làm việc ở nhà, và mỡ máu của tôi hơi cao. A: Tôi hiểu. Chúng tôi chắc chắn có thể giúp chị việc đó. Buổi tư vấn đầu tiên kéo dài một tiếng và có giá sáu mươi lăm bảng. B: Bảo hiểm y tế có chi trả không? A: Một số gói có chi trả, nên chị nên hỏi lại công ty bảo hiểm của mình. B: Vâng. Buổi đầu tiên sẽ diễn ra thế nào? A: Chuyên gia dinh dưỡng sẽ hỏi về thói quen ăn uống và sinh hoạt hằng ngày của chị, rồi lập một kế hoạch ăn uống cân bằng cho chị. B: Tôi có phải bỏ hết những món mình thích không? A: Hoàn toàn không. Mục tiêu là thực hiện những thay đổi nhỏ, thực tế, như ăn ít đồ ăn chế biến sẵn hơn. B: Nghe có vẻ làm được. Thứ Ba còn lịch trống không? A: Có một chỗ lúc năm rưỡi chiều thứ Ba ngày mười bốn với bác sĩ Patel. B: Tuyệt. Tôi có nên mang theo gì không? A: Chị hãy ghi nhật ký ăn uống trong ba ngày trước khi đến. B: Tôi sẽ làm vậy. Tôi tên là Lan Vũ.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/nuˈtrɪʃənɪst/",
+    "m": "chuyên gia dinh dưỡng"
+   },
+   {
+    "p": "n",
+    "i": "/kəˈlɛstəˌrɔl/",
+    "m": "mỡ máu, cholesterol"
+   },
+   {
+    "p": "n",
+    "i": "/ˌkɑnsəlˈteɪʃən/",
+    "m": "buổi tư vấn"
+   },
+   {
+    "p": "n",
+    "i": "/ɪnˈʃʊrəns/",
+    "m": "bảo hiểm"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈbælənst/",
+    "m": "cân bằng"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈprɑsɛst/",
+    "m": "đã qua chế biến"
+   },
+   {
+    "p": "n",
+    "i": "/ˈdaɪəri/",
+    "m": "nhật ký"
+   }
+  ]
  }
 ]

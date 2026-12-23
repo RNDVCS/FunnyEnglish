@@ -248,5 +248,152 @@
     "m": "sửa (quần áo)"
    }
   ]
+ },
+ {
+  "title": "A guide to dress codes",
+  "vi": "Hướng dẫn về quy định trang phục",
+  "type": "guide",
+  "text": "Have you ever received a wedding invitation and wondered what on earth the dress code means? Here's a quick guide. If it says [black-tie], this is the most formal option. Men should wear a [tuxedo] with a bow tie, and women usually choose a long evening [gown]. Cocktail attire is a little more relaxed, a suit without a tie for men and a knee-length dress for women. Smart casual is the trickiest. Think of a [blazer] or a neat shirt with dark pants, and leather shoes or [loafers] rather than sneakers. Jeans can work, as long as they aren't [ripped]. Finally, if the invitation says casual, you can dress down, but avoid flip-flops unless the party is on a beach. When you're unsure, it's better to be slightly [overdressed] than to turn up looking as if you've just come from the gym.",
+  "tr": "Bạn đã bao giờ nhận được thiệp mời đám cưới và băn khoăn không biết quy định trang phục ghi trên đó rốt cuộc nghĩa là gì chưa? Đây là một hướng dẫn nhanh. Nếu thiệp ghi black-tie, đó là lựa chọn trang trọng nhất. Nam giới nên mặc tuxedo với nơ cổ, còn phụ nữ thường chọn một chiếc váy dạ hội dài. Trang phục cocktail thoải mái hơn một chút, nam mặc com lê không thắt cà vạt và nữ mặc váy dài đến gối. Smart casual là khó nhất. Hãy nghĩ đến một chiếc áo blazer hoặc áo sơ mi gọn gàng với quần sẫm màu, cùng giày da hoặc giày lười thay vì giày thể thao. Quần jeans cũng được, miễn là không bị rách. Cuối cùng, nếu thiệp ghi casual, bạn có thể ăn mặc thoải mái, nhưng tránh đi dép tông trừ khi bữa tiệc diễn ra trên bãi biển. Khi không chắc chắn, thà ăn mặc hơi trang trọng quá còn hơn là xuất hiện như thể vừa từ phòng tập thể dục bước ra.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˌblækˈtaɪ/",
+    "m": "trang phục dạ tiệc trang trọng"
+   },
+   {
+    "p": "n",
+    "i": "/tʌkˈsiːdoʊ/",
+    "m": "bộ lễ phục nam"
+   },
+   {
+    "p": "n",
+    "i": "/ɡaʊn/",
+    "m": "váy dạ hội"
+   },
+   {
+    "p": "n",
+    "i": "/ˈbleɪzər/",
+    "m": "áo khoác blazer"
+   },
+   {
+    "p": "n",
+    "i": "/ˈloʊfərz/",
+    "m": "giày lười"
+   },
+   {
+    "p": "adj",
+    "i": "/rɪpt/",
+    "m": "bị rách"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌoʊvərˈdrest/",
+    "m": "ăn mặc quá trang trọng"
+   }
+  ]
+ },
+ {
+  "title": "From workwear to catwalk: the story of denim",
+  "vi": "Từ đồ lao động đến sàn diễn: câu chuyện về vải denim",
+  "type": "lecture",
+  "text": "Good afternoon. In today's session on fashion history, we're going to look at a [fabric] that almost everyone owns, denim. Denim was originally made in Europe, but it became famous in the United States in the late nineteenth century. Back then, jeans were workwear. Miners and farmers wore them because the cloth was cheap and extremely [durable]. For decades, nobody thought of them as stylish. That changed in the nineteen-fifties, when film stars began wearing jeans on screen, and young people saw them as a symbol of [rebellion]. Some schools even banned them. By the seventies, jeans had become a worldwide [craze], and designers started to put them on the [catwalk]. Today, the industry faces new questions. Producing a single pair can use thousands of liters of water, and the chemicals used to make jeans [fade] can harm rivers. So, as we'll discuss next week, the future of denim may depend on more [sustainable] ways of producing it.",
+  "tr": "Chào buổi chiều. Trong buổi học hôm nay về lịch sử thời trang, chúng ta sẽ tìm hiểu một loại vải mà hầu như ai cũng có, đó là vải denim. Ban đầu denim được sản xuất ở châu Âu, nhưng nó trở nên nổi tiếng ở Mỹ vào cuối thế kỷ mười chín. Khi đó, quần jeans là đồ lao động. Thợ mỏ và nông dân mặc chúng vì loại vải này rẻ và cực kỳ bền. Trong nhiều thập kỷ, không ai coi chúng là thời trang. Điều đó thay đổi vào những năm năm mươi, khi các ngôi sao điện ảnh bắt đầu mặc jeans trên màn ảnh, và giới trẻ xem chúng là biểu tượng của sự nổi loạn. Một số trường học thậm chí còn cấm mặc jeans. Đến những năm bảy mươi, quần jeans đã trở thành một cơn sốt toàn cầu, và các nhà thiết kế bắt đầu đưa chúng lên sàn diễn. Ngày nay, ngành công nghiệp này đối mặt với những câu hỏi mới. Sản xuất một chiếc quần có thể tốn hàng nghìn lít nước, và hóa chất dùng để làm jeans bạc màu có thể gây hại cho sông ngòi. Vì vậy, như chúng ta sẽ thảo luận vào tuần sau, tương lai của denim có thể phụ thuộc vào những cách sản xuất bền vững hơn.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈfæbrɪk/",
+    "m": "vải, chất liệu vải"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈdʊrəbəl/",
+    "m": "bền"
+   },
+   {
+    "p": "n",
+    "i": "/rɪˈbeljən/",
+    "m": "sự nổi loạn"
+   },
+   {
+    "p": "n",
+    "i": "/kreɪz/",
+    "m": "cơn sốt, mốt nhất thời"
+   },
+   {
+    "p": "n",
+    "i": "/ˈkætwɔːk/",
+    "m": "sàn diễn thời trang"
+   },
+   {
+    "p": "v",
+    "i": "/feɪd/",
+    "m": "bạc màu, phai màu"
+   },
+   {
+    "p": "adj",
+    "i": "/səˈsteɪnəbəl/",
+    "m": "bền vững"
+   }
+  ]
+ },
+ {
+  "title": "At the Tailor's",
+  "vi": "Ở tiệm may",
+  "type": "conversation",
+  "sp": [
+   {
+    "n": "Tailor",
+    "g": "f"
+   },
+   {
+    "n": "Alex",
+    "g": "m"
+   }
+  ],
+  "text": "A: Good morning. How can I help? B: Hi. I ordered this suit online for my brother's wedding, but it's far too big. Can you [alter] it? A: Let's have a look. Could you put the jacket on? Yes, it's quite [baggy] around the waist. I can take it in a little. B: Great. And the sleeves feel a bit long too. A: They are. I'll [shorten] them so that a little of your shirt cuff shows. That's the most [elegant] way to wear it. B: What about the pants? I'm worried they look too [loose]. A: I'll take them in at the sides and raise the [hems] so they just touch your shoes. B: Perfect. When will it be ready? The wedding's on the twentieth. A: Come back next Thursday for a final [fitting]. If anything still feels tight, I can adjust it then. B: And how much will it cost? A: Around six hundred thousand dong for everything. It's a nice suit. With a few changes, it'll look completely [tailor-made]. B: That's exactly what I wanted to hear.",
+  "tr": "A: Chào buổi sáng. Tôi có thể giúp gì cho anh? B: Chào chị. Tôi đặt mua bộ com lê này trên mạng để dự đám cưới anh trai, nhưng nó rộng quá. Chị sửa giúp tôi được không? A: Để tôi xem nào. Anh mặc thử áo vest vào được không? Đúng rồi, phần eo khá thùng thình. Tôi có thể bóp lại một chút. B: Tuyệt. Tay áo cũng hơi dài nữa. A: Đúng vậy. Tôi sẽ làm ngắn lại để lộ ra một chút cổ tay áo sơ mi. Đó là cách mặc thanh lịch nhất. B: Còn quần thì sao? Tôi sợ trông nó rộng quá. A: Tôi sẽ bóp hai bên và lên gấu quần để vừa chạm giày. B: Hoàn hảo. Khi nào thì xong ạ? Đám cưới vào ngày hai mươi. A: Thứ Năm tuần sau anh quay lại để thử đồ lần cuối. Nếu chỗ nào vẫn còn chật, tôi có thể chỉnh lại lúc đó. B: Hết bao nhiêu tiền vậy chị? A: Khoảng sáu trăm nghìn đồng cho tất cả. Bộ com lê đẹp đấy. Sửa vài chỗ là trông nó sẽ như may đo riêng vậy. B: Đó chính là điều tôi muốn nghe.",
+  "g": [
+   {
+    "p": "v",
+    "i": "/ˈɔːltər/",
+    "m": "sửa (quần áo)"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈbæɡi/",
+    "m": "rộng thùng thình"
+   },
+   {
+    "p": "v",
+    "i": "/ˈʃɔːrtən/",
+    "m": "làm ngắn lại"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈelɪɡənt/",
+    "m": "thanh lịch"
+   },
+   {
+    "p": "adj",
+    "i": "/luːs/",
+    "m": "rộng, lỏng"
+   },
+   {
+    "p": "n",
+    "i": "/hemz/",
+    "m": "gấu quần, gấu áo"
+   },
+   {
+    "p": "n",
+    "i": "/ˈfɪtɪŋ/",
+    "m": "buổi thử đồ"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌteɪlərˈmeɪd/",
+    "m": "may đo riêng"
+   }
+  ]
  }
 ]

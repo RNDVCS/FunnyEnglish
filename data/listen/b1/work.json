@@ -233,5 +233,132 @@
     "m": "liên lạc"
    }
   ]
+ },
+ {
+  "title": "Sunrise Coffee Is Looking for Staff",
+  "vi": "Quảng cáo tuyển nhân viên quán cà phê",
+  "type": "ad",
+  "text": "Do you love coffee and meeting people? Sunrise Coffee is opening three new shops in Da Nang, and we're looking for friendly baristas and kitchen staff. Both [full-time] and part-time jobs are available. No experience? No problem! We'll give you two weeks of free [training], and you'll soon learn to make the perfect cup. We offer a good hourly [wage], a free meal during every [shift] and a bonus at the end of the year. You must be at least eighteen, and you should be [reliable] and able to work some weekends. Students are welcome to [apply]. Interviews will be held next Saturday at our shop on Bach Dang Street. To book a time, just send your name and phone number to our page. Come and grow with us!",
+  "tr": "Bạn yêu cà phê và thích gặp gỡ mọi người? Sunrise Coffee sắp khai trương ba cửa hàng mới ở Đà Nẵng, và chúng tôi đang tìm các nhân viên pha chế và nhân viên bếp thân thiện. Có cả việc làm toàn thời gian và bán thời gian. Chưa có kinh nghiệm? Không sao cả! Chúng tôi sẽ đào tạo miễn phí cho bạn trong hai tuần, và bạn sẽ sớm học được cách pha một tách cà phê hoàn hảo. Chúng tôi trả mức lương theo giờ hấp dẫn, một bữa ăn miễn phí trong mỗi ca làm và tiền thưởng cuối năm. Bạn phải từ mười tám tuổi trở lên, đáng tin cậy và có thể làm việc vào một số ngày cuối tuần. Chào đón các bạn sinh viên ứng tuyển. Buổi phỏng vấn sẽ diễn ra vào thứ Bảy tới tại cửa hàng của chúng tôi trên đường Bạch Đằng. Để đặt lịch, bạn chỉ cần gửi tên và số điện thoại đến trang của chúng tôi. Hãy đến và cùng phát triển với chúng tôi!",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˌfʊlˈtaɪm/",
+    "m": "toàn thời gian"
+   },
+   {
+    "p": "n",
+    "i": "/ˈtreɪnɪŋ/",
+    "m": "sự đào tạo"
+   },
+   {
+    "p": "n",
+    "i": "/weɪdʒ/",
+    "m": "tiền công, lương"
+   },
+   {
+    "p": "n",
+    "i": "/ʃɪft/",
+    "m": "ca làm việc"
+   },
+   {
+    "p": "adj",
+    "i": "/rɪˈlaɪəbəl/",
+    "m": "đáng tin cậy"
+   },
+   {
+    "p": "v",
+    "i": "/əˈplaɪ/",
+    "m": "ứng tuyển"
+   }
+  ]
+ },
+ {
+  "title": "Thank You for a Difficult but Great Year",
+  "vi": "Cảm ơn vì một năm khó khăn nhưng tuyệt vời",
+  "type": "speech",
+  "text": "Good evening, everyone, and thank you all for coming. I'll keep this short, because I know the food is getting cold! This year has not been easy. In March, we lost our biggest customer, and many of you were [worried] about your jobs. But instead of giving up, you worked harder than ever. We found new customers in Japan and Korea, and our sales team [doubled] the number of online orders. Thanks to you, we ended the year with a small [profit], which I honestly didn't expect. I'd especially like to thank our [accountant], Hoa, who kept our [budget] under control all year. As a [reward] for everyone's effort, each of you will receive an extra month's pay in January. Now, please enjoy your dinner. Here's to an even better year ahead!",
+  "tr": "Chào buổi tối mọi người, và cảm ơn tất cả các bạn đã đến. Tôi sẽ nói ngắn thôi, vì tôi biết đồ ăn đang nguội dần! Năm nay không hề dễ dàng. Vào tháng Ba, chúng ta mất đi khách hàng lớn nhất, và nhiều bạn đã lo lắng về công việc của mình. Nhưng thay vì bỏ cuộc, các bạn đã làm việc chăm chỉ hơn bao giờ hết. Chúng ta tìm được khách hàng mới ở Nhật Bản và Hàn Quốc, và đội kinh doanh đã tăng gấp đôi số đơn hàng trực tuyến. Nhờ có các bạn, chúng ta đã kết thúc năm với một khoản lợi nhuận nhỏ, điều mà thật lòng tôi không ngờ tới. Tôi đặc biệt muốn cảm ơn chị Hoa, kế toán của chúng ta, người đã giữ ngân sách trong tầm kiểm soát suốt cả năm. Để thưởng cho nỗ lực của mọi người, mỗi bạn sẽ nhận thêm một tháng lương vào tháng Một. Bây giờ, mời mọi người thưởng thức bữa tối. Nâng ly vì một năm tới còn tốt đẹp hơn!",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˈwɜrid/",
+    "m": "lo lắng"
+   },
+   {
+    "p": "v",
+    "i": "/ˈdʌbəld/",
+    "m": "tăng gấp đôi"
+   },
+   {
+    "p": "n",
+    "i": "/ˈprɑfɪt/",
+    "m": "lợi nhuận"
+   },
+   {
+    "p": "n",
+    "i": "/əˈkaʊntənt/",
+    "m": "kế toán"
+   },
+   {
+    "p": "n",
+    "i": "/ˈbʌdʒɪt/",
+    "m": "ngân sách"
+   },
+   {
+    "p": "n",
+    "i": "/rɪˈwɔrd/",
+    "m": "phần thưởng"
+   }
+  ]
+ },
+ {
+  "title": "Asking for a Day Off",
+  "vi": "Xin nghỉ một ngày",
+  "type": "conversation",
+  "sp": [
+   {
+    "n": "Mai",
+    "g": "f"
+   },
+   {
+    "n": "David",
+    "g": "m"
+   }
+  ],
+  "text": "A: David, do you have a moment? B: Sure, Mai. What's up? A: I was wondering if I could take next Friday off. My sister is getting married in Can Tho. B: Congratulations! Friday is the day of the sales meeting, though. Is your report ready? A: Almost. I could finish it by Wednesday, well before the [deadline]. B: That would work. But who will [handle] your customers while you're away? A: I've already asked Quang. He's happy to [cover] for me. B: Great. And could we [postpone] your training session with the new staff? A: Yes, I'll move it to the following Monday. B: Okay, then. Please fill in the leave form online, and I'll [confirm] it today. A: Thanks so much, David. I really [appreciate] it.",
+  "tr": "A: Anh David, anh có rảnh một chút không ạ? B: Có chứ, Mai. Có chuyện gì vậy? A: Em muốn hỏi liệu em có thể nghỉ vào thứ Sáu tới không ạ. Chị gái em cưới ở Cần Thơ. B: Chúc mừng em! Nhưng thứ Sáu là ngày họp kinh doanh đấy. Báo cáo của em xong chưa? A: Gần xong rồi ạ. Em có thể hoàn thành vào thứ Tư, trước hạn chót khá lâu. B: Vậy thì được. Nhưng ai sẽ lo khách hàng của em khi em vắng mặt? A: Em đã nhờ anh Quang rồi ạ. Anh ấy sẵn lòng làm thay em. B: Tốt lắm. Và mình có thể hoãn buổi đào tạo của em với nhân viên mới không? A: Được ạ, em sẽ dời sang thứ Hai tuần sau. B: Vậy thì ổn. Em điền đơn xin nghỉ trực tuyến nhé, hôm nay anh sẽ duyệt. A: Cảm ơn anh nhiều lắm, anh David. Em thực sự rất cảm kích.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈdɛdˌlaɪn/",
+    "m": "hạn chót"
+   },
+   {
+    "p": "v",
+    "i": "/ˈhændəl/",
+    "m": "xử lý, lo liệu"
+   },
+   {
+    "p": "v",
+    "i": "/ˈkʌvər/",
+    "m": "làm thay"
+   },
+   {
+    "p": "v",
+    "i": "/poʊstˈpoʊn/",
+    "m": "hoãn lại"
+   },
+   {
+    "p": "v",
+    "i": "/kənˈfɜrm/",
+    "m": "xác nhận, duyệt"
+   },
+   {
+    "p": "v",
+    "i": "/əˈpriʃiˌeɪt/",
+    "m": "cảm kích"
+   }
+  ]
  }
 ]

@@ -492,31 +492,32 @@
       },
       // ----- gõ từng chữ (chế độ Gõ theo từ)
       // Khi nhiều cá cùng tiền tố, giữ "prefix" chung cho tới khi chỉ còn 1 con khớp.
+      // Trả về true nếu chữ được nhận (để phím xóa chỉ gỡ đúng những chữ đã nhận).
       onChar: function (ch) {
         ch = ch.toLowerCase();
-        if (!/[a-z'\- ]/.test(ch)) return;
+        if (!/[a-z'\- ]/.test(ch)) return false;
         var f = S.target;
         if (f && f.state !== 'swim') f = S.target = null;
         if (!f) {
-          if (!prefix && !/[a-z]/.test(ch)) return;
-          if (ch === ' ' && m.confirm()) return;
+          if (!prefix && !/[a-z]/.test(ch)) return false;
+          if (ch === ' ' && m.confirm()) return true;
           var np = prefix + ch;
           var c = alive().filter(function (x) { return !x.doomed && x.word.toLowerCase().indexOf(np) === 0; });
-          if (!c.length) { wrong(null, 0); return; }
+          if (!c.length) { wrong(null, 0); return false; }
           prefix = np; applyPrefix();
           c.sort(function (a, b) { return progressOf(b) - progressOf(a); });
           if (c.length === 1) {
             S.target = c[0]; prefix = '';
-            if (c[0].typed >= c[0].word.length) { c[0].doomed = true; S.target = null; fire(c[0], 'big'); return; }
+            if (c[0].typed >= c[0].word.length) { c[0].doomed = true; S.target = null; fire(c[0], 'big'); return true; }
           }
           fire(c[0], 'pellet');
-          return;
+          return true;
         }
         var w = f.word.toLowerCase(), exp = w.charAt(f.typed);
         if (ch === exp) f.typed++;
         else if (!/[a-z]/.test(exp) && w.charAt(f.typed + 1) === ch) f.typed += 2;
-        else if (!/[a-z]/.test(ch)) return;
-        else { wrong(f, 0); return; }
+        else if (!/[a-z]/.test(ch)) return false;
+        else { wrong(f, 0); return false; }
         aimAt(f.x, f.y);
         if (f.typed >= w.length) {
           f.doomed = true; S.target = null;
@@ -524,6 +525,7 @@
         } else {
           fire(f, 'pellet');
         }
+        return true;
       },
       onBackspace: function () {
         var f = S.target;
@@ -1289,14 +1291,33 @@
   /* =====================================================================
      Nhập liệu
      ===================================================================== */
-  var buf = '';
+  // Chế độ gõ từng chữ: ô gõ hiển thị đúng phần chữ đã bắn (buf). Nhưng khi bàn phím đang "ghép chữ"
+  // (bàn phím điện thoại như Gboard/Laban Key, bộ gõ tiếng Việt kiểu gạch chân…) thì KHÔNG được ghi đè ô gõ:
+  // bàn phím sẽ chèn lại chữ cũ, tự khóa sang cá khác và không xóa được. Lúc đó chỉ đọc phần thay đổi so với
+  // lần trước (seen), nhớ chữ nào đã được nhận (acc) để phím xóa gỡ đúng chữ đó, và dọn ô gõ khi ghép xong.
+  var buf = '', seen = '', acc = [], composing = false;
   var imeWarned = false;
   function syncTyper() {
     if (!mode || mode.kind !== 'char') return;
     buf = mode.typedText();
+    if (composing) return;
     if (typer.value !== buf) typer.value = buf;
+    seen = typer.value;
+    acc = seen.split('').map(function () { return true; });
   }
-  function clearTyper() { buf = ''; typer.value = ''; }
+  function clearTyper() { buf = ''; seen = ''; acc = []; typer.value = ''; }
+  function readChars() {
+    var v = typer.value, i = 0;
+    while (i < seen.length && i < v.length && seen[i] === v[i]) i++;
+    var removed = seen.length - i, added = v.slice(i);
+    seen = v;
+    for (var k = 0; k < removed; k++) if (acc.pop()) mode.onBackspace();
+    if (U.hasVi(added)) warnIME();
+    for (k = 0; k < added.length; k++) {
+      var ch = U.stripVi(added[k]);
+      acc.push(!!ch && mode.onChar(ch) === true);
+    }
+  }
   function warnIME() {
     if (imeWarned) return;
     imeWarned = true;
@@ -1304,23 +1325,28 @@
   }
 
   typer.addEventListener('input', function () {
-    if (S.state !== 'playing') { syncTyper(); return; }
+    if (S.state !== 'playing') { seen = typer.value; acc = seen.split('').map(function () { return false; }); syncTyper(); return; }
     var v = typer.value;
     if (mode.kind === 'char') {
-      var i = 0;
-      while (i < buf.length && i < v.length && buf[i] === v[i]) i++;
-      var removed = buf.length - i, added = v.slice(i);
-      for (var k = 0; k < removed; k++) mode.onBackspace();
-      if (U.hasVi(added)) warnIME();
-      added = U.stripVi(added);
-      for (k = 0; k < added.length; k++) mode.onChar(added[k]);
+      readChars();
       syncTyper();
     } else {
       if (U.hasVi(v)) warnIME();
       if (mode.spaceFire && /\S\s/.test(v)) mode.spaceFire(v);
     }
   });
+  typer.addEventListener('compositionstart', function () { composing = true; });
+  typer.addEventListener('compositionend', function () {
+    composing = false;
+    // trình duyệt có thể cập nhật giá trị cuối cùng ngay sau sự kiện này
+    setTimeout(function () {
+      if (composing || !mode || mode.kind !== 'char') return;
+      if (S.state === 'playing') readChars();
+      syncTyper();
+    }, 0);
+  });
   typer.addEventListener('keydown', function (e) {
+    if (e.isComposing) return; // Enter/Esc lúc đang ghép chữ là để bộ gõ chốt chữ
     if (e.key === 'Enter') {
       e.preventDefault();
       if (S.state !== 'playing') return;

@@ -194,5 +194,112 @@
     "m": "phần phân tích phê bình"
    }
   ]
+ },
+ {
+  "title": "Speaking Part 2: A Skill I Taught Myself",
+  "vi": "Nói phần 2: Một kỹ năng tôi tự học",
+  "type": "longturn",
+  "text": "I'd like to describe a skill I picked up outside formal education, which is graphic design. When I was in my second year of high school, I was fairly [disengaged] in class. Our lessons were very exam-oriented, and I rarely saw the point of memorizing facts I'd forget a week later. Then a friend showed me a free online course in design, and I was hooked almost immediately. What I loved was the [autonomy]. Nobody set deadlines or handed out grades, so my motivation was entirely [intrinsic]. I'd spend evenings redesigning posters for imaginary concerts, then post them on a forum where other learners gave me honest feedback. Some of it was quite harsh, to be honest, but it helped me [cultivate] a thicker skin. Looking back, the experience taught me far more than software. It showed me that [mastery] comes from deliberate practice rather than talent. It also made me more [self-directed] as a student, because I realized I could take charge of my own learning. Nowadays I do freelance design work for small cafes, and I find it incredibly [rewarding].",
+  "tr": "Tôi muốn kể về một kỹ năng mà tôi học được ngoài giáo dục chính quy, đó là thiết kế đồ họa. Hồi học năm thứ hai cấp ba, tôi khá thờ ơ trong lớp. Các bài học rất nặng về thi cử, và tôi hiếm khi thấy ý nghĩa của việc học thuộc những kiến thức mà một tuần sau sẽ quên. Rồi một người bạn chỉ cho tôi một khóa học thiết kế trực tuyến miễn phí, và tôi bị cuốn hút gần như ngay lập tức. Điều tôi thích là sự tự chủ. Không ai đặt hạn chót hay chấm điểm, nên động lực của tôi hoàn toàn xuất phát từ bên trong. Tôi dành cả những buổi tối để thiết kế lại áp phích cho những buổi hòa nhạc tưởng tượng, rồi đăng lên một diễn đàn nơi những người học khác góp ý thẳng thắn cho tôi. Thú thật, có những lời góp ý khá gay gắt, nhưng chúng giúp tôi rèn được bản lĩnh trước lời chê. Nhìn lại, trải nghiệm đó dạy tôi nhiều hơn hẳn chuyện dùng phần mềm. Nó cho tôi thấy sự thành thạo đến từ luyện tập có chủ đích chứ không phải từ năng khiếu. Nó cũng giúp tôi trở thành một người học tự chủ hơn, vì tôi nhận ra mình có thể tự làm chủ việc học. Giờ đây tôi nhận thiết kế tự do cho các quán cà phê nhỏ, và tôi thấy công việc này vô cùng đáng giá.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˌdɪsɪnˈɡeɪdʒd/",
+    "m": "thờ ơ, không hứng thú"
+   },
+   {
+    "p": "n",
+    "i": "/ɔˈtɑnəmi/",
+    "m": "sự tự chủ"
+   },
+   {
+    "p": "adj",
+    "i": "/ɪnˈtrɪnzɪk/",
+    "m": "xuất phát từ bên trong"
+   },
+   {
+    "p": "v",
+    "i": "/ˈkʌltəˌveɪt/",
+    "m": "rèn luyện, nuôi dưỡng"
+   },
+   {
+    "p": "n",
+    "i": "/ˈmæstəri/",
+    "m": "sự thành thạo"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌsɛlfdəˈrɛktɪd/",
+    "m": "tự định hướng, tự chủ"
+   },
+   {
+    "p": "adj",
+    "i": "/rɪˈwɔrdɪŋ/",
+    "m": "bổ ích, đáng công sức"
+   }
+  ]
+ },
+ {
+  "title": "Reviewing a Peer Tutoring Pilot",
+  "vi": "Đánh giá dự án thí điểm gia sư đồng đẳng",
+  "type": "discussion",
+  "sp": [
+   {
+    "n": "Tutor",
+    "g": "f"
+   },
+   {
+    "n": "Minh",
+    "g": "m"
+   },
+   {
+    "n": "Grace",
+    "g": "f"
+   }
+  ],
+  "text": "A: So, you've finished analyzing the peer tutoring pilot. What did you find? B: Overall, it seems to have worked. Students who were tutored by older classmates improved their math scores more than the [control] group did. C: Though the difference wasn't huge, and I'm wary of reading too much into it. A: Why's that, Grace? C: Well, taking part was voluntary, so the students who signed up were probably more [motivated] to begin with. That could [skew] the results. A: Good point. That's what's known as selection bias. How might you [address] it in your write-up? B: We can't fix it now, but we could at least [acknowledge] it as a limitation. And the interviews give us some useful [qualitative] data. A: What did the interviews show? B: The tutors said that explaining things made them understand the material more [thoroughly]. C: Which is interesting, because it suggests the scheme benefits both sides. A: Exactly. I'd [emphasize] that in your conclusion.",
+  "tr": "A: Vậy các em đã phân tích xong dự án thí điểm gia sư đồng đẳng. Các em phát hiện ra điều gì? B: Nhìn chung, có vẻ nó hiệu quả ạ. Những học sinh được các bạn lớp trên kèm cặp tiến bộ về điểm toán nhiều hơn nhóm đối chứng. C: Tuy vậy chênh lệch không lớn lắm, và em ngại diễn giải quá mức. A: Sao vậy Grace? C: Dạ, việc tham gia là tự nguyện, nên những học sinh đăng ký có lẽ ngay từ đầu đã có động lực hơn. Điều đó có thể làm sai lệch kết quả. A: Ý hay đấy. Đó gọi là sai lệch do chọn mẫu. Các em sẽ xử lý vấn đề này thế nào trong bài viết? B: Giờ thì bọn em không khắc phục được nữa, nhưng ít nhất có thể thừa nhận đó là một hạn chế. Và các cuộc phỏng vấn cho bọn em một số dữ liệu định tính hữu ích. A: Các cuộc phỏng vấn cho thấy điều gì? B: Những bạn kèm cặp nói rằng việc giảng giải giúp chính họ hiểu bài kỹ lưỡng hơn. C: Điều đó thú vị, vì nó cho thấy chương trình có lợi cho cả hai bên. A: Chính xác. Nếu là các em, cô sẽ nhấn mạnh điểm đó trong phần kết luận.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/kənˈtroʊl/",
+    "m": "đối chứng (nhóm đối chứng)"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈmoʊtəˌveɪtɪd/",
+    "m": "có động lực"
+   },
+   {
+    "p": "v",
+    "i": "/skju/",
+    "m": "làm sai lệch"
+   },
+   {
+    "p": "v",
+    "i": "/əˈdrɛs/",
+    "m": "xử lý, giải quyết"
+   },
+   {
+    "p": "v",
+    "i": "/əkˈnɑlɪdʒ/",
+    "m": "thừa nhận"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈkwɑləˌteɪtɪv/",
+    "m": "định tính"
+   },
+   {
+    "p": "adv",
+    "i": "/ˈθɜroʊli/",
+    "m": "kỹ lưỡng, thấu đáo"
+   },
+   {
+    "p": "v",
+    "i": "/ˈɛmfəˌsaɪz/",
+    "m": "nhấn mạnh"
+   }
+  ]
  }
 ]

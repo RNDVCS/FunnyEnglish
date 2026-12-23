@@ -204,5 +204,108 @@
     "m": "giấy tờ tùy thân"
    }
   ]
+ },
+ {
+  "title": "Tour: Inside the city law courts",
+  "vi": "Tham quan: Bên trong tòa án thành phố",
+  "type": "tour",
+  "text": "Good morning, everyone, and welcome to Kingsbridge Law Courts. My name is Helen, and I've worked here as a court officer for twelve years. Before we go in, please switch off your phones, because recording is strictly forbidden inside. We'll begin in Court Number One, where serious cases such as [assault] and robbery are heard. The judge sits at the front, and the twelve members of the [jury] sit on the left. Their job is to decide whether the accused person is guilty, based only on the [evidence] presented. Next door is the youth court. Here, [juvenile] offenders are tried in a more informal setting, and the public is not allowed in. If young people are [convicted], judges usually try to avoid sending them to prison. Instead, they often receive [community] service or [probation], which gives them a better chance to change. Finally, we'll visit the cells downstairs, where defendants wait before their hearings. If you have any questions about the [criminal] justice system, please ask me at any time.",
+  "tr": "Chào buổi sáng mọi người, và chào mừng đến Tòa án Kingsbridge. Tôi tên là Helen, và tôi đã làm thư ký tòa án ở đây được mười hai năm. Trước khi vào trong, xin hãy tắt điện thoại, vì việc ghi âm ghi hình bên trong bị nghiêm cấm. Chúng ta sẽ bắt đầu ở Phòng xử án Số Một, nơi xét xử các vụ án nghiêm trọng như hành hung và cướp tài sản. Thẩm phán ngồi ở phía trước, còn mười hai thành viên bồi thẩm đoàn ngồi bên trái. Nhiệm vụ của họ là quyết định bị cáo có tội hay không, chỉ dựa trên những bằng chứng được đưa ra. Bên cạnh là tòa án vị thành niên. Ở đây, những người phạm tội vị thành niên được xét xử trong một khung cảnh ít trang trọng hơn, và công chúng không được phép vào. Nếu người trẻ bị kết án, thẩm phán thường cố gắng tránh đưa họ vào tù. Thay vào đó, họ thường phải làm công ích cho cộng đồng hoặc chịu án quản chế, điều này cho họ cơ hội tốt hơn để thay đổi. Cuối cùng, chúng ta sẽ thăm các phòng giam ở tầng dưới, nơi bị cáo chờ trước phiên xét xử. Nếu có câu hỏi nào về hệ thống tư pháp hình sự, xin cứ hỏi tôi bất cứ lúc nào.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/əˈsɔlt/",
+    "m": "tội hành hung"
+   },
+   {
+    "p": "n",
+    "i": "/ˈdʒʊri/",
+    "m": "bồi thẩm đoàn"
+   },
+   {
+    "p": "n",
+    "i": "/ˈɛvɪdəns/",
+    "m": "bằng chứng"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈdʒuvəˌnaɪl/",
+    "m": "vị thành niên"
+   },
+   {
+    "p": "v",
+    "i": "/kənˈvɪktɪd/",
+    "m": "bị kết án"
+   },
+   {
+    "p": "n",
+    "i": "/kəˈmjunəti/",
+    "m": "cộng đồng (lao động công ích)"
+   },
+   {
+    "p": "n",
+    "i": "/proʊˈbeɪʃən/",
+    "m": "án quản chế, án treo"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈkrɪmənəl/",
+    "m": "hình sự"
+   }
+  ]
+ },
+ {
+  "title": "Reporting a Stolen Bicycle",
+  "vi": "Trình báo mất xe đạp",
+  "type": "enquiry",
+  "sp": [
+   {
+    "n": "Officer",
+    "g": "f"
+   },
+   {
+    "n": "Marco",
+    "g": "m"
+   }
+  ],
+  "text": "A: Westbridge Police, non-emergency line. How can I help? B: Hi, I'd like to report a [theft]. My bike was stolen from outside my flat last night. A: I'm sorry to hear that. Was it locked? B: Yes, with a chain lock, but they must have cut through it. A: And when did you last see it? B: About eight in the evening. When I came out at seven this morning, it was gone. A: Can you [describe] the bike? B: It's a dark green mountain bike, about two years old. It cost me four hundred and fifty pounds. A: Does it have a [serial] number? B: Yes, I registered it online. I can email it to you. A: That's very helpful. Are there any security [cameras] nearby? B: There's one above the shop across the road. A: Great. We'll check the [footage]. Bike crime is quite common in your area, so I'd also recommend contacting your [insurer]. B: OK, I will. A: You'll get a crime [reference] number by email. Could I have your full name and address? B: Marco Rossi, eighteen Queen Street.",
+  "tr": "A: Cảnh sát Westbridge, đường dây không khẩn cấp. Tôi có thể giúp gì? B: Chào chị, tôi muốn trình báo một vụ trộm. Xe đạp của tôi bị lấy cắp ngay bên ngoài căn hộ tối qua. A: Tôi rất tiếc. Xe có khóa không? B: Có, bằng khóa xích, nhưng chắc họ đã cắt đứt nó. A: Lần cuối anh nhìn thấy xe là khi nào? B: Khoảng tám giờ tối. Lúc tôi ra ngoài vào bảy giờ sáng nay thì nó đã biến mất. A: Anh mô tả chiếc xe được không? B: Đó là một chiếc xe đạp leo núi màu xanh lá đậm, khoảng hai năm tuổi. Tôi mua nó bốn trăm năm mươi bảng. A: Xe có số sê-ri không? B: Có, tôi đã đăng ký trên mạng. Tôi có thể gửi email cho chị. A: Như vậy rất có ích. Gần đó có camera an ninh nào không? B: Có một cái phía trên cửa hàng bên kia đường. A: Tốt. Chúng tôi sẽ kiểm tra đoạn phim ghi hình. Tội phạm trộm xe đạp khá phổ biến ở khu vực của anh, nên tôi cũng khuyên anh liên hệ với công ty bảo hiểm. B: Vâng, tôi sẽ làm. A: Anh sẽ nhận được mã số hồ sơ vụ việc qua email. Cho tôi xin họ tên đầy đủ và địa chỉ của anh? B: Marco Rossi, số mười tám đường Queen.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/θɛft/",
+    "m": "vụ trộm"
+   },
+   {
+    "p": "v",
+    "i": "/dɪˈskraɪb/",
+    "m": "mô tả"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈsɪriəl/",
+    "m": "theo sê-ri (số sê-ri)"
+   },
+   {
+    "p": "n",
+    "i": "/ˈkæmərəz/",
+    "m": "máy quay, camera"
+   },
+   {
+    "p": "n",
+    "i": "/ˈfʊtɪdʒ/",
+    "m": "đoạn phim ghi hình"
+   },
+   {
+    "p": "n",
+    "i": "/ɪnˈʃʊrɚ/",
+    "m": "công ty bảo hiểm"
+   },
+   {
+    "p": "n",
+    "i": "/ˈrɛfərəns/",
+    "m": "mã số tham chiếu"
+   }
+  ]
  }
 ]

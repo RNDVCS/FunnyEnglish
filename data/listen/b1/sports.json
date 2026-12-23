@@ -238,5 +238,142 @@
     "m": "kiên nhẫn"
    }
   ]
+ },
+ {
+  "title": "Before the Start of the City Marathon",
+  "vi": "Thông báo trước giờ xuất phát cuộc thi marathon",
+  "type": "announce",
+  "text": "Good morning, runners, and welcome to the Hue City [Marathon]. The race begins in fifteen minutes, so please make your way to the starting line now. Make sure your race number is clearly [visible] on the front of your shirt. The [route] follows the Perfume River and crosses two bridges before returning to the park. There are water stations every five kilometers, and [volunteers] will be handing out bananas at the halfway point. If you feel unwell at any time, please stop and tell a member of the medical team in a red vest. Please remember that headphones are not [permitted] on the bridges. All runners who finish will receive a [certificate], and the top three in each group will receive a [trophy]. Good luck, everyone!",
+  "tr": "Chào buổi sáng các vận động viên, và chào mừng đến với Giải Marathon Thành phố Huế. Cuộc đua sẽ bắt đầu sau mười lăm phút nữa, vì vậy xin mời các bạn di chuyển đến vạch xuất phát ngay bây giờ. Hãy đảm bảo số báo danh của bạn được nhìn thấy rõ ở mặt trước áo. Đường chạy đi dọc sông Hương và qua hai cây cầu trước khi quay lại công viên. Cứ năm cây số lại có một trạm nước, và các tình nguyện viên sẽ phát chuối ở điểm giữa chặng. Nếu bạn cảm thấy không khỏe vào bất cứ lúc nào, hãy dừng lại và báo cho một thành viên đội y tế mặc áo gi-lê đỏ. Xin nhớ rằng không được phép đeo tai nghe khi chạy qua các cây cầu. Tất cả vận động viên về đích sẽ nhận được giấy chứng nhận, và ba người dẫn đầu mỗi nhóm sẽ nhận được cúp. Chúc mọi người may mắn!",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈmærəˌθɑn/",
+    "m": "cuộc chạy marathon"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈvɪzəbəl/",
+    "m": "có thể nhìn thấy"
+   },
+   {
+    "p": "n",
+    "i": "/rut/",
+    "m": "lộ trình, đường chạy"
+   },
+   {
+    "p": "n",
+    "i": "/ˌvɑlənˈtɪrz/",
+    "m": "tình nguyện viên"
+   },
+   {
+    "p": "adj",
+    "i": "/pərˈmɪtɪd/",
+    "m": "được phép"
+   },
+   {
+    "p": "n",
+    "i": "/sərˈtɪfɪkət/",
+    "m": "giấy chứng nhận"
+   },
+   {
+    "p": "n",
+    "i": "/ˈtroʊfi/",
+    "m": "cúp, chiếc cúp"
+   }
+  ]
+ },
+ {
+  "title": "How Climbing Helped Me Beat My Fear",
+  "vi": "Leo núi đã giúp tôi vượt qua nỗi sợ thế nào",
+  "type": "talk",
+  "text": "Three years ago, I was terrified of heights. I couldn't even stand on a chair to change a light bulb. Then a friend persuaded me to try an indoor climbing wall. I nearly said no, but I'm glad I didn't. In my first session, the [instructor] showed me how to tie the [rope] and trust the person holding it. My legs were [shaking], and I only reached halfway. But I went back the next week, and the week after that. Slowly, I became stronger, and my fear got smaller. Last month, I made my first [attempt] at a real cliff near Ha Long Bay, and I reached the top! Climbing has taught me that fear is normal. You just need to take one small [step] at a time. So if something scares you, why not [challenge] yourself to try it?",
+  "tr": "Ba năm trước, tôi rất sợ độ cao. Tôi thậm chí không dám đứng lên ghế để thay bóng đèn. Rồi một người bạn thuyết phục tôi thử leo tường leo núi trong nhà. Tôi suýt nữa đã từ chối, nhưng tôi mừng là mình đã không làm vậy. Trong buổi tập đầu tiên, huấn luyện viên chỉ cho tôi cách buộc dây và tin tưởng người đang giữ dây. Chân tôi run lẩy bẩy, và tôi chỉ leo được nửa đường. Nhưng tuần sau tôi lại đến, rồi tuần sau nữa. Dần dần, tôi khỏe hơn, và nỗi sợ nhỏ dần đi. Tháng trước, tôi lần đầu thử leo một vách đá thật gần vịnh Hạ Long, và tôi đã lên tới đỉnh! Leo núi dạy tôi rằng sợ hãi là bình thường. Bạn chỉ cần tiến từng bước nhỏ một. Vậy nếu có điều gì khiến bạn sợ, sao không thử thách bản thân thử làm điều đó?",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ɪnˈstrʌktər/",
+    "m": "huấn luyện viên"
+   },
+   {
+    "p": "n",
+    "i": "/roʊp/",
+    "m": "dây thừng"
+   },
+   {
+    "p": "v",
+    "i": "/ˈʃeɪkɪŋ/",
+    "m": "run rẩy"
+   },
+   {
+    "p": "n",
+    "i": "/əˈtɛmpt/",
+    "m": "lần thử, nỗ lực"
+   },
+   {
+    "p": "n",
+    "i": "/stɛp/",
+    "m": "bước"
+   },
+   {
+    "p": "v",
+    "i": "/ˈtʃæləndʒ/",
+    "m": "thử thách"
+   }
+  ]
+ },
+ {
+  "title": "Watching the Big Match",
+  "vi": "Cùng xem trận đấu lớn",
+  "type": "conversation",
+  "sp": [
+   {
+    "n": "Nam",
+    "g": "m"
+   },
+   {
+    "n": "Chloe",
+    "g": "f"
+   }
+  ],
+  "text": "A: Come on, come on! Oh no, he missed again! B: What's the [score] now, Nam? I just got here. A: Still one all. Our team is [defending] really badly in the second half. B: Who's that player lying on the grass? A: That's our captain. I think he's hurt his knee. The [referee] has stopped the game. B: Poor guy. Is this an important match? A: Very. If we [beat] this team tonight, we'll be top of the [league]. B: Wow, no pressure then! Look, is that a [penalty]? A: Yes! Please score, please score. He scored! Two one! B: Brilliant! I didn't know football could be this exciting. A: Stick with me, Chloe. I'll make you a real football [fan] by the end of the season.",
+  "tr": "A: Cố lên, cố lên! Ôi không, cậu ta lại sút trượt rồi! B: Tỉ số giờ là bao nhiêu vậy Nam? Tớ vừa mới đến. A: Vẫn một đều. Đội mình phòng ngự tệ quá trong hiệp hai. B: Cầu thủ đang nằm trên sân kia là ai thế? A: Đội trưởng của bọn mình đấy. Tớ nghĩ anh ấy bị đau đầu gối. Trọng tài đã dừng trận đấu. B: Tội nghiệp. Trận này có quan trọng không? A: Rất quan trọng. Nếu tối nay mình thắng đội này, mình sẽ đứng đầu giải. B: Chà, vậy là không áp lực gì nhỉ! Nhìn kìa, có phải phạt đền không? A: Đúng rồi! Vào đi, vào đi. Vào rồi! Hai một! B: Tuyệt vời! Tớ không ngờ bóng đá lại hấp dẫn thế này. A: Cứ đi theo tớ, Chloe. Đến cuối mùa giải tớ sẽ biến cậu thành một cổ động viên bóng đá thực thụ.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/skɔr/",
+    "m": "tỉ số"
+   },
+   {
+    "p": "v",
+    "i": "/dɪˈfɛndɪŋ/",
+    "m": "phòng ngự"
+   },
+   {
+    "p": "n",
+    "i": "/ˌrɛfəˈri/",
+    "m": "trọng tài"
+   },
+   {
+    "p": "v",
+    "i": "/bit/",
+    "m": "đánh bại, thắng"
+   },
+   {
+    "p": "n",
+    "i": "/liɡ/",
+    "m": "giải đấu"
+   },
+   {
+    "p": "n",
+    "i": "/ˈpɛnəlti/",
+    "m": "quả phạt đền"
+   },
+   {
+    "p": "n",
+    "i": "/fæn/",
+    "m": "người hâm mộ"
+   }
+  ]
  }
 ]

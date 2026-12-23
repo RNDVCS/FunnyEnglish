@@ -248,5 +248,147 @@
     "m": "thư giãn"
    }
   ]
+ },
+ {
+  "title": "A voicemail from the landlord",
+  "vi": "Tin nhắn thoại từ chủ nhà",
+  "type": "message",
+  "text": "Hi Hanh, it's David, your [landlord]. Sorry to call so early, but the [tenant] downstairs says water is coming through her ceiling, and it looks like the [leak] is in your bathroom. Please don't worry, it's not your fault. The pipes in that building are very old. I've booked a [plumber] for tomorrow morning at around nine. He'll need to turn the water off for a couple of hours, so you might want to fill a few bottles tonight. Could you also clear the cupboard under the sink so he can reach the pipes? I know it's a [hassle], especially on a weekday. If you can't be at home, just leave the key with the security guard and I'll sort everything out. And if tomorrow doesn't suit you, call me back and I'll [reschedule]. Oh, and one more thing. I haven't forgotten about your washing machine. That noisy old [appliance] should have been replaced months ago, so a new one will be delivered on Saturday. Thanks, and speak soon.",
+  "tr": "Chào Hạnh, anh David đây, chủ nhà của em. Xin lỗi vì gọi sớm thế này, nhưng chị thuê nhà ở tầng dưới nói nước đang thấm qua trần nhà chị ấy, và có vẻ chỗ rò rỉ nằm ở phòng tắm nhà em. Em đừng lo, đó không phải lỗi của em đâu. Đường ống trong tòa nhà đó đã rất cũ rồi. Anh đã đặt một thợ sửa ống nước đến vào khoảng chín giờ sáng mai. Anh ấy sẽ cần khóa nước trong vài tiếng, nên tối nay em có thể muốn hứng sẵn vài chai nước. Em cũng dọn giúp anh cái tủ dưới bồn rửa để anh ấy với tới được đường ống nhé? Anh biết việc này phiền phức, nhất là vào ngày thường. Nếu em không ở nhà được thì cứ gửi chìa khóa cho bảo vệ, anh sẽ lo liệu mọi thứ. Còn nếu ngày mai em không tiện thì gọi lại cho anh, anh sẽ đổi lịch. À, còn một chuyện nữa. Anh chưa quên cái máy giặt của em đâu. Cái máy cũ ồn ào đó lẽ ra phải được thay từ mấy tháng trước rồi, nên thứ Bảy này sẽ có máy mới giao đến. Cảm ơn em, nói chuyện sau nhé.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈlændlɔːrd/",
+    "m": "chủ nhà (cho thuê)"
+   },
+   {
+    "p": "n",
+    "i": "/ˈtenənt/",
+    "m": "người thuê nhà"
+   },
+   {
+    "p": "n",
+    "i": "/liːk/",
+    "m": "chỗ rò rỉ"
+   },
+   {
+    "p": "n",
+    "i": "/ˈplʌmər/",
+    "m": "thợ sửa ống nước"
+   },
+   {
+    "p": "n",
+    "i": "/ˈhæsəl/",
+    "m": "sự phiền phức"
+   },
+   {
+    "p": "v",
+    "i": "/ˌriːˈskedʒuːl/",
+    "m": "đổi lịch, sắp xếp lại"
+   },
+   {
+    "p": "n",
+    "i": "/əˈplaɪəns/",
+    "m": "thiết bị gia dụng"
+   }
+  ]
+ },
+ {
+  "title": "FreshFold: laundry that comes to you",
+  "vi": "FreshFold: dịch vụ giặt đồ tận nơi",
+  "type": "ad",
+  "text": "Is your week so [hectic] that the laundry basket is always overflowing? Do you spend your Sunday afternoons waiting at the [laundromat] instead of relaxing? Then it's time to try FreshFold, the laundry service that comes to you. Simply book a pickup on our app, and one of our drivers will collect your bag from your [doorstep] within two hours. We wash every item with a gentle, eco-friendly [detergent], and our team can remove even the most stubborn [stains], from coffee to red wine. Your clothes come back clean, ironed and neatly folded by the next evening. No more [time-consuming] trips across town, and no more weekends lost to boring chores. Use the code FRESH when you place your first order and get thirty percent off. FreshFold. Less time on laundry, more time to [unwind].",
+  "tr": "Tuần của bạn bận rộn đến mức giỏ đồ giặt lúc nào cũng đầy tràn? Bạn dành những buổi chiều Chủ nhật ngồi chờ ở tiệm giặt tự động thay vì nghỉ ngơi? Vậy thì đã đến lúc thử FreshFold, dịch vụ giặt đồ đến tận nơi. Chỉ cần đặt lịch lấy đồ trên ứng dụng của chúng tôi, một tài xế sẽ đến lấy túi đồ ngay trước cửa nhà bạn trong vòng hai tiếng. Chúng tôi giặt mọi món đồ bằng bột giặt dịu nhẹ, thân thiện với môi trường, và đội ngũ của chúng tôi có thể tẩy cả những vết bẩn cứng đầu nhất, từ cà phê đến rượu vang đỏ. Quần áo của bạn được trả lại sạch sẽ, là phẳng và gấp gọn gàng vào tối hôm sau. Không còn những chuyến đi tốn thời gian băng qua thành phố, không còn những ngày cuối tuần mất trắng vì việc nhà nhàm chán. Hãy dùng mã FRESH khi đặt đơn đầu tiên để được giảm ba mươi phần trăm. FreshFold. Bớt thời gian giặt giũ, thêm thời gian thư giãn.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˈhektɪk/",
+    "m": "bận rộn, hối hả"
+   },
+   {
+    "p": "n",
+    "i": "/ˌlɔːndrəˈmæt/",
+    "m": "tiệm giặt tự động"
+   },
+   {
+    "p": "n",
+    "i": "/ˈdɔːrstep/",
+    "m": "bậc cửa, trước cửa nhà"
+   },
+   {
+    "p": "n",
+    "i": "/dɪˈtɜːrdʒənt/",
+    "m": "bột giặt, chất tẩy rửa"
+   },
+   {
+    "p": "n",
+    "i": "/steɪnz/",
+    "m": "vết bẩn, vết ố"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈtaɪm kənˌsuːmɪŋ/",
+    "m": "tốn thời gian"
+   },
+   {
+    "p": "v",
+    "i": "/ʌnˈwaɪnd/",
+    "m": "thư giãn"
+   }
+  ]
+ },
+ {
+  "title": "Clearing the Clutter",
+  "vi": "Dọn sạch đồ đạc bừa bộn",
+  "type": "interview",
+  "sp": [
+   {
+    "n": "Host",
+    "g": "f"
+   },
+   {
+    "n": "Marcus",
+    "g": "m"
+   }
+  ],
+  "text": "A: Welcome back to Home Matters. My guest today is Marcus, a professional organizer. Marcus, what does your job involve? B: I help people who feel [overwhelmed] by their stuff. A: Where do you usually start? B: With one small space, like a kitchen drawer. If you tackle the whole house at once, it becomes [exhausting] and people give up. A: So how do you decide what to keep? B: I ask a simple question. Have you used it in the last year? If not, it's probably just [clutter]. A: Some people keep things for sentimental reasons, though. B: That's fine. I suggest keeping one box for [keepsakes], but only one. A: And how do people stay organized once you've gone? B: Little habits. Put things back right away and spend ten minutes [tidying] before bed. It's far less [stressful] than one big clean-up every month. A: So it's not about being perfect. B: Not at all. A home doesn't need to be spotless. It just needs to feel calm rather than [chaotic]. A: Marcus, thanks for joining us.",
+  "tr": "A: Chào mừng các bạn trở lại với chương trình Chuyện Nhà. Khách mời hôm nay của tôi là Marcus, một chuyên gia sắp xếp nhà cửa. Marcus, công việc của anh gồm những gì? B: Tôi giúp những người cảm thấy bị choáng ngợp bởi đống đồ đạc của mình. A: Anh thường bắt đầu từ đâu? B: Từ một khoảng nhỏ thôi, như một ngăn kéo trong bếp. Nếu xử lý cả ngôi nhà một lúc, việc đó sẽ khiến người ta kiệt sức và bỏ cuộc. A: Vậy làm sao anh quyết định giữ lại những gì? B: Tôi hỏi một câu đơn giản. Bạn có dùng nó trong năm qua không? Nếu không, có lẽ nó chỉ là đồ bừa bộn. A: Nhưng có người giữ đồ vì lý do tình cảm. B: Điều đó không sao cả. Tôi khuyên nên giữ một chiếc hộp đựng kỷ vật, nhưng chỉ một thôi. A: Thế làm thế nào để mọi người giữ nhà gọn gàng khi anh đã đi rồi? B: Bằng những thói quen nhỏ. Dùng xong cất đồ lại ngay và dành mười phút dọn dẹp trước khi đi ngủ. Như thế đỡ căng thẳng hơn nhiều so với một lần tổng vệ sinh mỗi tháng. A: Vậy là không cần phải hoàn hảo. B: Hoàn toàn không. Một ngôi nhà không cần phải sạch bong. Nó chỉ cần mang lại cảm giác yên bình thay vì hỗn loạn. A: Marcus, cảm ơn anh đã tham gia cùng chúng tôi.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˌoʊvərˈwelmd/",
+    "m": "choáng ngợp, quá tải"
+   },
+   {
+    "p": "adj",
+    "i": "/ɪɡˈzɔːstɪŋ/",
+    "m": "mệt mỏi, kiệt sức"
+   },
+   {
+    "p": "n",
+    "i": "/ˈklʌtər/",
+    "m": "đồ đạc bừa bộn"
+   },
+   {
+    "p": "n",
+    "i": "/ˈkiːpseɪks/",
+    "m": "kỷ vật, đồ lưu niệm"
+   },
+   {
+    "p": "v",
+    "i": "/ˈtaɪdiɪŋ/",
+    "m": "dọn dẹp, sắp xếp gọn gàng"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈstresfəl/",
+    "m": "gây căng thẳng"
+   },
+   {
+    "p": "adj",
+    "i": "/keɪˈɑːtɪk/",
+    "m": "hỗn loạn, bừa bãi"
+   }
+  ]
  }
 ]

@@ -263,5 +263,162 @@
     "m": "lỗi thời"
    }
   ]
+ },
+ {
+  "title": "How a photo travels across the internet",
+  "vi": "Một bức ảnh di chuyển qua internet như thế nào",
+  "type": "lecture",
+  "text": "Good morning. Most of us use the internet every day without thinking about how it works, so let's follow a single photo as you send it to a friend overseas. First, your phone breaks the photo into thousands of tiny pieces called [packets]. Each one is labeled with the [address] of its destination. Your [router] then passes them onto the network, where they may travel by completely different routes. Interestingly, most of that journey isn't through [satellites] but through cables lying on the ocean floor. These cables carry signals as pulses of light, which is why they can [transmit] enormous amounts of data almost instantly. When the packets arrive, your friend's phone puts them back together in the right order, and if any are missing, it simply asks for them again. Big companies also keep copies of popular videos on [servers] close to users, so they load faster. Next week, we'll discuss why this system is so [reliable], yet still surprisingly [vulnerable] to attack.",
+  "tr": "Chào buổi sáng. Hầu hết chúng ta dùng internet mỗi ngày mà không nghĩ xem nó hoạt động thế nào, vì vậy hãy cùng theo chân một bức ảnh khi bạn gửi nó cho một người bạn ở nước ngoài. Đầu tiên, điện thoại của bạn chia bức ảnh thành hàng nghìn mảnh nhỏ gọi là gói dữ liệu. Mỗi gói được gắn nhãn địa chỉ nơi nó cần đến. Sau đó, bộ định tuyến của bạn đưa chúng vào mạng, nơi chúng có thể đi theo những tuyến đường hoàn toàn khác nhau. Điều thú vị là phần lớn hành trình đó không đi qua vệ tinh mà qua những sợi cáp nằm dưới đáy đại dương. Các sợi cáp này truyền tín hiệu dưới dạng xung ánh sáng, đó là lý do chúng có thể truyền tải lượng dữ liệu khổng lồ gần như ngay lập tức. Khi các gói dữ liệu đến nơi, điện thoại của bạn bè bạn ghép chúng lại theo đúng thứ tự, và nếu thiếu gói nào, nó chỉ cần yêu cầu gửi lại. Các công ty lớn còn lưu bản sao của những video phổ biến trên các máy chủ gần người dùng để video tải nhanh hơn. Tuần sau, chúng ta sẽ bàn về lý do hệ thống này rất đáng tin cậy, nhưng vẫn dễ bị tấn công một cách đáng ngạc nhiên.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈpækɪts/",
+    "m": "gói dữ liệu"
+   },
+   {
+    "p": "n",
+    "i": "/ˈædrɛs/",
+    "m": "địa chỉ"
+   },
+   {
+    "p": "n",
+    "i": "/ˈraʊtɚ/",
+    "m": "bộ định tuyến"
+   },
+   {
+    "p": "n",
+    "i": "/ˈsætəˌlaɪts/",
+    "m": "vệ tinh"
+   },
+   {
+    "p": "v",
+    "i": "/trænzˈmɪt/",
+    "m": "truyền tải"
+   },
+   {
+    "p": "n",
+    "i": "/ˈsɝvɚz/",
+    "m": "máy chủ"
+   },
+   {
+    "p": "adj",
+    "i": "/rɪˈlaɪəbəl/",
+    "m": "đáng tin cậy"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈvʌlnɚəbəl/",
+    "m": "dễ bị tổn thương, dễ bị tấn công"
+   }
+  ]
+ },
+ {
+  "title": "Ad: trade in your old phone",
+  "vi": "Quảng cáo: đổi điện thoại cũ lấy máy mới",
+  "type": "ad",
+  "text": "Is there an old phone sitting in your drawer? Don't throw it away. Bring it to any GreenTech store this month and trade it in for up to two million dong off a brand-new model. It doesn't matter if the screen is cracked or the battery no longer holds a [charge]. Our trained [technicians] will check every device carefully. Phones that still work are [refurbished] and sold at low prices to students, while broken ones are taken apart so that valuable metals like gold and copper can be [recycled]. Harmful materials are disposed of safely instead of ending up in a [landfill]. Before you come in, remember to back up your photos and contacts. We'll [wipe] all your personal data in front of you, so your [privacy] is fully protected. Trade in, [upgrade] and help cut electronic waste. GreenTech, smarter for you and for the planet. Offer ends on the last day of January.",
+  "tr": "Có chiếc điện thoại cũ nào đang nằm trong ngăn kéo nhà bạn không? Đừng vứt nó đi. Hãy mang nó đến bất kỳ cửa hàng GreenTech nào trong tháng này và đổi lấy ưu đãi giảm tới hai triệu đồng khi mua máy mới. Không sao nếu màn hình bị nứt hay pin không còn giữ được điện. Đội ngũ kỹ thuật viên được đào tạo bài bản của chúng tôi sẽ kiểm tra cẩn thận từng thiết bị. Những chiếc điện thoại còn dùng được sẽ được tân trang và bán với giá thấp cho học sinh, sinh viên, còn những chiếc hỏng sẽ được tháo rời để các kim loại quý như vàng và đồng được tái chế. Các vật liệu độc hại được xử lý an toàn thay vì bị đưa ra bãi chôn lấp rác. Trước khi đến, hãy nhớ sao lưu ảnh và danh bạ của bạn. Chúng tôi sẽ xóa sạch toàn bộ dữ liệu cá nhân ngay trước mặt bạn, để quyền riêng tư của bạn được bảo vệ hoàn toàn. Đổi máy cũ, nâng cấp máy mới và góp phần giảm rác thải điện tử. GreenTech, thông minh hơn cho bạn và cho hành tinh. Chương trình kết thúc vào ngày cuối cùng của tháng Một.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/tʃɑrdʒ/",
+    "m": "lượng điện (pin)"
+   },
+   {
+    "p": "n",
+    "i": "/tɛkˈnɪʃənz/",
+    "m": "kỹ thuật viên"
+   },
+   {
+    "p": "v",
+    "i": "/riˈfɝbɪʃt/",
+    "m": "được tân trang"
+   },
+   {
+    "p": "v",
+    "i": "/riˈsaɪkəld/",
+    "m": "được tái chế"
+   },
+   {
+    "p": "n",
+    "i": "/ˈlændˌfɪl/",
+    "m": "bãi chôn lấp rác"
+   },
+   {
+    "p": "v",
+    "i": "/waɪp/",
+    "m": "xóa sạch"
+   },
+   {
+    "p": "n",
+    "i": "/ˈpraɪvəsi/",
+    "m": "quyền riêng tư"
+   },
+   {
+    "p": "v",
+    "i": "/ˌʌpˈɡreɪd/",
+    "m": "nâng cấp"
+   }
+  ]
+ },
+ {
+  "title": "Building an App for Street Vendors",
+  "vi": "Xây dựng ứng dụng cho người bán hàng rong",
+  "type": "interview",
+  "sp": [
+   {
+    "n": "Host",
+    "g": "f"
+   },
+   {
+    "n": "Khang",
+    "g": "m"
+   }
+  ],
+  "text": "A: My guest is developer Khang, whose app helps street vendors sell online. Khang, where did the idea come from? B: From my mother. She sells sticky rice on a street corner, and during the pandemic she lost almost all her customers. A: What does the app do? B: It lets vendors post their menu and location, and customers [order] ahead and pay by phone. It's designed to be really [user-friendly], because many vendors aren't comfortable with technology. A: How did you make it simple enough? B: I spent weeks watching vendors try early versions. Whenever someone got [confused], I removed a button or made the text bigger. A: Did you write all the code yourself? B: At first, yes. Now I have a small team of [programmers], and we've just added a voice [feature] for people who struggle to read. A: What's been the biggest challenge? B: Trust. Older vendors worried about online [payments], so we worked with a bank to make them [secure]. A: And your mother? B: She's our most loyal user, and our toughest [critic].",
+  "tr": "A: Khách mời của tôi là lập trình viên Khang, người có ứng dụng giúp người bán hàng rong bán hàng trực tuyến. Khang, ý tưởng này đến từ đâu vậy? B: Từ mẹ tôi. Mẹ tôi bán xôi ở một góc phố, và trong đại dịch bà gần như mất hết khách. A: Ứng dụng làm được gì? B: Nó cho phép người bán đăng thực đơn và vị trí, còn khách hàng đặt món trước và thanh toán bằng điện thoại. Ứng dụng được thiết kế thật dễ sử dụng, vì nhiều người bán hàng không quen với công nghệ. A: Làm sao anh làm cho nó đủ đơn giản? B: Tôi đã dành nhiều tuần quan sát người bán hàng dùng thử các phiên bản đầu. Mỗi khi ai đó bối rối, tôi lại bỏ bớt một nút bấm hoặc phóng to chữ. A: Anh tự viết toàn bộ mã à? B: Lúc đầu thì đúng vậy. Giờ tôi có một nhóm lập trình viên nhỏ, và chúng tôi vừa thêm tính năng giọng nói cho những người gặp khó khăn khi đọc. A: Thử thách lớn nhất là gì? B: Lòng tin. Những người bán hàng lớn tuổi lo lắng về thanh toán trực tuyến, nên chúng tôi đã hợp tác với một ngân hàng để đảm bảo an toàn. A: Còn mẹ anh thì sao? B: Bà là người dùng trung thành nhất, và cũng là người phê bình khó tính nhất của chúng tôi.",
+  "g": [
+   {
+    "p": "v",
+    "i": "/ˈɔrdɚ/",
+    "m": "đặt (món)"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌjuzɚˈfrɛndli/",
+    "m": "dễ sử dụng"
+   },
+   {
+    "p": "adj",
+    "i": "/kənˈfjuzd/",
+    "m": "bối rối"
+   },
+   {
+    "p": "n",
+    "i": "/ˈproʊˌɡræmɚz/",
+    "m": "lập trình viên"
+   },
+   {
+    "p": "n",
+    "i": "/ˈfitʃɚ/",
+    "m": "tính năng"
+   },
+   {
+    "p": "n",
+    "i": "/ˈpeɪmənts/",
+    "m": "khoản thanh toán"
+   },
+   {
+    "p": "adj",
+    "i": "/sɪˈkjʊr/",
+    "m": "an toàn, bảo mật"
+   },
+   {
+    "p": "n",
+    "i": "/ˈkrɪtɪk/",
+    "m": "người phê bình"
+   }
+  ]
  }
 ]

@@ -189,5 +189,113 @@
     "m": "chỉnh sửa, sửa đổi"
    }
   ]
+ },
+ {
+  "title": "Lecture: Who owns your digital footprint?",
+  "vi": "Bài giảng: Ai sở hữu dấu vết số của bạn?",
+  "type": "lecture",
+  "text": "Good afternoon. Today I want to examine a question most of us rarely stop to consider. Who actually owns the data we generate every day? Every search, purchase and location check-in leaves a trace, and these traces are now [aggregated] on a vast scale. Tech companies argue that this information is the price we pay for free services. Critics, however, point out that very few users read the terms they agree to, so consent is largely an [illusion]. What makes the issue more pressing is the [proliferation] of connected devices. Your fridge, your car and even your toothbrush may be collecting information. Once data is collected, firms can [monetize] it by selling targeted advertising, often without our knowledge. Some countries have responded with laws that allow users to have their data deleted, or to [opt] out of tracking altogether. Yet these rules are difficult to enforce across borders, and technology tends to [outpace] legislation. In the second half of the lecture, we'll consider whether [biometric] data, such as fingerprints and facial scans, deserves even stronger [safeguards].",
+  "tr": "Chào buổi chiều. Hôm nay tôi muốn xem xét một câu hỏi mà phần lớn chúng ta hiếm khi dừng lại để suy nghĩ. Ai thực sự sở hữu dữ liệu mà chúng ta tạo ra hằng ngày? Mỗi lần tìm kiếm, mua hàng hay đánh dấu vị trí đều để lại dấu vết, và những dấu vết này hiện đang được tổng hợp trên quy mô khổng lồ. Các công ty công nghệ lập luận rằng thông tin này là cái giá chúng ta trả cho các dịch vụ miễn phí. Tuy nhiên, giới phê bình chỉ ra rằng rất ít người dùng đọc các điều khoản mà họ đồng ý, nên sự chấp thuận phần lớn chỉ là ảo tưởng. Điều khiến vấn đề càng cấp bách là sự gia tăng chóng mặt của các thiết bị kết nối. Tủ lạnh, ô tô và thậm chí cả bàn chải đánh răng của bạn đều có thể đang thu thập thông tin. Một khi dữ liệu đã được thu thập, các công ty có thể kiếm tiền từ nó bằng cách bán quảng cáo nhắm mục tiêu, thường là mà chúng ta không hề hay biết. Một số quốc gia đã phản ứng bằng những đạo luật cho phép người dùng yêu cầu xóa dữ liệu của mình, hoặc từ chối hoàn toàn việc bị theo dõi. Thế nhưng những quy định này khó thực thi xuyên biên giới, và công nghệ thường phát triển nhanh hơn luật pháp. Trong nửa sau của bài giảng, chúng ta sẽ xem xét liệu dữ liệu sinh trắc học, chẳng hạn vân tay và hình quét khuôn mặt, có cần những biện pháp bảo vệ chặt chẽ hơn nữa hay không.",
+  "g": [
+   {
+    "p": "v",
+    "i": "/ˈæɡrəˌɡeɪtɪd/",
+    "m": "tổng hợp, gộp lại"
+   },
+   {
+    "p": "n",
+    "i": "/ɪˈluʒən/",
+    "m": "ảo tưởng"
+   },
+   {
+    "p": "n",
+    "i": "/prəˌlɪfəˈreɪʃən/",
+    "m": "sự gia tăng chóng mặt"
+   },
+   {
+    "p": "v",
+    "i": "/ˈmɑnəˌtaɪz/",
+    "m": "kiếm tiền từ"
+   },
+   {
+    "p": "v",
+    "i": "/ɑpt/",
+    "m": "chọn (opt out: từ chối tham gia)"
+   },
+   {
+    "p": "v",
+    "i": "/ˌaʊtˈpeɪs/",
+    "m": "phát triển nhanh hơn, vượt"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌbaɪoʊˈmɛtrɪk/",
+    "m": "sinh trắc học"
+   },
+   {
+    "p": "n",
+    "i": "/ˈseɪfˌɡɑrdz/",
+    "m": "biện pháp bảo vệ"
+   }
+  ]
+ },
+ {
+  "title": "Testing a Library Chatbot",
+  "vi": "Thử nghiệm chatbot của thư viện",
+  "type": "discussion",
+  "sp": [
+   {
+    "n": "Sophie",
+    "g": "f"
+   },
+   {
+    "n": "Huy",
+    "g": "m"
+   }
+  ],
+  "text": "A: So how did the usability testing go yesterday? B: Better than I expected, actually. Most participants found the chatbot quite [intuitive], and they could renew a book in under a minute. A: That's great. But what about the more complex questions? B: That's where it struggled. When someone asked about borrowing rules for postgraduate students, it gave an answer that was completely [inaccurate]. A: Hmm, that's worrying. If users can't trust it, they'll just [revert] to emailing the librarians. B: Exactly. I think the problem is that we trained it on [outdated] policy documents. A: Then we should say that clearly in the report, rather than trying to [gloss] over it. B: Agreed. Another issue was accessibility. Two participants with visual impairments found the interface hard to [navigate]. A: Right. We really should have [consulted] them at the design stage. B: Lesson learned. Still, I'd argue the prototype shows enough [potential] to justify a second round of testing.",
+  "tr": "A: Buổi thử nghiệm khả năng sử dụng hôm qua thế nào? B: Thật ra tốt hơn tớ nghĩ. Hầu hết người tham gia thấy chatbot khá dễ dùng, và họ có thể gia hạn mượn sách trong chưa đầy một phút. A: Tuyệt quá. Nhưng còn những câu hỏi phức tạp hơn thì sao? B: Đó là chỗ nó gặp khó khăn. Khi có người hỏi về quy định mượn sách cho học viên sau đại học, nó đưa ra câu trả lời hoàn toàn sai. A: Hừm, đáng lo đấy. Nếu người dùng không tin được nó, họ sẽ lại quay về gửi email cho thủ thư. B: Đúng thế. Tớ nghĩ vấn đề là chúng ta đã huấn luyện nó bằng các văn bản quy định đã lỗi thời. A: Vậy ta nên nói rõ điều đó trong báo cáo, thay vì cố lấp liếm cho qua. B: Đồng ý. Một vấn đề nữa là khả năng tiếp cận. Hai người tham gia bị khiếm thị thấy giao diện khó thao tác. A: Đúng rồi. Lẽ ra chúng ta phải hỏi ý kiến họ ngay từ giai đoạn thiết kế. B: Rút kinh nghiệm. Dù vậy, tớ vẫn cho rằng bản mẫu cho thấy đủ tiềm năng để thử nghiệm thêm một vòng nữa.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ɪnˈtuɪtɪv/",
+    "m": "dễ dùng, trực quan"
+   },
+   {
+    "p": "adj",
+    "i": "/ɪnˈækjərət/",
+    "m": "không chính xác"
+   },
+   {
+    "p": "v",
+    "i": "/rɪˈvɜrt/",
+    "m": "quay lại cách cũ"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌaʊtˈdeɪtɪd/",
+    "m": "lỗi thời"
+   },
+   {
+    "p": "v",
+    "i": "/ɡlɔs/",
+    "m": "lấp liếm (gloss over)"
+   },
+   {
+    "p": "v",
+    "i": "/ˈnævəˌɡeɪt/",
+    "m": "điều hướng, thao tác"
+   },
+   {
+    "p": "v",
+    "i": "/kənˈsʌltɪd/",
+    "m": "hỏi ý kiến"
+   },
+   {
+    "p": "n",
+    "i": "/pəˈtɛnʃəl/",
+    "m": "tiềm năng"
+   }
+  ]
  }
 ]

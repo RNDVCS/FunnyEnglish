@@ -189,5 +189,113 @@
     "m": "tiền đặt cọc"
    }
   ]
+ },
+ {
+  "title": "Tour: Open night at the observatory",
+  "vi": "Tham quan: Đêm mở cửa tại đài thiên văn",
+  "type": "tour",
+  "text": "Good evening, everyone, and welcome to the Hilltop Observatory open night. I'm Natalia, one of the [astronomers] here. Tonight's sky is wonderfully clear, so we should have excellent views. Let me quickly explain what you'll see. First, we'll go up to the dome, where our main [telescope] is located. It's over a hundred years old, but it can still show the rings of Saturn in amazing detail. Please don't touch the [lenses], as they're extremely delicate. After that, we'll move to the exhibition room, which explains how stars and [galaxies] form and how we [measure] their distance from Earth. There's also a section on space tourism, an idea that many people still consider [far-fetched]. Finally, out on the terrace, you can look through smaller telescopes and ask our volunteers questions. Remember that your eyes need about twenty minutes to [adjust] to the darkness, so please keep phone screens switched off. And if you're lucky, you might even see a [shooting] star. Right, follow me up the stairs.",
+  "tr": "Chào buổi tối mọi người, và chào mừng đến đêm mở cửa của Đài thiên văn Hilltop. Tôi là Natalia, một trong những nhà thiên văn học ở đây. Bầu trời đêm nay quang đãng tuyệt vời, nên chúng ta sẽ được ngắm cảnh rất đẹp. Để tôi giải thích nhanh những gì các bạn sẽ thấy. Đầu tiên, chúng ta sẽ lên mái vòm, nơi đặt kính thiên văn chính. Nó đã hơn một trăm năm tuổi, nhưng vẫn có thể cho thấy các vành đai của sao Thổ rõ nét đáng kinh ngạc. Xin đừng chạm vào các thấu kính, vì chúng cực kỳ dễ hỏng. Sau đó, chúng ta sẽ sang phòng triển lãm, nơi giải thích các ngôi sao và thiên hà hình thành như thế nào và chúng ta đo khoảng cách từ chúng đến Trái Đất ra sao. Ở đó cũng có một khu về du lịch vũ trụ, một ý tưởng mà nhiều người vẫn cho là viển vông. Cuối cùng, ngoài sân thượng, các bạn có thể nhìn qua những chiếc kính thiên văn nhỏ hơn và đặt câu hỏi cho các tình nguyện viên. Hãy nhớ rằng mắt các bạn cần khoảng hai mươi phút để thích nghi với bóng tối, nên xin hãy tắt màn hình điện thoại. Và nếu may mắn, có thể các bạn còn thấy cả sao băng. Nào, mời mọi người theo tôi lên cầu thang.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/əˈstrɑnəmɚz/",
+    "m": "nhà thiên văn học"
+   },
+   {
+    "p": "n",
+    "i": "/ˈtɛləˌskoʊp/",
+    "m": "kính thiên văn"
+   },
+   {
+    "p": "n",
+    "i": "/ˈlɛnzɪz/",
+    "m": "thấu kính"
+   },
+   {
+    "p": "n",
+    "i": "/ˈɡæləksiz/",
+    "m": "các thiên hà"
+   },
+   {
+    "p": "v",
+    "i": "/ˈmɛʒɚ/",
+    "m": "đo"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌfɑrˈfɛtʃt/",
+    "m": "viển vông, khó tin"
+   },
+   {
+    "p": "v",
+    "i": "/əˈdʒʌst/",
+    "m": "thích nghi, điều chỉnh"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈʃutɪŋ/",
+    "m": "(sao) băng"
+   }
+  ]
+ },
+ {
+  "title": "Volunteering for a Clinical Trial",
+  "vi": "Tình nguyện tham gia thử nghiệm lâm sàng",
+  "type": "enquiry",
+  "sp": [
+   {
+    "n": "Sophie",
+    "g": "f"
+   },
+   {
+    "n": "Long",
+    "g": "m"
+   }
+  ],
+  "text": "A: Good morning, Riverside University Research Unit. Sophie speaking. B: Hi. I saw your advert asking for volunteers for a [clinical] trial. A: Of course. We're testing a new nasal spray for hay fever. The trial lasts six weeks. B: Is it safe? A: The spray has already been tested on a small group, and the [side] effects were mild, mainly a dry nose. But it's still [experimental], so we monitor everyone closely. B: What would I have to do? A: Visit the unit four times, keep a daily symptom diary and give a blood sample. Some volunteers get the real spray and others get a [placebo]. B: So I might not even get the medicine? A: That's right, and you won't know which group you're in. It makes the results more [reliable]. B: Do volunteers get paid? A: You'd receive two hundred pounds to [compensate] you for your time and travel. And you can [withdraw] at any time. B: Sounds fair. Can I sign up? A: Sure. First, you'll need to sign a [consent] form. What's your name? B: Long Vo.",
+  "tr": "A: Chào buổi sáng, Đơn vị Nghiên cứu Đại học Riverside. Sophie nghe đây. B: Chào chị. Tôi thấy quảng cáo tìm tình nguyện viên cho một cuộc thử nghiệm lâm sàng. A: Tất nhiên. Chúng tôi đang thử nghiệm một loại thuốc xịt mũi mới trị viêm mũi dị ứng. Cuộc thử nghiệm kéo dài sáu tuần. B: Có an toàn không ạ? A: Thuốc xịt đã được thử trên một nhóm nhỏ, và tác dụng phụ nhẹ, chủ yếu là khô mũi. Nhưng nó vẫn đang trong giai đoạn thử nghiệm, nên chúng tôi theo dõi mọi người rất sát. B: Tôi sẽ phải làm gì? A: Đến đơn vị bốn lần, ghi nhật ký triệu chứng hằng ngày và lấy một mẫu máu. Một số tình nguyện viên dùng thuốc xịt thật, những người khác dùng giả dược. B: Vậy có thể tôi còn không được dùng thuốc thật à? A: Đúng vậy, và anh sẽ không biết mình ở nhóm nào. Điều đó làm kết quả đáng tin cậy hơn. B: Tình nguyện viên có được trả tiền không? A: Anh sẽ nhận hai trăm bảng để bù đắp thời gian và chi phí đi lại. Và anh có thể rút khỏi thử nghiệm bất cứ lúc nào. B: Nghe hợp lý. Tôi đăng ký được không? A: Được chứ. Trước tiên, anh cần ký một mẫu đơn đồng ý tham gia. Anh tên là gì? B: Long Võ.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˈklɪnɪkəl/",
+    "m": "lâm sàng"
+   },
+   {
+    "p": "n",
+    "i": "/saɪd/",
+    "m": "phụ (tác dụng phụ)"
+   },
+   {
+    "p": "adj",
+    "i": "/ɪkˌspɛrəˈmɛntəl/",
+    "m": "đang thử nghiệm"
+   },
+   {
+    "p": "n",
+    "i": "/pləˈsiboʊ/",
+    "m": "giả dược"
+   },
+   {
+    "p": "adj",
+    "i": "/rɪˈlaɪəbəl/",
+    "m": "đáng tin cậy"
+   },
+   {
+    "p": "v",
+    "i": "/ˈkɑmpənˌseɪt/",
+    "m": "bù đắp, đền bù"
+   },
+   {
+    "p": "v",
+    "i": "/wɪðˈdrɔ/",
+    "m": "rút lui, rút khỏi"
+   },
+   {
+    "p": "n",
+    "i": "/kənˈsɛnt/",
+    "m": "sự đồng ý"
+   }
+  ]
  }
 ]

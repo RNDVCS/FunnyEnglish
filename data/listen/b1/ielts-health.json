@@ -184,5 +184,113 @@
     "m": "sớm"
    }
   ]
+ },
+ {
+  "title": "Before the Charity Fun Run",
+  "vi": "Trước giờ xuất phát giải chạy từ thiện",
+  "type": "tour",
+  "text": "Good morning, runners, and thank you for joining the West Lake Charity Fun Run. All the money we raise today will go to research into heart [disease]. Before we start, here's some important information. The route is five kilometres long and goes around the lake twice. You can run, jog or walk, so don't worry about your [fitness] level. There are two water stations, one near the start and one by the temple. Please drink [regularly], especially as it's going to be hot today. If you feel dizzy or [unwell], stop and tell one of our helpers in yellow jackets. A [nurse] will be waiting at the first-aid tent next to the finish line. Remember to [stretch] your legs before you begin, to avoid [injuries]. After the race, there will be free fruit and [healthy] snacks for everyone.",
+  "tr": "Chào buổi sáng các vận động viên, và cảm ơn các bạn đã tham gia Giải chạy Từ thiện Hồ Tây. Toàn bộ số tiền chúng ta quyên góp được hôm nay sẽ dành cho việc nghiên cứu bệnh tim. Trước khi bắt đầu, đây là một số thông tin quan trọng. Đường chạy dài năm ki-lô-mét, đi vòng quanh hồ hai lần. Các bạn có thể chạy nhanh, chạy chậm hoặc đi bộ, vì vậy đừng lo về thể lực của mình. Có hai trạm nước, một trạm gần vạch xuất phát và một trạm cạnh ngôi chùa. Xin hãy uống nước thường xuyên, nhất là vì hôm nay trời sẽ nóng. Nếu thấy chóng mặt hoặc không khỏe, hãy dừng lại và báo cho một trong những người hỗ trợ mặc áo khoác vàng. Một y tá sẽ túc trực ở lều sơ cứu cạnh vạch đích. Hãy nhớ giãn cơ chân trước khi bắt đầu để tránh chấn thương. Sau cuộc đua sẽ có trái cây và đồ ăn nhẹ lành mạnh miễn phí cho mọi người.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/dɪˈziz/",
+    "m": "bệnh"
+   },
+   {
+    "p": "n",
+    "i": "/ˈfɪtnəs/",
+    "m": "thể lực"
+   },
+   {
+    "p": "adv",
+    "i": "/ˈrɛɡjələrli/",
+    "m": "thường xuyên, đều đặn"
+   },
+   {
+    "p": "adj",
+    "i": "/ʌnˈwɛl/",
+    "m": "không khỏe, mệt"
+   },
+   {
+    "p": "n",
+    "i": "/nɝs/",
+    "m": "y tá"
+   },
+   {
+    "p": "v",
+    "i": "/strɛtʃ/",
+    "m": "giãn cơ, duỗi"
+   },
+   {
+    "p": "n",
+    "i": "/ˈɪndʒəriz/",
+    "m": "chấn thương"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈhɛlθi/",
+    "m": "lành mạnh, tốt cho sức khỏe"
+   }
+  ]
+ },
+ {
+  "title": "Signing Up for Yoga Classes",
+  "vi": "Đăng ký lớp học yoga",
+  "type": "enquiry",
+  "sp": [
+   {
+    "n": "Receptionist",
+    "g": "f"
+   },
+   {
+    "n": "Tuan",
+    "g": "m"
+   }
+  ],
+  "text": "A: Hello, Sunrise Sports Centre. How can I help? B: Hi. I'm interested in your yoga classes. My doctor says I should do more [exercise] because I sit at a desk all day. A: Yoga is perfect for that. It's very good for your [posture]. There's a class for beginners on Monday and Wednesday evenings at half past six. B: How much is it? A: It's eighty thousand dong per class, or you can buy a monthly [membership] for five hundred thousand. B: The monthly one sounds better [value]. Do I need to bring anything? A: Just comfortable clothes and a towel. We [provide] the mats. B: Great. Anything else I should know? A: Please tell the teacher if you have any [medical] problems. B: Actually, my knee is a bit [painful] sometimes. A: That's fine, she'll show you some [gentle] movements. Can I take your name? B: Pham Anh Tuan. A: Thanks. We're at twelve Nguyen Du Street, opposite the park.",
+  "tr": "A: Xin chào, Trung tâm Thể thao Sunrise. Tôi có thể giúp gì cho anh? B: Chào chị. Tôi quan tâm đến các lớp yoga của trung tâm. Bác sĩ bảo tôi nên tập thể dục nhiều hơn vì cả ngày tôi ngồi bàn làm việc. A: Yoga rất phù hợp cho việc đó. Nó rất tốt cho tư thế của anh. Có một lớp cho người mới bắt đầu vào tối thứ Hai và thứ Tư lúc sáu giờ rưỡi. B: Học phí bao nhiêu ạ? A: Tám mươi nghìn đồng một buổi, hoặc anh có thể mua thẻ hội viên tháng với giá năm trăm nghìn. B: Thẻ tháng nghe có vẻ đáng tiền hơn. Tôi có cần mang theo gì không? A: Chỉ cần quần áo thoải mái và một chiếc khăn. Chúng tôi cung cấp thảm tập. B: Tuyệt. Còn điều gì tôi cần biết nữa không? A: Anh hãy báo cho giáo viên nếu có vấn đề sức khỏe nào. B: Thật ra thỉnh thoảng đầu gối tôi hơi đau. A: Không sao, cô ấy sẽ chỉ cho anh một số động tác nhẹ nhàng. Cho tôi xin tên anh? B: Phạm Anh Tuấn. A: Cảm ơn anh. Chúng tôi ở số mười hai phố Nguyễn Du, đối diện công viên.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈɛksərˌsaɪz/",
+    "m": "việc tập thể dục"
+   },
+   {
+    "p": "n",
+    "i": "/ˈpɑstʃər/",
+    "m": "tư thế (dáng ngồi, đứng)"
+   },
+   {
+    "p": "n",
+    "i": "/ˈmɛmbərˌʃɪp/",
+    "m": "thẻ hội viên"
+   },
+   {
+    "p": "n",
+    "i": "/ˈvælju/",
+    "m": "giá trị, sự đáng tiền"
+   },
+   {
+    "p": "v",
+    "i": "/prəˈvaɪd/",
+    "m": "cung cấp"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈmɛdɪkəl/",
+    "m": "thuộc về y tế, sức khỏe"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈpeɪnfəl/",
+    "m": "đau"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈdʒɛntəl/",
+    "m": "nhẹ nhàng"
+   }
+  ]
  }
 ]

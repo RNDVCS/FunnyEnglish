@@ -189,5 +189,59 @@
     "m": "tối quan trọng"
    }
   ]
+ },
+ {
+  "title": "The rules nobody remembers making",
+  "vi": "Những quy tắc không ai nhớ đã đặt ra",
+  "type": "talk",
+  "text": "Thank you all for coming along this evening. Tonight I'd like to talk about the rules we follow without ever questioning them. Every office, family and school has a few, and to newcomers they often seem utterly [arbitrary]. When I joined a small publishing firm, I was told never to send emails after six in the evening. Nobody could explain the [rationale], so I assumed it was simply tradition. In [retrospect], the reason was rather sensible. Years earlier, the founder had noticed that late messages [markedly] increased stress among her staff, and she changed the policy [accordingly]. The [underlying] lesson is that a rule which looks pointless may be protecting something we can no longer see. That said, old rules can also [hinder] progress once circumstances change. So before you defend or abolish one, try to uncover the thinking behind it. A rule that is [seemingly] trivial may carry [implications] far broader than you expect.",
+  "tr": "Cảm ơn tất cả mọi người đã đến dự tối nay. Tối nay tôi muốn nói về những quy tắc mà chúng ta làm theo mà chẳng bao giờ đặt câu hỏi. Văn phòng, gia đình hay trường học nào cũng có vài quy tắc như vậy, và với người mới đến, chúng thường có vẻ hoàn toàn tùy tiện. Khi tôi vào làm ở một công ty xuất bản nhỏ, tôi được dặn không bao giờ gửi email sau sáu giờ tối. Không ai giải thích được lý do, nên tôi cho rằng đó đơn giản chỉ là truyền thống. Giờ nhìn lại, lý do ấy khá hợp lý. Nhiều năm trước, bà sáng lập công ty nhận thấy những tin nhắn gửi muộn làm nhân viên căng thẳng hơn rõ rệt, và bà đã thay đổi chính sách cho phù hợp. Bài học sâu xa là một quy tắc trông vô nghĩa có thể đang bảo vệ một điều gì đó mà chúng ta không còn nhìn thấy nữa. Dù vậy, quy tắc cũ cũng có thể cản trở sự tiến bộ khi hoàn cảnh thay đổi. Vì thế, trước khi bảo vệ hay bãi bỏ một quy tắc, hãy cố tìm ra suy nghĩ đằng sau nó. Một quy tắc tưởng chừng nhỏ nhặt có thể kéo theo những hệ quả rộng hơn nhiều so với bạn nghĩ.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˈɑrbɪˌtrɛri/",
+    "m": "tùy tiện, độc đoán"
+   },
+   {
+    "p": "n",
+    "i": "/ˌræʃəˈnæl/",
+    "m": "lý do cơ bản"
+   },
+   {
+    "p": "n",
+    "i": "/ˈrɛtrəˌspɛkt/",
+    "m": "sự nhìn lại (in retrospect)"
+   },
+   {
+    "p": "adv",
+    "i": "/ˈmɑrkɪdli/",
+    "m": "một cách rõ rệt"
+   },
+   {
+    "p": "adv",
+    "i": "/əˈkɔrdɪŋli/",
+    "m": "cho phù hợp, theo đó"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌʌndərˈlaɪɪŋ/",
+    "m": "sâu xa, nằm bên dưới"
+   },
+   {
+    "p": "v",
+    "i": "/ˈhɪndər/",
+    "m": "cản trở"
+   },
+   {
+    "p": "adv",
+    "i": "/ˈsimɪŋli/",
+    "m": "tưởng chừng, có vẻ"
+   },
+   {
+    "p": "n",
+    "i": "/ˌɪmplɪˈkeɪʃənz/",
+    "m": "hệ quả, tác động"
+   }
+  ]
  }
 ]

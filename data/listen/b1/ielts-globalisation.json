@@ -184,5 +184,103 @@
     "m": "thuộc văn hóa"
    }
   ]
+ },
+ {
+  "title": "How Far Has Your Breakfast Travelled?",
+  "vi": "Bữa sáng của bạn đã đi bao xa?",
+  "type": "lecture",
+  "text": "Good morning, everyone. Today's lecture is about global trade, and I'd like to start with a simple question. How far has your breakfast travelled? Take a typical café breakfast in Ho Chi Minh City. The coffee may be local, but the milk might be [imported] from New Zealand and the bread made with wheat from Australia. Fifty years ago, most people ate food grown near their homes. Today, huge container ships [transport] food around the world in a few weeks. This has clear [benefits]. Prices are often lower, and shoppers have much more [choice]. However, there are also some [drawbacks]. Moving food over long distances produces a lot of pollution, and small local farmers sometimes cannot [compete] with large [multinational] companies. In the second half of the lecture, we'll look at whether buying local food is really the answer.",
+  "tr": "Chào buổi sáng mọi người. Bài giảng hôm nay nói về thương mại toàn cầu, và tôi muốn bắt đầu bằng một câu hỏi đơn giản. Bữa sáng của bạn đã đi một quãng đường bao xa? Hãy lấy ví dụ một bữa sáng điển hình ở quán cà phê tại Thành phố Hồ Chí Minh. Cà phê có thể là của địa phương, nhưng sữa có thể được nhập khẩu từ New Zealand và bánh mì được làm từ lúa mì của Úc. Năm mươi năm trước, hầu hết mọi người ăn thực phẩm được trồng gần nhà. Ngày nay, những con tàu container khổng lồ vận chuyển thực phẩm đi khắp thế giới chỉ trong vài tuần. Điều này có những lợi ích rõ ràng. Giá cả thường thấp hơn, và người mua có nhiều lựa chọn hơn hẳn. Tuy nhiên, cũng có một số mặt hạn chế. Việc chở thực phẩm qua những quãng đường dài gây ra nhiều ô nhiễm, và những nông dân nhỏ ở địa phương đôi khi không thể cạnh tranh với các công ty đa quốc gia lớn. Trong nửa sau của bài giảng, chúng ta sẽ xem liệu mua thực phẩm địa phương có thực sự là lời giải hay không.",
+  "g": [
+   {
+    "p": "v",
+    "i": "/ɪmˈpɔrtɪd/",
+    "m": "được nhập khẩu"
+   },
+   {
+    "p": "v",
+    "i": "/trænsˈpɔrt/",
+    "m": "vận chuyển"
+   },
+   {
+    "p": "n",
+    "i": "/ˈbɛnəfɪts/",
+    "m": "lợi ích"
+   },
+   {
+    "p": "n",
+    "i": "/tʃɔɪs/",
+    "m": "sự lựa chọn"
+   },
+   {
+    "p": "n",
+    "i": "/ˈdrɔˌbæks/",
+    "m": "mặt hạn chế, bất lợi"
+   },
+   {
+    "p": "v",
+    "i": "/kəmˈpit/",
+    "m": "cạnh tranh"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌmʌltiˈnæʃənəl/",
+    "m": "đa quốc gia"
+   }
+  ]
+ },
+ {
+  "title": "Hosting an International Student",
+  "vi": "Đón du học sinh quốc tế về ở cùng",
+  "type": "enquiry",
+  "sp": [
+   {
+    "n": "Emma",
+    "g": "f"
+   },
+   {
+    "n": "Long",
+    "g": "m"
+   }
+  ],
+  "text": "A: Good morning, Global Friends Homestay Programme, Emma speaking. B: Hi, my name's Do Van Long. My family would like to [host] an international student. A: Wonderful. Our students come from many countries, including Japan, Germany and Brazil. They usually stay for one [semester]. B: Do they need their own room? A: Yes, and you'll provide breakfast and dinner. In return, we pay four million dong a month to [cover] the costs. B: That's fair. Will the student speak Vietnamese? A: Usually only a little, so it's a great chance for [cultural] exchange. Many families say their children's English [improves] a lot. B: Good, my daughter would love that. A: We'll need to see your home first. Could you give me your address? B: It's fifty-four Tran Phu Street. A: Thanks. Could I come on Saturday at ten? B: Yes, that's [convenient]. A: Great. I'll also tell you about the student's [background] and food habits.",
+  "tr": "A: Chào buổi sáng, Chương trình Homestay Global Friends, Emma xin nghe. B: Chào chị, tôi tên là Đỗ Văn Long. Gia đình tôi muốn đón một du học sinh quốc tế về ở cùng. A: Tuyệt quá. Học sinh của chúng tôi đến từ nhiều nước, trong đó có Nhật Bản, Đức và Bra-xin. Các em thường ở trong một học kỳ. B: Các em có cần phòng riêng không? A: Có, và gia đình anh sẽ lo bữa sáng và bữa tối. Đổi lại, chúng tôi trả bốn triệu đồng một tháng để trang trải chi phí. B: Hợp lý đấy. Học sinh có nói được tiếng Việt không? A: Thường chỉ một chút thôi, nên đây là cơ hội tuyệt vời để giao lưu văn hóa. Nhiều gia đình nói rằng tiếng Anh của con họ tiến bộ rất nhiều. B: Tốt quá, con gái tôi sẽ rất thích. A: Trước tiên chúng tôi cần đến xem nhà anh. Anh cho tôi xin địa chỉ được không? B: Số năm mươi tư đường Trần Phú. A: Cảm ơn anh. Tôi đến vào thứ Bảy lúc mười giờ được không? B: Được, giờ đó thuận tiện. A: Tuyệt. Tôi cũng sẽ kể cho anh về hoàn cảnh và thói quen ăn uống của học sinh.",
+  "g": [
+   {
+    "p": "v",
+    "i": "/hoʊst/",
+    "m": "đón tiếp, cho ở cùng"
+   },
+   {
+    "p": "n",
+    "i": "/səˈmɛstər/",
+    "m": "học kỳ"
+   },
+   {
+    "p": "v",
+    "i": "/ˈkʌvər/",
+    "m": "trang trải (chi phí)"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈkʌltʃərəl/",
+    "m": "thuộc về văn hóa"
+   },
+   {
+    "p": "v",
+    "i": "/ɪmˈpruvz/",
+    "m": "tiến bộ, cải thiện"
+   },
+   {
+    "p": "adj",
+    "i": "/kənˈvinjənt/",
+    "m": "thuận tiện"
+   },
+   {
+    "p": "n",
+    "i": "/ˈbækˌɡraʊnd/",
+    "m": "hoàn cảnh, xuất thân"
+   }
+  ]
  }
 ]

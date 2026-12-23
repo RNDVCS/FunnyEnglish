@@ -194,5 +194,108 @@
     "m": "sự bảo hành"
    }
   ]
+ },
+ {
+  "title": "Tour: The smart home showroom",
+  "vi": "Tham quan: Phòng trưng bày nhà thông minh",
+  "type": "tour",
+  "text": "Hello, everyone, and welcome to the Future Living Showroom. I'm Kenji, and over the next twenty minutes I'll show you how a [smart] home works in practice. Let's start here in the hallway. The front door has no key. Instead, it recognizes your face, and you can unlock it [remotely] from your phone if a friend arrives early. Now, come through to the kitchen. This fridge can [monitor] what's inside and order milk automatically when you run low. Many visitors say these [labor-saving] devices give them more free time. In the living room, the lights and heating are fully [automated], so they adjust themselves when you leave or come home. Upstairs, motion sensors can send [real-time] alerts to relatives if an elderly person falls. Of course, people often ask about privacy. All [personal] data is stored on a device inside the house, not online, so it is less [vulnerable] to hackers. Please feel free to try everything, and there's coffee in the garden room at the end.",
+  "tr": "Xin chào mọi người, và chào mừng đến Phòng trưng bày Future Living. Tôi là Kenji, và trong hai mươi phút tới tôi sẽ cho các bạn thấy một ngôi nhà thông minh hoạt động trong thực tế như thế nào. Hãy bắt đầu ở hành lang này. Cửa trước không có chìa khóa. Thay vào đó, nó nhận diện khuôn mặt bạn, và bạn có thể mở khóa từ xa bằng điện thoại nếu một người bạn đến sớm. Bây giờ, mời các bạn vào bếp. Chiếc tủ lạnh này có thể theo dõi những gì bên trong và tự động đặt mua sữa khi bạn sắp hết. Nhiều khách tham quan nói rằng những thiết bị giúp tiết kiệm sức lao động này cho họ thêm thời gian rảnh. Trong phòng khách, đèn và hệ thống sưởi được tự động hóa hoàn toàn, nên chúng tự điều chỉnh khi bạn ra ngoài hoặc về nhà. Ở tầng trên, cảm biến chuyển động có thể gửi cảnh báo theo thời gian thực cho người thân nếu một người cao tuổi bị ngã. Tất nhiên, mọi người thường hỏi về quyền riêng tư. Toàn bộ dữ liệu cá nhân được lưu trên một thiết bị bên trong nhà, không phải trên mạng, nên ít bị tin tặc tấn công hơn. Xin cứ thoải mái thử mọi thứ, và cuối buổi có cà phê ở phòng sân vườn.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/smɑrt/",
+    "m": "thông minh"
+   },
+   {
+    "p": "adv",
+    "i": "/rɪˈmoʊtli/",
+    "m": "từ xa"
+   },
+   {
+    "p": "v",
+    "i": "/ˈmɑnɪtɚ/",
+    "m": "theo dõi, giám sát"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈleɪbɚˌseɪvɪŋ/",
+    "m": "giúp tiết kiệm sức lao động"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈɔtəˌmeɪtɪd/",
+    "m": "được tự động hóa"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈriəlˌtaɪm/",
+    "m": "theo thời gian thực"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈpɝsənəl/",
+    "m": "cá nhân"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈvʌlnɚəbəl/",
+    "m": "dễ bị tấn công"
+   }
+  ]
+ },
+ {
+  "title": "Registering for a Children's Coding Camp",
+  "vi": "Đăng ký trại hè lập trình cho trẻ em",
+  "type": "enquiry",
+  "sp": [
+   {
+    "n": "Ben",
+    "g": "m"
+   },
+   {
+    "n": "Hoa",
+    "g": "f"
+   }
+  ],
+  "text": "A: Code Kids Summer Camp, Ben speaking. B: Hi, I'd like to [enrol] my son on your summer coding camp. He's eleven. A: Great. We have two groups. The beginners' group learns to design simple games, and the [advanced] group builds small robots. B: He's done a little [programming] at school, but not much. A: Then I'd recommend the beginners' group. It runs from Monday the fourth to Friday the eighth of August, nine till three. B: How much is it? A: One hundred and eighty pounds for the week, including lunch. B: Does he need to bring his own laptop? A: No, all the [equipment] is provided. B: That's good. One more thing. Will the children be online a lot? I worry about [screen] time. A: Actually, half the day is [hands-on] activities without computers, like building circuits. And all websites are [filtered] for safety. B: Perfect. Where exactly is it? A: At Hillside School, fifteen Park Avenue. Can I take his name? B: It's Minh Pham.",
+  "tr": "A: Trại hè Code Kids, Ben nghe đây. B: Chào anh, tôi muốn đăng ký cho con trai tham gia trại hè lập trình của các anh. Cháu mười một tuổi. A: Tuyệt. Chúng tôi có hai nhóm. Nhóm cơ bản học thiết kế trò chơi đơn giản, còn nhóm nâng cao chế tạo rô-bốt nhỏ. B: Cháu đã học lập trình một chút ở trường, nhưng không nhiều. A: Vậy tôi khuyên chị chọn nhóm cơ bản. Trại kéo dài từ thứ Hai ngày bốn đến thứ Sáu ngày tám tháng Tám, từ chín giờ đến ba giờ. B: Phí bao nhiêu vậy anh? A: Một trăm tám mươi bảng cho cả tuần, bao gồm bữa trưa. B: Cháu có cần mang máy tính xách tay riêng không? A: Không, toàn bộ thiết bị đều được cung cấp. B: Thế thì tốt. Còn một điều nữa. Bọn trẻ có lên mạng nhiều không? Tôi lo về thời gian dùng màn hình. A: Thật ra nửa ngày là các hoạt động thực hành không dùng máy tính, như lắp mạch điện. Và mọi trang web đều được lọc để đảm bảo an toàn. B: Hoàn hảo. Chính xác thì trại ở đâu? A: Ở trường Hillside, số mười lăm đại lộ Park. Cho tôi xin tên cháu? B: Cháu tên là Minh Phạm.",
+  "g": [
+   {
+    "p": "v",
+    "i": "/ɪnˈroʊl/",
+    "m": "đăng ký học"
+   },
+   {
+    "p": "adj",
+    "i": "/ədˈvænst/",
+    "m": "nâng cao"
+   },
+   {
+    "p": "n",
+    "i": "/ˈproʊˌɡræmɪŋ/",
+    "m": "việc lập trình"
+   },
+   {
+    "p": "n",
+    "i": "/ɪˈkwɪpmənt/",
+    "m": "thiết bị"
+   },
+   {
+    "p": "n",
+    "i": "/skrin/",
+    "m": "màn hình"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌhændzˈɑn/",
+    "m": "thực hành"
+   },
+   {
+    "p": "v",
+    "i": "/ˈfɪltɚd/",
+    "m": "được lọc"
+   }
+  ]
  }
 ]

@@ -243,5 +243,147 @@
     "m": "mỏng manh, kém chắc chắn"
    }
   ]
+ },
+ {
+  "title": "Anniversary weekend at Riverside Mall",
+  "vi": "Cuối tuần kỷ niệm ở trung tâm thương mại Riverside",
+  "type": "announce",
+  "text": "Attention, please. Good evening, shoppers, and thank you for visiting Riverside Mall on our tenth anniversary weekend. For the next two hours only, all [branded] sportswear on the second floor is [discounted] by forty percent. Members can collect double points, so don't forget to show your [loyalty] card when you pay. Every customer who spends over one million dong today will receive a shopping [voucher] worth one hundred thousand dong, which can be used in any store until the end of the month. Our customer service desk near the main entrance is also offering [complimentary] gift-wrapping for all purchases. To avoid long lines, please use the [self-checkout] machines beside the food court. Finally, please keep your bags with you at all times and report anything [suspicious] to a member of staff. The mall will close at ten tonight. Thank you, and happy shopping.",
+  "tr": "Xin quý khách chú ý. Chào buổi tối quý khách, và cảm ơn quý khách đã ghé thăm trung tâm thương mại Riverside nhân dịp cuối tuần kỷ niệm mười năm thành lập. Chỉ trong hai giờ tới, toàn bộ đồ thể thao hàng hiệu ở tầng hai được giảm giá bốn mươi phần trăm. Hội viên được tích điểm gấp đôi, vì vậy xin đừng quên xuất trình thẻ khách hàng thân thiết khi thanh toán. Mỗi khách hàng chi tiêu trên một triệu đồng hôm nay sẽ nhận được một phiếu mua hàng trị giá một trăm nghìn đồng, có thể sử dụng tại bất kỳ cửa hàng nào đến cuối tháng. Quầy dịch vụ khách hàng gần lối vào chính cũng gói quà miễn phí cho mọi món hàng. Để tránh xếp hàng dài, quý khách vui lòng sử dụng máy tự thanh toán cạnh khu ẩm thực. Cuối cùng, xin quý khách luôn giữ túi xách bên mình và báo cho nhân viên nếu thấy bất cứ điều gì đáng ngờ. Trung tâm thương mại sẽ đóng cửa lúc mười giờ tối nay. Xin cảm ơn và chúc quý khách mua sắm vui vẻ.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˈbrændɪd/",
+    "m": "có thương hiệu, hàng hiệu"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈdɪskaʊntɪd/",
+    "m": "được giảm giá"
+   },
+   {
+    "p": "n",
+    "i": "/ˈlɔɪəlti/",
+    "m": "lòng trung thành (thẻ thành viên)"
+   },
+   {
+    "p": "n",
+    "i": "/ˈvaʊtʃər/",
+    "m": "phiếu mua hàng"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌkɑːmplɪˈmentəri/",
+    "m": "miễn phí, tặng kèm"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌselfˈtʃekaʊt/",
+    "m": "tự thanh toán"
+   },
+   {
+    "p": "adj",
+    "i": "/səˈspɪʃəs/",
+    "m": "đáng ngờ"
+   }
+  ]
+ },
+ {
+  "title": "My first time haggling at Ben Thanh Market",
+  "vi": "Lần đầu tôi mặc cả ở chợ Bến Thành",
+  "type": "story",
+  "text": "When I first moved to Ho Chi Minh City, a colleague told me I should always [haggle] at Ben Thanh Market. I'm from Canada, where nobody argues about prices, so the idea made me nervous. On my first visit, I found a beautiful silk scarf at a small [stall] near the entrance. The seller asked for six hundred thousand dong. I smiled, said it was too expensive, and offered two hundred. She laughed and shook her head, but she didn't seem [offended]. We went back and forth for several minutes, and eventually I paid three hundred and fifty. I felt very proud of myself until I got home. My colleague touched the [fabric] and told me it wasn't real silk at all. It was a cheap [knockoff], and I had been [overcharged] by at least half. Still, I don't regret it. I learned that bargaining is part of the fun, and now I always [compare] prices at a few stalls before I buy anything.",
+  "tr": "Khi tôi mới chuyển đến Thành phố Hồ Chí Minh, một đồng nghiệp bảo tôi rằng ở chợ Bến Thành lúc nào cũng phải mặc cả. Tôi đến từ Canada, nơi chẳng ai tranh cãi về giá cả, nên ý nghĩ đó khiến tôi hồi hộp. Lần đầu đến chợ, tôi thấy một chiếc khăn lụa rất đẹp ở một sạp nhỏ gần lối vào. Người bán hét giá sáu trăm nghìn đồng. Tôi mỉm cười, nói rằng đắt quá và trả hai trăm. Cô ấy bật cười và lắc đầu, nhưng có vẻ không hề phật ý. Chúng tôi qua lại mấy phút liền, và cuối cùng tôi trả ba trăm năm mươi nghìn. Tôi thấy rất tự hào về bản thân cho đến khi về nhà. Đồng nghiệp tôi sờ thử chất vải và bảo đó hoàn toàn không phải lụa thật. Đó chỉ là hàng nhái rẻ tiền, và tôi đã bị hét giá cao gấp đôi. Dù vậy, tôi không hối tiếc. Tôi học được rằng mặc cả là một phần của niềm vui, và giờ đây tôi luôn so sánh giá ở vài sạp trước khi mua bất cứ thứ gì.",
+  "g": [
+   {
+    "p": "v",
+    "i": "/ˈhæɡəl/",
+    "m": "mặc cả"
+   },
+   {
+    "p": "n",
+    "i": "/stɔːl/",
+    "m": "quầy hàng, sạp"
+   },
+   {
+    "p": "adj",
+    "i": "/əˈfendɪd/",
+    "m": "phật ý, bị xúc phạm"
+   },
+   {
+    "p": "n",
+    "i": "/ˈfæbrɪk/",
+    "m": "vải, chất vải"
+   },
+   {
+    "p": "n",
+    "i": "/ˈnɑːkɔːf/",
+    "m": "hàng nhái"
+   },
+   {
+    "p": "v",
+    "i": "/ˌoʊvərˈtʃɑːrdʒd/",
+    "m": "tính giá quá cao"
+   },
+   {
+    "p": "v",
+    "i": "/kəmˈper/",
+    "m": "so sánh"
+   }
+  ]
+ },
+ {
+  "title": "A Year Without Shopping",
+  "vi": "Một năm không mua sắm",
+  "type": "interview",
+  "sp": [
+   {
+    "n": "Khoa",
+    "g": "m"
+   },
+   {
+    "n": "Sarah",
+    "g": "f"
+   }
+  ],
+  "text": "A: Sarah, last year you decided not to buy anything new for twelve months. Why? B: I realized I'd become a bit of a [shopaholic]. I was buying clothes I never wore, just because they were on sale. A: So what were the rules? B: I could buy food, medicine and [toiletries]. If I really needed something else, I had to buy it [secondhand]. A: What was the hardest part? B: The first two months. Whenever I felt bored or stressed, I wanted to open a shopping app. Those [impulse] purchases had become a habit. A: How did you resist? B: I kept a [wishlist]. If I still wanted something after thirty days, I wrote it down for the following year. A: Did you save much money? B: Around forty million dong. But the biggest change was my attitude. I stopped believing every new product was a [must-have]. A: Would you recommend it? B: Absolutely, even for just a month. You'll be surprised how little you need, and how much [calmer] you feel.",
+  "tr": "A: Sarah, năm ngoái chị quyết định không mua bất cứ thứ gì mới trong mười hai tháng. Vì sao vậy? B: Tôi nhận ra mình đã trở thành một kiểu người nghiện mua sắm. Tôi mua những bộ quần áo chẳng bao giờ mặc, chỉ vì chúng đang giảm giá. A: Vậy các quy tắc là gì? B: Tôi được mua đồ ăn, thuốc men và đồ vệ sinh cá nhân. Nếu thật sự cần thứ gì khác, tôi phải mua đồ cũ. A: Phần khó nhất là gì? B: Hai tháng đầu. Mỗi khi thấy chán hay căng thẳng, tôi lại muốn mở ứng dụng mua sắm. Những lần mua sắm bốc đồng ấy đã trở thành thói quen. A: Chị đã cưỡng lại bằng cách nào? B: Tôi lập một danh sách mong muốn. Nếu sau ba mươi ngày tôi vẫn muốn món gì đó, tôi ghi nó lại cho năm sau. A: Chị có tiết kiệm được nhiều tiền không? B: Khoảng bốn mươi triệu đồng. Nhưng thay đổi lớn nhất là ở thái độ của tôi. Tôi thôi tin rằng mọi sản phẩm mới đều là thứ nhất định phải có. A: Chị có khuyên mọi người thử không? B: Chắc chắn rồi, dù chỉ một tháng thôi. Bạn sẽ ngạc nhiên vì mình cần ít đến thế nào, và thấy bình tâm hơn biết bao.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˌʃɑːpəˈhɑːlɪk/",
+    "m": "người nghiện mua sắm"
+   },
+   {
+    "p": "n",
+    "i": "/ˈtɔɪlətriz/",
+    "m": "đồ vệ sinh cá nhân"
+   },
+   {
+    "p": "adv",
+    "i": "/ˈsekəndhænd/",
+    "m": "đồ cũ, đã qua sử dụng"
+   },
+   {
+    "p": "n",
+    "i": "/ˈɪmpʌls/",
+    "m": "sự bốc đồng"
+   },
+   {
+    "p": "n",
+    "i": "/ˈwɪʃlɪst/",
+    "m": "danh sách mong muốn"
+   },
+   {
+    "p": "n",
+    "i": "/ˈmʌst hæv/",
+    "m": "thứ nhất định phải có"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈkɑːmər/",
+    "m": "bình tĩnh hơn, thư thái hơn"
+   }
+  ]
  }
 ]

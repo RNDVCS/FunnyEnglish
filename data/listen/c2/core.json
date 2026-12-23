@@ -199,5 +199,54 @@
     "m": "là hiện thân của"
    }
   ]
+ },
+ {
+  "title": "The Lacquer Painting Under the Stairs",
+  "vi": "Bức tranh sơn mài dưới gầm cầu thang",
+  "type": "story",
+  "text": "When Minh inherited his great-uncle's crumbling house in Hue, he found, wrapped in an old army blanket beneath the stairs, a lacquer painting [purported] to be the work of a celebrated artist from the nineteen-thirties. The family had always treated the tale as harmless legend. A dealer, however, assured him that a [putative] masterpiece of that kind would attract a [plethora] of collectors, and offered to buy it on the spot. Minh declined. Selling without proof, he reasoned, would be [tantamount] to gambling with his great-uncle's memory. So he spent the winter in provincial archives, reading letters and ledgers that might [pertain] to the painting. Most were not remotely [germane], but one faded receipt, dated a few months before the war, recorded the sale of a lacquer panel to a young schoolteacher who turned out to be his great-uncle. That single document did not [obviate] the need for scientific analysis, yet it shifted the odds considerably. When the laboratory confirmed that the pigments matched the period, Minh did something nobody expected. He lent the painting to the city museum on one condition. [Henceforth], the label would carry the schoolteacher's name alongside the artist's.",
+  "tr": "Khi Minh thừa kế ngôi nhà đang xuống cấp của ông chú ở Huế, anh tìm thấy dưới gầm cầu thang, gói trong một tấm chăn quân đội cũ, một bức tranh sơn mài được cho là tác phẩm của một họa sĩ lừng danh từ những năm ba mươi. Gia đình vẫn luôn coi câu chuyện ấy như một truyền thuyết vô hại. Tuy nhiên, một người buôn tranh quả quyết với anh rằng một kiệt tác được cho là như thế sẽ thu hút vô số nhà sưu tầm, và đề nghị mua ngay tại chỗ. Minh từ chối. Anh lập luận rằng bán khi chưa có bằng chứng thì chẳng khác nào đem ký ức của ông chú ra đánh cược. Vì vậy anh dành cả mùa đông trong các kho lưu trữ của tỉnh, đọc những bức thư và sổ sách có thể liên quan đến bức tranh. Phần lớn chẳng hề liên quan chút nào, nhưng có một tờ biên lai đã phai màu, đề ngày vài tháng trước chiến tranh, ghi lại việc bán một tấm tranh sơn mài cho một thầy giáo trẻ, người hóa ra chính là ông chú của anh. Riêng tài liệu ấy không loại bỏ được nhu cầu phân tích khoa học, nhưng nó đã làm cán cân nghiêng đi đáng kể. Khi phòng thí nghiệm xác nhận chất màu đúng với thời kỳ đó, Minh làm một việc không ai ngờ tới. Anh cho bảo tàng thành phố mượn bức tranh với một điều kiện. Từ nay trở đi, tấm nhãn sẽ ghi tên người thầy giáo bên cạnh tên họa sĩ.",
+  "g": [
+   {
+    "p": "v",
+    "i": "/pərˈpɔrtɪd/",
+    "m": "được cho là, có vẻ là"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈpjutətɪv/",
+    "m": "được cho là, giả định"
+   },
+   {
+    "p": "n",
+    "i": "/ˈplɛθərə/",
+    "m": "vô số, rất nhiều"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈtæntəˌmaʊnt/",
+    "m": "tương đương với, chẳng khác gì"
+   },
+   {
+    "p": "v",
+    "i": "/pərˈteɪn/",
+    "m": "liên quan đến"
+   },
+   {
+    "p": "adj",
+    "i": "/dʒərˈmeɪn/",
+    "m": "thích đáng, liên quan"
+   },
+   {
+    "p": "v",
+    "i": "/ˈɑbviˌeɪt/",
+    "m": "loại bỏ, làm cho không cần thiết"
+   },
+   {
+    "p": "adv",
+    "i": "/ˌhɛnsˈfɔrθ/",
+    "m": "từ nay trở đi"
+   }
+  ]
  }
 ]

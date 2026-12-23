@@ -189,5 +189,108 @@
     "m": "gửi qua bưu điện"
    }
   ]
+ },
+ {
+  "title": "A School Visit to City Hall",
+  "vi": "Học sinh tham quan Tòa thị chính",
+  "type": "tour",
+  "text": "Good morning, students, and welcome to City Hall. My name is Robert, and I work in the council's communications team. This building is over a hundred years old, and it's where our local [government] meets and makes decisions. First, we'll visit the council chamber. This is where the fifty elected [councillors] discuss plans for the city, like new roads and schools. Meetings are open to the [public], so anyone can come and listen. Next, I'll show you the finance office. Every year, the council decides how to [spend] its [budget]. The biggest part goes on schools and care for [elderly] people. After that, you'll see the mayor's office, but please remember it's a working office, so keep your voices down. Finally, we'll go to the voting room, where you can try our [electronic] voting machine and [vote] on a real question about a new park.",
+  "tr": "Chào buổi sáng các em học sinh, và chào mừng các em đến với Tòa thị chính. Tôi tên là Robert, và tôi làm việc trong nhóm truyền thông của hội đồng thành phố. Tòa nhà này đã hơn một trăm năm tuổi, và đây là nơi chính quyền địa phương họp và đưa ra các quyết định. Đầu tiên, chúng ta sẽ tham quan phòng họp hội đồng. Đây là nơi năm mươi ủy viên hội đồng do dân bầu thảo luận các kế hoạch cho thành phố, như đường sá và trường học mới. Các cuộc họp mở cửa cho công chúng, nên ai cũng có thể đến nghe. Tiếp theo, tôi sẽ cho các em xem phòng tài chính. Hằng năm, hội đồng quyết định cách chi tiêu ngân sách của mình. Phần lớn nhất dành cho trường học và việc chăm sóc người cao tuổi. Sau đó, các em sẽ thấy văn phòng thị trưởng, nhưng hãy nhớ đó là nơi mọi người đang làm việc, nên các em nói khẽ thôi nhé. Cuối cùng, chúng ta sẽ đến phòng bỏ phiếu, nơi các em có thể thử máy bỏ phiếu điện tử và bỏ phiếu cho một câu hỏi thật về một công viên mới.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈɡʌvərnmənt/",
+    "m": "chính quyền"
+   },
+   {
+    "p": "n",
+    "i": "/ˈkaʊnsələrz/",
+    "m": "ủy viên hội đồng"
+   },
+   {
+    "p": "n",
+    "i": "/ˈpʌblɪk/",
+    "m": "công chúng"
+   },
+   {
+    "p": "v",
+    "i": "/spɛnd/",
+    "m": "chi tiêu"
+   },
+   {
+    "p": "n",
+    "i": "/ˈbʌdʒɪt/",
+    "m": "ngân sách"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈɛldərli/",
+    "m": "cao tuổi"
+   },
+   {
+    "p": "adj",
+    "i": "/ɪˌlɛkˈtrɑnɪk/",
+    "m": "điện tử"
+   },
+   {
+    "p": "v",
+    "i": "/voʊt/",
+    "m": "bỏ phiếu"
+   }
+  ]
+ },
+ {
+  "title": "Applying for a Community Garden Grant",
+  "vi": "Xin tài trợ làm vườn cộng đồng",
+  "type": "enquiry",
+  "sp": [
+   {
+    "n": "Olivia",
+    "g": "f"
+   },
+   {
+    "n": "Khanh",
+    "g": "m"
+   }
+  ],
+  "text": "A: Hello, Riverside Council, Community Funding Team. Olivia speaking. B: Hi, my name's Le Minh Khanh. Our residents' group wants to turn an empty piece of land into a community garden. I heard the council offers [grants] for projects like that. A: Yes, we do. Groups can [apply] for up to twenty million dong. B: That would really help. What can we spend the money on? A: Tools, seeds, fences and benches. But you can't use it to pay [wages]. B: That's fine, everyone is a [volunteer]. How do we apply? A: You fill in a form online and explain how the project will [benefit] the local community. B: Is there a [deadline]? A: Yes, the thirtieth of June. Where's the land, by the way? B: Behind the market on Hoa Binh Road. A: Great. We also need [permission] from the landowner, so please include a letter from them.",
+  "tr": "A: Xin chào, Hội đồng thành phố Riverside, Nhóm Tài trợ Cộng đồng. Olivia xin nghe. B: Chào chị, tôi tên là Lê Minh Khánh. Nhóm cư dân chúng tôi muốn biến một khu đất trống thành vườn cộng đồng. Tôi nghe nói hội đồng có các khoản tài trợ cho những dự án như vậy. A: Vâng, đúng vậy. Các nhóm có thể xin tối đa hai mươi triệu đồng. B: Như vậy sẽ giúp ích rất nhiều. Chúng tôi được dùng tiền vào những việc gì? A: Dụng cụ, hạt giống, hàng rào và ghế dài. Nhưng không được dùng để trả tiền công. B: Không sao, ai cũng là tình nguyện viên. Chúng tôi nộp đơn thế nào? A: Anh điền một mẫu đơn trực tuyến và giải thích dự án sẽ mang lại lợi ích gì cho cộng đồng địa phương. B: Có hạn chót không ạ? A: Có, ngày ba mươi tháng Sáu. Nhân tiện, khu đất ở đâu vậy? B: Phía sau chợ trên đường Hòa Bình. A: Tuyệt. Chúng tôi cũng cần sự cho phép của chủ đất, nên anh nhớ gửi kèm một lá thư của họ.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ɡrænts/",
+    "m": "khoản tài trợ"
+   },
+   {
+    "p": "v",
+    "i": "/əˈplaɪ/",
+    "m": "nộp đơn xin"
+   },
+   {
+    "p": "n",
+    "i": "/ˈweɪdʒɪz/",
+    "m": "tiền công"
+   },
+   {
+    "p": "n",
+    "i": "/ˌvɑlənˈtɪr/",
+    "m": "tình nguyện viên"
+   },
+   {
+    "p": "v",
+    "i": "/ˈbɛnəfɪt/",
+    "m": "mang lại lợi ích cho"
+   },
+   {
+    "p": "n",
+    "i": "/ˈdɛdˌlaɪn/",
+    "m": "hạn chót"
+   },
+   {
+    "p": "n",
+    "i": "/pərˈmɪʃən/",
+    "m": "sự cho phép"
+   }
+  ]
  }
 ]
