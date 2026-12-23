@@ -14,6 +14,8 @@
   var LP = LEVEL.points;
   var IS_TOUCH = window.matchMedia && matchMedia('(pointer: coarse)').matches;
   var HOME = U.homeUrl(G.base);
+  // thời gian tối đa mỗi lượt (giây); 0 = không giới hạn
+  var LIMIT = Math.max(0, +Settings.limit || 0);
 
   Speech.init();
 
@@ -30,7 +32,7 @@
       '<div class="hud-score"><div class="score-main"><i class="coin"></i><b id="score">0</b></div>' +
         '<div class="score-sub">Tổng <span id="total">0</span></div></div>' +
       '<div class="hud-right"><span class="pill" id="prog" title="Tiến độ">0/0</span>' +
-        '<span class="pill" id="timer" title="Thời gian">0:00</span>' +
+        '<span class="pill' + (LIMIT ? ' cd' : '') + '" id="timer" title="' + (LIMIT ? 'Thời gian còn lại' : 'Thời gian') + '">' + U.fmtTime(LIMIT) + '</span>' +
         '<button class="hbtn" id="bSound" title="Bật/tắt âm thanh" aria-label="Âm thanh">🔊</button>' +
         '<button class="hbtn" id="bPause" title="Tạm dừng" aria-label="Tạm dừng">⏸</button></div>' +
     '</header>' +
@@ -1490,12 +1492,13 @@
   function finish() {
     if (S.state === 'over') return;
     S.state = 'over';
+    if (S.timeUp) { if (mode.pauseAudio) mode.pauseAudio(); else Speech.stop(); }
     var tot = S.right + S.wrong;
     var acc = tot ? Math.round(100 * S.right / tot) : 100;
     var isBest = Progress.finish(PATH, S.score, { acc: acc });
     Sfx.play('win');
     showOverlay('<div class="modal summary">' +
-      '<div class="sum-title">🎉 Hoàn thành!</div>' +
+      (S.timeUp ? '<div class="sum-title">⏰ Hết giờ!</div><p class="sum-note">Lượt chơi tối đa ' + U.fmtTime(LIMIT) + ' — đổi trong ⚙️ Cài đặt ở menu.</p>' : '<div class="sum-title">🎉 Hoàn thành!</div>') +
       '<div class="sum-score"><i class="coin big"></i><b>' + U.fmtNum(S.score) + '</b>' + (isBest && S.score > 0 ? '<span class="badge">Kỷ lục mới!</span>' : '') + '</div>' +
       '<div class="sum-stats">' +
         '<div><b>' + acc + '%</b><small>Chính xác</small></div>' +
@@ -1516,7 +1519,7 @@
     if (mode && mode.cleanup) mode.cleanup();
     Speech.stop();
     S.fish = []; S.bullets = []; S.parts = []; S.timers = []; S.target = null;
-    S.score = 0; S.combo = 0; S.maxCombo = 0; S.right = 0; S.wrong = 0; S.time = 0; S.spawnCD = 0.3; S.finishing = false;
+    S.score = 0; S.combo = 0; S.maxCombo = 0; S.right = 0; S.wrong = 0; S.time = 0; S.spawnCD = 0.3; S.finishing = false; S.timeUp = false;
     elCards.innerHTML = ''; elCardsOk.innerHTML = ''; elFishCards.innerHTML = '';
     elPanel.className = 'panel hidden'; elPanel.innerHTML = '';
     clearTyper();
@@ -1547,7 +1550,11 @@
     }
     elTotal.textContent = U.fmtNum(Progress.d.total);
     elProg.textContent = mode ? mode.progressText() : '';
-    elTimer.textContent = U.fmtTime(S.time);
+    if (LIMIT) {
+      var left = Math.max(0, LIMIT - S.time);
+      elTimer.textContent = '⏱ ' + U.fmtTime(Math.ceil(left));
+      elTimer.classList.toggle('low', left <= 30);
+    } else elTimer.textContent = U.fmtTime(S.time);
     if (S.combo >= 2) {
       elCombo.innerHTML = '🔥 Combo <b>' + S.combo + '</b> <span>×' + comboMult().toFixed(1) + '</span>';
       elCombo.classList.add('show');
@@ -1666,6 +1673,12 @@
     if (!S.finishing && mode.isDone()) {
       S.finishing = true;
       later(1.3, finish);
+    } else if (!S.finishing && LIMIT && S.time >= LIMIT) {
+      S.finishing = true; S.timeUp = true;
+      hud(true);
+      if (mode.pauseAudio) mode.pauseAudio(); else Speech.stop();
+      toast('⏰ <b>Hết giờ!</b>', 1500);
+      later(1.2, finish);
     }
   }
 

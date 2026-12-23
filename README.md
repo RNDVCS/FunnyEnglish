@@ -41,6 +41,7 @@ Giao diện **dùng tốt trên điện thoại**: trang chủ gọn (mỗi ch�
   * **Tổng điểm**, kỷ lục của từng tổ hợp, số từ đã bắn được và lịch sử chơi được lưu trong trình duyệt (localStorage), không cần tài khoản.
   * Từ nào bạn hay bắn trượt sẽ được ưu tiên xuất hiện lại ở lượt sau.
 * **Số từ mỗi lượt** (Cài đặt ở trang chủ): 10, 15, 20, 30, 50 hoặc **Tất cả** (chơi hết kho của chủ đề). Màn *Bắt đầu* ghi rõ lượt này lấy bao nhiêu từ trong tổng số từ của chủ đề. Trang chủ hiện tổng số từ/bài trong kho và số từ của từng cấp.
+* **Thời gian tối đa mỗi lượt** (Cài đặt): mặc định **3 phút**. Có thể chọn 2, 3, 5, 10 phút hoặc **Không giới hạn**. Đồng hồ trên thanh trên cùng đếm ngược và chuyển màu đỏ trong 30 giây cuối. Hết giờ thì lượt kết thúc và hiện bảng tổng kết. Khi tạm dừng, đồng hồ cũng dừng. Muốn chơi hết kho (Số từ mỗi lượt = Tất cả) thì chọn Không giới hạn.
 * **Phạm vi từ của mỗi cấp** (Cài đặt): mặc định **±1 cấp**. Trang của một chủ đề có thêm từ cùng chủ đề của cấp liền dưới và liền trên, ví dụ B1 · Ẩm thực có 72 từ B1 cộng thêm từ A2 và B2, thành 307 từ. Mỗi lượt lấy khoảng một nửa là từ đúng cấp, nửa còn lại chia đều cho hai cấp bên cạnh. Thẻ của từ cấp khác có nhãn cấp nhỏ (ví dụ `A2`). Chọn **Đúng cấp** nếu chỉ muốn học từ của cấp đó. Trang Hỗn hợp và các trang tổng hợp (IELTS, Công nghệ & AI) không áp dụng vì đã có hàng nghìn từ.
 
 ## Nội dung có sẵn

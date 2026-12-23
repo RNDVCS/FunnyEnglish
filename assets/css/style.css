@@ -466,3 +466,13 @@ main.home { position: relative; z-index: 1; max-width: 1060px; margin: 0 auto; p
   .go-info code { display: none; }
   .btn.big { font-size: 18px; padding: 13px 22px; }
 }
+
+/* Đồng hồ đếm ngược thời gian tối đa mỗi lượt */
+#timer.cd { font-variant-numeric: tabular-nums; }
+#timer.low { color: #fff; background: rgba(255, 90, 110, 0.85); animation: tlow 1s steps(1) infinite; }
+@keyframes tlow { 50% { background: rgba(255, 90, 110, 0.45); } }
+.sum-note { margin: -4px 0 10px; color: var(--muted); font-size: 14px; text-align: center; }
+@media (max-width: 760px) {
+  #timer.cd { display: inline-block; }
+  #timer.cd:not(.low) { opacity: 0.9; }
+}

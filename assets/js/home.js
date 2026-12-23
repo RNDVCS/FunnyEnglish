@@ -138,6 +138,7 @@
   }
   function renderSettings() {
     seg('#setCount', [10, 15, 20, 30, 50, 999], ['10', '15', '20', '30', '50', 'Tất cả'], 'count');
+    seg('#setLimit', [120, 180, 300, 600, 0], ['2 phút', '3 phút', '5 phút', '10 phút', 'Không giới hạn'], 'limit');
     seg('#setRange', ['wide', 'exact'], ['±1 cấp (thêm từ cấp liền dưới & liền trên)', 'Đúng cấp'], 'range', render);
     seg('#setSpeed', [0.75, 1, 1.3], ['🐢 Chậm', 'Vừa', '🐬 Nhanh'], 'speed');
     seg('#setAccent', ['en-US', 'en-GB'], ['🇺🇸 Anh-Mỹ', '🇬🇧 Anh-Anh'], 'accent', function () { Speech.voice = Speech.pick(Settings.accent); });
