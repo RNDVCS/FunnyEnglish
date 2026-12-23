@@ -718,5 +718,581 @@
   "m": "bài bình luận phân tích sâu",
   "e": "She wrote a thoughtful think piece on the decline of local news.",
   "t": "Cô viết một bài bình luận sâu sắc về sự suy tàn của báo chí địa phương."
+ },
+ {
+  "w": "newsworthiness",
+  "p": "n",
+  "i": "/ˈnuːzˌwɝːðinəs/",
+  "m": "giá trị tin tức",
+  "e": "Editors constantly judge the newsworthiness of competing stories.",
+  "t": "Biên tập viên liên tục đánh giá giá trị tin tức của các câu chuyện cạnh tranh nhau."
+ },
+ {
+  "w": "gatekeeping",
+  "p": "n",
+  "i": "/ˈɡeɪtˌkiːpɪŋ/",
+  "m": "vai trò gác cổng, sàng lọc tin",
+  "e": "Social media has weakened the traditional gatekeeping role of editors.",
+  "t": "Mạng xã hội đã làm suy yếu vai trò gác cổng truyền thống của biên tập viên."
+ },
+ {
+  "w": "presser",
+  "p": "n",
+  "i": "/ˈpresɚ/",
+  "m": "buổi họp báo (khẩu ngữ)",
+  "e": "The coach stormed out of the presser after one hostile question.",
+  "t": "Huấn luyện viên bỏ ra khỏi buổi họp báo sau một câu hỏi gay gắt."
+ },
+ {
+  "w": "on-message",
+  "p": "adj",
+  "i": "/ˌɑːn ˈmesɪdʒ/",
+  "m": "nói đúng thông điệp đã định",
+  "e": "Party officials worked hard to keep every candidate on-message.",
+  "t": "Các quan chức đảng nỗ lực giữ cho mọi ứng viên nói đúng thông điệp."
+ },
+ {
+  "w": "unattributable",
+  "p": "adj",
+  "i": "/ˌʌnəˈtrɪbjətəbəl/",
+  "m": "không được nêu danh tính nguồn",
+  "e": "The minister gave an unattributable briefing to selected journalists.",
+  "t": "Bộ trưởng đưa ra một buổi cung cấp thông tin không nêu danh cho một số nhà báo chọn lọc."
+ },
+ {
+  "w": "editorially",
+  "p": "adv",
+  "i": "/ˌedɪˈtɔːriəli/",
+  "m": "về mặt biên tập",
+  "e": "The publisher insisted the magazine remained editorially independent of its advertisers.",
+  "t": "Nhà xuất bản khẳng định tạp chí vẫn độc lập về biên tập với các nhà quảng cáo."
+ },
+ {
+  "w": "embedded",
+  "p": "adj",
+  "i": "/ɪmˈbedɪd/",
+  "m": "(phóng viên) đi cùng đơn vị quân đội",
+  "e": "Embedded reporters traveled with the troops throughout the invasion.",
+  "t": "Các phóng viên đi cùng quân đội đã di chuyển với binh lính suốt cuộc xâm lược."
+ },
+ {
+  "w": "fixer",
+  "p": "n",
+  "i": "/ˈfɪksɚ/",
+  "m": "người hỗ trợ phóng viên tại địa phương",
+  "e": "Foreign correspondents rely heavily on a local fixer to arrange interviews.",
+  "t": "Phóng viên nước ngoài dựa nhiều vào một người hỗ trợ địa phương để sắp xếp phỏng vấn."
+ },
+ {
+  "w": "doorstepping",
+  "p": "n",
+  "i": "/ˈdɔːrˌstepɪŋ/",
+  "m": "việc phục trước cửa nhà để phỏng vấn",
+  "e": "The family complained about the constant doorstepping by tabloid reporters.",
+  "t": "Gia đình phàn nàn về việc phóng viên báo lá cải liên tục phục trước cửa nhà."
+ },
+ {
+  "w": "scandalmonger",
+  "p": "n",
+  "i": "/ˈskændəlˌmʌŋɡɚ/",
+  "m": "kẻ chuyên phao tin bê bối",
+  "e": "The columnist was dismissed by critics as a cheap scandalmonger.",
+  "t": "Nhà bình luận bị giới phê bình coi là kẻ chuyên phao tin bê bối rẻ tiền."
+ },
+ {
+  "w": "apologist",
+  "p": "n",
+  "i": "/əˈpɑːlədʒɪst/",
+  "m": "kẻ biện hộ, bào chữa",
+  "e": "The newspaper was accused of acting as an apologist for the regime.",
+  "t": "Tờ báo bị cáo buộc đóng vai kẻ biện hộ cho chế độ."
+ },
+ {
+  "w": "journalese",
+  "p": "n",
+  "i": "/ˌdʒɝːnəˈliːz/",
+  "m": "lối văn báo chí sáo rỗng",
+  "e": "The report was written in tired journalese full of empty phrases.",
+  "t": "Bản tin được viết bằng lối văn báo chí sáo mòn đầy những cụm từ rỗng tuếch."
+ },
+ {
+  "w": "counter-narrative",
+  "p": "n",
+  "i": "/ˈkaʊntɚ ˌnerətɪv/",
+  "m": "câu chuyện đối trọng, phản bác",
+  "e": "Independent bloggers offered a powerful counter-narrative to the official version.",
+  "t": "Các blogger độc lập đưa ra một câu chuyện đối trọng mạnh mẽ với phiên bản chính thức."
+ },
+ {
+  "w": "mawkish",
+  "p": "adj",
+  "i": "/ˈmɔːkɪʃ/",
+  "m": "ủy mị, sướt mướt",
+  "e": "Critics found the coverage of the royal wedding mawkish and excessive.",
+  "t": "Giới phê bình thấy việc đưa tin về đám cưới hoàng gia sướt mướt và thái quá."
+ },
+ {
+  "w": "anodyne",
+  "p": "adj",
+  "i": "/ˈænədaɪn/",
+  "m": "nhạt nhẽo, vô thưởng vô phạt",
+  "e": "The spokesman issued an anodyne statement that answered none of the questions.",
+  "t": "Người phát ngôn đưa ra một tuyên bố vô thưởng vô phạt, không trả lời câu hỏi nào."
+ },
+ {
+  "w": "spike",
+  "p": "v",
+  "i": "/spaɪk/",
+  "m": "gác lại, không đăng (bài báo)",
+  "e": "The editor decided to spike the story under pressure from the owners.",
+  "t": "Tổng biên tập quyết định gác lại bài báo dưới áp lực của chủ sở hữu."
+ },
+ {
+  "w": "simulcast",
+  "p": "v",
+  "i": "/ˈsaɪməlkæst/",
+  "m": "phát sóng đồng thời",
+  "e": "The concert will be simulcast on radio and television.",
+  "t": "Buổi hòa nhạc sẽ được phát sóng đồng thời trên radio và truyền hình."
+ },
+ {
+  "w": "docuseries",
+  "p": "n",
+  "i": "/ˈdɑːkjuˌsɪriːz/",
+  "m": "loạt phim tài liệu nhiều tập",
+  "e": "The streaming docuseries reopened interest in the unsolved murder.",
+  "t": "Loạt phim tài liệu trực tuyến đã khơi lại sự quan tâm tới vụ án mạng chưa có lời giải."
+ },
+ {
+  "w": "narrowcasting",
+  "p": "n",
+  "i": "/ˈnæroʊˌkæstɪŋ/",
+  "m": "phát sóng cho nhóm khán giả hẹp",
+  "e": "Cable channels moved from broad appeal to narrowcasting for niche audiences.",
+  "t": "Các kênh truyền hình cáp chuyển từ phục vụ đại chúng sang phát sóng cho nhóm khán giả hẹp."
+ },
+ {
+  "w": "televangelist",
+  "p": "n",
+  "i": "/ˌteləˈvændʒəlɪst/",
+  "m": "nhà truyền giáo trên truyền hình",
+  "e": "The televangelist raised millions from viewers before the fraud was exposed.",
+  "t": "Nhà truyền giáo trên truyền hình quyên được hàng triệu từ khán giả trước khi vụ lừa đảo bị phanh phui."
+ },
+ {
+  "w": "backlist",
+  "p": "n",
+  "i": "/ˈbæklɪst/",
+  "m": "các đầu sách cũ vẫn còn phát hành",
+  "e": "The prize boosted sales across the entire backlist of the author.",
+  "t": "Giải thưởng đã thúc đẩy doanh số toàn bộ các đầu sách cũ của tác giả."
+ },
+ {
+  "w": "erratum",
+  "p": "n",
+  "i": "/ɪˈrɑːtəm/",
+  "m": "lỗi in, tờ đính chính",
+  "e": "An erratum was inserted to correct the date in chapter three.",
+  "t": "Một tờ đính chính được kẹp vào để sửa ngày tháng ở chương ba."
+ },
+ {
+  "w": "pagination",
+  "p": "n",
+  "i": "/ˌpædʒəˈneɪʃən/",
+  "m": "việc đánh số trang",
+  "e": "The pagination of the digital edition differs from the printed book.",
+  "t": "Cách đánh số trang của bản điện tử khác với sách in."
+ },
+ {
+  "w": "print-on-demand",
+  "p": "n",
+  "i": "/ˌprɪnt ɑːn dɪˈmænd/",
+  "m": "in theo yêu cầu",
+  "e": "Print-on-demand allows small publishers to avoid expensive stock.",
+  "t": "In theo yêu cầu giúp các nhà xuất bản nhỏ tránh phải tồn kho tốn kém."
+ },
+ {
+  "w": "abridgment",
+  "p": "n",
+  "i": "/əˈbrɪdʒmənt/",
+  "m": "bản rút gọn",
+  "e": "The radio abridgment cut the novel to five short episodes.",
+  "t": "Bản rút gọn trên radio đã cắt cuốn tiểu thuyết còn năm tập ngắn."
+ },
+ {
+  "w": "expurgate",
+  "p": "v",
+  "i": "/ˈekspɚɡeɪt/",
+  "m": "cắt bỏ đoạn nhạy cảm (khỏi sách)",
+  "e": "Censors forced the publisher to expurgate several chapters of the memoir.",
+  "t": "Cơ quan kiểm duyệt buộc nhà xuất bản cắt bỏ vài chương của cuốn hồi ký."
+ },
+ {
+  "w": "imprimatur",
+  "p": "n",
+  "i": "/ˌɪmprɪˈmɑːtʊr/",
+  "m": "sự chuẩn y, dấu bảo chứng uy tín",
+  "e": "The book carried the imprimatur of a respected academic press.",
+  "t": "Cuốn sách mang dấu bảo chứng của một nhà xuất bản học thuật uy tín."
+ },
+ {
+  "w": "freesheet",
+  "p": "n",
+  "i": "/ˈfriːʃiːt/",
+  "m": "báo phát miễn phí",
+  "e": "Commuters grab a freesheet at the station every morning.",
+  "t": "Người đi làm lấy một tờ báo miễn phí ở nhà ga mỗi sáng."
+ },
+ {
+  "w": "typeset",
+  "p": "v",
+  "i": "/ˈtaɪpset/",
+  "m": "sắp chữ, dàn trang để in",
+  "e": "The manuscript must be edited and typeset before printing.",
+  "t": "Bản thảo phải được biên tập và dàn trang trước khi in."
+ },
+ {
+  "w": "afterword",
+  "p": "n",
+  "i": "/ˈæftɚwɝːd/",
+  "m": "lời bạt",
+  "e": "In the afterword, the author reflects on the reaction to the first edition.",
+  "t": "Trong lời bạt, tác giả suy ngẫm về phản ứng với lần xuất bản đầu tiên."
+ },
+ {
+  "w": "remaindered",
+  "p": "adj",
+  "i": "/rɪˈmeɪndɚd/",
+  "m": "(sách) bán xả hàng tồn",
+  "e": "Piles of remaindered copies were sold off at a fraction of the price.",
+  "t": "Những chồng sách tồn được bán xả với giá chỉ bằng một phần nhỏ."
+ },
+ {
+  "w": "potboiler",
+  "p": "n",
+  "i": "/ˈpɑːtˌbɔɪlɚ/",
+  "m": "tác phẩm viết vội để kiếm tiền",
+  "e": "He wrote a potboiler every year to pay for his serious novels.",
+  "t": "Mỗi năm ông viết một cuốn sách kiếm tiền để nuôi những tiểu thuyết nghiêm túc."
+ },
+ {
+  "w": "strapline",
+  "p": "n",
+  "i": "/ˈstræplaɪn/",
+  "m": "dòng khẩu hiệu phụ",
+  "e": "The new strapline appears beneath the logo on every advertisement.",
+  "t": "Dòng khẩu hiệu mới xuất hiện bên dưới logo trên mọi quảng cáo."
+ },
+ {
+  "w": "microtargeting",
+  "p": "n",
+  "i": "/ˈmaɪkroʊˌtɑːrɡɪtɪŋ/",
+  "m": "nhắm mục tiêu vi mô (quảng cáo)",
+  "e": "Political microtargeting uses personal data to tailor messages to individual voters.",
+  "t": "Nhắm mục tiêu vi mô trong chính trị dùng dữ liệu cá nhân để điều chỉnh thông điệp cho từng cử tri."
+ },
+ {
+  "w": "pay-per-click",
+  "p": "n",
+  "i": "/ˌpeɪ pɚ ˈklɪk/",
+  "m": "trả tiền theo lượt nhấp",
+  "e": "The firm spent most of its budget on pay-per-click advertising.",
+  "t": "Công ty chi phần lớn ngân sách cho quảng cáo trả tiền theo lượt nhấp."
+ },
+ {
+  "w": "psychographics",
+  "p": "n",
+  "i": "/ˌsaɪkoʊˈɡræfɪks/",
+  "m": "phân tích tâm lý khách hàng",
+  "e": "Advertisers now combine demographics with psychographics to predict behavior.",
+  "t": "Các nhà quảng cáo hiện kết hợp nhân khẩu học với phân tích tâm lý để dự đoán hành vi."
+ },
+ {
+  "w": "pitchman",
+  "p": "n",
+  "i": "/ˈpɪtʃmən/",
+  "m": "người chào hàng (trên quảng cáo)",
+  "e": "The former footballer became a pitchman for a betting company.",
+  "t": "Cựu cầu thủ trở thành người chào hàng cho một công ty cá cược."
+ },
+ {
+  "w": "hucksterism",
+  "p": "n",
+  "i": "/ˈhʌkstɚɪzəm/",
+  "m": "lối chào hàng lố bịch, trơ trẽn",
+  "e": "Critics condemned the campaign as shameless hucksterism dressed up as journalism.",
+  "t": "Giới phê bình lên án chiến dịch là trò chào hàng trơ trẽn đội lốt báo chí."
+ },
+ {
+  "w": "sloganeering",
+  "p": "n",
+  "i": "/ˌsloʊɡəˈnɪrɪŋ/",
+  "m": "việc hô khẩu hiệu suông",
+  "e": "Voters wanted real policies rather than empty sloganeering.",
+  "t": "Cử tri muốn chính sách thực chất chứ không phải những khẩu hiệu suông."
+ },
+ {
+  "w": "adland",
+  "p": "n",
+  "i": "/ˈædlænd/",
+  "m": "giới quảng cáo",
+  "e": "The campaign won every major award in adland that year.",
+  "t": "Chiến dịch đã giành mọi giải thưởng lớn của giới quảng cáo năm đó."
+ },
+ {
+  "w": "boosterism",
+  "p": "n",
+  "i": "/ˈbuːstərɪzəm/",
+  "m": "sự tâng bốc, cổ xúy quá mức",
+  "e": "Local papers were accused of uncritical boosterism about the stadium project.",
+  "t": "Báo địa phương bị cáo buộc tâng bốc thiếu phê phán dự án sân vận động."
+ },
+ {
+  "w": "superinjunction",
+  "p": "n",
+  "i": "/ˌsuːpɚrɪnˈdʒʌŋkʃən/",
+  "m": "lệnh cấm đưa tin tuyệt đối",
+  "e": "A footballer obtained a superinjunction to hide details of his affair.",
+  "t": "Một cầu thủ đã xin được lệnh cấm đưa tin tuyệt đối để che giấu chuyện ngoại tình."
+ },
+ {
+  "w": "slanderous",
+  "p": "adj",
+  "i": "/ˈslændərəs/",
+  "m": "vu khống",
+  "e": "He denied making slanderous remarks about his former business partner.",
+  "t": "Ông ta phủ nhận việc đưa ra những lời vu khống về đối tác kinh doanh cũ."
+ },
+ {
+  "w": "entrapment",
+  "p": "n",
+  "i": "/ɪnˈtræpmənt/",
+  "m": "sự gài bẫy để dụ phạm tội",
+  "e": "The undercover sting was criticized as a form of entrapment.",
+  "t": "Vụ gài bẫy bí mật bị chỉ trích là một hình thức dụ dỗ phạm tội."
+ },
+ {
+  "w": "gratuitous",
+  "p": "adj",
+  "i": "/ɡrəˈtuːɪtəs/",
+  "m": "vô cớ, không cần thiết",
+  "e": "The film was criticized for its gratuitous violence.",
+  "t": "Bộ phim bị chỉ trích vì bạo lực vô cớ."
+ },
+ {
+  "w": "obscenity",
+  "p": "n",
+  "i": "/əbˈsenəti/",
+  "m": "sự tục tĩu, nội dung khiêu dâm",
+  "e": "The publisher was prosecuted under obscenity laws in the sixties.",
+  "t": "Nhà xuất bản bị truy tố theo luật chống nội dung khiêu dâm vào thập niên sáu mươi."
+ },
+ {
+  "w": "blasphemy",
+  "p": "n",
+  "i": "/ˈblæsfəmi/",
+  "m": "tội báng bổ thần thánh",
+  "e": "The cartoonist was charged with blasphemy over a satirical drawing.",
+  "t": "Họa sĩ biếm họa bị buộc tội báng bổ thần thánh vì một bức vẽ châm biếm."
+ },
+ {
+  "w": "intrusiveness",
+  "p": "n",
+  "i": "/ɪnˈtruːsɪvnəs/",
+  "m": "tính xâm phạm đời tư",
+  "e": "Readers were disturbed by the intrusiveness of the photographs.",
+  "t": "Độc giả bị sốc trước tính xâm phạm đời tư của những bức ảnh."
+ },
+ {
+  "w": "traduce",
+  "p": "v",
+  "i": "/trəˈduːs/",
+  "m": "nói xấu, bôi nhọ",
+  "e": "He accused the newspaper of trying to traduce his reputation.",
+  "t": "Ông cáo buộc tờ báo cố tình bôi nhọ danh tiếng của mình."
+ },
+ {
+  "w": "lionize",
+  "p": "v",
+  "i": "/ˈlaɪənaɪz/",
+  "m": "tôn vinh, tung hô",
+  "e": "The press tends to lionize young entrepreneurs before they have achieved much.",
+  "t": "Báo chí có xu hướng tung hô các doanh nhân trẻ trước khi họ đạt được nhiều thành tựu."
+ },
+ {
+  "w": "lambaste",
+  "p": "v",
+  "i": "/læmˈbeɪst/",
+  "m": "chỉ trích kịch liệt",
+  "e": "Critics were quick to lambaste the network for its biased coverage.",
+  "t": "Giới phê bình nhanh chóng chỉ trích kịch liệt hãng truyền hình vì đưa tin thiên lệch."
+ },
+ {
+  "w": "savage",
+  "p": "v",
+  "i": "/ˈsævɪdʒ/",
+  "m": "chê bai thậm tệ (phê bình)",
+  "e": "Reviewers rushed to savage the latest film from the famous director.",
+  "t": "Giới phê bình đua nhau chê bai thậm tệ bộ phim mới nhất của vị đạo diễn nổi tiếng."
+ },
+ {
+  "w": "deplatform",
+  "p": "v",
+  "i": "/diːˈplætfɔːrm/",
+  "m": "tước nền tảng phát ngôn",
+  "e": "The site decided to deplatform the commentator for spreading hate.",
+  "t": "Trang mạng quyết định tước nền tảng phát ngôn của nhà bình luận vì lan truyền thù hận."
+ },
+ {
+  "w": "shadowban",
+  "p": "n",
+  "i": "/ˈʃædoʊbæn/",
+  "m": "lệnh cấm ngầm (ẩn nội dung)",
+  "e": "She suspected a shadowban when her posts stopped reaching followers.",
+  "t": "Cô nghi mình bị cấm ngầm khi bài đăng không còn đến được người theo dõi."
+ },
+ {
+  "w": "pile-on",
+  "p": "n",
+  "i": "/ˈpaɪl ɑːn/",
+  "m": "màn hội đồng công kích trên mạng",
+  "e": "One clumsy tweet triggered a vicious online pile-on.",
+  "t": "Một dòng tweet vụng về đã kích hoạt màn công kích hội đồng dữ dội trên mạng."
+ },
+ {
+  "w": "slacktivism",
+  "p": "n",
+  "i": "/ˈslæktɪvɪzəm/",
+  "m": "kiểu ủng hộ lười biếng trên mạng",
+  "e": "Signing an online petition is often dismissed as mere slacktivism.",
+  "t": "Ký một bản kiến nghị trực tuyến thường bị coi chỉ là kiểu ủng hộ lười biếng."
+ },
+ {
+  "w": "hyperreality",
+  "p": "n",
+  "i": "/ˌhaɪpɚriˈæləti/",
+  "m": "siêu thực tại (do truyền thông tạo ra)",
+  "e": "Reality television creates a hyperreality that viewers mistake for real life.",
+  "t": "Truyền hình thực tế tạo ra một siêu thực tại mà khán giả lầm tưởng là đời thực."
+ },
+ {
+  "w": "paywalled",
+  "p": "adj",
+  "i": "/ˈpeɪwɔːld/",
+  "m": "phải trả phí mới đọc được",
+  "e": "Most of the investigation is paywalled, so few people have read it.",
+  "t": "Phần lớn bài điều tra phải trả phí mới đọc được, nên ít người đã đọc."
+ },
+ {
+  "w": "crowdsourced",
+  "p": "adj",
+  "i": "/ˈkraʊdsɔːrst/",
+  "m": "huy động từ cộng đồng mạng",
+  "e": "The website publishes crowdsourced reports from witnesses on the ground.",
+  "t": "Trang web đăng các báo cáo được huy động từ nhân chứng tại hiện trường."
+ },
+ {
+  "w": "algorithmically",
+  "p": "adv",
+  "i": "/ˌælɡəˈrɪðmɪkli/",
+  "m": "theo thuật toán",
+  "e": "News feeds are now curated algorithmically rather than by human editors.",
+  "t": "Bảng tin hiện được chọn lọc theo thuật toán thay vì bởi biên tập viên."
+ },
+ {
+  "w": "prior restraint",
+  "p": "n",
+  "i": "/ˌpraɪɚ rɪˈstreɪnt/",
+  "m": "kiểm duyệt trước khi xuất bản",
+  "e": "Courts rarely allow prior restraint on newspapers in a democracy.",
+  "t": "Tòa án hiếm khi cho phép kiểm duyệt báo chí trước khi xuất bản trong một nền dân chủ."
+ },
+ {
+  "w": "shield law",
+  "p": "n",
+  "i": "/ˈʃiːld lɔː/",
+  "m": "luật bảo vệ nguồn tin của nhà báo",
+  "e": "The state shield law protects reporters who refuse to name sources.",
+  "t": "Luật bảo vệ nguồn tin của bang che chở các phóng viên từ chối nêu tên nguồn."
+ },
+ {
+  "w": "fair use",
+  "p": "n",
+  "i": "/ˌfer ˈjuːs/",
+  "m": "sử dụng hợp lý (bản quyền)",
+  "e": "Short quotations in a review are usually covered by fair use.",
+  "t": "Trích dẫn ngắn trong bài phê bình thường thuộc phạm vi sử dụng hợp lý."
+ },
+ {
+  "w": "reporting restrictions",
+  "p": "n",
+  "i": "/rɪˈpɔːrtɪŋ rɪˌstrɪkʃənz/",
+  "m": "hạn chế đưa tin (do tòa án)",
+  "e": "The judge imposed reporting restrictions to protect the young witness.",
+  "t": "Thẩm phán áp đặt hạn chế đưa tin để bảo vệ nhân chứng nhỏ tuổi."
+ },
+ {
+  "w": "checkbook journalism",
+  "p": "n",
+  "i": "/ˈtʃekbʊk ˌdʒɝːnəlɪzəm/",
+  "m": "trả tiền để mua tin",
+  "e": "The tabloid was condemned for checkbook journalism after paying a witness.",
+  "t": "Tờ báo lá cải bị lên án vì trả tiền mua tin sau khi chi tiền cho một nhân chứng."
+ },
+ {
+  "w": "sock puppet",
+  "p": "n",
+  "i": "/ˈsɑːk ˌpʌpɪt/",
+  "m": "tài khoản giả để tự lăng xê",
+  "e": "The author praised his own books using a sock puppet account.",
+  "t": "Tác giả tự khen sách của mình bằng một tài khoản giả."
+ },
+ {
+  "w": "press junket",
+  "p": "n",
+  "i": "/ˈpres ˌdʒʌŋkɪt/",
+  "m": "chuyến quảng bá đài thọ cho báo chí",
+  "e": "Journalists on the press junket were flown to a luxury resort.",
+  "t": "Các nhà báo trong chuyến quảng bá được đài thọ bay đến một khu nghỉ dưỡng sang trọng."
+ },
+ {
+  "w": "shock jock",
+  "p": "n",
+  "i": "/ˈʃɑːk dʒɑːk/",
+  "m": "người dẫn radio chuyên gây sốc",
+  "e": "The shock jock was fired after making racist jokes on air.",
+  "t": "Người dẫn radio chuyên gây sốc bị sa thải sau khi pha trò phân biệt chủng tộc trên sóng."
+ },
+ {
+  "w": "outside broadcast",
+  "p": "n",
+  "i": "/ˌaʊtsaɪd ˈbrɔːdkæst/",
+  "m": "buổi phát sóng ngoài trường quay",
+  "e": "The morning show did an outside broadcast from the flooded town.",
+  "t": "Chương trình buổi sáng phát sóng ngoài trường quay từ thị trấn bị ngập lụt."
+ },
+ {
+  "w": "media landscape",
+  "p": "n",
+  "i": "/ˈmiːdiə ˌlændskeɪp/",
+  "m": "bức tranh truyền thông",
+  "e": "The arrival of streaming has transformed the media landscape completely.",
+  "t": "Sự xuất hiện của dịch vụ phát trực tuyến đã thay đổi hoàn toàn bức tranh truyền thông."
+ },
+ {
+  "w": "folio",
+  "p": "n",
+  "i": "/ˈfoʊlioʊ/",
+  "m": "khổ sách lớn, tờ đánh số trang",
+  "e": "The first folio of the plays is now worth millions.",
+  "t": "Bản in khổ lớn đầu tiên của các vở kịch nay trị giá hàng triệu."
+ },
+ {
+  "w": "rumormonger",
+  "p": "n",
+  "i": "/ˈruːmɚˌmʌŋɡɚ/",
+  "m": "kẻ tung tin đồn",
+  "e": "The anonymous account became the most notorious rumormonger in politics.",
+  "t": "Tài khoản ẩn danh trở thành kẻ tung tin đồn khét tiếng nhất trong giới chính trị."
  }
 ]

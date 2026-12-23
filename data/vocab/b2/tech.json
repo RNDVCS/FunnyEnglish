@@ -718,5 +718,597 @@
   "m": "hội thảo trực tuyến",
   "e": "More than five hundred people joined the free webinar.",
   "t": "Hơn năm trăm người đã tham gia buổi hội thảo trực tuyến miễn phí."
+ },
+ {
+  "w": "motherboard",
+  "p": "n",
+  "i": "/ˈmʌðərbɔːrd/",
+  "m": "bo mạch chủ",
+  "e": "The technician replaced the damaged motherboard in my laptop.",
+  "t": "Kỹ thuật viên đã thay bo mạch chủ bị hỏng trong máy tính xách tay của tôi."
+ },
+ {
+  "w": "trackpad",
+  "p": "n",
+  "i": "/ˈtrækpæd/",
+  "m": "bàn di chuột (máy xách tay)",
+  "e": "Swipe with two fingers on the trackpad to scroll.",
+  "t": "Vuốt hai ngón tay trên bàn di chuột để cuộn trang."
+ },
+ {
+  "w": "mainframe",
+  "p": "n",
+  "i": "/ˈmeɪnfreɪm/",
+  "m": "máy tính lớn (máy chủ trung tâm)",
+  "e": "Many banks still run their accounts on an old mainframe.",
+  "t": "Nhiều ngân hàng vẫn vận hành tài khoản trên một máy tính lớn đời cũ."
+ },
+ {
+  "w": "component",
+  "p": "n",
+  "i": "/kəmˈpoʊnənt/",
+  "m": "linh kiện, bộ phận",
+  "e": "The factory imports every electronic component from abroad.",
+  "t": "Nhà máy nhập khẩu mọi linh kiện điện tử từ nước ngoài."
+ },
+ {
+  "w": "input",
+  "p": "n",
+  "i": "/ˈɪnpʊt/",
+  "m": "dữ liệu đầu vào",
+  "e": "The program crashes when it receives unexpected input.",
+  "t": "Chương trình bị treo khi nhận được dữ liệu đầu vào bất ngờ."
+ },
+ {
+  "w": "reinstall",
+  "p": "v",
+  "i": "/ˌriːɪnˈstɔːl/",
+  "m": "cài đặt lại",
+  "e": "Try to reinstall the app if it keeps freezing.",
+  "t": "Hãy thử cài đặt lại ứng dụng nếu nó cứ bị treo."
+ },
+ {
+  "w": "keypad",
+  "p": "n",
+  "i": "/ˈkiːpæd/",
+  "m": "bàn phím số",
+  "e": "Enter your code on the keypad to open the door.",
+  "t": "Nhập mã của bạn trên bàn phím số để mở cửa."
+ },
+ {
+  "w": "megabyte",
+  "p": "n",
+  "i": "/ˈmeɡəbaɪt/",
+  "m": "megabai (đơn vị dung lượng)",
+  "e": "The photo is only one megabyte, so it uploads quickly.",
+  "t": "Bức ảnh chỉ nặng một megabai nên tải lên rất nhanh."
+ },
+ {
+  "w": "megapixel",
+  "p": "n",
+  "i": "/ˈmeɡəpɪksəl/",
+  "m": "megapixel (triệu điểm ảnh)",
+  "e": "A higher megapixel count does not always mean better photos.",
+  "t": "Số megapixel cao hơn không phải lúc nào cũng có nghĩa là ảnh đẹp hơn."
+ },
+ {
+  "w": "double-click",
+  "p": "v",
+  "i": "/ˌdʌbəl ˈklɪk/",
+  "m": "nhấp đúp (chuột)",
+  "e": "Double-click the icon to open the program.",
+  "t": "Nhấp đúp vào biểu tượng để mở chương trình."
+ },
+ {
+  "w": "right-click",
+  "p": "v",
+  "i": "/ˌraɪt ˈklɪk/",
+  "m": "nhấp chuột phải",
+  "e": "Right-click on the file to see more options.",
+  "t": "Nhấp chuột phải vào tệp để xem thêm tùy chọn."
+ },
+ {
+  "w": "wi-fi",
+  "p": "n",
+  "i": "/ˈwaɪfaɪ/",
+  "m": "mạng wi-fi, mạng không dây",
+  "e": "The hotel offers free wi-fi in every room.",
+  "t": "Khách sạn cung cấp wi-fi miễn phí ở mọi phòng."
+ },
+ {
+  "w": "roaming",
+  "p": "n",
+  "i": "/ˈroʊmɪŋ/",
+  "m": "chuyển vùng (điện thoại quốc tế)",
+  "e": "Turn off roaming abroad to avoid huge phone bills.",
+  "t": "Hãy tắt chuyển vùng khi ở nước ngoài để tránh hóa đơn điện thoại khổng lồ."
+ },
+ {
+  "w": "modem",
+  "p": "n",
+  "i": "/ˈmoʊdəm/",
+  "m": "modem, bộ điều giải",
+  "e": "Restart the modem if the internet stops working.",
+  "t": "Khởi động lại modem nếu mạng internet ngừng hoạt động."
+ },
+ {
+  "w": "hosting",
+  "p": "n",
+  "i": "/ˈhoʊstɪŋ/",
+  "m": "dịch vụ lưu trữ web",
+  "e": "The company pays a monthly fee for website hosting.",
+  "t": "Công ty trả phí hằng tháng cho dịch vụ lưu trữ trang web."
+ },
+ {
+  "w": "transmitter",
+  "p": "n",
+  "i": "/trænsˈmɪtər/",
+  "m": "máy phát (tín hiệu)",
+  "e": "The radio transmitter sits on top of the hill.",
+  "t": "Máy phát sóng vô tuyến nằm trên đỉnh đồi."
+ },
+ {
+  "w": "receiver",
+  "p": "n",
+  "i": "/rɪˈsiːvər/",
+  "m": "bộ thu (tín hiệu)",
+  "e": "The receiver picks up signals from the satellite.",
+  "t": "Bộ thu nhận tín hiệu từ vệ tinh."
+ },
+ {
+  "w": "voicemail",
+  "p": "n",
+  "i": "/ˈvɔɪsmeɪl/",
+  "m": "hộp thư thoại, tin nhắn thoại",
+  "e": "She didn't answer, so I left a voicemail.",
+  "t": "Cô ấy không nghe máy nên tôi để lại tin nhắn thoại."
+ },
+ {
+  "w": "handset",
+  "p": "n",
+  "i": "/ˈhændset/",
+  "m": "máy điện thoại (cầm tay)",
+  "e": "Each new handset comes with a two year warranty.",
+  "t": "Mỗi chiếc điện thoại mới đi kèm bảo hành hai năm."
+ },
+ {
+  "w": "dial-up",
+  "p": "n",
+  "i": "/ˈdaɪəl ʌp/",
+  "m": "kết nối mạng quay số",
+  "e": "Before broadband, most homes used slow dial-up.",
+  "t": "Trước khi có băng thông rộng, hầu hết gia đình dùng kết nối quay số chậm chạp."
+ },
+ {
+  "w": "repeater",
+  "p": "n",
+  "i": "/rɪˈpiːtər/",
+  "m": "bộ kích sóng, bộ lặp tín hiệu",
+  "e": "A repeater can extend the wi-fi signal to the garden.",
+  "t": "Bộ kích sóng có thể mở rộng tín hiệu wi-fi ra tới vườn."
+ },
+ {
+  "w": "prepaid",
+  "p": "adj",
+  "i": "/ˌpriːˈpeɪd/",
+  "m": "trả trước",
+  "e": "Tourists often buy a prepaid card for their phones.",
+  "t": "Khách du lịch thường mua thẻ trả trước cho điện thoại."
+ },
+ {
+  "w": "login",
+  "p": "n",
+  "i": "/ˈlɑːɡɪn/",
+  "m": "thông tin đăng nhập",
+  "e": "Never share your login with anyone else.",
+  "t": "Đừng bao giờ chia sẻ thông tin đăng nhập với bất kỳ ai."
+ },
+ {
+  "w": "passcode",
+  "p": "n",
+  "i": "/ˈpæskoʊd/",
+  "m": "mật mã mở khóa",
+  "e": "Set a passcode to lock your phone screen.",
+  "t": "Hãy đặt mật mã để khóa màn hình điện thoại."
+ },
+ {
+  "w": "captcha",
+  "p": "n",
+  "i": "/ˈkæptʃə/",
+  "m": "mã captcha (kiểm tra người thật)",
+  "e": "Type the letters in the captcha to prove you are human.",
+  "t": "Gõ các chữ cái trong mã captcha để chứng minh bạn là người."
+ },
+ {
+  "w": "password-protected",
+  "p": "adj",
+  "i": "/ˈpæswɝːd prəˌtektɪd/",
+  "m": "được bảo vệ bằng mật khẩu",
+  "e": "Keep sensitive files in a password-protected folder.",
+  "t": "Hãy giữ các tệp nhạy cảm trong một thư mục được bảo vệ bằng mật khẩu."
+ },
+ {
+  "w": "unauthorized",
+  "p": "adj",
+  "i": "/ʌnˈɔːθəraɪzd/",
+  "m": "trái phép, không được cho phép",
+  "e": "The bank blocked an unauthorized payment from my account.",
+  "t": "Ngân hàng đã chặn một khoản thanh toán trái phép từ tài khoản của tôi."
+ },
+ {
+  "w": "circuit board",
+  "p": "n",
+  "i": "/ˈsɝːkɪt bɔːrd/",
+  "m": "bảng mạch",
+  "e": "Water damaged the circuit board inside the remote.",
+  "t": "Nước đã làm hỏng bảng mạch bên trong chiếc điều khiển."
+ },
+ {
+  "w": "power supply",
+  "p": "n",
+  "i": "/ˈpaʊər səˌplaɪ/",
+  "m": "bộ nguồn",
+  "e": "The computer won't start because the power supply failed.",
+  "t": "Máy tính không khởi động được vì bộ nguồn bị hỏng."
+ },
+ {
+  "w": "keyboard shortcut",
+  "p": "n",
+  "i": "/ˈkiːbɔːrd ˌʃɔːrtkʌt/",
+  "m": "phím tắt",
+  "e": "Use a keyboard shortcut to copy the text faster.",
+  "t": "Dùng phím tắt để sao chép văn bản nhanh hơn."
+ },
+ {
+  "w": "mobile network",
+  "p": "n",
+  "i": "/ˌmoʊbəl ˈnetwɝːk/",
+  "m": "mạng di động",
+  "e": "The mobile network went down during the storm.",
+  "t": "Mạng di động bị sập trong cơn bão."
+ },
+ {
+  "w": "data plan",
+  "p": "n",
+  "i": "/ˈdeɪtə plæn/",
+  "m": "gói dữ liệu di động",
+  "e": "My data plan runs out before the end of the month.",
+  "t": "Gói dữ liệu của tôi hết trước cuối tháng."
+ },
+ {
+  "w": "cell tower",
+  "p": "n",
+  "i": "/ˈsel ˌtaʊər/",
+  "m": "trạm phát sóng di động",
+  "e": "A new cell tower improved coverage in the village.",
+  "t": "Một trạm phát sóng mới đã cải thiện vùng phủ sóng trong làng."
+ },
+ {
+  "w": "satellite dish",
+  "p": "n",
+  "i": "/ˈsætəlaɪt ˌdɪʃ/",
+  "m": "chảo vệ tinh",
+  "e": "A satellite dish on the roof receives the TV channels.",
+  "t": "Chảo vệ tinh trên mái nhà thu các kênh truyền hình."
+ },
+ {
+  "w": "security breach",
+  "p": "n",
+  "i": "/sɪˈkjʊrəti ˌbriːtʃ/",
+  "m": "sự cố vi phạm bảo mật",
+  "e": "The security breach exposed the emails of millions of customers.",
+  "t": "Sự cố bảo mật đã làm lộ email của hàng triệu khách hàng."
+ },
+ {
+  "w": "password manager",
+  "p": "n",
+  "i": "/ˈpæswɝːd ˌmænɪdʒər/",
+  "m": "trình quản lý mật khẩu",
+  "e": "A password manager creates strong passwords for every site.",
+  "t": "Trình quản lý mật khẩu tạo mật khẩu mạnh cho mọi trang web."
+ },
+ {
+  "w": "factory reset",
+  "p": "n",
+  "i": "/ˈfæktəri ˌriːset/",
+  "m": "khôi phục cài đặt gốc",
+  "e": "A factory reset will erase all your photos and apps.",
+  "t": "Khôi phục cài đặt gốc sẽ xóa toàn bộ ảnh và ứng dụng của bạn."
+ },
+ {
+  "w": "controller",
+  "p": "n",
+  "i": "/kənˈtroʊlər/",
+  "m": "tay cầm điều khiển (trò chơi)",
+  "e": "The game controller vibrates when your car crashes.",
+  "t": "Tay cầm chơi game rung lên khi xe của bạn va chạm."
+ },
+ {
+  "w": "camcorder",
+  "p": "n",
+  "i": "/ˈkæmkɔːrdər/",
+  "m": "máy quay phim cầm tay",
+  "e": "My father filmed every birthday with his old camcorder.",
+  "t": "Bố tôi quay mọi buổi sinh nhật bằng chiếc máy quay cũ của ông."
+ },
+ {
+  "w": "speakerphone",
+  "p": "n",
+  "i": "/ˈspiːkərfoʊn/",
+  "m": "chế độ loa ngoài",
+  "e": "Put the call on speakerphone so everyone can hear.",
+  "t": "Bật loa ngoài cho cuộc gọi để mọi người cùng nghe."
+ },
+ {
+  "w": "noise-canceling",
+  "p": "adj",
+  "i": "/ˈnɔɪz ˌkænsəlɪŋ/",
+  "m": "chống ồn (chủ động)",
+  "e": "Noise-canceling headphones make long flights much more pleasant.",
+  "t": "Tai nghe chống ồn khiến những chuyến bay dài dễ chịu hơn nhiều."
+ },
+ {
+  "w": "foldable",
+  "p": "adj",
+  "i": "/ˈfoʊldəbəl/",
+  "m": "có thể gập lại",
+  "e": "Foldable phones open up into a small tablet.",
+  "t": "Điện thoại gập mở ra thành một chiếc máy tính bảng nhỏ."
+ },
+ {
+  "w": "waterproof",
+  "p": "adj",
+  "i": "/ˈwɔːtərpruːf/",
+  "m": "chống nước",
+  "e": "This waterproof watch works even at the bottom of a pool.",
+  "t": "Chiếc đồng hồ chống nước này vẫn chạy ngay cả dưới đáy hồ bơi."
+ },
+ {
+  "w": "earpiece",
+  "p": "n",
+  "i": "/ˈɪrpiːs/",
+  "m": "tai nghe (gắn một bên tai)",
+  "e": "The guard listened to instructions through his earpiece.",
+  "t": "Người bảo vệ nghe chỉ dẫn qua tai nghe."
+ },
+ {
+  "w": "joystick",
+  "p": "n",
+  "i": "/ˈdʒɔɪstɪk/",
+  "m": "cần điều khiển",
+  "e": "The pilot used a joystick to steer the drone.",
+  "t": "Phi công dùng cần điều khiển để lái máy bay không người lái."
+ },
+ {
+  "w": "inkjet",
+  "p": "n",
+  "i": "/ˈɪŋkdʒet/",
+  "m": "máy in phun",
+  "e": "Our old inkjet prints photos slowly but clearly.",
+  "t": "Chiếc máy in phun cũ của chúng tôi in ảnh chậm nhưng rõ nét."
+ },
+ {
+  "w": "backspace",
+  "p": "n",
+  "i": "/ˈbækspeɪs/",
+  "m": "phím xóa lùi",
+  "e": "Press backspace to delete the last letter.",
+  "t": "Nhấn phím xóa lùi để xóa chữ cái cuối cùng."
+ },
+ {
+  "w": "screen protector",
+  "p": "n",
+  "i": "/ˈskriːn prəˌtektər/",
+  "m": "miếng dán bảo vệ màn hình",
+  "e": "A screen protector saved my phone when I dropped it.",
+  "t": "Miếng dán màn hình đã cứu điện thoại của tôi khi tôi làm rơi nó."
+ },
+ {
+  "w": "fitness tracker",
+  "p": "n",
+  "i": "/ˈfɪtnəs ˌtrækər/",
+  "m": "thiết bị theo dõi vận động",
+  "e": "My fitness tracker counts my steps and checks my sleep.",
+  "t": "Thiết bị theo dõi vận động đếm bước chân và kiểm tra giấc ngủ của tôi."
+ },
+ {
+  "w": "blueprint",
+  "p": "n",
+  "i": "/ˈbluːprɪnt/",
+  "m": "bản thiết kế",
+  "e": "Engineers studied the blueprint before building the bridge.",
+  "t": "Các kỹ sư nghiên cứu bản thiết kế trước khi xây cầu."
+ },
+ {
+  "w": "mechanism",
+  "p": "n",
+  "i": "/ˈmekənɪzəm/",
+  "m": "cơ cấu, cơ chế (máy móc)",
+  "e": "A simple spring mechanism opens the lid automatically.",
+  "t": "Một cơ cấu lò xo đơn giản tự động mở nắp."
+ },
+ {
+  "w": "gear",
+  "p": "n",
+  "i": "/ɡɪr/",
+  "m": "bánh răng",
+  "e": "Each gear turns the next one inside the clock.",
+  "t": "Mỗi bánh răng làm quay bánh răng kế tiếp bên trong đồng hồ."
+ },
+ {
+  "w": "lever",
+  "p": "n",
+  "i": "/ˈlevər/",
+  "m": "đòn bẩy, cần gạt",
+  "e": "Pull the lever to release the brake.",
+  "t": "Kéo cần gạt để nhả phanh."
+ },
+ {
+  "w": "pulley",
+  "p": "n",
+  "i": "/ˈpʊli/",
+  "m": "ròng rọc",
+  "e": "Workers used a pulley to lift the heavy beam.",
+  "t": "Công nhân dùng ròng rọc để nâng thanh dầm nặng."
+ },
+ {
+  "w": "piston",
+  "p": "n",
+  "i": "/ˈpɪstən/",
+  "m": "pít-tông",
+  "e": "Each piston moves up and down inside the engine.",
+  "t": "Mỗi pít-tông chuyển động lên xuống bên trong động cơ."
+ },
+ {
+  "w": "valve",
+  "p": "n",
+  "i": "/vælv/",
+  "m": "van (khóa dòng chảy)",
+  "e": "Open the valve slowly to release the pressure.",
+  "t": "Mở van từ từ để xả áp suất."
+ },
+ {
+  "w": "hydraulic",
+  "p": "adj",
+  "i": "/haɪˈdrɔːlɪk/",
+  "m": "thủy lực",
+  "e": "A hydraulic lift raised the car off the ground.",
+  "t": "Một chiếc kích thủy lực nâng chiếc xe lên khỏi mặt đất."
+ },
+ {
+  "w": "generator",
+  "p": "n",
+  "i": "/ˈdʒenəreɪtər/",
+  "m": "máy phát điện",
+  "e": "The hospital switched to a backup generator during the blackout.",
+  "t": "Bệnh viện chuyển sang máy phát điện dự phòng khi mất điện."
+ },
+ {
+  "w": "durability",
+  "p": "n",
+  "i": "/ˌdʊrəˈbɪləti/",
+  "m": "độ bền",
+  "e": "Engineers tested the durability of the new phone case.",
+  "t": "Các kỹ sư kiểm tra độ bền của vỏ điện thoại mới."
+ },
+ {
+  "w": "weld",
+  "p": "v",
+  "i": "/weld/",
+  "m": "hàn (kim loại)",
+  "e": "Robots weld the car parts together on the line.",
+  "t": "Robot hàn các bộ phận xe lại với nhau trên dây chuyền."
+ },
+ {
+  "w": "solder",
+  "p": "v",
+  "i": "/ˈsɑːdər/",
+  "m": "hàn thiếc (mạch điện)",
+  "e": "He learned to solder wires onto a circuit board.",
+  "t": "Anh ấy học cách hàn dây điện lên bảng mạch."
+ },
+ {
+  "w": "bolt",
+  "p": "n",
+  "i": "/boʊlt/",
+  "m": "bu lông",
+  "e": "Tighten each bolt before testing the machine.",
+  "t": "Siết chặt từng con bu lông trước khi chạy thử máy."
+ },
+ {
+  "w": "aerospace",
+  "p": "n",
+  "i": "/ˈeroʊspeɪs/",
+  "m": "ngành hàng không vũ trụ",
+  "e": "She works as an engineer in aerospace.",
+  "t": "Cô ấy làm kỹ sư trong ngành hàng không vũ trụ."
+ },
+ {
+  "w": "automotive",
+  "p": "adj",
+  "i": "/ˌɔːtəˈmoʊtɪv/",
+  "m": "(thuộc) ô tô",
+  "e": "The automotive industry is moving toward electric cars.",
+  "t": "Ngành công nghiệp ô tô đang chuyển sang xe điện."
+ },
+ {
+  "w": "axle",
+  "p": "n",
+  "i": "/ˈæksəl/",
+  "m": "trục bánh xe",
+  "e": "The truck's rear axle broke under the heavy load.",
+  "t": "Trục sau của xe tải bị gãy dưới tải trọng nặng."
+ },
+ {
+  "w": "propeller",
+  "p": "n",
+  "i": "/prəˈpelər/",
+  "m": "cánh quạt (máy bay, tàu)",
+  "e": "The small plane's propeller began to spin.",
+  "t": "Cánh quạt của chiếc máy bay nhỏ bắt đầu quay."
+ },
+ {
+  "w": "lithium",
+  "p": "n",
+  "i": "/ˈlɪθiəm/",
+  "m": "liti (kim loại làm pin)",
+  "e": "Most phones run on lithium batteries.",
+  "t": "Hầu hết điện thoại chạy bằng pin liti."
+ },
+ {
+  "w": "assembly line",
+  "p": "n",
+  "i": "/əˈsembli ˌlaɪn/",
+  "m": "dây chuyền lắp ráp",
+  "e": "Robots now do most jobs on the assembly line.",
+  "t": "Robot hiện làm hầu hết công việc trên dây chuyền lắp ráp."
+ },
+ {
+  "w": "jet engine",
+  "p": "n",
+  "i": "/ˈdʒet ˌendʒɪn/",
+  "m": "động cơ phản lực",
+  "e": "A jet engine sucks in air and pushes it out fast.",
+  "t": "Động cơ phản lực hút không khí vào và đẩy ra thật nhanh."
+ },
+ {
+  "w": "tech support",
+  "p": "n",
+  "i": "/ˈtek səˌpɔːrt/",
+  "m": "bộ phận hỗ trợ kỹ thuật",
+  "e": "I called tech support when my laptop would not start.",
+  "t": "Tôi gọi bộ phận hỗ trợ kỹ thuật khi máy tính không khởi động được."
+ },
+ {
+  "w": "hands-free",
+  "p": "adj",
+  "i": "/ˌhændz ˈfriː/",
+  "m": "rảnh tay (không cần cầm máy)",
+  "e": "Drivers must use a hands-free kit to make calls.",
+  "t": "Tài xế phải dùng bộ thiết bị rảnh tay để gọi điện."
+ },
+ {
+  "w": "battery-powered",
+  "p": "adj",
+  "i": "/ˈbætəri ˌpaʊərd/",
+  "m": "chạy bằng pin",
+  "e": "We took a battery-powered radio on the camping trip.",
+  "t": "Chúng tôi mang theo một chiếc radio chạy bằng pin trong chuyến cắm trại."
+ },
+ {
+  "w": "dashcam",
+  "p": "n",
+  "i": "/ˈdæʃkæm/",
+  "m": "camera hành trình",
+  "e": "The dashcam recorded the whole accident.",
+  "t": "Camera hành trình đã ghi lại toàn bộ vụ tai nạn."
+ },
+ {
+  "w": "e-scooter",
+  "p": "n",
+  "i": "/ˈiː ˌskuːtər/",
+  "m": "xe scooter điện",
+  "e": "You can rent an e-scooter with an app on your phone.",
+  "t": "Bạn có thể thuê xe scooter điện bằng một ứng dụng trên điện thoại."
  }
 ]

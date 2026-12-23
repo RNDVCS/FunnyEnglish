@@ -718,5 +718,565 @@
   "m": "bài kiểm tra chuẩn hóa",
   "e": "Critics argue that standardized tests measure memory rather than real understanding.",
   "t": "Những người phản đối cho rằng các bài kiểm tra chuẩn hóa đo trí nhớ hơn là sự hiểu biết thực sự."
+ },
+ {
+  "w": "teacher-led",
+  "p": "adj",
+  "i": "/ˌtiːtʃər ˈled/",
+  "m": "do giáo viên dẫn dắt",
+  "e": "The course mixes teacher-led lessons with independent research.",
+  "t": "Khóa học kết hợp các tiết do giáo viên dẫn dắt với việc tự nghiên cứu."
+ },
+ {
+  "w": "project-based",
+  "p": "adj",
+  "i": "/ˈprɑːdʒekt ˌbeɪst/",
+  "m": "dựa trên dự án",
+  "e": "The school has adopted project-based learning in all science classes.",
+  "t": "Trường đã áp dụng phương pháp học qua dự án trong mọi lớp khoa học."
+ },
+ {
+  "w": "immersion",
+  "p": "n",
+  "i": "/ɪˈmɝːʒən/",
+  "m": "phương pháp học ngâm (đắm mình)",
+  "e": "Many parents choose immersion programs so their children become fluent in French.",
+  "t": "Nhiều phụ huynh chọn chương trình học ngâm để con nói thạo tiếng Pháp."
+ },
+ {
+  "w": "facilitate",
+  "p": "v",
+  "i": "/fəˈsɪləteɪt/",
+  "m": "dẫn dắt, tạo điều kiện cho",
+  "e": "In seminars, the tutor's role is to facilitate discussion.",
+  "t": "Trong các buổi seminar, vai trò của giảng viên là dẫn dắt thảo luận."
+ },
+ {
+  "w": "instructional",
+  "p": "adj",
+  "i": "/ɪnˈstrʌkʃənəl/",
+  "m": "dùng để giảng dạy, hướng dẫn",
+  "e": "The teachers spent a week developing new instructional materials.",
+  "t": "Các giáo viên mất một tuần để biên soạn tài liệu giảng dạy mới."
+ },
+ {
+  "w": "differentiate",
+  "p": "v",
+  "i": "/ˌdɪfəˈrenʃieɪt/",
+  "m": "phân hóa (bài dạy theo trình độ)",
+  "e": "Good teachers differentiate tasks for pupils of different abilities.",
+  "t": "Giáo viên giỏi phân hóa bài tập cho học sinh có năng lực khác nhau."
+ },
+ {
+  "w": "personalize",
+  "p": "v",
+  "i": "/ˈpɝːsənəlaɪz/",
+  "m": "cá nhân hóa",
+  "e": "The software can personalize lessons for each learner's level.",
+  "t": "Phần mềm có thể cá nhân hóa bài học theo trình độ của từng người học."
+ },
+ {
+  "w": "reinforce",
+  "p": "v",
+  "i": "/ˌriːɪnˈfɔːrs/",
+  "m": "củng cố (kiến thức)",
+  "e": "Homework should reinforce what pupils have learned in class.",
+  "t": "Bài tập về nhà nên củng cố những gì học sinh đã học trên lớp."
+ },
+ {
+  "w": "recap",
+  "p": "v",
+  "i": "/ˈriːkæp/",
+  "m": "tóm tắt lại, ôn lại",
+  "e": "Let me recap the main points before we finish today.",
+  "t": "Để tôi tóm tắt lại các ý chính trước khi chúng ta kết thúc hôm nay."
+ },
+ {
+  "w": "elicit",
+  "p": "v",
+  "i": "/iˈlɪsɪt/",
+  "m": "gợi ra (câu trả lời, ý kiến)",
+  "e": "The teacher used pictures to elicit new vocabulary from the class.",
+  "t": "Giáo viên dùng tranh để gợi cho cả lớp nói ra từ vựng mới."
+ },
+ {
+  "w": "trigonometry",
+  "p": "n",
+  "i": "/ˌtrɪɡəˈnɑːmətri/",
+  "m": "lượng giác",
+  "e": "We studied trigonometry in our final year of secondary school.",
+  "t": "Chúng tôi học lượng giác vào năm cuối cấp."
+ },
+ {
+  "w": "linguistics",
+  "p": "n",
+  "i": "/lɪŋˈɡwɪstɪks/",
+  "m": "ngôn ngữ học",
+  "e": "She has a degree in linguistics and speaks five languages.",
+  "t": "Cô ấy có bằng ngôn ngữ học và nói được năm thứ tiếng."
+ },
+ {
+  "w": "phonetics",
+  "p": "n",
+  "i": "/fəˈnetɪks/",
+  "m": "ngữ âm học",
+  "e": "A course in phonetics helps learners understand how sounds are made.",
+  "t": "Một khóa ngữ âm học giúp người học hiểu cách các âm được tạo ra."
+ },
+ {
+  "w": "anthropology",
+  "p": "n",
+  "i": "/ˌænθrəˈpɑːlədʒi/",
+  "m": "nhân học",
+  "e": "He studied anthropology and later lived with a remote tribe.",
+  "t": "Anh ấy học nhân học và sau đó sống cùng một bộ lạc hẻo lánh."
+ },
+ {
+  "w": "theology",
+  "p": "n",
+  "i": "/θiˈɑːlədʒi/",
+  "m": "thần học",
+  "e": "The old university was founded to teach theology and law.",
+  "t": "Trường đại học lâu đời này được thành lập để dạy thần học và luật."
+ },
+ {
+  "w": "classics",
+  "p": "n",
+  "i": "/ˈklæsɪks/",
+  "m": "ngành cổ điển học (Hy Lạp, La Mã)",
+  "e": "She read classics at university and now teaches Latin.",
+  "t": "Cô ấy học ngành cổ điển học ở đại học và nay dạy tiếng Latinh."
+ },
+ {
+  "w": "criteria",
+  "p": "n",
+  "i": "/kraɪˈtɪriə/",
+  "m": "các tiêu chí",
+  "e": "All essays are marked against the same published criteria.",
+  "t": "Mọi bài luận đều được chấm theo cùng bộ tiêu chí đã công bố."
+ },
+ {
+  "w": "percentile",
+  "p": "n",
+  "i": "/pərˈsentaɪl/",
+  "m": "bách phân vị (xếp hạng điểm)",
+  "e": "His test score put him in the ninetieth percentile nationally.",
+  "t": "Điểm thi đưa cậu ấy vào nhóm bách phân vị thứ chín mươi trên cả nước."
+ },
+ {
+  "w": "pass-fail",
+  "p": "adj",
+  "i": "/ˌpæs ˈfeɪl/",
+  "m": "chỉ chấm đạt hoặc không đạt",
+  "e": "Some electives are graded on a pass-fail basis.",
+  "t": "Một số môn tự chọn được chấm theo kiểu đạt hoặc không đạt."
+ },
+ {
+  "w": "take-home",
+  "p": "adj",
+  "i": "/ˈteɪk ˌhoʊm/",
+  "m": "(bài thi) làm ở nhà",
+  "e": "Instead of a final exam, we had a take-home essay.",
+  "t": "Thay cho bài thi cuối kỳ, chúng tôi làm một bài luận mang về nhà."
+ },
+ {
+  "w": "resubmit",
+  "p": "v",
+  "i": "/ˌriːsəbˈmɪt/",
+  "m": "nộp lại (bài)",
+  "e": "Students may resubmit the assignment after correcting it.",
+  "t": "Sinh viên có thể nộp lại bài sau khi đã sửa."
+ },
+ {
+  "w": "confer",
+  "p": "v",
+  "i": "/kənˈfɝː/",
+  "m": "trao, cấp (bằng, danh hiệu)",
+  "e": "The university will confer honorary degrees on two novelists.",
+  "t": "Trường đại học sẽ trao bằng danh dự cho hai tiểu thuyết gia."
+ },
+ {
+  "w": "first-class",
+  "p": "adj",
+  "i": "/ˌfɝːst ˈklæs/",
+  "m": "(bằng) loại xuất sắc",
+  "e": "She graduated with a first-class degree in physics.",
+  "t": "Cô ấy tốt nghiệp bằng loại xuất sắc ngành vật lý."
+ },
+ {
+  "w": "vice-chancellor",
+  "p": "n",
+  "i": "/ˌvaɪs ˈtʃænsələr/",
+  "m": "hiệu trưởng (đại học ở Anh)",
+  "e": "The vice-chancellor announced cuts to several departments.",
+  "t": "Hiệu trưởng đã công bố việc cắt giảm ở một số khoa."
+ },
+ {
+  "w": "lectureship",
+  "p": "n",
+  "i": "/ˈlektʃərʃɪp/",
+  "m": "chức vị giảng viên",
+  "e": "After her doctorate, she was offered a lectureship in history.",
+  "t": "Sau khi lấy bằng tiến sĩ, cô ấy được mời làm giảng viên môn sử."
+ },
+ {
+  "w": "polytechnic",
+  "p": "n",
+  "i": "/ˌpɑːliˈteknɪk/",
+  "m": "trường bách khoa",
+  "e": "He trained as an engineer at a polytechnic in the north.",
+  "t": "Anh ấy được đào tạo thành kỹ sư tại một trường bách khoa ở miền bắc."
+ },
+ {
+  "w": "waitlist",
+  "p": "n",
+  "i": "/ˈweɪtlɪst/",
+  "m": "danh sách chờ (xét tuyển)",
+  "e": "She was placed on the waitlist for her first-choice college.",
+  "t": "Cô ấy được xếp vào danh sách chờ của trường nguyện vọng một."
+ },
+ {
+  "w": "referencing",
+  "p": "n",
+  "i": "/ˈrefərənsɪŋ/",
+  "m": "cách trích dẫn nguồn",
+  "e": "Careless referencing can lead to accusations of copying.",
+  "t": "Trích dẫn nguồn cẩu thả có thể dẫn đến bị cáo buộc sao chép."
+ },
+ {
+  "w": "write-up",
+  "p": "n",
+  "i": "/ˈraɪt ʌp/",
+  "m": "bản báo cáo, bản viết tổng kết",
+  "e": "The lab write-up is due on Friday morning.",
+  "t": "Bản báo cáo thí nghiệm phải nộp vào sáng thứ Sáu."
+ },
+ {
+  "w": "developmental",
+  "p": "adj",
+  "i": "/dɪˌveləpˈmentəl/",
+  "m": "thuộc về sự phát triển",
+  "e": "Play with other children is vital for developmental progress.",
+  "t": "Chơi với trẻ khác rất quan trọng cho sự phát triển."
+ },
+ {
+  "w": "formative",
+  "p": "adj",
+  "i": "/ˈfɔːrmətɪv/",
+  "m": "có tính định hình",
+  "e": "A good teacher can have a formative influence on young people.",
+  "t": "Một giáo viên giỏi có thể ảnh hưởng mang tính định hình đến người trẻ."
+ },
+ {
+  "w": "motivational",
+  "p": "adj",
+  "i": "/ˌmoʊtəˈveɪʃənəl/",
+  "m": "truyền động lực",
+  "e": "The principal gave a motivational talk before the exams.",
+  "t": "Thầy hiệu trưởng có một bài nói truyền động lực trước kỳ thi."
+ },
+ {
+  "w": "perseverance",
+  "p": "n",
+  "i": "/ˌpɝːsəˈvɪrəns/",
+  "m": "sự kiên trì, bền chí",
+  "e": "Learning a language takes time and perseverance.",
+  "t": "Học một ngôn ngữ đòi hỏi thời gian và sự kiên trì."
+ },
+ {
+  "w": "assistive",
+  "p": "adj",
+  "i": "/əˈsɪstɪv/",
+  "m": "(công nghệ) hỗ trợ người khuyết tật",
+  "e": "New assistive technology lets blind students use ordinary laptops.",
+  "t": "Công nghệ hỗ trợ mới giúp học sinh khiếm thị dùng máy tính xách tay thông thường."
+ },
+ {
+  "w": "lip-read",
+  "p": "v",
+  "i": "/ˈlɪp riːd/",
+  "m": "đọc khẩu hình",
+  "e": "She learned to lip-read after losing her hearing as a child.",
+  "t": "Cô ấy học cách đọc khẩu hình sau khi bị mất thính lực từ nhỏ."
+ },
+ {
+  "w": "prefect",
+  "p": "n",
+  "i": "/ˈpriːfekt/",
+  "m": "học sinh cán bộ (giúp giữ nề nếp)",
+  "e": "As a prefect, she helped keep order in the corridors.",
+  "t": "Là học sinh cán bộ, cô ấy giúp giữ trật tự ở hành lang."
+ },
+ {
+  "w": "chaperone",
+  "p": "n",
+  "i": "/ˈʃæpəroʊn/",
+  "m": "người lớn đi kèm giám sát",
+  "e": "Each group of pupils on the trip needs an adult chaperone.",
+  "t": "Mỗi nhóm học sinh trong chuyến đi cần một người lớn đi kèm giám sát."
+ },
+ {
+  "w": "tutee",
+  "p": "n",
+  "i": "/tuːˈtiː/",
+  "m": "người được kèm học",
+  "e": "Each tutor meets his tutee twice a week in the library.",
+  "t": "Mỗi gia sư gặp người mình kèm hai lần một tuần ở thư viện."
+ },
+ {
+  "w": "disobedience",
+  "p": "n",
+  "i": "/ˌdɪsəˈbiːdiəns/",
+  "m": "sự không vâng lời",
+  "e": "He was given detention for repeated disobedience in class.",
+  "t": "Cậu ta bị phạt ở lại trường vì nhiều lần không vâng lời trong lớp."
+ },
+ {
+  "w": "accelerated",
+  "p": "adj",
+  "i": "/əkˈseləreɪtɪd/",
+  "m": "(chương trình) học vượt, rút ngắn",
+  "e": "Gifted pupils can join an accelerated mathematics program.",
+  "t": "Học sinh năng khiếu có thể tham gia chương trình toán học vượt."
+ },
+ {
+  "w": "headship",
+  "p": "n",
+  "i": "/ˈhedʃɪp/",
+  "m": "chức hiệu trưởng",
+  "e": "She took up her first headship at the age of forty.",
+  "t": "Bà ấy nhận chức hiệu trưởng đầu tiên ở tuổi bốn mươi."
+ },
+ {
+  "w": "selective",
+  "p": "adj",
+  "i": "/səˈlektɪv/",
+  "m": "(trường) tuyển chọn đầu vào",
+  "e": "Only a few selective schools still use entrance tests.",
+  "t": "Chỉ còn vài trường tuyển chọn vẫn dùng bài thi đầu vào."
+ },
+ {
+  "w": "comprehensive",
+  "p": "n",
+  "i": "/ˌkɑːmprɪˈhensɪv/",
+  "m": "trường phổ thông không tuyển chọn (Anh)",
+  "e": "He went to the local comprehensive and then to medical school.",
+  "t": "Anh ấy học trường phổ thông công lập ở địa phương rồi vào trường y."
+ },
+ {
+  "w": "superintendent",
+  "p": "n",
+  "i": "/ˌsuːpərɪnˈtendənt/",
+  "m": "giám đốc học khu (Mỹ)",
+  "e": "The superintendent closed every school in the district because of snow.",
+  "t": "Giám đốc học khu cho đóng cửa mọi trường trong khu vì tuyết."
+ },
+ {
+  "w": "certify",
+  "p": "v",
+  "i": "/ˈsɝːtəfaɪ/",
+  "m": "cấp chứng nhận",
+  "e": "The board will certify teachers who complete the training.",
+  "t": "Hội đồng sẽ cấp chứng nhận cho giáo viên hoàn thành khóa đào tạo."
+ },
+ {
+  "w": "inattention",
+  "p": "n",
+  "i": "/ˌɪnəˈtenʃən/",
+  "m": "sự lơ đễnh, thiếu chú ý",
+  "e": "Tiredness often leads to inattention in afternoon lessons.",
+  "t": "Sự mệt mỏi thường khiến học sinh lơ đễnh trong các tiết buổi chiều."
+ },
+ {
+  "w": "play-based",
+  "p": "adj",
+  "i": "/ˈpleɪ ˌbeɪst/",
+  "m": "học qua vui chơi",
+  "e": "Most experts favor a play-based approach for young children.",
+  "t": "Hầu hết chuyên gia ủng hộ cách học qua vui chơi cho trẻ nhỏ."
+ },
+ {
+  "w": "debating",
+  "p": "n",
+  "i": "/dɪˈbeɪtɪŋ/",
+  "m": "hoạt động tranh biện",
+  "e": "She joined the debating society in her first term.",
+  "t": "Cô ấy tham gia câu lạc bộ tranh biện ngay học kỳ đầu."
+ },
+ {
+  "w": "penmanship",
+  "p": "n",
+  "i": "/ˈpenmənʃɪp/",
+  "m": "kỹ năng viết chữ đẹp",
+  "e": "Teachers once gave marks for neat penmanship.",
+  "t": "Giáo viên từng cho điểm việc viết chữ đẹp."
+ },
+ {
+  "w": "grammatical",
+  "p": "adj",
+  "i": "/ɡrəˈmætɪkəl/",
+  "m": "thuộc ngữ pháp",
+  "e": "The essay contained several serious grammatical errors.",
+  "t": "Bài luận có một số lỗi ngữ pháp nghiêm trọng."
+ },
+ {
+  "w": "supervision",
+  "p": "n",
+  "i": "/ˌsuːpərˈvɪʒən/",
+  "m": "sự hướng dẫn, giám sát",
+  "e": "She wrote her thesis under the supervision of a famous historian.",
+  "t": "Cô ấy viết luận văn dưới sự hướng dẫn của một nhà sử học nổi tiếng."
+ },
+ {
+  "w": "appendix",
+  "p": "n",
+  "i": "/əˈpendɪks/",
+  "m": "phụ lục",
+  "e": "Put the full survey results in an appendix at the end.",
+  "t": "Hãy đưa toàn bộ kết quả khảo sát vào phụ lục ở cuối."
+ },
+ {
+  "w": "fellow",
+  "p": "n",
+  "i": "/ˈfeloʊ/",
+  "m": "nghiên cứu viên, thành viên học viện",
+  "e": "He is a senior fellow at a college in Cambridge.",
+  "t": "Ông ấy là nghiên cứu viên cao cấp tại một học viện ở Cambridge."
+ },
+ {
+  "w": "numerical",
+  "p": "adj",
+  "i": "/nuːˈmerɪkəl/",
+  "m": "thuộc về số, tính toán",
+  "e": "The entrance test includes a section on numerical reasoning.",
+  "t": "Bài thi đầu vào có một phần về lập luận số học."
+ },
+ {
+  "w": "classroom-based",
+  "p": "adj",
+  "i": "/ˈklæsruːm ˌbeɪst/",
+  "m": "diễn ra trên lớp học",
+  "e": "The course combines classroom-based study with work placements.",
+  "t": "Khóa học kết hợp học trên lớp với thực tập tại doanh nghiệp."
+ },
+ {
+  "w": "timetabling",
+  "p": "n",
+  "i": "/ˈtaɪmteɪbəlɪŋ/",
+  "m": "việc xếp thời khóa biểu",
+  "e": "Timetabling becomes difficult when so many subjects are optional.",
+  "t": "Việc xếp thời khóa biểu trở nên khó khăn khi có quá nhiều môn tự chọn."
+ },
+ {
+  "w": "trustee",
+  "p": "n",
+  "i": "/trʌˈstiː/",
+  "m": "thành viên hội đồng quản trị",
+  "e": "She serves as a trustee of the local university.",
+  "t": "Bà ấy là thành viên hội đồng quản trị của trường đại học địa phương."
+ },
+ {
+  "w": "learning-disabled",
+  "p": "adj",
+  "i": "/ˈlɝːnɪŋ dɪsˌeɪbəld/",
+  "m": "bị khuyết tật học tập",
+  "e": "The charity runs reading clubs for learning-disabled teenagers.",
+  "t": "Tổ chức từ thiện mở các câu lạc bộ đọc sách cho thiếu niên khuyết tật học tập."
+ },
+ {
+  "w": "retrieval",
+  "p": "n",
+  "i": "/rɪˈtriːvəl/",
+  "m": "sự truy xuất, nhớ lại (thông tin)",
+  "e": "Short quizzes strengthen memory through regular retrieval.",
+  "t": "Các bài kiểm tra ngắn củng cố trí nhớ nhờ việc nhớ lại thường xuyên."
+ },
+ {
+  "w": "gifted-and-talented",
+  "p": "adj",
+  "i": "/ˌɡɪftɪd ən ˈtæləntɪd/",
+  "m": "(chương trình) dành cho học sinh năng khiếu",
+  "e": "She was chosen for the school's gifted-and-talented program.",
+  "t": "Cô bé được chọn vào chương trình dành cho học sinh năng khiếu của trường."
+ },
+ {
+  "w": "flipped classroom",
+  "p": "n",
+  "i": "/ˌflɪpt ˈklæsruːm/",
+  "m": "lớp học đảo ngược",
+  "e": "In a flipped classroom, students watch lectures at home.",
+  "t": "Trong lớp học đảo ngược, học sinh xem bài giảng ở nhà."
+ },
+ {
+  "w": "peer tutoring",
+  "p": "n",
+  "i": "/ˈpɪr ˌtuːtərɪŋ/",
+  "m": "học sinh kèm cặp lẫn nhau",
+  "e": "Peer tutoring helps both the older and the younger pupils.",
+  "t": "Việc học sinh kèm cặp nhau giúp ích cho cả em lớn lẫn em nhỏ."
+ },
+ {
+  "w": "classroom management",
+  "p": "n",
+  "i": "/ˈklæsruːm ˌmænɪdʒmənt/",
+  "m": "kỹ năng quản lý lớp học",
+  "e": "New teachers often struggle most with classroom management.",
+  "t": "Giáo viên mới thường gặp khó khăn nhất ở khâu quản lý lớp học."
+ },
+ {
+  "w": "aptitude test",
+  "p": "n",
+  "i": "/ˈæptətuːd ˌtest/",
+  "m": "bài kiểm tra năng khiếu",
+  "e": "Applicants must pass an aptitude test before the interview.",
+  "t": "Ứng viên phải vượt qua bài kiểm tra năng khiếu trước buổi phỏng vấn."
+ },
+ {
+  "w": "marking scheme",
+  "p": "n",
+  "i": "/ˈmɑːrkɪŋ ˌskiːm/",
+  "m": "thang điểm, hướng dẫn chấm",
+  "e": "Every examiner follows the same detailed marking scheme.",
+  "t": "Mọi giám khảo đều theo cùng một hướng dẫn chấm chi tiết."
+ },
+ {
+  "w": "literature review",
+  "p": "n",
+  "i": "/ˈlɪtərətʃər rɪˌvjuː/",
+  "m": "phần tổng quan tài liệu",
+  "e": "The first chapter of her thesis is a literature review.",
+  "t": "Chương đầu tiên của luận văn cô ấy là phần tổng quan tài liệu."
+ },
+ {
+  "w": "early childhood",
+  "p": "n",
+  "i": "/ˌɝːli ˈtʃaɪldhʊd/",
+  "m": "giai đoạn mầm non, thời thơ ấu",
+  "e": "Investment in early childhood education pays off for decades.",
+  "t": "Đầu tư vào giáo dục mầm non mang lại lợi ích trong nhiều thập kỷ."
+ },
+ {
+  "w": "special education",
+  "p": "n",
+  "i": "/ˌspeʃəl edʒəˈkeɪʃən/",
+  "m": "giáo dục đặc biệt",
+  "e": "He trained as a special education teacher for autistic children.",
+  "t": "Anh ấy được đào tạo làm giáo viên giáo dục đặc biệt cho trẻ tự kỷ."
+ },
+ {
+  "w": "educational psychologist",
+  "p": "n",
+  "i": "/ˌedʒəˈkeɪʃənəl saɪˈkɑːlədʒɪst/",
+  "m": "chuyên gia tâm lý học đường",
+  "e": "An educational psychologist assessed the boy's reading problems.",
+  "t": "Một chuyên gia tâm lý học đường đã đánh giá các vấn đề đọc của cậu bé."
+ },
+ {
+  "w": "growth mindset",
+  "p": "n",
+  "i": "/ˌɡroʊθ ˈmaɪndset/",
+  "m": "tư duy phát triển",
+  "e": "Teachers try to encourage a growth mindset by praising effort.",
+  "t": "Giáo viên cố gắng khuyến khích tư duy phát triển bằng cách khen ngợi nỗ lực."
  }
 ]

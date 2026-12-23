@@ -718,5 +718,637 @@
   "m": "ngôi sao kiêu kỳ, khó chiều",
   "e": "The director refused to tolerate a prima donna on set.",
   "t": "Đạo diễn không chấp nhận một ngôi sao kiêu kỳ khó chiều trên trường quay."
+ },
+ {
+  "w": "impasto",
+  "p": "n",
+  "i": "/ɪmˈpæstoʊ/",
+  "m": "lối vẽ đắp màu dày",
+  "e": "Thick impasto gives the sunflowers an almost sculptural texture.",
+  "t": "Lối vẽ đắp màu dày khiến những bông hướng dương có kết cấu gần như điêu khắc."
+ },
+ {
+  "w": "foreshortening",
+  "p": "n",
+  "i": "/fɔːrˈʃɔːrtənɪŋ/",
+  "m": "phép thu ngắn phối cảnh (hội họa)",
+  "e": "Through skillful foreshortening, the outstretched arm seems to reach out of the canvas.",
+  "t": "Nhờ phép thu ngắn phối cảnh khéo léo, cánh tay dang ra như vươn khỏi khung tranh."
+ },
+ {
+  "w": "gouache",
+  "p": "n",
+  "i": "/ɡuˈɑːʃ/",
+  "m": "màu bột (gouache)",
+  "e": "She painted the illustrations in gouache for its flat, opaque colors.",
+  "t": "Cô vẽ tranh minh họa bằng màu bột vì sắc màu phẳng và đục của nó."
+ },
+ {
+  "w": "lithograph",
+  "p": "n",
+  "i": "/ˈlɪθəˌɡræf/",
+  "m": "tranh in thạch bản",
+  "e": "The gallery is selling a signed lithograph by the famous poster artist.",
+  "t": "Phòng tranh đang bán một bức tranh in thạch bản có chữ ký của họa sĩ áp phích nổi tiếng."
+ },
+ {
+  "w": "chromatic",
+  "p": "adj",
+  "i": "/kroʊˈmætɪk/",
+  "m": "thuộc về màu sắc",
+  "e": "The painter's late work shows a bold chromatic range of reds and violets.",
+  "t": "Các tác phẩm cuối đời của họa sĩ cho thấy một dải màu táo bạo gồm đỏ và tím."
+ },
+ {
+  "w": "monochromatic",
+  "p": "adj",
+  "i": "/ˌmɑːnəkroʊˈmætɪk/",
+  "m": "đơn sắc",
+  "e": "The artist's monochromatic canvases use countless shades of gray.",
+  "t": "Những bức tranh đơn sắc của họa sĩ dùng vô số sắc độ xám."
+ },
+ {
+  "w": "pointillism",
+  "p": "n",
+  "i": "/ˈpɔɪntəˌlɪzəm/",
+  "m": "trường phái chấm điểm (hội họa)",
+  "e": "Pointillism builds an image from thousands of tiny dots of pure color.",
+  "t": "Trường phái chấm điểm tạo nên hình ảnh từ hàng nghìn chấm màu nguyên chất li ti."
+ },
+ {
+  "w": "expressionism",
+  "p": "n",
+  "i": "/ɪkˈspreʃəˌnɪzəm/",
+  "m": "chủ nghĩa biểu hiện",
+  "e": "Expressionism used distorted forms to convey intense inner emotion.",
+  "t": "Chủ nghĩa biểu hiện dùng hình thể méo mó để truyền tải cảm xúc nội tâm mãnh liệt."
+ },
+ {
+  "w": "neoclassicism",
+  "p": "n",
+  "i": "/ˌniːoʊˈklæsəˌsɪzəm/",
+  "m": "chủ nghĩa tân cổ điển",
+  "e": "Neoclassicism revived the calm order of ancient Greek and Roman art.",
+  "t": "Chủ nghĩa tân cổ điển làm sống lại trật tự điềm tĩnh của nghệ thuật Hy Lạp và La Mã cổ."
+ },
+ {
+  "w": "altarpiece",
+  "p": "n",
+  "i": "/ˈɔːltərˌpiːs/",
+  "m": "tranh thờ (đặt sau bàn thờ)",
+  "e": "The restored altarpiece glows with gold leaf and deep blue pigment.",
+  "t": "Bức tranh thờ được phục chế rực sáng với lá vàng và sắc xanh lam đậm."
+ },
+ {
+  "w": "iconography",
+  "p": "n",
+  "i": "/ˌaɪkəˈnɑːɡrəfi/",
+  "m": "hệ biểu tượng, hình tượng học",
+  "e": "Scholars study the iconography of temple murals to decode their religious meaning.",
+  "t": "Các học giả nghiên cứu hệ biểu tượng của tranh tường đền chùa để giải mã ý nghĩa tôn giáo."
+ },
+ {
+  "w": "draftsmanship",
+  "p": "n",
+  "i": "/ˈdræftsmənˌʃɪp/",
+  "m": "tài vẽ, kỹ năng vẽ nét",
+  "e": "His meticulous draftsmanship is evident in every preparatory sketch.",
+  "t": "Kỹ năng vẽ tỉ mỉ của ông hiện rõ trong từng bản phác thảo chuẩn bị."
+ },
+ {
+  "w": "attribution",
+  "p": "n",
+  "i": "/ˌætrəˈbjuːʃən/",
+  "m": "sự xác định tác giả (tác phẩm)",
+  "e": "Experts now dispute the attribution of the portrait to the master himself.",
+  "t": "Giới chuyên gia hiện tranh cãi việc cho rằng bức chân dung là của chính bậc thầy."
+ },
+ {
+  "w": "conservator",
+  "p": "n",
+  "i": "/kənˈsɝːvətər/",
+  "m": "chuyên viên bảo tồn hiện vật",
+  "e": "A conservator spent a year stabilizing the fragile silk painting.",
+  "t": "Một chuyên viên bảo tồn đã mất một năm để gia cố bức tranh lụa mỏng manh."
+ },
+ {
+  "w": "painterly",
+  "p": "adj",
+  "i": "/ˈpeɪntərli/",
+  "m": "đậm chất hội họa",
+  "e": "The film's painterly cinematography resembles a series of oil paintings.",
+  "t": "Phần quay phim đậm chất hội họa khiến bộ phim giống một loạt tranh sơn dầu."
+ },
+ {
+  "w": "art historian",
+  "p": "n",
+  "i": "/ˈɑːrt hɪˌstɔːriən/",
+  "m": "nhà sử học nghệ thuật",
+  "e": "One art historian argues that the fresco was painted much later.",
+  "t": "Một nhà sử học nghệ thuật cho rằng bức bích họa được vẽ muộn hơn nhiều."
+ },
+ {
+  "w": "counterpoint",
+  "p": "n",
+  "i": "/ˈkaʊntərˌpɔɪnt/",
+  "m": "đối âm (âm nhạc)",
+  "e": "The fugue weaves several melodies together in intricate counterpoint.",
+  "t": "Bản fugue đan xen nhiều giai điệu trong lối đối âm phức tạp."
+ },
+ {
+  "w": "polyphony",
+  "p": "n",
+  "i": "/pəˈlɪfəni/",
+  "m": "phức điệu, lối hát nhiều bè",
+  "e": "Medieval choirs developed polyphony, singing independent melodic lines together.",
+  "t": "Các dàn hợp xướng thời trung cổ phát triển lối phức điệu, hát cùng lúc nhiều bè độc lập."
+ },
+ {
+  "w": "cadence",
+  "p": "n",
+  "i": "/ˈkeɪdəns/",
+  "m": "nhịp điệu, ngữ điệu trầm bổng",
+  "e": "The poet reads with a gentle cadence that lulls the audience.",
+  "t": "Nhà thơ đọc với nhịp điệu nhẹ nhàng ru lòng khán giả."
+ },
+ {
+  "w": "arpeggio",
+  "p": "n",
+  "i": "/ɑːrˈpedʒioʊ/",
+  "m": "hợp âm rải",
+  "e": "The guitarist opened the song with a rippling arpeggio.",
+  "t": "Nghệ sĩ guitar mở đầu bài hát bằng một chuỗi hợp âm rải lăn tăn."
+ },
+ {
+  "w": "staccato",
+  "p": "adj",
+  "i": "/stəˈkɑːtoʊ/",
+  "m": "ngắt âm, nảy từng nốt",
+  "e": "The violins play short staccato notes that mimic falling rain.",
+  "t": "Những cây vĩ cầm chơi các nốt ngắt ngắn mô phỏng tiếng mưa rơi."
+ },
+ {
+  "w": "tonality",
+  "p": "n",
+  "i": "/toʊˈnæləti/",
+  "m": "điệu tính (âm nhạc)",
+  "e": "The symphony shifts its tonality to signal a change of mood.",
+  "t": "Bản giao hưởng chuyển điệu tính để báo hiệu sự thay đổi cảm xúc."
+ },
+ {
+  "w": "atonal",
+  "p": "adj",
+  "i": "/eɪˈtoʊnəl/",
+  "m": "phi điệu tính",
+  "e": "Many listeners find atonal music harsh and difficult to follow.",
+  "t": "Nhiều thính giả thấy nhạc phi điệu tính chói tai và khó theo dõi."
+ },
+ {
+  "w": "prelude",
+  "p": "n",
+  "i": "/ˈpreljuːd/",
+  "m": "khúc dạo đầu",
+  "e": "The pianist began the recital with a short, dreamy prelude.",
+  "t": "Nghệ sĩ piano mở đầu buổi độc tấu bằng một khúc dạo đầu ngắn đầy mơ màng."
+ },
+ {
+  "w": "nocturne",
+  "p": "n",
+  "i": "/ˈnɑːktɝːn/",
+  "m": "dạ khúc",
+  "e": "The quiet nocturne evokes a moonlit garden late at night.",
+  "t": "Bản dạ khúc êm đềm gợi lên khu vườn dưới ánh trăng lúc đêm khuya."
+ },
+ {
+  "w": "symphonic",
+  "p": "adj",
+  "i": "/sɪmˈfɑːnɪk/",
+  "m": "thuộc giao hưởng",
+  "e": "The rock band recorded a symphonic version of their greatest hits.",
+  "t": "Ban nhạc rock thu âm phiên bản giao hưởng của các bài hit lớn nhất."
+ },
+ {
+  "w": "oratorio",
+  "p": "n",
+  "i": "/ˌɔːrəˈtɔːrioʊ/",
+  "m": "thanh xướng kịch (oratorio)",
+  "e": "The choir performed a sacred oratorio for voices and orchestra.",
+  "t": "Dàn hợp xướng trình diễn một bản thanh xướng kịch tôn giáo cho giọng hát và dàn nhạc."
+ },
+ {
+  "w": "tone-deaf",
+  "p": "adj",
+  "i": "/ˌtoʊnˈdef/",
+  "m": "không cảm được cao độ, mù âm",
+  "e": "He loves singing karaoke even though he is completely tone-deaf.",
+  "t": "Anh ấy mê hát karaoke dù hoàn toàn không phân biệt được cao độ."
+ },
+ {
+  "w": "transpose",
+  "p": "v",
+  "i": "/trænsˈpoʊz/",
+  "m": "dịch giọng, chuyển tông (bản nhạc)",
+  "e": "The pianist had to transpose the song into a lower key for the singer.",
+  "t": "Nghệ sĩ piano phải dịch bài hát xuống tông thấp hơn cho ca sĩ."
+ },
+ {
+  "w": "sight-read",
+  "p": "v",
+  "i": "/ˈsaɪtˌriːd/",
+  "m": "thị tấu, đọc nhạc chơi ngay",
+  "e": "Professional accompanists must sight-read difficult scores with ease.",
+  "t": "Nghệ sĩ đệm đàn chuyên nghiệp phải thị tấu những bản nhạc khó một cách dễ dàng."
+ },
+ {
+  "w": "perfect pitch",
+  "p": "n",
+  "i": "/ˌpɝːfɪkt ˈpɪtʃ/",
+  "m": "khả năng cảm âm tuyệt đối",
+  "e": "With perfect pitch, she can name any note she hears.",
+  "t": "Nhờ khả năng cảm âm tuyệt đối, cô có thể gọi tên bất kỳ nốt nào cô nghe thấy."
+ },
+ {
+  "w": "proscenium",
+  "p": "n",
+  "i": "/proʊˈsiːniəm/",
+  "m": "khung vòm sân khấu",
+  "e": "The old theater has an ornate gilded proscenium framing the stage.",
+  "t": "Nhà hát cũ có khung vòm sân khấu thếp vàng chạm trổ cầu kỳ."
+ },
+ {
+  "w": "fourth wall",
+  "p": "n",
+  "i": "/ˌfɔːrθ ˈwɔːl/",
+  "m": "bức tường thứ tư (giữa vai và khán giả)",
+  "e": "The character breaks the fourth wall by speaking directly to viewers.",
+  "t": "Nhân vật phá vỡ bức tường thứ tư bằng cách nói thẳng với người xem."
+ },
+ {
+  "w": "aside",
+  "p": "n",
+  "i": "/əˈsaɪd/",
+  "m": "lời nói riêng với khán giả (kịch)",
+  "e": "In a witty aside, the servant reveals his master's foolish plan.",
+  "t": "Trong một lời nói riêng dí dỏm, người hầu tiết lộ kế hoạch ngớ ngẩn của chủ."
+ },
+ {
+  "w": "blocking",
+  "p": "n",
+  "i": "/ˈblɑːkɪŋ/",
+  "m": "sắp xếp vị trí, di chuyển của diễn viên",
+  "e": "The director spent all morning on the blocking of the final duel.",
+  "t": "Đạo diễn dành cả buổi sáng sắp xếp vị trí di chuyển cho trận đấu cuối."
+ },
+ {
+  "w": "tableau",
+  "p": "n",
+  "i": "/tæˈbloʊ/",
+  "m": "hoạt cảnh tĩnh",
+  "e": "The play ends with a frozen tableau of the grieving family.",
+  "t": "Vở kịch kết thúc bằng một hoạt cảnh tĩnh của gia đình đang đau buồn."
+ },
+ {
+  "w": "dramaturgy",
+  "p": "n",
+  "i": "/ˈdrɑːməˌtɝːdʒi/",
+  "m": "nghệ thuật soạn và dựng kịch",
+  "e": "Her dramaturgy borrows freely from traditional Vietnamese folk opera.",
+  "t": "Nghệ thuật dựng kịch của bà vay mượn thoải mái từ chèo truyền thống Việt Nam."
+ },
+ {
+  "w": "vaudeville",
+  "p": "n",
+  "i": "/ˈvɔːdvɪl/",
+  "m": "sân khấu tạp kỹ",
+  "e": "Many early film comedians learned their craft in vaudeville.",
+  "t": "Nhiều danh hài điện ảnh thời đầu học nghề từ sân khấu tạp kỹ."
+ },
+ {
+  "w": "burlesque",
+  "p": "n",
+  "i": "/bɝːˈlesk/",
+  "m": "màn nhại hài hước, kịch nhại",
+  "e": "The show is a burlesque of grand opera, full of absurd costumes.",
+  "t": "Vở diễn là một màn nhại opera hoành tráng, đầy những bộ trang phục lố bịch."
+ },
+ {
+  "w": "mise-en-scene",
+  "p": "n",
+  "i": "/ˌmiːz ɑːn ˈsen/",
+  "m": "sự dàn cảnh (điện ảnh, sân khấu)",
+  "e": "Every detail of the mise-en-scene reflects the heroine's loneliness.",
+  "t": "Mọi chi tiết dàn cảnh đều phản ánh nỗi cô đơn của nữ chính."
+ },
+ {
+  "w": "jump cut",
+  "p": "n",
+  "i": "/ˈdʒʌmp ˌkʌt/",
+  "m": "cú cắt nhảy (dựng phim)",
+  "e": "A sudden jump cut leaves the audience deliberately disoriented.",
+  "t": "Một cú cắt nhảy đột ngột cố ý khiến khán giả mất phương hướng."
+ },
+ {
+  "w": "tracking shot",
+  "p": "n",
+  "i": "/ˈtrækɪŋ ˌʃɑːt/",
+  "m": "cảnh quay máy chạy theo nhân vật",
+  "e": "A long tracking shot follows the hero through the crowded market.",
+  "t": "Một cảnh quay dõi theo dài bám theo nhân vật chính qua khu chợ đông đúc."
+ },
+ {
+  "w": "film noir",
+  "p": "n",
+  "i": "/ˌfɪlm ˈnwɑːr/",
+  "m": "dòng phim noir (u tối, trinh thám)",
+  "e": "The thriller borrows the shadowy look and cynical heroes of film noir.",
+  "t": "Bộ phim ly kỳ vay mượn vẻ u tối và những người hùng hoài nghi của dòng phim noir."
+ },
+ {
+  "w": "cinephile",
+  "p": "n",
+  "i": "/ˈsɪnəˌfaɪl/",
+  "m": "người mê điện ảnh",
+  "e": "Every cinephile in the city queued for the rare restored print.",
+  "t": "Mọi người mê điện ảnh trong thành phố đều xếp hàng xem bản phim phục chế hiếm hoi."
+ },
+ {
+  "w": "mockumentary",
+  "p": "n",
+  "i": "/ˌmɑːkjəˈmentəri/",
+  "m": "phim tài liệu giả (để giễu nhại)",
+  "e": "The mockumentary parodies reality television with deadpan humor.",
+  "t": "Bộ phim tài liệu giả nhại lại truyền hình thực tế bằng lối hài tỉnh bơ."
+ },
+ {
+  "w": "omniscient",
+  "p": "adj",
+  "i": "/ɑːmˈnɪʃənt/",
+  "m": "toàn tri (người kể chuyện)",
+  "e": "An omniscient narrator reveals the hidden thoughts of every character.",
+  "t": "Người kể chuyện toàn tri hé lộ suy nghĩ thầm kín của mọi nhân vật."
+ },
+ {
+  "w": "intertextuality",
+  "p": "n",
+  "i": "/ˌɪntərˌtekstʃuˈæləti/",
+  "m": "tính liên văn bản",
+  "e": "The novel's rich intertextuality rewards readers who know the classics.",
+  "t": "Tính liên văn bản phong phú của cuốn tiểu thuyết làm hài lòng độc giả am hiểu kinh điển."
+ },
+ {
+  "w": "metafiction",
+  "p": "n",
+  "i": "/ˌmetəˈfɪkʃən/",
+  "m": "siêu hư cấu (truyện tự nói về mình)",
+  "e": "In this playful metafiction, the narrator argues with the author.",
+  "t": "Trong tác phẩm siêu hư cấu tinh nghịch này, người kể chuyện tranh cãi với chính tác giả."
+ },
+ {
+  "w": "exposition",
+  "p": "n",
+  "i": "/ˌekspəˈzɪʃən/",
+  "m": "phần dẫn truyện, giới thiệu bối cảnh",
+  "e": "The first chapter is weighed down by clumsy exposition.",
+  "t": "Chương đầu nặng nề vì phần giới thiệu bối cảnh vụng về."
+ },
+ {
+  "w": "epiphany",
+  "p": "n",
+  "i": "/ɪˈpɪfəni/",
+  "m": "khoảnh khắc bừng tỉnh, giác ngộ",
+  "e": "The story builds to a quiet epiphany on a crowded train.",
+  "t": "Câu chuyện dẫn đến một khoảnh khắc bừng tỉnh lặng lẽ trên chuyến tàu đông người."
+ },
+ {
+  "w": "archetype",
+  "p": "n",
+  "i": "/ˈɑːrkɪˌtaɪp/",
+  "m": "nguyên mẫu (nhân vật, hình tượng)",
+  "e": "The wise old mentor is a familiar archetype in heroic tales.",
+  "t": "Người thầy già thông thái là một nguyên mẫu quen thuộc trong truyện anh hùng."
+ },
+ {
+  "w": "iambic pentameter",
+  "p": "n",
+  "i": "/aɪˌæmbɪk penˈtæmɪtər/",
+  "m": "thể thơ ngũ bộ iambic",
+  "e": "Most of the play is written in iambic pentameter.",
+  "t": "Phần lớn vở kịch được viết theo thể thơ ngũ bộ iambic."
+ },
+ {
+  "w": "enjambment",
+  "p": "n",
+  "i": "/ɪnˈdʒæmmənt/",
+  "m": "phép vắt dòng (thơ)",
+  "e": "Her use of enjambment lets each sentence spill across the line break.",
+  "t": "Cách vắt dòng của bà khiến mỗi câu tràn qua chỗ ngắt dòng."
+ },
+ {
+  "w": "metonymy",
+  "p": "n",
+  "i": "/məˈtɑːnəmi/",
+  "m": "phép hoán dụ",
+  "e": "Calling the government the crown is an example of metonymy.",
+  "t": "Gọi chính phủ là vương miện là một ví dụ về phép hoán dụ."
+ },
+ {
+  "w": "onomatopoeia",
+  "p": "n",
+  "i": "/ˌɑːnəˌmætəˈpiːə/",
+  "m": "từ tượng thanh, phép tượng thanh",
+  "e": "Words like buzz and splash are examples of onomatopoeia.",
+  "t": "Những từ như buzz và splash là ví dụ về từ tượng thanh."
+ },
+ {
+  "w": "epigraph",
+  "p": "n",
+  "i": "/ˈepɪˌɡræf/",
+  "m": "đề từ (câu trích đầu sách)",
+  "e": "The novel opens with an epigraph from an ancient poem.",
+  "t": "Cuốn tiểu thuyết mở đầu bằng một đề từ trích từ bài thơ cổ."
+ },
+ {
+  "w": "aphorism",
+  "p": "n",
+  "i": "/ˈæfəˌrɪzəm/",
+  "m": "cách ngôn, châm ngôn",
+  "e": "The essayist sums up his argument in a single memorable aphorism.",
+  "t": "Nhà tiểu luận tóm gọn lập luận trong một câu cách ngôn đáng nhớ."
+ },
+ {
+  "w": "couplet",
+  "p": "n",
+  "i": "/ˈkʌplət/",
+  "m": "cặp câu thơ (vần nhau)",
+  "e": "The sonnet ends with a rhyming couplet that resolves the argument.",
+  "t": "Bài sonnet kết thúc bằng một cặp câu vần giải quyết lập luận."
+ },
+ {
+  "w": "literati",
+  "p": "n",
+  "i": "/ˌlɪtəˈrɑːti/",
+  "m": "giới văn nhân, trí thức văn chương",
+  "e": "The bookshop attracted the city's literati every Thursday evening.",
+  "t": "Hiệu sách thu hút giới văn nhân của thành phố vào mỗi tối thứ Năm."
+ },
+ {
+  "w": "lyricism",
+  "p": "n",
+  "i": "/ˈlɪrəˌsɪzəm/",
+  "m": "chất trữ tình",
+  "e": "Critics admire the quiet lyricism of her prose.",
+  "t": "Giới phê bình ngưỡng mộ chất trữ tình lặng lẽ trong văn xuôi của bà."
+ },
+ {
+  "w": "juvenilia",
+  "p": "n",
+  "i": "/ˌdʒuːvəˈnɪliə/",
+  "m": "các tác phẩm thời niên thiếu",
+  "e": "The collection includes juvenilia the poet wrote as a schoolboy.",
+  "t": "Tuyển tập gồm những tác phẩm thời niên thiếu mà nhà thơ viết khi còn đi học."
+ },
+ {
+  "w": "magical realism",
+  "p": "n",
+  "i": "/ˌmædʒɪkəl ˈriːəˌlɪzəm/",
+  "m": "chủ nghĩa hiện thực huyền ảo",
+  "e": "In magical realism, extraordinary events are described as perfectly ordinary.",
+  "t": "Trong hiện thực huyền ảo, những sự kiện phi thường được miêu tả như hoàn toàn bình thường."
+ },
+ {
+  "w": "postmodernism",
+  "p": "n",
+  "i": "/ˌpoʊstˈmɑːdərˌnɪzəm/",
+  "m": "chủ nghĩa hậu hiện đại",
+  "e": "Postmodernism delights in irony, pastiche and playful self-reference.",
+  "t": "Chủ nghĩa hậu hiện đại ưa thích sự mỉa mai, phỏng nhại và lối tự quy chiếu tinh nghịch."
+ },
+ {
+  "w": "pastoral",
+  "p": "adj",
+  "i": "/ˈpæstərəl/",
+  "m": "(văn, họa) điền viên, đồng quê",
+  "e": "The poem paints a pastoral scene of shepherds and gentle hills.",
+  "t": "Bài thơ vẽ nên cảnh điền viên với những người chăn cừu và đồi thoai thoải."
+ },
+ {
+  "w": "colonnade",
+  "p": "n",
+  "i": "/ˌkɑːləˈneɪd/",
+  "m": "hàng cột (kiến trúc)",
+  "e": "A long colonnade of white marble leads to the museum entrance.",
+  "t": "Một hàng cột dài bằng đá cẩm thạch trắng dẫn đến lối vào bảo tàng."
+ },
+ {
+  "w": "portico",
+  "p": "n",
+  "i": "/ˈpɔːrtɪˌkoʊ/",
+  "m": "cổng mái hiên có hàng cột",
+  "e": "The courthouse has a grand portico supported by six columns.",
+  "t": "Tòa án có một mái hiên cột đồ sộ được đỡ bởi sáu cây cột."
+ },
+ {
+  "w": "frieze",
+  "p": "n",
+  "i": "/friːz/",
+  "m": "diềm tường chạm khắc",
+  "e": "A carved frieze of dancers runs around the top of the temple.",
+  "t": "Một dải diềm chạm khắc hình vũ nữ chạy quanh phần trên của ngôi đền."
+ },
+ {
+  "w": "cloister",
+  "p": "n",
+  "i": "/ˈklɔɪstər/",
+  "m": "hành lang có mái quanh sân tu viện",
+  "e": "Monks walked in silence around the shaded cloister.",
+  "t": "Các tu sĩ lặng lẽ đi bộ quanh dãy hành lang tu viện rợp bóng."
+ },
+ {
+  "w": "belfry",
+  "p": "n",
+  "i": "/ˈbelfri/",
+  "m": "tháp chuông",
+  "e": "Pigeons nest high in the belfry of the old cathedral.",
+  "t": "Chim bồ câu làm tổ trên cao trong tháp chuông của nhà thờ lớn cũ."
+ },
+ {
+  "w": "cantilever",
+  "p": "n",
+  "i": "/ˈkæntəˌliːvər/",
+  "m": "kết cấu công-xôn, dầm hẫng",
+  "e": "The house's dramatic cantilever extends far out over the waterfall.",
+  "t": "Kết cấu công-xôn táo bạo của ngôi nhà vươn xa ra phía trên thác nước."
+ },
+ {
+  "w": "neo-gothic",
+  "p": "adj",
+  "i": "/ˌniːoʊˈɡɑːθɪk/",
+  "m": "(kiến trúc) tân gô-tích",
+  "e": "The neo-gothic cathedral was built with pink stone in the colonial era.",
+  "t": "Nhà thờ lớn tân gô-tích được xây bằng đá màu hồng thời thuộc địa."
+ },
+ {
+  "w": "functionalism",
+  "p": "n",
+  "i": "/ˈfʌŋkʃənəˌlɪzəm/",
+  "m": "chủ nghĩa công năng (kiến trúc)",
+  "e": "Functionalism insists that a building's form should follow its purpose.",
+  "t": "Chủ nghĩa công năng khẳng định hình thức của tòa nhà phải đi theo mục đích sử dụng."
+ },
+ {
+  "w": "flying buttress",
+  "p": "n",
+  "i": "/ˌflaɪɪŋ ˈbʌtrəs/",
+  "m": "trụ chống bay (kiến trúc gô-tích)",
+  "e": "Each flying buttress carries the weight of the roof away from the walls.",
+  "t": "Mỗi trụ chống bay đỡ sức nặng của mái ra khỏi các bức tường."
+ },
+ {
+  "w": "keystone",
+  "p": "n",
+  "i": "/ˈkiːˌstoʊn/",
+  "m": "viên đá đỉnh vòm",
+  "e": "If the keystone is removed, the whole arch will collapse.",
+  "t": "Nếu viên đá đỉnh vòm bị rút ra, cả mái vòm sẽ sụp đổ."
+ },
+ {
+  "w": "vaulted",
+  "p": "adj",
+  "i": "/ˈvɔːltɪd/",
+  "m": "có trần vòm cuốn",
+  "e": "Light pours through tall windows into the vaulted hall.",
+  "t": "Ánh sáng tràn qua những ô cửa sổ cao vào gian sảnh trần vòm."
+ },
+ {
+  "w": "rococo",
+  "p": "n",
+  "i": "/rəˈkoʊkoʊ/",
+  "m": "phong cách rococo (cầu kỳ, uốn lượn)",
+  "e": "The palace interior is pure rococo, full of gold curls and mirrors.",
+  "t": "Nội thất cung điện thuần phong cách rococo, đầy những đường xoắn vàng và gương soi."
+ },
+ {
+  "w": "art nouveau",
+  "p": "n",
+  "i": "/ˌɑːrt nuːˈvoʊ/",
+  "m": "phong cách tân nghệ thuật (art nouveau)",
+  "e": "The station's curving ironwork is a classic example of art nouveau.",
+  "t": "Kết cấu sắt uốn lượn của nhà ga là ví dụ kinh điển của phong cách tân nghệ thuật."
+ },
+ {
+  "w": "ecclesiastical",
+  "p": "adj",
+  "i": "/ɪˌkliːziˈæstɪkəl/",
+  "m": "thuộc giáo hội, nhà thờ",
+  "e": "The museum's collection of ecclesiastical silver dates from the sixteenth century.",
+  "t": "Bộ sưu tập đồ bạc giáo hội của bảo tàng có niên đại từ thế kỷ mười sáu."
+ },
+ {
+  "w": "asymmetry",
+  "p": "n",
+  "i": "/eɪˈsɪmətri/",
+  "m": "sự bất đối xứng",
+  "e": "The deliberate asymmetry of the facade surprised traditional architects.",
+  "t": "Sự bất đối xứng có chủ ý của mặt tiền khiến các kiến trúc sư truyền thống ngạc nhiên."
  }
 ]

@@ -718,5 +718,581 @@
   "m": "cháy âm ỉ",
   "e": "Parts of the forest continued to smolder for weeks after the fire.",
   "t": "Nhiều khu vực của khu rừng tiếp tục cháy âm ỉ hàng tuần sau vụ hỏa hoạn."
+ },
+ {
+  "w": "climatology",
+  "p": "n",
+  "i": "/ˌklaɪməˈtɑːlədʒi/",
+  "m": "khí hậu học",
+  "e": "Advances in climatology have improved long-range rainfall predictions.",
+  "t": "Những tiến bộ trong khí hậu học đã cải thiện dự báo lượng mưa dài hạn."
+ },
+ {
+  "w": "stratosphere",
+  "p": "n",
+  "i": "/ˈstrætəsfɪr/",
+  "m": "tầng bình lưu",
+  "e": "The ozone layer sits in the lower part of the stratosphere.",
+  "t": "Tầng ô-zôn nằm ở phần dưới của tầng bình lưu."
+ },
+ {
+  "w": "heat-trapping",
+  "p": "adj",
+  "i": "/ˈhiːt ˌtræpɪŋ/",
+  "m": "giữ nhiệt (khí nhà kính)",
+  "e": "Methane is a far more powerful heat-trapping gas than carbon dioxide.",
+  "t": "Mê-tan là loại khí giữ nhiệt mạnh hơn nhiều so với khí các-bô-níc."
+ },
+ {
+  "w": "transpiration",
+  "p": "n",
+  "i": "/ˌtrænspəˈreɪʃən/",
+  "m": "sự thoát hơi nước (ở thực vật)",
+  "e": "Forests release vast amounts of moisture into the air through transpiration.",
+  "t": "Rừng giải phóng lượng hơi ẩm khổng lồ vào không khí qua quá trình thoát hơi nước."
+ },
+ {
+  "w": "aerosol",
+  "p": "n",
+  "i": "/ˈerəsɑːl/",
+  "m": "sol khí, hạt lơ lửng trong khí",
+  "e": "Volcanic aerosols can temporarily cool the planet by reflecting sunlight.",
+  "t": "Sol khí từ núi lửa có thể tạm thời làm mát hành tinh nhờ phản xạ ánh nắng."
+ },
+ {
+  "w": "particulate",
+  "p": "n",
+  "i": "/pɑːrˈtɪkjələt/",
+  "m": "bụi mịn, hạt vi bụi",
+  "e": "Fine particulates from traffic can penetrate deep into the lungs.",
+  "t": "Bụi mịn từ giao thông có thể xâm nhập sâu vào phổi."
+ },
+ {
+  "w": "ice-free",
+  "p": "adj",
+  "i": "/ˌaɪsˈfriː/",
+  "m": "không còn băng",
+  "e": "The Arctic Ocean could be ice-free in summer within decades.",
+  "t": "Bắc Băng Dương có thể không còn băng vào mùa hè trong vài thập kỷ tới."
+ },
+ {
+  "w": "isobar",
+  "p": "n",
+  "i": "/ˈaɪsəbɑːr/",
+  "m": "đường đẳng áp",
+  "e": "Closely packed isobars on the chart indicate strong winds.",
+  "t": "Các đường đẳng áp dày đặc trên bản đồ cho thấy gió mạnh."
+ },
+ {
+  "w": "anemometer",
+  "p": "n",
+  "i": "/ˌænəˈmɑːmɪtər/",
+  "m": "máy đo gió",
+  "e": "The anemometer recorded gusts of over a hundred kilometers an hour.",
+  "t": "Máy đo gió ghi nhận những cơn gió giật trên một trăm ki-lô-mét một giờ."
+ },
+ {
+  "w": "cumulus",
+  "p": "n",
+  "i": "/ˈkjuːmjələs/",
+  "m": "mây tích",
+  "e": "Fluffy white cumulus clouds usually signal fair weather.",
+  "t": "Những đám mây tích trắng bông thường báo hiệu thời tiết đẹp."
+ },
+ {
+  "w": "cirrus",
+  "p": "n",
+  "i": "/ˈsɪrəs/",
+  "m": "mây ti",
+  "e": "Thin wisps of cirrus drifted high across the sky.",
+  "t": "Những dải mây ti mỏng trôi cao trên bầu trời."
+ },
+ {
+  "w": "stratus",
+  "p": "n",
+  "i": "/ˈstreɪtəs/",
+  "m": "mây tầng",
+  "e": "A gray blanket of low stratus hung over the city all day.",
+  "t": "Một lớp mây tầng thấp màu xám bao trùm thành phố suốt cả ngày."
+ },
+ {
+  "w": "convection",
+  "p": "n",
+  "i": "/kənˈvekʃən/",
+  "m": "sự đối lưu",
+  "e": "Strong convection over warm seas fuels tropical thunderstorms.",
+  "t": "Sự đối lưu mạnh trên vùng biển ấm tiếp sức cho các cơn giông nhiệt đới."
+ },
+ {
+  "w": "updraft",
+  "p": "n",
+  "i": "/ˈʌpdræft/",
+  "m": "luồng khí bốc lên",
+  "e": "Powerful updrafts inside the storm carried hailstones high into the cloud.",
+  "t": "Những luồng khí bốc lên mạnh trong cơn bão đẩy hạt mưa đá lên cao trong đám mây."
+ },
+ {
+  "w": "downdraft",
+  "p": "n",
+  "i": "/ˈdaʊndræft/",
+  "m": "luồng khí giáng xuống",
+  "e": "A sudden downdraft can make landing extremely dangerous for small planes.",
+  "t": "Một luồng khí giáng đột ngột có thể khiến việc hạ cánh cực kỳ nguy hiểm với máy bay nhỏ."
+ },
+ {
+  "w": "meteorological",
+  "p": "adj",
+  "i": "/ˌmiːtiərəˈlɑːdʒɪkəl/",
+  "m": "thuộc khí tượng",
+  "e": "The national meteorological service issued a red warning for heavy rain.",
+  "t": "Cơ quan khí tượng quốc gia đã phát cảnh báo đỏ về mưa lớn."
+ },
+ {
+  "w": "oppressive",
+  "p": "adj",
+  "i": "/əˈpresɪv/",
+  "m": "oi bức, ngột ngạt (thời tiết)",
+  "e": "The oppressive heat made it almost impossible to sleep.",
+  "t": "Cái nóng oi bức khiến việc ngủ gần như không thể."
+ },
+ {
+  "w": "windward",
+  "p": "adj",
+  "i": "/ˈwɪndwərd/",
+  "m": "đón gió",
+  "e": "The windward side of the mountains receives most of the rain.",
+  "t": "Sườn đón gió của dãy núi nhận phần lớn lượng mưa."
+ },
+ {
+  "w": "leeward",
+  "p": "adj",
+  "i": "/ˈliːwərd/",
+  "m": "khuất gió",
+  "e": "Towns on the leeward side of the island stay dry for months.",
+  "t": "Các thị trấn ở phía khuất gió của hòn đảo khô ráo suốt nhiều tháng."
+ },
+ {
+  "w": "prevailing",
+  "p": "adj",
+  "i": "/prɪˈveɪlɪŋ/",
+  "m": "(gió) thịnh hành",
+  "e": "The prevailing winds carry smoke from the fires toward the city.",
+  "t": "Gió thịnh hành mang khói từ các đám cháy về phía thành phố."
+ },
+ {
+  "w": "volcanologist",
+  "p": "n",
+  "i": "/ˌvɑːlkəˈnɑːlədʒɪst/",
+  "m": "nhà núi lửa học",
+  "e": "Volcanologists are monitoring the mountain for signs of an eruption.",
+  "t": "Các nhà núi lửa học đang theo dõi ngọn núi để tìm dấu hiệu phun trào."
+ },
+ {
+  "w": "seismologist",
+  "p": "n",
+  "i": "/saɪzˈmɑːlədʒɪst/",
+  "m": "nhà địa chấn học",
+  "e": "Seismologists warned that further aftershocks were likely.",
+  "t": "Các nhà địa chấn học cảnh báo nhiều khả năng sẽ còn dư chấn."
+ },
+ {
+  "w": "glaciologist",
+  "p": "n",
+  "i": "/ˌɡleɪʃiˈɑːlədʒɪst/",
+  "m": "nhà băng hà học",
+  "e": "Glaciologists measure how quickly the ice is thinning each year.",
+  "t": "Các nhà băng hà học đo tốc độ băng mỏng đi mỗi năm."
+ },
+ {
+  "w": "snowpack",
+  "p": "n",
+  "i": "/ˈsnoʊpæk/",
+  "m": "lớp tuyết tích tụ",
+  "e": "A thin snowpack this winter means water shortages next summer.",
+  "t": "Lớp tuyết mỏng mùa đông này đồng nghĩa với tình trạng thiếu nước vào mùa hè tới."
+ },
+ {
+  "w": "snowmelt",
+  "p": "n",
+  "i": "/ˈsnoʊmelt/",
+  "m": "nước tuyết tan",
+  "e": "Rivers in the valley depend on spring snowmelt from the mountains.",
+  "t": "Các con sông trong thung lũng phụ thuộc vào nước tuyết tan từ núi vào mùa xuân."
+ },
+ {
+  "w": "salt-tolerant",
+  "p": "adj",
+  "i": "/ˈsɔːlt ˌtɑːlərənt/",
+  "m": "chịu mặn",
+  "e": "Farmers in the delta are planting salt-tolerant rice as seawater creeps inland.",
+  "t": "Nông dân ở đồng bằng đang trồng lúa chịu mặn khi nước biển lấn sâu vào đất liền."
+ },
+ {
+  "w": "climate-resilient",
+  "p": "adj",
+  "i": "/ˈklaɪmət rɪˌzɪliənt/",
+  "m": "chống chịu được biến đổi khí hậu",
+  "e": "The city is investing in climate-resilient roads and drainage.",
+  "t": "Thành phố đang đầu tư vào đường sá và hệ thống thoát nước chống chịu được biến đổi khí hậu."
+ },
+ {
+  "w": "thermal expansion",
+  "p": "n",
+  "i": "/ˌθɝːməl ɪkˈspænʃən/",
+  "m": "sự giãn nở nhiệt",
+  "e": "Thermal expansion of seawater accounts for much of the rise in sea levels.",
+  "t": "Sự giãn nở nhiệt của nước biển chiếm phần lớn mức nước biển dâng."
+ },
+ {
+  "w": "ice shelf",
+  "p": "n",
+  "i": "/ˈaɪs ˌʃelf/",
+  "m": "thềm băng",
+  "e": "A huge section of the ice shelf broke away last month.",
+  "t": "Một mảng lớn của thềm băng đã vỡ ra vào tháng trước."
+ },
+ {
+  "w": "carbon cycle",
+  "p": "n",
+  "i": "/ˈkɑːrbən ˌsaɪkəl/",
+  "m": "chu trình các-bon",
+  "e": "Oceans and forests play a central role in the carbon cycle.",
+  "t": "Đại dương và rừng đóng vai trò trung tâm trong chu trình các-bon."
+ },
+ {
+  "w": "climate model",
+  "p": "n",
+  "i": "/ˈklaɪmət ˌmɑːdəl/",
+  "m": "mô hình khí hậu",
+  "e": "Climate models predict more intense rainfall across the region.",
+  "t": "Các mô hình khí hậu dự báo lượng mưa sẽ dữ dội hơn trên khắp khu vực."
+ },
+ {
+  "w": "dew point",
+  "p": "n",
+  "i": "/ˈduː ˌpɔɪnt/",
+  "m": "điểm sương",
+  "e": "When the air cools to its dew point, fog begins to form.",
+  "t": "Khi không khí lạnh đến điểm sương, sương mù bắt đầu hình thành."
+ },
+ {
+  "w": "tropical depression",
+  "p": "n",
+  "i": "/ˌtrɑːpɪkəl dɪˈpreʃən/",
+  "m": "áp thấp nhiệt đới",
+  "e": "The tropical depression is likely to strengthen into a storm overnight.",
+  "t": "Áp thấp nhiệt đới nhiều khả năng sẽ mạnh lên thành bão trong đêm nay."
+ },
+ {
+  "w": "inversion",
+  "p": "n",
+  "i": "/ɪnˈvɝːʒən/",
+  "m": "hiện tượng nghịch nhiệt",
+  "e": "A temperature inversion trapped thick smog over the valley for days.",
+  "t": "Hiện tượng nghịch nhiệt đã giữ lớp khói mù dày đặc trên thung lũng nhiều ngày liền."
+ },
+ {
+  "w": "windblown",
+  "p": "adj",
+  "i": "/ˈwɪndbloʊn/",
+  "m": "bị gió thổi bay, do gió mang tới",
+  "e": "Windblown sand from the desert is burying farmland in the north.",
+  "t": "Cát do gió thổi từ sa mạc đang vùi lấp đất canh tác ở phía bắc."
+ },
+ {
+  "w": "millibar",
+  "p": "n",
+  "i": "/ˈmɪlibɑːr/",
+  "m": "mi-li-ba (đơn vị áp suất)",
+  "e": "Pressure at the center of the typhoon fell below nine hundred millibars.",
+  "t": "Áp suất ở tâm bão đã giảm xuống dưới chín trăm mi-li-ba."
+ },
+ {
+  "w": "phase-out",
+  "p": "n",
+  "i": "/ˈfeɪz ˌaʊt/",
+  "m": "việc loại bỏ dần",
+  "e": "Activists are demanding a rapid phase-out of coal power.",
+  "t": "Các nhà hoạt động đang yêu cầu nhanh chóng loại bỏ dần điện than."
+ },
+ {
+  "w": "greenwash",
+  "p": "v",
+  "i": "/ˈɡriːnwɑːʃ/",
+  "m": "tô vẽ hình ảnh xanh giả tạo",
+  "e": "The oil company was accused of trying to greenwash its record.",
+  "t": "Công ty dầu bị cáo buộc cố tô vẽ hình ảnh xanh giả tạo cho thành tích của mình."
+ },
+ {
+  "w": "high-emitting",
+  "p": "adj",
+  "i": "/ˌhaɪ ɪˈmɪtɪŋ/",
+  "m": "phát thải cao",
+  "e": "High-emitting industries will pay more under the new rules.",
+  "t": "Các ngành phát thải cao sẽ phải trả nhiều hơn theo quy định mới."
+ },
+ {
+  "w": "energy-hungry",
+  "p": "adj",
+  "i": "/ˈenərdʒi ˌhʌŋɡri/",
+  "m": "ngốn nhiều năng lượng",
+  "e": "Energy-hungry data centers are putting pressure on the power grid.",
+  "t": "Các trung tâm dữ liệu ngốn nhiều năng lượng đang gây áp lực lên lưới điện."
+ },
+ {
+  "w": "fossil-free",
+  "p": "adj",
+  "i": "/ˈfɑːsəl ˌfriː/",
+  "m": "không dùng nhiên liệu hóa thạch",
+  "e": "The steelmaker aims to produce fossil-free steel by the end of the decade.",
+  "t": "Nhà sản xuất thép đặt mục tiêu sản xuất thép không dùng nhiên liệu hóa thạch vào cuối thập kỷ."
+ },
+ {
+  "w": "environmentalism",
+  "p": "n",
+  "i": "/ɪnˌvaɪrənˈmentəlɪzəm/",
+  "m": "chủ nghĩa bảo vệ môi trường",
+  "e": "Her book helped turn environmentalism into a mass movement.",
+  "t": "Cuốn sách của bà đã góp phần biến chủ nghĩa bảo vệ môi trường thành một phong trào quần chúng."
+ },
+ {
+  "w": "climate-smart",
+  "p": "adj",
+  "i": "/ˈklaɪmət ˌsmɑːrt/",
+  "m": "thông minh với khí hậu",
+  "e": "Climate-smart farming can raise yields while cutting emissions.",
+  "t": "Canh tác thông minh với khí hậu có thể tăng năng suất đồng thời giảm phát thải."
+ },
+ {
+  "w": "photovoltaic",
+  "p": "adj",
+  "i": "/ˌfoʊtoʊvɑːlˈteɪɪk/",
+  "m": "quang điện",
+  "e": "Photovoltaic panels convert sunlight directly into electricity.",
+  "t": "Tấm pin quang điện chuyển đổi ánh nắng trực tiếp thành điện năng."
+ },
+ {
+  "w": "hydropower",
+  "p": "n",
+  "i": "/ˈhaɪdroʊpaʊər/",
+  "m": "thủy điện",
+  "e": "Droughts have sharply reduced the country's output of hydropower.",
+  "t": "Hạn hán đã làm sản lượng thủy điện của đất nước giảm mạnh."
+ },
+ {
+  "w": "bioenergy",
+  "p": "n",
+  "i": "/ˈbaɪoʊˌenərdʒi/",
+  "m": "năng lượng sinh học",
+  "e": "Farm waste can be turned into bioenergy instead of being burned.",
+  "t": "Chất thải nông nghiệp có thể được chuyển thành năng lượng sinh học thay vì bị đốt bỏ."
+ },
+ {
+  "w": "biogas",
+  "p": "n",
+  "i": "/ˈbaɪoʊɡæs/",
+  "m": "khí sinh học",
+  "e": "Many rural families cook with biogas made from pig manure.",
+  "t": "Nhiều gia đình nông thôn nấu ăn bằng khí sinh học làm từ phân lợn."
+ },
+ {
+  "w": "grid-scale",
+  "p": "adj",
+  "i": "/ˈɡrɪd ˌskeɪl/",
+  "m": "quy mô lưới điện",
+  "e": "Grid-scale batteries store solar power for use after dark.",
+  "t": "Các hệ thống pin quy mô lưới điện lưu trữ điện mặt trời để dùng sau khi trời tối."
+ },
+ {
+  "w": "gas-fired",
+  "p": "adj",
+  "i": "/ˈɡæs ˌfaɪərd/",
+  "m": "chạy bằng khí đốt",
+  "e": "Several gas-fired plants are being built to replace coal.",
+  "t": "Một số nhà máy điện chạy bằng khí đốt đang được xây dựng để thay thế than."
+ },
+ {
+  "w": "fracking",
+  "p": "n",
+  "i": "/ˈfrækɪŋ/",
+  "m": "khai thác khí bằng nứt vỡ thủy lực",
+  "e": "Residents fear that fracking could contaminate their drinking water.",
+  "t": "Người dân lo ngại việc khai thác bằng nứt vỡ thủy lực có thể làm ô nhiễm nước uống của họ."
+ },
+ {
+  "w": "intermittent",
+  "p": "adj",
+  "i": "/ˌɪntərˈmɪtənt/",
+  "m": "không liên tục, gián đoạn",
+  "e": "Wind and solar are intermittent sources of power.",
+  "t": "Gió và mặt trời là những nguồn điện không liên tục."
+ },
+ {
+  "w": "decommission",
+  "p": "v",
+  "i": "/ˌdiːkəˈmɪʃən/",
+  "m": "cho ngừng vận hành (nhà máy)",
+  "e": "The old nuclear plant will be decommissioned next year.",
+  "t": "Nhà máy hạt nhân cũ sẽ ngừng vận hành vào năm tới."
+ },
+ {
+  "w": "load-shedding",
+  "p": "n",
+  "i": "/ˈloʊd ˌʃedɪŋ/",
+  "m": "cắt điện luân phiên",
+  "e": "Load-shedding left the city without electricity for hours each day.",
+  "t": "Việc cắt điện luân phiên khiến thành phố mất điện hàng giờ mỗi ngày."
+ },
+ {
+  "w": "weatherize",
+  "p": "v",
+  "i": "/ˈweðəraɪz/",
+  "m": "cách nhiệt, chống gió lùa (nhà)",
+  "e": "The program helps low-income families weatherize their homes.",
+  "t": "Chương trình giúp các gia đình thu nhập thấp cách nhiệt và chống gió lùa cho nhà ở."
+ },
+ {
+  "w": "coalfield",
+  "p": "n",
+  "i": "/ˈkoʊlfiːld/",
+  "m": "vùng mỏ than",
+  "e": "Thousands of jobs in the coalfield are at risk as mines close.",
+  "t": "Hàng nghìn việc làm ở vùng mỏ than đang bị đe dọa khi các mỏ đóng cửa."
+ },
+ {
+  "w": "responder",
+  "p": "n",
+  "i": "/rɪˈspɑːndər/",
+  "m": "người ứng cứu (khẩn cấp)",
+  "e": "Emergency responders worked through the night to free trapped residents.",
+  "t": "Lực lượng ứng cứu khẩn cấp làm việc suốt đêm để giải cứu những cư dân bị mắc kẹt."
+ },
+ {
+  "w": "contingency",
+  "p": "n",
+  "i": "/kənˈtɪndʒənsi/",
+  "m": "tình huống bất trắc",
+  "e": "Every hospital must plan for any contingency, including floods.",
+  "t": "Mọi bệnh viện đều phải lên kế hoạch cho mọi tình huống bất trắc, kể cả lũ lụt."
+ },
+ {
+  "w": "ashfall",
+  "p": "n",
+  "i": "/ˈæʃfɔːl/",
+  "m": "tro núi lửa rơi",
+  "e": "Heavy ashfall forced the airport to close for three days.",
+  "t": "Tro núi lửa rơi dày đặc buộc sân bay phải đóng cửa ba ngày."
+ },
+ {
+  "w": "waterspout",
+  "p": "n",
+  "i": "/ˈwɔːtərspaʊt/",
+  "m": "vòi rồng trên biển",
+  "e": "Fishermen watched a waterspout spinning across the bay.",
+  "t": "Ngư dân chứng kiến một vòi rồng xoáy ngang qua vịnh."
+ },
+ {
+  "w": "cordon",
+  "p": "n",
+  "i": "/ˈkɔːrdən/",
+  "m": "vòng phong tỏa",
+  "e": "Police set up a cordon around the collapsed building.",
+  "t": "Cảnh sát lập vòng phong tỏa quanh tòa nhà bị sập."
+ },
+ {
+  "w": "airdrop",
+  "p": "n",
+  "i": "/ˈerdrɑːp/",
+  "m": "đợt thả hàng từ máy bay",
+  "e": "An airdrop of food reached villages cut off by the floods.",
+  "t": "Một đợt thả lương thực từ máy bay đã đến được những ngôi làng bị lũ cô lập."
+ },
+ {
+  "w": "earthquake-proof",
+  "p": "adj",
+  "i": "/ˈɝːθkweɪk ˌpruːf/",
+  "m": "chống động đất",
+  "e": "New schools in the region must be earthquake-proof.",
+  "t": "Trường học mới trong khu vực phải có khả năng chống động đất."
+ },
+ {
+  "w": "disaster-prone",
+  "p": "adj",
+  "i": "/dɪˈzæstər ˌproʊn/",
+  "m": "thường xuyên gặp thiên tai",
+  "e": "The central coast is one of the most disaster-prone areas in the country.",
+  "t": "Duyên hải miền Trung là một trong những vùng thường xuyên gặp thiên tai nhất cả nước."
+ },
+ {
+  "w": "search-and-rescue",
+  "p": "adj",
+  "i": "/ˌsɝːtʃ ən rɪˈskjuː/",
+  "m": "tìm kiếm cứu nạn",
+  "e": "Search-and-rescue teams combed the rubble for survivors.",
+  "t": "Các đội tìm kiếm cứu nạn lục soát đống đổ nát để tìm người sống sót."
+ },
+ {
+  "w": "energy transition",
+  "p": "n",
+  "i": "/ˈenərdʒi trænˌzɪʃən/",
+  "m": "chuyển dịch năng lượng",
+  "e": "The energy transition will require huge investment in power grids.",
+  "t": "Quá trình chuyển dịch năng lượng sẽ đòi hỏi đầu tư khổng lồ vào lưới điện."
+ },
+ {
+  "w": "climate finance",
+  "p": "n",
+  "i": "/ˈklaɪmət ˌfaɪnæns/",
+  "m": "tài chính khí hậu",
+  "e": "Poorer nations say promised climate finance has been slow to arrive.",
+  "t": "Các nước nghèo hơn cho rằng nguồn tài chính khí hậu được hứa hẹn đến quá chậm."
+ },
+ {
+  "w": "coastal erosion",
+  "p": "n",
+  "i": "/ˌkoʊstəl ɪˈroʊʒən/",
+  "m": "xói lở bờ biển",
+  "e": "Coastal erosion has swallowed dozens of homes along the shore.",
+  "t": "Xói lở bờ biển đã nuốt chửng hàng chục ngôi nhà dọc bờ."
+ },
+ {
+  "w": "legally binding",
+  "p": "adj",
+  "i": "/ˌliːɡəli ˈbaɪndɪŋ/",
+  "m": "có tính ràng buộc pháp lý",
+  "e": "Campaigners want legally binding targets rather than voluntary pledges.",
+  "t": "Các nhà vận động muốn có những mục tiêu ràng buộc pháp lý thay vì cam kết tự nguyện."
+ },
+ {
+  "w": "superstorm",
+  "p": "n",
+  "i": "/ˈsuːpərstɔːrm/",
+  "m": "siêu bão",
+  "e": "The superstorm flooded subway tunnels and left millions without power.",
+  "t": "Siêu bão đã làm ngập các đường hầm tàu điện ngầm và khiến hàng triệu người mất điện."
+ },
+ {
+  "w": "climate-conscious",
+  "p": "adj",
+  "i": "/ˈklaɪmət ˌkɑːnʃəs/",
+  "m": "có ý thức về khí hậu",
+  "e": "Climate-conscious travelers are choosing trains over short flights.",
+  "t": "Những du khách có ý thức về khí hậu đang chọn tàu hỏa thay cho các chuyến bay ngắn."
+ },
+ {
+  "w": "eco-tax",
+  "p": "n",
+  "i": "/ˈiːkoʊ ˌtæks/",
+  "m": "thuế sinh thái, thuế môi trường",
+  "e": "The proposed eco-tax on plastic packaging has divided lawmakers.",
+  "t": "Đề xuất thuế môi trường đối với bao bì nhựa đã gây chia rẽ giữa các nhà lập pháp."
+ },
+ {
+  "w": "windbreak",
+  "p": "n",
+  "i": "/ˈwɪndbreɪk/",
+  "m": "hàng cây chắn gió",
+  "e": "Rows of casuarina trees act as a windbreak along the coast.",
+  "t": "Những hàng phi lao đóng vai trò hàng cây chắn gió dọc bờ biển."
  }
 ]

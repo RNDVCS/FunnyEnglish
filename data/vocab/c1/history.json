@@ -718,5 +718,581 @@
   "m": "nguồn tư liệu gốc",
   "e": "A soldier's diary is a valuable primary source for historians.",
   "t": "Nhật ký của một người lính là nguồn tư liệu gốc quý giá cho các nhà sử học."
+ },
+ {
+  "w": "revisionist",
+  "p": "adj",
+  "i": "/rɪˈvɪʒənɪst/",
+  "m": "mang tính xét lại (lịch sử)",
+  "e": "His revisionist account challenges the heroic image of the general.",
+  "t": "Bản tường thuật mang tính xét lại của ông thách thức hình ảnh anh hùng của vị tướng."
+ },
+ {
+  "w": "anachronistic",
+  "p": "adj",
+  "i": "/əˌnækrəˈnɪstɪk/",
+  "m": "sai niên đại, lạc thời",
+  "e": "The film includes several anachronistic details, such as a wristwatch on a knight.",
+  "t": "Bộ phim có vài chi tiết sai niên đại, chẳng hạn chiếc đồng hồ đeo tay trên tay một hiệp sĩ."
+ },
+ {
+  "w": "reenactment",
+  "p": "n",
+  "i": "/ˌriːɪˈnæktmənt/",
+  "m": "sự tái hiện (sự kiện lịch sử)",
+  "e": "Hundreds of volunteers in costume took part in the battle reenactment.",
+  "t": "Hàng trăm tình nguyện viên mặc trang phục cổ tham gia buổi tái hiện trận đánh."
+ },
+ {
+  "w": "transcription",
+  "p": "n",
+  "i": "/trænˈskrɪpʃən/",
+  "m": "bản chép lại, phiên âm văn bản",
+  "e": "Scholars compared the transcription with the original damaged manuscript.",
+  "t": "Các học giả so sánh bản chép lại với bản thảo gốc đã hư hại."
+ },
+ {
+  "w": "facsimile",
+  "p": "n",
+  "i": "/fækˈsɪməli/",
+  "m": "bản sao y nguyên bản",
+  "e": "Visitors can browse a facsimile because the original is too fragile.",
+  "t": "Du khách có thể xem bản sao vì bản gốc quá mỏng manh."
+ },
+ {
+  "w": "forefather",
+  "p": "n",
+  "i": "/ˈfɔːrˌfɑːðər/",
+  "m": "tổ tiên, ông cha",
+  "e": "Each spring the clan honors the forefather who founded the village.",
+  "t": "Mỗi mùa xuân dòng họ tưởng nhớ vị tổ tiên đã lập nên ngôi làng."
+ },
+ {
+  "w": "historical record",
+  "p": "n",
+  "i": "/hɪˌstɔːrɪkəl ˈrekərd/",
+  "m": "sử liệu, ghi chép lịch sử",
+  "e": "The historical record says little about the lives of ordinary women.",
+  "t": "Sử liệu nói rất ít về cuộc sống của những người phụ nữ bình thường."
+ },
+ {
+  "w": "secondary source",
+  "p": "n",
+  "i": "/ˌsekənderi ˈsɔːrs/",
+  "m": "nguồn tư liệu thứ cấp",
+  "e": "A textbook is a secondary source because it interprets earlier evidence.",
+  "t": "Sách giáo khoa là nguồn thứ cấp vì nó diễn giải những bằng chứng có trước."
+ },
+ {
+  "w": "eyewitness account",
+  "p": "n",
+  "i": "/ˌaɪwɪtnəs əˈkaʊnt/",
+  "m": "lời kể của nhân chứng",
+  "e": "The only eyewitness account of the battle was written decades later.",
+  "t": "Lời kể nhân chứng duy nhất về trận đánh được viết ra hàng chục năm sau."
+ },
+ {
+  "w": "collective memory",
+  "p": "n",
+  "i": "/kəˌlektɪv ˈmeməri/",
+  "m": "ký ức tập thể",
+  "e": "The famine remains deeply rooted in the nation's collective memory.",
+  "t": "Nạn đói vẫn hằn sâu trong ký ức tập thể của dân tộc."
+ },
+ {
+  "w": "earthworks",
+  "p": "n",
+  "i": "/ˈɝːθwɝːks/",
+  "m": "công trình đắp đất (lũy, ụ đất)",
+  "e": "Traces of ancient earthworks can still be seen across the fields.",
+  "t": "Dấu tích của những công trình đắp đất cổ vẫn còn thấy trên khắp cánh đồng."
+ },
+ {
+  "w": "trove",
+  "p": "n",
+  "i": "/troʊv/",
+  "m": "kho báu, kho hiện vật tìm thấy",
+  "e": "Divers recovered a trove of ceramics from the sunken merchant ship.",
+  "t": "Thợ lặn trục vớt được cả một kho đồ gốm từ con tàu buôn bị chìm."
+ },
+ {
+  "w": "mummification",
+  "p": "n",
+  "i": "/ˌmʌmɪfɪˈkeɪʃən/",
+  "m": "sự ướp xác",
+  "e": "Egyptian priests perfected the art of mummification over many centuries.",
+  "t": "Các tu sĩ Ai Cập đã hoàn thiện kỹ thuật ướp xác qua nhiều thế kỷ."
+ },
+ {
+  "w": "looted",
+  "p": "adj",
+  "i": "/ˈluːtɪd/",
+  "m": "bị cướp bóc, bị trộm",
+  "e": "Police recovered dozens of looted statues from a private warehouse.",
+  "t": "Cảnh sát thu hồi hàng chục bức tượng bị cướp từ một nhà kho tư nhân."
+ },
+ {
+  "w": "flint",
+  "p": "n",
+  "i": "/flɪnt/",
+  "m": "đá lửa",
+  "e": "Early humans shaped flint into sharp blades and scrapers.",
+  "t": "Người tiền sử ghè đá lửa thành những lưỡi dao và dụng cụ cạo sắc bén."
+ },
+ {
+  "w": "shard",
+  "p": "n",
+  "i": "/ʃɑːrd/",
+  "m": "mảnh vỡ (gốm, thủy tinh)",
+  "e": "Each pottery shard was carefully labeled and photographed.",
+  "t": "Mỗi mảnh gốm vỡ đều được dán nhãn và chụp ảnh cẩn thận."
+ },
+ {
+  "w": "grave goods",
+  "p": "n",
+  "i": "/ˈɡreɪv ˌɡʊdz/",
+  "m": "đồ tùy táng",
+  "e": "The rich grave goods suggest the woman was a powerful leader.",
+  "t": "Đồ tùy táng phong phú cho thấy người phụ nữ này từng là một thủ lĩnh quyền lực."
+ },
+ {
+  "w": "interwar",
+  "p": "adj",
+  "i": "/ˌɪntərˈwɔːr/",
+  "m": "giữa hai cuộc chiến tranh",
+  "e": "The interwar years brought economic hardship and political unrest.",
+  "t": "Những năm giữa hai cuộc chiến mang lại khó khăn kinh tế và bất ổn chính trị."
+ },
+ {
+  "w": "pre-industrial",
+  "p": "adj",
+  "i": "/ˌpriːɪnˈdʌstriəl/",
+  "m": "thời tiền công nghiệp",
+  "e": "In pre-industrial societies, most people worked on the land.",
+  "t": "Trong các xã hội tiền công nghiệp, hầu hết mọi người làm nông."
+ },
+ {
+  "w": "bicentennial",
+  "p": "n",
+  "i": "/ˌbaɪsenˈteniəl/",
+  "m": "lễ kỷ niệm hai trăm năm",
+  "e": "The city marked its bicentennial with fireworks and a historical exhibition.",
+  "t": "Thành phố kỷ niệm hai trăm năm bằng pháo hoa và một triển lãm lịch sử."
+ },
+ {
+  "w": "triumphant",
+  "p": "adj",
+  "i": "/traɪˈʌmfənt/",
+  "m": "chiến thắng, khải hoàn",
+  "e": "The triumphant army marched back into the capital.",
+  "t": "Đạo quân chiến thắng khải hoàn tiến về kinh đô."
+ },
+ {
+  "w": "mercenary",
+  "p": "n",
+  "i": "/ˈmɝːsəˌneri/",
+  "m": "lính đánh thuê",
+  "e": "Every mercenary in the army was paid in silver.",
+  "t": "Mỗi lính đánh thuê trong quân đội đều được trả công bằng bạc."
+ },
+ {
+  "w": "deserter",
+  "p": "n",
+  "i": "/dɪˈzɝːtər/",
+  "m": "lính đào ngũ",
+  "e": "Any deserter caught by the army faced severe punishment.",
+  "t": "Bất kỳ lính đào ngũ nào bị bắt đều phải chịu hình phạt nghiêm khắc."
+ },
+ {
+  "w": "occupier",
+  "p": "n",
+  "i": "/ˈɑːkjəˌpaɪər/",
+  "m": "kẻ chiếm đóng",
+  "e": "Local people refused to cooperate with the foreign occupier.",
+  "t": "Người dân địa phương từ chối hợp tác với kẻ chiếm đóng ngoại bang."
+ },
+ {
+  "w": "bloodshed",
+  "p": "n",
+  "i": "/ˈblʌdʃed/",
+  "m": "sự đổ máu, chém giết",
+  "e": "The treaty ended decades of bloodshed between the rival clans.",
+  "t": "Hiệp ước chấm dứt hàng chục năm đổ máu giữa các dòng tộc đối địch."
+ },
+ {
+  "w": "armada",
+  "p": "n",
+  "i": "/ɑːrˈmɑːdə/",
+  "m": "hạm đội lớn",
+  "e": "A huge armada of warships sailed up the river.",
+  "t": "Một hạm đội lớn gồm nhiều tàu chiến tiến ngược dòng sông."
+ },
+ {
+  "w": "legion",
+  "p": "n",
+  "i": "/ˈliːdʒən/",
+  "m": "quân đoàn (La Mã cổ)",
+  "e": "Each Roman legion contained several thousand trained soldiers.",
+  "t": "Mỗi quân đoàn La Mã gồm vài nghìn binh sĩ được huấn luyện."
+ },
+ {
+  "w": "crusader",
+  "p": "n",
+  "i": "/kruːˈseɪdər/",
+  "m": "quân thập tự chinh",
+  "e": "The ruins of a crusader castle still overlook the valley.",
+  "t": "Tàn tích lâu đài của quân thập tự chinh vẫn nhìn xuống thung lũng."
+ },
+ {
+  "w": "onslaught",
+  "p": "n",
+  "i": "/ˈɑːnslɔːt/",
+  "m": "cuộc tấn công dữ dội",
+  "e": "The defenders could not withstand the enemy's final onslaught.",
+  "t": "Quân phòng thủ không thể chống đỡ đợt tấn công dữ dội cuối cùng của địch."
+ },
+ {
+  "w": "counteroffensive",
+  "p": "n",
+  "i": "/ˈkaʊntərəˌfensɪv/",
+  "m": "cuộc phản công",
+  "e": "The general launched a bold counteroffensive in early spring.",
+  "t": "Vị tướng mở một cuộc phản công táo bạo vào đầu mùa xuân."
+ },
+ {
+  "w": "annihilate",
+  "p": "v",
+  "i": "/əˈnaɪəˌleɪt/",
+  "m": "tiêu diệt hoàn toàn",
+  "e": "The invaders hoped to annihilate the defending army in a single battle.",
+  "t": "Quân xâm lược hy vọng tiêu diệt hoàn toàn đạo quân phòng thủ chỉ trong một trận."
+ },
+ {
+  "w": "liberator",
+  "p": "n",
+  "i": "/ˈlɪbəˌreɪtər/",
+  "m": "người giải phóng",
+  "e": "The crowds welcomed the general as a liberator.",
+  "t": "Đám đông chào đón vị tướng như một người giải phóng."
+ },
+ {
+  "w": "galleon",
+  "p": "n",
+  "i": "/ˈɡæliən/",
+  "m": "thuyền buồm lớn (galleon)",
+  "e": "The heavy galleon sank with a cargo of silver.",
+  "t": "Chiếc thuyền buồm lớn nặng nề chìm cùng chuyến hàng bạc."
+ },
+ {
+  "w": "longbow",
+  "p": "n",
+  "i": "/ˈlɔːŋboʊ/",
+  "m": "cung dài",
+  "e": "Skilled archers with the longbow could shoot remarkably far.",
+  "t": "Những cung thủ giỏi dùng cung dài có thể bắn xa đáng kinh ngạc."
+ },
+ {
+  "w": "chainmail",
+  "p": "n",
+  "i": "/ˈtʃeɪnmeɪl/",
+  "m": "áo giáp lưới (xích)",
+  "e": "Knights wore heavy chainmail under their colorful tunics.",
+  "t": "Các hiệp sĩ mặc áo giáp lưới nặng nề bên dưới áo choàng sặc sỡ."
+ },
+ {
+  "w": "vanguard",
+  "p": "n",
+  "i": "/ˈvænˌɡɑːrd/",
+  "m": "đội tiên phong",
+  "e": "The cavalry formed the vanguard of the advancing army.",
+  "t": "Kỵ binh làm đội tiên phong của đạo quân đang tiến công."
+ },
+ {
+  "w": "outflank",
+  "p": "v",
+  "i": "/ˌaʊtˈflæŋk/",
+  "m": "đánh vòng sườn, vượt mặt",
+  "e": "The general tried to outflank the enemy by crossing the hills at night.",
+  "t": "Vị tướng cố đánh vòng sườn quân địch bằng cách vượt đồi vào ban đêm."
+ },
+ {
+  "w": "encircle",
+  "p": "v",
+  "i": "/ɪnˈsɝːkəl/",
+  "m": "bao vây, vây quanh",
+  "e": "The rebels managed to encircle the enemy camp before dawn.",
+  "t": "Nghĩa quân đã bao vây được doanh trại địch trước bình minh."
+ },
+ {
+  "w": "spoils",
+  "p": "n",
+  "i": "/spɔɪlz/",
+  "m": "chiến lợi phẩm",
+  "e": "The victors divided the spoils among their generals.",
+  "t": "Bên chiến thắng chia chiến lợi phẩm cho các tướng lĩnh."
+ },
+ {
+  "w": "pitched battle",
+  "p": "n",
+  "i": "/ˌpɪtʃt ˈbætəl/",
+  "m": "trận đánh dàn quân đối mặt",
+  "e": "The two armies finally met in a pitched battle on the open plain.",
+  "t": "Hai đạo quân cuối cùng đối đầu trong một trận dàn quân trên đồng bằng trống trải."
+ },
+ {
+  "w": "foot soldier",
+  "p": "n",
+  "i": "/ˈfʊt ˌsoʊldʒər/",
+  "m": "lính bộ binh",
+  "e": "The ordinary foot soldier carried a spear and a simple shield.",
+  "t": "Người lính bộ binh bình thường mang một ngọn giáo và một tấm khiên đơn giản."
+ },
+ {
+  "w": "scorched earth",
+  "p": "n",
+  "i": "/ˌskɔːrtʃt ˈɝːθ/",
+  "m": "(chính sách) tiêu thổ",
+  "e": "The retreating army followed a scorched earth policy, burning every village.",
+  "t": "Đạo quân rút lui thực hiện chính sách tiêu thổ, đốt sạch mọi ngôi làng."
+ },
+ {
+  "w": "governor-general",
+  "p": "n",
+  "i": "/ˌɡʌvərnər ˈdʒenərəl/",
+  "m": "toàn quyền (thuộc địa)",
+  "e": "The governor-general ruled the colony from a grand palace in the capital.",
+  "t": "Viên toàn quyền cai trị thuộc địa từ một dinh thự lộng lẫy ở thủ phủ."
+ },
+ {
+  "w": "sultanate",
+  "p": "n",
+  "i": "/ˈsʌltəˌneɪt/",
+  "m": "vương quốc Hồi giáo (do sultan trị vì)",
+  "e": "The coastal sultanate grew rich from trade with passing ships.",
+  "t": "Vương quốc Hồi giáo ven biển trở nên giàu có nhờ buôn bán với tàu bè qua lại."
+ },
+ {
+  "w": "shogun",
+  "p": "n",
+  "i": "/ˈʃoʊɡʌn/",
+  "m": "tướng quân (Nhật Bản xưa)",
+  "e": "For centuries the shogun held real power while the emperor reigned in name only.",
+  "t": "Suốt nhiều thế kỷ, tướng quân nắm thực quyền còn thiên hoàng chỉ trị vì trên danh nghĩa."
+ },
+ {
+  "w": "principality",
+  "p": "n",
+  "i": "/ˌprɪnsəˈpæləti/",
+  "m": "công quốc",
+  "e": "The tiny principality survived by staying neutral in every war.",
+  "t": "Công quốc nhỏ bé tồn tại nhờ giữ trung lập trong mọi cuộc chiến."
+ },
+ {
+  "w": "viceroy",
+  "p": "n",
+  "i": "/ˈvaɪsrɔɪ/",
+  "m": "phó vương",
+  "e": "The viceroy governed the colony on behalf of the distant king.",
+  "t": "Phó vương cai trị thuộc địa thay mặt nhà vua ở phương xa."
+ },
+ {
+  "w": "realm",
+  "p": "n",
+  "i": "/relm/",
+  "m": "vương quốc, lãnh thổ của vua",
+  "e": "The king promised peace and justice throughout his realm.",
+  "t": "Nhà vua hứa mang lại hòa bình và công lý trên khắp vương quốc của mình."
+ },
+ {
+  "w": "apartheid",
+  "p": "n",
+  "i": "/əˈpɑːrteɪt/",
+  "m": "chế độ phân biệt chủng tộc (apartheid)",
+  "e": "Apartheid divided the country along racial lines for decades.",
+  "t": "Chế độ phân biệt chủng tộc chia rẽ đất nước theo sắc tộc suốt nhiều thập kỷ."
+ },
+ {
+  "w": "overlord",
+  "p": "n",
+  "i": "/ˈoʊvərˌlɔːrd/",
+  "m": "bá chủ, chúa tể",
+  "e": "Local chiefs paid tribute to their powerful overlord each year.",
+  "t": "Các tù trưởng địa phương hằng năm nộp cống cho vị bá chủ hùng mạnh."
+ },
+ {
+  "w": "subjugation",
+  "p": "n",
+  "i": "/ˌsʌbdʒəˈɡeɪʃən/",
+  "m": "sự khuất phục, ách đô hộ",
+  "e": "The museum documents a century of colonial subjugation and resistance.",
+  "t": "Bảo tàng ghi lại một thế kỷ ách đô hộ thực dân và cuộc kháng cự."
+ },
+ {
+  "w": "servitude",
+  "p": "n",
+  "i": "/ˈsɝːvəˌtuːd/",
+  "m": "cảnh nô dịch, thân phận nô lệ",
+  "e": "Thousands of captives were sold into servitude after the war.",
+  "t": "Hàng nghìn tù binh bị bán làm nô lệ sau chiến tranh."
+ },
+ {
+  "w": "kingship",
+  "p": "n",
+  "i": "/ˈkɪŋʃɪp/",
+  "m": "vương quyền, ngôi vua",
+  "e": "Ancient rulers claimed that their kingship was granted by heaven.",
+  "t": "Các vị vua cổ đại tuyên bố vương quyền của họ do trời ban."
+ },
+ {
+  "w": "eunuch",
+  "p": "n",
+  "i": "/ˈjuːnək/",
+  "m": "hoạn quan, thái giám",
+  "e": "A powerful eunuch controlled who could see the emperor.",
+  "t": "Một viên hoạn quan quyền lực kiểm soát việc ai được gặp hoàng đế."
+ },
+ {
+  "w": "concubine",
+  "p": "n",
+  "i": "/ˈkɑːŋkjəˌbaɪn/",
+  "m": "phi tần, vợ lẽ (vua chúa)",
+  "e": "The emperor's favorite concubine had great influence at court.",
+  "t": "Người phi tần được hoàng đế sủng ái có ảnh hưởng lớn trong triều."
+ },
+ {
+  "w": "vassal state",
+  "p": "n",
+  "i": "/ˈvæsəl ˌsteɪt/",
+  "m": "nước chư hầu",
+  "e": "The small kingdom became a vassal state of its powerful neighbor.",
+  "t": "Vương quốc nhỏ trở thành nước chư hầu của láng giềng hùng mạnh."
+ },
+ {
+  "w": "treaty port",
+  "p": "n",
+  "i": "/ˈtriːti ˌpɔːrt/",
+  "m": "cảng mở cửa theo hiệp ước",
+  "e": "Foreign merchants were allowed to trade only in the treaty port.",
+  "t": "Thương nhân nước ngoài chỉ được phép buôn bán tại cảng mở theo hiệp ước."
+ },
+ {
+  "w": "spice trade",
+  "p": "n",
+  "i": "/ˈspaɪs ˌtreɪd/",
+  "m": "việc buôn bán gia vị",
+  "e": "European powers fought fiercely for control of the spice trade.",
+  "t": "Các cường quốc châu Âu tranh giành quyết liệt quyền kiểm soát việc buôn bán gia vị."
+ },
+ {
+  "w": "imperial examination",
+  "p": "n",
+  "i": "/ɪmˌpɪriəl ɪɡˌzæməˈneɪʃən/",
+  "m": "khoa cử, kỳ thi của triều đình",
+  "e": "Scholars traveled for weeks to sit the imperial examination in the capital.",
+  "t": "Các sĩ tử đi hàng tuần trời để dự kỳ thi của triều đình ở kinh đô."
+ },
+ {
+  "w": "remembrance",
+  "p": "n",
+  "i": "/rɪˈmembrəns/",
+  "m": "sự tưởng niệm",
+  "e": "Candles were lit in remembrance of those who died in the war.",
+  "t": "Những ngọn nến được thắp lên để tưởng niệm những người đã ngã xuống trong chiến tranh."
+ },
+ {
+  "w": "martyr",
+  "p": "n",
+  "i": "/ˈmɑːrtər/",
+  "m": "liệt sĩ, người tử vì đạo",
+  "e": "The young rebel became a martyr for the cause of independence.",
+  "t": "Người thanh niên nổi dậy trở thành liệt sĩ vì sự nghiệp độc lập."
+ },
+ {
+  "w": "cenotaph",
+  "p": "n",
+  "i": "/ˈsenəˌtæf/",
+  "m": "đài tưởng niệm (không có mộ)",
+  "e": "Veterans laid wreaths at the cenotaph on the anniversary of the battle.",
+  "t": "Các cựu chiến binh đặt vòng hoa tại đài tưởng niệm vào ngày kỷ niệm trận đánh."
+ },
+ {
+  "w": "effigy",
+  "p": "n",
+  "i": "/ˈefədʒi/",
+  "m": "tượng, hình nộm (người)",
+  "e": "A stone effigy of the knight lies on top of his tomb.",
+  "t": "Một bức tượng đá hình người hiệp sĩ nằm trên nắp mộ của ông."
+ },
+ {
+  "w": "stele",
+  "p": "n",
+  "i": "/ˈstiːli/",
+  "m": "bia đá",
+  "e": "Each stone stele records the names of successful scholars.",
+  "t": "Mỗi tấm bia đá ghi tên những người đỗ đạt."
+ },
+ {
+  "w": "genealogist",
+  "p": "n",
+  "i": "/ˌdʒiːniˈɑːlədʒɪst/",
+  "m": "nhà nghiên cứu gia phả",
+  "e": "A genealogist helped her trace her family back seven generations.",
+  "t": "Một nhà nghiên cứu gia phả giúp cô truy nguyên dòng họ ngược lại bảy đời."
+ },
+ {
+  "w": "repatriate",
+  "p": "v",
+  "i": "/riːˈpeɪtriˌeɪt/",
+  "m": "trả về nước gốc, hồi hương",
+  "e": "The museum agreed to repatriate the stolen bronze drum.",
+  "t": "Bảo tàng đồng ý trả về nước chiếc trống đồng bị đánh cắp."
+ },
+ {
+  "w": "cartographer",
+  "p": "n",
+  "i": "/kɑːrˈtɑːɡrəfər/",
+  "m": "nhà vẽ bản đồ",
+  "e": "The royal cartographer mapped every island along the coast.",
+  "t": "Nhà vẽ bản đồ của triều đình đã lập bản đồ mọi hòn đảo dọc bờ biển."
+ },
+ {
+  "w": "proclamation",
+  "p": "n",
+  "i": "/ˌprɑːkləˈmeɪʃən/",
+  "m": "bản tuyên cáo, chiếu chỉ",
+  "e": "The king's proclamation was read aloud in every village square.",
+  "t": "Chiếu chỉ của nhà vua được đọc to ở quảng trường mọi ngôi làng."
+ },
+ {
+  "w": "bard",
+  "p": "n",
+  "i": "/bɑːrd/",
+  "m": "thi sĩ hát rong (thời xưa)",
+  "e": "The ancient bard sang of heroes and lost kingdoms.",
+  "t": "Người hát rong thời cổ ca ngợi các anh hùng và những vương quốc đã mất."
+ },
+ {
+  "w": "world heritage site",
+  "p": "n",
+  "i": "/ˌwɝːld ˈherɪtɪdʒ ˌsaɪt/",
+  "m": "di sản thế giới",
+  "e": "The ancient citadel has been listed as a world heritage site.",
+  "t": "Tòa thành cổ đã được công nhận là di sản thế giới."
+ },
+ {
+  "w": "ancestral home",
+  "p": "n",
+  "i": "/ænˌsestrəl ˈhoʊm/",
+  "m": "quê cha đất tổ, nhà tổ",
+  "e": "Every Lunar New Year, the family returns to its ancestral home.",
+  "t": "Mỗi dịp Tết Nguyên đán, cả gia đình trở về quê cha đất tổ."
+ },
+ {
+  "w": "baron",
+  "p": "n",
+  "i": "/ˈbærən/",
+  "m": "nam tước",
+  "e": "Each baron controlled his own lands and private army.",
+  "t": "Mỗi nam tước kiểm soát đất đai và quân đội riêng của mình."
  }
 ]

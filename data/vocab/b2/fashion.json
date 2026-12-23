@@ -718,5 +718,589 @@
   "m": "bóp (quần áo) cho vừa",
   "e": "The tailor can take in the waist of these trousers.",
   "t": "Thợ may có thể bóp eo chiếc quần này lại."
+ },
+ {
+  "w": "polyester",
+  "p": "n",
+  "i": "/ˈpɑːliestər/",
+  "m": "vải polyester (sợi tổng hợp)",
+  "e": "This shirt is cheap because it is made of polyester.",
+  "t": "Chiếc áo này rẻ vì được may bằng vải polyester."
+ },
+ {
+  "w": "nylon",
+  "p": "n",
+  "i": "/ˈnaɪlɑːn/",
+  "m": "ni lông (sợi tổng hợp)",
+  "e": "Her raincoat is made of light, waterproof nylon.",
+  "t": "Áo mưa của cô ấy làm bằng vải ni lông nhẹ, chống nước."
+ },
+ {
+  "w": "fleece",
+  "p": "n",
+  "i": "/fliːs/",
+  "m": "vải nỉ lông cừu, áo nỉ",
+  "e": "I always pack a warm fleece for mountain trips.",
+  "t": "Tôi luôn mang theo một chiếc áo nỉ ấm khi đi leo núi."
+ },
+ {
+  "w": "stretchy",
+  "p": "adj",
+  "i": "/ˈstretʃi/",
+  "m": "co giãn",
+  "e": "These jeans are stretchy and very comfortable to wear.",
+  "t": "Chiếc quần jean này co giãn và mặc rất thoải mái."
+ },
+ {
+  "w": "breathable",
+  "p": "adj",
+  "i": "/ˈbriːðəbəl/",
+  "m": "thoáng khí (vải)",
+  "e": "Cotton is a breathable fabric that is perfect for summer.",
+  "t": "Cotton là loại vải thoáng khí, rất hợp cho mùa hè."
+ },
+ {
+  "w": "needle",
+  "p": "n",
+  "i": "/ˈniːdəl/",
+  "m": "cây kim (khâu)",
+  "e": "My grandmother can thread a needle without glasses.",
+  "t": "Bà tôi có thể xâu kim mà không cần đeo kính."
+ },
+ {
+  "w": "weave",
+  "p": "v",
+  "i": "/wiːv/",
+  "m": "dệt (vải)",
+  "e": "Women in the village weave silk on wooden looms.",
+  "t": "Phụ nữ trong làng dệt lụa trên những khung cửi bằng gỗ."
+ },
+ {
+  "w": "yarn",
+  "p": "n",
+  "i": "/jɑːrn/",
+  "m": "sợi len, sợi dệt",
+  "e": "She bought soft wool yarn to knit a scarf.",
+  "t": "Cô ấy mua sợi len mềm để đan một chiếc khăn quàng."
+ },
+ {
+  "w": "flannel",
+  "p": "n",
+  "i": "/ˈflænəl/",
+  "m": "vải flannel (vải bông mềm, ấm)",
+  "e": "He wore a checked flannel shirt and old jeans.",
+  "t": "Anh ấy mặc áo sơ mi flannel kẻ ô và quần jean cũ."
+ },
+ {
+  "w": "organic cotton",
+  "p": "n",
+  "i": "/ɔːrˌɡænɪk ˈkɑːtən/",
+  "m": "bông hữu cơ",
+  "e": "The brand only uses organic cotton for its T-shirts.",
+  "t": "Thương hiệu này chỉ dùng bông hữu cơ để may áo phông."
+ },
+ {
+  "w": "lining",
+  "p": "n",
+  "i": "/ˈlaɪnɪŋ/",
+  "m": "lớp lót (áo, túi)",
+  "e": "The jacket has a silk lining that feels smooth.",
+  "t": "Chiếc áo khoác có lớp lót lụa sờ rất mượt."
+ },
+ {
+  "w": "waist",
+  "p": "n",
+  "i": "/weɪst/",
+  "m": "eo, vòng eo (quần áo)",
+  "e": "These trousers are a little too big at the waist.",
+  "t": "Chiếc quần này hơi rộng ở phần eo."
+ },
+ {
+  "w": "buttonhole",
+  "p": "n",
+  "i": "/ˈbʌtənhoʊl/",
+  "m": "khuyết áo (lỗ cài cúc)",
+  "e": "The button is too big for the buttonhole.",
+  "t": "Cái cúc quá to so với khuyết áo."
+ },
+ {
+  "w": "measurements",
+  "p": "n",
+  "i": "/ˈmeʒərmənts/",
+  "m": "số đo (cơ thể)",
+  "e": "The tailor took my measurements for a new suit.",
+  "t": "Thợ may lấy số đo của tôi để may bộ com lê mới."
+ },
+ {
+  "w": "fitting",
+  "p": "n",
+  "i": "/ˈfɪtɪŋ/",
+  "m": "buổi thử đồ (khi may)",
+  "e": "I have a final fitting for my wedding dress tomorrow.",
+  "t": "Ngày mai tôi có buổi thử váy cưới lần cuối."
+ },
+ {
+  "w": "dressmaker",
+  "p": "n",
+  "i": "/ˈdresmeɪkər/",
+  "m": "thợ may đồ nữ",
+  "e": "A local dressmaker made the dresses for all the bridesmaids.",
+  "t": "Một thợ may địa phương đã may váy cho tất cả các phù dâu."
+ },
+ {
+  "w": "shoulder pad",
+  "p": "n",
+  "i": "/ˈʃoʊldər ˌpæd/",
+  "m": "miếng độn vai",
+  "e": "Jackets with big shoulder pads were popular in the eighties.",
+  "t": "Áo khoác có độn vai to từng thịnh hành vào thập niên tám mươi."
+ },
+ {
+  "w": "sash",
+  "p": "n",
+  "i": "/sæʃ/",
+  "m": "dải khăn thắt eo, dải băng chéo",
+  "e": "The beauty queen wore a sash across her gown.",
+  "t": "Hoa hậu đeo một dải băng chéo trên chiếc váy dạ hội."
+ },
+ {
+  "w": "v-neck",
+  "p": "adj",
+  "i": "/ˈviː nek/",
+  "m": "cổ chữ V",
+  "e": "He wore a gray v-neck sweater over his shirt.",
+  "t": "Anh ấy mặc áo len cổ chữ V màu xám bên ngoài áo sơ mi."
+ },
+ {
+  "w": "crew neck",
+  "p": "n",
+  "i": "/ˈkruː ˌnek/",
+  "m": "cổ tròn sát cổ (áo phông, áo len)",
+  "e": "A simple crew neck looks good with almost any jacket.",
+  "t": "Chiếc áo cổ tròn đơn giản hợp với hầu hết các loại áo khoác."
+ },
+ {
+  "w": "button-down",
+  "p": "adj",
+  "i": "/ˈbʌtən daʊn/",
+  "m": "(áo sơ mi) cổ có cúc cài",
+  "e": "He wears a white button-down shirt to the office.",
+  "t": "Anh ấy mặc áo sơ mi trắng cổ cài cúc đến văn phòng."
+ },
+ {
+  "w": "parka",
+  "p": "n",
+  "i": "/ˈpɑːrkə/",
+  "m": "áo khoác dày có mũ trùm",
+  "e": "You will need a thick parka for the winter in Canada.",
+  "t": "Bạn sẽ cần một chiếc áo parka dày cho mùa đông ở Canada."
+ },
+ {
+  "w": "poncho",
+  "p": "n",
+  "i": "/ˈpɑːntʃoʊ/",
+  "m": "áo choàng poncho, áo mưa cánh dơi",
+  "e": "Tourists bought plastic ponchos when the rain started.",
+  "t": "Du khách mua áo mưa poncho nhựa khi trời bắt đầu mưa."
+ },
+ {
+  "w": "windbreaker",
+  "p": "n",
+  "i": "/ˈwɪndbreɪkər/",
+  "m": "áo gió",
+  "e": "A light windbreaker is perfect for an evening run.",
+  "t": "Một chiếc áo gió nhẹ rất hợp để chạy bộ buổi tối."
+ },
+ {
+  "w": "beret",
+  "p": "n",
+  "i": "/bəˈreɪ/",
+  "m": "mũ nồi",
+  "e": "The artist wore a black beret and a long scarf.",
+  "t": "Người họa sĩ đội mũ nồi đen và quàng khăn dài."
+ },
+ {
+  "w": "bandana",
+  "p": "n",
+  "i": "/bænˈdænə/",
+  "m": "khăn bandana (khăn vuông buộc đầu, cổ)",
+  "e": "She tied a red bandana around her neck.",
+  "t": "Cô ấy buộc một chiếc khăn bandana đỏ quanh cổ."
+ },
+ {
+  "w": "bucket hat",
+  "p": "n",
+  "i": "/ˈbʌkɪt ˌhæt/",
+  "m": "mũ tai bèo",
+  "e": "Bucket hats are back in fashion with teenagers.",
+  "t": "Mũ tai bèo đang thịnh hành trở lại trong giới thiếu niên."
+ },
+ {
+  "w": "kimono",
+  "p": "n",
+  "i": "/kɪˈmoʊnoʊ/",
+  "m": "áo kimono (Nhật Bản)",
+  "e": "She wore a silk kimono to the tea ceremony.",
+  "t": "Cô ấy mặc kimono lụa đến buổi trà đạo."
+ },
+ {
+  "w": "ao dai",
+  "p": "n",
+  "i": "/ˌaʊ ˈdaɪ/",
+  "m": "áo dài (trang phục Việt Nam)",
+  "e": "Many female students wear a white ao dai to school.",
+  "t": "Nhiều nữ sinh mặc áo dài trắng đến trường."
+ },
+ {
+  "w": "conical hat",
+  "p": "n",
+  "i": "/ˈkɑːnɪkəl ˌhæt/",
+  "m": "nón lá",
+  "e": "Farmers wear a conical hat to protect them from the sun.",
+  "t": "Nông dân đội nón lá để che nắng."
+ },
+ {
+  "w": "supermodel",
+  "p": "n",
+  "i": "/ˈsuːpərmɑːdəl/",
+  "m": "siêu mẫu",
+  "e": "The famous supermodel appeared on the cover of the magazine.",
+  "t": "Siêu mẫu nổi tiếng xuất hiện trên trang bìa tạp chí."
+ },
+ {
+  "w": "fashion week",
+  "p": "n",
+  "i": "/ˈfæʃən ˌwiːk/",
+  "m": "tuần lễ thời trang",
+  "e": "Top designers show their new collections during fashion week.",
+  "t": "Các nhà thiết kế hàng đầu trình diễn bộ sưu tập mới trong tuần lễ thời trang."
+ },
+ {
+  "w": "garment factory",
+  "p": "n",
+  "i": "/ˈɡɑːrmənt ˌfæktəri/",
+  "m": "nhà máy may mặc",
+  "e": "She works long hours in a garment factory near the city.",
+  "t": "Cô ấy làm việc nhiều giờ liền ở một nhà máy may gần thành phố."
+ },
+ {
+  "w": "designer label",
+  "p": "n",
+  "i": "/dɪˈzaɪnər ˌleɪbəl/",
+  "m": "hàng hiệu, nhãn hàng thiết kế",
+  "e": "He only buys clothes with a designer label.",
+  "t": "Anh ấy chỉ mua quần áo hàng hiệu."
+ },
+ {
+  "w": "streetwear",
+  "p": "n",
+  "i": "/ˈstriːtwer/",
+  "m": "thời trang đường phố",
+  "e": "Hoodies and sneakers are the basics of streetwear.",
+  "t": "Áo hoodie và giày thể thao là những món cơ bản của thời trang đường phố."
+ },
+ {
+  "w": "preppy",
+  "p": "adj",
+  "i": "/ˈprepi/",
+  "m": "(phong cách) nữ sinh, nam sinh trường tư",
+  "e": "He has a preppy style with polo shirts and loafers.",
+  "t": "Anh ấy có phong cách học đường lịch sự với áo polo và giày lười."
+ },
+ {
+  "w": "grunge",
+  "p": "n",
+  "i": "/ɡrʌndʒ/",
+  "m": "phong cách grunge (bụi bặm, xuề xòa)",
+  "e": "Ripped jeans and flannel shirts were typical of grunge.",
+  "t": "Quần jean rách và áo sơ mi flannel là nét đặc trưng của phong cách grunge."
+ },
+ {
+  "w": "statement piece",
+  "p": "n",
+  "i": "/ˈsteɪtmənt ˌpiːs/",
+  "m": "món đồ nổi bật, gây chú ý",
+  "e": "A bold necklace can be the statement piece of your outfit.",
+  "t": "Một chiếc vòng cổ nổi bật có thể là điểm nhấn cho bộ trang phục."
+ },
+ {
+  "w": "layered",
+  "p": "adj",
+  "i": "/ˈleɪərd/",
+  "m": "mặc nhiều lớp; (tóc) cắt tầng",
+  "e": "She wore a layered look with a shirt under her sweater.",
+  "t": "Cô ấy mặc nhiều lớp với áo sơ mi bên trong áo len."
+ },
+ {
+  "w": "slim-fit",
+  "p": "adj",
+  "i": "/ˈslɪm fɪt/",
+  "m": "dáng ôm, vừa người",
+  "e": "Slim-fit suits look modern but feel a bit tight.",
+  "t": "Com lê dáng ôm trông hiện đại nhưng hơi chật."
+ },
+ {
+  "w": "high-waisted",
+  "p": "adj",
+  "i": "/ˌhaɪ ˈweɪstɪd/",
+  "m": "cạp cao, lưng cao",
+  "e": "High-waisted jeans make your legs look longer.",
+  "t": "Quần jean cạp cao giúp chân trông dài hơn."
+ },
+ {
+  "w": "wide-leg",
+  "p": "adj",
+  "i": "/ˈwaɪd leɡ/",
+  "m": "ống rộng (quần)",
+  "e": "Wide-leg trousers are comfortable and very fashionable this year.",
+  "t": "Quần ống rộng thoải mái và rất thời thượng năm nay."
+ },
+ {
+  "w": "flared",
+  "p": "adj",
+  "i": "/flerd/",
+  "m": "loe (ống quần, chân váy)",
+  "e": "My mother still has her flared jeans from the seventies.",
+  "t": "Mẹ tôi vẫn còn giữ chiếc quần jean ống loe từ thập niên bảy mươi."
+ },
+ {
+  "w": "checkered",
+  "p": "adj",
+  "i": "/ˈtʃekərd/",
+  "m": "kẻ ô vuông, ca rô",
+  "e": "He wore a checkered shirt with a plain tie.",
+  "t": "Anh ấy mặc áo sơ mi ca rô với cà vạt trơn."
+ },
+ {
+  "w": "pinstriped",
+  "p": "adj",
+  "i": "/ˈpɪnstraɪpt/",
+  "m": "kẻ sọc nhỏ (vải com lê)",
+  "e": "The banker arrived in a dark pinstriped suit.",
+  "t": "Ông chủ ngân hàng đến trong bộ com lê sẫm màu kẻ sọc nhỏ."
+ },
+ {
+  "w": "concealer",
+  "p": "n",
+  "i": "/kənˈsiːlər/",
+  "m": "kem che khuyết điểm",
+  "e": "She uses concealer to hide the dark circles under her eyes.",
+  "t": "Cô ấy dùng kem che khuyết điểm để giấu quầng thâm dưới mắt."
+ },
+ {
+  "w": "blusher",
+  "p": "n",
+  "i": "/ˈblʌʃər/",
+  "m": "phấn má hồng",
+  "e": "A little blusher makes your face look healthier.",
+  "t": "Một chút phấn má hồng giúp gương mặt trông tươi tắn hơn."
+ },
+ {
+  "w": "eyeshadow",
+  "p": "n",
+  "i": "/ˈaɪʃædoʊ/",
+  "m": "phấn mắt",
+  "e": "She chose a soft brown eyeshadow for the interview.",
+  "t": "Cô ấy chọn phấn mắt màu nâu nhẹ cho buổi phỏng vấn."
+ },
+ {
+  "w": "conditioner",
+  "p": "n",
+  "i": "/kənˈdɪʃənər/",
+  "m": "dầu xả",
+  "e": "Use conditioner after shampoo to keep your hair soft.",
+  "t": "Dùng dầu xả sau dầu gội để giữ tóc mềm mượt."
+ },
+ {
+  "w": "lotion",
+  "p": "n",
+  "i": "/ˈloʊʃən/",
+  "m": "kem dưỡng dạng lỏng, sữa dưỡng",
+  "e": "Apply this lotion to your hands after washing them.",
+  "t": "Thoa sữa dưỡng này lên tay sau khi rửa."
+ },
+ {
+  "w": "cleanser",
+  "p": "n",
+  "i": "/ˈklenzər/",
+  "m": "sữa rửa mặt",
+  "e": "Wash your face with a gentle cleanser every night.",
+  "t": "Rửa mặt bằng sữa rửa mặt dịu nhẹ mỗi tối."
+ },
+ {
+  "w": "facial",
+  "p": "n",
+  "i": "/ˈfeɪʃəl/",
+  "m": "buổi chăm sóc da mặt",
+  "e": "She treated herself to a facial before the party.",
+  "t": "Cô ấy tự thưởng cho mình một buổi chăm sóc da mặt trước bữa tiệc."
+ },
+ {
+  "w": "wax",
+  "p": "v",
+  "i": "/wæks/",
+  "m": "tẩy lông bằng sáp",
+  "e": "Many swimmers wax their legs before a competition.",
+  "t": "Nhiều vận động viên bơi tẩy lông chân bằng sáp trước khi thi đấu."
+ },
+ {
+  "w": "hairspray",
+  "p": "n",
+  "i": "/ˈherspreɪ/",
+  "m": "keo xịt tóc",
+  "e": "A little hairspray will keep your style in place all day.",
+  "t": "Một chút keo xịt tóc sẽ giữ nếp tóc cả ngày."
+ },
+ {
+  "w": "hair dye",
+  "p": "n",
+  "i": "/ˈher ˌdaɪ/",
+  "m": "thuốc nhuộm tóc",
+  "e": "She bought a box of red hair dye at the pharmacy.",
+  "t": "Cô ấy mua một hộp thuốc nhuộm tóc màu đỏ ở hiệu thuốc."
+ },
+ {
+  "w": "perm",
+  "p": "n",
+  "i": "/pɜːrm/",
+  "m": "kiểu tóc uốn (uốn lâu dài)",
+  "e": "My aunt gets a perm at the hairdresser every spring.",
+  "t": "Dì tôi đi uốn tóc ở tiệm vào mỗi mùa xuân."
+ },
+ {
+  "w": "dreadlocks",
+  "p": "n",
+  "i": "/ˈdredlɑːks/",
+  "m": "tóc tết bện thừng",
+  "e": "The reggae singer has long dreadlocks down his back.",
+  "t": "Ca sĩ nhạc reggae có mái tóc bện thừng dài xuống lưng."
+ },
+ {
+  "w": "curl",
+  "p": "n",
+  "i": "/kɜːrl/",
+  "m": "lọn tóc xoăn",
+  "e": "Her hair falls in soft curls around her face.",
+  "t": "Tóc cô ấy buông thành những lọn xoăn mềm quanh khuôn mặt."
+ },
+ {
+  "w": "straighten",
+  "p": "v",
+  "i": "/ˈstreɪtən/",
+  "m": "duỗi thẳng (tóc)",
+  "e": "She straightens her hair every morning before work.",
+  "t": "Sáng nào cô ấy cũng duỗi thẳng tóc trước khi đi làm."
+ },
+ {
+  "w": "nail file",
+  "p": "n",
+  "i": "/ˈneɪl ˌfaɪl/",
+  "m": "cái dũa móng",
+  "e": "Use a nail file to smooth the edges of your nails.",
+  "t": "Dùng dũa móng để mài nhẵn mép móng tay."
+ },
+ {
+  "w": "salon",
+  "p": "n",
+  "i": "/səˈlɑːn/",
+  "m": "tiệm làm tóc, thẩm mỹ viện",
+  "e": "She has worked at the same hair salon for ten years.",
+  "t": "Cô ấy đã làm ở cùng một tiệm tóc suốt mười năm."
+ },
+ {
+  "w": "beautician",
+  "p": "n",
+  "i": "/bjuːˈtɪʃən/",
+  "m": "chuyên viên thẩm mỹ",
+  "e": "The beautician recommended a cream for my dry skin.",
+  "t": "Chuyên viên thẩm mỹ gợi ý một loại kem cho làn da khô của tôi."
+ },
+ {
+  "w": "makeup artist",
+  "p": "n",
+  "i": "/ˈmeɪkʌp ˌɑːrtɪst/",
+  "m": "chuyên viên trang điểm",
+  "e": "A professional makeup artist did the bride's makeup.",
+  "t": "Một chuyên viên trang điểm chuyên nghiệp đã trang điểm cho cô dâu."
+ },
+ {
+  "w": "anti-aging",
+  "p": "adj",
+  "i": "/ˌænti ˈeɪdʒɪŋ/",
+  "m": "chống lão hóa",
+  "e": "Anti-aging creams are often expensive but rarely work well.",
+  "t": "Kem chống lão hóa thường đắt nhưng hiếm khi hiệu quả."
+ },
+ {
+  "w": "pore",
+  "p": "n",
+  "i": "/pɔːr/",
+  "m": "lỗ chân lông",
+  "e": "Dirt and oil can block every pore on your face.",
+  "t": "Bụi bẩn và dầu có thể làm bít mọi lỗ chân lông trên mặt bạn."
+ },
+ {
+  "w": "spa",
+  "p": "n",
+  "i": "/spɑː/",
+  "m": "spa, cơ sở chăm sóc sắc đẹp",
+  "e": "The hotel has a spa offering massages and facials.",
+  "t": "Khách sạn có spa cung cấp dịch vụ mát xa và chăm sóc da mặt."
+ },
+ {
+  "w": "charity shop",
+  "p": "n",
+  "i": "/ˈtʃerəti ˌʃɑːp/",
+  "m": "cửa hàng đồ cũ từ thiện",
+  "e": "I found this wool coat in a charity shop.",
+  "t": "Tôi tìm được chiếc áo khoác len này ở cửa hàng đồ cũ từ thiện."
+ },
+ {
+  "w": "preloved",
+  "p": "adj",
+  "i": "/ˌpriːˈlʌvd/",
+  "m": "đã qua sử dụng (đồ cũ còn tốt)",
+  "e": "She sells preloved designer bags online.",
+  "t": "Cô ấy bán túi hiệu đã qua sử dụng trên mạng."
+ },
+ {
+  "w": "thrifting",
+  "p": "n",
+  "i": "/ˈθrɪftɪŋ/",
+  "m": "việc săn đồ cũ (mua sắm đồ second-hand)",
+  "e": "Thrifting is a cheap and green way to update your wardrobe.",
+  "t": "Săn đồ cũ là cách rẻ và xanh để làm mới tủ đồ."
+ },
+ {
+  "w": "bangle",
+  "p": "n",
+  "i": "/ˈbæŋɡəl/",
+  "m": "vòng tay cứng (lắc tay tròn)",
+  "e": "She wore a gold bangle on each wrist.",
+  "t": "Cô ấy đeo một chiếc vòng vàng ở mỗi cổ tay."
+ },
+ {
+  "w": "tote",
+  "p": "n",
+  "i": "/toʊt/",
+  "m": "túi tote (túi xách to, quai đôi)",
+  "e": "I carry my laptop and books in a canvas tote.",
+  "t": "Tôi đựng máy tính và sách trong một chiếc túi tote vải bố."
+ },
+ {
+  "w": "anklet",
+  "p": "n",
+  "i": "/ˈæŋklət/",
+  "m": "lắc chân, vòng chân",
+  "e": "She wore a thin silver anklet on the beach.",
+  "t": "Cô ấy đeo một chiếc lắc chân bạc mảnh trên bãi biển."
+ },
+ {
+  "w": "visor",
+  "p": "n",
+  "i": "/ˈvaɪzər/",
+  "m": "mũ lưỡi trai không chóp, tấm che nắng",
+  "e": "Tennis players often wear a visor to block the sun.",
+  "t": "Người chơi quần vợt thường đội mũ che nắng không chóp để tránh nắng."
  }
 ]

@@ -718,5 +718,597 @@
   "m": "yêu say đắm, yêu cuồng nhiệt",
   "e": "They fell head over heels in love on their first date.",
   "t": "Họ yêu nhau say đắm ngay từ buổi hẹn đầu tiên."
+ },
+ {
+  "w": "psyche",
+  "p": "n",
+  "i": "/ˈsaɪki/",
+  "m": "tâm hồn, tâm lý (của con người)",
+  "e": "The war left deep scars on the nation's psyche.",
+  "t": "Chiến tranh để lại những vết sẹo sâu trong tâm lý dân tộc."
+ },
+ {
+  "w": "sublimate",
+  "p": "v",
+  "i": "/ˈsʌbləmeɪt/",
+  "m": "chuyển hóa (cảm xúc) thành hoạt động khác",
+  "e": "He learned to sublimate his anger into his painting.",
+  "t": "Anh ấy học cách chuyển hóa cơn giận vào hội họa."
+ },
+ {
+  "w": "rationalize",
+  "p": "v",
+  "i": "/ˈræʃənəlaɪz/",
+  "m": "biện minh, hợp lý hóa",
+  "e": "Smokers often rationalize their habit by pointing to healthy elderly smokers.",
+  "t": "Người hút thuốc thường biện minh cho thói quen bằng cách chỉ ra những cụ già hút thuốc vẫn khỏe."
+ },
+ {
+  "w": "psychopath",
+  "p": "n",
+  "i": "/ˈsaɪkəpæθ/",
+  "m": "kẻ thái nhân cách",
+  "e": "The detective realized the killer was a calculating psychopath.",
+  "t": "Thám tử nhận ra kẻ sát nhân là một kẻ thái nhân cách đầy toan tính."
+ },
+ {
+  "w": "sadistic",
+  "p": "adj",
+  "i": "/səˈdɪstɪk/",
+  "m": "tàn bạo, thích hành hạ người khác",
+  "e": "The sadistic guard enjoyed humiliating the prisoners.",
+  "t": "Tên lính gác tàn bạo thích làm nhục các tù nhân."
+ },
+ {
+  "w": "neurotic",
+  "p": "adj",
+  "i": "/nʊˈrɑːtɪk/",
+  "m": "lo âu thái quá, bị ám ảnh",
+  "e": "She is neurotic about germs and washes her hands constantly.",
+  "t": "Cô ấy lo sợ vi trùng thái quá và rửa tay liên tục."
+ },
+ {
+  "w": "cathartic",
+  "p": "adj",
+  "i": "/kəˈθɑːrtɪk/",
+  "m": "giúp giải tỏa cảm xúc",
+  "e": "Writing about his grief proved deeply cathartic.",
+  "t": "Việc viết về nỗi đau mất mát hóa ra giúp anh ấy giải tỏa sâu sắc."
+ },
+ {
+  "w": "introspective",
+  "p": "adj",
+  "i": "/ˌɪntrəˈspektɪv/",
+  "m": "hay tự vấn, hướng vào nội tâm",
+  "e": "He became quiet and introspective after the divorce.",
+  "t": "Anh ấy trở nên trầm lặng và hay tự vấn sau khi ly hôn."
+ },
+ {
+  "w": "ruminate",
+  "p": "v",
+  "i": "/ˈruːməneɪt/",
+  "m": "nghiền ngẫm, suy đi tính lại",
+  "e": "Anxious people often ruminate on their past mistakes.",
+  "t": "Người hay lo âu thường suy đi tính lại về những sai lầm trong quá khứ."
+ },
+ {
+  "w": "propensity",
+  "p": "n",
+  "i": "/prəˈpensəti/",
+  "m": "thiên hướng, xu hướng",
+  "e": "He has a propensity to exaggerate his achievements.",
+  "t": "Anh ta có xu hướng phóng đại thành tích của mình."
+ },
+ {
+  "w": "penchant",
+  "p": "n",
+  "i": "/ˈpentʃənt/",
+  "m": "sở thích đặc biệt, thiên hướng",
+  "e": "She has a penchant for dramatic gestures and grand entrances.",
+  "t": "Cô ấy có sở thích đặc biệt với những cử chỉ kịch tính và màn xuất hiện hoành tráng."
+ },
+ {
+  "w": "codependent",
+  "p": "adj",
+  "i": "/ˌkoʊdɪˈpendənt/",
+  "m": "phụ thuộc lẫn nhau một cách không lành mạnh",
+  "e": "They were trapped in a codependent relationship for years.",
+  "t": "Họ bị mắc kẹt trong một mối quan hệ phụ thuộc lẫn nhau suốt nhiều năm."
+ },
+ {
+  "w": "gaslight",
+  "p": "v",
+  "i": "/ˈɡæslaɪt/",
+  "m": "thao túng khiến người khác tự nghi ngờ mình",
+  "e": "He tried to gaslight her into doubting her own memory.",
+  "t": "Hắn cố thao túng để cô nghi ngờ chính trí nhớ của mình."
+ },
+ {
+  "w": "egotistical",
+  "p": "adj",
+  "i": "/ˌiːɡəˈtɪstɪkəl/",
+  "m": "tự cao tự đại",
+  "e": "The egotistical star refused to share the stage with anyone.",
+  "t": "Ngôi sao tự cao tự đại từ chối chia sẻ sân khấu với bất kỳ ai."
+ },
+ {
+  "w": "megalomaniac",
+  "p": "n",
+  "i": "/ˌmeɡəloʊˈmeɪniæk/",
+  "m": "kẻ hoang tưởng quyền lực",
+  "e": "The dictator was a megalomaniac who believed he was destined to rule.",
+  "t": "Nhà độc tài là một kẻ hoang tưởng quyền lực, tin rằng mình sinh ra để cai trị."
+ },
+ {
+  "w": "ambivert",
+  "p": "n",
+  "i": "/ˈæmbivɝːt/",
+  "m": "người vừa hướng nội vừa hướng ngoại",
+  "e": "As an ambivert, she enjoys parties but needs quiet time afterwards.",
+  "t": "Là người lưỡng hướng, cô ấy thích tiệc tùng nhưng cần thời gian yên tĩnh sau đó."
+ },
+ {
+  "w": "schadenfreude",
+  "p": "n",
+  "i": "/ˈʃɑːdənfrɔɪdə/",
+  "m": "sự hả hê trước nỗi đau của người khác",
+  "e": "He felt a twinge of schadenfreude when his rival failed.",
+  "t": "Anh ta thấy một chút hả hê khi đối thủ thất bại."
+ },
+ {
+  "w": "angst",
+  "p": "n",
+  "i": "/ɑːŋst/",
+  "m": "nỗi lo âu khắc khoải",
+  "e": "The novel captures the angst of teenage life.",
+  "t": "Cuốn tiểu thuyết khắc họa nỗi khắc khoải của tuổi mới lớn."
+ },
+ {
+  "w": "elation",
+  "p": "n",
+  "i": "/iˈleɪʃən/",
+  "m": "niềm hân hoan, phấn chấn",
+  "e": "Her elation at winning soon turned to exhaustion.",
+  "t": "Niềm hân hoan vì chiến thắng của cô ấy nhanh chóng chuyển thành kiệt sức."
+ },
+ {
+  "w": "rueful",
+  "p": "adj",
+  "i": "/ˈruːfəl/",
+  "m": "ngậm ngùi, tiếc nuối",
+  "e": "He gave a rueful smile and admitted his mistake.",
+  "t": "Anh ấy cười ngậm ngùi và thừa nhận sai lầm."
+ },
+ {
+  "w": "contrite",
+  "p": "adj",
+  "i": "/kənˈtraɪt/",
+  "m": "ăn năn, hối lỗi",
+  "e": "The boy looked suitably contrite after breaking the window.",
+  "t": "Cậu bé trông có vẻ ăn năn đúng mực sau khi làm vỡ cửa sổ."
+ },
+ {
+  "w": "indignant",
+  "p": "adj",
+  "i": "/ɪnˈdɪɡnənt/",
+  "m": "phẫn nộ (vì bị đối xử bất công)",
+  "e": "She was indignant at being accused of lying.",
+  "t": "Cô ấy phẫn nộ vì bị buộc tội nói dối."
+ },
+ {
+  "w": "forlorn",
+  "p": "adj",
+  "i": "/fərˈlɔːrn/",
+  "m": "buồn bã, cô độc, bơ vơ",
+  "e": "A forlorn child sat alone at the bus stop.",
+  "t": "Một đứa trẻ bơ vơ ngồi một mình ở trạm xe buýt."
+ },
+ {
+  "w": "trepidation",
+  "p": "n",
+  "i": "/ˌtrepəˈdeɪʃən/",
+  "m": "sự lo sợ, run sợ",
+  "e": "She opened the envelope with some trepidation.",
+  "t": "Cô ấy mở phong bì với chút lo sợ."
+ },
+ {
+  "w": "misgivings",
+  "p": "n",
+  "i": "/mɪsˈɡɪvɪŋz/",
+  "m": "mối nghi ngại",
+  "e": "I had misgivings about lending him so much money.",
+  "t": "Tôi đã có những nghi ngại về việc cho anh ta vay nhiều tiền như vậy."
+ },
+ {
+  "w": "overwrought",
+  "p": "adj",
+  "i": "/ˌoʊvərˈrɔːt/",
+  "m": "quá xúc động, căng thẳng tột độ",
+  "e": "She was too overwrought to speak at the funeral.",
+  "t": "Cô ấy quá xúc động đến mức không nói nổi tại đám tang."
+ },
+ {
+  "w": "inconsolable",
+  "p": "adj",
+  "i": "/ˌɪnkənˈsoʊləbəl/",
+  "m": "đau buồn không thể nguôi",
+  "e": "The widow remained inconsolable for months.",
+  "t": "Người vợ góa đau buồn không nguôi suốt nhiều tháng."
+ },
+ {
+  "w": "bereft",
+  "p": "adj",
+  "i": "/bɪˈreft/",
+  "m": "trống trải, mất mát (sau khi mất ai)",
+  "e": "After his wife died, he felt utterly bereft.",
+  "t": "Sau khi vợ mất, ông cảm thấy hoàn toàn trống trải."
+ },
+ {
+  "w": "infatuation",
+  "p": "n",
+  "i": "/ɪnˌfætʃuˈeɪʃən/",
+  "m": "sự say mê nhất thời, say nắng",
+  "e": "It was a brief infatuation rather than real love.",
+  "t": "Đó chỉ là sự say nắng ngắn ngủi chứ không phải tình yêu thật."
+ },
+ {
+  "w": "malice",
+  "p": "n",
+  "i": "/ˈmælɪs/",
+  "m": "ác ý",
+  "e": "She made the remark without any malice.",
+  "t": "Cô ấy nói câu đó mà không hề có ác ý."
+ },
+ {
+  "w": "disdain",
+  "p": "n",
+  "i": "/dɪsˈdeɪn/",
+  "m": "sự khinh thị, coi thường",
+  "e": "He looked at the cheap wine with obvious disdain.",
+  "t": "Anh ta nhìn chai rượu rẻ tiền với vẻ khinh thị rõ rệt."
+ },
+ {
+  "w": "loathe",
+  "p": "v",
+  "i": "/loʊð/",
+  "m": "ghét cay đắng, ghê tởm",
+  "e": "I loathe having to make polite conversation with strangers.",
+  "t": "Tôi ghét cay đắng việc phải nói chuyện xã giao với người lạ."
+ },
+ {
+  "w": "umbrage",
+  "p": "n",
+  "i": "/ˈʌmbrɪdʒ/",
+  "m": "sự phật ý, mếch lòng",
+  "e": "He took umbrage at her remarks about his cooking.",
+  "t": "Anh ấy phật ý trước những nhận xét của cô về tài nấu nướng của mình."
+ },
+ {
+  "w": "consternation",
+  "p": "n",
+  "i": "/ˌkɑːnstərˈneɪʃən/",
+  "m": "sự sửng sốt lo lắng",
+  "e": "Much to the consternation of his family, he dropped out of law school.",
+  "t": "Trước sự sửng sốt lo lắng của gia đình, anh ấy bỏ học trường luật."
+ },
+ {
+  "w": "anguish",
+  "p": "n",
+  "i": "/ˈæŋɡwɪʃ/",
+  "m": "nỗi thống khổ",
+  "e": "She described the anguish of waiting for news of her son.",
+  "t": "Bà kể lại nỗi thống khổ khi chờ tin con trai."
+ },
+ {
+  "w": "suitor",
+  "p": "n",
+  "i": "/ˈsuːtər/",
+  "m": "người theo đuổi, cầu hôn",
+  "e": "The wealthy widow rejected every suitor who came to her door.",
+  "t": "Bà góa giàu có từ chối mọi người đến cầu hôn."
+ },
+ {
+  "w": "fidelity",
+  "p": "n",
+  "i": "/fəˈdeləti/",
+  "m": "lòng chung thủy",
+  "e": "They promised each other lifelong fidelity on their wedding day.",
+  "t": "Họ hứa chung thủy trọn đời với nhau trong ngày cưới."
+ },
+ {
+  "w": "frenemy",
+  "p": "n",
+  "i": "/ˈfrenəmi/",
+  "m": "bạn mà như thù",
+  "e": "She smiles at her frenemy in public but criticizes her in private.",
+  "t": "Cô ấy mỉm cười với người bạn mà như thù ở nơi công cộng nhưng chê bai sau lưng."
+ },
+ {
+  "w": "hanger-on",
+  "p": "n",
+  "i": "/ˌhæŋər ˈɑːn/",
+  "m": "kẻ bám đuôi, ăn theo",
+  "e": "Every celebrity attracts at least one hanger-on hoping for free drinks.",
+  "t": "Người nổi tiếng nào cũng có ít nhất một kẻ bám đuôi mong được uống miễn phí."
+ },
+ {
+  "w": "centenarian",
+  "p": "n",
+  "i": "/ˌsentəˈneriən/",
+  "m": "người sống trăm tuổi",
+  "e": "Her grandmother became a centenarian last spring.",
+  "t": "Bà của cô ấy tròn trăm tuổi vào mùa xuân năm ngoái."
+ },
+ {
+  "w": "senescence",
+  "p": "n",
+  "i": "/səˈnesəns/",
+  "m": "sự lão hóa",
+  "e": "Scientists are studying the biology of senescence in human cells.",
+  "t": "Các nhà khoa học đang nghiên cứu sinh học của sự lão hóa trong tế bào người."
+ },
+ {
+  "w": "callow",
+  "p": "adj",
+  "i": "/ˈkæloʊ/",
+  "m": "non nớt, thiếu kinh nghiệm",
+  "e": "He was a callow youth when he first arrived in the city.",
+  "t": "Anh ấy còn là một thanh niên non nớt khi lần đầu lên thành phố."
+ },
+ {
+  "w": "wizened",
+  "p": "adj",
+  "i": "/ˈwɪzənd/",
+  "m": "nhăn nheo, héo hon (vì tuổi già)",
+  "e": "A wizened old man sat smoking outside the shop.",
+  "t": "Một ông lão nhăn nheo ngồi hút thuốc trước cửa hàng."
+ },
+ {
+  "w": "eulogy",
+  "p": "n",
+  "i": "/ˈjuːlədʒi/",
+  "m": "điếu văn",
+  "e": "Her grandson delivered a moving eulogy at the funeral.",
+  "t": "Cháu trai bà đọc một bài điếu văn xúc động tại tang lễ."
+ },
+ {
+  "w": "gesticulate",
+  "p": "v",
+  "i": "/dʒeˈstɪkjəleɪt/",
+  "m": "khoa tay múa chân (khi nói)",
+  "e": "Italians are said to gesticulate a great deal when they talk.",
+  "t": "Người ta nói người Ý hay khoa tay múa chân khi nói chuyện."
+ },
+ {
+  "w": "deportment",
+  "p": "n",
+  "i": "/dɪˈpɔːrtmənt/",
+  "m": "dáng điệu, tư thế đi đứng",
+  "e": "The academy taught young ladies deportment and good manners.",
+  "t": "Học viện dạy các thiếu nữ dáng điệu đi đứng và phép lịch sự."
+ },
+ {
+  "w": "glower",
+  "p": "v",
+  "i": "/ˈɡlaʊər/",
+  "m": "quắc mắt, nhìn giận dữ",
+  "e": "He sat in the corner and continued to glower at his brother.",
+  "t": "Anh ta ngồi trong góc và tiếp tục quắc mắt nhìn em trai."
+ },
+ {
+  "w": "cower",
+  "p": "v",
+  "i": "/ˈkaʊər/",
+  "m": "co rúm lại (vì sợ)",
+  "e": "The children would cower whenever their father raised his voice.",
+  "t": "Bọn trẻ co rúm lại mỗi khi bố chúng lớn tiếng."
+ },
+ {
+  "w": "impassive",
+  "p": "adj",
+  "i": "/ɪmˈpæsɪv/",
+  "m": "không lộ cảm xúc, lạnh lùng",
+  "e": "His face remained impassive as the verdict was read out.",
+  "t": "Gương mặt anh ta vẫn không lộ cảm xúc khi bản án được đọc."
+ },
+ {
+  "w": "sneer",
+  "p": "v",
+  "i": "/snɪr/",
+  "m": "cười khẩy, nhạo báng",
+  "e": "Critics continued to sneer at his early novels.",
+  "t": "Giới phê bình tiếp tục nhạo báng những cuốn tiểu thuyết đầu tay của ông."
+ },
+ {
+  "w": "freeloader",
+  "p": "n",
+  "i": "/ˈfriːloʊdər/",
+  "m": "kẻ ăn bám, ăn chực",
+  "e": "Her cousin is a freeloader who never pays for anything.",
+  "t": "Anh họ cô ấy là kẻ ăn bám, chẳng bao giờ trả tiền thứ gì."
+ },
+ {
+  "w": "kowtow",
+  "p": "v",
+  "i": "/ˌkaʊˈtaʊ/",
+  "m": "khúm núm, quỵ lụy",
+  "e": "She refused to kowtow to her wealthy in-laws.",
+  "t": "Cô ấy không chịu quỵ lụy gia đình chồng giàu có."
+ },
+ {
+  "w": "gatecrash",
+  "p": "v",
+  "i": "/ˈɡeɪtkræʃ/",
+  "m": "đến dự (tiệc) không mời",
+  "e": "A group of strangers tried to gatecrash the wedding reception.",
+  "t": "Một nhóm người lạ định đến dự tiệc cưới mà không được mời."
+ },
+ {
+  "w": "name-drop",
+  "p": "v",
+  "i": "/ˈneɪm drɑːp/",
+  "m": "khoe quen biết người nổi tiếng",
+  "e": "He likes to name-drop to impress people he has just met.",
+  "t": "Anh ta thích khoe quen người nổi tiếng để gây ấn tượng với người mới gặp."
+ },
+ {
+  "w": "haughty",
+  "p": "adj",
+  "i": "/ˈhɔːti/",
+  "m": "kiêu kỳ, ngạo mạn",
+  "e": "The haughty receptionist barely looked up from her desk.",
+  "t": "Cô lễ tân kiêu kỳ hầu như không ngẩng lên khỏi bàn."
+ },
+ {
+  "w": "reticent",
+  "p": "adj",
+  "i": "/ˈretəsənt/",
+  "m": "kín đáo, ít nói về bản thân",
+  "e": "He is reticent about his childhood and rarely mentions his parents.",
+  "t": "Anh ấy kín tiếng về tuổi thơ và hiếm khi nhắc đến bố mẹ."
+ },
+ {
+  "w": "forthright",
+  "p": "adj",
+  "i": "/ˈfɔːrθraɪt/",
+  "m": "thẳng thắn, bộc trực",
+  "e": "She is known for her forthright views on marriage.",
+  "t": "Bà nổi tiếng với những quan điểm thẳng thắn về hôn nhân."
+ },
+ {
+  "w": "nonchalant",
+  "p": "adj",
+  "i": "/ˌnɑːnʃəˈlɑːnt/",
+  "m": "thờ ơ, tỉnh bơ",
+  "e": "He tried to look nonchalant as she walked past.",
+  "t": "Anh ấy cố tỏ vẻ tỉnh bơ khi cô đi ngang qua."
+ },
+ {
+  "w": "thin-skinned",
+  "p": "adj",
+  "i": "/ˌθɪn ˈskɪnd/",
+  "m": "dễ tự ái, nhạy cảm với lời chê",
+  "e": "He is too thin-skinned to take any criticism.",
+  "t": "Anh ta quá dễ tự ái nên không chịu nổi bất kỳ lời chỉ trích nào."
+ },
+ {
+  "w": "flippant",
+  "p": "adj",
+  "i": "/ˈflɪpənt/",
+  "m": "cợt nhả, thiếu nghiêm túc",
+  "e": "His flippant reply upset the grieving family.",
+  "t": "Câu trả lời cợt nhả của anh ta làm gia đình đang đau buồn phật lòng."
+ },
+ {
+  "w": "cognitive dissonance",
+  "p": "n",
+  "i": "/ˌkɑːɡnətɪv ˈdɪsənəns/",
+  "m": "sự bất hòa nhận thức",
+  "e": "Smokers who know the risks often live with cognitive dissonance.",
+  "t": "Người hút thuốc biết rõ tác hại thường sống chung với sự bất hòa nhận thức."
+ },
+ {
+  "w": "alter ego",
+  "p": "n",
+  "i": "/ˌɔːltər ˈiːɡoʊ/",
+  "m": "bản ngã thứ hai, phân thân",
+  "e": "On stage, the shy singer becomes her confident alter ego.",
+  "t": "Trên sân khấu, nữ ca sĩ nhút nhát hóa thân thành bản ngã thứ hai đầy tự tin."
+ },
+ {
+  "w": "emotional baggage",
+  "p": "n",
+  "i": "/ɪˌmoʊʃənəl ˈbæɡɪdʒ/",
+  "m": "gánh nặng cảm xúc từ quá khứ",
+  "e": "He brought a lot of emotional baggage from his first marriage.",
+  "t": "Anh ấy mang theo nhiều gánh nặng cảm xúc từ cuộc hôn nhân đầu."
+ },
+ {
+  "w": "significant other",
+  "p": "n",
+  "i": "/sɪɡˌnɪfɪkənt ˈʌðər/",
+  "m": "người yêu, bạn đời",
+  "e": "Guests are welcome to bring their significant other to the dinner.",
+  "t": "Khách mời có thể đưa người yêu hoặc bạn đời đến bữa tối."
+ },
+ {
+  "w": "fair-weather friend",
+  "p": "n",
+  "i": "/ˌferweðər ˈfrend/",
+  "m": "bạn chỉ có mặt lúc thuận lợi",
+  "e": "When he lost his job, his old partner proved a fair-weather friend.",
+  "t": "Khi anh ấy mất việc, người cộng sự cũ hóa ra chỉ là bạn lúc thuận lợi."
+ },
+ {
+  "w": "twilight years",
+  "p": "n",
+  "i": "/ˌtwaɪlaɪt ˈjɪrz/",
+  "m": "những năm cuối đời",
+  "e": "In her twilight years, she finally wrote her memoirs.",
+  "t": "Vào những năm cuối đời, bà cuối cùng cũng viết hồi ký."
+ },
+ {
+  "w": "quarter-life crisis",
+  "p": "n",
+  "i": "/ˌkwɔːrtər ˈlaɪf ˌkraɪsɪs/",
+  "m": "khủng hoảng tuổi hai mươi lăm",
+  "e": "At twenty-six, she went through a quarter-life crisis and changed careers.",
+  "t": "Năm hai mươi sáu tuổi, cô ấy trải qua khủng hoảng tuổi hai lăm và đổi nghề."
+ },
+ {
+  "w": "social graces",
+  "p": "n",
+  "i": "/ˌsoʊʃəl ˈɡreɪsɪz/",
+  "m": "phép tắc giao tiếp lịch thiệp",
+  "e": "He is brilliant but completely lacks the social graces.",
+  "t": "Anh ấy xuất chúng nhưng hoàn toàn thiếu phép tắc giao tiếp lịch thiệp."
+ },
+ {
+  "w": "charm offensive",
+  "p": "n",
+  "i": "/ˈtʃɑːrm əˌfensɪv/",
+  "m": "chiến dịch lấy lòng",
+  "e": "The new manager launched a charm offensive to win over the staff.",
+  "t": "Quản lý mới mở một chiến dịch lấy lòng để thu phục nhân viên."
+ },
+ {
+  "w": "rub shoulders",
+  "p": "v",
+  "i": "/ˌrʌb ˈʃoʊldərz/",
+  "m": "giao du, tiếp xúc (với giới thượng lưu)",
+  "e": "At the gala, she got to rub shoulders with film stars.",
+  "t": "Tại buổi dạ tiệc, cô ấy được giao du với các ngôi sao điện ảnh."
+ },
+ {
+  "w": "wet blanket",
+  "p": "n",
+  "i": "/ˌwet ˈblæŋkɪt/",
+  "m": "người phá đám, làm cụt hứng",
+  "e": "Stop being such a wet blanket and come dancing with us.",
+  "t": "Đừng phá đám như thế nữa, ra nhảy với chúng tôi đi."
+ },
+ {
+  "w": "thick as thieves",
+  "p": "phr",
+  "i": "/ˌθɪk æz ˈθiːvz/",
+  "m": "thân như hình với bóng",
+  "e": "The two girls have been thick as thieves since primary school.",
+  "t": "Hai cô gái thân như hình với bóng từ hồi tiểu học."
+ },
+ {
+  "w": "on the rebound",
+  "p": "phr",
+  "i": "/ɑːn ðə ˈriːbaʊnd/",
+  "m": "(yêu ai) để khỏa lấp sau chia tay",
+  "e": "She married him on the rebound, just months after her divorce.",
+  "t": "Cô ấy cưới anh ta để khỏa lấp, chỉ vài tháng sau khi ly hôn."
+ },
+ {
+  "w": "pop the question",
+  "p": "v",
+  "i": "/ˌpɑːp ðə ˈkwestʃən/",
+  "m": "cầu hôn",
+  "e": "He finally plucked up the courage to pop the question.",
+  "t": "Cuối cùng anh ấy cũng lấy hết can đảm để cầu hôn."
  }
 ]

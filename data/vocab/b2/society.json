@@ -718,5 +718,549 @@
   "m": "tinh thần cộng đồng",
   "e": "The flood brought out a strong community spirit in the town.",
   "t": "Trận lũ đã khơi dậy tinh thần cộng đồng mạnh mẽ trong thị trấn."
+ },
+ {
+  "w": "sociologist",
+  "p": "n",
+  "i": "/ˌsoʊsiˈɑːlədʒɪst/",
+  "m": "nhà xã hội học",
+  "e": "The sociologist studied how families spend their weekends.",
+  "t": "Nhà xã hội học nghiên cứu cách các gia đình dùng thời gian cuối tuần."
+ },
+ {
+  "w": "institution",
+  "p": "n",
+  "i": "/ˌɪnstɪˈtuːʃən/",
+  "m": "thể chế (xã hội)",
+  "e": "Marriage is an important social institution in every culture.",
+  "t": "Hôn nhân là một thể chế xã hội quan trọng trong mọi nền văn hóa."
+ },
+ {
+  "w": "hipster",
+  "p": "n",
+  "i": "/ˈhɪpstɚ/",
+  "m": "dân hipster, người sành trào lưu",
+  "e": "Every hipster in town seems to drink the same coffee.",
+  "t": "Dân hipster nào trong thị trấn cũng có vẻ uống cùng một loại cà phê."
+ },
+ {
+  "w": "hippie",
+  "p": "n",
+  "i": "/ˈhɪpi/",
+  "m": "dân hippie",
+  "e": "Her father was a hippie who rejected money and fame.",
+  "t": "Bố cô ấy từng là một người hippie chối bỏ tiền bạc và danh vọng."
+ },
+ {
+  "w": "punk",
+  "p": "n",
+  "i": "/pʌŋk/",
+  "m": "dân punk (tiểu văn hóa nổi loạn)",
+  "e": "As a teenager he was a punk with bright green hair.",
+  "t": "Hồi thiếu niên anh ta là dân punk với mái tóc xanh lá chói."
+ },
+ {
+  "w": "clique",
+  "p": "n",
+  "i": "/kliːk/",
+  "m": "bè nhóm khép kín",
+  "e": "New students found it hard to join any clique.",
+  "t": "Học sinh mới thấy khó gia nhập bất kỳ bè nhóm nào."
+ },
+ {
+  "w": "masses",
+  "p": "n",
+  "i": "/ˈmæsɪz/",
+  "m": "quần chúng, đại chúng",
+  "e": "Cheap cars brought freedom of travel to the masses.",
+  "t": "Ô tô giá rẻ mang lại tự do đi lại cho quần chúng."
+ },
+ {
+  "w": "mob",
+  "p": "n",
+  "i": "/mɑːb/",
+  "m": "đám đông hỗn loạn",
+  "e": "An angry mob gathered outside the police station.",
+  "t": "Một đám đông giận dữ tụ tập bên ngoài đồn cảnh sát."
+ },
+ {
+  "w": "civilized",
+  "p": "adj",
+  "i": "/ˈsɪvəlaɪzd/",
+  "m": "văn minh",
+  "e": "In a civilized society, everyone deserves basic respect.",
+  "t": "Trong một xã hội văn minh, ai cũng xứng đáng được tôn trọng cơ bản."
+ },
+ {
+  "w": "conventional",
+  "p": "adj",
+  "i": "/kənˈvenʃənəl/",
+  "m": "theo lề lối, truyền thống",
+  "e": "They chose a simple wedding instead of a conventional one.",
+  "t": "Họ chọn một đám cưới giản dị thay vì một đám cưới theo lề lối."
+ },
+ {
+  "w": "unconventional",
+  "p": "adj",
+  "i": "/ˌʌnkənˈvenʃənəl/",
+  "m": "khác thường, phá cách",
+  "e": "Her unconventional lifestyle surprised the people in her village.",
+  "t": "Lối sống khác thường của cô khiến người trong làng ngạc nhiên."
+ },
+ {
+  "w": "superstitious",
+  "p": "adj",
+  "i": "/ˌsuːpɚˈstɪʃəs/",
+  "m": "mê tín",
+  "e": "Many superstitious people avoid the number thirteen.",
+  "t": "Nhiều người mê tín tránh con số mười ba."
+ },
+ {
+  "w": "demographics",
+  "p": "n",
+  "i": "/ˌdeməˈɡræfɪks/",
+  "m": "đặc điểm nhân khẩu học",
+  "e": "The demographics of the city have changed in recent decades.",
+  "t": "Đặc điểm nhân khẩu của thành phố đã thay đổi trong những thập kỷ gần đây."
+ },
+ {
+  "w": "boomer",
+  "p": "n",
+  "i": "/ˈbuːmɚ/",
+  "m": "người thế hệ bùng nổ dân số",
+  "e": "My uncle is a boomer who still reads paper newspapers.",
+  "t": "Chú tôi là người thế hệ bùng nổ dân số, vẫn còn đọc báo giấy."
+ },
+ {
+  "w": "birthrate",
+  "p": "n",
+  "i": "/ˈbɝːθreɪt/",
+  "m": "tỉ lệ sinh",
+  "e": "The birthrate has fallen sharply in many rich countries.",
+  "t": "Tỉ lệ sinh đã giảm mạnh ở nhiều nước giàu."
+ },
+ {
+  "w": "unmarried",
+  "p": "adj",
+  "i": "/ʌnˈmerid/",
+  "m": "chưa kết hôn, độc thân",
+  "e": "More unmarried couples are now raising children together.",
+  "t": "Ngày càng nhiều cặp chưa kết hôn cùng nhau nuôi con."
+ },
+ {
+  "w": "self-sufficient",
+  "p": "adj",
+  "i": "/ˌself səˈfɪʃənt/",
+  "m": "tự túc, tự lo liệu được",
+  "e": "The program helps poor families become self-sufficient.",
+  "t": "Chương trình giúp các gia đình nghèo trở nên tự lo liệu được."
+ },
+ {
+  "w": "childminder",
+  "p": "n",
+  "i": "/ˈtʃaɪldˌmaɪndɚ/",
+  "m": "người trông trẻ tại nhà",
+  "e": "Working parents often rely on a local childminder.",
+  "t": "Các bậc cha mẹ đi làm thường nhờ một người trông trẻ ở gần nhà."
+ },
+ {
+  "w": "starvation",
+  "p": "n",
+  "i": "/stɑːrˈveɪʃən/",
+  "m": "nạn đói, cảnh chết đói",
+  "e": "Thousands of families faced starvation after the harvest failed.",
+  "t": "Hàng nghìn gia đình đối mặt với nạn đói sau khi mất mùa."
+ },
+ {
+  "w": "unequal",
+  "p": "adj",
+  "i": "/ʌnˈiːkwəl/",
+  "m": "bất bình đẳng",
+  "e": "It is one of the most unequal cities in the world.",
+  "t": "Đó là một trong những thành phố bất bình đẳng nhất thế giới."
+ },
+ {
+  "w": "unfairness",
+  "p": "n",
+  "i": "/ʌnˈfernəs/",
+  "m": "sự bất công",
+  "e": "Protesters spoke out about the unfairness of the new tax.",
+  "t": "Người biểu tình lên tiếng về sự bất công của loại thuế mới."
+ },
+ {
+  "w": "better-off",
+  "p": "adj",
+  "i": "/ˌbetɚ ˈɔːf/",
+  "m": "khá giả hơn",
+  "e": "Better-off families can afford private tutors for their children.",
+  "t": "Những gia đình khá giả hơn có thể thuê gia sư riêng cho con."
+ },
+ {
+  "w": "hard-up",
+  "p": "adj",
+  "i": "/ˌhɑːrd ˈʌp/",
+  "m": "túng thiếu, kẹt tiền",
+  "e": "Many hard-up students work two jobs to pay rent.",
+  "t": "Nhiều sinh viên túng thiếu làm hai việc để trả tiền thuê nhà."
+ },
+ {
+  "w": "posh",
+  "p": "adj",
+  "i": "/pɑːʃ/",
+  "m": "sang chảnh, thuộc giới thượng lưu",
+  "e": "He grew up in a posh part of the city.",
+  "t": "Anh ấy lớn lên ở một khu sang chảnh của thành phố."
+ },
+ {
+  "w": "snob",
+  "p": "n",
+  "i": "/snɑːb/",
+  "m": "kẻ hợm hĩnh, trưởng giả",
+  "e": "She is a snob who only talks to rich people.",
+  "t": "Cô ta là kẻ hợm hĩnh chỉ nói chuyện với người giàu."
+ },
+ {
+  "w": "upper-class",
+  "p": "adj",
+  "i": "/ˌʌpɚ ˈklæs/",
+  "m": "thuộc tầng lớp thượng lưu",
+  "e": "The novel follows an upper-class family in decline.",
+  "t": "Cuốn tiểu thuyết kể về một gia đình thượng lưu đang sa sút."
+ },
+ {
+  "w": "second-class",
+  "p": "adj",
+  "i": "/ˌsekənd ˈklæs/",
+  "m": "hạng hai, bị coi thường",
+  "e": "They refused to be treated as second-class citizens.",
+  "t": "Họ không chịu bị đối xử như công dân hạng hai."
+ },
+ {
+  "w": "mixed-race",
+  "p": "adj",
+  "i": "/ˌmɪkst ˈreɪs/",
+  "m": "lai, có cha mẹ khác chủng tộc",
+  "e": "The number of mixed-race children is rising quickly.",
+  "t": "Số trẻ em lai đang tăng nhanh."
+ },
+ {
+  "w": "same-sex",
+  "p": "adj",
+  "i": "/ˌseɪm ˈseks/",
+  "m": "đồng giới",
+  "e": "The country legalized same-sex marriage last year.",
+  "t": "Đất nước đó đã hợp pháp hóa hôn nhân đồng giới năm ngoái."
+ },
+ {
+  "w": "transgender",
+  "p": "adj",
+  "i": "/trænzˈdʒendɚ/",
+  "m": "chuyển giới",
+  "e": "The charity supports transgender young people and their families.",
+  "t": "Tổ chức từ thiện hỗ trợ người trẻ chuyển giới và gia đình họ."
+ },
+ {
+  "w": "homophobic",
+  "p": "adj",
+  "i": "/ˌhoʊməˈfoʊbɪk/",
+  "m": "kỳ thị người đồng tính",
+  "e": "The player was banned for making homophobic comments.",
+  "t": "Cầu thủ bị cấm thi đấu vì đưa ra bình luận kỳ thị người đồng tính."
+ },
+ {
+  "w": "gambler",
+  "p": "n",
+  "i": "/ˈɡæmblɚ/",
+  "m": "con bạc, người mê cờ bạc",
+  "e": "He became a heavy gambler and lost his house.",
+  "t": "Anh ta trở thành con bạc nặng và mất cả căn nhà."
+ },
+ {
+  "w": "townspeople",
+  "p": "n",
+  "i": "/ˈtaʊnzˌpiːpəl/",
+  "m": "dân thị trấn",
+  "e": "The townspeople voted to keep their old market open.",
+  "t": "Dân thị trấn bỏ phiếu giữ lại khu chợ cũ."
+ },
+ {
+  "w": "churchgoer",
+  "p": "n",
+  "i": "/ˈtʃɝːtʃˌɡoʊɚ/",
+  "m": "người hay đi lễ nhà thờ",
+  "e": "She has been a regular churchgoer all her life.",
+  "t": "Bà ấy đi lễ nhà thờ đều đặn suốt cả đời."
+ },
+ {
+  "w": "worshipper",
+  "p": "n",
+  "i": "/ˈwɝːʃɪpɚ/",
+  "m": "tín đồ đi lễ",
+  "e": "Each worshipper removed their shoes before entering the temple.",
+  "t": "Mỗi tín đồ đều cởi giày trước khi vào đền."
+ },
+ {
+  "w": "faith",
+  "p": "n",
+  "i": "/feɪθ/",
+  "m": "tôn giáo, tín ngưỡng",
+  "e": "Leaders of every faith met to discuss the crisis.",
+  "t": "Lãnh đạo của mọi tôn giáo đã gặp nhau để bàn về cuộc khủng hoảng."
+ },
+ {
+  "w": "atheist",
+  "p": "n",
+  "i": "/ˈeɪθiɪst/",
+  "m": "người vô thần",
+  "e": "He was raised as an atheist by scientist parents.",
+  "t": "Anh ấy được bố mẹ là nhà khoa học nuôi dạy thành người vô thần."
+ },
+ {
+  "w": "allotment",
+  "p": "n",
+  "i": "/əˈlɑːtmənt/",
+  "m": "mảnh vườn thuê trong khu dân cư",
+  "e": "My grandfather grows potatoes on his allotment.",
+  "t": "Ông tôi trồng khoai tây trên mảnh vườn thuê của mình."
+ },
+ {
+  "w": "self-help",
+  "p": "n",
+  "i": "/ˌself ˈhelp/",
+  "m": "sự tự lực, tự giúp nhau",
+  "e": "The group is based on self-help and mutual support.",
+  "t": "Nhóm này dựa trên tinh thần tự lực và hỗ trợ lẫn nhau."
+ },
+ {
+  "w": "neighborly",
+  "p": "adj",
+  "i": "/ˈneɪbɚli/",
+  "m": "có tình làng nghĩa xóm",
+  "e": "It was very neighborly of them to fix our fence.",
+  "t": "Họ thật có tình làng nghĩa xóm khi sửa hàng rào cho chúng tôi."
+ },
+ {
+  "w": "vandal",
+  "p": "n",
+  "i": "/ˈvændəl/",
+  "m": "kẻ phá hoại của công",
+  "e": "A vandal smashed every window in the bus shelter.",
+  "t": "Một kẻ phá hoại đã đập vỡ mọi ô kính ở nhà chờ xe buýt."
+ },
+ {
+  "w": "conman",
+  "p": "n",
+  "i": "/ˈkɑːnmæn/",
+  "m": "kẻ lừa đảo",
+  "e": "The conman tricked elderly people out of their savings.",
+  "t": "Kẻ lừa đảo đã lừa người già lấy hết tiền tiết kiệm."
+ },
+ {
+  "w": "pickpocketing",
+  "p": "n",
+  "i": "/ˈpɪkˌpɑːkɪtɪŋ/",
+  "m": "nạn móc túi",
+  "e": "Pickpocketing is common on crowded trains in summer.",
+  "t": "Nạn móc túi rất phổ biến trên những chuyến tàu đông người vào mùa hè."
+ },
+ {
+  "w": "hijacking",
+  "p": "n",
+  "i": "/ˈhaɪdʒækɪŋ/",
+  "m": "vụ cướp phương tiện giao thông",
+  "e": "The hijacking of the plane ended after six hours.",
+  "t": "Vụ cướp máy bay kết thúc sau sáu giờ."
+ },
+ {
+  "w": "intruder",
+  "p": "n",
+  "i": "/ɪnˈtruːdɚ/",
+  "m": "kẻ đột nhập",
+  "e": "The alarm went off when an intruder broke in.",
+  "t": "Chuông báo động kêu khi một kẻ đột nhập phá cửa vào."
+ },
+ {
+  "w": "trespassing",
+  "p": "n",
+  "i": "/ˈtrespæsɪŋ/",
+  "m": "sự xâm nhập trái phép",
+  "e": "The teenagers were fined for trespassing on railway land.",
+  "t": "Nhóm thiếu niên bị phạt vì xâm nhập trái phép đất đường sắt."
+ },
+ {
+  "w": "stalker",
+  "p": "n",
+  "i": "/ˈstɔːkɚ/",
+  "m": "kẻ đeo bám, rình rập",
+  "e": "The actress finally reported her stalker to the police.",
+  "t": "Nữ diễn viên cuối cùng đã tố cáo kẻ đeo bám mình với cảnh sát."
+ },
+ {
+  "w": "gunfire",
+  "p": "n",
+  "i": "/ˈɡʌnfaɪɚ/",
+  "m": "tiếng súng, làn đạn",
+  "e": "Residents woke up to the sound of gunfire.",
+  "t": "Cư dân thức giấc vì tiếng súng."
+ },
+ {
+  "w": "mafia",
+  "p": "n",
+  "i": "/ˈmɑːfiə/",
+  "m": "băng đảng mafia",
+  "e": "The local mafia controlled every business on the street.",
+  "t": "Băng mafia địa phương kiểm soát mọi cửa hàng trên phố."
+ },
+ {
+  "w": "kidnapper",
+  "p": "n",
+  "i": "/ˈkɪdnæpɚ/",
+  "m": "kẻ bắt cóc",
+  "e": "The kidnapper demanded a huge ransom from the family.",
+  "t": "Kẻ bắt cóc đòi gia đình một khoản tiền chuộc khổng lồ."
+ },
+ {
+  "w": "shoplift",
+  "p": "v",
+  "i": "/ˈʃɑːplɪft/",
+  "m": "ăn cắp đồ trong cửa hàng",
+  "e": "Two boys were caught trying to shoplift sweets.",
+  "t": "Hai cậu bé bị bắt quả tang khi định ăn cắp kẹo trong cửa hàng."
+ },
+ {
+  "w": "sergeant",
+  "p": "n",
+  "i": "/ˈsɑːrdʒənt/",
+  "m": "trung sĩ cảnh sát",
+  "e": "The sergeant sent two officers to check the house.",
+  "t": "Viên trung sĩ cử hai cảnh sát đến kiểm tra ngôi nhà."
+ },
+ {
+  "w": "handcuff",
+  "p": "v",
+  "i": "/ˈhændkʌf/",
+  "m": "còng tay",
+  "e": "Police had to handcuff the man after he attacked them.",
+  "t": "Cảnh sát phải còng tay người đàn ông sau khi hắn tấn công họ."
+ },
+ {
+  "w": "manhunt",
+  "p": "n",
+  "i": "/ˈmænhʌnt/",
+  "m": "cuộc truy lùng",
+  "e": "A huge manhunt began after the prisoners escaped.",
+  "t": "Một cuộc truy lùng lớn bắt đầu sau khi các tù nhân trốn thoát."
+ },
+ {
+  "w": "mugshot",
+  "p": "n",
+  "i": "/ˈmʌɡʃɑːt/",
+  "m": "ảnh chụp nghi phạm khi bị bắt",
+  "e": "Police released a mugshot of the escaped prisoner.",
+  "t": "Cảnh sát công bố ảnh chụp của tù nhân vượt ngục."
+ },
+ {
+  "w": "confession",
+  "p": "n",
+  "i": "/kənˈfeʃən/",
+  "m": "lời thú tội",
+  "e": "The suspect made a full confession to the robbery.",
+  "t": "Nghi phạm đã thú nhận toàn bộ vụ cướp."
+ },
+ {
+  "w": "motive",
+  "p": "n",
+  "i": "/ˈmoʊtɪv/",
+  "m": "động cơ (gây án)",
+  "e": "Detectives are still trying to find a motive for the attack.",
+  "t": "Các thám tử vẫn đang cố tìm động cơ của vụ tấn công."
+ },
+ {
+  "w": "cellmate",
+  "p": "n",
+  "i": "/ˈselmeɪt/",
+  "m": "bạn tù cùng phòng giam",
+  "e": "He shared a tiny room with his cellmate for years.",
+  "t": "Anh ta ở chung một phòng giam chật hẹp với bạn tù suốt nhiều năm."
+ },
+ {
+  "w": "arsonist",
+  "p": "n",
+  "i": "/ˈɑːrsənɪst/",
+  "m": "kẻ phóng hỏa",
+  "e": "Police believe an arsonist started the warehouse fire.",
+  "t": "Cảnh sát tin rằng một kẻ phóng hỏa đã gây ra vụ cháy nhà kho."
+ },
+ {
+  "w": "gang-related",
+  "p": "adj",
+  "i": "/ˈɡæŋ rɪˌleɪtɪd/",
+  "m": "liên quan đến băng nhóm",
+  "e": "The city has seen a rise in gang-related shootings.",
+  "t": "Thành phố chứng kiến số vụ nổ súng liên quan đến băng nhóm tăng lên."
+ },
+ {
+  "w": "equal rights",
+  "p": "n",
+  "i": "/ˌiːkwəl ˈraɪts/",
+  "m": "quyền bình đẳng",
+  "e": "Women marched through the capital demanding equal rights.",
+  "t": "Phụ nữ tuần hành qua thủ đô đòi quyền bình đẳng."
+ },
+ {
+  "w": "gender gap",
+  "p": "n",
+  "i": "/ˈdʒendɚ ɡæp/",
+  "m": "khoảng cách giới",
+  "e": "The gender gap in science careers is slowly closing.",
+  "t": "Khoảng cách giới trong các nghề khoa học đang dần thu hẹp."
+ },
+ {
+  "w": "living standards",
+  "p": "n",
+  "i": "/ˈlɪvɪŋ ˌstændɚdz/",
+  "m": "mức sống",
+  "e": "Living standards have improved greatly in the last generation.",
+  "t": "Mức sống đã cải thiện rất nhiều trong một thế hệ qua."
+ },
+ {
+  "w": "retirement age",
+  "p": "n",
+  "i": "/rɪˈtaɪɚmənt eɪdʒ/",
+  "m": "tuổi nghỉ hưu",
+  "e": "The government plans to raise the retirement age again.",
+  "t": "Chính phủ dự định lại nâng tuổi nghỉ hưu."
+ },
+ {
+  "w": "neighborhood watch",
+  "p": "n",
+  "i": "/ˈneɪbɚhʊd wɑːtʃ/",
+  "m": "nhóm dân phòng khu phố",
+  "e": "Our street set up a neighborhood watch after several burglaries.",
+  "t": "Phố tôi lập nhóm dân phòng sau vài vụ trộm."
+ },
+ {
+  "w": "community center",
+  "p": "n",
+  "i": "/kəˈmjuːnəti ˌsentɚ/",
+  "m": "nhà văn hóa cộng đồng",
+  "e": "The community center offers free English classes for migrants.",
+  "t": "Nhà văn hóa cộng đồng mở lớp tiếng Anh miễn phí cho người nhập cư."
+ },
+ {
+  "w": "social class",
+  "p": "n",
+  "i": "/ˈsoʊʃəl klæs/",
+  "m": "giai cấp xã hội",
+  "e": "Social class still affects which university people attend.",
+  "t": "Giai cấp xã hội vẫn ảnh hưởng đến việc người ta học trường đại học nào."
+ },
+ {
+  "w": "age group",
+  "p": "n",
+  "i": "/ˈeɪdʒ ɡruːp/",
+  "m": "nhóm tuổi",
+  "e": "Loneliness is rising fastest in the youngest age group.",
+  "t": "Sự cô đơn đang tăng nhanh nhất ở nhóm tuổi trẻ nhất."
  }
 ]

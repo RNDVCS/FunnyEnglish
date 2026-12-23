@@ -718,5 +718,565 @@
   "m": "quỹ đen",
   "e": "Investigators uncovered a secret slush fund used to bribe officials.",
   "t": "Các điều tra viên phát hiện một quỹ đen bí mật dùng để hối lộ quan chức."
+ },
+ {
+  "w": "deposition",
+  "p": "n",
+  "i": "/ˌdepəˈzɪʃən/",
+  "m": "lời khai có tuyên thệ (ngoài tòa)",
+  "e": "Lawyers spent two days taking the chief executive's deposition.",
+  "t": "Các luật sư mất hai ngày lấy lời khai có tuyên thệ của tổng giám đốc."
+ },
+ {
+  "w": "commutation",
+  "p": "n",
+  "i": "/ˌkɑːmjəˈteɪʃən/",
+  "m": "sự giảm án",
+  "e": "His lawyers pleaded for a commutation of the death sentence.",
+  "t": "Các luật sư của anh ta khẩn cầu giảm án tử hình."
+ },
+ {
+  "w": "exoneration",
+  "p": "n",
+  "i": "/ɪɡˌzɑːnəˈreɪʃən/",
+  "m": "sự minh oan, giải oan",
+  "e": "DNA evidence led to his exoneration after twenty years in prison.",
+  "t": "Bằng chứng ADN giúp ông được minh oan sau hai mươi năm ngồi tù."
+ },
+ {
+  "w": "plea-bargain",
+  "p": "v",
+  "i": "/ˈpliːˌbɑːrɡən/",
+  "m": "thỏa thuận nhận tội để giảm án",
+  "e": "Most defendants plea-bargain rather than risk a long trial.",
+  "t": "Phần lớn bị cáo thỏa thuận nhận tội thay vì liều với một phiên tòa dài."
+ },
+ {
+  "w": "litigate",
+  "p": "v",
+  "i": "/ˈlɪtɪɡeɪt/",
+  "m": "kiện tụng, đưa ra tòa",
+  "e": "The firm chose to litigate rather than settle out of court.",
+  "t": "Công ty chọn kiện ra tòa thay vì hòa giải ngoài tòa."
+ },
+ {
+  "w": "retroactive",
+  "p": "adj",
+  "i": "/ˌretroʊˈæktɪv/",
+  "m": "có hiệu lực hồi tố",
+  "e": "The new tax rules cannot be applied with retroactive effect.",
+  "t": "Các quy định thuế mới không thể được áp dụng với hiệu lực hồi tố."
+ },
+ {
+  "w": "nullify",
+  "p": "v",
+  "i": "/ˈnʌlɪfaɪ/",
+  "m": "vô hiệu hóa, hủy bỏ hiệu lực",
+  "e": "The supreme court nullified the contract on constitutional grounds.",
+  "t": "Tòa án tối cao vô hiệu hóa hợp đồng trên cơ sở hiến pháp."
+ },
+ {
+  "w": "judicially",
+  "p": "adv",
+  "i": "/dʒuːˈdɪʃəli/",
+  "m": "về mặt tư pháp, bằng con đường tòa án",
+  "e": "Disputes over the election result must be settled judicially.",
+  "t": "Tranh chấp về kết quả bầu cử phải được giải quyết bằng con đường tư pháp."
+ },
+ {
+  "w": "constitutionalism",
+  "p": "n",
+  "i": "/ˌkɑːnstɪˈtuːʃənəlɪzəm/",
+  "m": "chủ nghĩa lập hiến",
+  "e": "Liberal constitutionalism insists that even rulers are bound by law.",
+  "t": "Chủ nghĩa lập hiến tự do khẳng định ngay cả người cầm quyền cũng bị pháp luật ràng buộc."
+ },
+ {
+  "w": "originalism",
+  "p": "n",
+  "i": "/əˈrɪdʒənəlɪzəm/",
+  "m": "thuyết diễn giải hiến pháp theo nguyên gốc",
+  "e": "Supporters of originalism read the constitution as its authors intended.",
+  "t": "Những người theo thuyết nguyên gốc đọc hiến pháp theo đúng ý của những người soạn ra nó."
+ },
+ {
+  "w": "supermajority",
+  "p": "n",
+  "i": "/ˌsuːpərməˈdʒɔːrəti/",
+  "m": "đa số đặc biệt (vượt mức quá bán)",
+  "e": "Changing the constitution requires a supermajority in both chambers.",
+  "t": "Sửa đổi hiến pháp đòi hỏi đa số đặc biệt ở cả hai viện."
+ },
+ {
+  "w": "psephology",
+  "p": "n",
+  "i": "/siˈfɑːlədʒi/",
+  "m": "ngành nghiên cứu bầu cử",
+  "e": "Experts in psephology had confidently predicted a very different result.",
+  "t": "Các chuyên gia nghiên cứu bầu cử đã tự tin dự đoán một kết quả rất khác."
+ },
+ {
+  "w": "first-past-the-post",
+  "p": "n",
+  "i": "/ˌfɜːrstpæstðəˈpoʊst/",
+  "m": "chế độ ai nhiều phiếu nhất thì thắng",
+  "e": "Under first-past-the-post, small parties rarely win many seats.",
+  "t": "Theo chế độ ai nhiều phiếu nhất thắng, các đảng nhỏ hiếm khi giành được nhiều ghế."
+ },
+ {
+  "w": "inspectorate",
+  "p": "n",
+  "i": "/ɪnˈspektərət/",
+  "m": "cơ quan thanh tra",
+  "e": "The schools inspectorate published a highly critical report on standards.",
+  "t": "Cơ quan thanh tra trường học công bố một báo cáo phê phán gay gắt về chất lượng."
+ },
+ {
+  "w": "quango",
+  "p": "n",
+  "i": "/ˈkwæŋɡoʊ/",
+  "m": "cơ quan bán tự trị do nhà nước lập ra",
+  "e": "The government promised to abolish dozens of costly quangos.",
+  "t": "Chính phủ hứa bãi bỏ hàng chục cơ quan bán tự trị tốn kém."
+ },
+ {
+  "w": "directorate",
+  "p": "n",
+  "i": "/dəˈrektərət/",
+  "m": "tổng cục, cục (cơ quan nhà nước)",
+  "e": "The new directorate will oversee all border security operations.",
+  "t": "Tổng cục mới sẽ giám sát mọi hoạt động an ninh biên giới."
+ },
+ {
+  "w": "bureaucratese",
+  "p": "n",
+  "i": "/ˌbjʊrəkræˈtiːz/",
+  "m": "lối văn quan liêu khó hiểu",
+  "e": "The report was written in impenetrable bureaucratese that nobody understood.",
+  "t": "Bản báo cáo được viết bằng lối văn quan liêu khó hiểu đến mức không ai hiểu nổi."
+ },
+ {
+  "w": "mayoralty",
+  "p": "n",
+  "i": "/ˈmeɪərəlti/",
+  "m": "chức thị trưởng, nhiệm kỳ thị trưởng",
+  "e": "Crime fell sharply during his mayoralty of the capital.",
+  "t": "Tội phạm giảm mạnh trong nhiệm kỳ thị trưởng thủ đô của ông."
+ },
+ {
+  "w": "statesmanship",
+  "p": "n",
+  "i": "/ˈsteɪtsmənʃɪp/",
+  "m": "tài lãnh đạo của chính khách",
+  "e": "Ending the civil war required rare statesmanship on both sides.",
+  "t": "Chấm dứt nội chiến đòi hỏi tài lãnh đạo hiếm có từ cả hai phía."
+ },
+ {
+  "w": "gubernatorial",
+  "p": "adj",
+  "i": "/ˌɡuːbərnəˈtɔːriəl/",
+  "m": "thuộc thống đốc (bang)",
+  "e": "She is widely expected to win the gubernatorial race in November.",
+  "t": "Bà được nhiều người kỳ vọng sẽ thắng cuộc đua chức thống đốc vào tháng Mười một."
+ },
+ {
+  "w": "technocracy",
+  "p": "n",
+  "i": "/tekˈnɑːkrəsi/",
+  "m": "chế độ kỹ trị",
+  "e": "Some argue that technocracy sidelines ordinary citizens in decision making.",
+  "t": "Một số người cho rằng chế độ kỹ trị gạt người dân thường ra khỏi việc ra quyết định."
+ },
+ {
+  "w": "grandee",
+  "p": "n",
+  "i": "/ɡrænˈdiː/",
+  "m": "chính khách lão thành có thế lực",
+  "e": "Several party grandees publicly criticized the leader's new strategy.",
+  "t": "Một số chính khách lão thành của đảng công khai chỉ trích chiến lược mới của lãnh đạo."
+ },
+ {
+  "w": "absolutism",
+  "p": "n",
+  "i": "/ˈæbsəluːtɪzəm/",
+  "m": "chế độ chuyên chế, quân chủ chuyên chế",
+  "e": "The revolution swept away centuries of royal absolutism.",
+  "t": "Cuộc cách mạng quét sạch nhiều thế kỷ quân chủ chuyên chế."
+ },
+ {
+  "w": "statism",
+  "p": "n",
+  "i": "/ˈsteɪtɪzəm/",
+  "m": "chủ nghĩa nhà nước can thiệp",
+  "e": "Libertarians reject statism in all its economic and social forms.",
+  "t": "Những người theo chủ nghĩa tự do cá nhân bác bỏ chủ nghĩa nhà nước can thiệp dưới mọi hình thức."
+ },
+ {
+  "w": "seditious",
+  "p": "adj",
+  "i": "/sɪˈdɪʃəs/",
+  "m": "có tính kích động nổi loạn",
+  "e": "The editor was arrested for publishing allegedly seditious articles.",
+  "t": "Biên tập viên bị bắt vì bị cho là đăng những bài báo kích động nổi loạn."
+ },
+ {
+  "w": "treasonous",
+  "p": "adj",
+  "i": "/ˈtriːzənəs/",
+  "m": "mang tính phản quốc",
+  "e": "The colonel denied that his actions had been treasonous.",
+  "t": "Viên đại tá phủ nhận rằng hành động của ông mang tính phản quốc."
+ },
+ {
+  "w": "utilitarian",
+  "p": "adj",
+  "i": "/juːˌtɪlɪˈteriən/",
+  "m": "theo thuyết vị lợi",
+  "e": "A utilitarian approach judges policies by their consequences for everyone.",
+  "t": "Cách tiếp cận vị lợi đánh giá chính sách theo hệ quả của chúng đối với mọi người."
+ },
+ {
+  "w": "nation-state",
+  "p": "n",
+  "i": "/ˌneɪʃənˈsteɪt/",
+  "m": "quốc gia dân tộc",
+  "e": "Globalization has challenged the traditional power of the nation-state.",
+  "t": "Toàn cầu hóa đã thách thức quyền lực truyền thống của quốc gia dân tộc."
+ },
+ {
+  "w": "monarchist",
+  "p": "n",
+  "i": "/ˈmɑːnərkɪst/",
+  "m": "người ủng hộ chế độ quân chủ",
+  "e": "Monarchists gathered outside the palace to celebrate the coronation.",
+  "t": "Những người ủng hộ chế độ quân chủ tụ tập trước cung điện mừng lễ đăng quang."
+ },
+ {
+  "w": "subversion",
+  "p": "n",
+  "i": "/səbˈvɜːrʒən/",
+  "m": "sự lật đổ, hoạt động phá hoại chính quyền",
+  "e": "The activists were charged with subversion and held without trial.",
+  "t": "Các nhà hoạt động bị buộc tội lật đổ và bị giam giữ không xét xử."
+ },
+ {
+  "w": "entrench",
+  "p": "v",
+  "i": "/ɪnˈtrentʃ/",
+  "m": "củng cố vững chắc, cố thủ",
+  "e": "The new rules would entrench the ruling party's grip on power.",
+  "t": "Các quy định mới sẽ củng cố vững chắc sự nắm quyền của đảng cầm quyền."
+ },
+ {
+  "w": "disenfranchisement",
+  "p": "n",
+  "i": "/ˌdɪsɪnˈfræntʃaɪzmənt/",
+  "m": "sự tước quyền bầu cử",
+  "e": "Strict ID laws have led to the disenfranchisement of many elderly voters.",
+  "t": "Luật giấy tờ tùy thân khắt khe đã khiến nhiều cử tri cao tuổi bị tước quyền bầu cử."
+ },
+ {
+  "w": "patronage",
+  "p": "n",
+  "i": "/ˈpætrənɪdʒ/",
+  "m": "quyền ban phát chức vụ, ô dù",
+  "e": "Jobs in the civil service were handed out through political patronage.",
+  "t": "Các vị trí trong bộ máy công vụ được ban phát thông qua quan hệ ô dù chính trị."
+ },
+ {
+  "w": "kleptocrat",
+  "p": "n",
+  "i": "/ˈkleptəkræt/",
+  "m": "kẻ cầm quyền tham nhũng, đục khoét",
+  "e": "Investigators traced the stolen millions to accounts held by kleptocrats.",
+  "t": "Các nhà điều tra lần ra hàng triệu đô bị đánh cắp trong tài khoản của những kẻ cầm quyền tham nhũng."
+ },
+ {
+  "w": "gerontocracy",
+  "p": "n",
+  "i": "/ˌdʒerənˈtɑːkrəsi/",
+  "m": "chế độ do người già nắm quyền",
+  "e": "Young activists accuse the country of being run as a gerontocracy.",
+  "t": "Các nhà hoạt động trẻ cáo buộc đất nước bị điều hành như một chế độ của người già."
+ },
+ {
+  "w": "corporatism",
+  "p": "n",
+  "i": "/ˈkɔːrpərətɪzəm/",
+  "m": "chủ nghĩa nghiệp đoàn",
+  "e": "Postwar corporatism brought unions and employers into government decisions.",
+  "t": "Chủ nghĩa nghiệp đoàn thời hậu chiến đưa công đoàn và giới chủ vào các quyết định của chính phủ."
+ },
+ {
+  "w": "polity",
+  "p": "n",
+  "i": "/ˈpɑːləti/",
+  "m": "thực thể chính trị, chính thể",
+  "e": "The empire was a loose polity of semi-independent kingdoms.",
+  "t": "Đế chế ấy là một chính thể lỏng lẻo gồm các vương quốc bán độc lập."
+ },
+ {
+  "w": "majoritarian",
+  "p": "adj",
+  "i": "/məˌdʒɔːrəˈteriən/",
+  "m": "theo nguyên tắc đa số",
+  "e": "Critics fear majoritarian politics will ignore the rights of minorities.",
+  "t": "Những người chỉ trích lo rằng chính trị đa số sẽ phớt lờ quyền của các nhóm thiểu số."
+ },
+ {
+  "w": "illiberal",
+  "p": "adj",
+  "i": "/ɪˈlɪbərəl/",
+  "m": "phi tự do, hạn chế tự do",
+  "e": "Elected leaders can still pursue deeply illiberal policies.",
+  "t": "Các nhà lãnh đạo dân cử vẫn có thể theo đuổi những chính sách hết sức phi tự do."
+ },
+ {
+  "w": "deliberative",
+  "p": "adj",
+  "i": "/dɪˈlɪbərətɪv/",
+  "m": "mang tính thảo luận, cân nhắc",
+  "e": "Randomly selected citizen assemblies are a form of deliberative democracy.",
+  "t": "Hội đồng công dân chọn ngẫu nhiên là một hình thức dân chủ thảo luận."
+ },
+ {
+  "w": "extrajudicial",
+  "p": "adj",
+  "i": "/ˌekstrədʒuːˈdɪʃəl/",
+  "m": "ngoài vòng pháp luật, không qua xét xử",
+  "e": "Human rights groups documented hundreds of extrajudicial killings by police.",
+  "t": "Các tổ chức nhân quyền ghi nhận hàng trăm vụ giết người ngoài vòng pháp luật của cảnh sát."
+ },
+ {
+  "w": "quasi-judicial",
+  "p": "adj",
+  "i": "/ˌkweɪzaɪdʒuːˈdɪʃəl/",
+  "m": "bán tư pháp",
+  "e": "The commission has quasi-judicial powers to fine companies.",
+  "t": "Ủy ban có quyền bán tư pháp để phạt các công ty."
+ },
+ {
+  "w": "ballot-stuffing",
+  "p": "n",
+  "i": "/ˈbælətˌstʌfɪŋ/",
+  "m": "sự nhồi phiếu gian lận",
+  "e": "Video footage appeared to show ballot-stuffing at several polling stations.",
+  "t": "Đoạn video dường như cho thấy việc nhồi phiếu ở một số điểm bỏ phiếu."
+ },
+ {
+  "w": "vote-buying",
+  "p": "n",
+  "i": "/ˈvoʊtˌbaɪɪŋ/",
+  "m": "sự mua phiếu bầu",
+  "e": "Vote-buying remains widespread in rural areas during local elections.",
+  "t": "Mua phiếu bầu vẫn phổ biến ở nông thôn trong các cuộc bầu cử địa phương."
+ },
+ {
+  "w": "jurisdictional",
+  "p": "adj",
+  "i": "/ˌdʒʊrɪsˈdɪkʃənəl/",
+  "m": "thuộc thẩm quyền xét xử",
+  "e": "A jurisdictional dispute delayed the trial for several months.",
+  "t": "Một tranh chấp về thẩm quyền xét xử khiến phiên tòa bị trì hoãn vài tháng."
+ },
+ {
+  "w": "prosecutorial",
+  "p": "adj",
+  "i": "/ˌprɑːsɪkjuːˈtɔːriəl/",
+  "m": "thuộc công tố",
+  "e": "The defense accused the state of prosecutorial misconduct.",
+  "t": "Bên bào chữa cáo buộc nhà nước có hành vi sai phạm trong công tố."
+ },
+ {
+  "w": "jurist",
+  "p": "n",
+  "i": "/ˈdʒʊrɪst/",
+  "m": "luật gia",
+  "e": "The eminent jurist argued that the decree had no legal basis.",
+  "t": "Vị luật gia lỗi lạc lập luận rằng sắc lệnh không có cơ sở pháp lý."
+ },
+ {
+  "w": "codification",
+  "p": "n",
+  "i": "/ˌkɑːdɪfɪˈkeɪʃən/",
+  "m": "sự pháp điển hóa",
+  "e": "The codification of civil law took the commission a decade.",
+  "t": "Việc pháp điển hóa luật dân sự mất của ủy ban cả một thập kỷ."
+ },
+ {
+  "w": "logrolling",
+  "p": "n",
+  "i": "/ˈlɔːɡroʊlɪŋ/",
+  "m": "trao đổi phiếu ủng hộ lẫn nhau",
+  "e": "The spending bill passed after weeks of logrolling between rival factions.",
+  "t": "Dự luật chi tiêu được thông qua sau nhiều tuần các phe đổi chác phiếu ủng hộ."
+ },
+ {
+  "w": "logjam",
+  "p": "n",
+  "i": "/ˈlɔːɡdʒæm/",
+  "m": "tình trạng bế tắc, ách tắc",
+  "e": "The new speaker vowed to break the legislative logjam.",
+  "t": "Tân chủ tịch quốc hội thề phá vỡ tình trạng bế tắc lập pháp."
+ },
+ {
+  "w": "sleaze",
+  "p": "n",
+  "i": "/sliːz/",
+  "m": "bê bối, chuyện nhơ nhớp (chính trị)",
+  "e": "The government was brought down by a string of sleaze allegations.",
+  "t": "Chính phủ sụp đổ vì hàng loạt cáo buộc bê bối nhơ nhớp."
+ },
+ {
+  "w": "venality",
+  "p": "n",
+  "i": "/viːˈnæləti/",
+  "m": "tính dễ mua chuộc, tham nhũng",
+  "e": "The novel exposes the venality of provincial officials.",
+  "t": "Cuốn tiểu thuyết phơi bày thói tham nhũng dễ mua chuộc của các quan chức tỉnh lẻ."
+ },
+ {
+  "w": "carpetbagger",
+  "p": "n",
+  "i": "/ˈkɑːrpɪtˌbæɡər/",
+  "m": "ứng viên từ nơi khác đến kiếm phiếu",
+  "e": "Locals dismissed the wealthy newcomer as a carpetbagger chasing a safe seat.",
+  "t": "Người dân địa phương coi người giàu mới đến là kẻ ngoại lai săn ghế an toàn."
+ },
+ {
+  "w": "coattails",
+  "p": "n",
+  "i": "/ˈkoʊtteɪlz/",
+  "m": "sự ăn theo uy tín người khác",
+  "e": "Many junior candidates won on the president's coattails.",
+  "t": "Nhiều ứng viên mới đã thắng nhờ ăn theo uy tín của tổng thống."
+ },
+ {
+  "w": "crossbencher",
+  "p": "n",
+  "i": "/ˈkrɔːsˌbentʃər/",
+  "m": "nghị sĩ độc lập (không theo phe nào)",
+  "e": "The government needs the support of crossbenchers to pass the bill.",
+  "t": "Chính phủ cần sự ủng hộ của các nghị sĩ độc lập để thông qua dự luật."
+ },
+ {
+  "w": "writ",
+  "p": "n",
+  "i": "/rɪt/",
+  "m": "lệnh của tòa án, văn bản pháp lệnh",
+  "e": "The court issued a writ ordering the prisoner's immediate release.",
+  "t": "Tòa án ban hành lệnh yêu cầu thả tù nhân ngay lập tức."
+ },
+ {
+  "w": "prerogative",
+  "p": "n",
+  "i": "/prɪˈrɑːɡətɪv/",
+  "m": "đặc quyền",
+  "e": "Granting pardons is the prerogative of the head of state.",
+  "t": "Ân xá là đặc quyền của nguyên thủ quốc gia."
+ },
+ {
+  "w": "dissenter",
+  "p": "n",
+  "i": "/dɪˈsentər/",
+  "m": "người bất đồng chính kiến",
+  "e": "The regime silenced dissenters through exile and imprisonment.",
+  "t": "Chế độ bịt miệng những người bất đồng chính kiến bằng lưu đày và giam cầm."
+ },
+ {
+  "w": "magistracy",
+  "p": "n",
+  "i": "/ˈmædʒɪstrəsi/",
+  "m": "giới thẩm phán, chức thẩm phán",
+  "e": "Reforms aimed to make the magistracy more independent of politicians.",
+  "t": "Các cải cách nhằm giúp giới thẩm phán độc lập hơn với các chính trị gia."
+ },
+ {
+  "w": "peerage",
+  "p": "n",
+  "i": "/ˈpɪrɪdʒ/",
+  "m": "tước vị quý tộc (ghế thượng viện Anh)",
+  "e": "The former minister was rewarded with a peerage after retiring.",
+  "t": "Cựu bộ trưởng được ban tước vị quý tộc sau khi nghỉ hưu."
+ },
+ {
+  "w": "double jeopardy",
+  "p": "n",
+  "i": "/ˌdʌbəl ˈdʒepərdi/",
+  "m": "nguyên tắc không xử hai lần một tội",
+  "e": "The rule against double jeopardy prevents a second trial for the same crime.",
+  "t": "Nguyên tắc cấm xử hai lần ngăn việc xét xử lại cùng một tội."
+ },
+ {
+  "w": "statute of limitations",
+  "p": "n",
+  "i": "/ˌstætʃuːt əv ˌlɪmɪˈteɪʃənz/",
+  "m": "thời hiệu khởi tố",
+  "e": "The statute of limitations had expired, so no charges could be brought.",
+  "t": "Thời hiệu khởi tố đã hết nên không thể truy tố."
+ },
+ {
+  "w": "sunset clause",
+  "p": "n",
+  "i": "/ˈsʌnset ˌklɔːz/",
+  "m": "điều khoản tự hết hiệu lực",
+  "e": "The emergency law includes a sunset clause after two years.",
+  "t": "Luật khẩn cấp có điều khoản tự hết hiệu lực sau hai năm."
+ },
+ {
+  "w": "wedge issue",
+  "p": "n",
+  "i": "/ˈwedʒ ˌɪʃuː/",
+  "m": "vấn đề gây chia rẽ nội bộ đối thủ",
+  "e": "Strategists used gun control as a wedge issue to split suburban voters.",
+  "t": "Các chiến lược gia dùng vấn đề kiểm soát súng để chia rẽ cử tri vùng ngoại ô."
+ },
+ {
+  "w": "executive privilege",
+  "p": "n",
+  "i": "/ɪɡˌzekjətɪv ˈprɪvəlɪdʒ/",
+  "m": "đặc quyền hành pháp (giữ bí mật)",
+  "e": "The president invoked executive privilege to withhold the documents.",
+  "t": "Tổng thống viện dẫn đặc quyền hành pháp để giữ lại các tài liệu."
+ },
+ {
+  "w": "judicial activism",
+  "p": "n",
+  "i": "/dʒuːˌdɪʃəl ˈæktɪvɪzəm/",
+  "m": "sự chủ động can thiệp của tòa án",
+  "e": "Conservatives accused the court of judicial activism on social issues.",
+  "t": "Phe bảo thủ cáo buộc tòa án chủ động can thiệp quá mức vào các vấn đề xã hội."
+ },
+ {
+  "w": "revolving door",
+  "p": "n",
+  "i": "/rɪˌvɑːlvɪŋ ˈdɔːr/",
+  "m": "cửa xoay giữa quan chức và doanh nghiệp",
+  "e": "The revolving door between regulators and banks worries many economists.",
+  "t": "Hiện tượng qua lại giữa cơ quan quản lý và ngân hàng khiến nhiều nhà kinh tế lo ngại."
+ },
+ {
+  "w": "ultra vires",
+  "p": "adj",
+  "i": "/ˌʌltrə ˈvaɪriːz/",
+  "m": "vượt quá thẩm quyền",
+  "e": "The judges ruled that the minister's order was ultra vires.",
+  "t": "Các thẩm phán phán quyết rằng lệnh của bộ trưởng là vượt quá thẩm quyền."
+ },
+ {
+  "w": "sub judice",
+  "p": "adj",
+  "i": "/ˌsʌb ˈdʒuːdɪsi/",
+  "m": "đang được tòa xem xét (không bình luận)",
+  "e": "The minister declined to comment because the case was sub judice.",
+  "t": "Bộ trưởng từ chối bình luận vì vụ án đang được tòa xem xét."
+ },
+ {
+  "w": "influence peddling",
+  "p": "n",
+  "i": "/ˈɪnfluəns ˌpedlɪŋ/",
+  "m": "sự buôn bán ảnh hưởng, chạy chọt",
+  "e": "The former senator was convicted of influence peddling and fraud.",
+  "t": "Cựu thượng nghị sĩ bị kết tội buôn bán ảnh hưởng và gian lận."
  }
 ]

@@ -718,5 +718,621 @@
   "m": "thập tử nhất sinh, cận kề cái chết",
   "e": "Grandpa was at death's door last winter but recovered.",
   "t": "Mùa đông năm ngoái ông thập tử nhất sinh nhưng rồi đã hồi phục."
+ },
+ {
+  "w": "cornea",
+  "p": "n",
+  "i": "/ˈkɔːrniə/",
+  "m": "giác mạc",
+  "e": "Laser surgery reshapes the cornea to correct poor eyesight.",
+  "t": "Phẫu thuật laser định hình lại giác mạc để điều chỉnh thị lực kém."
+ },
+ {
+  "w": "spleen",
+  "p": "n",
+  "i": "/spliːn/",
+  "m": "lá lách",
+  "e": "The force of the crash ruptured his spleen.",
+  "t": "Lực va chạm của vụ tai nạn đã làm vỡ lá lách của anh ấy."
+ },
+ {
+  "w": "vertebra",
+  "p": "n",
+  "i": "/ˈvɝːtəbrə/",
+  "m": "đốt sống",
+  "e": "A fractured vertebra can put pressure on the spinal nerves.",
+  "t": "Một đốt sống bị gãy có thể chèn ép các dây thần kinh cột sống."
+ },
+ {
+  "w": "femur",
+  "p": "n",
+  "i": "/ˈfiːmər/",
+  "m": "xương đùi",
+  "e": "The femur is the longest and strongest bone in the body.",
+  "t": "Xương đùi là xương dài và chắc nhất trong cơ thể."
+ },
+ {
+  "w": "larynx",
+  "p": "n",
+  "i": "/ˈlærɪŋks/",
+  "m": "thanh quản",
+  "e": "Prolonged shouting can strain the muscles of the larynx.",
+  "t": "La hét kéo dài có thể làm căng các cơ của thanh quản."
+ },
+ {
+  "w": "esophagus",
+  "p": "n",
+  "i": "/ɪˈsɑːfəɡəs/",
+  "m": "thực quản",
+  "e": "Chronic acid reflux can damage the lining of the esophagus.",
+  "t": "Trào ngược axit mãn tính có thể làm tổn thương niêm mạc thực quản."
+ },
+ {
+  "w": "diaphragm",
+  "p": "n",
+  "i": "/ˈdaɪəfræm/",
+  "m": "cơ hoành",
+  "e": "Singers are taught to breathe deeply from the diaphragm.",
+  "t": "Ca sĩ được dạy cách hít thở sâu bằng cơ hoành."
+ },
+ {
+  "w": "lymph node",
+  "p": "n",
+  "i": "/ˈlɪmf ˌnoʊd/",
+  "m": "hạch bạch huyết",
+  "e": "The biopsy confirmed that the cancer had reached a lymph node.",
+  "t": "Sinh thiết xác nhận ung thư đã lan tới một hạch bạch huyết."
+ },
+ {
+  "w": "endocrine",
+  "p": "adj",
+  "i": "/ˈendəkrɪn/",
+  "m": "(thuộc) nội tiết",
+  "e": "Certain chemicals are thought to disrupt the endocrine system.",
+  "t": "Một số hóa chất được cho là gây rối loạn hệ nội tiết."
+ },
+ {
+  "w": "aorta",
+  "p": "n",
+  "i": "/eɪˈɔːrtə/",
+  "m": "động mạch chủ",
+  "e": "A tear in the aorta requires immediate surgery.",
+  "t": "Vết rách ở động mạch chủ cần được phẫu thuật ngay lập tức."
+ },
+ {
+  "w": "platelet",
+  "p": "n",
+  "i": "/ˈpleɪtlət/",
+  "m": "tiểu cầu",
+  "e": "Severe dengue can cause a dangerous fall in platelet levels.",
+  "t": "Sốt xuất huyết nặng có thể làm lượng tiểu cầu giảm xuống mức nguy hiểm."
+ },
+ {
+  "w": "renal",
+  "p": "adj",
+  "i": "/ˈriːnəl/",
+  "m": "(thuộc) thận",
+  "e": "Uncontrolled diabetes is a leading cause of renal failure.",
+  "t": "Tiểu đường không được kiểm soát là nguyên nhân hàng đầu gây suy thận."
+ },
+ {
+  "w": "pulmonary",
+  "p": "adj",
+  "i": "/ˈpʊlməneri/",
+  "m": "(thuộc) phổi",
+  "e": "Years of exposure to coal dust caused chronic pulmonary disease.",
+  "t": "Nhiều năm tiếp xúc với bụi than đã gây ra bệnh phổi mãn tính."
+ },
+ {
+  "w": "coronary",
+  "p": "adj",
+  "i": "/ˈkɔːrəneri/",
+  "m": "(thuộc) động mạch vành",
+  "e": "Smoking greatly increases the risk of coronary heart disease.",
+  "t": "Hút thuốc làm tăng đáng kể nguy cơ mắc bệnh động mạch vành."
+ },
+ {
+  "w": "gastrointestinal",
+  "p": "adj",
+  "i": "/ˌɡæstroʊɪnˈtestənəl/",
+  "m": "(thuộc) đường tiêu hóa",
+  "e": "The drug may cause mild gastrointestinal side effects.",
+  "t": "Thuốc có thể gây tác dụng phụ nhẹ về đường tiêu hóa."
+ },
+ {
+  "w": "sepsis",
+  "p": "n",
+  "i": "/ˈsepsɪs/",
+  "m": "nhiễm trùng huyết",
+  "e": "An untreated infection can quickly develop into sepsis.",
+  "t": "Một ca nhiễm trùng không được điều trị có thể nhanh chóng chuyển thành nhiễm trùng huyết."
+ },
+ {
+  "w": "meningitis",
+  "p": "n",
+  "i": "/ˌmenɪnˈdʒaɪtɪs/",
+  "m": "bệnh viêm màng não",
+  "e": "Meningitis can kill within hours if it is not treated.",
+  "t": "Viêm màng não có thể gây tử vong trong vài giờ nếu không được điều trị."
+ },
+ {
+  "w": "cirrhosis",
+  "p": "n",
+  "i": "/səˈroʊsɪs/",
+  "m": "bệnh xơ gan",
+  "e": "Decades of heavy drinking left him with cirrhosis of the liver.",
+  "t": "Hàng chục năm nghiện rượu nặng khiến ông ấy bị xơ gan."
+ },
+ {
+  "w": "thrombosis",
+  "p": "n",
+  "i": "/θrɑːmˈboʊsɪs/",
+  "m": "chứng huyết khối",
+  "e": "Sitting still on long flights raises the risk of thrombosis.",
+  "t": "Ngồi yên một chỗ trên những chuyến bay dài làm tăng nguy cơ huyết khối."
+ },
+ {
+  "w": "aneurysm",
+  "p": "n",
+  "i": "/ˈænjərɪzəm/",
+  "m": "chứng phình mạch",
+  "e": "Doctors discovered a small aneurysm in an artery near his brain.",
+  "t": "Các bác sĩ phát hiện một túi phình mạch nhỏ ở động mạch gần não ông ấy."
+ },
+ {
+  "w": "hemorrhage",
+  "p": "n",
+  "i": "/ˈhemərɪdʒ/",
+  "m": "sự xuất huyết",
+  "e": "She died of a brain hemorrhage despite emergency surgery.",
+  "t": "Bà ấy qua đời vì xuất huyết não dù đã được phẫu thuật cấp cứu."
+ },
+ {
+  "w": "leukemia",
+  "p": "n",
+  "i": "/luːˈkiːmiə/",
+  "m": "bệnh bạch cầu, ung thư máu",
+  "e": "Bone marrow transplants have saved many children with leukemia.",
+  "t": "Ghép tủy xương đã cứu sống nhiều trẻ em mắc bệnh bạch cầu."
+ },
+ {
+  "w": "melanoma",
+  "p": "n",
+  "i": "/ˌmeləˈnoʊmə/",
+  "m": "ung thư hắc tố (ung thư da)",
+  "e": "Excessive exposure to the sun increases the risk of melanoma.",
+  "t": "Phơi nắng quá nhiều làm tăng nguy cơ ung thư hắc tố."
+ },
+ {
+  "w": "tetanus",
+  "p": "n",
+  "i": "/ˈtetənəs/",
+  "m": "bệnh uốn ván",
+  "e": "A deep cut from a rusty nail may require a tetanus shot.",
+  "t": "Vết cắt sâu do đinh gỉ có thể cần tiêm phòng uốn ván."
+ },
+ {
+  "w": "gangrene",
+  "p": "n",
+  "i": "/ˈɡæŋɡriːn/",
+  "m": "chứng hoại thư",
+  "e": "Severe frostbite led to gangrene, and two toes were amputated.",
+  "t": "Tê cóng nặng dẫn đến hoại thư, và hai ngón chân đã bị cắt bỏ."
+ },
+ {
+  "w": "jaundice",
+  "p": "n",
+  "i": "/ˈdʒɔːndɪs/",
+  "m": "bệnh vàng da",
+  "e": "Many newborns develop mild jaundice in their first week.",
+  "t": "Nhiều trẻ sơ sinh bị vàng da nhẹ trong tuần đầu tiên."
+ },
+ {
+  "w": "arrhythmia",
+  "p": "n",
+  "i": "/əˈrɪðmiə/",
+  "m": "chứng loạn nhịp tim",
+  "e": "His smartwatch alerted him to a possible arrhythmia.",
+  "t": "Đồng hồ thông minh cảnh báo anh ấy về khả năng bị loạn nhịp tim."
+ },
+ {
+  "w": "anaphylaxis",
+  "p": "n",
+  "i": "/ˌænəfəˈlæksɪs/",
+  "m": "sốc phản vệ",
+  "e": "A single peanut can trigger anaphylaxis in a severely allergic child.",
+  "t": "Chỉ một hạt đậu phộng có thể gây sốc phản vệ ở trẻ bị dị ứng nặng."
+ },
+ {
+  "w": "autoimmune",
+  "p": "adj",
+  "i": "/ˌɔːtoʊɪˈmjuːn/",
+  "m": "tự miễn",
+  "e": "In autoimmune diseases the body attacks its own healthy tissue.",
+  "t": "Trong các bệnh tự miễn, cơ thể tấn công chính các mô khỏe mạnh của mình."
+ },
+ {
+  "w": "mosquito-borne",
+  "p": "adj",
+  "i": "/məˈskiːtoʊ ˌbɔːrn/",
+  "m": "lây truyền qua muỗi",
+  "e": "Dengue and malaria are both mosquito-borne diseases.",
+  "t": "Sốt xuất huyết và sốt rét đều là bệnh lây truyền qua muỗi."
+ },
+ {
+  "w": "waterborne",
+  "p": "adj",
+  "i": "/ˈwɔːtərbɔːrn/",
+  "m": "lây qua đường nước",
+  "e": "Floods often bring outbreaks of waterborne illnesses such as cholera.",
+  "t": "Lũ lụt thường kéo theo các đợt bùng phát bệnh lây qua đường nước như dịch tả."
+ },
+ {
+  "w": "transmissible",
+  "p": "adj",
+  "i": "/trænzˈmɪsəbəl/",
+  "m": "có thể lây truyền",
+  "e": "The new strain appears to be far more transmissible.",
+  "t": "Chủng mới dường như dễ lây truyền hơn nhiều."
+ },
+ {
+  "w": "incidence",
+  "p": "n",
+  "i": "/ˈɪnsɪdəns/",
+  "m": "tỷ lệ mắc (bệnh)",
+  "e": "The incidence of skin cancer has risen steadily for decades.",
+  "t": "Tỷ lệ mắc ung thư da đã tăng đều đặn trong nhiều thập kỷ."
+ },
+ {
+  "w": "prophylaxis",
+  "p": "n",
+  "i": "/ˌproʊfəˈlæksɪs/",
+  "m": "sự dự phòng (bệnh)",
+  "e": "Travelers receive malaria prophylaxis before visiting the region.",
+  "t": "Du khách được dùng thuốc dự phòng sốt rét trước khi đến khu vực này."
+ },
+ {
+  "w": "antimicrobial",
+  "p": "adj",
+  "i": "/ˌæntimaɪˈkroʊbiəl/",
+  "m": "kháng vi sinh vật, kháng khuẩn",
+  "e": "Antimicrobial resistance is a growing threat to global health.",
+  "t": "Tình trạng kháng thuốc kháng khuẩn là mối đe dọa ngày càng lớn với sức khỏe toàn cầu."
+ },
+ {
+  "w": "etiology",
+  "p": "n",
+  "i": "/ˌiːtiˈɑːlədʒi/",
+  "m": "bệnh nguyên, căn nguyên bệnh",
+  "e": "The etiology of the condition remains poorly understood.",
+  "t": "Căn nguyên của chứng bệnh này vẫn chưa được hiểu rõ."
+ },
+ {
+  "w": "anesthesia",
+  "p": "n",
+  "i": "/ˌænəsˈθiːʒə/",
+  "m": "sự gây mê, gây tê",
+  "e": "The operation was performed under general anesthesia.",
+  "t": "Ca mổ được thực hiện dưới gây mê toàn thân."
+ },
+ {
+  "w": "sedation",
+  "p": "n",
+  "i": "/sɪˈdeɪʃən/",
+  "m": "sự gây an thần",
+  "e": "The procedure is usually carried out under light sedation.",
+  "t": "Thủ thuật thường được thực hiện khi bệnh nhân được an thần nhẹ."
+ },
+ {
+  "w": "opioid",
+  "p": "n",
+  "i": "/ˈoʊpiɔɪd/",
+  "m": "thuốc giảm đau nhóm opioid",
+  "e": "Doctors are now far more cautious about prescribing any opioid.",
+  "t": "Các bác sĩ giờ đây thận trọng hơn nhiều khi kê bất kỳ thuốc nhóm opioid nào."
+ },
+ {
+  "w": "morphine",
+  "p": "n",
+  "i": "/ˈmɔːrfiːn/",
+  "m": "moóc-phin",
+  "e": "Wounded soldiers were given morphine to dull the pain.",
+  "t": "Thương binh được tiêm moóc-phin để làm dịu cơn đau."
+ },
+ {
+  "w": "immunotherapy",
+  "p": "n",
+  "i": "/ˌɪmjənoʊˈθerəpi/",
+  "m": "liệu pháp miễn dịch",
+  "e": "Immunotherapy trains the patient's own immune system to fight cancer.",
+  "t": "Liệu pháp miễn dịch huấn luyện chính hệ miễn dịch của bệnh nhân để chống ung thư."
+ },
+ {
+  "w": "autopsy",
+  "p": "n",
+  "i": "/ˈɔːtɑːpsi/",
+  "m": "sự khám nghiệm tử thi",
+  "e": "The autopsy revealed that he had died of heart failure.",
+  "t": "Kết quả khám nghiệm tử thi cho thấy ông ấy qua đời vì suy tim."
+ },
+ {
+  "w": "diagnostic",
+  "p": "adj",
+  "i": "/ˌdaɪəɡˈnɑːstɪk/",
+  "m": "(dùng để) chẩn đoán",
+  "e": "Rapid diagnostic tests can identify the infection within minutes.",
+  "t": "Các xét nghiệm chẩn đoán nhanh có thể phát hiện nhiễm trùng trong vài phút."
+ },
+ {
+  "w": "placebo-controlled",
+  "p": "adj",
+  "i": "/pləˈsiːboʊ kənˌtroʊld/",
+  "m": "có đối chứng giả dược",
+  "e": "The drug was tested in a large placebo-controlled trial.",
+  "t": "Loại thuốc này đã được thử nghiệm trong một nghiên cứu lớn có đối chứng giả dược."
+ },
+ {
+  "w": "adverse reaction",
+  "p": "n",
+  "i": "/ˌædvɝːs riˈækʃən/",
+  "m": "phản ứng có hại (với thuốc)",
+  "e": "Any adverse reaction to the vaccine must be reported immediately.",
+  "t": "Mọi phản ứng có hại với vắc xin đều phải được báo cáo ngay."
+ },
+ {
+  "w": "intubate",
+  "p": "v",
+  "i": "/ˈɪntuːbeɪt/",
+  "m": "đặt ống nội khí quản",
+  "e": "Paramedics had to intubate the patient at the scene.",
+  "t": "Nhân viên cấp cứu phải đặt ống nội khí quản cho bệnh nhân ngay tại hiện trường."
+ },
+ {
+  "w": "cardiopulmonary",
+  "p": "adj",
+  "i": "/ˌkɑːrdioʊˈpʊlməneri/",
+  "m": "(thuộc) tim phổi",
+  "e": "Bystanders performed cardiopulmonary resuscitation until the ambulance arrived.",
+  "t": "Những người xung quanh đã hồi sức tim phổi cho đến khi xe cứu thương tới."
+ },
+ {
+  "w": "neonatal",
+  "p": "adj",
+  "i": "/ˌniːoʊˈneɪtəl/",
+  "m": "(thuộc) trẻ sơ sinh",
+  "e": "The twins spent a month in the neonatal intensive care unit.",
+  "t": "Cặp song sinh đã nằm một tháng ở khoa hồi sức tích cực sơ sinh."
+ },
+ {
+  "w": "postpartum",
+  "p": "adj",
+  "i": "/ˌpoʊstˈpɑːrtəm/",
+  "m": "sau sinh",
+  "e": "Postpartum depression affects many new mothers in silence.",
+  "t": "Trầm cảm sau sinh âm thầm ảnh hưởng đến nhiều bà mẹ mới sinh con."
+ },
+ {
+  "w": "gestation",
+  "p": "n",
+  "i": "/dʒeˈsteɪʃən/",
+  "m": "thời kỳ mang thai, tuổi thai",
+  "e": "Babies born before thirty weeks of gestation need specialist care.",
+  "t": "Trẻ sinh trước ba mươi tuần tuổi thai cần được chăm sóc chuyên biệt."
+ },
+ {
+  "w": "fetus",
+  "p": "n",
+  "i": "/ˈfiːtəs/",
+  "m": "bào thai",
+  "e": "Alcohol can harm the developing fetus in many ways.",
+  "t": "Rượu có thể gây hại cho bào thai đang phát triển theo nhiều cách."
+ },
+ {
+  "w": "chromosomal",
+  "p": "adj",
+  "i": "/ˌkroʊməˈsoʊməl/",
+  "m": "(thuộc) nhiễm sắc thể",
+  "e": "Prenatal screening can detect certain chromosomal abnormalities.",
+  "t": "Sàng lọc trước sinh có thể phát hiện một số bất thường nhiễm sắc thể."
+ },
+ {
+  "w": "psychosis",
+  "p": "n",
+  "i": "/saɪˈkoʊsɪs/",
+  "m": "chứng loạn thần",
+  "e": "Heavy drug use can trigger episodes of psychosis.",
+  "t": "Sử dụng ma túy nặng có thể gây ra những cơn loạn thần."
+ },
+ {
+  "w": "delusion",
+  "p": "n",
+  "i": "/dɪˈluːʒən/",
+  "m": "ảo tưởng, hoang tưởng (bệnh lý)",
+  "e": "He suffered from the delusion that he was being watched.",
+  "t": "Anh ấy mắc chứng hoang tưởng rằng mình đang bị theo dõi."
+ },
+ {
+  "w": "paranoia",
+  "p": "n",
+  "i": "/ˌpærəˈnɔɪə/",
+  "m": "chứng hoang tưởng bị hại",
+  "e": "Lack of sleep can worsen feelings of anxiety and paranoia.",
+  "t": "Thiếu ngủ có thể làm trầm trọng thêm cảm giác lo âu và hoang tưởng."
+ },
+ {
+  "w": "manic",
+  "p": "adj",
+  "i": "/ˈmænɪk/",
+  "m": "hưng cảm",
+  "e": "During manic episodes she barely slept for days.",
+  "t": "Trong những cơn hưng cảm, cô ấy hầu như không ngủ suốt nhiều ngày."
+ },
+ {
+  "w": "antipsychotic",
+  "p": "n",
+  "i": "/ˌæntisaɪˈkɑːtɪk/",
+  "m": "thuốc chống loạn thần",
+  "e": "The psychiatrist adjusted the dose of his antipsychotic.",
+  "t": "Bác sĩ tâm thần đã điều chỉnh liều thuốc chống loạn thần của anh ấy."
+ },
+ {
+  "w": "neurodegenerative",
+  "p": "adj",
+  "i": "/ˌnʊroʊdɪˈdʒenərətɪv/",
+  "m": "thoái hóa thần kinh",
+  "e": "Researchers hope to slow the progress of neurodegenerative diseases.",
+  "t": "Các nhà nghiên cứu hy vọng làm chậm tiến triển của các bệnh thoái hóa thần kinh."
+ },
+ {
+  "w": "stimulant",
+  "p": "n",
+  "i": "/ˈstɪmjələnt/",
+  "m": "chất kích thích",
+  "e": "Caffeine is the most widely used stimulant in the world.",
+  "t": "Caffeine là chất kích thích được sử dụng rộng rãi nhất thế giới."
+ },
+ {
+  "w": "narcotic",
+  "p": "n",
+  "i": "/nɑːrˈkɑːtɪk/",
+  "m": "chất gây nghiện, ma túy",
+  "e": "Possession of a narcotic without a prescription is illegal.",
+  "t": "Tàng trữ chất gây nghiện mà không có đơn thuốc là phạm pháp."
+ },
+ {
+  "w": "psychoactive",
+  "p": "adj",
+  "i": "/ˌsaɪkoʊˈæktɪv/",
+  "m": "tác động lên thần kinh",
+  "e": "The plant contains several powerful psychoactive compounds.",
+  "t": "Loài cây này chứa một số hợp chất tác động thần kinh mạnh."
+ },
+ {
+  "w": "abstinence",
+  "p": "n",
+  "i": "/ˈæbstɪnəns/",
+  "m": "sự kiêng hẳn (rượu, chất kích thích)",
+  "e": "Total abstinence from alcohol is advised during the treatment.",
+  "t": "Bệnh nhân được khuyên kiêng hoàn toàn rượu bia trong thời gian điều trị."
+ },
+ {
+  "w": "susceptibility",
+  "p": "n",
+  "i": "/səˌseptəˈbɪləti/",
+  "m": "tính dễ mắc (bệnh)",
+  "e": "Genetic factors influence our susceptibility to certain diseases.",
+  "t": "Các yếu tố di truyền ảnh hưởng đến mức độ dễ mắc một số bệnh của chúng ta."
+ },
+ {
+  "w": "predisposed",
+  "p": "adj",
+  "i": "/ˌpriːdɪˈspoʊzd/",
+  "m": "có khuynh hướng mắc (bệnh)",
+  "e": "Some people are genetically predisposed to heart disease.",
+  "t": "Một số người có khuynh hướng di truyền dễ mắc bệnh tim."
+ },
+ {
+  "w": "epidemiological",
+  "p": "adj",
+  "i": "/ˌepəˌdiːmiəˈlɑːdʒɪkəl/",
+  "m": "(thuộc) dịch tễ học",
+  "e": "Epidemiological data revealed a clear link between smoking and cancer.",
+  "t": "Dữ liệu dịch tễ học cho thấy mối liên hệ rõ ràng giữa hút thuốc và ung thư."
+ },
+ {
+  "w": "notifiable disease",
+  "p": "n",
+  "i": "/ˌnoʊtəfaɪəbəl dɪˈziːz/",
+  "m": "bệnh bắt buộc phải khai báo",
+  "e": "Cholera is a notifiable disease in most countries.",
+  "t": "Dịch tả là bệnh bắt buộc phải khai báo ở hầu hết các quốc gia."
+ },
+ {
+  "w": "immunosuppressed",
+  "p": "adj",
+  "i": "/ˌɪmjənoʊsəˈprest/",
+  "m": "bị suy giảm miễn dịch",
+  "e": "Transplant patients are immunosuppressed and highly vulnerable to infection.",
+  "t": "Bệnh nhân ghép tạng bị suy giảm miễn dịch và rất dễ bị nhiễm trùng."
+ },
+ {
+  "w": "brain-dead",
+  "p": "adj",
+  "i": "/ˌbreɪnˈded/",
+  "m": "chết não",
+  "e": "Doctors declared him brain-dead two days after the accident.",
+  "t": "Các bác sĩ tuyên bố anh ấy chết não hai ngày sau vụ tai nạn."
+ },
+ {
+  "w": "life-sustaining",
+  "p": "adj",
+  "i": "/ˈlaɪf səˌsteɪnɪŋ/",
+  "m": "duy trì sự sống",
+  "e": "The family agreed to withdraw life-sustaining treatment.",
+  "t": "Gia đình đồng ý ngừng các biện pháp điều trị duy trì sự sống."
+ },
+ {
+  "w": "assisted dying",
+  "p": "n",
+  "i": "/əˌsɪstɪd ˈdaɪɪŋ/",
+  "m": "sự trợ tử",
+  "e": "Lawmakers remain deeply divided over the issue of assisted dying.",
+  "t": "Các nhà lập pháp vẫn chia rẽ sâu sắc về vấn đề trợ tử."
+ },
+ {
+  "w": "anti-inflammatory",
+  "p": "adj",
+  "i": "/ˌæntiɪnˈflæmətɔːri/",
+  "m": "chống viêm",
+  "e": "Turmeric is said to have mild anti-inflammatory properties.",
+  "t": "Nghệ được cho là có đặc tính chống viêm nhẹ."
+ },
+ {
+  "w": "hematoma",
+  "p": "n",
+  "i": "/ˌhiːməˈtoʊmə/",
+  "m": "khối máu tụ",
+  "e": "The scan showed a hematoma pressing on the brain.",
+  "t": "Kết quả chụp cho thấy một khối máu tụ đang chèn ép não."
+ },
+ {
+  "w": "recurrence",
+  "p": "n",
+  "i": "/rɪˈkɝːəns/",
+  "m": "sự tái phát",
+  "e": "Regular scans help detect any recurrence of the tumor early.",
+  "t": "Chụp chiếu định kỳ giúp sớm phát hiện mọi sự tái phát của khối u."
+ },
+ {
+  "w": "neurosurgeon",
+  "p": "n",
+  "i": "/ˈnʊroʊˌsɝːdʒən/",
+  "m": "bác sĩ phẫu thuật thần kinh",
+  "e": "A neurosurgeon removed the tumor from her brain.",
+  "t": "Một bác sĩ phẫu thuật thần kinh đã cắt bỏ khối u khỏi não cô ấy."
+ },
+ {
+  "w": "orthopedic",
+  "p": "adj",
+  "i": "/ˌɔːrθəˈpiːdɪk/",
+  "m": "(thuộc) chỉnh hình",
+  "e": "He was referred to an orthopedic surgeon about his knee.",
+  "t": "Anh ấy được chuyển đến bác sĩ phẫu thuật chỉnh hình để khám đầu gối."
+ },
+ {
+  "w": "glaucoma",
+  "p": "n",
+  "i": "/ɡlɔːˈkoʊmə/",
+  "m": "bệnh tăng nhãn áp",
+  "e": "Untreated glaucoma can slowly lead to blindness.",
+  "t": "Bệnh tăng nhãn áp không được điều trị có thể dần dẫn đến mù lòa."
+ },
+ {
+  "w": "angina",
+  "p": "n",
+  "i": "/ænˈdʒaɪnə/",
+  "m": "chứng đau thắt ngực",
+  "e": "He takes daily medication to control his angina.",
+  "t": "Ông ấy dùng thuốc hằng ngày để kiểm soát chứng đau thắt ngực."
  }
 ]

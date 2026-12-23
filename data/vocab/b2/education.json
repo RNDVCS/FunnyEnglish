@@ -718,5 +718,573 @@
   "m": "bài kiểm tra bất ngờ",
   "e": "The teacher surprised us with a pop quiz today.",
   "t": "Hôm nay cô giáo bất ngờ cho chúng tôi làm bài kiểm tra."
+ },
+ {
+  "w": "instruct",
+  "p": "v",
+  "i": "/ɪnˈstrʌkt/",
+  "m": "hướng dẫn, chỉ dạy",
+  "e": "Teachers instruct pupils on how to use the lab safely.",
+  "t": "Giáo viên hướng dẫn học sinh cách sử dụng phòng thí nghiệm an toàn."
+ },
+ {
+  "w": "educate",
+  "p": "v",
+  "i": "/ˈedʒəkeɪt/",
+  "m": "giáo dục, cho đi học",
+  "e": "She was educated at a small village school.",
+  "t": "Bà ấy được học ở một ngôi trường làng nhỏ."
+ },
+ {
+  "w": "illustrate",
+  "p": "v",
+  "i": "/ˈɪləstreɪt/",
+  "m": "minh họa (bằng ví dụ)",
+  "e": "The teacher used a simple story to illustrate the rule.",
+  "t": "Giáo viên dùng một câu chuyện đơn giản để minh họa quy tắc."
+ },
+ {
+  "w": "repetition",
+  "p": "n",
+  "i": "/ˌrepəˈtɪʃən/",
+  "m": "sự lặp đi lặp lại",
+  "e": "Young children learn new words through repetition.",
+  "t": "Trẻ nhỏ học từ mới qua việc lặp đi lặp lại."
+ },
+ {
+  "w": "role-play",
+  "p": "n",
+  "i": "/ˈroʊl pleɪ/",
+  "m": "hoạt động đóng vai",
+  "e": "We practiced ordering food through a short role-play.",
+  "t": "Chúng tôi luyện gọi món ăn qua một màn đóng vai ngắn."
+ },
+ {
+  "w": "classwork",
+  "p": "n",
+  "i": "/ˈklæswɝːk/",
+  "m": "bài làm trên lớp",
+  "e": "Any unfinished classwork must be completed at home.",
+  "t": "Bài làm trên lớp nào chưa xong phải được hoàn thành ở nhà."
+ },
+ {
+  "w": "coursebook",
+  "p": "n",
+  "i": "/ˈkɔːrsbʊk/",
+  "m": "giáo trình",
+  "e": "Please open your coursebook to the next unit.",
+  "t": "Các em hãy mở giáo trình sang bài tiếp theo."
+ },
+ {
+  "w": "handbook",
+  "p": "n",
+  "i": "/ˈhændbʊk/",
+  "m": "sổ tay hướng dẫn",
+  "e": "Every new student receives a handbook with the school rules.",
+  "t": "Mỗi học sinh mới nhận một cuốn sổ tay ghi nội quy của trường."
+ },
+ {
+  "w": "multiplication",
+  "p": "n",
+  "i": "/ˌmʌltəpləˈkeɪʃən/",
+  "m": "phép nhân",
+  "e": "The children are practicing multiplication with small numbers.",
+  "t": "Bọn trẻ đang luyện phép nhân với các số nhỏ."
+ },
+ {
+  "w": "subtraction",
+  "p": "n",
+  "i": "/səbˈtrækʃən/",
+  "m": "phép trừ",
+  "e": "Most pupils find subtraction harder than addition.",
+  "t": "Hầu hết học sinh thấy phép trừ khó hơn phép cộng."
+ },
+ {
+  "w": "decimal",
+  "p": "n",
+  "i": "/ˈdesəməl/",
+  "m": "số thập phân",
+  "e": "Write your answer as a decimal, not a fraction.",
+  "t": "Hãy viết đáp án dưới dạng số thập phân, không phải phân số."
+ },
+ {
+  "w": "civics",
+  "p": "n",
+  "i": "/ˈsɪvɪks/",
+  "m": "môn giáo dục công dân",
+  "e": "In civics, students learn how elections work.",
+  "t": "Trong môn giáo dục công dân, học sinh học cách các cuộc bầu cử diễn ra."
+ },
+ {
+  "w": "grading",
+  "p": "n",
+  "i": "/ˈɡreɪdɪŋ/",
+  "m": "việc chấm điểm",
+  "e": "The teacher spends every Sunday evening on grading.",
+  "t": "Cô giáo dành mọi tối Chủ nhật để chấm bài."
+ },
+ {
+  "w": "examinee",
+  "p": "n",
+  "i": "/ɪɡˌzæməˈniː/",
+  "m": "thí sinh",
+  "e": "Each examinee must show an identity card at the door.",
+  "t": "Mỗi thí sinh phải xuất trình thẻ căn cước ở cửa."
+ },
+ {
+  "w": "undergrad",
+  "p": "n",
+  "i": "/ˈʌndərɡræd/",
+  "m": "sinh viên đại học (khẩu ngữ)",
+  "e": "As an undergrad, he worked part time in the library.",
+  "t": "Khi còn là sinh viên đại học, anh ấy làm bán thời gian ở thư viện."
+ },
+ {
+  "w": "institute",
+  "p": "n",
+  "i": "/ˈɪnstətuːt/",
+  "m": "viện, học viện",
+  "e": "She studies engineering at a technical institute.",
+  "t": "Cô ấy học ngành kỹ thuật tại một học viện kỹ thuật."
+ },
+ {
+  "w": "advisor",
+  "p": "n",
+  "i": "/ədˈvaɪzər/",
+  "m": "cố vấn học tập",
+  "e": "My academic advisor helped me choose my courses.",
+  "t": "Cố vấn học tập đã giúp tôi chọn các môn học."
+ },
+ {
+  "w": "trimester",
+  "p": "n",
+  "i": "/traɪˈmestər/",
+  "m": "học kỳ (năm học chia ba kỳ)",
+  "e": "The first trimester ends just before the winter holidays.",
+  "t": "Học kỳ đầu tiên kết thúc ngay trước kỳ nghỉ đông."
+ },
+ {
+  "w": "honors",
+  "p": "n",
+  "i": "/ˈɑːnərz/",
+  "m": "bằng danh dự, hạng ưu",
+  "e": "She graduated with honors in biology.",
+  "t": "Cô ấy tốt nghiệp loại ưu ngành sinh học."
+ },
+ {
+  "w": "binder",
+  "p": "n",
+  "i": "/ˈbaɪndər/",
+  "m": "bìa còng đựng tài liệu",
+  "e": "Keep all your worksheets in this blue binder.",
+  "t": "Hãy giữ mọi phiếu bài tập trong bìa còng màu xanh này."
+ },
+ {
+  "w": "chalkboard",
+  "p": "n",
+  "i": "/ˈtʃɔːkbɔːrd/",
+  "m": "bảng đen (viết phấn)",
+  "e": "The teacher wrote the date on the chalkboard.",
+  "t": "Thầy giáo viết ngày tháng lên bảng đen."
+ },
+ {
+  "w": "protractor",
+  "p": "n",
+  "i": "/proʊˈtræktər/",
+  "m": "thước đo góc",
+  "e": "Use a protractor to measure each angle carefully.",
+  "t": "Hãy dùng thước đo góc để đo cẩn thận từng góc."
+ },
+ {
+  "w": "abacus",
+  "p": "n",
+  "i": "/ˈæbəkəs/",
+  "m": "bàn tính",
+  "e": "Some pupils still learn arithmetic with an abacus.",
+  "t": "Một số học sinh vẫn học số học bằng bàn tính."
+ },
+ {
+  "w": "prom",
+  "p": "n",
+  "i": "/prɑːm/",
+  "m": "dạ hội cuối cấp",
+  "e": "She bought a long blue dress for the prom.",
+  "t": "Cô ấy mua một chiếc váy dài màu xanh cho buổi dạ hội cuối cấp."
+ },
+ {
+  "w": "staffroom",
+  "p": "n",
+  "i": "/ˈstæfruːm/",
+  "m": "phòng giáo viên",
+  "e": "The teachers drink coffee in the staffroom at break.",
+  "t": "Giáo viên uống cà phê trong phòng giáo viên vào giờ ra chơi."
+ },
+ {
+  "w": "gymnasium",
+  "p": "n",
+  "i": "/dʒɪmˈneɪziəm/",
+  "m": "nhà thi đấu, nhà thể chất",
+  "e": "The exams were held in the school gymnasium.",
+  "t": "Các kỳ thi được tổ chức ở nhà thể chất của trường."
+ },
+ {
+  "w": "schoolyard",
+  "p": "n",
+  "i": "/ˈskuːljɑːrd/",
+  "m": "sân trường",
+  "e": "The children played football in the schoolyard.",
+  "t": "Bọn trẻ chơi bóng đá trên sân trường."
+ },
+ {
+  "w": "schoolmate",
+  "p": "n",
+  "i": "/ˈskuːlmeɪt/",
+  "m": "bạn cùng trường",
+  "e": "He met his wife through an old schoolmate.",
+  "t": "Anh ấy quen vợ qua một người bạn cùng trường cũ."
+ },
+ {
+  "w": "schoolteacher",
+  "p": "n",
+  "i": "/ˈskuːlˌtiːtʃər/",
+  "m": "giáo viên phổ thông",
+  "e": "Her father was a schoolteacher in a mountain village.",
+  "t": "Bố cô ấy là giáo viên ở một ngôi làng miền núi."
+ },
+ {
+  "w": "headmaster",
+  "p": "n",
+  "i": "/ˌhedˈmæstər/",
+  "m": "thầy hiệu trưởng",
+  "e": "The headmaster gave a speech on the first day.",
+  "t": "Thầy hiệu trưởng phát biểu vào ngày khai giảng."
+ },
+ {
+  "w": "autistic",
+  "p": "adj",
+  "i": "/ɔːˈtɪstɪk/",
+  "m": "mắc chứng tự kỷ",
+  "e": "The school has a special class for autistic children.",
+  "t": "Trường có một lớp đặc biệt dành cho trẻ tự kỷ."
+ },
+ {
+  "w": "hyperactive",
+  "p": "adj",
+  "i": "/ˌhaɪpərˈæktɪv/",
+  "m": "hiếu động thái quá",
+  "e": "Hyperactive pupils often find it hard to sit still.",
+  "t": "Học sinh hiếu động thái quá thường khó ngồi yên."
+ },
+ {
+  "w": "braille",
+  "p": "n",
+  "i": "/breɪl/",
+  "m": "chữ nổi (cho người mù)",
+  "e": "Blind students read their textbooks in braille.",
+  "t": "Học sinh khiếm thị đọc sách giáo khoa bằng chữ nổi."
+ },
+ {
+  "w": "stammer",
+  "p": "v",
+  "i": "/ˈstæmər/",
+  "m": "nói lắp",
+  "e": "He used to stammer whenever the teacher asked him questions.",
+  "t": "Cậu ấy từng nói lắp mỗi khi giáo viên đặt câu hỏi."
+ },
+ {
+  "w": "hearing-impaired",
+  "p": "adj",
+  "i": "/ˈhɪrɪŋ ɪmˌperd/",
+  "m": "khiếm thính",
+  "e": "The college provides interpreters for hearing-impaired students.",
+  "t": "Trường cao đẳng cung cấp phiên dịch viên cho sinh viên khiếm thính."
+ },
+ {
+  "w": "wheelchair-accessible",
+  "p": "adj",
+  "i": "/ˈwiːltʃer əkˌsesəbəl/",
+  "m": "xe lăn ra vào được",
+  "e": "All the new classrooms are wheelchair-accessible.",
+  "t": "Tất cả phòng học mới đều có lối cho xe lăn ra vào."
+ },
+ {
+  "w": "first-year",
+  "p": "adj",
+  "i": "/ˈfɝːst ˌjɪr/",
+  "m": "(sinh viên) năm nhất",
+  "e": "All first-year students must live on campus.",
+  "t": "Tất cả sinh viên năm nhất phải sống trong khuôn viên trường."
+ },
+ {
+  "w": "short-answer",
+  "p": "adj",
+  "i": "/ˌʃɔːrt ˈænsər/",
+  "m": "(câu hỏi) trả lời ngắn",
+  "e": "The test has ten short-answer questions and one essay.",
+  "t": "Bài kiểm tra có mười câu hỏi trả lời ngắn và một bài luận."
+ },
+ {
+  "w": "fill-in-the-blank",
+  "p": "adj",
+  "i": "/ˌfɪl ɪn ðə ˈblæŋk/",
+  "m": "(dạng bài) điền vào chỗ trống",
+  "e": "The worksheet is full of fill-in-the-blank exercises.",
+  "t": "Phiếu bài tập toàn là bài tập điền vào chỗ trống."
+ },
+ {
+  "w": "end-of-term",
+  "p": "adj",
+  "i": "/ˌend əv ˈtɝːm/",
+  "m": "cuối học kỳ",
+  "e": "Our end-of-term exams start next Monday.",
+  "t": "Các bài thi cuối học kỳ của chúng tôi bắt đầu vào thứ Hai tới."
+ },
+ {
+  "w": "back-to-school",
+  "p": "adj",
+  "i": "/ˌbæk tə ˈskuːl/",
+  "m": "(mùa) tựu trường",
+  "e": "Shops are busy with back-to-school sales every August.",
+  "t": "Các cửa hàng tấp nập đợt giảm giá mùa tựu trường mỗi tháng Tám."
+ },
+ {
+  "w": "in-class",
+  "p": "adj",
+  "i": "/ˌɪn ˈklæs/",
+  "m": "trên lớp, trong giờ học",
+  "e": "Your in-class participation counts toward the final grade.",
+  "t": "Mức độ tham gia trên lớp của bạn được tính vào điểm tổng kết."
+ },
+ {
+  "w": "uneducated",
+  "p": "adj",
+  "i": "/ʌnˈedʒəkeɪtɪd/",
+  "m": "ít học, thất học",
+  "e": "His parents were poor and uneducated but very wise.",
+  "t": "Bố mẹ anh ấy nghèo và ít học nhưng rất khôn ngoan."
+ },
+ {
+  "w": "intensive",
+  "p": "adj",
+  "i": "/ɪnˈtensɪv/",
+  "m": "cấp tốc, chuyên sâu",
+  "e": "She took an intensive English course before university.",
+  "t": "Cô ấy học một khóa tiếng Anh cấp tốc trước khi vào đại học."
+ },
+ {
+  "w": "co-ed",
+  "p": "adj",
+  "i": "/ˌkoʊ ˈed/",
+  "m": "(trường) nam nữ học chung",
+  "e": "He moved from a single-sex school to a co-ed school.",
+  "t": "Cậu ấy chuyển từ trường đơn giới sang trường nam nữ học chung."
+ },
+ {
+  "w": "top-ranked",
+  "p": "adj",
+  "i": "/ˌtɑːp ˈræŋkt/",
+  "m": "đứng đầu bảng xếp hạng",
+  "e": "She won a place at a top-ranked university.",
+  "t": "Cô ấy giành được một suất vào một trường đại học hàng đầu."
+ },
+ {
+  "w": "absence",
+  "p": "n",
+  "i": "/ˈæbsəns/",
+  "m": "sự vắng mặt, buổi nghỉ học",
+  "e": "Parents must explain every absence in writing.",
+  "t": "Phụ huynh phải giải trình mọi buổi nghỉ học bằng văn bản."
+ },
+ {
+  "w": "anti-bullying",
+  "p": "adj",
+  "i": "/ˌænti ˈbʊliɪŋ/",
+  "m": "chống bắt nạt",
+  "e": "The school launched an anti-bullying campaign this term.",
+  "t": "Nhà trường đã phát động một chiến dịch chống bắt nạt trong học kỳ này."
+ },
+ {
+  "w": "preschooler",
+  "p": "n",
+  "i": "/ˈpriːˌskuːlər/",
+  "m": "trẻ mẫu giáo",
+  "e": "Every preschooler needs plenty of time to play.",
+  "t": "Trẻ mẫu giáo nào cũng cần nhiều thời gian để chơi."
+ },
+ {
+  "w": "schooldays",
+  "p": "n",
+  "i": "/ˈskuːldeɪz/",
+  "m": "thời đi học",
+  "e": "He often talks about his happy schooldays in Hue.",
+  "t": "Ông ấy thường kể về thời đi học vui vẻ ở Huế."
+ },
+ {
+  "w": "satchel",
+  "p": "n",
+  "i": "/ˈsætʃəl/",
+  "m": "cặp sách đeo vai",
+  "e": "The boy carried his books in a leather satchel.",
+  "t": "Cậu bé đựng sách trong một chiếc cặp da đeo vai."
+ },
+ {
+  "w": "dictate",
+  "p": "v",
+  "i": "/ˈdɪkteɪt/",
+  "m": "đọc cho viết, đọc chính tả",
+  "e": "The teacher will dictate ten sentences for us to write down.",
+  "t": "Cô giáo sẽ đọc mười câu để chúng tôi chép lại."
+ },
+ {
+  "w": "encouragement",
+  "p": "n",
+  "i": "/ɪnˈkɝːɪdʒmənt/",
+  "m": "sự động viên, khích lệ",
+  "e": "With her teacher's encouragement, she entered the science contest.",
+  "t": "Nhờ sự động viên của cô giáo, cô bé đã tham gia cuộc thi khoa học."
+ },
+ {
+  "w": "cursive",
+  "p": "n",
+  "i": "/ˈkɝːsɪv/",
+  "m": "chữ viết tay nối nét",
+  "e": "Many schools no longer teach children to write in cursive.",
+  "t": "Nhiều trường không còn dạy trẻ viết chữ nối nét nữa."
+ },
+ {
+  "w": "nerd",
+  "p": "n",
+  "i": "/nɝːd/",
+  "m": "mọt sách, người mê học",
+  "e": "He was a shy math nerd at school.",
+  "t": "Hồi đi học cậu ấy là một mọt toán nhút nhát."
+ },
+ {
+  "w": "one-to-one",
+  "p": "adj",
+  "i": "/ˌwʌn tə ˈwʌn/",
+  "m": "kèm riêng (một thầy một trò)",
+  "e": "Some children need one-to-one support in class.",
+  "t": "Một số trẻ cần được kèm riêng trong lớp."
+ },
+ {
+  "w": "pre-university",
+  "p": "adj",
+  "i": "/ˌpriː juːnəˈvɝːsəti/",
+  "m": "dự bị đại học",
+  "e": "She joined a pre-university course in London.",
+  "t": "Cô ấy tham gia một khóa dự bị đại học ở Luân Đôn."
+ },
+ {
+  "w": "woodwork",
+  "p": "n",
+  "i": "/ˈwʊdwɝːk/",
+  "m": "môn mộc (ở trường)",
+  "e": "In woodwork, we made a small wooden box.",
+  "t": "Trong giờ học mộc, chúng tôi làm một chiếc hộp gỗ nhỏ."
+ },
+ {
+  "w": "needlework",
+  "p": "n",
+  "i": "/ˈniːdəlwɝːk/",
+  "m": "môn may vá thêu thùa",
+  "e": "Boys and girls both take needlework at our school.",
+  "t": "Ở trường chúng tôi, cả nam lẫn nữ đều học may vá."
+ },
+ {
+  "w": "boarder",
+  "p": "n",
+  "i": "/ˈbɔːrdər/",
+  "m": "học sinh nội trú",
+  "e": "As a boarder, she only went home during the holidays.",
+  "t": "Là học sinh nội trú, cô ấy chỉ về nhà vào kỳ nghỉ."
+ },
+ {
+  "w": "playgroup",
+  "p": "n",
+  "i": "/ˈpleɪɡruːp/",
+  "m": "nhóm trẻ (trước mẫu giáo)",
+  "e": "Our son goes to a playgroup three mornings a week.",
+  "t": "Con trai chúng tôi đi nhóm trẻ ba buổi sáng mỗi tuần."
+ },
+ {
+  "w": "sign language",
+  "p": "n",
+  "i": "/ˈsaɪn ˌlæŋɡwɪdʒ/",
+  "m": "ngôn ngữ ký hiệu",
+  "e": "Deaf pupils at the school are taught in sign language.",
+  "t": "Học sinh khiếm thính ở trường được dạy bằng ngôn ngữ ký hiệu."
+ },
+ {
+  "w": "learning disability",
+  "p": "n",
+  "i": "/ˈlɝːnɪŋ ˌdɪsəˈbɪləti/",
+  "m": "khuyết tật học tập",
+  "e": "Children with a learning disability may need extra time in exams.",
+  "t": "Trẻ bị khuyết tật học tập có thể cần thêm thời gian khi thi."
+ },
+ {
+  "w": "teaching assistant",
+  "p": "n",
+  "i": "/ˈtiːtʃɪŋ əˌsɪstənt/",
+  "m": "trợ giảng",
+  "e": "A teaching assistant helps the slower readers in our class.",
+  "t": "Một trợ giảng giúp những bạn đọc chậm trong lớp chúng tôi."
+ },
+ {
+  "w": "lesson plan",
+  "p": "n",
+  "i": "/ˈlesən ˌplæn/",
+  "m": "giáo án",
+  "e": "She prepares a detailed lesson plan for every class.",
+  "t": "Cô ấy soạn một giáo án chi tiết cho mỗi tiết học."
+ },
+ {
+  "w": "teacher training",
+  "p": "n",
+  "i": "/ˈtiːtʃər ˌtreɪnɪŋ/",
+  "m": "đào tạo giáo viên, sư phạm",
+  "e": "After graduating, he did a year of teacher training.",
+  "t": "Sau khi tốt nghiệp, anh ấy học một năm đào tạo sư phạm."
+ },
+ {
+  "w": "graduate school",
+  "p": "n",
+  "i": "/ˈɡrædʒuət ˌskuːl/",
+  "m": "trường sau đại học",
+  "e": "She plans to apply to graduate school next year.",
+  "t": "Cô ấy dự định nộp đơn vào trường sau đại học vào năm sau."
+ },
+ {
+  "w": "financial aid",
+  "p": "n",
+  "i": "/faɪˌnænʃəl ˈeɪd/",
+  "m": "hỗ trợ tài chính cho sinh viên",
+  "e": "Without financial aid, he could not afford college.",
+  "t": "Nếu không có hỗ trợ tài chính, anh ấy không đủ tiền học đại học."
+ },
+ {
+  "w": "placement test",
+  "p": "n",
+  "i": "/ˈpleɪsmənt ˌtest/",
+  "m": "bài kiểm tra xếp lớp",
+  "e": "New students take a placement test on the first day.",
+  "t": "Học viên mới làm bài kiểm tra xếp lớp vào ngày đầu tiên."
+ },
+ {
+  "w": "substitute teacher",
+  "p": "n",
+  "i": "/ˈsʌbstətuːt ˌtiːtʃər/",
+  "m": "giáo viên dạy thay",
+  "e": "A substitute teacher took our class while Mr Lee was ill.",
+  "t": "Một giáo viên dạy thay đứng lớp chúng tôi khi thầy Lee bị ốm."
+ },
+ {
+  "w": "office hours",
+  "p": "n",
+  "i": "/ˈɔːfɪs ˌaʊərz/",
+  "m": "giờ tiếp sinh viên (của giảng viên)",
+  "e": "The professor holds office hours every Tuesday afternoon.",
+  "t": "Giáo sư có giờ tiếp sinh viên vào mỗi chiều thứ Ba."
  }
 ]

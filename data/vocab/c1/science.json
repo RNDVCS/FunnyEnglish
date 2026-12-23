@@ -718,5 +718,637 @@
   "m": "điểm sôi",
   "e": "The boiling point of water drops at high altitude.",
   "t": "Điểm sôi của nước giảm khi ở độ cao lớn."
+ },
+ {
+  "w": "electromagnetic",
+  "p": "adj",
+  "i": "/ɪˌlektroʊmæɡˈnetɪk/",
+  "m": "(thuộc) điện từ",
+  "e": "Light is a form of electromagnetic radiation that travels in waves.",
+  "t": "Ánh sáng là một dạng bức xạ điện từ truyền đi theo sóng."
+ },
+ {
+  "w": "conductivity",
+  "p": "n",
+  "i": "/ˌkɑːndʌkˈtɪvəti/",
+  "m": "tính dẫn điện, dẫn nhiệt",
+  "e": "Silver has the highest electrical conductivity of any metal.",
+  "t": "Bạc có tính dẫn điện cao nhất trong các kim loại."
+ },
+ {
+  "w": "superconductor",
+  "p": "n",
+  "i": "/ˈsuːpərkənˌdʌktər/",
+  "m": "chất siêu dẫn",
+  "e": "A superconductor carries electricity with no resistance at very low temperatures.",
+  "t": "Chất siêu dẫn truyền điện mà không có điện trở ở nhiệt độ rất thấp."
+ },
+ {
+  "w": "torque",
+  "p": "n",
+  "i": "/tɔːrk/",
+  "m": "mô-men xoắn",
+  "e": "A longer wrench produces more torque on a stubborn bolt.",
+  "t": "Cờ lê dài hơn tạo ra mô-men xoắn lớn hơn lên con bu lông bị kẹt."
+ },
+ {
+  "w": "plasma",
+  "p": "n",
+  "i": "/ˈplæzmə/",
+  "m": "plasma (trạng thái thứ tư của vật chất)",
+  "e": "Lightning briefly turns the surrounding air into glowing plasma.",
+  "t": "Tia sét trong chốc lát biến không khí xung quanh thành plasma phát sáng."
+ },
+ {
+  "w": "pendulum",
+  "p": "n",
+  "i": "/ˈpendʒələm/",
+  "m": "con lắc",
+  "e": "The pendulum swings back and forth at a steady rate.",
+  "t": "Con lắc dao động qua lại với nhịp đều đặn."
+ },
+ {
+  "w": "thrust",
+  "p": "n",
+  "i": "/θrʌst/",
+  "m": "lực đẩy",
+  "e": "The engines must generate enough thrust to lift the rocket.",
+  "t": "Động cơ phải tạo ra đủ lực đẩy để nâng tên lửa lên."
+ },
+ {
+  "w": "aerodynamic",
+  "p": "adj",
+  "i": "/ˌeroʊdaɪˈnæmɪk/",
+  "m": "(có tính) khí động học",
+  "e": "Engineers gave the train an aerodynamic shape to reduce drag.",
+  "t": "Các kỹ sư tạo cho đoàn tàu hình dáng khí động học để giảm lực cản."
+ },
+ {
+  "w": "elasticity",
+  "p": "n",
+  "i": "/ˌiːlæˈstɪsəti/",
+  "m": "tính đàn hồi",
+  "e": "Rubber bands lose their elasticity when they get old.",
+  "t": "Dây chun mất tính đàn hồi khi cũ đi."
+ },
+ {
+  "w": "equilibrium",
+  "p": "n",
+  "i": "/ˌiːkwəˈlɪbriəm/",
+  "m": "trạng thái cân bằng",
+  "e": "The reaction continues until the system reaches equilibrium.",
+  "t": "Phản ứng tiếp diễn cho đến khi hệ đạt trạng thái cân bằng."
+ },
+ {
+  "w": "radioactivity",
+  "p": "n",
+  "i": "/ˌreɪdioʊækˈtɪvəti/",
+  "m": "tính phóng xạ, độ phóng xạ",
+  "e": "Workers wore detectors to monitor radioactivity near the damaged reactor.",
+  "t": "Công nhân đeo máy dò để theo dõi độ phóng xạ gần lò phản ứng bị hư hỏng."
+ },
+ {
+  "w": "optics",
+  "p": "n",
+  "i": "/ˈɑːptɪks/",
+  "m": "quang học",
+  "e": "Advances in optics made modern telescopes far more powerful.",
+  "t": "Những tiến bộ về quang học giúp kính thiên văn hiện đại mạnh hơn nhiều."
+ },
+ {
+  "w": "particle accelerator",
+  "p": "n",
+  "i": "/ˈpɑːrtɪkəl əkˌseləreɪtər/",
+  "m": "máy gia tốc hạt",
+  "e": "The particle accelerator smashes protons together at enormous speeds.",
+  "t": "Máy gia tốc hạt cho các proton va chạm với nhau ở tốc độ cực lớn."
+ },
+ {
+  "w": "quantum mechanics",
+  "p": "n",
+  "i": "/ˌkwɑːntəm məˈkænɪks/",
+  "m": "cơ học lượng tử",
+  "e": "Quantum mechanics describes how extremely tiny particles behave.",
+  "t": "Cơ học lượng tử mô tả cách các hạt cực kỳ nhỏ vận hành."
+ },
+ {
+  "w": "nuclear fusion",
+  "p": "n",
+  "i": "/ˌnuːkliər ˈfjuːʒən/",
+  "m": "phản ứng tổng hợp hạt nhân",
+  "e": "Nuclear fusion is the process that powers the sun.",
+  "t": "Phản ứng tổng hợp hạt nhân là quá trình cung cấp năng lượng cho mặt trời."
+ },
+ {
+  "w": "chain reaction",
+  "p": "n",
+  "i": "/ˌtʃeɪn riˈækʃən/",
+  "m": "phản ứng dây chuyền",
+  "e": "Each split atom can trigger a chain reaction in nearby atoms.",
+  "t": "Mỗi nguyên tử bị tách có thể kích hoạt phản ứng dây chuyền ở các nguyên tử lân cận."
+ },
+ {
+  "w": "absolute zero",
+  "p": "n",
+  "i": "/ˌæbsəluːt ˈzɪroʊ/",
+  "m": "độ không tuyệt đối",
+  "e": "No object can ever be cooled all the way to absolute zero.",
+  "t": "Không vật nào có thể được làm lạnh hoàn toàn tới độ không tuyệt đối."
+ },
+ {
+  "w": "reagent",
+  "p": "n",
+  "i": "/riˈeɪdʒənt/",
+  "m": "thuốc thử (hóa học)",
+  "e": "Add the reagent and watch the solution change color.",
+  "t": "Thêm thuốc thử và quan sát dung dịch đổi màu."
+ },
+ {
+  "w": "electrolysis",
+  "p": "n",
+  "i": "/ɪˌlekˈtrɑːləsɪs/",
+  "m": "sự điện phân",
+  "e": "Electrolysis can split water into hydrogen and oxygen gas.",
+  "t": "Điện phân có thể tách nước thành khí hydro và oxy."
+ },
+ {
+  "w": "synthesis",
+  "p": "n",
+  "i": "/ˈsɪnθəsɪs/",
+  "m": "sự tổng hợp (hóa học)",
+  "e": "The synthesis of the new drug took several complex steps.",
+  "t": "Việc tổng hợp loại thuốc mới mất nhiều bước phức tạp."
+ },
+ {
+  "w": "oxide",
+  "p": "n",
+  "i": "/ˈɑːksaɪd/",
+  "m": "ôxít",
+  "e": "Rust is a reddish oxide that forms on iron.",
+  "t": "Gỉ sắt là một loại ôxít màu nâu đỏ hình thành trên sắt."
+ },
+ {
+  "w": "ion",
+  "p": "n",
+  "i": "/ˈaɪɑːn/",
+  "m": "ion (hạt mang điện)",
+  "e": "An ion forms when an atom gains or loses electrons.",
+  "t": "Ion hình thành khi một nguyên tử nhận thêm hoặc mất electron."
+ },
+ {
+  "w": "hydrocarbon",
+  "p": "n",
+  "i": "/ˌhaɪdroʊˈkɑːrbən/",
+  "m": "hiđrocacbon",
+  "e": "Methane is the simplest hydrocarbon found in natural gas.",
+  "t": "Mêtan là hiđrocacbon đơn giản nhất có trong khí thiên nhiên."
+ },
+ {
+  "w": "distillation",
+  "p": "n",
+  "i": "/ˌdɪstəˈleɪʃən/",
+  "m": "sự chưng cất",
+  "e": "Distillation separates liquids by their different boiling points.",
+  "t": "Chưng cất tách các chất lỏng dựa trên nhiệt độ sôi khác nhau."
+ },
+ {
+  "w": "filtration",
+  "p": "n",
+  "i": "/fɪlˈtreɪʃən/",
+  "m": "sự lọc",
+  "e": "Filtration removes solid particles from the dirty water.",
+  "t": "Quá trình lọc loại bỏ các hạt rắn khỏi nước bẩn."
+ },
+ {
+  "w": "impurity",
+  "p": "n",
+  "i": "/ɪmˈpjʊrəti/",
+  "m": "tạp chất",
+  "e": "Even a tiny impurity can ruin the structure of a crystal.",
+  "t": "Ngay cả một tạp chất nhỏ cũng có thể phá hỏng cấu trúc của tinh thể."
+ },
+ {
+  "w": "combustible",
+  "p": "adj",
+  "i": "/kəmˈbʌstəbəl/",
+  "m": "dễ bắt lửa, có thể cháy",
+  "e": "Dry wood and paper are highly combustible materials.",
+  "t": "Gỗ khô và giấy là những vật liệu rất dễ bắt lửa."
+ },
+ {
+  "w": "reactive",
+  "p": "adj",
+  "i": "/riˈæktɪv/",
+  "m": "dễ phản ứng (hóa học)",
+  "e": "Sodium is so reactive that it explodes in water.",
+  "t": "Natri dễ phản ứng đến mức nó phát nổ trong nước."
+ },
+ {
+  "w": "oxidation",
+  "p": "n",
+  "i": "/ˌɑːksəˈdeɪʃən/",
+  "m": "sự ôxi hóa",
+  "e": "Oxidation slowly turned the copper roof green.",
+  "t": "Sự ôxi hóa dần dần làm mái đồng chuyển sang màu xanh lục."
+ },
+ {
+  "w": "viscosity",
+  "p": "n",
+  "i": "/vɪˈskɑːsəti/",
+  "m": "độ nhớt",
+  "e": "Honey has a much higher viscosity than water.",
+  "t": "Mật ong có độ nhớt cao hơn nhiều so với nước."
+ },
+ {
+  "w": "noble gas",
+  "p": "n",
+  "i": "/ˌnoʊbəl ˈɡæs/",
+  "m": "khí hiếm",
+  "e": "Neon is a noble gas that rarely reacts with anything.",
+  "t": "Neon là một khí hiếm hầu như không phản ứng với chất nào."
+ },
+ {
+  "w": "organic chemistry",
+  "p": "n",
+  "i": "/ɔːrˌɡænɪk ˈkeməstri/",
+  "m": "hóa hữu cơ",
+  "e": "Organic chemistry focuses on compounds that contain carbon.",
+  "t": "Hóa hữu cơ tập trung vào các hợp chất chứa cacbon."
+ },
+ {
+  "w": "chemical bond",
+  "p": "n",
+  "i": "/ˌkemɪkəl ˈbɑːnd/",
+  "m": "liên kết hóa học",
+  "e": "Energy is released when a chemical bond is formed.",
+  "t": "Năng lượng được giải phóng khi một liên kết hóa học hình thành."
+ },
+ {
+  "w": "microbial",
+  "p": "adj",
+  "i": "/maɪˈkroʊbiəl/",
+  "m": "(thuộc) vi sinh vật",
+  "e": "Microbial life can survive in boiling hot springs.",
+  "t": "Sự sống vi sinh vật có thể tồn tại ở suối nước nóng sôi sục."
+ },
+ {
+  "w": "respiration",
+  "p": "n",
+  "i": "/ˌrespəˈreɪʃən/",
+  "m": "sự hô hấp (tế bào)",
+  "e": "During respiration, cells release energy from glucose.",
+  "t": "Trong quá trình hô hấp, tế bào giải phóng năng lượng từ glucose."
+ },
+ {
+  "w": "anatomical",
+  "p": "adj",
+  "i": "/ˌænəˈtɑːmɪkəl/",
+  "m": "(thuộc) giải phẫu",
+  "e": "The fossil revealed surprising anatomical details of early birds.",
+  "t": "Hóa thạch tiết lộ những chi tiết giải phẫu đáng ngạc nhiên của loài chim thời kỳ đầu."
+ },
+ {
+  "w": "physiological",
+  "p": "adj",
+  "i": "/ˌfɪziəˈlɑːdʒɪkəl/",
+  "m": "(thuộc) sinh lý",
+  "e": "Stress causes physiological changes such as a faster heartbeat.",
+  "t": "Căng thẳng gây ra những thay đổi sinh lý như tim đập nhanh hơn."
+ },
+ {
+  "w": "secrete",
+  "p": "v",
+  "i": "/sɪˈkriːt/",
+  "m": "tiết ra",
+  "e": "Certain glands secrete hormones directly into the blood.",
+  "t": "Một số tuyến tiết hormone trực tiếp vào máu."
+ },
+ {
+  "w": "lipid",
+  "p": "n",
+  "i": "/ˈlɪpɪd/",
+  "m": "lipit, chất béo",
+  "e": "A lipid is a fatty molecule that does not dissolve in water.",
+  "t": "Lipit là phân tử chất béo không tan trong nước."
+ },
+ {
+  "w": "genus",
+  "p": "n",
+  "i": "/ˈdʒiːnəs/",
+  "m": "chi (bậc phân loại sinh học)",
+  "e": "Lions and tigers belong to the same genus.",
+  "t": "Sư tử và hổ thuộc cùng một chi."
+ },
+ {
+  "w": "amino acid",
+  "p": "n",
+  "i": "/əˌmiːnoʊ ˈæsɪd/",
+  "m": "axit amin",
+  "e": "Each protein is a long chain of amino acid units.",
+  "t": "Mỗi protein là một chuỗi dài các đơn vị axit amin."
+ },
+ {
+  "w": "cellulose",
+  "p": "n",
+  "i": "/ˈseljəloʊs/",
+  "m": "xenlulô",
+  "e": "Cellulose gives plant cell walls their strength.",
+  "t": "Xenlulô tạo độ cứng cho thành tế bào thực vật."
+ },
+ {
+  "w": "fertilization",
+  "p": "n",
+  "i": "/ˌfɝːtələˈzeɪʃən/",
+  "m": "sự thụ tinh",
+  "e": "Fertilization occurs when a sperm and an egg cell join.",
+  "t": "Thụ tinh xảy ra khi tinh trùng và tế bào trứng kết hợp."
+ },
+ {
+  "w": "virology",
+  "p": "n",
+  "i": "/vaɪˈrɑːlədʒi/",
+  "m": "virus học",
+  "e": "Advances in virology helped scientists track the new disease.",
+  "t": "Những tiến bộ về virus học giúp các nhà khoa học theo dõi căn bệnh mới."
+ },
+ {
+  "w": "biochemistry",
+  "p": "n",
+  "i": "/ˌbaɪoʊˈkeməstri/",
+  "m": "hóa sinh",
+  "e": "Biochemistry explores the chemical processes inside living things.",
+  "t": "Hóa sinh khám phá các quá trình hóa học bên trong sinh vật sống."
+ },
+ {
+  "w": "immune response",
+  "p": "n",
+  "i": "/ɪˌmjuːn rɪˈspɑːns/",
+  "m": "phản ứng miễn dịch",
+  "e": "The vaccine triggers a strong immune response in most patients.",
+  "t": "Vắc-xin kích hoạt phản ứng miễn dịch mạnh ở hầu hết bệnh nhân."
+ },
+ {
+  "w": "cell division",
+  "p": "n",
+  "i": "/ˈsel dɪˌvɪʒən/",
+  "m": "sự phân bào",
+  "e": "Cancer occurs when cell division gets out of control.",
+  "t": "Ung thư xảy ra khi quá trình phân bào mất kiểm soát."
+ },
+ {
+  "w": "interstellar",
+  "p": "adj",
+  "i": "/ˌɪntərˈstelər/",
+  "m": "giữa các vì sao",
+  "e": "The probe has now entered interstellar space.",
+  "t": "Tàu thăm dò giờ đã đi vào không gian giữa các vì sao."
+ },
+ {
+  "w": "galactic",
+  "p": "adj",
+  "i": "/ɡəˈlæktɪk/",
+  "m": "(thuộc) thiên hà",
+  "e": "A massive black hole sits at the galactic center.",
+  "t": "Một hố đen khổng lồ nằm ở trung tâm thiên hà."
+ },
+ {
+  "w": "astrophysics",
+  "p": "n",
+  "i": "/ˌæstroʊˈfɪzɪks/",
+  "m": "vật lý thiên văn",
+  "e": "She switched from mathematics to astrophysics at university.",
+  "t": "Cô chuyển từ toán học sang vật lý thiên văn ở đại học."
+ },
+ {
+  "w": "lander",
+  "p": "n",
+  "i": "/ˈlændər/",
+  "m": "tàu đổ bộ (vũ trụ)",
+  "e": "The lander touched down safely on the frozen surface.",
+  "t": "Tàu đổ bộ đã hạ cánh an toàn trên bề mặt đóng băng."
+ },
+ {
+  "w": "pulsar",
+  "p": "n",
+  "i": "/ˈpʌlsɑːr/",
+  "m": "sao xung",
+  "e": "A pulsar sends out regular beams of radio waves.",
+  "t": "Sao xung phát ra những chùm sóng vô tuyến đều đặn."
+ },
+ {
+  "w": "payload",
+  "p": "n",
+  "i": "/ˈpeɪloʊd/",
+  "m": "tải trọng (tên lửa mang theo)",
+  "e": "The rocket's payload included two weather satellites.",
+  "t": "Tải trọng của tên lửa gồm hai vệ tinh thời tiết."
+ },
+ {
+  "w": "re-entry",
+  "p": "n",
+  "i": "/riˈentri/",
+  "m": "sự trở lại khí quyển",
+  "e": "The heat shield protects the crew during re-entry.",
+  "t": "Tấm chắn nhiệt bảo vệ phi hành đoàn khi trở lại khí quyển."
+ },
+ {
+  "w": "astrobiology",
+  "p": "n",
+  "i": "/ˌæstroʊbaɪˈɑːlədʒi/",
+  "m": "sinh học vũ trụ",
+  "e": "Astrobiology asks whether life could exist on other planets.",
+  "t": "Sinh học vũ trụ đặt câu hỏi liệu sự sống có thể tồn tại trên các hành tinh khác."
+ },
+ {
+  "w": "spectroscopy",
+  "p": "n",
+  "i": "/spekˈtrɑːskəpi/",
+  "m": "quang phổ học",
+  "e": "Spectroscopy reveals which gases are present in a distant star.",
+  "t": "Quang phổ học cho biết những khí nào có trong một ngôi sao xa xôi."
+ },
+ {
+  "w": "neutron star",
+  "p": "n",
+  "i": "/ˈnuːtrɑːn ˌstɑːr/",
+  "m": "sao neutron",
+  "e": "A teaspoon of neutron star material would weigh billions of tons.",
+  "t": "Một thìa vật chất sao neutron sẽ nặng hàng tỷ tấn."
+ },
+ {
+  "w": "quasar",
+  "p": "n",
+  "i": "/ˈkweɪzɑːr/",
+  "m": "chuẩn tinh",
+  "e": "A quasar can shine brighter than an entire galaxy.",
+  "t": "Một chuẩn tinh có thể sáng hơn cả một thiên hà."
+ },
+ {
+  "w": "star cluster",
+  "p": "n",
+  "i": "/ˈstɑːr ˌklʌstər/",
+  "m": "cụm sao",
+  "e": "The telescope captured a dense star cluster near the galaxy's core.",
+  "t": "Kính thiên văn chụp được một cụm sao dày đặc gần lõi thiên hà."
+ },
+ {
+  "w": "light pollution",
+  "p": "n",
+  "i": "/ˈlaɪt pəˌluːʃən/",
+  "m": "ô nhiễm ánh sáng",
+  "e": "Light pollution makes it hard to see stars from cities.",
+  "t": "Ô nhiễm ánh sáng khiến khó nhìn thấy sao từ các thành phố."
+ },
+ {
+  "w": "radio telescope",
+  "p": "n",
+  "i": "/ˈreɪdioʊ ˌteləskoʊp/",
+  "m": "kính thiên văn vô tuyến",
+  "e": "A radio telescope can detect signals that are invisible to the eye.",
+  "t": "Kính thiên văn vô tuyến có thể phát hiện những tín hiệu mắt thường không thấy được."
+ },
+ {
+  "w": "theorist",
+  "p": "n",
+  "i": "/ˈθiːərɪst/",
+  "m": "nhà lý thuyết",
+  "e": "The theorist predicted the particle decades before it was found.",
+  "t": "Nhà lý thuyết đã dự đoán hạt này nhiều thập kỷ trước khi nó được tìm thấy."
+ },
+ {
+  "w": "testable",
+  "p": "adj",
+  "i": "/ˈtestəbəl/",
+  "m": "có thể kiểm chứng",
+  "e": "A good hypothesis must make testable predictions.",
+  "t": "Một giả thuyết tốt phải đưa ra những dự đoán có thể kiểm chứng."
+ },
+ {
+  "w": "observable",
+  "p": "adj",
+  "i": "/əbˈzɝːvəbəl/",
+  "m": "quan sát được",
+  "e": "The changes were too small to be observable without a microscope.",
+  "t": "Những thay đổi quá nhỏ để có thể quan sát được nếu không có kính hiển vi."
+ },
+ {
+  "w": "hypothetical",
+  "p": "adj",
+  "i": "/ˌhaɪpəˈθetɪkəl/",
+  "m": "giả định",
+  "e": "Researchers ran a hypothetical scenario on the computer.",
+  "t": "Các nhà nghiên cứu chạy một kịch bản giả định trên máy tính."
+ },
+ {
+  "w": "methodical",
+  "p": "adj",
+  "i": "/məˈθɑːdɪkəl/",
+  "m": "có phương pháp, cẩn thận",
+  "e": "Good lab work requires a patient and methodical approach.",
+  "t": "Công việc phòng thí nghiệm tốt đòi hỏi cách làm kiên nhẫn và có phương pháp."
+ },
+ {
+  "w": "preliminary",
+  "p": "adj",
+  "i": "/prɪˈlɪmɪneri/",
+  "m": "sơ bộ, ban đầu",
+  "e": "Preliminary results suggest that the new drug is safe.",
+  "t": "Kết quả sơ bộ cho thấy loại thuốc mới này an toàn."
+ },
+ {
+  "w": "randomized",
+  "p": "adj",
+  "i": "/ˈrændəmaɪzd/",
+  "m": "(được) ngẫu nhiên hóa",
+  "e": "The team ran a randomized trial with two thousand volunteers.",
+  "t": "Nhóm đã tiến hành một thử nghiệm ngẫu nhiên hóa với hai nghìn tình nguyện viên."
+ },
+ {
+  "w": "citation",
+  "p": "n",
+  "i": "/saɪˈteɪʃən/",
+  "m": "trích dẫn (học thuật)",
+  "e": "Every citation in the article must point to its original source.",
+  "t": "Mỗi trích dẫn trong bài báo phải dẫn tới nguồn gốc của nó."
+ },
+ {
+  "w": "co-author",
+  "p": "n",
+  "i": "/ˈkoʊˌɑːθər/",
+  "m": "đồng tác giả",
+  "e": "He was a co-author of the famous study on sleep.",
+  "t": "Ông là đồng tác giả của nghiên cứu nổi tiếng về giấc ngủ."
+ },
+ {
+  "w": "pilot study",
+  "p": "n",
+  "i": "/ˈpaɪlət ˌstʌdi/",
+  "m": "nghiên cứu thử, nghiên cứu thăm dò",
+  "e": "A small pilot study tested the method before the main project.",
+  "t": "Một nghiên cứu thử quy mô nhỏ đã kiểm tra phương pháp trước dự án chính."
+ },
+ {
+  "w": "control experiment",
+  "p": "n",
+  "i": "/kənˈtroʊl ɪkˌsperəmənt/",
+  "m": "thí nghiệm đối chứng",
+  "e": "In the control experiment, the plants received no fertilizer.",
+  "t": "Trong thí nghiệm đối chứng, cây không được bón phân."
+ },
+ {
+  "w": "scientific community",
+  "p": "n",
+  "i": "/saɪənˌtɪfɪk kəˈmjuːnəti/",
+  "m": "giới khoa học",
+  "e": "The discovery shocked the entire scientific community.",
+  "t": "Phát hiện này gây chấn động toàn bộ giới khoa học."
+ },
+ {
+  "w": "data collection",
+  "p": "n",
+  "i": "/ˈdeɪtə kəˌlekʃən/",
+  "m": "việc thu thập dữ liệu",
+  "e": "The team spent three years on careful data collection.",
+  "t": "Nhóm đã dành ba năm cho việc thu thập dữ liệu cẩn thận."
+ },
+ {
+  "w": "incubate",
+  "p": "v",
+  "i": "/ˈɪŋkjəbeɪt/",
+  "m": "ủ (mẫu vi sinh)",
+  "e": "The samples were left to incubate at body temperature overnight.",
+  "t": "Các mẫu được để ủ ở nhiệt độ cơ thể qua đêm."
+ },
+ {
+  "w": "forceps",
+  "p": "n",
+  "i": "/ˈfɔːrseps/",
+  "m": "cái kẹp (y tế, thí nghiệm)",
+  "e": "She lifted the tiny specimen with a pair of forceps.",
+  "t": "Cô gắp mẫu vật nhỏ xíu bằng một chiếc kẹp."
+ },
+ {
+  "w": "biohazard",
+  "p": "n",
+  "i": "/ˈbaɪoʊˌhæzərd/",
+  "m": "mối nguy sinh học",
+  "e": "Used needles must go into the biohazard container.",
+  "t": "Kim tiêm đã dùng phải bỏ vào thùng chứa chất nguy hại sinh học."
+ },
+ {
+  "w": "fume hood",
+  "p": "n",
+  "i": "/ˈfjuːm hʊd/",
+  "m": "tủ hút khí độc",
+  "e": "Toxic chemicals should only be mixed under a fume hood.",
+  "t": "Hóa chất độc chỉ nên được pha trộn dưới tủ hút khí độc."
+ },
+ {
+  "w": "electron microscope",
+  "p": "n",
+  "i": "/ɪˌlektrɑːn ˈmaɪkrəskoʊp/",
+  "m": "kính hiển vi điện tử",
+  "e": "An electron microscope can reveal the shape of a single virus.",
+  "t": "Kính hiển vi điện tử có thể cho thấy hình dạng của một con virus."
  }
 ]

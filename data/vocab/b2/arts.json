@@ -718,5 +718,597 @@
   "m": "đêm công diễn đầu tiên",
   "e": "Tickets for the opening night sold out in an hour.",
   "t": "Vé đêm công diễn đầu tiên đã bán hết trong một giờ."
+ },
+ {
+  "w": "violinist",
+  "p": "n",
+  "i": "/ˌvaɪəˈlɪnɪst/",
+  "m": "nghệ sĩ vĩ cầm",
+  "e": "The young violinist played without any sheet music.",
+  "t": "Nghệ sĩ vĩ cầm trẻ chơi đàn mà không cần bản nhạc."
+ },
+ {
+  "w": "cellist",
+  "p": "n",
+  "i": "/ˈtʃelɪst/",
+  "m": "nghệ sĩ đàn cello",
+  "e": "The cellist tuned her instrument before the concert began.",
+  "t": "Nghệ sĩ cello lên dây đàn trước khi buổi hòa nhạc bắt đầu."
+ },
+ {
+  "w": "vocalist",
+  "p": "n",
+  "i": "/ˈvoʊkəlɪst/",
+  "m": "ca sĩ, giọng ca (trong ban nhạc)",
+  "e": "The band is looking for a new lead vocalist.",
+  "t": "Ban nhạc đang tìm một giọng ca chính mới."
+ },
+ {
+  "w": "songwriter",
+  "p": "n",
+  "i": "/ˈsɔːŋˌraɪtər/",
+  "m": "nhạc sĩ sáng tác bài hát",
+  "e": "She was a successful songwriter long before she became a singer.",
+  "t": "Cô là một nhạc sĩ sáng tác thành công từ lâu trước khi trở thành ca sĩ."
+ },
+ {
+  "w": "percussion",
+  "p": "n",
+  "i": "/pərˈkʌʃən/",
+  "m": "bộ gõ (nhạc cụ)",
+  "e": "Drums and cymbals belong to the percussion section.",
+  "t": "Trống và chũm chọe thuộc bộ gõ của dàn nhạc."
+ },
+ {
+  "w": "brass",
+  "p": "n",
+  "i": "/bræs/",
+  "m": "bộ kèn đồng (trong dàn nhạc)",
+  "e": "The orchestra's brass section was too loud tonight.",
+  "t": "Bộ kèn đồng của dàn nhạc tối nay chơi quá to."
+ },
+ {
+  "w": "woodwind",
+  "p": "n",
+  "i": "/ˈwʊdwɪnd/",
+  "m": "bộ kèn gỗ (sáo, clarinet...)",
+  "e": "Flutes and clarinets are part of the woodwind family.",
+  "t": "Sáo và kèn clarinet thuộc họ kèn gỗ."
+ },
+ {
+  "w": "ballad",
+  "p": "n",
+  "i": "/ˈbæləd/",
+  "m": "bản ballad, bản tình ca chậm",
+  "e": "She closed the concert with a slow, emotional ballad.",
+  "t": "Cô khép lại buổi hòa nhạc bằng một bản ballad chậm và đầy cảm xúc."
+ },
+ {
+  "w": "anthem",
+  "p": "n",
+  "i": "/ˈænθəm/",
+  "m": "quốc ca, bài ca chính thức",
+  "e": "The crowd stood up to sing the national anthem.",
+  "t": "Đám đông đứng dậy hát quốc ca."
+ },
+ {
+  "w": "orchestral",
+  "p": "adj",
+  "i": "/ɔːrˈkestrəl/",
+  "m": "thuộc dàn nhạc giao hưởng",
+  "e": "The film has a beautiful orchestral soundtrack.",
+  "t": "Bộ phim có phần nhạc nền giao hưởng tuyệt đẹp."
+ },
+ {
+  "w": "instrumental",
+  "p": "adj",
+  "i": "/ˌɪnstrəˈmentəl/",
+  "m": "(nhạc) không lời, chỉ có nhạc cụ",
+  "e": "The album ends with a calm instrumental track.",
+  "t": "Album kết thúc bằng một bản nhạc không lời êm dịu."
+ },
+ {
+  "w": "line-up",
+  "p": "n",
+  "i": "/ˈlaɪnʌp/",
+  "m": "danh sách nghệ sĩ biểu diễn",
+  "e": "The festival has announced an impressive line-up this year.",
+  "t": "Lễ hội đã công bố dàn nghệ sĩ biểu diễn ấn tượng năm nay."
+ },
+ {
+  "w": "frontman",
+  "p": "n",
+  "i": "/ˈfrʌntmæn/",
+  "m": "ca sĩ chính, thủ lĩnh ban nhạc",
+  "e": "The band's frontman thanked the fans after the show.",
+  "t": "Ca sĩ chính của ban nhạc cảm ơn người hâm mộ sau buổi diễn."
+ },
+ {
+  "w": "quartet",
+  "p": "n",
+  "i": "/kwɔːrˈtet/",
+  "m": "nhóm tứ tấu, bộ tứ",
+  "e": "A string quartet played at the gallery opening.",
+  "t": "Một nhóm tứ tấu đàn dây biểu diễn tại buổi khai mạc phòng tranh."
+ },
+ {
+  "w": "trio",
+  "p": "n",
+  "i": "/ˈtriːoʊ/",
+  "m": "nhóm tam tấu, bộ ba",
+  "e": "The jazz trio performs at the hotel bar every Friday.",
+  "t": "Nhóm tam tấu jazz biểu diễn ở quầy bar khách sạn mỗi thứ Sáu."
+ },
+ {
+  "w": "strum",
+  "p": "v",
+  "i": "/strʌm/",
+  "m": "gảy, khảy (đàn guitar)",
+  "e": "He likes to strum his guitar in the evening.",
+  "t": "Anh ấy thích gảy đàn guitar vào buổi tối."
+ },
+ {
+  "w": "hum",
+  "p": "v",
+  "i": "/hʌm/",
+  "m": "ngân nga, hát khẽ",
+  "e": "She began to hum the melody of an old song.",
+  "t": "Cô bắt đầu ngân nga giai điệu của một bài hát cũ."
+ },
+ {
+  "w": "usher",
+  "p": "n",
+  "i": "/ˈʌʃər/",
+  "m": "người dẫn chỗ (rạp hát, rạp phim)",
+  "e": "An usher showed us to our seats in the dark theater.",
+  "t": "Một người dẫn chỗ đưa chúng tôi đến ghế ngồi trong rạp tối."
+ },
+ {
+  "w": "cue",
+  "p": "n",
+  "i": "/kjuː/",
+  "m": "tín hiệu ra sân khấu, tín hiệu thoại",
+  "e": "The actor missed his cue and came on stage too late.",
+  "t": "Diễn viên lỡ tín hiệu và bước ra sân khấu quá muộn."
+ },
+ {
+  "w": "casting",
+  "p": "n",
+  "i": "/ˈkæstɪŋ/",
+  "m": "việc tuyển chọn diễn viên",
+  "e": "The casting of the lead role surprised many fans.",
+  "t": "Việc chọn diễn viên cho vai chính khiến nhiều người hâm mộ bất ngờ."
+ },
+ {
+  "w": "mime",
+  "p": "n",
+  "i": "/maɪm/",
+  "m": "nghệ sĩ kịch câm; kịch câm",
+  "e": "A street mime pretended to be trapped inside a box.",
+  "t": "Một nghệ sĩ kịch câm đường phố giả vờ bị nhốt trong chiếc hộp."
+ },
+ {
+  "w": "puppet",
+  "p": "n",
+  "i": "/ˈpʌpɪt/",
+  "m": "con rối",
+  "e": "The puppet show delighted children and adults alike.",
+  "t": "Buổi diễn múa rối làm cả trẻ em lẫn người lớn thích thú."
+ },
+ {
+  "w": "theatergoer",
+  "p": "n",
+  "i": "/ˈθiːətərˌɡoʊər/",
+  "m": "khán giả hay đi xem kịch",
+  "e": "Every theatergoer knows to switch off their phone.",
+  "t": "Khán giả đi xem kịch nào cũng biết phải tắt điện thoại."
+ },
+ {
+  "w": "remake",
+  "p": "n",
+  "i": "/ˈriːmeɪk/",
+  "m": "bản làm lại (phim)",
+  "e": "The remake is much darker than the original film.",
+  "t": "Bản làm lại u tối hơn nhiều so với phim gốc."
+ },
+ {
+  "w": "editing",
+  "p": "n",
+  "i": "/ˈedɪtɪŋ/",
+  "m": "khâu dựng phim, biên tập",
+  "e": "Fast editing makes the chase scene feel exciting.",
+  "t": "Cách dựng phim nhanh khiến cảnh rượt đuổi thật hồi hộp."
+ },
+ {
+  "w": "close-up",
+  "p": "n",
+  "i": "/ˈkloʊsʌp/",
+  "m": "cảnh quay cận",
+  "e": "The director used a close-up to show her tears.",
+  "t": "Đạo diễn dùng cảnh quay cận để cho thấy những giọt nước mắt của cô."
+ },
+ {
+  "w": "stunt",
+  "p": "n",
+  "i": "/stʌnt/",
+  "m": "pha hành động mạo hiểm (đóng thế)",
+  "e": "The actor performed the dangerous stunt himself.",
+  "t": "Nam diễn viên tự mình thực hiện pha mạo hiểm nguy hiểm đó."
+ },
+ {
+  "w": "low-budget",
+  "p": "adj",
+  "i": "/ˌloʊˈbʌdʒɪt/",
+  "m": "kinh phí thấp",
+  "e": "The low-budget horror film became a surprise hit.",
+  "t": "Bộ phim kinh dị kinh phí thấp bất ngờ trở thành phim ăn khách."
+ },
+ {
+  "w": "animator",
+  "p": "n",
+  "i": "/ˈænəˌmeɪtər/",
+  "m": "họa sĩ làm phim hoạt hình",
+  "e": "Each animator drew thousands of pictures for the film.",
+  "t": "Mỗi họa sĩ hoạt hình đã vẽ hàng nghìn bức hình cho bộ phim."
+ },
+ {
+  "w": "nonfiction",
+  "p": "n",
+  "i": "/ˌnɑːnˈfɪkʃən/",
+  "m": "sách phi hư cấu",
+  "e": "She prefers nonfiction, especially books about history.",
+  "t": "Cô thích sách phi hư cấu, đặc biệt là sách về lịch sử."
+ },
+ {
+  "w": "page-turner",
+  "p": "n",
+  "i": "/ˈpeɪdʒˌtɝːnər/",
+  "m": "cuốn sách hấp dẫn khó rời tay",
+  "e": "Her latest thriller is a real page-turner.",
+  "t": "Cuốn truyện ly kỳ mới nhất của cô thật sự khó rời tay."
+ },
+ {
+  "w": "hardcover",
+  "p": "n",
+  "i": "/ˈhɑːrdˌkʌvər/",
+  "m": "sách bìa cứng",
+  "e": "The hardcover costs almost twice as much as the paperback.",
+  "t": "Bản bìa cứng đắt gần gấp đôi bản bìa mềm."
+ },
+ {
+  "w": "biographer",
+  "p": "n",
+  "i": "/baɪˈɑːɡrəfər/",
+  "m": "người viết tiểu sử",
+  "e": "Her biographer spent years reading her private letters.",
+  "t": "Người viết tiểu sử của bà đã mất nhiều năm đọc những lá thư riêng của bà."
+ },
+ {
+  "w": "saga",
+  "p": "n",
+  "i": "/ˈsɑːɡə/",
+  "m": "thiên truyện dài nhiều thế hệ",
+  "e": "The novel is a family saga set over a century.",
+  "t": "Cuốn tiểu thuyết là thiên truyện về một gia đình kéo dài suốt một thế kỷ."
+ },
+ {
+  "w": "trilogy",
+  "p": "n",
+  "i": "/ˈtrɪlədʒi/",
+  "m": "bộ ba (sách, phim)",
+  "e": "The final book of the trilogy comes out next spring.",
+  "t": "Cuốn cuối cùng của bộ ba sẽ ra mắt vào mùa xuân tới."
+ },
+ {
+  "w": "storytelling",
+  "p": "n",
+  "i": "/ˈstɔːriˌtelɪŋ/",
+  "m": "nghệ thuật kể chuyện",
+  "e": "The film is praised for its clever storytelling.",
+  "t": "Bộ phim được khen ngợi nhờ cách kể chuyện khéo léo."
+ },
+ {
+  "w": "suspense",
+  "p": "n",
+  "i": "/səˈspens/",
+  "m": "sự hồi hộp, gay cấn",
+  "e": "The director builds suspense slowly until the final scene.",
+  "t": "Đạo diễn tạo sự hồi hộp chậm rãi cho đến cảnh cuối."
+ },
+ {
+  "w": "fictional",
+  "p": "adj",
+  "i": "/ˈfɪkʃənəl/",
+  "m": "hư cấu",
+  "e": "The story takes place in a fictional town by the sea.",
+  "t": "Câu chuyện diễn ra ở một thị trấn hư cấu bên bờ biển."
+ },
+ {
+  "w": "dome",
+  "p": "n",
+  "i": "/doʊm/",
+  "m": "mái vòm",
+  "e": "The cathedral's golden dome can be seen from far away.",
+  "t": "Mái vòm vàng của nhà thờ lớn có thể nhìn thấy từ rất xa."
+ },
+ {
+  "w": "arch",
+  "p": "n",
+  "i": "/ɑːrtʃ/",
+  "m": "vòm cuốn, cổng vòm",
+  "e": "Visitors walk under a stone arch to enter the old city.",
+  "t": "Du khách đi qua một cổng vòm bằng đá để vào khu phố cổ."
+ },
+ {
+  "w": "spire",
+  "p": "n",
+  "i": "/ˈspaɪər/",
+  "m": "chóp nhọn (của tháp nhà thờ)",
+  "e": "The church spire rises above the rooftops of the village.",
+  "t": "Chóp tháp nhà thờ vươn cao trên những mái nhà của ngôi làng."
+ },
+ {
+  "w": "architectural",
+  "p": "adj",
+  "i": "/ˌɑːrkəˈtektʃərəl/",
+  "m": "thuộc kiến trúc",
+  "e": "The old railway station is an architectural gem.",
+  "t": "Nhà ga xe lửa cũ là một viên ngọc kiến trúc."
+ },
+ {
+  "w": "pillar",
+  "p": "n",
+  "i": "/ˈpɪlər/",
+  "m": "cột trụ",
+  "e": "Huge marble pillars support the roof of the temple.",
+  "t": "Những cột đá cẩm thạch khổng lồ đỡ mái ngôi đền."
+ },
+ {
+  "w": "decorative",
+  "p": "adj",
+  "i": "/ˈdekərətɪv/",
+  "m": "mang tính trang trí",
+  "e": "The ceiling is covered in decorative patterns of flowers.",
+  "t": "Trần nhà phủ đầy họa tiết hoa trang trí."
+ },
+ {
+  "w": "charcoal",
+  "p": "n",
+  "i": "/ˈtʃɑːrkoʊl/",
+  "m": "than vẽ, chì than",
+  "e": "The artist made quick sketches in charcoal.",
+  "t": "Họa sĩ phác thảo nhanh bằng chì than."
+ },
+ {
+  "w": "ceramic",
+  "p": "adj",
+  "i": "/səˈræmɪk/",
+  "m": "bằng gốm",
+  "e": "She sells handmade ceramic bowls at the weekend market.",
+  "t": "Cô bán những chiếc bát gốm làm thủ công ở phiên chợ cuối tuần."
+ },
+ {
+  "w": "restoration",
+  "p": "n",
+  "i": "/ˌrestəˈreɪʃən/",
+  "m": "sự phục chế, trùng tu",
+  "e": "The painting is back on display after a long restoration.",
+  "t": "Bức tranh được trưng bày trở lại sau một thời gian dài phục chế."
+ },
+ {
+  "w": "carving",
+  "p": "n",
+  "i": "/ˈkɑːrvɪŋ/",
+  "m": "tác phẩm chạm khắc",
+  "e": "This wooden carving of a dragon is over two centuries old.",
+  "t": "Bức chạm khắc gỗ hình rồng này đã hơn hai thế kỷ tuổi."
+ },
+ {
+  "w": "shading",
+  "p": "n",
+  "i": "/ˈʃeɪdɪŋ/",
+  "m": "kỹ thuật tô bóng (hội họa)",
+  "e": "Careful shading makes the apple look round and real.",
+  "t": "Việc tô bóng cẩn thận khiến quả táo trông tròn và thật."
+ },
+ {
+  "w": "proportion",
+  "p": "n",
+  "i": "/prəˈpɔːrʃən/",
+  "m": "tỉ lệ, sự cân xứng",
+  "e": "The head in this drawing is out of proportion with the body.",
+  "t": "Cái đầu trong bức vẽ này không cân xứng với cơ thể."
+ },
+ {
+  "w": "hue",
+  "p": "n",
+  "i": "/hjuː/",
+  "m": "sắc màu, sắc độ",
+  "e": "The painter mixed a soft blue hue for the sky.",
+  "t": "Họa sĩ pha một sắc xanh dịu cho bầu trời."
+ },
+ {
+  "w": "sketchbook",
+  "p": "n",
+  "i": "/ˈsketʃbʊk/",
+  "m": "sổ phác thảo",
+  "e": "She always carries a sketchbook when she travels.",
+  "t": "Cô luôn mang theo sổ phác thảo khi đi du lịch."
+ },
+ {
+  "w": "manga",
+  "p": "n",
+  "i": "/ˈmɑːŋɡə/",
+  "m": "truyện tranh Nhật Bản",
+  "e": "Many teenagers in Vietnam love reading Japanese manga.",
+  "t": "Nhiều thiếu niên Việt Nam thích đọc truyện tranh Nhật Bản."
+ },
+ {
+  "w": "amphitheater",
+  "p": "n",
+  "i": "/ˈæmfəˌθiːətər/",
+  "m": "nhà hát ngoài trời hình vòng cung",
+  "e": "The concert was held in an ancient Roman amphitheater.",
+  "t": "Buổi hòa nhạc được tổ chức trong một nhà hát vòng cung La Mã cổ."
+ },
+ {
+  "w": "ballerina",
+  "p": "n",
+  "i": "/ˌbæləˈriːnə/",
+  "m": "nữ diễn viên múa ba lê",
+  "e": "The ballerina spun gracefully across the stage.",
+  "t": "Nữ diễn viên ba lê xoay tròn uyển chuyển khắp sân khấu."
+ },
+ {
+  "w": "co-star",
+  "p": "n",
+  "i": "/ˈkoʊstɑːr/",
+  "m": "bạn diễn",
+  "e": "She became close friends with her co-star during filming.",
+  "t": "Cô trở thành bạn thân với bạn diễn trong quá trình quay phim."
+ },
+ {
+  "w": "spoiler",
+  "p": "n",
+  "i": "/ˈspɔɪlər/",
+  "m": "sự tiết lộ nội dung phim, truyện",
+  "e": "Warning, this review contains a major spoiler about the ending.",
+  "t": "Cảnh báo, bài đánh giá này tiết lộ một tình tiết quan trọng về cái kết."
+ },
+ {
+  "w": "tenor",
+  "p": "n",
+  "i": "/ˈtenər/",
+  "m": "giọng nam cao; ca sĩ giọng nam cao",
+  "e": "The famous tenor received a long standing ovation.",
+  "t": "Ca sĩ giọng nam cao nổi tiếng nhận được tràng pháo tay đứng dậy kéo dài."
+ },
+ {
+  "w": "remix",
+  "p": "n",
+  "i": "/ˈriːmɪks/",
+  "m": "bản phối lại (bài hát)",
+  "e": "The dance remix became more popular than the original song.",
+  "t": "Bản phối lại nhạc dance còn nổi tiếng hơn bài hát gốc."
+ },
+ {
+  "w": "chart-topping",
+  "p": "adj",
+  "i": "/ˈtʃɑːrtˌtɑːpɪŋ/",
+  "m": "đứng đầu bảng xếp hạng",
+  "e": "The singer released three chart-topping albums in a row.",
+  "t": "Ca sĩ phát hành ba album đứng đầu bảng xếp hạng liên tiếp."
+ },
+ {
+  "w": "headliner",
+  "p": "n",
+  "i": "/ˈhedˌlaɪnər/",
+  "m": "nghệ sĩ biểu diễn chính (đinh)",
+  "e": "The headliner did not appear on stage until midnight.",
+  "t": "Nghệ sĩ biểu diễn chính mãi đến nửa đêm mới xuất hiện trên sân khấu."
+ },
+ {
+  "w": "backdrop",
+  "p": "n",
+  "i": "/ˈbækdrɑːp/",
+  "m": "phông nền sân khấu",
+  "e": "The painted backdrop showed a forest at night.",
+  "t": "Tấm phông nền vẽ cảnh khu rừng vào ban đêm."
+ },
+ {
+  "w": "gothic",
+  "p": "adj",
+  "i": "/ˈɡɑːθɪk/",
+  "m": "(kiểu) gô-tích, u ám huyền bí",
+  "e": "The old castle gives the novel a dark gothic atmosphere.",
+  "t": "Tòa lâu đài cổ tạo cho cuốn tiểu thuyết bầu không khí gô-tích u ám."
+ },
+ {
+  "w": "whodunit",
+  "p": "n",
+  "i": "/ˌhuːˈdʌnɪt/",
+  "m": "truyện, phim trinh thám tìm hung thủ",
+  "e": "The play is a classic whodunit with a surprising ending.",
+  "t": "Vở kịch là một câu chuyện trinh thám kinh điển với cái kết bất ngờ."
+ },
+ {
+  "w": "prologue",
+  "p": "n",
+  "i": "/ˈproʊlɔːɡ/",
+  "m": "đoạn mở đầu, lời mở đầu",
+  "e": "The novel opens with a short prologue set in the future.",
+  "t": "Cuốn tiểu thuyết mở đầu bằng một đoạn dẫn ngắn lấy bối cảnh tương lai."
+ },
+ {
+  "w": "lullaby",
+  "p": "n",
+  "i": "/ˈlʌləbaɪ/",
+  "m": "bài hát ru",
+  "e": "My grandmother used to sing me an old lullaby.",
+  "t": "Bà tôi thường hát cho tôi nghe một bài ru cũ."
+ },
+ {
+  "w": "film festival",
+  "p": "n",
+  "i": "/ˈfɪlm ˌfestəvəl/",
+  "m": "liên hoan phim",
+  "e": "The documentary won the top prize at the film festival.",
+  "t": "Bộ phim tài liệu giành giải cao nhất tại liên hoan phim."
+ },
+ {
+  "w": "folk tale",
+  "p": "n",
+  "i": "/ˈfoʊk ˌteɪl/",
+  "m": "truyện dân gian",
+  "e": "Every child in the village knows this old folk tale.",
+  "t": "Mọi đứa trẻ trong làng đều biết câu chuyện dân gian cổ này."
+ },
+ {
+  "w": "graphic novel",
+  "p": "n",
+  "i": "/ˌɡræfɪk ˈnɑːvəl/",
+  "m": "tiểu thuyết đồ họa (truyện tranh dài)",
+  "e": "The graphic novel tells a serious story through pictures.",
+  "t": "Cuốn tiểu thuyết đồ họa kể một câu chuyện nghiêm túc qua tranh vẽ."
+ },
+ {
+  "w": "stained glass",
+  "p": "n",
+  "i": "/ˌsteɪnd ˈɡlæs/",
+  "m": "kính màu ghép (cửa nhà thờ)",
+  "e": "Sunlight shone through the stained glass of the old church.",
+  "t": "Ánh nắng chiếu qua ô kính màu của nhà thờ cổ."
+ },
+ {
+  "w": "oil painting",
+  "p": "n",
+  "i": "/ˈɔɪl ˌpeɪntɪŋ/",
+  "m": "tranh sơn dầu",
+  "e": "This oil painting took the artist three years to finish.",
+  "t": "Bức tranh sơn dầu này họa sĩ mất ba năm mới hoàn thành."
+ },
+ {
+  "w": "opera house",
+  "p": "n",
+  "i": "/ˈɑːprə ˌhaʊs/",
+  "m": "nhà hát opera",
+  "e": "The city's opera house was restored to its former glory.",
+  "t": "Nhà hát opera của thành phố đã được khôi phục vẻ huy hoàng xưa."
+ },
+ {
+  "w": "art dealer",
+  "p": "n",
+  "i": "/ˈɑːrt ˌdiːlər/",
+  "m": "người buôn bán tranh, tác phẩm nghệ thuật",
+  "e": "The art dealer sold the painting to a private collector.",
+  "t": "Người buôn tranh đã bán bức tranh cho một nhà sưu tầm tư nhân."
+ },
+ {
+  "w": "record label",
+  "p": "n",
+  "i": "/ˈrekərd ˌleɪbəl/",
+  "m": "hãng thu âm",
+  "e": "The band signed a contract with a major record label.",
+  "t": "Ban nhạc ký hợp đồng với một hãng thu âm lớn."
  }
 ]

@@ -718,5 +718,557 @@
   "m": "cuộc tranh giành quyền lực, địa bàn",
   "e": "A turf war between two departments delayed the project.",
   "t": "Cuộc tranh giành quyền lực giữa hai phòng ban đã làm dự án bị chậm."
+ },
+ {
+  "w": "silo",
+  "p": "n",
+  "i": "/ˈsaɪloʊ/",
+  "m": "bộ phận làm việc khép kín, biệt lập",
+  "e": "Departments working in separate silos rarely share useful information.",
+  "t": "Các phòng ban làm việc khép kín hiếm khi chia sẻ thông tin hữu ích."
+ },
+ {
+  "w": "jobsworth",
+  "p": "n",
+  "i": "/ˈdʒɑbzˌwɜrθ/",
+  "m": "kẻ cứng nhắc bám quy định (Anh)",
+  "e": "A jobsworth at the gate refused to let the delivery through.",
+  "t": "Một gã gác cổng cứng nhắc nhất quyết không cho xe giao hàng đi qua."
+ },
+ {
+  "w": "pen-pusher",
+  "p": "n",
+  "i": "/ˈpɛnˌpʊʃər/",
+  "m": "kẻ bàn giấy (làm việc giấy tờ nhàm)",
+  "e": "He had no wish to become a pen-pusher in some ministry.",
+  "t": "Anh ấy không hề muốn trở thành một viên chức bàn giấy ở bộ nào đó."
+ },
+ {
+  "w": "rightsizing",
+  "p": "n",
+  "i": "/ˈraɪtˌsaɪzɪŋ/",
+  "m": "tinh giản biên chế (cách nói giảm)",
+  "e": "Management called the layoffs rightsizing, but staff saw it differently.",
+  "t": "Ban lãnh đạo gọi việc sa thải là tinh giản, nhưng nhân viên nhìn nhận khác."
+ },
+ {
+  "w": "indemnity",
+  "p": "n",
+  "i": "/ɪnˈdɛmnəti/",
+  "m": "sự bảo đảm bồi hoàn, tiền bồi thường",
+  "e": "The contract includes an indemnity against any legal costs.",
+  "t": "Hợp đồng có điều khoản bồi hoàn mọi chi phí pháp lý."
+ },
+ {
+  "w": "arbitrator",
+  "p": "n",
+  "i": "/ˈɑrbəˌtreɪtər/",
+  "m": "trọng tài viên (phân xử tranh chấp)",
+  "e": "An independent arbitrator will settle the long-running pay dispute.",
+  "t": "Một trọng tài độc lập sẽ phân xử vụ tranh chấp lương kéo dài."
+ },
+ {
+  "w": "probationer",
+  "p": "n",
+  "i": "/proʊˈbeɪʃənər/",
+  "m": "người đang trong thời gian thử việc",
+  "e": "Every probationer is formally reviewed after three months.",
+  "t": "Mỗi người thử việc đều được đánh giá chính thức sau ba tháng."
+ },
+ {
+  "w": "protege",
+  "p": "n",
+  "i": "/ˈproʊtəˌʒeɪ/",
+  "m": "người được dìu dắt, đỡ đầu",
+  "e": "The retiring chief named his young protege as successor.",
+  "t": "Vị giám đốc sắp nghỉ hưu đã chọn người được ông dìu dắt làm người kế nhiệm."
+ },
+ {
+  "w": "acolyte",
+  "p": "n",
+  "i": "/ˈækəˌlaɪt/",
+  "m": "kẻ tùy tùng, tay chân trung thành",
+  "e": "Each loyal acolyte of the founder was quickly promoted.",
+  "t": "Mỗi kẻ tùy tùng trung thành của nhà sáng lập đều nhanh chóng được thăng chức."
+ },
+ {
+  "w": "managerialism",
+  "p": "n",
+  "i": "/ˌmænəˈdʒɪriəlɪzəm/",
+  "m": "chủ nghĩa quản trị (đề cao quản lý)",
+  "e": "Critics blame managerialism for the decline of public services.",
+  "t": "Giới phê bình đổ lỗi cho chủ nghĩa quản trị về sự đi xuống của dịch vụ công."
+ },
+ {
+  "w": "time-and-motion",
+  "p": "adj",
+  "i": "/ˌtaɪm ən ˈmoʊʃən/",
+  "m": "(nghiên cứu) thời gian và thao tác",
+  "e": "A time-and-motion study revealed huge waste on the assembly line.",
+  "t": "Một nghiên cứu thời gian và thao tác đã phát hiện sự lãng phí lớn trên dây chuyền."
+ },
+ {
+  "w": "benchmarking",
+  "p": "n",
+  "i": "/ˈbɛntʃˌmɑrkɪŋ/",
+  "m": "việc đối sánh với chuẩn",
+  "e": "Benchmarking against rivals showed the firm was falling behind.",
+  "t": "Việc đối sánh với đối thủ cho thấy công ty đang tụt hậu."
+ },
+ {
+  "w": "post-mortem",
+  "p": "n",
+  "i": "/ˌpoʊstˈmɔrtəm/",
+  "m": "cuộc họp mổ xẻ, rút kinh nghiệm",
+  "e": "The team held a post-mortem to understand why the project failed.",
+  "t": "Nhóm tổ chức một buổi mổ xẻ để hiểu vì sao dự án thất bại."
+ },
+ {
+  "w": "buy-in",
+  "p": "n",
+  "i": "/ˈbaɪˌɪn/",
+  "m": "sự ủng hộ, đồng thuận (của các bên)",
+  "e": "Without buy-in from staff, the reforms are bound to fail.",
+  "t": "Không có sự đồng thuận của nhân viên, các cải cách chắc chắn thất bại."
+ },
+ {
+  "w": "pushback",
+  "p": "n",
+  "i": "/ˈpʊʃˌbæk/",
+  "m": "sự phản đối, kháng cự",
+  "e": "The plan met strong pushback from middle managers.",
+  "t": "Kế hoạch vấp phải sự phản đối mạnh mẽ từ các quản lý cấp trung."
+ },
+ {
+  "w": "escalation",
+  "p": "n",
+  "i": "/ˌɛskəˈleɪʃən/",
+  "m": "sự chuyển vấn đề lên cấp cao hơn",
+  "e": "Unresolved complaints are subject to escalation to senior management.",
+  "t": "Các khiếu nại chưa giải quyết sẽ được chuyển lên ban lãnh đạo cấp cao."
+ },
+ {
+  "w": "time-served",
+  "p": "adj",
+  "i": "/ˈtaɪmˌsɜrvd/",
+  "m": "đã hoàn tất học nghề (thợ)",
+  "e": "The firm only employs fully qualified time-served electricians.",
+  "t": "Công ty chỉ tuyển thợ điện đã hoàn tất học nghề và đủ trình độ."
+ },
+ {
+  "w": "skive",
+  "p": "v",
+  "i": "/skaɪv/",
+  "m": "trốn việc, trốn học (Anh, khẩu ngữ)",
+  "e": "He was caught trying to skive off work early on Friday.",
+  "t": "Anh ta bị bắt quả tang định trốn làm sớm vào chiều thứ Sáu."
+ },
+ {
+  "w": "jobholder",
+  "p": "n",
+  "i": "/ˈdʒɑbˌhoʊldər/",
+  "m": "người đang giữ một vị trí việc làm",
+  "e": "The description sets out what the jobholder is expected to achieve.",
+  "t": "Bản mô tả nêu rõ người giữ vị trí này được kỳ vọng đạt được điều gì."
+ },
+ {
+  "w": "retrench",
+  "p": "v",
+  "i": "/rɪˈtrɛntʃ/",
+  "m": "cắt giảm (nhân sự, chi tiêu)",
+  "e": "The mining company was forced to retrench thousands of workers.",
+  "t": "Công ty khai khoáng buộc phải cắt giảm hàng nghìn công nhân."
+ },
+ {
+  "w": "outplacement",
+  "p": "n",
+  "i": "/ˈaʊtˌpleɪsmənt/",
+  "m": "hỗ trợ tìm việc mới cho người bị cho nghỉ",
+  "e": "Laid-off managers were offered outplacement support and counseling.",
+  "t": "Các quản lý bị cho thôi việc được hỗ trợ tìm việc mới và tư vấn."
+ },
+ {
+  "w": "scab",
+  "p": "n",
+  "i": "/skæb/",
+  "m": "kẻ phá đình công (từ miệt thị)",
+  "e": "Strikers jeered at every scab who crossed the picket line.",
+  "t": "Những người đình công la ó mọi kẻ phá đình công vượt qua hàng rào."
+ },
+ {
+  "w": "non-compete",
+  "p": "adj",
+  "i": "/ˌnɑnkəmˈpit/",
+  "m": "(điều khoản) cấm làm cho đối thủ",
+  "e": "Her contract contains a non-compete clause lasting two years.",
+  "t": "Hợp đồng của cô ấy có điều khoản cấm làm cho đối thủ trong hai năm."
+ },
+ {
+  "w": "piecework",
+  "p": "n",
+  "i": "/ˈpisˌwɜrk/",
+  "m": "việc khoán tính theo sản phẩm",
+  "e": "Garment workers on piecework are paid for every shirt they sew.",
+  "t": "Công nhân may làm khoán được trả tiền cho từng chiếc áo họ may."
+ },
+ {
+  "w": "notarize",
+  "p": "v",
+  "i": "/ˈnoʊtəˌraɪz/",
+  "m": "công chứng",
+  "e": "You must notarize the documents before submitting your application.",
+  "t": "Bạn phải công chứng giấy tờ trước khi nộp hồ sơ."
+ },
+ {
+  "w": "countersign",
+  "p": "v",
+  "i": "/ˈkaʊntərˌsaɪn/",
+  "m": "ký xác nhận thêm, ký phê duyệt",
+  "e": "A senior manager must countersign every expense claim.",
+  "t": "Mọi đề nghị thanh toán chi phí đều phải có quản lý cấp cao ký xác nhận."
+ },
+ {
+  "w": "workstream",
+  "p": "n",
+  "i": "/ˈwɜrkˌstrim/",
+  "m": "mảng công việc (trong dự án)",
+  "e": "Each workstream has its own leader, budget and deadline.",
+  "t": "Mỗi mảng công việc có trưởng nhóm, ngân sách và thời hạn riêng."
+ },
+ {
+  "w": "organogram",
+  "p": "n",
+  "i": "/ɔrˈɡænəˌɡræm/",
+  "m": "sơ đồ tổ chức",
+  "e": "The new organogram shows exactly who reports to whom.",
+  "t": "Sơ đồ tổ chức mới thể hiện rõ ai báo cáo cho ai."
+ },
+ {
+  "w": "functionary",
+  "p": "n",
+  "i": "/ˈfʌŋkʃəˌnɛri/",
+  "m": "viên chức thừa hành",
+  "e": "A minor functionary was left to deal with the complaints.",
+  "t": "Một viên chức thừa hành cấp thấp bị để lại xử lý các khiếu nại."
+ },
+ {
+  "w": "drudge",
+  "p": "n",
+  "i": "/drʌdʒ/",
+  "m": "người làm việc nặng nhọc, đơn điệu",
+  "e": "She felt like an office drudge doing endless data entry.",
+  "t": "Cô ấy cảm thấy mình như kẻ làm thuê văn phòng với việc nhập liệu bất tận."
+ },
+ {
+  "w": "lackey",
+  "p": "n",
+  "i": "/ˈlæki/",
+  "m": "tay sai, kẻ xu nịnh",
+  "e": "He refused to act as the director's lackey any longer.",
+  "t": "Anh ấy không chịu làm tay sai cho giám đốc thêm nữa."
+ },
+ {
+  "w": "victimization",
+  "p": "n",
+  "i": "/ˌvɪktəməˈzeɪʃən/",
+  "m": "sự trù dập, ngược đãi",
+  "e": "Workers fear victimization if they speak out about safety.",
+  "t": "Công nhân sợ bị trù dập nếu lên tiếng về an toàn lao động."
+ },
+ {
+  "w": "intrapreneur",
+  "p": "n",
+  "i": "/ˌɪntrəprəˈnɜr/",
+  "m": "người khởi nghiệp trong lòng công ty",
+  "e": "The firm rewards any intrapreneur who launches a successful product.",
+  "t": "Công ty khen thưởng bất kỳ nhân viên khởi nghiệp nội bộ nào tung ra sản phẩm thành công."
+ },
+ {
+  "w": "tenured",
+  "p": "adj",
+  "i": "/ˈtɛnjərd/",
+  "m": "được biên chế lâu dài (giảng viên)",
+  "e": "Tenured professors cannot easily be dismissed by the university.",
+  "t": "Các giáo sư biên chế không dễ bị trường đại học sa thải."
+ },
+ {
+  "w": "workless",
+  "p": "adj",
+  "i": "/ˈwɜrkləs/",
+  "m": "không có việc làm",
+  "e": "The report focuses on workless households in former mining towns.",
+  "t": "Báo cáo tập trung vào các hộ gia đình không có việc làm ở những thị trấn mỏ cũ."
+ },
+ {
+  "w": "groupthink",
+  "p": "n",
+  "i": "/ˈɡrupˌθɪŋk/",
+  "m": "tư duy bầy đàn trong nhóm",
+  "e": "Groupthink on the board blinded it to obvious risks.",
+  "t": "Tư duy bầy đàn trong hội đồng quản trị khiến họ không thấy những rủi ro hiển nhiên."
+ },
+ {
+  "w": "go-slow",
+  "p": "n",
+  "i": "/ˌɡoʊˈsloʊ/",
+  "m": "cuộc lãn công (cố tình làm chậm)",
+  "e": "Dock workers staged a go-slow in protest at the new rules.",
+  "t": "Công nhân bến cảng tổ chức lãn công để phản đối quy định mới."
+ },
+ {
+  "w": "micromanagement",
+  "p": "n",
+  "i": "/ˌmaɪkroʊˈmænɪdʒmənt/",
+  "m": "sự quản lý vụn vặt, soi từng chi tiết",
+  "e": "Constant micromanagement stifles creativity and initiative.",
+  "t": "Việc quản lý soi từng chi tiết liên tục bóp nghẹt sự sáng tạo và chủ động."
+ },
+ {
+  "w": "deputize",
+  "p": "v",
+  "i": "/ˈdɛpjəˌtaɪz/",
+  "m": "làm thay, thay mặt (cấp trên)",
+  "e": "The vice chair will deputize while the chairman is abroad.",
+  "t": "Phó chủ tịch sẽ làm thay trong lúc chủ tịch ở nước ngoài."
+ },
+ {
+  "w": "mentee",
+  "p": "n",
+  "i": "/mɛnˈti/",
+  "m": "người được kèm cặp, hướng dẫn",
+  "e": "Each mentee meets their mentor once a month.",
+  "t": "Mỗi người được kèm cặp gặp người hướng dẫn mỗi tháng một lần."
+ },
+ {
+  "w": "overseer",
+  "p": "n",
+  "i": "/ˈoʊvərˌsiər/",
+  "m": "người giám sát, đốc công",
+  "e": "The overseer kept a close eye on the plantation workers.",
+  "t": "Viên đốc công theo dõi sát sao công nhân đồn điền."
+ },
+ {
+  "w": "pensionable",
+  "p": "adj",
+  "i": "/ˈpɛnʃənəbəl/",
+  "m": "được tính vào lương hưu",
+  "e": "Overtime payments are not usually pensionable.",
+  "t": "Tiền làm thêm giờ thường không được tính vào lương hưu."
+ },
+ {
+  "w": "vesting",
+  "p": "n",
+  "i": "/ˈvɛstɪŋ/",
+  "m": "việc trao dần quyền sở hữu (cổ phiếu)",
+  "e": "The shares are subject to a four-year vesting period.",
+  "t": "Số cổ phiếu này phải qua thời gian trao quyền sở hữu bốn năm."
+ },
+ {
+  "w": "furloughed",
+  "p": "adj",
+  "i": "/ˈfɜrloʊd/",
+  "m": "bị cho nghỉ việc tạm thời",
+  "e": "Furloughed staff received most of their usual wages.",
+  "t": "Nhân viên bị cho nghỉ tạm thời vẫn nhận phần lớn mức lương thường lệ."
+ },
+ {
+  "w": "manning",
+  "p": "n",
+  "i": "/ˈmænɪŋ/",
+  "m": "số lượng nhân sự bố trí",
+  "e": "Unions warned that lower manning levels would endanger passengers.",
+  "t": "Công đoàn cảnh báo việc giảm số nhân sự sẽ gây nguy hiểm cho hành khách."
+ },
+ {
+  "w": "co-determination",
+  "p": "n",
+  "i": "/ˌkoʊdɪˌtɜrməˈneɪʃən/",
+  "m": "cơ chế người lao động cùng quyết định",
+  "e": "Under co-determination, workers hold seats on the company board.",
+  "t": "Theo cơ chế đồng quyết định, người lao động có ghế trong hội đồng quản trị."
+ },
+ {
+  "w": "blacklisting",
+  "p": "n",
+  "i": "/ˈblækˌlɪstɪŋ/",
+  "m": "việc đưa vào danh sách đen",
+  "e": "Union activists suffered years of blacklisting by construction firms.",
+  "t": "Các nhà hoạt động công đoàn bị các công ty xây dựng đưa vào danh sách đen nhiều năm."
+ },
+ {
+  "w": "salaryman",
+  "p": "n",
+  "i": "/ˈsæləriˌmæn/",
+  "m": "nhân viên văn phòng làm công ăn lương",
+  "e": "The typical salaryman in Tokyo works extremely long hours.",
+  "t": "Nhân viên văn phòng điển hình ở Tokyo làm việc rất nhiều giờ."
+ },
+ {
+  "w": "middle-ranking",
+  "p": "adj",
+  "i": "/ˌmɪdəl ˈræŋkɪŋ/",
+  "m": "cấp trung, tầm trung",
+  "e": "Several middle-ranking officials were blamed for the failure.",
+  "t": "Một số quan chức cấp trung bị quy trách nhiệm cho thất bại."
+ },
+ {
+  "w": "rank-and-file",
+  "p": "adj",
+  "i": "/ˌræŋk ən ˈfaɪl/",
+  "m": "(thuộc) thành viên bình thường",
+  "e": "Rank-and-file members rejected the deal their leaders had signed.",
+  "t": "Các đoàn viên bình thường đã bác bỏ thỏa thuận mà lãnh đạo của họ ký."
+ },
+ {
+  "w": "unremitting",
+  "p": "adj",
+  "i": "/ˌʌnrɪˈmɪtɪŋ/",
+  "m": "không ngừng, không ngơi nghỉ",
+  "e": "Years of unremitting effort finally earned her a partnership.",
+  "t": "Nhiều năm nỗ lực không ngừng nghỉ cuối cùng giúp cô ấy trở thành đối tác."
+ },
+ {
+  "w": "dilatory",
+  "p": "adj",
+  "i": "/ˈdɪləˌtɔri/",
+  "m": "chậm chạp, lề mề",
+  "e": "The department has been dilatory in answering staff complaints.",
+  "t": "Phòng ban này lề mề trong việc trả lời khiếu nại của nhân viên."
+ },
+ {
+  "w": "negligent",
+  "p": "adj",
+  "i": "/ˈnɛɡlɪdʒənt/",
+  "m": "cẩu thả, tắc trách",
+  "e": "The court ruled that the employer had been negligent.",
+  "t": "Tòa phán quyết rằng người sử dụng lao động đã tắc trách."
+ },
+ {
+  "w": "incompetence",
+  "p": "n",
+  "i": "/ɪnˈkɑmpətəns/",
+  "m": "sự bất tài, kém năng lực",
+  "e": "The manager was dismissed for gross incompetence.",
+  "t": "Người quản lý bị sa thải vì quá kém năng lực."
+ },
+ {
+  "w": "nous",
+  "p": "n",
+  "i": "/naʊs/",
+  "m": "sự nhạy bén thực tế (Anh)",
+  "e": "She has the business nous to run a company of her own.",
+  "t": "Cô ấy có đủ sự nhạy bén kinh doanh để tự điều hành một công ty."
+ },
+ {
+  "w": "non-disclosure",
+  "p": "adj",
+  "i": "/ˌnɑndɪsˈkloʊʒər/",
+  "m": "không tiết lộ (thỏa thuận bảo mật)",
+  "e": "Departing staff were asked to sign non-disclosure agreements.",
+  "t": "Nhân viên nghỉ việc được yêu cầu ký thỏa thuận không tiết lộ thông tin."
+ },
+ {
+  "w": "high-potential",
+  "p": "adj",
+  "i": "/ˌhaɪ pəˈtɛnʃəl/",
+  "m": "có tiềm năng cao (nhân sự)",
+  "e": "The scheme moves high-potential graduates quickly into management.",
+  "t": "Chương trình đưa nhanh những sinh viên tốt nghiệp tiềm năng cao vào vị trí quản lý."
+ },
+ {
+  "w": "gross misconduct",
+  "p": "n",
+  "i": "/ˌɡroʊs mɪsˈkɑndʌkt/",
+  "m": "sai phạm nghiêm trọng (bị đuổi ngay)",
+  "e": "Stealing from the till counts as gross misconduct.",
+  "t": "Ăn cắp tiền trong quầy được coi là sai phạm nghiêm trọng."
+ },
+ {
+  "w": "constructive dismissal",
+  "p": "n",
+  "i": "/kənˌstrʌktɪv dɪsˈmɪsəl/",
+  "m": "việc bị ép nghỉ (coi như sa thải)",
+  "e": "She claimed constructive dismissal after her duties were taken away.",
+  "t": "Cô ấy kiện việc bị ép nghỉ sau khi bị tước hết nhiệm vụ."
+ },
+ {
+  "w": "garden leave",
+  "p": "n",
+  "i": "/ˈɡɑrdən ˌliv/",
+  "m": "nghỉ hưởng lương chờ hết hợp đồng",
+  "e": "The departing director was placed on garden leave for six months.",
+  "t": "Vị giám đốc sắp rời đi được cho nghỉ hưởng lương sáu tháng chờ hết hợp đồng."
+ },
+ {
+  "w": "works council",
+  "p": "n",
+  "i": "/ˈwɜrks ˌkaʊnsəl/",
+  "m": "hội đồng người lao động",
+  "e": "The works council must be consulted before any job cuts.",
+  "t": "Phải tham khảo ý kiến hội đồng người lao động trước mọi đợt cắt giảm việc làm."
+ },
+ {
+  "w": "closed shop",
+  "p": "n",
+  "i": "/ˌkloʊzd ˈʃɑp/",
+  "m": "nơi bắt buộc vào công đoàn mới được làm",
+  "e": "The printing industry was once a strict closed shop.",
+  "t": "Ngành in từng là nơi bắt buộc mọi người phải gia nhập công đoàn."
+ },
+ {
+  "w": "glass cliff",
+  "p": "n",
+  "i": "/ˌɡlæs ˈklɪf/",
+  "m": "vách kính (ghế lãnh đạo lúc nguy khó)",
+  "e": "Some argue she was pushed onto a glass cliff by the board.",
+  "t": "Có người cho rằng bà ấy bị hội đồng quản trị đẩy lên ghế lãnh đạo đúng lúc nguy khó."
+ },
+ {
+  "w": "scope creep",
+  "p": "n",
+  "i": "/ˈskoʊp ˌkrip/",
+  "m": "sự phình phạm vi dự án ngoài kế hoạch",
+  "e": "Constant scope creep pushed the project months behind schedule.",
+  "t": "Phạm vi dự án liên tục phình ra khiến dự án trễ nhiều tháng."
+ },
+ {
+  "w": "top brass",
+  "p": "n",
+  "i": "/ˌtɑp ˈbræs/",
+  "m": "giới lãnh đạo cấp cao",
+  "e": "The top brass were nowhere to be seen during the crisis.",
+  "t": "Giới lãnh đạo cấp cao biến mất tăm trong cuộc khủng hoảng."
+ },
+ {
+  "w": "low-hanging fruit",
+  "p": "n",
+  "i": "/ˌloʊˌhæŋɪŋ ˈfrut/",
+  "m": "việc dễ làm, kết quả dễ đạt trước",
+  "e": "Start with the low-hanging fruit before tackling the hard problems.",
+  "t": "Hãy bắt đầu với những việc dễ đạt trước khi giải quyết vấn đề khó."
+ },
+ {
+  "w": "jobbing",
+  "p": "adj",
+  "i": "/ˈdʒɑbɪŋ/",
+  "m": "làm thuê theo từng việc lẻ",
+  "e": "A jobbing builder repaired the roof for a modest fee.",
+  "t": "Một thợ xây làm thuê việc lẻ đã sửa mái nhà với giá phải chăng."
+ },
+ {
+  "w": "hireling",
+  "p": "n",
+  "i": "/ˈhaɪərlɪŋ/",
+  "m": "kẻ làm thuê (chỉ vì tiền, miệt thị)",
+  "e": "He dismissed the consultants as hirelings who would say anything for money.",
+  "t": "Ông ấy gạt phăng các nhà tư vấn là những kẻ làm thuê sẵn sàng nói bất cứ điều gì vì tiền."
+ },
+ {
+  "w": "shop steward",
+  "p": "n",
+  "i": "/ˈʃɑp ˌstuərd/",
+  "m": "đại diện công đoàn tại xưởng",
+  "e": "The shop steward raised the safety issue with management.",
+  "t": "Đại diện công đoàn tại xưởng đã nêu vấn đề an toàn với ban quản lý."
  }
 ]

@@ -718,5 +718,621 @@
   "m": "chiêu nhử giá rẻ rồi đánh tráo",
   "e": "The cheap advertised laptop was just a bait and switch.",
   "t": "Chiếc máy tính xách tay giá rẻ được quảng cáo chỉ là chiêu nhử rồi đánh tráo."
+ },
+ {
+  "w": "ironmonger",
+  "p": "n",
+  "i": "/ˈaɪərnˌmʌŋɡər/",
+  "m": "cửa hàng đồ ngũ kim (Anh)",
+  "e": "The old ironmonger still sells nails by weight from wooden drawers.",
+  "t": "Cửa hàng ngũ kim cũ vẫn bán đinh theo cân từ những ngăn kéo gỗ."
+ },
+ {
+  "w": "durables",
+  "p": "n",
+  "i": "/ˈdʊrəbəlz/",
+  "m": "hàng tiêu dùng lâu bền",
+  "e": "Spending on durables such as cars and fridges fell sharply last quarter.",
+  "t": "Chi tiêu cho hàng lâu bền như ô tô và tủ lạnh giảm mạnh trong quý trước."
+ },
+ {
+  "w": "replenishment",
+  "p": "n",
+  "i": "/rɪˈplenɪʃmənt/",
+  "m": "sự bổ sung hàng",
+  "e": "Automated replenishment ensures that popular lines never run out.",
+  "t": "Hệ thống bổ sung hàng tự động đảm bảo các mặt hàng bán chạy không bao giờ hết."
+ },
+ {
+  "w": "dropshipper",
+  "p": "n",
+  "i": "/ˈdrɑːpˌʃɪpər/",
+  "m": "người bán hàng không giữ kho",
+  "e": "Many dropshippers simply resell cheap goods at inflated prices.",
+  "t": "Nhiều người bán không giữ kho chỉ bán lại hàng rẻ với giá bị đội lên."
+ },
+ {
+  "w": "franchiser",
+  "p": "n",
+  "i": "/ˈfræntʃaɪzər/",
+  "m": "bên nhượng quyền thương mại",
+  "e": "The franchiser dictates everything from the menu to the uniforms.",
+  "t": "Bên nhượng quyền quy định mọi thứ từ thực đơn đến đồng phục."
+ },
+ {
+  "w": "shrinkage",
+  "p": "n",
+  "i": "/ˈʃrɪŋkɪdʒ/",
+  "m": "hao hụt hàng (do trộm, hỏng)",
+  "e": "Retailers blame shrinkage on shoplifting, staff theft and administrative errors.",
+  "t": "Các nhà bán lẻ quy hao hụt hàng cho nạn trộm cắp, nhân viên ăn cắp và sai sót hành chính."
+ },
+ {
+  "w": "chargeback",
+  "p": "n",
+  "i": "/ˈtʃɑːrdʒbæk/",
+  "m": "hoàn tiền qua ngân hàng phát hành thẻ",
+  "e": "When the seller ignored her, she requested a chargeback from her bank.",
+  "t": "Khi người bán phớt lờ, cô ấy yêu cầu ngân hàng hoàn tiền giao dịch thẻ."
+ },
+ {
+  "w": "m-commerce",
+  "p": "n",
+  "i": "/ˈem ˌkɑːmɜːrs/",
+  "m": "thương mại di động",
+  "e": "M-commerce now accounts for most online sales in Asia.",
+  "t": "Thương mại di động nay chiếm phần lớn doanh số trực tuyến ở châu Á."
+ },
+ {
+  "w": "omnichannel",
+  "p": "adj",
+  "i": "/ˈɑːmniˌtʃænəl/",
+  "m": "đa kênh hợp nhất",
+  "e": "An omnichannel strategy links the website, the app and physical stores.",
+  "t": "Chiến lược đa kênh kết nối trang web, ứng dụng và cửa hàng thực."
+ },
+ {
+  "w": "e-tailer",
+  "p": "n",
+  "i": "/ˈiː ˌteɪlər/",
+  "m": "nhà bán lẻ trực tuyến",
+  "e": "The e-tailer promises delivery within hours in major cities.",
+  "t": "Nhà bán lẻ trực tuyến cam kết giao hàng trong vài giờ ở các thành phố lớn."
+ },
+ {
+  "w": "mis-selling",
+  "p": "n",
+  "i": "/ˌmɪs ˈselɪŋ/",
+  "m": "bán sai sản phẩm (gây thiệt cho khách)",
+  "e": "The bank paid billions in compensation for the mis-selling of insurance.",
+  "t": "Ngân hàng đã bồi thường hàng tỷ vì bán bảo hiểm sai cho khách hàng."
+ },
+ {
+  "w": "discounting",
+  "p": "n",
+  "i": "/ˈdɪskaʊntɪŋ/",
+  "m": "việc giảm giá tràn lan",
+  "e": "Constant discounting has damaged the brand's luxury image.",
+  "t": "Việc giảm giá liên tục đã làm tổn hại hình ảnh xa xỉ của thương hiệu."
+ },
+ {
+  "w": "overpricing",
+  "p": "n",
+  "i": "/ˌoʊvərˈpraɪsɪŋ/",
+  "m": "sự định giá quá cao",
+  "e": "Regulators accused the pharmacy chain of systematic overpricing.",
+  "t": "Cơ quan quản lý cáo buộc chuỗi nhà thuốc định giá quá cao một cách có hệ thống."
+ },
+ {
+  "w": "couponing",
+  "p": "n",
+  "i": "/ˈkuːpɑːnɪŋ/",
+  "m": "thói quen săn phiếu giảm giá",
+  "e": "Extreme couponing helped the family cut its grocery bill in half.",
+  "t": "Việc săn phiếu giảm giá triệt để giúp gia đình giảm một nửa tiền chợ."
+ },
+ {
+  "w": "lowball",
+  "p": "v",
+  "i": "/ˈloʊbɔːl/",
+  "m": "trả giá thấp một cách cố ý",
+  "e": "Dealers often lowball sellers who do not know a car's real value.",
+  "t": "Đại lý thường cố ép giá những người bán không biết giá trị thực của chiếc xe."
+ },
+ {
+  "w": "gavel",
+  "p": "n",
+  "i": "/ˈɡævəl/",
+  "m": "búa gỗ của người điều khiển đấu giá",
+  "e": "The auctioneer brought down the gavel at a record price.",
+  "t": "Người điều khiển đấu giá gõ búa chốt ở mức giá kỷ lục."
+ },
+ {
+  "w": "pre-authorization",
+  "p": "n",
+  "i": "/ˌpriː ɔːθərəˈzeɪʃən/",
+  "m": "tạm giữ tiền trên thẻ",
+  "e": "The hotel places a pre-authorization on your card for incidental costs.",
+  "t": "Khách sạn tạm giữ một khoản trên thẻ của bạn cho các chi phí phát sinh."
+ },
+ {
+  "w": "haulier",
+  "p": "n",
+  "i": "/ˈhɔːliər/",
+  "m": "công ty vận tải đường bộ",
+  "e": "A shortage of drivers has left hauliers unable to meet demand.",
+  "t": "Tình trạng thiếu tài xế khiến các công ty vận tải không đáp ứng được nhu cầu."
+ },
+ {
+  "w": "consignee",
+  "p": "n",
+  "i": "/ˌkɑːnsaɪˈniː/",
+  "m": "người nhận hàng (vận chuyển)",
+  "e": "Import duties are normally paid by the consignee on arrival.",
+  "t": "Thuế nhập khẩu thường do người nhận hàng trả khi hàng đến."
+ },
+ {
+  "w": "misdelivered",
+  "p": "adj",
+  "i": "/ˌmɪsdɪˈlɪvərd/",
+  "m": "bị giao nhầm địa chỉ",
+  "e": "My misdelivered parcel turned up three streets away.",
+  "t": "Bưu kiện bị giao nhầm của tôi xuất hiện cách đó ba con phố."
+ },
+ {
+  "w": "stockout",
+  "p": "n",
+  "i": "/ˈstɑːkaʊt/",
+  "m": "tình trạng hết hàng trong kho",
+  "e": "Frequent stockouts drive loyal customers to rival stores.",
+  "t": "Tình trạng hết hàng thường xuyên đẩy khách quen sang cửa hàng đối thủ."
+ },
+ {
+  "w": "overpackaging",
+  "p": "n",
+  "i": "/ˌoʊvərˈpækɪdʒɪŋ/",
+  "m": "đóng gói quá mức cần thiết",
+  "e": "Shoppers are increasingly angry about the overpackaging of online orders.",
+  "t": "Người mua ngày càng bức xúc về việc đóng gói quá mức các đơn hàng trực tuyến."
+ },
+ {
+  "w": "tamper-evident",
+  "p": "adj",
+  "i": "/ˌtæmpər ˈevɪdənt/",
+  "m": "có niêm phong lộ dấu nếu bị mở",
+  "e": "Medicines are sold in tamper-evident packaging for safety.",
+  "t": "Thuốc được bán trong bao bì niêm phong lộ dấu nếu bị mở để đảm bảo an toàn."
+ },
+ {
+  "w": "complainant",
+  "p": "n",
+  "i": "/kəmˈpleɪnənt/",
+  "m": "người khiếu nại",
+  "e": "The ombudsman ruled in favor of the complainant and ordered a refund.",
+  "t": "Thanh tra viên phán quyết có lợi cho người khiếu nại và yêu cầu hoàn tiền."
+ },
+ {
+  "w": "scalping",
+  "p": "n",
+  "i": "/ˈskælpɪŋ/",
+  "m": "việc đầu cơ bán lại vé, hàng hiếm",
+  "e": "New laws aim to stamp out ticket scalping by automated bots.",
+  "t": "Luật mới nhằm dẹp nạn đầu cơ vé bằng phần mềm tự động."
+ },
+ {
+  "w": "cross-selling",
+  "p": "n",
+  "i": "/ˌkrɔːs ˈselɪŋ/",
+  "m": "bán chéo sản phẩm",
+  "e": "Cross-selling accessories with phones greatly increases profit margins.",
+  "t": "Bán chéo phụ kiện cùng điện thoại làm tăng đáng kể biên lợi nhuận."
+ },
+ {
+  "w": "showrooming",
+  "p": "n",
+  "i": "/ˈʃoʊruːmɪŋ/",
+  "m": "xem hàng tại cửa hàng rồi mua online",
+  "e": "Showrooming means customers try products in store and then buy online.",
+  "t": "Xem hàng tại cửa hàng rồi mua trên mạng là khi khách thử sản phẩm ở cửa hàng nhưng mua trực tuyến."
+ },
+ {
+  "w": "bricks-and-clicks",
+  "p": "n",
+  "i": "/ˌbrɪks ən ˈklɪks/",
+  "m": "mô hình kết hợp cửa hàng và trực tuyến",
+  "e": "The chain survived by adopting a bricks-and-clicks model.",
+  "t": "Chuỗi cửa hàng tồn tại nhờ áp dụng mô hình kết hợp cửa hàng thực và trực tuyến."
+ },
+ {
+  "w": "cashierless",
+  "p": "adj",
+  "i": "/kæˈʃɪrləs/",
+  "m": "không có thu ngân",
+  "e": "In cashierless stores, cameras track what you take from the shelves.",
+  "t": "Trong các cửa hàng không thu ngân, camera theo dõi những gì bạn lấy khỏi kệ."
+ },
+ {
+  "w": "pilferage",
+  "p": "n",
+  "i": "/ˈpɪlfərɪdʒ/",
+  "m": "nạn ăn cắp vặt hàng hóa",
+  "e": "Pilferage at the docks costs shipping firms millions every year.",
+  "t": "Nạn ăn cắp vặt ở bến cảng khiến các hãng vận tải biển mất hàng triệu mỗi năm."
+ },
+ {
+  "w": "freemium",
+  "p": "n",
+  "i": "/ˈfriːmiəm/",
+  "m": "mô hình miễn phí cơ bản, trả phí nâng cao",
+  "e": "Under freemium, basic features are free but extras cost money.",
+  "t": "Theo mô hình freemium, tính năng cơ bản miễn phí còn tính năng thêm phải trả tiền."
+ },
+ {
+  "w": "microtransaction",
+  "p": "n",
+  "i": "/ˌmaɪkroʊtrænˈzækʃən/",
+  "m": "giao dịch nhỏ trong trò chơi",
+  "e": "Parents complained about children spending hundreds on microtransactions.",
+  "t": "Phụ huynh phàn nàn về việc con cái tiêu hàng trăm vào các giao dịch nhỏ trong game."
+ },
+ {
+  "w": "sell-through",
+  "p": "n",
+  "i": "/ˈsel θruː/",
+  "m": "tỷ lệ bán ra (so với hàng nhập)",
+  "e": "Poor sell-through forced the brand to slash prices on its new range.",
+  "t": "Tỷ lệ bán ra kém buộc thương hiệu phải giảm mạnh giá dòng sản phẩm mới."
+ },
+ {
+  "w": "no-quibble",
+  "p": "adj",
+  "i": "/ˌnoʊ ˈkwɪbəl/",
+  "m": "không kỳ kèo, không phiền hà",
+  "e": "The store's no-quibble guarantee has earned it fierce customer loyalty.",
+  "t": "Chính sách bảo đảm không kỳ kèo đã giúp cửa hàng có được lòng trung thành mạnh mẽ của khách."
+ },
+ {
+  "w": "boilerplate",
+  "p": "n",
+  "i": "/ˈbɔɪlərpleɪt/",
+  "m": "điều khoản soạn sẵn (hợp đồng)",
+  "e": "Few customers read the boilerplate buried in the terms of sale.",
+  "t": "Ít khách hàng đọc các điều khoản soạn sẵn bị chôn vùi trong điều kiện bán hàng."
+ },
+ {
+  "w": "repairability",
+  "p": "n",
+  "i": "/rɪˌperəˈbɪləti/",
+  "m": "khả năng sửa chữa (sản phẩm)",
+  "e": "Some countries now require a repairability score on electronic goods.",
+  "t": "Một số nước nay yêu cầu ghi điểm khả năng sửa chữa trên hàng điện tử."
+ },
+ {
+  "w": "salesmanship",
+  "p": "n",
+  "i": "/ˈseɪlzmənʃɪp/",
+  "m": "tài bán hàng",
+  "e": "It was pure salesmanship that persuaded me to buy two sofas.",
+  "t": "Chính tài bán hàng tuyệt đỉnh đã thuyết phục tôi mua hai chiếc sofa."
+ },
+ {
+  "w": "spiel",
+  "p": "n",
+  "i": "/ʃpiːl/",
+  "m": "bài nói chào hàng dài dòng",
+  "e": "The timeshare agent launched into a well-rehearsed spiel about luxury living.",
+  "t": "Nhân viên bán căn hộ sở hữu chung bắt đầu bài chào hàng thuộc lòng về cuộc sống xa hoa."
+ },
+ {
+  "w": "retargeting",
+  "p": "n",
+  "i": "/riːˈtɑːrɡɪtɪŋ/",
+  "m": "quảng cáo bám đuổi người đã xem hàng",
+  "e": "Thanks to retargeting, the boots I viewed followed me across the internet.",
+  "t": "Nhờ quảng cáo bám đuổi, đôi bốt tôi từng xem cứ theo tôi khắp mạng."
+ },
+ {
+  "w": "skimming",
+  "p": "n",
+  "i": "/ˈskɪmɪŋ/",
+  "m": "đánh cắp thông tin thẻ (tại máy)",
+  "e": "Card skimming at gas pumps has become alarmingly common.",
+  "t": "Việc đánh cắp thông tin thẻ tại cây xăng đã trở nên phổ biến đáng báo động."
+ },
+ {
+  "w": "white-glove",
+  "p": "adj",
+  "i": "/ˌwaɪt ˈɡlʌv/",
+  "m": "tận tình, cao cấp (dịch vụ giao hàng)",
+  "e": "The piano was delivered by a white-glove service that also tuned it.",
+  "t": "Cây đàn piano được giao bằng dịch vụ cao cấp, kèm cả lên dây đàn."
+ },
+ {
+  "w": "part-exchange",
+  "p": "n",
+  "i": "/ˌpɑːrt ɪksˈtʃeɪndʒ/",
+  "m": "đổi đồ cũ trừ vào giá mua mới",
+  "e": "The dealer offered a generous part-exchange on my old car.",
+  "t": "Đại lý định giá thu cũ đổi mới khá hào phóng cho chiếc xe cũ của tôi."
+ },
+ {
+  "w": "resalable",
+  "p": "adj",
+  "i": "/riːˈseɪləbəl/",
+  "m": "có thể bán lại",
+  "e": "Returned goods must be in resalable condition with all tags attached.",
+  "t": "Hàng trả lại phải ở tình trạng bán lại được và còn nguyên nhãn mác."
+ },
+ {
+  "w": "wardrobing",
+  "p": "n",
+  "i": "/ˈwɔːrdroʊbɪŋ/",
+  "m": "mua đồ mặc một lần rồi trả lại",
+  "e": "Wardrobing costs fashion retailers a fortune in unsellable returns.",
+  "t": "Thói mua đồ mặc một lần rồi trả khiến các nhà bán lẻ thời trang tốn bộn tiền vì hàng trả không bán lại được."
+ },
+ {
+  "w": "decoy",
+  "p": "n",
+  "i": "/ˈdiːkɔɪ/",
+  "m": "phương án mồi nhử (định giá)",
+  "e": "The overpriced medium coffee acts as a decoy to sell the large one.",
+  "t": "Ly cà phê cỡ vừa giá cao đóng vai mồi nhử để bán được ly cỡ lớn."
+ },
+ {
+  "w": "anchoring",
+  "p": "n",
+  "i": "/ˈæŋkərɪŋ/",
+  "m": "hiệu ứng mỏ neo (giá tham chiếu)",
+  "e": "Anchoring explains why a crossed-out original price makes a sale seem generous.",
+  "t": "Hiệu ứng mỏ neo giải thích vì sao giá gốc bị gạch khiến đợt giảm giá có vẻ hào phóng."
+ },
+ {
+  "w": "commoditize",
+  "p": "v",
+  "i": "/kəˈmɑːdətaɪz/",
+  "m": "biến thành hàng hóa đại trà",
+  "e": "Cheap imports have commoditized products that were once luxury items.",
+  "t": "Hàng nhập khẩu giá rẻ đã biến những món từng xa xỉ thành hàng đại trà."
+ },
+ {
+  "w": "gray-market",
+  "p": "adj",
+  "i": "/ˈɡreɪ ˌmɑːrkɪt/",
+  "m": "hàng xách tay không chính hãng phân phối",
+  "e": "Gray-market cameras are cheaper but may not carry a local warranty.",
+  "t": "Máy ảnh hàng xách tay rẻ hơn nhưng có thể không được bảo hành trong nước."
+ },
+ {
+  "w": "non-payment",
+  "p": "n",
+  "i": "/ˌnɑːn ˈpeɪmənt/",
+  "m": "sự không thanh toán",
+  "e": "Your subscription will be suspended for non-payment.",
+  "t": "Gói đăng ký của bạn sẽ bị tạm ngưng do không thanh toán."
+ },
+ {
+  "w": "deferred",
+  "p": "adj",
+  "i": "/dɪˈfɜːrd/",
+  "m": "được hoãn lại, trả sau",
+  "e": "The store offers deferred payment with no interest for a year.",
+  "t": "Cửa hàng cho trả chậm không lãi trong một năm."
+ },
+ {
+  "w": "logistician",
+  "p": "n",
+  "i": "/ˌloʊdʒɪˈstɪʃən/",
+  "m": "chuyên gia hậu cần",
+  "e": "Logisticians plan the routes that bring goods to our doorsteps overnight.",
+  "t": "Các chuyên gia hậu cần lên kế hoạch lộ trình đưa hàng đến tận cửa nhà chỉ sau một đêm."
+ },
+ {
+  "w": "just-in-time",
+  "p": "adj",
+  "i": "/ˌdʒʌst ɪn ˈtaɪm/",
+  "m": "vừa đúng lúc (tồn kho tối thiểu)",
+  "e": "Just-in-time supply chains collapsed when the ports closed.",
+  "t": "Chuỗi cung ứng tồn kho tối thiểu sụp đổ khi các cảng đóng cửa."
+ },
+ {
+  "w": "indemnify",
+  "p": "v",
+  "i": "/ɪnˈdemnɪfaɪ/",
+  "m": "bồi thường, bảo đảm bồi hoàn",
+  "e": "The courier agreed to indemnify customers for goods lost in transit.",
+  "t": "Hãng chuyển phát đồng ý bồi hoàn cho khách hàng số hàng thất lạc trên đường vận chuyển."
+ },
+ {
+  "w": "unconscionable",
+  "p": "adj",
+  "i": "/ʌnˈkɑːnʃənəbəl/",
+  "m": "bất công quá mức, trái lương tâm",
+  "e": "The court struck out the unconscionable terms hidden in the contract.",
+  "t": "Tòa án đã loại bỏ những điều khoản bất công quá mức được giấu trong hợp đồng."
+ },
+ {
+  "w": "voidable",
+  "p": "adj",
+  "i": "/ˈvɔɪdəbəl/",
+  "m": "có thể bị hủy bỏ (hợp đồng)",
+  "e": "A sale based on false claims may be voidable by the buyer.",
+  "t": "Giao dịch dựa trên thông tin sai lệch có thể bị người mua hủy bỏ."
+ },
+ {
+  "w": "bundling",
+  "p": "n",
+  "i": "/ˈbʌndlɪŋ/",
+  "m": "việc bán kèm gộp sản phẩm",
+  "e": "Critics say app bundling forces consumers to pay for unwanted services.",
+  "t": "Giới phê bình cho rằng việc bán gộp ứng dụng buộc người tiêu dùng trả tiền cho dịch vụ họ không muốn."
+ },
+ {
+  "w": "overhyped",
+  "p": "adj",
+  "i": "/ˌoʊvərˈhaɪpt/",
+  "m": "được thổi phồng quá mức",
+  "e": "The overhyped gadget turned out to be a bitter disappointment.",
+  "t": "Món đồ công nghệ được thổi phồng quá mức hóa ra là một nỗi thất vọng ê chề."
+ },
+ {
+  "w": "limited-run",
+  "p": "adj",
+  "i": "/ˌlɪmɪtɪd ˈrʌn/",
+  "m": "sản xuất số lượng giới hạn",
+  "e": "Collectors queued overnight for the limited-run sneakers.",
+  "t": "Giới sưu tầm xếp hàng qua đêm để mua đôi giày sản xuất số lượng giới hạn."
+ },
+ {
+  "w": "recommerce",
+  "p": "n",
+  "i": "/ˌriːˈkɑːmɜːrs/",
+  "m": "thương mại hàng đã qua sử dụng",
+  "e": "Recommerce platforms let shoppers resell clothes they no longer wear.",
+  "t": "Các nền tảng mua bán đồ cũ cho phép người mua bán lại quần áo họ không mặc nữa."
+ },
+ {
+  "w": "mispriced",
+  "p": "adj",
+  "i": "/ˌmɪsˈpraɪst/",
+  "m": "bị niêm yết sai giá",
+  "e": "Shoppers rushed to buy the mispriced televisions before the error was fixed.",
+  "t": "Người mua đổ xô mua những chiếc ti vi bị niêm yết sai giá trước khi lỗi được sửa."
+ },
+ {
+  "w": "drip pricing",
+  "p": "n",
+  "i": "/ˈdrɪp ˌpraɪsɪŋ/",
+  "m": "chiêu báo giá nhỏ giọt phí ẩn",
+  "e": "Drip pricing adds booking fees one by one until the final total shocks you.",
+  "t": "Chiêu báo giá nhỏ giọt cộng thêm từng khoản phí cho đến khi tổng cuối khiến bạn choáng."
+ },
+ {
+  "w": "surge pricing",
+  "p": "n",
+  "i": "/ˈsɜːrdʒ ˌpraɪsɪŋ/",
+  "m": "giá tăng vọt giờ cao điểm",
+  "e": "Surge pricing tripled the cost of a taxi home after the concert.",
+  "t": "Giá tăng vọt giờ cao điểm khiến tiền taxi về nhà sau buổi hòa nhạc đắt gấp ba."
+ },
+ {
+  "w": "bill of lading",
+  "p": "n",
+  "i": "/ˌbɪl əv ˈleɪdɪŋ/",
+  "m": "vận đơn đường biển",
+  "e": "The bill of lading proves that the goods were loaded onto the ship.",
+  "t": "Vận đơn chứng minh hàng hóa đã được xếp lên tàu."
+ },
+ {
+  "w": "reverse logistics",
+  "p": "n",
+  "i": "/rɪˌvɜːrs ləˈdʒɪstɪks/",
+  "m": "hậu cần ngược (xử lý hàng trả)",
+  "e": "Free returns have turned reverse logistics into a costly headache for retailers.",
+  "t": "Đổi trả miễn phí đã biến hậu cần ngược thành một gánh nặng tốn kém cho nhà bán lẻ."
+ },
+ {
+  "w": "porch pirate",
+  "p": "n",
+  "i": "/ˈpɔːrtʃ ˌpaɪrət/",
+  "m": "kẻ trộm hàng trước cửa nhà",
+  "e": "A porch pirate stole three parcels from our doorstep before lunch.",
+  "t": "Một tên trộm hàng trước cửa đã lấy mất ba bưu kiện trước giờ trưa."
+ },
+ {
+  "w": "parallel import",
+  "p": "n",
+  "i": "/ˌpærəlel ˈɪmpɔːrt/",
+  "m": "hàng nhập khẩu song song",
+  "e": "Parallel imports undercut official distributors by bypassing their prices.",
+  "t": "Hàng nhập khẩu song song bán rẻ hơn nhà phân phối chính thức bằng cách né giá của họ."
+ },
+ {
+  "w": "dark pattern",
+  "p": "n",
+  "i": "/ˌdɑːrk ˈpætərn/",
+  "m": "thiết kế giao diện lừa người dùng",
+  "e": "Hiding the cancel button is a classic dark pattern.",
+  "t": "Giấu nút hủy là một kiểu thiết kế giao diện lừa người dùng điển hình."
+ },
+ {
+  "w": "class action",
+  "p": "n",
+  "i": "/ˌklæs ˈækʃən/",
+  "m": "vụ kiện tập thể",
+  "e": "Thousands of buyers joined a class action over the faulty batteries.",
+  "t": "Hàng nghìn người mua tham gia vụ kiện tập thể về những viên pin bị lỗi."
+ },
+ {
+  "w": "geo-blocking",
+  "p": "n",
+  "i": "/ˌdʒiːoʊ ˈblɑːkɪŋ/",
+  "m": "chặn truy cập theo vị trí địa lý",
+  "e": "Geo-blocking prevented her from buying the cheaper foreign version online.",
+  "t": "Việc chặn theo vị trí địa lý khiến cô ấy không mua được phiên bản nước ngoài rẻ hơn trên mạng."
+ },
+ {
+  "w": "undersell",
+  "p": "v",
+  "i": "/ˌʌndərˈsel/",
+  "m": "bán rẻ hơn (đối thủ)",
+  "e": "The discounter promises that no rival will undersell it.",
+  "t": "Chuỗi giá rẻ cam kết không đối thủ nào bán rẻ hơn mình."
+ },
+ {
+  "w": "outsell",
+  "p": "v",
+  "i": "/ˌaʊtˈsel/",
+  "m": "bán chạy hơn",
+  "e": "Electric cars now outsell gasoline models in several European markets.",
+  "t": "Ô tô điện nay bán chạy hơn xe chạy xăng ở một số thị trường châu Âu."
+ },
+ {
+  "w": "oversell",
+  "p": "v",
+  "i": "/ˌoʊvərˈsel/",
+  "m": "bán vượt số lượng hiện có",
+  "e": "The ticketing site oversold the event and had to issue refunds.",
+  "t": "Trang bán vé đã bán vượt số chỗ của sự kiện và phải hoàn tiền."
+ },
+ {
+  "w": "waybill",
+  "p": "n",
+  "i": "/ˈweɪbɪl/",
+  "m": "phiếu vận chuyển, vận đơn",
+  "e": "Each crate carries a waybill listing its contents and destination.",
+  "t": "Mỗi thùng hàng có một phiếu vận chuyển ghi nội dung và nơi đến."
+ },
+ {
+  "w": "merchantable",
+  "p": "adj",
+  "i": "/ˈmɜːrtʃəntəbəl/",
+  "m": "đạt chất lượng thương mại",
+  "e": "Goods sold by a trader must be of merchantable quality.",
+  "t": "Hàng do thương nhân bán phải đạt chất lượng thương mại."
+ },
+ {
+  "w": "premiumization",
+  "p": "n",
+  "i": "/ˌpriːmiəmaɪˈzeɪʃən/",
+  "m": "xu hướng cao cấp hóa sản phẩm",
+  "e": "The premiumization of coffee has turned a cheap drink into a luxury.",
+  "t": "Xu hướng cao cấp hóa cà phê đã biến một thức uống rẻ thành món xa xỉ."
+ },
+ {
+  "w": "collector's item",
+  "p": "n",
+  "i": "/kəˈlektərz ˌaɪtəm/",
+  "m": "món đồ sưu tầm có giá",
+  "e": "The misprinted stamp has since become a valuable collector's item.",
+  "t": "Con tem in lỗi từ đó đã trở thành món đồ sưu tầm có giá trị."
+ },
+ {
+  "w": "serial returner",
+  "p": "n",
+  "i": "/ˌsɪriəl rɪˈtɜːrnər/",
+  "m": "người mua rồi trả hàng liên tục",
+  "e": "Some retailers now ban serial returners who send back most purchases.",
+  "t": "Một số nhà bán lẻ nay cấm những người trả hàng liên tục, gửi lại phần lớn món đã mua."
  }
 ]

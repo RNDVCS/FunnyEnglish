@@ -718,5 +718,581 @@
   "m": "bài tập tim mạch",
   "e": "I do thirty minutes of cardio on the treadmill every morning.",
   "t": "Mỗi sáng tôi tập tim mạch ba mươi phút trên máy chạy bộ."
+ },
+ {
+  "w": "interval training",
+  "p": "n",
+  "i": "/ˈɪntərvəl ˌtreɪnɪŋ/",
+  "m": "luyện tập ngắt quãng",
+  "e": "Interval training alternates short bursts of sprinting with periods of rest.",
+  "t": "Luyện tập ngắt quãng xen kẽ những đợt chạy nước rút ngắn với các khoảng nghỉ."
+ },
+ {
+  "w": "overtraining",
+  "p": "n",
+  "i": "/ˌoʊvərˈtreɪnɪŋ/",
+  "m": "sự tập luyện quá sức",
+  "e": "Constant fatigue and poor sleep are classic signs of overtraining.",
+  "t": "Mệt mỏi liên tục và ngủ kém là những dấu hiệu điển hình của việc tập luyện quá sức."
+ },
+ {
+  "w": "aerobic",
+  "p": "adj",
+  "i": "/eˈroʊbɪk/",
+  "m": "(thuộc) hiếu khí, tim mạch (aerobic)",
+  "e": "Swimming is an excellent form of aerobic exercise.",
+  "t": "Bơi lội là một hình thức vận động hiếu khí tuyệt vời."
+ },
+ {
+  "w": "anaerobic",
+  "p": "adj",
+  "i": "/ˌænəˈroʊbɪk/",
+  "m": "kỵ khí (vận động cường độ cao)",
+  "e": "Sprinting relies mainly on the body's anaerobic energy systems.",
+  "t": "Chạy nước rút chủ yếu dựa vào hệ năng lượng kỵ khí của cơ thể."
+ },
+ {
+  "w": "cross-training",
+  "p": "n",
+  "i": "/ˈkrɔːsˌtreɪnɪŋ/",
+  "m": "tập luyện kết hợp nhiều môn",
+  "e": "Cross-training on a bike reduces the strain on a runner's knees.",
+  "t": "Tập kết hợp với xe đạp giúp giảm áp lực lên đầu gối của người chạy bộ."
+ },
+ {
+  "w": "hydration",
+  "p": "n",
+  "i": "/haɪˈdreɪʃən/",
+  "m": "sự bù nước (cho cơ thể)",
+  "e": "Proper hydration is essential during matches in hot weather.",
+  "t": "Bù nước đầy đủ là điều thiết yếu trong các trận đấu khi trời nóng."
+ },
+ {
+  "w": "electrolyte",
+  "p": "n",
+  "i": "/ɪˈlektrəlaɪt/",
+  "m": "chất điện giải",
+  "e": "Heavy sweating drains sodium, an important electrolyte for athletes.",
+  "t": "Đổ mồ hôi nhiều làm cạn natri, một chất điện giải quan trọng với vận động viên."
+ },
+ {
+  "w": "carb-loading",
+  "p": "n",
+  "i": "/ˈkɑːrbˌloʊdɪŋ/",
+  "m": "việc nạp nhiều tinh bột (trước thi đấu)",
+  "e": "Many marathon runners swear by carb-loading before a big race.",
+  "t": "Nhiều vận động viên marathon tin tưởng vào việc nạp nhiều tinh bột trước một cuộc đua lớn."
+ },
+ {
+  "w": "pacing",
+  "p": "n",
+  "i": "/ˈpeɪsɪŋ/",
+  "m": "sự phân phối tốc độ",
+  "e": "Clever pacing allowed her to finish strongly on the final lap.",
+  "t": "Cách phân phối tốc độ khôn ngoan giúp cô ấy về đích mạnh mẽ ở vòng cuối."
+ },
+ {
+  "w": "tendinitis",
+  "p": "n",
+  "i": "/ˌtendəˈnaɪtɪs/",
+  "m": "bệnh viêm gân",
+  "e": "Repetitive throwing caused tendinitis in the pitcher's shoulder.",
+  "t": "Việc ném bóng lặp đi lặp lại đã gây viêm gân ở vai cầu thủ ném bóng."
+ },
+ {
+  "w": "stress fracture",
+  "p": "n",
+  "i": "/ˈstres ˌfræktʃər/",
+  "m": "rạn xương do quá tải",
+  "e": "Running too many miles caused a stress fracture in her foot.",
+  "t": "Chạy quá nhiều đã gây ra một vết rạn xương do quá tải ở bàn chân cô ấy."
+ },
+ {
+  "w": "rule out",
+  "p": "v",
+  "i": "/ˌruːl ˈaʊt/",
+  "m": "khiến phải nghỉ (thi đấu), loại trừ",
+  "e": "A hamstring injury could rule out the striker for a month.",
+  "t": "Chấn thương gân kheo có thể khiến tiền đạo phải nghỉ thi đấu một tháng."
+ },
+ {
+  "w": "disallow",
+  "p": "v",
+  "i": "/ˌdɪsəˈlaʊ/",
+  "m": "không công nhận (bàn thắng)",
+  "e": "Officials may disallow a goal after reviewing the footage.",
+  "t": "Trọng tài có thể không công nhận bàn thắng sau khi xem lại đoạn phim."
+ },
+ {
+  "w": "deduct",
+  "p": "v",
+  "i": "/dɪˈdʌkt/",
+  "m": "trừ (điểm)",
+  "e": "The league chose to deduct points from the club for financial breaches.",
+  "t": "Ban tổ chức giải quyết định trừ điểm câu lạc bộ vì vi phạm tài chính."
+ },
+ {
+  "w": "rulebook",
+  "p": "n",
+  "i": "/ˈruːlbʊk/",
+  "m": "sách luật (thi đấu)",
+  "e": "According to the rulebook, the match should have been replayed.",
+  "t": "Theo sách luật, trận đấu lẽ ra phải được đá lại."
+ },
+ {
+  "w": "ineligible",
+  "p": "adj",
+  "i": "/ɪnˈelɪdʒəbəl/",
+  "m": "không đủ tư cách (thi đấu)",
+  "e": "The player was ineligible because he had not been properly registered.",
+  "t": "Cầu thủ không đủ tư cách thi đấu vì chưa được đăng ký hợp lệ."
+ },
+ {
+  "w": "obstruction",
+  "p": "n",
+  "i": "/əbˈstrʌkʃən/",
+  "m": "lỗi cản người",
+  "e": "The defender was penalized for obstruction near the box.",
+  "t": "Hậu vệ bị thổi phạt vì lỗi cản người gần vòng cấm."
+ },
+ {
+  "w": "false start",
+  "p": "n",
+  "i": "/ˌfɔːls ˈstɑːrt/",
+  "m": "lỗi xuất phát sớm",
+  "e": "The sprinter was disqualified for a false start.",
+  "t": "Vận động viên chạy nước rút bị truất quyền thi đấu vì xuất phát sớm."
+ },
+ {
+  "w": "stoppage time",
+  "p": "n",
+  "i": "/ˈstɑːpɪdʒ ˌtaɪm/",
+  "m": "thời gian bù giờ",
+  "e": "They snatched a dramatic winner deep into stoppage time.",
+  "t": "Họ giành bàn thắng kịch tính ở những phút bù giờ cuối cùng."
+ },
+ {
+  "w": "time-wasting",
+  "p": "n",
+  "i": "/ˈtaɪmˌweɪstɪŋ/",
+  "m": "lối câu giờ",
+  "e": "The goalkeeper was booked for time-wasting late in the game.",
+  "t": "Thủ môn bị phạt thẻ vì câu giờ vào cuối trận."
+ },
+ {
+  "w": "set piece",
+  "p": "n",
+  "i": "/ˌset ˈpiːs/",
+  "m": "tình huống cố định (phạt góc, đá phạt)",
+  "e": "Most of their goals this season came from a set piece.",
+  "t": "Phần lớn bàn thắng mùa này của họ đến từ tình huống cố định."
+ },
+ {
+  "w": "man-marking",
+  "p": "n",
+  "i": "/ˌmænˈmɑːrkɪŋ/",
+  "m": "lối kèm người",
+  "e": "The coach used strict man-marking to stop their star player.",
+  "t": "Huấn luyện viên dùng lối kèm người chặt chẽ để ngăn cầu thủ ngôi sao của họ."
+ },
+ {
+  "w": "overlap",
+  "p": "n",
+  "i": "/ˈoʊvərlæp/",
+  "m": "pha chồng biên",
+  "e": "The full-back made a well-timed overlap down the right wing.",
+  "t": "Hậu vệ cánh thực hiện một pha chồng biên đúng lúc bên cánh phải."
+ },
+ {
+  "w": "offside trap",
+  "p": "n",
+  "i": "/ˌɔːfsaɪd ˈtræp/",
+  "m": "bẫy việt vị",
+  "e": "The defenders stepped up together to spring the offside trap.",
+  "t": "Các hậu vệ đồng loạt dâng lên để giăng bẫy việt vị."
+ },
+ {
+  "w": "game plan",
+  "p": "n",
+  "i": "/ˈɡeɪm ˌplæn/",
+  "m": "kế hoạch thi đấu",
+  "e": "The underdogs stuck to their game plan and won comfortably.",
+  "t": "Đội cửa dưới bám sát kế hoạch thi đấu và thắng thuyết phục."
+ },
+ {
+  "w": "breakaway",
+  "p": "n",
+  "i": "/ˈbreɪkəweɪ/",
+  "m": "pha bứt phá, thoát xuống",
+  "e": "A lone rider launched a breakaway on the final climb.",
+  "t": "Một tay đua đơn độc tung ra cú bứt phá ở con dốc cuối."
+ },
+ {
+  "w": "tactician",
+  "p": "n",
+  "i": "/tækˈtɪʃən/",
+  "m": "nhà chiến thuật",
+  "e": "The new coach is widely regarded as a shrewd tactician.",
+  "t": "Huấn luyện viên mới được nhiều người coi là một nhà chiến thuật sắc sảo."
+ },
+ {
+  "w": "playmaker",
+  "p": "n",
+  "i": "/ˈpleɪmeɪkər/",
+  "m": "cầu thủ kiến tạo, nhạc trưởng",
+  "e": "The team's creative playmaker set up both goals.",
+  "t": "Nhạc trưởng giàu sáng tạo của đội đã kiến tạo cả hai bàn thắng."
+ },
+ {
+  "w": "center-back",
+  "p": "n",
+  "i": "/ˌsentərˈbæk/",
+  "m": "trung vệ",
+  "e": "The tall center-back won every header in the box.",
+  "t": "Trung vệ cao lớn thắng mọi pha không chiến trong vòng cấm."
+ },
+ {
+  "w": "rotation",
+  "p": "n",
+  "i": "/roʊˈteɪʃən/",
+  "m": "sự xoay tua (đội hình)",
+  "e": "Squad rotation keeps players fresh during a busy season.",
+  "t": "Xoay tua đội hình giúp cầu thủ luôn sung sức trong một mùa giải bận rộn."
+ },
+ {
+  "w": "sweeper",
+  "p": "n",
+  "i": "/ˈswiːpər/",
+  "m": "hậu vệ quét",
+  "e": "He played as a sweeper behind the defensive line.",
+  "t": "Anh ấy chơi ở vị trí hậu vệ quét phía sau hàng phòng ngự."
+ },
+ {
+  "w": "peloton",
+  "p": "n",
+  "i": "/ˈpelətɑːn/",
+  "m": "đoàn đua chính (đua xe đạp)",
+  "e": "The race leader rode safely in the middle of the peloton.",
+  "t": "Tay đua dẫn đầu đạp xe an toàn giữa đoàn đua chính."
+ },
+ {
+  "w": "pole position",
+  "p": "n",
+  "i": "/ˈpoʊl pəˌzɪʃən/",
+  "m": "vị trí xuất phát đầu tiên (đua xe)",
+  "e": "Her fastest lap in qualifying earned her pole position.",
+  "t": "Vòng chạy nhanh nhất ở vòng phân hạng giúp cô ấy giành vị trí xuất phát đầu tiên."
+ },
+ {
+  "w": "slipstream",
+  "p": "n",
+  "i": "/ˈslɪpstriːm/",
+  "m": "luồng hút gió (phía sau xe trước)",
+  "e": "He sat in the slipstream of the leader before overtaking.",
+  "t": "Anh ấy bám trong luồng hút gió của người dẫn đầu trước khi vượt lên."
+ },
+ {
+  "w": "break point",
+  "p": "n",
+  "i": "/ˈbreɪk ˌpɔɪnt/",
+  "m": "điểm bẻ game (quần vợt)",
+  "e": "She saved a break point with a brilliant serve.",
+  "t": "Cô ấy cứu một điểm bẻ game bằng cú giao bóng xuất sắc."
+ },
+ {
+  "w": "lob",
+  "p": "n",
+  "i": "/lɑːb/",
+  "m": "cú lốp bóng",
+  "e": "He beat the goalkeeper with a delicate lob.",
+  "t": "Anh ấy đánh bại thủ môn bằng một cú lốp bóng tinh tế."
+ },
+ {
+  "w": "three-pointer",
+  "p": "n",
+  "i": "/ˌθriːˈpɔɪntər/",
+  "m": "cú ném ba điểm (bóng rổ)",
+  "e": "She hit a three-pointer just before the final whistle.",
+  "t": "Cô ấy ném thành công cú ba điểm ngay trước tiếng còi kết thúc."
+ },
+ {
+  "w": "hole-in-one",
+  "p": "n",
+  "i": "/ˌhoʊlɪnˈwʌn/",
+  "m": "cú một gậy vào lỗ (golf)",
+  "e": "The amateur golfer celebrated his first ever hole-in-one.",
+  "t": "Tay golf nghiệp dư ăn mừng cú một gậy vào lỗ đầu tiên trong đời."
+ },
+ {
+  "w": "bogey",
+  "p": "n",
+  "i": "/ˈboʊɡi/",
+  "m": "bogey (hơn chuẩn một gậy, golf)",
+  "e": "A careless bogey on the final hole cost him the title.",
+  "t": "Một bogey bất cẩn ở lỗ cuối khiến anh ấy mất chức vô địch."
+ },
+ {
+  "w": "southpaw",
+  "p": "n",
+  "i": "/ˈsaʊθpɔː/",
+  "m": "võ sĩ thuận tay trái",
+  "e": "Fighting a southpaw forced him to change his usual tactics.",
+  "t": "Đấu với một võ sĩ thuận tay trái buộc anh ấy phải thay đổi chiến thuật quen thuộc."
+ },
+ {
+  "w": "featherweight",
+  "p": "n",
+  "i": "/ˈfeðərweɪt/",
+  "m": "hạng lông (quyền anh)",
+  "e": "He won the featherweight title at just twenty years old.",
+  "t": "Anh ấy giành đai hạng lông khi mới hai mươi tuổi."
+ },
+ {
+  "w": "medley",
+  "p": "n",
+  "i": "/ˈmedli/",
+  "m": "nội dung bơi hỗn hợp",
+  "e": "She broke the national record in the individual medley.",
+  "t": "Cô ấy phá kỷ lục quốc gia ở nội dung bơi hỗn hợp cá nhân."
+ },
+ {
+  "w": "dojo",
+  "p": "n",
+  "i": "/ˈdoʊdʒoʊ/",
+  "m": "võ đường",
+  "e": "Students always bow before entering the dojo.",
+  "t": "Học viên luôn cúi chào trước khi bước vào võ đường."
+ },
+ {
+  "w": "slalom",
+  "p": "n",
+  "i": "/ˈslɑːləm/",
+  "m": "trượt tuyết vượt cổng (slalom)",
+  "e": "The skier missed a gate and was disqualified from the slalom.",
+  "t": "Vận động viên trượt tuyết bỏ lỡ một cổng và bị loại khỏi nội dung slalom."
+ },
+ {
+  "w": "bobsleigh",
+  "p": "n",
+  "i": "/ˈbɑːbsleɪ/",
+  "m": "xe trượt băng lòng máng",
+  "e": "The bobsleigh hurtled down the icy track at terrifying speed.",
+  "t": "Chiếc xe trượt băng lao xuống đường băng với tốc độ đáng sợ."
+ },
+ {
+  "w": "biathlon",
+  "p": "n",
+  "i": "/baɪˈæθlɑːn/",
+  "m": "hai môn phối hợp (trượt tuyết, bắn súng)",
+  "e": "The biathlon combines cross-country skiing with rifle shooting.",
+  "t": "Hai môn phối hợp kết hợp trượt tuyết băng đồng với bắn súng trường."
+ },
+ {
+  "w": "curling",
+  "p": "n",
+  "i": "/ˈkɝːlɪŋ/",
+  "m": "môn bi đá trên băng",
+  "e": "In curling, players sweep the ice to guide the stone.",
+  "t": "Trong môn bi đá trên băng, người chơi chà mặt băng để dẫn hướng viên đá."
+ },
+ {
+  "w": "dressage",
+  "p": "n",
+  "i": "/drəˈsɑːʒ/",
+  "m": "môn cưỡi ngựa biểu diễn",
+  "e": "Dressage requires perfect harmony between horse and rider.",
+  "t": "Môn cưỡi ngựa biểu diễn đòi hỏi sự hòa hợp hoàn hảo giữa ngựa và người cưỡi."
+ },
+ {
+  "w": "polo",
+  "p": "n",
+  "i": "/ˈpoʊloʊ/",
+  "m": "môn mã cầu (polo)",
+  "e": "Polo players strike the ball with long mallets from horseback.",
+  "t": "Người chơi mã cầu đánh bóng bằng những cây vồ dài từ trên lưng ngựa."
+ },
+ {
+  "w": "governing body",
+  "p": "n",
+  "i": "/ˌɡʌvərnɪŋ ˈbɑːdi/",
+  "m": "cơ quan quản lý (một môn thể thao)",
+  "e": "The sport's governing body has introduced stricter drug tests.",
+  "t": "Cơ quan quản lý môn thể thao này đã áp dụng các đợt kiểm tra doping nghiêm ngặt hơn."
+ },
+ {
+  "w": "federation",
+  "p": "n",
+  "i": "/ˌfedəˈreɪʃən/",
+  "m": "liên đoàn (thể thao)",
+  "e": "The national football federation appointed a new head coach.",
+  "t": "Liên đoàn bóng đá quốc gia đã bổ nhiệm huấn luyện viên trưởng mới."
+ },
+ {
+  "w": "anti-doping",
+  "p": "adj",
+  "i": "/ˌæntiˈdoʊpɪŋ/",
+  "m": "chống doping",
+  "e": "The cyclist failed an anti-doping test after the race.",
+  "t": "Tay đua xe đạp không vượt qua cuộc kiểm tra chống doping sau cuộc đua."
+ },
+ {
+  "w": "transfer window",
+  "p": "n",
+  "i": "/ˈtrænsfɝː ˌwɪndoʊ/",
+  "m": "kỳ chuyển nhượng",
+  "e": "The club signed three players before the transfer window closed.",
+  "t": "Câu lạc bộ ký hợp đồng với ba cầu thủ trước khi kỳ chuyển nhượng đóng lại."
+ },
+ {
+  "w": "heats",
+  "p": "n",
+  "i": "/hiːts/",
+  "m": "các lượt đấu loại (chạy, bơi)",
+  "e": "The fastest swimmers from the heats advance to the final.",
+  "t": "Những vận động viên bơi nhanh nhất từ các lượt đấu loại sẽ vào chung kết."
+ },
+ {
+  "w": "bracket",
+  "p": "n",
+  "i": "/ˈbrækɪt/",
+  "m": "nhánh đấu (sơ đồ thi đấu)",
+  "e": "Both favorites were drawn in the same half of the bracket.",
+  "t": "Cả hai ứng viên vô địch đều rơi vào cùng một nửa nhánh đấu."
+ },
+ {
+  "w": "wildcard",
+  "p": "n",
+  "i": "/ˈwaɪldkɑːrd/",
+  "m": "suất đặc cách",
+  "e": "The young player entered the tournament on a wildcard.",
+  "t": "Tay vợt trẻ tham dự giải đấu nhờ một suất đặc cách."
+ },
+ {
+  "w": "round-robin",
+  "p": "n",
+  "i": "/ˌraʊndˈrɑːbɪn/",
+  "m": "thể thức thi đấu vòng tròn",
+  "e": "The tournament begins with a round-robin among eight teams.",
+  "t": "Giải đấu bắt đầu bằng vòng đấu vòng tròn giữa tám đội."
+ },
+ {
+  "w": "aggregate",
+  "p": "n",
+  "i": "/ˈæɡrɪɡət/",
+  "m": "tổng tỉ số (sau hai lượt trận)",
+  "e": "The team went through to the final on aggregate.",
+  "t": "Đội bóng giành quyền vào chung kết nhờ tổng tỉ số hai lượt trận."
+ },
+ {
+  "w": "testimonial",
+  "p": "n",
+  "i": "/ˌtestɪˈmoʊniəl/",
+  "m": "trận đấu tri ân (cầu thủ)",
+  "e": "Thousands of fans attended the veteran defender's testimonial.",
+  "t": "Hàng nghìn cổ động viên đến dự trận đấu tri ân của hậu vệ kỳ cựu."
+ },
+ {
+  "w": "sellout",
+  "p": "n",
+  "i": "/ˈselaʊt/",
+  "m": "sự kiện cháy vé",
+  "e": "The final was a sellout, with every seat filled.",
+  "t": "Trận chung kết cháy vé, mọi chỗ ngồi đều kín."
+ },
+ {
+  "w": "hooliganism",
+  "p": "n",
+  "i": "/ˈhuːlɪɡənɪzəm/",
+  "m": "nạn côn đồ (cổ động viên)",
+  "e": "Strict policing has greatly reduced football hooliganism.",
+  "t": "Việc cảnh sát kiểm soát chặt chẽ đã giảm đáng kể nạn côn đồ bóng đá."
+ },
+ {
+  "w": "officiating",
+  "p": "n",
+  "i": "/əˈfɪʃieɪtɪŋ/",
+  "m": "công tác trọng tài",
+  "e": "Both managers complained bitterly about the poor officiating.",
+  "t": "Cả hai huấn luyện viên đều phàn nàn gay gắt về công tác trọng tài kém."
+ },
+ {
+  "w": "marshal",
+  "p": "n",
+  "i": "/ˈmɑːrʃəl/",
+  "m": "nhân viên điều hành đường đua",
+  "e": "A marshal waved a yellow flag after the crash.",
+  "t": "Một nhân viên điều hành đường đua phất cờ vàng sau vụ va chạm."
+ },
+ {
+  "w": "steward",
+  "p": "n",
+  "i": "/ˈstuːərd/",
+  "m": "nhân viên an ninh (sân vận động)",
+  "e": "A steward guided the visiting fans to their seats.",
+  "t": "Một nhân viên an ninh hướng dẫn cổ động viên đội khách về chỗ ngồi."
+ },
+ {
+  "w": "timekeeper",
+  "p": "n",
+  "i": "/ˈtaɪmkiːpər/",
+  "m": "người bấm giờ",
+  "e": "The timekeeper signaled the end of the round.",
+  "t": "Người bấm giờ ra hiệu kết thúc hiệp đấu."
+ },
+ {
+  "w": "strip",
+  "p": "n",
+  "i": "/strɪp/",
+  "m": "bộ đồng phục thi đấu",
+  "e": "The club unveiled its new away strip for next season.",
+  "t": "Câu lạc bộ ra mắt bộ đồng phục sân khách mới cho mùa giải tới."
+ },
+ {
+  "w": "crest",
+  "p": "n",
+  "i": "/krest/",
+  "m": "huy hiệu (câu lạc bộ)",
+  "e": "He kissed the club crest on his shirt after scoring.",
+  "t": "Anh ấy hôn lên huy hiệu câu lạc bộ trên áo sau khi ghi bàn."
+ },
+ {
+  "w": "pay-per-view",
+  "p": "n",
+  "i": "/ˌpeɪpərˈvjuː/",
+  "m": "truyền hình trả tiền theo lượt xem",
+  "e": "The title fight was available only on pay-per-view.",
+  "t": "Trận tranh đai chỉ được phát trên kênh trả tiền theo lượt xem."
+ },
+ {
+  "w": "velodrome",
+  "p": "n",
+  "i": "/ˈvelədroʊm/",
+  "m": "đường đua xe đạp lòng chảo",
+  "e": "Track cyclists reach incredible speeds on the steep banks of the velodrome.",
+  "t": "Các tay đua xe đạp lòng chảo đạt tốc độ đáng kinh ngạc trên những khúc cua dốc của đường đua."
+ },
+ {
+  "w": "regatta",
+  "p": "n",
+  "i": "/rɪˈɡɑːtə/",
+  "m": "cuộc đua thuyền",
+  "e": "Crowds lined the riverbank to watch the annual regatta.",
+  "t": "Đám đông xếp hàng dọc bờ sông để xem cuộc đua thuyền thường niên."
+ },
+ {
+  "w": "heptathlon",
+  "p": "n",
+  "i": "/hepˈtæθlɑːn/",
+  "m": "bảy môn phối hợp",
+  "e": "She won the heptathlon after a superb performance in the javelin.",
+  "t": "Cô ấy giành chiến thắng ở nội dung bảy môn phối hợp sau màn trình diễn xuất sắc ở môn ném lao."
+ },
+ {
+  "w": "goalkeeping",
+  "p": "n",
+  "i": "/ˈɡoʊlkiːpɪŋ/",
+  "m": "khả năng bắt bóng (của thủ môn)",
+  "e": "Brilliant goalkeeping kept the visitors in the game until the end.",
+  "t": "Màn bắt bóng xuất sắc của thủ môn giúp đội khách trụ vững đến cuối trận."
  }
 ]

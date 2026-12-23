@@ -718,5 +718,565 @@
   "m": "thú tiêu khiển, trò giải trí",
   "e": "Crossword puzzles are a pleasant diversion on long evenings.",
   "t": "Giải ô chữ là một thú tiêu khiển dễ chịu vào những buổi tối dài."
+ },
+ {
+  "w": "chronotype",
+  "p": "n",
+  "i": "/ˈkroʊnətaɪp/",
+  "m": "kiểu nhịp sinh học (ngủ sớm hay muộn)",
+  "e": "Your chronotype determines whether you thrive at dawn or at midnight.",
+  "t": "Kiểu nhịp sinh học quyết định bạn làm việc tốt nhất lúc bình minh hay nửa đêm."
+ },
+ {
+  "w": "narcolepsy",
+  "p": "n",
+  "i": "/ˈnɑːrkəlepsi/",
+  "m": "chứng ngủ rũ",
+  "e": "People with narcolepsy may fall asleep suddenly during the day.",
+  "t": "Người mắc chứng ngủ rũ có thể đột ngột ngủ thiếp đi vào ban ngày."
+ },
+ {
+  "w": "apnea",
+  "p": "n",
+  "i": "/ˈæpniə/",
+  "m": "chứng ngưng thở (khi ngủ)",
+  "e": "Loud snoring can be a warning sign of sleep apnea.",
+  "t": "Ngáy to có thể là dấu hiệu cảnh báo chứng ngưng thở khi ngủ."
+ },
+ {
+  "w": "somnambulism",
+  "p": "n",
+  "i": "/sɑːmˈnæmbjəlɪzəm/",
+  "m": "chứng mộng du",
+  "e": "Episodes of somnambulism are more common in children than adults.",
+  "t": "Các cơn mộng du phổ biến ở trẻ em hơn người lớn."
+ },
+ {
+  "w": "hypnagogic",
+  "p": "adj",
+  "i": "/ˌhɪpnəˈɡɑːdʒɪk/",
+  "m": "(thuộc) trạng thái lơ mơ sắp ngủ",
+  "e": "In that hypnagogic state, ideas drift in and out of focus.",
+  "t": "Trong trạng thái lơ mơ sắp ngủ ấy, các ý tưởng lúc rõ lúc mờ."
+ },
+ {
+  "w": "polyphasic",
+  "p": "adj",
+  "i": "/ˌpɑːliˈfeɪzɪk/",
+  "m": "(giấc ngủ) chia thành nhiều đợt",
+  "e": "He experimented with a polyphasic schedule of short naps.",
+  "t": "Anh ấy thử nghiệm lịch ngủ chia nhiều đợt bằng những giấc ngắn."
+ },
+ {
+  "w": "circadian",
+  "p": "adj",
+  "i": "/sɝːˈkeɪdiən/",
+  "m": "(thuộc) nhịp sinh học ngày đêm",
+  "e": "Shift work disrupts the body's circadian clock.",
+  "t": "Làm việc theo ca làm rối loạn đồng hồ sinh học ngày đêm của cơ thể."
+ },
+ {
+  "w": "hypersomnia",
+  "p": "n",
+  "i": "/ˌhaɪpərˈsɑːmniə/",
+  "m": "chứng ngủ quá nhiều",
+  "e": "Patients with hypersomnia feel drowsy despite sleeping all night.",
+  "t": "Bệnh nhân mắc chứng ngủ nhiều vẫn thấy buồn ngủ dù đã ngủ cả đêm."
+ },
+ {
+  "w": "parasomnia",
+  "p": "n",
+  "i": "/ˌpærəˈsɑːmniə/",
+  "m": "rối loạn hành vi khi ngủ",
+  "e": "Sleepwalking and night terrors are both forms of parasomnia.",
+  "t": "Mộng du và hoảng sợ ban đêm đều là dạng rối loạn hành vi khi ngủ."
+ },
+ {
+  "w": "lassitude",
+  "p": "n",
+  "i": "/ˈlæsɪtuːd/",
+  "m": "sự uể oải, mệt mỏi rã rời",
+  "e": "A strange lassitude crept over him every afternoon.",
+  "t": "Một sự uể oải lạ lùng xâm chiếm anh ấy mỗi buổi chiều."
+ },
+ {
+  "w": "enervated",
+  "p": "adj",
+  "i": "/ˈenərveɪtɪd/",
+  "m": "kiệt sức, suy nhược",
+  "e": "The sweltering heat left the commuters enervated and irritable.",
+  "t": "Cái nóng ngột ngạt khiến những người đi làm kiệt sức và cáu kỉnh."
+ },
+ {
+  "w": "slugabed",
+  "p": "n",
+  "i": "/ˈslʌɡəbed/",
+  "m": "kẻ ngủ nướng",
+  "e": "Get up, you slugabed, the day is half over!",
+  "t": "Dậy đi, đồ ngủ nướng, ngày đã trôi qua một nửa rồi!"
+ },
+ {
+  "w": "lark",
+  "p": "n",
+  "i": "/lɑːrk/",
+  "m": "người quen dậy sớm",
+  "e": "As a natural lark, she does her best work before breakfast.",
+  "t": "Vốn là người quen dậy sớm, cô ấy làm việc hiệu quả nhất trước bữa sáng."
+ },
+ {
+  "w": "catnap",
+  "p": "n",
+  "i": "/ˈkætnæp/",
+  "m": "giấc chợp mắt ngắn",
+  "e": "A quick catnap on the train revived him before the meeting.",
+  "t": "Một giấc chợp mắt ngắn trên tàu đã giúp anh ấy tỉnh táo trước cuộc họp."
+ },
+ {
+  "w": "stupor",
+  "p": "n",
+  "i": "/ˈstuːpər/",
+  "m": "trạng thái đờ đẫn, mụ mị",
+  "e": "He shuffled to the kettle in a sleepy stupor.",
+  "t": "Anh ấy lê bước đến ấm nước trong trạng thái ngái ngủ đờ đẫn."
+ },
+ {
+  "w": "befuddled",
+  "p": "adj",
+  "i": "/bɪˈfʌdəld/",
+  "m": "lú lẫn, đầu óc mụ mị",
+  "e": "Jet lag left her befuddled for days after the trip.",
+  "t": "Lệch múi giờ khiến cô ấy đầu óc mụ mị nhiều ngày sau chuyến đi."
+ },
+ {
+  "w": "time-poor",
+  "p": "adj",
+  "i": "/ˌtaɪmˈpʊr/",
+  "m": "thiếu thời gian (vì bận rộn)",
+  "e": "Meal kits are marketed at time-poor professionals.",
+  "t": "Các bộ nguyên liệu nấu sẵn được quảng bá tới những người đi làm thiếu thời gian."
+ },
+ {
+  "w": "timeboxing",
+  "p": "n",
+  "i": "/ˈtaɪmbɑːksɪŋ/",
+  "m": "cách giới hạn khung giờ cho từng việc",
+  "e": "Strict timeboxing stops small chores from swallowing the whole evening.",
+  "t": "Giới hạn khung giờ chặt chẽ giúp việc vặt không nuốt trọn cả buổi tối."
+ },
+ {
+  "w": "ritualistic",
+  "p": "adj",
+  "i": "/ˌrɪtʃuəˈlɪstɪk/",
+  "m": "mang tính nghi thức",
+  "e": "His morning coffee has become an almost ritualistic affair.",
+  "t": "Ly cà phê buổi sáng của anh ấy đã trở thành gần như một nghi thức."
+ },
+ {
+  "w": "routinize",
+  "p": "v",
+  "i": "/ruːˈtiːnaɪz/",
+  "m": "biến thành nếp quen",
+  "e": "Once you routinize the boring tasks, they demand little thought.",
+  "t": "Một khi biến những việc nhàm chán thành nếp, chúng hầu như không cần suy nghĩ."
+ },
+ {
+  "w": "busyness",
+  "p": "n",
+  "i": "/ˈbɪzinəs/",
+  "m": "sự bận rộn triền miên",
+  "e": "Modern life glorifies busyness as a sign of importance.",
+  "t": "Cuộc sống hiện đại tôn vinh sự bận rộn như dấu hiệu của tầm quan trọng."
+ },
+ {
+  "w": "expeditiously",
+  "p": "adv",
+  "i": "/ˌekspəˈdɪʃəsli/",
+  "m": "một cách khẩn trương",
+  "e": "The council promised to process the applications expeditiously.",
+  "t": "Chính quyền địa phương hứa sẽ xử lý các hồ sơ một cách khẩn trương."
+ },
+ {
+  "w": "posthaste",
+  "p": "adv",
+  "i": "/ˌpoʊstˈheɪst/",
+  "m": "hỏa tốc, ngay tức khắc",
+  "e": "When the pipe burst, we called a plumber posthaste.",
+  "t": "Khi đường ống vỡ, chúng tôi gọi thợ sửa ống nước ngay tức khắc."
+ },
+ {
+  "w": "bright-eyed",
+  "p": "adj",
+  "i": "/ˌbraɪtˈaɪd/",
+  "m": "tươi tỉnh, hăng hái",
+  "e": "She arrived bright-eyed after a perfect night's sleep.",
+  "t": "Cô ấy đến với vẻ tươi tỉnh sau một đêm ngủ ngon lành."
+ },
+ {
+  "w": "layabout",
+  "p": "n",
+  "i": "/ˈleɪəbaʊt/",
+  "m": "kẻ lười nhác",
+  "e": "His father called him a layabout for sleeping until noon.",
+  "t": "Bố anh ấy gọi anh là kẻ lười nhác vì ngủ đến trưa."
+ },
+ {
+  "w": "dilly-dally",
+  "p": "v",
+  "i": "/ˈdɪliˌdæli/",
+  "m": "lần lữa, chần chừ",
+  "e": "Don't dilly-dally, or we'll miss the last bus.",
+  "t": "Đừng lần lữa nữa, không thì chúng ta sẽ lỡ chuyến xe buýt cuối."
+ },
+ {
+  "w": "faff",
+  "p": "v",
+  "i": "/fæf/",
+  "m": "loay hoay mất thời gian",
+  "e": "I always faff about for ages before leaving the house.",
+  "t": "Tôi lúc nào cũng loay hoay mãi trước khi ra khỏi nhà."
+ },
+ {
+  "w": "eleventh-hour",
+  "p": "adj",
+  "i": "/ɪˌlevənθˈaʊər/",
+  "m": "vào phút chót",
+  "e": "There was an eleventh-hour rush to submit the tax forms.",
+  "t": "Có một cuộc chạy đua vào phút chót để nộp tờ khai thuế."
+ },
+ {
+  "w": "inured",
+  "p": "adj",
+  "i": "/ɪˈnjʊrd/",
+  "m": "đã quen, chai lì (với khó khăn)",
+  "e": "Years of travel have left him inured to the crowded commute.",
+  "t": "Nhiều năm đi lại khiến anh ấy chai lì với cảnh chen chúc khi đi làm."
+ },
+ {
+  "w": "repetitious",
+  "p": "adj",
+  "i": "/ˌrepəˈtɪʃəs/",
+  "m": "lặp đi lặp lại nhàm chán",
+  "e": "The repetitious nature of housework wears her down.",
+  "t": "Tính chất lặp đi lặp lại của việc nhà khiến cô ấy mệt mỏi."
+ },
+ {
+  "w": "sleep debt",
+  "p": "n",
+  "i": "/ˈsliːp det/",
+  "m": "nợ ngủ (thiếu ngủ tích lũy)",
+  "e": "A long weekend lie-in will not fully repay your sleep debt.",
+  "t": "Một buổi ngủ nướng cuối tuần sẽ không bù hết khoản nợ ngủ của bạn."
+ },
+ {
+  "w": "sleep inertia",
+  "p": "n",
+  "i": "/ˈsliːp ɪˌnɝːʃə/",
+  "m": "trạng thái lờ đờ ngay sau khi thức",
+  "e": "That groggy feeling after waking is called sleep inertia.",
+  "t": "Cảm giác uể oải sau khi thức dậy được gọi là quán tính giấc ngủ."
+ },
+ {
+  "w": "hamster wheel",
+  "p": "n",
+  "i": "/ˈhæmstər wiːl/",
+  "m": "vòng quay bận rộn vô nghĩa",
+  "e": "He quit his job to escape the hamster wheel of city life.",
+  "t": "Anh ấy bỏ việc để thoát khỏi vòng quay bận rộn vô nghĩa của đời sống thành thị."
+ },
+ {
+  "w": "dead of night",
+  "p": "n",
+  "i": "/ˌded əv ˈnaɪt/",
+  "m": "lúc đêm khuya thanh vắng",
+  "e": "The smoke alarm went off in the dead of night.",
+  "t": "Chuông báo khói kêu vang lúc đêm khuya thanh vắng."
+ },
+ {
+  "w": "compressed hours",
+  "p": "n",
+  "i": "/kəmˌprest ˈaʊərz/",
+  "m": "chế độ dồn giờ làm vào ít ngày hơn",
+  "e": "Working compressed hours gives her every Friday off.",
+  "t": "Làm việc theo chế độ dồn giờ giúp cô ấy được nghỉ mọi thứ Sáu."
+ },
+ {
+  "w": "box-ticking",
+  "p": "adj",
+  "i": "/ˈbɑːksˌtɪkɪŋ/",
+  "m": "làm cho có, mang tính hình thức",
+  "e": "Critics dismiss the safety inspection as a box-ticking exercise.",
+  "t": "Giới phê bình coi đợt kiểm tra an toàn là một thủ tục làm cho có."
+ },
+ {
+  "w": "paper-pushing",
+  "p": "n",
+  "i": "/ˈpeɪpərˌpʊʃɪŋ/",
+  "m": "công việc giấy tờ vô vị",
+  "e": "He left the civil service, tired of endless paper-pushing.",
+  "t": "Anh ấy rời bộ máy công chức vì chán ngán công việc giấy tờ bất tận."
+ },
+ {
+  "w": "notary",
+  "p": "n",
+  "i": "/ˈnoʊtəri/",
+  "m": "công chứng viên",
+  "e": "The contract must be signed in front of a notary.",
+  "t": "Hợp đồng phải được ký trước mặt công chứng viên."
+ },
+ {
+  "w": "defaulter",
+  "p": "n",
+  "i": "/dɪˈfɔːltər/",
+  "m": "người không trả nợ đúng hạn",
+  "e": "Each persistent defaulter eventually receives a court summons.",
+  "t": "Mỗi người dây dưa không trả nợ rốt cuộc đều nhận giấy triệu tập của tòa."
+ },
+ {
+  "w": "disbursement",
+  "p": "n",
+  "i": "/dɪsˈbɝːsmənt/",
+  "m": "khoản chi ra, việc giải ngân",
+  "e": "Every disbursement from the household account is logged in a notebook.",
+  "t": "Mọi khoản chi từ tài khoản gia đình đều được ghi vào một cuốn sổ."
+ },
+ {
+  "w": "hand-to-mouth",
+  "p": "adj",
+  "i": "/ˌhændtəˈmaʊθ/",
+  "m": "sống lần hồi, làm đồng nào tiêu đồng ấy",
+  "e": "Rising rents have pushed many families into a hand-to-mouth existence.",
+  "t": "Giá thuê nhà tăng đã đẩy nhiều gia đình vào cảnh sống lần hồi."
+ },
+ {
+  "w": "byzantine",
+  "p": "adj",
+  "i": "/ˈbɪzəntiːn/",
+  "m": "rắc rối phức tạp (thủ tục)",
+  "e": "Claiming a refund involves a byzantine set of procedures.",
+  "t": "Đòi hoàn tiền đòi hỏi một loạt thủ tục rắc rối phức tạp."
+ },
+ {
+  "w": "pettifogging",
+  "p": "adj",
+  "i": "/ˈpetiˌfɑːɡɪŋ/",
+  "m": "vụn vặt, bới lông tìm vết",
+  "e": "She was fed up with the pettifogging rules of the housing committee.",
+  "t": "Cô ấy chán ngấy những quy định vụn vặt của ban quản lý khu nhà."
+ },
+ {
+  "w": "obstructive",
+  "p": "adj",
+  "i": "/əbˈstrʌktɪv/",
+  "m": "gây cản trở, cố tình làm khó",
+  "e": "The clerk was deliberately obstructive about the missing form.",
+  "t": "Viên thư ký cố tình làm khó về tờ đơn bị thiếu."
+ },
+ {
+  "w": "procedural",
+  "p": "adj",
+  "i": "/prəˈsiːdʒərəl/",
+  "m": "(thuộc) thủ tục",
+  "e": "The application was rejected because of a minor procedural error.",
+  "t": "Hồ sơ bị từ chối vì một lỗi thủ tục nhỏ."
+ },
+ {
+  "w": "palaver",
+  "p": "n",
+  "i": "/pəˈlævər/",
+  "m": "chuyện rườm rà phiền phức",
+  "e": "Renewing a passport is such a palaver these days.",
+  "t": "Ngày nay gia hạn hộ chiếu thật là chuyện rườm rà phiền phức."
+ },
+ {
+  "w": "runaround",
+  "p": "n",
+  "i": "/ˈrʌnəraʊnd/",
+  "m": "sự đùn đẩy, hành cho lòng vòng",
+  "e": "The insurer gave us the runaround for months before paying.",
+  "t": "Công ty bảo hiểm hành chúng tôi lòng vòng hàng tháng trời rồi mới chi trả."
+ },
+ {
+  "w": "lapsed",
+  "p": "adj",
+  "i": "/læpst/",
+  "m": "đã hết hiệu lực (vì không gia hạn)",
+  "e": "Her lapsed insurance policy left the house unprotected.",
+  "t": "Hợp đồng bảo hiểm đã hết hiệu lực khiến ngôi nhà không được bảo vệ."
+ },
+ {
+  "w": "affix",
+  "p": "v",
+  "i": "/əˈfɪks/",
+  "m": "dán, gắn (ảnh, tem lên giấy tờ)",
+  "e": "Please affix a recent photograph to the top corner of the form.",
+  "t": "Vui lòng dán một tấm ảnh gần đây vào góc trên của tờ đơn."
+ },
+ {
+  "w": "addendum",
+  "p": "n",
+  "i": "/əˈdendəm/",
+  "m": "phụ lục bổ sung",
+  "e": "The landlord sent an addendum to the original tenancy agreement.",
+  "t": "Chủ nhà gửi một phụ lục bổ sung cho hợp đồng thuê ban đầu."
+ },
+ {
+  "w": "householder",
+  "p": "n",
+  "i": "/ˈhaʊshoʊldər/",
+  "m": "chủ hộ",
+  "e": "Every householder must register for the local waste collection.",
+  "t": "Mọi chủ hộ phải đăng ký dịch vụ thu gom rác của địa phương."
+ },
+ {
+  "w": "dogsbody",
+  "p": "n",
+  "i": "/ˈdɑːɡzbɑːdi/",
+  "m": "người phải làm mọi việc vặt",
+  "e": "She felt like the family dogsbody, doing every chore alone.",
+  "t": "Cô ấy thấy mình như người làm việc vặt của cả nhà, một mình gánh mọi việc."
+ },
+ {
+  "w": "frugality",
+  "p": "n",
+  "i": "/fruːˈɡæləti/",
+  "m": "sự tằn tiện, tiết kiệm",
+  "e": "Wartime frugality shaped how my grandmother ran her household.",
+  "t": "Sự tằn tiện thời chiến đã định hình cách bà tôi quán xuyến gia đình."
+ },
+ {
+  "w": "improvident",
+  "p": "adj",
+  "i": "/ɪmˈprɑːvɪdənt/",
+  "m": "hoang phí, không biết lo xa",
+  "e": "His improvident spending left nothing for the winter bills.",
+  "t": "Lối chi tiêu hoang phí của anh ấy chẳng để lại gì cho hóa đơn mùa đông."
+ },
+ {
+  "w": "scrimp",
+  "p": "v",
+  "i": "/skrɪmp/",
+  "m": "dè sẻn, chắt bóp",
+  "e": "They had to scrimp for years to afford a deposit.",
+  "t": "Họ phải chắt bóp nhiều năm mới đủ tiền đặt cọc."
+ },
+ {
+  "w": "prorate",
+  "p": "v",
+  "i": "/ˌproʊˈreɪt/",
+  "m": "tính theo tỷ lệ (thời gian sử dụng)",
+  "e": "The landlord agreed to prorate the rent for the partial month.",
+  "t": "Chủ nhà đồng ý tính tiền thuê theo tỷ lệ cho tháng ở không trọn."
+ },
+ {
+  "w": "overextended",
+  "p": "adj",
+  "i": "/ˌoʊvərɪkˈstendɪd/",
+  "m": "chi tiêu vượt sức, quá tải",
+  "e": "Many overextended households are struggling with energy bills.",
+  "t": "Nhiều hộ gia đình chi tiêu vượt sức đang chật vật với hóa đơn năng lượng."
+ },
+ {
+  "w": "exurban",
+  "p": "adj",
+  "i": "/eksˈɝːbən/",
+  "m": "(thuộc) vùng ven xa ngoài ngoại ô",
+  "e": "Cheaper exurban homes come at the cost of longer commutes.",
+  "t": "Nhà giá rẻ ở vùng ven xa đi kèm cái giá là quãng đường đi làm dài hơn."
+ },
+ {
+  "w": "supercommuter",
+  "p": "n",
+  "i": "/ˌsuːpərkəˈmjuːtər/",
+  "m": "người đi làm quãng đường cực xa",
+  "e": "As a supercommuter, he spends four hours a day on trains.",
+  "t": "Là người đi làm cực xa, anh ấy dành bốn tiếng mỗi ngày trên tàu."
+ },
+ {
+  "w": "headway",
+  "p": "n",
+  "i": "/ˈhedweɪ/",
+  "m": "giãn cách giữa các chuyến xe",
+  "e": "Buses run at a headway of ten minutes during rush hour.",
+  "t": "Xe buýt chạy cách nhau mười phút vào giờ cao điểm."
+ },
+ {
+  "w": "snarl-up",
+  "p": "n",
+  "i": "/ˈsnɑːrlʌp/",
+  "m": "vụ ùn tắc giao thông",
+  "e": "A broken-down truck caused a huge snarl-up on the ring road.",
+  "t": "Một chiếc xe tải chết máy gây ùn tắc nghiêm trọng trên đường vành đai."
+ },
+ {
+  "w": "heaving",
+  "p": "adj",
+  "i": "/ˈhiːvɪŋ/",
+  "m": "đông nghẹt người",
+  "e": "The platform was heaving with fans after the match.",
+  "t": "Sân ga đông nghẹt người hâm mộ sau trận đấu."
+ },
+ {
+  "w": "schlep",
+  "p": "v",
+  "i": "/ʃlep/",
+  "m": "lặn lội, mang vác vất vả",
+  "e": "I had to schlep across town to collect a single document.",
+  "t": "Tôi phải lặn lội băng qua cả thành phố chỉ để lấy một tờ giấy."
+ },
+ {
+  "w": "power of attorney",
+  "p": "n",
+  "i": "/ˌpaʊər əv əˈtɝːni/",
+  "m": "giấy ủy quyền",
+  "e": "She holds power of attorney to manage her father's bills.",
+  "t": "Cô ấy có giấy ủy quyền để lo liệu các hóa đơn của cha mình."
+ },
+ {
+  "w": "in triplicate",
+  "p": "adv",
+  "i": "/ɪn ˈtrɪplɪkət/",
+  "m": "thành ba bản",
+  "e": "The forms must be completed in triplicate and stamped.",
+  "t": "Các mẫu đơn phải được điền thành ba bản và đóng dấu."
+ },
+ {
+  "w": "wear and tear",
+  "p": "n",
+  "i": "/ˌwer ən ˈter/",
+  "m": "hao mòn tự nhiên",
+  "e": "The deposit cannot be withheld for normal wear and tear.",
+  "t": "Không được giữ lại tiền đặt cọc vì hao mòn tự nhiên thông thường."
+ },
+ {
+  "w": "make do",
+  "p": "v",
+  "i": "/ˌmeɪk ˈduː/",
+  "m": "xoay xở tạm với những gì có",
+  "e": "Until payday, we'll have to make do with leftovers.",
+  "t": "Cho đến ngày lĩnh lương, chúng tôi phải xoay xở tạm với đồ ăn thừa."
+ },
+ {
+  "w": "petty cash",
+  "p": "n",
+  "i": "/ˌpeti ˈkæʃ/",
+  "m": "quỹ tiền lẻ chi tiêu vặt",
+  "e": "She keeps petty cash in a tin for the window cleaner.",
+  "t": "Cô ấy để tiền lẻ trong một cái hộp thiếc để trả người lau cửa sổ."
+ },
+ {
+  "w": "bill shock",
+  "p": "n",
+  "i": "/ˈbɪl ʃɑːk/",
+  "m": "cú sốc vì hóa đơn cao bất ngờ",
+  "e": "Roaming charges abroad can lead to serious bill shock.",
+  "t": "Phí chuyển vùng ở nước ngoài có thể gây ra cú sốc hóa đơn nghiêm trọng."
+ },
+ {
+  "w": "null and void",
+  "p": "adj",
+  "i": "/ˌnʌl ən ˈvɔɪd/",
+  "m": "vô hiệu hoàn toàn",
+  "e": "Any unsigned amendment to the lease is null and void.",
+  "t": "Mọi sửa đổi chưa ký đối với hợp đồng thuê đều vô hiệu hoàn toàn."
  }
 ]

@@ -718,5 +718,557 @@
   "m": "khối lượng hồ sơ phụ trách",
   "e": "Each social worker in the city has a heavy caseload.",
   "t": "Mỗi nhân viên công tác xã hội trong thành phố phải phụ trách rất nhiều hồ sơ."
+ },
+ {
+  "w": "onboard",
+  "p": "v",
+  "i": "/ˈɑnˌbɔrd/",
+  "m": "tiếp nhận và hướng dẫn nhân viên mới",
+  "e": "It takes about a month to onboard a new engineer.",
+  "t": "Mất khoảng một tháng để tiếp nhận và hướng dẫn một kỹ sư mới."
+ },
+ {
+  "w": "appointee",
+  "p": "n",
+  "i": "/əˌpɔɪnˈti/",
+  "m": "người được bổ nhiệm",
+  "e": "The new appointee will take charge of the finance department.",
+  "t": "Người mới được bổ nhiệm sẽ phụ trách phòng tài chính."
+ },
+ {
+  "w": "competency",
+  "p": "n",
+  "i": "/ˈkɑmpətənsi/",
+  "m": "năng lực (chuyên môn)",
+  "e": "Leadership is a core competency for every senior role.",
+  "t": "Khả năng lãnh đạo là năng lực cốt lõi cho mọi vị trí cấp cao."
+ },
+ {
+  "w": "psychometric",
+  "p": "adj",
+  "i": "/ˌsaɪkəˈmɛtrɪk/",
+  "m": "(thuộc) trắc nghiệm tâm lý",
+  "e": "Applicants must complete a psychometric test before the interview.",
+  "t": "Ứng viên phải làm bài trắc nghiệm tâm lý trước buổi phỏng vấn."
+ },
+ {
+  "w": "skillset",
+  "p": "n",
+  "i": "/ˈskɪlˌsɛt/",
+  "m": "bộ kỹ năng",
+  "e": "Her unusual skillset makes her ideal for the management role.",
+  "t": "Bộ kỹ năng đặc biệt khiến cô ấy rất phù hợp với vị trí quản lý."
+ },
+ {
+  "w": "assessor",
+  "p": "n",
+  "i": "/əˈsɛsər/",
+  "m": "người đánh giá, giám khảo",
+  "e": "An independent assessor will observe each candidate at work.",
+  "t": "Một người đánh giá độc lập sẽ quan sát từng ứng viên khi làm việc."
+ },
+ {
+  "w": "scorecard",
+  "p": "n",
+  "i": "/ˈskɔrˌkɑrd/",
+  "m": "bảng đánh giá hiệu suất",
+  "e": "Each manager is measured against a balanced scorecard of targets.",
+  "t": "Mỗi quản lý được đánh giá dựa trên một bảng chỉ tiêu cân bằng."
+ },
+ {
+  "w": "upskilling",
+  "p": "n",
+  "i": "/ˈʌpˌskɪlɪŋ/",
+  "m": "việc nâng cao kỹ năng",
+  "e": "The government is investing heavily in upskilling older workers.",
+  "t": "Chính phủ đang đầu tư mạnh vào việc nâng cao kỹ năng cho lao động lớn tuổi."
+ },
+ {
+  "w": "progression",
+  "p": "n",
+  "i": "/prəˈɡrɛʃən/",
+  "m": "sự thăng tiến (nghề nghiệp)",
+  "e": "The role offers clear opportunities for career progression.",
+  "t": "Vị trí này mang lại cơ hội thăng tiến nghề nghiệp rõ ràng."
+ },
+ {
+  "w": "absentee",
+  "p": "n",
+  "i": "/ˌæbsənˈti/",
+  "m": "người vắng mặt (nghỉ làm)",
+  "e": "Each absentee must provide a note from a doctor.",
+  "t": "Mỗi người nghỉ làm phải nộp giấy xác nhận của bác sĩ."
+ },
+ {
+  "w": "job-hopper",
+  "p": "n",
+  "i": "/ˈdʒɑbˌhɑpər/",
+  "m": "người hay nhảy việc",
+  "e": "Recruiters are wary of any candidate who looks like a job-hopper.",
+  "t": "Nhà tuyển dụng dè chừng bất kỳ ứng viên nào có vẻ hay nhảy việc."
+ },
+ {
+  "w": "work-shy",
+  "p": "adj",
+  "i": "/ˈwɜrkˌʃaɪ/",
+  "m": "lười làm, ngại việc",
+  "e": "The minister was criticized for calling the unemployed work-shy.",
+  "t": "Bộ trưởng bị chỉ trích vì gọi người thất nghiệp là lười làm."
+ },
+ {
+  "w": "water-cooler",
+  "p": "adj",
+  "i": "/ˈwɔtərˌkulər/",
+  "m": "(chuyện phiếm) chốn công sở",
+  "e": "Remote workers often miss the water-cooler chats of office life.",
+  "t": "Người làm việc từ xa thường nhớ những câu chuyện phiếm nơi công sở."
+ },
+ {
+  "w": "reimbursement",
+  "p": "n",
+  "i": "/ˌriɪmˈbɜrsmənt/",
+  "m": "sự hoàn trả (chi phí đã ứng)",
+  "e": "Submit your travel receipts to finance for reimbursement.",
+  "t": "Hãy nộp hóa đơn đi lại cho phòng tài chính để được hoàn tiền."
+ },
+ {
+  "w": "contractual",
+  "p": "adj",
+  "i": "/kənˈtræktʃuəl/",
+  "m": "(thuộc) hợp đồng, theo hợp đồng",
+  "e": "Employers have a contractual duty to pay staff on time.",
+  "t": "Người sử dụng lao động có nghĩa vụ theo hợp đồng phải trả lương đúng hạn."
+ },
+ {
+  "w": "cash-in-hand",
+  "p": "adj",
+  "i": "/ˌkæʃ ɪn ˈhænd/",
+  "m": "trả tiền mặt, không khai thuế",
+  "e": "He earns extra money doing cash-in-hand jobs at weekends.",
+  "t": "Anh ấy kiếm thêm tiền bằng những việc trả tiền mặt vào cuối tuần."
+ },
+ {
+  "w": "increment",
+  "p": "n",
+  "i": "/ˈɪŋkrəmənt/",
+  "m": "khoản tăng lương định kỳ",
+  "e": "Staff receive a small annual increment on their basic salary.",
+  "t": "Nhân viên được tăng một khoản nhỏ vào lương cơ bản mỗi năm."
+ },
+ {
+  "w": "wrongful",
+  "p": "adj",
+  "i": "/ˈrɔŋfəl/",
+  "m": "sai trái, trái pháp luật",
+  "e": "She sued her former employer for wrongful dismissal.",
+  "t": "Cô ấy kiện người chủ cũ vì sa thải trái luật."
+ },
+ {
+  "w": "negligence",
+  "p": "n",
+  "i": "/ˈnɛɡlɪdʒəns/",
+  "m": "sự sơ suất, tắc trách",
+  "e": "The company was found guilty of negligence after the accident.",
+  "t": "Công ty bị kết luận có lỗi tắc trách sau vụ tai nạn."
+ },
+ {
+  "w": "confidentiality",
+  "p": "n",
+  "i": "/ˌkɑnfɪˌdɛnʃiˈæləti/",
+  "m": "tính bảo mật",
+  "e": "All new staff must sign a confidentiality agreement.",
+  "t": "Mọi nhân viên mới đều phải ký thỏa thuận bảo mật."
+ },
+ {
+  "w": "unionized",
+  "p": "adj",
+  "i": "/ˈjunjəˌnaɪzd/",
+  "m": "có tổ chức công đoàn",
+  "e": "Unionized workers generally earn higher wages than others.",
+  "t": "Công nhân có công đoàn nhìn chung kiếm lương cao hơn những người khác."
+ },
+ {
+  "w": "lockout",
+  "p": "n",
+  "i": "/ˈlɑkˌaʊt/",
+  "m": "sự đóng cửa xưởng không cho công nhân làm",
+  "e": "The pay dispute ended in a lockout that lasted six weeks.",
+  "t": "Tranh chấp lương kết thúc bằng việc chủ đóng cửa xưởng suốt sáu tuần."
+ },
+ {
+  "w": "stoppage",
+  "p": "n",
+  "i": "/ˈstɑpɪdʒ/",
+  "m": "cuộc ngừng việc",
+  "e": "A one-day stoppage closed every school in the city.",
+  "t": "Cuộc ngừng việc một ngày khiến mọi trường học trong thành phố đóng cửa."
+ },
+ {
+  "w": "conciliation",
+  "p": "n",
+  "i": "/kənˌsɪliˈeɪʃən/",
+  "m": "sự hòa giải",
+  "e": "Both sides agreed to try conciliation before going to court.",
+  "t": "Hai bên đồng ý thử hòa giải trước khi ra tòa."
+ },
+ {
+  "w": "intimidation",
+  "p": "n",
+  "i": "/ɪnˌtɪmɪˈdeɪʃən/",
+  "m": "sự đe dọa, uy hiếp",
+  "e": "Several employees complained of intimidation by their supervisor.",
+  "t": "Một số nhân viên tố cáo bị người giám sát đe dọa."
+ },
+ {
+  "w": "tardiness",
+  "p": "n",
+  "i": "/ˈtɑrdinəs/",
+  "m": "sự chậm trễ, đi làm muộn",
+  "e": "Repeated tardiness can lead to a formal warning.",
+  "t": "Đi muộn nhiều lần có thể dẫn đến cảnh cáo chính thức."
+ },
+ {
+  "w": "inundated",
+  "p": "adj",
+  "i": "/ˈɪnənˌdeɪtɪd/",
+  "m": "ngập trong, quá tải (đơn từ, thư)",
+  "e": "The firm was inundated with applications for the post.",
+  "t": "Công ty ngập trong đơn ứng tuyển cho vị trí này."
+ },
+ {
+  "w": "deskbound",
+  "p": "adj",
+  "i": "/ˈdɛskˌbaʊnd/",
+  "m": "gắn chặt với bàn giấy",
+  "e": "Many deskbound workers suffer from back and neck pain.",
+  "t": "Nhiều nhân viên ngồi bàn giấy bị đau lưng và cổ."
+ },
+ {
+  "w": "prioritization",
+  "p": "n",
+  "i": "/praɪˌɔrətəˈzeɪʃən/",
+  "m": "sự sắp xếp thứ tự ưu tiên",
+  "e": "Good prioritization is the key to meeting tight deadlines.",
+  "t": "Sắp xếp ưu tiên hợp lý là chìa khóa để kịp những hạn chót gấp."
+ },
+ {
+  "w": "empowerment",
+  "p": "n",
+  "i": "/ɪmˈpaʊərmənt/",
+  "m": "sự trao quyền",
+  "e": "Staff empowerment has led to faster decisions on the shop floor.",
+  "t": "Việc trao quyền cho nhân viên đã giúp ra quyết định nhanh hơn tại xưởng."
+ },
+ {
+  "w": "troubleshooter",
+  "p": "n",
+  "i": "/ˈtrʌbəlˌʃutər/",
+  "m": "người chuyên gỡ rối, xử lý sự cố",
+  "e": "The bank brought in a troubleshooter to fix its failing branches.",
+  "t": "Ngân hàng mời một chuyên gia gỡ rối để vực dậy các chi nhánh yếu kém."
+ },
+ {
+  "w": "generalist",
+  "p": "n",
+  "i": "/ˈdʒɛnərəlɪst/",
+  "m": "người có kiến thức đa lĩnh vực",
+  "e": "Small companies often prefer a generalist to a narrow specialist.",
+  "t": "Các công ty nhỏ thường thích người biết nhiều lĩnh vực hơn chuyên gia hẹp."
+ },
+ {
+  "w": "strategist",
+  "p": "n",
+  "i": "/ˈstrætədʒɪst/",
+  "m": "nhà hoạch định chiến lược",
+  "e": "She works as a marketing strategist for a large retailer.",
+  "t": "Cô ấy làm chuyên gia chiến lược tiếp thị cho một nhà bán lẻ lớn."
+ },
+ {
+  "w": "transferable",
+  "p": "adj",
+  "i": "/trænsˈfɜrəbəl/",
+  "m": "có thể áp dụng sang việc khác",
+  "e": "Teaching gives you many transferable skills such as communication.",
+  "t": "Nghề dạy học cho bạn nhiều kỹ năng có thể chuyển đổi như giao tiếp."
+ },
+ {
+  "w": "semi-skilled",
+  "p": "adj",
+  "i": "/ˌsɛmi ˈskɪld/",
+  "m": "bán lành nghề",
+  "e": "Automation threatens many semi-skilled jobs in manufacturing.",
+  "t": "Tự động hóa đe dọa nhiều công việc bán lành nghề trong ngành sản xuất."
+ },
+ {
+  "w": "deliverable",
+  "p": "n",
+  "i": "/dɪˈlɪvərəbəl/",
+  "m": "sản phẩm cần bàn giao (dự án)",
+  "e": "Each deliverable must be approved by the client before payment.",
+  "t": "Mỗi sản phẩm bàn giao phải được khách hàng duyệt trước khi thanh toán."
+ },
+ {
+  "w": "sign-off",
+  "p": "n",
+  "i": "/ˈsaɪnˌɔf/",
+  "m": "sự phê duyệt chính thức",
+  "e": "We cannot launch the campaign without final sign-off from the director.",
+  "t": "Chúng ta không thể triển khai chiến dịch khi chưa có phê duyệt cuối cùng của giám đốc."
+ },
+ {
+  "w": "circular",
+  "p": "n",
+  "i": "/ˈsɜrkjələr/",
+  "m": "thông báo, công văn gửi chung",
+  "e": "A circular was sent to all staff about the new parking rules.",
+  "t": "Một thông báo đã được gửi tới toàn thể nhân viên về quy định đỗ xe mới."
+ },
+ {
+  "w": "letterhead",
+  "p": "n",
+  "i": "/ˈlɛtərˌhɛd/",
+  "m": "giấy có in tiêu đề công ty",
+  "e": "The job offer must be printed on official company letterhead.",
+  "t": "Thư mời làm việc phải được in trên giấy tiêu đề chính thức của công ty."
+ },
+ {
+  "w": "dossier",
+  "p": "n",
+  "i": "/ˈdɑsiˌeɪ/",
+  "m": "hồ sơ, tập tài liệu",
+  "e": "Human resources keeps a detailed dossier on every disciplinary case.",
+  "t": "Phòng nhân sự lưu hồ sơ chi tiết về mọi vụ kỷ luật."
+ },
+ {
+  "w": "redeploy",
+  "p": "v",
+  "i": "/ˌridɪˈplɔɪ/",
+  "m": "điều chuyển (nhân sự)",
+  "e": "Rather than cut jobs, the firm will redeploy staff to new roles.",
+  "t": "Thay vì cắt giảm việc làm, công ty sẽ điều chuyển nhân viên sang vị trí mới."
+ },
+ {
+  "w": "changeover",
+  "p": "n",
+  "i": "/ˈtʃeɪndʒˌoʊvər/",
+  "m": "sự chuyển đổi (hệ thống, ca)",
+  "e": "The changeover to the new payroll system caused some delays.",
+  "t": "Việc chuyển sang hệ thống tính lương mới đã gây ra một số chậm trễ."
+ },
+ {
+  "w": "awayday",
+  "p": "n",
+  "i": "/əˈweɪˌdeɪ/",
+  "m": "buổi họp nhóm ngoài văn phòng",
+  "e": "The sales team spent an awayday planning next year's targets.",
+  "t": "Nhóm bán hàng dành một ngày họp ngoài văn phòng để lên chỉ tiêu năm sau."
+ },
+ {
+  "w": "slave-driver",
+  "p": "n",
+  "i": "/ˈsleɪvˌdraɪvər/",
+  "m": "người sếp hà khắc, bóc lột",
+  "e": "Our old boss was a real slave-driver who never praised anyone.",
+  "t": "Sếp cũ của chúng tôi là người cực kỳ hà khắc, chưa từng khen ai."
+ },
+ {
+  "w": "workmanship",
+  "p": "n",
+  "i": "/ˈwɜrkmənˌʃɪp/",
+  "m": "tay nghề, chất lượng gia công",
+  "e": "The old furniture shows excellent workmanship.",
+  "t": "Bộ đồ gỗ cũ thể hiện tay nghề tuyệt vời."
+ },
+ {
+  "w": "overstaffed",
+  "p": "adj",
+  "i": "/ˌoʊvərˈstæft/",
+  "m": "thừa nhân viên",
+  "e": "The new owners believe the office is badly overstaffed.",
+  "t": "Chủ mới cho rằng văn phòng đang thừa người nghiêm trọng."
+ },
+ {
+  "w": "locum",
+  "p": "n",
+  "i": "/ˈloʊkəm/",
+  "m": "bác sĩ, dược sĩ làm thay tạm thời",
+  "e": "A locum is covering for our family doctor this week.",
+  "t": "Một bác sĩ làm thay đang trực thay bác sĩ gia đình của chúng tôi tuần này."
+ },
+ {
+  "w": "profit-sharing",
+  "p": "n",
+  "i": "/ˈprɑfɪtˌʃɛrɪŋ/",
+  "m": "chia lợi nhuận cho nhân viên",
+  "e": "The profit-sharing scheme gives every employee a yearly bonus.",
+  "t": "Chương trình chia lợi nhuận mang lại cho mỗi nhân viên một khoản thưởng hằng năm."
+ },
+ {
+  "w": "performance-related",
+  "p": "adj",
+  "i": "/pərˈfɔrməns rɪˌleɪtɪd/",
+  "m": "gắn với hiệu suất làm việc",
+  "e": "Traders receive a large performance-related bonus at the end of the year.",
+  "t": "Các nhân viên giao dịch nhận khoản thưởng lớn theo hiệu suất vào cuối năm."
+ },
+ {
+  "w": "zero-hours",
+  "p": "adj",
+  "i": "/ˌzɪroʊ ˈaʊərz/",
+  "m": "(hợp đồng) không cam kết số giờ làm",
+  "e": "Many young people are stuck on zero-hours contracts.",
+  "t": "Nhiều người trẻ bị mắc kẹt với hợp đồng không cam kết giờ làm."
+ },
+ {
+  "w": "self-assessment",
+  "p": "n",
+  "i": "/ˌsɛlf əˈsɛsmənt/",
+  "m": "sự tự đánh giá",
+  "e": "Staff complete a self-assessment before their annual review.",
+  "t": "Nhân viên hoàn thành bản tự đánh giá trước buổi đánh giá thường niên."
+ },
+ {
+  "w": "shadowing",
+  "p": "n",
+  "i": "/ˈʃædoʊɪŋ/",
+  "m": "việc đi theo quan sát để học việc",
+  "e": "Students spent a week shadowing nurses on the children's ward.",
+  "t": "Sinh viên dành một tuần đi theo quan sát các y tá ở khoa nhi."
+ },
+ {
+  "w": "hands-off",
+  "p": "adj",
+  "i": "/ˌhændzˈɔf/",
+  "m": "không can thiệp sâu, để tự làm",
+  "e": "She has a hands-off management style that staff appreciate.",
+  "t": "Bà ấy có phong cách quản lý không can thiệp sâu được nhân viên đánh giá cao."
+ },
+ {
+  "w": "bottom-up",
+  "p": "adj",
+  "i": "/ˌbɑtəmˈʌp/",
+  "m": "từ dưới lên",
+  "e": "The company encourages a bottom-up approach to new ideas.",
+  "t": "Công ty khuyến khích cách tiếp cận từ dưới lên đối với ý tưởng mới."
+ },
+ {
+  "w": "staffer",
+  "p": "n",
+  "i": "/ˈstæfər/",
+  "m": "nhân viên (của một tổ chức)",
+  "e": "A former staffer revealed details of the secret meetings.",
+  "t": "Một cựu nhân viên đã tiết lộ chi tiết về các cuộc họp bí mật."
+ },
+ {
+  "w": "dispatcher",
+  "p": "n",
+  "i": "/dɪˈspætʃər/",
+  "m": "nhân viên điều phối (xe, cứu hộ)",
+  "e": "The dispatcher sent the nearest ambulance to the scene.",
+  "t": "Nhân viên điều phối đã cử xe cứu thương gần nhất đến hiện trường."
+ },
+ {
+  "w": "unfair dismissal",
+  "p": "n",
+  "i": "/ˌʌnfɛr dɪsˈmɪsəl/",
+  "m": "sự sa thải không chính đáng",
+  "e": "He won his claim for unfair dismissal at the tribunal.",
+  "t": "Anh ấy thắng kiện về việc bị sa thải không chính đáng tại tòa lao động."
+ },
+ {
+  "w": "labor shortage",
+  "p": "n",
+  "i": "/ˈleɪbər ˌʃɔrtɪdʒ/",
+  "m": "sự thiếu hụt lao động",
+  "e": "A severe labor shortage has pushed up wages in construction.",
+  "t": "Tình trạng thiếu lao động trầm trọng đã đẩy lương ngành xây dựng tăng cao."
+ },
+ {
+  "w": "pay freeze",
+  "p": "n",
+  "i": "/ˈpeɪ ˌfriz/",
+  "m": "sự đóng băng lương",
+  "e": "Public sector workers face a second year of pay freeze.",
+  "t": "Công chức khu vực công đối mặt năm thứ hai bị đóng băng lương."
+ },
+ {
+  "w": "hiring freeze",
+  "p": "n",
+  "i": "/ˈhaɪərɪŋ ˌfriz/",
+  "m": "lệnh tạm dừng tuyển dụng",
+  "e": "The company announced a hiring freeze until profits recover.",
+  "t": "Công ty thông báo tạm dừng tuyển dụng cho đến khi lợi nhuận phục hồi."
+ },
+ {
+  "w": "middle management",
+  "p": "n",
+  "i": "/ˌmɪdəl ˈmænɪdʒmənt/",
+  "m": "cấp quản lý trung gian",
+  "e": "The reorganization removed a whole layer of middle management.",
+  "t": "Đợt tái tổ chức đã loại bỏ cả một tầng quản lý trung gian."
+ },
+ {
+  "w": "fringe benefit",
+  "p": "n",
+  "i": "/ˈfrɪndʒ ˌbɛnəfɪt/",
+  "m": "phúc lợi ngoài lương",
+  "e": "Free gym membership is a popular fringe benefit.",
+  "t": "Thẻ tập thể dục miễn phí là một phúc lợi ngoài lương được ưa chuộng."
+ },
+ {
+  "w": "stock option",
+  "p": "n",
+  "i": "/ˈstɑk ˌɑpʃən/",
+  "m": "quyền chọn mua cổ phiếu (cho nhân viên)",
+  "e": "Early employees were given stock options instead of high salaries.",
+  "t": "Những nhân viên đầu tiên được nhận quyền mua cổ phiếu thay vì lương cao."
+ },
+ {
+  "w": "steering committee",
+  "p": "n",
+  "i": "/ˈstɪrɪŋ kəˌmɪti/",
+  "m": "ban chỉ đạo",
+  "e": "A steering committee will oversee the move to the new office.",
+  "t": "Một ban chỉ đạo sẽ giám sát việc chuyển sang văn phòng mới."
+ },
+ {
+  "w": "talent pool",
+  "p": "n",
+  "i": "/ˈtælənt ˌpul/",
+  "m": "nguồn nhân tài",
+  "e": "Remote hiring gives firms access to a global talent pool.",
+  "t": "Tuyển dụng từ xa giúp các công ty tiếp cận nguồn nhân tài toàn cầu."
+ },
+ {
+  "w": "leave of absence",
+  "p": "n",
+  "i": "/ˌliv əv ˈæbsəns/",
+  "m": "kỳ nghỉ phép dài (được phép)",
+  "e": "She was granted a leave of absence to care for her father.",
+  "t": "Cô ấy được cho nghỉ phép dài hạn để chăm sóc cha."
+ },
+ {
+  "w": "severance pay",
+  "p": "n",
+  "i": "/ˈsɛvərəns ˌpeɪ/",
+  "m": "trợ cấp thôi việc",
+  "e": "Workers who lose their jobs will receive generous severance pay.",
+  "t": "Người lao động mất việc sẽ nhận trợ cấp thôi việc hậu hĩnh."
+ },
+ {
+  "w": "back pay",
+  "p": "n",
+  "i": "/ˈbæk ˌpeɪ/",
+  "m": "tiền lương truy lĩnh",
+  "e": "The court ordered the company to pay months of back pay.",
+  "t": "Tòa án buộc công ty phải trả số lương còn nợ của nhiều tháng."
+ },
+ {
+  "w": "direct report",
+  "p": "n",
+  "i": "/dəˌrɛkt rɪˈpɔrt/",
+  "m": "nhân viên cấp dưới trực tiếp",
+  "e": "She meets each direct report once a week for feedback.",
+  "t": "Bà ấy gặp từng nhân viên cấp dưới trực tiếp mỗi tuần một lần để góp ý."
  }
 ]

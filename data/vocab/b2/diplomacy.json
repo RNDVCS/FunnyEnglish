@@ -718,5 +718,573 @@
   "m": "yêu chuộng hòa bình",
   "e": "Our people are peace-loving and want good relations with everyone.",
   "t": "Nhân dân chúng tôi yêu chuộng hòa bình và muốn có quan hệ tốt với tất cả."
+ },
+ {
+  "w": "adversary",
+  "p": "n",
+  "i": "/ˈædvərseri/",
+  "m": "đối thủ, kẻ địch",
+  "e": "The two old adversaries finally agreed to meet.",
+  "t": "Hai đối thủ lâu năm cuối cùng đã đồng ý gặp nhau."
+ },
+ {
+  "w": "ties",
+  "p": "n",
+  "i": "/taɪz/",
+  "m": "quan hệ, mối liên kết",
+  "e": "The two countries restored diplomatic ties last year.",
+  "t": "Hai nước đã khôi phục quan hệ ngoại giao vào năm ngoái."
+ },
+ {
+  "w": "wreath",
+  "p": "n",
+  "i": "/riːθ/",
+  "m": "vòng hoa",
+  "e": "The president laid a wreath at the war memorial.",
+  "t": "Tổng thống đặt vòng hoa tại đài tưởng niệm chiến tranh."
+ },
+ {
+  "w": "honorary",
+  "p": "adj",
+  "i": "/ˈɑːnəreri/",
+  "m": "danh dự (danh hiệu, chức vụ)",
+  "e": "The visiting leader received an honorary degree.",
+  "t": "Nhà lãnh đạo đến thăm được trao bằng danh dự."
+ },
+ {
+  "w": "condolences",
+  "p": "n",
+  "i": "/kənˈdoʊlənsɪz/",
+  "m": "lời chia buồn",
+  "e": "World leaders sent their condolences after the earthquake.",
+  "t": "Các nhà lãnh đạo thế giới gửi lời chia buồn sau trận động đất."
+ },
+ {
+  "w": "violation",
+  "p": "n",
+  "i": "/ˌvaɪəˈleɪʃən/",
+  "m": "sự vi phạm",
+  "e": "The missile test was a clear violation of the agreement.",
+  "t": "Vụ thử tên lửa là sự vi phạm rõ ràng thỏa thuận."
+ },
+ {
+  "w": "lasting",
+  "p": "adj",
+  "i": "/ˈlæstɪŋ/",
+  "m": "lâu dài, bền vững",
+  "e": "Both sides hope the deal will bring lasting peace.",
+  "t": "Cả hai bên hy vọng thỏa thuận sẽ mang lại hòa bình lâu dài."
+ },
+ {
+  "w": "adhere",
+  "p": "v",
+  "i": "/ədˈhɪr/",
+  "m": "tuân thủ, tôn trọng (thỏa thuận)",
+  "e": "All members must adhere to the rules of the treaty.",
+  "t": "Tất cả thành viên phải tuân thủ các quy định của hiệp ước."
+ },
+ {
+  "w": "genocide",
+  "p": "n",
+  "i": "/ˈdʒenəsaɪd/",
+  "m": "tội diệt chủng",
+  "e": "The court found the former leader guilty of genocide.",
+  "t": "Tòa án kết luận cựu lãnh đạo phạm tội diệt chủng."
+ },
+ {
+  "w": "self-defense",
+  "p": "n",
+  "i": "/ˌselfdɪˈfens/",
+  "m": "sự tự vệ",
+  "e": "The government said the attack was an act of self-defense.",
+  "t": "Chính phủ nói cuộc tấn công là hành động tự vệ."
+ },
+ {
+  "w": "inspection",
+  "p": "n",
+  "i": "/ɪnˈspekʃən/",
+  "m": "cuộc thanh sát, kiểm tra",
+  "e": "International experts will carry out an inspection of the nuclear site.",
+  "t": "Các chuyên gia quốc tế sẽ tiến hành thanh sát cơ sở hạt nhân."
+ },
+ {
+  "w": "observer",
+  "p": "n",
+  "i": "/əbˈzɜːrvər/",
+  "m": "quan sát viên",
+  "e": "Foreign observers will monitor the election.",
+  "t": "Các quan sát viên nước ngoài sẽ giám sát cuộc bầu cử."
+ },
+ {
+  "w": "bargaining",
+  "p": "n",
+  "i": "/ˈbɑːrɡənɪŋ/",
+  "m": "sự mặc cả, thương lượng",
+  "e": "After hours of hard bargaining, they reached a deal.",
+  "t": "Sau nhiều giờ mặc cả căng thẳng, họ đã đạt được thỏa thuận."
+ },
+ {
+  "w": "deal-breaker",
+  "p": "n",
+  "i": "/ˈdiːlˌbreɪkər/",
+  "m": "điều khiến thỏa thuận đổ vỡ",
+  "e": "For our side, any loss of territory is a deal-breaker.",
+  "t": "Với phía chúng tôi, mất bất kỳ phần lãnh thổ nào cũng là điều không thể chấp nhận."
+ },
+ {
+  "w": "counteroffer",
+  "p": "n",
+  "i": "/ˈkaʊntərˌɔːfər/",
+  "m": "đề nghị đáp lại, đề nghị ngược lại",
+  "e": "The government rejected the plan and made a counteroffer.",
+  "t": "Chính phủ bác bỏ kế hoạch và đưa ra một đề nghị ngược lại."
+ },
+ {
+  "w": "give-and-take",
+  "p": "n",
+  "i": "/ˌɡɪvənˈteɪk/",
+  "m": "sự nhân nhượng lẫn nhau",
+  "e": "Successful talks require some give-and-take from both sides.",
+  "t": "Đàm phán thành công đòi hỏi sự nhân nhượng từ cả hai phía."
+ },
+ {
+  "w": "diplomatically",
+  "p": "adv",
+  "i": "/ˌdɪpləˈmætɪkli/",
+  "m": "một cách khéo léo; về mặt ngoại giao",
+  "e": "The minister answered the awkward question diplomatically.",
+  "t": "Bộ trưởng trả lời câu hỏi khó xử một cách khéo léo."
+ },
+ {
+  "w": "discreet",
+  "p": "adj",
+  "i": "/dɪˈskriːt/",
+  "m": "kín đáo, thận trọng",
+  "e": "Diplomats held discreet meetings away from the cameras.",
+  "t": "Các nhà ngoại giao tổ chức những cuộc gặp kín đáo, tránh xa máy quay."
+ },
+ {
+  "w": "tactless",
+  "p": "adj",
+  "i": "/ˈtæktləs/",
+  "m": "thiếu tế nhị",
+  "e": "His tactless remarks offended the visiting delegation.",
+  "t": "Những lời nhận xét thiếu tế nhị của ông ta làm phật lòng phái đoàn đến thăm."
+ },
+ {
+  "w": "high-ranking",
+  "p": "adj",
+  "i": "/ˌhaɪˈræŋkɪŋ/",
+  "m": "cấp cao",
+  "e": "A high-ranking official flew in to join the talks.",
+  "t": "Một quan chức cấp cao đã bay đến để tham gia đàm phán."
+ },
+ {
+  "w": "closed-door",
+  "p": "adj",
+  "i": "/ˌkloʊzdˈdɔːr/",
+  "m": "kín, không công khai",
+  "e": "The leaders held a closed-door meeting after lunch.",
+  "t": "Các nhà lãnh đạo tổ chức một cuộc họp kín sau bữa trưa."
+ },
+ {
+  "w": "renegotiate",
+  "p": "v",
+  "i": "/ˌriːnɪˈɡoʊʃieɪt/",
+  "m": "đàm phán lại",
+  "e": "The new president wants to renegotiate the trade deal.",
+  "t": "Tân tổng thống muốn đàm phán lại thỏa thuận thương mại."
+ },
+ {
+  "w": "assurance",
+  "p": "n",
+  "i": "/əˈʃʊrəns/",
+  "m": "sự cam đoan, đảm bảo",
+  "e": "She gave assurances that the troops would leave soon.",
+  "t": "Bà ấy cam đoan rằng quân đội sẽ sớm rút đi."
+ },
+ {
+  "w": "jointly",
+  "p": "adv",
+  "i": "/ˈdʒɔɪntli/",
+  "m": "cùng nhau, chung",
+  "e": "The summit was jointly hosted by three countries.",
+  "t": "Hội nghị thượng đỉnh do ba nước cùng đăng cai."
+ },
+ {
+  "w": "formally",
+  "p": "adv",
+  "i": "/ˈfɔːrməli/",
+  "m": "một cách chính thức",
+  "e": "The country formally recognized the new state on Monday.",
+  "t": "Nước này đã chính thức công nhận nhà nước mới vào thứ Hai."
+ },
+ {
+  "w": "secretary-general",
+  "p": "n",
+  "i": "/ˌsekrəteriˈdʒenərəl/",
+  "m": "tổng thư ký",
+  "e": "The secretary-general called for an end to the fighting.",
+  "t": "Tổng thư ký kêu gọi chấm dứt giao tranh."
+ },
+ {
+  "w": "airstrike",
+  "p": "n",
+  "i": "/ˈerstraɪk/",
+  "m": "cuộc không kích",
+  "e": "An airstrike destroyed the bridge near the border.",
+  "t": "Một cuộc không kích đã phá hủy cây cầu gần biên giới."
+ },
+ {
+  "w": "landmine",
+  "p": "n",
+  "i": "/ˈlændmaɪn/",
+  "m": "mìn sát thương (chôn dưới đất)",
+  "e": "Farmers are still injured by landmines left after the war.",
+  "t": "Nông dân vẫn bị thương vì mìn còn sót lại sau chiến tranh."
+ },
+ {
+  "w": "militia",
+  "p": "n",
+  "i": "/məˈlɪʃə/",
+  "m": "dân quân, lực lượng vũ trang tự phát",
+  "e": "Armed militias control several towns in the north.",
+  "t": "Các nhóm dân quân vũ trang kiểm soát một số thị trấn ở phía bắc."
+ },
+ {
+  "w": "militant",
+  "p": "n",
+  "i": "/ˈmɪlɪtənt/",
+  "m": "phần tử vũ trang, chiến binh",
+  "e": "Militants attacked a police station near the border.",
+  "t": "Các phần tử vũ trang tấn công một đồn cảnh sát gần biên giới."
+ },
+ {
+  "w": "shelling",
+  "p": "n",
+  "i": "/ˈʃelɪŋ/",
+  "m": "cuộc pháo kích",
+  "e": "Heavy shelling forced families to flee the city.",
+  "t": "Những trận pháo kích dữ dội buộc các gia đình phải rời bỏ thành phố."
+ },
+ {
+  "w": "blockade",
+  "p": "n",
+  "i": "/blɑːˈkeɪd/",
+  "m": "sự phong tỏa, bao vây",
+  "e": "The naval blockade stopped food from reaching the port.",
+  "t": "Cuộc phong tỏa bằng hải quân ngăn lương thực đến cảng."
+ },
+ {
+  "w": "aggressor",
+  "p": "n",
+  "i": "/əˈɡresər/",
+  "m": "kẻ xâm lược, bên gây hấn",
+  "e": "Each side blamed the other as the aggressor.",
+  "t": "Mỗi bên đều đổ lỗi cho bên kia là kẻ gây hấn."
+ },
+ {
+  "w": "liberation",
+  "p": "n",
+  "i": "/ˌlɪbəˈreɪʃən/",
+  "m": "sự giải phóng",
+  "e": "The city celebrates its liberation every spring.",
+  "t": "Thành phố kỷ niệm ngày giải phóng vào mỗi mùa xuân."
+ },
+ {
+  "w": "warring",
+  "p": "adj",
+  "i": "/ˈwɔːrɪŋ/",
+  "m": "đang giao chiến, tham chiến",
+  "e": "Mediators brought the warring sides to the table.",
+  "t": "Các nhà hòa giải đưa các bên tham chiến đến bàn đàm phán."
+ },
+ {
+  "w": "nonviolent",
+  "p": "adj",
+  "i": "/ˌnɑːnˈvaɪələnt/",
+  "m": "bất bạo động",
+  "e": "The movement used nonviolent methods to demand change.",
+  "t": "Phong trào sử dụng các phương pháp bất bạo động để đòi thay đổi."
+ },
+ {
+  "w": "missile",
+  "p": "n",
+  "i": "/ˈmɪsəl/",
+  "m": "tên lửa",
+  "e": "The country tested a new missile over the sea.",
+  "t": "Nước này đã thử một tên lửa mới trên biển."
+ },
+ {
+  "w": "arms",
+  "p": "n",
+  "i": "/ɑːrmz/",
+  "m": "vũ khí",
+  "e": "The government stopped all arms sales to the region.",
+  "t": "Chính phủ ngừng mọi hoạt động bán vũ khí cho khu vực."
+ },
+ {
+  "w": "bombing",
+  "p": "n",
+  "i": "/ˈbɑːmɪŋ/",
+  "m": "vụ đánh bom, cuộc ném bom",
+  "e": "The bombing of the embassy killed several guards.",
+  "t": "Vụ đánh bom đại sứ quán làm thiệt mạng một số lính gác."
+ },
+ {
+  "w": "condemnation",
+  "p": "n",
+  "i": "/ˌkɑːndemˈneɪʃən/",
+  "m": "sự lên án",
+  "e": "The attack drew strong condemnation from around the world.",
+  "t": "Vụ tấn công bị lên án mạnh mẽ trên khắp thế giới."
+ },
+ {
+  "w": "outcry",
+  "p": "n",
+  "i": "/ˈaʊtkraɪ/",
+  "m": "làn sóng phản đối",
+  "e": "The arrest of the journalist caused an international outcry.",
+  "t": "Việc bắt giữ nhà báo gây ra làn sóng phản đối quốc tế."
+ },
+ {
+  "w": "detainee",
+  "p": "n",
+  "i": "/ˌdiːteɪˈniː/",
+  "m": "người bị giam giữ",
+  "e": "Both sides agreed to release all detainees next week.",
+  "t": "Hai bên đồng ý thả tất cả những người bị giam giữ vào tuần tới."
+ },
+ {
+  "w": "convoy",
+  "p": "n",
+  "i": "/ˈkɑːnvɔɪ/",
+  "m": "đoàn xe (hộ tống)",
+  "e": "An aid convoy finally reached the town on Sunday.",
+  "t": "Một đoàn xe cứu trợ cuối cùng đã đến được thị trấn vào Chủ nhật."
+ },
+ {
+  "w": "signing",
+  "p": "n",
+  "i": "/ˈsaɪnɪŋ/",
+  "m": "lễ ký kết, việc ký",
+  "e": "The signing of the treaty was shown live on television.",
+  "t": "Lễ ký kết hiệp ước được truyền hình trực tiếp."
+ },
+ {
+  "w": "excellency",
+  "p": "n",
+  "i": "/ˈeksələnsi/",
+  "m": "ngài (cách xưng hô trang trọng)",
+  "e": "Welcome to our country, Your Excellency.",
+  "t": "Chào mừng ngài đến với đất nước chúng tôi, thưa ngài."
+ },
+ {
+  "w": "maritime",
+  "p": "adj",
+  "i": "/ˈmærɪtaɪm/",
+  "m": "thuộc biển, hàng hải",
+  "e": "The two nations signed an agreement on their maritime border.",
+  "t": "Hai quốc gia ký thỏa thuận về đường biên giới trên biển."
+ },
+ {
+  "w": "unconditional",
+  "p": "adj",
+  "i": "/ˌʌnkənˈdɪʃənəl/",
+  "m": "vô điều kiện",
+  "e": "The rebels demanded the unconditional release of their leader.",
+  "t": "Phe nổi dậy đòi thả vô điều kiện thủ lĩnh của họ."
+ },
+ {
+  "w": "classified",
+  "p": "adj",
+  "i": "/ˈklæsɪfaɪd/",
+  "m": "mật, tuyệt mật (tài liệu)",
+  "e": "The leaked cables contained classified information.",
+  "t": "Các bức điện bị rò rỉ chứa thông tin mật."
+ },
+ {
+  "w": "amicably",
+  "p": "adv",
+  "i": "/ˈæmɪkəbli/",
+  "m": "một cách thân thiện, hòa nhã",
+  "e": "The border dispute was settled amicably.",
+  "t": "Tranh chấp biên giới đã được giải quyết một cách hòa nhã."
+ },
+ {
+  "w": "sabotage",
+  "p": "n",
+  "i": "/ˈsæbətɑːʒ/",
+  "m": "sự phá hoại ngầm",
+  "e": "Officials suspect sabotage after the pipeline exploded.",
+  "t": "Các quan chức nghi ngờ có phá hoại sau khi đường ống phát nổ."
+ },
+ {
+  "w": "mobilization",
+  "p": "n",
+  "i": "/ˌmoʊbələˈzeɪʃən/",
+  "m": "sự động viên, tổng động viên (quân đội)",
+  "e": "The president ordered a partial mobilization of reserve troops.",
+  "t": "Tổng thống ra lệnh động viên một phần quân dự bị."
+ },
+ {
+  "w": "cordially",
+  "p": "adv",
+  "i": "/ˈkɔːrdʒəli/",
+  "m": "một cách thân mật, nồng nhiệt",
+  "e": "You are cordially invited to the embassy reception.",
+  "t": "Trân trọng kính mời quý vị đến dự tiệc chiêu đãi tại đại sứ quán."
+ },
+ {
+  "w": "world power",
+  "p": "n",
+  "i": "/ˌwɜːrld ˈpaʊər/",
+  "m": "cường quốc thế giới",
+  "e": "The country has grown into a major world power.",
+  "t": "Nước này đã trở thành một cường quốc lớn trên thế giới."
+ },
+ {
+  "w": "foreign aid",
+  "p": "n",
+  "i": "/ˌfɔːrən ˈeɪd/",
+  "m": "viện trợ nước ngoài",
+  "e": "The government plans to cut foreign aid next year.",
+  "t": "Chính phủ dự định cắt giảm viện trợ nước ngoài vào năm tới."
+ },
+ {
+  "w": "guest of honor",
+  "p": "n",
+  "i": "/ˌɡest əv ˈɑːnər/",
+  "m": "khách danh dự",
+  "e": "The visiting queen was the guest of honor at dinner.",
+  "t": "Nữ hoàng đến thăm là khách danh dự trong bữa tối."
+ },
+ {
+  "w": "host country",
+  "p": "n",
+  "i": "/ˈhoʊst ˌkʌntri/",
+  "m": "nước chủ nhà",
+  "e": "The host country welcomed delegates from fifty nations.",
+  "t": "Nước chủ nhà chào đón các đại biểu từ năm mươi quốc gia."
+ },
+ {
+  "w": "war crime",
+  "p": "n",
+  "i": "/ˈwɔːr ˌkraɪm/",
+  "m": "tội ác chiến tranh",
+  "e": "Attacking hospitals is a war crime under international law.",
+  "t": "Tấn công bệnh viện là tội ác chiến tranh theo luật quốc tế."
+ },
+ {
+  "w": "member state",
+  "p": "n",
+  "i": "/ˌmembər ˈsteɪt/",
+  "m": "quốc gia thành viên",
+  "e": "Each member state has one vote in the assembly.",
+  "t": "Mỗi quốc gia thành viên có một phiếu trong đại hội đồng."
+ },
+ {
+  "w": "refugee camp",
+  "p": "n",
+  "i": "/refjuˈdʒiː ˌkæmp/",
+  "m": "trại tị nạn",
+  "e": "Thousands of families now live in a crowded refugee camp.",
+  "t": "Hàng nghìn gia đình hiện sống trong một trại tị nạn đông đúc."
+ },
+ {
+  "w": "peace process",
+  "p": "n",
+  "i": "/ˈpiːs ˌprɑːses/",
+  "m": "tiến trình hòa bình",
+  "e": "The killings threaten to derail the peace process.",
+  "t": "Các vụ giết người đe dọa làm chệch hướng tiến trình hòa bình."
+ },
+ {
+  "w": "nuclear weapon",
+  "p": "n",
+  "i": "/ˌnuːkliər ˈwepən/",
+  "m": "vũ khí hạt nhân",
+  "e": "No country has used a nuclear weapon since the war.",
+  "t": "Chưa có quốc gia nào sử dụng vũ khí hạt nhân kể từ cuộc chiến ấy."
+ },
+ {
+  "w": "iron out",
+  "p": "v",
+  "i": "/ˌaɪərn ˈaʊt/",
+  "m": "giải quyết (những vướng mắc nhỏ)",
+  "e": "Officials are still ironing out the details of the deal.",
+  "t": "Các quan chức vẫn đang giải quyết những chi tiết của thỏa thuận."
+ },
+ {
+  "w": "lifeline",
+  "p": "n",
+  "i": "/ˈlaɪflaɪn/",
+  "m": "nguồn sống, cứu cánh",
+  "e": "Foreign aid is a lifeline for millions of refugees.",
+  "t": "Viện trợ nước ngoài là nguồn sống của hàng triệu người tị nạn."
+ },
+ {
+  "w": "peacemaker",
+  "p": "n",
+  "i": "/ˈpiːsˌmeɪkər/",
+  "m": "người kiến tạo hòa bình",
+  "e": "The former president is respected as a peacemaker.",
+  "t": "Cựu tổng thống được kính trọng như một người kiến tạo hòa bình."
+ },
+ {
+  "w": "frank",
+  "p": "adj",
+  "i": "/fræŋk/",
+  "m": "thẳng thắn",
+  "e": "The two leaders had a frank discussion about human rights.",
+  "t": "Hai nhà lãnh đạo đã có cuộc thảo luận thẳng thắn về nhân quyền."
+ },
+ {
+  "w": "constructive",
+  "p": "adj",
+  "i": "/kənˈstrʌktɪv/",
+  "m": "mang tính xây dựng",
+  "e": "Both sides described the meeting as constructive.",
+  "t": "Cả hai bên mô tả cuộc gặp là mang tính xây dựng."
+ },
+ {
+  "w": "fruitful",
+  "p": "adj",
+  "i": "/ˈfruːtfəl/",
+  "m": "có kết quả, hiệu quả",
+  "e": "The minister thanked his hosts for the fruitful talks.",
+  "t": "Bộ trưởng cảm ơn nước chủ nhà vì những cuộc hội đàm hiệu quả."
+ },
+ {
+  "w": "expire",
+  "p": "v",
+  "i": "/ɪkˈspaɪər/",
+  "m": "hết hạn, hết hiệu lực",
+  "e": "The arms treaty will expire unless both sides renew it.",
+  "t": "Hiệp ước vũ khí sẽ hết hiệu lực trừ khi hai bên gia hạn."
+ },
+ {
+  "w": "bluff",
+  "p": "n",
+  "i": "/blʌf/",
+  "m": "sự dọa dẫm, tháu cáy",
+  "e": "Experts believe the threat of war is just a bluff.",
+  "t": "Các chuyên gia tin rằng lời đe dọa chiến tranh chỉ là tháu cáy."
+ },
+ {
+  "w": "compatriot",
+  "p": "n",
+  "i": "/kəmˈpeɪtriət/",
+  "m": "đồng bào, người cùng nước",
+  "e": "The ambassador helped compatriots who were stranded abroad.",
+  "t": "Đại sứ đã giúp đỡ những đồng bào bị mắc kẹt ở nước ngoài."
+ },
+ {
+  "w": "spying",
+  "p": "n",
+  "i": "/ˈspaɪɪŋ/",
+  "m": "hoạt động gián điệp",
+  "e": "Two diplomats were expelled for spying.",
+  "t": "Hai nhà ngoại giao bị trục xuất vì hoạt động gián điệp."
  }
 ]

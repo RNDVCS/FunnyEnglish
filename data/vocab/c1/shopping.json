@@ -718,5 +718,637 @@
   "m": "tiền lẻ",
   "e": "I keep loose change in a jar by the door.",
   "t": "Tôi để tiền lẻ trong một cái lọ cạnh cửa."
+ },
+ {
+  "w": "retailing",
+  "p": "n",
+  "i": "/ˈriːteɪlɪŋ/",
+  "m": "ngành bán lẻ, hoạt động bán lẻ",
+  "e": "Online retailing has forced many high street stores to close.",
+  "t": "Bán lẻ trực tuyến đã buộc nhiều cửa hàng trên phố mua sắm phải đóng cửa."
+ },
+ {
+  "w": "discounter",
+  "p": "n",
+  "i": "/ˈdɪskaʊntər/",
+  "m": "chuỗi cửa hàng giá rẻ",
+  "e": "German discounters have won a large share of the grocery market.",
+  "t": "Các chuỗi siêu thị giá rẻ của Đức đã giành thị phần lớn trên thị trường thực phẩm."
+ },
+ {
+  "w": "stallholder",
+  "p": "n",
+  "i": "/ˈstɔːlˌhoʊldər/",
+  "m": "chủ sạp hàng",
+  "e": "Stallholders at the market complained about the rise in rent.",
+  "t": "Các chủ sạp ở chợ phàn nàn về việc tăng tiền thuê."
+ },
+ {
+  "w": "peddler",
+  "p": "n",
+  "i": "/ˈpedlər/",
+  "m": "người bán hàng rong",
+  "e": "A peddler went from door to door selling cheap kitchen knives.",
+  "t": "Một người bán hàng rong đi từng nhà bán dao làm bếp rẻ tiền."
+ },
+ {
+  "w": "tobacconist",
+  "p": "n",
+  "i": "/təˈbækənɪst/",
+  "m": "cửa hàng thuốc lá",
+  "e": "The old tobacconist on the corner also sells newspapers and sweets.",
+  "t": "Cửa hàng thuốc lá cũ ở góc phố cũng bán báo và kẹo."
+ },
+ {
+  "w": "confectioner",
+  "p": "n",
+  "i": "/kənˈfekʃənər/",
+  "m": "người làm, bán bánh kẹo",
+  "e": "The family has worked as confectioners for three generations.",
+  "t": "Gia đình ấy đã làm nghề bánh kẹo qua ba thế hệ."
+ },
+ {
+  "w": "franchisee",
+  "p": "n",
+  "i": "/ˌfræntʃaɪˈziː/",
+  "m": "bên nhận nhượng quyền",
+  "e": "Each franchisee pays a fee to use the famous brand name.",
+  "t": "Mỗi bên nhận nhượng quyền trả phí để dùng thương hiệu nổi tiếng."
+ },
+ {
+  "w": "stockist",
+  "p": "n",
+  "i": "/ˈstɑːkɪst/",
+  "m": "đại lý, cửa hàng có bán sản phẩm",
+  "e": "The website lists every official stockist in the country.",
+  "t": "Trang web liệt kê mọi đại lý chính thức trên cả nước."
+ },
+ {
+  "w": "perishables",
+  "p": "n",
+  "i": "/ˈperɪʃəbəlz/",
+  "m": "hàng dễ hư hỏng",
+  "e": "Perishables such as milk and fish must be delivered quickly.",
+  "t": "Hàng dễ hỏng như sữa và cá phải được giao nhanh."
+ },
+ {
+  "w": "overstock",
+  "p": "n",
+  "i": "/ˈoʊvərstɑːk/",
+  "m": "hàng tồn kho dư thừa",
+  "e": "Retailers sell their overstock cheaply through outlet stores.",
+  "t": "Các nhà bán lẻ bán rẻ hàng tồn dư thừa qua cửa hàng outlet."
+ },
+ {
+  "w": "understocked",
+  "p": "adj",
+  "i": "/ˌʌndərˈstɑːkt/",
+  "m": "thiếu hàng",
+  "e": "The shop was badly understocked in the week before Christmas.",
+  "t": "Cửa hàng thiếu hàng trầm trọng trong tuần trước Giáng sinh."
+ },
+ {
+  "w": "big-box",
+  "p": "adj",
+  "i": "/ˈbɪɡ bɑːks/",
+  "m": "đại siêu thị hình hộp lớn",
+  "e": "Big-box stores on the ring road have emptied the town center.",
+  "t": "Các đại siêu thị trên đường vành đai đã làm trung tâm thị trấn vắng tanh."
+ },
+ {
+  "w": "high-street",
+  "p": "adj",
+  "i": "/ˈhaɪ striːt/",
+  "m": "thuộc phố mua sắm chính, bình dân",
+  "e": "Several high-street chains have gone bankrupt this year.",
+  "t": "Nhiều chuỗi cửa hàng trên phố mua sắm đã phá sản trong năm nay."
+ },
+ {
+  "w": "purchaser",
+  "p": "n",
+  "i": "/ˈpɜːrtʃəsər/",
+  "m": "người mua",
+  "e": "The purchaser is responsible for checking the goods on arrival.",
+  "t": "Người mua có trách nhiệm kiểm tra hàng khi nhận."
+ },
+ {
+  "w": "reseller",
+  "p": "n",
+  "i": "/ˈriːselər/",
+  "m": "người bán lại",
+  "e": "Resellers bought up the trainers and listed them at double the price.",
+  "t": "Dân buôn bán lại mua sạch đôi giày và rao bán với giá gấp đôi."
+ },
+ {
+  "w": "counterfeiter",
+  "p": "n",
+  "i": "/ˈkaʊntərfɪtər/",
+  "m": "kẻ làm hàng giả",
+  "e": "Police raided a warehouse used by counterfeiters to store fake bags.",
+  "t": "Cảnh sát đột kích một nhà kho mà bọn làm hàng giả dùng để chứa túi nhái."
+ },
+ {
+  "w": "bootleg",
+  "p": "n",
+  "i": "/ˈbuːtleɡ/",
+  "m": "hàng lậu, bản sao lậu",
+  "e": "Bootlegs of the film were on sale before it reached cinemas.",
+  "t": "Bản lậu của bộ phim đã được bày bán trước khi ra rạp."
+ },
+ {
+  "w": "dupe",
+  "p": "n",
+  "i": "/duːp/",
+  "m": "hàng thay thế giá rẻ giống hàng hiệu",
+  "e": "Influencers promote cheap dupes of expensive designer perfumes.",
+  "t": "Người có ảnh hưởng quảng bá hàng thay thế giá rẻ của các loại nước hoa hàng hiệu."
+ },
+ {
+  "w": "scalper",
+  "p": "n",
+  "i": "/ˈskælpər/",
+  "m": "phe vé, kẻ đầu cơ bán lại",
+  "e": "Scalpers used bots to buy thousands of concert tickets in seconds.",
+  "t": "Phe vé dùng phần mềm tự động mua hàng nghìn vé hòa nhạc trong vài giây."
+ },
+ {
+  "w": "dropshipping",
+  "p": "n",
+  "i": "/ˈdrɑːpˌʃɪpɪŋ/",
+  "m": "bán hàng không cần giữ kho",
+  "e": "With dropshipping, the seller never touches the products.",
+  "t": "Với mô hình bán hàng không giữ kho, người bán không bao giờ chạm vào sản phẩm."
+ },
+ {
+  "w": "backorder",
+  "p": "n",
+  "i": "/ˈbækˌɔːrdər/",
+  "m": "đơn hàng chờ (tạm hết hàng)",
+  "e": "The sofa is on backorder and will ship next month.",
+  "t": "Chiếc sofa đang trong diện chờ hàng và sẽ được gửi vào tháng sau."
+ },
+ {
+  "w": "presale",
+  "p": "n",
+  "i": "/ˈpriːseɪl/",
+  "m": "đợt mở bán trước",
+  "e": "Fan club members get access to the ticket presale.",
+  "t": "Thành viên câu lạc bộ người hâm mộ được tham gia đợt mở bán vé trước."
+ },
+ {
+  "w": "auto-renew",
+  "p": "v",
+  "i": "/ˌɔːtoʊ rɪˈnuː/",
+  "m": "tự động gia hạn",
+  "e": "Many subscriptions auto-renew unless you cancel them in time.",
+  "t": "Nhiều gói đăng ký tự động gia hạn trừ khi bạn hủy kịp thời."
+ },
+ {
+  "w": "comparison-shop",
+  "p": "v",
+  "i": "/kəmˈpærɪsən ʃɑːp/",
+  "m": "so sánh giá trước khi mua",
+  "e": "Smart buyers comparison-shop online before visiting a store.",
+  "t": "Người mua thông thái so sánh giá trên mạng trước khi đến cửa hàng."
+ },
+ {
+  "w": "made-to-order",
+  "p": "adj",
+  "i": "/ˌmeɪd tu ˈɔːrdər/",
+  "m": "làm theo đơn đặt hàng",
+  "e": "Made-to-order furniture can take up to ten weeks to arrive.",
+  "t": "Đồ nội thất làm theo đơn có thể mất tới mười tuần mới giao."
+ },
+ {
+  "w": "after-sales",
+  "p": "adj",
+  "i": "/ˈæftər seɪlz/",
+  "m": "hậu mãi, sau bán hàng",
+  "e": "The brand is famous for its excellent after-sales service.",
+  "t": "Thương hiệu nổi tiếng với dịch vụ hậu mãi tuyệt vời."
+ },
+ {
+  "w": "aftercare",
+  "p": "n",
+  "i": "/ˈæftərker/",
+  "m": "chăm sóc sau khi mua",
+  "e": "The jeweler offers free aftercare, including cleaning and repairs.",
+  "t": "Tiệm kim hoàn cung cấp dịch vụ chăm sóc sau bán miễn phí, gồm làm sạch và sửa chữa."
+ },
+ {
+  "w": "rectify",
+  "p": "v",
+  "i": "/ˈrektɪfaɪ/",
+  "m": "khắc phục, sửa chữa (lỗi)",
+  "e": "The seller has fourteen days to rectify the fault.",
+  "t": "Người bán có mười bốn ngày để khắc phục lỗi."
+ },
+ {
+  "w": "waiver",
+  "p": "n",
+  "i": "/ˈweɪvər/",
+  "m": "giấy miễn trừ trách nhiệm",
+  "e": "Customers must sign a waiver before renting the equipment.",
+  "t": "Khách hàng phải ký giấy miễn trừ trách nhiệm trước khi thuê thiết bị."
+ },
+ {
+  "w": "invalidate",
+  "p": "v",
+  "i": "/ɪnˈvælɪdeɪt/",
+  "m": "làm mất hiệu lực",
+  "e": "Opening the case yourself will invalidate the warranty.",
+  "t": "Tự mở vỏ máy sẽ làm mất hiệu lực bảo hành."
+ },
+ {
+  "w": "unsolicited",
+  "p": "adj",
+  "i": "/ˌʌnsəˈlɪsɪtɪd/",
+  "m": "không được yêu cầu, tự ý gửi đến",
+  "e": "Consumers are fed up with unsolicited sales calls and emails.",
+  "t": "Người tiêu dùng chán ngấy những cuộc gọi và email chào hàng không mời mà đến."
+ },
+ {
+  "w": "undisclosed",
+  "p": "adj",
+  "i": "/ˌʌndɪsˈkloʊzd/",
+  "m": "không được công bố",
+  "e": "The contract contained several undisclosed fees.",
+  "t": "Hợp đồng chứa một số khoản phí không được công bố."
+ },
+ {
+  "w": "age-restricted",
+  "p": "adj",
+  "i": "/ˈeɪdʒ rɪˌstrɪktɪd/",
+  "m": "giới hạn độ tuổi (khi mua)",
+  "e": "Cashiers must check identification before selling age-restricted products like alcohol.",
+  "t": "Thu ngân phải kiểm tra giấy tờ tùy thân trước khi bán sản phẩm giới hạn độ tuổi như rượu."
+ },
+ {
+  "w": "no-questions-asked",
+  "p": "adj",
+  "i": "/ˌnoʊ ˈkwestʃənz æskt/",
+  "m": "không cần giải thích lý do",
+  "e": "The store offers a no-questions-asked refund within thirty days.",
+  "t": "Cửa hàng hoàn tiền không cần lý do trong vòng ba mươi ngày."
+ },
+ {
+  "w": "eco-label",
+  "p": "n",
+  "i": "/ˈiːkoʊ ˌleɪbəl/",
+  "m": "nhãn sinh thái",
+  "e": "An eco-label shows that a product meets strict environmental standards.",
+  "t": "Nhãn sinh thái cho thấy sản phẩm đạt tiêu chuẩn môi trường nghiêm ngặt."
+ },
+ {
+  "w": "repairable",
+  "p": "adj",
+  "i": "/rɪˈperəbəl/",
+  "m": "có thể sửa chữa",
+  "e": "Buyers increasingly want phones that are cheap and easily repairable.",
+  "t": "Người mua ngày càng muốn điện thoại rẻ và dễ sửa chữa."
+ },
+ {
+  "w": "non-returnable",
+  "p": "adj",
+  "i": "/ˌnɑːn rɪˈtɜːrnəbəl/",
+  "m": "không được trả lại",
+  "e": "Earrings and underwear are non-returnable for hygiene reasons.",
+  "t": "Bông tai và đồ lót không được trả lại vì lý do vệ sinh."
+ },
+ {
+  "w": "multibuy",
+  "p": "n",
+  "i": "/ˈmʌltibaɪ/",
+  "m": "ưu đãi mua nhiều giảm giá",
+  "e": "Supermarkets use multibuys to persuade shoppers to buy more than they need.",
+  "t": "Siêu thị dùng ưu đãi mua nhiều để thuyết phục người mua mua nhiều hơn mức cần."
+ },
+ {
+  "w": "cut-rate",
+  "p": "adj",
+  "i": "/ˌkʌt ˈreɪt/",
+  "m": "giá hạ, rẻ (thường kém chất lượng)",
+  "e": "The cut-rate airline charges extra for almost everything.",
+  "t": "Hãng bay giá rẻ thu thêm phí cho hầu hết mọi thứ."
+ },
+ {
+  "w": "hefty",
+  "p": "adj",
+  "i": "/ˈhefti/",
+  "m": "lớn, đáng kể (giá, phí)",
+  "e": "Cancelling the contract early comes with a hefty fee.",
+  "t": "Hủy hợp đồng sớm sẽ chịu một khoản phí đáng kể."
+ },
+ {
+  "w": "entice",
+  "p": "v",
+  "i": "/ɪnˈtaɪs/",
+  "m": "dụ dỗ, lôi kéo",
+  "e": "Free samples are used to entice shoppers into the store.",
+  "t": "Hàng mẫu miễn phí được dùng để lôi kéo khách vào cửa hàng."
+ },
+ {
+  "w": "non-negotiable",
+  "p": "adj",
+  "i": "/ˌnɑːn nɪˈɡoʊʃiəbəl/",
+  "m": "không thể thương lượng",
+  "e": "The dealer insisted that the price was non-negotiable.",
+  "t": "Người bán khăng khăng rằng giá không thể thương lượng."
+ },
+ {
+  "w": "outbid",
+  "p": "v",
+  "i": "/ˌaʊtˈbɪd/",
+  "m": "trả giá cao hơn (đấu giá)",
+  "e": "A private collector outbid the museum for the rare painting.",
+  "t": "Một nhà sưu tầm tư nhân đã trả giá cao hơn bảo tàng để có bức tranh quý."
+ },
+ {
+  "w": "shrinkflation",
+  "p": "n",
+  "i": "/ʃrɪŋkˈfleɪʃən/",
+  "m": "giảm khối lượng nhưng giữ giá",
+  "e": "Shrinkflation means your chocolate bar costs the same but weighs less.",
+  "t": "Lạm phát thu nhỏ nghĩa là thanh sô-cô-la giá vẫn vậy nhưng nhẹ hơn."
+ },
+ {
+  "w": "ballpark",
+  "p": "n",
+  "i": "/ˈbɔːlpɑːrk/",
+  "m": "mức ước lượng, khoảng giá",
+  "e": "Can you give me a ballpark figure for the repairs?",
+  "t": "Anh có thể cho tôi con số ước chừng cho việc sửa chữa không?"
+ },
+ {
+  "w": "all-in",
+  "p": "adj",
+  "i": "/ˌɔːl ˈɪn/",
+  "m": "trọn gói, đã bao gồm mọi chi phí",
+  "e": "The all-in price covers delivery, installation and removal of the old fridge.",
+  "t": "Giá trọn gói bao gồm giao hàng, lắp đặt và mang tủ lạnh cũ đi."
+ },
+ {
+  "w": "cardholder",
+  "p": "n",
+  "i": "/ˈkɑːrdˌhoʊldər/",
+  "m": "chủ thẻ",
+  "e": "The bank refunded the cardholder after the fraudulent payment.",
+  "t": "Ngân hàng hoàn tiền cho chủ thẻ sau giao dịch gian lận."
+ },
+ {
+  "w": "prepayment",
+  "p": "n",
+  "i": "/ˌpriːˈpeɪmənt/",
+  "m": "khoản trả trước",
+  "e": "Custom orders require full prepayment before production begins.",
+  "t": "Đơn hàng đặt riêng yêu cầu trả trước toàn bộ trước khi bắt đầu sản xuất."
+ },
+ {
+  "w": "redeemable",
+  "p": "adj",
+  "i": "/rɪˈdiːməbəl/",
+  "m": "có thể quy đổi, sử dụng (phiếu)",
+  "e": "The voucher is redeemable in any of our stores until June.",
+  "t": "Phiếu mua hàng có thể sử dụng ở bất kỳ cửa hàng nào của chúng tôi đến tháng Sáu."
+ },
+ {
+  "w": "double-charge",
+  "p": "v",
+  "i": "/ˌdʌbəl ˈtʃɑːrdʒ/",
+  "m": "tính tiền hai lần",
+  "e": "The website crashed and double-charged hundreds of customers.",
+  "t": "Trang web gặp sự cố và tính tiền hai lần cho hàng trăm khách hàng."
+ },
+ {
+  "w": "whip-round",
+  "p": "n",
+  "i": "/ˈwɪp raʊnd/",
+  "m": "cuộc góp tiền (mua quà)",
+  "e": "The office had a whip-round to buy her a leaving present.",
+  "t": "Cả văn phòng góp tiền mua quà chia tay cho cô ấy."
+ },
+ {
+  "w": "tax-inclusive",
+  "p": "adj",
+  "i": "/ˌtæks ɪnˈkluːsɪv/",
+  "m": "đã bao gồm thuế",
+  "e": "All prices shown on the menu are tax-inclusive.",
+  "t": "Mọi giá ghi trên thực đơn đã bao gồm thuế."
+ },
+ {
+  "w": "tax-exempt",
+  "p": "adj",
+  "i": "/ˌtæks ɪɡˈzempt/",
+  "m": "được miễn thuế",
+  "e": "Children's clothing is tax-exempt in some states.",
+  "t": "Quần áo trẻ em được miễn thuế ở một số bang."
+ },
+ {
+  "w": "lump-sum",
+  "p": "adj",
+  "i": "/ˈlʌmp sʌm/",
+  "m": "trả một lần",
+  "e": "You can choose monthly installments or a single lump-sum payment.",
+  "t": "Bạn có thể chọn trả góp hằng tháng hoặc trả một lần."
+ },
+ {
+  "w": "panic-buy",
+  "p": "v",
+  "i": "/ˈpænɪk baɪ/",
+  "m": "mua tích trữ vì hoảng loạn",
+  "e": "Shoppers began to panic-buy toilet paper and pasta.",
+  "t": "Người mua bắt đầu hoảng loạn mua tích trữ giấy vệ sinh và mì ống."
+ },
+ {
+  "w": "exclusivity",
+  "p": "n",
+  "i": "/ˌekskluːˈsɪvəti/",
+  "m": "tính độc quyền, khan hiếm",
+  "e": "Luxury brands keep prices high to protect their exclusivity.",
+  "t": "Các thương hiệu xa xỉ giữ giá cao để bảo vệ tính độc quyền."
+ },
+ {
+  "w": "pre-loved",
+  "p": "adj",
+  "i": "/ˌpriː ˈlʌvd/",
+  "m": "đã qua sử dụng (cách nói lịch sự)",
+  "e": "The boutique sells pre-loved designer handbags at half price.",
+  "t": "Cửa hàng bán túi hàng hiệu đã qua sử dụng với nửa giá."
+ },
+ {
+  "w": "pallet",
+  "p": "n",
+  "i": "/ˈpælɪt/",
+  "m": "tấm kê hàng, pa-lét",
+  "e": "Goods arrive at the warehouse stacked on wooden pallets.",
+  "t": "Hàng hóa đến nhà kho được xếp trên các tấm pa-lét gỗ."
+ },
+ {
+  "w": "warehousing",
+  "p": "n",
+  "i": "/ˈwerhaʊzɪŋ/",
+  "m": "dịch vụ kho bãi",
+  "e": "Rising warehousing costs have pushed up online prices.",
+  "t": "Chi phí kho bãi tăng đã đẩy giá bán trực tuyến lên."
+ },
+ {
+  "w": "logistical",
+  "p": "adj",
+  "i": "/ləˈdʒɪstɪkəl/",
+  "m": "thuộc hậu cần",
+  "e": "Delivering bulky furniture to remote islands is a logistical nightmare.",
+  "t": "Giao đồ nội thất cồng kềnh đến các đảo xa là một cơn ác mộng về hậu cần."
+ },
+ {
+  "w": "last-mile",
+  "p": "adj",
+  "i": "/ˌlæst ˈmaɪl/",
+  "m": "chặng cuối (giao hàng)",
+  "e": "Last-mile delivery is the most expensive part of the journey.",
+  "t": "Giao hàng chặng cuối là phần tốn kém nhất của hành trình."
+ },
+ {
+  "w": "shipper",
+  "p": "n",
+  "i": "/ˈʃɪpər/",
+  "m": "công ty vận chuyển, bên gửi hàng",
+  "e": "The shipper is responsible for any damage during transport.",
+  "t": "Bên vận chuyển chịu trách nhiệm cho mọi hư hại trong quá trình vận chuyển."
+ },
+ {
+  "w": "signed-for",
+  "p": "adj",
+  "i": "/ˈsaɪnd fɔːr/",
+  "m": "phải ký nhận",
+  "e": "Valuable items should always be sent by signed-for delivery.",
+  "t": "Hàng giá trị nên luôn được gửi bằng dịch vụ có ký nhận."
+ },
+ {
+  "w": "addressee",
+  "p": "n",
+  "i": "/ˌædreˈsiː/",
+  "m": "người nhận (thư, bưu kiện)",
+  "e": "If the addressee is out, the parcel goes back to the depot.",
+  "t": "Nếu người nhận vắng nhà, bưu kiện sẽ được đưa về kho."
+ },
+ {
+  "w": "mishandle",
+  "p": "v",
+  "i": "/ˌmɪsˈhændəl/",
+  "m": "xử lý cẩu thả, làm hỏng",
+  "e": "Couriers sometimes mishandle fragile parcels despite the warning labels.",
+  "t": "Nhân viên giao hàng đôi khi làm hỏng bưu kiện dễ vỡ dù có nhãn cảnh báo."
+ },
+ {
+  "w": "redeliver",
+  "p": "v",
+  "i": "/ˌriːdɪˈlɪvər/",
+  "m": "giao lại",
+  "e": "The courier will try to redeliver the package tomorrow.",
+  "t": "Nhân viên giao hàng sẽ cố giao lại gói hàng vào ngày mai."
+ },
+ {
+  "w": "undeliverable",
+  "p": "adj",
+  "i": "/ˌʌndɪˈlɪvərəbəl/",
+  "m": "không thể giao được",
+  "e": "Parcels with incomplete addresses are marked as undeliverable.",
+  "t": "Bưu kiện có địa chỉ không đầy đủ bị đánh dấu là không thể giao."
+ },
+ {
+  "w": "flat-rate",
+  "p": "adj",
+  "i": "/ˌflæt ˈreɪt/",
+  "m": "đồng giá, mức phí cố định",
+  "e": "We charge flat-rate shipping regardless of the order size.",
+  "t": "Chúng tôi tính phí vận chuyển đồng giá bất kể đơn hàng lớn hay nhỏ."
+ },
+ {
+  "w": "scuffed",
+  "p": "adj",
+  "i": "/skʌft/",
+  "m": "bị trầy xước",
+  "e": "The box was scuffed, but the vase inside was undamaged.",
+  "t": "Chiếc hộp bị trầy xước nhưng chiếc bình bên trong không hề hấn gì."
+ },
+ {
+  "w": "curbside",
+  "p": "adj",
+  "i": "/ˈkɜːrbsaɪd/",
+  "m": "nhận hàng tại lề đường",
+  "e": "Curbside pickup became popular when stores closed their doors.",
+  "t": "Dịch vụ nhận hàng tại lề đường trở nên phổ biến khi các cửa hàng đóng cửa."
+ },
+ {
+  "w": "postage-paid",
+  "p": "adj",
+  "i": "/ˌpoʊstɪdʒ ˈpeɪd/",
+  "m": "đã trả sẵn cước bưu điện",
+  "e": "A postage-paid return label is included in every parcel.",
+  "t": "Mỗi bưu kiện đều kèm nhãn gửi trả đã trả sẵn cước."
+ },
+ {
+  "w": "freepost",
+  "p": "n",
+  "i": "/ˈfriːpoʊst/",
+  "m": "dịch vụ gửi thư miễn cước",
+  "e": "Return the form by freepost, so you pay nothing.",
+  "t": "Hãy gửi lại mẫu đơn bằng dịch vụ miễn cước, bạn không phải trả gì."
+ },
+ {
+  "w": "proof of purchase",
+  "p": "n",
+  "i": "/ˌpruːf əv ˈpɜːrtʃəs/",
+  "m": "bằng chứng mua hàng",
+  "e": "Keep your receipt as proof of purchase for the guarantee.",
+  "t": "Hãy giữ hóa đơn làm bằng chứng mua hàng để được bảo hành."
+ },
+ {
+  "w": "cooling-off period",
+  "p": "n",
+  "i": "/ˌkuːlɪŋ ˈɔːf ˌpɪriəd/",
+  "m": "thời gian được đổi ý (hủy hợp đồng)",
+  "e": "Online buyers have a fourteen day cooling-off period to cancel.",
+  "t": "Người mua trực tuyến có mười bốn ngày được đổi ý để hủy đơn."
+ },
+ {
+  "w": "extended warranty",
+  "p": "n",
+  "i": "/ɪkˌstendɪd ˈwɔːrənti/",
+  "m": "bảo hành mở rộng",
+  "e": "The salesman pushed hard to sell me an extended warranty.",
+  "t": "Người bán hàng ra sức nài tôi mua gói bảo hành mở rộng."
+ },
+ {
+  "w": "price war",
+  "p": "n",
+  "i": "/ˈpraɪs wɔːr/",
+  "m": "cuộc chiến giá cả",
+  "e": "A price war between supermarkets has benefited shoppers.",
+  "t": "Cuộc chiến giá cả giữa các siêu thị đã có lợi cho người mua."
+ },
+ {
+  "w": "price point",
+  "p": "n",
+  "i": "/ˈpraɪs pɔɪnt/",
+  "m": "mức giá (định vị sản phẩm)",
+  "e": "The phone is aimed at a lower price point than its rivals.",
+  "t": "Chiếc điện thoại nhắm vào mức giá thấp hơn so với các đối thủ."
+ },
+ {
+  "w": "sales pitch",
+  "p": "n",
+  "i": "/ˈseɪlz pɪtʃ/",
+  "m": "lời chào hàng",
+  "e": "I listened politely to his sales pitch and then said no.",
+  "t": "Tôi lịch sự nghe lời chào hàng của anh ta rồi từ chối."
+ },
+ {
+  "w": "jack up",
+  "p": "v",
+  "i": "/ˌdʒæk ˈʌp/",
+  "m": "đẩy giá lên cao",
+  "e": "Hotels jack up their prices during major sporting events.",
+  "t": "Các khách sạn đẩy giá lên cao trong các sự kiện thể thao lớn."
  }
 ]

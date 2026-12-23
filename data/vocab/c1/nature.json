@@ -718,5 +718,621 @@
   "m": "săn bắt làm mồi",
   "e": "Owls prey on mice and other small animals.",
   "t": "Cú săn chuột và các loài động vật nhỏ khác làm mồi."
+ },
+ {
+  "w": "decomposer",
+  "p": "n",
+  "i": "/ˌdiːkəmˈpoʊzər/",
+  "m": "sinh vật phân hủy",
+  "e": "Fungi and bacteria act as decomposers, breaking down dead matter.",
+  "t": "Nấm và vi khuẩn đóng vai trò sinh vật phân hủy, phân giải xác hữu cơ."
+ },
+ {
+  "w": "coexistence",
+  "p": "n",
+  "i": "/ˌkoʊɪɡˈzɪstəns/",
+  "m": "sự cùng chung sống",
+  "e": "The project promotes peaceful coexistence between farmers and elephants.",
+  "t": "Dự án thúc đẩy sự chung sống hòa bình giữa nông dân và voi."
+ },
+ {
+  "w": "biodiverse",
+  "p": "adj",
+  "i": "/ˌbaɪoʊdaɪˈvɝːs/",
+  "m": "có đa dạng sinh học cao",
+  "e": "Coral reefs are among the most biodiverse places on Earth.",
+  "t": "Rạn san hô là một trong những nơi đa dạng sinh học nhất trên Trái Đất."
+ },
+ {
+  "w": "overgraze",
+  "p": "v",
+  "i": "/ˌoʊvərˈɡreɪz/",
+  "m": "chăn thả quá mức",
+  "e": "Too many goats have overgrazed the hillsides, leaving bare soil.",
+  "t": "Quá nhiều dê đã gặm trụi các sườn đồi, chỉ để lại đất trống."
+ },
+ {
+  "w": "algal bloom",
+  "p": "n",
+  "i": "/ˌælɡəl ˈbluːm/",
+  "m": "hiện tượng tảo nở hoa",
+  "e": "Fertilizer runoff triggered a toxic algal bloom in the lake.",
+  "t": "Phân bón trôi theo nước mưa đã gây ra hiện tượng tảo độc nở hoa trong hồ."
+ },
+ {
+  "w": "adaptive",
+  "p": "adj",
+  "i": "/əˈdæptɪv/",
+  "m": "mang tính thích nghi",
+  "e": "Thick fur is an adaptive trait for animals in cold climates.",
+  "t": "Bộ lông dày là một đặc điểm thích nghi của động vật ở vùng khí hậu lạnh."
+ },
+ {
+  "w": "evolutionary",
+  "p": "adj",
+  "i": "/ˌevəˈluːʃəneri/",
+  "m": "thuộc về tiến hóa",
+  "e": "Island birds often follow unusual evolutionary paths.",
+  "t": "Chim trên đảo thường đi theo những con đường tiến hóa khác thường."
+ },
+ {
+  "w": "inbreeding",
+  "p": "n",
+  "i": "/ˈɪnbriːdɪŋ/",
+  "m": "giao phối cận huyết",
+  "e": "Small, isolated populations often suffer the effects of inbreeding.",
+  "t": "Các quần thể nhỏ và bị cô lập thường chịu hậu quả của giao phối cận huyết."
+ },
+ {
+  "w": "interbreed",
+  "p": "v",
+  "i": "/ˌɪntərˈbriːd/",
+  "m": "giao phối lẫn nhau, lai giống",
+  "e": "Wolves and domestic dogs can interbreed and produce fertile young.",
+  "t": "Sói và chó nhà có thể giao phối với nhau và sinh ra con non có khả năng sinh sản."
+ },
+ {
+  "w": "genetic diversity",
+  "p": "n",
+  "i": "/dʒəˌnetɪk dɪˈvɝːsəti/",
+  "m": "đa dạng di truyền",
+  "e": "Low genetic diversity makes the cheetah vulnerable to disease.",
+  "t": "Đa dạng di truyền thấp khiến loài báo săn dễ mắc bệnh."
+ },
+ {
+  "w": "native species",
+  "p": "n",
+  "i": "/ˌneɪtɪv ˈspiːʃiːz/",
+  "m": "loài bản địa",
+  "e": "Introduced rats have wiped out several native species on the island.",
+  "t": "Loài chuột du nhập đã xóa sổ một số loài bản địa trên đảo."
+ },
+ {
+  "w": "marsupial",
+  "p": "n",
+  "i": "/mɑːrˈsuːpiəl/",
+  "m": "thú có túi",
+  "e": "Kangaroos and koalas are the best known marsupials.",
+  "t": "Chuột túi và gấu túi là những loài thú có túi nổi tiếng nhất."
+ },
+ {
+  "w": "mollusk",
+  "p": "n",
+  "i": "/ˈmɑːləsk/",
+  "m": "động vật thân mềm",
+  "e": "Snails, clams and octopuses are all types of mollusk.",
+  "t": "Ốc sên, nghêu và bạch tuộc đều là động vật thân mềm."
+ },
+ {
+  "w": "larva",
+  "p": "n",
+  "i": "/ˈlɑːrvə/",
+  "m": "ấu trùng",
+  "e": "A mosquito larva develops in small pools of still water.",
+  "t": "Ấu trùng muỗi phát triển trong những vũng nước tù nhỏ."
+ },
+ {
+  "w": "flipper",
+  "p": "n",
+  "i": "/ˈflɪpər/",
+  "m": "chân chèo (rùa, hải cẩu)",
+  "e": "The turtle used its front flippers to dig a nest.",
+  "t": "Con rùa dùng đôi chân chèo trước để đào tổ."
+ },
+ {
+  "w": "blubber",
+  "p": "n",
+  "i": "/ˈblʌbər/",
+  "m": "lớp mỡ (cá voi, hải cẩu)",
+  "e": "A thick layer of blubber keeps seals warm in icy water.",
+  "t": "Lớp mỡ dày giúp hải cẩu giữ ấm trong làn nước băng giá."
+ },
+ {
+  "w": "herbivorous",
+  "p": "adj",
+  "i": "/hɝːˈbɪvərəs/",
+  "m": "ăn thực vật, ăn cỏ",
+  "e": "Most of the largest dinosaurs were actually herbivorous.",
+  "t": "Hầu hết những loài khủng long lớn nhất thực ra là loài ăn thực vật."
+ },
+ {
+  "w": "omnivore",
+  "p": "n",
+  "i": "/ˈɑːmnɪvɔːr/",
+  "m": "động vật ăn tạp",
+  "e": "As omnivores, bears eat both berries and fish.",
+  "t": "Là loài ăn tạp, gấu ăn cả quả mọng lẫn cá."
+ },
+ {
+  "w": "scavenge",
+  "p": "v",
+  "i": "/ˈskævɪndʒ/",
+  "m": "bới tìm thức ăn thừa, ăn xác",
+  "e": "Urban foxes often scavenge for food in rubbish bins.",
+  "t": "Cáo thành thị thường bới tìm thức ăn trong thùng rác."
+ },
+ {
+  "w": "shoal",
+  "p": "n",
+  "i": "/ʃoʊl/",
+  "m": "đàn cá",
+  "e": "A shoal of tiny silver fish darted past the divers.",
+  "t": "Một đàn cá bạc nhỏ lao vụt qua các thợ lặn."
+ },
+ {
+  "w": "echolocation",
+  "p": "n",
+  "i": "/ˌekoʊloʊˈkeɪʃən/",
+  "m": "định vị bằng tiếng vang",
+  "e": "Bats use echolocation to hunt insects in complete darkness.",
+  "t": "Dơi dùng khả năng định vị bằng tiếng vang để săn côn trùng trong bóng tối hoàn toàn."
+ },
+ {
+  "w": "krill",
+  "p": "n",
+  "i": "/krɪl/",
+  "m": "moi biển (giáp xác nhỏ)",
+  "e": "Blue whales feed almost entirely on tiny krill.",
+  "t": "Cá voi xanh gần như chỉ ăn loài moi biển nhỏ bé."
+ },
+ {
+  "w": "botanical",
+  "p": "adj",
+  "i": "/bəˈtænɪkəl/",
+  "m": "thuộc thực vật học",
+  "e": "The botanical garden holds rare plants from every continent.",
+  "t": "Vườn thực vật lưu giữ những loài cây quý hiếm từ khắp các châu lục."
+ },
+ {
+  "w": "germination",
+  "p": "n",
+  "i": "/ˌdʒɝːmɪˈneɪʃən/",
+  "m": "sự nảy mầm",
+  "e": "Warm, moist soil speeds up the germination of seeds.",
+  "t": "Đất ấm và ẩm giúp hạt nảy mầm nhanh hơn."
+ },
+ {
+  "w": "pollination",
+  "p": "n",
+  "i": "/ˌpɑːləˈneɪʃən/",
+  "m": "sự thụ phấn",
+  "e": "Many food crops depend on bees for pollination.",
+  "t": "Nhiều loại cây lương thực phụ thuộc vào ong để thụ phấn."
+ },
+ {
+  "w": "disperse",
+  "p": "v",
+  "i": "/dɪˈspɝːs/",
+  "m": "phát tán (hạt, bào tử)",
+  "e": "Birds disperse seeds when they eat fruit and fly away.",
+  "t": "Chim phát tán hạt khi chúng ăn quả rồi bay đi."
+ },
+ {
+  "w": "spore",
+  "p": "n",
+  "i": "/spɔːr/",
+  "m": "bào tử",
+  "e": "Ferns and mushrooms reproduce by releasing tiny spores.",
+  "t": "Dương xỉ và nấm sinh sản bằng cách phát tán những bào tử nhỏ li ti."
+ },
+ {
+  "w": "conifer",
+  "p": "n",
+  "i": "/ˈkɑːnɪfər/",
+  "m": "cây lá kim",
+  "e": "The northern forests are dominated by conifers such as spruce.",
+  "t": "Rừng phương bắc chủ yếu là cây lá kim như vân sam."
+ },
+ {
+  "w": "perennial",
+  "p": "adj",
+  "i": "/pəˈreniəl/",
+  "m": "lâu năm (cây)",
+  "e": "Perennial plants come back year after year without replanting.",
+  "t": "Cây lâu năm mọc lại năm này qua năm khác mà không cần trồng lại."
+ },
+ {
+  "w": "topsoil",
+  "p": "n",
+  "i": "/ˈtɑːpsɔɪl/",
+  "m": "lớp đất mặt",
+  "e": "Heavy rain washed the fertile topsoil off the fields.",
+  "t": "Mưa lớn đã cuốn trôi lớp đất mặt màu mỡ khỏi cánh đồng."
+ },
+ {
+  "w": "herbicide",
+  "p": "n",
+  "i": "/ˈɝːbɪsaɪd/",
+  "m": "thuốc diệt cỏ",
+  "e": "Heavy use of herbicides has reduced wildflowers on farmland.",
+  "t": "Việc dùng nhiều thuốc diệt cỏ đã làm hoa dại trên đất nông nghiệp suy giảm."
+ },
+ {
+  "w": "resin",
+  "p": "n",
+  "i": "/ˈrezɪn/",
+  "m": "nhựa cây (thông)",
+  "e": "Pine trees produce sticky resin to seal their wounds.",
+  "t": "Cây thông tiết ra nhựa dính để bịt kín vết thương."
+ },
+ {
+  "w": "hardwood",
+  "p": "n",
+  "i": "/ˈhɑːrdwʊd/",
+  "m": "gỗ cứng",
+  "e": "Tropical hardwoods such as teak are often logged illegally.",
+  "t": "Các loại gỗ cứng nhiệt đới như gỗ tếch thường bị khai thác trái phép."
+ },
+ {
+  "w": "forestry",
+  "p": "n",
+  "i": "/ˈfɔːrəstri/",
+  "m": "lâm nghiệp",
+  "e": "Sustainable forestry allows timber to be harvested without destroying habitats.",
+  "t": "Lâm nghiệp bền vững cho phép khai thác gỗ mà không phá hủy môi trường sống."
+ },
+ {
+  "w": "old-growth",
+  "p": "adj",
+  "i": "/ˈoʊldɡroʊθ/",
+  "m": "nguyên sinh (rừng)",
+  "e": "Only a fraction of the region's old-growth forest remains.",
+  "t": "Chỉ còn lại một phần nhỏ rừng nguyên sinh của khu vực."
+ },
+ {
+  "w": "bog",
+  "p": "n",
+  "i": "/bɑːɡ/",
+  "m": "đầm lầy than bùn",
+  "e": "Peat bogs store huge amounts of carbon beneath the surface.",
+  "t": "Các đầm lầy than bùn lưu trữ một lượng carbon khổng lồ bên dưới bề mặt."
+ },
+ {
+  "w": "geological",
+  "p": "adj",
+  "i": "/ˌdʒiːəˈlɑːdʒɪkəl/",
+  "m": "thuộc địa chất",
+  "e": "The canyon was formed over millions of years of geological activity.",
+  "t": "Hẻm núi được hình thành qua hàng triệu năm hoạt động địa chất."
+ },
+ {
+  "w": "sedimentary",
+  "p": "adj",
+  "i": "/ˌsedɪˈmentəri/",
+  "m": "trầm tích",
+  "e": "Fossils are usually found in sedimentary rock such as limestone.",
+  "t": "Hóa thạch thường được tìm thấy trong đá trầm tích như đá vôi."
+ },
+ {
+  "w": "bedrock",
+  "p": "n",
+  "i": "/ˈbedrɑːk/",
+  "m": "nền đá gốc",
+  "e": "Engineers drilled down to the bedrock before building the dam.",
+  "t": "Các kỹ sư đã khoan xuống tận nền đá gốc trước khi xây đập."
+ },
+ {
+  "w": "outcrop",
+  "p": "n",
+  "i": "/ˈaʊtkrɑːp/",
+  "m": "mỏm đá lộ thiên",
+  "e": "Eagles nest on a rocky outcrop high above the valley.",
+  "t": "Đại bàng làm tổ trên một mỏm đá lộ thiên cao phía trên thung lũng."
+ },
+ {
+  "w": "ore",
+  "p": "n",
+  "i": "/ɔːr/",
+  "m": "quặng",
+  "e": "The surrounding hills are rich in iron ore.",
+  "t": "Những ngọn đồi xung quanh giàu quặng sắt."
+ },
+ {
+  "w": "quartz",
+  "p": "n",
+  "i": "/kwɔːrts/",
+  "m": "thạch anh",
+  "e": "The cave walls sparkled with crystals of quartz.",
+  "t": "Vách hang lấp lánh những tinh thể thạch anh."
+ },
+ {
+  "w": "magma",
+  "p": "n",
+  "i": "/ˈmæɡmə/",
+  "m": "mắc-ma, đá nóng chảy ngầm",
+  "e": "Magma rises from deep underground and erupts as lava.",
+  "t": "Mắc-ma trào lên từ sâu dưới lòng đất và phun ra thành dung nham."
+ },
+ {
+  "w": "tectonic plate",
+  "p": "n",
+  "i": "/tekˌtɑːnɪk ˈpleɪt/",
+  "m": "mảng kiến tạo",
+  "e": "Earthquakes occur where two tectonic plates grind against each other.",
+  "t": "Động đất xảy ra ở nơi hai mảng kiến tạo cọ xát vào nhau."
+ },
+ {
+  "w": "fault line",
+  "p": "n",
+  "i": "/ˈfɔːlt ˌlaɪn/",
+  "m": "đường đứt gãy (địa chất)",
+  "e": "The city was built directly on top of a major fault line.",
+  "t": "Thành phố được xây ngay trên một đường đứt gãy lớn."
+ },
+ {
+  "w": "mantle",
+  "p": "n",
+  "i": "/ˈmæntəl/",
+  "m": "lớp phủ (của Trái Đất)",
+  "e": "Heat from the Earth's mantle drives the slow movement of continents.",
+  "t": "Nhiệt từ lớp phủ của Trái Đất khiến các lục địa dịch chuyển chậm chạp."
+ },
+ {
+  "w": "landform",
+  "p": "n",
+  "i": "/ˈlændfɔːrm/",
+  "m": "dạng địa hình",
+  "e": "Glaciers created many of the landforms we see in the valley today.",
+  "t": "Sông băng đã tạo nên nhiều dạng địa hình mà ta thấy trong thung lũng ngày nay."
+ },
+ {
+  "w": "weathering",
+  "p": "n",
+  "i": "/ˈweðərɪŋ/",
+  "m": "sự phong hóa",
+  "e": "Centuries of weathering have carved the cliffs into strange shapes.",
+  "t": "Hàng thế kỷ phong hóa đã tạc các vách đá thành những hình thù kỳ lạ."
+ },
+ {
+  "w": "fjord",
+  "p": "n",
+  "i": "/fjɔːrd/",
+  "m": "vịnh hẹp (giữa vách núi)",
+  "e": "Steep cliffs rise on both sides of the narrow fjord.",
+  "t": "Những vách đá dựng đứng vươn lên hai bên vịnh hẹp."
+ },
+ {
+  "w": "cavern",
+  "p": "n",
+  "i": "/ˈkævərn/",
+  "m": "hang động lớn",
+  "e": "An underground river flows through a vast limestone cavern.",
+  "t": "Một dòng sông ngầm chảy qua hang động đá vôi rộng lớn."
+ },
+ {
+  "w": "topography",
+  "p": "n",
+  "i": "/təˈpɑːɡrəfi/",
+  "m": "đặc điểm địa hình",
+  "e": "The steep topography makes the region very difficult to farm.",
+  "t": "Địa hình dốc khiến khu vực này rất khó canh tác."
+ },
+ {
+  "w": "elevation",
+  "p": "n",
+  "i": "/ˌelɪˈveɪʃən/",
+  "m": "độ cao (so với mực nước biển)",
+  "e": "Few trees can survive at such a high elevation.",
+  "t": "Rất ít loài cây có thể sống sót ở độ cao như vậy."
+ },
+ {
+  "w": "fossilized",
+  "p": "adj",
+  "i": "/ˈfɑːsəlaɪzd/",
+  "m": "đã hóa thạch",
+  "e": "Researchers discovered the fossilized footprints of a giant dinosaur.",
+  "t": "Các nhà nghiên cứu đã phát hiện dấu chân hóa thạch của một con khủng long khổng lồ."
+ },
+ {
+  "w": "paleontologist",
+  "p": "n",
+  "i": "/ˌpeɪliɑːnˈtɑːlədʒɪst/",
+  "m": "nhà cổ sinh vật học",
+  "e": "The paleontologist carefully brushed the dust from the ancient bones.",
+  "t": "Nhà cổ sinh vật học cẩn thận phủi bụi khỏi những bộ xương cổ."
+ },
+ {
+  "w": "oceanographer",
+  "p": "n",
+  "i": "/ˌoʊʃəˈnɑːɡrəfər/",
+  "m": "nhà hải dương học",
+  "e": "Oceanographers track how warm currents move around the globe.",
+  "t": "Các nhà hải dương học theo dõi cách các dòng hải lưu ấm di chuyển quanh địa cầu."
+ },
+ {
+  "w": "continental shelf",
+  "p": "n",
+  "i": "/ˌkɑːntɪnentəl ˈʃelf/",
+  "m": "thềm lục địa",
+  "e": "Most commercial fishing takes place over the shallow continental shelf.",
+  "t": "Phần lớn hoạt động đánh bắt thương mại diễn ra trên thềm lục địa nông."
+ },
+ {
+  "w": "kelp",
+  "p": "n",
+  "i": "/kelp/",
+  "m": "tảo bẹ",
+  "e": "Sea otters hunt for urchins among the swaying kelp.",
+  "t": "Rái cá biển săn nhím biển giữa những đám tảo bẹ đung đưa."
+ },
+ {
+  "w": "coral bleaching",
+  "p": "n",
+  "i": "/ˌkɔːrəl ˈbliːtʃɪŋ/",
+  "m": "hiện tượng san hô bị tẩy trắng",
+  "e": "Rising sea temperatures have caused widespread coral bleaching.",
+  "t": "Nhiệt độ nước biển tăng đã gây ra hiện tượng san hô bị tẩy trắng trên diện rộng."
+ },
+ {
+  "w": "atoll",
+  "p": "n",
+  "i": "/ˈætɔːl/",
+  "m": "đảo san hô vòng",
+  "e": "The tiny atoll could disappear entirely as sea levels rise.",
+  "t": "Đảo san hô vòng nhỏ bé này có thể biến mất hoàn toàn khi mực nước biển dâng."
+ },
+ {
+  "w": "strait",
+  "p": "n",
+  "i": "/streɪt/",
+  "m": "eo biển",
+  "e": "Thousands of ships pass through the narrow strait each year.",
+  "t": "Hàng nghìn con tàu đi qua eo biển hẹp này mỗi năm."
+ },
+ {
+  "w": "silt",
+  "p": "n",
+  "i": "/sɪlt/",
+  "m": "phù sa, bùn lắng",
+  "e": "The floods left a thick layer of silt across the fields.",
+  "t": "Lũ lụt để lại một lớp phù sa dày trên khắp cánh đồng."
+ },
+ {
+  "w": "water table",
+  "p": "n",
+  "i": "/ˈwɔːtər ˌteɪbəl/",
+  "m": "mực nước ngầm",
+  "e": "Years of over-pumping have caused the water table to fall sharply.",
+  "t": "Nhiều năm bơm hút quá mức đã khiến mực nước ngầm hạ thấp nghiêm trọng."
+ },
+ {
+  "w": "fish stock",
+  "p": "n",
+  "i": "/ˈfɪʃ ˌstɑːk/",
+  "m": "trữ lượng cá",
+  "e": "Overfishing has pushed local fish stocks close to collapse.",
+  "t": "Đánh bắt quá mức đã đẩy trữ lượng cá trong vùng đến bờ cạn kiệt."
+ },
+ {
+  "w": "trawler",
+  "p": "n",
+  "i": "/ˈtrɔːlər/",
+  "m": "tàu đánh cá lưới kéo",
+  "e": "Industrial trawlers drag heavy nets across the seabed.",
+  "t": "Các tàu lưới kéo công nghiệp kéo những tấm lưới nặng qua đáy biển."
+ },
+ {
+  "w": "warden",
+  "p": "n",
+  "i": "/ˈwɔːrdən/",
+  "m": "người bảo vệ (khu bảo tồn)",
+  "e": "A wildlife warden showed us where the otters live.",
+  "t": "Một người bảo vệ khu bảo tồn chỉ cho chúng tôi nơi rái cá sinh sống."
+ },
+ {
+  "w": "anti-poaching",
+  "p": "adj",
+  "i": "/ˌæntiˈpoʊtʃɪŋ/",
+  "m": "chống săn trộm",
+  "e": "Anti-poaching patrols have helped the elephant population recover.",
+  "t": "Các đội tuần tra chống săn trộm đã giúp quần thể voi phục hồi."
+ },
+ {
+  "w": "captive breeding",
+  "p": "n",
+  "i": "/ˌkæptɪv ˈbriːdɪŋ/",
+  "m": "nhân giống trong điều kiện nuôi nhốt",
+  "e": "Captive breeding saved the condor from almost certain extinction.",
+  "t": "Việc nhân giống nuôi nhốt đã cứu loài kền kền khỏi nguy cơ tuyệt chủng gần như chắc chắn."
+ },
+ {
+  "w": "reintroduce",
+  "p": "v",
+  "i": "/ˌriːɪntrəˈduːs/",
+  "m": "thả lại (loài) về tự nhiên",
+  "e": "Wolves were reintroduced to the park after decades of absence.",
+  "t": "Sói được thả lại vào công viên sau nhiều thập kỷ vắng bóng."
+ },
+ {
+  "w": "reforest",
+  "p": "v",
+  "i": "/ˌriːˈfɔːrɪst/",
+  "m": "trồng lại rừng",
+  "e": "The government plans to reforest large areas of degraded land.",
+  "t": "Chính phủ dự định trồng lại rừng trên những vùng đất bị suy thoái rộng lớn."
+ },
+ {
+  "w": "critically endangered",
+  "p": "adj",
+  "i": "/ˌkrɪtɪkli ɪnˈdeɪndʒərd/",
+  "m": "cực kỳ nguy cấp",
+  "e": "The species is critically endangered, with fewer than fifty left.",
+  "t": "Loài này đang cực kỳ nguy cấp, chỉ còn chưa đến năm mươi cá thể."
+ },
+ {
+  "w": "cull",
+  "p": "v",
+  "i": "/kʌl/",
+  "m": "giảm bớt số lượng (bằng cách giết)",
+  "e": "Officials decided to cull the deer to protect young trees.",
+  "t": "Chính quyền quyết định giảm bớt đàn hươu để bảo vệ cây non."
+ },
+ {
+  "w": "trophy hunting",
+  "p": "n",
+  "i": "/ˈtroʊfi ˌhʌntɪŋ/",
+  "m": "săn bắn lấy chiến lợi phẩm",
+  "e": "Trophy hunting remains a controversial source of income for some parks.",
+  "t": "Săn bắn lấy chiến lợi phẩm vẫn là nguồn thu gây tranh cãi của một số công viên."
+ },
+ {
+  "w": "aviary",
+  "p": "n",
+  "i": "/ˈeɪvieri/",
+  "m": "chuồng chim lớn",
+  "e": "Rescued parrots recover in a large aviary before release.",
+  "t": "Những con vẹt được cứu hồi phục trong một chuồng chim lớn trước khi được thả."
+ },
+ {
+  "w": "basalt",
+  "p": "n",
+  "i": "/bəˈsɔːlt/",
+  "m": "đá ba-dan",
+  "e": "The coast is lined with dark columns of volcanic basalt.",
+  "t": "Bờ biển được viền bởi những cột đá ba-dan núi lửa sẫm màu."
+ },
+ {
+  "w": "headland",
+  "p": "n",
+  "i": "/ˈhedlənd/",
+  "m": "mũi đất nhô ra biển",
+  "e": "Seabirds nest on the cliffs of the rocky headland.",
+  "t": "Chim biển làm tổ trên vách đá của mũi đất lởm chởm."
+ },
+ {
+  "w": "shallows",
+  "p": "n",
+  "i": "/ˈʃæloʊz/",
+  "m": "vùng nước nông",
+  "e": "Young fish shelter from predators in the warm shallows.",
+  "t": "Cá con trú ẩn khỏi kẻ săn mồi ở vùng nước nông ấm áp."
+ },
+ {
+  "w": "stinger",
+  "p": "n",
+  "i": "/ˈstɪŋər/",
+  "m": "ngòi đốt (ong, sứa)",
+  "e": "The bee left its stinger in my arm.",
+  "t": "Con ong để lại ngòi đốt trên cánh tay tôi."
  }
 ]

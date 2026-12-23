@@ -718,5 +718,565 @@
   "m": "người rao tin (thời xưa)",
   "e": "The town crier announced the news in the market square.",
   "t": "Người rao tin loan báo tin tức ở quảng trường chợ."
+ },
+ {
+  "w": "historicity",
+  "p": "n",
+  "i": "/ˌhɪstəˈrɪsəti/",
+  "m": "tính xác thực lịch sử",
+  "e": "Scholars still debate the historicity of the legendary first king.",
+  "t": "Giới học giả vẫn tranh luận về tính xác thực lịch sử của vị vua đầu tiên trong truyền thuyết."
+ },
+ {
+  "w": "contemporaneous",
+  "p": "adj",
+  "i": "/kənˌtempəˈreɪniəs/",
+  "m": "cùng thời, đương thời",
+  "e": "No contemporaneous source mentions the battle described in the later chronicle.",
+  "t": "Không có nguồn tư liệu đương thời nào nhắc đến trận đánh được mô tả trong biên niên sử sau này."
+ },
+ {
+  "w": "teleological",
+  "p": "adj",
+  "i": "/ˌtiːliəˈlɑːdʒɪkəl/",
+  "m": "theo mục đích luận",
+  "e": "Older textbooks offer a teleological story in which every event leads to independence.",
+  "t": "Sách giáo khoa cũ đưa ra một câu chuyện mục đích luận, trong đó mọi sự kiện đều dẫn tới độc lập."
+ },
+ {
+  "w": "epigraphy",
+  "p": "n",
+  "i": "/ɪˈpɪɡrəfi/",
+  "m": "văn khắc học, bi ký học",
+  "e": "Epigraphy allows historians to read the inscriptions on ancient steles.",
+  "t": "Văn khắc học giúp các nhà sử học đọc được chữ khắc trên những tấm bia cổ."
+ },
+ {
+  "w": "paleography",
+  "p": "n",
+  "i": "/ˌpeɪliˈɑːɡrəfi/",
+  "m": "cổ tự học (nghiên cứu chữ viết cổ)",
+  "e": "Training in paleography is essential for reading medieval handwriting.",
+  "t": "Việc học cổ tự học là thiết yếu để đọc chữ viết tay thời trung cổ."
+ },
+ {
+  "w": "numismatics",
+  "p": "n",
+  "i": "/ˌnuːməzˈmætɪks/",
+  "m": "ngành nghiên cứu tiền cổ",
+  "e": "Numismatics reveals much about the trade networks of ancient kingdoms.",
+  "t": "Ngành nghiên cứu tiền cổ hé lộ nhiều điều về mạng lưới giao thương của các vương quốc xưa."
+ },
+ {
+  "w": "philology",
+  "p": "n",
+  "i": "/fɪˈlɑːlədʒi/",
+  "m": "ngữ văn học (nghiên cứu văn bản cổ)",
+  "e": "Through careful philology, she dated the poem to the eleventh century.",
+  "t": "Bằng phương pháp ngữ văn học tỉ mỉ, bà xác định bài thơ có niên đại thế kỷ mười một."
+ },
+ {
+  "w": "antiquarian",
+  "p": "n",
+  "i": "/ˌæntɪˈkweriən/",
+  "m": "nhà sưu tầm, nghiên cứu cổ vật",
+  "e": "A local antiquarian collected coins and pottery from the surrounding hills.",
+  "t": "Một nhà sưu tầm cổ vật địa phương thu thập tiền xu và đồ gốm từ những ngọn đồi xung quanh."
+ },
+ {
+  "w": "microhistory",
+  "p": "n",
+  "i": "/ˈmaɪkroʊˌhɪstəri/",
+  "m": "vi sử, lịch sử vi mô",
+  "e": "Her microhistory of a single village illuminates the wider famine.",
+  "t": "Công trình vi sử về một ngôi làng của bà làm sáng tỏ nạn đói trên diện rộng."
+ },
+ {
+  "w": "grand narrative",
+  "p": "n",
+  "i": "/ˌɡrænd ˈnærətɪv/",
+  "m": "đại tự sự (lịch sử)",
+  "e": "Younger historians reject the grand narrative of steady national progress.",
+  "t": "Các nhà sử học trẻ bác bỏ đại tự sự về sự tiến bộ đều đặn của dân tộc."
+ },
+ {
+  "w": "oral testimony",
+  "p": "n",
+  "i": "/ˌɔːrəl ˈtestəˌmoʊni/",
+  "m": "lời chứng truyền miệng",
+  "e": "The project gathers oral testimony from the last surviving veterans.",
+  "t": "Dự án thu thập lời chứng truyền miệng từ những cựu binh cuối cùng còn sống."
+ },
+ {
+  "w": "stratum",
+  "p": "n",
+  "i": "/ˈstreɪtəm/",
+  "m": "tầng đất, địa tầng",
+  "e": "Each stratum of soil at the site represents a different century.",
+  "t": "Mỗi tầng đất tại di chỉ tương ứng với một thế kỷ khác nhau."
+ },
+ {
+  "w": "dendrochronology",
+  "p": "n",
+  "i": "/ˌdendroʊkrəˈnɑːlədʒi/",
+  "m": "phép định tuổi bằng vòng gỗ",
+  "e": "Dendrochronology dated the temple's wooden beams to the twelfth century.",
+  "t": "Phép định tuổi bằng vòng gỗ xác định các xà gỗ của ngôi đền có từ thế kỷ mười hai."
+ },
+ {
+  "w": "assemblage",
+  "p": "n",
+  "i": "/əˈsemblɪdʒ/",
+  "m": "tập hợp hiện vật (khảo cổ)",
+  "e": "The tools form a distinctive assemblage typical of early farming communities.",
+  "t": "Các công cụ hợp thành một tập hợp hiện vật đặc trưng cho cộng đồng nông nghiệp sơ khai."
+ },
+ {
+  "w": "midden",
+  "p": "n",
+  "i": "/ˈmɪdən/",
+  "m": "gò rác cổ (vỏ sò, xương)",
+  "e": "The shell midden shows that early villagers lived mainly on seafood.",
+  "t": "Gò vỏ sò cổ cho thấy cư dân thời đầu sống chủ yếu nhờ hải sản."
+ },
+ {
+  "w": "cairn",
+  "p": "n",
+  "i": "/kern/",
+  "m": "ụ đá (đánh dấu, mộ)",
+  "e": "Travelers added a stone to the cairn marking the mountain pass.",
+  "t": "Lữ khách đặt thêm một hòn đá vào ụ đá đánh dấu đèo núi."
+ },
+ {
+  "w": "dolmen",
+  "p": "n",
+  "i": "/ˈdoʊlmən/",
+  "m": "mộ đá cự thạch (đôn-men)",
+  "e": "The dolmen consists of two upright stones supporting a massive flat slab.",
+  "t": "Mộ đá gồm hai phiến đá dựng đứng đỡ một phiến đá phẳng khổng lồ."
+ },
+ {
+  "w": "hillfort",
+  "p": "n",
+  "i": "/ˈhɪlfɔːrt/",
+  "m": "thành lũy cổ trên đồi",
+  "e": "The ancient hillfort is ringed by three deep ditches.",
+  "t": "Thành lũy cổ trên đồi được bao quanh bởi ba con hào sâu."
+ },
+ {
+  "w": "ossuary",
+  "p": "n",
+  "i": "/ˈɑːʃuˌeri/",
+  "m": "nhà hài cốt, tiểu quách",
+  "e": "Bones from the old cemetery were moved to an underground ossuary.",
+  "t": "Hài cốt từ nghĩa trang cũ được chuyển vào một nhà hài cốt dưới lòng đất."
+ },
+ {
+  "w": "amphora",
+  "p": "n",
+  "i": "/ˈæmfərə/",
+  "m": "vò hai quai (thời cổ)",
+  "e": "Each amphora once carried wine or olive oil across the sea.",
+  "t": "Mỗi chiếc vò hai quai từng chở rượu vang hoặc dầu ô liu vượt biển."
+ },
+ {
+  "w": "obsidian",
+  "p": "n",
+  "i": "/əbˈsɪdiən/",
+  "m": "đá vỏ chai (thủy tinh núi lửa)",
+  "e": "Blades of volcanic obsidian were traded across hundreds of miles.",
+  "t": "Những lưỡi dao bằng đá vỏ chai núi lửa được trao đổi qua hàng trăm dặm."
+ },
+ {
+  "w": "barrow",
+  "p": "n",
+  "i": "/ˈbæroʊ/",
+  "m": "gò mộ cổ",
+  "e": "The chieftain was laid to rest beneath a long earthen barrow.",
+  "t": "Vị tù trưởng được an táng dưới một gò mộ đất dài."
+ },
+ {
+  "w": "potsherd",
+  "p": "n",
+  "i": "/ˈpɑːtʃɝːd/",
+  "m": "mảnh gốm vỡ (khảo cổ)",
+  "e": "Every potsherd from the trench was washed, numbered and recorded.",
+  "t": "Mỗi mảnh gốm vỡ từ hố khai quật đều được rửa sạch, đánh số và ghi chép."
+ },
+ {
+  "w": "necropolis",
+  "p": "n",
+  "i": "/nəˈkrɑːpəlɪs/",
+  "m": "khu nghĩa địa cổ",
+  "e": "The vast necropolis contains thousands of tombs cut into the rock.",
+  "t": "Khu nghĩa địa cổ rộng lớn chứa hàng nghìn ngôi mộ đục vào vách đá."
+ },
+ {
+  "w": "petroglyph",
+  "p": "n",
+  "i": "/ˈpetrəˌɡlɪf/",
+  "m": "hình khắc trên đá (cổ)",
+  "e": "One petroglyph shows hunters chasing deer with bows.",
+  "t": "Một hình khắc trên đá mô tả những người thợ săn cầm cung đuổi theo hươu."
+ },
+ {
+  "w": "typology",
+  "p": "n",
+  "i": "/taɪˈpɑːlədʒi/",
+  "m": "phép phân loại theo kiểu dáng",
+  "e": "Archaeologists date bronze drums using a detailed typology of their decoration.",
+  "t": "Các nhà khảo cổ định niên đại trống đồng dựa trên cách phân loại chi tiết hoa văn trang trí."
+ },
+ {
+  "w": "premodern",
+  "p": "adj",
+  "i": "/ˌpriːˈmɑːdərn/",
+  "m": "thời tiền hiện đại",
+  "e": "Premodern states rarely had the means to count their populations accurately.",
+  "t": "Các nhà nước tiền hiện đại hiếm khi có phương tiện để thống kê dân số chính xác."
+ },
+ {
+  "w": "reliquary",
+  "p": "n",
+  "i": "/ˈreləˌkweri/",
+  "m": "hộp đựng thánh tích, xá lợi",
+  "e": "A golden reliquary is said to hold a sacred tooth of the Buddha.",
+  "t": "Một hộp xá lợi bằng vàng được cho là lưu giữ một chiếc răng thiêng của Đức Phật."
+ },
+ {
+  "w": "deaccession",
+  "p": "v",
+  "i": "/ˌdiːækˈseʃən/",
+  "m": "thanh lý hiện vật (khỏi bộ sưu tập)",
+  "e": "Museums rarely deaccession important works, even when funds are short.",
+  "t": "Các bảo tàng hiếm khi thanh lý những tác phẩm quan trọng, kể cả khi thiếu kinh phí."
+ },
+ {
+  "w": "memorialize",
+  "p": "v",
+  "i": "/məˈmɔːriəˌlaɪz/",
+  "m": "tưởng niệm, lưu danh (bằng đài, tượng)",
+  "e": "The town chose to memorialize the victims with a simple stone wall.",
+  "t": "Thị trấn chọn cách tưởng niệm các nạn nhân bằng một bức tường đá giản dị."
+ },
+ {
+  "w": "memento mori",
+  "p": "n",
+  "i": "/məˌmentoʊ ˈmɔːri/",
+  "m": "vật nhắc nhở về cái chết",
+  "e": "Medieval tombs often included a carved skull as a memento mori.",
+  "t": "Lăng mộ thời trung cổ thường có một chiếc đầu lâu chạm khắc như lời nhắc về cái chết."
+ },
+ {
+  "w": "ephemera",
+  "p": "n",
+  "i": "/ɪˈfemərə/",
+  "m": "giấy tờ, vật phẩm tạm thời (vé, áp phích)",
+  "e": "The collection holds wartime ephemera such as ration cards, tickets and posters.",
+  "t": "Bộ sưu tập lưu giữ những vật phẩm thời chiến như tem phiếu, vé và áp phích."
+ },
+ {
+  "w": "papyrus",
+  "p": "n",
+  "i": "/pəˈpaɪrəs/",
+  "m": "giấy cói (Ai Cập cổ)",
+  "e": "The oldest surviving letter was written on papyrus.",
+  "t": "Lá thư cổ nhất còn sót lại được viết trên giấy cói."
+ },
+ {
+  "w": "illuminated manuscript",
+  "p": "n",
+  "i": "/ɪˌluːməˌneɪtɪd ˈmænjəskrɪpt/",
+  "m": "bản thảo cổ trang trí tranh, thếp vàng",
+  "e": "The illuminated manuscript glows with gold leaf and tiny painted scenes.",
+  "t": "Bản thảo cổ lấp lánh lá vàng và những cảnh vẽ nhỏ xíu."
+ },
+ {
+  "w": "flotilla",
+  "p": "n",
+  "i": "/floʊˈtɪlə/",
+  "m": "đội tàu thuyền nhỏ",
+  "e": "A flotilla of fishing boats ferried the soldiers across the strait.",
+  "t": "Một đội thuyền đánh cá chở binh lính vượt qua eo biển."
+ },
+ {
+  "w": "trebuchet",
+  "p": "n",
+  "i": "/ˈtrebjəˌʃet/",
+  "m": "máy bắn đá đối trọng",
+  "e": "The attackers built a giant trebuchet to hurl boulders at the walls.",
+  "t": "Quân tấn công dựng một máy bắn đá khổng lồ để ném những tảng đá vào tường thành."
+ },
+ {
+  "w": "blitzkrieg",
+  "p": "n",
+  "i": "/ˈblɪtsˌkriːɡ/",
+  "m": "chiến tranh chớp nhoáng",
+  "e": "The blitzkrieg relied on tanks and aircraft working together at great speed.",
+  "t": "Chiến tranh chớp nhoáng dựa vào xe tăng và máy bay phối hợp với tốc độ cao."
+ },
+ {
+  "w": "internecine",
+  "p": "adj",
+  "i": "/ˌɪntərˈniːsiːn/",
+  "m": "(xung đột) nội bộ tương tàn",
+  "e": "Internecine feuds between rival princes fatally weakened the dynasty.",
+  "t": "Những mối thù tương tàn giữa các hoàng tử đối địch đã làm suy yếu triều đại một cách chí mạng."
+ },
+ {
+  "w": "fratricidal",
+  "p": "adj",
+  "i": "/ˌfrætrəˈsaɪdəl/",
+  "m": "huynh đệ tương tàn",
+  "e": "The fratricidal civil war divided families for a generation.",
+  "t": "Cuộc nội chiến huynh đệ tương tàn đã chia rẽ các gia đình suốt một thế hệ."
+ },
+ {
+  "w": "sapper",
+  "p": "n",
+  "i": "/ˈsæpər/",
+  "m": "lính công binh, đặc công",
+  "e": "A sapper crawled forward to clear the mines before the attack.",
+  "t": "Một người lính công binh bò lên phía trước để rà phá mìn trước trận tấn công."
+ },
+ {
+  "w": "halberd",
+  "p": "n",
+  "i": "/ˈhælbərd/",
+  "m": "cây kích (giáo có lưỡi rìu)",
+  "e": "Each palace guard carried a polished halberd.",
+  "t": "Mỗi lính gác cung điện cầm một cây kích sáng loáng."
+ },
+ {
+  "w": "legionary",
+  "p": "n",
+  "i": "/ˈliːdʒəˌneri/",
+  "m": "lính lê dương La Mã",
+  "e": "A Roman legionary carried his own tools, food and armor on long marches.",
+  "t": "Người lính lê dương La Mã tự mang dụng cụ, lương thực và áo giáp trong những cuộc hành quân dài."
+ },
+ {
+  "w": "hoplite",
+  "p": "n",
+  "i": "/ˈhɑːplaɪt/",
+  "m": "lính bộ binh nặng Hy Lạp cổ",
+  "e": "Each hoplite fought with a long spear and a heavy round shield.",
+  "t": "Mỗi chiến binh bộ binh nặng chiến đấu với một ngọn giáo dài và tấm khiên tròn nặng."
+ },
+ {
+  "w": "tyrannicide",
+  "p": "n",
+  "i": "/tɪˈrænəˌsaɪd/",
+  "m": "việc giết bạo chúa",
+  "e": "Ancient philosophers debated whether tyrannicide could ever be morally justified.",
+  "t": "Các triết gia cổ đại tranh luận liệu việc giết bạo chúa có bao giờ là chính đáng về đạo đức."
+ },
+ {
+  "w": "revanchist",
+  "p": "adj",
+  "i": "/rɪˈvɑːnʃɪst/",
+  "m": "theo chủ nghĩa phục thù (đòi đất)",
+  "e": "Revanchist leaders demanded the return of every province lost in the war.",
+  "t": "Các nhà lãnh đạo phục thù đòi lại mọi tỉnh đã mất trong chiến tranh."
+ },
+ {
+  "w": "jingoistic",
+  "p": "adj",
+  "i": "/ˌdʒɪŋɡoʊˈɪstɪk/",
+  "m": "sô vanh hiếu chiến",
+  "e": "Jingoistic newspapers urged the public to welcome the coming war.",
+  "t": "Những tờ báo sô vanh hiếu chiến kêu gọi công chúng hoan nghênh cuộc chiến sắp tới."
+ },
+ {
+  "w": "internment",
+  "p": "n",
+  "i": "/ɪnˈtɝːnmənt/",
+  "m": "sự giam giữ (thường dân thời chiến)",
+  "e": "Thousands of civilians were held in internment camps during the war.",
+  "t": "Hàng nghìn thường dân bị giam trong các trại giam giữ thời chiến."
+ },
+ {
+  "w": "pogrom",
+  "p": "n",
+  "i": "/ˈpoʊɡrəm/",
+  "m": "cuộc tàn sát (nhắm vào một sắc tộc)",
+  "e": "The pogrom forced the survivors to flee the region for good.",
+  "t": "Cuộc tàn sát buộc những người sống sót phải rời bỏ vùng đất mãi mãi."
+ },
+ {
+  "w": "longship",
+  "p": "n",
+  "i": "/ˈlɔːŋˌʃɪp/",
+  "m": "thuyền dài (của người Viking)",
+  "e": "Raiders sailed their longship far up the river to attack monasteries.",
+  "t": "Những kẻ cướp lái thuyền dài ngược sông thật xa để tấn công các tu viện."
+ },
+ {
+  "w": "janissary",
+  "p": "n",
+  "i": "/ˈdʒænəˌseri/",
+  "m": "vệ binh tinh nhuệ janissary (Ottoman)",
+  "e": "Each janissary was trained from boyhood as an elite soldier of the sultan.",
+  "t": "Mỗi lính janissary được huấn luyện từ nhỏ để trở thành chiến binh tinh nhuệ của sultan."
+ },
+ {
+  "w": "praetorian",
+  "p": "adj",
+  "i": "/priˈtɔːriən/",
+  "m": "(đội cận vệ) thân tín của kẻ cầm quyền",
+  "e": "The dictator surrounded himself with a praetorian guard of loyal officers.",
+  "t": "Nhà độc tài vây quanh mình bằng đội cận vệ gồm những sĩ quan trung thành."
+ },
+ {
+  "w": "liege",
+  "p": "n",
+  "i": "/liːdʒ/",
+  "m": "lãnh chúa, chúa thượng (thời phong kiến)",
+  "e": "The knight knelt and swore to serve his liege until death.",
+  "t": "Hiệp sĩ quỳ xuống thề phụng sự chúa thượng của mình cho đến chết."
+ },
+ {
+  "w": "caliphate",
+  "p": "n",
+  "i": "/ˈkæləˌfeɪt/",
+  "m": "đế quốc Hồi giáo (do caliph cai trị)",
+  "e": "At its height, the caliphate stretched from Spain to Central Asia.",
+  "t": "Vào thời cực thịnh, đế quốc Hồi giáo trải dài từ Tây Ban Nha đến Trung Á."
+ },
+ {
+  "w": "suzerain",
+  "p": "n",
+  "i": "/ˈsuːzərən/",
+  "m": "nước tôn chủ, bá chủ",
+  "e": "The kingdom sent envoys with tribute to its suzerain every three years.",
+  "t": "Vương quốc cử sứ thần mang cống phẩm sang nước tôn chủ ba năm một lần."
+ },
+ {
+  "w": "satrap",
+  "p": "n",
+  "i": "/ˈsæˌtræp/",
+  "m": "tổng trấn, quan cai trị địa phương",
+  "e": "The emperor relied on a provincial satrap to collect taxes and raise troops.",
+  "t": "Hoàng đế dựa vào viên tổng trấn tỉnh để thu thuế và chiêu mộ binh lính."
+ },
+ {
+  "w": "tributary state",
+  "p": "n",
+  "i": "/ˈtrɪbjəˌteri ˌsteɪt/",
+  "m": "nước triều cống",
+  "e": "For centuries the small kingdom remained a tributary state of the empire.",
+  "t": "Suốt nhiều thế kỷ, vương quốc nhỏ vẫn là một nước triều cống của đế quốc."
+ },
+ {
+  "w": "metropole",
+  "p": "n",
+  "i": "/ˈmetrəˌpoʊl/",
+  "m": "chính quốc (của thuộc địa)",
+  "e": "Raw materials flowed from the colonies to the industrial metropole.",
+  "t": "Nguyên liệu thô chảy từ các thuộc địa về chính quốc công nghiệp."
+ },
+ {
+  "w": "entrepot",
+  "p": "n",
+  "i": "/ˈɑːntrəˌpoʊ/",
+  "m": "cảng trung chuyển hàng hóa",
+  "e": "The port city flourished as an entrepot for silk, spices and porcelain.",
+  "t": "Thành phố cảng phát triển rực rỡ như một trung tâm trung chuyển tơ lụa, gia vị và đồ sứ."
+ },
+ {
+  "w": "indentured servitude",
+  "p": "n",
+  "i": "/ɪnˌdentʃərd ˈsɝːvəˌtuːd/",
+  "m": "lao động khế ước (gần như nô lệ)",
+  "e": "Many migrants escaped poverty only to fall into indentured servitude abroad.",
+  "t": "Nhiều người di cư thoát nghèo chỉ để rơi vào cảnh lao động khế ước nơi xứ người."
+ },
+ {
+  "w": "chattel slavery",
+  "p": "n",
+  "i": "/ˌtʃætəl ˈsleɪvəri/",
+  "m": "chế độ nô lệ coi người là tài sản",
+  "e": "Under chattel slavery, people were legally treated as property.",
+  "t": "Dưới chế độ nô lệ sở hữu, con người bị coi là tài sản về mặt pháp lý."
+ },
+ {
+  "w": "manumission",
+  "p": "n",
+  "i": "/ˌmænjəˈmɪʃən/",
+  "m": "sự trả tự do cho nô lệ",
+  "e": "Some owners granted manumission to their slaves in their wills.",
+  "t": "Một số chủ nô trao tự do cho nô lệ của mình trong di chúc."
+ },
+ {
+  "w": "subaltern",
+  "p": "n",
+  "i": "/səˈbɔːltərn/",
+  "m": "tầng lớp bị trị, người thấp cổ bé họng",
+  "e": "Postcolonial scholars try to recover the voice of the subaltern.",
+  "t": "Các học giả hậu thuộc địa cố gắng khôi phục tiếng nói của tầng lớp bị trị."
+ },
+ {
+  "w": "settler colonialism",
+  "p": "n",
+  "i": "/ˌsetlər kəˈloʊniəˌlɪzəm/",
+  "m": "chủ nghĩa thực dân định cư",
+  "e": "Settler colonialism sought to replace native populations rather than merely rule them.",
+  "t": "Chủ nghĩa thực dân định cư tìm cách thay thế cư dân bản địa chứ không chỉ cai trị họ."
+ },
+ {
+  "w": "absolute monarchy",
+  "p": "n",
+  "i": "/ˌæbsəluːt ˈmɑːnərki/",
+  "m": "chế độ quân chủ chuyên chế",
+  "e": "The revolution swept away centuries of absolute monarchy.",
+  "t": "Cuộc cách mạng đã quét sạch nhiều thế kỷ quân chủ chuyên chế."
+ },
+ {
+  "w": "despotic",
+  "p": "adj",
+  "i": "/dɪˈspɑːtɪk/",
+  "m": "chuyên quyền, bạo ngược",
+  "e": "The despotic ruler silenced every critic with prison or exile.",
+  "t": "Kẻ cai trị chuyên quyền bịt miệng mọi người chỉ trích bằng nhà tù hoặc lưu đày."
+ },
+ {
+  "w": "dynast",
+  "p": "n",
+  "i": "/ˈdaɪnæst/",
+  "m": "người khai lập, thành viên triều đại",
+  "e": "The founding dynast ensured that power passed only to his sons.",
+  "t": "Người khai lập triều đại bảo đảm quyền lực chỉ truyền cho con trai mình."
+ },
+ {
+  "w": "abdication",
+  "p": "n",
+  "i": "/ˌæbdɪˈkeɪʃən/",
+  "m": "sự thoái vị",
+  "e": "The emperor's abdication marked the end of the monarchy.",
+  "t": "Việc hoàng đế thoái vị đánh dấu sự kết thúc của chế độ quân chủ."
+ },
+ {
+  "w": "yeoman",
+  "p": "n",
+  "i": "/ˈjoʊmən/",
+  "m": "tiểu điền chủ, nông dân tự do",
+  "e": "A yeoman owned and farmed his own modest piece of land.",
+  "t": "Người tiểu điền chủ sở hữu và tự canh tác mảnh đất khiêm tốn của mình."
+ },
+ {
+  "w": "manorial",
+  "p": "adj",
+  "i": "/məˈnɔːriəl/",
+  "m": "thuộc chế độ thái ấp",
+  "e": "Peasants owed labor to their lord under the manorial system.",
+  "t": "Nông dân phải làm phu cho lãnh chúa theo chế độ thái ấp."
+ },
+ {
+  "w": "divide and rule",
+  "p": "n",
+  "i": "/dɪˌvaɪd ən ˈruːl/",
+  "m": "chính sách chia để trị",
+  "e": "Colonial rulers used divide and rule to set ethnic groups against each other.",
+  "t": "Chính quyền thực dân dùng chính sách chia để trị để khiến các dân tộc chống lại nhau."
  }
 ]

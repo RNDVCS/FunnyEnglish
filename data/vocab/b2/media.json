@@ -718,5 +718,589 @@
   "m": "người phụ trách mục tư vấn tâm sự",
   "e": "She wrote to an agony aunt for advice about her marriage.",
   "t": "Cô ấy viết thư cho mục tư vấn tâm sự để xin lời khuyên về hôn nhân."
+ },
+ {
+  "w": "quotation",
+  "p": "n",
+  "i": "/kwoʊˈteɪʃən/",
+  "m": "lời trích dẫn",
+  "e": "The article opens with a quotation from the mayor.",
+  "t": "Bài báo mở đầu bằng một lời trích dẫn của thị trưởng."
+ },
+ {
+  "w": "spokesman",
+  "p": "n",
+  "i": "/ˈspoʊksmən/",
+  "m": "người phát ngôn (nam)",
+  "e": "A company spokesman refused to comment on the rumors.",
+  "t": "Người phát ngôn của công ty từ chối bình luận về tin đồn."
+ },
+ {
+  "w": "newsflash",
+  "p": "n",
+  "i": "/ˈnuːzflæʃ/",
+  "m": "bản tin khẩn",
+  "e": "The program was interrupted by a newsflash about the earthquake.",
+  "t": "Chương trình bị ngắt bởi một bản tin khẩn về trận động đất."
+ },
+ {
+  "w": "front-page",
+  "p": "adj",
+  "i": "/ˌfrʌnt ˈpeɪdʒ/",
+  "m": "(tin) trên trang nhất",
+  "e": "The scandal became front-page news across the country.",
+  "t": "Vụ bê bối trở thành tin trang nhất trên khắp cả nước."
+ },
+ {
+  "w": "roundup",
+  "p": "n",
+  "i": "/ˈraʊndʌp/",
+  "m": "bản tin tổng hợp",
+  "e": "Here is a quick roundup of the main stories this morning.",
+  "t": "Sau đây là bản tin tổng hợp nhanh các tin chính sáng nay."
+ },
+ {
+  "w": "reportedly",
+  "p": "adv",
+  "i": "/rɪˈpɔːrtɪdli/",
+  "m": "theo như đưa tin",
+  "e": "The singer is reportedly planning a world tour next year.",
+  "t": "Theo các nguồn tin, nam ca sĩ đang lên kế hoạch lưu diễn thế giới năm sau."
+ },
+ {
+  "w": "publicly",
+  "p": "adv",
+  "i": "/ˈpʌblɪkli/",
+  "m": "một cách công khai",
+  "e": "The minister publicly apologized for his comments on air.",
+  "t": "Bộ trưởng đã công khai xin lỗi vì những phát ngôn trên sóng."
+ },
+ {
+  "w": "anonymously",
+  "p": "adv",
+  "i": "/əˈnɑːnəməsli/",
+  "m": "một cách giấu tên",
+  "e": "The source spoke anonymously because she feared losing her job.",
+  "t": "Nguồn tin nói chuyện giấu tên vì sợ mất việc."
+ },
+ {
+  "w": "broadcasting",
+  "p": "n",
+  "i": "/ˈbrɔːdkæstɪŋ/",
+  "m": "ngành phát thanh truyền hình",
+  "e": "She has worked in broadcasting for over twenty years.",
+  "t": "Cô ấy đã làm trong ngành phát thanh truyền hình hơn hai mươi năm."
+ },
+ {
+  "w": "rerun",
+  "p": "n",
+  "i": "/ˈriːrʌn/",
+  "m": "chương trình phát lại",
+  "e": "We watched a rerun of the old comedy last night.",
+  "t": "Tối qua chúng tôi xem phát lại bộ phim hài cũ."
+ },
+ {
+  "w": "newscaster",
+  "p": "n",
+  "i": "/ˈnuːzˌkæstɚ/",
+  "m": "phát thanh viên tin tức",
+  "e": "The newscaster read the headlines in a calm voice.",
+  "t": "Phát thanh viên đọc các tin chính bằng giọng bình tĩnh."
+ },
+ {
+  "w": "channel-hop",
+  "p": "v",
+  "i": "/ˈtʃænəl hɑːp/",
+  "m": "chuyển kênh liên tục",
+  "e": "He tends to channel-hop during the advertisements.",
+  "t": "Anh ấy hay chuyển kênh liên tục khi đến giờ quảng cáo."
+ },
+ {
+  "w": "teaser",
+  "p": "n",
+  "i": "/ˈtiːzɚ/",
+  "m": "đoạn nhá hàng, giới thiệu ngắn",
+  "e": "The studio released a short teaser for the new series.",
+  "t": "Hãng phim tung ra một đoạn nhá hàng ngắn cho bộ phim mới."
+ },
+ {
+  "w": "finale",
+  "p": "n",
+  "i": "/fɪˈnæli/",
+  "m": "tập cuối, màn kết",
+  "e": "Millions of viewers tuned in for the season finale.",
+  "t": "Hàng triệu khán giả đón xem tập cuối của mùa phim."
+ },
+ {
+  "w": "co-host",
+  "p": "n",
+  "i": "/ˈkoʊ hoʊst/",
+  "m": "người đồng dẫn chương trình",
+  "e": "Her co-host made jokes throughout the morning show.",
+  "t": "Người đồng dẫn với cô pha trò suốt chương trình buổi sáng."
+ },
+ {
+  "w": "teleprompter",
+  "p": "n",
+  "i": "/ˈteləˌprɑːmptɚ/",
+  "m": "máy nhắc chữ",
+  "e": "The presenter read her lines from a teleprompter.",
+  "t": "Người dẫn chương trình đọc lời thoại từ máy nhắc chữ."
+ },
+ {
+  "w": "on-air",
+  "p": "adj",
+  "i": "/ˌɑːn ˈer/",
+  "m": "trên sóng, đang phát sóng",
+  "e": "The host apologized for his on-air mistake.",
+  "t": "Người dẫn chương trình xin lỗi vì lỗi trên sóng."
+ },
+ {
+  "w": "pre-recorded",
+  "p": "adj",
+  "i": "/ˌpriː rɪˈkɔːrdɪd/",
+  "m": "được ghi hình trước",
+  "e": "The interview was pre-recorded, not broadcast live.",
+  "t": "Cuộc phỏng vấn được ghi hình trước, không phát trực tiếp."
+ },
+ {
+  "w": "miniseries",
+  "p": "n",
+  "i": "/ˈmɪniˌsɪriːz/",
+  "m": "phim truyền hình ngắn tập",
+  "e": "The novel was turned into a popular miniseries.",
+  "t": "Cuốn tiểu thuyết được chuyển thể thành một bộ phim ngắn tập ăn khách."
+ },
+ {
+  "w": "sportscaster",
+  "p": "n",
+  "i": "/ˈspɔːrtsˌkæstɚ/",
+  "m": "bình luận viên thể thao",
+  "e": "The sportscaster could hardly hide his excitement.",
+  "t": "Bình luận viên thể thao gần như không giấu nổi sự phấn khích."
+ },
+ {
+  "w": "catch-up",
+  "p": "adj",
+  "i": "/ˈkætʃ ʌp/",
+  "m": "(dịch vụ) xem lại chương trình",
+  "e": "I missed the episode but found it on a catch-up service.",
+  "t": "Tôi lỡ tập phim nhưng đã tìm thấy nó trên dịch vụ xem lại."
+ },
+ {
+  "w": "webcast",
+  "p": "n",
+  "i": "/ˈwebkæst/",
+  "m": "buổi phát sóng trực tuyến",
+  "e": "The conference was shown as a free webcast.",
+  "t": "Hội nghị được phát sóng trực tuyến miễn phí."
+ },
+ {
+  "w": "hardback",
+  "p": "n",
+  "i": "/ˈhɑːrdbæk/",
+  "m": "sách bìa cứng",
+  "e": "The novel came out in hardback last spring.",
+  "t": "Cuốn tiểu thuyết ra mắt bản bìa cứng vào mùa xuân năm ngoái."
+ },
+ {
+  "w": "publishing",
+  "p": "n",
+  "i": "/ˈpʌblɪʃɪŋ/",
+  "m": "ngành xuất bản",
+  "e": "She got her first job in publishing after university.",
+  "t": "Cô ấy có công việc đầu tiên trong ngành xuất bản sau khi tốt nghiệp."
+ },
+ {
+  "w": "ebook",
+  "p": "n",
+  "i": "/ˈiːbʊk/",
+  "m": "sách điện tử",
+  "e": "You can download the ebook for half the price.",
+  "t": "Bạn có thể tải sách điện tử với giá bằng một nửa."
+ },
+ {
+  "w": "serial",
+  "p": "n",
+  "i": "/ˈsɪriəl/",
+  "m": "truyện, phim nhiều kỳ",
+  "e": "The magazine published the story as a weekly serial.",
+  "t": "Tạp chí đăng câu chuyện dưới dạng truyện dài kỳ hằng tuần."
+ },
+ {
+  "w": "excerpt",
+  "p": "n",
+  "i": "/ˈeksɝːpt/",
+  "m": "đoạn trích",
+  "e": "The newspaper printed an excerpt from her new memoir.",
+  "t": "Tờ báo in một đoạn trích từ cuốn hồi ký mới của bà."
+ },
+ {
+  "w": "preface",
+  "p": "n",
+  "i": "/ˈprefəs/",
+  "m": "lời tựa, lời nói đầu",
+  "e": "The author explains her reasons in the preface.",
+  "t": "Tác giả giải thích lý do của mình trong lời tựa."
+ },
+ {
+  "w": "reprint",
+  "p": "v",
+  "i": "/ˌriːˈprɪnt/",
+  "m": "tái bản, in lại",
+  "e": "The publisher had to reprint the book within a month.",
+  "t": "Nhà xuất bản phải tái bản cuốn sách chỉ trong một tháng."
+ },
+ {
+  "w": "proofreader",
+  "p": "n",
+  "i": "/ˈpruːfˌriːdɚ/",
+  "m": "người đọc soát bản in",
+  "e": "The proofreader found three spelling mistakes on the cover.",
+  "t": "Người đọc soát bản in phát hiện ba lỗi chính tả trên bìa."
+ },
+ {
+  "w": "self-publish",
+  "p": "v",
+  "i": "/ˌself ˈpʌblɪʃ/",
+  "m": "tự xuất bản",
+  "e": "Many new writers now self-publish their novels online.",
+  "t": "Nhiều nhà văn mới hiện tự xuất bản tiểu thuyết trên mạng."
+ },
+ {
+  "w": "bookseller",
+  "p": "n",
+  "i": "/ˈbʊkˌselɚ/",
+  "m": "người bán sách, nhà sách",
+  "e": "The bookseller expects the novel to sell out by Christmas.",
+  "t": "Nhà sách dự đoán cuốn tiểu thuyết sẽ bán hết trước Giáng sinh."
+ },
+ {
+  "w": "reviewer",
+  "p": "n",
+  "i": "/rɪˈvjuːɚ/",
+  "m": "người viết bài phê bình",
+  "e": "One reviewer called the film a total disaster.",
+  "t": "Một nhà phê bình gọi bộ phim là một thảm họa hoàn toàn."
+ },
+ {
+  "w": "compilation",
+  "p": "n",
+  "i": "/ˌkɑːmpəˈleɪʃən/",
+  "m": "tuyển tập, bản tổng hợp",
+  "e": "The album is a compilation of her greatest hits.",
+  "t": "Album là tuyển tập những bản hit hay nhất của cô."
+ },
+ {
+  "w": "audiobook",
+  "p": "n",
+  "i": "/ˈɔːdioʊbʊk/",
+  "m": "sách nói",
+  "e": "I listen to an audiobook on my way to work.",
+  "t": "Tôi nghe sách nói trên đường đi làm."
+ },
+ {
+  "w": "unpublished",
+  "p": "adj",
+  "i": "/ʌnˈpʌblɪʃt/",
+  "m": "chưa xuất bản",
+  "e": "They discovered an unpublished novel among his papers.",
+  "t": "Họ phát hiện một cuốn tiểu thuyết chưa xuất bản trong số giấy tờ của ông."
+ },
+ {
+  "w": "subheading",
+  "p": "n",
+  "i": "/ˈsʌbˌhedɪŋ/",
+  "m": "tiêu đề phụ",
+  "e": "Each section of the report has a clear subheading.",
+  "t": "Mỗi phần của bản báo cáo có một tiêu đề phụ rõ ràng."
+ },
+ {
+  "w": "marketer",
+  "p": "n",
+  "i": "/ˈmɑːrkɪtɚ/",
+  "m": "người làm tiếp thị",
+  "e": "A good marketer knows exactly who the customers are.",
+  "t": "Một người làm tiếp thị giỏi biết chính xác khách hàng là ai."
+ },
+ {
+  "w": "copywriter",
+  "p": "n",
+  "i": "/ˈkɑːpiˌraɪtɚ/",
+  "m": "người viết nội dung quảng cáo",
+  "e": "The copywriter came up with a clever slogan.",
+  "t": "Người viết quảng cáo đã nghĩ ra một khẩu hiệu thông minh."
+ },
+ {
+  "w": "infomercial",
+  "p": "n",
+  "i": "/ˈɪnfoʊˌmɝːʃəl/",
+  "m": "chương trình quảng cáo dài",
+  "e": "Late at night the channel shows a long infomercial for kitchen knives.",
+  "t": "Đêm khuya kênh này chiếu một chương trình quảng cáo dài về dao làm bếp."
+ },
+ {
+  "w": "rebranding",
+  "p": "n",
+  "i": "/ˌriːˈbrændɪŋ/",
+  "m": "sự đổi mới thương hiệu",
+  "e": "The rebranding cost the company millions of dollars.",
+  "t": "Việc đổi mới thương hiệu tiêu tốn của công ty hàng triệu đô la."
+ },
+ {
+  "w": "mock-up",
+  "p": "n",
+  "i": "/ˈmɑːk ʌp/",
+  "m": "bản mẫu thiết kế",
+  "e": "The designer showed us a mock-up of the new magazine cover.",
+  "t": "Nhà thiết kế cho chúng tôi xem bản mẫu bìa tạp chí mới."
+ },
+ {
+  "w": "promo",
+  "p": "n",
+  "i": "/ˈproʊmoʊ/",
+  "m": "đoạn quảng bá ngắn",
+  "e": "The channel keeps showing a promo for its new quiz.",
+  "t": "Kênh liên tục chiếu đoạn quảng bá cho chương trình đố vui mới."
+ },
+ {
+  "w": "sponsored",
+  "p": "adj",
+  "i": "/ˈspɑːnsɚd/",
+  "m": "được tài trợ",
+  "e": "Some influencers fail to label their sponsored posts.",
+  "t": "Một số người có ảnh hưởng không ghi rõ các bài đăng được tài trợ."
+ },
+ {
+  "w": "copyright",
+  "p": "n",
+  "i": "/ˈkɑːpiraɪt/",
+  "m": "bản quyền",
+  "e": "The newspaper owns the copyright on all its photographs.",
+  "t": "Tờ báo giữ bản quyền đối với tất cả ảnh của mình."
+ },
+ {
+  "w": "confidential",
+  "p": "adj",
+  "i": "/ˌkɑːnfɪˈdenʃəl/",
+  "m": "bí mật, mật",
+  "e": "The reporter was given a confidential government document.",
+  "t": "Phóng viên được trao một tài liệu mật của chính phủ."
+ },
+ {
+  "w": "disclaimer",
+  "p": "n",
+  "i": "/dɪsˈkleɪmɚ/",
+  "m": "lời miễn trừ trách nhiệm",
+  "e": "The website carries a disclaimer about the accuracy of its advice.",
+  "t": "Trang web có lời miễn trừ trách nhiệm về độ chính xác của lời khuyên."
+ },
+ {
+  "w": "uncensored",
+  "p": "adj",
+  "i": "/ʌnˈsensɚd/",
+  "m": "không bị kiểm duyệt",
+  "e": "The uncensored version of the interview appeared online.",
+  "t": "Phiên bản không bị kiểm duyệt của cuộc phỏng vấn xuất hiện trên mạng."
+ },
+ {
+  "w": "explicit",
+  "p": "adj",
+  "i": "/ɪkˈsplɪsɪt/",
+  "m": "(nội dung) trần trụi, nhạy cảm",
+  "e": "The film contains explicit scenes unsuitable for children.",
+  "t": "Bộ phim có những cảnh nhạy cảm không phù hợp với trẻ em."
+ },
+ {
+  "w": "unedited",
+  "p": "adj",
+  "i": "/ʌnˈedɪtɪd/",
+  "m": "chưa qua biên tập, chưa cắt",
+  "e": "The station broadcast the unedited footage by mistake.",
+  "t": "Đài đã phát nhầm đoạn phim chưa qua biên tập."
+ },
+ {
+  "w": "unfollow",
+  "p": "v",
+  "i": "/ʌnˈfɑːloʊ/",
+  "m": "bỏ theo dõi (trên mạng)",
+  "e": "Thousands of fans decided to unfollow the singer after the scandal.",
+  "t": "Hàng nghìn người hâm mộ bỏ theo dõi ca sĩ sau vụ bê bối."
+ },
+ {
+  "w": "shareable",
+  "p": "adj",
+  "i": "/ˈʃerəbəl/",
+  "m": "dễ chia sẻ, dễ lan truyền",
+  "e": "Short funny videos are the most shareable content.",
+  "t": "Video ngắn hài hước là nội dung dễ chia sẻ nhất."
+ },
+ {
+  "w": "webpage",
+  "p": "n",
+  "i": "/ˈwebpeɪdʒ/",
+  "m": "trang web",
+  "e": "The full story is available on our webpage.",
+  "t": "Toàn bộ câu chuyện có trên trang web của chúng tôi."
+ },
+ {
+  "w": "upvote",
+  "p": "v",
+  "i": "/ˈʌpvoʊt/",
+  "m": "bình chọn ủng hộ (bài đăng)",
+  "e": "Users can upvote the comments they find most useful.",
+  "t": "Người dùng có thể bình chọn cho những bình luận họ thấy hữu ích nhất."
+ },
+ {
+  "w": "bot",
+  "p": "n",
+  "i": "/bɑːt/",
+  "m": "tài khoản tự động (bot)",
+  "e": "The account spreading fake stories was run by a bot.",
+  "t": "Tài khoản lan truyền tin giả do một con bot điều khiển."
+ },
+ {
+  "w": "emoticon",
+  "p": "n",
+  "i": "/ɪˈmoʊtɪkɑːn/",
+  "m": "biểu tượng cảm xúc",
+  "e": "She ended her message with a smiling emoticon.",
+  "t": "Cô kết thúc tin nhắn bằng biểu tượng mặt cười."
+ },
+ {
+  "w": "reel",
+  "p": "n",
+  "i": "/riːl/",
+  "m": "video ngắn (reel)",
+  "e": "She posted a short reel of her trip to the mountains.",
+  "t": "Cô đăng một video ngắn về chuyến đi lên núi."
+ },
+ {
+  "w": "autoplay",
+  "p": "n",
+  "i": "/ˈɔːtoʊpleɪ/",
+  "m": "chế độ tự động phát",
+  "e": "I turned off autoplay so the next video would not start.",
+  "t": "Tôi tắt chế độ tự động phát để video tiếp theo không tự chạy."
+ },
+ {
+  "w": "blogging",
+  "p": "n",
+  "i": "/ˈblɑːɡɪŋ/",
+  "m": "việc viết blog",
+  "e": "Blogging became her full-time job after a few years.",
+  "t": "Viết blog trở thành công việc toàn thời gian của cô sau vài năm."
+ },
+ {
+  "w": "podcasting",
+  "p": "n",
+  "i": "/ˈpɑːdkæstɪŋ/",
+  "m": "việc làm podcast",
+  "e": "Podcasting has given new voices a chance to be heard.",
+  "t": "Làm podcast đã cho những tiếng nói mới cơ hội được lắng nghe."
+ },
+ {
+  "w": "multimedia",
+  "p": "n",
+  "i": "/ˌmʌltiˈmiːdiə/",
+  "m": "đa phương tiện",
+  "e": "Our journalists now work across print, radio and multimedia.",
+  "t": "Các nhà báo của chúng tôi giờ làm việc trên báo in, radio và đa phương tiện."
+ },
+ {
+  "w": "unboxing",
+  "p": "n",
+  "i": "/ʌnˈbɑːksɪŋ/",
+  "m": "(video) đập hộp sản phẩm",
+  "e": "His unboxing videos of new phones get millions of views.",
+  "t": "Video đập hộp điện thoại mới của anh ấy có hàng triệu lượt xem."
+ },
+ {
+  "w": "videographer",
+  "p": "n",
+  "i": "/ˌvɪdiˈɑːɡrəfɚ/",
+  "m": "người quay phim (video)",
+  "e": "The newspaper hired a videographer for its website.",
+  "t": "Tờ báo thuê một người quay phim cho trang web của mình."
+ },
+ {
+  "w": "camera crew",
+  "p": "n",
+  "i": "/ˈkæmərə kruː/",
+  "m": "tổ quay phim",
+  "e": "A camera crew followed the mayor all day.",
+  "t": "Một tổ quay phim theo chân thị trưởng cả ngày."
+ },
+ {
+  "w": "live coverage",
+  "p": "n",
+  "i": "/ˌlaɪv ˈkʌvərɪdʒ/",
+  "m": "việc đưa tin trực tiếp",
+  "e": "The channel provided live coverage of the election results.",
+  "t": "Kênh truyền hình đưa tin trực tiếp kết quả bầu cử."
+ },
+ {
+  "w": "viewing figures",
+  "p": "n",
+  "i": "/ˈvjuːɪŋ ˌfɪɡjɚz/",
+  "m": "số lượng người xem",
+  "e": "Viewing figures for the final episode broke all records.",
+  "t": "Số người xem tập cuối đã phá mọi kỷ lục."
+ },
+ {
+  "w": "studio audience",
+  "p": "n",
+  "i": "/ˈstuːdioʊ ˌɔːdiəns/",
+  "m": "khán giả trường quay",
+  "e": "The studio audience laughed at every joke.",
+  "t": "Khán giả trường quay cười trước mọi câu đùa."
+ },
+ {
+  "w": "word of mouth",
+  "p": "n",
+  "i": "/ˌwɝːd əv ˈmaʊθ/",
+  "m": "sự truyền miệng",
+  "e": "The small bakery became famous through word of mouth.",
+  "t": "Tiệm bánh nhỏ trở nên nổi tiếng nhờ truyền miệng."
+ },
+ {
+  "w": "push notification",
+  "p": "n",
+  "i": "/ˈpʊʃ noʊtɪfɪˌkeɪʃən/",
+  "m": "thông báo đẩy",
+  "e": "The news app sent a push notification about the storm.",
+  "t": "Ứng dụng tin tức gửi thông báo đẩy về cơn bão."
+ },
+ {
+  "w": "comments section",
+  "p": "n",
+  "i": "/ˈkɑːments ˌsekʃən/",
+  "m": "phần bình luận",
+  "e": "Never read the comments section under a political article.",
+  "t": "Đừng bao giờ đọc phần bình luận dưới một bài báo chính trị."
+ },
+ {
+  "w": "first edition",
+  "p": "n",
+  "i": "/ˌfɝːst ɪˈdɪʃən/",
+  "m": "ấn bản đầu tiên",
+  "e": "A first edition of the novel sold for a fortune.",
+  "t": "Một ấn bản đầu tiên của cuốn tiểu thuyết được bán với giá rất cao."
+ },
+ {
+  "w": "ad break",
+  "p": "n",
+  "i": "/ˈæd breɪk/",
+  "m": "giờ nghỉ quảng cáo",
+  "e": "Stay with us, the results are coming after the ad break.",
+  "t": "Hãy ở lại cùng chúng tôi, kết quả sẽ có sau giờ quảng cáo."
+ },
+ {
+  "w": "book signing",
+  "p": "n",
+  "i": "/ˈbʊk ˌsaɪnɪŋ/",
+  "m": "buổi ký tặng sách",
+  "e": "Hundreds of fans queued for the book signing.",
+  "t": "Hàng trăm người hâm mộ xếp hàng chờ buổi ký tặng sách."
  }
 ]

@@ -718,5 +718,653 @@
   "m": "hạnh phúc gia đình êm ấm",
   "e": "The newlyweds settled into a life of domestic bliss.",
   "t": "Đôi vợ chồng mới cưới bắt đầu cuộc sống gia đình êm ấm hạnh phúc."
+ },
+ {
+  "w": "cornice",
+  "p": "n",
+  "i": "/ˈkɔːrnɪs/",
+  "m": "phào chỉ (đỉnh tường, mái)",
+  "e": "Plaster cherubs decorate the cornice of the grand ballroom.",
+  "t": "Những tượng thiên thần bằng thạch cao trang trí phào chỉ của phòng khiêu vũ lớn."
+ },
+ {
+  "w": "architrave",
+  "p": "n",
+  "i": "/ˈɑːrkɪtreɪv/",
+  "m": "khung viền quanh cửa",
+  "e": "A carved oak architrave frames the doorway to the library.",
+  "t": "Khung viền gỗ sồi chạm khắc bao quanh lối vào thư viện."
+ },
+ {
+  "w": "buttress",
+  "p": "n",
+  "i": "/ˈbʌtrəs/",
+  "m": "trụ chống tường",
+  "e": "A massive stone buttress props up the leaning wall.",
+  "t": "Một trụ chống bằng đá đồ sộ đỡ lấy bức tường nghiêng."
+ },
+ {
+  "w": "cantilevered",
+  "p": "adj",
+  "i": "/ˈkæntəliːvərd/",
+  "m": "đua ra không cột đỡ (kiểu công-xôn)",
+  "e": "A cantilevered balcony juts out over the valley.",
+  "t": "Một ban công đua ra không cột đỡ nhô ra phía thung lũng."
+ },
+ {
+  "w": "parapet",
+  "p": "n",
+  "i": "/ˈpærəpɪt/",
+  "m": "tường chắn mái, lan can thấp",
+  "e": "Pigeons gathered along the parapet of the old warehouse.",
+  "t": "Bồ câu tụ tập dọc theo tường chắn mái của nhà kho cũ."
+ },
+ {
+  "w": "balustrade",
+  "p": "n",
+  "i": "/ˈbæləstreɪd/",
+  "m": "hàng lan can con tiện",
+  "e": "An elegant stone balustrade lines the terrace.",
+  "t": "Một hàng lan can đá thanh lịch chạy dọc sân hiên."
+ },
+ {
+  "w": "plinth",
+  "p": "n",
+  "i": "/plɪnθ/",
+  "m": "bệ, đế (nhà, tượng)",
+  "e": "The house sits on a raised brick plinth to avoid flooding.",
+  "t": "Ngôi nhà nằm trên một bệ gạch nâng cao để tránh ngập lụt."
+ },
+ {
+  "w": "fenestration",
+  "p": "n",
+  "i": "/ˌfenəˈstreɪʃən/",
+  "m": "cách bố trí cửa sổ",
+  "e": "Critics praised the elegant fenestration of the new facade.",
+  "t": "Giới phê bình khen ngợi cách bố trí cửa sổ trang nhã của mặt tiền mới."
+ },
+ {
+  "w": "rebar",
+  "p": "n",
+  "i": "/ˈriːbɑːr/",
+  "m": "thép cốt bê tông",
+  "e": "Rusting rebar had cracked the concrete from within.",
+  "t": "Thép cốt bị gỉ đã làm nứt bê tông từ bên trong."
+ },
+ {
+  "w": "screed",
+  "p": "n",
+  "i": "/skriːd/",
+  "m": "lớp vữa láng nền",
+  "e": "The floor screed must dry fully before tiling begins.",
+  "t": "Lớp vữa láng nền phải khô hoàn toàn trước khi bắt đầu lát gạch."
+ },
+ {
+  "w": "lath",
+  "p": "n",
+  "i": "/læθ/",
+  "m": "thanh lati (đỡ lớp vữa trát)",
+  "e": "Behind the crumbling plaster lay strips of old lath.",
+  "t": "Phía sau lớp vữa trát đang bong tróc là những thanh lati cũ."
+ },
+ {
+  "w": "pebbledash",
+  "p": "n",
+  "i": "/ˈpebəldæʃ/",
+  "m": "lớp trát đá sỏi (tường ngoài)",
+  "e": "Many postwar houses were finished in gray pebbledash.",
+  "t": "Nhiều ngôi nhà thời hậu chiến được hoàn thiện bằng lớp trát đá sỏi màu xám."
+ },
+ {
+  "w": "underpinning",
+  "p": "n",
+  "i": "/ˈʌndərˌpɪnɪŋ/",
+  "m": "việc gia cố móng",
+  "e": "Subsidence meant the house needed costly underpinning.",
+  "t": "Hiện tượng lún khiến ngôi nhà cần gia cố móng tốn kém."
+ },
+ {
+  "w": "efflorescence",
+  "p": "n",
+  "i": "/ˌefləˈresəns/",
+  "m": "vệt muối trắng trên tường gạch",
+  "e": "White efflorescence on the bricks is a sign of trapped moisture.",
+  "t": "Vệt muối trắng trên gạch là dấu hiệu hơi ẩm bị giữ lại bên trong."
+ },
+ {
+  "w": "asbestos",
+  "p": "n",
+  "i": "/æsˈbestəs/",
+  "m": "a-mi-ăng",
+  "e": "Older buildings may contain asbestos in their ceiling tiles.",
+  "t": "Các tòa nhà cũ có thể chứa a-mi-ăng trong tấm ốp trần."
+ },
+ {
+  "w": "conduit",
+  "p": "n",
+  "i": "/ˈkɑːnduɪt/",
+  "m": "ống luồn dây điện",
+  "e": "The cables run through a metal conduit along the wall.",
+  "t": "Dây cáp chạy qua một ống luồn bằng kim loại dọc tường."
+ },
+ {
+  "w": "ballcock",
+  "p": "n",
+  "i": "/ˈbɔːlkɑːk/",
+  "m": "van phao (két nước)",
+  "e": "A faulty ballcock kept the cistern from filling properly.",
+  "t": "Một van phao hỏng khiến két nước không đầy đúng mức."
+ },
+ {
+  "w": "backflow",
+  "p": "n",
+  "i": "/ˈbækfloʊ/",
+  "m": "dòng chảy ngược",
+  "e": "A special valve prevents the backflow of sewage into the house.",
+  "t": "Một chiếc van đặc biệt ngăn nước thải chảy ngược vào nhà."
+ },
+ {
+  "w": "thatched",
+  "p": "adj",
+  "i": "/θætʃt/",
+  "m": "lợp tranh",
+  "e": "They spent their honeymoon in a thatched cottage.",
+  "t": "Họ hưởng tuần trăng mật trong một ngôi nhà mái tranh."
+ },
+ {
+  "w": "adobe",
+  "p": "n",
+  "i": "/əˈdoʊbi/",
+  "m": "gạch không nung (đất sét phơi khô)",
+  "e": "Traditional adobe houses stay cool in the desert heat.",
+  "t": "Những ngôi nhà gạch không nung truyền thống luôn mát mẻ giữa cái nóng sa mạc."
+ },
+ {
+  "w": "clapboard",
+  "p": "n",
+  "i": "/ˈklæbərd/",
+  "m": "ván ốp chồng mép (tường ngoài)",
+  "e": "The old farmhouse is clad in white clapboard.",
+  "t": "Ngôi nhà trang trại cũ được ốp ván gỗ chồng mép màu trắng."
+ },
+ {
+  "w": "repointing",
+  "p": "n",
+  "i": "/ˌriːˈpɔɪntɪŋ/",
+  "m": "việc trát lại mạch vữa",
+  "e": "The chimney needs repointing before winter sets in.",
+  "t": "Ống khói cần được trát lại mạch vữa trước khi mùa đông đến."
+ },
+ {
+  "w": "casement",
+  "p": "n",
+  "i": "/ˈkeɪsmənt/",
+  "m": "cửa sổ mở cánh",
+  "e": "She threw open the casement and breathed in the sea air.",
+  "t": "Cô ấy mở toang cánh cửa sổ và hít thở không khí biển."
+ },
+ {
+  "w": "fanlight",
+  "p": "n",
+  "i": "/ˈfænlaɪt/",
+  "m": "ô kính hình quạt (trên cửa)",
+  "e": "Morning light spilled through the fanlight above the door.",
+  "t": "Ánh sáng ban mai tràn qua ô kính hình quạt phía trên cửa."
+ },
+ {
+  "w": "inglenook",
+  "p": "n",
+  "i": "/ˈɪŋɡəlnʊk/",
+  "m": "góc lò sưởi",
+  "e": "We sat in the inglenook, warming our hands by the fire.",
+  "t": "Chúng tôi ngồi ở góc lò sưởi, hơ tay bên ngọn lửa."
+ },
+ {
+  "w": "flagstone",
+  "p": "n",
+  "i": "/ˈflæɡstoʊn/",
+  "m": "phiến đá lát nền",
+  "e": "Each flagstone in the old kitchen is worn smooth.",
+  "t": "Mỗi phiến đá lát trong căn bếp cũ đều đã mòn nhẵn."
+ },
+ {
+  "w": "tread",
+  "p": "n",
+  "i": "/tred/",
+  "m": "mặt bậc thang",
+  "e": "One tread on the staircase creaks loudly at night.",
+  "t": "Một mặt bậc trên cầu thang kêu cót két to vào ban đêm."
+ },
+ {
+  "w": "pergola",
+  "p": "n",
+  "i": "/ˈpɝːɡələ/",
+  "m": "giàn hoa (ngoài vườn)",
+  "e": "Climbing roses cover the pergola in early summer.",
+  "t": "Hoa hồng leo phủ kín giàn hoa vào đầu mùa hè."
+ },
+ {
+  "w": "gazebo",
+  "p": "n",
+  "i": "/ɡəˈziːboʊ/",
+  "m": "chòi nghỉ ngoài vườn",
+  "e": "Guests sheltered from the rain in the garden gazebo.",
+  "t": "Khách trú mưa trong chòi nghỉ ngoài vườn."
+ },
+ {
+  "w": "wrought iron",
+  "p": "n",
+  "i": "/ˌrɔːt ˈaɪərn/",
+  "m": "sắt rèn",
+  "e": "Ornate gates of wrought iron guard the entrance.",
+  "t": "Những cánh cổng sắt rèn cầu kỳ canh giữ lối vào."
+ },
+ {
+  "w": "sash window",
+  "p": "n",
+  "i": "/ˈsæʃ ˌwɪndoʊ/",
+  "m": "cửa sổ kéo trượt lên xuống",
+  "e": "The drafty sash window rattles whenever the wind blows.",
+  "t": "Ô cửa sổ kéo trượt lùa gió kêu lạch cạch mỗi khi gió thổi."
+ },
+ {
+  "w": "party wall",
+  "p": "n",
+  "i": "/ˌpɑːrti ˈwɔːl/",
+  "m": "tường chung (giữa hai nhà)",
+  "e": "Any work on the party wall needs your neighbor's consent.",
+  "t": "Mọi việc sửa chữa bức tường chung đều cần sự đồng ý của hàng xóm."
+ },
+ {
+  "w": "sump pump",
+  "p": "n",
+  "i": "/ˈsʌmp pʌmp/",
+  "m": "máy bơm hố thu (chống ngập)",
+  "e": "A sump pump keeps the basement from flooding.",
+  "t": "Máy bơm hố thu giúp tầng hầm không bị ngập."
+ },
+ {
+  "w": "wattle and daub",
+  "p": "n",
+  "i": "/ˌwɑːtəl ən ˈdɔːb/",
+  "m": "vách đất trộn rơm trên khung nan",
+  "e": "Medieval cottages were often built of wattle and daub.",
+  "t": "Những ngôi nhà thời trung cổ thường được dựng bằng vách đất trộn rơm trên khung nan."
+ },
+ {
+  "w": "rammed earth",
+  "p": "n",
+  "i": "/ˌræmd ˈɝːθ/",
+  "m": "tường đất nện",
+  "e": "Eco builders are reviving rammed earth as a sustainable material.",
+  "t": "Những người xây nhà sinh thái đang phục hồi đất nện như một vật liệu bền vững."
+ },
+ {
+  "w": "conveyancing",
+  "p": "n",
+  "i": "/kənˈveɪənsɪŋ/",
+  "m": "thủ tục pháp lý sang tên nhà đất",
+  "e": "The conveyancing took months because of a boundary dispute.",
+  "t": "Thủ tục sang tên kéo dài nhiều tháng vì tranh chấp ranh giới."
+ },
+ {
+  "w": "gazump",
+  "p": "v",
+  "i": "/ɡəˈzʌmp/",
+  "m": "lật kèo bán nhà cho người trả giá cao hơn",
+  "e": "The seller tried to gazump us by accepting a higher offer.",
+  "t": "Người bán đã định lật kèo chúng tôi bằng cách nhận lời trả giá cao hơn."
+ },
+ {
+  "w": "encumbrance",
+  "p": "n",
+  "i": "/ɪnˈkʌmbrəns/",
+  "m": "gánh nặng pháp lý trên tài sản",
+  "e": "The title was free of any mortgage or other encumbrance.",
+  "t": "Quyền sở hữu không bị ràng buộc bởi khoản thế chấp hay gánh nặng pháp lý nào."
+ },
+ {
+  "w": "easement",
+  "p": "n",
+  "i": "/ˈiːzmənt/",
+  "m": "quyền địa dịch (dùng đất người khác)",
+  "e": "The water company holds an easement to lay pipes under the garden.",
+  "t": "Công ty cấp nước có quyền địa dịch để đặt ống dưới khu vườn."
+ },
+ {
+  "w": "mortgagee",
+  "p": "n",
+  "i": "/ˌmɔːrɡɪˈdʒiː/",
+  "m": "bên nhận thế chấp (bên cho vay)",
+  "e": "If you default, the mortgagee may take possession of the property.",
+  "t": "Nếu bạn vỡ nợ, bên nhận thế chấp có thể thu giữ bất động sản."
+ },
+ {
+  "w": "loan-to-value",
+  "p": "n",
+  "i": "/ˌloʊntəˈvæljuː/",
+  "m": "tỷ lệ khoản vay trên giá trị nhà",
+  "e": "A lower loan-to-value usually secures a better interest rate.",
+  "t": "Tỷ lệ vay trên giá trị nhà thấp hơn thường giúp có lãi suất tốt hơn."
+ },
+ {
+  "w": "freeholder",
+  "p": "n",
+  "i": "/ˈfriːhoʊldər/",
+  "m": "chủ sở hữu vĩnh viễn (đất, tòa nhà)",
+  "e": "The freeholder charges each flat an annual ground rent.",
+  "t": "Chủ sở hữu tòa nhà thu tiền thuê đất hằng năm của mỗi căn hộ."
+ },
+ {
+  "w": "snagging",
+  "p": "n",
+  "i": "/ˈsnæɡɪŋ/",
+  "m": "việc kiểm tra lỗi hoàn thiện nhà mới",
+  "e": "Buyers of new homes should insist on thorough snagging.",
+  "t": "Người mua nhà mới nên yêu cầu kiểm tra lỗi hoàn thiện kỹ lưỡng."
+ },
+ {
+  "w": "house-poor",
+  "p": "adj",
+  "i": "/ˌhaʊsˈpʊr/",
+  "m": "túng thiếu vì dồn hết tiền cho nhà",
+  "e": "Huge repayments have left many young couples house-poor.",
+  "t": "Những khoản trả nợ khổng lồ khiến nhiều cặp vợ chồng trẻ túng thiếu vì nhà."
+ },
+ {
+  "w": "interest-only",
+  "p": "adj",
+  "i": "/ˌɪntrəstˈoʊnli/",
+  "m": "chỉ trả lãi (khoản vay)",
+  "e": "With an interest-only mortgage, the debt itself never shrinks.",
+  "t": "Với khoản vay thế chấp chỉ trả lãi, bản thân món nợ không bao giờ giảm."
+ },
+ {
+  "w": "self-build",
+  "p": "n",
+  "i": "/ˌselfˈbɪld/",
+  "m": "nhà do chủ tự tổ chức xây",
+  "e": "Their self-build took three years and twice the planned budget.",
+  "t": "Ngôi nhà tự xây của họ mất ba năm và gấp đôi ngân sách dự kiến."
+ },
+ {
+  "w": "gentrified",
+  "p": "adj",
+  "i": "/ˈdʒentrɪfaɪd/",
+  "m": "(khu phố) đã bị thượng lưu hóa",
+  "e": "Rents soared once the neighborhood became gentrified.",
+  "t": "Giá thuê nhà tăng vọt khi khu phố bị thượng lưu hóa."
+ },
+ {
+  "w": "probate",
+  "p": "n",
+  "i": "/ˈproʊbeɪt/",
+  "m": "thủ tục chứng thực di chúc",
+  "e": "The house cannot be sold until probate is granted.",
+  "t": "Ngôi nhà không thể được bán cho đến khi di chúc được chứng thực."
+ },
+ {
+  "w": "downsizer",
+  "p": "n",
+  "i": "/ˈdaʊnsaɪzər/",
+  "m": "người chuyển sang nhà nhỏ hơn",
+  "e": "As a downsizer, she swapped a farmhouse for a city flat.",
+  "t": "Khi chuyển sang nhà nhỏ hơn, bà ấy đổi trang trại lấy một căn hộ trong phố."
+ },
+ {
+  "w": "bolthole",
+  "p": "n",
+  "i": "/ˈboʊlthoʊl/",
+  "m": "chốn ẩn náu riêng",
+  "e": "The tiny cabin became his weekend bolthole from the city.",
+  "t": "Căn nhà gỗ nhỏ trở thành chốn ẩn náu cuối tuần của anh ấy khỏi thành phố."
+ },
+ {
+  "w": "subtenant",
+  "p": "n",
+  "i": "/ˌsʌbˈtenənt/",
+  "m": "người thuê lại",
+  "e": "The subtenant had no contract with the actual landlord.",
+  "t": "Người thuê lại không có hợp đồng với chủ nhà thực sự."
+ },
+ {
+  "w": "rent-stabilized",
+  "p": "adj",
+  "i": "/ˌrentˈsteɪbəlaɪzd/",
+  "m": "được bình ổn giá thuê",
+  "e": "She has lived in the same rent-stabilized apartment for decades.",
+  "t": "Bà ấy đã sống trong cùng một căn hộ được bình ổn giá thuê suốt nhiều thập kỷ."
+ },
+ {
+  "w": "habitability",
+  "p": "n",
+  "i": "/ˌhæbɪtəˈbɪləti/",
+  "m": "tình trạng đủ điều kiện để ở",
+  "e": "Landlords must meet basic standards of habitability.",
+  "t": "Chủ nhà phải đáp ứng các tiêu chuẩn cơ bản về điều kiện để ở."
+ },
+ {
+  "w": "slumlord",
+  "p": "n",
+  "i": "/ˈslʌmlɔːrd/",
+  "m": "chủ nhà trọ tồi tàn bóc lột",
+  "e": "The slumlord ignored complaints about rats and broken heating.",
+  "t": "Tên chủ nhà bóc lột phớt lờ những lời phàn nàn về chuột và hệ thống sưởi hỏng."
+ },
+ {
+  "w": "disrepair",
+  "p": "n",
+  "i": "/ˌdɪsrɪˈper/",
+  "m": "tình trạng hư hỏng, xuống cấp",
+  "e": "The tenants sued because the flat had fallen into disrepair.",
+  "t": "Người thuê đã kiện vì căn hộ đã rơi vào tình trạng xuống cấp."
+ },
+ {
+  "w": "chinoiserie",
+  "p": "n",
+  "i": "/ʃiːnˈwɑːzəri/",
+  "m": "phong cách trang trí kiểu Trung Hoa",
+  "e": "Hand-painted chinoiserie wallpaper covers the dining room.",
+  "t": "Giấy dán tường vẽ tay phong cách Trung Hoa phủ kín phòng ăn."
+ },
+ {
+  "w": "chintzy",
+  "p": "adj",
+  "i": "/ˈtʃɪntsi/",
+  "m": "hoa văn rườm rà, sến",
+  "e": "She replaced the chintzy curtains with plain linen ones.",
+  "t": "Cô ấy thay những tấm rèm hoa văn rườm rà bằng rèm vải lanh trơn."
+ },
+ {
+  "w": "biophilic",
+  "p": "adj",
+  "i": "/ˌbaɪoʊˈfɪlɪk/",
+  "m": "gần gũi thiên nhiên (thiết kế)",
+  "e": "The office follows biophilic design, with plants on every wall.",
+  "t": "Văn phòng theo thiết kế gần gũi thiên nhiên, với cây xanh trên mọi bức tường."
+ },
+ {
+  "w": "bijou",
+  "p": "adj",
+  "i": "/ˈbiːʒuː/",
+  "m": "nhỏ xinh (nói giảm về nhà chật)",
+  "e": "The agent described the cramped flat as a bijou residence.",
+  "t": "Người môi giới mô tả căn hộ chật chội như một nơi ở nhỏ xinh."
+ },
+ {
+  "w": "pared-back",
+  "p": "adj",
+  "i": "/ˌperdˈbæk/",
+  "m": "tối giản, lược bớt chi tiết",
+  "e": "The cottage has a pared-back interior of wood and stone.",
+  "t": "Ngôi nhà nhỏ có nội thất tối giản với gỗ và đá."
+ },
+ {
+  "w": "hygge",
+  "p": "n",
+  "i": "/ˈhuːɡə/",
+  "m": "lối sống ấm cúng kiểu Đan Mạch",
+  "e": "Candles and wool blankets are essential to hygge.",
+  "t": "Nến và chăn len là thứ thiết yếu cho lối sống ấm cúng hygge."
+ },
+ {
+  "w": "austere",
+  "p": "adj",
+  "i": "/ɔːˈstɪr/",
+  "m": "giản dị khắc khổ",
+  "e": "The monk's cell was austere, with only a bed and a desk.",
+  "t": "Phòng của nhà sư giản dị khắc khổ, chỉ có một chiếc giường và một cái bàn."
+ },
+ {
+  "w": "tactile",
+  "p": "adj",
+  "i": "/ˈtæktəl/",
+  "m": "gợi xúc giác, mời gọi chạm vào",
+  "e": "Velvet cushions add a soft, tactile quality to the sofa.",
+  "t": "Những chiếc gối nhung đem lại cảm giác mềm mại, gợi xúc giác cho ghế sofa."
+ },
+ {
+  "w": "curated",
+  "p": "adj",
+  "i": "/ˈkjʊreɪtɪd/",
+  "m": "được chọn lọc kỹ càng",
+  "e": "Her living room displays a carefully curated collection of ceramics.",
+  "t": "Phòng khách của cô trưng bày một bộ sưu tập gốm được chọn lọc kỹ càng."
+ },
+ {
+  "w": "marquetry",
+  "p": "n",
+  "i": "/ˈmɑːrkətri/",
+  "m": "nghệ thuật khảm gỗ",
+  "e": "The antique cabinet is decorated with delicate marquetry.",
+  "t": "Chiếc tủ cổ được trang trí bằng những đường khảm gỗ tinh xảo."
+ },
+ {
+  "w": "gilding",
+  "p": "n",
+  "i": "/ˈɡɪldɪŋ/",
+  "m": "lớp thếp vàng",
+  "e": "The gilding on the mirror frame has begun to flake.",
+  "t": "Lớp thếp vàng trên khung gương đã bắt đầu bong."
+ },
+ {
+  "w": "limewash",
+  "p": "n",
+  "i": "/ˈlaɪmwɑːʃ/",
+  "m": "nước vôi quét tường",
+  "e": "A coat of limewash lets old stone walls breathe.",
+  "t": "Một lớp nước vôi giúp những bức tường đá cũ thoát hơi ẩm."
+ },
+ {
+  "w": "credenza",
+  "p": "n",
+  "i": "/krɪˈdenzə/",
+  "m": "tủ thấp dài (để đồ, trưng bày)",
+  "e": "A walnut credenza stands beneath the television.",
+  "t": "Một chiếc tủ thấp bằng gỗ óc chó đặt bên dưới ti vi."
+ },
+ {
+  "w": "armoire",
+  "p": "n",
+  "i": "/ɑːrmˈwɑːr/",
+  "m": "tủ quần áo cổ kiểu Pháp",
+  "e": "An old French armoire holds all their bed linen.",
+  "t": "Một chiếc tủ cổ kiểu Pháp đựng toàn bộ chăn ga của họ."
+ },
+ {
+  "w": "dovetail",
+  "p": "n",
+  "i": "/ˈdʌvteɪl/",
+  "m": "mộng đuôi én",
+  "e": "Each drawer is joined with a hand-cut dovetail.",
+  "t": "Mỗi ngăn kéo được ghép bằng mộng đuôi én cắt tay."
+ },
+ {
+  "w": "mortise",
+  "p": "n",
+  "i": "/ˈmɔːrtɪs/",
+  "m": "lỗ mộng",
+  "e": "He chiseled a neat mortise to receive the tenon.",
+  "t": "Anh ấy đục một lỗ mộng gọn gàng để lắp chốt mộng vào."
+ },
+ {
+  "w": "cabinetmaker",
+  "p": "n",
+  "i": "/ˈkæbɪnɪtˌmeɪkər/",
+  "m": "thợ mộc mỹ nghệ, thợ đóng tủ",
+  "e": "A local cabinetmaker built the bookcases by hand.",
+  "t": "Một thợ mộc mỹ nghệ địa phương đã đóng tay những tủ sách."
+ },
+ {
+  "w": "bodge",
+  "p": "v",
+  "i": "/bɑːdʒ/",
+  "m": "sửa ẩu, chắp vá",
+  "e": "The previous owner tried to bodge the wiring himself.",
+  "t": "Chủ cũ đã cố tự sửa chắp vá hệ thống dây điện."
+ },
+ {
+  "w": "formwork",
+  "p": "n",
+  "i": "/ˈfɔːrmwɝːk/",
+  "m": "cốp pha",
+  "e": "Concrete was poured into wooden formwork for the foundations.",
+  "t": "Bê tông được đổ vào cốp pha gỗ để làm móng."
+ },
+ {
+  "w": "ironmongery",
+  "p": "n",
+  "i": "/ˈaɪərnˌmʌŋɡəri/",
+  "m": "đồ ngũ kim (bản lề, tay nắm)",
+  "e": "Brass ironmongery gives the doors a period feel.",
+  "t": "Đồ ngũ kim bằng đồng thau mang lại vẻ cổ điển cho các cánh cửa."
+ },
+ {
+  "w": "bitumen",
+  "p": "n",
+  "i": "/bɪˈtuːmən/",
+  "m": "nhựa bitum (chống thấm mái)",
+  "e": "The flat roof was sealed with a layer of hot bitumen.",
+  "t": "Mái bằng được bịt kín bằng một lớp nhựa bitum nóng."
+ },
+ {
+  "w": "equity release",
+  "p": "n",
+  "i": "/ˈekwəti rɪˌliːs/",
+  "m": "rút vốn từ giá trị căn nhà",
+  "e": "Some pensioners use equity release to fund their retirement.",
+  "t": "Một số người hưu trí rút vốn từ giá trị căn nhà để trang trải tuổi già."
+ },
+ {
+  "w": "sitting tenant",
+  "p": "n",
+  "i": "/ˌsɪtɪŋ ˈtenənt/",
+  "m": "người thuê đang ở (khi nhà được bán)",
+  "e": "The flat was cheap because it came with a sitting tenant.",
+  "t": "Căn hộ rẻ vì đi kèm một người thuê đang ở sẵn."
+ },
+ {
+  "w": "cowboy builder",
+  "p": "n",
+  "i": "/ˌkaʊbɔɪ ˈbɪldər/",
+  "m": "thợ xây làm ẩu, làm láo",
+  "e": "A cowboy builder left them with a leaking roof and no refund.",
+  "t": "Một tay thợ làm ẩu để lại cho họ mái nhà dột và không hoàn tiền."
+ },
+ {
+  "w": "feng shui",
+  "p": "n",
+  "i": "/ˌfʌŋ ˈʃweɪ/",
+  "m": "phong thủy",
+  "e": "She rearranged the furniture according to the principles of feng shui.",
+  "t": "Cô ấy sắp xếp lại đồ đạc theo các nguyên tắc phong thủy."
+ },
+ {
+  "w": "bridging loan",
+  "p": "n",
+  "i": "/ˈbrɪdʒɪŋ loʊn/",
+  "m": "khoản vay bắc cầu (khi mua nhà)",
+  "e": "They took out a bridging loan until their old house sold.",
+  "t": "Họ vay một khoản bắc cầu cho đến khi bán được căn nhà cũ."
  }
 ]

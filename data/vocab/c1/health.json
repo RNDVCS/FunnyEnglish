@@ -718,5 +718,613 @@
   "m": "(thuộc) tiêu hóa",
   "e": "A diet rich in fiber keeps your digestive system healthy.",
   "t": "Chế độ ăn giàu chất xơ giúp hệ tiêu hóa khỏe mạnh."
+ },
+ {
+  "w": "spinal cord",
+  "p": "n",
+  "i": "/ˈspaɪnəl ˌkɔːrd/",
+  "m": "tủy sống",
+  "e": "The fall left him with a damaged spinal cord.",
+  "t": "Cú ngã khiến tủy sống của anh ấy bị tổn thương."
+ },
+ {
+  "w": "bone marrow",
+  "p": "n",
+  "i": "/ˈboʊn ˌmæroʊ/",
+  "m": "tủy xương",
+  "e": "Her brother donated bone marrow to save her life.",
+  "t": "Anh trai cô ấy đã hiến tủy xương để cứu sống cô."
+ },
+ {
+  "w": "tendon",
+  "p": "n",
+  "i": "/ˈtendən/",
+  "m": "gân",
+  "e": "The dancer tore a tendon in her ankle during rehearsal.",
+  "t": "Nữ vũ công bị rách gân ở mắt cá chân trong buổi tập."
+ },
+ {
+  "w": "cartilage",
+  "p": "n",
+  "i": "/ˈkɑːrtəlɪdʒ/",
+  "m": "sụn",
+  "e": "Years of running on hard roads wore down his knee cartilage.",
+  "t": "Nhiều năm chạy trên đường cứng đã làm mòn sụn đầu gối của anh ấy."
+ },
+ {
+  "w": "pelvis",
+  "p": "n",
+  "i": "/ˈpelvɪs/",
+  "m": "xương chậu",
+  "e": "The elderly woman fractured her pelvis in a fall.",
+  "t": "Cụ bà bị gãy xương chậu do ngã."
+ },
+ {
+  "w": "retina",
+  "p": "n",
+  "i": "/ˈretənə/",
+  "m": "võng mạc",
+  "e": "Diabetes can gradually damage the retina and impair vision.",
+  "t": "Bệnh tiểu đường có thể dần làm tổn thương võng mạc và suy giảm thị lực."
+ },
+ {
+  "w": "thyroid",
+  "p": "n",
+  "i": "/ˈθaɪrɔɪd/",
+  "m": "tuyến giáp",
+  "e": "An underactive thyroid can cause weight gain and tiredness.",
+  "t": "Tuyến giáp hoạt động kém có thể gây tăng cân và mệt mỏi."
+ },
+ {
+  "w": "pancreas",
+  "p": "n",
+  "i": "/ˈpæŋkriəs/",
+  "m": "tuyến tụy",
+  "e": "The pancreas produces insulin to control blood sugar levels.",
+  "t": "Tuyến tụy sản xuất insulin để kiểm soát lượng đường trong máu."
+ },
+ {
+  "w": "bowel",
+  "p": "n",
+  "i": "/ˈbaʊəl/",
+  "m": "ruột (ruột già)",
+  "e": "Screening helps detect bowel cancer at an early stage.",
+  "t": "Sàng lọc giúp phát hiện ung thư ruột ở giai đoạn sớm."
+ },
+ {
+  "w": "sinus",
+  "p": "n",
+  "i": "/ˈsaɪnəs/",
+  "m": "xoang",
+  "e": "A blocked sinus can cause throbbing pain around the eyes.",
+  "t": "Xoang bị tắc có thể gây đau nhức quanh mắt."
+ },
+ {
+  "w": "tuberculosis",
+  "p": "n",
+  "i": "/tuːˌbɝːkjəˈloʊsɪs/",
+  "m": "bệnh lao",
+  "e": "Tuberculosis remains a major killer in many poorer countries.",
+  "t": "Bệnh lao vẫn là một căn bệnh gây tử vong lớn ở nhiều nước nghèo."
+ },
+ {
+  "w": "epilepsy",
+  "p": "n",
+  "i": "/ˈepəlepsi/",
+  "m": "bệnh động kinh",
+  "e": "People with epilepsy may suffer sudden seizures without warning.",
+  "t": "Người mắc bệnh động kinh có thể lên cơn co giật đột ngột mà không báo trước."
+ },
+ {
+  "w": "cholera",
+  "p": "n",
+  "i": "/ˈkɑːlərə/",
+  "m": "bệnh tả",
+  "e": "Contaminated drinking water triggered a cholera outbreak in the camp.",
+  "t": "Nước uống bị ô nhiễm đã gây ra một đợt bùng phát dịch tả trong trại."
+ },
+ {
+  "w": "cataract",
+  "p": "n",
+  "i": "/ˈkætərækt/",
+  "m": "bệnh đục thủy tinh thể",
+  "e": "My grandmother regained clear sight after cataract surgery.",
+  "t": "Bà tôi nhìn rõ trở lại sau ca mổ đục thủy tinh thể."
+ },
+ {
+  "w": "hypothermia",
+  "p": "n",
+  "i": "/ˌhaɪpoʊˈθɝːmiə/",
+  "m": "chứng hạ thân nhiệt",
+  "e": "The stranded climbers were treated for hypothermia and frostbite.",
+  "t": "Những nhà leo núi bị mắc kẹt được điều trị hạ thân nhiệt và tê cóng."
+ },
+ {
+  "w": "whiplash",
+  "p": "n",
+  "i": "/ˈwɪplæʃ/",
+  "m": "chấn thương cổ do bị giật mạnh",
+  "e": "The driver suffered whiplash when another car hit him from behind.",
+  "t": "Tài xế bị chấn thương cổ khi một chiếc xe khác tông từ phía sau."
+ },
+ {
+  "w": "kidney stone",
+  "p": "n",
+  "i": "/ˈkɪdni ˌstoʊn/",
+  "m": "sỏi thận",
+  "e": "Passing a kidney stone is said to be extremely painful.",
+  "t": "Người ta nói việc đào thải sỏi thận vô cùng đau đớn."
+ },
+ {
+  "w": "schizophrenia",
+  "p": "n",
+  "i": "/ˌskɪtsəˈfriːniə/",
+  "m": "bệnh tâm thần phân liệt",
+  "e": "Schizophrenia often begins in late adolescence or early adulthood.",
+  "t": "Bệnh tâm thần phân liệt thường khởi phát vào cuối tuổi vị thành niên hoặc đầu tuổi trưởng thành."
+ },
+ {
+  "w": "bipolar",
+  "p": "adj",
+  "i": "/baɪˈpoʊlər/",
+  "m": "(rối loạn) lưỡng cực",
+  "e": "He was diagnosed with bipolar disorder in his twenties.",
+  "t": "Anh ấy được chẩn đoán mắc rối loạn lưỡng cực ở tuổi đôi mươi."
+ },
+ {
+  "w": "anorexia",
+  "p": "n",
+  "i": "/ˌænəˈreksiə/",
+  "m": "chứng chán ăn tâm thần",
+  "e": "Anorexia is a serious eating disorder that mainly affects teenagers.",
+  "t": "Chứng chán ăn tâm thần là một rối loạn ăn uống nghiêm trọng, chủ yếu gặp ở thanh thiếu niên."
+ },
+ {
+  "w": "mortality",
+  "p": "n",
+  "i": "/mɔːrˈtæləti/",
+  "m": "tỷ lệ tử vong",
+  "e": "Infant mortality has fallen sharply over the last century.",
+  "t": "Tỷ lệ tử vong ở trẻ sơ sinh đã giảm mạnh trong thế kỷ qua."
+ },
+ {
+  "w": "carrier",
+  "p": "n",
+  "i": "/ˈkæriər/",
+  "m": "người mang mầm bệnh",
+  "e": "She showed no symptoms but was a carrier of the disease.",
+  "t": "Cô ấy không có triệu chứng nhưng là người mang mầm bệnh."
+ },
+ {
+  "w": "immunization",
+  "p": "n",
+  "i": "/ˌɪmjənəˈzeɪʃən/",
+  "m": "sự tiêm chủng",
+  "e": "The government launched a nationwide immunization program for infants.",
+  "t": "Chính phủ phát động chương trình tiêm chủng toàn quốc cho trẻ sơ sinh."
+ },
+ {
+  "w": "incubation period",
+  "p": "n",
+  "i": "/ˌɪŋkjəˈbeɪʃən ˌpɪriəd/",
+  "m": "thời kỳ ủ bệnh",
+  "e": "The virus has an incubation period of about two weeks.",
+  "t": "Vi-rút có thời kỳ ủ bệnh khoảng hai tuần."
+ },
+ {
+  "w": "contact tracing",
+  "p": "n",
+  "i": "/ˈkɑːntækt ˌtreɪsɪŋ/",
+  "m": "truy vết tiếp xúc",
+  "e": "Contact tracing helped health officials contain the outbreak quickly.",
+  "t": "Truy vết tiếp xúc đã giúp giới chức y tế nhanh chóng khống chế đợt bùng phát."
+ },
+ {
+  "w": "symptomatic",
+  "p": "adj",
+  "i": "/ˌsɪmptəˈmætɪk/",
+  "m": "có triệu chứng",
+  "e": "At first only symptomatic patients were offered a test.",
+  "t": "Ban đầu chỉ những bệnh nhân có triệu chứng mới được xét nghiệm."
+ },
+ {
+  "w": "radiotherapy",
+  "p": "n",
+  "i": "/ˌreɪdioʊˈθerəpi/",
+  "m": "xạ trị",
+  "e": "The tumor shrank after several weeks of radiotherapy.",
+  "t": "Khối u đã teo nhỏ sau vài tuần xạ trị."
+ },
+ {
+  "w": "mammogram",
+  "p": "n",
+  "i": "/ˈmæməɡræm/",
+  "m": "phim chụp nhũ ảnh (X-quang vú)",
+  "e": "Women over fifty are advised to have a regular mammogram.",
+  "t": "Phụ nữ trên năm mươi tuổi được khuyên nên chụp nhũ ảnh định kỳ."
+ },
+ {
+  "w": "scalpel",
+  "p": "n",
+  "i": "/ˈskælpəl/",
+  "m": "dao mổ",
+  "e": "The surgeon made a small incision with a scalpel.",
+  "t": "Bác sĩ phẫu thuật rạch một đường nhỏ bằng dao mổ."
+ },
+ {
+  "w": "sedate",
+  "p": "v",
+  "i": "/sɪˈdeɪt/",
+  "m": "cho dùng thuốc an thần",
+  "e": "Doctors had to sedate the patient before the procedure.",
+  "t": "Các bác sĩ phải cho bệnh nhân dùng thuốc an thần trước thủ thuật."
+ },
+ {
+  "w": "administer",
+  "p": "v",
+  "i": "/ədˈmɪnəstər/",
+  "m": "cho dùng (thuốc), tiêm (thuốc)",
+  "e": "Only trained staff are allowed to administer this drug.",
+  "t": "Chỉ nhân viên được đào tạo mới được phép cho dùng loại thuốc này."
+ },
+ {
+  "w": "induce",
+  "p": "v",
+  "i": "/ɪnˈduːs/",
+  "m": "kích (chuyển dạ), gây ra",
+  "e": "Doctors decided to induce labor two weeks early.",
+  "t": "Các bác sĩ quyết định kích đẻ sớm hai tuần."
+ },
+ {
+  "w": "defibrillator",
+  "p": "n",
+  "i": "/diːˈfɪbrəleɪtər/",
+  "m": "máy khử rung tim",
+  "e": "A bystander used a defibrillator to restart his heart.",
+  "t": "Một người qua đường đã dùng máy khử rung tim để giúp tim anh ấy đập lại."
+ },
+ {
+  "w": "psychotherapy",
+  "p": "n",
+  "i": "/ˌsaɪkoʊˈθerəpi/",
+  "m": "liệu pháp tâm lý",
+  "e": "Psychotherapy can be as effective as medication for depression.",
+  "t": "Liệu pháp tâm lý có thể hiệu quả ngang với thuốc trong điều trị trầm cảm."
+ },
+ {
+  "w": "psychiatric",
+  "p": "adj",
+  "i": "/ˌsaɪkiˈætrɪk/",
+  "m": "(thuộc) tâm thần",
+  "e": "He spent several weeks in a psychiatric hospital.",
+  "t": "Anh ấy đã điều trị vài tuần tại một bệnh viện tâm thần."
+ },
+ {
+  "w": "antidepressant",
+  "p": "n",
+  "i": "/ˌæntidɪˈpresənt/",
+  "m": "thuốc chống trầm cảm",
+  "e": "Her doctor prescribed an antidepressant for six months.",
+  "t": "Bác sĩ kê cho cô ấy thuốc chống trầm cảm trong sáu tháng."
+ },
+ {
+  "w": "antihistamine",
+  "p": "n",
+  "i": "/ˌæntiˈhɪstəmiːn/",
+  "m": "thuốc kháng histamin (chống dị ứng)",
+  "e": "Take an antihistamine if your hay fever gets worse.",
+  "t": "Hãy uống thuốc chống dị ứng nếu bệnh viêm mũi dị ứng nặng hơn."
+ },
+ {
+  "w": "steroid",
+  "p": "n",
+  "i": "/ˈsterɔɪd/",
+  "m": "thuốc steroid, corticoid",
+  "e": "The doctor gave her a steroid cream for the rash.",
+  "t": "Bác sĩ cho cô ấy một loại kem steroid để trị phát ban."
+ },
+ {
+  "w": "cardiac",
+  "p": "adj",
+  "i": "/ˈkɑːrdiæk/",
+  "m": "(thuộc) tim",
+  "e": "The runner went into cardiac arrest near the finish.",
+  "t": "Vận động viên bị ngừng tim gần vạch đích."
+ },
+ {
+  "w": "cardiologist",
+  "p": "n",
+  "i": "/ˌkɑːrdiˈɑːlədʒɪst/",
+  "m": "bác sĩ tim mạch",
+  "e": "The cardiologist recommended changes to his diet and exercise.",
+  "t": "Bác sĩ tim mạch khuyên ông ấy thay đổi chế độ ăn và tập luyện."
+ },
+ {
+  "w": "oncologist",
+  "p": "n",
+  "i": "/ɑːŋˈkɑːlədʒɪst/",
+  "m": "bác sĩ ung bướu",
+  "e": "Her oncologist was cautiously optimistic about the scan results.",
+  "t": "Bác sĩ ung bướu của cô ấy lạc quan một cách thận trọng về kết quả chụp."
+ },
+ {
+  "w": "neurological",
+  "p": "adj",
+  "i": "/ˌnʊrəˈlɑːdʒɪkəl/",
+  "m": "(thuộc) thần kinh",
+  "e": "In rare cases the virus causes lasting neurological damage.",
+  "t": "Trong một số ít trường hợp, vi-rút gây tổn thương thần kinh lâu dài."
+ },
+ {
+  "w": "psychiatry",
+  "p": "n",
+  "i": "/saɪˈkaɪətri/",
+  "m": "tâm thần học",
+  "e": "She chose to specialize in child psychiatry after medical school.",
+  "t": "Cô ấy chọn chuyên ngành tâm thần học trẻ em sau khi tốt nghiệp trường y."
+ },
+ {
+  "w": "pediatrics",
+  "p": "n",
+  "i": "/ˌpiːdiˈætrɪks/",
+  "m": "nhi khoa",
+  "e": "The new wing of the hospital is devoted to pediatrics.",
+  "t": "Khu mới của bệnh viện được dành riêng cho nhi khoa."
+ },
+ {
+  "w": "clinician",
+  "p": "n",
+  "i": "/klɪˈnɪʃən/",
+  "m": "bác sĩ lâm sàng",
+  "e": "An experienced clinician can often spot the problem quickly.",
+  "t": "Một bác sĩ lâm sàng giàu kinh nghiệm thường có thể nhanh chóng nhận ra vấn đề."
+ },
+ {
+  "w": "homeopathy",
+  "p": "n",
+  "i": "/ˌhoʊmiˈɑːpəθi/",
+  "m": "phép chữa vi lượng đồng căn",
+  "e": "There is little scientific evidence that homeopathy actually works.",
+  "t": "Có rất ít bằng chứng khoa học cho thấy phép vi lượng đồng căn thực sự hiệu quả."
+ },
+ {
+  "w": "withdrawal symptoms",
+  "p": "n",
+  "i": "/wɪðˈdrɔːəl ˌsɪmptəmz/",
+  "m": "triệu chứng cai nghiện",
+  "e": "Smokers who quit often suffer withdrawal symptoms for weeks.",
+  "t": "Người bỏ thuốc lá thường chịu các triệu chứng cai nghiện trong nhiều tuần."
+ },
+ {
+  "w": "nervous breakdown",
+  "p": "n",
+  "i": "/ˌnɝːvəs ˈbreɪkdaʊn/",
+  "m": "sự suy sụp tinh thần",
+  "e": "Years of overwork eventually led to a nervous breakdown.",
+  "t": "Nhiều năm làm việc quá sức cuối cùng đã dẫn đến suy sụp tinh thần."
+ },
+ {
+  "w": "antiviral",
+  "p": "adj",
+  "i": "/ˌæntiˈvaɪrəl/",
+  "m": "kháng vi-rút",
+  "e": "Antiviral drugs can shorten the illness if taken early.",
+  "t": "Thuốc kháng vi-rút có thể rút ngắn thời gian bệnh nếu dùng sớm."
+ },
+ {
+  "w": "contraception",
+  "p": "n",
+  "i": "/ˌkɑːntrəˈsepʃən/",
+  "m": "biện pháp tránh thai",
+  "e": "The clinic offers free and confidential advice on contraception.",
+  "t": "Phòng khám tư vấn miễn phí và kín đáo về các biện pháp tránh thai."
+ },
+ {
+  "w": "fertility",
+  "p": "n",
+  "i": "/fərˈtɪləti/",
+  "m": "khả năng sinh sản",
+  "e": "Smoking can seriously reduce fertility in both men and women.",
+  "t": "Hút thuốc có thể làm giảm nghiêm trọng khả năng sinh sản ở cả nam và nữ."
+ },
+ {
+  "w": "miscarriage",
+  "p": "n",
+  "i": "/ˈmɪskærɪdʒ/",
+  "m": "sự sẩy thai",
+  "e": "She suffered a miscarriage early in her first pregnancy.",
+  "t": "Cô ấy bị sẩy thai ở giai đoạn đầu của lần mang thai đầu tiên."
+ },
+ {
+  "w": "cesarean",
+  "p": "n",
+  "i": "/sɪˈzeriən/",
+  "m": "ca mổ lấy thai",
+  "e": "The baby was delivered by cesarean after a long labor.",
+  "t": "Em bé được đưa ra đời bằng ca mổ lấy thai sau một cuộc chuyển dạ kéo dài."
+ },
+ {
+  "w": "prenatal",
+  "p": "adj",
+  "i": "/ˌpriːˈneɪtəl/",
+  "m": "trước khi sinh, tiền sản",
+  "e": "Regular prenatal care protects both mother and baby.",
+  "t": "Việc chăm sóc tiền sản định kỳ giúp bảo vệ cả mẹ và bé."
+ },
+ {
+  "w": "obstetrician",
+  "p": "n",
+  "i": "/ˌɑːbstəˈtrɪʃən/",
+  "m": "bác sĩ sản khoa",
+  "e": "Her obstetrician advised her to rest during the final month.",
+  "t": "Bác sĩ sản khoa khuyên cô ấy nghỉ ngơi trong tháng cuối."
+ },
+ {
+  "w": "aggravate",
+  "p": "v",
+  "i": "/ˈæɡrəveɪt/",
+  "m": "làm trầm trọng thêm",
+  "e": "Lifting heavy boxes may aggravate your back injury.",
+  "t": "Nâng những thùng nặng có thể làm chấn thương lưng của bạn nặng thêm."
+ },
+ {
+  "w": "gastric",
+  "p": "adj",
+  "i": "/ˈɡæstrɪk/",
+  "m": "(thuộc) dạ dày",
+  "e": "Spicy food can make gastric ulcers more painful.",
+  "t": "Đồ ăn cay có thể khiến chứng loét dạ dày đau hơn."
+ },
+ {
+  "w": "abdominal",
+  "p": "adj",
+  "i": "/æbˈdɑːmənəl/",
+  "m": "(thuộc) bụng",
+  "e": "He was admitted to the hospital with severe abdominal pain.",
+  "t": "Anh ấy nhập viện vì đau bụng dữ dội."
+ },
+ {
+  "w": "hormonal",
+  "p": "adj",
+  "i": "/hɔːrˈmoʊnəl/",
+  "m": "(thuộc) nội tiết tố",
+  "e": "Teenagers go through major hormonal changes during puberty.",
+  "t": "Thanh thiếu niên trải qua những thay đổi lớn về nội tiết tố ở tuổi dậy thì."
+ },
+ {
+  "w": "metabolic",
+  "p": "adj",
+  "i": "/ˌmetəˈbɑːlɪk/",
+  "m": "(thuộc) sự trao đổi chất",
+  "e": "Your metabolic rate tends to slow down as you age.",
+  "t": "Tốc độ trao đổi chất của bạn có xu hướng chậm lại khi bạn già đi."
+ },
+ {
+  "w": "diabetic",
+  "p": "adj",
+  "i": "/ˌdaɪəˈbetɪk/",
+  "m": "(bị) tiểu đường",
+  "e": "Diabetic patients must check their blood sugar regularly.",
+  "t": "Bệnh nhân tiểu đường phải kiểm tra đường huyết thường xuyên."
+ },
+ {
+  "w": "non-invasive",
+  "p": "adj",
+  "i": "/ˌnɑːnɪnˈveɪsɪv/",
+  "m": "không xâm lấn",
+  "e": "Ultrasound is a safe and non-invasive way to examine organs.",
+  "t": "Siêu âm là cách an toàn và không xâm lấn để kiểm tra các cơ quan."
+ },
+ {
+  "w": "inpatient",
+  "p": "n",
+  "i": "/ˈɪnpeɪʃənt/",
+  "m": "bệnh nhân nội trú",
+  "e": "Each inpatient wears a wristband showing their name and ward.",
+  "t": "Mỗi bệnh nhân nội trú đeo một vòng tay ghi tên và khoa điều trị."
+ },
+ {
+  "w": "incision",
+  "p": "n",
+  "i": "/ɪnˈsɪʒən/",
+  "m": "vết rạch (phẫu thuật)",
+  "e": "The surgeon closed the incision with tiny stitches.",
+  "t": "Bác sĩ phẫu thuật khâu vết rạch bằng những mũi khâu nhỏ."
+ },
+ {
+  "w": "keyhole surgery",
+  "p": "n",
+  "i": "/ˈkiːhoʊl ˌsɝːdʒəri/",
+  "m": "phẫu thuật nội soi",
+  "e": "Keyhole surgery leaves only small scars and speeds up recovery.",
+  "t": "Phẫu thuật nội soi chỉ để lại sẹo nhỏ và giúp hồi phục nhanh hơn."
+ },
+ {
+  "w": "dialysis",
+  "p": "n",
+  "i": "/daɪˈæləsɪs/",
+  "m": "sự lọc máu, chạy thận",
+  "e": "Patients with kidney failure need dialysis several times a week.",
+  "t": "Bệnh nhân suy thận cần chạy thận nhiều lần mỗi tuần."
+ },
+ {
+  "w": "terminally ill",
+  "p": "adj",
+  "i": "/ˈtɝːmənəli ˌɪl/",
+  "m": "mắc bệnh giai đoạn cuối",
+  "e": "The hospice cares for terminally ill patients and their families.",
+  "t": "Nhà an dưỡng cuối đời chăm sóc bệnh nhân giai đoạn cuối và gia đình họ."
+ },
+ {
+  "w": "second opinion",
+  "p": "n",
+  "i": "/ˌsekənd əˈpɪnjən/",
+  "m": "ý kiến thứ hai (của bác sĩ khác)",
+  "e": "Before agreeing to surgery, she sought a second opinion.",
+  "t": "Trước khi đồng ý phẫu thuật, cô ấy đã hỏi ý kiến thêm một bác sĩ khác."
+ },
+ {
+  "w": "superbug",
+  "p": "n",
+  "i": "/ˈsuːpərbʌɡ/",
+  "m": "siêu vi khuẩn kháng thuốc",
+  "e": "Hospitals are struggling to control a deadly superbug.",
+  "t": "Các bệnh viện đang chật vật kiểm soát một loại siêu vi khuẩn chết người."
+ },
+ {
+  "w": "resistant",
+  "p": "adj",
+  "i": "/rɪˈzɪstənt/",
+  "m": "kháng (thuốc), đề kháng",
+  "e": "Some bacteria have become resistant to common antibiotics.",
+  "t": "Một số vi khuẩn đã trở nên kháng các loại kháng sinh thông dụng."
+ },
+ {
+  "w": "epidemiologist",
+  "p": "n",
+  "i": "/ˌepəˌdiːmiˈɑːlədʒɪst/",
+  "m": "nhà dịch tễ học",
+  "e": "An epidemiologist studies how diseases spread through populations.",
+  "t": "Nhà dịch tễ học nghiên cứu cách dịch bệnh lây lan trong cộng đồng."
+ },
+ {
+  "w": "anemia",
+  "p": "n",
+  "i": "/əˈniːmiə/",
+  "m": "bệnh thiếu máu",
+  "e": "A lack of iron in the diet can lead to anemia.",
+  "t": "Chế độ ăn thiếu sắt có thể dẫn đến bệnh thiếu máu."
+ },
+ {
+  "w": "osteoporosis",
+  "p": "n",
+  "i": "/ˌɑːstioʊpəˈroʊsɪs/",
+  "m": "bệnh loãng xương",
+  "e": "Osteoporosis makes bones fragile and much easier to break.",
+  "t": "Bệnh loãng xương khiến xương giòn và dễ gãy hơn nhiều."
+ },
+ {
+  "w": "self-harm",
+  "p": "n",
+  "i": "/ˌselfˈhɑːrm/",
+  "m": "hành vi tự làm hại bản thân",
+  "e": "Schools are training staff to recognize signs of self-harm.",
+  "t": "Các trường học đang đào tạo nhân viên nhận biết dấu hiệu tự làm hại bản thân."
+ },
+ {
+  "w": "post-traumatic",
+  "p": "adj",
+  "i": "/ˌpoʊsttrəˈmætɪk/",
+  "m": "sau sang chấn",
+  "e": "Many veterans struggle with post-traumatic stress after the war.",
+  "t": "Nhiều cựu chiến binh vật lộn với chứng căng thẳng sau sang chấn sau chiến tranh."
+ },
+ {
+  "w": "stethoscope",
+  "p": "n",
+  "i": "/ˈsteθəskoʊp/",
+  "m": "ống nghe (y tế)",
+  "e": "The doctor listened to my chest with a stethoscope.",
+  "t": "Bác sĩ nghe ngực tôi bằng ống nghe."
  }
 ]

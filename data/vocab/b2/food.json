@@ -718,5 +718,645 @@
   "m": "túi đựng đồ ăn thừa mang về",
   "e": "Could we have a doggy bag for the leftovers?",
   "t": "Chúng tôi có thể xin túi để mang đồ ăn thừa về không?"
+ },
+ {
+  "w": "marinade",
+  "p": "n",
+  "i": "/ˌmerəˈneɪd/",
+  "m": "nước ướp (thịt, cá)",
+  "e": "Leave the chicken in the marinade for two hours.",
+  "t": "Để thịt gà ngấm trong nước ướp khoảng hai tiếng."
+ },
+ {
+  "w": "sieve",
+  "p": "n",
+  "i": "/sɪv/",
+  "m": "cái rây, cái lọc",
+  "e": "Pour the soup through a sieve to remove the lumps.",
+  "t": "Đổ súp qua rây để loại bỏ các cục vón."
+ },
+ {
+  "w": "fillet",
+  "p": "n",
+  "i": "/fɪˈleɪ/",
+  "m": "miếng phi lê (cá, thịt không xương)",
+  "e": "She grilled a salmon fillet with lemon and herbs.",
+  "t": "Cô ấy nướng một miếng phi lê cá hồi với chanh và rau thơm."
+ },
+ {
+  "w": "puree",
+  "p": "n",
+  "i": "/pjʊˈreɪ/",
+  "m": "món xay nhuyễn",
+  "e": "The baby loves sweet potato puree with a little milk.",
+  "t": "Em bé rất thích khoai lang nghiền nhuyễn với chút sữa."
+ },
+ {
+  "w": "blender",
+  "p": "n",
+  "i": "/ˈblendər/",
+  "m": "máy xay sinh tố",
+  "e": "Put the bananas and the milk into the blender.",
+  "t": "Cho chuối và sữa vào máy xay sinh tố."
+ },
+ {
+  "w": "grater",
+  "p": "n",
+  "i": "/ˈɡreɪtər/",
+  "m": "cái nạo (phô mai, rau củ)",
+  "e": "Use a grater to add some cheese on top.",
+  "t": "Dùng cái nạo để rắc thêm ít phô mai lên trên."
+ },
+ {
+  "w": "peeler",
+  "p": "n",
+  "i": "/ˈpiːlər/",
+  "m": "dao bào vỏ",
+  "e": "A good peeler makes potatoes much quicker to prepare.",
+  "t": "Một con dao bào vỏ tốt giúp sơ chế khoai tây nhanh hơn nhiều."
+ },
+ {
+  "w": "skillet",
+  "p": "n",
+  "i": "/ˈskɪlɪt/",
+  "m": "chảo rán (thường bằng gang)",
+  "e": "Heat a little oil in a heavy skillet.",
+  "t": "Làm nóng một ít dầu trong chiếc chảo gang dày."
+ },
+ {
+  "w": "wok",
+  "p": "n",
+  "i": "/wɑːk/",
+  "m": "chảo xào sâu lòng",
+  "e": "Cook the vegetables quickly in a very hot wok.",
+  "t": "Xào nhanh rau củ trong chiếc chảo thật nóng."
+ },
+ {
+  "w": "teaspoon",
+  "p": "n",
+  "i": "/ˈtiːspuːn/",
+  "m": "thìa cà phê (đơn vị đo)",
+  "e": "Add a teaspoon of salt to the boiling water.",
+  "t": "Cho một thìa cà phê muối vào nước đang sôi."
+ },
+ {
+  "w": "tablespoon",
+  "p": "n",
+  "i": "/ˈteɪbəlspuːn/",
+  "m": "thìa canh (đơn vị đo)",
+  "e": "Stir in a tablespoon of honey before serving.",
+  "t": "Khuấy thêm một thìa canh mật ong trước khi dọn ra."
+ },
+ {
+  "w": "food processor",
+  "p": "n",
+  "i": "/ˈfuːd ˌprɑːsesər/",
+  "m": "máy chế biến thực phẩm đa năng",
+  "e": "The food processor chops a whole onion in seconds.",
+  "t": "Máy chế biến thực phẩm băm cả củ hành chỉ trong vài giây."
+ },
+ {
+  "w": "slow cooker",
+  "p": "n",
+  "i": "/ˈsloʊ ˌkʊkər/",
+  "m": "nồi nấu chậm",
+  "e": "The beef stew cooked all day in the slow cooker.",
+  "t": "Món bò hầm được nấu cả ngày trong nồi nấu chậm."
+ },
+ {
+  "w": "cutting board",
+  "p": "n",
+  "i": "/ˈkʌtɪŋ ˌbɔːrd/",
+  "m": "cái thớt",
+  "e": "Always use a separate cutting board for raw meat.",
+  "t": "Luôn dùng một chiếc thớt riêng cho thịt sống."
+ },
+ {
+  "w": "refrigerate",
+  "p": "v",
+  "i": "/rɪˈfrɪdʒəreɪt/",
+  "m": "bảo quản trong tủ lạnh",
+  "e": "Refrigerate the dessert for at least four hours.",
+  "t": "Để món tráng miệng trong tủ lạnh ít nhất bốn tiếng."
+ },
+ {
+  "w": "toss",
+  "p": "v",
+  "i": "/tɔːs/",
+  "m": "trộn đều, xóc (salad, mì)",
+  "e": "Toss the salad with olive oil and lemon juice.",
+  "t": "Trộn đều salad với dầu ô liu và nước cốt chanh."
+ },
+ {
+  "w": "roll out",
+  "p": "v",
+  "i": "/ˌroʊl ˈaʊt/",
+  "m": "cán (bột) cho mỏng",
+  "e": "Roll out the dough until it is very thin.",
+  "t": "Cán bột cho đến khi thật mỏng."
+ },
+ {
+  "w": "finely",
+  "p": "adv",
+  "i": "/ˈfaɪnli/",
+  "m": "(thái, băm) nhỏ, mịn",
+  "e": "Chop the garlic finely before adding it to the pan.",
+  "t": "Băm nhỏ tỏi trước khi cho vào chảo."
+ },
+ {
+  "w": "thinly",
+  "p": "adv",
+  "i": "/ˈθɪnli/",
+  "m": "(thái) mỏng",
+  "e": "Slice the cucumber thinly for the sandwiches.",
+  "t": "Thái dưa chuột thật mỏng để làm bánh mì kẹp."
+ },
+ {
+  "w": "lightly",
+  "p": "adv",
+  "i": "/ˈlaɪtli/",
+  "m": "nhẹ, sơ qua (nấu, nêm)",
+  "e": "Lightly toast the bread before you add the butter.",
+  "t": "Nướng sơ bánh mì trước khi phết bơ."
+ },
+ {
+  "w": "medium-rare",
+  "p": "adj",
+  "i": "/ˌmiːdiəm ˈrer/",
+  "m": "tái vừa (bít tết)",
+  "e": "I would like my steak medium-rare, please.",
+  "t": "Cho tôi món bít tết tái vừa nhé."
+ },
+ {
+  "w": "bite-sized",
+  "p": "adj",
+  "i": "/ˈbaɪt saɪzd/",
+  "m": "vừa một miếng ăn",
+  "e": "Cut the chicken into bite-sized pieces.",
+  "t": "Cắt thịt gà thành những miếng vừa ăn."
+ },
+ {
+  "w": "turmeric",
+  "p": "n",
+  "i": "/ˈtɜːrmərɪk/",
+  "m": "nghệ (gia vị)",
+  "e": "Turmeric gives this curry its bright yellow color.",
+  "t": "Nghệ tạo cho món cà ri này màu vàng tươi."
+ },
+ {
+  "w": "cumin",
+  "p": "n",
+  "i": "/ˈkuːmɪn/",
+  "m": "hạt thì là Ai Cập",
+  "e": "Add a pinch of cumin to the bean soup.",
+  "t": "Thêm một nhúm thì là Ai Cập vào súp đậu."
+ },
+ {
+  "w": "coriander",
+  "p": "n",
+  "i": "/ˈkɔːriændər/",
+  "m": "rau mùi, ngò",
+  "e": "Sprinkle fresh coriander over the noodle soup.",
+  "t": "Rắc rau mùi tươi lên bát phở."
+ },
+ {
+  "w": "basil",
+  "p": "n",
+  "i": "/ˈbeɪzəl/",
+  "m": "húng quế",
+  "e": "Fresh basil makes tomato sauce taste much better.",
+  "t": "Húng quế tươi làm sốt cà chua ngon hơn hẳn."
+ },
+ {
+  "w": "parsley",
+  "p": "n",
+  "i": "/ˈpɑːrsli/",
+  "m": "rau mùi tây",
+  "e": "Decorate the fish with chopped parsley and lemon.",
+  "t": "Trang trí món cá bằng mùi tây thái nhỏ và chanh."
+ },
+ {
+  "w": "chili",
+  "p": "n",
+  "i": "/ˈtʃɪli/",
+  "m": "quả ớt",
+  "e": "This dipping sauce contains a lot of fresh chili.",
+  "t": "Nước chấm này có rất nhiều ớt tươi."
+ },
+ {
+  "w": "soy sauce",
+  "p": "n",
+  "i": "/ˌsɔɪ ˈsɔːs/",
+  "m": "nước tương, xì dầu",
+  "e": "Dip the dumplings in a little soy sauce.",
+  "t": "Chấm bánh bao với một chút xì dầu."
+ },
+ {
+  "w": "fish sauce",
+  "p": "n",
+  "i": "/ˈfɪʃ ˌsɔːs/",
+  "m": "nước mắm",
+  "e": "Vietnamese cooks add fish sauce to almost every dish.",
+  "t": "Người Việt nêm nước mắm vào gần như mọi món ăn."
+ },
+ {
+  "w": "tofu",
+  "p": "n",
+  "i": "/ˈtoʊfuː/",
+  "m": "đậu phụ",
+  "e": "Tofu is a popular source of protein for vegetarians.",
+  "t": "Đậu phụ là nguồn đạm phổ biến của người ăn chay."
+ },
+ {
+  "w": "sourdough",
+  "p": "n",
+  "i": "/ˈsaʊrdoʊ/",
+  "m": "bánh mì men chua",
+  "e": "This small bakery is famous for its sourdough.",
+  "t": "Tiệm bánh nhỏ này nổi tiếng với bánh mì men chua."
+ },
+ {
+  "w": "icing",
+  "p": "n",
+  "i": "/ˈaɪsɪŋ/",
+  "m": "lớp kem đường phủ bánh",
+  "e": "The children helped spread the icing on the cake.",
+  "t": "Bọn trẻ phụ phết lớp kem đường lên bánh."
+ },
+ {
+  "w": "wholegrain",
+  "p": "adj",
+  "i": "/ˈhoʊlɡreɪn/",
+  "m": "nguyên cám, ngũ cốc nguyên hạt",
+  "e": "Wholegrain bread keeps you full for longer.",
+  "t": "Bánh mì nguyên cám giúp bạn no lâu hơn."
+ },
+ {
+  "w": "carb",
+  "p": "n",
+  "i": "/kɑːrb/",
+  "m": "tinh bột (cách nói ngắn)",
+  "e": "Rice is the main carb in most Asian meals.",
+  "t": "Cơm là nguồn tinh bột chính trong phần lớn bữa ăn châu Á."
+ },
+ {
+  "w": "low-calorie",
+  "p": "adj",
+  "i": "/ˌloʊ ˈkæləri/",
+  "m": "ít calo",
+  "e": "She switched to low-calorie snacks during the week.",
+  "t": "Cô ấy chuyển sang ăn vặt đồ ít calo trong tuần."
+ },
+ {
+  "w": "starchy",
+  "p": "adj",
+  "i": "/ˈstɑːrtʃi/",
+  "m": "nhiều tinh bột",
+  "e": "Potatoes and corn are starchy vegetables.",
+  "t": "Khoai tây và ngô là những loại rau củ nhiều tinh bột."
+ },
+ {
+  "w": "saturated fat",
+  "p": "n",
+  "i": "/ˌsætʃəreɪtɪd ˈfæt/",
+  "m": "chất béo bão hòa",
+  "e": "Butter and cheese are high in saturated fat.",
+  "t": "Bơ và phô mai chứa nhiều chất béo bão hòa."
+ },
+ {
+  "w": "portion size",
+  "p": "n",
+  "i": "/ˈpɔːrʃən ˌsaɪz/",
+  "m": "kích cỡ khẩu phần",
+  "e": "Smaller plates can help you control your portion size.",
+  "t": "Đĩa nhỏ hơn có thể giúp bạn kiểm soát khẩu phần ăn."
+ },
+ {
+  "w": "lean",
+  "p": "adj",
+  "i": "/liːn/",
+  "m": "nạc, ít mỡ",
+  "e": "Choose lean meat such as chicken breast or turkey.",
+  "t": "Hãy chọn thịt nạc như ức gà hoặc gà tây."
+ },
+ {
+  "w": "unsweetened",
+  "p": "adj",
+  "i": "/ʌnˈswiːtənd/",
+  "m": "không thêm đường",
+  "e": "I prefer unsweetened yogurt with fresh fruit.",
+  "t": "Tôi thích sữa chua không đường ăn kèm trái cây tươi."
+ },
+ {
+  "w": "use-by date",
+  "p": "n",
+  "i": "/ˈjuːz baɪ ˌdeɪt/",
+  "m": "hạn sử dụng (ghi trên bao bì)",
+  "e": "Throw the yogurt away if it is past its use-by date.",
+  "t": "Hãy bỏ hộp sữa chua đi nếu đã quá hạn sử dụng."
+ },
+ {
+  "w": "expired",
+  "p": "adj",
+  "i": "/ɪkˈspaɪərd/",
+  "m": "đã hết hạn",
+  "e": "Check the label because the milk might be expired.",
+  "t": "Kiểm tra nhãn đi vì sữa có thể đã hết hạn."
+ },
+ {
+  "w": "food safety",
+  "p": "n",
+  "i": "/ˈfuːd ˌseɪfti/",
+  "m": "an toàn thực phẩm",
+  "e": "Kitchen staff must follow strict food safety rules.",
+  "t": "Nhân viên bếp phải tuân thủ quy định nghiêm ngặt về an toàn thực phẩm."
+ },
+ {
+  "w": "bistro",
+  "p": "n",
+  "i": "/ˈbiːstroʊ/",
+  "m": "quán ăn nhỏ ấm cúng",
+  "e": "We had lunch at a cozy little bistro downtown.",
+  "t": "Chúng tôi ăn trưa ở một quán nhỏ ấm cúng trong trung tâm."
+ },
+ {
+  "w": "deli",
+  "p": "n",
+  "i": "/ˈdeli/",
+  "m": "cửa hàng đồ nguội, đồ ăn sẵn",
+  "e": "I grabbed a sandwich from the deli near work.",
+  "t": "Tôi mua vội một chiếc bánh mì kẹp ở cửa hàng đồ ăn sẵn gần chỗ làm."
+ },
+ {
+  "w": "food truck",
+  "p": "n",
+  "i": "/ˈfuːd ˌtrʌk/",
+  "m": "xe bán đồ ăn lưu động",
+  "e": "A food truck parks outside our office every lunchtime.",
+  "t": "Một chiếc xe bán đồ ăn đậu trước văn phòng chúng tôi mỗi trưa."
+ },
+ {
+  "w": "fine dining",
+  "p": "n",
+  "i": "/ˌfaɪn ˈdaɪnɪŋ/",
+  "m": "ẩm thực cao cấp",
+  "e": "This hotel is known for fine dining and excellent service.",
+  "t": "Khách sạn này nổi tiếng với ẩm thực cao cấp và dịch vụ tuyệt vời."
+ },
+ {
+  "w": "head chef",
+  "p": "n",
+  "i": "/ˌhed ˈʃef/",
+  "m": "bếp trưởng",
+  "e": "The head chef designs a new menu every season.",
+  "t": "Bếp trưởng thiết kế thực đơn mới vào mỗi mùa."
+ },
+ {
+  "w": "catering",
+  "p": "n",
+  "i": "/ˈkeɪtərɪŋ/",
+  "m": "dịch vụ cung cấp đồ ăn uống",
+  "e": "A local restaurant provided the catering for our wedding.",
+  "t": "Một nhà hàng địa phương lo phần ăn uống cho đám cưới của chúng tôi."
+ },
+ {
+  "w": "veggie",
+  "p": "n",
+  "i": "/ˈvedʒi/",
+  "m": "rau củ (khẩu ngữ)",
+  "e": "Kids should eat more fruit and veggies every day.",
+  "t": "Trẻ em nên ăn nhiều trái cây và rau củ hơn mỗi ngày."
+ },
+ {
+  "w": "nut allergy",
+  "p": "n",
+  "i": "/ˈnʌt ˌælərdʒi/",
+  "m": "dị ứng các loại hạt",
+  "e": "Please tell the waiter if you have a nut allergy.",
+  "t": "Vui lòng báo phục vụ nếu bạn bị dị ứng các loại hạt."
+ },
+ {
+  "w": "barley",
+  "p": "n",
+  "i": "/ˈbɑːrli/",
+  "m": "lúa mạch",
+  "e": "Barley is used to make beer and thick soups.",
+  "t": "Lúa mạch được dùng để làm bia và các món súp đặc."
+ },
+ {
+  "w": "oats",
+  "p": "n",
+  "i": "/oʊts/",
+  "m": "yến mạch",
+  "e": "I eat oats with milk and honey every morning.",
+  "t": "Sáng nào tôi cũng ăn yến mạch với sữa và mật ong."
+ },
+ {
+  "w": "slaughter",
+  "p": "v",
+  "i": "/ˈslɔːtər/",
+  "m": "giết mổ (gia súc, gia cầm)",
+  "e": "Many families slaughter a pig before the New Year.",
+  "t": "Nhiều gia đình mổ lợn trước dịp năm mới."
+ },
+ {
+  "w": "free-range",
+  "p": "adj",
+  "i": "/ˌfriː ˈreɪndʒ/",
+  "m": "thả vườn, chăn thả tự do",
+  "e": "We only buy free-range eggs from local farms.",
+  "t": "Chúng tôi chỉ mua trứng gà thả vườn từ các trang trại địa phương."
+ },
+ {
+  "w": "vineyard",
+  "p": "n",
+  "i": "/ˈvɪnjərd/",
+  "m": "vườn nho (để làm rượu)",
+  "e": "We visited a vineyard and tasted some local wine.",
+  "t": "Chúng tôi thăm một vườn nho và nếm thử rượu vang địa phương."
+ },
+ {
+  "w": "farmers market",
+  "p": "n",
+  "i": "/ˈfɑːrmərz ˌmɑːrkɪt/",
+  "m": "chợ nông sản",
+  "e": "I buy fresh vegetables at the farmers market on Saturdays.",
+  "t": "Tôi mua rau tươi ở chợ nông sản vào các ngày thứ Bảy."
+ },
+ {
+  "w": "beekeeping",
+  "p": "n",
+  "i": "/ˈbiːkiːpɪŋ/",
+  "m": "nghề nuôi ong",
+  "e": "My grandfather took up beekeeping after he retired.",
+  "t": "Ông tôi bắt đầu nuôi ong sau khi nghỉ hưu."
+ },
+ {
+  "w": "fish farming",
+  "p": "n",
+  "i": "/ˈfɪʃ ˌfɑːrmɪŋ/",
+  "m": "nghề nuôi cá",
+  "e": "Fish farming is a major industry in the Mekong Delta.",
+  "t": "Nuôi cá là một ngành quan trọng ở đồng bằng sông Cửu Long."
+ },
+ {
+  "w": "ready meal",
+  "p": "n",
+  "i": "/ˈredi ˌmiːl/",
+  "m": "suất ăn chế biến sẵn",
+  "e": "He often heats up a ready meal after work.",
+  "t": "Anh ấy thường hâm nóng một suất ăn làm sẵn sau giờ làm."
+ },
+ {
+  "w": "decaf",
+  "p": "n",
+  "i": "/ˈdiːkæf/",
+  "m": "cà phê đã khử caffeine",
+  "e": "I drink decaf in the evening so I can sleep.",
+  "t": "Tôi uống cà phê không caffeine vào buổi tối để ngủ được."
+ },
+ {
+  "w": "espresso",
+  "p": "n",
+  "i": "/eˈspresoʊ/",
+  "m": "cà phê espresso (pha máy, đặc)",
+  "e": "He ordered a strong espresso after dinner.",
+  "t": "Anh ấy gọi một ly espresso đậm sau bữa tối."
+ },
+ {
+  "w": "latte",
+  "p": "n",
+  "i": "/ˈlɑːteɪ/",
+  "m": "cà phê sữa latte",
+  "e": "She orders an iced latte every morning.",
+  "t": "Sáng nào cô ấy cũng gọi một ly latte đá."
+ },
+ {
+  "w": "barista",
+  "p": "n",
+  "i": "/bəˈriːstə/",
+  "m": "nhân viên pha chế cà phê",
+  "e": "The barista drew a heart in the milk foam.",
+  "t": "Người pha chế vẽ một trái tim trên lớp bọt sữa."
+ },
+ {
+  "w": "herbal tea",
+  "p": "n",
+  "i": "/ˌɜːrbəl ˈtiː/",
+  "m": "trà thảo mộc",
+  "e": "A cup of herbal tea helps me relax at night.",
+  "t": "Một tách trà thảo mộc giúp tôi thư giãn vào buổi tối."
+ },
+ {
+  "w": "cocktail",
+  "p": "n",
+  "i": "/ˈkɑːkteɪl/",
+  "m": "cốc-tai (đồ uống pha trộn)",
+  "e": "She ordered a fruity cocktail at the hotel bar.",
+  "t": "Cô ấy gọi một ly cốc-tai vị trái cây ở quầy bar khách sạn."
+ },
+ {
+  "w": "spirits",
+  "p": "n",
+  "i": "/ˈspɪrɪts/",
+  "m": "rượu mạnh",
+  "e": "Spirits such as vodka and whisky are heavily taxed.",
+  "t": "Rượu mạnh như vodka và whisky bị đánh thuế nặng."
+ },
+ {
+  "w": "brewery",
+  "p": "n",
+  "i": "/ˈbruːəri/",
+  "m": "nhà máy bia, xưởng bia",
+  "e": "The town has a small brewery that makes local beer.",
+  "t": "Thị trấn có một xưởng bia nhỏ nấu bia địa phương."
+ },
+ {
+  "w": "alcoholic",
+  "p": "adj",
+  "i": "/ˌælkəˈhɔːlɪk/",
+  "m": "có cồn",
+  "e": "Shops cannot sell alcoholic drinks to children.",
+  "t": "Cửa hàng không được bán đồ uống có cồn cho trẻ em."
+ },
+ {
+  "w": "sober",
+  "p": "adj",
+  "i": "/ˈsoʊbər/",
+  "m": "tỉnh táo, không say rượu",
+  "e": "He stayed sober so he could drive everyone home.",
+  "t": "Anh ấy không uống rượu để có thể chở mọi người về nhà."
+ },
+ {
+  "w": "straw",
+  "p": "n",
+  "i": "/strɔː/",
+  "m": "ống hút",
+  "e": "Can I have a paper straw with my juice?",
+  "t": "Cho tôi xin một ống hút giấy để uống nước ép nhé?"
+ },
+ {
+  "w": "cider",
+  "p": "n",
+  "i": "/ˈsaɪdər/",
+  "m": "rượu táo, nước táo lên men",
+  "e": "This region is famous for its sweet apple cider.",
+  "t": "Vùng này nổi tiếng với rượu táo ngọt."
+ },
+ {
+  "w": "champagne",
+  "p": "n",
+  "i": "/ʃæmˈpeɪn/",
+  "m": "rượu sâm panh",
+  "e": "They opened a bottle of champagne to celebrate.",
+  "t": "Họ khui một chai sâm panh để ăn mừng."
+ },
+ {
+  "w": "carbonated",
+  "p": "adj",
+  "i": "/ˈkɑːrbəneɪtɪd/",
+  "m": "có ga",
+  "e": "Carbonated drinks can damage your teeth over time.",
+  "t": "Đồ uống có ga có thể làm hại răng theo thời gian."
+ },
+ {
+  "w": "energy drink",
+  "p": "n",
+  "i": "/ˈenərdʒi ˌdrɪŋk/",
+  "m": "nước tăng lực",
+  "e": "Too many energy drinks can make your heart race.",
+  "t": "Uống quá nhiều nước tăng lực có thể khiến tim đập nhanh."
+ },
+ {
+  "w": "corkscrew",
+  "p": "n",
+  "i": "/ˈkɔːrkskruː/",
+  "m": "cái mở nút chai",
+  "e": "We could not open the wine without a corkscrew.",
+  "t": "Chúng tôi không thể mở chai rượu vì không có cái mở nút chai."
+ },
+ {
+  "w": "craft beer",
+  "p": "n",
+  "i": "/ˌkræft ˈbɪr/",
+  "m": "bia thủ công",
+  "e": "This bar serves craft beer from small local brewers.",
+  "t": "Quán bar này bán bia thủ công của các nhà nấu bia nhỏ địa phương."
+ },
+ {
+  "w": "dietitian",
+  "p": "n",
+  "i": "/ˌdaɪəˈtɪʃən/",
+  "m": "chuyên gia dinh dưỡng",
+  "e": "The dietitian helped me plan healthier meals for the week.",
+  "t": "Chuyên gia dinh dưỡng giúp tôi lên thực đơn lành mạnh hơn cho cả tuần."
+ },
+ {
+  "w": "hairnet",
+  "p": "n",
+  "i": "/ˈhernet/",
+  "m": "lưới trùm tóc",
+  "e": "Kitchen workers must wear a hairnet at all times.",
+  "t": "Nhân viên bếp phải luôn đội lưới trùm tóc."
  }
 ]

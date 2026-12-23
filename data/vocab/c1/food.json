@@ -718,5 +718,645 @@
   "m": "tinh luyện (đường, bột)",
   "e": "Doctors advise us to cut down on refined sugar.",
   "t": "Bác sĩ khuyên chúng ta nên giảm đường tinh luyện."
+ },
+ {
+  "w": "saute",
+  "p": "v",
+  "i": "/soʊˈteɪ/",
+  "m": "xào nhanh, áp chảo với ít dầu",
+  "e": "Saute the onions in butter until they turn golden.",
+  "t": "Xào hành với bơ cho đến khi chuyển màu vàng."
+ },
+ {
+  "w": "zest",
+  "p": "n",
+  "i": "/zest/",
+  "m": "vỏ chanh, cam bào nhỏ",
+  "e": "Add the zest of one lemon to the cake mixture.",
+  "t": "Cho vỏ bào của một quả chanh vào hỗn hợp bột bánh."
+ },
+ {
+  "w": "debone",
+  "p": "v",
+  "i": "/diːˈboʊn/",
+  "m": "lọc xương",
+  "e": "Ask the fishmonger to debone the fish for you.",
+  "t": "Hãy nhờ người bán cá lọc xương cá giúp bạn."
+ },
+ {
+  "w": "dish up",
+  "p": "v",
+  "i": "/ˌdɪʃ ˈʌp/",
+  "m": "múc ra đĩa, dọn món",
+  "e": "It is time to dish up the soup while it is hot.",
+  "t": "Đến lúc múc súp ra khi còn nóng rồi."
+ },
+ {
+  "w": "wash down",
+  "p": "v",
+  "i": "/ˌwɑːʃ ˈdaʊn/",
+  "m": "uống kèm cho trôi (đồ ăn)",
+  "e": "He ordered a cold beer to wash down the spicy noodles.",
+  "t": "Anh ấy gọi một cốc bia lạnh để uống kèm món mì cay."
+ },
+ {
+  "w": "coarsely",
+  "p": "adv",
+  "i": "/ˈkɔːrsli/",
+  "m": "(xay, băm) thô, không nhuyễn",
+  "e": "Grind the black pepper coarsely for a stronger flavor.",
+  "t": "Xay tiêu đen thật thô để có hương vị đậm hơn."
+ },
+ {
+  "w": "sparingly",
+  "p": "adv",
+  "i": "/ˈsperɪŋli/",
+  "m": "dùng dè sẻn, ít một",
+  "e": "Use this hot sauce sparingly because it is extremely spicy.",
+  "t": "Hãy dùng thật ít loại tương ớt này vì nó cực kỳ cay."
+ },
+ {
+  "w": "smoky",
+  "p": "adj",
+  "i": "/ˈsmoʊki/",
+  "m": "có mùi vị khói",
+  "e": "The grilled eggplant had a lovely smoky flavor.",
+  "t": "Món cà tím nướng có vị khói rất thơm."
+ },
+ {
+  "w": "peppery",
+  "p": "adj",
+  "i": "/ˈpepəri/",
+  "m": "cay nồng vị tiêu",
+  "e": "Arugula leaves have a fresh and slightly peppery taste.",
+  "t": "Lá rau rocket có vị tươi và hơi cay nồng như tiêu."
+ },
+ {
+  "w": "nutty",
+  "p": "adj",
+  "i": "/ˈnʌti/",
+  "m": "bùi, có vị hạt",
+  "e": "Brown rice has a pleasant nutty flavor and a chewy texture.",
+  "t": "Gạo lứt có vị bùi dễ chịu và kết cấu dai."
+ },
+ {
+  "w": "fragrant",
+  "p": "adj",
+  "i": "/ˈfreɪɡrənt/",
+  "m": "thơm (mùi dễ chịu)",
+  "e": "Jasmine rice is soft and fragrant when it is cooked properly.",
+  "t": "Gạo nhài mềm và thơm khi được nấu đúng cách."
+ },
+ {
+  "w": "fibrous",
+  "p": "adj",
+  "i": "/ˈfaɪbrəs/",
+  "m": "nhiều xơ",
+  "e": "The lower part of the asparagus stem is tough and fibrous.",
+  "t": "Phần gốc thân măng tây cứng và nhiều xơ."
+ },
+ {
+  "w": "buttery",
+  "p": "adj",
+  "i": "/ˈbʌtəri/",
+  "m": "béo ngậy vị bơ",
+  "e": "The croissants were light, flaky and wonderfully buttery.",
+  "t": "Những chiếc bánh sừng bò nhẹ, xốp lớp và béo ngậy vị bơ."
+ },
+ {
+  "w": "mushy",
+  "p": "adj",
+  "i": "/ˈmʌʃi/",
+  "m": "nhũn, nát (do nấu quá)",
+  "e": "Overcooked peas become mushy and lose their bright color.",
+  "t": "Đậu Hà Lan nấu quá sẽ bị nhũn và mất màu xanh tươi."
+ },
+ {
+  "w": "lukewarm",
+  "p": "adj",
+  "i": "/ˌluːkˈwɔːrm/",
+  "m": "âm ấm, nguội dần",
+  "e": "The soup arrived lukewarm, so we politely sent it back.",
+  "t": "Súp được mang ra đã nguội, nên chúng tôi lịch sự gửi trả lại."
+ },
+ {
+  "w": "fortified",
+  "p": "adj",
+  "i": "/ˈfɔːrtɪfaɪd/",
+  "m": "được bổ sung vi chất",
+  "e": "Many breakfast cereals are fortified with iron and vitamins.",
+  "t": "Nhiều loại ngũ cốc ăn sáng được bổ sung sắt và vitamin."
+ },
+ {
+  "w": "unsaturated",
+  "p": "adj",
+  "i": "/ʌnˈsætʃəreɪtɪd/",
+  "m": "không bão hòa (chất béo)",
+  "e": "Olive oil and nuts are rich in unsaturated fats.",
+  "t": "Dầu ô liu và các loại hạt giàu chất béo không bão hòa."
+ },
+ {
+  "w": "trans fat",
+  "p": "n",
+  "i": "/ˈtrænz ˌfæt/",
+  "m": "chất béo chuyển hóa",
+  "e": "Several countries have banned trans fat in packaged foods.",
+  "t": "Nhiều nước đã cấm chất béo chuyển hóa trong thực phẩm đóng gói."
+ },
+ {
+  "w": "probiotic",
+  "p": "n",
+  "i": "/ˌproʊbaɪˈɑːtɪk/",
+  "m": "men vi sinh có lợi",
+  "e": "Yogurt is a natural probiotic that supports a healthy gut.",
+  "t": "Sữa chua là loại men vi sinh tự nhiên giúp đường ruột khỏe mạnh."
+ },
+ {
+  "w": "digestible",
+  "p": "adj",
+  "i": "/daɪˈdʒestəbəl/",
+  "m": "dễ tiêu hóa",
+  "e": "Steamed fish is light and easily digestible for older patients.",
+  "t": "Cá hấp nhẹ bụng và dễ tiêu hóa đối với bệnh nhân lớn tuổi."
+ },
+ {
+  "w": "nutrient-dense",
+  "p": "adj",
+  "i": "/ˈnuːtriənt ˌdens/",
+  "m": "giàu dưỡng chất",
+  "e": "Leafy greens are among the most nutrient-dense foods you can eat.",
+  "t": "Rau lá xanh nằm trong số những thực phẩm giàu dưỡng chất nhất."
+ },
+ {
+  "w": "empty calories",
+  "p": "n",
+  "i": "/ˌempti ˈkæləriz/",
+  "m": "calo rỗng (ít dinh dưỡng)",
+  "e": "Sugary soft drinks provide little except empty calories.",
+  "t": "Nước ngọt có đường hầu như chỉ cung cấp calo rỗng."
+ },
+ {
+  "w": "fructose",
+  "p": "n",
+  "i": "/ˈfrʌktoʊs/",
+  "m": "đường fructose (đường trái cây)",
+  "e": "Fruit juice can contain as much fructose as a soda.",
+  "t": "Nước ép trái cây có thể chứa nhiều đường fructose như nước ngọt."
+ },
+ {
+  "w": "lactose",
+  "p": "n",
+  "i": "/ˈlæktoʊs/",
+  "m": "đường lactose (trong sữa)",
+  "e": "Many adults in Asia cannot digest lactose properly.",
+  "t": "Nhiều người trưởng thành ở châu Á không tiêu hóa tốt đường lactose."
+ },
+ {
+  "w": "gluten",
+  "p": "n",
+  "i": "/ˈɡluːtən/",
+  "m": "gluten (đạm trong lúa mì)",
+  "e": "People with celiac disease must avoid gluten completely.",
+  "t": "Người mắc bệnh celiac phải tránh hoàn toàn gluten."
+ },
+ {
+  "w": "pescatarian",
+  "p": "n",
+  "i": "/ˌpeskəˈteriən/",
+  "m": "người ăn chay nhưng vẫn ăn cá",
+  "e": "As a pescatarian, she eats seafood but never red meat.",
+  "t": "Là người ăn chay có ăn cá, cô ấy ăn hải sản nhưng không bao giờ ăn thịt đỏ."
+ },
+ {
+  "w": "flexitarian",
+  "p": "n",
+  "i": "/ˌfleksɪˈteriən/",
+  "m": "người chủ yếu ăn chay, đôi khi ăn thịt",
+  "e": "He became a flexitarian and now eats meat only at weekends.",
+  "t": "Anh ấy chuyển sang ăn chay linh hoạt và giờ chỉ ăn thịt vào cuối tuần."
+ },
+ {
+  "w": "veganism",
+  "p": "n",
+  "i": "/ˈviːɡənɪzəm/",
+  "m": "lối sống thuần chay",
+  "e": "Veganism has grown rapidly among young people in big cities.",
+  "t": "Lối sống thuần chay đã phát triển nhanh trong giới trẻ ở các thành phố lớn."
+ },
+ {
+  "w": "salmonella",
+  "p": "n",
+  "i": "/ˌsælməˈnelə/",
+  "m": "vi khuẩn salmonella (gây ngộ độc)",
+  "e": "Raw or undercooked eggs can sometimes carry salmonella.",
+  "t": "Trứng sống hoặc chưa chín đôi khi có thể mang vi khuẩn salmonella."
+ },
+ {
+  "w": "foodborne",
+  "p": "adj",
+  "i": "/ˈfuːdbɔːrn/",
+  "m": "lây truyền qua thực phẩm",
+  "e": "Washing your hands prevents many foodborne illnesses.",
+  "t": "Rửa tay giúp ngăn ngừa nhiều bệnh lây qua thực phẩm."
+ },
+ {
+  "w": "cross-contamination",
+  "p": "n",
+  "i": "/ˌkrɔːs kənˌtæmɪˈneɪʃən/",
+  "m": "sự lây nhiễm chéo",
+  "e": "Separate knives help prevent cross-contamination in a busy kitchen.",
+  "t": "Dùng dao riêng giúp tránh lây nhiễm chéo trong bếp đông đúc."
+ },
+ {
+  "w": "pasteurized",
+  "p": "adj",
+  "i": "/ˈpæstʃəraɪzd/",
+  "m": "đã tiệt trùng kiểu Pasteur",
+  "e": "Pregnant women are advised to drink only pasteurized milk.",
+  "t": "Phụ nữ mang thai được khuyên chỉ uống sữa đã tiệt trùng."
+ },
+ {
+  "w": "spoilage",
+  "p": "n",
+  "i": "/ˈspɔɪlɪdʒ/",
+  "m": "sự hư hỏng (thực phẩm)",
+  "e": "Proper cooling reduces spoilage during long journeys.",
+  "t": "Làm lạnh đúng cách giúp giảm hư hỏng trong những chuyến vận chuyển dài."
+ },
+ {
+  "w": "refrigeration",
+  "p": "n",
+  "i": "/rɪˌfrɪdʒəˈreɪʃən/",
+  "m": "sự bảo quản lạnh",
+  "e": "Fresh seafood needs constant refrigeration to stay safe.",
+  "t": "Hải sản tươi cần được bảo quản lạnh liên tục để an toàn."
+ },
+ {
+  "w": "toxin",
+  "p": "n",
+  "i": "/ˈtɑːksɪn/",
+  "m": "độc tố",
+  "e": "Some wild mushrooms contain a toxin that can kill.",
+  "t": "Một số loại nấm dại chứa độc tố có thể gây chết người."
+ },
+ {
+  "w": "food handler",
+  "p": "n",
+  "i": "/ˈfuːd ˌhændlər/",
+  "m": "người trực tiếp chế biến thực phẩm",
+  "e": "Every food handler must wear gloves while preparing salads.",
+  "t": "Mọi người chế biến thực phẩm phải đeo găng tay khi làm salad."
+ },
+ {
+  "w": "food recall",
+  "p": "n",
+  "i": "/ˈfuːd ˌriːkɔːl/",
+  "m": "đợt thu hồi thực phẩm",
+  "e": "The company issued a food recall after customers fell ill.",
+  "t": "Công ty phát lệnh thu hồi thực phẩm sau khi khách hàng bị ốm."
+ },
+ {
+  "w": "tasting menu",
+  "p": "n",
+  "i": "/ˈteɪstɪŋ ˌmenjuː/",
+  "m": "thực đơn nếm thử nhiều món nhỏ",
+  "e": "The restaurant offers a seven-course tasting menu every evening.",
+  "t": "Nhà hàng phục vụ thực đơn nếm thử bảy món mỗi tối."
+ },
+ {
+  "w": "patisserie",
+  "p": "n",
+  "i": "/pəˈtɪsəri/",
+  "m": "tiệm bánh ngọt kiểu Pháp",
+  "e": "We bought fresh croissants at a patisserie near our hotel.",
+  "t": "Chúng tôi mua bánh sừng bò mới ra lò ở tiệm bánh gần khách sạn."
+ },
+ {
+  "w": "confectionery",
+  "p": "n",
+  "i": "/kənˈfekʃəneri/",
+  "m": "bánh kẹo (nói chung)",
+  "e": "The company produces chocolate and other confectionery for export.",
+  "t": "Công ty sản xuất sô-cô-la và các loại bánh kẹo khác để xuất khẩu."
+ },
+ {
+  "w": "charcuterie",
+  "p": "n",
+  "i": "/ʃɑːrˌkuːtəˈriː/",
+  "m": "thịt nguội chế biến (giăm bông, xúc xích)",
+  "e": "We shared a wooden board of charcuterie and cheese.",
+  "t": "Chúng tôi cùng ăn một khay gỗ thịt nguội và phô mai."
+ },
+ {
+  "w": "gastronomic",
+  "p": "adj",
+  "i": "/ˌɡæstrəˈnɑːmɪk/",
+  "m": "thuộc về ẩm thực",
+  "e": "Hanoi offers a remarkable gastronomic experience at every street corner.",
+  "t": "Hà Nội mang lại trải nghiệm ẩm thực đặc sắc ở mọi góc phố."
+ },
+ {
+  "w": "food critic",
+  "p": "n",
+  "i": "/ˈfuːd ˌkrɪtɪk/",
+  "m": "nhà phê bình ẩm thực",
+  "e": "The food critic gave the new restaurant a glowing review.",
+  "t": "Nhà phê bình ẩm thực dành cho nhà hàng mới một bài đánh giá rất tốt."
+ },
+ {
+  "w": "farm-to-table",
+  "p": "adj",
+  "i": "/ˌfɑːrm tə ˈteɪbəl/",
+  "m": "từ nông trại đến bàn ăn",
+  "e": "The farm-to-table restaurant buys all its vegetables from nearby farms.",
+  "t": "Nhà hàng theo mô hình từ nông trại đến bàn ăn mua toàn bộ rau từ các trang trại gần đó."
+ },
+ {
+  "w": "a la carte",
+  "p": "adj",
+  "i": "/ˌɑː lə ˈkɑːrt/",
+  "m": "gọi món riêng lẻ theo thực đơn",
+  "e": "The hotel offers both a buffet and an a la carte menu.",
+  "t": "Khách sạn có cả tiệc tự chọn lẫn thực đơn gọi món."
+ },
+ {
+  "w": "sous-chef",
+  "p": "n",
+  "i": "/ˈsuː ˌʃef/",
+  "m": "bếp phó",
+  "e": "The sous-chef runs the kitchen whenever the head chef is away.",
+  "t": "Bếp phó điều hành bếp mỗi khi bếp trưởng vắng mặt."
+ },
+ {
+  "w": "restaurateur",
+  "p": "n",
+  "i": "/ˌrestərəˈtɜːr/",
+  "m": "chủ nhà hàng",
+  "e": "The young restaurateur now owns six restaurants in the city.",
+  "t": "Chủ nhà hàng trẻ tuổi ấy hiện sở hữu sáu nhà hàng trong thành phố."
+ },
+ {
+  "w": "flavor profile",
+  "p": "n",
+  "i": "/ˈfleɪvər ˌproʊfaɪl/",
+  "m": "đặc trưng hương vị",
+  "e": "This coffee has a fruity flavor profile with a hint of chocolate.",
+  "t": "Loại cà phê này có hương vị trái cây phảng phất mùi sô-cô-la."
+ },
+ {
+  "w": "pairing",
+  "p": "n",
+  "i": "/ˈperɪŋ/",
+  "m": "sự kết hợp (món ăn với đồ uống)",
+  "e": "The chef suggested a different wine pairing for each course.",
+  "t": "Đầu bếp gợi ý cách kết hợp rượu vang khác nhau cho từng món."
+ },
+ {
+  "w": "kosher",
+  "p": "adj",
+  "i": "/ˈkoʊʃər/",
+  "m": "theo luật ăn uống Do Thái",
+  "e": "The hotel kitchen can prepare kosher meals on request.",
+  "t": "Bếp khách sạn có thể chuẩn bị bữa ăn theo luật Do Thái khi được yêu cầu."
+ },
+ {
+  "w": "halal",
+  "p": "adj",
+  "i": "/həˈlɑːl/",
+  "m": "hợp luật Hồi giáo (thực phẩm)",
+  "e": "The airline offers halal meals for Muslim passengers.",
+  "t": "Hãng hàng không phục vụ suất ăn halal cho hành khách Hồi giáo."
+ },
+ {
+  "w": "arable",
+  "p": "adj",
+  "i": "/ˈerəbəl/",
+  "m": "canh tác được (đất)",
+  "e": "Only a small share of the island consists of arable land.",
+  "t": "Chỉ một phần nhỏ của hòn đảo là đất canh tác được."
+ },
+ {
+  "w": "slaughterhouse",
+  "p": "n",
+  "i": "/ˈslɔːtərhaʊs/",
+  "m": "lò mổ, lò sát sinh",
+  "e": "Inspectors check the meat at the slaughterhouse before it is sold.",
+  "t": "Thanh tra kiểm tra thịt tại lò mổ trước khi đem bán."
+ },
+ {
+  "w": "crop rotation",
+  "p": "n",
+  "i": "/ˈkrɑːp roʊˌteɪʃən/",
+  "m": "luân canh cây trồng",
+  "e": "Crop rotation helps farmers keep their soil fertile without chemicals.",
+  "t": "Luân canh giúp nông dân giữ đất màu mỡ mà không cần hóa chất."
+ },
+ {
+  "w": "factory farming",
+  "p": "n",
+  "i": "/ˈfæktəri ˌfɑːrmɪŋ/",
+  "m": "chăn nuôi công nghiệp",
+  "e": "Animal welfare groups campaign against cruel factory farming.",
+  "t": "Các nhóm bảo vệ động vật vận động chống lại chăn nuôi công nghiệp tàn nhẫn."
+ },
+ {
+  "w": "smallholder",
+  "p": "n",
+  "i": "/ˈsmɔːlhoʊldər/",
+  "m": "tiểu nông, nông hộ nhỏ",
+  "e": "Each smallholder in the valley grows rice and a few vegetables.",
+  "t": "Mỗi nông hộ nhỏ trong thung lũng trồng lúa và một ít rau."
+ },
+ {
+  "w": "subsistence farming",
+  "p": "n",
+  "i": "/səbˈsɪstəns ˌfɑːrmɪŋ/",
+  "m": "canh tác tự cung tự cấp",
+  "e": "Many rural families still depend on subsistence farming to survive.",
+  "t": "Nhiều gia đình nông thôn vẫn sống nhờ canh tác tự cung tự cấp."
+ },
+ {
+  "w": "foodstuff",
+  "p": "n",
+  "i": "/ˈfuːdstʌf/",
+  "m": "thực phẩm, lương thực (nói chung)",
+  "e": "The price of every basic foodstuff has risen sharply this year.",
+  "t": "Giá của mọi mặt hàng thực phẩm thiết yếu đã tăng mạnh trong năm nay."
+ },
+ {
+  "w": "food miles",
+  "p": "n",
+  "i": "/ˈfuːd ˌmaɪlz/",
+  "m": "quãng đường vận chuyển thực phẩm",
+  "e": "Buying from local growers is an easy way to cut food miles.",
+  "t": "Mua từ người trồng địa phương là cách dễ để giảm quãng đường vận chuyển thực phẩm."
+ },
+ {
+  "w": "thickener",
+  "p": "n",
+  "i": "/ˈθɪkənər/",
+  "m": "chất làm đặc",
+  "e": "Cornstarch is the most common thickener for sauces and gravies.",
+  "t": "Bột ngô là chất làm đặc phổ biến nhất cho các loại nước sốt."
+ },
+ {
+  "w": "flavor enhancer",
+  "p": "n",
+  "i": "/ˈfleɪvər ɪnˌhænsər/",
+  "m": "chất điều vị",
+  "e": "Monosodium glutamate is widely used as a flavor enhancer.",
+  "t": "Bột ngọt được dùng rộng rãi làm chất điều vị."
+ },
+ {
+  "w": "hatchery",
+  "p": "n",
+  "i": "/ˈhætʃəri/",
+  "m": "trại ấp trứng, trại giống (gà, cá)",
+  "e": "Young salmon are raised in a hatchery before being released.",
+  "t": "Cá hồi con được nuôi trong trại giống trước khi được thả ra."
+ },
+ {
+  "w": "grass-fed",
+  "p": "adj",
+  "i": "/ˈɡræs ˌfed/",
+  "m": "được nuôi bằng cỏ",
+  "e": "Grass-fed beef tends to be leaner and more expensive.",
+  "t": "Thịt bò nuôi bằng cỏ thường nạc hơn và đắt hơn."
+ },
+ {
+  "w": "cage-free",
+  "p": "adj",
+  "i": "/ˌkeɪdʒ ˈfriː/",
+  "m": "không nuôi nhốt trong lồng",
+  "e": "The supermarket chain has promised to sell only cage-free eggs.",
+  "t": "Chuỗi siêu thị cam kết chỉ bán trứng gà không nuôi nhốt."
+ },
+ {
+  "w": "cash crop",
+  "p": "n",
+  "i": "/ˈkæʃ ˌkrɑːp/",
+  "m": "cây trồng hàng hóa (để bán)",
+  "e": "Coffee is the main cash crop in the Central Highlands.",
+  "t": "Cà phê là cây trồng hàng hóa chủ lực ở Tây Nguyên."
+ },
+ {
+  "w": "winery",
+  "p": "n",
+  "i": "/ˈwaɪnəri/",
+  "m": "cơ sở sản xuất rượu vang",
+  "e": "The winery offers guided tours and tastings every weekend.",
+  "t": "Cơ sở rượu vang tổ chức tham quan có hướng dẫn và nếm rượu mỗi cuối tuần."
+ },
+ {
+  "w": "distillery",
+  "p": "n",
+  "i": "/dɪˈstɪləri/",
+  "m": "nhà máy chưng cất rượu",
+  "e": "The old distillery has been run by the same family for generations.",
+  "t": "Nhà máy chưng cất cũ đã được cùng một gia đình điều hành qua nhiều thế hệ."
+ },
+ {
+  "w": "liqueur",
+  "p": "n",
+  "i": "/lɪˈkɜːr/",
+  "m": "rượu mùi (ngọt, có hương)",
+  "e": "She added a splash of coffee liqueur to the dessert.",
+  "t": "Cô ấy thêm một chút rượu mùi cà phê vào món tráng miệng."
+ },
+ {
+  "w": "infusion",
+  "p": "n",
+  "i": "/ɪnˈfjuːʒən/",
+  "m": "nước hãm (thảo mộc, trà)",
+  "e": "A warm ginger infusion can soothe a sore throat.",
+  "t": "Một cốc nước gừng ấm có thể làm dịu cơn đau họng."
+ },
+ {
+  "w": "teetotal",
+  "p": "adj",
+  "i": "/ˌtiːˈtoʊtəl/",
+  "m": "không bao giờ uống rượu",
+  "e": "He has been completely teetotal since his university days.",
+  "t": "Anh ấy hoàn toàn không uống rượu từ thời đại học."
+ },
+ {
+  "w": "intoxicated",
+  "p": "adj",
+  "i": "/ɪnˈtɑːksɪkeɪtɪd/",
+  "m": "say rượu",
+  "e": "The driver was clearly intoxicated when the police stopped him.",
+  "t": "Người lái xe rõ ràng đã say khi bị cảnh sát dừng lại."
+ },
+ {
+  "w": "full-bodied",
+  "p": "adj",
+  "i": "/ˌfʊl ˈbɑːdid/",
+  "m": "đậm đà, nồng (rượu vang)",
+  "e": "This full-bodied red wine goes perfectly with grilled steak.",
+  "t": "Loại vang đỏ đậm đà này rất hợp với bít tết nướng."
+ },
+ {
+  "w": "cask",
+  "p": "n",
+  "i": "/kæsk/",
+  "m": "thùng gỗ (ủ rượu)",
+  "e": "The whisky is aged in oak casks for twelve years.",
+  "t": "Rượu whisky được ủ trong thùng gỗ sồi suốt mười hai năm."
+ },
+ {
+  "w": "hops",
+  "p": "n",
+  "i": "/hɑːps/",
+  "m": "hoa bia (hublông)",
+  "e": "Hops give beer its bitter taste and floral aroma.",
+  "t": "Hoa bia tạo cho bia vị đắng và hương hoa."
+ },
+ {
+  "w": "malt",
+  "p": "n",
+  "i": "/mɔːlt/",
+  "m": "mạch nha",
+  "e": "Malt is made by soaking barley and then drying it slowly.",
+  "t": "Mạch nha được làm bằng cách ngâm lúa mạch rồi sấy khô từ từ."
+ },
+ {
+  "w": "kombucha",
+  "p": "n",
+  "i": "/kəmˈbuːtʃə/",
+  "m": "trà lên men kombucha",
+  "e": "Kombucha is a slightly fizzy tea made by fermentation.",
+  "t": "Kombucha là loại trà hơi có ga được làm bằng cách lên men."
+ },
+ {
+  "w": "decanter",
+  "p": "n",
+  "i": "/dɪˈkæntər/",
+  "m": "bình gạn rượu",
+  "e": "He poured the old red wine into a crystal decanter.",
+  "t": "Anh ấy rót chai vang đỏ lâu năm vào bình gạn pha lê."
+ },
+ {
+  "w": "tumbler",
+  "p": "n",
+  "i": "/ˈtʌmblər/",
+  "m": "cốc thủy tinh không chân",
+  "e": "She poured iced water into a tall glass tumbler.",
+  "t": "Cô ấy rót nước đá vào một chiếc cốc thủy tinh cao."
+ },
+ {
+  "w": "designated driver",
+  "p": "n",
+  "i": "/ˈdezɪɡneɪtɪd ˌdraɪvər/",
+  "m": "người được cử lái xe (không uống rượu)",
+  "e": "Our designated driver drank only lemonade all night.",
+  "t": "Người được cử lái xe của chúng tôi chỉ uống nước chanh suốt buổi tối."
+ },
+ {
+  "w": "micronutrient",
+  "p": "n",
+  "i": "/ˌmaɪkroʊˈnuːtriənt/",
+  "m": "vi chất dinh dưỡng",
+  "e": "Iodine is a vital micronutrient that is often added to salt.",
+  "t": "I-ốt là vi chất dinh dưỡng thiết yếu thường được bổ sung vào muối."
  }
 ]

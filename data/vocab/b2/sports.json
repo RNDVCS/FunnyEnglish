@@ -718,5 +718,597 @@
   "m": "nài ngựa, người cưỡi ngựa đua",
   "e": "The jockey rode the horse to an easy victory.",
   "t": "Nài ngựa đã cưỡi chú ngựa giành chiến thắng dễ dàng."
+ },
+ {
+  "w": "drill",
+  "p": "n",
+  "i": "/drɪl/",
+  "m": "bài tập luyện (lặp đi lặp lại)",
+  "e": "The coach made us repeat the passing drill again and again.",
+  "t": "Huấn luyện viên bắt chúng tôi lặp đi lặp lại bài tập chuyền bóng."
+ },
+ {
+  "w": "sit-up",
+  "p": "n",
+  "i": "/ˈsɪtʌp/",
+  "m": "động tác gập bụng",
+  "e": "Each sit-up should be slow and controlled.",
+  "t": "Mỗi lần gập bụng nên được thực hiện chậm và có kiểm soát."
+ },
+ {
+  "w": "squat",
+  "p": "n",
+  "i": "/skwɑːt/",
+  "m": "động tác squat (ngồi xổm đứng lên)",
+  "e": "Keep your back straight when you do a squat.",
+  "t": "Hãy giữ lưng thẳng khi bạn tập squat."
+ },
+ {
+  "w": "pull-up",
+  "p": "n",
+  "i": "/ˈpʊlʌp/",
+  "m": "động tác hít xà",
+  "e": "He still cannot manage a single pull-up.",
+  "t": "Anh ấy vẫn chưa hít xà được lần nào."
+ },
+ {
+  "w": "barbell",
+  "p": "n",
+  "i": "/ˈbɑːrbel/",
+  "m": "thanh tạ đòn",
+  "e": "The weightlifter raised the heavy barbell above his head.",
+  "t": "Lực sĩ cử tạ nâng thanh tạ nặng lên quá đầu."
+ },
+ {
+  "w": "bodybuilding",
+  "p": "n",
+  "i": "/ˈbɑːdibɪldɪŋ/",
+  "m": "môn thể hình",
+  "e": "He took up bodybuilding to gain strength and confidence.",
+  "t": "Anh ấy theo tập thể hình để tăng sức mạnh và sự tự tin."
+ },
+ {
+  "w": "personal trainer",
+  "p": "n",
+  "i": "/ˌpɝːsənəl ˈtreɪnər/",
+  "m": "huấn luyện viên cá nhân",
+  "e": "My personal trainer designed a new workout plan for me.",
+  "t": "Huấn luyện viên cá nhân đã thiết kế một kế hoạch tập luyện mới cho tôi."
+ },
+ {
+  "w": "groin",
+  "p": "n",
+  "i": "/ɡrɔɪn/",
+  "m": "háng, vùng bẹn",
+  "e": "The striker missed the match with a groin injury.",
+  "t": "Tiền đạo vắng mặt trong trận đấu vì chấn thương háng."
+ },
+ {
+  "w": "mouthguard",
+  "p": "n",
+  "i": "/ˈmaʊθɡɑːrd/",
+  "m": "miếng bảo vệ răng",
+  "e": "Rugby players wear a mouthguard to protect their teeth.",
+  "t": "Cầu thủ bóng bầu dục đeo miếng bảo vệ răng để bảo vệ hàm răng."
+ },
+ {
+  "w": "linesman",
+  "p": "n",
+  "i": "/ˈlaɪnzmən/",
+  "m": "trọng tài biên",
+  "e": "The linesman raised his flag for offside.",
+  "t": "Trọng tài biên giơ cờ báo việt vị."
+ },
+ {
+  "w": "yellow card",
+  "p": "n",
+  "i": "/ˌjeloʊ ˈkɑːrd/",
+  "m": "thẻ vàng",
+  "e": "The defender received a yellow card for a late tackle.",
+  "t": "Hậu vệ nhận thẻ vàng vì một pha vào bóng muộn."
+ },
+ {
+  "w": "red card",
+  "p": "n",
+  "i": "/ˌred ˈkɑːrd/",
+  "m": "thẻ đỏ",
+  "e": "A red card means the player must leave the field.",
+  "t": "Thẻ đỏ có nghĩa là cầu thủ phải rời sân."
+ },
+ {
+  "w": "send off",
+  "p": "v",
+  "i": "/ˌsend ˈɔːf/",
+  "m": "đuổi (cầu thủ) khỏi sân",
+  "e": "The referee had to send off two players.",
+  "t": "Trọng tài đã phải đuổi hai cầu thủ khỏi sân."
+ },
+ {
+  "w": "corner kick",
+  "p": "n",
+  "i": "/ˈkɔːrnər ˌkɪk/",
+  "m": "quả phạt góc",
+  "e": "They scored from a corner kick in the last minute.",
+  "t": "Họ ghi bàn từ một quả phạt góc ở phút cuối."
+ },
+ {
+  "w": "throw-in",
+  "p": "n",
+  "i": "/ˈθroʊɪn/",
+  "m": "quả ném biên",
+  "e": "The ball went out, so the other team took a throw-in.",
+  "t": "Bóng ra ngoài nên đội kia được hưởng quả ném biên."
+ },
+ {
+  "w": "counterattack",
+  "p": "n",
+  "i": "/ˈkaʊntərəˌtæk/",
+  "m": "pha phản công",
+  "e": "They scored the winner on a fast counterattack.",
+  "t": "Họ ghi bàn thắng quyết định sau một pha phản công nhanh."
+ },
+ {
+  "w": "possession",
+  "p": "n",
+  "i": "/pəˈzeʃən/",
+  "m": "quyền kiểm soát bóng",
+  "e": "Our team had more possession but fewer chances.",
+  "t": "Đội chúng tôi kiểm soát bóng nhiều hơn nhưng có ít cơ hội hơn."
+ },
+ {
+  "w": "bench",
+  "p": "n",
+  "i": "/bentʃ/",
+  "m": "băng ghế dự bị",
+  "e": "The young striker started the game on the bench.",
+  "t": "Tiền đạo trẻ bắt đầu trận đấu trên băng ghế dự bị."
+ },
+ {
+  "w": "winger",
+  "p": "n",
+  "i": "/ˈwɪŋər/",
+  "m": "cầu thủ chạy cánh",
+  "e": "The winger raced down the left and crossed the ball.",
+  "t": "Cầu thủ chạy cánh lao xuống bên trái và tạt bóng."
+ },
+ {
+  "w": "goalie",
+  "p": "n",
+  "i": "/ˈɡoʊli/",
+  "m": "thủ môn",
+  "e": "The goalie made an amazing save in the second half.",
+  "t": "Thủ môn có một pha cứu thua tuyệt vời trong hiệp hai."
+ },
+ {
+  "w": "attacker",
+  "p": "n",
+  "i": "/əˈtækər/",
+  "m": "cầu thủ tấn công",
+  "e": "The club signed a new attacker to score more goals.",
+  "t": "Câu lạc bộ ký hợp đồng với một cầu thủ tấn công mới để ghi nhiều bàn hơn."
+ },
+ {
+  "w": "scorer",
+  "p": "n",
+  "i": "/ˈskɔːrər/",
+  "m": "người ghi bàn",
+  "e": "The scorer of the winning goal was only seventeen.",
+  "t": "Người ghi bàn thắng quyết định chỉ mới mười bảy tuổi."
+ },
+ {
+  "w": "forehand",
+  "p": "n",
+  "i": "/ˈfɔːrhænd/",
+  "m": "cú đánh thuận tay",
+  "e": "Her powerful forehand won her the point.",
+  "t": "Cú đánh thuận tay mạnh mẽ đã giúp cô ấy giành điểm."
+ },
+ {
+  "w": "match point",
+  "p": "n",
+  "i": "/ˈmætʃ ˌpɔɪnt/",
+  "m": "điểm quyết định trận đấu",
+  "e": "She served an ace on match point to win the title.",
+  "t": "Cô ấy giao bóng ăn điểm trực tiếp ở điểm quyết định để giành chức vô địch."
+ },
+ {
+  "w": "free throw",
+  "p": "n",
+  "i": "/ˌfriː ˈθroʊ/",
+  "m": "quả ném phạt (bóng rổ)",
+  "e": "He missed a free throw in the final seconds.",
+  "t": "Anh ấy ném trượt một quả ném phạt trong những giây cuối."
+ },
+ {
+  "w": "home run",
+  "p": "n",
+  "i": "/ˌhoʊm ˈrʌn/",
+  "m": "cú đánh về đích (bóng chày)",
+  "e": "The batter hit a home run over the fence.",
+  "t": "Người đánh bóng thực hiện cú đánh về đích bay qua hàng rào."
+ },
+ {
+  "w": "pitcher",
+  "p": "n",
+  "i": "/ˈpɪtʃər/",
+  "m": "cầu thủ ném bóng (bóng chày)",
+  "e": "The pitcher threw the ball incredibly fast.",
+  "t": "Cầu thủ ném bóng ném bóng nhanh đến kinh ngạc."
+ },
+ {
+  "w": "putt",
+  "p": "n",
+  "i": "/pʌt/",
+  "m": "cú gạt bóng (golf)",
+  "e": "She sank a long putt to win the tournament.",
+  "t": "Cô ấy gạt bóng vào lỗ từ xa để vô địch giải đấu."
+ },
+ {
+  "w": "fairway",
+  "p": "n",
+  "i": "/ˈferweɪ/",
+  "m": "đường bóng (trên sân golf)",
+  "e": "His first shot landed in the middle of the fairway.",
+  "t": "Cú đánh đầu tiên của anh ấy rơi vào giữa đường bóng."
+ },
+ {
+  "w": "breaststroke",
+  "p": "n",
+  "i": "/ˈbreststroʊk/",
+  "m": "kiểu bơi ếch",
+  "e": "Breaststroke is the slowest of the four swimming styles.",
+  "t": "Bơi ếch là kiểu bơi chậm nhất trong bốn kiểu bơi."
+ },
+ {
+  "w": "backstroke",
+  "p": "n",
+  "i": "/ˈbækstroʊk/",
+  "m": "kiểu bơi ngửa",
+  "e": "She won a gold medal in the backstroke.",
+  "t": "Cô ấy giành huy chương vàng ở nội dung bơi ngửa."
+ },
+ {
+  "w": "pole vault",
+  "p": "n",
+  "i": "/ˈpoʊl ˌvɔːlt/",
+  "m": "môn nhảy sào",
+  "e": "He cleared six meters in the pole vault.",
+  "t": "Anh ấy vượt qua mức sáu mét ở môn nhảy sào."
+ },
+ {
+  "w": "discus",
+  "p": "n",
+  "i": "/ˈdɪskəs/",
+  "m": "môn ném đĩa, cái đĩa (ném)",
+  "e": "She threw the discus further than anyone else.",
+  "t": "Cô ấy ném đĩa xa hơn bất kỳ ai khác."
+ },
+ {
+  "w": "decathlon",
+  "p": "n",
+  "i": "/dɪˈkæθlɑːn/",
+  "m": "mười môn phối hợp",
+  "e": "The decathlon tests athletes in ten different events.",
+  "t": "Mười môn phối hợp thử thách vận động viên ở mười nội dung khác nhau."
+ },
+ {
+  "w": "quarterfinal",
+  "p": "n",
+  "i": "/ˌkwɔːrtərˈfaɪnəl/",
+  "m": "trận tứ kết",
+  "e": "Our team was knocked out in the quarterfinal.",
+  "t": "Đội chúng tôi bị loại ở trận tứ kết."
+ },
+ {
+  "w": "derby",
+  "p": "n",
+  "i": "/ˈdɝːbi/",
+  "m": "trận derby (hai đội cùng vùng)",
+  "e": "Tickets for the local derby sold out in minutes.",
+  "t": "Vé xem trận derby địa phương bán hết trong vài phút."
+ },
+ {
+  "w": "figure skating",
+  "p": "n",
+  "i": "/ˈfɪɡjər ˌskeɪtɪŋ/",
+  "m": "trượt băng nghệ thuật",
+  "e": "Figure skating combines athletic skill with dance.",
+  "t": "Trượt băng nghệ thuật kết hợp kỹ năng thể thao với khiêu vũ."
+ },
+ {
+  "w": "lunge",
+  "p": "n",
+  "i": "/lʌndʒ/",
+  "m": "động tác chùng chân (lunge)",
+  "e": "Step forward into a lunge and bend both knees.",
+  "t": "Bước về phía trước thành tư thế chùng chân và gập cả hai đầu gối."
+ },
+ {
+  "w": "kettlebell",
+  "p": "n",
+  "i": "/ˈketəlbel/",
+  "m": "tạ ấm, tạ bình vôi",
+  "e": "She swings a kettlebell to build strength in her hips.",
+  "t": "Cô ấy vung tạ ấm để tăng sức mạnh cho hông."
+ },
+ {
+  "w": "trampoline",
+  "p": "n",
+  "i": "/ˌtræmpəˈliːn/",
+  "m": "bạt nhún",
+  "e": "The gymnasts performed amazing twists on the trampoline.",
+  "t": "Các vận động viên thể dục thực hiện những cú xoay ngoạn mục trên bạt nhún."
+ },
+ {
+  "w": "cartwheel",
+  "p": "n",
+  "i": "/ˈkɑːrtwiːl/",
+  "m": "động tác lộn nghiêng (bánh xe)",
+  "e": "The young gymnast landed a perfect cartwheel.",
+  "t": "Cô bé vận động viên thể dục thực hiện một cú lộn nghiêng hoàn hảo."
+ },
+ {
+  "w": "springboard",
+  "p": "n",
+  "i": "/ˈsprɪŋbɔːrd/",
+  "m": "ván nhún (nhảy cầu)",
+  "e": "The diver bounced twice on the springboard before jumping.",
+  "t": "Vận động viên nhảy cầu nhún hai lần trên ván trước khi nhảy."
+ },
+ {
+  "w": "oar",
+  "p": "n",
+  "i": "/ɔːr/",
+  "m": "mái chèo",
+  "e": "Each rower pulls hard on a long oar.",
+  "t": "Mỗi tay chèo kéo mạnh một mái chèo dài."
+ },
+ {
+  "w": "boxer",
+  "p": "n",
+  "i": "/ˈbɑːksər/",
+  "m": "võ sĩ quyền anh",
+  "e": "The boxer was knocked down in the third round.",
+  "t": "Võ sĩ quyền anh bị đánh ngã ở hiệp thứ ba."
+ },
+ {
+  "w": "wrestler",
+  "p": "n",
+  "i": "/ˈreslər/",
+  "m": "đô vật",
+  "e": "The wrestler pinned his opponent to the mat.",
+  "t": "Đô vật ghì chặt đối thủ xuống thảm."
+ },
+ {
+  "w": "climber",
+  "p": "n",
+  "i": "/ˈklaɪmər/",
+  "m": "người leo núi",
+  "e": "The climber reached the summit just before sunrise.",
+  "t": "Nhà leo núi lên tới đỉnh ngay trước bình minh."
+ },
+ {
+  "w": "skater",
+  "p": "n",
+  "i": "/ˈskeɪtər/",
+  "m": "vận động viên trượt băng",
+  "e": "The skater spun faster and faster on the ice.",
+  "t": "Vận động viên trượt băng xoay ngày càng nhanh trên mặt băng."
+ },
+ {
+  "w": "snowboarder",
+  "p": "n",
+  "i": "/ˈsnoʊbɔːrdər/",
+  "m": "người trượt ván tuyết",
+  "e": "A snowboarder flew off the jump and landed safely.",
+  "t": "Một vận động viên trượt ván tuyết bay khỏi bệ nhảy và tiếp đất an toàn."
+ },
+ {
+  "w": "rafting",
+  "p": "n",
+  "i": "/ˈræftɪŋ/",
+  "m": "môn chèo bè vượt thác",
+  "e": "We went rafting down a fast mountain river.",
+  "t": "Chúng tôi đi chèo bè vượt thác trên một con sông núi chảy xiết."
+ },
+ {
+  "w": "saddle",
+  "p": "n",
+  "i": "/ˈsædəl/",
+  "m": "yên (xe đạp, ngựa)",
+  "e": "Raise the saddle so your legs can stretch fully.",
+  "t": "Hãy nâng yên xe lên để chân bạn có thể duỗi hết."
+ },
+ {
+  "w": "uppercut",
+  "p": "n",
+  "i": "/ˈʌpərkʌt/",
+  "m": "cú đấm móc ngược",
+  "e": "A sudden uppercut sent him to the floor.",
+  "t": "Một cú móc ngược bất ngờ khiến anh ấy đổ gục xuống sàn."
+ },
+ {
+  "w": "karate",
+  "p": "n",
+  "i": "/kəˈrɑːti/",
+  "m": "môn karate",
+  "e": "My brother has done karate since he was six.",
+  "t": "Em trai tôi tập karate từ năm lên sáu."
+ },
+ {
+  "w": "taekwondo",
+  "p": "n",
+  "i": "/ˌtaɪˈkwɑːndoʊ/",
+  "m": "môn taekwondo",
+  "e": "Taekwondo is famous for its high, fast kicks.",
+  "t": "Taekwondo nổi tiếng với những cú đá cao và nhanh."
+ },
+ {
+  "w": "tee",
+  "p": "n",
+  "i": "/tiː/",
+  "m": "đế cắm bóng (golf)",
+  "e": "He placed the ball on the tee and swung hard.",
+  "t": "Anh ấy đặt bóng lên đế cắm rồi vung gậy thật mạnh."
+ },
+ {
+  "w": "birdie",
+  "p": "n",
+  "i": "/ˈbɝːdi/",
+  "m": "birdie (ít hơn chuẩn một gậy, golf)",
+  "e": "She finished the round with a birdie on the last hole.",
+  "t": "Cô ấy kết thúc vòng đấu bằng một birdie ở lỗ cuối."
+ },
+ {
+  "w": "par",
+  "p": "n",
+  "i": "/pɑːr/",
+  "m": "số gậy chuẩn (golf)",
+  "e": "He finished the difficult course two shots under par.",
+  "t": "Anh ấy hoàn thành sân golf khó với số gậy ít hơn chuẩn hai gậy."
+ },
+ {
+  "w": "inning",
+  "p": "n",
+  "i": "/ˈɪnɪŋ/",
+  "m": "hiệp đấu (bóng chày)",
+  "e": "The home team scored twice in the final inning.",
+  "t": "Đội chủ nhà ghi hai điểm ở hiệp cuối."
+ },
+ {
+  "w": "layup",
+  "p": "n",
+  "i": "/ˈleɪʌp/",
+  "m": "cú lên rổ (bóng rổ)",
+  "e": "He dribbled past two defenders and scored an easy layup.",
+  "t": "Anh ấy dẫn bóng qua hai hậu vệ và lên rổ ghi điểm dễ dàng."
+ },
+ {
+  "w": "deuce",
+  "p": "n",
+  "i": "/duːs/",
+  "m": "tỉ số hòa bốn mươi đều (quần vợt)",
+  "e": "The long game went to deuce five times.",
+  "t": "Ván đấu dài đã năm lần trở về tỉ số hòa."
+ },
+ {
+  "w": "full-back",
+  "p": "n",
+  "i": "/ˈfʊlbæk/",
+  "m": "hậu vệ cánh",
+  "e": "The full-back cleared the ball off the line.",
+  "t": "Hậu vệ cánh phá bóng ngay trên vạch vôi."
+ },
+ {
+  "w": "rep",
+  "p": "n",
+  "i": "/rep/",
+  "m": "lần lặp (một động tác tập)",
+  "e": "Lower the weight slowly on every rep.",
+  "t": "Hãy hạ tạ từ từ ở mỗi lần lặp."
+ },
+ {
+  "w": "hydrate",
+  "p": "v",
+  "i": "/ˈhaɪdreɪt/",
+  "m": "bổ sung nước (cho cơ thể)",
+  "e": "Runners must hydrate well before a long race.",
+  "t": "Người chạy phải uống đủ nước trước một cuộc đua dài."
+ },
+ {
+  "w": "pace",
+  "p": "n",
+  "i": "/peɪs/",
+  "m": "tốc độ, nhịp độ",
+  "e": "She kept a steady pace for the whole race.",
+  "t": "Cô ấy giữ tốc độ ổn định trong suốt cuộc đua."
+ },
+ {
+  "w": "physio",
+  "p": "n",
+  "i": "/ˈfɪzioʊ/",
+  "m": "chuyên viên vật lý trị liệu",
+  "e": "The physio ran onto the pitch to treat the injured player.",
+  "t": "Chuyên viên vật lý trị liệu chạy vào sân để chữa trị cho cầu thủ bị thương."
+ },
+ {
+  "w": "kneepad",
+  "p": "n",
+  "i": "/ˈniːpæd/",
+  "m": "miếng bảo vệ đầu gối",
+  "e": "Each volleyball player wears a kneepad on both legs.",
+  "t": "Mỗi cầu thủ bóng chuyền đều đeo miếng bảo vệ đầu gối ở cả hai chân."
+ },
+ {
+  "w": "replay",
+  "p": "n",
+  "i": "/ˈriːpleɪ/",
+  "m": "cảnh phát lại",
+  "e": "The replay showed that the ball had crossed the line.",
+  "t": "Cảnh phát lại cho thấy bóng đã qua vạch vôi."
+ },
+ {
+  "w": "timeout",
+  "p": "n",
+  "i": "/ˈtaɪmaʊt/",
+  "m": "thời gian hội ý (tạm dừng trận)",
+  "e": "The coach called a timeout to calm his players.",
+  "t": "Huấn luyện viên xin hội ý để trấn an các cầu thủ."
+ },
+ {
+  "w": "smash",
+  "p": "n",
+  "i": "/smæʃ/",
+  "m": "cú đập bóng",
+  "e": "She ended the rally with a powerful smash.",
+  "t": "Cô ấy kết thúc pha bóng bằng một cú đập mạnh."
+ },
+ {
+  "w": "bunker",
+  "p": "n",
+  "i": "/ˈbʌŋkər/",
+  "m": "hố cát (sân golf)",
+  "e": "His ball rolled into a deep bunker near the green.",
+  "t": "Bóng của anh ấy lăn vào một hố cát sâu gần vùng cỏ quanh lỗ."
+ },
+ {
+  "w": "dugout",
+  "p": "n",
+  "i": "/ˈdʌɡaʊt/",
+  "m": "khu ghế chỉ đạo (cạnh sân)",
+  "e": "The manager watched nervously from the dugout.",
+  "t": "Huấn luyện viên lo lắng theo dõi từ khu ghế chỉ đạo."
+ },
+ {
+  "w": "turf",
+  "p": "n",
+  "i": "/tɝːf/",
+  "m": "mặt cỏ (sân đấu)",
+  "e": "The match was played on artificial turf.",
+  "t": "Trận đấu được diễn ra trên mặt cỏ nhân tạo."
+ },
+ {
+  "w": "snooker",
+  "p": "n",
+  "i": "/ˈsnʊkər/",
+  "m": "môn bi-a snooker",
+  "e": "He spends his evenings playing snooker with friends.",
+  "t": "Anh ấy dành các buổi tối chơi bi-a snooker với bạn bè."
+ },
+ {
+  "w": "touchdown",
+  "p": "n",
+  "i": "/ˈtʌtʃdaʊn/",
+  "m": "pha ghi điểm chạm bóng (bóng bầu dục Mỹ)",
+  "e": "The team scored a touchdown in the final minute.",
+  "t": "Đội bóng ghi điểm chạm bóng ở phút cuối."
+ },
+ {
+  "w": "scrum",
+  "p": "n",
+  "i": "/skrʌm/",
+  "m": "pha tranh bóng tập thể (bóng bầu dục)",
+  "e": "The forwards pushed hard in the scrum.",
+  "t": "Các tiền đạo đẩy thật mạnh trong pha tranh bóng tập thể."
  }
 ]

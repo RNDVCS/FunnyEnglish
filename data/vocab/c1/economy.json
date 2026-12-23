@@ -718,5 +718,605 @@
   "m": "nền kinh tế kế hoạch hóa",
   "e": "In a planned economy, the state decides what factories produce.",
   "t": "Trong nền kinh tế kế hoạch hóa, nhà nước quyết định các nhà máy sản xuất gì."
+ },
+ {
+  "w": "microeconomics",
+  "p": "n",
+  "i": "/ˌmaɪkroʊˌɛkəˈnɑmɪks/",
+  "m": "kinh tế học vi mô",
+  "e": "Microeconomics looks at how households and firms make decisions.",
+  "t": "Kinh tế học vi mô nghiên cứu cách các hộ gia đình và doanh nghiệp ra quyết định."
+ },
+ {
+  "w": "inflation-adjusted",
+  "p": "adj",
+  "i": "/ɪnˈfleɪʃən əˌdʒʌstɪd/",
+  "m": "đã điều chỉnh theo lạm phát",
+  "e": "In inflation-adjusted terms, average wages have barely grown.",
+  "t": "Tính theo giá trị đã điều chỉnh lạm phát, lương trung bình hầu như không tăng."
+ },
+ {
+  "w": "tightening",
+  "p": "n",
+  "i": "/ˈtaɪtənɪŋ/",
+  "m": "sự thắt chặt (chính sách tiền tệ)",
+  "e": "Further tightening by the central bank could slow the economy.",
+  "t": "Việc ngân hàng trung ương tiếp tục thắt chặt có thể làm chậm nền kinh tế."
+ },
+ {
+  "w": "structural",
+  "p": "adj",
+  "i": "/ˈstrʌktʃərəl/",
+  "m": "(thuộc) cơ cấu",
+  "e": "The country needs deep structural reforms to boost growth.",
+  "t": "Đất nước cần những cải cách cơ cấu sâu rộng để thúc đẩy tăng trưởng."
+ },
+ {
+  "w": "spillover",
+  "p": "n",
+  "i": "/ˈspɪlˌoʊvər/",
+  "m": "tác động lan tỏa",
+  "e": "Economists fear a spillover from the banking crisis into other sectors.",
+  "t": "Các nhà kinh tế lo ngại tác động lan tỏa từ khủng hoảng ngân hàng sang các ngành khác."
+ },
+ {
+  "w": "knock-on",
+  "p": "adj",
+  "i": "/ˈnɑkˌɑn/",
+  "m": "dây chuyền, kéo theo",
+  "e": "Higher fuel costs have a knock-on effect on food prices.",
+  "t": "Chi phí nhiên liệu tăng gây hiệu ứng dây chuyền lên giá thực phẩm."
+ },
+ {
+  "w": "liberalization",
+  "p": "n",
+  "i": "/ˌlɪbərələˈzeɪʃən/",
+  "m": "sự tự do hóa",
+  "e": "Trade liberalization opened the country to foreign investors.",
+  "t": "Tự do hóa thương mại đã mở cửa đất nước cho các nhà đầu tư nước ngoài."
+ },
+ {
+  "w": "trade-off",
+  "p": "n",
+  "i": "/ˈtreɪdˌɔf/",
+  "m": "sự đánh đổi",
+  "e": "There is always a trade-off between risk and return.",
+  "t": "Luôn có sự đánh đổi giữa rủi ro và lợi nhuận."
+ },
+ {
+  "w": "revaluation",
+  "p": "n",
+  "i": "/riˌvæljuˈeɪʃən/",
+  "m": "sự nâng giá (đồng tiền)",
+  "e": "A revaluation of the currency would make exports more expensive.",
+  "t": "Việc nâng giá đồng tiền sẽ khiến hàng xuất khẩu đắt hơn."
+ },
+ {
+  "w": "reserves",
+  "p": "n",
+  "i": "/rɪˈzɜrvz/",
+  "m": "dự trữ (ngoại hối, vàng)",
+  "e": "The central bank used its reserves to defend the currency.",
+  "t": "Ngân hàng trung ương đã dùng nguồn dự trữ để bảo vệ đồng tiền."
+ },
+ {
+  "w": "sentiment",
+  "p": "n",
+  "i": "/ˈsɛntəmənt/",
+  "m": "tâm lý (thị trường, nhà đầu tư)",
+  "e": "Market sentiment improved after the trade talks ended well.",
+  "t": "Tâm lý thị trường cải thiện sau khi cuộc đàm phán thương mại kết thúc tốt đẹp."
+ },
+ {
+  "w": "bondholder",
+  "p": "n",
+  "i": "/ˈbɑndˌhoʊldər/",
+  "m": "người nắm giữ trái phiếu",
+  "e": "Each bondholder will be repaid when the bonds mature.",
+  "t": "Mỗi người nắm giữ trái phiếu sẽ được hoàn trả khi trái phiếu đáo hạn."
+ },
+ {
+  "w": "maturity",
+  "p": "n",
+  "i": "/məˈtʃʊrəti/",
+  "m": "thời điểm đáo hạn",
+  "e": "The bond pays a fixed rate of interest until maturity.",
+  "t": "Trái phiếu trả lãi suất cố định cho đến khi đáo hạn."
+ },
+ {
+  "w": "redeem",
+  "p": "v",
+  "i": "/rɪˈdim/",
+  "m": "đổi lấy tiền mặt (trái phiếu, phiếu)",
+  "e": "Investors can redeem their savings bonds at any post office.",
+  "t": "Nhà đầu tư có thể đổi trái phiếu tiết kiệm lấy tiền tại bất kỳ bưu điện nào."
+ },
+ {
+  "w": "depositor",
+  "p": "n",
+  "i": "/dɪˈpɑzətər/",
+  "m": "người gửi tiền (ngân hàng)",
+  "e": "Every depositor is protected up to a certain amount.",
+  "t": "Mỗi người gửi tiền đều được bảo vệ đến một mức nhất định."
+ },
+ {
+  "w": "guarantor",
+  "p": "n",
+  "i": "/ˌɡɛrənˈtɔr/",
+  "m": "người bảo lãnh",
+  "e": "Students often need a parent to act as guarantor.",
+  "t": "Sinh viên thường cần cha hoặc mẹ đứng ra bảo lãnh."
+ },
+ {
+  "w": "creditworthiness",
+  "p": "n",
+  "i": "/ˈkrɛdɪtˌwɜrðinəs/",
+  "m": "mức độ tín nhiệm khi vay vốn",
+  "e": "Banks check your creditworthiness before approving a loan.",
+  "t": "Ngân hàng kiểm tra mức độ tín nhiệm của bạn trước khi duyệt khoản vay."
+ },
+ {
+  "w": "unsecured",
+  "p": "adj",
+  "i": "/ˌʌnsɪˈkjʊrd/",
+  "m": "không có tài sản bảo đảm",
+  "e": "Unsecured loans usually carry higher interest rates.",
+  "t": "Các khoản vay không có tài sản bảo đảm thường có lãi suất cao hơn."
+ },
+ {
+  "w": "subprime",
+  "p": "adj",
+  "i": "/ˈsʌbˌpraɪm/",
+  "m": "dưới chuẩn (cho vay rủi ro cao)",
+  "e": "Subprime mortgages played a key role in the crisis.",
+  "t": "Các khoản vay thế chấp dưới chuẩn đóng vai trò then chốt trong cuộc khủng hoảng."
+ },
+ {
+  "w": "policyholder",
+  "p": "n",
+  "i": "/ˈpɑləsiˌhoʊldər/",
+  "m": "chủ hợp đồng bảo hiểm",
+  "e": "Every policyholder will receive a small refund this year.",
+  "t": "Mỗi chủ hợp đồng bảo hiểm sẽ nhận một khoản hoàn tiền nhỏ trong năm nay."
+ },
+ {
+  "w": "financing",
+  "p": "n",
+  "i": "/fəˈnænsɪŋ/",
+  "m": "việc cấp vốn, nguồn vốn",
+  "e": "The project collapsed when its financing fell through.",
+  "t": "Dự án sụp đổ khi nguồn vốn không thành."
+ },
+ {
+  "w": "securities",
+  "p": "n",
+  "i": "/sɪˈkjʊrətiz/",
+  "m": "chứng khoán",
+  "e": "The bank holds large amounts of government securities.",
+  "t": "Ngân hàng nắm giữ lượng lớn chứng khoán chính phủ."
+ },
+ {
+  "w": "futures",
+  "p": "n",
+  "i": "/ˈfjutʃərz/",
+  "m": "hợp đồng tương lai (hàng hóa)",
+  "e": "Coffee futures rose sharply after the poor harvest.",
+  "t": "Giá hợp đồng tương lai cà phê tăng vọt sau vụ mùa thất bát."
+ },
+ {
+  "w": "bullion",
+  "p": "n",
+  "i": "/ˈbʊljən/",
+  "m": "vàng thỏi, bạc thỏi",
+  "e": "Gold bullion is often seen as a safe investment.",
+  "t": "Vàng thỏi thường được coi là một khoản đầu tư an toàn."
+ },
+ {
+  "w": "brokerage",
+  "p": "n",
+  "i": "/ˈbroʊkərɪdʒ/",
+  "m": "công ty môi giới (chứng khoán)",
+  "e": "She opened an account with an online brokerage.",
+  "t": "Cô ấy mở tài khoản tại một công ty môi giới trực tuyến."
+ },
+ {
+  "w": "shareholding",
+  "p": "n",
+  "i": "/ˈʃɛrˌhoʊldɪŋ/",
+  "m": "cổ phần nắm giữ",
+  "e": "The founder sold most of his shareholding last year.",
+  "t": "Nhà sáng lập đã bán phần lớn cổ phần của mình vào năm ngoái."
+ },
+ {
+  "w": "listing",
+  "p": "n",
+  "i": "/ˈlɪstɪŋ/",
+  "m": "sự niêm yết (cổ phiếu)",
+  "e": "The firm is preparing for a listing in Singapore.",
+  "t": "Công ty đang chuẩn bị niêm yết tại Singapore."
+ },
+ {
+  "w": "sell-off",
+  "p": "n",
+  "i": "/ˈsɛlˌɔf/",
+  "m": "đợt bán tháo",
+  "e": "News of the war triggered a global sell-off in shares.",
+  "t": "Tin chiến tranh đã gây ra đợt bán tháo cổ phiếu trên toàn cầu."
+ },
+ {
+  "w": "risk-averse",
+  "p": "adj",
+  "i": "/ˈrɪsk əˌvɜrs/",
+  "m": "ngại rủi ro",
+  "e": "Older investors tend to be more risk-averse.",
+  "t": "Các nhà đầu tư lớn tuổi thường ngại rủi ro hơn."
+ },
+ {
+  "w": "divestment",
+  "p": "n",
+  "i": "/daɪˈvɛstmənt/",
+  "m": "sự thoái vốn",
+  "e": "Students campaigned for divestment from fossil fuel companies.",
+  "t": "Sinh viên vận động thoái vốn khỏi các công ty nhiên liệu hóa thạch."
+ },
+ {
+  "w": "diversification",
+  "p": "n",
+  "i": "/dɪˌvɜrsəfəˈkeɪʃən/",
+  "m": "sự đa dạng hóa",
+  "e": "Diversification reduces the risk of losing everything at once.",
+  "t": "Đa dạng hóa làm giảm nguy cơ mất trắng cùng một lúc."
+ },
+ {
+  "w": "valuation",
+  "p": "n",
+  "i": "/ˌvæljuˈeɪʃən/",
+  "m": "sự định giá, mức định giá",
+  "e": "The startup reached a valuation of one billion dollars.",
+  "t": "Công ty khởi nghiệp đạt mức định giá một tỷ đô la."
+ },
+ {
+  "w": "financier",
+  "p": "n",
+  "i": "/ˌfɪnənˈsɪr/",
+  "m": "nhà tài phiệt, nhà tài chính",
+  "e": "A wealthy financier paid for the new concert hall.",
+  "t": "Một nhà tài phiệt giàu có đã chi tiền xây phòng hòa nhạc mới."
+ },
+ {
+  "w": "bankroll",
+  "p": "v",
+  "i": "/ˈbæŋkˌroʊl/",
+  "m": "bỏ vốn, chu cấp tiền cho",
+  "e": "A group of investors agreed to bankroll the new airline.",
+  "t": "Một nhóm nhà đầu tư đồng ý bỏ vốn cho hãng hàng không mới."
+ },
+ {
+  "w": "haulage",
+  "p": "n",
+  "i": "/ˈhɔlɪdʒ/",
+  "m": "vận tải hàng hóa đường bộ",
+  "e": "The haulage industry is facing a serious driver shortage.",
+  "t": "Ngành vận tải hàng hóa đường bộ đang thiếu tài xế trầm trọng."
+ },
+ {
+  "w": "contraband",
+  "p": "n",
+  "i": "/ˈkɑntrəˌbænd/",
+  "m": "hàng lậu",
+  "e": "Customs officers seized a large shipment of contraband.",
+  "t": "Nhân viên hải quan đã thu giữ một lô hàng lậu lớn."
+ },
+ {
+  "w": "exemption",
+  "p": "n",
+  "i": "/ɪɡˈzɛmpʃən/",
+  "m": "sự miễn (thuế, nghĩa vụ)",
+  "e": "Small charities can apply for an exemption from the tax.",
+  "t": "Các tổ chức từ thiện nhỏ có thể xin miễn loại thuế này."
+ },
+ {
+  "w": "globalize",
+  "p": "v",
+  "i": "/ˈɡloʊbəˌlaɪz/",
+  "m": "toàn cầu hóa",
+  "e": "Many firms rushed to globalize their production in the nineties.",
+  "t": "Nhiều công ty đã đổ xô toàn cầu hóa sản xuất vào thập niên chín mươi."
+ },
+ {
+  "w": "ledger",
+  "p": "n",
+  "i": "/ˈlɛdʒər/",
+  "m": "sổ cái",
+  "e": "Every transaction is recorded in the company ledger.",
+  "t": "Mọi giao dịch đều được ghi vào sổ cái của công ty."
+ },
+ {
+  "w": "audited",
+  "p": "adj",
+  "i": "/ˈɔdɪtɪd/",
+  "m": "đã được kiểm toán",
+  "e": "The charity publishes audited accounts every year.",
+  "t": "Tổ chức từ thiện công bố báo cáo tài chính đã kiểm toán hằng năm."
+ },
+ {
+  "w": "avoidance",
+  "p": "n",
+  "i": "/əˈvɔɪdəns/",
+  "m": "sự né thuế (lợi dụng kẽ hở luật)",
+  "e": "Tax avoidance is legal, but many people consider it unfair.",
+  "t": "Né thuế là hợp pháp nhưng nhiều người cho rằng nó bất công."
+ },
+ {
+  "w": "haven",
+  "p": "n",
+  "i": "/ˈheɪvən/",
+  "m": "thiên đường (thuế), nơi trú ẩn",
+  "e": "The island is a well-known tax haven for the rich.",
+  "t": "Hòn đảo này là một thiên đường thuế nổi tiếng của giới nhà giàu."
+ },
+ {
+  "w": "tax-deductible",
+  "p": "adj",
+  "i": "/ˌtæks dɪˈdʌktəbəl/",
+  "m": "được khấu trừ thuế",
+  "e": "Donations to registered charities are fully tax-deductible.",
+  "t": "Các khoản quyên góp cho tổ chức từ thiện đã đăng ký được khấu trừ thuế toàn bộ."
+ },
+ {
+  "w": "after-tax",
+  "p": "adj",
+  "i": "/ˌæftərˈtæks/",
+  "m": "sau thuế",
+  "e": "After-tax profits fell for the third year in a row.",
+  "t": "Lợi nhuận sau thuế giảm năm thứ ba liên tiếp."
+ },
+ {
+  "w": "profitability",
+  "p": "n",
+  "i": "/ˌprɑfətəˈbɪləti/",
+  "m": "khả năng sinh lời",
+  "e": "Rising fuel costs have hurt the airline's profitability.",
+  "t": "Chi phí nhiên liệu tăng đã ảnh hưởng đến khả năng sinh lời của hãng bay."
+ },
+ {
+  "w": "chartered",
+  "p": "adj",
+  "i": "/ˈtʃɑrtərd/",
+  "m": "có chứng chỉ hành nghề (kế toán...)",
+  "e": "She trained for years to become a chartered accountant.",
+  "t": "Cô ấy đã học nhiều năm để trở thành kế toán viên công chứng."
+ },
+ {
+  "w": "incorporate",
+  "p": "v",
+  "i": "/ɪnˈkɔrpəˌreɪt/",
+  "m": "lập công ty có tư cách pháp nhân",
+  "e": "They decided to incorporate the business to protect their savings.",
+  "t": "Họ quyết định lập công ty có tư cách pháp nhân để bảo vệ tiền tiết kiệm của mình."
+ },
+ {
+  "w": "monopolize",
+  "p": "v",
+  "i": "/məˈnɑpəˌlaɪz/",
+  "m": "độc chiếm, lũng đoạn",
+  "e": "A few giant firms monopolize the online advertising market.",
+  "t": "Một vài công ty khổng lồ độc chiếm thị trường quảng cáo trực tuyến."
+ },
+ {
+  "w": "price-fixing",
+  "p": "n",
+  "i": "/ˈpraɪsˌfɪksɪŋ/",
+  "m": "sự cấu kết ấn định giá",
+  "e": "The two cement makers were fined for price-fixing.",
+  "t": "Hai nhà sản xuất xi măng bị phạt vì cấu kết ấn định giá."
+ },
+ {
+  "w": "segment",
+  "p": "n",
+  "i": "/ˈsɛɡmənt/",
+  "m": "phân khúc (thị trường)",
+  "e": "Electric cars are the fastest growing segment of the market.",
+  "t": "Ô tô điện là phân khúc tăng trưởng nhanh nhất của thị trường."
+ },
+ {
+  "w": "licensing",
+  "p": "n",
+  "i": "/ˈlaɪsənsɪŋ/",
+  "m": "việc cấp phép sử dụng (bản quyền)",
+  "e": "The company earns most of its income from licensing its designs.",
+  "t": "Công ty kiếm phần lớn thu nhập từ việc cấp phép sử dụng các thiết kế của mình."
+ },
+ {
+  "w": "feasibility",
+  "p": "n",
+  "i": "/ˌfizəˈbɪləti/",
+  "m": "tính khả thi",
+  "e": "A study will assess the financial feasibility of the new port.",
+  "t": "Một nghiên cứu sẽ đánh giá tính khả thi về tài chính của cảng mới."
+ },
+ {
+  "w": "stockpiling",
+  "p": "n",
+  "i": "/ˈstɑkˌpaɪlɪŋ/",
+  "m": "sự tích trữ dự phòng",
+  "e": "Fears of shortages led to the stockpiling of medicines.",
+  "t": "Nỗi lo thiếu hụt đã dẫn đến việc tích trữ thuốc men."
+ },
+ {
+  "w": "industrialist",
+  "p": "n",
+  "i": "/ɪnˈdʌstriəlɪst/",
+  "m": "nhà tư bản công nghiệp",
+  "e": "The wealthy industrialist owned several steel mills.",
+  "t": "Nhà tư bản công nghiệp giàu có sở hữu nhiều nhà máy thép."
+ },
+ {
+  "w": "agribusiness",
+  "p": "n",
+  "i": "/ˈæɡrəˌbɪznəs/",
+  "m": "nông nghiệp thương mại quy mô lớn",
+  "e": "Small farmers struggle to compete with powerful agribusiness.",
+  "t": "Nông dân nhỏ chật vật cạnh tranh với các tập đoàn nông nghiệp hùng mạnh."
+ },
+ {
+  "w": "consolidation",
+  "p": "n",
+  "i": "/kənˌsɑləˈdeɪʃən/",
+  "m": "sự hợp nhất, sáp nhập",
+  "e": "The banking sector has seen rapid consolidation in recent years.",
+  "t": "Ngành ngân hàng chứng kiến làn sóng hợp nhất nhanh chóng trong những năm gần đây."
+ },
+ {
+  "w": "cash-rich",
+  "p": "adj",
+  "i": "/ˌkæʃ ˈrɪtʃ/",
+  "m": "dồi dào tiền mặt",
+  "e": "Cash-rich tech giants keep buying up smaller rivals.",
+  "t": "Các gã khổng lồ công nghệ dồi dào tiền mặt liên tục thâu tóm đối thủ nhỏ hơn."
+ },
+ {
+  "w": "procurement",
+  "p": "n",
+  "i": "/proʊˈkjʊrmənt/",
+  "m": "việc mua sắm, thu mua (công)",
+  "e": "Public procurement must be fair and fully transparent.",
+  "t": "Mua sắm công phải công bằng và hoàn toàn minh bạch."
+ },
+ {
+  "w": "synergy",
+  "p": "n",
+  "i": "/ˈsɪnərdʒi/",
+  "m": "sức mạnh cộng hưởng",
+  "e": "The merger was supposed to create synergy between the two firms.",
+  "t": "Vụ sáp nhập được kỳ vọng sẽ tạo ra sức mạnh cộng hưởng giữa hai công ty."
+ },
+ {
+  "w": "buyout",
+  "p": "n",
+  "i": "/ˈbaɪˌaʊt/",
+  "m": "thương vụ mua lại toàn bộ",
+  "e": "Senior managers led a buyout of the struggling company.",
+  "t": "Các quản lý cấp cao đã dẫn dắt thương vụ mua lại công ty đang gặp khó khăn."
+ },
+ {
+  "w": "pivot",
+  "p": "v",
+  "i": "/ˈpɪvət/",
+  "m": "chuyển hướng (kinh doanh)",
+  "e": "The restaurant had to pivot to home delivery during lockdown.",
+  "t": "Nhà hàng buộc phải chuyển sang giao đồ tận nhà trong thời gian phong tỏa."
+ },
+ {
+  "w": "capitalize",
+  "p": "v",
+  "i": "/ˈkæpətəˌlaɪz/",
+  "m": "tận dụng, khai thác (lợi thế)",
+  "e": "Local firms hope to capitalize on the tourism boom.",
+  "t": "Các doanh nghiệp địa phương hy vọng tận dụng sự bùng nổ du lịch."
+ },
+ {
+  "w": "tie-up",
+  "p": "n",
+  "i": "/ˈtaɪˌʌp/",
+  "m": "sự liên kết hợp tác kinh doanh",
+  "e": "The carmaker announced a tie-up with a battery producer.",
+  "t": "Hãng ô tô công bố liên kết với một nhà sản xuất pin."
+ },
+ {
+  "w": "launder",
+  "p": "v",
+  "i": "/ˈlɔndər/",
+  "m": "rửa (tiền bẩn)",
+  "e": "The gang used fake companies to launder money.",
+  "t": "Băng nhóm dùng các công ty ma để rửa tiền."
+ },
+ {
+  "w": "price-sensitive",
+  "p": "adj",
+  "i": "/ˈpraɪs ˌsɛnsətɪv/",
+  "m": "nhạy cảm về giá",
+  "e": "Budget travelers tend to be extremely price-sensitive.",
+  "t": "Du khách bình dân thường rất nhạy cảm về giá."
+ },
+ {
+  "w": "balance sheet",
+  "p": "n",
+  "i": "/ˈbæləns ˌʃit/",
+  "m": "bảng cân đối kế toán",
+  "e": "The company has a strong balance sheet with little debt.",
+  "t": "Công ty có bảng cân đối kế toán vững mạnh với ít nợ."
+ },
+ {
+  "w": "bull market",
+  "p": "n",
+  "i": "/ˈbʊl ˌmɑrkɪt/",
+  "m": "thị trường giá lên",
+  "e": "Many first-time investors made money during the long bull market.",
+  "t": "Nhiều nhà đầu tư lần đầu đã kiếm được tiền trong thị trường giá lên kéo dài."
+ },
+ {
+  "w": "bear market",
+  "p": "n",
+  "i": "/ˈbɛr ˌmɑrkɪt/",
+  "m": "thị trường giá xuống",
+  "e": "Patient investors often buy cheap shares in a bear market.",
+  "t": "Nhà đầu tư kiên nhẫn thường mua cổ phiếu giá rẻ trong thị trường giá xuống."
+ },
+ {
+  "w": "hedge fund",
+  "p": "n",
+  "i": "/ˈhɛdʒ ˌfʌnd/",
+  "m": "quỹ phòng hộ",
+  "e": "He made a fortune running a hedge fund in London.",
+  "t": "Ông ấy kiếm bộn tiền nhờ điều hành một quỹ phòng hộ ở Luân Đôn."
+ },
+ {
+  "w": "capital gains",
+  "p": "n",
+  "i": "/ˌkæpɪtəl ˈɡeɪnz/",
+  "m": "lãi vốn (từ việc bán tài sản)",
+  "e": "You may have to pay tax on capital gains from shares.",
+  "t": "Bạn có thể phải đóng thuế trên khoản lãi vốn từ cổ phiếu."
+ },
+ {
+  "w": "insider trading",
+  "p": "n",
+  "i": "/ˌɪnsaɪdər ˈtreɪdɪŋ/",
+  "m": "giao dịch nội gián",
+  "e": "The former director was jailed for insider trading.",
+  "t": "Cựu giám đốc bị bỏ tù vì giao dịch nội gián."
+ },
+ {
+  "w": "joint venture",
+  "p": "n",
+  "i": "/ˌdʒɔɪnt ˈvɛntʃər/",
+  "m": "liên doanh",
+  "e": "The two firms formed a joint venture to build electric buses.",
+  "t": "Hai công ty thành lập liên doanh để sản xuất xe buýt điện."
+ },
+ {
+  "w": "private equity",
+  "p": "n",
+  "i": "/ˌpraɪvət ˈɛkwəti/",
+  "m": "quỹ đầu tư tư nhân",
+  "e": "A private equity firm has bought the chain of hotels.",
+  "t": "Một quỹ đầu tư tư nhân đã mua lại chuỗi khách sạn."
+ },
+ {
+  "w": "credit crunch",
+  "p": "n",
+  "i": "/ˈkrɛdɪt ˌkrʌntʃ/",
+  "m": "khủng hoảng tín dụng",
+  "e": "Many small firms went bust during the credit crunch.",
+  "t": "Nhiều doanh nghiệp nhỏ phá sản trong cuộc khủng hoảng tín dụng."
+ },
+ {
+  "w": "money supply",
+  "p": "n",
+  "i": "/ˈmʌni səˌplaɪ/",
+  "m": "lượng cung tiền",
+  "e": "Printing more money increases the money supply and can cause inflation.",
+  "t": "In thêm tiền làm tăng lượng cung tiền và có thể gây lạm phát."
  }
 ]

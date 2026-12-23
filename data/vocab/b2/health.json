@@ -718,5 +718,605 @@
   "m": "xuống sức, thể lực kém",
   "e": "I got out of shape after months without exercise.",
   "t": "Tôi bị xuống sức sau nhiều tháng không tập thể dục."
+ },
+ {
+  "w": "abdomen",
+  "p": "n",
+  "i": "/ˈæbdəmən/",
+  "m": "bụng (vùng bụng)",
+  "e": "The doctor pressed gently on my abdomen.",
+  "t": "Bác sĩ ấn nhẹ lên bụng tôi."
+ },
+ {
+  "w": "rib",
+  "p": "n",
+  "i": "/rɪb/",
+  "m": "xương sườn",
+  "e": "He broke a rib when he fell off his bike.",
+  "t": "Anh ấy bị gãy một xương sườn khi ngã xe đạp."
+ },
+ {
+  "w": "nerve",
+  "p": "n",
+  "i": "/nɝːv/",
+  "m": "dây thần kinh",
+  "e": "The injury damaged a nerve in her arm.",
+  "t": "Chấn thương đã làm tổn thương một dây thần kinh ở tay cô ấy."
+ },
+ {
+  "w": "womb",
+  "p": "n",
+  "i": "/wuːm/",
+  "m": "tử cung, dạ con",
+  "e": "The baby grows inside its mother's womb for months.",
+  "t": "Em bé lớn lên trong tử cung của mẹ suốt nhiều tháng."
+ },
+ {
+  "w": "intestine",
+  "p": "n",
+  "i": "/ɪnˈtestɪn/",
+  "m": "ruột",
+  "e": "Food passes slowly through the small intestine.",
+  "t": "Thức ăn đi chậm qua ruột non."
+ },
+ {
+  "w": "thigh",
+  "p": "n",
+  "i": "/θaɪ/",
+  "m": "đùi",
+  "e": "She felt a sharp pain in her thigh.",
+  "t": "Cô ấy cảm thấy đau nhói ở đùi."
+ },
+ {
+  "w": "kneecap",
+  "p": "n",
+  "i": "/ˈniːkæp/",
+  "m": "xương bánh chè",
+  "e": "He landed hard and cracked his kneecap.",
+  "t": "Anh ấy tiếp đất mạnh và bị nứt xương bánh chè."
+ },
+ {
+  "w": "eyelid",
+  "p": "n",
+  "i": "/ˈaɪlɪd/",
+  "m": "mí mắt",
+  "e": "Her eyelid was red and swollen this morning.",
+  "t": "Sáng nay mí mắt cô ấy đỏ và sưng."
+ },
+ {
+  "w": "collarbone",
+  "p": "n",
+  "i": "/ˈkɑːlərboʊn/",
+  "m": "xương đòn",
+  "e": "The cyclist broke his collarbone in the crash.",
+  "t": "Tay đua xe đạp bị gãy xương đòn trong vụ va chạm."
+ },
+ {
+  "w": "joint",
+  "p": "n",
+  "i": "/dʒɔɪnt/",
+  "m": "khớp (xương)",
+  "e": "My knee joint aches in cold weather.",
+  "t": "Khớp gối của tôi đau nhức khi trời lạnh."
+ },
+ {
+  "w": "blood vessel",
+  "p": "n",
+  "i": "/ˈblʌd ˌvesəl/",
+  "m": "mạch máu",
+  "e": "A tiny blood vessel burst in his eye.",
+  "t": "Một mạch máu nhỏ trong mắt anh ấy bị vỡ."
+ },
+ {
+  "w": "diarrhea",
+  "p": "n",
+  "i": "/ˌdaɪəˈriːə/",
+  "m": "bệnh tiêu chảy",
+  "e": "Dirty water can give young children diarrhea.",
+  "t": "Nước bẩn có thể khiến trẻ nhỏ bị tiêu chảy."
+ },
+ {
+  "w": "pneumonia",
+  "p": "n",
+  "i": "/nuːˈmoʊniə/",
+  "m": "bệnh viêm phổi",
+  "e": "My grandfather was taken to the hospital with pneumonia.",
+  "t": "Ông tôi phải nhập viện vì viêm phổi."
+ },
+ {
+  "w": "measles",
+  "p": "n",
+  "i": "/ˈmiːzəlz/",
+  "m": "bệnh sởi",
+  "e": "Most children are vaccinated against measles.",
+  "t": "Hầu hết trẻ em đều được tiêm phòng bệnh sởi."
+ },
+ {
+  "w": "malaria",
+  "p": "n",
+  "i": "/məˈleriə/",
+  "m": "bệnh sốt rét",
+  "e": "Mosquitoes spread malaria in many tropical countries.",
+  "t": "Muỗi lây truyền bệnh sốt rét ở nhiều nước nhiệt đới."
+ },
+ {
+  "w": "dengue",
+  "p": "n",
+  "i": "/ˈdeŋɡi/",
+  "m": "bệnh sốt xuất huyết",
+  "e": "Cases of dengue rise sharply in the rainy season.",
+  "t": "Số ca sốt xuất huyết tăng mạnh vào mùa mưa."
+ },
+ {
+  "w": "appendicitis",
+  "p": "n",
+  "i": "/əˌpendəˈsaɪtɪs/",
+  "m": "viêm ruột thừa",
+  "e": "He had emergency surgery for appendicitis last night.",
+  "t": "Tối qua anh ấy phải mổ cấp cứu vì viêm ruột thừa."
+ },
+ {
+  "w": "heatstroke",
+  "p": "n",
+  "i": "/ˈhiːtstroʊk/",
+  "m": "say nắng, sốc nhiệt",
+  "e": "Older people are at risk of heatstroke in summer.",
+  "t": "Người cao tuổi có nguy cơ bị sốc nhiệt vào mùa hè."
+ },
+ {
+  "w": "hepatitis",
+  "p": "n",
+  "i": "/ˌhepəˈtaɪtɪs/",
+  "m": "bệnh viêm gan",
+  "e": "Babies receive a vaccine against hepatitis soon after birth.",
+  "t": "Trẻ sơ sinh được tiêm vắc xin viêm gan ngay sau khi chào đời."
+ },
+ {
+  "w": "polio",
+  "p": "n",
+  "i": "/ˈpoʊlioʊ/",
+  "m": "bệnh bại liệt",
+  "e": "Polio has almost disappeared thanks to vaccines.",
+  "t": "Bệnh bại liệt gần như đã biến mất nhờ vắc xin."
+ },
+ {
+  "w": "rabies",
+  "p": "n",
+  "i": "/ˈreɪbiːz/",
+  "m": "bệnh dại",
+  "e": "A bite from a stray dog can spread rabies.",
+  "t": "Vết cắn của chó hoang có thể lây bệnh dại."
+ },
+ {
+  "w": "common cold",
+  "p": "n",
+  "i": "/ˌkɑːmən ˈkoʊld/",
+  "m": "cảm lạnh thông thường",
+  "e": "There is still no cure for the common cold.",
+  "t": "Đến nay vẫn chưa có thuốc chữa cảm lạnh thông thường."
+ },
+ {
+  "w": "infected",
+  "p": "adj",
+  "i": "/ɪnˈfektɪd/",
+  "m": "bị nhiễm trùng",
+  "e": "Clean the cut so it does not become infected.",
+  "t": "Hãy rửa sạch vết cắt để nó không bị nhiễm trùng."
+ },
+ {
+  "w": "infect",
+  "p": "v",
+  "i": "/ɪnˈfekt/",
+  "m": "lây nhiễm, làm nhiễm bệnh",
+  "e": "One sick worker can infect the whole office.",
+  "t": "Một nhân viên bị bệnh có thể lây cho cả văn phòng."
+ },
+ {
+  "w": "airborne",
+  "p": "adj",
+  "i": "/ˈerbɔːrn/",
+  "m": "lây qua không khí",
+  "e": "The virus is airborne and spreads very quickly.",
+  "t": "Vi-rút lây qua không khí và lan rất nhanh."
+ },
+ {
+  "w": "bacterial",
+  "p": "adj",
+  "i": "/bækˈtɪriəl/",
+  "m": "do vi khuẩn",
+  "e": "Antibiotics only work against bacterial infections.",
+  "t": "Thuốc kháng sinh chỉ có tác dụng với bệnh nhiễm khuẩn."
+ },
+ {
+  "w": "injection",
+  "p": "n",
+  "i": "/ɪnˈdʒekʃən/",
+  "m": "mũi tiêm",
+  "e": "The nurse gave me an injection in my arm.",
+  "t": "Y tá tiêm cho tôi một mũi vào cánh tay."
+ },
+ {
+  "w": "ultrasound",
+  "p": "n",
+  "i": "/ˈʌltrəsaʊnd/",
+  "m": "siêu âm",
+  "e": "The ultrasound showed that the baby was healthy.",
+  "t": "Kết quả siêu âm cho thấy em bé khỏe mạnh."
+ },
+ {
+  "w": "specialist",
+  "p": "n",
+  "i": "/ˈspeʃəlɪst/",
+  "m": "bác sĩ chuyên khoa",
+  "e": "My doctor sent me to a heart specialist.",
+  "t": "Bác sĩ của tôi chuyển tôi đến một bác sĩ chuyên khoa tim."
+ },
+ {
+  "w": "referral",
+  "p": "n",
+  "i": "/rɪˈfɝːəl/",
+  "m": "giấy giới thiệu chuyển khám",
+  "e": "You need a referral from your doctor to see a specialist.",
+  "t": "Bạn cần giấy giới thiệu của bác sĩ để khám chuyên khoa."
+ },
+ {
+  "w": "physiotherapy",
+  "p": "n",
+  "i": "/ˌfɪzioʊˈθerəpi/",
+  "m": "vật lý trị liệu",
+  "e": "After the operation she needed months of physiotherapy.",
+  "t": "Sau ca mổ, cô ấy cần nhiều tháng tập vật lý trị liệu."
+ },
+ {
+  "w": "chemotherapy",
+  "p": "n",
+  "i": "/ˌkiːmoʊˈθerəpi/",
+  "m": "hóa trị",
+  "e": "She lost her hair during chemotherapy.",
+  "t": "Cô ấy bị rụng tóc trong thời gian hóa trị."
+ },
+ {
+  "w": "operating room",
+  "p": "n",
+  "i": "/ˈɑːpəreɪtɪŋ ˌruːm/",
+  "m": "phòng mổ",
+  "e": "The patient was rushed into the operating room.",
+  "t": "Bệnh nhân được đưa gấp vào phòng mổ."
+ },
+ {
+  "w": "surgical",
+  "p": "adj",
+  "i": "/ˈsɝːdʒɪkəl/",
+  "m": "(thuộc) phẫu thuật",
+  "e": "The nurse put on a pair of surgical gloves.",
+  "t": "Y tá đeo một đôi găng tay phẫu thuật."
+ },
+ {
+  "w": "acupuncture",
+  "p": "n",
+  "i": "/ˈækjəpʌŋktʃər/",
+  "m": "châm cứu",
+  "e": "Some people try acupuncture to ease back pain.",
+  "t": "Một số người thử châm cứu để giảm đau lưng."
+ },
+ {
+  "w": "eye drops",
+  "p": "n",
+  "i": "/ˈaɪ ˌdrɑːps/",
+  "m": "thuốc nhỏ mắt",
+  "e": "Use these eye drops twice a day for a week.",
+  "t": "Hãy dùng thuốc nhỏ mắt này hai lần mỗi ngày trong một tuần."
+ },
+ {
+  "w": "cough syrup",
+  "p": "n",
+  "i": "/ˈkɔːf ˌsɪrəp/",
+  "m": "siro ho",
+  "e": "Take a spoonful of cough syrup before bed.",
+  "t": "Hãy uống một thìa siro ho trước khi đi ngủ."
+ },
+ {
+  "w": "sanitizer",
+  "p": "n",
+  "i": "/ˈsænətaɪzər/",
+  "m": "nước rửa tay khô, dung dịch sát khuẩn",
+  "e": "There is hand sanitizer at every hospital entrance.",
+  "t": "Ở mọi lối vào bệnh viện đều có nước rửa tay khô."
+ },
+ {
+  "w": "face mask",
+  "p": "n",
+  "i": "/ˈfeɪs ˌmæsk/",
+  "m": "khẩu trang",
+  "e": "Visitors must wear a face mask inside the ward.",
+  "t": "Người thăm bệnh phải đeo khẩu trang trong khu điều trị."
+ },
+ {
+  "w": "lockdown",
+  "p": "n",
+  "i": "/ˈlɑːkdaʊn/",
+  "m": "lệnh phong tỏa",
+  "e": "The city went into lockdown to slow the virus.",
+  "t": "Thành phố bị phong tỏa để làm chậm sự lây lan của vi-rút."
+ },
+ {
+  "w": "self-isolate",
+  "p": "v",
+  "i": "/ˌselfˈaɪsəleɪt/",
+  "m": "tự cách ly",
+  "e": "Anyone with a fever should self-isolate at home.",
+  "t": "Bất kỳ ai bị sốt đều nên tự cách ly tại nhà."
+ },
+ {
+  "w": "jab",
+  "p": "n",
+  "i": "/dʒæb/",
+  "m": "mũi tiêm (vắc xin)",
+  "e": "I had my flu jab at the local pharmacy.",
+  "t": "Tôi đã tiêm phòng cúm ở hiệu thuốc gần nhà."
+ },
+ {
+  "w": "panic attack",
+  "p": "n",
+  "i": "/ˈpænɪk əˌtæk/",
+  "m": "cơn hoảng loạn",
+  "e": "She had a panic attack before the exam.",
+  "t": "Cô ấy lên cơn hoảng loạn trước kỳ thi."
+ },
+ {
+  "w": "phobia",
+  "p": "n",
+  "i": "/ˈfoʊbiə/",
+  "m": "chứng sợ hãi (vô cớ)",
+  "e": "He has a phobia of needles and blood.",
+  "t": "Anh ấy mắc chứng sợ kim tiêm và máu."
+ },
+ {
+  "w": "psychologist",
+  "p": "n",
+  "i": "/saɪˈkɑːlədʒɪst/",
+  "m": "nhà tâm lý học, chuyên gia tâm lý",
+  "e": "The school psychologist helps students who feel anxious.",
+  "t": "Chuyên gia tâm lý của trường giúp đỡ những học sinh hay lo âu."
+ },
+ {
+  "w": "heart rate",
+  "p": "n",
+  "i": "/ˈhɑːrt ˌreɪt/",
+  "m": "nhịp tim",
+  "e": "Running up the stairs raises your heart rate.",
+  "t": "Chạy lên cầu thang làm nhịp tim của bạn tăng lên."
+ },
+ {
+  "w": "pregnancy",
+  "p": "n",
+  "i": "/ˈpreɡnənsi/",
+  "m": "thai kỳ, sự mang thai",
+  "e": "Women should avoid alcohol during pregnancy.",
+  "t": "Phụ nữ nên tránh rượu bia trong thời kỳ mang thai."
+ },
+ {
+  "w": "premature",
+  "p": "adj",
+  "i": "/ˌpriːməˈtʃʊr/",
+  "m": "sinh non, sớm hơn bình thường",
+  "e": "The premature baby spent weeks in an incubator.",
+  "t": "Em bé sinh non phải nằm lồng ấp nhiều tuần."
+ },
+ {
+  "w": "insulin",
+  "p": "n",
+  "i": "/ˈɪnsəlɪn/",
+  "m": "insulin (hoóc-môn hạ đường huyết)",
+  "e": "People with diabetes may need insulin every day.",
+  "t": "Người mắc bệnh tiểu đường có thể cần dùng insulin hằng ngày."
+ },
+ {
+  "w": "digest",
+  "p": "v",
+  "i": "/daɪˈdʒest/",
+  "m": "tiêu hóa",
+  "e": "Some adults find it hard to digest milk.",
+  "t": "Một số người lớn khó tiêu hóa sữa."
+ },
+ {
+  "w": "inhale",
+  "p": "v",
+  "i": "/ɪnˈheɪl/",
+  "m": "hít vào",
+  "e": "Firefighters often inhale dangerous smoke at work.",
+  "t": "Lính cứu hỏa thường hít phải khói độc khi làm việc."
+ },
+ {
+  "w": "exhale",
+  "p": "v",
+  "i": "/eksˈheɪl/",
+  "m": "thở ra",
+  "e": "Breathe in deeply, then exhale slowly.",
+  "t": "Hít thật sâu, rồi thở ra từ từ."
+ },
+ {
+  "w": "hearing loss",
+  "p": "n",
+  "i": "/ˈhɪrɪŋ ˌlɔːs/",
+  "m": "mất thính lực",
+  "e": "Loud music can cause permanent hearing loss.",
+  "t": "Nhạc to có thể gây mất thính lực vĩnh viễn."
+ },
+ {
+  "w": "dental",
+  "p": "adj",
+  "i": "/ˈdentəl/",
+  "m": "(thuộc) răng, nha khoa",
+  "e": "Regular dental care prevents serious problems later.",
+  "t": "Chăm sóc răng định kỳ giúp ngăn ngừa các vấn đề nghiêm trọng về sau."
+ },
+ {
+  "w": "critical",
+  "p": "adj",
+  "i": "/ˈkrɪtɪkəl/",
+  "m": "nguy kịch (tình trạng bệnh)",
+  "e": "The driver is in critical condition in the hospital.",
+  "t": "Tài xế đang trong tình trạng nguy kịch tại bệnh viện."
+ },
+ {
+  "w": "blood donor",
+  "p": "n",
+  "i": "/ˈblʌd ˌdoʊnər/",
+  "m": "người hiến máu",
+  "e": "Becoming a blood donor can save many lives.",
+  "t": "Trở thành người hiến máu có thể cứu sống nhiều người."
+ },
+ {
+  "w": "swab",
+  "p": "n",
+  "i": "/swɑːb/",
+  "m": "que lấy mẫu bệnh phẩm",
+  "e": "The nurse took a swab from my throat.",
+  "t": "Y tá lấy mẫu dịch từ cổ họng tôi."
+ },
+ {
+  "w": "variant",
+  "p": "n",
+  "i": "/ˈveriənt/",
+  "m": "biến thể (của vi-rút)",
+  "e": "A new variant of the virus spread worldwide.",
+  "t": "Một biến thể mới của vi-rút đã lan ra toàn thế giới."
+ },
+ {
+  "w": "smallpox",
+  "p": "n",
+  "i": "/ˈsmɔːlpɑːks/",
+  "m": "bệnh đậu mùa",
+  "e": "Smallpox was wiped out by a global vaccine campaign.",
+  "t": "Bệnh đậu mùa đã bị xóa sổ nhờ một chiến dịch tiêm chủng toàn cầu."
+ },
+ {
+  "w": "autism",
+  "p": "n",
+  "i": "/ˈɔːtɪzəm/",
+  "m": "chứng tự kỷ",
+  "e": "Early support helps children with autism.",
+  "t": "Hỗ trợ sớm giúp ích cho trẻ mắc chứng tự kỷ."
+ },
+ {
+  "w": "scratch",
+  "p": "v",
+  "i": "/skrætʃ/",
+  "m": "gãi",
+  "e": "Try not to scratch the mosquito bites.",
+  "t": "Cố đừng gãi những vết muỗi đốt."
+ },
+ {
+  "w": "nasal",
+  "p": "adj",
+  "i": "/ˈneɪzəl/",
+  "m": "(thuộc) mũi",
+  "e": "This nasal spray clears a blocked nose.",
+  "t": "Thuốc xịt mũi này làm thông mũi bị nghẹt."
+ },
+ {
+  "w": "medic",
+  "p": "n",
+  "i": "/ˈmedɪk/",
+  "m": "nhân viên y tế",
+  "e": "A medic rushed over to help the injured player.",
+  "t": "Một nhân viên y tế chạy tới giúp cầu thủ bị thương."
+ },
+ {
+  "w": "rehab",
+  "p": "n",
+  "i": "/ˈriːhæb/",
+  "m": "sự cai nghiện, phục hồi chức năng",
+  "e": "The singer spent three months in rehab.",
+  "t": "Nữ ca sĩ đã trải qua ba tháng cai nghiện."
+ },
+ {
+  "w": "ventilator",
+  "p": "n",
+  "i": "/ˈventəleɪtər/",
+  "m": "máy thở",
+  "e": "The patient was put on a ventilator overnight.",
+  "t": "Bệnh nhân được cho thở máy suốt đêm."
+ },
+ {
+  "w": "pacemaker",
+  "p": "n",
+  "i": "/ˈpeɪsmeɪkər/",
+  "m": "máy tạo nhịp tim",
+  "e": "He had a pacemaker fitted after his heart problems.",
+  "t": "Ông ấy được gắn máy tạo nhịp tim sau khi gặp vấn đề về tim."
+ },
+ {
+  "w": "cancerous",
+  "p": "adj",
+  "i": "/ˈkænsərəs/",
+  "m": "(thuộc) ung thư",
+  "e": "Tests showed that the lump was not cancerous.",
+  "t": "Xét nghiệm cho thấy khối u không phải ung thư."
+ },
+ {
+  "w": "constipation",
+  "p": "n",
+  "i": "/ˌkɑːnstəˈpeɪʃən/",
+  "m": "chứng táo bón",
+  "e": "Eating more fiber helps prevent constipation.",
+  "t": "Ăn nhiều chất xơ giúp ngăn ngừa táo bón."
+ },
+ {
+  "w": "bloated",
+  "p": "adj",
+  "i": "/ˈbloʊtɪd/",
+  "m": "đầy hơi, chướng bụng",
+  "e": "I always feel bloated after a big meal.",
+  "t": "Tôi luôn thấy chướng bụng sau một bữa ăn no."
+ },
+ {
+  "w": "blurred",
+  "p": "adj",
+  "i": "/blɝːd/",
+  "m": "mờ, nhòe (thị lực)",
+  "e": "High blood sugar can cause blurred vision.",
+  "t": "Đường huyết cao có thể gây mờ mắt."
+ },
+ {
+  "w": "nostril",
+  "p": "n",
+  "i": "/ˈnɑːstrəl/",
+  "m": "lỗ mũi",
+  "e": "Blood was coming from his left nostril.",
+  "t": "Máu chảy ra từ lỗ mũi bên trái của anh ấy."
+ },
+ {
+  "w": "bladder",
+  "p": "n",
+  "i": "/ˈblædər/",
+  "m": "bàng quang",
+  "e": "Drinking plenty of water keeps your bladder healthy.",
+  "t": "Uống nhiều nước giúp bàng quang khỏe mạnh."
+ },
+ {
+  "w": "nicotine",
+  "p": "n",
+  "i": "/ˈnɪkətiːn/",
+  "m": "nicotin",
+  "e": "Nicotine is the substance that makes smoking addictive.",
+  "t": "Nicotin là chất khiến việc hút thuốc gây nghiện."
+ },
+ {
+  "w": "disinfectant",
+  "p": "n",
+  "i": "/ˌdɪsɪnˈfektənt/",
+  "m": "chất khử trùng",
+  "e": "Cleaners wiped every surface with disinfectant.",
+  "t": "Nhân viên vệ sinh lau mọi bề mặt bằng chất khử trùng."
+ },
+ {
+  "w": "bloodshot",
+  "p": "adj",
+  "i": "/ˈblʌdʃɑːt/",
+  "m": "(mắt) đỏ ngầu",
+  "e": "His eyes were bloodshot after a sleepless night.",
+  "t": "Mắt anh ấy đỏ ngầu sau một đêm mất ngủ."
  }
 ]

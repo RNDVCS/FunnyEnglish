@@ -718,5 +718,565 @@
   "m": "lệnh khám xét",
   "e": "Police need a search warrant to enter the house.",
   "t": "Cảnh sát cần lệnh khám xét để vào ngôi nhà."
+ },
+ {
+  "w": "judgment",
+  "p": "n",
+  "i": "/ˈdʒʌdʒmənt/",
+  "m": "phán quyết, bản án của tòa",
+  "e": "The court will deliver its judgment next week.",
+  "t": "Tòa án sẽ tuyên phán quyết vào tuần tới."
+ },
+ {
+  "w": "ruling",
+  "p": "n",
+  "i": "/ˈruːlɪŋ/",
+  "m": "phán quyết, quyết định của tòa",
+  "e": "The judge's ruling surprised many legal experts.",
+  "t": "Phán quyết của thẩm phán khiến nhiều chuyên gia pháp lý bất ngờ."
+ },
+ {
+  "w": "hearing",
+  "p": "n",
+  "i": "/ˈhɪrɪŋ/",
+  "m": "phiên điều trần, phiên tòa",
+  "e": "The hearing was delayed because a key witness was ill.",
+  "t": "Phiên tòa bị hoãn vì một nhân chứng quan trọng bị ốm."
+ },
+ {
+  "w": "magistrate",
+  "p": "n",
+  "i": "/ˈmædʒɪstreɪt/",
+  "m": "thẩm phán tòa sơ thẩm",
+  "e": "The magistrate fined him for driving without insurance.",
+  "t": "Thẩm phán đã phạt anh ta vì lái xe không có bảo hiểm."
+ },
+ {
+  "w": "courthouse",
+  "p": "n",
+  "i": "/ˈkɔːrthaʊs/",
+  "m": "tòa nhà tòa án",
+  "e": "Reporters waited outside the courthouse all morning.",
+  "t": "Các phóng viên chờ bên ngoài tòa án suốt buổi sáng."
+ },
+ {
+  "w": "damages",
+  "p": "n",
+  "i": "/ˈdæmɪdʒɪz/",
+  "m": "tiền bồi thường thiệt hại",
+  "e": "The newspaper had to pay damages to the actor.",
+  "t": "Tờ báo phải trả tiền bồi thường thiệt hại cho nam diễn viên."
+ },
+ {
+  "w": "liable",
+  "p": "adj",
+  "i": "/ˈlaɪəbəl/",
+  "m": "chịu trách nhiệm pháp lý",
+  "e": "The company was found liable for the accident.",
+  "t": "Công ty bị xác định phải chịu trách nhiệm pháp lý về vụ tai nạn."
+ },
+ {
+  "w": "imprison",
+  "p": "v",
+  "i": "/ɪmˈprɪzən/",
+  "m": "bỏ tù, giam cầm",
+  "e": "The regime imprisoned journalists who criticized the president.",
+  "t": "Chế độ đó đã bỏ tù các nhà báo chỉ trích tổng thống."
+ },
+ {
+  "w": "sworn",
+  "p": "adj",
+  "i": "/swɔːrn/",
+  "m": "đã tuyên thệ",
+  "e": "She gave a sworn statement to the police.",
+  "t": "Cô ấy đã đưa ra lời khai có tuyên thệ với cảnh sát."
+ },
+ {
+  "w": "legally",
+  "p": "adv",
+  "i": "/ˈliːɡəli/",
+  "m": "về mặt pháp lý, hợp pháp",
+  "e": "The agreement is not legally valid without a signature.",
+  "t": "Thỏa thuận không có giá trị pháp lý nếu thiếu chữ ký."
+ },
+ {
+  "w": "juror",
+  "p": "n",
+  "i": "/ˈdʒʊrər/",
+  "m": "bồi thẩm viên",
+  "e": "One juror was dismissed for talking to the press.",
+  "t": "Một bồi thẩm viên bị loại vì nói chuyện với báo chí."
+ },
+ {
+  "w": "plea",
+  "p": "n",
+  "i": "/pliː/",
+  "m": "lời khai nhận hoặc chối tội",
+  "e": "The accused man entered a plea of not guilty.",
+  "t": "Bị cáo khai rằng mình không có tội."
+ },
+ {
+  "w": "retrial",
+  "p": "n",
+  "i": "/ˈriːtraɪəl/",
+  "m": "phiên tòa xét xử lại",
+  "e": "New evidence led the judge to order a retrial.",
+  "t": "Bằng chứng mới khiến thẩm phán ra lệnh xét xử lại."
+ },
+ {
+  "w": "felony",
+  "p": "n",
+  "i": "/ˈfeləni/",
+  "m": "trọng tội",
+  "e": "Armed robbery is a serious felony in every state.",
+  "t": "Cướp có vũ trang là trọng tội nghiêm trọng ở mọi bang."
+ },
+ {
+  "w": "congress",
+  "p": "n",
+  "i": "/ˈkɑːŋɡrəs/",
+  "m": "quốc hội (Mỹ), đại hội",
+  "e": "The plan needs approval from congress before it can begin.",
+  "t": "Kế hoạch cần quốc hội thông qua trước khi có thể bắt đầu."
+ },
+ {
+  "w": "senate",
+  "p": "n",
+  "i": "/ˈsenət/",
+  "m": "thượng viện",
+  "e": "The senate voted against the new tax law.",
+  "t": "Thượng viện đã bỏ phiếu chống luật thuế mới."
+ },
+ {
+  "w": "chamber",
+  "p": "n",
+  "i": "/ˈtʃeɪmbər/",
+  "m": "viện (của nghị viện)",
+  "e": "The bill now moves to the upper chamber for debate.",
+  "t": "Dự luật giờ được chuyển lên thượng viện để tranh luận."
+ },
+ {
+  "w": "unanimously",
+  "p": "adv",
+  "i": "/juˈnænɪməsli/",
+  "m": "một cách nhất trí",
+  "e": "The council voted unanimously to build a new hospital.",
+  "t": "Hội đồng nhất trí bỏ phiếu xây một bệnh viện mới."
+ },
+ {
+  "w": "unconstitutional",
+  "p": "adj",
+  "i": "/ˌʌnkɑːnstɪˈtuːʃənəl/",
+  "m": "vi hiến",
+  "e": "The court declared the new law unconstitutional.",
+  "t": "Tòa án tuyên bố đạo luật mới là vi hiến."
+ },
+ {
+  "w": "nomination",
+  "p": "n",
+  "i": "/ˌnɑːmɪˈneɪʃən/",
+  "m": "sự đề cử (ứng viên)",
+  "e": "She won her party's nomination for governor.",
+  "t": "Bà ấy giành được sự đề cử của đảng cho chức thống đốc."
+ },
+ {
+  "w": "challenger",
+  "p": "n",
+  "i": "/ˈtʃælɪndʒər/",
+  "m": "ứng viên thách thức",
+  "e": "The young challenger beat the mayor by a few votes.",
+  "t": "Ứng viên trẻ thách thức đã đánh bại thị trưởng với cách biệt vài phiếu."
+ },
+ {
+  "w": "primary",
+  "p": "n",
+  "i": "/ˈpraɪmeri/",
+  "m": "cuộc bầu cử sơ bộ",
+  "e": "He lost the primary and left the race.",
+  "t": "Ông ấy thua cuộc bầu cử sơ bộ và rút khỏi cuộc đua."
+ },
+ {
+  "w": "margin",
+  "p": "n",
+  "i": "/ˈmɑːrdʒɪn/",
+  "m": "cách biệt (số phiếu)",
+  "e": "The president won by a very small margin.",
+  "t": "Tổng thống thắng với cách biệt rất sít sao."
+ },
+ {
+  "w": "tally",
+  "p": "n",
+  "i": "/ˈtæli/",
+  "m": "tổng số đếm được (phiếu)",
+  "e": "The final tally showed a clear win for the opposition.",
+  "t": "Tổng kiểm phiếu cuối cùng cho thấy phe đối lập thắng rõ ràng."
+ },
+ {
+  "w": "rigged",
+  "p": "adj",
+  "i": "/rɪɡd/",
+  "m": "bị gian lận, bị dàn xếp",
+  "e": "Observers said the election was rigged.",
+  "t": "Các quan sát viên nói cuộc bầu cử đã bị gian lận."
+ },
+ {
+  "w": "elected",
+  "p": "adj",
+  "i": "/ɪˈlektɪd/",
+  "m": "được bầu",
+  "e": "Elected officials must listen to the people they serve.",
+  "t": "Các quan chức dân cử phải lắng nghe người dân mà họ phục vụ."
+ },
+ {
+  "w": "incoming",
+  "p": "adj",
+  "i": "/ˈɪnkʌmɪŋ/",
+  "m": "sắp nhậm chức",
+  "e": "The incoming government promised to fight corruption.",
+  "t": "Chính phủ sắp nhậm chức hứa sẽ chống tham nhũng."
+ },
+ {
+  "w": "narrowly",
+  "p": "adv",
+  "i": "/ˈnæroʊli/",
+  "m": "sát nút, suýt soát",
+  "e": "The law was narrowly approved after a long debate.",
+  "t": "Đạo luật được thông qua sát nút sau một cuộc tranh luận dài."
+ },
+ {
+  "w": "overwhelmingly",
+  "p": "adv",
+  "i": "/ˌoʊvərˈwelmɪŋli/",
+  "m": "với số đông áp đảo",
+  "e": "Voters overwhelmingly rejected the proposal.",
+  "t": "Cử tri bác bỏ đề xuất với số đông áp đảo."
+ },
+ {
+  "w": "disputed",
+  "p": "adj",
+  "i": "/dɪˈspjuːtɪd/",
+  "m": "bị tranh cãi, bị khiếu nại",
+  "e": "The disputed election result was taken to court.",
+  "t": "Kết quả bầu cử bị tranh cãi đã được đưa ra tòa."
+ },
+ {
+  "w": "fraudulent",
+  "p": "adj",
+  "i": "/ˈfrɔːdʒələnt/",
+  "m": "gian lận, lừa đảo",
+  "e": "Officials found hundreds of fraudulent votes.",
+  "t": "Các quan chức phát hiện hàng trăm phiếu bầu gian lận."
+ },
+ {
+  "w": "chancellor",
+  "p": "n",
+  "i": "/ˈtʃænsələr/",
+  "m": "thủ tướng (Đức), bộ trưởng tài chính (Anh)",
+  "e": "The chancellor announced new spending on schools.",
+  "t": "Thủ tướng công bố khoản chi mới cho trường học."
+ },
+ {
+  "w": "premier",
+  "p": "n",
+  "i": "/prɪˈmɪr/",
+  "m": "thủ tướng",
+  "e": "The premier met business leaders to discuss the economy.",
+  "t": "Thủ tướng gặp các lãnh đạo doanh nghiệp để bàn về kinh tế."
+ },
+ {
+  "w": "treasury",
+  "p": "n",
+  "i": "/ˈtreʒəri/",
+  "m": "bộ tài chính, ngân khố",
+  "e": "The treasury warned that public debt was rising fast.",
+  "t": "Bộ tài chính cảnh báo nợ công đang tăng nhanh."
+ },
+ {
+  "w": "commissioner",
+  "p": "n",
+  "i": "/kəˈmɪʃənər/",
+  "m": "ủy viên, người đứng đầu cơ quan",
+  "e": "The police commissioner promised a full investigation.",
+  "t": "Ủy viên cảnh sát hứa sẽ điều tra toàn diện."
+ },
+ {
+  "w": "aide",
+  "p": "n",
+  "i": "/eɪd/",
+  "m": "trợ lý (của chính khách)",
+  "e": "A senior aide to the president resigned yesterday.",
+  "t": "Một trợ lý cấp cao của tổng thống đã từ chức hôm qua."
+ },
+ {
+  "w": "interim",
+  "p": "adj",
+  "i": "/ˈɪntərɪm/",
+  "m": "lâm thời, tạm quyền",
+  "e": "An interim leader will run the party until the election.",
+  "t": "Một lãnh đạo tạm quyền sẽ điều hành đảng cho đến cuộc bầu cử."
+ },
+ {
+  "w": "politically",
+  "p": "adv",
+  "i": "/pəˈlɪtɪkli/",
+  "m": "về mặt chính trị",
+  "e": "Raising taxes before an election is politically risky.",
+  "t": "Tăng thuế trước bầu cử là việc rủi ro về mặt chính trị."
+ },
+ {
+  "w": "unelected",
+  "p": "adj",
+  "i": "/ˌʌnɪˈlektɪd/",
+  "m": "không qua bầu cử",
+  "e": "Critics say unelected officials have too much power.",
+  "t": "Những người chỉ trích nói các quan chức không qua bầu cử có quá nhiều quyền lực."
+ },
+ {
+  "w": "inaugurate",
+  "p": "v",
+  "i": "/ɪˈnɔːɡjəreɪt/",
+  "m": "làm lễ nhậm chức cho",
+  "e": "The new president will be inaugurated in January.",
+  "t": "Tân tổng thống sẽ nhậm chức vào tháng Một."
+ },
+ {
+  "w": "nationalist",
+  "p": "n",
+  "i": "/ˈnæʃənəlɪst/",
+  "m": "người theo chủ nghĩa dân tộc",
+  "e": "The nationalists want stricter controls on immigration.",
+  "t": "Những người theo chủ nghĩa dân tộc muốn kiểm soát nhập cư chặt hơn."
+ },
+ {
+  "w": "fascism",
+  "p": "n",
+  "i": "/ˈfæʃɪzəm/",
+  "m": "chủ nghĩa phát xít",
+  "e": "Many writers fled their country to escape fascism.",
+  "t": "Nhiều nhà văn đã rời bỏ đất nước để thoát khỏi chủ nghĩa phát xít."
+ },
+ {
+  "w": "ideological",
+  "p": "adj",
+  "i": "/ˌaɪdiəˈlɑːdʒɪkəl/",
+  "m": "thuộc hệ tư tưởng",
+  "e": "The two parties have deep ideological differences.",
+  "t": "Hai đảng có những khác biệt sâu sắc về hệ tư tưởng."
+ },
+ {
+  "w": "far-right",
+  "p": "adj",
+  "i": "/ˌfɑːrˈraɪt/",
+  "m": "cực hữu",
+  "e": "A far-right party won seats in parliament for the first time.",
+  "t": "Một đảng cực hữu lần đầu tiên giành ghế trong quốc hội."
+ },
+ {
+  "w": "leftist",
+  "p": "adj",
+  "i": "/ˈleftɪst/",
+  "m": "thiên tả, cánh tả",
+  "e": "The leftist candidate promised free university education.",
+  "t": "Ứng viên cánh tả hứa giáo dục đại học miễn phí."
+ },
+ {
+  "w": "treason",
+  "p": "n",
+  "i": "/ˈtriːzən/",
+  "m": "tội phản quốc",
+  "e": "The general was accused of treason after the failed coup.",
+  "t": "Viên tướng bị buộc tội phản quốc sau cuộc đảo chính thất bại."
+ },
+ {
+  "w": "tyrant",
+  "p": "n",
+  "i": "/ˈtaɪrənt/",
+  "m": "bạo chúa, kẻ độc tài",
+  "e": "The people finally rose up against the tyrant.",
+  "t": "Người dân cuối cùng đã nổi dậy chống lại bạo chúa."
+ },
+ {
+  "w": "pro-democracy",
+  "p": "adj",
+  "i": "/ˌproʊdɪˈmɑːkrəsi/",
+  "m": "ủng hộ dân chủ",
+  "e": "Thousands joined the pro-democracy march in the capital.",
+  "t": "Hàng nghìn người tham gia cuộc tuần hành ủng hộ dân chủ ở thủ đô."
+ },
+ {
+  "w": "anti-government",
+  "p": "adj",
+  "i": "/ˌæntiˈɡʌvərnmənt/",
+  "m": "chống chính phủ",
+  "e": "Police broke up an anti-government protest last night.",
+  "t": "Cảnh sát đã giải tán một cuộc biểu tình chống chính phủ đêm qua."
+ },
+ {
+  "w": "persecution",
+  "p": "n",
+  "i": "/ˌpɜːrsɪˈkjuːʃən/",
+  "m": "sự ngược đãi, đàn áp",
+  "e": "They left the country to escape political persecution.",
+  "t": "Họ rời đất nước để thoát khỏi sự đàn áp chính trị."
+ },
+ {
+  "w": "stronghold",
+  "p": "n",
+  "i": "/ˈstrɔːŋhoʊld/",
+  "m": "thành trì ủng hộ (của một đảng)",
+  "e": "The city has long been a stronghold of the left.",
+  "t": "Thành phố này từ lâu đã là thành trì của cánh tả."
+ },
+ {
+  "w": "mayoral",
+  "p": "adj",
+  "i": "/ˈmeɪərəl/",
+  "m": "thuộc thị trưởng",
+  "e": "Five candidates are running in the mayoral race.",
+  "t": "Năm ứng viên đang tranh cử trong cuộc đua thị trưởng."
+ },
+ {
+  "w": "eligibility",
+  "p": "n",
+  "i": "/ˌelɪdʒəˈbɪləti/",
+  "m": "tư cách hợp lệ, đủ điều kiện",
+  "e": "Officials checked the eligibility of every voter.",
+  "t": "Các quan chức đã kiểm tra tư cách hợp lệ của từng cử tri."
+ },
+ {
+  "w": "provincial",
+  "p": "adj",
+  "i": "/prəˈvɪnʃəl/",
+  "m": "thuộc tỉnh",
+  "e": "The provincial government controls hospitals and schools.",
+  "t": "Chính quyền tỉnh quản lý bệnh viện và trường học."
+ },
+ {
+  "w": "municipality",
+  "p": "n",
+  "i": "/mjuːˌnɪsɪˈpæləti/",
+  "m": "đơn vị hành chính đô thị",
+  "e": "Each municipality collects its own local taxes.",
+  "t": "Mỗi đô thị tự thu các loại thuế địa phương của mình."
+ },
+ {
+  "w": "fundraiser",
+  "p": "n",
+  "i": "/ˈfʌndreɪzər/",
+  "m": "buổi gây quỹ",
+  "e": "The senator held a fundraiser for her election campaign.",
+  "t": "Nữ thượng nghị sĩ tổ chức buổi gây quỹ cho chiến dịch tranh cử."
+ },
+ {
+  "w": "outvote",
+  "p": "v",
+  "i": "/ˌaʊtˈvoʊt/",
+  "m": "thắng phiếu, áp đảo về số phiếu",
+  "e": "The smaller parties were outvoted on every issue.",
+  "t": "Các đảng nhỏ bị áp đảo về số phiếu trong mọi vấn đề."
+ },
+ {
+  "w": "transition",
+  "p": "n",
+  "i": "/trænˈzɪʃən/",
+  "m": "sự chuyển giao (quyền lực)",
+  "e": "The country made a peaceful transition to democracy.",
+  "t": "Đất nước đã chuyển đổi sang dân chủ một cách hòa bình."
+ },
+ {
+  "w": "life sentence",
+  "p": "n",
+  "i": "/ˌlaɪf ˈsentəns/",
+  "m": "án tù chung thân",
+  "e": "The killer was given a life sentence.",
+  "t": "Kẻ sát nhân bị kết án tù chung thân."
+ },
+ {
+  "w": "supreme court",
+  "p": "n",
+  "i": "/suːˌpriːm ˈkɔːrt/",
+  "m": "tòa án tối cao",
+  "e": "The supreme court will make the final decision.",
+  "t": "Tòa án tối cao sẽ đưa ra quyết định cuối cùng."
+ },
+ {
+  "w": "bill of rights",
+  "p": "n",
+  "i": "/ˌbɪl əv ˈraɪts/",
+  "m": "tuyên ngôn nhân quyền, đạo luật dân quyền",
+  "e": "The bill of rights protects freedom of religion.",
+  "t": "Đạo luật về các quyền bảo vệ tự do tôn giáo."
+ },
+ {
+  "w": "ballot box",
+  "p": "n",
+  "i": "/ˈbælət ˌbɑːks/",
+  "m": "thùng phiếu; lá phiếu",
+  "e": "People will give their answer at the ballot box.",
+  "t": "Người dân sẽ đưa ra câu trả lời qua lá phiếu."
+ },
+ {
+  "w": "exit poll",
+  "p": "n",
+  "i": "/ˈeɡzɪt ˌpoʊl/",
+  "m": "thăm dò ý kiến khi rời điểm bầu",
+  "e": "An exit poll suggests the ruling party has lost.",
+  "t": "Một cuộc thăm dò tại điểm bầu cho thấy đảng cầm quyền đã thua."
+ },
+ {
+  "w": "running mate",
+  "p": "n",
+  "i": "/ˈrʌnɪŋ ˌmeɪt/",
+  "m": "người cùng liên danh tranh cử",
+  "e": "She chose a popular governor as her running mate.",
+  "t": "Bà ấy chọn một thống đốc được yêu mến làm người cùng liên danh."
+ },
+ {
+  "w": "press secretary",
+  "p": "n",
+  "i": "/ˈpres ˌsekrəteri/",
+  "m": "thư ký báo chí",
+  "e": "The press secretary refused to answer any questions.",
+  "t": "Thư ký báo chí từ chối trả lời mọi câu hỏi."
+ },
+ {
+  "w": "swing state",
+  "p": "n",
+  "i": "/ˈswɪŋ ˌsteɪt/",
+  "m": "bang dao động (chưa ngả về bên nào)",
+  "e": "Both candidates spent the final week in swing states.",
+  "t": "Cả hai ứng viên dành tuần cuối cùng ở các bang dao động."
+ },
+ {
+  "w": "public office",
+  "p": "n",
+  "i": "/ˌpʌblɪk ˈɔːfɪs/",
+  "m": "chức vụ công",
+  "e": "He was banned from holding public office for five years.",
+  "t": "Ông ta bị cấm giữ chức vụ công trong năm năm."
+ },
+ {
+  "w": "legal aid",
+  "p": "n",
+  "i": "/ˌliːɡəl ˈeɪd/",
+  "m": "trợ giúp pháp lý (miễn phí)",
+  "e": "Poor families can apply for legal aid.",
+  "t": "Các gia đình nghèo có thể xin trợ giúp pháp lý."
+ },
+ {
+  "w": "lawmaking",
+  "p": "n",
+  "i": "/ˈlɔːˌmeɪkɪŋ/",
+  "m": "việc làm luật, lập pháp",
+  "e": "Lawmaking is slow when parliament is deeply divided.",
+  "t": "Việc làm luật diễn ra chậm khi quốc hội chia rẽ sâu sắc."
+ },
+ {
+  "w": "canvasser",
+  "p": "n",
+  "i": "/ˈkænvəsər/",
+  "m": "người đi vận động bầu cử",
+  "e": "Canvassers knocked on every door in the neighborhood.",
+  "t": "Những người vận động bầu cử gõ cửa từng nhà trong khu phố."
  }
 ]

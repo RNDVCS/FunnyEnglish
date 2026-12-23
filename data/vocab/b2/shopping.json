@@ -718,5 +718,621 @@
   "m": "thẻ quà tặng",
   "e": "She gave me a gift card for my birthday.",
   "t": "Cô ấy tặng tôi một thẻ quà tặng nhân dịp sinh nhật."
+ },
+ {
+  "w": "storekeeper",
+  "p": "n",
+  "i": "/ˈstɔːrˌkiːpər/",
+  "m": "chủ cửa hàng",
+  "e": "The storekeeper knew every customer in the village by name.",
+  "t": "Ông chủ cửa hàng biết tên mọi khách hàng trong làng."
+ },
+ {
+  "w": "shopworker",
+  "p": "n",
+  "i": "/ˈʃɑːpˌwɜːrkər/",
+  "m": "nhân viên bán hàng",
+  "e": "Shopworkers often work long hours before the holidays.",
+  "t": "Nhân viên bán hàng thường làm việc nhiều giờ trước kỳ nghỉ lễ."
+ },
+ {
+  "w": "megastore",
+  "p": "n",
+  "i": "/ˈmeɡəstɔːr/",
+  "m": "siêu cửa hàng cực lớn",
+  "e": "A huge electronics megastore opened on the edge of town.",
+  "t": "Một siêu cửa hàng điện tử khổng lồ mở ở rìa thị trấn."
+ },
+ {
+  "w": "hypermarket",
+  "p": "n",
+  "i": "/ˈhaɪpərˌmɑːrkɪt/",
+  "m": "đại siêu thị",
+  "e": "The hypermarket sells everything from bread to televisions.",
+  "t": "Đại siêu thị bán mọi thứ từ bánh mì đến ti vi."
+ },
+ {
+  "w": "greengrocer",
+  "p": "n",
+  "i": "/ˈɡriːnˌɡroʊsər/",
+  "m": "người bán rau quả, cửa hàng rau quả",
+  "e": "I buy fresh fruit from the greengrocer on the corner.",
+  "t": "Tôi mua trái cây tươi ở cửa hàng rau quả đầu phố."
+ },
+ {
+  "w": "delicatessen",
+  "p": "n",
+  "i": "/ˌdelɪkəˈtesən/",
+  "m": "cửa hàng thực phẩm đặc sản",
+  "e": "The delicatessen sells imported cheese and cold meats.",
+  "t": "Cửa hàng đặc sản bán phô mai nhập khẩu và thịt nguội."
+ },
+ {
+  "w": "stationer",
+  "p": "n",
+  "i": "/ˈsteɪʃənər/",
+  "m": "cửa hàng văn phòng phẩm",
+  "e": "I bought envelopes and a diary at the stationer.",
+  "t": "Tôi mua phong bì và một cuốn sổ tay ở cửa hàng văn phòng phẩm."
+ },
+ {
+  "w": "homeware",
+  "p": "n",
+  "i": "/ˈhoʊmwer/",
+  "m": "đồ gia dụng (bán lẻ)",
+  "e": "The homeware section sells cushions, lamps and kitchen tools.",
+  "t": "Gian đồ gia dụng bán gối tựa, đèn và dụng cụ nhà bếp."
+ },
+ {
+  "w": "stockroom",
+  "p": "n",
+  "i": "/ˈstɑːkruːm/",
+  "m": "kho hàng của cửa hàng",
+  "e": "The assistant checked the stockroom for my size.",
+  "t": "Nhân viên kiểm tra kho hàng xem có cỡ của tôi không."
+ },
+ {
+  "w": "shelf-stacker",
+  "p": "n",
+  "i": "/ˈʃelf ˌstækər/",
+  "m": "nhân viên xếp hàng lên kệ",
+  "e": "He worked as a shelf-stacker in a supermarket at night.",
+  "t": "Anh ấy làm nhân viên xếp hàng lên kệ ở siêu thị vào ban đêm."
+ },
+ {
+  "w": "well-stocked",
+  "p": "adj",
+  "i": "/ˌwel ˈstɑːkt/",
+  "m": "có nhiều hàng, đầy đủ hàng hóa",
+  "e": "The village has a small but well-stocked shop.",
+  "t": "Ngôi làng có một cửa hàng nhỏ nhưng đầy đủ hàng hóa."
+ },
+ {
+  "w": "in-stock",
+  "p": "adj",
+  "i": "/ˌɪn ˈstɑːk/",
+  "m": "còn hàng",
+  "e": "The website only shows in-stock items by default.",
+  "t": "Trang web mặc định chỉ hiển thị các mặt hàng còn hàng."
+ },
+ {
+  "w": "own-brand",
+  "p": "adj",
+  "i": "/ˌoʊn ˈbrænd/",
+  "m": "nhãn hàng riêng của cửa hàng",
+  "e": "Own-brand products are usually cheaper than famous labels.",
+  "t": "Sản phẩm nhãn hàng riêng thường rẻ hơn các nhãn hiệu nổi tiếng."
+ },
+ {
+  "w": "staples",
+  "p": "n",
+  "i": "/ˈsteɪpəlz/",
+  "m": "mặt hàng thiết yếu",
+  "e": "Prices of staples like rice and oil have risen sharply.",
+  "t": "Giá các mặt hàng thiết yếu như gạo và dầu ăn đã tăng mạnh."
+ },
+ {
+  "w": "shopfront",
+  "p": "n",
+  "i": "/ˈʃɑːpfrʌnt/",
+  "m": "mặt tiền cửa hàng",
+  "e": "The bakery repainted its shopfront in bright yellow.",
+  "t": "Tiệm bánh sơn lại mặt tiền cửa hàng màu vàng tươi."
+ },
+ {
+  "w": "anti-theft",
+  "p": "adj",
+  "i": "/ˌænti ˈθeft/",
+  "m": "chống trộm",
+  "e": "Expensive jackets have anti-theft tags attached.",
+  "t": "Những chiếc áo khoác đắt tiền được gắn thẻ chống trộm."
+ },
+ {
+  "w": "top-rated",
+  "p": "adj",
+  "i": "/ˌtɑːp ˈreɪtɪd/",
+  "m": "được đánh giá cao nhất",
+  "e": "I always check the top-rated products before buying.",
+  "t": "Tôi luôn xem các sản phẩm được đánh giá cao nhất trước khi mua."
+ },
+ {
+  "w": "webshop",
+  "p": "n",
+  "i": "/ˈwebʃɑːp/",
+  "m": "cửa hàng trực tuyến",
+  "e": "The small bakery now sells cakes through its webshop.",
+  "t": "Tiệm bánh nhỏ giờ bán bánh qua cửa hàng trực tuyến của mình."
+ },
+ {
+  "w": "one-click",
+  "p": "adj",
+  "i": "/ˌwʌn ˈklɪk/",
+  "m": "chỉ cần một cú nhấp",
+  "e": "One-click ordering makes it far too easy to overspend.",
+  "t": "Đặt hàng chỉ bằng một cú nhấp khiến việc tiêu quá tay trở nên quá dễ."
+ },
+ {
+  "w": "five-star",
+  "p": "adj",
+  "i": "/ˌfaɪv ˈstɑːr/",
+  "m": "năm sao, đánh giá tốt nhất",
+  "e": "The blender has hundreds of five-star reviews online.",
+  "t": "Chiếc máy xay sinh tố có hàng trăm đánh giá năm sao trên mạng."
+ },
+ {
+  "w": "verified",
+  "p": "adj",
+  "i": "/ˈverɪfaɪd/",
+  "m": "đã được xác minh",
+  "e": "Only reviews from verified buyers appear on the page.",
+  "t": "Chỉ những đánh giá từ người mua đã xác minh mới hiện trên trang."
+ },
+ {
+  "w": "in-app",
+  "p": "adj",
+  "i": "/ˌɪn ˈæp/",
+  "m": "trong ứng dụng",
+  "e": "The game is free, but in-app purchases add up quickly.",
+  "t": "Trò chơi miễn phí, nhưng các khoản mua trong ứng dụng cộng dồn rất nhanh."
+ },
+ {
+  "w": "click-and-collect",
+  "p": "n",
+  "i": "/ˌklɪk ən kəˈlekt/",
+  "m": "đặt hàng trực tuyến, nhận tại cửa hàng",
+  "e": "Click-and-collect lets you avoid delivery charges.",
+  "t": "Đặt trực tuyến nhận tại cửa hàng giúp bạn tránh phí giao hàng."
+ },
+ {
+  "w": "add-on",
+  "p": "n",
+  "i": "/ˈæd ɑːn/",
+  "m": "phụ kiện, dịch vụ mua thêm",
+  "e": "The cheap ticket price does not include add-ons like luggage.",
+  "t": "Giá vé rẻ không bao gồm các dịch vụ mua thêm như hành lý."
+ },
+ {
+  "w": "returnable",
+  "p": "adj",
+  "i": "/rɪˈtɜːrnəbəl/",
+  "m": "có thể trả lại",
+  "e": "Sale items are not returnable unless they are faulty.",
+  "t": "Hàng giảm giá không được trả lại trừ khi bị lỗi."
+ },
+ {
+  "w": "exchangeable",
+  "p": "adj",
+  "i": "/ɪksˈtʃeɪndʒəbəl/",
+  "m": "có thể đổi",
+  "e": "Gifts are exchangeable within thirty days with a receipt.",
+  "t": "Quà tặng có thể đổi trong vòng ba mươi ngày nếu có hóa đơn."
+ },
+ {
+  "w": "hassle-free",
+  "p": "adj",
+  "i": "/ˌhæsəl ˈfriː/",
+  "m": "không rắc rối, dễ dàng",
+  "e": "The shop promises hassle-free returns for all customers.",
+  "t": "Cửa hàng cam kết đổi trả dễ dàng cho mọi khách hàng."
+ },
+ {
+  "w": "labeling",
+  "p": "n",
+  "i": "/ˈleɪbəlɪŋ/",
+  "m": "việc ghi nhãn sản phẩm",
+  "e": "Clear labeling helps shoppers avoid harmful ingredients.",
+  "t": "Việc ghi nhãn rõ ràng giúp người mua tránh các thành phần có hại."
+ },
+ {
+  "w": "unopened",
+  "p": "adj",
+  "i": "/ʌnˈoʊpənd/",
+  "m": "chưa mở (bao bì)",
+  "e": "You can return unopened items for a full refund.",
+  "t": "Bạn có thể trả lại hàng chưa mở để được hoàn tiền đầy đủ."
+ },
+ {
+  "w": "unused",
+  "p": "adj",
+  "i": "/ʌnˈjuːzd/",
+  "m": "chưa sử dụng",
+  "e": "Unused vouchers cannot be exchanged for cash.",
+  "t": "Phiếu mua hàng chưa dùng không thể đổi ra tiền mặt."
+ },
+ {
+  "w": "recalled",
+  "p": "adj",
+  "i": "/rɪˈkɔːld/",
+  "m": "bị thu hồi (sản phẩm lỗi)",
+  "e": "Customers can bring recalled cribs back to any store.",
+  "t": "Khách hàng có thể mang những chiếc nôi bị thu hồi trả lại bất kỳ cửa hàng nào."
+ },
+ {
+  "w": "two-for-one",
+  "p": "adj",
+  "i": "/ˌtuː fər ˈwʌn/",
+  "m": "mua một tặng một",
+  "e": "The supermarket has a two-for-one offer on biscuits.",
+  "t": "Siêu thị có ưu đãi mua một tặng một cho bánh quy."
+ },
+ {
+  "w": "underpriced",
+  "p": "adj",
+  "i": "/ˌʌndərˈpraɪst/",
+  "m": "định giá thấp hơn giá trị",
+  "e": "Collectors snapped up the underpriced paintings at once.",
+  "t": "Các nhà sưu tầm lập tức chộp lấy những bức tranh được định giá thấp."
+ },
+ {
+  "w": "upmarket",
+  "p": "adj",
+  "i": "/ˌʌpˈmɑːrkɪt/",
+  "m": "cao cấp, dành cho khách giàu",
+  "e": "The brand moved upmarket and doubled its prices.",
+  "t": "Thương hiệu chuyển sang phân khúc cao cấp và tăng giá gấp đôi."
+ },
+ {
+  "w": "mid-range",
+  "p": "adj",
+  "i": "/ˌmɪd ˈreɪndʒ/",
+  "m": "tầm trung",
+  "e": "A mid-range laptop is fine for most students.",
+  "t": "Một chiếc máy tính xách tay tầm trung là đủ cho hầu hết sinh viên."
+ },
+ {
+  "w": "sky-high",
+  "p": "adj",
+  "i": "/ˌskaɪ ˈhaɪ/",
+  "m": "cao ngất ngưởng",
+  "e": "Sky-high prices kept tourists away from the shops.",
+  "t": "Giá cao ngất ngưởng khiến du khách tránh xa các cửa hàng."
+ },
+ {
+  "w": "rock-bottom",
+  "p": "adj",
+  "i": "/ˌrɑːk ˈbɑːtəm/",
+  "m": "thấp nhất có thể (giá)",
+  "e": "Everything in the closing sale is at rock-bottom prices.",
+  "t": "Mọi thứ trong đợt bán thanh lý đều có giá thấp nhất có thể."
+ },
+ {
+  "w": "tempting",
+  "p": "adj",
+  "i": "/ˈtemptɪŋ/",
+  "m": "hấp dẫn, gây cám dỗ",
+  "e": "The discounts were tempting, but I didn't need anything.",
+  "t": "Mức giảm giá rất hấp dẫn, nhưng tôi không cần thứ gì cả."
+ },
+ {
+  "w": "fixed-price",
+  "p": "adj",
+  "i": "/ˌfɪkst ˈpraɪs/",
+  "m": "giá cố định, không mặc cả",
+  "e": "Department stores are fixed-price, so you cannot bargain.",
+  "t": "Các cửa hàng bách hóa bán giá cố định nên bạn không thể mặc cả."
+ },
+ {
+  "w": "haggling",
+  "p": "n",
+  "i": "/ˈhæɡəlɪŋ/",
+  "m": "việc mặc cả",
+  "e": "After some friendly haggling, we agreed on a price.",
+  "t": "Sau một hồi mặc cả vui vẻ, chúng tôi đã thống nhất giá."
+ },
+ {
+  "w": "limited-time",
+  "p": "adj",
+  "i": "/ˌlɪmɪtɪd ˈtaɪm/",
+  "m": "có thời hạn ngắn (ưu đãi)",
+  "e": "This limited-time offer ends on Sunday at midnight.",
+  "t": "Ưu đãi có thời hạn này kết thúc vào nửa đêm Chủ nhật."
+ },
+ {
+  "w": "early-bird",
+  "p": "adj",
+  "i": "/ˈɜːrli bɜːrd/",
+  "m": "ưu đãi cho người mua sớm",
+  "e": "Early-bird tickets are much cheaper than those sold later.",
+  "t": "Vé mua sớm rẻ hơn nhiều so với vé bán sau."
+ },
+ {
+  "w": "end-of-season",
+  "p": "adj",
+  "i": "/ˌend əv ˈsiːzən/",
+  "m": "cuối mùa (giảm giá)",
+  "e": "I bought my winter coat in the end-of-season sale.",
+  "t": "Tôi mua áo khoác mùa đông trong đợt giảm giá cuối mùa."
+ },
+ {
+  "w": "sell-out",
+  "p": "n",
+  "i": "/ˈsel aʊt/",
+  "m": "sự bán hết sạch",
+  "e": "The new phone was a sell-out within hours.",
+  "t": "Chiếc điện thoại mới bán hết sạch chỉ trong vài giờ."
+ },
+ {
+  "w": "declined",
+  "p": "adj",
+  "i": "/dɪˈklaɪnd/",
+  "m": "bị từ chối (thẻ thanh toán)",
+  "e": "My card was declined, so I paid in cash.",
+  "t": "Thẻ của tôi bị từ chối nên tôi trả bằng tiền mặt."
+ },
+ {
+  "w": "upfront",
+  "p": "adv",
+  "i": "/ʌpˈfrʌnt/",
+  "m": "trả trước",
+  "e": "The builder wants half the money upfront.",
+  "t": "Người thợ xây muốn được trả trước một nửa số tiền."
+ },
+ {
+  "w": "prepay",
+  "p": "v",
+  "i": "/ˌpriːˈpeɪ/",
+  "m": "trả tiền trước",
+  "e": "You can prepay for your parking online and save money.",
+  "t": "Bạn có thể trả trước phí đỗ xe trực tuyến để tiết kiệm tiền."
+ },
+ {
+  "w": "cash-only",
+  "p": "adj",
+  "i": "/ˌkæʃ ˈoʊnli/",
+  "m": "chỉ nhận tiền mặt",
+  "e": "The market stalls are mostly cash-only.",
+  "t": "Các sạp hàng ngoài chợ phần lớn chỉ nhận tiền mặt."
+ },
+ {
+  "w": "postal",
+  "p": "adj",
+  "i": "/ˈpoʊstəl/",
+  "m": "thuộc bưu chính",
+  "e": "Strikes by postal workers delayed thousands of parcels.",
+  "t": "Các cuộc đình công của nhân viên bưu chính làm chậm hàng nghìn bưu kiện."
+ },
+ {
+  "w": "carton",
+  "p": "n",
+  "i": "/ˈkɑːrtən/",
+  "m": "thùng các-tông, hộp giấy",
+  "e": "The shoes arrived in a damaged cardboard carton.",
+  "t": "Đôi giày được giao đến trong một thùng các-tông bị hỏng."
+ },
+ {
+  "w": "crate",
+  "p": "n",
+  "i": "/kreɪt/",
+  "m": "thùng thưa (gỗ, nhựa)",
+  "e": "Workers unloaded crates of fruit from the truck.",
+  "t": "Công nhân dỡ những thùng trái cây từ xe tải xuống."
+ },
+ {
+  "w": "next-day",
+  "p": "adj",
+  "i": "/ˌnekst ˈdeɪ/",
+  "m": "giao ngày hôm sau",
+  "e": "Next-day delivery costs a little extra.",
+  "t": "Giao hàng ngày hôm sau tốn thêm một chút phí."
+ },
+ {
+  "w": "same-day",
+  "p": "adj",
+  "i": "/ˌseɪm ˈdeɪ/",
+  "m": "trong ngày",
+  "e": "Order before noon for same-day delivery in the city.",
+  "t": "Đặt trước buổi trưa để được giao trong ngày ở nội thành."
+ },
+ {
+  "w": "trackable",
+  "p": "adj",
+  "i": "/ˈtrækəbəl/",
+  "m": "có thể theo dõi (đơn hàng)",
+  "e": "All our parcels are sent by trackable post.",
+  "t": "Tất cả bưu kiện của chúng tôi được gửi bằng dịch vụ có theo dõi."
+ },
+ {
+  "w": "recipient",
+  "p": "n",
+  "i": "/rɪˈsɪpiənt/",
+  "m": "người nhận",
+  "e": "The recipient must sign for the parcel.",
+  "t": "Người nhận phải ký nhận bưu kiện."
+ },
+ {
+  "w": "bulky",
+  "p": "adj",
+  "i": "/ˈbʌlki/",
+  "m": "cồng kềnh",
+  "e": "Bulky items like sofas have a higher delivery charge.",
+  "t": "Những món cồng kềnh như ghế sofa có phí giao hàng cao hơn."
+ },
+ {
+  "w": "refill",
+  "p": "n",
+  "i": "/ˈriːfɪl/",
+  "m": "lõi thay, gói nạp lại",
+  "e": "Buying refills creates less plastic waste than new bottles.",
+  "t": "Mua gói nạp lại tạo ít rác nhựa hơn mua chai mới."
+ },
+ {
+  "w": "forklift",
+  "p": "n",
+  "i": "/ˈfɔːrklɪft/",
+  "m": "xe nâng hàng",
+  "e": "A forklift moved the heavy boxes around the warehouse.",
+  "t": "Một chiếc xe nâng di chuyển các thùng hàng nặng quanh nhà kho."
+ },
+ {
+  "w": "distribution",
+  "p": "n",
+  "i": "/ˌdɪstrɪˈbjuːʃən/",
+  "m": "sự phân phối hàng hóa",
+  "e": "The company built a new distribution center near the highway.",
+  "t": "Công ty xây một trung tâm phân phối mới gần đường cao tốc."
+ },
+ {
+  "w": "con",
+  "p": "n",
+  "i": "/kɑːn/",
+  "m": "trò lừa đảo",
+  "e": "The free holiday offer turned out to be a con.",
+  "t": "Lời mời đi nghỉ miễn phí hóa ra là một trò lừa đảo."
+ },
+ {
+  "w": "trade-in",
+  "p": "n",
+  "i": "/ˈtreɪd ɪn/",
+  "m": "việc đổi đồ cũ lấy giảm giá",
+  "e": "I got a good trade-in price for my old phone.",
+  "t": "Tôi được giá thu cũ đổi mới tốt cho chiếc điện thoại cũ."
+ },
+ {
+  "w": "e-receipt",
+  "p": "n",
+  "i": "/ˈiː rɪˌsiːt/",
+  "m": "hóa đơn điện tử",
+  "e": "Would you like an e-receipt sent to your email?",
+  "t": "Bạn có muốn gửi hóa đơn điện tử vào email không?"
+ },
+ {
+  "w": "vending machine",
+  "p": "n",
+  "i": "/ˈvendɪŋ məˌʃiːn/",
+  "m": "máy bán hàng tự động",
+  "e": "The vending machine swallowed my coins.",
+  "t": "Máy bán hàng tự động nuốt mất tiền xu của tôi."
+ },
+ {
+  "w": "flash sale",
+  "p": "n",
+  "i": "/ˈflæʃ seɪl/",
+  "m": "đợt giảm giá chớp nhoáng",
+  "e": "The flash sale lasted only two hours.",
+  "t": "Đợt giảm giá chớp nhoáng chỉ kéo dài hai tiếng."
+ },
+ {
+  "w": "promo code",
+  "p": "n",
+  "i": "/ˈproʊmoʊ koʊd/",
+  "m": "mã khuyến mãi",
+  "e": "Enter the promo code at checkout to get free delivery.",
+  "t": "Nhập mã khuyến mãi khi thanh toán để được giao hàng miễn phí."
+ },
+ {
+  "w": "customer review",
+  "p": "n",
+  "i": "/ˌkʌstəmər rɪˈvjuː/",
+  "m": "đánh giá của khách hàng",
+  "e": "Read the customer reviews before you buy online.",
+  "t": "Hãy đọc đánh giá của khách hàng trước khi mua trực tuyến."
+ },
+ {
+  "w": "cash on delivery",
+  "p": "n",
+  "i": "/ˌkæʃ ɑːn dɪˈlɪvəri/",
+  "m": "thanh toán khi nhận hàng",
+  "e": "Many shoppers here still prefer cash on delivery.",
+  "t": "Nhiều người mua ở đây vẫn thích thanh toán khi nhận hàng."
+ },
+ {
+  "w": "bank transfer",
+  "p": "n",
+  "i": "/ˈbæŋk ˌtrænsfɜːr/",
+  "m": "chuyển khoản ngân hàng",
+  "e": "You can pay by card or by bank transfer.",
+  "t": "Bạn có thể trả bằng thẻ hoặc chuyển khoản ngân hàng."
+ },
+ {
+  "w": "return policy",
+  "p": "n",
+  "i": "/rɪˈtɜːrn ˌpɑːləsi/",
+  "m": "chính sách đổi trả",
+  "e": "Check the return policy before buying expensive shoes online.",
+  "t": "Hãy xem chính sách đổi trả trước khi mua giày đắt tiền trên mạng."
+ },
+ {
+  "w": "full refund",
+  "p": "n",
+  "i": "/ˌfʊl ˈriːfʌnd/",
+  "m": "hoàn tiền toàn bộ",
+  "e": "If the kettle is faulty, you will get a full refund.",
+  "t": "Nếu ấm đun bị lỗi, bạn sẽ được hoàn tiền toàn bộ."
+ },
+ {
+  "w": "store-bought",
+  "p": "adj",
+  "i": "/ˈstɔːr bɔːt/",
+  "m": "mua sẵn ở cửa hàng",
+  "e": "Store-bought cakes are never as good as homemade ones.",
+  "t": "Bánh mua sẵn ở cửa hàng chẳng bao giờ ngon bằng bánh nhà làm."
+ },
+ {
+  "w": "price-match",
+  "p": "v",
+  "i": "/ˈpraɪs mætʃ/",
+  "m": "bán bằng giá đối thủ",
+  "e": "The store will price-match any cheaper local competitor.",
+  "t": "Cửa hàng sẽ hạ giá bằng bất kỳ đối thủ địa phương nào bán rẻ hơn."
+ },
+ {
+  "w": "storewide",
+  "p": "adj",
+  "i": "/ˈstɔːrwaɪd/",
+  "m": "áp dụng toàn cửa hàng",
+  "e": "There is a storewide discount of twenty percent this weekend.",
+  "t": "Cuối tuần này giảm giá hai mươi phần trăm toàn cửa hàng."
+ },
+ {
+  "w": "e-voucher",
+  "p": "n",
+  "i": "/ˈiː ˌvaʊtʃər/",
+  "m": "phiếu mua hàng điện tử",
+  "e": "She sent me an e-voucher for my birthday.",
+  "t": "Cô ấy gửi tôi một phiếu mua hàng điện tử nhân dịp sinh nhật."
+ },
+ {
+  "w": "gift-wrapped",
+  "p": "adj",
+  "i": "/ˈɡɪft ræpt/",
+  "m": "được gói quà",
+  "e": "The watch arrived beautifully gift-wrapped with a card.",
+  "t": "Chiếc đồng hồ được giao đến, gói quà đẹp đẽ kèm thiệp."
+ },
+ {
+  "w": "parcel locker",
+  "p": "n",
+  "i": "/ˈpɑːrsəl ˌlɑːkər/",
+  "m": "tủ nhận bưu kiện",
+  "e": "I collected my order from a parcel locker at the station.",
+  "t": "Tôi nhận đơn hàng từ tủ bưu kiện ở nhà ga."
+ },
+ {
+  "w": "delivery slot",
+  "p": "n",
+  "i": "/dɪˈlɪvəri slɑːt/",
+  "m": "khung giờ giao hàng",
+  "e": "All the weekend delivery slots were already taken.",
+  "t": "Mọi khung giờ giao hàng cuối tuần đều đã kín."
  }
 ]

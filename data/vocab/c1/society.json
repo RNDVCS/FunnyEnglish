@@ -718,5 +718,597 @@
   "m": "cảm giác được thuộc về",
   "e": "Community festivals give newcomers a sense of belonging.",
   "t": "Các lễ hội cộng đồng mang lại cho người mới đến cảm giác được thuộc về."
+ },
+ {
+  "w": "sociological",
+  "p": "adj",
+  "i": "/ˌsoʊsiəˈlɑːdʒɪkəl/",
+  "m": "thuộc xã hội học",
+  "e": "The study offers a sociological explanation for rising divorce rates.",
+  "t": "Nghiên cứu đưa ra lời giải thích theo góc độ xã hội học cho tỉ lệ ly hôn tăng."
+ },
+ {
+  "w": "masculinity",
+  "p": "n",
+  "i": "/ˌmæskjəˈlɪnəti/",
+  "m": "nam tính, quan niệm về nam giới",
+  "e": "The campaign challenges traditional ideas of masculinity among young men.",
+  "t": "Chiến dịch thách thức những quan niệm truyền thống về nam tính trong giới trẻ nam."
+ },
+ {
+  "w": "femininity",
+  "p": "n",
+  "i": "/ˌfeməˈnɪnəti/",
+  "m": "nữ tính",
+  "e": "Advertising often presents a narrow image of femininity.",
+  "t": "Quảng cáo thường đưa ra một hình ảnh hạn hẹp về nữ tính."
+ },
+ {
+  "w": "worldview",
+  "p": "n",
+  "i": "/ˈwɝːldvjuː/",
+  "m": "thế giới quan",
+  "e": "Our worldview is shaped largely by the community we grow up in.",
+  "t": "Thế giới quan của chúng ta được định hình phần lớn bởi cộng đồng nơi ta lớn lên."
+ },
+ {
+  "w": "polygamy",
+  "p": "n",
+  "i": "/pəˈlɪɡəmi/",
+  "m": "chế độ đa thê",
+  "e": "Polygamy remains legal in a small number of countries.",
+  "t": "Chế độ đa thê vẫn hợp pháp ở một số ít quốc gia."
+ },
+ {
+  "w": "institutional",
+  "p": "adj",
+  "i": "/ˌɪnstɪˈtuːʃənəl/",
+  "m": "mang tính thể chế, hệ thống",
+  "e": "The report found evidence of institutional bias against older workers.",
+  "t": "Báo cáo tìm thấy bằng chứng về sự thiên vị mang tính thể chế đối với lao động lớn tuổi."
+ },
+ {
+  "w": "yuppie",
+  "p": "n",
+  "i": "/ˈjʌpi/",
+  "m": "thanh niên thành đạt ở đô thị",
+  "e": "The area changed when every yuppie wanted a riverside apartment.",
+  "t": "Khu vực này thay đổi khi mọi thanh niên thành đạt đều muốn có căn hộ ven sông."
+ },
+ {
+  "w": "upheaval",
+  "p": "n",
+  "i": "/ʌpˈhiːvəl/",
+  "m": "biến động lớn",
+  "e": "The factory closures caused enormous social upheaval in the region.",
+  "t": "Việc đóng cửa nhà máy gây ra biến động xã hội to lớn trong vùng."
+ },
+ {
+  "w": "populace",
+  "p": "n",
+  "i": "/ˈpɑːpjələs/",
+  "m": "dân chúng",
+  "e": "Most of the populace had no access to clean water.",
+  "t": "Phần lớn dân chúng không được tiếp cận nước sạch."
+ },
+ {
+  "w": "scapegoat",
+  "p": "n",
+  "i": "/ˈskeɪpɡoʊt/",
+  "m": "vật tế thần, kẻ giơ đầu chịu báng",
+  "e": "Immigrants are often made a scapegoat for economic problems.",
+  "t": "Người nhập cư thường bị biến thành vật tế thần cho các vấn đề kinh tế."
+ },
+ {
+  "w": "respondent",
+  "p": "n",
+  "i": "/rɪˈspɑːndənt/",
+  "m": "người trả lời khảo sát",
+  "e": "Every respondent in the survey was asked about their income.",
+  "t": "Mỗi người trả lời khảo sát đều được hỏi về thu nhập."
+ },
+ {
+  "w": "demographer",
+  "p": "n",
+  "i": "/dɪˈmɑːɡrəfɚ/",
+  "m": "nhà nhân khẩu học",
+  "e": "One demographer predicts the population will start shrinking soon.",
+  "t": "Một nhà nhân khẩu học dự đoán dân số sẽ sớm bắt đầu giảm."
+ },
+ {
+  "w": "multiethnic",
+  "p": "adj",
+  "i": "/ˌmʌltiˈeθnɪk/",
+  "m": "đa sắc tộc",
+  "e": "The city has become one of the most multiethnic in Europe.",
+  "t": "Thành phố đã trở thành một trong những nơi đa sắc tộc nhất châu Âu."
+ },
+ {
+  "w": "twentysomething",
+  "p": "n",
+  "i": "/ˈtwentiˌsʌmθɪŋ/",
+  "m": "người ở độ tuổi hai mươi",
+  "e": "A typical twentysomething now spends a third of their income on rent.",
+  "t": "Một người hai mươi mấy tuổi điển hình hiện tiêu một phần ba thu nhập cho tiền thuê nhà."
+ },
+ {
+  "w": "native-born",
+  "p": "adj",
+  "i": "/ˌneɪtɪv ˈbɔːrn/",
+  "m": "sinh ra tại bản địa",
+  "e": "Immigrants start businesses at higher rates than native-born citizens.",
+  "t": "Người nhập cư khởi nghiệp với tỉ lệ cao hơn công dân sinh ra tại bản địa."
+ },
+ {
+  "w": "underpopulated",
+  "p": "adj",
+  "i": "/ˌʌndɚˈpɑːpjəleɪtɪd/",
+  "m": "thưa dân, thiếu dân",
+  "e": "The government offers grants to families moving to underpopulated regions.",
+  "t": "Chính phủ trợ cấp cho các gia đình chuyển đến những vùng thưa dân."
+ },
+ {
+  "w": "undocumented",
+  "p": "adj",
+  "i": "/ʌnˈdɑːkjəmentɪd/",
+  "m": "không có giấy tờ hợp pháp",
+  "e": "Undocumented workers are often afraid to report abuse.",
+  "t": "Lao động không có giấy tờ thường sợ tố cáo bị ngược đãi."
+ },
+ {
+  "w": "claimant",
+  "p": "n",
+  "i": "/ˈkleɪmənt/",
+  "m": "người xin, nhận trợ cấp",
+  "e": "Every claimant must attend an interview at the job center.",
+  "t": "Mọi người xin trợ cấp đều phải tham dự buổi phỏng vấn ở trung tâm việc làm."
+ },
+ {
+  "w": "caseworker",
+  "p": "n",
+  "i": "/ˈkeɪsˌwɝːkɚ/",
+  "m": "cán bộ xã hội phụ trách hồ sơ",
+  "e": "A caseworker visits the family every week to check on the children.",
+  "t": "Một cán bộ xã hội đến thăm gia đình mỗi tuần để kiểm tra bọn trẻ."
+ },
+ {
+  "w": "reformer",
+  "p": "n",
+  "i": "/rɪˈfɔːrmɚ/",
+  "m": "nhà cải cách",
+  "e": "The social reformer campaigned for decent housing for factory workers.",
+  "t": "Nhà cải cách xã hội đã vận động cho nhà ở tử tế dành cho công nhân nhà máy."
+ },
+ {
+  "w": "philanthropic",
+  "p": "adj",
+  "i": "/ˌfɪlənˈθrɑːpɪk/",
+  "m": "từ thiện, nhân ái",
+  "e": "Her philanthropic foundation funds schools in poor rural areas.",
+  "t": "Quỹ từ thiện của bà tài trợ cho trường học ở các vùng nông thôn nghèo."
+ },
+ {
+  "w": "do-gooder",
+  "p": "n",
+  "i": "/ˈduː ˌɡʊdɚ/",
+  "m": "kẻ thích làm việc thiện (mỉa mai)",
+  "e": "Critics dismissed her as a naive do-gooder with unrealistic plans.",
+  "t": "Những người chỉ trích coi bà là kẻ thích làm việc thiện ngây thơ với kế hoạch viển vông."
+ },
+ {
+  "w": "panhandler",
+  "p": "n",
+  "i": "/ˈpænhændlɚ/",
+  "m": "người ăn xin trên phố",
+  "e": "A panhandler asked passengers for change outside the station.",
+  "t": "Một người ăn xin xin tiền lẻ của hành khách bên ngoài nhà ga."
+ },
+ {
+  "w": "homophobia",
+  "p": "n",
+  "i": "/ˌhoʊməˈfoʊbiə/",
+  "m": "sự kỳ thị người đồng tính",
+  "e": "The club launched a campaign against homophobia in football.",
+  "t": "Câu lạc bộ phát động chiến dịch chống kỳ thị người đồng tính trong bóng đá."
+ },
+ {
+  "w": "aristocratic",
+  "p": "adj",
+  "i": "/əˌrɪstəˈkrætɪk/",
+  "m": "thuộc giới quý tộc",
+  "e": "He came from an aristocratic family with huge estates.",
+  "t": "Anh ấy xuất thân từ một gia đình quý tộc với những điền trang rộng lớn."
+ },
+ {
+  "w": "socialite",
+  "p": "n",
+  "i": "/ˈsoʊʃəlaɪt/",
+  "m": "người nổi tiếng trong giới thượng lưu",
+  "e": "The wealthy socialite was photographed at every charity ball.",
+  "t": "Quý bà thượng lưu giàu có xuất hiện trong ảnh ở mọi buổi dạ tiệc từ thiện."
+ },
+ {
+  "w": "chauvinist",
+  "p": "n",
+  "i": "/ˈʃoʊvɪnɪst/",
+  "m": "kẻ trọng nam khinh nữ",
+  "e": "Her boss was an old-fashioned chauvinist who never promoted women.",
+  "t": "Sếp của cô là kẻ trọng nam khinh nữ lỗi thời, không bao giờ thăng chức cho phụ nữ."
+ },
+ {
+  "w": "able-bodied",
+  "p": "adj",
+  "i": "/ˌeɪbəl ˈbɑːdid/",
+  "m": "khỏe mạnh, không khuyết tật",
+  "e": "Disabled workers still earn less than their able-bodied colleagues.",
+  "t": "Người lao động khuyết tật vẫn kiếm ít hơn đồng nghiệp không khuyết tật."
+ },
+ {
+  "w": "well-to-do",
+  "p": "adj",
+  "i": "/ˌwel tə ˈduː/",
+  "m": "khá giả, sung túc",
+  "e": "The school mainly serves children from well-to-do families.",
+  "t": "Ngôi trường chủ yếu dành cho trẻ em từ các gia đình khá giả."
+ },
+ {
+  "w": "gender-neutral",
+  "p": "adj",
+  "i": "/ˌdʒendɚ ˈnuːtrəl/",
+  "m": "trung lập về giới",
+  "e": "The company now uses gender-neutral language in all job adverts.",
+  "t": "Công ty hiện dùng ngôn ngữ trung lập về giới trong mọi quảng cáo tuyển dụng."
+ },
+ {
+  "w": "parish",
+  "p": "n",
+  "i": "/ˈperɪʃ/",
+  "m": "giáo xứ, xã (đơn vị cộng đồng)",
+  "e": "The whole parish came together to repair the old hall.",
+  "t": "Cả giáo xứ chung tay sửa lại hội trường cũ."
+ },
+ {
+  "w": "congregation",
+  "p": "n",
+  "i": "/ˌkɑːŋɡrɪˈɡeɪʃən/",
+  "m": "giáo đoàn, cộng đoàn giáo dân",
+  "e": "The congregation raised money to help refugee families settle in.",
+  "t": "Giáo đoàn quyên góp tiền giúp các gia đình tị nạn ổn định cuộc sống."
+ },
+ {
+  "w": "clergy",
+  "p": "n",
+  "i": "/ˈklɝːdʒi/",
+  "m": "giới tăng lữ, giáo sĩ",
+  "e": "Members of the clergy led a peaceful march through the city.",
+  "t": "Các giáo sĩ dẫn đầu một cuộc tuần hành ôn hòa qua thành phố."
+ },
+ {
+  "w": "cooperative",
+  "p": "n",
+  "i": "/koʊˈɑːpərətɪv/",
+  "m": "hợp tác xã",
+  "e": "The farmers formed a cooperative to sell their coffee directly.",
+  "t": "Nông dân lập hợp tác xã để bán cà phê trực tiếp."
+ },
+ {
+  "w": "commune",
+  "p": "n",
+  "i": "/ˈkɑːmjuːn/",
+  "m": "công xã, cộng đồng sống chung",
+  "e": "In the seventies they lived on a commune and grew their own food.",
+  "t": "Vào thập niên bảy mươi họ sống trong một công xã và tự trồng lương thực."
+ },
+ {
+  "w": "vigil",
+  "p": "n",
+  "i": "/ˈvɪdʒəl/",
+  "m": "buổi thắp nến tưởng niệm",
+  "e": "Hundreds attended a candlelit vigil for the victims.",
+  "t": "Hàng trăm người dự buổi thắp nến tưởng niệm các nạn nhân."
+ },
+ {
+  "w": "interfaith",
+  "p": "adj",
+  "i": "/ˌɪntɚˈfeɪθ/",
+  "m": "liên tôn giáo",
+  "e": "An interfaith group runs the food bank every weekend.",
+  "t": "Một nhóm liên tôn giáo điều hành ngân hàng thực phẩm mỗi cuối tuần."
+ },
+ {
+  "w": "interracial",
+  "p": "adj",
+  "i": "/ˌɪntɚˈreɪʃəl/",
+  "m": "giữa các chủng tộc",
+  "e": "Interracial marriage was once banned in several states.",
+  "t": "Hôn nhân giữa các chủng tộc từng bị cấm ở một số bang."
+ },
+ {
+  "w": "selflessness",
+  "p": "n",
+  "i": "/ˈselfləsnəs/",
+  "m": "lòng vị tha, sự quên mình",
+  "e": "The award honors the selflessness of volunteers during the floods.",
+  "t": "Giải thưởng tôn vinh lòng vị tha của các tình nguyện viên trong mùa lũ."
+ },
+ {
+  "w": "commemoration",
+  "p": "n",
+  "i": "/kəˌmeməˈreɪʃən/",
+  "m": "lễ tưởng niệm",
+  "e": "The town holds an annual commemoration for the miners who died.",
+  "t": "Thị trấn tổ chức lễ tưởng niệm hằng năm cho các thợ mỏ đã thiệt mạng."
+ },
+ {
+  "w": "manslaughter",
+  "p": "n",
+  "i": "/ˈmænˌslɔːtɚ/",
+  "m": "tội ngộ sát",
+  "e": "The driver was convicted of manslaughter, not murder.",
+  "t": "Người lái xe bị kết tội ngộ sát chứ không phải tội giết người."
+ },
+ {
+  "w": "felon",
+  "p": "n",
+  "i": "/ˈfelən/",
+  "m": "kẻ phạm trọng tội",
+  "e": "In some states a convicted felon cannot vote.",
+  "t": "Ở một số bang, người bị kết án trọng tội không được bỏ phiếu."
+ },
+ {
+  "w": "forensics",
+  "p": "n",
+  "i": "/fəˈrenzɪks/",
+  "m": "pháp y, khoa học hình sự",
+  "e": "Advances in forensics have solved many old murder cases.",
+  "t": "Những tiến bộ trong khoa học hình sự đã phá được nhiều vụ án mạng cũ."
+ },
+ {
+  "w": "ex-convict",
+  "p": "n",
+  "i": "/ˌeks ˈkɑːnvɪkt/",
+  "m": "người từng ngồi tù",
+  "e": "The charity helps every ex-convict find stable work.",
+  "t": "Tổ chức từ thiện giúp mọi người từng ngồi tù tìm việc làm ổn định."
+ },
+ {
+  "w": "criminology",
+  "p": "n",
+  "i": "/ˌkrɪmɪˈnɑːlədʒi/",
+  "m": "tội phạm học",
+  "e": "She studied criminology before joining the police force.",
+  "t": "Cô học tội phạm học trước khi gia nhập lực lượng cảnh sát."
+ },
+ {
+  "w": "loitering",
+  "p": "n",
+  "i": "/ˈlɔɪtərɪŋ/",
+  "m": "sự la cà, lảng vảng",
+  "e": "Signs outside the shop warn that loitering is not allowed.",
+  "t": "Biển báo bên ngoài cửa hàng cảnh báo không được la cà."
+ },
+ {
+  "w": "looter",
+  "p": "n",
+  "i": "/ˈluːtɚ/",
+  "m": "kẻ hôi của",
+  "e": "Police caught a looter carrying televisions out of the store.",
+  "t": "Cảnh sát bắt được một kẻ hôi của đang khuân tivi ra khỏi cửa hàng."
+ },
+ {
+  "w": "mobster",
+  "p": "n",
+  "i": "/ˈmɑːbstɚ/",
+  "m": "tay gangster, xã hội đen",
+  "e": "The film tells the life story of a notorious mobster.",
+  "t": "Bộ phim kể về cuộc đời của một tay xã hội đen khét tiếng."
+ },
+ {
+  "w": "extortion",
+  "p": "n",
+  "i": "/ɪkˈstɔːrʃən/",
+  "m": "tội tống tiền",
+  "e": "The gang made money through extortion and illegal gambling.",
+  "t": "Băng nhóm kiếm tiền bằng tống tiền và cờ bạc bất hợp pháp."
+ },
+ {
+  "w": "joyriding",
+  "p": "n",
+  "i": "/ˈdʒɔɪˌraɪdɪŋ/",
+  "m": "trộm xe để đua chơi",
+  "e": "Joyriding by bored teenagers is a growing problem in the suburbs.",
+  "t": "Nạn thiếu niên trộm xe đua chơi đang gia tăng ở vùng ngoại ô."
+ },
+ {
+  "w": "fugitive",
+  "p": "n",
+  "i": "/ˈfjuːdʒətɪv/",
+  "m": "kẻ đào tẩu",
+  "e": "The fugitive was finally caught after three years on the run.",
+  "t": "Kẻ đào tẩu cuối cùng bị bắt sau ba năm lẩn trốn."
+ },
+ {
+  "w": "interrogation",
+  "p": "n",
+  "i": "/ɪnˌterəˈɡeɪʃən/",
+  "m": "cuộc thẩm vấn",
+  "e": "The suspect was released after twelve hours of interrogation.",
+  "t": "Nghi phạm được thả sau mười hai giờ thẩm vấn."
+ },
+ {
+  "w": "ringleader",
+  "p": "n",
+  "i": "/ˈrɪŋˌliːdɚ/",
+  "m": "kẻ cầm đầu",
+  "e": "The ringleader of the fraud gang received the longest sentence.",
+  "t": "Kẻ cầm đầu băng lừa đảo nhận mức án dài nhất."
+ },
+ {
+  "w": "underworld",
+  "p": "n",
+  "i": "/ˈʌndɚwɝːld/",
+  "m": "thế giới ngầm (tội phạm)",
+  "e": "The journalist spent years investigating the criminal underworld of the port.",
+  "t": "Nhà báo dành nhiều năm điều tra thế giới ngầm tội phạm ở hải cảng."
+ },
+ {
+  "w": "coroner",
+  "p": "n",
+  "i": "/ˈkɔːrənɚ/",
+  "m": "nhân viên điều tra tử vong",
+  "e": "The coroner ruled that the death was accidental.",
+  "t": "Nhân viên điều tra tử vong kết luận cái chết là do tai nạn."
+ },
+ {
+  "w": "parolee",
+  "p": "n",
+  "i": "/pəˌroʊˈliː/",
+  "m": "người được tạm tha",
+  "e": "Every parolee must report to an officer once a week.",
+  "t": "Mỗi người được tạm tha phải trình diện cán bộ mỗi tuần một lần."
+ },
+ {
+  "w": "hardened",
+  "p": "adj",
+  "i": "/ˈhɑːrdənd/",
+  "m": "chai lì, khó cải tạo (tội phạm)",
+  "e": "Young offenders should not share cells with hardened criminals.",
+  "t": "Phạm nhân vị thành niên không nên ở chung phòng giam với tội phạm chai lì."
+ },
+ {
+  "w": "carjacking",
+  "p": "n",
+  "i": "/ˈkɑːrˌdʒækɪŋ/",
+  "m": "vụ cướp xe hơi",
+  "e": "The carjacking happened at a red light in broad daylight.",
+  "t": "Vụ cướp xe xảy ra ở đèn đỏ giữa ban ngày."
+ },
+ {
+  "w": "social policy",
+  "p": "n",
+  "i": "/ˌsoʊʃəl ˈpɑːləsi/",
+  "m": "chính sách xã hội",
+  "e": "She teaches social policy at a university in the capital.",
+  "t": "Bà dạy chính sách xã hội tại một trường đại học ở thủ đô."
+ },
+ {
+  "w": "income inequality",
+  "p": "n",
+  "i": "/ˈɪnkʌm ˌɪnɪˈkwɑːləti/",
+  "m": "bất bình đẳng thu nhập",
+  "e": "Income inequality has widened sharply over the past thirty years.",
+  "t": "Bất bình đẳng thu nhập đã gia tăng mạnh trong ba mươi năm qua."
+ },
+ {
+  "w": "positive discrimination",
+  "p": "n",
+  "i": "/ˌpɑːzətɪv dɪˌskrɪmɪˈneɪʃən/",
+  "m": "phân biệt đối xử tích cực",
+  "e": "Some people argue that positive discrimination is unfair to other applicants.",
+  "t": "Một số người cho rằng phân biệt đối xử tích cực là bất công với những ứng viên khác."
+ },
+ {
+  "w": "child protection",
+  "p": "n",
+  "i": "/ˈtʃaɪld prəˌtekʃən/",
+  "m": "bảo vệ trẻ em",
+  "e": "The case exposed serious failures in child protection services.",
+  "t": "Vụ việc phơi bày những sai sót nghiêm trọng trong dịch vụ bảo vệ trẻ em."
+ },
+ {
+  "w": "welfare system",
+  "p": "n",
+  "i": "/ˈwelfer ˌsɪstəm/",
+  "m": "hệ thống phúc lợi",
+  "e": "Critics say the welfare system traps people in poverty.",
+  "t": "Những người chỉ trích nói hệ thống phúc lợi giam hãm người dân trong đói nghèo."
+ },
+ {
+  "w": "population decline",
+  "p": "n",
+  "i": "/ˌpɑːpjəˈleɪʃən dɪˌklaɪn/",
+  "m": "sự suy giảm dân số",
+  "e": "Rural villages are facing rapid population decline as young people leave.",
+  "t": "Các làng quê đang đối mặt với suy giảm dân số nhanh khi người trẻ rời đi."
+ },
+ {
+  "w": "dual citizenship",
+  "p": "n",
+  "i": "/ˌduːəl ˈsɪtɪzənʃɪp/",
+  "m": "quốc tịch kép",
+  "e": "Children born abroad may be entitled to dual citizenship.",
+  "t": "Trẻ em sinh ra ở nước ngoài có thể được hưởng quốc tịch kép."
+ },
+ {
+  "w": "criminal justice",
+  "p": "n",
+  "i": "/ˌkrɪmɪnəl ˈdʒʌstɪs/",
+  "m": "tư pháp hình sự",
+  "e": "The criminal justice system treats poor defendants more harshly.",
+  "t": "Hệ thống tư pháp hình sự đối xử khắc nghiệt hơn với bị cáo nghèo."
+ },
+ {
+  "w": "human trafficking",
+  "p": "n",
+  "i": "/ˌhjuːmən ˈtræfɪkɪŋ/",
+  "m": "nạn buôn người",
+  "e": "The charity rescues victims of human trafficking in the region.",
+  "t": "Tổ chức từ thiện giải cứu nạn nhân của nạn buôn người trong khu vực."
+ },
+ {
+  "w": "sisterhood",
+  "p": "n",
+  "i": "/ˈsɪstɚhʊd/",
+  "m": "tình chị em, tình đoàn kết nữ giới",
+  "e": "The women found strength in a sense of sisterhood during the strike.",
+  "t": "Những người phụ nữ tìm thấy sức mạnh trong tình chị em suốt cuộc đình công."
+ },
+ {
+  "w": "procession",
+  "p": "n",
+  "i": "/prəˈseʃən/",
+  "m": "đám rước, đoàn diễu hành",
+  "e": "A long procession of villagers carried flowers to the temple.",
+  "t": "Một đoàn dân làng dài mang hoa đến ngôi đền."
+ },
+ {
+  "w": "rioter",
+  "p": "n",
+  "i": "/ˈraɪətɚ/",
+  "m": "kẻ gây bạo loạn",
+  "e": "Each rioter caught on camera will face criminal charges.",
+  "t": "Mỗi kẻ gây bạo loạn bị camera ghi lại sẽ phải đối mặt với cáo buộc hình sự."
+ },
+ {
+  "w": "vendetta",
+  "p": "n",
+  "i": "/venˈdetə/",
+  "m": "mối thù truyền kiếp",
+  "e": "A long vendetta between two families has left several people dead.",
+  "t": "Mối thù truyền kiếp giữa hai gia đình đã khiến vài người thiệt mạng."
+ },
+ {
+  "w": "drunkenness",
+  "p": "n",
+  "i": "/ˈdrʌŋkənnəs/",
+  "m": "tình trạng say xỉn",
+  "e": "Public drunkenness is a serious problem in the city center at weekends.",
+  "t": "Say xỉn nơi công cộng là vấn đề nghiêm trọng ở trung tâm thành phố vào cuối tuần."
+ },
+ {
+  "w": "gender identity",
+  "p": "n",
+  "i": "/ˈdʒendɚ aɪˌdentəti/",
+  "m": "bản dạng giới",
+  "e": "The new law protects people from discrimination based on gender identity.",
+  "t": "Luật mới bảo vệ mọi người khỏi bị phân biệt đối xử dựa trên bản dạng giới."
+ },
+ {
+  "w": "house arrest",
+  "p": "n",
+  "i": "/ˈhaʊs əˌrest/",
+  "m": "quản thúc tại gia",
+  "e": "The opposition leader has been under house arrest for two years.",
+  "t": "Lãnh đạo phe đối lập đã bị quản thúc tại gia hai năm."
  }
 ]

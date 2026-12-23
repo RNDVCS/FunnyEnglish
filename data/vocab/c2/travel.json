@@ -718,5 +718,725 @@
   "m": "khách bay thường xuyên",
   "e": "As a frequent flier, he rarely pays for seat upgrades.",
   "t": "Là khách bay thường xuyên, anh hiếm khi phải trả tiền nâng hạng ghế."
+ },
+ {
+  "w": "airframe",
+  "p": "n",
+  "i": "/ˈerfreɪm/",
+  "m": "khung thân máy bay",
+  "e": "Engineers found tiny cracks in the airframe during a routine inspection.",
+  "t": "Các kỹ sư phát hiện những vết nứt nhỏ trên khung máy bay trong lần kiểm tra định kỳ."
+ },
+ {
+  "w": "contrail",
+  "p": "n",
+  "i": "/ˈkɑːntreɪl/",
+  "m": "vệt khói ngưng tụ sau máy bay",
+  "e": "White contrails criss-crossed the clear evening sky.",
+  "t": "Những vệt khói trắng sau máy bay đan chéo trên bầu trời chiều quang đãng."
+ },
+ {
+  "w": "wide-body",
+  "p": "adj",
+  "i": "/ˈwaɪd ˌbɑːdi/",
+  "m": "thân rộng (máy bay hai lối đi)",
+  "e": "Long-haul routes are usually flown with wide-body aircraft.",
+  "t": "Các đường bay đường dài thường được khai thác bằng máy bay thân rộng."
+ },
+ {
+  "w": "depressurize",
+  "p": "v",
+  "i": "/diːˈpreʃəraɪz/",
+  "m": "mất áp suất, giảm áp",
+  "e": "Oxygen masks dropped when the cabin suddenly depressurized.",
+  "t": "Mặt nạ dưỡng khí rơi xuống khi khoang khách đột ngột mất áp suất."
+ },
+ {
+  "w": "deplane",
+  "p": "v",
+  "i": "/diːˈpleɪn/",
+  "m": "rời máy bay, xuống máy bay",
+  "e": "Passengers were asked to deplane while the fault was repaired.",
+  "t": "Hành khách được yêu cầu rời máy bay trong lúc sửa chữa sự cố."
+ },
+ {
+  "w": "purser",
+  "p": "n",
+  "i": "/ˈpɜːrsər/",
+  "m": "tiếp viên trưởng, quản lý tài vụ trên tàu",
+  "e": "The purser briefed the cabin crew before the long flight.",
+  "t": "Tiếp viên trưởng phổ biến nhiệm vụ cho tổ tiếp viên trước chuyến bay dài."
+ },
+ {
+  "w": "codeshare",
+  "p": "n",
+  "i": "/ˈkoʊdʃer/",
+  "m": "hợp tác liên danh (hãng bay)",
+  "e": "Under the codeshare, both airlines sell seats on the same flight.",
+  "t": "Theo thỏa thuận liên danh, cả hai hãng bay đều bán ghế trên cùng một chuyến bay."
+ },
+ {
+  "w": "airworthiness",
+  "p": "n",
+  "i": "/ˈerˌwɜːrðinəs/",
+  "m": "tình trạng đủ điều kiện bay",
+  "e": "Regulators questioned the airworthiness of the aging fleet.",
+  "t": "Cơ quan quản lý đặt dấu hỏi về tình trạng đủ điều kiện bay của đội máy bay cũ."
+ },
+ {
+  "w": "fuselage",
+  "p": "n",
+  "i": "/ˈfjuːsəlɑːʒ/",
+  "m": "thân máy bay",
+  "e": "The wreckage of the fuselage lay scattered across the field.",
+  "t": "Mảnh vỡ của thân máy bay nằm rải rác khắp cánh đồng."
+ },
+ {
+  "w": "aerodrome",
+  "p": "n",
+  "i": "/ˈerədroʊm/",
+  "m": "sân bay nhỏ (cũ)",
+  "e": "Light aircraft still take off from the old wartime aerodrome.",
+  "t": "Máy bay hạng nhẹ vẫn cất cánh từ sân bay nhỏ có từ thời chiến."
+ },
+ {
+  "w": "go-around",
+  "p": "n",
+  "i": "/ˈɡoʊ əˌraʊnd/",
+  "m": "việc hủy hạ cánh để bay vòng lại",
+  "e": "Strong crosswinds forced the pilot to perform a go-around.",
+  "t": "Gió ngang mạnh buộc phi công phải bay vòng lại thay vì hạ cánh."
+ },
+ {
+  "w": "turboprop",
+  "p": "n",
+  "i": "/ˈtɜːrboʊprɑːp/",
+  "m": "máy bay động cơ cánh quạt tuabin",
+  "e": "Regional routes are often served by small, fuel-efficient turboprops.",
+  "t": "Các đường bay khu vực thường do máy bay cánh quạt tuabin nhỏ, tiết kiệm nhiên liệu đảm nhận."
+ },
+ {
+  "w": "altimeter",
+  "p": "n",
+  "i": "/ælˈtɪmətər/",
+  "m": "đồng hồ đo độ cao",
+  "e": "The pilot kept a close eye on the altimeter during the descent.",
+  "t": "Phi công theo dõi sát đồng hồ đo độ cao trong lúc hạ độ cao."
+ },
+ {
+  "w": "aeronautics",
+  "p": "n",
+  "i": "/ˌerəˈnɔːtɪks/",
+  "m": "ngành hàng không học",
+  "e": "She studied aeronautics before becoming a commercial pilot.",
+  "t": "Cô ấy học ngành hàng không trước khi trở thành phi công thương mại."
+ },
+ {
+  "w": "bulkhead",
+  "p": "n",
+  "i": "/ˈbʌlkhed/",
+  "m": "vách ngăn (khoang máy bay, tàu)",
+  "e": "Seats facing the bulkhead offer extra legroom but no window view.",
+  "t": "Ghế đối diện vách ngăn rộng chân hơn nhưng không nhìn ra cửa sổ."
+ },
+ {
+  "w": "landside",
+  "p": "n",
+  "i": "/ˈlændsaɪd/",
+  "m": "khu công cộng trước an ninh sân bay",
+  "e": "Shops landside are open to anyone, not just passengers.",
+  "t": "Các cửa hàng ở khu trước kiểm tra an ninh mở cửa cho mọi người, không chỉ hành khách."
+ },
+ {
+  "w": "turndown",
+  "p": "n",
+  "i": "/ˈtɜːrndaʊn/",
+  "m": "dịch vụ chuẩn bị giường buổi tối",
+  "e": "The hotel offers a nightly turndown with chocolates on the pillow.",
+  "t": "Khách sạn có dịch vụ chuẩn bị giường mỗi tối kèm sô-cô-la trên gối."
+ },
+ {
+  "w": "front-of-house",
+  "p": "n",
+  "i": "/ˌfrʌnt əv ˈhaʊs/",
+  "m": "bộ phận tiếp xúc khách hàng",
+  "e": "She manages front-of-house at a busy city hotel.",
+  "t": "Cô ấy quản lý bộ phận tiếp đón khách tại một khách sạn đông khách trong thành phố."
+ },
+ {
+  "w": "banqueting",
+  "p": "n",
+  "i": "/ˈbæŋkwɪtɪŋ/",
+  "m": "dịch vụ tiệc lớn",
+  "e": "The hotel earns much of its income from banqueting and conferences.",
+  "t": "Khách sạn có phần lớn thu nhập từ dịch vụ tiệc và hội nghị."
+ },
+ {
+  "w": "hostelry",
+  "p": "n",
+  "i": "/ˈhɑːstəlri/",
+  "m": "quán trọ, quán rượu (văn chương)",
+  "e": "We found a cozy hostelry beside the river for the night.",
+  "t": "Chúng tôi tìm được một quán trọ ấm cúng bên sông để nghỉ qua đêm."
+ },
+ {
+  "w": "digs",
+  "p": "n",
+  "i": "/dɪɡz/",
+  "m": "chỗ trọ (khẩu ngữ)",
+  "e": "The touring actors shared cheap digs near the theater.",
+  "t": "Các diễn viên lưu diễn ở chung một chỗ trọ rẻ gần nhà hát."
+ },
+ {
+  "w": "agritourism",
+  "p": "n",
+  "i": "/ˈæɡrɪˌtʊrɪzəm/",
+  "m": "du lịch nông nghiệp",
+  "e": "Agritourism offers farmers a valuable second source of income.",
+  "t": "Du lịch nông nghiệp mang lại cho nông dân một nguồn thu nhập thứ hai quý giá."
+ },
+ {
+  "w": "voluntourism",
+  "p": "n",
+  "i": "/ˈvɑːlənˌtʊrɪzəm/",
+  "m": "du lịch kết hợp tình nguyện",
+  "e": "Critics argue that voluntourism often benefits visitors more than communities.",
+  "t": "Giới phê bình cho rằng du lịch tình nguyện thường có lợi cho du khách hơn cộng đồng."
+ },
+ {
+  "w": "overlanding",
+  "p": "n",
+  "i": "/ˈoʊvərˌlændɪŋ/",
+  "m": "du lịch đường bộ dài ngày bằng xe",
+  "e": "Overlanding across Africa requires a sturdy vehicle and patience.",
+  "t": "Du lịch đường bộ xuyên châu Phi đòi hỏi một chiếc xe bền bỉ và sự kiên nhẫn."
+ },
+ {
+  "w": "esplanade",
+  "p": "n",
+  "i": "/ˌespləˈneɪd/",
+  "m": "đường dạo rộng ven biển",
+  "e": "Elderly couples strolled along the esplanade at sunset.",
+  "t": "Những cặp vợ chồng già tản bộ dọc đường dạo ven biển lúc hoàng hôn."
+ },
+ {
+  "w": "lido",
+  "p": "n",
+  "i": "/ˈliːdoʊ/",
+  "m": "hồ bơi ngoài trời công cộng",
+  "e": "The restored art deco lido draws swimmers all summer.",
+  "t": "Hồ bơi ngoài trời kiểu art deco được phục dựng thu hút người bơi suốt mùa hè."
+ },
+ {
+  "w": "touristification",
+  "p": "n",
+  "i": "/ˌtʊrɪstɪfɪˈkeɪʃən/",
+  "m": "sự du lịch hóa (khu dân cư)",
+  "e": "Residents blame touristification for rising rents in the old quarter.",
+  "t": "Cư dân đổ lỗi cho sự du lịch hóa khiến tiền thuê nhà ở phố cổ tăng."
+ },
+ {
+  "w": "seasonality",
+  "p": "n",
+  "i": "/ˌsiːzəˈnæləti/",
+  "m": "tính thời vụ",
+  "e": "The seasonality of tourism leaves many workers jobless in winter.",
+  "t": "Tính thời vụ của du lịch khiến nhiều lao động thất nghiệp vào mùa đông."
+ },
+ {
+  "w": "curio",
+  "p": "n",
+  "i": "/ˈkjʊrioʊ/",
+  "m": "đồ lưu niệm lạ, đồ cổ nhỏ",
+  "e": "Stalls in the bazaar sell curios to passing tourists.",
+  "t": "Các sạp trong chợ bán đồ lưu niệm lạ cho du khách qua đường."
+ },
+ {
+  "w": "touristic",
+  "p": "adj",
+  "i": "/tʊˈrɪstɪk/",
+  "m": "mang tính du lịch",
+  "e": "The region has huge touristic potential but poor infrastructure.",
+  "t": "Vùng này có tiềm năng du lịch rất lớn nhưng hạ tầng kém."
+ },
+ {
+  "w": "concessionary",
+  "p": "adj",
+  "i": "/kənˈseʃəneri/",
+  "m": "ưu đãi (giá vé cho đối tượng đặc biệt)",
+  "e": "Pensioners are entitled to concessionary fares on local buses.",
+  "t": "Người hưu trí được hưởng giá vé ưu đãi trên xe buýt địa phương."
+ },
+ {
+  "w": "jet-setting",
+  "p": "adj",
+  "i": "/ˈdʒet ˌsetɪŋ/",
+  "m": "thuộc giới thượng lưu hay bay du lịch",
+  "e": "Her jet-setting lifestyle took her to three continents a month.",
+  "t": "Lối sống thượng lưu hay bay nhảy đưa cô ấy tới ba châu lục mỗi tháng."
+ },
+ {
+  "w": "off-piste",
+  "p": "adj",
+  "i": "/ˌɔːf ˈpiːst/",
+  "m": "ngoài đường trượt chính thức",
+  "e": "Off-piste skiing is thrilling but carries a serious avalanche risk.",
+  "t": "Trượt tuyết ngoài đường trượt chính thức rất phấn khích nhưng có nguy cơ lở tuyết nghiêm trọng."
+ },
+ {
+  "w": "caravanserai",
+  "p": "n",
+  "i": "/ˌkærəˈvænsəraɪ/",
+  "m": "nhà trọ cho đoàn lữ hành xưa",
+  "e": "Merchants on the Silk Road rested at a walled caravanserai.",
+  "t": "Các thương nhân trên Con đường Tơ lụa nghỉ chân tại một nhà trọ lữ hành có tường bao."
+ },
+ {
+  "w": "nomadism",
+  "p": "n",
+  "i": "/ˈnoʊmædɪzəm/",
+  "m": "lối sống du mục",
+  "e": "Remote work has given rise to a new kind of digital nomadism.",
+  "t": "Làm việc từ xa đã làm nảy sinh một kiểu du mục kỹ thuật số mới."
+ },
+ {
+  "w": "navigable",
+  "p": "adj",
+  "i": "/ˈnævɪɡəbəl/",
+  "m": "tàu thuyền đi lại được",
+  "e": "The river is navigable by large ships as far as the capital.",
+  "t": "Con sông cho phép tàu lớn đi lại tới tận thủ đô."
+ },
+ {
+  "w": "triangulate",
+  "p": "v",
+  "i": "/traɪˈæŋɡjəleɪt/",
+  "m": "định vị bằng phép tam giác",
+  "e": "Rescuers triangulated the signal from his phone to find him.",
+  "t": "Lực lượng cứu hộ định vị tín hiệu điện thoại của anh ấy bằng phép tam giác để tìm ra anh."
+ },
+ {
+  "w": "topographic",
+  "p": "adj",
+  "i": "/ˌtɑːpəˈɡræfɪk/",
+  "m": "thuộc địa hình",
+  "e": "Serious hikers carry detailed topographic maps of the mountains.",
+  "t": "Những người leo núi nghiêm túc mang theo bản đồ địa hình chi tiết của vùng núi."
+ },
+ {
+  "w": "meridian",
+  "p": "n",
+  "i": "/məˈrɪdiən/",
+  "m": "kinh tuyến",
+  "e": "The prime meridian passes through an observatory near London.",
+  "t": "Kinh tuyến gốc đi qua một đài thiên văn gần London."
+ },
+ {
+  "w": "wayfinding",
+  "p": "n",
+  "i": "/ˈweɪˌfaɪndɪŋ/",
+  "m": "khả năng, hệ thống tìm đường",
+  "e": "Clear wayfinding is essential in a large international airport.",
+  "t": "Hệ thống chỉ dẫn tìm đường rõ ràng là thiết yếu ở một sân bay quốc tế lớn."
+ },
+ {
+  "w": "helmsman",
+  "p": "n",
+  "i": "/ˈhelmzmən/",
+  "m": "người lái tàu",
+  "e": "The helmsman steered the vessel carefully through the reef.",
+  "t": "Người lái tàu điều khiển con tàu cẩn thận qua bãi đá ngầm."
+ },
+ {
+  "w": "aft",
+  "p": "adv",
+  "i": "/æft/",
+  "m": "về phía đuôi tàu",
+  "e": "The passengers were moved aft to balance the small boat.",
+  "t": "Hành khách được chuyển về phía đuôi để giữ thăng bằng cho con thuyền nhỏ."
+ },
+ {
+  "w": "anchorage",
+  "p": "n",
+  "i": "/ˈæŋkərɪdʒ/",
+  "m": "nơi thả neo",
+  "e": "The yacht found a sheltered anchorage for the night.",
+  "t": "Chiếc du thuyền tìm được một chỗ thả neo kín gió để qua đêm."
+ },
+ {
+  "w": "mooring",
+  "p": "n",
+  "i": "/ˈmʊrɪŋ/",
+  "m": "chỗ neo đậu thuyền",
+  "e": "Moorings in the marina are booked months in advance.",
+  "t": "Các chỗ neo đậu trong bến du thuyền được đặt trước hàng tháng."
+ },
+ {
+  "w": "seaworthy",
+  "p": "adj",
+  "i": "/ˈsiːˌwɜːrði/",
+  "m": "đủ khả năng đi biển",
+  "e": "Inspectors declared the old ferry no longer seaworthy.",
+  "t": "Thanh tra tuyên bố chiếc phà cũ không còn đủ khả năng đi biển."
+ },
+ {
+  "w": "oceangoing",
+  "p": "adj",
+  "i": "/ˈoʊʃənˌɡoʊɪŋ/",
+  "m": "đi biển khơi được",
+  "e": "The port can now handle the largest oceangoing container ships.",
+  "t": "Cảng nay có thể tiếp nhận những tàu container viễn dương lớn nhất."
+ },
+ {
+  "w": "aground",
+  "p": "adv",
+  "i": "/əˈɡraʊnd/",
+  "m": "mắc cạn",
+  "e": "The tanker ran aground on a sandbank in thick fog.",
+  "t": "Chiếc tàu chở dầu bị mắc cạn trên một bãi cát trong sương mù dày đặc."
+ },
+ {
+  "w": "gangplank",
+  "p": "n",
+  "i": "/ˈɡæŋplæŋk/",
+  "m": "tấm ván bắc lên tàu",
+  "e": "Sailors raised the gangplank as the ship prepared to leave.",
+  "t": "Các thủy thủ kéo tấm ván lên khi con tàu chuẩn bị rời bến."
+ },
+ {
+  "w": "cartography",
+  "p": "n",
+  "i": "/kɑːrˈtɑːɡrəfi/",
+  "m": "ngành bản đồ học",
+  "e": "Satellite imaging has transformed modern cartography.",
+  "t": "Ảnh vệ tinh đã làm thay đổi ngành bản đồ học hiện đại."
+ },
+ {
+  "w": "sextant",
+  "p": "n",
+  "i": "/ˈsekstənt/",
+  "m": "kính lục phân",
+  "e": "Sailors once used a sextant to measure the angle of the stars.",
+  "t": "Thủy thủ ngày xưa dùng kính lục phân để đo góc của các vì sao."
+ },
+ {
+  "w": "keel",
+  "p": "n",
+  "i": "/kiːl/",
+  "m": "sống tàu, ky tàu",
+  "e": "A heavy keel keeps the sailing boat stable in strong winds.",
+  "t": "Sống tàu nặng giữ cho thuyền buồm ổn định trong gió mạnh."
+ },
+ {
+  "w": "breakwater",
+  "p": "n",
+  "i": "/ˈbreɪkˌwɔːtər/",
+  "m": "đê chắn sóng",
+  "e": "A long breakwater protects the harbor from winter storms.",
+  "t": "Một con đê chắn sóng dài bảo vệ bến cảng khỏi bão mùa đông."
+ },
+ {
+  "w": "harbormaster",
+  "p": "n",
+  "i": "/ˈhɑːrbərˌmæstər/",
+  "m": "trưởng cảng",
+  "e": "The harbormaster refused to let any boats leave during the gale.",
+  "t": "Trưởng cảng không cho bất kỳ thuyền nào rời bến trong cơn gió lớn."
+ },
+ {
+  "w": "becalmed",
+  "p": "adj",
+  "i": "/bɪˈkɑːmd/",
+  "m": "bị đứng gió (thuyền buồm)",
+  "e": "The yacht lay becalmed for two days in the middle of the ocean.",
+  "t": "Chiếc du thuyền nằm im vì đứng gió suốt hai ngày giữa đại dương."
+ },
+ {
+  "w": "castaway",
+  "p": "n",
+  "i": "/ˈkæstəweɪ/",
+  "m": "người sống sót sau đắm tàu",
+  "e": "The castaway survived on the island by catching fish.",
+  "t": "Người sống sót sau vụ đắm tàu đã sống trên đảo nhờ bắt cá."
+ },
+ {
+  "w": "shipwrecked",
+  "p": "adj",
+  "i": "/ˈʃɪprekt/",
+  "m": "bị đắm tàu",
+  "e": "The shipwrecked sailors were rescued after a week at sea.",
+  "t": "Các thủy thủ bị đắm tàu được cứu sau một tuần lênh đênh trên biển."
+ },
+ {
+  "w": "embarkation",
+  "p": "n",
+  "i": "/ˌembɑːrˈkeɪʃən/",
+  "m": "sự lên tàu",
+  "e": "Embarkation for the cruise begins at noon at the main terminal.",
+  "t": "Việc lên tàu du lịch bắt đầu lúc trưa tại nhà ga chính."
+ },
+ {
+  "w": "disembarkation",
+  "p": "n",
+  "i": "/ˌdɪsembɑːrˈkeɪʃən/",
+  "m": "sự rời tàu, xuống tàu",
+  "e": "Disembarkation was delayed while officials checked every passport.",
+  "t": "Việc rời tàu bị chậm lại trong khi giới chức kiểm tra từng hộ chiếu."
+ },
+ {
+  "w": "electrification",
+  "p": "n",
+  "i": "/ɪˌlektrɪfɪˈkeɪʃən/",
+  "m": "sự điện khí hóa (đường sắt)",
+  "e": "Electrification of the line will allow faster and cleaner trains.",
+  "t": "Việc điện khí hóa tuyến đường sắt sẽ cho phép tàu chạy nhanh và sạch hơn."
+ },
+ {
+  "w": "maglev",
+  "p": "n",
+  "i": "/ˈmæɡlev/",
+  "m": "tàu đệm từ",
+  "e": "The maglev floats above the track and reaches incredible speeds.",
+  "t": "Tàu đệm từ lơ lửng trên đường ray và đạt tốc độ đáng kinh ngạc."
+ },
+ {
+  "w": "arterial",
+  "p": "adj",
+  "i": "/ɑːrˈtɪriəl/",
+  "m": "huyết mạch (đường giao thông)",
+  "e": "Roadworks on the main arterial route caused chaos all week.",
+  "t": "Việc thi công trên tuyến đường huyết mạch gây hỗn loạn cả tuần."
+ },
+ {
+  "w": "intermodal",
+  "p": "adj",
+  "i": "/ˌɪntərˈmoʊdəl/",
+  "m": "đa phương thức (vận tải)",
+  "e": "The new intermodal hub links rail, bus and ferry services.",
+  "t": "Đầu mối đa phương thức mới kết nối các tuyến tàu hỏa, xe buýt và phà."
+ },
+ {
+  "w": "roadworthy",
+  "p": "adj",
+  "i": "/ˈroʊdˌwɜːrði/",
+  "m": "đủ điều kiện lưu thông",
+  "e": "The rental company must keep every car in roadworthy condition.",
+  "t": "Công ty cho thuê phải giữ mọi chiếc xe trong tình trạng đủ điều kiện lưu thông."
+ },
+ {
+  "w": "carriageway",
+  "p": "n",
+  "i": "/ˈkærɪdʒweɪ/",
+  "m": "phần đường xe chạy",
+  "e": "One carriageway was closed after a truck overturned.",
+  "t": "Một chiều đường xe chạy bị đóng sau khi một xe tải lật."
+ },
+ {
+  "w": "gyratory",
+  "p": "n",
+  "i": "/ˈdʒaɪrəˌtɔːri/",
+  "m": "hệ thống vòng xuyến lớn một chiều",
+  "e": "Drivers often get lost on the confusing gyratory around the station.",
+  "t": "Tài xế thường bị lạc trên hệ thống vòng xuyến rối rắm quanh nhà ga."
+ },
+ {
+  "w": "contraflow",
+  "p": "n",
+  "i": "/ˈkɑːntrəfloʊ/",
+  "m": "làn đi ngược chiều tạm thời",
+  "e": "A contraflow is in operation while the bridge is repaired.",
+  "t": "Làn ngược chiều tạm thời được áp dụng trong lúc sửa cầu."
+ },
+ {
+  "w": "cloverleaf",
+  "p": "n",
+  "i": "/ˈkloʊvərliːf/",
+  "m": "nút giao hình lá cỏ ba lá",
+  "e": "Two highways meet at a vast cloverleaf outside the city.",
+  "t": "Hai đường cao tốc giao nhau tại một nút giao hình cỏ ba lá rộng lớn ngoài thành phố."
+ },
+ {
+  "w": "hub-and-spoke",
+  "p": "n",
+  "i": "/ˌhʌb ən ˈspoʊk/",
+  "m": "mô hình trục nan (mạng bay)",
+  "e": "Most legacy carriers rely on a hub-and-spoke network of routes.",
+  "t": "Phần lớn các hãng bay truyền thống dựa vào mạng đường bay theo mô hình trục nan."
+ },
+ {
+  "w": "narrow-gauge",
+  "p": "adj",
+  "i": "/ˌnæroʊ ˈɡeɪdʒ/",
+  "m": "khổ hẹp (đường sắt)",
+  "e": "A narrow-gauge railway winds up through the tea plantations.",
+  "t": "Một tuyến đường sắt khổ hẹp uốn lượn lên qua các đồn điền chè."
+ },
+ {
+  "w": "transshipment",
+  "p": "n",
+  "i": "/trænsˈʃɪpmənt/",
+  "m": "sự chuyển tải hàng hóa",
+  "e": "Singapore is a major center for the transshipment of containers.",
+  "t": "Singapore là trung tâm lớn về chuyển tải container."
+ },
+ {
+  "w": "bearer",
+  "p": "n",
+  "i": "/ˈberər/",
+  "m": "người mang, người cầm (giấy tờ)",
+  "e": "The passport remains the property of the state, not the bearer.",
+  "t": "Hộ chiếu vẫn là tài sản của nhà nước chứ không phải của người mang."
+ },
+ {
+  "w": "declarable",
+  "p": "adj",
+  "i": "/dɪˈklerəbəl/",
+  "m": "phải khai báo (hải quan)",
+  "e": "Cash above a certain amount is declarable at customs.",
+  "t": "Tiền mặt vượt quá một mức nhất định phải khai báo hải quan."
+ },
+ {
+  "w": "inadmissible",
+  "p": "adj",
+  "i": "/ˌɪnədˈmɪsəbəl/",
+  "m": "không được phép nhập cảnh",
+  "e": "Travelers with serious criminal records may be deemed inadmissible.",
+  "t": "Du khách có tiền án nghiêm trọng có thể bị coi là không được phép nhập cảnh."
+ },
+ {
+  "w": "repatriation",
+  "p": "n",
+  "i": "/riːˌpeɪtriˈeɪʃən/",
+  "m": "sự hồi hương, đưa về nước",
+  "e": "Good travel insurance covers medical repatriation in an emergency.",
+  "t": "Bảo hiểm du lịch tốt chi trả việc đưa về nước để chữa trị khi khẩn cấp."
+ },
+ {
+  "w": "entrant",
+  "p": "n",
+  "i": "/ˈentrənt/",
+  "m": "người nhập cảnh",
+  "e": "Every new entrant must complete a health declaration form.",
+  "t": "Mỗi người mới nhập cảnh phải điền tờ khai y tế."
+ },
+ {
+  "w": "notarized",
+  "p": "adj",
+  "i": "/ˈnoʊtəraɪzd/",
+  "m": "đã công chứng",
+  "e": "The consulate demanded a notarized copy of her birth certificate.",
+  "t": "Lãnh sự quán yêu cầu bản sao giấy khai sinh đã công chứng của cô ấy."
+ },
+ {
+  "w": "overstayer",
+  "p": "n",
+  "i": "/ˌoʊvərˈsteɪər/",
+  "m": "người lưu trú quá hạn thị thực",
+  "e": "Visa overstayers can face heavy fines and a ban on returning.",
+  "t": "Người ở quá hạn thị thực có thể bị phạt nặng và cấm quay lại."
+ },
+ {
+  "w": "passport-free",
+  "p": "adj",
+  "i": "/ˌpæspɔːrt ˈfriː/",
+  "m": "không cần kiểm tra hộ chiếu",
+  "e": "The agreement created a passport-free zone across much of Europe.",
+  "t": "Hiệp định đã tạo ra một khu vực đi lại không cần hộ chiếu ở phần lớn châu Âu."
+ },
+ {
+  "w": "machine-readable",
+  "p": "adj",
+  "i": "/məˌʃiːn ˈriːdəbəl/",
+  "m": "máy đọc được",
+  "e": "Older passports without a machine-readable zone are no longer accepted.",
+  "t": "Hộ chiếu cũ không có vùng máy đọc được không còn được chấp nhận."
+ },
+ {
+  "w": "naturalization",
+  "p": "n",
+  "i": "/ˌnætʃərələˈzeɪʃən/",
+  "m": "sự nhập quốc tịch",
+  "e": "Naturalization requires years of residence and a language test.",
+  "t": "Việc nhập quốc tịch đòi hỏi nhiều năm cư trú và một bài thi ngôn ngữ."
+ },
+ {
+  "w": "domiciled",
+  "p": "adj",
+  "i": "/ˈdɑːməsaɪld/",
+  "m": "có nơi cư trú hợp pháp (ở đâu)",
+  "e": "Only people domiciled in the country may apply for the permit.",
+  "t": "Chỉ những người có nơi cư trú hợp pháp trong nước mới được xin giấy phép."
+ },
+ {
+  "w": "attestation",
+  "p": "n",
+  "i": "/ˌætesˈteɪʃən/",
+  "m": "giấy chứng thực, xác nhận",
+  "e": "Airlines briefly required a signed health attestation before boarding.",
+  "t": "Các hãng bay từng yêu cầu giấy xác nhận sức khỏe có chữ ký trước khi lên máy bay."
+ },
+ {
+  "w": "dead reckoning",
+  "p": "n",
+  "i": "/ˌded ˈrekənɪŋ/",
+  "m": "phép định vị dự đoán (theo tốc độ, hướng)",
+  "e": "Without satellites, the crew relied on dead reckoning to cross the ocean.",
+  "t": "Không có vệ tinh, thủy thủ đoàn dựa vào phép định vị dự đoán để vượt đại dương."
+ },
+ {
+  "w": "nautical mile",
+  "p": "n",
+  "i": "/ˌnɔːtɪkəl ˈmaɪl/",
+  "m": "hải lý",
+  "e": "The vessel was stopped twelve nautical miles off the coast.",
+  "t": "Con tàu bị chặn lại cách bờ mười hai hải lý."
+ },
+ {
+  "w": "denied boarding",
+  "p": "n",
+  "i": "/dɪˌnaɪd ˈbɔːrdɪŋ/",
+  "m": "việc bị từ chối cho lên máy bay",
+  "e": "Passengers facing denied boarding are entitled to compensation.",
+  "t": "Hành khách bị từ chối lên máy bay được quyền nhận bồi thường."
+ },
+ {
+  "w": "holding pattern",
+  "p": "n",
+  "i": "/ˈhoʊldɪŋ ˌpætərn/",
+  "m": "vòng bay chờ hạ cánh",
+  "e": "Fog kept our plane in a holding pattern for over an hour.",
+  "t": "Sương mù khiến máy bay của chúng tôi phải bay vòng chờ hơn một tiếng."
+ },
+ {
+  "w": "rolling stock",
+  "p": "n",
+  "i": "/ˈroʊlɪŋ stɑːk/",
+  "m": "đầu máy toa xe (đường sắt)",
+  "e": "The railway company plans to replace its outdated rolling stock.",
+  "t": "Công ty đường sắt dự định thay thế đầu máy toa xe đã lạc hậu."
+ },
+ {
+  "w": "port of entry",
+  "p": "n",
+  "i": "/ˌpɔːrt əv ˈentri/",
+  "m": "cửa khẩu nhập cảnh",
+  "e": "Your visa must be activated at your first port of entry.",
+  "t": "Thị thực của bạn phải được kích hoạt tại cửa khẩu nhập cảnh đầu tiên."
+ },
+ {
+  "w": "open skies",
+  "p": "n",
+  "i": "/ˌoʊpən ˈskaɪz/",
+  "m": "chính sách bầu trời mở (hàng không)",
+  "e": "An open skies agreement let budget airlines compete on transatlantic routes.",
+  "t": "Hiệp định bầu trời mở cho phép các hãng giá rẻ cạnh tranh trên đường bay xuyên Đại Tây Dương."
+ },
+ {
+  "w": "dry dock",
+  "p": "n",
+  "i": "/ˈdraɪ dɑːk/",
+  "m": "ụ khô (sửa tàu)",
+  "e": "The liner spent a month in dry dock for a full refit.",
+  "t": "Con tàu khách nằm ụ khô một tháng để đại tu toàn bộ."
  }
 ]

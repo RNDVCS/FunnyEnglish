@@ -718,5 +718,573 @@
   "m": "củng cố, chống đỡ",
   "e": "The government acted swiftly to shore up confidence in the banks.",
   "t": "Chính phủ đã hành động nhanh chóng để củng cố niềm tin vào các ngân hàng."
+ },
+ {
+  "w": "econometrics",
+  "p": "n",
+  "i": "/ɪˌkɑnəˈmɛtrɪks/",
+  "m": "kinh tế lượng",
+  "e": "She used econometrics to measure the impact of the minimum wage.",
+  "t": "Cô ấy dùng kinh tế lượng để đo lường tác động của mức lương tối thiểu."
+ },
+ {
+  "w": "expansionary",
+  "p": "adj",
+  "i": "/ɪkˈspænʃəˌnɛri/",
+  "m": "mang tính mở rộng (chính sách)",
+  "e": "Expansionary fiscal policy can lift demand during a downturn.",
+  "t": "Chính sách tài khóa mở rộng có thể kích cầu trong thời kỳ suy giảm."
+ },
+ {
+  "w": "countercyclical",
+  "p": "adj",
+  "i": "/ˌkaʊntərˈsaɪklɪkəl/",
+  "m": "ngược chu kỳ (kinh tế)",
+  "e": "Countercyclical spending helps cushion the economy in bad times.",
+  "t": "Chi tiêu ngược chu kỳ giúp giảm chấn cho nền kinh tế trong thời kỳ khó khăn."
+ },
+ {
+  "w": "sectoral",
+  "p": "adj",
+  "i": "/ˈsɛktərəl/",
+  "m": "(thuộc) ngành, theo từng ngành",
+  "e": "The report reveals wide sectoral differences in productivity.",
+  "t": "Báo cáo cho thấy chênh lệch lớn về năng suất giữa các ngành."
+ },
+ {
+  "w": "nearshoring",
+  "p": "n",
+  "i": "/ˈnɪrˌʃɔrɪŋ/",
+  "m": "dời sản xuất sang nước lân cận",
+  "e": "Nearshoring to Mexico has become popular with American manufacturers.",
+  "t": "Việc dời sản xuất sang Mexico đã trở nên phổ biến với các nhà sản xuất Mỹ."
+ },
+ {
+  "w": "dollarization",
+  "p": "n",
+  "i": "/ˌdɑlərəˈzeɪʃən/",
+  "m": "sự đô la hóa",
+  "e": "Dollarization left the country with little control over monetary policy.",
+  "t": "Đô la hóa khiến đất nước gần như mất quyền kiểm soát chính sách tiền tệ."
+ },
+ {
+  "w": "convertibility",
+  "p": "n",
+  "i": "/kənˌvɜrtəˈbɪləti/",
+  "m": "khả năng chuyển đổi (tiền tệ)",
+  "e": "Full convertibility of the currency was introduced only gradually.",
+  "t": "Khả năng chuyển đổi hoàn toàn của đồng tiền chỉ được áp dụng dần dần."
+ },
+ {
+  "w": "hedging",
+  "p": "n",
+  "i": "/ˈhɛdʒɪŋ/",
+  "m": "nghiệp vụ phòng ngừa rủi ro (giá)",
+  "e": "Airlines rely on fuel hedging to protect themselves from price swings.",
+  "t": "Các hãng bay dựa vào nghiệp vụ phòng ngừa rủi ro nhiên liệu để tránh biến động giá."
+ },
+ {
+  "w": "delist",
+  "p": "v",
+  "i": "/diˈlɪst/",
+  "m": "hủy niêm yết",
+  "e": "Regulators threatened to delist the company over its accounting irregularities.",
+  "t": "Cơ quan quản lý đe dọa hủy niêm yết công ty vì những sai phạm kế toán."
+ },
+ {
+  "w": "annuity",
+  "p": "n",
+  "i": "/əˈnuəti/",
+  "m": "niên kim, khoản chi trả định kỳ hằng năm",
+  "e": "He used his pension savings to buy an annuity.",
+  "t": "Ông ấy dùng tiền tiết kiệm hưu trí để mua một gói niên kim."
+ },
+ {
+  "w": "remit",
+  "p": "v",
+  "i": "/rɪˈmɪt/",
+  "m": "chuyển (tiền) về",
+  "e": "Migrant workers remit vast sums to their home villages.",
+  "t": "Lao động di cư chuyển những khoản tiền lớn về làng quê."
+ },
+ {
+  "w": "lien",
+  "p": "n",
+  "i": "/lin/",
+  "m": "quyền cầm giữ tài sản để đòi nợ",
+  "e": "The bank placed a lien on the house until the debt was repaid.",
+  "t": "Ngân hàng giữ quyền cầm giữ căn nhà cho đến khi khoản nợ được trả hết."
+ },
+ {
+  "w": "surety",
+  "p": "n",
+  "i": "/ˈʃʊrəti/",
+  "m": "người bảo lãnh, khoản bảo đảm",
+  "e": "His elder brother agreed to stand surety for the loan.",
+  "t": "Người anh trai đồng ý đứng ra bảo lãnh cho khoản vay."
+ },
+ {
+  "w": "gilt",
+  "p": "n",
+  "i": "/ɡɪlt/",
+  "m": "trái phiếu chính phủ Anh",
+  "e": "The yield on the benchmark gilt rose sharply this morning.",
+  "t": "Lợi suất trái phiếu chính phủ Anh chuẩn tăng mạnh sáng nay."
+ },
+ {
+  "w": "delinquent",
+  "p": "adj",
+  "i": "/dɪˈlɪŋkwənt/",
+  "m": "quá hạn chưa thanh toán (nợ)",
+  "e": "The agency chases delinquent accounts on behalf of several banks.",
+  "t": "Công ty này truy đòi các tài khoản nợ quá hạn thay cho nhiều ngân hàng."
+ },
+ {
+  "w": "recapitalize",
+  "p": "v",
+  "i": "/riˈkæpətəˌlaɪz/",
+  "m": "tái cấp vốn",
+  "e": "The state stepped in to recapitalize the failing banks.",
+  "t": "Nhà nước đã can thiệp để tái cấp vốn cho các ngân hàng đang đổ vỡ."
+ },
+ {
+  "w": "prudential",
+  "p": "adj",
+  "i": "/pruˈdɛnʃəl/",
+  "m": "(thuộc) giám sát an toàn (ngân hàng)",
+  "e": "New prudential rules force banks to hold more capital.",
+  "t": "Các quy định an toàn mới buộc ngân hàng phải nắm giữ nhiều vốn hơn."
+ },
+ {
+  "w": "unaudited",
+  "p": "adj",
+  "i": "/ʌnˈɔdɪtɪd/",
+  "m": "chưa được kiểm toán",
+  "e": "Investors were wary of the firm's unaudited quarterly figures.",
+  "t": "Nhà đầu tư dè chừng các số liệu quý chưa kiểm toán của công ty."
+ },
+ {
+  "w": "variance",
+  "p": "n",
+  "i": "/ˈvɛriəns/",
+  "m": "chênh lệch (so với dự toán)",
+  "e": "The accountant explained the variance between budget and actual spending.",
+  "t": "Kế toán giải thích khoản chênh lệch giữa ngân sách và chi tiêu thực tế."
+ },
+ {
+  "w": "misstatement",
+  "p": "n",
+  "i": "/ˌmɪsˈsteɪtmənt/",
+  "m": "sự trình bày sai lệch (số liệu)",
+  "e": "Auditors found a material misstatement in the annual report.",
+  "t": "Kiểm toán viên phát hiện một sai lệch trọng yếu trong báo cáo thường niên."
+ },
+ {
+  "w": "misappropriate",
+  "p": "v",
+  "i": "/ˌmɪsəˈproʊpriˌeɪt/",
+  "m": "biển thủ, chiếm dụng (tiền)",
+  "e": "The official was accused of trying to misappropriate public funds.",
+  "t": "Viên chức bị cáo buộc tìm cách biển thủ công quỹ."
+ },
+ {
+  "w": "comptroller",
+  "p": "n",
+  "i": "/kənˈtroʊlər/",
+  "m": "kiểm soát viên tài chính",
+  "e": "The state comptroller sharply criticized the city's spending.",
+  "t": "Kiểm soát viên tài chính của bang chỉ trích gay gắt chi tiêu của thành phố."
+ },
+ {
+  "w": "directorship",
+  "p": "n",
+  "i": "/dəˈrɛktərˌʃɪp/",
+  "m": "chức vụ giám đốc, ghế hội đồng",
+  "e": "She resigned her directorship soon after the scandal broke.",
+  "t": "Bà ấy từ chức giám đốc ngay sau khi vụ bê bối nổ ra."
+ },
+ {
+  "w": "anticompetitive",
+  "p": "adj",
+  "i": "/ˌæntikəmˈpɛtətɪv/",
+  "m": "phản cạnh tranh",
+  "e": "Regulators fined the tech giant for anticompetitive behavior.",
+  "t": "Cơ quan quản lý phạt gã khổng lồ công nghệ vì hành vi phản cạnh tranh."
+ },
+ {
+  "w": "collude",
+  "p": "v",
+  "i": "/kəˈlud/",
+  "m": "thông đồng, cấu kết",
+  "e": "Firms that collude to fix prices face very heavy fines.",
+  "t": "Các công ty thông đồng ấn định giá sẽ bị phạt rất nặng."
+ },
+ {
+  "w": "segmentation",
+  "p": "n",
+  "i": "/ˌsɛɡmənˈteɪʃən/",
+  "m": "sự phân khúc (thị trường)",
+  "e": "Careful market segmentation helped the brand reach younger buyers.",
+  "t": "Việc phân khúc thị trường cẩn thận đã giúp thương hiệu tiếp cận người mua trẻ hơn."
+ },
+ {
+  "w": "agrarian",
+  "p": "adj",
+  "i": "/əˈɡrɛriən/",
+  "m": "(thuộc) nông nghiệp, ruộng đất",
+  "e": "Within decades the agrarian economy had become an industrial one.",
+  "t": "Chỉ trong vài thập kỷ, nền kinh tế nông nghiệp đã trở thành nền kinh tế công nghiệp."
+ },
+ {
+  "w": "extractive",
+  "p": "adj",
+  "i": "/ɪkˈstræktɪv/",
+  "m": "khai thác (tài nguyên)",
+  "e": "The region depends heavily on extractive industries such as oil.",
+  "t": "Khu vực này phụ thuộc nặng nề vào các ngành khai thác như dầu mỏ."
+ },
+ {
+  "w": "plutocrat",
+  "p": "n",
+  "i": "/ˈplutəˌkræt/",
+  "m": "kẻ giàu có nắm quyền lực",
+  "e": "The newspaper is owned by a reclusive plutocrat.",
+  "t": "Tờ báo thuộc sở hữu của một tài phiệt sống ẩn dật."
+ },
+ {
+  "w": "capital-intensive",
+  "p": "adj",
+  "i": "/ˌkæpətəl ɪnˈtɛnsɪv/",
+  "m": "đòi hỏi nhiều vốn",
+  "e": "Shipbuilding is a highly capital-intensive industry.",
+  "t": "Đóng tàu là một ngành đòi hỏi rất nhiều vốn."
+ },
+ {
+  "w": "inelastic",
+  "p": "adj",
+  "i": "/ˌɪnɪˈlæstɪk/",
+  "m": "ít co giãn theo giá (cầu)",
+  "e": "Demand for basic medicines is largely inelastic.",
+  "t": "Cầu đối với thuốc thiết yếu phần lớn không co giãn theo giá."
+ },
+ {
+  "w": "receivables",
+  "p": "n",
+  "i": "/rɪˈsivəbəlz/",
+  "m": "các khoản phải thu",
+  "e": "The firm sold its receivables to raise cash quickly.",
+  "t": "Công ty đã bán các khoản phải thu để huy động tiền mặt nhanh chóng."
+ },
+ {
+  "w": "tranche",
+  "p": "n",
+  "i": "/trɑnʃ/",
+  "m": "đợt (giải ngân, phát hành)",
+  "e": "The final tranche of the loan will be released next year.",
+  "t": "Đợt giải ngân cuối cùng của khoản vay sẽ được thực hiện vào năm sau."
+ },
+ {
+  "w": "custodian",
+  "p": "n",
+  "i": "/kʌˈstoʊdiən/",
+  "m": "tổ chức lưu ký (tài sản)",
+  "e": "A custodian bank holds the fund's assets for safekeeping.",
+  "t": "Một ngân hàng lưu ký giữ tài sản của quỹ để bảo quản an toàn."
+ },
+ {
+  "w": "escrow",
+  "p": "n",
+  "i": "/ˈɛskroʊ/",
+  "m": "tài khoản ký quỹ trung gian",
+  "e": "The deposit is held in escrow until the sale is completed.",
+  "t": "Khoản đặt cọc được giữ trong tài khoản ký quỹ cho đến khi giao dịch hoàn tất."
+ },
+ {
+  "w": "short-selling",
+  "p": "n",
+  "i": "/ˈʃɔrtˌsɛlɪŋ/",
+  "m": "việc bán khống",
+  "e": "Regulators temporarily banned short-selling during the market panic.",
+  "t": "Cơ quan quản lý tạm thời cấm bán khống trong cơn hoảng loạn của thị trường."
+ },
+ {
+  "w": "index-linked",
+  "p": "adj",
+  "i": "/ˌɪndɛks ˈlɪŋkt/",
+  "m": "gắn với chỉ số (lạm phát)",
+  "e": "Index-linked pensions protect retirees against rising prices.",
+  "t": "Lương hưu gắn với chỉ số giá bảo vệ người về hưu trước tình trạng giá tăng."
+ },
+ {
+  "w": "decoupling",
+  "p": "n",
+  "i": "/diˈkʌplɪŋ/",
+  "m": "sự tách rời (giữa các nền kinh tế)",
+  "e": "Talk of economic decoupling between the two powers worries exporters.",
+  "t": "Những bàn luận về việc tách rời kinh tế giữa hai cường quốc khiến các nhà xuất khẩu lo ngại."
+ },
+ {
+  "w": "tapering",
+  "p": "n",
+  "i": "/ˈteɪpərɪŋ/",
+  "m": "việc giảm dần (gói mua tài sản)",
+  "e": "Bond markets fell when the central bank hinted at tapering.",
+  "t": "Thị trường trái phiếu giảm khi ngân hàng trung ương ám chỉ việc giảm dần gói kích thích."
+ },
+ {
+  "w": "deflator",
+  "p": "n",
+  "i": "/dɪˈfleɪtər/",
+  "m": "chỉ số giảm phát",
+  "e": "Economists apply a price deflator to calculate real growth.",
+  "t": "Các nhà kinh tế dùng chỉ số giảm phát để tính tăng trưởng thực."
+ },
+ {
+  "w": "trough",
+  "p": "n",
+  "i": "/trɔf/",
+  "m": "đáy (của chu kỳ kinh tế)",
+  "e": "The economy finally reached its trough late last year.",
+  "t": "Nền kinh tế cuối cùng đã chạm đáy vào cuối năm ngoái."
+ },
+ {
+  "w": "bail-in",
+  "p": "n",
+  "i": "/ˈbeɪlˌɪn/",
+  "m": "giải cứu bằng tiền của chủ nợ",
+  "e": "Under a bail-in, creditors rather than taxpayers absorb the losses.",
+  "t": "Theo cơ chế giải cứu nội bộ, chủ nợ chứ không phải người đóng thuế gánh chịu thua lỗ."
+ },
+ {
+  "w": "non-performing",
+  "p": "adj",
+  "i": "/ˌnɑnpərˈfɔrmɪŋ/",
+  "m": "(nợ) xấu, không sinh lời",
+  "e": "The bank is struggling with a mountain of non-performing loans.",
+  "t": "Ngân hàng đang chật vật với núi nợ xấu."
+ },
+ {
+  "w": "double-entry",
+  "p": "adj",
+  "i": "/ˌdʌbəl ˈɛntri/",
+  "m": "(kế toán) ghi sổ kép",
+  "e": "Double-entry bookkeeping records every transaction in two accounts.",
+  "t": "Kế toán ghi sổ kép ghi nhận mỗi giao dịch vào hai tài khoản."
+ },
+ {
+  "w": "demerger",
+  "p": "n",
+  "i": "/diˈmɜrdʒər/",
+  "m": "sự tách công ty",
+  "e": "The demerger created two separately listed companies.",
+  "t": "Việc tách công ty đã tạo ra hai công ty niêm yết riêng biệt."
+ },
+ {
+  "w": "carve-out",
+  "p": "n",
+  "i": "/ˈkɑrvˌaʊt/",
+  "m": "sự tách một mảng kinh doanh ra",
+  "e": "The group is planning a carve-out of its chemicals division.",
+  "t": "Tập đoàn đang lên kế hoạch tách mảng hóa chất ra."
+ },
+ {
+  "w": "first-mover",
+  "p": "adj",
+  "i": "/ˌfɜrst ˈmuvər/",
+  "m": "(lợi thế) của người đi tiên phong",
+  "e": "The company enjoyed a huge first-mover advantage in online payments.",
+  "t": "Công ty có lợi thế đi đầu rất lớn trong lĩnh vực thanh toán trực tuyến."
+ },
+ {
+  "w": "countervailing",
+  "p": "adj",
+  "i": "/ˌkaʊntərˈveɪlɪŋ/",
+  "m": "đối kháng (thuế chống trợ cấp)",
+  "e": "The government imposed countervailing duties on subsidized imports.",
+  "t": "Chính phủ áp thuế đối kháng lên hàng nhập khẩu được trợ cấp."
+ },
+ {
+  "w": "non-tariff",
+  "p": "adj",
+  "i": "/ˌnɑnˈtærɪf/",
+  "m": "phi thuế quan",
+  "e": "Strict safety rules can act as non-tariff barriers to trade.",
+  "t": "Các quy định an toàn khắt khe có thể trở thành rào cản thương mại phi thuế quan."
+ },
+ {
+  "w": "beggar-thy-neighbor",
+  "p": "adj",
+  "i": "/ˌbɛɡər ðaɪ ˈneɪbər/",
+  "m": "lợi mình hại láng giềng (chính sách)",
+  "e": "Competitive devaluation is a classic beggar-thy-neighbor policy.",
+  "t": "Phá giá cạnh tranh là một chính sách lợi mình hại láng giềng điển hình."
+ },
+ {
+  "w": "bourse",
+  "p": "n",
+  "i": "/bʊrs/",
+  "m": "sở giao dịch chứng khoán (châu Âu)",
+  "e": "Shares in the carmaker fell sharply on the Paris bourse.",
+  "t": "Cổ phiếu của hãng ô tô giảm mạnh trên sàn chứng khoán Paris."
+ },
+ {
+  "w": "small-cap",
+  "p": "adj",
+  "i": "/ˈsmɔlˌkæp/",
+  "m": "có vốn hóa nhỏ",
+  "e": "Small-cap stocks tend to be more volatile than larger ones.",
+  "t": "Cổ phiếu vốn hóa nhỏ thường biến động mạnh hơn cổ phiếu lớn."
+ },
+ {
+  "w": "profit-taking",
+  "p": "n",
+  "i": "/ˈprɑfɪtˌteɪkɪŋ/",
+  "m": "việc chốt lời",
+  "e": "Shares slipped as investors engaged in profit-taking after the rally.",
+  "t": "Cổ phiếu giảm nhẹ khi nhà đầu tư chốt lời sau đợt tăng giá."
+ },
+ {
+  "w": "actuary",
+  "p": "n",
+  "i": "/ˈæktʃuˌɛri/",
+  "m": "chuyên viên tính toán bảo hiểm",
+  "e": "An actuary estimates how long the average customer will live.",
+  "t": "Chuyên viên tính toán bảo hiểm ước tính khách hàng trung bình sẽ sống bao lâu."
+ },
+ {
+  "w": "petrodollar",
+  "p": "n",
+  "i": "/ˈpɛtroʊˌdɑlər/",
+  "m": "đô la dầu mỏ",
+  "e": "The petrodollar system tied global oil sales to the American currency.",
+  "t": "Hệ thống đô la dầu mỏ gắn việc mua bán dầu toàn cầu với đồng tiền Mỹ."
+ },
+ {
+  "w": "off-the-books",
+  "p": "adj",
+  "i": "/ˌɔf ðə ˈbʊks/",
+  "m": "ngoài sổ sách, không khai báo",
+  "e": "Auditors uncovered a network of off-the-books payments.",
+  "t": "Kiểm toán viên phát hiện một mạng lưới các khoản chi ngoài sổ sách."
+ },
+ {
+  "w": "bankable",
+  "p": "adj",
+  "i": "/ˈbæŋkəbəl/",
+  "m": "chắc chắn sinh lời, đủ điều kiện vay",
+  "e": "Investors need a bankable project before they commit any funds.",
+  "t": "Nhà đầu tư cần một dự án chắc chắn sinh lời trước khi cam kết rót vốn."
+ },
+ {
+  "w": "anti-dumping",
+  "p": "adj",
+  "i": "/ˌæntaɪˈdʌmpɪŋ/",
+  "m": "chống bán phá giá",
+  "e": "Brussels imposed anti-dumping tariffs on cheap foreign steel.",
+  "t": "Brussels áp thuế chống bán phá giá lên thép giá rẻ nhập khẩu."
+ },
+ {
+  "w": "interbank",
+  "p": "adj",
+  "i": "/ˈɪntərˌbæŋk/",
+  "m": "liên ngân hàng",
+  "e": "Interbank lending froze at the height of the financial panic.",
+  "t": "Hoạt động cho vay liên ngân hàng đóng băng vào đỉnh điểm cơn hoảng loạn tài chính."
+ },
+ {
+  "w": "freeport",
+  "p": "n",
+  "i": "/ˈfriˌpɔrt/",
+  "m": "cảng tự do (miễn thuế)",
+  "e": "Goods held in the freeport are not taxed until they leave.",
+  "t": "Hàng hóa lưu trong cảng tự do không bị đánh thuế cho đến khi rời cảng."
+ },
+ {
+  "w": "consolidated",
+  "p": "adj",
+  "i": "/kənˈsɑləˌdeɪtɪd/",
+  "m": "hợp nhất (báo cáo tài chính)",
+  "e": "The group publishes consolidated accounts covering all its subsidiaries.",
+  "t": "Tập đoàn công bố báo cáo tài chính hợp nhất bao gồm mọi công ty con."
+ },
+ {
+  "w": "due diligence",
+  "p": "n",
+  "i": "/ˌdu ˈdɪlədʒəns/",
+  "m": "thẩm định chi tiết (trước khi mua bán)",
+  "e": "The buyers spent months on due diligence before signing the deal.",
+  "t": "Bên mua đã mất nhiều tháng thẩm định trước khi ký thỏa thuận."
+ },
+ {
+  "w": "yield curve",
+  "p": "n",
+  "i": "/ˈjild ˌkɜrv/",
+  "m": "đường cong lợi suất",
+  "e": "An inverted yield curve is often seen as a warning of recession.",
+  "t": "Đường cong lợi suất đảo ngược thường được xem là dấu hiệu cảnh báo suy thoái."
+ },
+ {
+  "w": "sunk cost",
+  "p": "n",
+  "i": "/ˈsʌŋk ˌkɔst/",
+  "m": "chi phí chìm",
+  "e": "The money already spent is a sunk cost and should not guide the decision.",
+  "t": "Số tiền đã chi là chi phí chìm và không nên chi phối quyết định."
+ },
+ {
+  "w": "wage-price spiral",
+  "p": "n",
+  "i": "/ˌweɪdʒ ˈpraɪs ˌspaɪrəl/",
+  "m": "vòng xoáy giá cả và tiền lương",
+  "e": "Central bankers fear that high inflation could trigger a wage-price spiral.",
+  "t": "Các nhà điều hành ngân hàng trung ương lo lạm phát cao có thể gây ra vòng xoáy giá cả và tiền lương."
+ },
+ {
+  "w": "pent-up demand",
+  "p": "n",
+  "i": "/ˌpɛntˌʌp dɪˈmænd/",
+  "m": "nhu cầu bị dồn nén",
+  "e": "Pent-up demand for travel surged once the borders reopened.",
+  "t": "Nhu cầu du lịch bị dồn nén bùng nổ ngay khi biên giới mở cửa trở lại."
+ },
+ {
+  "w": "hostile takeover",
+  "p": "n",
+  "i": "/ˌhɑstəl ˈteɪkˌoʊvər/",
+  "m": "thâu tóm thù địch",
+  "e": "The board rejected the offer and prepared to fight a hostile takeover.",
+  "t": "Hội đồng quản trị bác bỏ lời đề nghị và chuẩn bị chống lại vụ thâu tóm thù địch."
+ },
+ {
+  "w": "gold standard",
+  "p": "n",
+  "i": "/ˌɡoʊld ˈstændərd/",
+  "m": "chế độ bản vị vàng",
+  "e": "Britain abandoned the gold standard during the Great Depression.",
+  "t": "Nước Anh đã từ bỏ chế độ bản vị vàng trong thời kỳ Đại suy thoái."
+ },
+ {
+  "w": "shell company",
+  "p": "n",
+  "i": "/ˈʃɛl ˌkʌmpəni/",
+  "m": "công ty vỏ bọc, công ty ma",
+  "e": "The money was hidden in a shell company registered offshore.",
+  "t": "Số tiền được giấu trong một công ty vỏ bọc đăng ký ở nước ngoài."
+ },
+ {
+  "w": "hot money",
+  "p": "n",
+  "i": "/ˌhɑt ˈmʌni/",
+  "m": "dòng vốn nóng (đầu cơ ngắn hạn)",
+  "e": "Hot money poured into the market and left just as quickly.",
+  "t": "Dòng vốn nóng đổ vào thị trường rồi rút đi cũng nhanh như vậy."
+ },
+ {
+  "w": "toxic assets",
+  "p": "n",
+  "i": "/ˌtɑksɪk ˈæsɛts/",
+  "m": "tài sản độc hại (khó thu hồi)",
+  "e": "The government created a fund to buy toxic assets from struggling banks.",
+  "t": "Chính phủ lập một quỹ để mua lại tài sản độc hại từ các ngân hàng gặp khó khăn."
  }
 ]

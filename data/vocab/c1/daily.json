@@ -718,5 +718,565 @@
   "m": "ngủ gật",
   "e": "Grandpa often nods off in his armchair after dinner.",
   "t": "Ông thường ngủ gật trên ghế bành sau bữa tối."
+ },
+ {
+  "w": "itemized",
+  "p": "adj",
+  "i": "/ˈaɪtəmaɪzd/",
+  "m": "liệt kê chi tiết từng khoản",
+  "e": "Ask the provider for an itemized bill if the total seems wrong.",
+  "t": "Hãy yêu cầu nhà cung cấp gửi hóa đơn chi tiết nếu tổng tiền có vẻ sai."
+ },
+ {
+  "w": "disconnection",
+  "p": "n",
+  "i": "/ˌdɪskəˈnekʃən/",
+  "m": "việc bị cắt (điện, nước, ga)",
+  "e": "Unpaid bills can result in disconnection of the gas supply.",
+  "t": "Hóa đơn chưa thanh toán có thể dẫn đến việc bị cắt ga."
+ },
+ {
+  "w": "recurring",
+  "p": "adj",
+  "i": "/rɪˈkɝːɪŋ/",
+  "m": "định kỳ, lặp lại",
+  "e": "Review your recurring payments to spot unused subscriptions.",
+  "t": "Hãy rà soát các khoản thanh toán định kỳ để phát hiện gói đăng ký không dùng."
+ },
+ {
+  "w": "payee",
+  "p": "n",
+  "i": "/peɪˈiː/",
+  "m": "người nhận tiền (thanh toán)",
+  "e": "Add your landlord as a payee in your banking app.",
+  "t": "Hãy thêm chủ nhà làm người nhận tiền trong ứng dụng ngân hàng."
+ },
+ {
+  "w": "underpayment",
+  "p": "n",
+  "i": "/ˌʌndərˈpeɪmənt/",
+  "m": "khoản trả thiếu",
+  "e": "An underpayment from last quarter was added to this bill.",
+  "t": "Khoản trả thiếu của quý trước đã được cộng vào hóa đơn này."
+ },
+ {
+  "w": "metered",
+  "p": "adj",
+  "i": "/ˈmiːtərd/",
+  "m": "tính tiền theo đồng hồ đo",
+  "e": "Homes with metered water often use less of it.",
+  "t": "Những nhà dùng nước tính theo đồng hồ thường dùng ít nước hơn."
+ },
+ {
+  "w": "correspondence",
+  "p": "n",
+  "i": "/ˌkɔːrəˈspɑːndəns/",
+  "m": "thư từ giao dịch",
+  "e": "Keep all correspondence from your bank in one folder.",
+  "t": "Hãy giữ mọi thư từ của ngân hàng trong một tập hồ sơ."
+ },
+ {
+  "w": "void",
+  "p": "adj",
+  "i": "/vɔɪd/",
+  "m": "vô hiệu, không có giá trị",
+  "e": "The form is void if it is not signed and dated.",
+  "t": "Mẫu đơn sẽ vô hiệu nếu không được ký và ghi ngày."
+ },
+ {
+  "w": "legible",
+  "p": "adj",
+  "i": "/ˈledʒəbəl/",
+  "m": "dễ đọc (chữ viết)",
+  "e": "Please make sure your handwriting is clear and legible.",
+  "t": "Vui lòng đảm bảo chữ viết của bạn rõ ràng và dễ đọc."
+ },
+ {
+  "w": "laminated",
+  "p": "adj",
+  "i": "/ˈlæmɪneɪtɪd/",
+  "m": "được ép plastic",
+  "e": "Keep a laminated copy of your residence card in your wallet.",
+  "t": "Hãy giữ một bản sao thẻ cư trú đã ép plastic trong ví."
+ },
+ {
+  "w": "expedite",
+  "p": "v",
+  "i": "/ˈekspədaɪt/",
+  "m": "đẩy nhanh (thủ tục)",
+  "e": "You can pay extra to expedite your passport application.",
+  "t": "Bạn có thể trả thêm phí để đẩy nhanh hồ sơ xin hộ chiếu."
+ },
+ {
+  "w": "registrar",
+  "p": "n",
+  "i": "/ˈredʒɪstrɑːr/",
+  "m": "nhân viên hộ tịch",
+  "e": "The registrar recorded the birth of their daughter.",
+  "t": "Nhân viên hộ tịch đã đăng ký khai sinh cho con gái họ."
+ },
+ {
+  "w": "form-filling",
+  "p": "n",
+  "i": "/ˈfɔːrmˌfɪlɪŋ/",
+  "m": "việc điền giấy tờ",
+  "e": "Opening a small business involves endless form-filling.",
+  "t": "Mở một doanh nghiệp nhỏ đòi hỏi vô số việc điền giấy tờ."
+ },
+ {
+  "w": "telecommuter",
+  "p": "n",
+  "i": "/ˈtelikəˌmjuːtər/",
+  "m": "người làm việc từ xa",
+  "e": "As a telecommuter, she saves two hours of travel daily.",
+  "t": "Là người làm việc từ xa, cô ấy tiết kiệm hai tiếng đi lại mỗi ngày."
+ },
+ {
+  "w": "commutable",
+  "p": "adj",
+  "i": "/kəˈmjuːtəbəl/",
+  "m": "có thể đi về hằng ngày",
+  "e": "The new job is within commutable distance of our home.",
+  "t": "Chỗ làm mới nằm trong khoảng cách có thể đi về hằng ngày từ nhà."
+ },
+ {
+  "w": "intercity",
+  "p": "adj",
+  "i": "/ˌɪntərˈsɪti/",
+  "m": "liên thành phố",
+  "e": "He takes an intercity train to the capital each Monday.",
+  "t": "Anh ấy đi tàu liên thành phố lên thủ đô mỗi thứ Hai."
+ },
+ {
+  "w": "jostle",
+  "p": "v",
+  "i": "/ˈdʒɑːsəl/",
+  "m": "chen lấn, xô đẩy",
+  "e": "Commuters jostle for space on the crowded platform.",
+  "t": "Người đi làm chen lấn giành chỗ trên sân ga đông đúc."
+ },
+ {
+  "w": "reliability",
+  "p": "n",
+  "i": "/rɪˌlaɪəˈbɪləti/",
+  "m": "độ tin cậy",
+  "e": "Commuters complain about the poor reliability of local trains.",
+  "t": "Người đi làm phàn nàn về độ tin cậy kém của tàu địa phương."
+ },
+ {
+  "w": "late-running",
+  "p": "adj",
+  "i": "/ˌleɪtˈrʌnɪŋ/",
+  "m": "chạy trễ giờ",
+  "e": "Passengers on late-running services may claim compensation.",
+  "t": "Hành khách trên các chuyến chạy trễ có thể đòi bồi thường."
+ },
+ {
+  "w": "standing order",
+  "p": "n",
+  "i": "/ˌstændɪŋ ˈɔːrdər/",
+  "m": "lệnh chuyển tiền định kỳ",
+  "e": "I pay my rent by standing order at the start of each month.",
+  "t": "Tôi trả tiền thuê nhà bằng lệnh chuyển tiền định kỳ vào đầu mỗi tháng."
+ },
+ {
+  "w": "grace period",
+  "p": "n",
+  "i": "/ˈɡreɪs ˌpɪriəd/",
+  "m": "thời gian ân hạn",
+  "e": "There is a short grace period before late fees apply.",
+  "t": "Có một khoảng thời gian ân hạn ngắn trước khi bị tính phí trễ hạn."
+ },
+ {
+  "w": "paper trail",
+  "p": "n",
+  "i": "/ˈpeɪpər treɪl/",
+  "m": "chứng từ lưu lại, dấu vết giấy tờ",
+  "e": "Keep your receipts so there is a clear paper trail.",
+  "t": "Hãy giữ hóa đơn để có chứng từ lưu lại rõ ràng."
+ },
+ {
+  "w": "fare evasion",
+  "p": "n",
+  "i": "/ˈfer ɪˌveɪʒən/",
+  "m": "hành vi trốn vé",
+  "e": "New ticket barriers were installed to reduce fare evasion.",
+  "t": "Các cửa soát vé mới được lắp để giảm tình trạng trốn vé."
+ },
+ {
+  "w": "final notice",
+  "p": "n",
+  "i": "/ˌfaɪnəl ˈnoʊtɪs/",
+  "m": "thông báo nhắc nợ cuối cùng",
+  "e": "We received a final notice before the electricity was cut off.",
+  "t": "Chúng tôi nhận được thông báo cuối cùng trước khi bị cắt điện."
+ },
+ {
+  "w": "time-blocking",
+  "p": "n",
+  "i": "/ˈtaɪmˌblɑːkɪŋ/",
+  "m": "phương pháp chia khối thời gian",
+  "e": "With time-blocking, every hour of her day has a purpose.",
+  "t": "Nhờ chia khối thời gian, mỗi giờ trong ngày của cô ấy đều có mục đích."
+ },
+ {
+  "w": "timeframe",
+  "p": "n",
+  "i": "/ˈtaɪmfreɪm/",
+  "m": "khung thời gian",
+  "e": "We need a realistic timeframe for finishing the renovation.",
+  "t": "Chúng tôi cần một khung thời gian thực tế để hoàn tất việc cải tạo."
+ },
+ {
+  "w": "time-waster",
+  "p": "n",
+  "i": "/ˈtaɪmˌweɪstər/",
+  "m": "thứ gây lãng phí thời gian",
+  "e": "Endless scrolling is the biggest time-waster in my day.",
+  "t": "Lướt mạng không ngừng là thứ lãng phí thời gian nhất trong ngày của tôi."
+ },
+ {
+  "w": "time-sensitive",
+  "p": "adj",
+  "i": "/ˌtaɪmˈsensətɪv/",
+  "m": "cần xử lý gấp, có hạn chót",
+  "e": "Deal with time-sensitive letters as soon as they arrive.",
+  "t": "Hãy xử lý những thư từ cần gấp ngay khi chúng đến."
+ },
+ {
+  "w": "compartmentalize",
+  "p": "v",
+  "i": "/kəmˌpɑːrtˈmentəlaɪz/",
+  "m": "tách bạch, phân chia rạch ròi",
+  "e": "She tries to compartmentalize work and family time.",
+  "t": "Cô ấy cố gắng tách bạch thời gian làm việc và thời gian cho gia đình."
+ },
+ {
+  "w": "disciplined",
+  "p": "adj",
+  "i": "/ˈdɪsəplɪnd/",
+  "m": "có kỷ luật",
+  "e": "A disciplined morning routine helps him stay focused.",
+  "t": "Thói quen buổi sáng có kỷ luật giúp anh ấy giữ được sự tập trung."
+ },
+ {
+  "w": "timeliness",
+  "p": "n",
+  "i": "/ˈtaɪmlinəs/",
+  "m": "sự đúng hạn, kịp thời",
+  "e": "The timeliness of your payments affects your credit score.",
+  "t": "Việc trả tiền đúng hạn ảnh hưởng đến điểm tín dụng của bạn."
+ },
+ {
+  "w": "belated",
+  "p": "adj",
+  "i": "/bɪˈleɪtɪd/",
+  "m": "muộn màng, trễ",
+  "e": "I finally sent him a belated birthday card.",
+  "t": "Cuối cùng tôi đã gửi cho anh ấy một tấm thiệp sinh nhật muộn."
+ },
+ {
+  "w": "defer",
+  "p": "v",
+  "i": "/dɪˈfɝː/",
+  "m": "hoãn lại",
+  "e": "You can defer the payment until next month without penalty.",
+  "t": "Bạn có thể hoãn thanh toán đến tháng sau mà không bị phạt."
+ },
+ {
+  "w": "unstructured",
+  "p": "adj",
+  "i": "/ʌnˈstrʌktʃərd/",
+  "m": "không theo kế hoạch, tự do",
+  "e": "Children also need unstructured time to play freely.",
+  "t": "Trẻ em cũng cần thời gian tự do không theo kế hoạch để vui chơi."
+ },
+ {
+  "w": "self-imposed",
+  "p": "adj",
+  "i": "/ˌselfɪmˈpoʊzd/",
+  "m": "tự đặt ra cho mình",
+  "e": "He works best with a strict self-imposed deadline.",
+  "t": "Anh ấy làm việc tốt nhất với một hạn chót nghiêm ngặt do chính mình đặt ra."
+ },
+ {
+  "w": "decompress",
+  "p": "v",
+  "i": "/ˌdiːkəmˈpres/",
+  "m": "thư giãn, xả căng thẳng",
+  "e": "I need half an hour to decompress after work.",
+  "t": "Tôi cần nửa tiếng để xả căng thẳng sau giờ làm."
+ },
+ {
+  "w": "recalibrate",
+  "p": "v",
+  "i": "/ˌriːˈkæləbreɪt/",
+  "m": "điều chỉnh lại",
+  "e": "After the holidays, I need to recalibrate my sleep schedule.",
+  "t": "Sau kỳ nghỉ, tôi cần điều chỉnh lại lịch ngủ của mình."
+ },
+ {
+  "w": "overcommit",
+  "p": "v",
+  "i": "/ˌoʊvərkəˈmɪt/",
+  "m": "nhận quá nhiều việc",
+  "e": "People who overcommit often end up letting others down.",
+  "t": "Những người nhận quá nhiều việc thường cuối cùng làm người khác thất vọng."
+ },
+ {
+  "w": "buffer",
+  "p": "n",
+  "i": "/ˈbʌfər/",
+  "m": "khoảng đệm (thời gian, tiền)",
+  "e": "Leave a buffer of ten minutes between appointments.",
+  "t": "Hãy chừa khoảng đệm mười phút giữa các cuộc hẹn."
+ },
+ {
+  "w": "leeway",
+  "p": "n",
+  "i": "/ˈliːweɪ/",
+  "m": "khoảng linh hoạt, dư địa",
+  "e": "Our flexible hours give us some leeway in the mornings.",
+  "t": "Giờ làm linh hoạt cho chúng tôi chút dư địa vào buổi sáng."
+ },
+ {
+  "w": "regimented",
+  "p": "adj",
+  "i": "/ˈredʒɪmentɪd/",
+  "m": "khuôn phép, nề nếp cứng nhắc",
+  "e": "Life at boarding school was strict and highly regimented.",
+  "t": "Cuộc sống ở trường nội trú nghiêm khắc và rất khuôn phép."
+ },
+ {
+  "w": "latecomer",
+  "p": "n",
+  "i": "/ˈleɪtkʌmər/",
+  "m": "người đến muộn",
+  "e": "Every latecomer had to wait outside until the interval.",
+  "t": "Mỗi người đến muộn phải đợi bên ngoài đến giờ nghỉ giải lao."
+ },
+ {
+  "w": "me-time",
+  "p": "n",
+  "i": "/ˈmiːtaɪm/",
+  "m": "thời gian dành riêng cho bản thân",
+  "e": "Busy parents rarely get any me-time during the week.",
+  "t": "Các bậc cha mẹ bận rộn hiếm khi có thời gian cho bản thân trong tuần."
+ },
+ {
+  "w": "haphazard",
+  "p": "adj",
+  "i": "/hæpˈhæzərd/",
+  "m": "tùy tiện, lộn xộn",
+  "e": "His haphazard approach to paperwork caused many problems.",
+  "t": "Cách xử lý giấy tờ tùy tiện của anh ấy gây ra nhiều rắc rối."
+ },
+ {
+  "w": "methodically",
+  "p": "adv",
+  "i": "/məˈθɑːdɪkli/",
+  "m": "một cách bài bản, có phương pháp",
+  "e": "She methodically sorts the post into bills and letters.",
+  "t": "Cô ấy phân loại thư một cách bài bản thành hóa đơn và thư từ."
+ },
+ {
+  "w": "consumables",
+  "p": "n",
+  "i": "/kənˈsuːməbəlz/",
+  "m": "đồ dùng tiêu hao",
+  "e": "We buy household consumables like soap and paper in bulk.",
+  "t": "Chúng tôi mua sỉ đồ dùng tiêu hao trong nhà như xà phòng và giấy."
+ },
+ {
+  "w": "after-hours",
+  "p": "adj",
+  "i": "/ˌæftərˈaʊərz/",
+  "m": "ngoài giờ hành chính",
+  "e": "The bank offers an after-hours phone service.",
+  "t": "Ngân hàng có dịch vụ điện thoại ngoài giờ hành chính."
+ },
+ {
+  "w": "early-morning",
+  "p": "adj",
+  "i": "/ˌɝːliˈmɔːrnɪŋ/",
+  "m": "vào sáng sớm",
+  "e": "She never misses her early-morning swim.",
+  "t": "Cô ấy không bao giờ bỏ buổi bơi sáng sớm."
+ },
+ {
+  "w": "melatonin",
+  "p": "n",
+  "i": "/ˌmeləˈtoʊnɪn/",
+  "m": "melatonin (hoóc-môn điều hòa giấc ngủ)",
+  "e": "Darkness signals the body to produce melatonin.",
+  "t": "Bóng tối báo hiệu cho cơ thể tiết ra melatonin."
+ },
+ {
+  "w": "restorative",
+  "p": "adj",
+  "i": "/rɪˈstɔːrətɪv/",
+  "m": "giúp hồi phục sức khỏe",
+  "e": "A short nap can have a surprisingly restorative effect.",
+  "t": "Một giấc ngủ ngắn có thể có tác dụng hồi phục đáng ngạc nhiên."
+ },
+ {
+  "w": "wakefulness",
+  "p": "n",
+  "i": "/ˈweɪkfəlnəs/",
+  "m": "trạng thái tỉnh táo, thức",
+  "e": "Caffeine promotes wakefulness for several hours.",
+  "t": "Caffeine giúp duy trì trạng thái tỉnh táo trong vài giờ."
+ },
+ {
+  "w": "insomniac",
+  "p": "n",
+  "i": "/ɪnˈsɑːmniæk/",
+  "m": "người mắc chứng mất ngủ",
+  "e": "As a lifelong insomniac, he often reads until dawn.",
+  "t": "Là người mất ngủ kinh niên, anh ấy thường đọc sách đến tận rạng sáng."
+ },
+ {
+  "w": "sleep-inducing",
+  "p": "adj",
+  "i": "/ˈsliːp ɪnˌduːsɪŋ/",
+  "m": "gây buồn ngủ",
+  "e": "Warm milk is said to have sleep-inducing properties.",
+  "t": "Sữa ấm được cho là có tác dụng gây buồn ngủ."
+ },
+ {
+  "w": "sleepwalker",
+  "p": "n",
+  "i": "/ˈsliːpwɔːkər/",
+  "m": "người mộng du",
+  "e": "The sleepwalker was found standing in the kitchen at midnight.",
+  "t": "Người mộng du được phát hiện đang đứng trong bếp lúc nửa đêm."
+ },
+ {
+  "w": "bleary",
+  "p": "adj",
+  "i": "/ˈblɪri/",
+  "m": "mờ, díp lại (mắt vì buồn ngủ)",
+  "e": "He opened his bleary eyes and reached for the alarm.",
+  "t": "Anh ấy mở đôi mắt díp lại và với lấy đồng hồ báo thức."
+ },
+ {
+  "w": "unrefreshing",
+  "p": "adj",
+  "i": "/ˌʌnrɪˈfreʃɪŋ/",
+  "m": "không đem lại sảng khoái (giấc ngủ)",
+  "e": "Stress often leads to light and unrefreshing sleep.",
+  "t": "Căng thẳng thường dẫn đến giấc ngủ nông và không sảng khoái."
+ },
+ {
+  "w": "fragmented",
+  "p": "adj",
+  "i": "/ˈfræɡmentɪd/",
+  "m": "bị đứt quãng",
+  "e": "New parents often suffer from fragmented sleep.",
+  "t": "Các bậc cha mẹ mới thường bị giấc ngủ đứt quãng."
+ },
+ {
+  "w": "fitful",
+  "p": "adj",
+  "i": "/ˈfɪtfəl/",
+  "m": "chập chờn",
+  "e": "After the bad news, she fell into a fitful sleep.",
+  "t": "Sau tin xấu, cô ấy chìm vào giấc ngủ chập chờn."
+ },
+ {
+  "w": "restlessness",
+  "p": "n",
+  "i": "/ˈrestləsnəs/",
+  "m": "sự bồn chồn, trằn trọc",
+  "e": "Too much caffeine can cause restlessness at night.",
+  "t": "Quá nhiều caffeine có thể gây trằn trọc vào ban đêm."
+ },
+ {
+  "w": "snorer",
+  "p": "n",
+  "i": "/ˈsnɔːrər/",
+  "m": "người hay ngáy",
+  "e": "Living with a loud snorer can ruin your sleep.",
+  "t": "Sống cùng người ngáy to có thể phá hỏng giấc ngủ của bạn."
+ },
+ {
+  "w": "sleep-starved",
+  "p": "adj",
+  "i": "/ˈsliːpˌstɑːrvd/",
+  "m": "thiếu ngủ trầm trọng",
+  "e": "The sleep-starved nurses finally went home after the long shift.",
+  "t": "Các y tá thiếu ngủ trầm trọng cuối cùng cũng về nhà sau ca dài."
+ },
+ {
+  "w": "energize",
+  "p": "v",
+  "i": "/ˈenərdʒaɪz/",
+  "m": "tiếp thêm năng lượng",
+  "e": "A cold shower helps energize me in the morning.",
+  "t": "Tắm nước lạnh giúp tôi tràn đầy năng lượng vào buổi sáng."
+ },
+ {
+  "w": "outbound",
+  "p": "adj",
+  "i": "/ˈaʊtbaʊnd/",
+  "m": "(chuyến) chiều đi",
+  "e": "The outbound train was delayed by signal problems.",
+  "t": "Chuyến tàu chiều đi bị trễ do sự cố tín hiệu."
+ },
+ {
+  "w": "hurtle",
+  "p": "v",
+  "i": "/ˈhɝːtəl/",
+  "m": "lao vút, lao nhanh",
+  "e": "Express trains hurtle past the platform every few minutes.",
+  "t": "Những đoàn tàu tốc hành lao vút qua sân ga vài phút một lần."
+ },
+ {
+  "w": "crammed",
+  "p": "adj",
+  "i": "/kræmd/",
+  "m": "chật cứng, nhồi nhét",
+  "e": "The morning bus was crammed with students and workers.",
+  "t": "Chuyến xe buýt buổi sáng chật cứng học sinh và người đi làm."
+ },
+ {
+  "w": "sleep hygiene",
+  "p": "n",
+  "i": "/ˈsliːp ˌhaɪdʒiːn/",
+  "m": "thói quen ngủ lành mạnh",
+  "e": "Good sleep hygiene includes avoiding screens before bed.",
+  "t": "Thói quen ngủ lành mạnh bao gồm việc tránh màn hình trước khi ngủ."
+ },
+ {
+  "w": "sleep cycle",
+  "p": "n",
+  "i": "/ˈsliːp ˌsaɪkəl/",
+  "m": "chu kỳ giấc ngủ",
+  "e": "Waking in the middle of a sleep cycle leaves you groggy.",
+  "t": "Thức dậy giữa chu kỳ giấc ngủ khiến bạn uể oải."
+ },
+ {
+  "w": "pencil in",
+  "p": "v",
+  "i": "/ˌpensəl ˈɪn/",
+  "m": "xếp lịch tạm",
+  "e": "Let's pencil in a meeting for next Thursday.",
+  "t": "Hãy tạm xếp một cuộc họp vào thứ Năm tới."
+ },
+ {
+  "w": "carve out",
+  "p": "v",
+  "i": "/ˌkɑːrv ˈaʊt/",
+  "m": "dành ra (thời gian)",
+  "e": "Try to carve out an hour each day for exercise.",
+  "t": "Hãy cố dành ra một tiếng mỗi ngày để tập thể dục."
+ },
+ {
+  "w": "household budget",
+  "p": "n",
+  "i": "/ˌhaʊshoʊld ˈbʌdʒɪt/",
+  "m": "ngân sách gia đình",
+  "e": "Rising energy prices have squeezed the household budget.",
+  "t": "Giá năng lượng tăng đã làm eo hẹp ngân sách gia đình."
  }
 ]

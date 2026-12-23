@@ -718,5 +718,597 @@
   "m": "bóng đèn",
   "e": "Can you change the light bulb in the hallway?",
   "t": "Bạn có thể thay bóng đèn ở hành lang được không?"
+ },
+ {
+  "w": "foundation",
+  "p": "n",
+  "i": "/faʊnˈdeɪʃən/",
+  "m": "móng (nhà)",
+  "e": "The builders dug deep to lay the foundation.",
+  "t": "Thợ xây đã đào sâu để đổ móng nhà."
+ },
+ {
+  "w": "beam",
+  "p": "n",
+  "i": "/biːm/",
+  "m": "xà, dầm (nhà)",
+  "e": "A heavy wooden beam supports the old ceiling.",
+  "t": "Một thanh xà gỗ nặng đỡ trần nhà cũ."
+ },
+ {
+  "w": "floorboard",
+  "p": "n",
+  "i": "/ˈflɔːrbɔːrd/",
+  "m": "tấm ván sàn",
+  "e": "A loose floorboard creaks every time I step on it.",
+  "t": "Một tấm ván sàn lỏng kêu cót két mỗi lần tôi giẫm lên."
+ },
+ {
+  "w": "plaster",
+  "p": "n",
+  "i": "/ˈplæstər/",
+  "m": "vữa trát tường",
+  "e": "Cracks appeared in the plaster after the storm.",
+  "t": "Các vết nứt xuất hiện trên lớp vữa trát sau cơn bão."
+ },
+ {
+  "w": "plywood",
+  "p": "n",
+  "i": "/ˈplaɪwʊd/",
+  "m": "gỗ dán, ván ép",
+  "e": "He covered the broken window with a sheet of plywood.",
+  "t": "Anh ấy che cửa sổ vỡ bằng một tấm ván ép."
+ },
+ {
+  "w": "drywall",
+  "p": "n",
+  "i": "/ˈdraɪwɔːl/",
+  "m": "vách thạch cao",
+  "e": "They put up drywall to divide the large room.",
+  "t": "Họ dựng vách thạch cao để chia đôi căn phòng lớn."
+ },
+ {
+  "w": "slate",
+  "p": "n",
+  "i": "/sleɪt/",
+  "m": "đá phiến (lợp mái)",
+  "e": "The cottage has a traditional slate roof.",
+  "t": "Ngôi nhà nhỏ có mái lợp đá phiến truyền thống."
+ },
+ {
+  "w": "gravel",
+  "p": "n",
+  "i": "/ˈɡrævəl/",
+  "m": "sỏi",
+  "e": "A gravel path leads up to the front door.",
+  "t": "Một lối đi rải sỏi dẫn lên đến cửa trước."
+ },
+ {
+  "w": "pipework",
+  "p": "n",
+  "i": "/ˈpaɪpwɝːk/",
+  "m": "hệ thống đường ống",
+  "e": "The old pipework in the bathroom needs replacing.",
+  "t": "Hệ thống đường ống cũ trong phòng tắm cần được thay."
+ },
+ {
+  "w": "water heater",
+  "p": "n",
+  "i": "/ˈwɔːtər ˌhiːtər/",
+  "m": "bình nóng lạnh",
+  "e": "Our water heater broke, so we had cold showers.",
+  "t": "Bình nóng lạnh nhà tôi hỏng nên chúng tôi phải tắm nước lạnh."
+ },
+ {
+  "w": "sewer",
+  "p": "n",
+  "i": "/ˈsuːər/",
+  "m": "cống ngầm",
+  "e": "Heavy rain caused the sewer to overflow onto the street.",
+  "t": "Mưa lớn làm cống ngầm tràn nước ra đường."
+ },
+ {
+  "w": "clog",
+  "p": "v",
+  "i": "/klɑːɡ/",
+  "m": "làm tắc (ống, cống)",
+  "e": "Hair and soap can clog the shower drain.",
+  "t": "Tóc và xà phòng có thể làm tắc cống thoát nước nhà tắm."
+ },
+ {
+  "w": "blockage",
+  "p": "n",
+  "i": "/ˈblɑːkɪdʒ/",
+  "m": "chỗ tắc nghẽn",
+  "e": "The plumber found a blockage under the kitchen sink.",
+  "t": "Thợ sửa ống nước tìm thấy chỗ tắc dưới bồn rửa bát."
+ },
+ {
+  "w": "drainpipe",
+  "p": "n",
+  "i": "/ˈdreɪnpaɪp/",
+  "m": "ống thoát nước mưa",
+  "e": "Rainwater runs down the drainpipe into the garden.",
+  "t": "Nước mưa chảy xuống ống thoát nước vào khu vườn."
+ },
+ {
+  "w": "vent",
+  "p": "n",
+  "i": "/vent/",
+  "m": "lỗ thông hơi",
+  "e": "Keep the bathroom vent open to stop damp.",
+  "t": "Hãy để lỗ thông hơi phòng tắm mở để chống ẩm."
+ },
+ {
+  "w": "extractor fan",
+  "p": "n",
+  "i": "/ɪkˈstræktər fæn/",
+  "m": "quạt hút (mùi, hơi ẩm)",
+  "e": "Turn on the extractor fan when you are cooking.",
+  "t": "Hãy bật quạt hút khi bạn đang nấu ăn."
+ },
+ {
+  "w": "rewire",
+  "p": "v",
+  "i": "/ˌriːˈwaɪər/",
+  "m": "đi lại dây điện",
+  "e": "We had to rewire the whole house before moving in.",
+  "t": "Chúng tôi phải đi lại toàn bộ dây điện trước khi dọn vào."
+ },
+ {
+  "w": "electrics",
+  "p": "n",
+  "i": "/ɪˈlektrɪks/",
+  "m": "hệ thống điện (trong nhà)",
+  "e": "An electrician checked the electrics before we bought the house.",
+  "t": "Một thợ điện đã kiểm tra hệ thống điện trước khi chúng tôi mua nhà."
+ },
+ {
+  "w": "dimmer",
+  "p": "n",
+  "i": "/ˈdɪmər/",
+  "m": "công tắc chỉnh độ sáng",
+  "e": "Use the dimmer to make the lights softer.",
+  "t": "Hãy dùng công tắc chỉnh độ sáng để đèn dịu hơn."
+ },
+ {
+  "w": "corridor",
+  "p": "n",
+  "i": "/ˈkɔːrɪdər/",
+  "m": "hành lang",
+  "e": "The bedrooms open onto a long, narrow corridor.",
+  "t": "Các phòng ngủ mở ra một hành lang dài và hẹp."
+ },
+ {
+  "w": "stairwell",
+  "p": "n",
+  "i": "/ˈsterwel/",
+  "m": "lồng cầu thang",
+  "e": "The stairwell of the old building was dark and cold.",
+  "t": "Lồng cầu thang của tòa nhà cũ tối và lạnh."
+ },
+ {
+  "w": "handrail",
+  "p": "n",
+  "i": "/ˈhændreɪl/",
+  "m": "tay vịn (cầu thang)",
+  "e": "Hold the handrail when you go down the stairs.",
+  "t": "Hãy bám tay vịn khi bạn đi xuống cầu thang."
+ },
+ {
+  "w": "railing",
+  "p": "n",
+  "i": "/ˈreɪlɪŋ/",
+  "m": "lan can",
+  "e": "She leaned on the balcony railing and watched the sunset.",
+  "t": "Cô ấy tựa vào lan can ban công và ngắm hoàng hôn."
+ },
+ {
+  "w": "veranda",
+  "p": "n",
+  "i": "/vəˈrændə/",
+  "m": "hiên nhà",
+  "e": "We drank tea on the veranda every evening.",
+  "t": "Chúng tôi uống trà ngoài hiên mỗi tối."
+ },
+ {
+  "w": "carport",
+  "p": "n",
+  "i": "/ˈkɑːrpɔːrt/",
+  "m": "mái che để ô tô",
+  "e": "The car is parked under the carport beside the house.",
+  "t": "Chiếc xe đỗ dưới mái che bên cạnh ngôi nhà."
+ },
+ {
+  "w": "duplex",
+  "p": "n",
+  "i": "/ˈduːpleks/",
+  "m": "nhà song lập",
+  "e": "They live in one half of a duplex.",
+  "t": "Họ sống ở một nửa của căn nhà song lập."
+ },
+ {
+  "w": "semi-detached",
+  "p": "adj",
+  "i": "/ˌsemidɪˈtætʃt/",
+  "m": "(nhà) chung một vách với nhà bên",
+  "e": "They bought a semi-detached house with a small garden.",
+  "t": "Họ đã mua một căn nhà chung vách có vườn nhỏ."
+ },
+ {
+  "w": "terraced",
+  "p": "adj",
+  "i": "/ˈterəst/",
+  "m": "(nhà) liền dãy, liền vách",
+  "e": "The street is lined with old terraced houses.",
+  "t": "Hai bên phố là những dãy nhà liền vách cũ."
+ },
+ {
+  "w": "countertop",
+  "p": "n",
+  "i": "/ˈkaʊntərtɑːp/",
+  "m": "mặt bàn bếp",
+  "e": "She wiped the kitchen countertop after cooking.",
+  "t": "Cô ấy lau mặt bàn bếp sau khi nấu ăn."
+ },
+ {
+  "w": "shelving",
+  "p": "n",
+  "i": "/ˈʃelvɪŋ/",
+  "m": "hệ kệ, giá để đồ",
+  "e": "We installed shelving in the garage for our tools.",
+  "t": "Chúng tôi lắp hệ kệ trong ga-ra để đựng dụng cụ."
+ },
+ {
+  "w": "color scheme",
+  "p": "n",
+  "i": "/ˈkʌlər skiːm/",
+  "m": "cách phối màu",
+  "e": "We chose a calm color scheme for the bedroom.",
+  "t": "Chúng tôi chọn cách phối màu nhẹ nhàng cho phòng ngủ."
+ },
+ {
+  "w": "ornament",
+  "p": "n",
+  "i": "/ˈɔːrnəmənt/",
+  "m": "đồ trang trí",
+  "e": "Her shelves are full of china ornaments.",
+  "t": "Kệ của cô ấy đầy những đồ trang trí bằng sứ."
+ },
+ {
+  "w": "headboard",
+  "p": "n",
+  "i": "/ˈhedbɔːrd/",
+  "m": "đầu giường",
+  "e": "The bed has a padded headboard in soft gray.",
+  "t": "Chiếc giường có đầu giường bọc nệm màu xám nhạt."
+ },
+ {
+  "w": "footstool",
+  "p": "n",
+  "i": "/ˈfʊtstuːl/",
+  "m": "ghế kê chân",
+  "e": "He rested his feet on a leather footstool.",
+  "t": "Anh ấy gác chân lên chiếc ghế kê chân bằng da."
+ },
+ {
+  "w": "dresser",
+  "p": "n",
+  "i": "/ˈdresər/",
+  "m": "tủ ngăn kéo đựng quần áo",
+  "e": "Her socks are in the top drawer of the dresser.",
+  "t": "Tất của cô ấy ở ngăn kéo trên cùng của tủ."
+ },
+ {
+  "w": "hob",
+  "p": "n",
+  "i": "/hɑːb/",
+  "m": "mặt bếp nấu",
+  "e": "Put the pan on the hob and heat the oil.",
+  "t": "Đặt chảo lên bếp và đun nóng dầu."
+ },
+ {
+  "w": "laminate",
+  "p": "n",
+  "i": "/ˈlæmɪnət/",
+  "m": "sàn gỗ công nghiệp",
+  "e": "We replaced the old carpet with laminate.",
+  "t": "Chúng tôi thay tấm thảm cũ bằng sàn gỗ công nghiệp."
+ },
+ {
+  "w": "hammer",
+  "p": "n",
+  "i": "/ˈhæmər/",
+  "m": "cái búa",
+  "e": "She used a hammer to knock the nail in.",
+  "t": "Cô ấy dùng búa để đóng chiếc đinh vào."
+ },
+ {
+  "w": "wrench",
+  "p": "n",
+  "i": "/rentʃ/",
+  "m": "cờ lê",
+  "e": "Tighten the loose pipe with a wrench.",
+  "t": "Hãy siết chặt chiếc ống lỏng bằng cờ lê."
+ },
+ {
+  "w": "pliers",
+  "p": "n",
+  "i": "/ˈplaɪərz/",
+  "m": "cái kìm",
+  "e": "He bent the wire with a pair of pliers.",
+  "t": "Anh ấy uốn sợi dây bằng một chiếc kìm."
+ },
+ {
+  "w": "chisel",
+  "p": "n",
+  "i": "/ˈtʃɪzəl/",
+  "m": "cái đục",
+  "e": "The carpenter shaped the wood with a sharp chisel.",
+  "t": "Người thợ mộc tạo hình miếng gỗ bằng một cái đục sắc."
+ },
+ {
+  "w": "sandpaper",
+  "p": "n",
+  "i": "/ˈsændpeɪpər/",
+  "m": "giấy nhám",
+  "e": "Rub the old paint off with sandpaper.",
+  "t": "Hãy chà sạch lớp sơn cũ bằng giấy nhám."
+ },
+ {
+  "w": "toolbox",
+  "p": "n",
+  "i": "/ˈtuːlbɑːks/",
+  "m": "hộp đồ nghề",
+  "e": "Dad keeps his screwdrivers in a metal toolbox.",
+  "t": "Bố cất tua vít trong một hộp đồ nghề bằng kim loại."
+ },
+ {
+  "w": "screw",
+  "p": "n",
+  "i": "/skruː/",
+  "m": "đinh vít, ốc vít",
+  "e": "One screw is missing from the new shelf.",
+  "t": "Chiếc kệ mới bị thiếu một con ốc vít."
+ },
+ {
+  "w": "nail",
+  "p": "n",
+  "i": "/neɪl/",
+  "m": "cái đinh",
+  "e": "He hung the picture on a small nail.",
+  "t": "Anh ấy treo bức tranh lên một chiếc đinh nhỏ."
+ },
+ {
+  "w": "paintbrush",
+  "p": "n",
+  "i": "/ˈpeɪntbrʌʃ/",
+  "m": "chổi quét sơn",
+  "e": "Wash the paintbrush before the paint dries.",
+  "t": "Hãy rửa chổi quét sơn trước khi sơn khô."
+ },
+ {
+  "w": "stepladder",
+  "p": "n",
+  "i": "/ˈstepˌlædər/",
+  "m": "thang gấp",
+  "e": "I need a stepladder to reach the top shelf.",
+  "t": "Tôi cần một chiếc thang gấp để với tới kệ trên cùng."
+ },
+ {
+  "w": "varnish",
+  "p": "n",
+  "i": "/ˈvɑːrnɪʃ/",
+  "m": "dầu bóng, véc-ni",
+  "e": "A coat of varnish protects the wooden table.",
+  "t": "Một lớp véc-ni bảo vệ chiếc bàn gỗ."
+ },
+ {
+  "w": "workbench",
+  "p": "n",
+  "i": "/ˈwɝːkbentʃ/",
+  "m": "bàn thợ",
+  "e": "His workbench in the garage is covered in tools.",
+  "t": "Bàn thợ của anh ấy trong ga-ra đầy dụng cụ."
+ },
+ {
+  "w": "sealant",
+  "p": "n",
+  "i": "/ˈsiːlənt/",
+  "m": "keo trám, chất bịt kín",
+  "e": "Put fresh sealant around the edge of the bath.",
+  "t": "Hãy bôi keo trám mới quanh mép bồn tắm."
+ },
+ {
+  "w": "grout",
+  "p": "n",
+  "i": "/ɡraʊt/",
+  "m": "vữa chít mạch gạch",
+  "e": "The grout between the bathroom tiles has turned black.",
+  "t": "Vữa chít mạch giữa các viên gạch phòng tắm đã chuyển đen."
+ },
+ {
+  "w": "sander",
+  "p": "n",
+  "i": "/ˈsændər/",
+  "m": "máy chà nhám",
+  "e": "We hired a sander to smooth the wooden floor.",
+  "t": "Chúng tôi thuê một máy chà nhám để làm nhẵn sàn gỗ."
+ },
+ {
+  "w": "crowbar",
+  "p": "n",
+  "i": "/ˈkroʊbɑːr/",
+  "m": "xà beng",
+  "e": "He used a crowbar to lift the old floorboards.",
+  "t": "Anh ấy dùng xà beng để cạy những tấm ván sàn cũ lên."
+ },
+ {
+  "w": "unscrew",
+  "p": "v",
+  "i": "/ʌnˈskruː/",
+  "m": "tháo vít, vặn ra",
+  "e": "You need to unscrew the back panel first.",
+  "t": "Bạn cần tháo vít tấm ốp phía sau trước."
+ },
+ {
+  "w": "repaint",
+  "p": "v",
+  "i": "/ˌriːˈpeɪnt/",
+  "m": "sơn lại",
+  "e": "We plan to repaint the kitchen this weekend.",
+  "t": "Chúng tôi định sơn lại nhà bếp vào cuối tuần này."
+ },
+ {
+  "w": "tape measure",
+  "p": "n",
+  "i": "/ˈteɪp ˌmeʒər/",
+  "m": "thước dây",
+  "e": "Check the width of the window with a tape measure.",
+  "t": "Hãy đo bề rộng cửa sổ bằng thước dây."
+ },
+ {
+  "w": "power tool",
+  "p": "n",
+  "i": "/ˈpaʊər tuːl/",
+  "m": "dụng cụ điện cầm tay",
+  "e": "Always wear goggles when you use a power tool.",
+  "t": "Luôn đeo kính bảo hộ khi bạn dùng dụng cụ điện."
+ },
+ {
+  "w": "spirit level",
+  "p": "n",
+  "i": "/ˈspɪrɪt ˌlevəl/",
+  "m": "thước thủy (đo độ thăng bằng)",
+  "e": "Use a spirit level to hang the shelf straight.",
+  "t": "Hãy dùng thước thủy để treo kệ cho thẳng."
+ },
+ {
+  "w": "do-it-yourself",
+  "p": "adj",
+  "i": "/ˌduːɪtjərˈself/",
+  "m": "tự làm, tự sửa (đồ trong nhà)",
+  "e": "The store sells paint and other do-it-yourself supplies.",
+  "t": "Cửa hàng bán sơn và các đồ dùng tự sửa nhà khác."
+ },
+ {
+  "w": "carpenter",
+  "p": "n",
+  "i": "/ˈkɑːrpəntər/",
+  "m": "thợ mộc",
+  "e": "A carpenter built the new kitchen cupboards.",
+  "t": "Một thợ mộc đã đóng những chiếc tủ bếp mới."
+ },
+ {
+  "w": "bricklayer",
+  "p": "n",
+  "i": "/ˈbrɪkˌleɪər/",
+  "m": "thợ xây gạch",
+  "e": "The bricklayer finished the garden wall in two days.",
+  "t": "Người thợ xây hoàn thành bức tường vườn trong hai ngày."
+ },
+ {
+  "w": "plasterer",
+  "p": "n",
+  "i": "/ˈplæstərər/",
+  "m": "thợ trát vữa",
+  "e": "A plasterer repaired the cracked ceiling yesterday.",
+  "t": "Hôm qua một thợ trát đã sửa trần nhà bị nứt."
+ },
+ {
+  "w": "security deposit",
+  "p": "n",
+  "i": "/sɪˈkjʊrəti dɪˌpɑːzɪt/",
+  "m": "tiền đặt cọc (thuê nhà)",
+  "e": "We got our security deposit back when we moved out.",
+  "t": "Chúng tôi nhận lại tiền đặt cọc khi dọn đi."
+ },
+ {
+  "w": "asking price",
+  "p": "n",
+  "i": "/ˈæskɪŋ praɪs/",
+  "m": "giá rao bán",
+  "e": "They offered less than the asking price for the house.",
+  "t": "Họ trả thấp hơn giá rao bán của ngôi nhà."
+ },
+ {
+  "w": "open house",
+  "p": "n",
+  "i": "/ˌoʊpən ˈhaʊs/",
+  "m": "buổi mở cửa cho xem nhà",
+  "e": "Dozens of people came to the open house on Sunday.",
+  "t": "Hàng chục người đã đến buổi mở cửa xem nhà vào Chủ nhật."
+ },
+ {
+  "w": "viewing",
+  "p": "n",
+  "i": "/ˈvjuːɪŋ/",
+  "m": "buổi xem nhà",
+  "e": "We booked a viewing of the flat for Saturday.",
+  "t": "Chúng tôi đã đặt lịch xem căn hộ vào thứ Bảy."
+ },
+ {
+  "w": "unfurnished",
+  "p": "adj",
+  "i": "/ʌnˈfɝːnɪʃt/",
+  "m": "không có sẵn đồ đạc",
+  "e": "The apartment is cheaper because it is unfurnished.",
+  "t": "Căn hộ rẻ hơn vì không có sẵn đồ đạc."
+ },
+ {
+  "w": "surveyor",
+  "p": "n",
+  "i": "/sərˈveɪər/",
+  "m": "người khảo sát, thẩm định nhà",
+  "e": "The surveyor found damp in the back bedroom.",
+  "t": "Người thẩm định phát hiện ẩm mốc ở phòng ngủ phía sau."
+ },
+ {
+  "w": "homebuyer",
+  "p": "n",
+  "i": "/ˈhoʊmˌbaɪər/",
+  "m": "người mua nhà",
+  "e": "Low interest rates are good news for every homebuyer.",
+  "t": "Lãi suất thấp là tin tốt cho mọi người mua nhà."
+ },
+ {
+  "w": "new-build",
+  "p": "n",
+  "i": "/ˈnuːbɪld/",
+  "m": "nhà mới xây",
+  "e": "They bought a new-build on the edge of town.",
+  "t": "Họ mua một căn nhà mới xây ở rìa thị trấn."
+ },
+ {
+  "w": "rental agreement",
+  "p": "n",
+  "i": "/ˈrentəl əˌɡriːmənt/",
+  "m": "hợp đồng thuê nhà",
+  "e": "Read the rental agreement carefully before you sign it.",
+  "t": "Hãy đọc kỹ hợp đồng thuê nhà trước khi ký."
+ },
+ {
+  "w": "fuse box",
+  "p": "n",
+  "i": "/ˈfjuːz bɑːks/",
+  "m": "hộp cầu chì",
+  "e": "The lights went out, so I checked the fuse box.",
+  "t": "Đèn tắt nên tôi đã kiểm tra hộp cầu chì."
+ },
+ {
+  "w": "saw",
+  "p": "n",
+  "i": "/sɔː/",
+  "m": "cái cưa",
+  "e": "He cut the plank in half with a saw.",
+  "t": "Anh ấy cưa đôi tấm ván bằng một cái cưa."
+ },
+ {
+  "w": "letting agent",
+  "p": "n",
+  "i": "/ˈletɪŋ ˌeɪdʒənt/",
+  "m": "bên môi giới cho thuê nhà",
+  "e": "The letting agent arranged repairs for the tenants.",
+  "t": "Bên môi giới cho thuê đã sắp xếp sửa chữa cho người thuê."
  }
 ]

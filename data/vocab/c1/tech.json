@@ -718,5 +718,613 @@
   "m": "hệ thống cũ vẫn đang dùng",
   "e": "The bank still relies on a legacy system built decades ago.",
   "t": "Ngân hàng vẫn dựa vào một hệ thống cũ được xây dựng từ nhiều thập kỷ trước."
+ },
+ {
+  "w": "circuitry",
+  "p": "n",
+  "i": "/ˈsɝːkɪtri/",
+  "m": "hệ thống mạch điện",
+  "e": "Moisture had corroded the delicate circuitry inside the device.",
+  "t": "Hơi ẩm đã ăn mòn hệ thống mạch điện mỏng manh bên trong thiết bị."
+ },
+ {
+  "w": "solid-state",
+  "p": "adj",
+  "i": "/ˌsɑːlɪd ˈsteɪt/",
+  "m": "thể rắn (không có bộ phận chuyển động)",
+  "e": "A solid-state drive has no moving parts, so it rarely fails.",
+  "t": "Ổ cứng thể rắn không có bộ phận chuyển động nên hiếm khi hỏng."
+ },
+ {
+  "w": "overclock",
+  "p": "v",
+  "i": "/ˌoʊvərˈklɑːk/",
+  "m": "ép xung (bộ xử lý)",
+  "e": "Gamers often overclock their processors to squeeze out extra speed.",
+  "t": "Game thủ thường ép xung bộ xử lý để tăng thêm tốc độ."
+ },
+ {
+  "w": "chassis",
+  "p": "n",
+  "i": "/ˈtʃæsi/",
+  "m": "khung máy, khung gầm",
+  "e": "The laptop's aluminum chassis is both light and sturdy.",
+  "t": "Khung nhôm của máy tính xách tay vừa nhẹ vừa chắc chắn."
+ },
+ {
+  "w": "casing",
+  "p": "n",
+  "i": "/ˈkeɪsɪŋ/",
+  "m": "vỏ bọc (máy, thiết bị)",
+  "e": "The phone's plastic casing cracked when it hit the floor.",
+  "t": "Vỏ nhựa của điện thoại bị nứt khi rơi xuống sàn."
+ },
+ {
+  "w": "bezel",
+  "p": "n",
+  "i": "/ˈbezəl/",
+  "m": "viền màn hình",
+  "e": "Newer phones have a very thin bezel around the screen.",
+  "t": "Các điện thoại đời mới có viền rất mỏng quanh màn hình."
+ },
+ {
+  "w": "backlit",
+  "p": "adj",
+  "i": "/ˈbæklɪt/",
+  "m": "có đèn nền",
+  "e": "A backlit keyboard makes typing in the dark much easier.",
+  "t": "Bàn phím có đèn nền giúp gõ phím trong bóng tối dễ dàng hơn nhiều."
+ },
+ {
+  "w": "connector",
+  "p": "n",
+  "i": "/kəˈnektər/",
+  "m": "đầu nối, cổng kết nối",
+  "e": "Manufacturers agreed to use a single charging connector for all phones.",
+  "t": "Các nhà sản xuất đồng ý dùng chung một đầu nối sạc cho mọi điện thoại."
+ },
+ {
+  "w": "dongle",
+  "p": "n",
+  "i": "/ˈdɑːŋɡəl/",
+  "m": "thiết bị cắm rời nhỏ (đầu thu)",
+  "e": "Plug the wireless dongle into the laptop to connect the mouse.",
+  "t": "Cắm đầu thu không dây vào máy tính xách tay để kết nối chuột."
+ },
+ {
+  "w": "hub",
+  "p": "n",
+  "i": "/hʌb/",
+  "m": "bộ chia cổng (thiết bị)",
+  "e": "A hub lets you connect several devices to a single port.",
+  "t": "Bộ chia cổng cho phép kết nối nhiều thiết bị vào một cổng duy nhất."
+ },
+ {
+  "w": "uplink",
+  "p": "n",
+  "i": "/ˈʌplɪŋk/",
+  "m": "đường truyền lên (vệ tinh)",
+  "e": "The broadcaster lost its satellite uplink during the storm.",
+  "t": "Đài truyền hình mất đường truyền lên vệ tinh trong cơn bão."
+ },
+ {
+  "w": "peer-to-peer",
+  "p": "adj",
+  "i": "/ˌpɪr tə ˈpɪr/",
+  "m": "ngang hàng (mạng máy tính)",
+  "e": "Peer-to-peer networks let users share files without a central server.",
+  "t": "Mạng ngang hàng cho phép người dùng chia sẻ tệp mà không cần máy chủ trung tâm."
+ },
+ {
+  "w": "tether",
+  "p": "v",
+  "i": "/ˈteðər/",
+  "m": "chia sẻ mạng từ điện thoại",
+  "e": "You can tether your laptop to your phone when traveling.",
+  "t": "Bạn có thể kết nối máy tính xách tay qua mạng điện thoại khi đi lại."
+ },
+ {
+  "w": "transponder",
+  "p": "n",
+  "i": "/trænˈspɑːndər/",
+  "m": "bộ phát đáp",
+  "e": "Every aircraft carries a transponder that reports its position.",
+  "t": "Mọi máy bay đều mang một bộ phát đáp báo vị trí của nó."
+ },
+ {
+  "w": "decentralized",
+  "p": "adj",
+  "i": "/diːˈsentrəlaɪzd/",
+  "m": "phi tập trung",
+  "e": "The internet was designed as a decentralized network with no single center.",
+  "t": "Internet được thiết kế như một mạng phi tập trung, không có trung tâm duy nhất."
+ },
+ {
+  "w": "telecom",
+  "p": "n",
+  "i": "/ˈtelɪkɑːm/",
+  "m": "(ngành) viễn thông",
+  "e": "Several telecom companies are competing to build faster networks.",
+  "t": "Nhiều công ty viễn thông đang cạnh tranh để xây dựng mạng nhanh hơn."
+ },
+ {
+  "w": "ping",
+  "p": "n",
+  "i": "/pɪŋ/",
+  "m": "chỉ số ping, độ trễ phản hồi mạng",
+  "e": "Online gamers complain whenever their ping rises above normal.",
+  "t": "Game thủ trực tuyến phàn nàn mỗi khi chỉ số ping tăng cao hơn bình thường."
+ },
+ {
+  "w": "gateway",
+  "p": "n",
+  "i": "/ˈɡeɪtweɪ/",
+  "m": "cổng nối mạng",
+  "e": "All traffic passes through a secure gateway before reaching the server.",
+  "t": "Mọi lưu lượng đều đi qua một cổng nối an toàn trước khi đến máy chủ."
+ },
+ {
+  "w": "proxy",
+  "p": "n",
+  "i": "/ˈprɑːksi/",
+  "m": "máy chủ trung gian (proxy)",
+  "e": "Employees must connect through a proxy to browse the web.",
+  "t": "Nhân viên phải kết nối qua máy chủ trung gian để duyệt web."
+ },
+ {
+  "w": "satnav",
+  "p": "n",
+  "i": "/ˈsætnæv/",
+  "m": "thiết bị định vị vệ tinh",
+  "e": "The satnav guided us through the maze of narrow streets.",
+  "t": "Thiết bị định vị dẫn chúng tôi qua mê cung những con phố hẹp."
+ },
+ {
+  "w": "geostationary",
+  "p": "adj",
+  "i": "/ˌdʒiːoʊˈsteɪʃəneri/",
+  "m": "địa tĩnh",
+  "e": "A geostationary satellite stays above the same spot on Earth.",
+  "t": "Vệ tinh địa tĩnh luôn ở phía trên cùng một điểm trên Trái Đất."
+ },
+ {
+  "w": "malicious",
+  "p": "adj",
+  "i": "/məˈlɪʃəs/",
+  "m": "độc hại, có ác ý (phần mềm)",
+  "e": "The email contained a malicious link designed to steal passwords.",
+  "t": "Email chứa một đường link độc hại nhằm đánh cắp mật khẩu."
+ },
+ {
+  "w": "keylogger",
+  "p": "n",
+  "i": "/ˈkiːˌlɑːɡər/",
+  "m": "phần mềm ghi lại thao tác phím",
+  "e": "A hidden keylogger recorded everything the victim typed.",
+  "t": "Một phần mềm ghi phím ẩn đã ghi lại mọi thứ nạn nhân gõ."
+ },
+ {
+  "w": "worm",
+  "p": "n",
+  "i": "/wɝːm/",
+  "m": "sâu máy tính",
+  "e": "The worm spread to thousands of computers within hours.",
+  "t": "Con sâu máy tính lây sang hàng nghìn máy tính chỉ trong vài giờ."
+ },
+ {
+  "w": "adware",
+  "p": "n",
+  "i": "/ˈædwer/",
+  "m": "phần mềm quảng cáo",
+  "e": "The free game came bundled with annoying adware.",
+  "t": "Trò chơi miễn phí đi kèm phần mềm quảng cáo gây phiền toái."
+ },
+ {
+  "w": "whitelist",
+  "p": "n",
+  "i": "/ˈwaɪtlɪst/",
+  "m": "danh sách được phép",
+  "e": "Only addresses on the whitelist can send emails to staff.",
+  "t": "Chỉ những địa chỉ trong danh sách được phép mới gửi được email cho nhân viên."
+ },
+ {
+  "w": "sysadmin",
+  "p": "n",
+  "i": "/ˈsɪsædmɪn/",
+  "m": "quản trị viên hệ thống",
+  "e": "The sysadmin noticed strange activity on the server at midnight.",
+  "t": "Quản trị viên hệ thống nhận thấy hoạt động lạ trên máy chủ lúc nửa đêm."
+ },
+ {
+  "w": "tamper-proof",
+  "p": "adj",
+  "i": "/ˈtæmpər pruːf/",
+  "m": "chống can thiệp, chống giả mạo",
+  "e": "Voting machines must be tamper-proof to earn public trust.",
+  "t": "Máy bỏ phiếu phải chống được can thiệp để có được lòng tin của công chúng."
+ },
+ {
+  "w": "compromised",
+  "p": "adj",
+  "i": "/ˈkɑːmprəmaɪzd/",
+  "m": "bị xâm nhập, bị lộ (bảo mật)",
+  "e": "Change your password immediately if your account has been compromised.",
+  "t": "Hãy đổi mật khẩu ngay nếu tài khoản của bạn đã bị xâm nhập."
+ },
+ {
+  "w": "infiltrate",
+  "p": "v",
+  "i": "/ˈɪnfɪltreɪt/",
+  "m": "xâm nhập (trái phép)",
+  "e": "Hackers managed to infiltrate the network through an old printer.",
+  "t": "Tin tặc đã xâm nhập được vào mạng thông qua một máy in cũ."
+ },
+ {
+  "w": "interception",
+  "p": "n",
+  "i": "/ˌɪntərˈsepʃən/",
+  "m": "sự chặn bắt (dữ liệu, tin nhắn)",
+  "e": "Strong encryption protects messages from interception by criminals.",
+  "t": "Mã hóa mạnh bảo vệ tin nhắn khỏi bị tội phạm chặn bắt."
+ },
+ {
+  "w": "wiretap",
+  "p": "n",
+  "i": "/ˈwaɪərtæp/",
+  "m": "sự nghe lén điện thoại",
+  "e": "Police obtained a court order for a wiretap on his phone.",
+  "t": "Cảnh sát có lệnh tòa để nghe lén điện thoại của anh ta."
+ },
+ {
+  "w": "untraceable",
+  "p": "adj",
+  "i": "/ʌnˈtreɪsəbəl/",
+  "m": "không thể truy vết",
+  "e": "Criminals prefer payments that are completely untraceable.",
+  "t": "Tội phạm ưa chuộng những khoản thanh toán hoàn toàn không thể truy vết."
+ },
+ {
+  "w": "cybercriminal",
+  "p": "n",
+  "i": "/ˌsaɪbərˈkrɪmɪnəl/",
+  "m": "tội phạm mạng",
+  "e": "A cybercriminal stole card details from thousands of shoppers.",
+  "t": "Một tội phạm mạng đã đánh cắp thông tin thẻ của hàng nghìn người mua sắm."
+ },
+ {
+  "w": "spammer",
+  "p": "n",
+  "i": "/ˈspæmər/",
+  "m": "kẻ phát tán thư rác",
+  "e": "A spammer flooded the forum with fake advertisements.",
+  "t": "Một kẻ phát tán thư rác làm ngập diễn đàn bằng quảng cáo giả."
+ },
+ {
+  "w": "biometrics",
+  "p": "n",
+  "i": "/ˌbaɪoʊˈmetrɪks/",
+  "m": "sinh trắc học",
+  "e": "Many airports now use biometrics instead of paper boarding passes.",
+  "t": "Nhiều sân bay hiện dùng sinh trắc học thay cho thẻ lên máy bay bằng giấy."
+ },
+ {
+  "w": "piracy",
+  "p": "n",
+  "i": "/ˈpaɪrəsi/",
+  "m": "nạn vi phạm bản quyền, sao chép lậu",
+  "e": "Software piracy costs developers billions every year.",
+  "t": "Nạn sao chép phần mềm lậu khiến các nhà phát triển thiệt hại hàng tỷ mỗi năm."
+ },
+ {
+  "w": "gadgetry",
+  "p": "n",
+  "i": "/ˈɡædʒɪtri/",
+  "m": "đồ công nghệ (nói chung)",
+  "e": "The new car is packed with the latest gadgetry.",
+  "t": "Chiếc xe mới được trang bị đầy những món đồ công nghệ mới nhất."
+ },
+ {
+  "w": "touch-sensitive",
+  "p": "adj",
+  "i": "/ˈtʌtʃ ˌsensətɪv/",
+  "m": "cảm ứng (chạm)",
+  "e": "The lamp has a touch-sensitive base instead of a switch.",
+  "t": "Chiếc đèn có đế cảm ứng thay cho công tắc."
+ },
+ {
+  "w": "power-saving",
+  "p": "adj",
+  "i": "/ˈpaʊər ˌseɪvɪŋ/",
+  "m": "tiết kiệm điện",
+  "e": "Switch on power-saving mode when your battery runs low.",
+  "t": "Bật chế độ tiết kiệm điện khi pin của bạn sắp cạn."
+ },
+ {
+  "w": "gimmicky",
+  "p": "adj",
+  "i": "/ˈɡɪmɪki/",
+  "m": "mang tính chiêu trò, màu mè",
+  "e": "Critics called the curved screen a gimmicky feature.",
+  "t": "Giới phê bình gọi màn hình cong là một tính năng màu mè."
+ },
+ {
+  "w": "bloatware",
+  "p": "n",
+  "i": "/ˈbloʊtwer/",
+  "m": "phần mềm rác cài sẵn",
+  "e": "The new laptop was full of bloatware I never asked for.",
+  "t": "Máy tính xách tay mới đầy phần mềm rác cài sẵn mà tôi chưa bao giờ yêu cầu."
+ },
+ {
+  "w": "preinstalled",
+  "p": "adj",
+  "i": "/ˌpriːɪnˈstɔːld/",
+  "m": "được cài đặt sẵn",
+  "e": "The tablet comes with several preinstalled apps that cannot be deleted.",
+  "t": "Máy tính bảng đi kèm một số ứng dụng cài sẵn không thể xóa."
+ },
+ {
+  "w": "plug-and-play",
+  "p": "adj",
+  "i": "/ˌplʌɡ ən ˈpleɪ/",
+  "m": "cắm là chạy",
+  "e": "This plug-and-play camera works without installing any software.",
+  "t": "Chiếc camera cắm là chạy này hoạt động mà không cần cài phần mềm."
+ },
+ {
+  "w": "beta",
+  "p": "n",
+  "i": "/ˈbeɪtə/",
+  "m": "bản thử nghiệm (beta)",
+  "e": "Thousands of users signed up to test the beta.",
+  "t": "Hàng nghìn người dùng đăng ký thử nghiệm bản beta."
+ },
+ {
+  "w": "telepresence",
+  "p": "n",
+  "i": "/ˌteləˈprezəns/",
+  "m": "công nghệ hiện diện từ xa",
+  "e": "Surgeons used telepresence to guide an operation in another country.",
+  "t": "Các bác sĩ phẫu thuật dùng công nghệ hiện diện từ xa để hướng dẫn ca mổ ở nước khác."
+ },
+ {
+  "w": "quadcopter",
+  "p": "n",
+  "i": "/ˈkwɑːdkɑːptər/",
+  "m": "máy bay bốn cánh quạt",
+  "e": "The quadcopter hovered above the field, filming the crowd.",
+  "t": "Chiếc máy bay bốn cánh quạt bay lơ lửng trên sân, quay phim đám đông."
+ },
+ {
+  "w": "load-bearing",
+  "p": "adj",
+  "i": "/ˈloʊd ˌberɪŋ/",
+  "m": "chịu lực (kết cấu)",
+  "e": "Never remove a load-bearing wall without an engineer's advice.",
+  "t": "Đừng bao giờ dỡ một bức tường chịu lực mà không có ý kiến của kỹ sư."
+ },
+ {
+  "w": "tensile",
+  "p": "adj",
+  "i": "/ˈtensəl/",
+  "m": "chịu kéo, (thuộc) lực kéo",
+  "e": "Steel cables have enormous tensile strength.",
+  "t": "Cáp thép có độ bền kéo cực lớn."
+ },
+ {
+  "w": "composite",
+  "p": "n",
+  "i": "/kəmˈpɑːzɪt/",
+  "m": "vật liệu tổng hợp (composite)",
+  "e": "Modern aircraft wings are made from a light but strong composite.",
+  "t": "Cánh máy bay hiện đại được làm từ một vật liệu composite nhẹ nhưng bền."
+ },
+ {
+  "w": "servo",
+  "p": "n",
+  "i": "/ˈsɝːvoʊ/",
+  "m": "động cơ servo",
+  "e": "A small servo moves the robot's arm with great precision.",
+  "t": "Một động cơ servo nhỏ di chuyển cánh tay robot với độ chính xác cao."
+ },
+ {
+  "w": "mechatronics",
+  "p": "n",
+  "i": "/ˌmekəˈtrɑːnɪks/",
+  "m": "cơ điện tử",
+  "e": "Mechatronics combines mechanical, electrical and computer engineering.",
+  "t": "Cơ điện tử kết hợp kỹ thuật cơ khí, điện và máy tính."
+ },
+ {
+  "w": "lathe",
+  "p": "n",
+  "i": "/leɪð/",
+  "m": "máy tiện",
+  "e": "The worker shaped the metal rod on a lathe.",
+  "t": "Người thợ tạo hình thanh kim loại trên máy tiện."
+ },
+ {
+  "w": "machining",
+  "p": "n",
+  "i": "/məˈʃiːnɪŋ/",
+  "m": "gia công cơ khí",
+  "e": "Precision machining is needed to make parts for jet engines.",
+  "t": "Cần gia công cơ khí chính xác để chế tạo linh kiện cho động cơ phản lực."
+ },
+ {
+  "w": "schematic",
+  "p": "n",
+  "i": "/skiːˈmætɪk/",
+  "m": "sơ đồ (mạch, kỹ thuật)",
+  "e": "The engineer drew a schematic of the new circuit.",
+  "t": "Kỹ sư vẽ sơ đồ của mạch điện mới."
+ },
+ {
+  "w": "interchangeable",
+  "p": "adj",
+  "i": "/ˌɪntərˈtʃeɪndʒəbəl/",
+  "m": "có thể thay thế lẫn nhau",
+  "e": "The camera has interchangeable lenses for different situations.",
+  "t": "Máy ảnh có ống kính hoán đổi được cho các tình huống khác nhau."
+ },
+ {
+  "w": "microgrid",
+  "p": "n",
+  "i": "/ˈmaɪkroʊɡrɪd/",
+  "m": "lưới điện siêu nhỏ",
+  "e": "The island village runs on a solar microgrid.",
+  "t": "Ngôi làng trên đảo vận hành bằng một lưới điện mặt trời siêu nhỏ."
+ },
+ {
+  "w": "compressor",
+  "p": "n",
+  "i": "/kəmˈpresər/",
+  "m": "máy nén",
+  "e": "The fridge stopped cooling because the compressor failed.",
+  "t": "Tủ lạnh ngừng làm lạnh vì máy nén bị hỏng."
+ },
+ {
+  "w": "ignition",
+  "p": "n",
+  "i": "/ɪɡˈnɪʃən/",
+  "m": "ổ khóa điện, sự đánh lửa",
+  "e": "He turned the key in the ignition, but nothing happened.",
+  "t": "Anh ấy vặn chìa khóa điện nhưng không có gì xảy ra."
+ },
+ {
+  "w": "thruster",
+  "p": "n",
+  "i": "/ˈθrʌstər/",
+  "m": "động cơ đẩy (nhỏ)",
+  "e": "A tiny thruster adjusts the position of the satellite.",
+  "t": "Một động cơ đẩy nhỏ điều chỉnh vị trí của vệ tinh."
+ },
+ {
+  "w": "avionics",
+  "p": "n",
+  "i": "/ˌeɪviˈɑːnɪks/",
+  "m": "hệ thống điện tử hàng không",
+  "e": "A fault in the avionics forced the plane to turn back.",
+  "t": "Một lỗi trong hệ thống điện tử hàng không buộc máy bay phải quay lại."
+ },
+ {
+  "w": "disassemble",
+  "p": "v",
+  "i": "/ˌdɪsəˈsembəl/",
+  "m": "tháo rời",
+  "e": "Technicians disassemble each engine to inspect every part.",
+  "t": "Kỹ thuật viên tháo rời từng động cơ để kiểm tra mọi bộ phận."
+ },
+ {
+  "w": "galvanized",
+  "p": "adj",
+  "i": "/ˈɡælvənaɪzd/",
+  "m": "mạ kẽm",
+  "e": "Galvanized steel resists rust for many decades.",
+  "t": "Thép mạ kẽm chống gỉ trong nhiều thập kỷ."
+ },
+ {
+  "w": "integrated circuit",
+  "p": "n",
+  "i": "/ˌɪntəɡreɪtɪd ˈsɝːkɪt/",
+  "m": "vi mạch tích hợp",
+  "e": "An integrated circuit packs billions of transistors onto one chip.",
+  "t": "Một vi mạch tích hợp chứa hàng tỷ bóng bán dẫn trên một con chip."
+ },
+ {
+  "w": "heat sink",
+  "p": "n",
+  "i": "/ˈhiːt sɪŋk/",
+  "m": "bộ tản nhiệt",
+  "e": "A metal heat sink keeps the processor from overheating.",
+  "t": "Một bộ tản nhiệt bằng kim loại giúp bộ xử lý không bị quá nóng."
+ },
+ {
+  "w": "two-factor authentication",
+  "p": "n",
+  "i": "/ˌtuː ˌfæktər ɔːˌθentɪˈkeɪʃən/",
+  "m": "xác thực hai yếu tố",
+  "e": "Two-factor authentication sends a code to your phone when you log in.",
+  "t": "Xác thực hai yếu tố gửi một mã tới điện thoại khi bạn đăng nhập."
+ },
+ {
+  "w": "social engineering",
+  "p": "n",
+  "i": "/ˌsoʊʃəl ˌendʒɪˈnɪrɪŋ/",
+  "m": "thủ đoạn thao túng tâm lý (lừa đảo)",
+  "e": "Scammers use social engineering to trick staff into revealing passwords.",
+  "t": "Kẻ lừa đảo dùng thủ đoạn thao túng tâm lý để lừa nhân viên tiết lộ mật khẩu."
+ },
+ {
+  "w": "ethical hacker",
+  "p": "n",
+  "i": "/ˌeθɪkəl ˈhækər/",
+  "m": "tin tặc mũ trắng",
+  "e": "The bank hired an ethical hacker to test its defenses.",
+  "t": "Ngân hàng thuê một tin tặc mũ trắng để kiểm tra hệ thống phòng thủ."
+ },
+ {
+  "w": "digital signature",
+  "p": "n",
+  "i": "/ˌdɪdʒɪtəl ˈsɪɡnətʃər/",
+  "m": "chữ ký số",
+  "e": "Contracts can now be approved with a digital signature.",
+  "t": "Hợp đồng giờ có thể được phê duyệt bằng chữ ký số."
+ },
+ {
+  "w": "smart meter",
+  "p": "n",
+  "i": "/ˌsmɑːrt ˈmiːtər/",
+  "m": "công tơ điện thông minh",
+  "e": "A smart meter sends your energy use directly to the supplier.",
+  "t": "Công tơ thông minh gửi mức tiêu thụ năng lượng của bạn thẳng tới nhà cung cấp."
+ },
+ {
+  "w": "carbon fiber",
+  "p": "n",
+  "i": "/ˌkɑːrbən ˈfaɪbər/",
+  "m": "sợi cacbon",
+  "e": "Racing bikes are often built from light carbon fiber.",
+  "t": "Xe đạp đua thường được chế tạo từ sợi cacbon nhẹ."
+ },
+ {
+  "w": "quality control",
+  "p": "n",
+  "i": "/ˈkwɑːləti kənˌtroʊl/",
+  "m": "kiểm soát chất lượng",
+  "e": "Every chip goes through strict quality control before shipping.",
+  "t": "Mọi con chip đều trải qua khâu kiểm soát chất lượng nghiêm ngặt trước khi xuất xưởng."
+ },
+ {
+  "w": "undersea cable",
+  "p": "n",
+  "i": "/ˌʌndərsiː ˈkeɪbəl/",
+  "m": "cáp quang biển",
+  "e": "A damaged undersea cable slowed internet speeds across the region.",
+  "t": "Một tuyến cáp quang biển bị hỏng đã làm chậm tốc độ internet trên toàn khu vực."
+ },
+ {
+  "w": "capacitor",
+  "p": "n",
+  "i": "/kəˈpæsɪtər/",
+  "m": "tụ điện",
+  "e": "A swollen capacitor is a common reason for a dead motherboard.",
+  "t": "Tụ điện bị phồng là nguyên nhân phổ biến khiến bo mạch chủ hỏng."
+ },
+ {
+  "w": "resistor",
+  "p": "n",
+  "i": "/rɪˈzɪstər/",
+  "m": "điện trở (linh kiện)",
+  "e": "Each resistor limits how much current flows through the circuit.",
+  "t": "Mỗi điện trở giới hạn lượng dòng điện chạy qua mạch."
+ },
+ {
+  "w": "diode",
+  "p": "n",
+  "i": "/ˈdaɪoʊd/",
+  "m": "đi-ốt",
+  "e": "A diode allows current to flow in only one direction.",
+  "t": "Đi-ốt chỉ cho dòng điện chạy theo một chiều."
  }
 ]

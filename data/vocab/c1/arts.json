@@ -718,5 +718,613 @@
   "m": "lời khen ngợi nồng nhiệt",
   "e": "Her debut novel received a rave review in the national press.",
   "t": "Tiểu thuyết đầu tay của cô nhận được lời khen nồng nhiệt trên báo chí quốc gia."
+ },
+ {
+  "w": "pigment",
+  "p": "n",
+  "i": "/ˈpɪɡmənt/",
+  "m": "chất màu, bột màu",
+  "e": "Ancient painters made pigment by grinding minerals into a fine powder.",
+  "t": "Các họa sĩ cổ đại tạo chất màu bằng cách nghiền khoáng chất thành bột mịn."
+ },
+ {
+  "w": "glaze",
+  "p": "n",
+  "i": "/ɡleɪz/",
+  "m": "men (phủ đồ gốm)",
+  "e": "The potter applied a pale green glaze before firing the vase.",
+  "t": "Người thợ gốm phủ một lớp men xanh nhạt trước khi nung chiếc bình."
+ },
+ {
+  "w": "kiln",
+  "p": "n",
+  "i": "/kɪln/",
+  "m": "lò nung (gốm, gạch)",
+  "e": "The bowls are fired in a wood-burning kiln for two days.",
+  "t": "Những chiếc bát được nung trong lò đốt củi suốt hai ngày."
+ },
+ {
+  "w": "printmaking",
+  "p": "n",
+  "i": "/ˈprɪntˌmeɪkɪŋ/",
+  "m": "nghệ thuật làm tranh in",
+  "e": "Woodcut printmaking has a long tradition in Vietnamese villages.",
+  "t": "Nghề làm tranh in khắc gỗ có truyền thống lâu đời ở các làng quê Việt Nam."
+ },
+ {
+  "w": "realism",
+  "p": "n",
+  "i": "/ˈriːəˌlɪzəm/",
+  "m": "chủ nghĩa hiện thực; tính chân thực",
+  "e": "The novel is admired for its gritty realism and sharp dialogue.",
+  "t": "Cuốn tiểu thuyết được ngưỡng mộ nhờ tính hiện thực trần trụi và lời thoại sắc sảo."
+ },
+ {
+  "w": "cubism",
+  "p": "n",
+  "i": "/ˈkjuːˌbɪzəm/",
+  "m": "trường phái lập thể",
+  "e": "Cubism broke objects into geometric shapes seen from several angles.",
+  "t": "Trường phái lập thể chia vật thể thành các hình khối nhìn từ nhiều góc."
+ },
+ {
+  "w": "modernism",
+  "p": "n",
+  "i": "/ˈmɑːdərˌnɪzəm/",
+  "m": "chủ nghĩa hiện đại (nghệ thuật)",
+  "e": "The exhibition traces the rise of modernism in Asian painting.",
+  "t": "Triển lãm tái hiện sự trỗi dậy của chủ nghĩa hiện đại trong hội họa châu Á."
+ },
+ {
+  "w": "forger",
+  "p": "n",
+  "i": "/ˈfɔːrdʒər/",
+  "m": "kẻ làm giả (tranh, chữ ký)",
+  "e": "The forger copied the master's style so well that experts were fooled.",
+  "t": "Kẻ làm giả bắt chước phong cách bậc thầy giỏi đến mức các chuyên gia bị lừa."
+ },
+ {
+  "w": "restorer",
+  "p": "n",
+  "i": "/rɪˈstɔːrər/",
+  "m": "chuyên gia phục chế",
+  "e": "The restorer carefully removed centuries of dirt from the fresco.",
+  "t": "Chuyên gia phục chế cẩn thận loại bỏ lớp bụi bẩn hàng thế kỷ khỏi bức bích họa."
+ },
+ {
+  "w": "contour",
+  "p": "n",
+  "i": "/ˈkɑːntʊr/",
+  "m": "đường viền, đường nét",
+  "e": "The artist traced the contour of the face with a single line.",
+  "t": "Họa sĩ vẽ đường viền khuôn mặt chỉ bằng một nét duy nhất."
+ },
+ {
+  "w": "symmetry",
+  "p": "n",
+  "i": "/ˈsɪmətri/",
+  "m": "sự đối xứng",
+  "e": "The temple's perfect symmetry creates a sense of calm and order.",
+  "t": "Sự đối xứng hoàn hảo của ngôi đền tạo cảm giác tĩnh lặng và trật tự."
+ },
+ {
+  "w": "brushwork",
+  "p": "n",
+  "i": "/ˈbrʌʃwɝːk/",
+  "m": "nét cọ, bút pháp",
+  "e": "Critics praised the loose, energetic brushwork of her landscapes.",
+  "t": "Giới phê bình khen ngợi nét cọ phóng khoáng, đầy năng lượng trong tranh phong cảnh của bà."
+ },
+ {
+  "w": "portraiture",
+  "p": "n",
+  "i": "/ˈpɔːrtrətʃər/",
+  "m": "nghệ thuật vẽ, chụp chân dung",
+  "e": "Photography changed the art of portraiture forever.",
+  "t": "Nhiếp ảnh đã thay đổi nghệ thuật chân dung mãi mãi."
+ },
+ {
+  "w": "gilded",
+  "p": "adj",
+  "i": "/ˈɡɪldɪd/",
+  "m": "mạ vàng, thếp vàng",
+  "e": "The pagoda's altar is decorated with gilded wooden carvings.",
+  "t": "Ban thờ của ngôi chùa được trang trí bằng những bức chạm gỗ thếp vàng."
+ },
+ {
+  "w": "figurine",
+  "p": "n",
+  "i": "/ˌfɪɡjəˈriːn/",
+  "m": "tượng nhỏ",
+  "e": "A tiny clay figurine of a dancer was the highlight of the exhibition.",
+  "t": "Bức tượng nhỏ bằng đất sét hình vũ nữ là điểm nhấn của triển lãm."
+ },
+ {
+  "w": "conceptual art",
+  "p": "n",
+  "i": "/kənˌseptʃuəl ˈɑːrt/",
+  "m": "nghệ thuật ý niệm",
+  "e": "In conceptual art, the idea matters more than the finished object.",
+  "t": "Trong nghệ thuật ý niệm, ý tưởng quan trọng hơn tác phẩm hoàn chỉnh."
+ },
+ {
+  "w": "mixed media",
+  "p": "n",
+  "i": "/ˌmɪkst ˈmiːdiə/",
+  "m": "chất liệu tổng hợp (hội họa)",
+  "e": "The piece uses mixed media, combining paint, fabric and old newspapers.",
+  "t": "Tác phẩm dùng chất liệu tổng hợp, kết hợp sơn, vải và báo cũ."
+ },
+ {
+  "w": "vanishing point",
+  "p": "n",
+  "i": "/ˈvænɪʃɪŋ ˌpɔɪnt/",
+  "m": "điểm tụ (luật xa gần)",
+  "e": "All the lines of the road meet at a single vanishing point.",
+  "t": "Mọi đường nét của con đường hội tụ tại một điểm tụ duy nhất."
+ },
+ {
+  "w": "orchestrate",
+  "p": "v",
+  "i": "/ˈɔːrkəˌstreɪt/",
+  "m": "phối khí cho dàn nhạc",
+  "e": "The composer hired an assistant to orchestrate the film score.",
+  "t": "Nhà soạn nhạc thuê một trợ lý để phối khí bản nhạc phim cho dàn nhạc."
+ },
+ {
+  "w": "arranger",
+  "p": "n",
+  "i": "/əˈreɪndʒər/",
+  "m": "người phối khí",
+  "e": "A skilled arranger turned the folk song into a jazz piece.",
+  "t": "Một nhà phối khí tài ba đã biến bài dân ca thành một bản nhạc jazz."
+ },
+ {
+  "w": "melodic",
+  "p": "adj",
+  "i": "/məˈlɑːdɪk/",
+  "m": "du dương, giàu giai điệu",
+  "e": "Her voice is warm, melodic and full of feeling.",
+  "t": "Giọng hát của cô ấm áp, du dương và đầy cảm xúc."
+ },
+ {
+  "w": "rhythmic",
+  "p": "adj",
+  "i": "/ˈrɪðmɪk/",
+  "m": "nhịp nhàng, có tiết tấu",
+  "e": "The rhythmic beating of drums opened the ceremony.",
+  "t": "Tiếng trống nhịp nhàng mở đầu buổi lễ."
+ },
+ {
+  "w": "interlude",
+  "p": "n",
+  "i": "/ˈɪntərˌluːd/",
+  "m": "khúc nhạc chuyển, đoạn xen giữa",
+  "e": "A short piano interlude connects the two halves of the album.",
+  "t": "Một khúc piano ngắn nối liền hai nửa của album."
+ },
+ {
+  "w": "sonata",
+  "p": "n",
+  "i": "/səˈnɑːtə/",
+  "m": "bản xô-nát",
+  "e": "She performed a difficult sonata for violin and piano.",
+  "t": "Cô biểu diễn một bản xô-nát khó dành cho vĩ cầm và piano."
+ },
+ {
+  "w": "aria",
+  "p": "n",
+  "i": "/ˈɑːriə/",
+  "m": "aria, khúc đơn ca trong opera",
+  "e": "The soprano's final aria brought the audience to tears.",
+  "t": "Khúc aria cuối cùng của giọng nữ cao khiến khán giả rơi lệ."
+ },
+ {
+  "w": "baritone",
+  "p": "n",
+  "i": "/ˈbærəˌtoʊn/",
+  "m": "giọng nam trung",
+  "e": "His rich baritone filled the whole concert hall.",
+  "t": "Giọng nam trung trầm ấm của anh vang khắp phòng hòa nhạc."
+ },
+ {
+  "w": "philharmonic",
+  "p": "n",
+  "i": "/ˌfɪlhɑːrˈmɑːnɪk/",
+  "m": "dàn nhạc giao hưởng (philharmonic)",
+  "e": "The city philharmonic will tour Asia next autumn.",
+  "t": "Dàn nhạc giao hưởng thành phố sẽ lưu diễn châu Á vào mùa thu tới."
+ },
+ {
+  "w": "virtuosity",
+  "p": "n",
+  "i": "/ˌvɝːtʃuˈɑːsəti/",
+  "m": "kỹ thuật điêu luyện",
+  "e": "The pianist's virtuosity left even other musicians speechless.",
+  "t": "Kỹ thuật điêu luyện của nghệ sĩ piano khiến cả các nhạc sĩ khác cũng sững sờ."
+ },
+ {
+  "w": "acoustics",
+  "p": "n",
+  "i": "/əˈkuːstɪks/",
+  "m": "chất lượng âm thanh (của khán phòng)",
+  "e": "The new concert hall is famous for its superb acoustics.",
+  "t": "Phòng hòa nhạc mới nổi tiếng với chất lượng âm thanh tuyệt hảo."
+ },
+ {
+  "w": "discography",
+  "p": "n",
+  "i": "/dɪˈskɑːɡrəfi/",
+  "m": "danh mục đĩa nhạc (của nghệ sĩ)",
+  "e": "Her discography includes more than twenty studio albums.",
+  "t": "Danh mục đĩa nhạc của cô gồm hơn hai mươi album phòng thu."
+ },
+ {
+  "w": "harmonize",
+  "p": "v",
+  "i": "/ˈhɑːrməˌnaɪz/",
+  "m": "hát bè, hòa âm",
+  "e": "The sisters harmonize beautifully on the chorus of every song.",
+  "t": "Hai chị em hát bè rất hay ở đoạn điệp khúc của mọi bài."
+ },
+ {
+  "w": "maestro",
+  "p": "n",
+  "i": "/ˈmaɪstroʊ/",
+  "m": "nhạc trưởng bậc thầy",
+  "e": "The elderly maestro conducted his final concert last night.",
+  "t": "Vị nhạc trưởng lão luyện đã chỉ huy buổi hòa nhạc cuối cùng của mình tối qua."
+ },
+ {
+  "w": "chamber music",
+  "p": "n",
+  "i": "/ˈtʃeɪmbər ˌmjuːzɪk/",
+  "m": "nhạc thính phòng",
+  "e": "The festival offers chamber music in small, intimate venues.",
+  "t": "Lễ hội mang đến nhạc thính phòng trong những không gian nhỏ, ấm cúng."
+ },
+ {
+  "w": "cover version",
+  "p": "n",
+  "i": "/ˈkʌvər ˌvɝːʒən/",
+  "m": "bản hát lại (cover)",
+  "e": "Her slow cover version of the old hit became hugely popular.",
+  "t": "Bản hát lại chậm rãi của cô cho bài hit cũ trở nên cực kỳ nổi tiếng."
+ },
+ {
+  "w": "stagecraft",
+  "p": "n",
+  "i": "/ˈsteɪdʒkræft/",
+  "m": "nghệ thuật dàn dựng sân khấu",
+  "e": "The production shows remarkable stagecraft despite its tiny budget.",
+  "t": "Vở diễn thể hiện tay nghề dàn dựng đáng nể dù kinh phí rất nhỏ."
+ },
+ {
+  "w": "playbill",
+  "p": "n",
+  "i": "/ˈpleɪbɪl/",
+  "m": "tờ chương trình (vở diễn)",
+  "e": "Her name appears at the top of the playbill.",
+  "t": "Tên cô xuất hiện ở đầu tờ chương trình vở diễn."
+ },
+ {
+  "w": "read-through",
+  "p": "n",
+  "i": "/ˈriːdθruː/",
+  "m": "buổi đọc kịch bản (của đoàn diễn)",
+  "e": "The cast met for the first read-through of the new script.",
+  "t": "Dàn diễn viên gặp nhau trong buổi đọc kịch bản mới đầu tiên."
+ },
+ {
+  "w": "characterization",
+  "p": "n",
+  "i": "/ˌkerəktərəˈzeɪʃən/",
+  "m": "cách xây dựng nhân vật",
+  "e": "The play's weak characterization makes it hard to care about anyone.",
+  "t": "Cách xây dựng nhân vật yếu khiến khán giả khó đồng cảm với ai trong vở kịch."
+ },
+ {
+  "w": "comedic",
+  "p": "adj",
+  "i": "/kəˈmiːdɪk/",
+  "m": "mang tính hài, thuộc hài kịch",
+  "e": "He brings excellent comedic timing to even the smallest role.",
+  "t": "Anh mang khả năng canh nhịp hài xuất sắc vào cả vai nhỏ nhất."
+ },
+ {
+  "w": "cabaret",
+  "p": "n",
+  "i": "/ˌkæbəˈreɪ/",
+  "m": "ca vũ nhạc ở hộp đêm (cabaret)",
+  "e": "She began her career singing cabaret in small nightclubs.",
+  "t": "Cô bắt đầu sự nghiệp bằng việc hát cabaret trong những hộp đêm nhỏ."
+ },
+ {
+  "w": "heckler",
+  "p": "n",
+  "i": "/ˈheklər/",
+  "m": "người la ó, chọc phá người diễn",
+  "e": "The comedian silenced a heckler with a quick, clever joke.",
+  "t": "Danh hài khiến kẻ la ó im bặt bằng một câu đùa nhanh trí."
+ },
+ {
+  "w": "downstage",
+  "p": "adv",
+  "i": "/ˌdaʊnˈsteɪdʒ/",
+  "m": "về phía trước sân khấu",
+  "e": "The actor walked slowly downstage and spoke directly to the audience.",
+  "t": "Diễn viên chậm rãi bước lên phía trước sân khấu và nói thẳng với khán giả."
+ },
+ {
+  "w": "cinematic",
+  "p": "adj",
+  "i": "/ˌsɪnəˈmætɪk/",
+  "m": "mang tính điện ảnh",
+  "e": "The novel's cinematic style makes it ideal for a film adaptation.",
+  "t": "Lối viết giàu chất điện ảnh khiến cuốn tiểu thuyết rất hợp để chuyển thể thành phim."
+ },
+ {
+  "w": "storyboard",
+  "p": "n",
+  "i": "/ˈstɔːriˌbɔːrd/",
+  "m": "bảng phân cảnh",
+  "e": "The director sketched every scene on a storyboard before filming.",
+  "t": "Đạo diễn phác họa từng cảnh trên bảng phân cảnh trước khi quay."
+ },
+ {
+  "w": "post-production",
+  "p": "n",
+  "i": "/ˌpoʊstprəˈdʌkʃən/",
+  "m": "khâu hậu kỳ (phim)",
+  "e": "Most of the visual effects were added in post-production.",
+  "t": "Hầu hết hiệu ứng hình ảnh được thêm vào ở khâu hậu kỳ."
+ },
+ {
+  "w": "voice-over",
+  "p": "n",
+  "i": "/ˈvɔɪsˌoʊvər/",
+  "m": "giọng thuyết minh, lời dẫn ngoài hình",
+  "e": "The documentary uses a calm voice-over to guide viewers through the story.",
+  "t": "Bộ phim tài liệu dùng giọng thuyết minh điềm tĩnh dẫn dắt người xem qua câu chuyện."
+ },
+ {
+  "w": "arthouse",
+  "p": "adj",
+  "i": "/ˈɑːrthaʊs/",
+  "m": "(phim) nghệ thuật, kén khán giả",
+  "e": "The arthouse film was shown in only a handful of cinemas.",
+  "t": "Bộ phim nghệ thuật chỉ được chiếu ở một vài rạp."
+ },
+ {
+  "w": "indie",
+  "p": "adj",
+  "i": "/ˈɪndi/",
+  "m": "độc lập (không thuộc hãng lớn)",
+  "e": "The indie band recorded their first album in a garage.",
+  "t": "Ban nhạc độc lập thu âm album đầu tay trong một ga-ra."
+ },
+ {
+  "w": "docudrama",
+  "p": "n",
+  "i": "/ˈdɑːkjəˌdrɑːmə/",
+  "m": "phim tài liệu tái hiện (dùng diễn viên)",
+  "e": "The docudrama uses actors to recreate the famous rescue.",
+  "t": "Bộ phim tài liệu tái hiện dùng diễn viên để dựng lại cuộc giải cứu nổi tiếng."
+ },
+ {
+  "w": "stop-motion",
+  "p": "n",
+  "i": "/ˌstɑːpˈmoʊʃən/",
+  "m": "kỹ thuật hoạt hình chụp từng khung",
+  "e": "Making a single minute of stop-motion can take a whole week.",
+  "t": "Làm một phút hoạt hình stop-motion có thể mất cả tuần."
+ },
+ {
+  "w": "stunt double",
+  "p": "n",
+  "i": "/ˈstʌnt ˌdʌbəl/",
+  "m": "diễn viên đóng thế",
+  "e": "The star's stunt double performed the dangerous fall from the roof.",
+  "t": "Diễn viên đóng thế của ngôi sao thực hiện cú ngã nguy hiểm từ mái nhà."
+ },
+ {
+  "w": "director's cut",
+  "p": "n",
+  "i": "/dəˌrektərz ˈkʌt/",
+  "m": "bản dựng theo ý đạo diễn",
+  "e": "The director's cut adds forty minutes of unseen footage.",
+  "t": "Bản dựng của đạo diễn bổ sung bốn mươi phút cảnh quay chưa từng công chiếu."
+ },
+ {
+  "w": "alliteration",
+  "p": "n",
+  "i": "/əˌlɪtəˈreɪʃən/",
+  "m": "phép điệp âm đầu",
+  "e": "The poem uses alliteration to imitate the sound of the waves.",
+  "t": "Bài thơ dùng phép điệp âm đầu để mô phỏng tiếng sóng."
+ },
+ {
+  "w": "simile",
+  "p": "n",
+  "i": "/ˈsɪməli/",
+  "m": "phép so sánh (dùng like, as)",
+  "e": "A simile compares two things using words such as like or as.",
+  "t": "Phép so sánh đối chiếu hai sự vật bằng các từ như like hoặc as."
+ },
+ {
+  "w": "personification",
+  "p": "n",
+  "i": "/pərˌsɑːnəfəˈkeɪʃən/",
+  "m": "phép nhân hóa",
+  "e": "The poet uses personification to make the river seem angry.",
+  "t": "Nhà thơ dùng phép nhân hóa để dòng sông như đang giận dữ."
+ },
+ {
+  "w": "ghostwriter",
+  "p": "n",
+  "i": "/ˈɡoʊstˌraɪtər/",
+  "m": "người viết thuê (cho người khác đứng tên)",
+  "e": "The footballer's autobiography was actually written by a ghostwriter.",
+  "t": "Cuốn tự truyện của cầu thủ thực ra do một người viết thuê chấp bút."
+ },
+ {
+  "w": "royalties",
+  "p": "n",
+  "i": "/ˈrɔɪəltiz/",
+  "m": "tiền bản quyền (tác giả)",
+  "e": "The author still receives royalties from a book she wrote decades ago.",
+  "t": "Tác giả vẫn nhận tiền bản quyền từ cuốn sách bà viết cách đây hàng chục năm."
+ },
+ {
+  "w": "epilogue",
+  "p": "n",
+  "i": "/ˈepəˌlɔːɡ/",
+  "m": "phần kết, vĩ thanh",
+  "e": "In the epilogue, we learn what happened to each character years later.",
+  "t": "Ở phần vĩ thanh, ta biết được số phận của từng nhân vật nhiều năm sau."
+ },
+ {
+  "w": "foreword",
+  "p": "n",
+  "i": "/ˈfɔːrwɝːd/",
+  "m": "lời tựa (do người khác viết)",
+  "e": "A famous novelist wrote the foreword to her first collection.",
+  "t": "Một tiểu thuyết gia nổi tiếng đã viết lời tựa cho tập truyện đầu tay của cô."
+ },
+ {
+  "w": "subplot",
+  "p": "n",
+  "i": "/ˈsʌbplɑːt/",
+  "m": "tuyến truyện phụ",
+  "e": "A romantic subplot adds some lightness to the dark thriller.",
+  "t": "Một tuyến truyện tình cảm phụ làm nhẹ bớt không khí của bộ phim ly kỳ u tối."
+ },
+ {
+  "w": "backstory",
+  "p": "n",
+  "i": "/ˈbækˌstɔːri/",
+  "m": "quá khứ, lai lịch của nhân vật",
+  "e": "The prequel finally reveals the villain's tragic backstory.",
+  "t": "Phần tiền truyện cuối cùng cũng hé lộ quá khứ bi thảm của nhân vật phản diện."
+ },
+ {
+  "w": "dystopia",
+  "p": "n",
+  "i": "/dɪˈstoʊpiə/",
+  "m": "xã hội phản địa đàng",
+  "e": "The novel imagines a dystopia where all books are banned.",
+  "t": "Cuốn tiểu thuyết hình dung một xã hội phản địa đàng nơi mọi cuốn sách đều bị cấm."
+ },
+ {
+  "w": "utopia",
+  "p": "n",
+  "i": "/juːˈtoʊpiə/",
+  "m": "xã hội lý tưởng, chốn địa đàng",
+  "e": "The writer described a utopia without money, war or hunger.",
+  "t": "Nhà văn mô tả một xã hội lý tưởng không có tiền bạc, chiến tranh hay nạn đói."
+ },
+ {
+  "w": "ode",
+  "p": "n",
+  "i": "/oʊd/",
+  "m": "bài tụng ca, thơ ca ngợi",
+  "e": "The poet wrote an ode to the river of her childhood.",
+  "t": "Nhà thơ viết một bài tụng ca dành cho dòng sông tuổi thơ."
+ },
+ {
+  "w": "rhyme scheme",
+  "p": "n",
+  "i": "/ˈraɪm ˌskiːm/",
+  "m": "cách gieo vần",
+  "e": "The poem follows a strict rhyme scheme in every stanza.",
+  "t": "Bài thơ tuân theo cách gieo vần chặt chẽ trong từng khổ."
+ },
+ {
+  "w": "pen name",
+  "p": "n",
+  "i": "/ˈpen ˌneɪm/",
+  "m": "bút danh",
+  "e": "She published her early novels under a male pen name.",
+  "t": "Bà xuất bản những tiểu thuyết đầu tay dưới một bút danh nam."
+ },
+ {
+  "w": "poet laureate",
+  "p": "n",
+  "i": "/ˌpoʊət ˈlɔːriət/",
+  "m": "nhà thơ danh dự quốc gia",
+  "e": "The poet laureate wrote a special poem for the national celebration.",
+  "t": "Nhà thơ danh dự quốc gia đã viết một bài thơ đặc biệt cho lễ kỷ niệm toàn quốc."
+ },
+ {
+  "w": "facade",
+  "p": "n",
+  "i": "/fəˈsɑːd/",
+  "m": "mặt tiền (tòa nhà)",
+  "e": "The theater's elegant facade has been carefully restored.",
+  "t": "Mặt tiền thanh lịch của nhà hát đã được trùng tu cẩn thận."
+ },
+ {
+  "w": "brutalist",
+  "p": "adj",
+  "i": "/ˈbruːtəlɪst/",
+  "m": "(kiến trúc) thô mộc, khối bê tông",
+  "e": "Some people admire the city's brutalist concrete buildings, while others hate them.",
+  "t": "Có người ngưỡng mộ những tòa nhà bê tông thô mộc của thành phố, người khác lại ghét chúng."
+ },
+ {
+  "w": "gargoyle",
+  "p": "n",
+  "i": "/ˈɡɑːrɡɔɪl/",
+  "m": "tượng quái vật máng xối (nhà thờ)",
+  "e": "A stone gargoyle stares down from the roof of the cathedral.",
+  "t": "Một bức tượng quái vật bằng đá nhìn xuống từ mái nhà thờ lớn."
+ },
+ {
+  "w": "archway",
+  "p": "n",
+  "i": "/ˈɑːrtʃweɪ/",
+  "m": "lối vào hình vòm",
+  "e": "Visitors enter the courtyard through a narrow brick archway.",
+  "t": "Du khách vào sân trong qua một lối vòm gạch hẹp."
+ },
+ {
+  "w": "rotunda",
+  "p": "n",
+  "i": "/roʊˈtʌndə/",
+  "m": "gian sảnh tròn có mái vòm",
+  "e": "The library's central rotunda is lit by a glass dome.",
+  "t": "Gian sảnh tròn trung tâm của thư viện được chiếu sáng qua mái vòm kính."
+ },
+ {
+  "w": "atrium",
+  "p": "n",
+  "i": "/ˈeɪtriəm/",
+  "m": "sảnh giếng trời",
+  "e": "The museum has a vast atrium filled with plants and natural light.",
+  "t": "Bảo tàng có một sảnh giếng trời rộng lớn đầy cây xanh và ánh sáng tự nhiên."
+ },
+ {
+  "w": "minaret",
+  "p": "n",
+  "i": "/ˌmɪnəˈret/",
+  "m": "tháp của thánh đường Hồi giáo",
+  "e": "The call to prayer echoed from the slender minaret.",
+  "t": "Tiếng gọi cầu nguyện vang lên từ ngọn tháp thanh mảnh của thánh đường."
+ },
+ {
+  "w": "pavilion",
+  "p": "n",
+  "i": "/pəˈvɪljən/",
+  "m": "đình, lầu, nhà rạp",
+  "e": "A wooden pavilion stands in the middle of the lotus pond.",
+  "t": "Một ngôi đình gỗ đứng giữa hồ sen."
+ },
+ {
+  "w": "art deco",
+  "p": "n",
+  "i": "/ˌɑːrt ˈdekoʊ/",
+  "m": "phong cách trang trí art deco",
+  "e": "The old cinema is a fine example of art deco design.",
+  "t": "Rạp chiếu phim cũ là một ví dụ tiêu biểu cho phong cách art deco."
  }
 ]

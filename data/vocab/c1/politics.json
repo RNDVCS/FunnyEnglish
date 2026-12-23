@@ -718,5 +718,581 @@
   "m": "chế độ đại diện tỷ lệ",
   "e": "Under proportional representation, smaller parties can win seats more easily.",
   "t": "Theo chế độ đại diện tỷ lệ, các đảng nhỏ hơn có thể giành ghế dễ dàng hơn."
+ },
+ {
+  "w": "litigation",
+  "p": "n",
+  "i": "/ˌlɪtɪˈɡeɪʃən/",
+  "m": "việc kiện tụng",
+  "e": "The dispute ended in years of expensive litigation.",
+  "t": "Vụ tranh chấp kết thúc bằng nhiều năm kiện tụng tốn kém."
+ },
+ {
+  "w": "counsel",
+  "p": "n",
+  "i": "/ˈkaʊnsəl/",
+  "m": "luật sư (đại diện trước tòa)",
+  "e": "Counsel for the defense asked for more time to prepare.",
+  "t": "Luật sư bào chữa xin thêm thời gian để chuẩn bị."
+ },
+ {
+  "w": "subpoena",
+  "p": "n",
+  "i": "/səˈpiːnə/",
+  "m": "trát đòi hầu tòa",
+  "e": "The committee issued a subpoena to the former minister.",
+  "t": "Ủy ban đã gửi trát đòi hầu tòa tới cựu bộ trưởng."
+ },
+ {
+  "w": "precedent",
+  "p": "n",
+  "i": "/ˈpresɪdənt/",
+  "m": "tiền lệ (pháp lý)",
+  "e": "The ruling could set a precedent for similar cases.",
+  "t": "Phán quyết này có thể tạo tiền lệ cho các vụ tương tự."
+ },
+ {
+  "w": "appellate",
+  "p": "adj",
+  "i": "/əˈpelət/",
+  "m": "thuộc phúc thẩm",
+  "e": "An appellate court overturned the original verdict last month.",
+  "t": "Một tòa phúc thẩm đã đảo ngược phán quyết ban đầu vào tháng trước."
+ },
+ {
+  "w": "cross-examine",
+  "p": "v",
+  "i": "/ˌkrɔːsɪɡˈzæmɪn/",
+  "m": "thẩm vấn đối chất (nhân chứng)",
+  "e": "The defense lawyer cross-examined the witness for three hours.",
+  "t": "Luật sư bào chữa đã thẩm vấn đối chất nhân chứng trong ba giờ."
+ },
+ {
+  "w": "admissible",
+  "p": "adj",
+  "i": "/ədˈmɪsəbəl/",
+  "m": "được chấp nhận (làm chứng cứ)",
+  "e": "The judge ruled that the recording was not admissible.",
+  "t": "Thẩm phán phán quyết rằng đoạn ghi âm không được chấp nhận làm chứng cứ."
+ },
+ {
+  "w": "remand",
+  "p": "v",
+  "i": "/rɪˈmænd/",
+  "m": "tạm giam chờ xét xử",
+  "e": "The suspect was remanded in custody until his trial.",
+  "t": "Nghi phạm bị tạm giam cho đến phiên tòa."
+ },
+ {
+  "w": "mistrial",
+  "p": "n",
+  "i": "/ˈmɪstraɪəl/",
+  "m": "phiên tòa bị hủy (do sai sót)",
+  "e": "The judge declared a mistrial after the jury failed to agree.",
+  "t": "Thẩm phán tuyên hủy phiên tòa sau khi bồi thẩm đoàn không thống nhất được."
+ },
+ {
+  "w": "custodial",
+  "p": "adj",
+  "i": "/kʌˈstoʊdiəl/",
+  "m": "giam giữ (án tù)",
+  "e": "First offenders rarely receive a custodial sentence for theft.",
+  "t": "Người phạm tội lần đầu hiếm khi nhận án tù vì tội trộm cắp."
+ },
+ {
+  "w": "reprieve",
+  "p": "n",
+  "i": "/rɪˈpriːv/",
+  "m": "lệnh hoãn thi hành án",
+  "e": "The prisoner was granted a reprieve hours before his execution.",
+  "t": "Tù nhân được hoãn thi hành án vài giờ trước khi bị hành quyết."
+ },
+ {
+  "w": "legality",
+  "p": "n",
+  "i": "/liˈɡæləti/",
+  "m": "tính hợp pháp",
+  "e": "Lawyers questioned the legality of the government's decision.",
+  "t": "Các luật sư đặt nghi vấn về tính hợp pháp của quyết định của chính phủ."
+ },
+ {
+  "w": "enactment",
+  "p": "n",
+  "i": "/ɪˈnæktmənt/",
+  "m": "sự ban hành (luật)",
+  "e": "The enactment of the new law took nearly two years.",
+  "t": "Việc ban hành luật mới mất gần hai năm."
+ },
+ {
+  "w": "codify",
+  "p": "v",
+  "i": "/ˈkɑːdɪfaɪ/",
+  "m": "pháp điển hóa, hệ thống hóa thành luật",
+  "e": "Parliament voted to codify the rules on data privacy.",
+  "t": "Quốc hội bỏ phiếu đưa các quy tắc về quyền riêng tư dữ liệu thành luật."
+ },
+ {
+  "w": "adjourn",
+  "p": "v",
+  "i": "/əˈdʒɜːrn/",
+  "m": "hoãn, tạm ngừng (phiên họp)",
+  "e": "The session was adjourned until the following morning.",
+  "t": "Phiên họp được tạm hoãn đến sáng hôm sau."
+ },
+ {
+  "w": "deliberation",
+  "p": "n",
+  "i": "/dɪˌlɪbəˈreɪʃən/",
+  "m": "sự cân nhắc, nghị án",
+  "e": "After two days of deliberation, the jury reached a verdict.",
+  "t": "Sau hai ngày nghị án, bồi thẩm đoàn đã đi đến phán quyết."
+ },
+ {
+  "w": "ordinance",
+  "p": "n",
+  "i": "/ˈɔːrdənəns/",
+  "m": "quy định, sắc lệnh (của địa phương)",
+  "e": "A city ordinance bans smoking in all public parks.",
+  "t": "Một quy định của thành phố cấm hút thuốc ở mọi công viên công cộng."
+ },
+ {
+  "w": "revoke",
+  "p": "v",
+  "i": "/rɪˈvoʊk/",
+  "m": "thu hồi, hủy bỏ (giấy phép, luật)",
+  "e": "The authorities revoked the newspaper's license without warning.",
+  "t": "Nhà chức trách thu hồi giấy phép của tờ báo mà không báo trước."
+ },
+ {
+  "w": "annul",
+  "p": "v",
+  "i": "/əˈnʌl/",
+  "m": "tuyên bố vô hiệu, hủy bỏ",
+  "e": "The court annulled the election because of widespread fraud.",
+  "t": "Tòa án tuyên bố cuộc bầu cử vô hiệu vì gian lận tràn lan."
+ },
+ {
+  "w": "quash",
+  "p": "v",
+  "i": "/kwɑːʃ/",
+  "m": "bác bỏ, hủy (bản án)",
+  "e": "His conviction was quashed on appeal after new evidence emerged.",
+  "t": "Bản án của ông bị hủy khi phúc thẩm sau khi có bằng chứng mới."
+ },
+ {
+  "w": "preamble",
+  "p": "n",
+  "i": "/ˈpriːæmbəl/",
+  "m": "lời mở đầu (của văn bản luật)",
+  "e": "The preamble to the constitution sets out its main purposes.",
+  "t": "Lời mở đầu của hiến pháp nêu ra các mục đích chính của nó."
+ },
+ {
+  "w": "constitutionally",
+  "p": "adv",
+  "i": "/ˌkɑːnstɪˈtuːʃənəli/",
+  "m": "theo hiến pháp",
+  "e": "The president is constitutionally barred from seeking a third term.",
+  "t": "Theo hiến pháp, tổng thống không được tranh cử nhiệm kỳ thứ ba."
+ },
+ {
+  "w": "statehood",
+  "p": "n",
+  "i": "/ˈsteɪthʊd/",
+  "m": "tư cách nhà nước, quốc gia",
+  "e": "The territory has campaigned for statehood for decades.",
+  "t": "Vùng lãnh thổ này đã vận động để trở thành một nhà nước trong nhiều thập kỷ."
+ },
+ {
+  "w": "electable",
+  "p": "adj",
+  "i": "/ɪˈlektəbəl/",
+  "m": "có khả năng đắc cử",
+  "e": "Party leaders want a candidate who is electable nationwide.",
+  "t": "Lãnh đạo đảng muốn một ứng viên có khả năng đắc cử trên toàn quốc."
+ },
+ {
+  "w": "plurality",
+  "p": "n",
+  "i": "/plʊˈræləti/",
+  "m": "đa số tương đối (phiếu)",
+  "e": "She won a plurality of the votes but not a majority.",
+  "t": "Bà ấy giành được đa số tương đối số phiếu nhưng không quá bán."
+ },
+ {
+  "w": "contested",
+  "p": "adj",
+  "i": "/kənˈtestɪd/",
+  "m": "có cạnh tranh gay gắt, bị tranh chấp",
+  "e": "It was the most fiercely contested election in a generation.",
+  "t": "Đó là cuộc bầu cử cạnh tranh khốc liệt nhất trong cả một thế hệ."
+ },
+ {
+  "w": "marginal",
+  "p": "adj",
+  "i": "/ˈmɑːrdʒɪnəl/",
+  "m": "cách biệt sít sao (khu vực bầu cử)",
+  "e": "The party is targeting marginal seats it lost last time.",
+  "t": "Đảng đang nhắm tới những ghế sít sao mà họ đã mất lần trước."
+ },
+ {
+  "w": "officeholder",
+  "p": "n",
+  "i": "/ˈɔːfɪsˌhoʊldər/",
+  "m": "người giữ chức vụ công",
+  "e": "Every officeholder must declare their financial interests each year.",
+  "t": "Mọi người giữ chức vụ công phải kê khai lợi ích tài chính hằng năm."
+ },
+ {
+  "w": "premiership",
+  "p": "n",
+  "i": "/prɪˈmɪrʃɪp/",
+  "m": "nhiệm kỳ thủ tướng",
+  "e": "Her premiership was dominated by the economic crisis.",
+  "t": "Nhiệm kỳ thủ tướng của bà bị chi phối bởi cuộc khủng hoảng kinh tế."
+ },
+ {
+  "w": "governorship",
+  "p": "n",
+  "i": "/ˈɡʌvərnərʃɪp/",
+  "m": "chức thống đốc",
+  "e": "He resigned the governorship to run for the senate.",
+  "t": "Ông từ bỏ chức thống đốc để tranh cử vào thượng viện."
+ },
+ {
+  "w": "secretariat",
+  "p": "n",
+  "i": "/ˌsekrəˈteriət/",
+  "m": "ban thư ký",
+  "e": "The party secretariat organizes meetings and keeps official records.",
+  "t": "Ban thư ký của đảng tổ chức các cuộc họp và lưu hồ sơ chính thức."
+ },
+ {
+  "w": "policymaking",
+  "p": "n",
+  "i": "/ˈpɑːləsiˌmeɪkɪŋ/",
+  "m": "việc hoạch định chính sách",
+  "e": "Scientists should play a bigger role in policymaking.",
+  "t": "Các nhà khoa học nên đóng vai trò lớn hơn trong hoạch định chính sách."
+ },
+ {
+  "w": "republicanism",
+  "p": "n",
+  "i": "/rɪˈpʌblɪkənɪzəm/",
+  "m": "chủ nghĩa cộng hòa",
+  "e": "Support for republicanism has grown since the king's scandal.",
+  "t": "Sự ủng hộ chủ nghĩa cộng hòa đã tăng lên kể từ vụ bê bối của nhà vua."
+ },
+ {
+  "w": "secularism",
+  "p": "n",
+  "i": "/ˈsekjələrɪzəm/",
+  "m": "chủ nghĩa thế tục",
+  "e": "The constitution is built on secularism and equal rights for all faiths.",
+  "t": "Hiến pháp được xây dựng trên chủ nghĩa thế tục và quyền bình đẳng cho mọi tín ngưỡng."
+ },
+ {
+  "w": "reactionary",
+  "p": "adj",
+  "i": "/riˈækʃəneri/",
+  "m": "phản động, chống lại tiến bộ",
+  "e": "Critics called the new education policy deeply reactionary.",
+  "t": "Những người chỉ trích gọi chính sách giáo dục mới là hết sức bảo thủ phản động."
+ },
+ {
+  "w": "subversive",
+  "p": "adj",
+  "i": "/səbˈvɜːrsɪv/",
+  "m": "có tính lật đổ, phá hoại",
+  "e": "The poet was jailed for writing subversive songs about the regime.",
+  "t": "Nhà thơ bị bỏ tù vì viết những bài hát có tính lật đổ về chế độ."
+ },
+ {
+  "w": "tyrannical",
+  "p": "adj",
+  "i": "/tɪˈrænɪkəl/",
+  "m": "chuyên chế, bạo ngược",
+  "e": "The rebels promised to end decades of tyrannical rule.",
+  "t": "Phe nổi dậy hứa chấm dứt hàng chục năm cai trị bạo ngược."
+ },
+ {
+  "w": "utopian",
+  "p": "adj",
+  "i": "/juːˈtoʊpiən/",
+  "m": "không tưởng",
+  "e": "His plan for a society without money sounds utopian.",
+  "t": "Kế hoạch về một xã hội không có tiền của ông ấy nghe có vẻ không tưởng."
+ },
+ {
+  "w": "apolitical",
+  "p": "adj",
+  "i": "/ˌeɪpəˈlɪtɪkəl/",
+  "m": "phi chính trị, không quan tâm chính trị",
+  "e": "The army is supposed to remain apolitical during elections.",
+  "t": "Quân đội phải giữ thái độ phi chính trị trong các cuộc bầu cử."
+ },
+ {
+  "w": "politicize",
+  "p": "v",
+  "i": "/pəˈlɪtɪsaɪz/",
+  "m": "chính trị hóa",
+  "e": "Doctors warned against politicizing the public health crisis.",
+  "t": "Các bác sĩ cảnh báo không nên chính trị hóa cuộc khủng hoảng y tế công cộng."
+ },
+ {
+  "w": "nonpartisan",
+  "p": "adj",
+  "i": "/ˌnɑːnˈpɑːrtɪzən/",
+  "m": "không đảng phái, trung lập",
+  "e": "A nonpartisan commission will redraw the electoral map.",
+  "t": "Một ủy ban không đảng phái sẽ vẽ lại bản đồ bầu cử."
+ },
+ {
+  "w": "polarizing",
+  "p": "adj",
+  "i": "/ˈpoʊləraɪzɪŋ/",
+  "m": "gây chia rẽ sâu sắc",
+  "e": "Immigration remains the most polarizing issue in the campaign.",
+  "t": "Nhập cư vẫn là vấn đề gây chia rẽ nhất trong chiến dịch tranh cử."
+ },
+ {
+  "w": "undemocratic",
+  "p": "adj",
+  "i": "/ˌʌndeməˈkrætɪk/",
+  "m": "phi dân chủ",
+  "e": "Postponing the vote again would be deeply undemocratic.",
+  "t": "Hoãn cuộc bỏ phiếu thêm lần nữa sẽ là điều hết sức phi dân chủ."
+ },
+ {
+  "w": "nationalization",
+  "p": "n",
+  "i": "/ˌnæʃənələˈzeɪʃən/",
+  "m": "sự quốc hữu hóa",
+  "e": "The left wants the nationalization of the railways.",
+  "t": "Cánh tả muốn quốc hữu hóa ngành đường sắt."
+ },
+ {
+  "w": "dissolution",
+  "p": "n",
+  "i": "/ˌdɪsəˈluːʃən/",
+  "m": "sự giải tán (quốc hội, tổ chức)",
+  "e": "The dissolution of parliament triggered an early general election.",
+  "t": "Việc giải tán quốc hội dẫn đến một cuộc tổng tuyển cử sớm."
+ },
+ {
+  "w": "suppression",
+  "p": "n",
+  "i": "/səˈpreʃən/",
+  "m": "sự đàn áp, dập tắt",
+  "e": "The world condemned the violent suppression of the protests.",
+  "t": "Thế giới lên án việc đàn áp bạo lực các cuộc biểu tình."
+ },
+ {
+  "w": "legitimize",
+  "p": "v",
+  "i": "/lɪˈdʒɪtəmaɪz/",
+  "m": "hợp pháp hóa, chính danh hóa",
+  "e": "The general held a vote to legitimize his seizure of power.",
+  "t": "Viên tướng tổ chức bỏ phiếu để hợp thức hóa việc cướp chính quyền."
+ },
+ {
+  "w": "incarcerate",
+  "p": "v",
+  "i": "/ɪnˈkɑːrsəreɪt/",
+  "m": "giam giữ, bỏ tù",
+  "e": "Thousands of people were incarcerated without a fair trial.",
+  "t": "Hàng nghìn người bị giam giữ mà không được xét xử công bằng."
+ },
+ {
+  "w": "absolve",
+  "p": "v",
+  "i": "/əbˈzɑːlv/",
+  "m": "miễn trách nhiệm, tha tội",
+  "e": "The inquiry absolved the minister of any wrongdoing.",
+  "t": "Cuộc điều tra kết luận bộ trưởng không có hành vi sai trái nào."
+ },
+ {
+  "w": "vindicate",
+  "p": "v",
+  "i": "/ˈvɪndɪkeɪt/",
+  "m": "minh oan, chứng minh là đúng",
+  "e": "The court's decision vindicated the journalists who exposed the scandal.",
+  "t": "Quyết định của tòa đã minh oan cho các nhà báo phanh phui vụ bê bối."
+ },
+ {
+  "w": "preside",
+  "p": "v",
+  "i": "/prɪˈzaɪd/",
+  "m": "chủ trì, chủ tọa",
+  "e": "A senior judge will preside over the corruption trial.",
+  "t": "Một thẩm phán cấp cao sẽ chủ tọa phiên tòa xử vụ tham nhũng."
+ },
+ {
+  "w": "heartland",
+  "p": "n",
+  "i": "/ˈhɑːrtlænd/",
+  "m": "vùng ủng hộ truyền thống, vùng trọng yếu",
+  "e": "The party lost support in its industrial heartland.",
+  "t": "Đảng mất sự ủng hộ ở vùng công nghiệp vốn là cái nôi của mình."
+ },
+ {
+  "w": "bailiff",
+  "p": "n",
+  "i": "/ˈbeɪlɪf/",
+  "m": "thừa phát lại, nhân viên tòa án",
+  "e": "The bailiff led the defendant out of the courtroom.",
+  "t": "Nhân viên tòa án dẫn bị cáo ra khỏi phòng xử."
+ },
+ {
+  "w": "inquest",
+  "p": "n",
+  "i": "/ˈɪnkwest/",
+  "m": "cuộc điều tra nguyên nhân tử vong",
+  "e": "An inquest will be held into the deaths at the prison.",
+  "t": "Một cuộc điều tra sẽ được tiến hành về các ca tử vong tại nhà tù."
+ },
+ {
+  "w": "affidavit",
+  "p": "n",
+  "i": "/ˌæfɪˈdeɪvɪt/",
+  "m": "bản khai có tuyên thệ",
+  "e": "The witness signed an affidavit describing what she had seen.",
+  "t": "Nhân chứng ký một bản khai có tuyên thệ mô tả những gì cô ấy đã thấy."
+ },
+ {
+  "w": "summons",
+  "p": "n",
+  "i": "/ˈsʌmənz/",
+  "m": "giấy triệu tập (của tòa)",
+  "e": "He received a summons to appear in court next month.",
+  "t": "Anh ta nhận giấy triệu tập ra hầu tòa vào tháng tới."
+ },
+ {
+  "w": "unlawfully",
+  "p": "adv",
+  "i": "/ʌnˈlɔːfəli/",
+  "m": "một cách trái pháp luật",
+  "e": "The court found that the protesters had been unlawfully detained.",
+  "t": "Tòa án kết luận những người biểu tình đã bị giam giữ trái pháp luật."
+ },
+ {
+  "w": "center-left",
+  "p": "adj",
+  "i": "/ˌsentərˈleft/",
+  "m": "trung tả",
+  "e": "A center-left coalition now governs the country.",
+  "t": "Một liên minh trung tả hiện đang điều hành đất nước."
+ },
+ {
+  "w": "participatory",
+  "p": "adj",
+  "i": "/pɑːrˈtɪsəpətɔːri/",
+  "m": "có sự tham gia (của người dân)",
+  "e": "The city introduced participatory budgeting to involve local residents.",
+  "t": "Thành phố áp dụng lập ngân sách có sự tham gia để thu hút cư dân địa phương."
+ },
+ {
+  "w": "liberalism",
+  "p": "n",
+  "i": "/ˈlɪbərəlɪzəm/",
+  "m": "chủ nghĩa tự do",
+  "e": "Classical liberalism stresses individual freedom and limited government.",
+  "t": "Chủ nghĩa tự do cổ điển nhấn mạnh tự do cá nhân và chính phủ hạn chế."
+ },
+ {
+  "w": "constituent",
+  "p": "n",
+  "i": "/kənˈstɪtʃuənt/",
+  "m": "cử tri (của một khu vực bầu cử)",
+  "e": "The senator answers letters from her constituents every week.",
+  "t": "Nữ thượng nghị sĩ trả lời thư của cử tri mỗi tuần."
+ },
+ {
+  "w": "parliamentarian",
+  "p": "n",
+  "i": "/ˌpɑːrləmenˈteriən/",
+  "m": "nghị sĩ",
+  "e": "A group of parliamentarians visited the refugee camps.",
+  "t": "Một nhóm nghị sĩ đã đến thăm các trại tị nạn."
+ },
+ {
+  "w": "common law",
+  "p": "n",
+  "i": "/ˌkɑːmən ˈlɔː/",
+  "m": "thông luật, luật án lệ",
+  "e": "Common law develops through the decisions of judges over time.",
+  "t": "Thông luật phát triển qua các phán quyết của thẩm phán theo thời gian."
+ },
+ {
+  "w": "judicial review",
+  "p": "n",
+  "i": "/dʒuːˌdɪʃəl rɪˈvjuː/",
+  "m": "sự xem xét tính hợp pháp (của tòa)",
+  "e": "Campaigners have sought a judicial review of the decision.",
+  "t": "Các nhà vận động đã yêu cầu tòa xem xét lại tính hợp pháp của quyết định."
+ },
+ {
+  "w": "burden of proof",
+  "p": "n",
+  "i": "/ˌbɜːrdən əv ˈpruːf/",
+  "m": "nghĩa vụ chứng minh",
+  "e": "In criminal cases the burden of proof lies with the prosecution.",
+  "t": "Trong các vụ án hình sự, nghĩa vụ chứng minh thuộc về bên công tố."
+ },
+ {
+  "w": "separation of powers",
+  "p": "n",
+  "i": "/ˌsepəˌreɪʃən əv ˈpaʊərz/",
+  "m": "tam quyền phân lập",
+  "e": "The separation of powers prevents any branch from becoming too strong.",
+  "t": "Tam quyền phân lập ngăn bất kỳ nhánh quyền lực nào trở nên quá mạnh."
+ },
+ {
+  "w": "rubber stamp",
+  "p": "n",
+  "i": "/ˌrʌbər ˈstæmp/",
+  "m": "cơ quan chỉ thông qua chiếu lệ",
+  "e": "Critics dismiss the assembly as a rubber stamp for the president.",
+  "t": "Những người chỉ trích coi quốc hội chỉ là nơi thông qua chiếu lệ cho tổng thống."
+ },
+ {
+  "w": "caretaker government",
+  "p": "n",
+  "i": "/ˈkerteɪkər ˌɡʌvərnmənt/",
+  "m": "chính phủ tạm quyền",
+  "e": "A caretaker government will run the country until the vote.",
+  "t": "Một chính phủ tạm quyền sẽ điều hành đất nước cho đến cuộc bỏ phiếu."
+ },
+ {
+  "w": "civil service",
+  "p": "n",
+  "i": "/ˌsɪvəl ˈsɜːrvɪs/",
+  "m": "ngành công vụ, bộ máy hành chính",
+  "e": "She joined the civil service straight after university.",
+  "t": "Cô ấy vào làm trong ngành công vụ ngay sau khi tốt nghiệp đại học."
+ },
+ {
+  "w": "status quo",
+  "p": "n",
+  "i": "/ˌsteɪtəs ˈkwoʊ/",
+  "m": "hiện trạng, nguyên trạng",
+  "e": "Many older voters simply want to preserve the status quo.",
+  "t": "Nhiều cử tri lớn tuổi chỉ muốn giữ nguyên hiện trạng."
+ },
+ {
+  "w": "civil disobedience",
+  "p": "n",
+  "i": "/ˌsɪvəl ˌdɪsəˈbiːdiəns/",
+  "m": "bất tuân dân sự",
+  "e": "The movement relied on peaceful civil disobedience rather than violence.",
+  "t": "Phong trào dựa vào bất tuân dân sự ôn hòa thay vì bạo lực."
+ },
+ {
+  "w": "voter suppression",
+  "p": "n",
+  "i": "/ˈvoʊtər səˌpreʃən/",
+  "m": "sự cản trở cử tri đi bầu",
+  "e": "Activists accused the state of voter suppression in poor areas.",
+  "t": "Các nhà hoạt động cáo buộc bang cản trở cử tri đi bầu ở những khu vực nghèo."
  }
 ]

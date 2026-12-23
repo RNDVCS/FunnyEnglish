@@ -718,5 +718,589 @@
   "m": "đi ngủ (thân mật)",
   "e": "I'm so tired that I'm going to hit the sack.",
   "t": "Tôi mệt quá nên đi ngủ đây."
+ },
+ {
+  "w": "renew",
+  "p": "v",
+  "i": "/rɪˈnuː/",
+  "m": "gia hạn (giấy tờ, hợp đồng)",
+  "e": "I need to renew my passport before the summer.",
+  "t": "Tôi cần gia hạn hộ chiếu trước mùa hè."
+ },
+ {
+  "w": "expiry",
+  "p": "n",
+  "i": "/ɪkˈspaɪəri/",
+  "m": "sự hết hạn",
+  "e": "Your bank card is close to expiry, so order a new one.",
+  "t": "Thẻ ngân hàng của bạn sắp hết hạn, nên hãy đặt thẻ mới."
+ },
+ {
+  "w": "balance",
+  "p": "n",
+  "i": "/ˈbæləns/",
+  "m": "số dư (tài khoản)",
+  "e": "I checked my bank balance before paying the rent.",
+  "t": "Tôi kiểm tra số dư tài khoản trước khi trả tiền thuê nhà."
+ },
+ {
+  "w": "expenses",
+  "p": "n",
+  "i": "/ɪkˈspensɪz/",
+  "m": "các khoản chi tiêu",
+  "e": "We write down all our household expenses each month.",
+  "t": "Chúng tôi ghi lại mọi khoản chi tiêu trong nhà mỗi tháng."
+ },
+ {
+  "w": "top-up",
+  "p": "n",
+  "i": "/ˈtɑːpʌp/",
+  "m": "khoản nạp thêm tiền",
+  "e": "I bought a phone top-up at the corner shop.",
+  "t": "Tôi đã mua thẻ nạp tiền điện thoại ở cửa hàng đầu ngõ."
+ },
+ {
+  "w": "pay-as-you-go",
+  "p": "adj",
+  "i": "/ˌpeɪəzjəˈɡoʊ/",
+  "m": "trả trước, dùng đến đâu trả đến đó",
+  "e": "She has a cheap pay-as-you-go phone plan.",
+  "t": "Cô ấy dùng một gói điện thoại trả trước giá rẻ."
+ },
+ {
+  "w": "paperless",
+  "p": "adj",
+  "i": "/ˈpeɪpərləs/",
+  "m": "không dùng giấy (điện tử)",
+  "e": "I switched to paperless bills to reduce clutter.",
+  "t": "Tôi chuyển sang hóa đơn điện tử để bớt giấy tờ lộn xộn."
+ },
+ {
+  "w": "autopay",
+  "p": "n",
+  "i": "/ˈɔːtoʊpeɪ/",
+  "m": "thanh toán tự động",
+  "e": "I set up autopay so I never miss a bill.",
+  "t": "Tôi cài thanh toán tự động để không bao giờ lỡ hóa đơn."
+ },
+ {
+  "w": "usage",
+  "p": "n",
+  "i": "/ˈjuːsɪdʒ/",
+  "m": "lượng sử dụng",
+  "e": "Our water usage goes up in the summer.",
+  "t": "Lượng nước nhà chúng tôi dùng tăng lên vào mùa hè."
+ },
+ {
+  "w": "reconnect",
+  "p": "v",
+  "i": "/ˌriːkəˈnekt/",
+  "m": "nối lại (điện, nước, ga)",
+  "e": "They will reconnect the gas once the bill is paid.",
+  "t": "Họ sẽ nối lại ga khi hóa đơn được thanh toán."
+ },
+ {
+  "w": "invalid",
+  "p": "adj",
+  "i": "/ɪnˈvælɪd/",
+  "m": "không hợp lệ",
+  "e": "My ticket was invalid because it had expired.",
+  "t": "Vé của tôi không hợp lệ vì đã hết hạn."
+ },
+ {
+  "w": "printout",
+  "p": "n",
+  "i": "/ˈprɪntaʊt/",
+  "m": "bản in",
+  "e": "Bring a printout of your booking to the office.",
+  "t": "Hãy mang bản in phiếu đặt chỗ đến văn phòng."
+ },
+ {
+  "w": "certified",
+  "p": "adj",
+  "i": "/ˈsɝːtɪfaɪd/",
+  "m": "có chứng thực",
+  "e": "The bank asked for a certified copy of my passport.",
+  "t": "Ngân hàng yêu cầu bản sao hộ chiếu có chứng thực của tôi."
+ },
+ {
+  "w": "redirect",
+  "p": "v",
+  "i": "/ˌriːdəˈrekt/",
+  "m": "chuyển tiếp (thư) sang địa chỉ mới",
+  "e": "The post office can redirect your mail after you move.",
+  "t": "Bưu điện có thể chuyển thư sang địa chỉ mới sau khi bạn chuyển nhà."
+ },
+ {
+  "w": "formality",
+  "p": "n",
+  "i": "/fɔːrˈmæləti/",
+  "m": "thủ tục (cho có lệ)",
+  "e": "Signing this form is just a formality.",
+  "t": "Ký vào mẫu đơn này chỉ là thủ tục."
+ },
+ {
+  "w": "walk-in",
+  "p": "adj",
+  "i": "/ˈwɔːkɪn/",
+  "m": "không cần hẹn trước",
+  "e": "There is a walk-in clinic near my office.",
+  "t": "Có một phòng khám không cần hẹn trước gần văn phòng tôi."
+ },
+ {
+  "w": "pickup",
+  "p": "n",
+  "i": "/ˈpɪkʌp/",
+  "m": "việc đến lấy (hàng, đồ)",
+  "e": "The dry cleaner says my suit is ready for pickup.",
+  "t": "Tiệm giặt khô báo bộ vest của tôi đã sẵn sàng để lấy."
+ },
+ {
+  "w": "drop-off",
+  "p": "n",
+  "i": "/ˈdrɑːpɔːf/",
+  "m": "việc đưa, gửi (người, đồ)",
+  "e": "The school drop-off makes my mornings very busy.",
+  "t": "Việc đưa con đến trường khiến buổi sáng của tôi rất bận rộn."
+ },
+ {
+  "w": "cobbler",
+  "p": "n",
+  "i": "/ˈkɑːblər/",
+  "m": "thợ sửa giày",
+  "e": "I took my broken heel to the cobbler.",
+  "t": "Tôi mang chiếc gót giày hỏng đến thợ sửa giày."
+ },
+ {
+  "w": "fob",
+  "p": "n",
+  "i": "/fɑːb/",
+  "m": "thẻ từ, móc khóa điện tử",
+  "e": "Tap your key fob to open the building door.",
+  "t": "Hãy chạm thẻ từ để mở cửa tòa nhà."
+ },
+ {
+  "w": "puncture",
+  "p": "n",
+  "i": "/ˈpʌŋktʃər/",
+  "m": "lỗ thủng (lốp xe)",
+  "e": "I got a puncture on my way to work.",
+  "t": "Xe tôi bị thủng lốp trên đường đi làm."
+ },
+ {
+  "w": "underpass",
+  "p": "n",
+  "i": "/ˈʌndərpæs/",
+  "m": "hầm chui (đi bộ, xe)",
+  "e": "We walk through the underpass to reach the station.",
+  "t": "Chúng tôi đi qua hầm chui để đến nhà ga."
+ },
+ {
+  "w": "footbridge",
+  "p": "n",
+  "i": "/ˈfʊtbrɪdʒ/",
+  "m": "cầu đi bộ",
+  "e": "Use the footbridge to cross the busy road.",
+  "t": "Hãy dùng cầu đi bộ để băng qua con đường đông đúc."
+ },
+ {
+  "w": "moped",
+  "p": "n",
+  "i": "/ˈmoʊped/",
+  "m": "xe gắn máy nhỏ",
+  "e": "He rides a moped to work every morning.",
+  "t": "Anh ấy đi xe gắn máy đến chỗ làm mỗi sáng."
+ },
+ {
+  "w": "ride-hailing",
+  "p": "adj",
+  "i": "/ˈraɪdˌheɪlɪŋ/",
+  "m": "gọi xe (qua ứng dụng)",
+  "e": "Many commuters now rely on ride-hailing apps.",
+  "t": "Nhiều người đi làm giờ dựa vào các ứng dụng gọi xe."
+ },
+ {
+  "w": "door-to-door",
+  "p": "adj",
+  "i": "/ˌdɔːrtəˈdɔːr/",
+  "m": "từ cửa đến cửa (cả quãng đường)",
+  "e": "My door-to-door commute takes almost an hour.",
+  "t": "Cả quãng đường đi làm từ nhà đến công ty mất gần một tiếng."
+ },
+ {
+  "w": "tailgate",
+  "p": "v",
+  "i": "/ˈteɪlɡeɪt/",
+  "m": "bám đuôi xe quá sát",
+  "e": "It is dangerous to tailgate the car in front.",
+  "t": "Bám đuôi xe phía trước quá sát rất nguy hiểm."
+ },
+ {
+  "w": "direct debit",
+  "p": "n",
+  "i": "/dəˌrekt ˈdebɪt/",
+  "m": "ghi nợ tự động (trả hóa đơn)",
+  "e": "I pay the electricity bill by direct debit.",
+  "t": "Tôi trả hóa đơn tiền điện bằng hình thức ghi nợ tự động."
+ },
+ {
+  "w": "utility bill",
+  "p": "n",
+  "i": "/juːˈtɪləti bɪl/",
+  "m": "hóa đơn điện nước",
+  "e": "Our utility bill was much higher this winter.",
+  "t": "Hóa đơn điện nước của chúng tôi cao hơn nhiều vào mùa đông này."
+ },
+ {
+  "w": "bank statement",
+  "p": "n",
+  "i": "/ˈbæŋk ˌsteɪtmənt/",
+  "m": "sao kê ngân hàng",
+  "e": "Check your bank statement for any strange payments.",
+  "t": "Hãy kiểm tra sao kê ngân hàng xem có khoản thanh toán lạ nào không."
+ },
+ {
+  "w": "proof of address",
+  "p": "n",
+  "i": "/ˌpruːf əv əˈdres/",
+  "m": "giấy tờ xác nhận địa chỉ",
+  "e": "You need proof of address to open an account.",
+  "t": "Bạn cần giấy tờ xác nhận địa chỉ để mở tài khoản."
+ },
+ {
+  "w": "driver's license",
+  "p": "n",
+  "i": "/ˈdraɪvərz ˌlaɪsəns/",
+  "m": "giấy phép lái xe",
+  "e": "He showed his driver's license at the front desk.",
+  "t": "Anh ấy xuất trình bằng lái xe ở quầy lễ tân."
+ },
+ {
+  "w": "birth certificate",
+  "p": "n",
+  "i": "/ˈbɝːθ sərˌtɪfɪkət/",
+  "m": "giấy khai sinh",
+  "e": "She needed her birth certificate to apply for a passport.",
+  "t": "Cô ấy cần giấy khai sinh để xin cấp hộ chiếu."
+ },
+ {
+  "w": "checklist",
+  "p": "n",
+  "i": "/ˈtʃeklɪst/",
+  "m": "danh sách kiểm tra",
+  "e": "I go through a checklist before leaving the house.",
+  "t": "Tôi xem qua danh sách kiểm tra trước khi ra khỏi nhà."
+ },
+ {
+  "w": "overrun",
+  "p": "v",
+  "i": "/ˌoʊvərˈrʌn/",
+  "m": "kéo dài quá giờ",
+  "e": "Meetings often overrun and make me late for dinner.",
+  "t": "Các cuộc họp thường kéo dài quá giờ và làm tôi về ăn tối muộn."
+ },
+ {
+  "w": "lateness",
+  "p": "n",
+  "i": "/ˈleɪtnəs/",
+  "m": "sự đi muộn",
+  "e": "His constant lateness annoys his colleagues.",
+  "t": "Việc anh ấy liên tục đi muộn làm đồng nghiệp khó chịu."
+ },
+ {
+  "w": "time-saver",
+  "p": "n",
+  "i": "/ˈtaɪmˌseɪvər/",
+  "m": "thứ giúp tiết kiệm thời gian",
+  "e": "A slow cooker is a real time-saver on busy days.",
+  "t": "Nồi nấu chậm thật sự giúp tiết kiệm thời gian vào những ngày bận rộn."
+ },
+ {
+  "w": "efficiently",
+  "p": "adv",
+  "i": "/ɪˈfɪʃəntli/",
+  "m": "một cách hiệu quả",
+  "e": "She plans her week to use her time efficiently.",
+  "t": "Cô ấy lên kế hoạch cho cả tuần để dùng thời gian hiệu quả."
+ },
+ {
+  "w": "double-book",
+  "p": "v",
+  "i": "/ˌdʌbəlˈbʊk/",
+  "m": "xếp trùng lịch",
+  "e": "Be careful not to double-book your afternoon.",
+  "t": "Hãy cẩn thận để không xếp trùng lịch vào buổi chiều."
+ },
+ {
+  "w": "rota",
+  "p": "n",
+  "i": "/ˈroʊtə/",
+  "m": "bảng phân công luân phiên",
+  "e": "We have a cleaning rota for the shared kitchen.",
+  "t": "Chúng tôi có bảng phân công dọn dẹp cho căn bếp chung."
+ },
+ {
+  "w": "consistency",
+  "p": "n",
+  "i": "/kənˈsɪstənsi/",
+  "m": "sự đều đặn, nhất quán",
+  "e": "Good habits depend on consistency more than motivation.",
+  "t": "Thói quen tốt phụ thuộc vào sự đều đặn hơn là động lực."
+ },
+ {
+  "w": "willpower",
+  "p": "n",
+  "i": "/ˈwɪlpaʊər/",
+  "m": "ý chí, sức tự chủ",
+  "e": "It takes willpower to get up early every day.",
+  "t": "Cần có ý chí để dậy sớm mỗi ngày."
+ },
+ {
+  "w": "urgency",
+  "p": "n",
+  "i": "/ˈɝːdʒənsi/",
+  "m": "mức độ khẩn cấp",
+  "e": "Sort your tasks by urgency and importance.",
+  "t": "Hãy sắp xếp công việc theo mức độ khẩn cấp và quan trọng."
+ },
+ {
+  "w": "pending",
+  "p": "adj",
+  "i": "/ˈpendɪŋ/",
+  "m": "đang chờ xử lý",
+  "e": "I still have three pending tasks from yesterday.",
+  "t": "Tôi vẫn còn ba việc đang chờ xử lý từ hôm qua."
+ },
+ {
+  "w": "promptly",
+  "p": "adv",
+  "i": "/ˈprɑːmptli/",
+  "m": "đúng giờ, ngay lập tức",
+  "e": "The bus leaves promptly at eight every morning.",
+  "t": "Xe buýt khởi hành đúng tám giờ mỗi sáng."
+ },
+ {
+  "w": "routinely",
+  "p": "adv",
+  "i": "/ruːˈtiːnli/",
+  "m": "theo thường lệ, đều đặn",
+  "e": "He routinely checks his emails before breakfast.",
+  "t": "Anh ấy thường lệ kiểm tra email trước bữa sáng."
+ },
+ {
+  "w": "fortnightly",
+  "p": "adj",
+  "i": "/ˈfɔːrtnaɪtli/",
+  "m": "hai tuần một lần",
+  "e": "The bins are emptied on a fortnightly basis.",
+  "t": "Thùng rác được đổ hai tuần một lần."
+ },
+ {
+  "w": "habit-forming",
+  "p": "adj",
+  "i": "/ˈhæbɪtˌfɔːrmɪŋ/",
+  "m": "dễ thành thói quen, gây nghiện",
+  "e": "Scrolling on your phone at night can be habit-forming.",
+  "t": "Lướt điện thoại vào ban đêm có thể dễ thành thói quen."
+ },
+ {
+  "w": "mid-morning",
+  "p": "n",
+  "i": "/ˌmɪdˈmɔːrnɪŋ/",
+  "m": "giữa buổi sáng",
+  "e": "I usually have a coffee break at mid-morning.",
+  "t": "Tôi thường nghỉ uống cà phê vào giữa buổi sáng."
+ },
+ {
+  "w": "money-saving",
+  "p": "adj",
+  "i": "/ˈmʌniˌseɪvɪŋ/",
+  "m": "giúp tiết kiệm tiền",
+  "e": "She shared some money-saving tips for running a home.",
+  "t": "Cô ấy chia sẻ vài mẹo tiết kiệm tiền khi lo liệu việc nhà."
+ },
+ {
+  "w": "sleep-talk",
+  "p": "v",
+  "i": "/ˈsliːptɔːk/",
+  "m": "nói mơ",
+  "e": "My brother tends to sleep-talk when he is stressed.",
+  "t": "Anh trai tôi hay nói mơ khi bị căng thẳng."
+ },
+ {
+  "w": "dreamless",
+  "p": "adj",
+  "i": "/ˈdriːmləs/",
+  "m": "không mộng mị",
+  "e": "After the long hike, I fell into a dreamless sleep.",
+  "t": "Sau chuyến đi bộ dài, tôi chìm vào giấc ngủ không mộng mị."
+ },
+ {
+  "w": "sleepily",
+  "p": "adv",
+  "i": "/ˈsliːpɪli/",
+  "m": "một cách ngái ngủ",
+  "e": "She rubbed her eyes and sleepily answered the phone.",
+  "t": "Cô ấy dụi mắt và ngái ngủ nghe điện thoại."
+ },
+ {
+  "w": "awaken",
+  "p": "v",
+  "i": "/əˈweɪkən/",
+  "m": "đánh thức, làm tỉnh giấc",
+  "e": "The smell of coffee helped awaken him slowly.",
+  "t": "Mùi cà phê giúp anh ấy dần tỉnh giấc."
+ },
+ {
+  "w": "lull",
+  "p": "v",
+  "i": "/lʌl/",
+  "m": "ru (ngủ), làm dịu",
+  "e": "The sound of the waves will lull you to sleep.",
+  "t": "Tiếng sóng sẽ ru bạn vào giấc ngủ."
+ },
+ {
+  "w": "drowsiness",
+  "p": "n",
+  "i": "/ˈdraʊzinəs/",
+  "m": "cơn buồn ngủ, sự lơ mơ",
+  "e": "This cold medicine may cause drowsiness.",
+  "t": "Loại thuốc cảm này có thể gây buồn ngủ."
+ },
+ {
+  "w": "sleeplessness",
+  "p": "n",
+  "i": "/ˈsliːpləsnəs/",
+  "m": "tình trạng mất ngủ",
+  "e": "Stress is a common cause of sleeplessness.",
+  "t": "Căng thẳng là nguyên nhân phổ biến gây mất ngủ."
+ },
+ {
+  "w": "shut-eye",
+  "p": "n",
+  "i": "/ˈʃʌtaɪ/",
+  "m": "giấc ngủ (cách nói thân mật)",
+  "e": "I need to get some shut-eye before the night shift.",
+  "t": "Tôi cần chợp mắt một chút trước ca đêm."
+ },
+ {
+  "w": "sleepyhead",
+  "p": "n",
+  "i": "/ˈsliːpihed/",
+  "m": "đồ ngủ nướng (gọi thân mật)",
+  "e": "Wake up, sleepyhead, breakfast is ready!",
+  "t": "Dậy đi, đồ ngủ nướng, bữa sáng xong rồi!"
+ },
+ {
+  "w": "overtired",
+  "p": "adj",
+  "i": "/ˌoʊvərˈtaɪərd/",
+  "m": "quá mệt (đến khó ngủ)",
+  "e": "Children who are overtired often struggle to fall asleep.",
+  "t": "Trẻ quá mệt thường khó ngủ."
+ },
+ {
+  "w": "earplugs",
+  "p": "n",
+  "i": "/ˈɪrplʌɡz/",
+  "m": "nút bịt tai",
+  "e": "I wear earplugs because my neighbors are noisy.",
+  "t": "Tôi đeo nút bịt tai vì hàng xóm ồn ào."
+ },
+ {
+  "w": "nightlight",
+  "p": "n",
+  "i": "/ˈnaɪtlaɪt/",
+  "m": "đèn ngủ",
+  "e": "Our son sleeps better with a nightlight on.",
+  "t": "Con trai chúng tôi ngủ ngon hơn khi bật đèn ngủ."
+ },
+ {
+  "w": "nightgown",
+  "p": "n",
+  "i": "/ˈnaɪtɡaʊn/",
+  "m": "váy ngủ",
+  "e": "She came downstairs in her nightgown and slippers.",
+  "t": "Cô ấy đi xuống nhà trong bộ váy ngủ và đôi dép lê."
+ },
+ {
+  "w": "bedsheet",
+  "p": "n",
+  "i": "/ˈbedʃiːt/",
+  "m": "ga trải giường",
+  "e": "She pulled a clean bedsheet from the cupboard.",
+  "t": "Cô ấy lấy một tấm ga trải giường sạch từ tủ."
+ },
+ {
+  "w": "limescale",
+  "p": "n",
+  "i": "/ˈlaɪmskeɪl/",
+  "m": "cặn vôi (trong ấm, vòi nước)",
+  "e": "Vinegar removes limescale from the kettle.",
+  "t": "Giấm làm sạch cặn vôi trong ấm đun nước."
+ },
+ {
+  "w": "lint",
+  "p": "n",
+  "i": "/lɪnt/",
+  "m": "xơ vải",
+  "e": "Clean the lint from the dryer after every load.",
+  "t": "Hãy làm sạch xơ vải khỏi máy sấy sau mỗi mẻ giặt."
+ },
+ {
+  "w": "hamper",
+  "p": "n",
+  "i": "/ˈhæmpər/",
+  "m": "giỏ đựng đồ giặt",
+  "e": "Throw your dirty socks in the laundry hamper.",
+  "t": "Hãy ném tất bẩn vào giỏ đựng đồ giặt."
+ },
+ {
+  "w": "duster",
+  "p": "n",
+  "i": "/ˈdʌstər/",
+  "m": "khăn lau bụi",
+  "e": "Wipe the shelves with a soft duster.",
+  "t": "Hãy lau các kệ bằng khăn lau bụi mềm."
+ },
+ {
+  "w": "squeegee",
+  "p": "n",
+  "i": "/ˈskwiːdʒiː/",
+  "m": "cây gạt nước (lau kính)",
+  "e": "Use a squeegee to dry the shower glass.",
+  "t": "Hãy dùng cây gạt nước để lau khô vách kính nhà tắm."
+ },
+ {
+  "w": "letterbox",
+  "p": "n",
+  "i": "/ˈletərbɑːks/",
+  "m": "khe nhận thư (trên cửa)",
+  "e": "A pile of bills came through the letterbox.",
+  "t": "Một xấp hóa đơn được nhét qua khe thư ở cửa."
+ },
+ {
+  "w": "body clock",
+  "p": "n",
+  "i": "/ˈbɑːdi klɑːk/",
+  "m": "đồng hồ sinh học",
+  "e": "Night shifts can upset your body clock.",
+  "t": "Làm ca đêm có thể làm rối loạn đồng hồ sinh học của bạn."
+ },
+ {
+  "w": "light sleeper",
+  "p": "n",
+  "i": "/ˌlaɪt ˈsliːpər/",
+  "m": "người ngủ không sâu, dễ thức giấc",
+  "e": "I'm a light sleeper, so every sound wakes me.",
+  "t": "Tôi ngủ không sâu, nên tiếng động nào cũng làm tôi thức giấc."
+ },
+ {
+  "w": "morning person",
+  "p": "n",
+  "i": "/ˈmɔːrnɪŋ ˌpɝːsən/",
+  "m": "người tỉnh táo vào buổi sáng",
+  "e": "I'm not a morning person, so I need strong coffee.",
+  "t": "Tôi không phải người hợp với buổi sáng, nên tôi cần cà phê đặc."
  }
 ]

@@ -718,5 +718,637 @@
   "m": "hơi nước đọng",
   "e": "Condensation forms on the windows on cold winter mornings.",
   "t": "Hơi nước đọng trên cửa sổ vào những buổi sáng mùa đông lạnh giá."
+ },
+ {
+  "w": "masonry",
+  "p": "n",
+  "i": "/ˈmeɪsənri/",
+  "m": "phần xây bằng gạch đá",
+  "e": "Water had seeped into the masonry around the chimney.",
+  "t": "Nước đã thấm vào phần tường gạch đá quanh ống khói."
+ },
+ {
+  "w": "joist",
+  "p": "n",
+  "i": "/dʒɔɪst/",
+  "m": "dầm đỡ sàn",
+  "e": "The builders replaced a rotten joist beneath the kitchen floor.",
+  "t": "Thợ xây đã thay một thanh dầm mục dưới sàn bếp."
+ },
+ {
+  "w": "lintel",
+  "p": "n",
+  "i": "/ˈlɪntəl/",
+  "m": "lanh tô (dầm đỡ trên cửa)",
+  "e": "A cracked lintel above the window needed urgent repair.",
+  "t": "Lanh tô bị nứt phía trên cửa sổ cần được sửa gấp."
+ },
+ {
+  "w": "cladding",
+  "p": "n",
+  "i": "/ˈklædɪŋ/",
+  "m": "lớp ốp mặt ngoài (tòa nhà)",
+  "e": "The exterior cladding was replaced after the safety inspection.",
+  "t": "Lớp ốp mặt ngoài đã được thay sau đợt kiểm tra an toàn."
+ },
+ {
+  "w": "mortar",
+  "p": "n",
+  "i": "/ˈmɔːrtər/",
+  "m": "vữa xây",
+  "e": "The old mortar between the bricks was crumbling.",
+  "t": "Lớp vữa cũ giữa các viên gạch đang vỡ vụn."
+ },
+ {
+  "w": "stucco",
+  "p": "n",
+  "i": "/ˈstʌkoʊ/",
+  "m": "vữa trát trang trí mặt ngoài",
+  "e": "The villa has white stucco walls and a red roof.",
+  "t": "Căn biệt thự có tường trát vữa trắng và mái ngói đỏ."
+ },
+ {
+  "w": "timber-framed",
+  "p": "adj",
+  "i": "/ˌtɪmbərˈfreɪmd/",
+  "m": "có khung gỗ",
+  "e": "They restored a timber-framed cottage built centuries ago.",
+  "t": "Họ đã trùng tu một ngôi nhà khung gỗ xây từ nhiều thế kỷ trước."
+ },
+ {
+  "w": "prefabricated",
+  "p": "adj",
+  "i": "/ˌpriːˈfæbrɪkeɪtɪd/",
+  "m": "lắp ghép, đúc sẵn",
+  "e": "Many prefabricated homes can be assembled within weeks.",
+  "t": "Nhiều ngôi nhà lắp ghép có thể được dựng xong trong vài tuần."
+ },
+ {
+  "w": "damp-proofing",
+  "p": "n",
+  "i": "/ˈdæmpˌpruːfɪŋ/",
+  "m": "lớp chống ẩm (tường, nền)",
+  "e": "Poor damp-proofing had left black patches on the walls.",
+  "t": "Lớp chống ẩm kém đã để lại những mảng đen trên tường."
+ },
+ {
+  "w": "outbuilding",
+  "p": "n",
+  "i": "/ˈaʊtbɪldɪŋ/",
+  "m": "nhà phụ (tách khỏi nhà chính)",
+  "e": "They turned an old outbuilding into a home office.",
+  "t": "Họ biến một gian nhà phụ cũ thành văn phòng tại gia."
+ },
+ {
+  "w": "mezzanine",
+  "p": "n",
+  "i": "/ˈmezəniːn/",
+  "m": "tầng lửng",
+  "e": "The loft apartment has a mezzanine used as a bedroom.",
+  "t": "Căn hộ áp mái có một tầng lửng dùng làm phòng ngủ."
+ },
+ {
+  "w": "dormer",
+  "p": "n",
+  "i": "/ˈdɔːrmər/",
+  "m": "cửa sổ mái (nhô ra)",
+  "e": "Adding a dormer brought more light into the attic.",
+  "t": "Việc thêm cửa sổ mái đã đem lại nhiều ánh sáng hơn cho gác mái."
+ },
+ {
+  "w": "gable",
+  "p": "n",
+  "i": "/ˈɡeɪbəl/",
+  "m": "đầu hồi (nhà)",
+  "e": "Ivy covered the gable at the end of the house.",
+  "t": "Dây thường xuân phủ kín đầu hồi ở cuối ngôi nhà."
+ },
+ {
+  "w": "footprint",
+  "p": "n",
+  "i": "/ˈfʊtprɪnt/",
+  "m": "diện tích chiếm đất (công trình)",
+  "e": "The extension doubled the footprint of the original house.",
+  "t": "Phần cơi nới đã tăng gấp đôi diện tích chiếm đất của ngôi nhà ban đầu."
+ },
+ {
+  "w": "split-level",
+  "p": "adj",
+  "i": "/ˌsplɪtˈlevəl/",
+  "m": "lệch tầng",
+  "e": "Their split-level house has short steps between the living areas.",
+  "t": "Ngôi nhà lệch tầng của họ có vài bậc thang ngắn giữa các khu sinh hoạt."
+ },
+ {
+  "w": "airtight",
+  "p": "adj",
+  "i": "/ˈertaɪt/",
+  "m": "kín khí",
+  "e": "Modern homes are so airtight that good ventilation becomes essential.",
+  "t": "Nhà hiện đại kín khí đến mức thông gió tốt trở nên thiết yếu."
+ },
+ {
+  "w": "watertight",
+  "p": "adj",
+  "i": "/ˈwɔːtərtaɪt/",
+  "m": "kín nước",
+  "e": "The roofers made sure the new roof was watertight.",
+  "t": "Thợ lợp mái đảm bảo mái nhà mới kín nước."
+ },
+ {
+  "w": "fire-resistant",
+  "p": "adj",
+  "i": "/ˈfaɪər rɪˌzɪstənt/",
+  "m": "chống cháy",
+  "e": "Builders must use fire-resistant materials in stairwells.",
+  "t": "Thợ xây phải dùng vật liệu chống cháy trong lồng cầu thang."
+ },
+ {
+  "w": "sprinkler",
+  "p": "n",
+  "i": "/ˈsprɪŋklər/",
+  "m": "vòi phun nước chữa cháy",
+  "e": "A ceiling sprinkler put out the fire within seconds.",
+  "t": "Vòi phun nước trên trần đã dập tắt đám cháy trong vài giây."
+ },
+ {
+  "w": "plumb",
+  "p": "v",
+  "i": "/plʌm/",
+  "m": "nối đường nước (cho thiết bị)",
+  "e": "The fitter will plumb in the washing machine tomorrow.",
+  "t": "Thợ lắp đặt sẽ nối đường nước cho máy giặt vào ngày mai."
+ },
+ {
+  "w": "flue",
+  "p": "n",
+  "i": "/fluː/",
+  "m": "ống khói (lò sưởi, nồi hơi)",
+  "e": "A blocked flue can let dangerous fumes into the house.",
+  "t": "Ống khói bị tắc có thể để khí độc lọt vào nhà."
+ },
+ {
+  "w": "waterproofing",
+  "p": "n",
+  "i": "/ˈwɔːtərpruːfɪŋ/",
+  "m": "lớp chống thấm",
+  "e": "The basement needs proper waterproofing before we can use it.",
+  "t": "Tầng hầm cần được chống thấm đúng cách trước khi chúng tôi dùng được."
+ },
+ {
+  "w": "airflow",
+  "p": "n",
+  "i": "/ˈerfloʊ/",
+  "m": "luồng không khí lưu thông",
+  "e": "Keep furniture away from vents to improve airflow.",
+  "t": "Hãy để đồ đạc tránh xa lỗ thông gió để không khí lưu thông tốt hơn."
+ },
+ {
+  "w": "wattage",
+  "p": "n",
+  "i": "/ˈwɑːtɪdʒ/",
+  "m": "công suất điện (oát)",
+  "e": "Check the wattage before you buy a replacement bulb.",
+  "t": "Hãy kiểm tra công suất trước khi mua bóng đèn thay thế."
+ },
+ {
+  "w": "stopcock",
+  "p": "n",
+  "i": "/ˈstɑːpkɑːk/",
+  "m": "van khóa nước tổng",
+  "e": "Turn off the stopcock before you repair a leaking pipe.",
+  "t": "Hãy khóa van nước tổng trước khi sửa ống bị rò."
+ },
+ {
+  "w": "cistern",
+  "p": "n",
+  "i": "/ˈsɪstərn/",
+  "m": "két nước (bồn cầu)",
+  "e": "The toilet cistern keeps refilling with a loud hiss.",
+  "t": "Két nước bồn cầu cứ liên tục nạp nước kèm tiếng xì lớn."
+ },
+ {
+  "w": "subfloor",
+  "p": "n",
+  "i": "/ˈsʌbflɔːr/",
+  "m": "lớp sàn nền (dưới sàn hoàn thiện)",
+  "e": "The new tiles were laid on a solid plywood subfloor.",
+  "t": "Gạch mới được lát trên lớp sàn nền bằng ván ép chắc chắn."
+ },
+ {
+  "w": "paving",
+  "p": "n",
+  "i": "/ˈpeɪvɪŋ/",
+  "m": "nền lát đá (sân, lối đi)",
+  "e": "Weeds were growing between the cracks in the paving.",
+  "t": "Cỏ dại mọc giữa các kẽ nứt của nền lát đá."
+ },
+ {
+  "w": "decking",
+  "p": "n",
+  "i": "/ˈdekɪŋ/",
+  "m": "sàn gỗ ngoài trời",
+  "e": "We sat on the decking and enjoyed the evening sun.",
+  "t": "Chúng tôi ngồi trên sàn gỗ ngoài trời và tận hưởng nắng chiều."
+ },
+ {
+  "w": "landscaping",
+  "p": "n",
+  "i": "/ˈlændskeɪpɪŋ/",
+  "m": "thiết kế cảnh quan sân vườn",
+  "e": "Good landscaping can add value to a property.",
+  "t": "Thiết kế cảnh quan tốt có thể làm tăng giá trị bất động sản."
+ },
+ {
+  "w": "subcontractor",
+  "p": "n",
+  "i": "/ˌsʌbˈkɑːntræktər/",
+  "m": "nhà thầu phụ",
+  "e": "The builder hired a subcontractor to handle the electrics.",
+  "t": "Nhà thầu đã thuê một nhà thầu phụ để lo phần điện."
+ },
+ {
+  "w": "tradesperson",
+  "p": "n",
+  "i": "/ˈtreɪdzpɝːsən/",
+  "m": "thợ có tay nghề (xây, sửa nhà)",
+  "e": "Always ask a tradesperson for a written quote.",
+  "t": "Luôn yêu cầu người thợ báo giá bằng văn bản."
+ },
+ {
+  "w": "septic tank",
+  "p": "n",
+  "i": "/ˈseptɪk tæŋk/",
+  "m": "bể tự hoại, bể phốt",
+  "e": "Rural homes often rely on a septic tank for waste.",
+  "t": "Nhà ở nông thôn thường dựa vào bể tự hoại để xử lý chất thải."
+ },
+ {
+  "w": "rising damp",
+  "p": "n",
+  "i": "/ˌraɪzɪŋ ˈdæmp/",
+  "m": "ẩm leo chân tường",
+  "e": "The survey revealed rising damp in the ground floor walls.",
+  "t": "Cuộc khảo sát phát hiện ẩm leo chân tường ở các bức tường tầng trệt."
+ },
+ {
+  "w": "loft conversion",
+  "p": "n",
+  "i": "/ˈlɔːft kənˌvɝːʒən/",
+  "m": "cải tạo gác mái thành phòng",
+  "e": "A loft conversion gave them an extra bedroom.",
+  "t": "Việc cải tạo gác mái đã cho họ thêm một phòng ngủ."
+ },
+ {
+  "w": "structural survey",
+  "p": "n",
+  "i": "/ˈstrʌktʃərəl ˌsɝːveɪ/",
+  "m": "khảo sát kết cấu nhà",
+  "e": "Always get a structural survey before buying an old house.",
+  "t": "Luôn tiến hành khảo sát kết cấu trước khi mua nhà cũ."
+ },
+ {
+  "w": "partition wall",
+  "p": "n",
+  "i": "/pɑːrˈtɪʃən wɔːl/",
+  "m": "vách ngăn (trong nhà)",
+  "e": "They removed a partition wall to create an open kitchen.",
+  "t": "Họ đã dỡ một bức vách ngăn để tạo ra căn bếp mở."
+ },
+ {
+  "w": "cabinetry",
+  "p": "n",
+  "i": "/ˈkæbɪnətri/",
+  "m": "hệ tủ (bếp, tủ âm tường)",
+  "e": "The kitchen features sleek white cabinetry and marble counters.",
+  "t": "Căn bếp có hệ tủ trắng bóng bẩy và mặt bàn bằng đá cẩm thạch."
+ },
+ {
+  "w": "parquet",
+  "p": "n",
+  "i": "/pɑːrˈkeɪ/",
+  "m": "sàn gỗ ghép hoa văn",
+  "e": "The hallway has a beautiful herringbone parquet floor.",
+  "t": "Hành lang có sàn gỗ ghép hình xương cá tuyệt đẹp."
+ },
+ {
+  "w": "veneer",
+  "p": "n",
+  "i": "/vəˈnɪr/",
+  "m": "lớp gỗ lạng phủ ngoài",
+  "e": "The cheap desk was covered in a thin walnut veneer.",
+  "t": "Chiếc bàn rẻ tiền được phủ một lớp gỗ óc chó lạng mỏng."
+ },
+ {
+  "w": "wainscoting",
+  "p": "n",
+  "i": "/ˈweɪnskoʊtɪŋ/",
+  "m": "tấm ốp gỗ chân tường",
+  "e": "Painted wainscoting gives the dining room a classic look.",
+  "t": "Phần ốp gỗ chân tường được sơn mang lại vẻ cổ điển cho phòng ăn."
+ },
+ {
+  "w": "baseboard",
+  "p": "n",
+  "i": "/ˈbeɪsbɔːrd/",
+  "m": "len chân tường",
+  "e": "Dust tends to gather along the baseboard.",
+  "t": "Bụi thường tích tụ dọc theo len chân tường."
+ },
+ {
+  "w": "molding",
+  "p": "n",
+  "i": "/ˈmoʊldɪŋ/",
+  "m": "đường phào, gờ trang trí",
+  "e": "Ornate molding runs around the edge of the ceiling.",
+  "t": "Đường phào trang trí cầu kỳ chạy quanh mép trần nhà."
+ },
+ {
+  "w": "ambience",
+  "p": "n",
+  "i": "/ˈæmbiəns/",
+  "m": "bầu không khí (của căn phòng)",
+  "e": "Soft lighting creates a warm ambience in the living room.",
+  "t": "Ánh sáng dịu tạo ra bầu không khí ấm cúng trong phòng khách."
+ },
+ {
+  "w": "minimalism",
+  "p": "n",
+  "i": "/ˈmɪnɪməlɪzəm/",
+  "m": "phong cách tối giản",
+  "e": "Japanese minimalism has shaped many modern interiors.",
+  "t": "Phong cách tối giản Nhật Bản đã định hình nhiều không gian nội thất hiện đại."
+ },
+ {
+  "w": "sparsely",
+  "p": "adv",
+  "i": "/ˈspɑːrsli/",
+  "m": "một cách thưa thớt, sơ sài",
+  "e": "The flat was sparsely furnished with a bed and a chair.",
+  "t": "Căn hộ được bày biện sơ sài với một chiếc giường và một cái ghế."
+ },
+ {
+  "w": "reupholster",
+  "p": "v",
+  "i": "/ˌriːʌpˈhoʊlstər/",
+  "m": "bọc lại (ghế, sofa)",
+  "e": "She decided to reupholster her grandmother's old armchair.",
+  "t": "Cô ấy quyết định bọc lại chiếc ghế bành cũ của bà."
+ },
+ {
+  "w": "matte",
+  "p": "adj",
+  "i": "/mæt/",
+  "m": "mờ (không bóng)",
+  "e": "We painted the walls in a matte dark green.",
+  "t": "Chúng tôi sơn tường màu xanh lá đậm loại mờ."
+ },
+ {
+  "w": "distressed",
+  "p": "adj",
+  "i": "/dɪˈstrest/",
+  "m": "giả cũ (đồ nội thất)",
+  "e": "The cafe uses distressed wooden tables for a vintage feel.",
+  "t": "Quán cà phê dùng bàn gỗ giả cũ để tạo cảm giác cổ điển."
+ },
+ {
+  "w": "reclaimed",
+  "p": "adj",
+  "i": "/rɪˈkleɪmd/",
+  "m": "tái sử dụng (vật liệu cũ)",
+  "e": "The shelves are made from reclaimed scaffold boards.",
+  "t": "Những chiếc kệ được làm từ ván giàn giáo tái sử dụng."
+ },
+ {
+  "w": "terrazzo",
+  "p": "n",
+  "i": "/təˈrɑːtsoʊ/",
+  "m": "đá mài (granito)",
+  "e": "The hotel lobby has a polished terrazzo floor.",
+  "t": "Sảnh khách sạn có sàn đá mài bóng loáng."
+ },
+ {
+  "w": "leasehold",
+  "p": "n",
+  "i": "/ˈliːshoʊld/",
+  "m": "quyền sở hữu có thời hạn (nhà đất)",
+  "e": "They bought the flat on a leasehold of ninety years.",
+  "t": "Họ mua căn hộ với quyền sở hữu có thời hạn chín mươi năm."
+ },
+ {
+  "w": "freehold",
+  "p": "n",
+  "i": "/ˈfriːhoʊld/",
+  "m": "quyền sở hữu vĩnh viễn (nhà đất)",
+  "e": "Owning the freehold means you also own the land.",
+  "t": "Có quyền sở hữu vĩnh viễn nghĩa là bạn cũng sở hữu cả mảnh đất."
+ },
+ {
+  "w": "buy-to-let",
+  "p": "n",
+  "i": "/ˌbaɪtəˈlet/",
+  "m": "mua nhà để cho thuê",
+  "e": "Many retirees see buy-to-let as a safe investment.",
+  "t": "Nhiều người nghỉ hưu coi việc mua nhà để cho thuê là khoản đầu tư an toàn."
+ },
+ {
+  "w": "rent-free",
+  "p": "adj",
+  "i": "/ˌrentˈfriː/",
+  "m": "không phải trả tiền thuê",
+  "e": "New tenants were offered a rent-free month as an incentive.",
+  "t": "Người thuê mới được tặng một tháng miễn tiền thuê như một ưu đãi."
+ },
+ {
+  "w": "co-signer",
+  "p": "n",
+  "i": "/ˈkoʊˌsaɪnər/",
+  "m": "người đồng ký (bảo lãnh)",
+  "e": "Students often need a parent as a co-signer on the lease.",
+  "t": "Sinh viên thường cần cha mẹ làm người đồng ký hợp đồng thuê."
+ },
+ {
+  "w": "move-in",
+  "p": "adj",
+  "i": "/ˈmuːvɪn/",
+  "m": "(thuộc) lúc dọn vào ở",
+  "e": "Take photos of any damage on your move-in date.",
+  "t": "Hãy chụp ảnh mọi hư hỏng vào ngày bạn dọn vào."
+ },
+ {
+  "w": "bedsit",
+  "p": "n",
+  "i": "/ˈbedsɪt/",
+  "m": "phòng trọ một gian",
+  "e": "As a student, he rented a tiny bedsit near the station.",
+  "t": "Khi còn là sinh viên, anh ấy thuê một phòng trọ nhỏ gần ga."
+ },
+ {
+  "w": "maisonette",
+  "p": "n",
+  "i": "/ˌmeɪzəˈnet/",
+  "m": "căn hộ hai tầng có lối vào riêng",
+  "e": "They live in a maisonette above a row of shops.",
+  "t": "Họ sống trong một căn hộ hai tầng phía trên dãy cửa hàng."
+ },
+ {
+  "w": "condominium",
+  "p": "n",
+  "i": "/ˌkɑːndəˈmɪniəm/",
+  "m": "chung cư (sở hữu từng căn)",
+  "e": "They bought a unit in a new condominium by the river.",
+  "t": "Họ mua một căn trong khu chung cư mới bên sông."
+ },
+ {
+  "w": "remortgage",
+  "p": "v",
+  "i": "/ˌriːˈmɔːrɡɪdʒ/",
+  "m": "thế chấp lại (đổi khoản vay)",
+  "e": "They decided to remortgage to get a lower interest rate.",
+  "t": "Họ quyết định thế chấp lại để có lãi suất thấp hơn."
+ },
+ {
+  "w": "repossession",
+  "p": "n",
+  "i": "/ˌriːpəˈzeʃən/",
+  "m": "việc bị ngân hàng thu hồi nhà",
+  "e": "Missing several payments can lead to repossession.",
+  "t": "Lỡ nhiều kỳ trả nợ có thể dẫn đến việc bị thu hồi nhà."
+ },
+ {
+  "w": "deed",
+  "p": "n",
+  "i": "/diːd/",
+  "m": "văn tự, giấy tờ nhà đất",
+  "e": "Keep the deed to the house in a safe place.",
+  "t": "Hãy cất giữ văn tự nhà ở nơi an toàn."
+ },
+ {
+  "w": "caulk",
+  "p": "v",
+  "i": "/kɔːk/",
+  "m": "trám khe (bằng keo)",
+  "e": "You should caulk the gaps around the bathtub.",
+  "t": "Bạn nên trám keo các khe hở quanh bồn tắm."
+ },
+ {
+  "w": "putty",
+  "p": "n",
+  "i": "/ˈpʌti/",
+  "m": "bột trét, mát tít",
+  "e": "He filled the nail holes with wood putty.",
+  "t": "Anh ấy trét kín các lỗ đinh bằng bột trét gỗ."
+ },
+ {
+  "w": "undercoat",
+  "p": "n",
+  "i": "/ˈʌndərkoʊt/",
+  "m": "lớp sơn lót",
+  "e": "Apply an undercoat before the final layer of paint.",
+  "t": "Hãy quét một lớp sơn lót trước lớp sơn hoàn thiện."
+ },
+ {
+  "w": "jigsaw",
+  "p": "n",
+  "i": "/ˈdʒɪɡsɔː/",
+  "m": "máy cưa lọng",
+  "e": "She cut curved shapes in the board with a jigsaw.",
+  "t": "Cô ấy cắt những hình cong trên tấm ván bằng máy cưa lọng."
+ },
+ {
+  "w": "clamp",
+  "p": "n",
+  "i": "/klæmp/",
+  "m": "cái kẹp (giữ vật khi làm)",
+  "e": "Hold the two pieces together with a clamp while the glue dries.",
+  "t": "Hãy giữ hai mảnh lại bằng một cái kẹp trong khi keo khô."
+ },
+ {
+  "w": "mallet",
+  "p": "n",
+  "i": "/ˈmælɪt/",
+  "m": "cái vồ, búa gỗ",
+  "e": "Tap the joint gently with a rubber mallet.",
+  "t": "Hãy gõ nhẹ vào mối nối bằng một chiếc vồ cao su."
+ },
+ {
+  "w": "trowel",
+  "p": "n",
+  "i": "/ˈtraʊəl/",
+  "m": "cái bay (thợ xây)",
+  "e": "The bricklayer spread mortar with a steel trowel.",
+  "t": "Người thợ xây trải vữa bằng một cái bay thép."
+ },
+ {
+  "w": "hacksaw",
+  "p": "n",
+  "i": "/ˈhæksɔː/",
+  "m": "cưa sắt",
+  "e": "He cut through the metal pipe with a hacksaw.",
+  "t": "Anh ấy cưa đứt ống kim loại bằng một chiếc cưa sắt."
+ },
+ {
+  "w": "dowel",
+  "p": "n",
+  "i": "/ˈdaʊəl/",
+  "m": "chốt gỗ",
+  "e": "Insert a wooden dowel into each hole before gluing.",
+  "t": "Hãy cắm một chốt gỗ vào mỗi lỗ trước khi dán keo."
+ },
+ {
+  "w": "offcut",
+  "p": "n",
+  "i": "/ˈɔːfkʌt/",
+  "m": "mẩu thừa (gỗ, vải)",
+  "e": "He made a small shelf from an offcut of oak.",
+  "t": "Anh ấy làm một chiếc kệ nhỏ từ mẩu gỗ sồi thừa."
+ },
+ {
+  "w": "stamp duty",
+  "p": "n",
+  "i": "/ˈstæmp ˌduːti/",
+  "m": "thuế trước bạ (nhà đất)",
+  "e": "First-time buyers pay less stamp duty on cheaper homes.",
+  "t": "Người mua nhà lần đầu đóng ít thuế trước bạ hơn với nhà giá rẻ."
+ },
+ {
+  "w": "negative equity",
+  "p": "n",
+  "i": "/ˌneɡətɪv ˈekwəti/",
+  "m": "nợ vay vượt giá trị nhà",
+  "e": "When prices fell, many owners were left in negative equity.",
+  "t": "Khi giá nhà giảm, nhiều chủ nhà rơi vào cảnh nợ vượt giá trị nhà."
+ },
+ {
+  "w": "closing costs",
+  "p": "n",
+  "i": "/ˈkloʊzɪŋ kɔːsts/",
+  "m": "chi phí hoàn tất giao dịch mua nhà",
+  "e": "Remember to budget for closing costs as well as the deposit.",
+  "t": "Hãy nhớ dự trù chi phí hoàn tất giao dịch cũng như tiền đặt cọc."
+ },
+ {
+  "w": "mortgage broker",
+  "p": "n",
+  "i": "/ˈmɔːrɡɪdʒ ˌbroʊkər/",
+  "m": "người môi giới vay thế chấp",
+  "e": "A mortgage broker helped us compare different lenders.",
+  "t": "Một người môi giới vay thế chấp đã giúp chúng tôi so sánh các bên cho vay."
+ },
+ {
+  "w": "property tax",
+  "p": "n",
+  "i": "/ˈprɑːpərti tæks/",
+  "m": "thuế nhà đất",
+  "e": "Homeowners pay property tax based on the value of their home.",
+  "t": "Chủ nhà đóng thuế nhà đất dựa trên giá trị ngôi nhà."
+ },
+ {
+  "w": "curb appeal",
+  "p": "n",
+  "i": "/ˈkɝːb əˌpiːl/",
+  "m": "vẻ hấp dẫn bên ngoài của ngôi nhà",
+  "e": "Fresh paint on the front door adds curb appeal.",
+  "t": "Lớp sơn mới trên cửa trước làm ngôi nhà trông hấp dẫn hơn từ bên ngoài."
  }
 ]

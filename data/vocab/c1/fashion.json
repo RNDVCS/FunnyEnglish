@@ -718,5 +718,621 @@
   "m": "(màu) dịu, trầm",
   "e": "Autumn collections often feature muted colors like olive and beige.",
   "t": "Bộ sưu tập mùa thu thường có những gam màu trầm như xanh ô liu và be."
+ },
+ {
+  "w": "spandex",
+  "p": "n",
+  "i": "/ˈspændeks/",
+  "m": "vải thun co giãn (spandex)",
+  "e": "Cycling shorts contain spandex so they stretch with every movement.",
+  "t": "Quần đạp xe có sợi spandex nên co giãn theo mọi cử động."
+ },
+ {
+  "w": "tweed",
+  "p": "n",
+  "i": "/twiːd/",
+  "m": "vải tuýt (len dày, thô)",
+  "e": "The professor wore a brown tweed jacket with leather elbow patches.",
+  "t": "Vị giáo sư mặc áo khoác vải tuýt nâu có miếng da ở khuỷu tay."
+ },
+ {
+  "w": "corduroy",
+  "p": "n",
+  "i": "/ˈkɔːrdərɔɪ/",
+  "m": "vải nhung kẻ",
+  "e": "Corduroy trousers have made a comeback this autumn.",
+  "t": "Quần nhung kẻ đã trở lại vào mùa thu năm nay."
+ },
+ {
+  "w": "gingham",
+  "p": "n",
+  "i": "/ˈɡɪŋəm/",
+  "m": "vải kẻ ô vuông nhỏ (thường trắng xen màu)",
+  "e": "She wore a blue gingham dress to the summer picnic.",
+  "t": "Cô ấy mặc chiếc váy kẻ ô xanh đến buổi dã ngoại mùa hè."
+ },
+ {
+  "w": "tartan",
+  "p": "n",
+  "i": "/ˈtɑːrtən/",
+  "m": "vải kẻ ca rô kiểu Scotland",
+  "e": "Each Scottish clan traditionally has its own tartan.",
+  "t": "Theo truyền thống, mỗi dòng họ Scotland có mẫu vải kẻ riêng."
+ },
+ {
+  "w": "viscose",
+  "p": "n",
+  "i": "/ˈvɪskoʊs/",
+  "m": "vải viscose (sợi nhân tạo từ gỗ)",
+  "e": "Viscose feels like silk but costs far less to produce.",
+  "t": "Vải viscose có cảm giác như lụa nhưng chi phí sản xuất thấp hơn nhiều."
+ },
+ {
+  "w": "merino",
+  "p": "n",
+  "i": "/məˈriːnoʊ/",
+  "m": "len merino (len cừu mịn)",
+  "e": "Merino is soft enough to wear directly against the skin.",
+  "t": "Len merino đủ mềm để mặc sát da."
+ },
+ {
+  "w": "mohair",
+  "p": "n",
+  "i": "/ˈmoʊher/",
+  "m": "len mohair (lông dê Angora)",
+  "e": "Her fluffy mohair sweater kept her warm on the ski slopes.",
+  "t": "Chiếc áo len mohair bông xù giữ ấm cho cô ấy trên dốc trượt tuyết."
+ },
+ {
+  "w": "loom",
+  "p": "n",
+  "i": "/luːm/",
+  "m": "khung cửi, máy dệt",
+  "e": "The artisans still weave every scarf on a wooden loom.",
+  "t": "Các nghệ nhân vẫn dệt từng chiếc khăn trên khung cửi gỗ."
+ },
+ {
+  "w": "colorfast",
+  "p": "adj",
+  "i": "/ˈkʌlərfæst/",
+  "m": "bền màu, không phai",
+  "e": "Check that the fabric is colorfast before washing it in hot water.",
+  "t": "Hãy kiểm tra xem vải có bền màu không trước khi giặt bằng nước nóng."
+ },
+ {
+  "w": "moisture-wicking",
+  "p": "adj",
+  "i": "/ˈmɔɪstʃər ˌwɪkɪŋ/",
+  "m": "thấm hút và thoát ẩm nhanh",
+  "e": "Runners prefer moisture-wicking shirts that dry quickly.",
+  "t": "Người chạy bộ chuộng áo thoát ẩm nhanh khô."
+ },
+ {
+  "w": "handwoven",
+  "p": "adj",
+  "i": "/ˌhændˈwoʊvən/",
+  "m": "dệt thủ công",
+  "e": "The market sells handwoven scarves made by ethnic minority women.",
+  "t": "Chợ bán khăn dệt thủ công do phụ nữ dân tộc thiểu số làm ra."
+ },
+ {
+  "w": "indigo",
+  "p": "n",
+  "i": "/ˈɪndɪɡoʊ/",
+  "m": "chàm (thuốc nhuộm, màu chàm)",
+  "e": "The Hmong dye their hemp cloth deep blue with indigo.",
+  "t": "Người Mông nhuộm vải lanh thành màu xanh đậm bằng chàm."
+ },
+ {
+  "w": "batik",
+  "p": "n",
+  "i": "/bəˈtiːk/",
+  "m": "vải batik (in hoa bằng sáp)",
+  "e": "Batik is made by drawing patterns in wax before dyeing.",
+  "t": "Vải batik được làm bằng cách vẽ họa tiết bằng sáp trước khi nhuộm."
+ },
+ {
+  "w": "dart",
+  "p": "n",
+  "i": "/dɑːrt/",
+  "m": "đường chiết ly (may đo)",
+  "e": "The tailor added a dart to make the blouse fit better.",
+  "t": "Thợ may thêm một đường chiết ly để áo cánh vừa người hơn."
+ },
+ {
+  "w": "inseam",
+  "p": "n",
+  "i": "/ˈɪnsiːm/",
+  "m": "đường may trong ống quần, chiều dài trong",
+  "e": "Measure your inseam from the crotch to the ankle.",
+  "t": "Đo chiều dài trong ống quần từ đáy quần đến mắt cá chân."
+ },
+ {
+  "w": "bodice",
+  "p": "n",
+  "i": "/ˈbɑːdɪs/",
+  "m": "thân trên (của váy)",
+  "e": "The wedding dress had a lace bodice and a full skirt.",
+  "t": "Chiếc váy cưới có phần thân trên bằng ren và chân váy xòe."
+ },
+ {
+  "w": "double-breasted",
+  "p": "adj",
+  "i": "/ˌdʌbəl ˈbrestɪd/",
+  "m": "(áo vest) hai hàng cúc",
+  "e": "He looked distinguished in a navy double-breasted blazer.",
+  "t": "Ông trông lịch lãm trong chiếc áo vest hai hàng cúc màu xanh đậm."
+ },
+ {
+  "w": "made-to-measure",
+  "p": "adj",
+  "i": "/ˌmeɪd tə ˈmeʒər/",
+  "m": "may đo theo số đo riêng",
+  "e": "A made-to-measure suit fits far better than one bought off the rack.",
+  "t": "Bộ com lê may đo vừa vặn hơn nhiều so với bộ mua sẵn."
+ },
+ {
+  "w": "three-piece suit",
+  "p": "n",
+  "i": "/ˌθriː piːs ˈsuːt/",
+  "m": "bộ com lê ba mảnh (có gi lê)",
+  "e": "The groom wore a gray three-piece suit with a silk tie.",
+  "t": "Chú rể mặc bộ com lê ba mảnh màu xám với cà vạt lụa."
+ },
+ {
+  "w": "tapered",
+  "p": "adj",
+  "i": "/ˈteɪpərd/",
+  "m": "thuôn dần, bó dần (ống quần)",
+  "e": "Tapered trousers look neat with loafers or clean sneakers.",
+  "t": "Quần ống côn trông gọn gàng khi đi với giày lười hoặc giày thể thao sạch."
+ },
+ {
+  "w": "thimble",
+  "p": "n",
+  "i": "/ˈθɪmbəl/",
+  "m": "cái đê (bảo vệ ngón tay khi khâu)",
+  "e": "She wore a metal thimble to push the needle through the leather.",
+  "t": "Bà đeo cái đê kim loại để đẩy kim xuyên qua miếng da."
+ },
+ {
+  "w": "couture",
+  "p": "n",
+  "i": "/kuːˈtʊr/",
+  "m": "thời trang cao cấp may đo",
+  "e": "Couture gowns can take hundreds of hours to sew by hand.",
+  "t": "Những chiếc váy cao cấp có thể mất hàng trăm giờ để khâu tay."
+ },
+ {
+  "w": "ready-to-wear",
+  "p": "adj",
+  "i": "/ˌredi tə ˈwer/",
+  "m": "may sẵn (theo cỡ chuẩn)",
+  "e": "The designer launched a cheaper ready-to-wear line last spring.",
+  "t": "Nhà thiết kế ra mắt dòng may sẵn giá rẻ hơn vào mùa xuân năm ngoái."
+ },
+ {
+  "w": "fashion house",
+  "p": "n",
+  "i": "/ˈfæʃən ˌhaʊs/",
+  "m": "nhà mốt, hãng thời trang",
+  "e": "She joined a famous Italian fashion house straight after graduating.",
+  "t": "Cô ấy vào làm cho một nhà mốt Ý danh tiếng ngay sau khi tốt nghiệp."
+ },
+ {
+  "w": "front row",
+  "p": "n",
+  "i": "/ˌfrʌnt ˈroʊ/",
+  "m": "hàng ghế đầu (show thời trang)",
+  "e": "Celebrities and editors filled the front row at the show.",
+  "t": "Người nổi tiếng và biên tập viên ngồi kín hàng ghế đầu tại buổi trình diễn."
+ },
+ {
+  "w": "lookbook",
+  "p": "n",
+  "i": "/ˈlʊkbʊk/",
+  "m": "bộ ảnh giới thiệu bộ sưu tập",
+  "e": "The brand released a lookbook to promote its spring collection.",
+  "t": "Thương hiệu tung ra bộ ảnh để quảng bá bộ sưu tập mùa xuân."
+ },
+ {
+  "w": "merchandising",
+  "p": "n",
+  "i": "/ˈmɜːrtʃəndaɪzɪŋ/",
+  "m": "nghiệp vụ trưng bày và xúc tiến bán hàng",
+  "e": "Clever merchandising encourages shoppers to buy matching accessories.",
+  "t": "Cách trưng bày khéo léo khuyến khích khách mua thêm phụ kiện đồng bộ."
+ },
+ {
+  "w": "luxury brand",
+  "p": "n",
+  "i": "/ˈlʌkʃəri ˌbrænd/",
+  "m": "thương hiệu xa xỉ",
+  "e": "Luxury brands rarely offer discounts in order to protect their image.",
+  "t": "Các thương hiệu xa xỉ hiếm khi giảm giá để bảo vệ hình ảnh."
+ },
+ {
+  "w": "high street",
+  "p": "n",
+  "i": "/ˈhaɪ ˌstriːt/",
+  "m": "(thời trang) bình dân phổ thông",
+  "e": "Catwalk trends reach the high street within a few weeks.",
+  "t": "Xu hướng trên sàn diễn đến với thời trang bình dân chỉ trong vài tuần."
+ },
+ {
+  "w": "mass-market",
+  "p": "adj",
+  "i": "/ˌmæs ˈmɑːrkɪt/",
+  "m": "đại trà, cho số đông",
+  "e": "The company makes mass-market clothing sold in supermarkets.",
+  "t": "Công ty sản xuất quần áo đại trà bán trong siêu thị."
+ },
+ {
+  "w": "garment worker",
+  "p": "n",
+  "i": "/ˈɡɑːrmənt ˌwɜːrkər/",
+  "m": "công nhân may",
+  "e": "Each garment worker earns very little for a long shift.",
+  "t": "Mỗi công nhân may kiếm được rất ít cho một ca làm dài."
+ },
+ {
+  "w": "sourcing",
+  "p": "n",
+  "i": "/ˈsɔːrsɪŋ/",
+  "m": "việc tìm nguồn cung (nguyên liệu)",
+  "e": "The label is open about the sourcing of its wool and cotton.",
+  "t": "Thương hiệu công khai về nguồn cung len và bông của mình."
+ },
+ {
+  "w": "fashion buyer",
+  "p": "n",
+  "i": "/ˈfæʃən ˌbaɪər/",
+  "m": "người thu mua hàng thời trang",
+  "e": "A fashion buyer decides which styles the store will stock.",
+  "t": "Người thu mua thời trang quyết định cửa hàng sẽ nhập những mẫu nào."
+ },
+ {
+  "w": "trend forecasting",
+  "p": "n",
+  "i": "/ˈtrend ˌfɔːrkæstɪŋ/",
+  "m": "dự báo xu hướng (thời trang)",
+  "e": "Trend forecasting helps brands decide what to produce next year.",
+  "t": "Dự báo xu hướng giúp các thương hiệu quyết định sản xuất gì năm tới."
+ },
+ {
+  "w": "menswear",
+  "p": "n",
+  "i": "/ˈmenzwer/",
+  "m": "thời trang nam",
+  "e": "He studied menswear design at a college in Milan.",
+  "t": "Anh ấy học thiết kế thời trang nam tại một trường ở Milan."
+ },
+ {
+  "w": "outerwear",
+  "p": "n",
+  "i": "/ˈaʊtərwer/",
+  "m": "áo khoác ngoài (nói chung)",
+  "e": "The store sells coats, parkas and other winter outerwear.",
+  "t": "Cửa hàng bán áo choàng, áo parka và các loại áo khoác mùa đông khác."
+ },
+ {
+  "w": "eyewear",
+  "p": "n",
+  "i": "/ˈaɪwer/",
+  "m": "kính mắt (nói chung)",
+  "e": "The brand recently expanded into sunglasses and other eyewear.",
+  "t": "Thương hiệu gần đây mở rộng sang kính râm và các loại kính mắt khác."
+ },
+ {
+  "w": "hosiery",
+  "p": "n",
+  "i": "/ˈhoʊʒəri/",
+  "m": "hàng dệt kim (tất, quần tất)",
+  "e": "The department store sells hosiery on the ground floor.",
+  "t": "Cửa hàng bách hóa bán tất và quần tất ở tầng trệt."
+ },
+ {
+  "w": "lingerie",
+  "p": "n",
+  "i": "/ˌlɑːnʒəˈreɪ/",
+  "m": "đồ lót nữ",
+  "e": "The company is best known for its elegant silk lingerie.",
+  "t": "Công ty được biết đến nhiều nhất với dòng đồ lót lụa thanh lịch."
+ },
+ {
+  "w": "androgynous",
+  "p": "adj",
+  "i": "/ænˈdrɑːdʒənəs/",
+  "m": "phi giới tính, trung tính (phong cách)",
+  "e": "Her androgynous style mixes sharp suits with delicate jewelry.",
+  "t": "Phong cách trung tính của cô ấy kết hợp bộ vest sắc sảo với trang sức tinh tế."
+ },
+ {
+  "w": "goth",
+  "p": "n",
+  "i": "/ɡɑːθ/",
+  "m": "người theo phong cách goth (đồ đen u tối)",
+  "e": "As a teenager, he was a goth who dressed only in black.",
+  "t": "Hồi thiếu niên, anh ấy theo phong cách goth và chỉ mặc đồ đen."
+ },
+ {
+  "w": "athleisure",
+  "p": "n",
+  "i": "/ˈæθleʒər/",
+  "m": "đồ thể thao mặc hằng ngày",
+  "e": "Athleisure lets people wear gym clothes almost anywhere these days.",
+  "t": "Thời trang thể thao thường ngày cho phép mọi người mặc đồ tập gần như ở bất cứ đâu."
+ },
+ {
+  "w": "structured",
+  "p": "adj",
+  "i": "/ˈstrʌktʃərd/",
+  "m": "đứng dáng, có phom cứng",
+  "e": "A structured blazer instantly makes jeans look more formal.",
+  "t": "Một chiếc áo vest đứng phom lập tức khiến quần jean trông trang trọng hơn."
+ },
+ {
+  "w": "signature style",
+  "p": "n",
+  "i": "/ˈsɪɡnətʃər ˌstaɪl/",
+  "m": "phong cách đặc trưng riêng",
+  "e": "Red lipstick and dark sunglasses became her signature style.",
+  "t": "Son đỏ và kính râm sẫm màu trở thành phong cách đặc trưng của cô ấy."
+ },
+ {
+  "w": "edgy",
+  "p": "adj",
+  "i": "/ˈedʒi/",
+  "m": "cá tính, táo bạo, nổi loạn",
+  "e": "Leather jackets and studded boots give any outfit an edgy look.",
+  "t": "Áo khoác da và bốt đinh tán tạo cho mọi bộ trang phục vẻ cá tính."
+ },
+ {
+  "w": "polished",
+  "p": "adj",
+  "i": "/ˈpɑːlɪʃt/",
+  "m": "chỉn chu, chau chuốt",
+  "e": "Interviewers expect candidates to look polished and professional.",
+  "t": "Người phỏng vấn mong ứng viên trông chỉn chu và chuyên nghiệp."
+ },
+ {
+  "w": "slouchy",
+  "p": "adj",
+  "i": "/ˈslaʊtʃi/",
+  "m": "rộng rủ, xuề xòa thoải mái",
+  "e": "She paired a slouchy sweater with slim black trousers.",
+  "t": "Cô ấy phối áo len rộng rủ với quần đen ôm."
+ },
+ {
+  "w": "form-fitting",
+  "p": "adj",
+  "i": "/ˈfɔːrm ˌfɪtɪŋ/",
+  "m": "bó sát theo đường cong cơ thể",
+  "e": "The dancer wore a form-fitting dress that moved with her body.",
+  "t": "Vũ công mặc chiếc váy bó sát chuyển động theo cơ thể cô."
+ },
+ {
+  "w": "boxy",
+  "p": "adj",
+  "i": "/ˈbɑːksi/",
+  "m": "dáng hộp, suông vuông",
+  "e": "Boxy jackets with wide shoulders were fashionable in the nineties.",
+  "t": "Áo khoác dáng hộp vai rộng từng thịnh hành vào thập niên chín mươi."
+ },
+ {
+  "w": "plus-size",
+  "p": "adj",
+  "i": "/ˈplʌs saɪz/",
+  "m": "cỡ lớn, ngoại cỡ",
+  "e": "More brands now design stylish clothes in plus-size ranges.",
+  "t": "Ngày càng nhiều thương hiệu thiết kế quần áo đẹp cho người ngoại cỡ."
+ },
+ {
+  "w": "boho",
+  "p": "adj",
+  "i": "/ˈboʊhoʊ/",
+  "m": "phong cách du mục phóng khoáng",
+  "e": "Flowing skirts and fringed bags are typical of boho fashion.",
+  "t": "Váy xòe bay bổng và túi tua rua là nét đặc trưng của thời trang boho."
+ },
+ {
+  "w": "serum",
+  "p": "n",
+  "i": "/ˈsɪrəm/",
+  "m": "tinh chất dưỡng da (serum)",
+  "e": "Apply a few drops of serum before your moisturizer each morning.",
+  "t": "Thoa vài giọt tinh chất trước kem dưỡng ẩm mỗi sáng."
+ },
+ {
+  "w": "toner",
+  "p": "n",
+  "i": "/ˈtoʊnər/",
+  "m": "nước cân bằng da, nước hoa hồng",
+  "e": "Use a gentle toner to remove any dirt left after cleansing.",
+  "t": "Dùng nước cân bằng dịu nhẹ để làm sạch bụi bẩn còn sót sau khi rửa mặt."
+ },
+ {
+  "w": "bronzer",
+  "p": "n",
+  "i": "/ˈbrɑːnzər/",
+  "m": "phấn màu đồng (tạo da rám nắng)",
+  "e": "A light dusting of bronzer gives pale skin a healthy glow.",
+  "t": "Một lớp phấn màu đồng mỏng giúp làn da nhợt nhạt trông khỏe khoắn."
+ },
+ {
+  "w": "pigmentation",
+  "p": "n",
+  "i": "/ˌpɪɡmənˈteɪʃən/",
+  "m": "sắc tố da, đốm sắc tố",
+  "e": "Too much sun can cause uneven pigmentation on the cheeks.",
+  "t": "Phơi nắng quá nhiều có thể gây sắc tố da không đều trên má."
+ },
+ {
+  "w": "cuticle",
+  "p": "n",
+  "i": "/ˈkjuːtɪkəl/",
+  "m": "lớp biểu bì quanh móng",
+  "e": "The manicurist gently pushed back each cuticle before painting the nails.",
+  "t": "Thợ làm móng nhẹ nhàng đẩy lớp da quanh móng trước khi sơn."
+ },
+ {
+  "w": "follicle",
+  "p": "n",
+  "i": "/ˈfɑːlɪkəl/",
+  "m": "nang tóc, nang lông",
+  "e": "Harsh chemical dyes can damage every hair follicle on your scalp.",
+  "t": "Thuốc nhuộm hóa chất mạnh có thể làm hại mọi nang tóc trên da đầu."
+ },
+ {
+  "w": "collagen",
+  "p": "n",
+  "i": "/ˈkɑːlədʒən/",
+  "m": "collagen (chất giữ da đàn hồi)",
+  "e": "Our skin produces less collagen as we grow older.",
+  "t": "Da chúng ta sản sinh ít collagen hơn khi càng lớn tuổi."
+ },
+ {
+  "w": "filler",
+  "p": "n",
+  "i": "/ˈfɪlər/",
+  "m": "chất làm đầy (tiêm thẩm mỹ)",
+  "e": "She had filler injected to smooth the lines around her mouth.",
+  "t": "Cô ấy tiêm chất làm đầy để xóa các nếp nhăn quanh miệng."
+ },
+ {
+  "w": "perfumer",
+  "p": "n",
+  "i": "/pərˈfjuːmər/",
+  "m": "người pha chế nước hoa",
+  "e": "The perfumer blended jasmine and sandalwood into a new fragrance.",
+  "t": "Người pha chế nước hoa kết hợp hoa nhài và gỗ đàn hương thành một mùi hương mới."
+ },
+ {
+  "w": "scent",
+  "p": "n",
+  "i": "/sent/",
+  "m": "mùi hương (nước hoa)",
+  "e": "Her favorite scent is a light perfume with notes of rose.",
+  "t": "Mùi hương yêu thích của cô ấy là một loại nước hoa nhẹ thoảng hương hồng."
+ },
+ {
+  "w": "hypoallergenic",
+  "p": "adj",
+  "i": "/ˌhaɪpoʊˌælərˈdʒenɪk/",
+  "m": "ít gây dị ứng",
+  "e": "Sensitive skin needs hypoallergenic makeup without strong perfumes.",
+  "t": "Da nhạy cảm cần mỹ phẩm ít gây dị ứng và không có hương liệu mạnh."
+ },
+ {
+  "w": "updo",
+  "p": "n",
+  "i": "/ˈʌpduː/",
+  "m": "kiểu tóc búi cao, vấn cao",
+  "e": "The bride chose an elegant updo decorated with tiny pearls.",
+  "t": "Cô dâu chọn kiểu tóc búi cao thanh lịch điểm những hạt ngọc trai nhỏ."
+ },
+ {
+  "w": "tassel",
+  "p": "n",
+  "i": "/ˈtæsəl/",
+  "m": "tua rua (trang trí)",
+  "e": "Each earring ended in a long silk tassel that swayed gently.",
+  "t": "Mỗi chiếc khuyên tai kết thúc bằng một dải tua lụa dài đung đưa nhẹ."
+ },
+ {
+  "w": "fringe",
+  "p": "n",
+  "i": "/frɪndʒ/",
+  "m": "đường viền tua rua",
+  "e": "The cowboy jacket had leather fringe along both sleeves.",
+  "t": "Chiếc áo khoác cao bồi có viền tua rua bằng da dọc hai tay áo."
+ },
+ {
+  "w": "rhinestone",
+  "p": "n",
+  "i": "/ˈraɪnstoʊn/",
+  "m": "đá lấp lánh giả kim cương",
+  "e": "The singer's stage costume sparkled with a rhinestone on every seam.",
+  "t": "Trang phục biểu diễn của ca sĩ lấp lánh với đá đính trên mọi đường may."
+ },
+ {
+  "w": "choker",
+  "p": "n",
+  "i": "/ˈtʃoʊkər/",
+  "m": "vòng cổ ôm sát cổ",
+  "e": "She wore a black velvet choker with her evening dress.",
+  "t": "Cô ấy đeo vòng cổ nhung đen ôm sát với váy dạ hội."
+ },
+ {
+  "w": "locket",
+  "p": "n",
+  "i": "/ˈlɑːkɪt/",
+  "m": "mặt dây chuyền có ngăn đựng ảnh",
+  "e": "He keeps a photo of his grandmother in a silver locket.",
+  "t": "Anh ấy giữ ảnh bà trong một mặt dây chuyền bạc có ngăn."
+ },
+ {
+  "w": "costume jewelry",
+  "p": "n",
+  "i": "/ˈkɑːstuːm ˌdʒuːəlri/",
+  "m": "trang sức giả, trang sức thời trang",
+  "e": "Costume jewelry lets you follow trends without spending a fortune.",
+  "t": "Trang sức thời trang giúp bạn theo kịp xu hướng mà không tốn cả gia tài."
+ },
+ {
+  "w": "clothing swap",
+  "p": "n",
+  "i": "/ˈkloʊðɪŋ ˌswɑːp/",
+  "m": "buổi trao đổi quần áo cũ",
+  "e": "Our office holds a clothing swap every spring to reduce waste.",
+  "t": "Văn phòng chúng tôi tổ chức trao đổi quần áo mỗi mùa xuân để giảm rác thải."
+ },
+ {
+  "w": "upcycling",
+  "p": "n",
+  "i": "/ˈʌpsaɪklɪŋ/",
+  "m": "tái chế sáng tạo (biến đồ cũ thành đồ mới)",
+  "e": "Upcycling turns old jeans into bags, cushions and patchwork jackets.",
+  "t": "Tái chế sáng tạo biến quần jean cũ thành túi, gối và áo khoác chắp vá."
+ },
+ {
+  "w": "vegan leather",
+  "p": "n",
+  "i": "/ˌviːɡən ˈleðər/",
+  "m": "da thuần chay (không từ động vật)",
+  "e": "Vegan leather is often made from plastic or plant fibers.",
+  "t": "Da thuần chay thường được làm từ nhựa hoặc sợi thực vật."
+ },
+ {
+  "w": "microfiber",
+  "p": "n",
+  "i": "/ˈmaɪkroʊfaɪbər/",
+  "m": "sợi siêu mảnh",
+  "e": "Washing synthetic clothes sheds microfiber pollution into rivers and oceans.",
+  "t": "Giặt quần áo sợi tổng hợp thải ô nhiễm sợi siêu mảnh ra sông và biển."
+ },
+ {
+  "w": "rental fashion",
+  "p": "n",
+  "i": "/ˈrentəl ˌfæʃən/",
+  "m": "dịch vụ thuê đồ thời trang",
+  "e": "Rental fashion lets people wear designer dresses for a fraction of the price.",
+  "t": "Dịch vụ thuê đồ cho phép mọi người mặc váy hàng hiệu với giá chỉ bằng một phần nhỏ."
+ },
+ {
+  "w": "cruelty-free",
+  "p": "adj",
+  "i": "/ˌkruːəlti ˈfriː/",
+  "m": "không thử nghiệm trên động vật",
+  "e": "She only buys cruelty-free cosmetics that are never tested on animals.",
+  "t": "Cô ấy chỉ mua mỹ phẩm không bao giờ thử nghiệm trên động vật."
+ },
+ {
+  "w": "dewy",
+  "p": "adj",
+  "i": "/ˈduːi/",
+  "m": "căng mọng, ẩm mượt (làn da)",
+  "e": "This foundation gives the skin a fresh, dewy finish.",
+  "t": "Loại kem nền này tạo cho làn da lớp hoàn thiện tươi tắn, căng mọng."
  }
 ]

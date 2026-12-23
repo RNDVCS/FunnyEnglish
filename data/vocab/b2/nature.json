@@ -718,5 +718,605 @@
   "m": "khu bảo tồn thiên nhiên",
   "e": "Hunting is not allowed in the nature reserve.",
   "t": "Săn bắn bị cấm trong khu bảo tồn thiên nhiên."
+ },
+ {
+  "w": "ecologist",
+  "p": "n",
+  "i": "/iˈkɑːlədʒɪst/",
+  "m": "nhà sinh thái học",
+  "e": "The ecologist counted the birds living near the lake.",
+  "t": "Nhà sinh thái học đã đếm những con chim sống gần hồ."
+ },
+ {
+  "w": "pest",
+  "p": "n",
+  "i": "/pest/",
+  "m": "loài gây hại",
+  "e": "Farmers consider this beetle a serious pest.",
+  "t": "Nông dân coi loài bọ cánh cứng này là loài gây hại nghiêm trọng."
+ },
+ {
+  "w": "food web",
+  "p": "n",
+  "i": "/ˈfuːd ˌweb/",
+  "m": "lưới thức ăn",
+  "e": "Losing one small fish can disturb the entire food web.",
+  "t": "Mất đi một loài cá nhỏ có thể làm xáo trộn cả lưới thức ăn."
+ },
+ {
+  "w": "life cycle",
+  "p": "n",
+  "i": "/ˈlaɪf ˌsaɪkəl/",
+  "m": "vòng đời",
+  "e": "A frog's life cycle begins with a tiny egg.",
+  "t": "Vòng đời của loài ếch bắt đầu từ một quả trứng nhỏ xíu."
+ },
+ {
+  "w": "mating",
+  "p": "n",
+  "i": "/ˈmeɪtɪŋ/",
+  "m": "sự giao phối",
+  "e": "Many frogs return to the same pond for mating.",
+  "t": "Nhiều con ếch quay về cùng một cái ao để giao phối."
+ },
+ {
+  "w": "sighting",
+  "p": "n",
+  "i": "/ˈsaɪtɪŋ/",
+  "m": "lần trông thấy (động vật hiếm)",
+  "e": "Villagers reported a rare sighting of a wild tiger.",
+  "t": "Dân làng báo tin một lần hiếm hoi trông thấy hổ hoang dã."
+ },
+ {
+  "w": "fin",
+  "p": "n",
+  "i": "/fɪn/",
+  "m": "vây cá",
+  "e": "A shark's fin suddenly appeared above the water.",
+  "t": "Vây của một con cá mập bất ngờ nhô lên khỏi mặt nước."
+ },
+ {
+  "w": "gill",
+  "p": "n",
+  "i": "/ɡɪl/",
+  "m": "mang cá",
+  "e": "Fish breathe by pushing water across their gills.",
+  "t": "Cá thở bằng cách đẩy nước chảy qua mang."
+ },
+ {
+  "w": "scale",
+  "p": "n",
+  "i": "/skeɪl/",
+  "m": "vảy (cá, bò sát)",
+  "e": "The fish was covered in shiny silver scales.",
+  "t": "Con cá được phủ một lớp vảy bạc óng ánh."
+ },
+ {
+  "w": "snout",
+  "p": "n",
+  "i": "/snaʊt/",
+  "m": "mõm (lợn, cá sấu)",
+  "e": "The pig pushed its snout deep into the mud.",
+  "t": "Con lợn dúi sâu mõm vào bùn."
+ },
+ {
+  "w": "whisker",
+  "p": "n",
+  "i": "/ˈwɪskər/",
+  "m": "ria (mèo, chuột)",
+  "e": "A cat uses its whiskers to sense nearby objects.",
+  "t": "Mèo dùng ria để cảm nhận các vật ở gần."
+ },
+ {
+  "w": "hoof",
+  "p": "n",
+  "i": "/huːf/",
+  "m": "móng guốc",
+  "e": "The horse hurt its hoof on a sharp stone.",
+  "t": "Con ngựa bị thương ở móng guốc vì một hòn đá sắc."
+ },
+ {
+  "w": "mane",
+  "p": "n",
+  "i": "/meɪn/",
+  "m": "bờm (sư tử, ngựa)",
+  "e": "The male lion has a thick golden mane.",
+  "t": "Sư tử đực có bộ bờm dày màu vàng óng."
+ },
+ {
+  "w": "horn",
+  "p": "n",
+  "i": "/hɔːrn/",
+  "m": "sừng",
+  "e": "Poachers kill rhinos for their valuable horn.",
+  "t": "Những kẻ săn trộm giết tê giác để lấy chiếc sừng quý giá."
+ },
+ {
+  "w": "venom",
+  "p": "n",
+  "i": "/ˈvenəm/",
+  "m": "nọc độc",
+  "e": "The snake's venom can kill a person within hours.",
+  "t": "Nọc độc của con rắn có thể giết chết một người trong vài giờ."
+ },
+ {
+  "w": "fang",
+  "p": "n",
+  "i": "/fæŋ/",
+  "m": "răng nanh (rắn, thú)",
+  "e": "The snake sank its fangs into the mouse.",
+  "t": "Con rắn cắm răng nanh vào con chuột."
+ },
+ {
+  "w": "tentacle",
+  "p": "n",
+  "i": "/ˈtentəkəl/",
+  "m": "xúc tu",
+  "e": "An octopus can taste things with its tentacles.",
+  "t": "Bạch tuộc có thể nếm đồ vật bằng các xúc tu."
+ },
+ {
+  "w": "tadpole",
+  "p": "n",
+  "i": "/ˈtædpoʊl/",
+  "m": "nòng nọc",
+  "e": "The pond was full of tiny black tadpoles.",
+  "t": "Cái ao đầy những con nòng nọc nhỏ màu đen."
+ },
+ {
+  "w": "ape",
+  "p": "n",
+  "i": "/eɪp/",
+  "m": "vượn người",
+  "e": "Gorillas and chimpanzees are both types of ape.",
+  "t": "Khỉ đột và tinh tinh đều là loài vượn người."
+ },
+ {
+  "w": "pouch",
+  "p": "n",
+  "i": "/paʊtʃ/",
+  "m": "túi (của thú có túi)",
+  "e": "A baby kangaroo lives in its mother's pouch.",
+  "t": "Chuột túi con sống trong túi của mẹ."
+ },
+ {
+  "w": "den",
+  "p": "n",
+  "i": "/den/",
+  "m": "hang ổ (của thú)",
+  "e": "The fox carried the food back to its den.",
+  "t": "Con cáo tha thức ăn về hang."
+ },
+ {
+  "w": "troop",
+  "p": "n",
+  "i": "/truːp/",
+  "m": "đàn (khỉ)",
+  "e": "A troop of monkeys stole food from the tourists.",
+  "t": "Một đàn khỉ đã lấy trộm thức ăn của du khách."
+ },
+ {
+  "w": "wingspan",
+  "p": "n",
+  "i": "/ˈwɪŋspæn/",
+  "m": "sải cánh",
+  "e": "This eagle has a wingspan of over two meters.",
+  "t": "Loài đại bàng này có sải cánh dài hơn hai mét."
+ },
+ {
+  "w": "songbird",
+  "p": "n",
+  "i": "/ˈsɔːŋbɝːd/",
+  "m": "chim biết hót",
+  "e": "Pet cats kill millions of songbirds every year.",
+  "t": "Mèo nhà giết hàng triệu con chim biết hót mỗi năm."
+ },
+ {
+  "w": "cold-blooded",
+  "p": "adj",
+  "i": "/ˌkoʊldˈblʌdɪd/",
+  "m": "máu lạnh (động vật)",
+  "e": "Lizards are cold-blooded, so they need the sun's heat.",
+  "t": "Thằn lằn là động vật máu lạnh nên chúng cần hơi ấm mặt trời."
+ },
+ {
+  "w": "warm-blooded",
+  "p": "adj",
+  "i": "/ˌwɔːrmˈblʌdɪd/",
+  "m": "máu nóng (động vật)",
+  "e": "Birds and mammals are warm-blooded animals.",
+  "t": "Chim và thú là động vật máu nóng."
+ },
+ {
+  "w": "carnivorous",
+  "p": "adj",
+  "i": "/kɑːrˈnɪvərəs/",
+  "m": "ăn thịt",
+  "e": "Some carnivorous plants trap and eat insects.",
+  "t": "Một số loài cây ăn thịt bẫy và ăn côn trùng."
+ },
+ {
+  "w": "stalk",
+  "p": "v",
+  "i": "/stɔːk/",
+  "m": "rình theo (con mồi)",
+  "e": "The tiger stalked the deer through the tall grass.",
+  "t": "Con hổ rình theo con nai xuyên qua đám cỏ cao."
+ },
+ {
+  "w": "hibernation",
+  "p": "n",
+  "i": "/ˌhaɪbərˈneɪʃən/",
+  "m": "sự ngủ đông",
+  "e": "Bears lose a lot of weight during hibernation.",
+  "t": "Gấu sụt cân rất nhiều trong thời gian ngủ đông."
+ },
+ {
+  "w": "seedling",
+  "p": "n",
+  "i": "/ˈsiːdlɪŋ/",
+  "m": "cây con",
+  "e": "Volunteers planted thousands of seedlings on the hillside.",
+  "t": "Các tình nguyện viên đã trồng hàng nghìn cây con trên sườn đồi."
+ },
+ {
+  "w": "fern",
+  "p": "n",
+  "i": "/fɝːn/",
+  "m": "cây dương xỉ",
+  "e": "Ferns grow well in damp and shady forests.",
+  "t": "Dương xỉ phát triển tốt trong những khu rừng ẩm và râm mát."
+ },
+ {
+  "w": "cactus",
+  "p": "n",
+  "i": "/ˈkæktəs/",
+  "m": "cây xương rồng",
+  "e": "A cactus stores water in its thick stem.",
+  "t": "Cây xương rồng trữ nước trong thân dày của nó."
+ },
+ {
+  "w": "orchid",
+  "p": "n",
+  "i": "/ˈɔːrkɪd/",
+  "m": "hoa lan",
+  "e": "This rare orchid grows on only one island.",
+  "t": "Loài lan quý hiếm này chỉ mọc trên một hòn đảo."
+ },
+ {
+  "w": "ivy",
+  "p": "n",
+  "i": "/ˈaɪvi/",
+  "m": "cây thường xuân",
+  "e": "Ivy had covered the old stone wall.",
+  "t": "Cây thường xuân đã phủ kín bức tường đá cũ."
+ },
+ {
+  "w": "vine",
+  "p": "n",
+  "i": "/vaɪn/",
+  "m": "cây dây leo",
+  "e": "Monkeys swung from vine to vine through the jungle.",
+  "t": "Những chú khỉ đu từ dây leo này sang dây leo khác khắp khu rừng."
+ },
+ {
+  "w": "evergreen",
+  "p": "adj",
+  "i": "/ˈevərɡriːn/",
+  "m": "thường xanh",
+  "e": "Pine trees are evergreen and keep their needles all winter.",
+  "t": "Cây thông là cây thường xanh, giữ lá kim suốt mùa đông."
+ },
+ {
+  "w": "timber",
+  "p": "n",
+  "i": "/ˈtɪmbər/",
+  "m": "gỗ (khai thác, xây dựng)",
+  "e": "The forest was cleared so the timber could be sold.",
+  "t": "Khu rừng bị phát quang để bán gỗ."
+ },
+ {
+  "w": "orchard",
+  "p": "n",
+  "i": "/ˈɔːrtʃərd/",
+  "m": "vườn cây ăn quả",
+  "e": "The village is surrounded by apple orchards.",
+  "t": "Ngôi làng được bao quanh bởi những vườn táo."
+ },
+ {
+  "w": "grassland",
+  "p": "n",
+  "i": "/ˈɡræslænd/",
+  "m": "đồng cỏ",
+  "e": "Zebras and antelopes graze on the open grassland.",
+  "t": "Ngựa vằn và linh dương gặm cỏ trên đồng cỏ rộng."
+ },
+ {
+  "w": "prairie",
+  "p": "n",
+  "i": "/ˈpreri/",
+  "m": "thảo nguyên (Bắc Mỹ)",
+  "e": "Huge herds of bison once roamed the prairie.",
+  "t": "Những đàn bò rừng khổng lồ từng lang thang khắp thảo nguyên."
+ },
+ {
+  "w": "weedkiller",
+  "p": "n",
+  "i": "/ˈwiːdkɪlər/",
+  "m": "thuốc diệt cỏ",
+  "e": "Some weedkillers can harm bees and other insects.",
+  "t": "Một số loại thuốc diệt cỏ có thể gây hại cho ong và các côn trùng khác."
+ },
+ {
+  "w": "volcanic",
+  "p": "adj",
+  "i": "/vɑːlˈkænɪk/",
+  "m": "thuộc núi lửa",
+  "e": "The island's black beaches are made of volcanic rock.",
+  "t": "Những bãi biển đen trên đảo được tạo nên từ đá núi lửa."
+ },
+ {
+  "w": "granite",
+  "p": "n",
+  "i": "/ˈɡrænɪt/",
+  "m": "đá granit, đá hoa cương",
+  "e": "These mountains are made mostly of hard granite.",
+  "t": "Những ngọn núi này chủ yếu được tạo nên từ đá granit cứng."
+ },
+ {
+  "w": "marble",
+  "p": "n",
+  "i": "/ˈmɑːrbəl/",
+  "m": "đá cẩm thạch",
+  "e": "The temple was built from white marble.",
+  "t": "Ngôi đền được xây bằng đá cẩm thạch trắng."
+ },
+ {
+  "w": "clay",
+  "p": "n",
+  "i": "/kleɪ/",
+  "m": "đất sét",
+  "e": "Water does not drain easily through heavy clay.",
+  "t": "Nước không dễ thấm qua lớp đất sét nặng."
+ },
+ {
+  "w": "mountain range",
+  "p": "n",
+  "i": "/ˈmaʊntən ˌreɪndʒ/",
+  "m": "dãy núi",
+  "e": "The river begins high in a snowy mountain range.",
+  "t": "Con sông bắt nguồn từ trên cao trong một dãy núi phủ tuyết."
+ },
+ {
+  "w": "highlands",
+  "p": "n",
+  "i": "/ˈhaɪləndz/",
+  "m": "vùng cao nguyên",
+  "e": "Coffee grows well in the cool highlands.",
+  "t": "Cà phê phát triển tốt ở vùng cao nguyên mát mẻ."
+ },
+ {
+  "w": "lowland",
+  "p": "n",
+  "i": "/ˈloʊlənd/",
+  "m": "vùng đất thấp",
+  "e": "Most of the country's rice is grown in the lowlands.",
+  "t": "Phần lớn lúa gạo của đất nước được trồng ở vùng đất thấp."
+ },
+ {
+  "w": "sinkhole",
+  "p": "n",
+  "i": "/ˈsɪŋkhoʊl/",
+  "m": "hố sụt",
+  "e": "A huge sinkhole suddenly opened up in the road.",
+  "t": "Một hố sụt khổng lồ bất ngờ xuất hiện trên đường."
+ },
+ {
+  "w": "quarry",
+  "p": "n",
+  "i": "/ˈkwɔːri/",
+  "m": "mỏ đá",
+  "e": "Stone for the bridge came from a local quarry.",
+  "t": "Đá xây cây cầu được lấy từ một mỏ đá địa phương."
+ },
+ {
+  "w": "hot spring",
+  "p": "n",
+  "i": "/ˌhɑːt ˈsprɪŋ/",
+  "m": "suối nước nóng",
+  "e": "Snow monkeys warm themselves in the hot spring.",
+  "t": "Những chú khỉ tuyết sưởi ấm trong suối nước nóng."
+ },
+ {
+  "w": "current",
+  "p": "n",
+  "i": "/ˈkɝːənt/",
+  "m": "dòng chảy (nước, biển)",
+  "e": "The strong current carried the boat out to sea.",
+  "t": "Dòng chảy mạnh đã cuốn chiếc thuyền ra biển."
+ },
+ {
+  "w": "tidal",
+  "p": "adj",
+  "i": "/ˈtaɪdəl/",
+  "m": "thuộc thủy triều",
+  "e": "Many crabs live in tidal pools along the shore.",
+  "t": "Nhiều loài cua sống trong các vũng nước thủy triều dọc bờ biển."
+ },
+ {
+  "w": "high tide",
+  "p": "n",
+  "i": "/ˌhaɪ ˈtaɪd/",
+  "m": "thủy triều lên",
+  "e": "The beach disappears completely at high tide.",
+  "t": "Bãi biển biến mất hoàn toàn khi thủy triều lên."
+ },
+ {
+  "w": "low tide",
+  "p": "n",
+  "i": "/ˌloʊ ˈtaɪd/",
+  "m": "thủy triều xuống",
+  "e": "At low tide you can walk across to the island.",
+  "t": "Khi thủy triều xuống, bạn có thể đi bộ sang đảo."
+ },
+ {
+  "w": "seabed",
+  "p": "n",
+  "i": "/ˈsiːbed/",
+  "m": "đáy biển",
+  "e": "The old wreck lies on the seabed near the coast.",
+  "t": "Xác con tàu cũ nằm dưới đáy biển gần bờ."
+ },
+ {
+  "w": "freshwater",
+  "p": "adj",
+  "i": "/ˈfreʃwɔːtər/",
+  "m": "(thuộc) nước ngọt",
+  "e": "Salmon swim from the sea into freshwater rivers.",
+  "t": "Cá hồi bơi từ biển vào các con sông nước ngọt."
+ },
+ {
+  "w": "seaweed",
+  "p": "n",
+  "i": "/ˈsiːwiːd/",
+  "m": "rong biển",
+  "e": "Seaweed had washed up all along the beach.",
+  "t": "Rong biển dạt vào khắp dọc bãi biển."
+ },
+ {
+  "w": "rapids",
+  "p": "n",
+  "i": "/ˈræpɪdz/",
+  "m": "ghềnh, đoạn nước xiết",
+  "e": "The canoe turned over in the fast rapids.",
+  "t": "Chiếc xuồng bị lật ở đoạn ghềnh nước xiết."
+ },
+ {
+  "w": "brook",
+  "p": "n",
+  "i": "/brʊk/",
+  "m": "suối nhỏ",
+  "e": "A small brook runs through the meadow.",
+  "t": "Một con suối nhỏ chảy qua đồng cỏ."
+ },
+ {
+  "w": "upstream",
+  "p": "adv",
+  "i": "/ˌʌpˈstriːm/",
+  "m": "ngược dòng",
+  "e": "Salmon swim upstream to lay their eggs.",
+  "t": "Cá hồi bơi ngược dòng để đẻ trứng."
+ },
+ {
+  "w": "downstream",
+  "p": "adv",
+  "i": "/ˌdaʊnˈstriːm/",
+  "m": "xuôi dòng, về phía hạ lưu",
+  "e": "The chemicals were carried downstream to the villages.",
+  "t": "Các hóa chất bị cuốn xuôi dòng đến các ngôi làng."
+ },
+ {
+  "w": "riverbed",
+  "p": "n",
+  "i": "/ˈrɪvərbed/",
+  "m": "lòng sông",
+  "e": "During the drought the riverbed was completely dry.",
+  "t": "Trong đợt hạn hán, lòng sông khô cạn hoàn toàn."
+ },
+ {
+  "w": "waterway",
+  "p": "n",
+  "i": "/ˈwɔːtərweɪ/",
+  "m": "đường thủy, kênh rạch",
+  "e": "Plastic waste is blocking the city's waterways.",
+  "t": "Rác thải nhựa đang làm tắc nghẽn kênh rạch của thành phố."
+ },
+ {
+  "w": "rip current",
+  "p": "n",
+  "i": "/ˈrɪp ˌkɝːənt/",
+  "m": "dòng chảy xa bờ",
+  "e": "A rip current can pull swimmers far from the shore.",
+  "t": "Dòng chảy xa bờ có thể kéo người bơi ra rất xa bờ."
+ },
+ {
+  "w": "marine life",
+  "p": "n",
+  "i": "/məˈriːn ˌlaɪf/",
+  "m": "sinh vật biển",
+  "e": "Plastic in the ocean is harming marine life.",
+  "t": "Nhựa trong đại dương đang gây hại cho sinh vật biển."
+ },
+ {
+  "w": "ranger",
+  "p": "n",
+  "i": "/ˈreɪndʒər/",
+  "m": "kiểm lâm",
+  "e": "Rangers patrol the park day and night to stop poachers.",
+  "t": "Kiểm lâm tuần tra công viên ngày đêm để ngăn chặn kẻ săn trộm."
+ },
+ {
+  "w": "ivory",
+  "p": "n",
+  "i": "/ˈaɪvəri/",
+  "m": "ngà voi",
+  "e": "The sale of ivory is now banned in many countries.",
+  "t": "Việc buôn bán ngà voi hiện bị cấm ở nhiều quốc gia."
+ },
+ {
+  "w": "captivity",
+  "p": "n",
+  "i": "/kæpˈtɪvəti/",
+  "m": "tình trạng bị nuôi nhốt",
+  "e": "Pandas rarely breed successfully in captivity.",
+  "t": "Gấu trúc hiếm khi sinh sản thành công trong điều kiện nuôi nhốt."
+ },
+ {
+  "w": "threatened",
+  "p": "adj",
+  "i": "/ˈθretənd/",
+  "m": "bị đe dọa (tuyệt chủng)",
+  "e": "This frog is now listed as a threatened species.",
+  "t": "Loài ếch này hiện được xếp vào nhóm loài bị đe dọa."
+ },
+ {
+  "w": "replant",
+  "p": "v",
+  "i": "/ˌriːˈplænt/",
+  "m": "trồng lại",
+  "e": "The company promised to replant the cleared forest.",
+  "t": "Công ty hứa sẽ trồng lại khu rừng đã bị chặt phá."
+ },
+ {
+  "w": "wildlife trade",
+  "p": "n",
+  "i": "/ˈwaɪldlaɪf ˌtreɪd/",
+  "m": "buôn bán động vật hoang dã",
+  "e": "The illegal wildlife trade threatens many rare species.",
+  "t": "Nạn buôn bán động vật hoang dã trái phép đe dọa nhiều loài quý hiếm."
+ },
+ {
+  "w": "protected area",
+  "p": "n",
+  "i": "/prəˈtektɪd ˌeriə/",
+  "m": "khu bảo tồn, khu được bảo vệ",
+  "e": "Hunting is not allowed inside the protected area.",
+  "t": "Không được phép săn bắn bên trong khu bảo tồn."
+ },
+ {
+  "w": "aquarium",
+  "p": "n",
+  "i": "/əˈkweriəm/",
+  "m": "thủy cung",
+  "e": "The aquarium cares for injured sea turtles.",
+  "t": "Thủy cung chăm sóc những con rùa biển bị thương."
+ },
+ {
+  "w": "fawn",
+  "p": "n",
+  "i": "/fɔːn/",
+  "m": "nai con",
+  "e": "A fawn was hiding quietly in the long grass.",
+  "t": "Một chú nai con đang lặng lẽ nấp trong đám cỏ cao."
  }
 ]

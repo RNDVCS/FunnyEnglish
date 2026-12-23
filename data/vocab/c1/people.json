@@ -718,5 +718,621 @@
   "m": "phá tan sự ngượng ngùng",
   "e": "A funny story helped break the ice at the start of dinner.",
   "t": "Một câu chuyện vui giúp phá tan sự ngượng ngùng lúc đầu bữa tối."
+ },
+ {
+  "w": "subconscious",
+  "p": "adj",
+  "i": "/sʌbˈkɑːnʃəs/",
+  "m": "thuộc tiềm thức",
+  "e": "Many of our fears come from subconscious memories of childhood.",
+  "t": "Nhiều nỗi sợ của chúng ta xuất phát từ những ký ức tuổi thơ trong tiềm thức."
+ },
+ {
+  "w": "denial",
+  "p": "n",
+  "i": "/dɪˈnaɪəl/",
+  "m": "sự chối bỏ (sự thật)",
+  "e": "He is still in denial about his drinking problem.",
+  "t": "Anh ta vẫn chối bỏ việc mình có vấn đề với rượu."
+ },
+ {
+  "w": "paranoid",
+  "p": "adj",
+  "i": "/ˈperənɔɪd/",
+  "m": "đa nghi, hoang tưởng",
+  "e": "She became paranoid that her colleagues were plotting against her.",
+  "t": "Cô ấy trở nên đa nghi rằng đồng nghiệp đang âm mưu chống lại mình."
+ },
+ {
+  "w": "obsessive",
+  "p": "adj",
+  "i": "/əbˈsesɪv/",
+  "m": "có tính ám ảnh, thái quá",
+  "e": "He is obsessive about keeping his desk perfectly tidy.",
+  "t": "Anh ấy bị ám ảnh với việc giữ bàn làm việc gọn gàng tuyệt đối."
+ },
+ {
+  "w": "claustrophobic",
+  "p": "adj",
+  "i": "/ˌklɔːstrəˈfoʊbɪk/",
+  "m": "sợ không gian kín",
+  "e": "I always feel claustrophobic in small crowded lifts.",
+  "t": "Tôi luôn thấy sợ hãi ngột ngạt trong thang máy nhỏ đông người."
+ },
+ {
+  "w": "traumatic",
+  "p": "adj",
+  "i": "/trəˈmætɪk/",
+  "m": "gây sang chấn tâm lý",
+  "e": "Losing a parent is a traumatic experience for any child.",
+  "t": "Mất cha hoặc mẹ là một trải nghiệm gây sang chấn cho bất kỳ đứa trẻ nào."
+ },
+ {
+  "w": "self-worth",
+  "p": "n",
+  "i": "/ˌself ˈwɝːθ/",
+  "m": "giá trị bản thân (tự cảm nhận)",
+  "e": "Her sense of self-worth grew after she found a job she loved.",
+  "t": "Cảm nhận về giá trị bản thân của cô ấy tăng lên sau khi tìm được công việc yêu thích."
+ },
+ {
+  "w": "passive-aggressive",
+  "p": "adj",
+  "i": "/ˌpæsɪv əˈɡresɪv/",
+  "m": "công kích ngầm, hằn học kín đáo",
+  "e": "Leaving rude notes on the fridge is very passive-aggressive.",
+  "t": "Để lại những mẩu giấy khiếm nhã trên tủ lạnh là kiểu công kích ngầm."
+ },
+ {
+  "w": "abusive",
+  "p": "adj",
+  "i": "/əˈbjuːsɪv/",
+  "m": "ngược đãi, bạo hành",
+  "e": "She finally escaped from an abusive relationship.",
+  "t": "Cuối cùng cô ấy cũng thoát khỏi một mối quan hệ bạo hành."
+ },
+ {
+  "w": "inclination",
+  "p": "n",
+  "i": "/ˌɪnkləˈneɪʃən/",
+  "m": "ý muốn, thiên hướng",
+  "e": "He has no inclination to settle down and start a family.",
+  "t": "Anh ấy không có ý muốn ổn định và lập gia đình."
+ },
+ {
+  "w": "self-awareness",
+  "p": "n",
+  "i": "/ˌself əˈwernəs/",
+  "m": "sự tự nhận thức",
+  "e": "Good leaders usually show a high degree of self-awareness.",
+  "t": "Lãnh đạo giỏi thường thể hiện mức độ tự nhận thức cao."
+ },
+ {
+  "w": "ego",
+  "p": "n",
+  "i": "/ˈiːɡoʊ/",
+  "m": "cái tôi",
+  "e": "Losing the match was a heavy blow to his ego.",
+  "t": "Thua trận là một đòn nặng giáng vào cái tôi của anh ấy."
+ },
+ {
+  "w": "self-pity",
+  "p": "n",
+  "i": "/ˌself ˈpɪti/",
+  "m": "sự tự thương hại",
+  "e": "Stop wallowing in self-pity and do something about it.",
+  "t": "Đừng chìm đắm trong sự tự thương hại nữa mà hãy làm gì đó đi."
+ },
+ {
+  "w": "outburst",
+  "p": "n",
+  "i": "/ˈaʊtbɝːst/",
+  "m": "cơn bộc phát (cảm xúc)",
+  "e": "His angry outburst shocked everyone at the meeting.",
+  "t": "Cơn giận bộc phát của anh ta khiến mọi người trong cuộc họp sửng sốt."
+ },
+ {
+  "w": "melancholy",
+  "p": "n",
+  "i": "/ˈmelənkɑːli/",
+  "m": "nỗi u sầu",
+  "e": "A sense of melancholy hung over the empty house.",
+  "t": "Một nỗi u sầu bao trùm ngôi nhà trống."
+ },
+ {
+  "w": "remorseful",
+  "p": "adj",
+  "i": "/rɪˈmɔːrsfəl/",
+  "m": "ăn năn, hối hận",
+  "e": "The young driver seemed genuinely remorseful in court.",
+  "t": "Người tài xế trẻ có vẻ thực sự ăn năn tại tòa."
+ },
+ {
+  "w": "exasperated",
+  "p": "adj",
+  "i": "/ɪɡˈzæspəreɪtɪd/",
+  "m": "bực tức, phát cáu",
+  "e": "The exasperated teacher sent him out of the room.",
+  "t": "Cô giáo bực tức đuổi cậu ta ra khỏi lớp."
+ },
+ {
+  "w": "dejected",
+  "p": "adj",
+  "i": "/dɪˈdʒektɪd/",
+  "m": "chán nản, ủ rũ",
+  "e": "The players looked dejected after their heavy defeat.",
+  "t": "Các cầu thủ trông ủ rũ sau thất bại nặng nề."
+ },
+ {
+  "w": "jubilant",
+  "p": "adj",
+  "i": "/ˈdʒuːbələnt/",
+  "m": "hân hoan, mừng rỡ",
+  "e": "The streets were full of jubilant fans after the final.",
+  "t": "Đường phố đầy những cổ động viên hân hoan sau trận chung kết."
+ },
+ {
+  "w": "apprehensive",
+  "p": "adj",
+  "i": "/ˌæprɪˈhensɪv/",
+  "m": "e ngại, lo âu",
+  "e": "She was apprehensive about meeting his parents for the first time.",
+  "t": "Cô ấy e ngại về việc gặp bố mẹ anh ấy lần đầu."
+ },
+ {
+  "w": "flustered",
+  "p": "adj",
+  "i": "/ˈflʌstərd/",
+  "m": "bối rối, luống cuống",
+  "e": "He got flustered when she asked about his salary.",
+  "t": "Anh ấy luống cuống khi cô hỏi về lương."
+ },
+ {
+  "w": "distraught",
+  "p": "adj",
+  "i": "/dɪˈstrɔːt/",
+  "m": "quẫn trí, đau khổ tột cùng",
+  "e": "The distraught mother searched everywhere for her missing son.",
+  "t": "Người mẹ quẫn trí tìm đứa con mất tích khắp nơi."
+ },
+ {
+  "w": "fondness",
+  "p": "n",
+  "i": "/ˈfɑːndnəs/",
+  "m": "sự yêu mến, quý mến",
+  "e": "She remembers her grandmother with great fondness.",
+  "t": "Cô ấy nhớ về bà với lòng yêu mến sâu sắc."
+ },
+ {
+  "w": "longing",
+  "p": "n",
+  "i": "/ˈlɔːŋɪŋ/",
+  "m": "nỗi khao khát, nhớ nhung",
+  "e": "After years abroad, he felt a deep longing for home.",
+  "t": "Sau nhiều năm ở nước ngoài, anh ấy nhớ nhà da diết."
+ },
+ {
+  "w": "spiteful",
+  "p": "adj",
+  "i": "/ˈspaɪtfəl/",
+  "m": "hằn học, độc địa",
+  "e": "Spreading those rumors was a spiteful thing to do.",
+  "t": "Tung những tin đồn đó là một việc làm độc địa."
+ },
+ {
+  "w": "hostility",
+  "p": "n",
+  "i": "/hɑːˈstɪləti/",
+  "m": "sự thù địch",
+  "e": "There was open hostility between the two families.",
+  "t": "Giữa hai gia đình có sự thù địch công khai."
+ },
+ {
+  "w": "detest",
+  "p": "v",
+  "i": "/dɪˈtest/",
+  "m": "ghét cay ghét đắng",
+  "e": "I detest people who are rude to waiters.",
+  "t": "Tôi ghét cay ghét đắng những người thô lỗ với bồi bàn."
+ },
+ {
+  "w": "platonic",
+  "p": "adj",
+  "i": "/pləˈtɑːnɪk/",
+  "m": "(quan hệ) thuần túy bạn bè",
+  "e": "Their relationship has always been purely platonic.",
+  "t": "Mối quan hệ của họ luôn chỉ thuần túy là tình bạn."
+ },
+ {
+  "w": "infidelity",
+  "p": "n",
+  "i": "/ˌɪnfəˈdeləti/",
+  "m": "sự không chung thủy",
+  "e": "Many marriages break down because of infidelity.",
+  "t": "Nhiều cuộc hôn nhân đổ vỡ vì sự không chung thủy."
+ },
+ {
+  "w": "fling",
+  "p": "n",
+  "i": "/flɪŋ/",
+  "m": "cuộc tình chóng vánh",
+  "e": "It was just a summer fling, nothing serious.",
+  "t": "Đó chỉ là một cuộc tình mùa hè chóng vánh, không có gì nghiêm túc."
+ },
+ {
+  "w": "kin",
+  "p": "n",
+  "i": "/kɪn/",
+  "m": "họ hàng, bà con",
+  "e": "She has no living kin apart from a distant cousin.",
+  "t": "Bà ấy không còn họ hàng nào ngoài một người anh họ xa."
+ },
+ {
+  "w": "alienate",
+  "p": "v",
+  "i": "/ˈeɪliəneɪt/",
+  "m": "làm cho xa lánh",
+  "e": "His constant criticism began to alienate his closest friends.",
+  "t": "Việc liên tục chỉ trích khiến những người bạn thân nhất dần xa lánh anh ta."
+ },
+ {
+  "w": "devotion",
+  "p": "n",
+  "i": "/dɪˈvoʊʃən/",
+  "m": "sự tận tụy, hết lòng",
+  "e": "Her devotion to her sick husband was remarkable.",
+  "t": "Sự tận tụy của bà dành cho người chồng ốm thật đáng nể."
+ },
+ {
+  "w": "incompatible",
+  "p": "adj",
+  "i": "/ˌɪnkəmˈpætəbəl/",
+  "m": "không hợp nhau",
+  "e": "They divorced because they were simply incompatible.",
+  "t": "Họ ly hôn vì đơn giản là không hợp nhau."
+ },
+ {
+  "w": "infancy",
+  "p": "n",
+  "i": "/ˈɪnfənsi/",
+  "m": "giai đoạn sơ sinh",
+  "e": "Two of their children died in infancy.",
+  "t": "Hai đứa con của họ mất khi còn sơ sinh."
+ },
+ {
+  "w": "bereaved",
+  "p": "adj",
+  "i": "/bɪˈriːvd/",
+  "m": "vừa mất người thân",
+  "e": "The charity offers support to bereaved parents.",
+  "t": "Tổ chức từ thiện hỗ trợ những bậc cha mẹ vừa mất con."
+ },
+ {
+  "w": "mourn",
+  "p": "v",
+  "i": "/mɔːrn/",
+  "m": "thương tiếc, để tang",
+  "e": "The whole village gathered to mourn the old teacher.",
+  "t": "Cả làng tụ họp để thương tiếc người thầy già."
+ },
+ {
+  "w": "condolence",
+  "p": "n",
+  "i": "/kənˈdoʊləns/",
+  "m": "sự chia buồn",
+  "e": "She wrote a letter of condolence to the widow.",
+  "t": "Cô ấy viết một lá thư chia buồn gửi người vợ góa."
+ },
+ {
+  "w": "senile",
+  "p": "adj",
+  "i": "/ˈsiːnaɪl/",
+  "m": "lẫn (do tuổi già)",
+  "e": "Her grandfather became senile in his nineties.",
+  "t": "Ông của cô ấy bị lẫn khi ngoài chín mươi tuổi."
+ },
+ {
+  "w": "childlike",
+  "p": "adj",
+  "i": "/ˈtʃaɪldlaɪk/",
+  "m": "hồn nhiên như trẻ thơ",
+  "e": "Even at eighty, he kept a childlike sense of wonder.",
+  "t": "Dù đã tám mươi tuổi, ông vẫn giữ sự tò mò hồn nhiên như trẻ thơ."
+ },
+ {
+  "w": "smirk",
+  "p": "v",
+  "i": "/smɝːk/",
+  "m": "cười nhếch mép, cười đắc ý",
+  "e": "He began to smirk when his rival made a mistake.",
+  "t": "Hắn bắt đầu nhếch mép cười khi đối thủ mắc lỗi."
+ },
+ {
+  "w": "scowl",
+  "p": "v",
+  "i": "/skaʊl/",
+  "m": "cau có, quắc mắt",
+  "e": "The old woman would scowl at anyone who made noise.",
+  "t": "Bà lão hay cau có với bất kỳ ai gây ồn."
+ },
+ {
+  "w": "grimace",
+  "p": "v",
+  "i": "/ˈɡrɪməs/",
+  "m": "nhăn mặt (vì đau, khó chịu)",
+  "e": "He tried not to grimace as he lifted the heavy box.",
+  "t": "Anh ấy cố không nhăn mặt khi nhấc chiếc hộp nặng."
+ },
+ {
+  "w": "pout",
+  "p": "v",
+  "i": "/paʊt/",
+  "m": "bĩu môi, phụng phịu",
+  "e": "The little girl began to pout when she was told no.",
+  "t": "Cô bé bắt đầu phụng phịu khi bị từ chối."
+ },
+ {
+  "w": "flinch",
+  "p": "v",
+  "i": "/flɪntʃ/",
+  "m": "giật mình, chùn lại",
+  "e": "She did not even flinch when the dog barked.",
+  "t": "Cô ấy thậm chí không giật mình khi con chó sủa."
+ },
+ {
+  "w": "nudge",
+  "p": "v",
+  "i": "/nʌdʒ/",
+  "m": "huých nhẹ (bằng khuỷu tay)",
+  "e": "She had to nudge her husband to stop him snoring.",
+  "t": "Cô ấy phải huých nhẹ chồng để anh ngừng ngáy."
+ },
+ {
+  "w": "beckon",
+  "p": "v",
+  "i": "/ˈbekən/",
+  "m": "vẫy gọi, ra hiệu lại gần",
+  "e": "He raised a finger to beckon the waiter.",
+  "t": "Anh ấy giơ một ngón tay ra hiệu gọi người phục vụ."
+ },
+ {
+  "w": "mutter",
+  "p": "v",
+  "i": "/ˈmʌtər/",
+  "m": "lẩm bẩm (thường vì bực)",
+  "e": "I heard him mutter something rude under his breath.",
+  "t": "Tôi nghe thấy anh ta lẩm bẩm điều gì đó thô lỗ."
+ },
+ {
+  "w": "nonverbal",
+  "p": "adj",
+  "i": "/ˌnɑːnˈvɝːbəl/",
+  "m": "phi ngôn ngữ",
+  "e": "Smiling is the most universal form of nonverbal communication.",
+  "t": "Mỉm cười là hình thức giao tiếp phi ngôn ngữ phổ biến nhất."
+ },
+ {
+  "w": "composure",
+  "p": "n",
+  "i": "/kəmˈpoʊʒər/",
+  "m": "sự điềm tĩnh",
+  "e": "She lost her composure and burst into tears.",
+  "t": "Cô ấy mất bình tĩnh và òa khóc."
+ },
+ {
+  "w": "avert",
+  "p": "v",
+  "i": "/əˈvɝːt/",
+  "m": "quay đi, tránh (ánh mắt)",
+  "e": "She would avert her eyes whenever he looked at her.",
+  "t": "Cô ấy thường quay mắt đi mỗi khi anh nhìn mình."
+ },
+ {
+  "w": "cringe",
+  "p": "v",
+  "i": "/krɪndʒ/",
+  "m": "ngượng chín người, rùng mình",
+  "e": "I cringe whenever I see old photos of myself.",
+  "t": "Tôi ngượng chín người mỗi khi xem ảnh cũ của mình."
+ },
+ {
+  "w": "hunch",
+  "p": "v",
+  "i": "/hʌntʃ/",
+  "m": "khom lưng, cúi gập người",
+  "e": "Many students hunch over their phones for hours.",
+  "t": "Nhiều học sinh khom lưng cúi xuống điện thoại hàng giờ."
+ },
+ {
+  "w": "conformist",
+  "p": "n",
+  "i": "/kənˈfɔːrmɪst/",
+  "m": "người theo số đông",
+  "e": "He was never a conformist and always dressed differently.",
+  "t": "Anh ấy chưa bao giờ là người theo số đông và luôn ăn mặc khác biệt."
+ },
+ {
+  "w": "unsociable",
+  "p": "adj",
+  "i": "/ʌnˈsoʊʃəbəl/",
+  "m": "ngại giao tiếp, khó gần",
+  "e": "I feel a bit unsociable tonight, so I will stay home.",
+  "t": "Tối nay tôi hơi ngại giao tiếp nên sẽ ở nhà."
+ },
+ {
+  "w": "snoop",
+  "p": "v",
+  "i": "/snuːp/",
+  "m": "rình mò, tọc mạch",
+  "e": "I caught him trying to snoop around my office.",
+  "t": "Tôi bắt gặp anh ta đang rình mò trong văn phòng tôi."
+ },
+ {
+  "w": "misfit",
+  "p": "n",
+  "i": "/ˈmɪsfɪt/",
+  "m": "người lạc lõng",
+  "e": "As a teenager, he felt like a misfit at school.",
+  "t": "Hồi thiếu niên, cậu ấy cảm thấy mình lạc lõng ở trường."
+ },
+ {
+  "w": "pushover",
+  "p": "n",
+  "i": "/ˈpʊʃoʊvər/",
+  "m": "người dễ dãi, dễ bị lợi dụng",
+  "e": "Her dad is a pushover who always says yes.",
+  "t": "Bố cô ấy là người dễ dãi, lúc nào cũng gật đầu."
+ },
+ {
+  "w": "backstab",
+  "p": "v",
+  "i": "/ˈbækstæb/",
+  "m": "đâm sau lưng, phản bội",
+  "e": "She would never backstab a friend to get promoted.",
+  "t": "Cô ấy sẽ không bao giờ đâm sau lưng bạn để được thăng chức."
+ },
+ {
+  "w": "two-faced",
+  "p": "adj",
+  "i": "/ˌtuː ˈfeɪst/",
+  "m": "hai mặt, giả dối",
+  "e": "Do not trust him because he is completely two-faced.",
+  "t": "Đừng tin hắn vì hắn hoàn toàn là kẻ hai mặt."
+ },
+ {
+  "w": "flirtatious",
+  "p": "adj",
+  "i": "/flɝːˈteɪʃəs/",
+  "m": "lả lơi, đưa tình",
+  "e": "She gave him a flirtatious smile across the room.",
+  "t": "Cô ấy nở một nụ cười đưa tình với anh từ bên kia phòng."
+ },
+ {
+  "w": "matchmaker",
+  "p": "n",
+  "i": "/ˈmætʃmeɪkər/",
+  "m": "người mai mối",
+  "e": "My aunt loves playing matchmaker for her friends.",
+  "t": "Dì tôi rất thích làm bà mối cho bạn bè."
+ },
+ {
+  "w": "people-pleaser",
+  "p": "n",
+  "i": "/ˈpiːpəl ˌpliːzər/",
+  "m": "người luôn cố làm vừa lòng người khác",
+  "e": "As a people-pleaser, she finds it hard to say no.",
+  "t": "Vì luôn muốn làm vừa lòng người khác, cô ấy thấy khó từ chối."
+ },
+ {
+  "w": "inferiority complex",
+  "p": "n",
+  "i": "/ɪnˌfɪriˈɔːrəti ˌkɑːmpleks/",
+  "m": "mặc cảm tự ti",
+  "e": "Growing up with a brilliant brother gave him an inferiority complex.",
+  "t": "Lớn lên cạnh một người anh xuất chúng khiến cậu ấy mang mặc cảm tự ti."
+ },
+ {
+  "w": "coping mechanism",
+  "p": "n",
+  "i": "/ˈkoʊpɪŋ ˌmekənɪzəm/",
+  "m": "cách đối phó (với căng thẳng)",
+  "e": "Humor is her main coping mechanism in difficult times.",
+  "t": "Sự hài hước là cách đối phó chính của cô ấy trong lúc khó khăn."
+ },
+ {
+  "w": "social anxiety",
+  "p": "n",
+  "i": "/ˌsoʊʃəl æŋˈzaɪəti/",
+  "m": "chứng lo âu xã hội",
+  "e": "People with social anxiety often avoid parties and crowds.",
+  "t": "Người mắc chứng lo âu xã hội thường tránh tiệc tùng và đám đông."
+ },
+ {
+  "w": "coming of age",
+  "p": "n",
+  "i": "/ˌkʌmɪŋ əv ˈeɪdʒ/",
+  "m": "quá trình trưởng thành",
+  "e": "The novel describes a young girl's coming of age in wartime.",
+  "t": "Cuốn tiểu thuyết mô tả quá trình trưởng thành của một cô gái trong thời chiến."
+ },
+ {
+  "w": "golden years",
+  "p": "n",
+  "i": "/ˌɡoʊldən ˈjɪrz/",
+  "m": "những năm tháng tuổi già an nhàn",
+  "e": "They plan to spend their golden years by the sea.",
+  "t": "Họ dự định sống những năm tháng tuổi già bên bờ biển."
+ },
+ {
+  "w": "social butterfly",
+  "p": "n",
+  "i": "/ˌsoʊʃəl ˈbʌtərflaɪ/",
+  "m": "người giao thiệp rộng, thích tiệc tùng",
+  "e": "At parties, my sister is a real social butterfly.",
+  "t": "Ở các bữa tiệc, em gái tôi đúng là người giao thiệp rộng."
+ },
+ {
+  "w": "control freak",
+  "p": "n",
+  "i": "/kənˈtroʊl ˌfriːk/",
+  "m": "người thích kiểm soát mọi thứ",
+  "e": "My boss is a control freak who checks every email.",
+  "t": "Sếp tôi là người thích kiểm soát, kiểm tra từng email một."
+ },
+ {
+  "w": "third wheel",
+  "p": "n",
+  "i": "/ˌθɝːd ˈwiːl/",
+  "m": "kẻ thừa (đi cùng một cặp đôi)",
+  "e": "I felt like a third wheel on their dinner date.",
+  "t": "Tôi cảm thấy mình như kẻ thừa trong buổi hẹn ăn tối của họ."
+ },
+ {
+  "w": "personal space",
+  "p": "n",
+  "i": "/ˌpɝːsənəl ˈspeɪs/",
+  "m": "khoảng cách riêng tư",
+  "e": "Standing too close invades other people's personal space.",
+  "t": "Đứng quá gần sẽ xâm phạm khoảng cách riêng tư của người khác."
+ },
+ {
+  "w": "cold shoulder",
+  "p": "n",
+  "i": "/ˌkoʊld ˈʃoʊldər/",
+  "m": "sự lạnh nhạt, phớt lờ",
+  "e": "After the argument, she gave him the cold shoulder for a week.",
+  "t": "Sau trận cãi nhau, cô ấy lạnh nhạt với anh suốt một tuần."
+ },
+ {
+  "w": "lash out",
+  "p": "v",
+  "i": "/ˌlæʃ ˈaʊt/",
+  "m": "nổi xung, công kích",
+  "e": "When he is stressed, he tends to lash out at his family.",
+  "t": "Khi căng thẳng, anh ấy hay nổi xung với gia đình."
+ },
+ {
+  "w": "bottle up",
+  "p": "v",
+  "i": "/ˌbɑːtəl ˈʌp/",
+  "m": "dồn nén (cảm xúc)",
+  "e": "It is unhealthy to bottle up your feelings for years.",
+  "t": "Dồn nén cảm xúc nhiều năm liền là không lành mạnh."
+ },
+ {
+  "w": "come across as",
+  "p": "v",
+  "i": "/ˌkʌm əˈkrɔːs æz/",
+  "m": "tạo ấn tượng là, có vẻ là",
+  "e": "He can come across as arrogant, but he is actually shy.",
+  "t": "Anh ấy có thể trông có vẻ kiêu ngạo, nhưng thực ra lại nhút nhát."
+ },
+ {
+  "w": "walk out on",
+  "p": "v",
+  "i": "/ˌwɔːk ˈaʊt ɑːn/",
+  "m": "bỏ rơi (gia đình, người yêu)",
+  "e": "Her father decided to walk out on the family when she was five.",
+  "t": "Bố cô ấy bỏ rơi gia đình khi cô lên năm."
  }
 ]

@@ -41,12 +41,12 @@ Giao diện **dùng tốt trên điện thoại**: trang chủ gọn (mỗi ch�
   * **Tổng điểm**, kỷ lục của từng tổ hợp, số từ đã bắn được và lịch sử chơi được lưu trong trình duyệt (localStorage), không cần tài khoản.
   * Từ nào bạn hay bắn trượt sẽ được ưu tiên xuất hiện lại ở lượt sau.
 * **Số từ mỗi lượt** (Cài đặt ở trang chủ): 10, 15, 20, 30, 50 hoặc **Tất cả** (chơi hết kho của chủ đề). Màn *Bắt đầu* ghi rõ lượt này lấy bao nhiêu từ trong tổng số từ của chủ đề. Trang chủ hiện tổng số từ/bài trong kho và số từ của từng cấp.
-* **Phạm vi từ của mỗi cấp** (Cài đặt): mặc định **±1 cấp**. Trang của một chủ đề có thêm từ cùng chủ đề của cấp liền dưới và liền trên, ví dụ B1 · Ẩm thực có 72 từ B1 cộng thêm từ A2 và B2, thành 227 từ. Mỗi lượt lấy khoảng một nửa là từ đúng cấp, nửa còn lại chia đều cho hai cấp bên cạnh. Thẻ của từ cấp khác có nhãn cấp nhỏ (ví dụ `A2`). Chọn **Đúng cấp** nếu chỉ muốn học từ của cấp đó. Trang Hỗn hợp và các trang tổng hợp (IELTS, Công nghệ & AI) không áp dụng vì đã có hàng nghìn từ.
+* **Phạm vi từ của mỗi cấp** (Cài đặt): mặc định **±1 cấp**. Trang của một chủ đề có thêm từ cùng chủ đề của cấp liền dưới và liền trên, ví dụ B1 · Ẩm thực có 72 từ B1 cộng thêm từ A2 và B2, thành 307 từ. Mỗi lượt lấy khoảng một nửa là từ đúng cấp, nửa còn lại chia đều cho hai cấp bên cạnh. Thẻ của từ cấp khác có nhãn cấp nhỏ (ví dụ `A2`). Chọn **Đúng cấp** nếu chỉ muốn học từ của cấp đó. Trang Hỗn hợp và các trang tổng hợp (IELTS, Công nghệ & AI) không áp dụng vì đã có hàng nghìn từ.
 
 ## Nội dung có sẵn
 
-* **13.184 từ vựng**, không trùng giữa các cấp và các chủ đề:
-  * 9.974 từ chung (23 chủ đề ở mỗi cấp, kể cả Từ cốt lõi): A1 1.082, A2 1.051, B1 1.722, B2 2.039, C1 2.040, C2 2.040;
+* **18.068 từ vựng**, không trùng giữa các cấp và các chủ đề:
+  * 14.858 từ chung (23 chủ đề ở mỗi cấp, kể cả Từ cốt lõi): A1 1.082, A2 1.051, B1 1.722, B2 3.647, C1 3.691, C2 3.665. Ở B2–C2 mỗi chủ đề có khoảng 160–180 từ, gồm cả thuật ngữ chuyên ngành của lĩnh vực đó (ví dụ Sức khỏe có giải phẫu, bệnh, thuốc, phẫu thuật, y tế công cộng; Kinh tế có ngân hàng, đầu tư, thương mại, kế toán). Tên thuật ngữ có tham khảo các bảng thuật ngữ công khai, còn nghĩa và câu ví dụ đều tự viết;
   * 2.302 từ IELTS (12 chủ đề): B1 502, B2 600, C1 600, C2 600;
   * 908 từ Công nghệ & AI (6 chủ đề, mỗi chủ đề khoảng 50 từ ở mỗi cấp): B2 304, C1 304, C2 300.
 
@@ -107,7 +107,7 @@ Có tổng cộng **945 trang**:
 * 4 chế độ chơi × 217 tổ hợp cấp–chủ đề = 868 trang;
 * 77 trang Giọng thật, chỉ tạo cho những tổ hợp có bài ghi âm.
 
-Mỗi trang đã **nhúng sẵn đúng phần dữ liệu nó cần** (trang chủ đề đơn của chế độ từ vựng nhúng cả từ của cấp liền dưới và liền trên) (trung bình khoảng 48 KB; trang Hỗn hợp của C2 lớn nhất, khoảng 930 KB), không phải tải thêm file JSON. Phần JS/CSS dùng chung chỉ tải một lần rồi được trình duyệt cache, nên mở trang rất nhanh. Trang chủ làm mờ các tổ hợp chưa có dữ liệu, ví dụ IELTS ở A1 hoặc Giọng thật ở chủ đề chưa có bài.
+Mỗi trang đã **nhúng sẵn đúng phần dữ liệu nó cần** (trang chủ đề đơn của chế độ từ vựng nhúng cả từ của cấp liền dưới và liền trên) (trung bình khoảng 61 KB; trang Hỗn hợp của C2 lớn nhất, khoảng 1180 KB), không phải tải thêm file JSON. Phần JS/CSS dùng chung chỉ tải một lần rồi được trình duyệt cache, nên mở trang rất nhanh. Trang chủ làm mờ các tổ hợp chưa có dữ liệu, ví dụ IELTS ở A1 hoặc Giọng thật ở chủ đề chưa có bài.
 
 ## Đưa lên GitHub Pages (miễn phí)
 

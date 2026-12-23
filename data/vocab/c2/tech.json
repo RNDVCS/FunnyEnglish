@@ -718,5 +718,597 @@
   "m": "cuộc khẩu chiến trên mạng",
   "e": "A minor disagreement grew into a bitter flame war.",
   "t": "Một bất đồng nhỏ đã biến thành cuộc khẩu chiến gay gắt trên mạng."
+ },
+ {
+  "w": "nanoscale",
+  "p": "adj",
+  "i": "/ˈnænoʊskeɪl/",
+  "m": "(ở) cấp độ nano",
+  "e": "Nanoscale transistors are now smaller than most viruses.",
+  "t": "Các bóng bán dẫn cấp nano giờ còn nhỏ hơn hầu hết virus."
+ },
+ {
+  "w": "bitrate",
+  "p": "n",
+  "i": "/ˈbɪtreɪt/",
+  "m": "tốc độ bit",
+  "e": "Streaming services lower the bitrate when your connection weakens.",
+  "t": "Các dịch vụ phát trực tuyến giảm tốc độ bit khi kết nối của bạn yếu đi."
+ },
+ {
+  "w": "hexadecimal",
+  "p": "adj",
+  "i": "/ˌheksəˈdesɪməl/",
+  "m": "thập lục phân",
+  "e": "Colors on web pages are often written as hexadecimal codes.",
+  "t": "Màu sắc trên trang web thường được viết dưới dạng mã thập lục phân."
+ },
+ {
+  "w": "substrate",
+  "p": "n",
+  "i": "/ˈsʌbstreɪt/",
+  "m": "chất nền, lớp đế (vi mạch)",
+  "e": "Circuits are etched onto a thin silicon substrate.",
+  "t": "Các mạch được khắc lên một lớp đế silicon mỏng."
+ },
+ {
+  "w": "dielectric",
+  "p": "adj",
+  "i": "/ˌdaɪɪˈlektrɪk/",
+  "m": "điện môi",
+  "e": "A dielectric layer prevents current from leaking between the plates.",
+  "t": "Một lớp điện môi ngăn dòng điện rò rỉ giữa các bản cực."
+ },
+ {
+  "w": "oscillator",
+  "p": "n",
+  "i": "/ˈɑːsəleɪtər/",
+  "m": "bộ dao động",
+  "e": "A quartz oscillator keeps the computer's clock remarkably precise.",
+  "t": "Bộ dao động thạch anh giữ cho đồng hồ máy tính chính xác đáng kinh ngạc."
+ },
+ {
+  "w": "optoelectronics",
+  "p": "n",
+  "i": "/ˌɑːptoʊɪˌlekˈtrɑːnɪks/",
+  "m": "quang điện tử",
+  "e": "Optoelectronics underpins everything from solar panels to fiber networks.",
+  "t": "Quang điện tử là nền tảng của mọi thứ từ tấm pin mặt trời đến mạng cáp quang."
+ },
+ {
+  "w": "piezoelectric",
+  "p": "adj",
+  "i": "/piˌeɪzoʊɪˈlektrɪk/",
+  "m": "áp điện",
+  "e": "Piezoelectric crystals generate a tiny voltage when squeezed.",
+  "t": "Tinh thể áp điện tạo ra một điện áp nhỏ khi bị ép."
+ },
+ {
+  "w": "superconducting",
+  "p": "adj",
+  "i": "/ˌsuːpərkənˈdʌktɪŋ/",
+  "m": "siêu dẫn",
+  "e": "Superconducting magnets must be cooled with liquid helium.",
+  "t": "Nam châm siêu dẫn phải được làm lạnh bằng heli lỏng."
+ },
+ {
+  "w": "cryogenic",
+  "p": "adj",
+  "i": "/ˌkraɪəˈdʒenɪk/",
+  "m": "(thuộc) nhiệt độ cực thấp",
+  "e": "Quantum processors operate inside cryogenic chambers colder than outer space.",
+  "t": "Bộ xử lý lượng tử hoạt động bên trong buồng siêu lạnh lạnh hơn cả không gian vũ trụ."
+ },
+ {
+  "w": "ruggedized",
+  "p": "adj",
+  "i": "/ˈrʌɡɪdaɪzd/",
+  "m": "được gia cố chống va đập",
+  "e": "Soldiers carry ruggedized laptops that survive drops and dust.",
+  "t": "Binh sĩ mang máy tính xách tay được gia cố, chịu được va đập và bụi bẩn."
+ },
+ {
+  "w": "hot-swappable",
+  "p": "adj",
+  "i": "/ˌhɑːt ˈswɑːpəbəl/",
+  "m": "thay nóng được (khi máy đang chạy)",
+  "e": "The server's hot-swappable drives can be replaced without shutting it down.",
+  "t": "Ổ đĩa thay nóng của máy chủ có thể được thay mà không cần tắt máy."
+ },
+ {
+  "w": "multiplexing",
+  "p": "n",
+  "i": "/ˈmʌltɪpleksɪŋ/",
+  "m": "kỹ thuật ghép kênh",
+  "e": "Multiplexing lets thousands of calls share a single fiber.",
+  "t": "Kỹ thuật ghép kênh cho phép hàng nghìn cuộc gọi dùng chung một sợi cáp quang."
+ },
+ {
+  "w": "modulation",
+  "p": "n",
+  "i": "/ˌmɑːdʒəˈleɪʃən/",
+  "m": "sự điều biến (tín hiệu)",
+  "e": "Frequency modulation reduces static on radio broadcasts.",
+  "t": "Điều biến tần số làm giảm nhiễu trên các chương trình phát thanh."
+ },
+ {
+  "w": "attenuation",
+  "p": "n",
+  "i": "/əˌtenjuˈeɪʃən/",
+  "m": "sự suy hao (tín hiệu)",
+  "e": "Signal attenuation increases with every kilometer of copper cable.",
+  "t": "Sự suy hao tín hiệu tăng lên theo từng kilômét cáp đồng."
+ },
+ {
+  "w": "propagation",
+  "p": "n",
+  "i": "/ˌprɑːpəˈɡeɪʃən/",
+  "m": "sự lan truyền (sóng)",
+  "e": "Hills and buildings affect the propagation of radio waves.",
+  "t": "Đồi núi và các tòa nhà ảnh hưởng đến sự lan truyền của sóng vô tuyến."
+ },
+ {
+  "w": "beamforming",
+  "p": "n",
+  "i": "/ˈbiːmfɔːrmɪŋ/",
+  "m": "kỹ thuật định hướng chùm sóng",
+  "e": "Beamforming focuses the wireless signal directly toward each device.",
+  "t": "Kỹ thuật định hướng chùm sóng tập trung tín hiệu không dây thẳng tới từng thiết bị."
+ },
+ {
+  "w": "backhaul",
+  "p": "n",
+  "i": "/ˈbækhɔːl/",
+  "m": "đường truyền trục (mạng viễn thông)",
+  "e": "Fiber backhaul links each cell tower to the core network.",
+  "t": "Đường truyền trục bằng cáp quang nối từng trạm phát sóng với mạng lõi."
+ },
+ {
+  "w": "routing",
+  "p": "n",
+  "i": "/ˈraʊtɪŋ/",
+  "m": "sự định tuyến (mạng)",
+  "e": "A routing error sent the whole country's traffic abroad.",
+  "t": "Một lỗi định tuyến đã đẩy lưu lượng của cả nước ra nước ngoài."
+ },
+ {
+  "w": "geosynchronous",
+  "p": "adj",
+  "i": "/ˌdʒiːoʊˈsɪŋkrənəs/",
+  "m": "đồng bộ với Trái Đất (quỹ đạo)",
+  "e": "A geosynchronous orbit matches the daily rotation of the Earth.",
+  "t": "Quỹ đạo đồng bộ khớp với chu kỳ tự quay hằng ngày của Trái Đất."
+ },
+ {
+  "w": "waveguide",
+  "p": "n",
+  "i": "/ˈweɪvɡaɪd/",
+  "m": "ống dẫn sóng",
+  "e": "Microwaves travel along a metal waveguide to the antenna.",
+  "t": "Vi sóng truyền dọc theo một ống dẫn sóng kim loại tới ăng-ten."
+ },
+ {
+  "w": "zero-day",
+  "p": "n",
+  "i": "/ˈzɪroʊ ˌdeɪ/",
+  "m": "lỗ hổng zero-day (chưa có bản vá)",
+  "e": "Attackers exploited a zero-day before the vendor could release a fix.",
+  "t": "Kẻ tấn công đã khai thác một lỗ hổng zero-day trước khi nhà cung cấp kịp phát hành bản vá."
+ },
+ {
+  "w": "exfiltrate",
+  "p": "v",
+  "i": "/ˈeksfɪltreɪt/",
+  "m": "tuồn (dữ liệu) ra ngoài trái phép",
+  "e": "The intruders managed to exfiltrate millions of customer records.",
+  "t": "Những kẻ xâm nhập đã tuồn được hàng triệu hồ sơ khách hàng ra ngoài."
+ },
+ {
+  "w": "air-gapped",
+  "p": "adj",
+  "i": "/ˈer ˌɡæpt/",
+  "m": "cách ly vật lý khỏi mạng",
+  "e": "The most sensitive systems are kept on air-gapped computers.",
+  "t": "Các hệ thống nhạy cảm nhất được đặt trên những máy tính cách ly hoàn toàn khỏi mạng."
+ },
+ {
+  "w": "honeypot",
+  "p": "n",
+  "i": "/ˈhʌnipɑːt/",
+  "m": "hệ thống bẫy (nhử tin tặc)",
+  "e": "Researchers set up a honeypot to study how attackers behave.",
+  "t": "Các nhà nghiên cứu dựng một hệ thống bẫy để nghiên cứu hành vi của kẻ tấn công."
+ },
+ {
+  "w": "cipher",
+  "p": "n",
+  "i": "/ˈsaɪfər/",
+  "m": "mật mã, phép mã hóa",
+  "e": "The ancient cipher remained unbroken for centuries.",
+  "t": "Bản mật mã cổ vẫn chưa bị giải trong nhiều thế kỷ."
+ },
+ {
+  "w": "ciphertext",
+  "p": "n",
+  "i": "/ˈsaɪfərtekst/",
+  "m": "văn bản đã mã hóa",
+  "e": "Without the key, the ciphertext looks like random gibberish.",
+  "t": "Không có khóa, văn bản mã hóa trông như những ký tự vô nghĩa ngẫu nhiên."
+ },
+ {
+  "w": "plaintext",
+  "p": "n",
+  "i": "/ˈpleɪntekst/",
+  "m": "văn bản thô (chưa mã hóa)",
+  "e": "Storing passwords in plaintext is a serious security failure.",
+  "t": "Lưu mật khẩu dưới dạng văn bản thô là một sai sót bảo mật nghiêm trọng."
+ },
+ {
+  "w": "hashing",
+  "p": "n",
+  "i": "/ˈhæʃɪŋ/",
+  "m": "phép băm (mật mã)",
+  "e": "Hashing turns each password into a fixed string of characters.",
+  "t": "Phép băm biến mỗi mật khẩu thành một chuỗi ký tự cố định."
+ },
+ {
+  "w": "checksum",
+  "p": "n",
+  "i": "/ˈtʃeksʌm/",
+  "m": "tổng kiểm tra",
+  "e": "Compare the checksum to confirm the download was not corrupted.",
+  "t": "Hãy so sánh tổng kiểm tra để xác nhận tệp tải về không bị lỗi."
+ },
+ {
+  "w": "cryptanalysis",
+  "p": "n",
+  "i": "/ˌkrɪptəˈnæləsɪs/",
+  "m": "thám mã, phá mã",
+  "e": "Wartime cryptanalysis helped shorten the conflict by several years.",
+  "t": "Công tác thám mã thời chiến đã giúp rút ngắn cuộc xung đột vài năm."
+ },
+ {
+  "w": "smishing",
+  "p": "n",
+  "i": "/ˈsmɪʃɪŋ/",
+  "m": "lừa đảo qua tin nhắn điện thoại",
+  "e": "Smishing scams send fake delivery texts with dangerous links.",
+  "t": "Các vụ lừa đảo qua tin nhắn gửi thông báo giao hàng giả kèm đường link nguy hiểm."
+ },
+ {
+  "w": "typosquatting",
+  "p": "n",
+  "i": "/ˈtaɪpoʊˌskwɑːtɪŋ/",
+  "m": "đăng ký tên miền gõ nhầm để lừa",
+  "e": "Typosquatting relies on users mistyping the name of a popular site.",
+  "t": "Thủ đoạn đăng ký tên miền gõ nhầm lợi dụng việc người dùng gõ sai tên một trang web phổ biến."
+ },
+ {
+  "w": "cryptojacking",
+  "p": "n",
+  "i": "/ˈkrɪptoʊˌdʒækɪŋ/",
+  "m": "chiếm dụng máy để đào tiền ảo",
+  "e": "Cryptojacking secretly uses your computer to mine digital currency.",
+  "t": "Thủ đoạn chiếm dụng máy lén dùng máy tính của bạn để đào tiền kỹ thuật số."
+ },
+ {
+  "w": "state-sponsored",
+  "p": "adj",
+  "i": "/ˈsteɪt ˌspɑːnsərd/",
+  "m": "được nhà nước hậu thuẫn",
+  "e": "Investigators blamed the attack on a state-sponsored hacking group.",
+  "t": "Các nhà điều tra quy trách nhiệm vụ tấn công cho một nhóm tin tặc được nhà nước hậu thuẫn."
+ },
+ {
+  "w": "hardening",
+  "p": "n",
+  "i": "/ˈhɑːrdənɪŋ/",
+  "m": "sự gia cố bảo mật (hệ thống)",
+  "e": "System hardening removes unnecessary services that attackers could exploit.",
+  "t": "Việc gia cố hệ thống loại bỏ các dịch vụ không cần thiết mà kẻ tấn công có thể khai thác."
+ },
+ {
+  "w": "cyberweapon",
+  "p": "n",
+  "i": "/ˈsaɪbərˌwepən/",
+  "m": "vũ khí mạng",
+  "e": "The cyberweapon was designed to damage industrial machinery.",
+  "t": "Vũ khí mạng này được thiết kế để phá hỏng máy móc công nghiệp."
+ },
+ {
+  "w": "implantable",
+  "p": "adj",
+  "i": "/ɪmˈplæntəbəl/",
+  "m": "có thể cấy ghép (vào cơ thể)",
+  "e": "Implantable devices such as pacemakers can now be hacked remotely.",
+  "t": "Các thiết bị cấy ghép như máy tạo nhịp tim giờ có thể bị tấn công từ xa."
+ },
+ {
+  "w": "e-paper",
+  "p": "n",
+  "i": "/ˈiː ˌpeɪpər/",
+  "m": "giấy điện tử",
+  "e": "E-paper screens consume power only when the image changes.",
+  "t": "Màn hình giấy điện tử chỉ tiêu thụ điện khi hình ảnh thay đổi."
+ },
+ {
+  "w": "teardown",
+  "p": "n",
+  "i": "/ˈterdaʊn/",
+  "m": "việc tháo rời để phân tích",
+  "e": "A detailed teardown revealed which suppliers made the chips.",
+  "t": "Một lần tháo rời chi tiết đã cho thấy nhà cung cấp nào sản xuất các con chip."
+ },
+ {
+  "w": "sideload",
+  "p": "v",
+  "i": "/ˈsaɪdloʊd/",
+  "m": "cài ứng dụng ngoài kho chính thức",
+  "e": "Some users sideload apps that the official store has banned.",
+  "t": "Một số người dùng cài từ bên ngoài những ứng dụng mà kho chính thức đã cấm."
+ },
+ {
+  "w": "rooted",
+  "p": "adj",
+  "i": "/ˈruːtɪd/",
+  "m": "đã bẻ khóa quyền quản trị (máy)",
+  "e": "Banking apps often refuse to run on a rooted phone.",
+  "t": "Ứng dụng ngân hàng thường từ chối chạy trên điện thoại đã bẻ khóa quyền quản trị."
+ },
+ {
+  "w": "lock-in",
+  "p": "n",
+  "i": "/ˈlɑːk ɪn/",
+  "m": "sự ràng buộc vào nhà cung cấp",
+  "e": "Proprietary formats create lock-in that makes switching brands costly.",
+  "t": "Các định dạng độc quyền tạo ra sự ràng buộc khiến việc đổi thương hiệu trở nên tốn kém."
+ },
+ {
+  "w": "technophile",
+  "p": "n",
+  "i": "/ˈteknəfaɪl/",
+  "m": "người đam mê công nghệ",
+  "e": "As a lifelong technophile, he queues for every new gadget.",
+  "t": "Là người mê công nghệ suốt đời, anh ấy xếp hàng mua mọi món đồ công nghệ mới."
+ },
+ {
+  "w": "techno-optimism",
+  "p": "n",
+  "i": "/ˌteknoʊ ˈɑːptəmɪzəm/",
+  "m": "sự lạc quan về công nghệ",
+  "e": "Her techno-optimism ignores the social costs of automation.",
+  "t": "Sự lạc quan về công nghệ của cô ấy bỏ qua cái giá xã hội của tự động hóa."
+ },
+ {
+  "w": "ductile",
+  "p": "adj",
+  "i": "/ˈdʌktəl/",
+  "m": "dẻo, dễ kéo thành sợi",
+  "e": "Copper is ductile enough to be drawn into very thin wire.",
+  "t": "Đồng đủ dẻo để kéo thành dây rất mảnh."
+ },
+ {
+  "w": "torsion",
+  "p": "n",
+  "i": "/ˈtɔːrʃən/",
+  "m": "sự xoắn (lực xoắn)",
+  "e": "The shaft snapped under torsion when the motor suddenly jammed.",
+  "t": "Trục bị gãy do lực xoắn khi động cơ đột ngột kẹt."
+ },
+ {
+  "w": "closed-loop",
+  "p": "adj",
+  "i": "/ˌkloʊzd ˈluːp/",
+  "m": "vòng kín (hệ điều khiển)",
+  "e": "A closed-loop system constantly adjusts itself using sensor feedback.",
+  "t": "Hệ thống vòng kín liên tục tự điều chỉnh dựa trên phản hồi từ cảm biến."
+ },
+ {
+  "w": "turbofan",
+  "p": "n",
+  "i": "/ˈtɝːboʊfæn/",
+  "m": "động cơ turbofan",
+  "e": "Modern airliners rely on the quieter and more efficient turbofan.",
+  "t": "Máy bay chở khách hiện đại dựa vào động cơ turbofan êm hơn và hiệu quả hơn."
+ },
+ {
+  "w": "airfoil",
+  "p": "n",
+  "i": "/ˈerfɔɪl/",
+  "m": "biên dạng cánh (khí động học)",
+  "e": "The curved airfoil creates lift as air flows over the wing.",
+  "t": "Biên dạng cánh cong tạo ra lực nâng khi không khí chảy qua cánh."
+ },
+ {
+  "w": "pneumatic",
+  "p": "adj",
+  "i": "/nuːˈmætɪk/",
+  "m": "(chạy bằng) khí nén",
+  "e": "Pneumatic drills are powered by compressed air.",
+  "t": "Máy khoan khí nén chạy bằng không khí nén."
+ },
+ {
+  "w": "over-engineered",
+  "p": "adj",
+  "i": "/ˌoʊvər ˌendʒəˈnɪrd/",
+  "m": "thiết kế phức tạp quá mức cần thiết",
+  "e": "Critics said the over-engineered kettle had far too many settings.",
+  "t": "Giới phê bình nói chiếc ấm đun thiết kế quá cầu kỳ có quá nhiều chế độ."
+ },
+ {
+  "w": "commissioning",
+  "p": "n",
+  "i": "/kəˈmɪʃənɪŋ/",
+  "m": "sự nghiệm thu đưa vào vận hành",
+  "e": "Commissioning of the new power plant was delayed by safety tests.",
+  "t": "Việc đưa nhà máy điện mới vào vận hành bị trì hoãn vì các đợt kiểm tra an toàn."
+ },
+ {
+  "w": "cybernetics",
+  "p": "n",
+  "i": "/ˌsaɪbərˈnetɪks/",
+  "m": "điều khiển học",
+  "e": "Cybernetics studies how machines and living things regulate themselves.",
+  "t": "Điều khiển học nghiên cứu cách máy móc và sinh vật tự điều chỉnh."
+ },
+ {
+  "w": "cleanroom",
+  "p": "n",
+  "i": "/ˈkliːnruːm/",
+  "m": "phòng sạch (sản xuất linh kiện)",
+  "e": "Workers in the chip cleanroom wear full protective suits.",
+  "t": "Công nhân trong phòng sạch sản xuất chip mặc bộ đồ bảo hộ kín người."
+ },
+ {
+  "w": "metrology",
+  "p": "n",
+  "i": "/mɪˈtrɑːlədʒi/",
+  "m": "đo lường học",
+  "e": "Precision metrology ensures that each part matches the design exactly.",
+  "t": "Đo lường chính xác bảo đảm từng chi tiết khớp đúng thiết kế."
+ },
+ {
+  "w": "non-destructive",
+  "p": "adj",
+  "i": "/ˌnɑːn dɪˈstrʌktɪv/",
+  "m": "không phá hủy (kiểm tra)",
+  "e": "Engineers use non-destructive testing to find cracks inside welds.",
+  "t": "Kỹ sư dùng phương pháp kiểm tra không phá hủy để tìm vết nứt bên trong mối hàn."
+ },
+ {
+  "w": "gyroscope",
+  "p": "n",
+  "i": "/ˈdʒaɪrəskoʊp/",
+  "m": "con quay hồi chuyển",
+  "e": "A tiny gyroscope inside the phone detects every rotation.",
+  "t": "Một con quay hồi chuyển nhỏ trong điện thoại phát hiện mọi chuyển động xoay."
+ },
+ {
+  "w": "accelerometer",
+  "p": "n",
+  "i": "/əkˌseləˈrɑːmətər/",
+  "m": "cảm biến gia tốc",
+  "e": "The accelerometer tells the screen when to switch orientation.",
+  "t": "Cảm biến gia tốc báo cho màn hình khi nào cần đổi hướng hiển thị."
+ },
+ {
+  "w": "lidar",
+  "p": "n",
+  "i": "/ˈlaɪdɑːr/",
+  "m": "công nghệ quét laser (lidar)",
+  "e": "Surveyors used lidar to map the forest floor in three dimensions.",
+  "t": "Các nhà khảo sát dùng lidar để lập bản đồ ba chiều mặt đất trong rừng."
+ },
+ {
+  "w": "fly-by-wire",
+  "p": "adj",
+  "i": "/ˌflaɪ baɪ ˈwaɪər/",
+  "m": "điều khiển bay bằng tín hiệu điện",
+  "e": "Fly-by-wire controls replaced the old mechanical cables in aircraft.",
+  "t": "Hệ thống điều khiển bay bằng tín hiệu điện đã thay thế các dây cáp cơ khí cũ trên máy bay."
+ },
+ {
+  "w": "attack surface",
+  "p": "n",
+  "i": "/əˈtæk ˌsɝːfɪs/",
+  "m": "bề mặt tấn công (an ninh mạng)",
+  "e": "Every new connected device expands the company's attack surface.",
+  "t": "Mỗi thiết bị kết nối mới đều mở rộng bề mặt tấn công của công ty."
+ },
+ {
+  "w": "privilege escalation",
+  "p": "n",
+  "i": "/ˈprɪvəlɪdʒ ˌeskəˌleɪʃən/",
+  "m": "leo thang đặc quyền",
+  "e": "A privilege escalation flaw let ordinary users gain administrator rights.",
+  "t": "Một lỗi leo thang đặc quyền cho phép người dùng thường giành quyền quản trị."
+ },
+ {
+  "w": "kill switch",
+  "p": "n",
+  "i": "/ˈkɪl swɪtʃ/",
+  "m": "công tắc ngắt khẩn cấp",
+  "e": "Researchers found a hidden kill switch that halted the malware.",
+  "t": "Các nhà nghiên cứu tìm thấy một công tắc ngắt ẩn giúp chặn đứng mã độc."
+ },
+ {
+  "w": "zero trust",
+  "p": "n",
+  "i": "/ˌzɪroʊ ˈtrʌst/",
+  "m": "mô hình không tin cậy mặc định",
+  "e": "Under zero trust, every user must prove their identity repeatedly.",
+  "t": "Theo mô hình không tin cậy mặc định, mọi người dùng phải liên tục chứng minh danh tính."
+ },
+ {
+  "w": "man-in-the-middle attack",
+  "p": "n",
+  "i": "/ˌmæn ɪn ðə ˈmɪdəl əˌtæk/",
+  "m": "tấn công xen giữa",
+  "e": "Public wi-fi makes a man-in-the-middle attack much easier.",
+  "t": "Wi-fi công cộng khiến tấn công xen giữa dễ thực hiện hơn nhiều."
+ },
+ {
+  "w": "net neutrality",
+  "p": "n",
+  "i": "/ˌnet nuːˈtræləti/",
+  "m": "nguyên tắc trung lập mạng",
+  "e": "Supporters of net neutrality oppose charging websites for faster access.",
+  "t": "Những người ủng hộ trung lập mạng phản đối việc thu phí các trang web để được truy cập nhanh hơn."
+ },
+ {
+  "w": "packet switching",
+  "p": "n",
+  "i": "/ˈpækɪt ˌswɪtʃɪŋ/",
+  "m": "chuyển mạch gói",
+  "e": "Packet switching breaks data into small pieces that travel separately.",
+  "t": "Chuyển mạch gói chia dữ liệu thành những mảnh nhỏ di chuyển riêng rẽ."
+ },
+ {
+  "w": "right to repair",
+  "p": "n",
+  "i": "/ˌraɪt tə rɪˈper/",
+  "m": "quyền tự sửa chữa (thiết bị)",
+  "e": "Campaigners for the right to repair want makers to sell spare parts.",
+  "t": "Những người vận động cho quyền tự sửa chữa muốn nhà sản xuất bán linh kiện thay thế."
+ },
+ {
+  "w": "heads-up display",
+  "p": "n",
+  "i": "/ˈhedz ʌp dɪˌspleɪ/",
+  "m": "màn hình hiển thị phía trước (kính lái)",
+  "e": "The heads-up display projects the car's speed onto the windshield.",
+  "t": "Màn hình hiển thị phía trước chiếu tốc độ xe lên kính chắn gió."
+ },
+ {
+  "w": "structural integrity",
+  "p": "n",
+  "i": "/ˌstrʌktʃərəl ɪnˈteɡrəti/",
+  "m": "độ toàn vẹn kết cấu",
+  "e": "Inspectors questioned the structural integrity of the aging bridge.",
+  "t": "Các thanh tra viên đặt nghi vấn về độ toàn vẹn kết cấu của cây cầu cũ."
+ },
+ {
+  "w": "failure mode",
+  "p": "n",
+  "i": "/ˈfeɪljər ˌmoʊd/",
+  "m": "dạng hỏng hóc",
+  "e": "Engineers must anticipate every failure mode before a design is approved.",
+  "t": "Kỹ sư phải lường trước mọi dạng hỏng hóc trước khi thiết kế được phê duyệt."
+ },
+ {
+  "w": "additive manufacturing",
+  "p": "n",
+  "i": "/ˌædətɪv ˌmænjəˈfæktʃərɪŋ/",
+  "m": "sản xuất bồi đắp (in ba chiều)",
+  "e": "Additive manufacturing builds objects layer by layer from digital designs.",
+  "t": "Sản xuất bồi đắp tạo ra vật thể từng lớp một từ bản thiết kế số."
+ },
+ {
+  "w": "edge case",
+  "p": "n",
+  "i": "/ˈedʒ keɪs/",
+  "m": "trường hợp biên (hiếm gặp)",
+  "e": "The software failed on an edge case that nobody had tested.",
+  "t": "Phần mềm gặp lỗi ở một trường hợp biên mà chưa ai kiểm thử."
  }
 ]

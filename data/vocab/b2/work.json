@@ -718,5 +718,549 @@
   "m": "nhân viên làm tạm thời",
   "e": "She worked as a temp before finding a permanent job.",
   "t": "Cô ấy làm nhân viên tạm thời trước khi tìm được việc lâu dài."
+ },
+ {
+  "w": "hiring",
+  "p": "n",
+  "i": "/ˈhaɪərɪŋ/",
+  "m": "việc tuyển dụng",
+  "e": "The company has stopped hiring until next spring.",
+  "t": "Công ty đã ngừng tuyển dụng cho đến mùa xuân tới."
+ },
+ {
+  "w": "certification",
+  "p": "n",
+  "i": "/ˌsɜrtəfɪˈkeɪʃən/",
+  "m": "chứng chỉ, sự cấp chứng nhận",
+  "e": "The job requires a certification in first aid.",
+  "t": "Công việc này yêu cầu chứng chỉ sơ cứu."
+ },
+ {
+  "w": "rehire",
+  "p": "v",
+  "i": "/riˈhaɪər/",
+  "m": "tuyển dụng lại",
+  "e": "The hotel plans to rehire staff when tourists return.",
+  "t": "Khách sạn dự định tuyển lại nhân viên khi du khách quay lại."
+ },
+ {
+  "w": "staffing",
+  "p": "n",
+  "i": "/ˈstæfɪŋ/",
+  "m": "việc bố trí nhân sự",
+  "e": "Staffing levels at the hospital are dangerously low.",
+  "t": "Mức độ bố trí nhân sự ở bệnh viện thấp đến mức nguy hiểm."
+ },
+ {
+  "w": "short-staffed",
+  "p": "adj",
+  "i": "/ˌʃɔrt ˈstæft/",
+  "m": "thiếu nhân viên",
+  "e": "We are short-staffed this week because of the flu.",
+  "t": "Tuần này chúng tôi thiếu người vì dịch cúm."
+ },
+ {
+  "w": "part-timer",
+  "p": "n",
+  "i": "/ˌpɑrt ˈtaɪmər/",
+  "m": "người làm bán thời gian",
+  "e": "The cafe employs three full-time staff and one part-timer.",
+  "t": "Quán cà phê thuê ba nhân viên toàn thời gian và một người làm bán thời gian."
+ },
+ {
+  "w": "temping",
+  "p": "n",
+  "i": "/ˈtɛmpɪŋ/",
+  "m": "việc làm tạm thời (qua công ty giới thiệu)",
+  "e": "She did some temping while looking for a permanent job.",
+  "t": "Cô ấy làm vài công việc tạm thời trong lúc tìm việc cố định."
+ },
+ {
+  "w": "newbie",
+  "p": "n",
+  "i": "/ˈnubi/",
+  "m": "người mới vào nghề (khẩu ngữ)",
+  "e": "Every newbie gets a mentor during the first month.",
+  "t": "Mỗi người mới đều được một người hướng dẫn kèm cặp trong tháng đầu."
+ },
+ {
+  "w": "coworking",
+  "p": "n",
+  "i": "/koʊˈwɜrkɪŋ/",
+  "m": "việc làm ở không gian chung",
+  "e": "Many freelancers rent a desk in a coworking space.",
+  "t": "Nhiều người làm tự do thuê bàn ở một không gian làm việc chung."
+ },
+ {
+  "w": "team-building",
+  "p": "n",
+  "i": "/ˈtimˌbɪldɪŋ/",
+  "m": "hoạt động gắn kết đội nhóm",
+  "e": "The company organized a team-building weekend by the sea.",
+  "t": "Công ty tổ chức một chuyến gắn kết đội nhóm cuối tuần ở biển."
+ },
+ {
+  "w": "coaching",
+  "p": "n",
+  "i": "/ˈkoʊtʃɪŋ/",
+  "m": "sự huấn luyện, kèm cặp",
+  "e": "New managers receive coaching from senior colleagues.",
+  "t": "Các quản lý mới được đồng nghiệp cấp cao kèm cặp."
+ },
+ {
+  "w": "placement",
+  "p": "n",
+  "i": "/ˈpleɪsmənt/",
+  "m": "đợt thực tập, sự bố trí việc làm",
+  "e": "She did a six-month placement at a bank.",
+  "t": "Cô ấy đã thực tập sáu tháng tại một ngân hàng."
+ },
+ {
+  "w": "exec",
+  "p": "n",
+  "i": "/ɪɡˈzɛk/",
+  "m": "lãnh đạo cấp cao (khẩu ngữ)",
+  "e": "A senior exec will present the new strategy tomorrow.",
+  "t": "Một lãnh đạo cấp cao sẽ trình bày chiến lược mới vào ngày mai."
+ },
+ {
+  "w": "coordinator",
+  "p": "n",
+  "i": "/koʊˈɔrdəˌneɪtər/",
+  "m": "điều phối viên",
+  "e": "The project coordinator keeps everyone on schedule.",
+  "t": "Điều phối viên dự án giữ cho mọi người làm đúng tiến độ."
+ },
+ {
+  "w": "decision-maker",
+  "p": "n",
+  "i": "/dɪˈsɪʒən ˌmeɪkər/",
+  "m": "người ra quyết định",
+  "e": "You need to speak to the real decision-maker in the company.",
+  "t": "Bạn cần nói chuyện với người thực sự ra quyết định trong công ty."
+ },
+ {
+  "w": "problem-solver",
+  "p": "n",
+  "i": "/ˈprɑbləm ˌsɑlvər/",
+  "m": "người giỏi giải quyết vấn đề",
+  "e": "She is a natural problem-solver who stays calm under pressure.",
+  "t": "Cô ấy là người giỏi giải quyết vấn đề bẩm sinh, luôn bình tĩnh trước áp lực."
+ },
+ {
+  "w": "job-hunting",
+  "p": "n",
+  "i": "/ˈdʒɑbˌhʌntɪŋ/",
+  "m": "việc đi tìm việc làm",
+  "e": "Job-hunting can be stressful for new graduates.",
+  "t": "Việc tìm việc có thể gây căng thẳng cho sinh viên mới ra trường."
+ },
+ {
+  "w": "tradesman",
+  "p": "n",
+  "i": "/ˈtreɪdzmən/",
+  "m": "thợ lành nghề (điện, nước, mộc)",
+  "e": "It is hard to find a good tradesman at short notice.",
+  "t": "Rất khó tìm được một người thợ giỏi trong thời gian gấp."
+ },
+ {
+  "w": "earner",
+  "p": "n",
+  "i": "/ˈɜrnər/",
+  "m": "người kiếm tiền, người có thu nhập",
+  "e": "She is the main earner in her family.",
+  "t": "Cô ấy là người kiếm tiền chính trong gia đình."
+ },
+ {
+  "w": "sacking",
+  "p": "n",
+  "i": "/ˈsækɪŋ/",
+  "m": "sự sa thải",
+  "e": "The sacking of the manager surprised all the staff.",
+  "t": "Việc sa thải người quản lý khiến toàn bộ nhân viên bất ngờ."
+ },
+ {
+  "w": "paternity",
+  "p": "n",
+  "i": "/pəˈtɜrnəti/",
+  "m": "(nghỉ) chăm con dành cho người bố",
+  "e": "He took two weeks of paternity leave after his son was born.",
+  "t": "Anh ấy nghỉ phép chăm con hai tuần sau khi con trai chào đời."
+ },
+ {
+  "w": "intranet",
+  "p": "n",
+  "i": "/ˈɪntrəˌnɛt/",
+  "m": "mạng nội bộ",
+  "e": "All company policies are posted on the intranet.",
+  "t": "Mọi chính sách của công ty đều được đăng trên mạng nội bộ."
+ },
+ {
+  "w": "videoconference",
+  "p": "n",
+  "i": "/ˈvɪdioʊˌkɑnfərəns/",
+  "m": "cuộc họp trực tuyến qua video",
+  "e": "The board held a videoconference with the overseas offices.",
+  "t": "Hội đồng quản trị họp trực tuyến qua video với các văn phòng ở nước ngoài."
+ },
+ {
+  "w": "shredder",
+  "p": "n",
+  "i": "/ˈʃrɛdər/",
+  "m": "máy hủy giấy",
+  "e": "Put the old contracts through the shredder before you leave.",
+  "t": "Hãy cho các hợp đồng cũ vào máy hủy giấy trước khi về."
+ },
+ {
+  "w": "logbook",
+  "p": "n",
+  "i": "/ˈlɔɡˌbʊk/",
+  "m": "sổ nhật ký công việc",
+  "e": "Drivers must record every journey in the logbook.",
+  "t": "Tài xế phải ghi lại mọi chuyến đi vào sổ nhật ký."
+ },
+ {
+  "w": "secretarial",
+  "p": "adj",
+  "i": "/ˌsɛkrəˈtɛriəl/",
+  "m": "(thuộc) công việc thư ký",
+  "e": "She took a secretarial course after leaving school.",
+  "t": "Cô ấy học một khóa thư ký sau khi rời ghế nhà trường."
+ },
+ {
+  "w": "follow-up",
+  "p": "n",
+  "i": "/ˈfɑloʊˌʌp/",
+  "m": "việc tiếp nối, sự theo dõi tiếp",
+  "e": "I sent a follow-up email after the interview.",
+  "t": "Tôi đã gửi một email tiếp nối sau buổi phỏng vấn."
+ },
+ {
+  "w": "taskforce",
+  "p": "n",
+  "i": "/ˈtæskˌfɔrs/",
+  "m": "tổ công tác",
+  "e": "The company set up a taskforce to cut costs.",
+  "t": "Công ty lập một tổ công tác để cắt giảm chi phí."
+ },
+ {
+  "w": "unproductive",
+  "p": "adj",
+  "i": "/ˌʌnprəˈdʌktɪv/",
+  "m": "không hiệu quả, kém năng suất",
+  "e": "Long meetings are often unproductive and tiring.",
+  "t": "Những cuộc họp dài thường kém hiệu quả và mệt mỏi."
+ },
+ {
+  "w": "swamped",
+  "p": "adj",
+  "i": "/swɑmpt/",
+  "m": "ngập đầu (công việc)",
+  "e": "I'm swamped with work this week, so let's meet later.",
+  "t": "Tuần này tôi ngập đầu trong công việc, nên mình gặp sau nhé."
+ },
+ {
+  "w": "high-pressure",
+  "p": "adj",
+  "i": "/ˌhaɪ ˈprɛʃər/",
+  "m": "chịu áp lực cao",
+  "e": "He left his high-pressure job in banking to become a teacher.",
+  "t": "Anh ấy rời công việc áp lực cao ở ngân hàng để trở thành giáo viên."
+ },
+ {
+  "w": "wellbeing",
+  "p": "n",
+  "i": "/ˌwɛlˈbiɪŋ/",
+  "m": "sức khỏe thể chất và tinh thần",
+  "e": "The firm offers yoga classes to support staff wellbeing.",
+  "t": "Công ty mở lớp yoga để chăm lo sức khỏe tinh thần của nhân viên."
+ },
+ {
+  "w": "unprofessional",
+  "p": "adj",
+  "i": "/ˌʌnprəˈfɛʃənəl/",
+  "m": "thiếu chuyên nghiệp",
+  "e": "Arriving late to a client meeting looks unprofessional.",
+  "t": "Đến muộn trong buổi họp với khách hàng trông thiếu chuyên nghiệp."
+ },
+ {
+  "w": "micromanager",
+  "p": "n",
+  "i": "/ˈmaɪkroʊˌmænɪdʒər/",
+  "m": "sếp quản lý vụn vặt từng chi tiết",
+  "e": "Nobody likes working for a micromanager who checks every email.",
+  "t": "Không ai thích làm việc dưới quyền một người sếp soi từng email."
+ },
+ {
+  "w": "bookkeeper",
+  "p": "n",
+  "i": "/ˈbʊkˌkipər/",
+  "m": "nhân viên ghi sổ kế toán",
+  "e": "The shop hired a bookkeeper to handle the accounts.",
+  "t": "Cửa hàng thuê một nhân viên ghi sổ để lo sổ sách."
+ },
+ {
+  "w": "payslip",
+  "p": "n",
+  "i": "/ˈpeɪˌslɪp/",
+  "m": "phiếu lương",
+  "e": "Check your payslip to see how much tax you paid.",
+  "t": "Kiểm tra phiếu lương để biết bạn đã đóng bao nhiêu thuế."
+ },
+ {
+  "w": "in-house",
+  "p": "adj",
+  "i": "/ˌɪnˈhaʊs/",
+  "m": "nội bộ (do công ty tự làm)",
+  "e": "The company has its own in-house legal team.",
+  "t": "Công ty có đội ngũ pháp lý nội bộ riêng."
+ },
+ {
+  "w": "on-site",
+  "p": "adj",
+  "i": "/ˌɑnˈsaɪt/",
+  "m": "tại chỗ, ngay tại nơi làm việc",
+  "e": "The factory has an on-site nursery for its staff.",
+  "t": "Nhà máy có nhà trẻ ngay tại chỗ dành cho nhân viên."
+ },
+ {
+  "w": "home-based",
+  "p": "adj",
+  "i": "/ˈhoʊmˌbeɪst/",
+  "m": "làm việc tại nhà",
+  "e": "More and more home-based workers say they feel lonely.",
+  "t": "Ngày càng nhiều người làm việc tại nhà nói rằng họ thấy cô đơn."
+ },
+ {
+  "w": "telework",
+  "p": "v",
+  "i": "/ˈtɛləˌwɜrk/",
+  "m": "làm việc từ xa",
+  "e": "Staff may telework up to three days a week.",
+  "t": "Nhân viên có thể làm việc từ xa tối đa ba ngày mỗi tuần."
+ },
+ {
+  "w": "underpay",
+  "p": "v",
+  "i": "/ˌʌndərˈpeɪ/",
+  "m": "trả lương thấp hơn mức đáng được",
+  "e": "Some fast food chains underpay their young workers.",
+  "t": "Một số chuỗi đồ ăn nhanh trả lương quá thấp cho lao động trẻ."
+ },
+ {
+  "w": "stand-in",
+  "p": "n",
+  "i": "/ˈstændˌɪn/",
+  "m": "người làm thay",
+  "e": "She acted as a stand-in while her boss was on holiday.",
+  "t": "Cô ấy làm người thay thế trong khi sếp đi nghỉ."
+ },
+ {
+  "w": "workspace",
+  "p": "n",
+  "i": "/ˈwɜrkˌspeɪs/",
+  "m": "không gian làm việc",
+  "e": "A tidy workspace can help you concentrate.",
+  "t": "Không gian làm việc gọn gàng có thể giúp bạn tập trung."
+ },
+ {
+  "w": "dole",
+  "p": "n",
+  "i": "/doʊl/",
+  "m": "trợ cấp thất nghiệp (Anh, khẩu ngữ)",
+  "e": "After the factory closed, he was on the dole for a year.",
+  "t": "Sau khi nhà máy đóng cửa, anh ấy sống bằng trợ cấp thất nghiệp suốt một năm."
+ },
+ {
+  "w": "job-share",
+  "p": "n",
+  "i": "/ˈdʒɑbˌʃɛr/",
+  "m": "sự chia sẻ một vị trí việc làm",
+  "e": "Two mothers run the department as a job-share.",
+  "t": "Hai người mẹ cùng chia nhau một vị trí để điều hành phòng ban."
+ },
+ {
+  "w": "in-tray",
+  "p": "n",
+  "i": "/ˈɪnˌtreɪ/",
+  "m": "khay hồ sơ chờ xử lý",
+  "e": "My in-tray is full of letters I haven't answered.",
+  "t": "Khay hồ sơ của tôi đầy những lá thư chưa trả lời."
+ },
+ {
+  "w": "hard-working",
+  "p": "adj",
+  "i": "/ˌhɑrd ˈwɜrkɪŋ/",
+  "m": "chăm chỉ, cần cù",
+  "e": "The new assistant is hard-working and very reliable.",
+  "t": "Trợ lý mới chăm chỉ và rất đáng tin cậy."
+ },
+ {
+  "w": "handover",
+  "p": "n",
+  "i": "/ˈhændˌoʊvər/",
+  "m": "sự bàn giao (công việc)",
+  "e": "Nurses give a short handover at the end of each shift.",
+  "t": "Các y tá bàn giao ngắn gọn vào cuối mỗi ca."
+ },
+ {
+  "w": "timekeeping",
+  "p": "n",
+  "i": "/ˈtaɪmˌkipɪŋ/",
+  "m": "sự đúng giờ, việc chấm công",
+  "e": "His timekeeping has improved since the warning.",
+  "t": "Việc đi làm đúng giờ của anh ấy đã tiến bộ kể từ lần cảnh cáo."
+ },
+ {
+  "w": "icebreaker",
+  "p": "n",
+  "i": "/ˈaɪsˌbreɪkər/",
+  "m": "hoạt động phá băng (làm quen)",
+  "e": "The trainer started the workshop with a fun icebreaker.",
+  "t": "Người hướng dẫn mở đầu buổi hội thảo bằng một trò phá băng vui nhộn."
+ },
+ {
+  "w": "retraining",
+  "p": "n",
+  "i": "/riˈtreɪnɪŋ/",
+  "m": "sự đào tạo lại",
+  "e": "Miners who lost their jobs were offered free retraining.",
+  "t": "Thợ mỏ mất việc được đào tạo lại miễn phí."
+ },
+ {
+  "w": "multi-skilled",
+  "p": "adj",
+  "i": "/ˌmʌlti ˈskɪld/",
+  "m": "đa kỹ năng",
+  "e": "Small firms need multi-skilled staff who can do several jobs.",
+  "t": "Doanh nghiệp nhỏ cần nhân viên đa kỹ năng có thể làm nhiều việc."
+ },
+ {
+  "w": "professionally",
+  "p": "adv",
+  "i": "/prəˈfɛʃənəli/",
+  "m": "một cách chuyên nghiệp",
+  "e": "Always dress professionally for a job interview.",
+  "t": "Hãy luôn ăn mặc chuyên nghiệp khi đi phỏng vấn xin việc."
+ },
+ {
+  "w": "career-oriented",
+  "p": "adj",
+  "i": "/kəˈrɪr ˌɔriɛntɪd/",
+  "m": "coi trọng sự nghiệp",
+  "e": "Many career-oriented young people delay starting a family.",
+  "t": "Nhiều người trẻ coi trọng sự nghiệp trì hoãn việc lập gia đình."
+ },
+ {
+  "w": "typist",
+  "p": "n",
+  "i": "/ˈtaɪpɪst/",
+  "m": "nhân viên đánh máy",
+  "e": "My grandmother worked as a typist in a busy office.",
+  "t": "Bà tôi từng làm nhân viên đánh máy trong một văn phòng bận rộn."
+ },
+ {
+  "w": "job title",
+  "p": "n",
+  "i": "/ˈdʒɑb ˌtaɪtəl/",
+  "m": "chức danh công việc",
+  "e": "Her job title changed, but her salary stayed the same.",
+  "t": "Chức danh của cô ấy thay đổi nhưng lương vẫn giữ nguyên."
+ },
+ {
+  "w": "night shift",
+  "p": "n",
+  "i": "/ˈnaɪt ˌʃɪft/",
+  "m": "ca đêm",
+  "e": "Working the night shift made it hard for him to sleep.",
+  "t": "Làm ca đêm khiến anh ấy khó ngủ."
+ },
+ {
+  "w": "sick pay",
+  "p": "n",
+  "i": "/ˈsɪk ˌpeɪ/",
+  "m": "tiền lương khi nghỉ ốm",
+  "e": "Temporary workers often get no sick pay at all.",
+  "t": "Lao động tạm thời thường không được trả lương khi nghỉ ốm."
+ },
+ {
+  "w": "line manager",
+  "p": "n",
+  "i": "/ˈlaɪn ˌmænɪdʒər/",
+  "m": "quản lý trực tiếp",
+  "e": "Ask your line manager before you book any leave.",
+  "t": "Hãy hỏi quản lý trực tiếp trước khi đăng ký nghỉ phép."
+ },
+ {
+  "w": "conference call",
+  "p": "n",
+  "i": "/ˈkɑnfərəns ˌkɔl/",
+  "m": "cuộc gọi hội nghị (nhiều bên)",
+  "e": "We have a conference call with the London team at noon.",
+  "t": "Chúng tôi có cuộc gọi hội nghị với nhóm ở Luân Đôn vào buổi trưa."
+ },
+ {
+  "w": "work permit",
+  "p": "n",
+  "i": "/ˈwɜrk ˌpɜrmɪt/",
+  "m": "giấy phép lao động",
+  "e": "Foreign staff need a work permit before they can start.",
+  "t": "Nhân viên nước ngoài cần giấy phép lao động trước khi bắt đầu làm việc."
+ },
+ {
+  "w": "recruitment agency",
+  "p": "n",
+  "i": "/rɪˈkrutmənt ˌeɪdʒənsi/",
+  "m": "công ty tuyển dụng, môi giới việc làm",
+  "e": "He found his current job through a recruitment agency.",
+  "t": "Anh ấy tìm được công việc hiện tại qua một công ty tuyển dụng."
+ },
+ {
+  "w": "time off",
+  "p": "n",
+  "i": "/ˌtaɪm ˈɔf/",
+  "m": "thời gian nghỉ làm",
+  "e": "She asked for some time off to look after her mother.",
+  "t": "Cô ấy xin nghỉ ít ngày để chăm sóc mẹ."
+ },
+ {
+  "w": "equal pay",
+  "p": "n",
+  "i": "/ˌikwəl ˈpeɪ/",
+  "m": "trả lương bình đẳng",
+  "e": "Women in the factory went on strike for equal pay.",
+  "t": "Phụ nữ trong nhà máy đình công đòi được trả lương bình đẳng."
+ },
+ {
+  "w": "pay scale",
+  "p": "n",
+  "i": "/ˈpeɪ ˌskeɪl/",
+  "m": "thang bảng lương",
+  "e": "Teachers move up the pay scale each year.",
+  "t": "Giáo viên được nâng bậc trong thang bảng lương mỗi năm."
+ },
+ {
+  "w": "jobcentre",
+  "p": "n",
+  "i": "/ˈdʒɑbˌsɛntər/",
+  "m": "trung tâm giới thiệu việc làm (Anh)",
+  "e": "He visits the jobcentre every week to look for work.",
+  "t": "Anh ấy đến trung tâm giới thiệu việc làm mỗi tuần để tìm việc."
+ },
+ {
+  "w": "workman",
+  "p": "n",
+  "i": "/ˈwɜrkmən/",
+  "m": "người thợ, công nhân lao động chân tay",
+  "e": "A workman was repairing the broken window in the office.",
+  "t": "Một người thợ đang sửa cửa sổ bị vỡ trong văn phòng."
+ },
+ {
+  "w": "whiteboard",
+  "p": "n",
+  "i": "/ˈwaɪtˌbɔrd/",
+  "m": "bảng trắng",
+  "e": "The manager wrote the weekly targets on the whiteboard.",
+  "t": "Người quản lý viết các chỉ tiêu hằng tuần lên bảng trắng."
  }
 ]

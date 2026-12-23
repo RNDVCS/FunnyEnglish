@@ -718,5 +718,565 @@
   "m": "nhà nước bất hảo",
   "e": "The summit discussed how to stop a rogue state from acquiring weapons.",
   "t": "Hội nghị thượng đỉnh thảo luận cách ngăn một nhà nước bất hảo sở hữu vũ khí."
+ },
+ {
+  "w": "globalism",
+  "p": "n",
+  "i": "/ˈɡloʊbəlɪzəm/",
+  "m": "chủ nghĩa toàn cầu",
+  "e": "The populist candidate railed against globalism and open borders.",
+  "t": "Ứng viên dân túy công kích chủ nghĩa toàn cầu và biên giới mở."
+ },
+ {
+  "w": "interventionism",
+  "p": "n",
+  "i": "/ˌɪntərˈvenʃənɪzəm/",
+  "m": "chủ nghĩa can thiệp",
+  "e": "Years of costly wars have made voters wary of interventionism.",
+  "t": "Nhiều năm chiến tranh tốn kém khiến cử tri dè chừng chủ nghĩa can thiệp."
+ },
+ {
+  "w": "geostrategic",
+  "p": "adj",
+  "i": "/ˌdʒiːoʊstrəˈtiːdʒɪk/",
+  "m": "thuộc địa chiến lược",
+  "e": "The island's geostrategic location makes it valuable to every major power.",
+  "t": "Vị trí địa chiến lược của hòn đảo khiến nó quý giá với mọi cường quốc."
+ },
+ {
+  "w": "neocolonial",
+  "p": "adj",
+  "i": "/ˌniːoʊkəˈloʊniəl/",
+  "m": "thuộc chủ nghĩa thực dân mới",
+  "e": "Critics describe the loan conditions as a form of neocolonial control.",
+  "t": "Những người chỉ trích mô tả các điều kiện vay là một hình thức kiểm soát thực dân mới."
+ },
+ {
+  "w": "internationalism",
+  "p": "n",
+  "i": "/ˌɪntərˈnæʃənəlɪzəm/",
+  "m": "chủ nghĩa quốc tế",
+  "e": "The postwar order was built on a spirit of liberal internationalism.",
+  "t": "Trật tự thời hậu chiến được xây dựng trên tinh thần chủ nghĩa quốc tế tự do."
+ },
+ {
+  "w": "multipolarity",
+  "p": "n",
+  "i": "/ˌmʌltipoʊˈlærəti/",
+  "m": "tình trạng đa cực",
+  "e": "Scholars debate whether multipolarity makes the world more or less stable.",
+  "t": "Các học giả tranh luận liệu thế giới đa cực ổn định hơn hay kém ổn định hơn."
+ },
+ {
+  "w": "statelessness",
+  "p": "n",
+  "i": "/ˈsteɪtləsnəs/",
+  "m": "tình trạng không quốc tịch",
+  "e": "The new citizenship law has left thousands facing statelessness.",
+  "t": "Luật quốc tịch mới khiến hàng nghìn người rơi vào tình trạng không quốc tịch."
+ },
+ {
+  "w": "overflight",
+  "p": "n",
+  "i": "/ˈoʊvərflaɪt/",
+  "m": "việc bay qua không phận",
+  "e": "The treaty permits unarmed surveillance overflights of each other's territory.",
+  "t": "Hiệp ước cho phép bay qua giám sát không vũ trang trên lãnh thổ của nhau."
+ },
+ {
+  "w": "chokepoint",
+  "p": "n",
+  "i": "/ˈtʃoʊkpɔɪnt/",
+  "m": "điểm nghẽn chiến lược (eo biển)",
+  "e": "A fifth of the world's oil passes through this narrow maritime chokepoint.",
+  "t": "Một phần năm lượng dầu thế giới đi qua điểm nghẽn hàng hải hẹp này."
+ },
+ {
+  "w": "trusteeship",
+  "p": "n",
+  "i": "/trʌˈstiːʃɪp/",
+  "m": "chế độ ủy trị",
+  "e": "The territory was placed under international trusteeship after the war.",
+  "t": "Vùng lãnh thổ được đặt dưới chế độ ủy trị quốc tế sau chiến tranh."
+ },
+ {
+  "w": "enmity",
+  "p": "n",
+  "i": "/ˈenməti/",
+  "m": "mối thù hằn",
+  "e": "Generations of enmity cannot be undone by a single handshake.",
+  "t": "Mối thù hằn nhiều thế hệ không thể xóa bỏ chỉ bằng một cái bắt tay."
+ },
+ {
+  "w": "militarism",
+  "p": "n",
+  "i": "/ˈmɪlɪtərɪzəm/",
+  "m": "chủ nghĩa quân phiệt",
+  "e": "The constitution was designed to prevent a return to militarism.",
+  "t": "Hiến pháp được soạn ra để ngăn chặn sự quay trở lại của chủ nghĩa quân phiệt."
+ },
+ {
+  "w": "rearmament",
+  "p": "n",
+  "i": "/riˈɑːrməmənt/",
+  "m": "sự tái vũ trang",
+  "e": "The rapid rearmament of its neighbor alarmed the small republic.",
+  "t": "Việc tái vũ trang nhanh chóng của nước láng giềng khiến nước cộng hòa nhỏ lo ngại."
+ },
+ {
+  "w": "demining",
+  "p": "n",
+  "i": "/diːˈmaɪnɪŋ/",
+  "m": "việc rà phá bom mìn",
+  "e": "Demining the former battlefields could take another thirty years.",
+  "t": "Việc rà phá bom mìn ở các chiến trường cũ có thể mất thêm ba mươi năm."
+ },
+ {
+  "w": "quagmire",
+  "p": "n",
+  "i": "/ˈkwæɡmaɪər/",
+  "m": "vũng lầy (tình thế sa lầy)",
+  "e": "What began as a short operation became a costly military quagmire.",
+  "t": "Điều bắt đầu như một chiến dịch ngắn đã trở thành vũng lầy quân sự tốn kém."
+ },
+ {
+  "w": "chancery",
+  "p": "n",
+  "i": "/ˈtʃænsəri/",
+  "m": "văn phòng chính của đại sứ quán",
+  "e": "Protesters gathered outside the chancery as the ambassador was summoned.",
+  "t": "Người biểu tình tụ tập bên ngoài văn phòng đại sứ quán khi đại sứ bị triệu tập."
+ },
+ {
+  "w": "ambassadorial",
+  "p": "adj",
+  "i": "/æmˌbæsəˈdɔːriəl/",
+  "m": "thuộc đại sứ, cấp đại sứ",
+  "e": "Talks will resume at ambassadorial level after a long pause.",
+  "t": "Đàm phán sẽ được nối lại ở cấp đại sứ sau một thời gian dài gián đoạn."
+ },
+ {
+  "w": "verbatim",
+  "p": "adj",
+  "i": "/vɜːrˈbeɪtɪm/",
+  "m": "nguyên văn, từng chữ",
+  "e": "A verbatim record of every session is published the following day.",
+  "t": "Biên bản nguyên văn của mỗi phiên họp được công bố vào ngày hôm sau."
+ },
+ {
+  "w": "inviolable",
+  "p": "adj",
+  "i": "/ɪnˈvaɪələbəl/",
+  "m": "bất khả xâm phạm",
+  "e": "Under international law, embassy premises are considered inviolable.",
+  "t": "Theo luật quốc tế, trụ sở đại sứ quán được coi là bất khả xâm phạm."
+ },
+ {
+  "w": "repudiate",
+  "p": "v",
+  "i": "/rɪˈpjuːdieɪt/",
+  "m": "bác bỏ, không thừa nhận (hiệp ước)",
+  "e": "The new regime repudiated the debts and treaties of its predecessor.",
+  "t": "Chế độ mới không thừa nhận các khoản nợ và hiệp ước của chính quyền tiền nhiệm."
+ },
+ {
+  "w": "spurn",
+  "p": "v",
+  "i": "/spɜːrn/",
+  "m": "hắt hủi, cự tuyệt",
+  "e": "The junta spurned every offer of international mediation.",
+  "t": "Chính quyền quân sự cự tuyệt mọi đề nghị hòa giải quốc tế."
+ },
+ {
+  "w": "lambast",
+  "p": "v",
+  "i": "/læmˈbæst/",
+  "m": "chỉ trích gay gắt",
+  "e": "The foreign minister lambasted the sanctions as economic warfare.",
+  "t": "Ngoại trưởng chỉ trích gay gắt các lệnh trừng phạt là chiến tranh kinh tế."
+ },
+ {
+  "w": "assuage",
+  "p": "v",
+  "i": "/əˈsweɪdʒ/",
+  "m": "xoa dịu, làm giảm (lo ngại)",
+  "e": "The visit was intended to assuage fears among smaller allies.",
+  "t": "Chuyến thăm nhằm xoa dịu nỗi lo ngại của các đồng minh nhỏ hơn."
+ },
+ {
+  "w": "rupture",
+  "p": "v",
+  "i": "/ˈrʌptʃər/",
+  "m": "làm rạn vỡ, cắt đứt (quan hệ)",
+  "e": "The assassination threatened to rupture relations between the neighbors.",
+  "t": "Vụ ám sát đe dọa làm rạn vỡ quan hệ giữa hai nước láng giềng."
+ },
+ {
+  "w": "consensus-building",
+  "p": "n",
+  "i": "/kənˈsensəsˌbɪldɪŋ/",
+  "m": "việc xây dựng đồng thuận",
+  "e": "Patient consensus-building among members is the hallmark of the bloc.",
+  "t": "Kiên nhẫn xây dựng đồng thuận giữa các thành viên là dấu ấn của khối."
+ },
+ {
+  "w": "peaceable",
+  "p": "adj",
+  "i": "/ˈpiːsəbəl/",
+  "m": "ôn hòa, hòa bình",
+  "e": "Both communities want a peaceable settlement of their land claims.",
+  "t": "Cả hai cộng đồng đều muốn giải quyết ôn hòa các yêu sách đất đai."
+ },
+ {
+  "w": "non-combatant",
+  "p": "n",
+  "i": "/ˌnɑːnkəmˈbætənt/",
+  "m": "người không tham chiến",
+  "e": "Aid workers and journalists are protected as non-combatants under the convention.",
+  "t": "Nhân viên cứu trợ và nhà báo được bảo vệ như người không tham chiến theo công ước."
+ },
+ {
+  "w": "peacebuilding",
+  "p": "n",
+  "i": "/ˈpiːsˌbɪldɪŋ/",
+  "m": "việc kiến tạo hòa bình (hậu xung đột)",
+  "e": "Long-term peacebuilding requires jobs, justice and reconciliation.",
+  "t": "Kiến tạo hòa bình lâu dài đòi hỏi việc làm, công lý và hòa giải."
+ },
+ {
+  "w": "enrichment",
+  "p": "n",
+  "i": "/ɪnˈrɪtʃmənt/",
+  "m": "sự làm giàu (urani)",
+  "e": "The deal strictly limits uranium enrichment for fifteen years.",
+  "t": "Thỏa thuận hạn chế nghiêm ngặt việc làm giàu urani trong mười lăm năm."
+ },
+ {
+  "w": "positive-sum",
+  "p": "adj",
+  "i": "/ˌpɑːzətɪvˈsʌm/",
+  "m": "đôi bên cùng có lợi (tổng dương)",
+  "e": "Trade, she argued, is a positive-sum game rather than a contest.",
+  "t": "Bà lập luận rằng thương mại là trò chơi tổng dương chứ không phải một cuộc tranh đấu."
+ },
+ {
+  "w": "escalatory",
+  "p": "adj",
+  "i": "/ˈeskəleɪtɔːri/",
+  "m": "có tính leo thang",
+  "e": "Both sides were urged to avoid any further escalatory steps.",
+  "t": "Cả hai bên được kêu gọi tránh mọi bước đi leo thang thêm."
+ },
+ {
+  "w": "expansionism",
+  "p": "n",
+  "i": "/ɪkˈspænʃənɪzəm/",
+  "m": "chủ nghĩa bành trướng",
+  "e": "The alliance was formed to contain the empire's territorial expansionism.",
+  "t": "Liên minh được lập ra để kiềm chế chủ nghĩa bành trướng lãnh thổ của đế chế."
+ },
+ {
+  "w": "secessionist",
+  "p": "adj",
+  "i": "/sɪˈseʃənɪst/",
+  "m": "ly khai",
+  "e": "Secessionist leaders declared independence despite warnings from the capital.",
+  "t": "Các thủ lĩnh ly khai tuyên bố độc lập bất chấp cảnh báo từ thủ đô."
+ },
+ {
+  "w": "sectarianism",
+  "p": "n",
+  "i": "/sekˈteriənɪzəm/",
+  "m": "chủ nghĩa bè phái tôn giáo",
+  "e": "Sectarianism has torn apart communities that once lived side by side.",
+  "t": "Chủ nghĩa bè phái tôn giáo đã chia rẽ những cộng đồng từng sống cạnh nhau."
+ },
+ {
+  "w": "war-weary",
+  "p": "adj",
+  "i": "/ˈwɔːrˌwɪri/",
+  "m": "mệt mỏi vì chiến tranh",
+  "e": "A war-weary population pressed its leaders to accept the truce.",
+  "t": "Người dân mệt mỏi vì chiến tranh đã thúc ép lãnh đạo chấp nhận đình chiến."
+ },
+ {
+  "w": "veto-wielding",
+  "p": "adj",
+  "i": "/ˈviːtoʊˌwiːldɪŋ/",
+  "m": "nắm quyền phủ quyết",
+  "e": "Any veto-wielding member can block the council's action.",
+  "t": "Bất kỳ thành viên nắm quyền phủ quyết nào cũng có thể chặn hành động của hội đồng."
+ },
+ {
+  "w": "counterweight",
+  "p": "n",
+  "i": "/ˈkaʊntərweɪt/",
+  "m": "đối trọng",
+  "e": "Smaller states see the bloc as a counterweight to their giant neighbor.",
+  "t": "Các nước nhỏ coi khối này là đối trọng với nước láng giềng khổng lồ."
+ },
+ {
+  "w": "bulwark",
+  "p": "n",
+  "i": "/ˈbʊlwərk/",
+  "m": "thành lũy, chỗ dựa vững chắc",
+  "e": "The alliance was long regarded as a bulwark against aggression.",
+  "t": "Liên minh từ lâu được coi là thành lũy chống lại sự xâm lược."
+ },
+ {
+  "w": "cessation",
+  "p": "n",
+  "i": "/seˈseɪʃən/",
+  "m": "sự chấm dứt, đình chỉ",
+  "e": "The envoy called for an immediate cessation of hostilities.",
+  "t": "Đặc phái viên kêu gọi chấm dứt ngay lập tức các hành động thù địch."
+ },
+ {
+  "w": "countermeasure",
+  "p": "n",
+  "i": "/ˈkaʊntərˌmeʒər/",
+  "m": "biện pháp đối phó, đáp trả",
+  "e": "Both governments have threatened countermeasures in the escalating trade dispute.",
+  "t": "Cả hai chính phủ đều đe dọa các biện pháp đáp trả trong tranh chấp thương mại đang leo thang."
+ },
+ {
+  "w": "linkage",
+  "p": "n",
+  "i": "/ˈlɪŋkɪdʒ/",
+  "m": "sự gắn kết các vấn đề trong đàm phán",
+  "e": "Diplomats rejected any linkage between trade concessions and human rights.",
+  "t": "Các nhà ngoại giao bác bỏ mọi sự gắn kết giữa nhượng bộ thương mại và nhân quyền."
+ },
+ {
+  "w": "non-recognition",
+  "p": "n",
+  "i": "/ˌnɑːnrekəɡˈnɪʃən/",
+  "m": "sự không công nhận (về ngoại giao)",
+  "e": "Most states adopted a policy of non-recognition toward the breakaway region.",
+  "t": "Phần lớn các quốc gia áp dụng chính sách không công nhận đối với vùng ly khai."
+ },
+ {
+  "w": "honorific",
+  "p": "n",
+  "i": "/ˌɑːnəˈrɪfɪk/",
+  "m": "kính ngữ, tước hiệu tôn xưng",
+  "e": "Protocol officers must know the correct honorific for each visiting dignitary.",
+  "t": "Nhân viên lễ tân phải biết kính ngữ đúng cho từng vị khách quý đến thăm."
+ },
+ {
+  "w": "tete-a-tete",
+  "p": "n",
+  "i": "/ˌteɪtəˈteɪt/",
+  "m": "cuộc trò chuyện riêng tay đôi",
+  "e": "The two presidents had a private tete-a-tete before the formal session.",
+  "t": "Hai tổng thống có cuộc trò chuyện riêng tay đôi trước phiên họp chính thức."
+ },
+ {
+  "w": "regionalism",
+  "p": "n",
+  "i": "/ˈriːdʒənəlɪzəm/",
+  "m": "chủ nghĩa khu vực",
+  "e": "Economic regionalism has grown as global trade talks have stalled.",
+  "t": "Chủ nghĩa khu vực về kinh tế đã phát triển khi đàm phán thương mại toàn cầu đình trệ."
+ },
+ {
+  "w": "machinations",
+  "p": "n",
+  "i": "/ˌmækɪˈneɪʃənz/",
+  "m": "âm mưu, mưu đồ",
+  "e": "The ambassador was accused of political machinations behind the scenes.",
+  "t": "Đại sứ bị cáo buộc có những mưu đồ chính trị ở hậu trường."
+ },
+ {
+  "w": "duplicity",
+  "p": "n",
+  "i": "/duːˈplɪsəti/",
+  "m": "sự lá mặt lá trái, hai mặt",
+  "e": "Allies were stunned by the duplicity revealed in the leaked cables.",
+  "t": "Các đồng minh sững sờ trước sự lá mặt lá trái bị lộ trong các bức điện rò rỉ."
+ },
+ {
+  "w": "emollient",
+  "p": "adj",
+  "i": "/ɪˈmɑːliənt/",
+  "m": "mềm mỏng, xoa dịu",
+  "e": "The minister struck an unusually emollient tone at the press conference.",
+  "t": "Bộ trưởng tỏ ra mềm mỏng khác thường trong cuộc họp báo."
+ },
+ {
+  "w": "diplomatese",
+  "p": "n",
+  "i": "/ˌdɪpləməˈtiːz/",
+  "m": "ngôn ngữ ngoại giao úp mở",
+  "e": "In diplomatese, a frank exchange of views usually means a furious argument.",
+  "t": "Trong ngôn ngữ ngoại giao, trao đổi thẳng thắn thường có nghĩa là một cuộc cãi vã gay gắt."
+ },
+ {
+  "w": "realignment",
+  "p": "n",
+  "i": "/ˌriːəˈlaɪnmənt/",
+  "m": "sự tái định hướng, sắp xếp lại (liên minh)",
+  "e": "The war triggered a dramatic realignment of alliances across the region.",
+  "t": "Cuộc chiến gây ra sự sắp xếp lại các liên minh một cách mạnh mẽ trên toàn khu vực."
+ },
+ {
+  "w": "balkanization",
+  "p": "n",
+  "i": "/ˌbɔːlkənəˈzeɪʃən/",
+  "m": "sự chia cắt thành nhiều nước nhỏ thù địch",
+  "e": "Observers warned that the conflict could lead to the balkanization of the country.",
+  "t": "Các nhà quan sát cảnh báo xung đột có thể dẫn đến việc đất nước bị chia năm xẻ bảy."
+ },
+ {
+  "w": "primacy",
+  "p": "n",
+  "i": "/ˈpraɪməsi/",
+  "m": "vị thế đứng đầu, ưu thế",
+  "e": "The superpower is determined to preserve its naval primacy in the ocean.",
+  "t": "Siêu cường quyết tâm duy trì ưu thế hải quân của mình trên đại dương."
+ },
+ {
+  "w": "ascendancy",
+  "p": "n",
+  "i": "/əˈsendənsi/",
+  "m": "thế thượng phong, uy thế",
+  "e": "The treaty confirmed the empire's ascendancy over its rivals.",
+  "t": "Hiệp ước xác nhận thế thượng phong của đế chế trước các đối thủ."
+ },
+ {
+  "w": "amity",
+  "p": "n",
+  "i": "/ˈæməti/",
+  "m": "tình hữu nghị, hòa hảo",
+  "e": "The two kingdoms signed a treaty of amity and commerce.",
+  "t": "Hai vương quốc ký hiệp ước hữu nghị và thương mại."
+ },
+ {
+  "w": "reunify",
+  "p": "v",
+  "i": "/riːˈjuːnɪfaɪ/",
+  "m": "tái thống nhất",
+  "e": "Few expected the divided country to reunify so peacefully.",
+  "t": "Ít ai ngờ đất nước bị chia cắt lại tái thống nhất một cách hòa bình như vậy."
+ },
+ {
+  "w": "subterfuge",
+  "p": "n",
+  "i": "/ˈsʌbtərfjuːdʒ/",
+  "m": "thủ đoạn lừa gạt",
+  "e": "The agents used elaborate subterfuge to enter the country undetected.",
+  "t": "Các điệp viên dùng thủ đoạn tinh vi để vào nước này mà không bị phát hiện."
+ },
+ {
+  "w": "perfidious",
+  "p": "adj",
+  "i": "/pərˈfɪdiəs/",
+  "m": "phản trắc, bội tín",
+  "e": "The general denounced his former allies as perfidious traitors.",
+  "t": "Viên tướng tố cáo các đồng minh cũ là những kẻ phản bội bội tín."
+ },
+ {
+  "w": "bilateralism",
+  "p": "n",
+  "i": "/ˌbaɪˈlætərəlɪzəm/",
+  "m": "chủ nghĩa song phương",
+  "e": "The administration favored bilateralism over large multilateral agreements.",
+  "t": "Chính quyền ưu tiên chủ nghĩa song phương hơn các hiệp định đa phương lớn."
+ },
+ {
+  "w": "hard power",
+  "p": "n",
+  "i": "/ˌhɑːrd ˈpaʊər/",
+  "m": "quyền lực cứng (quân sự, kinh tế)",
+  "e": "The country relies on hard power rather than cultural influence.",
+  "t": "Nước này dựa vào quyền lực cứng hơn là ảnh hưởng văn hóa."
+ },
+ {
+  "w": "client state",
+  "p": "n",
+  "i": "/ˈklaɪənt ˌsteɪt/",
+  "m": "nước chư hầu, nước phụ thuộc",
+  "e": "The small republic functioned as a client state of its powerful patron.",
+  "t": "Nước cộng hòa nhỏ hoạt động như một nước phụ thuộc vào kẻ bảo trợ hùng mạnh."
+ },
+ {
+  "w": "security dilemma",
+  "p": "n",
+  "i": "/sɪˈkjʊrəti dɪˌlemə/",
+  "m": "thế lưỡng nan an ninh",
+  "e": "The security dilemma explains why defensive arms buildups can provoke rivals.",
+  "t": "Thế lưỡng nan an ninh giải thích vì sao việc tăng cường vũ khí phòng thủ có thể kích động đối thủ."
+ },
+ {
+  "w": "sovereign immunity",
+  "p": "n",
+  "i": "/ˌsɑːvrən ɪˈmjuːnəti/",
+  "m": "quyền miễn trừ quốc gia",
+  "e": "The court dismissed the lawsuit on grounds of sovereign immunity.",
+  "t": "Tòa án bác đơn kiện với lý do quyền miễn trừ quốc gia."
+ },
+ {
+  "w": "letters of credence",
+  "p": "n",
+  "i": "/ˌletərz əv ˈkriːdəns/",
+  "m": "quốc thư",
+  "e": "The new ambassador presented her letters of credence to the king.",
+  "t": "Tân đại sứ trình quốc thư lên nhà vua."
+ },
+ {
+  "w": "carrot and stick",
+  "p": "n",
+  "i": "/ˌkærət ən ˈstɪk/",
+  "m": "chính sách cây gậy và củ cà rốt",
+  "e": "Diplomats are using a carrot and stick approach to end the program.",
+  "t": "Các nhà ngoại giao dùng cách tiếp cận cây gậy và củ cà rốt để chấm dứt chương trình."
+ },
+ {
+  "w": "paper over",
+  "p": "v",
+  "i": "/ˌpeɪpər ˈoʊvər/",
+  "m": "che đậy, lấp liếm (bất đồng)",
+  "e": "The joint statement merely papered over deep divisions within the alliance.",
+  "t": "Tuyên bố chung chỉ che đậy những chia rẽ sâu sắc trong liên minh."
+ },
+ {
+  "w": "war of attrition",
+  "p": "n",
+  "i": "/ˌwɔːr əv əˈtrɪʃən/",
+  "m": "chiến tranh tiêu hao",
+  "e": "The conflict has settled into a grinding war of attrition.",
+  "t": "Cuộc xung đột đã sa vào một cuộc chiến tranh tiêu hao dai dẳng."
+ },
+ {
+  "w": "transitional justice",
+  "p": "n",
+  "i": "/trænˌzɪʃənəl ˈdʒʌstɪs/",
+  "m": "công lý chuyển tiếp (sau xung đột)",
+  "e": "Truth commissions are a common tool of transitional justice.",
+  "t": "Ủy ban sự thật là công cụ phổ biến của công lý chuyển tiếp."
+ },
+ {
+  "w": "mission creep",
+  "p": "n",
+  "i": "/ˈmɪʃən ˌkriːp/",
+  "m": "sự mở rộng nhiệm vụ ngoài dự kiến",
+  "e": "Generals warned that the peacekeeping operation was suffering from mission creep.",
+  "t": "Các tướng lĩnh cảnh báo chiến dịch gìn giữ hòa bình đang bị mở rộng nhiệm vụ ngoài dự kiến."
+ },
+ {
+  "w": "obdurate",
+  "p": "adj",
+  "i": "/ˈɑːbdərət/",
+  "m": "ương ngạnh, không chịu nhượng bộ",
+  "e": "The talks collapsed in the face of the regime's obdurate refusal to compromise.",
+  "t": "Cuộc đàm phán đổ vỡ trước sự ương ngạnh không chịu thỏa hiệp của chế độ."
+ },
+ {
+  "w": "encirclement",
+  "p": "n",
+  "i": "/ɪnˈsɜːrkəlmənt/",
+  "m": "sự bao vây, vây hãm (chiến lược)",
+  "e": "Leaders in the capital spoke of a deliberate policy of encirclement by rival powers.",
+  "t": "Lãnh đạo ở thủ đô nói về một chính sách cố ý bao vây của các cường quốc đối địch."
  }
 ]

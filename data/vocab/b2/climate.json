@@ -718,5 +718,573 @@
   "m": "(trời) quang đãng trở lại",
   "e": "The sky should clear up by the afternoon.",
   "t": "Trời sẽ quang đãng trở lại vào buổi chiều."
+ },
+ {
+  "w": "warming",
+  "p": "n",
+  "i": "/ˈwɔːrmɪŋ/",
+  "m": "sự nóng lên",
+  "e": "Scientists warn that the warming of the oceans is speeding up.",
+  "t": "Các nhà khoa học cảnh báo rằng sự nóng lên của đại dương đang tăng tốc."
+ },
+ {
+  "w": "ozone",
+  "p": "n",
+  "i": "/ˈoʊzoʊn/",
+  "m": "khí ô-zôn",
+  "e": "Ozone near the ground is a harmful air pollutant.",
+  "t": "Ô-zôn ở gần mặt đất là một chất gây ô nhiễm không khí có hại."
+ },
+ {
+  "w": "soot",
+  "p": "n",
+  "i": "/sʊt/",
+  "m": "muội than, bồ hóng",
+  "e": "Black soot from the factory covered the nearby houses.",
+  "t": "Muội than đen từ nhà máy phủ kín những ngôi nhà gần đó."
+ },
+ {
+  "w": "climate-friendly",
+  "p": "adj",
+  "i": "/ˈklaɪmət ˌfrendli/",
+  "m": "thân thiện với khí hậu",
+  "e": "Eating less meat is a simple climate-friendly choice.",
+  "t": "Ăn ít thịt hơn là một lựa chọn đơn giản thân thiện với khí hậu."
+ },
+ {
+  "w": "gusty",
+  "p": "adj",
+  "i": "/ˈɡʌsti/",
+  "m": "có gió giật",
+  "e": "Gusty winds made it hard for the plane to land.",
+  "t": "Gió giật mạnh khiến máy bay khó hạ cánh."
+ },
+ {
+  "w": "gale-force",
+  "p": "adj",
+  "i": "/ˈɡeɪl ˌfɔːrs/",
+  "m": "(gió) mạnh cấp bão",
+  "e": "Gale-force winds brought down trees across the region.",
+  "t": "Gió mạnh cấp bão đã quật đổ cây cối khắp vùng."
+ },
+ {
+  "w": "thundery",
+  "p": "adj",
+  "i": "/ˈθʌndəri/",
+  "m": "có giông",
+  "e": "Thundery showers are expected later this afternoon.",
+  "t": "Dự báo chiều nay sẽ có mưa giông."
+ },
+ {
+  "w": "thundercloud",
+  "p": "n",
+  "i": "/ˈθʌndərklaʊd/",
+  "m": "mây giông",
+  "e": "Dark thunderclouds were gathering over the hills.",
+  "t": "Những đám mây giông đen kịt đang kéo đến trên các ngọn đồi."
+ },
+ {
+  "w": "thunderclap",
+  "p": "n",
+  "i": "/ˈθʌndərklæp/",
+  "m": "tiếng sấm nổ",
+  "e": "A sudden thunderclap made the children jump.",
+  "t": "Một tiếng sấm nổ bất ngờ khiến lũ trẻ giật mình."
+ },
+ {
+  "w": "windstorm",
+  "p": "n",
+  "i": "/ˈwɪndstɔːrm/",
+  "m": "bão gió",
+  "e": "The windstorm left thousands of homes without power.",
+  "t": "Trận bão gió khiến hàng nghìn ngôi nhà bị mất điện."
+ },
+ {
+  "w": "slush",
+  "p": "n",
+  "i": "/slʌʃ/",
+  "m": "tuyết tan lẫn nước bùn",
+  "e": "The snow quickly turned to gray slush on the roads.",
+  "t": "Tuyết nhanh chóng tan thành thứ bùn tuyết xám xịt trên đường."
+ },
+ {
+  "w": "twister",
+  "p": "n",
+  "i": "/ˈtwɪstər/",
+  "m": "lốc xoáy (khẩu ngữ)",
+  "e": "A powerful twister tore the roof off the barn.",
+  "t": "Một cơn lốc xoáy mạnh đã cuốn bay mái nhà kho."
+ },
+ {
+  "w": "subtropical",
+  "p": "adj",
+  "i": "/ˌsʌbˈtrɑːpɪkəl/",
+  "m": "cận nhiệt đới",
+  "e": "The city has a warm and humid subtropical climate.",
+  "t": "Thành phố có khí hậu cận nhiệt đới ấm và ẩm."
+ },
+ {
+  "w": "equatorial",
+  "p": "adj",
+  "i": "/ˌekwəˈtɔːriəl/",
+  "m": "thuộc xích đạo",
+  "e": "Equatorial regions receive heavy rain throughout the year.",
+  "t": "Các vùng xích đạo có mưa lớn quanh năm."
+ },
+ {
+  "w": "flurry",
+  "p": "n",
+  "i": "/ˈflɝːi/",
+  "m": "đợt tuyết rơi nhẹ",
+  "e": "A few flurries of snow fell during the night.",
+  "t": "Vài đợt tuyết nhẹ đã rơi trong đêm."
+ },
+ {
+  "w": "chill",
+  "p": "n",
+  "i": "/tʃɪl/",
+  "m": "hơi lạnh, cái se lạnh",
+  "e": "There was a sharp chill in the air this morning.",
+  "t": "Sáng nay không khí se lạnh rõ rệt."
+ },
+ {
+  "w": "skeptic",
+  "p": "n",
+  "i": "/ˈskeptɪk/",
+  "m": "người hoài nghi",
+  "e": "Climate skeptics question whether humans are causing global warming.",
+  "t": "Những người hoài nghi về khí hậu đặt câu hỏi liệu con người có gây ra hiện tượng nóng lên toàn cầu hay không."
+ },
+ {
+  "w": "zero-carbon",
+  "p": "adj",
+  "i": "/ˌzɪroʊˈkɑːrbən/",
+  "m": "không phát thải carbon",
+  "e": "The new office building is designed to be zero-carbon.",
+  "t": "Tòa văn phòng mới được thiết kế để không phát thải carbon."
+ },
+ {
+  "w": "low-emission",
+  "p": "adj",
+  "i": "/ˌloʊ ɪˈmɪʃən/",
+  "m": "phát thải thấp",
+  "e": "Only low-emission vehicles may enter the city center.",
+  "t": "Chỉ những xe phát thải thấp mới được vào trung tâm thành phố."
+ },
+ {
+  "w": "polluting",
+  "p": "adj",
+  "i": "/pəˈluːtɪŋ/",
+  "m": "gây ô nhiễm",
+  "e": "The most polluting factories will face heavy fines.",
+  "t": "Những nhà máy gây ô nhiễm nhất sẽ phải chịu mức phạt nặng."
+ },
+ {
+  "w": "gas-guzzler",
+  "p": "n",
+  "i": "/ˈɡæs ˌɡʌzlər/",
+  "m": "xe ngốn nhiên liệu",
+  "e": "He finally swapped his old gas-guzzler for an electric car.",
+  "t": "Cuối cùng anh ấy đã đổi chiếc xe ngốn xăng cũ lấy một chiếc ô tô điện."
+ },
+ {
+  "w": "smokestack",
+  "p": "n",
+  "i": "/ˈsmoʊkstæk/",
+  "m": "ống khói (nhà máy)",
+  "e": "Thick smoke poured from the factory smokestacks.",
+  "t": "Khói dày đặc tuôn ra từ các ống khói nhà máy."
+ },
+ {
+  "w": "onshore",
+  "p": "adj",
+  "i": "/ˈɑːnʃɔːr/",
+  "m": "trên đất liền",
+  "e": "Onshore wind farms are usually cheaper to build.",
+  "t": "Các trang trại gió trên đất liền thường rẻ hơn khi xây dựng."
+ },
+ {
+  "w": "petroleum",
+  "p": "n",
+  "i": "/pəˈtroʊliəm/",
+  "m": "dầu mỏ",
+  "e": "Most plastic is made from petroleum.",
+  "t": "Phần lớn nhựa được làm từ dầu mỏ."
+ },
+ {
+  "w": "refinery",
+  "p": "n",
+  "i": "/rɪˈfaɪnəri/",
+  "m": "nhà máy lọc dầu",
+  "e": "The refinery turns crude oil into gasoline and diesel.",
+  "t": "Nhà máy lọc dầu biến dầu thô thành xăng và dầu diesel."
+ },
+ {
+  "w": "pipeline",
+  "p": "n",
+  "i": "/ˈpaɪplaɪn/",
+  "m": "đường ống (dẫn dầu, khí)",
+  "e": "A new pipeline will carry gas across the border.",
+  "t": "Một đường ống mới sẽ dẫn khí đốt qua biên giới."
+ },
+ {
+  "w": "drilling",
+  "p": "n",
+  "i": "/ˈdrɪlɪŋ/",
+  "m": "việc khoan (dầu, khí)",
+  "e": "Campaigners oppose oil drilling near the protected coast.",
+  "t": "Các nhà vận động phản đối việc khoan dầu gần vùng bờ biển được bảo vệ."
+ },
+ {
+  "w": "insulate",
+  "p": "v",
+  "i": "/ˈɪnsəleɪt/",
+  "m": "cách nhiệt",
+  "e": "Insulating your roof can cut heating bills significantly.",
+  "t": "Cách nhiệt mái nhà có thể giảm đáng kể hóa đơn sưởi ấm."
+ },
+ {
+  "w": "kilowatt",
+  "p": "n",
+  "i": "/ˈkɪləwɑːt/",
+  "m": "ki-lô-oát",
+  "e": "The solar panels produce about five kilowatts on sunny days.",
+  "t": "Các tấm pin mặt trời sản xuất khoảng năm ki-lô-oát vào những ngày nắng."
+ },
+ {
+  "w": "reactor",
+  "p": "n",
+  "i": "/riˈæktər/",
+  "m": "lò phản ứng",
+  "e": "The nuclear reactor was shut down after the earthquake.",
+  "t": "Lò phản ứng hạt nhân đã bị dừng hoạt động sau trận động đất."
+ },
+ {
+  "w": "grid",
+  "p": "n",
+  "i": "/ɡrɪd/",
+  "m": "lưới điện",
+  "e": "Solar farms feed electricity into the national grid.",
+  "t": "Các trang trại điện mặt trời đưa điện vào lưới điện quốc gia."
+ },
+ {
+  "w": "off-grid",
+  "p": "adj",
+  "i": "/ˌɔːfˈɡrɪd/",
+  "m": "không nối lưới điện",
+  "e": "They live in an off-grid cabin powered by the sun.",
+  "t": "Họ sống trong một căn nhà gỗ không nối lưới điện, chạy bằng năng lượng mặt trời."
+ },
+ {
+  "w": "coal-fired",
+  "p": "adj",
+  "i": "/ˈkoʊl ˌfaɪərd/",
+  "m": "chạy bằng than",
+  "e": "The government plans to close all coal-fired power stations.",
+  "t": "Chính phủ dự định đóng cửa tất cả các nhà máy nhiệt điện than."
+ },
+ {
+  "w": "diesel",
+  "p": "n",
+  "i": "/ˈdiːzəl/",
+  "m": "dầu diesel",
+  "e": "Many old trucks still run on diesel.",
+  "t": "Nhiều xe tải cũ vẫn chạy bằng dầu diesel."
+ },
+ {
+  "w": "pylon",
+  "p": "n",
+  "i": "/ˈpaɪlɑːn/",
+  "m": "cột điện cao thế",
+  "e": "The storm knocked down several electricity pylons.",
+  "t": "Cơn bão đã quật đổ nhiều cột điện cao thế."
+ },
+ {
+  "w": "solar-powered",
+  "p": "adj",
+  "i": "/ˈsoʊlər ˌpaʊərd/",
+  "m": "chạy bằng năng lượng mặt trời",
+  "e": "The village now uses solar-powered street lights.",
+  "t": "Ngôi làng giờ dùng đèn đường chạy bằng năng lượng mặt trời."
+ },
+ {
+  "w": "windmill",
+  "p": "n",
+  "i": "/ˈwɪndmɪl/",
+  "m": "cối xay gió",
+  "e": "Old windmills once pumped water from the fields.",
+  "t": "Những chiếc cối xay gió cũ từng bơm nước khỏi đồng ruộng."
+ },
+ {
+  "w": "uranium",
+  "p": "n",
+  "i": "/jʊˈreɪniəm/",
+  "m": "u-ra-ni",
+  "e": "Nuclear power stations use uranium as their fuel.",
+  "t": "Các nhà máy điện hạt nhân dùng u-ra-ni làm nhiên liệu."
+ },
+ {
+  "w": "fallout",
+  "p": "n",
+  "i": "/ˈfɔːlaʊt/",
+  "m": "bụi phóng xạ",
+  "e": "Radioactive fallout from the accident spread across several countries.",
+  "t": "Bụi phóng xạ từ vụ tai nạn đã lan sang nhiều quốc gia."
+ },
+ {
+  "w": "siren",
+  "p": "n",
+  "i": "/ˈsaɪrən/",
+  "m": "còi báo động",
+  "e": "Sirens warned residents that the tsunami was coming.",
+  "t": "Còi báo động cảnh báo cư dân rằng sóng thần sắp đến."
+ },
+ {
+  "w": "fatality",
+  "p": "n",
+  "i": "/fəˈtæləti/",
+  "m": "ca tử vong",
+  "e": "Police confirmed three fatalities after the landslide.",
+  "t": "Cảnh sát xác nhận ba ca tử vong sau vụ sạt lở đất."
+ },
+ {
+  "w": "bushfire",
+  "p": "n",
+  "i": "/ˈbʊʃfaɪər/",
+  "m": "cháy rừng bụi rậm",
+  "e": "Bushfires destroyed hundreds of homes during the hot summer.",
+  "t": "Cháy rừng bụi rậm đã thiêu rụi hàng trăm ngôi nhà trong mùa hè nóng bức."
+ },
+ {
+  "w": "firefighting",
+  "p": "n",
+  "i": "/ˈfaɪərfaɪtɪŋ/",
+  "m": "công tác chữa cháy",
+  "e": "Helicopters joined the firefighting effort on the mountain.",
+  "t": "Trực thăng đã tham gia công tác chữa cháy trên núi."
+ },
+ {
+  "w": "cleanup",
+  "p": "n",
+  "i": "/ˈkliːnʌp/",
+  "m": "việc dọn dẹp (sau thảm họa)",
+  "e": "The cleanup after the floods could take months.",
+  "t": "Việc dọn dẹp sau lũ lụt có thể mất hàng tháng."
+ },
+ {
+  "w": "airlift",
+  "p": "v",
+  "i": "/ˈerlɪft/",
+  "m": "không vận (người, hàng)",
+  "e": "Injured villagers were airlifted to the nearest hospital.",
+  "t": "Những dân làng bị thương đã được không vận tới bệnh viện gần nhất."
+ },
+ {
+  "w": "tarpaulin",
+  "p": "n",
+  "i": "/tɑːrˈpɔːlɪn/",
+  "m": "tấm vải bạt",
+  "e": "Families slept under tarpaulins after the earthquake.",
+  "t": "Các gia đình ngủ dưới những tấm bạt sau trận động đất."
+ },
+ {
+  "w": "rockfall",
+  "p": "n",
+  "i": "/ˈrɑːkfɔːl/",
+  "m": "vụ đá lở",
+  "e": "A rockfall blocked the mountain road for two days.",
+  "t": "Một vụ đá lở đã chặn con đường núi suốt hai ngày."
+ },
+ {
+  "w": "quake",
+  "p": "n",
+  "i": "/kweɪk/",
+  "m": "trận động đất",
+  "e": "The quake was felt hundreds of kilometers away.",
+  "t": "Trận động đất được cảm nhận ở cách đó hàng trăm ki-lô-mét."
+ },
+ {
+  "w": "storm-hit",
+  "p": "adj",
+  "i": "/ˈstɔːrm ˌhɪt/",
+  "m": "bị bão tàn phá",
+  "e": "Aid is finally reaching the storm-hit islands.",
+  "t": "Hàng cứu trợ cuối cùng cũng đến được các hòn đảo bị bão tàn phá."
+ },
+ {
+  "w": "coastguard",
+  "p": "n",
+  "i": "/ˈkoʊstɡɑːrd/",
+  "m": "lực lượng tuần duyên",
+  "e": "The coastguard rescued two fishermen from the rough sea.",
+  "t": "Lực lượng tuần duyên đã cứu hai ngư dân khỏi vùng biển động."
+ },
+ {
+  "w": "looting",
+  "p": "n",
+  "i": "/ˈluːtɪŋ/",
+  "m": "nạn hôi của, cướp bóc",
+  "e": "Police were sent in to stop looting after the hurricane.",
+  "t": "Cảnh sát được điều đến để ngăn nạn hôi của sau cơn bão."
+ },
+ {
+  "w": "flood-proof",
+  "p": "adj",
+  "i": "/ˈflʌd ˌpruːf/",
+  "m": "chống ngập",
+  "e": "New homes in the area must be flood-proof.",
+  "t": "Nhà mới trong khu vực phải có khả năng chống ngập."
+ },
+ {
+  "w": "fireproof",
+  "p": "adj",
+  "i": "/ˈfaɪərpruːf/",
+  "m": "chống cháy",
+  "e": "Firefighters wear fireproof suits and helmets.",
+  "t": "Lính cứu hỏa mặc bộ đồ và mũ chống cháy."
+ },
+ {
+  "w": "at-risk",
+  "p": "adj",
+  "i": "/ət ˈrɪsk/",
+  "m": "có nguy cơ",
+  "e": "Officials moved at-risk families away from the river.",
+  "t": "Chính quyền đã di dời các gia đình có nguy cơ ra xa con sông."
+ },
+ {
+  "w": "lifejacket",
+  "p": "n",
+  "i": "/ˈlaɪfdʒækɪt/",
+  "m": "áo phao",
+  "e": "Rescuers handed out lifejackets to people stranded on rooftops.",
+  "t": "Lực lượng cứu hộ phát áo phao cho những người mắc kẹt trên mái nhà."
+ },
+ {
+  "w": "dinghy",
+  "p": "n",
+  "i": "/ˈdɪŋi/",
+  "m": "xuồng nhỏ",
+  "e": "Rescuers used a rubber dinghy to reach the flooded houses.",
+  "t": "Lực lượng cứu hộ dùng một chiếc xuồng cao su để tiếp cận những ngôi nhà bị ngập."
+ },
+ {
+  "w": "rumble",
+  "p": "v",
+  "i": "/ˈrʌmbəl/",
+  "m": "rung chuyển ầm ầm",
+  "e": "The ground began to rumble before the eruption.",
+  "t": "Mặt đất bắt đầu rung chuyển ầm ầm trước khi núi lửa phun trào."
+ },
+ {
+  "w": "dried-up",
+  "p": "adj",
+  "i": "/ˌdraɪd ˈʌp/",
+  "m": "khô cạn",
+  "e": "Cattle wandered along the dried-up riverbed.",
+  "t": "Đàn gia súc lang thang dọc lòng sông khô cạn."
+ },
+ {
+  "w": "drought-hit",
+  "p": "adj",
+  "i": "/ˈdraʊt ˌhɪt/",
+  "m": "bị hạn hán",
+  "e": "The government sent water tankers to drought-hit villages.",
+  "t": "Chính phủ đã gửi xe bồn chở nước tới các ngôi làng bị hạn hán."
+ },
+ {
+  "w": "sea ice",
+  "p": "n",
+  "i": "/ˈsiː ˌaɪs/",
+  "m": "băng biển",
+  "e": "Polar bears hunt seals from the sea ice.",
+  "t": "Gấu Bắc Cực săn hải cẩu từ trên băng biển."
+ },
+ {
+  "w": "cold front",
+  "p": "n",
+  "i": "/ˈkoʊld ˌfrʌnt/",
+  "m": "front lạnh, đợt không khí lạnh",
+  "e": "A cold front will bring heavy showers tomorrow.",
+  "t": "Một đợt không khí lạnh sẽ mang theo mưa rào lớn vào ngày mai."
+ },
+ {
+  "w": "tropical storm",
+  "p": "n",
+  "i": "/ˌtrɑːpɪkəl ˈstɔːrm/",
+  "m": "bão nhiệt đới",
+  "e": "The tropical storm is expected to strengthen into a typhoon.",
+  "t": "Cơn bão nhiệt đới được dự báo sẽ mạnh lên thành bão cuồng phong."
+ },
+ {
+  "w": "black ice",
+  "p": "n",
+  "i": "/ˌblæk ˈaɪs/",
+  "m": "lớp băng mỏng trên mặt đường",
+  "e": "Drivers should watch out for black ice this morning.",
+  "t": "Sáng nay tài xế cần cẩn thận với lớp băng mỏng trên mặt đường."
+ },
+ {
+  "w": "climate crisis",
+  "p": "n",
+  "i": "/ˈklaɪmət ˌkraɪsɪs/",
+  "m": "khủng hoảng khí hậu",
+  "e": "Young people are demanding urgent action on the climate crisis.",
+  "t": "Giới trẻ đang đòi hỏi hành động khẩn cấp trước cuộc khủng hoảng khí hậu."
+ },
+ {
+  "w": "power plant",
+  "p": "n",
+  "i": "/ˈpaʊər ˌplænt/",
+  "m": "nhà máy điện",
+  "e": "The power plant burns coal to produce electricity.",
+  "t": "Nhà máy điện đốt than để sản xuất điện."
+ },
+ {
+  "w": "natural gas",
+  "p": "n",
+  "i": "/ˌnætʃərəl ˈɡæs/",
+  "m": "khí đốt tự nhiên",
+  "e": "Many homes are heated with natural gas.",
+  "t": "Nhiều ngôi nhà được sưởi ấm bằng khí đốt tự nhiên."
+ },
+ {
+  "w": "heat pump",
+  "p": "n",
+  "i": "/ˈhiːt ˌpʌmp/",
+  "m": "máy bơm nhiệt",
+  "e": "A heat pump uses far less energy than a gas boiler.",
+  "t": "Máy bơm nhiệt tiêu thụ ít năng lượng hơn nhiều so với nồi hơi dùng gas."
+ },
+ {
+  "w": "weatherproof",
+  "p": "adj",
+  "i": "/ˈweðərpruːf/",
+  "m": "chịu được mưa gió",
+  "e": "Make sure the emergency tent is fully weatherproof.",
+  "t": "Hãy chắc chắn chiếc lều khẩn cấp hoàn toàn chịu được mưa gió."
+ },
+ {
+  "w": "rain-soaked",
+  "p": "adj",
+  "i": "/ˈreɪn ˌsoʊkt/",
+  "m": "ướt sũng nước mưa",
+  "e": "Rescuers searched the rain-soaked hillside for survivors.",
+  "t": "Lực lượng cứu hộ tìm kiếm người sống sót trên sườn đồi ướt sũng nước mưa."
+ },
+ {
+  "w": "seismograph",
+  "p": "n",
+  "i": "/ˈsaɪzməɡræf/",
+  "m": "máy ghi địa chấn",
+  "e": "The seismograph recorded a strong tremor just after midnight.",
+  "t": "Máy ghi địa chấn ghi nhận một chấn động mạnh ngay sau nửa đêm."
+ },
+ {
+  "w": "heat-related",
+  "p": "adj",
+  "i": "/ˈhiːt rɪˌleɪtɪd/",
+  "m": "liên quan đến nắng nóng",
+  "e": "Hospitals reported a rise in heat-related illnesses this week.",
+  "t": "Các bệnh viện báo cáo số ca bệnh liên quan đến nắng nóng tăng trong tuần này."
  }
 ]

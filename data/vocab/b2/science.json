@@ -718,5 +718,581 @@
   "m": "bài báo nghiên cứu",
   "e": "She published a research paper on bird migration.",
   "t": "Cô ấy đã công bố một bài báo nghiên cứu về sự di cư của chim."
+ },
+ {
+  "w": "force",
+  "p": "n",
+  "i": "/fɔːrs/",
+  "m": "lực (vật lý)",
+  "e": "Gravity is the force that keeps us on the ground.",
+  "t": "Trọng lực là lực giữ chúng ta trên mặt đất."
+ },
+ {
+  "w": "insulator",
+  "p": "n",
+  "i": "/ˈɪnsəleɪtər/",
+  "m": "chất cách điện, cách nhiệt",
+  "e": "Rubber is a good insulator against electricity.",
+  "t": "Cao su là chất cách điện tốt."
+ },
+ {
+  "w": "static",
+  "p": "n",
+  "i": "/ˈstætɪk/",
+  "m": "tĩnh điện",
+  "e": "My hair stood up because of static from the balloon.",
+  "t": "Tóc tôi dựng lên vì tĩnh điện từ quả bóng bay."
+ },
+ {
+  "w": "vibration",
+  "p": "n",
+  "i": "/vaɪˈbreɪʃən/",
+  "m": "sự rung động, dao động",
+  "e": "Sound travels as a vibration through the air.",
+  "t": "Âm thanh truyền đi dưới dạng rung động qua không khí."
+ },
+ {
+  "w": "thermal",
+  "p": "adj",
+  "i": "/ˈθɝːməl/",
+  "m": "(thuộc) nhiệt",
+  "e": "Thermal cameras can detect heat from living bodies.",
+  "t": "Camera nhiệt có thể phát hiện hơi nóng từ cơ thể sống."
+ },
+ {
+  "w": "reflection",
+  "p": "n",
+  "i": "/rɪˈflekʃən/",
+  "m": "sự phản xạ (ánh sáng, âm)",
+  "e": "The reflection of light from water makes it sparkle.",
+  "t": "Sự phản xạ ánh sáng trên mặt nước khiến nó lấp lánh."
+ },
+ {
+  "w": "motion",
+  "p": "n",
+  "i": "/ˈmoʊʃən/",
+  "m": "chuyển động",
+  "e": "Objects stay in motion unless a force stops them.",
+  "t": "Vật thể giữ nguyên chuyển động trừ khi có lực cản lại."
+ },
+ {
+  "w": "watt",
+  "p": "n",
+  "i": "/wɑːt/",
+  "m": "oát (đơn vị công suất)",
+  "e": "A watt is a unit of electrical power.",
+  "t": "Oát là một đơn vị đo công suất điện."
+ },
+ {
+  "w": "volt",
+  "p": "n",
+  "i": "/voʊlt/",
+  "m": "vôn (đơn vị điện áp)",
+  "e": "This small battery produces just over one volt.",
+  "t": "Viên pin nhỏ này tạo ra hơn một vôn một chút."
+ },
+ {
+  "w": "mechanics",
+  "p": "n",
+  "i": "/məˈkænɪks/",
+  "m": "cơ học",
+  "e": "Mechanics explains how forces make objects move.",
+  "t": "Cơ học giải thích cách các lực làm vật chuyển động."
+ },
+ {
+  "w": "magnetic field",
+  "p": "n",
+  "i": "/mæɡˌnetɪk ˈfiːld/",
+  "m": "từ trường",
+  "e": "A compass needle follows the magnetic field of the planet.",
+  "t": "Kim la bàn đi theo từ trường của hành tinh."
+ },
+ {
+  "w": "kinetic energy",
+  "p": "n",
+  "i": "/kɪˌnetɪk ˈenərdʒi/",
+  "m": "động năng",
+  "e": "A moving car has a lot of kinetic energy.",
+  "t": "Một chiếc xe đang chạy có rất nhiều động năng."
+ },
+ {
+  "w": "electric current",
+  "p": "n",
+  "i": "/ɪˌlektrɪk ˈkɝːənt/",
+  "m": "dòng điện",
+  "e": "Copper wires carry electric current very efficiently.",
+  "t": "Dây đồng dẫn dòng điện rất hiệu quả."
+ },
+ {
+  "w": "sound wave",
+  "p": "n",
+  "i": "/ˈsaʊnd weɪv/",
+  "m": "sóng âm",
+  "e": "A sound wave cannot travel through empty space.",
+  "t": "Sóng âm không thể truyền qua không gian trống rỗng."
+ },
+ {
+  "w": "speed of light",
+  "p": "n",
+  "i": "/ˌspiːd əv ˈlaɪt/",
+  "m": "tốc độ ánh sáng",
+  "e": "Nothing can travel faster than the speed of light.",
+  "t": "Không gì có thể di chuyển nhanh hơn tốc độ ánh sáng."
+ },
+ {
+  "w": "sodium",
+  "p": "n",
+  "i": "/ˈsoʊdiəm/",
+  "m": "natri",
+  "e": "Table salt is made of sodium and chlorine.",
+  "t": "Muối ăn được tạo thành từ natri và clo."
+ },
+ {
+  "w": "chlorine",
+  "p": "n",
+  "i": "/ˈklɔːriːn/",
+  "m": "clo",
+  "e": "Chlorine is added to swimming pools to kill germs.",
+  "t": "Clo được cho vào hồ bơi để diệt vi trùng."
+ },
+ {
+  "w": "calcium",
+  "p": "n",
+  "i": "/ˈkælsiəm/",
+  "m": "canxi",
+  "e": "Milk contains calcium, which builds strong bones.",
+  "t": "Sữa chứa canxi, chất giúp xương chắc khỏe."
+ },
+ {
+  "w": "potassium",
+  "p": "n",
+  "i": "/pəˈtæsiəm/",
+  "m": "kali",
+  "e": "Bananas are a good natural source of potassium.",
+  "t": "Chuối là nguồn kali tự nhiên dồi dào."
+ },
+ {
+  "w": "helium",
+  "p": "n",
+  "i": "/ˈhiːliəm/",
+  "m": "khí heli",
+  "e": "Helium is lighter than air, so balloons float.",
+  "t": "Heli nhẹ hơn không khí nên bóng bay lơ lửng."
+ },
+ {
+  "w": "zinc",
+  "p": "n",
+  "i": "/zɪŋk/",
+  "m": "kẽm",
+  "e": "Zinc is often used to protect steel from rust.",
+  "t": "Kẽm thường được dùng để bảo vệ thép khỏi gỉ sét."
+ },
+ {
+  "w": "concentrated",
+  "p": "adj",
+  "i": "/ˈkɑːnsəntreɪtɪd/",
+  "m": "đậm đặc (hóa chất)",
+  "e": "Concentrated acid must be handled with great care.",
+  "t": "Axit đậm đặc phải được xử lý hết sức cẩn thận."
+ },
+ {
+  "w": "distilled",
+  "p": "adj",
+  "i": "/dɪˈstɪld/",
+  "m": "đã chưng cất",
+  "e": "The experiment requires distilled water, not tap water.",
+  "t": "Thí nghiệm cần nước cất, không phải nước máy."
+ },
+ {
+  "w": "purify",
+  "p": "v",
+  "i": "/ˈpjʊrəfaɪ/",
+  "m": "lọc sạch, tinh chế",
+  "e": "Charcoal filters help purify drinking water.",
+  "t": "Bộ lọc than giúp làm sạch nước uống."
+ },
+ {
+  "w": "flammable",
+  "p": "adj",
+  "i": "/ˈflæməbəl/",
+  "m": "dễ cháy",
+  "e": "Keep flammable liquids away from open flames.",
+  "t": "Để các chất lỏng dễ cháy tránh xa ngọn lửa trần."
+ },
+ {
+  "w": "metallic",
+  "p": "adj",
+  "i": "/məˈtælɪk/",
+  "m": "(thuộc) kim loại, ánh kim",
+  "e": "The rock had a shiny metallic surface.",
+  "t": "Hòn đá có bề mặt ánh kim sáng bóng."
+ },
+ {
+  "w": "alloy",
+  "p": "n",
+  "i": "/ˈælɔɪ/",
+  "m": "hợp kim",
+  "e": "Bronze is an alloy of copper and tin.",
+  "t": "Đồng thiếc là hợp kim của đồng và thiếc."
+ },
+ {
+  "w": "molten",
+  "p": "adj",
+  "i": "/ˈmoʊltən/",
+  "m": "nóng chảy",
+  "e": "Molten iron glows bright orange inside the furnace.",
+  "t": "Sắt nóng chảy phát sáng màu cam rực bên trong lò."
+ },
+ {
+  "w": "fluorescent",
+  "p": "adj",
+  "i": "/flʊˈresənt/",
+  "m": "huỳnh quang",
+  "e": "The mineral glows under ultraviolet light because it is fluorescent.",
+  "t": "Khoáng vật phát sáng dưới tia cực tím vì nó có tính huỳnh quang."
+ },
+ {
+  "w": "melting point",
+  "p": "n",
+  "i": "/ˈmeltɪŋ pɔɪnt/",
+  "m": "điểm nóng chảy",
+  "e": "Each metal has a different melting point.",
+  "t": "Mỗi kim loại có điểm nóng chảy khác nhau."
+ },
+ {
+  "w": "freezing point",
+  "p": "n",
+  "i": "/ˈfriːzɪŋ pɔɪnt/",
+  "m": "điểm đông đặc",
+  "e": "Salt lowers the freezing point of water.",
+  "t": "Muối làm hạ điểm đông đặc của nước."
+ },
+ {
+  "w": "chemical reaction",
+  "p": "n",
+  "i": "/ˌkemɪkəl riˈækʃən/",
+  "m": "phản ứng hóa học",
+  "e": "Rust forms through a slow chemical reaction with oxygen.",
+  "t": "Gỉ sét hình thành qua một phản ứng hóa học chậm với oxy."
+ },
+ {
+  "w": "inherited",
+  "p": "adj",
+  "i": "/ɪnˈherɪtɪd/",
+  "m": "di truyền (từ bố mẹ)",
+  "e": "Eye color is an inherited trait.",
+  "t": "Màu mắt là một đặc điểm di truyền."
+ },
+ {
+  "w": "respiratory",
+  "p": "adj",
+  "i": "/ˈrespərətɔːri/",
+  "m": "(thuộc) hô hấp",
+  "e": "Smoke can damage the respiratory system.",
+  "t": "Khói có thể gây hại cho hệ hô hấp."
+ },
+ {
+  "w": "microbiology",
+  "p": "n",
+  "i": "/ˌmaɪkroʊbaɪˈɑːlədʒi/",
+  "m": "vi sinh vật học",
+  "e": "She studied microbiology to understand how bacteria spread.",
+  "t": "Cô ấy học vi sinh vật học để hiểu cách vi khuẩn lây lan."
+ },
+ {
+  "w": "vertebrate",
+  "p": "n",
+  "i": "/ˈvɝːtəbrət/",
+  "m": "động vật có xương sống",
+  "e": "Every fish, bird and mammal is a vertebrate.",
+  "t": "Mọi loài cá, chim và thú đều là động vật có xương sống."
+ },
+ {
+  "w": "invertebrate",
+  "p": "n",
+  "i": "/ɪnˈvɝːtəbrət/",
+  "m": "động vật không xương sống",
+  "e": "The jellyfish is an invertebrate that lives in the sea.",
+  "t": "Sứa là động vật không xương sống sống ở biển."
+ },
+ {
+  "w": "fertilize",
+  "p": "v",
+  "i": "/ˈfɝːtəlaɪz/",
+  "m": "thụ tinh",
+  "e": "A single sperm cell is needed to fertilize an egg.",
+  "t": "Chỉ cần một tinh trùng để thụ tinh cho một trứng."
+ },
+ {
+  "w": "glucose",
+  "p": "n",
+  "i": "/ˈɡluːkoʊs/",
+  "m": "đường glucose",
+  "e": "Plants turn sunlight into glucose for energy.",
+  "t": "Thực vật biến ánh sáng mặt trời thành glucose để lấy năng lượng."
+ },
+ {
+  "w": "starch",
+  "p": "n",
+  "i": "/stɑːrtʃ/",
+  "m": "tinh bột",
+  "e": "Potatoes store energy in the form of starch.",
+  "t": "Khoai tây dự trữ năng lượng dưới dạng tinh bột."
+ },
+ {
+  "w": "geneticist",
+  "p": "n",
+  "i": "/dʒəˈnetɪsɪst/",
+  "m": "nhà di truyền học",
+  "e": "The geneticist studied why the disease runs in families.",
+  "t": "Nhà di truyền học nghiên cứu vì sao bệnh này có tính gia đình."
+ },
+ {
+  "w": "zoologist",
+  "p": "n",
+  "i": "/zoʊˈɑːlədʒɪst/",
+  "m": "nhà động vật học",
+  "e": "A zoologist spent years observing wild gorillas.",
+  "t": "Một nhà động vật học đã dành nhiều năm quan sát khỉ đột hoang dã."
+ },
+ {
+  "w": "botanist",
+  "p": "n",
+  "i": "/ˈbɑːtənɪst/",
+  "m": "nhà thực vật học",
+  "e": "The botanist discovered a new species of orchid.",
+  "t": "Nhà thực vật học đã phát hiện một loài lan mới."
+ },
+ {
+  "w": "nervous system",
+  "p": "n",
+  "i": "/ˈnɝːvəs ˌsɪstəm/",
+  "m": "hệ thần kinh",
+  "e": "The brain controls the whole nervous system.",
+  "t": "Bộ não điều khiển toàn bộ hệ thần kinh."
+ },
+ {
+  "w": "life form",
+  "p": "n",
+  "i": "/ˈlaɪf fɔːrm/",
+  "m": "dạng sống, sinh vật",
+  "e": "No life form could survive on that frozen moon.",
+  "t": "Không dạng sống nào có thể tồn tại trên mặt trăng băng giá đó."
+ },
+ {
+  "w": "planetary",
+  "p": "adj",
+  "i": "/ˈplænəteri/",
+  "m": "(thuộc) hành tinh",
+  "e": "Planetary scientists study the surface of distant worlds.",
+  "t": "Các nhà khoa học hành tinh nghiên cứu bề mặt của những thế giới xa xôi."
+ },
+ {
+  "w": "sunspot",
+  "p": "n",
+  "i": "/ˈsʌnspɑːt/",
+  "m": "vết đen mặt trời",
+  "e": "A sunspot is a cooler, darker area on the sun.",
+  "t": "Vết đen mặt trời là vùng tối và mát hơn trên mặt trời."
+ },
+ {
+  "w": "axis",
+  "p": "n",
+  "i": "/ˈæksɪs/",
+  "m": "trục (quay)",
+  "e": "The Earth spins on its axis once a day.",
+  "t": "Trái Đất tự quay quanh trục mỗi ngày một vòng."
+ },
+ {
+  "w": "liftoff",
+  "p": "n",
+  "i": "/ˈlɪftɔːf/",
+  "m": "lúc rời bệ phóng (tên lửa)",
+  "e": "The rocket shook violently at liftoff.",
+  "t": "Tên lửa rung lắc dữ dội lúc rời bệ phóng."
+ },
+ {
+  "w": "countdown",
+  "p": "n",
+  "i": "/ˈkaʊntdaʊn/",
+  "m": "sự đếm ngược",
+  "e": "The countdown stopped because of a technical fault.",
+  "t": "Việc đếm ngược đã dừng lại vì một lỗi kỹ thuật."
+ },
+ {
+  "w": "spacesuit",
+  "p": "n",
+  "i": "/ˈspeɪssuːt/",
+  "m": "bộ đồ du hành vũ trụ",
+  "e": "Her spacesuit supplied oxygen during the long spacewalk.",
+  "t": "Bộ đồ du hành cung cấp oxy cho cô suốt chuyến đi bộ ngoài không gian dài."
+ },
+ {
+  "w": "stargazing",
+  "p": "n",
+  "i": "/ˈstɑːrɡeɪzɪŋ/",
+  "m": "việc ngắm sao",
+  "e": "The desert is perfect for stargazing on clear nights.",
+  "t": "Sa mạc là nơi lý tưởng để ngắm sao vào những đêm quang đãng."
+ },
+ {
+  "w": "planetarium",
+  "p": "n",
+  "i": "/ˌplænəˈteriəm/",
+  "m": "cung thiên văn",
+  "e": "Children watched the night sky at the planetarium.",
+  "t": "Trẻ em ngắm bầu trời đêm tại cung thiên văn."
+ },
+ {
+  "w": "cosmonaut",
+  "p": "n",
+  "i": "/ˈkɑːzmənɑːt/",
+  "m": "nhà du hành vũ trụ (Nga, Xô viết)",
+  "e": "The cosmonaut spent six months on the space station.",
+  "t": "Nhà du hành vũ trụ đã ở trên trạm vũ trụ sáu tháng."
+ },
+ {
+  "w": "dwarf planet",
+  "p": "n",
+  "i": "/ˌdwɔːrf ˈplænɪt/",
+  "m": "hành tinh lùn",
+  "e": "Astronomers found a dwarf planet beyond the outer planets.",
+  "t": "Các nhà thiên văn phát hiện một hành tinh lùn ở ngoài các hành tinh vòng ngoài."
+ },
+ {
+  "w": "solar flare",
+  "p": "n",
+  "i": "/ˌsoʊlər ˈfler/",
+  "m": "vụ bùng phát mặt trời",
+  "e": "A powerful solar flare can disrupt radio signals on Earth.",
+  "t": "Một vụ bùng phát mặt trời mạnh có thể làm gián đoạn tín hiệu vô tuyến trên Trái Đất."
+ },
+ {
+  "w": "space probe",
+  "p": "n",
+  "i": "/ˈspeɪs proʊb/",
+  "m": "tàu thăm dò vũ trụ",
+  "e": "The space probe sent back photos of icy rings.",
+  "t": "Tàu thăm dò vũ trụ đã gửi về ảnh chụp những vành đai băng."
+ },
+ {
+  "w": "launch pad",
+  "p": "n",
+  "i": "/ˈlɔːntʃ pæd/",
+  "m": "bệ phóng",
+  "e": "Crowds gathered to watch the rocket on the launch pad.",
+  "t": "Đám đông tụ tập xem tên lửa trên bệ phóng."
+ },
+ {
+  "w": "zero gravity",
+  "p": "n",
+  "i": "/ˌzɪroʊ ˈɡrævəti/",
+  "m": "tình trạng không trọng lực",
+  "e": "Astronauts train for zero gravity in special aircraft.",
+  "t": "Các phi hành gia luyện tập cho tình trạng không trọng lực trong máy bay đặc biệt."
+ },
+ {
+  "w": "precise",
+  "p": "adj",
+  "i": "/prɪˈsaɪs/",
+  "m": "chính xác, tỉ mỉ",
+  "e": "The experiment needs very precise measurements.",
+  "t": "Thí nghiệm cần các phép đo rất chính xác."
+ },
+ {
+  "w": "approximate",
+  "p": "adj",
+  "i": "/əˈprɑːksəmət/",
+  "m": "xấp xỉ, gần đúng",
+  "e": "Scientists gave an approximate age for the fossil.",
+  "t": "Các nhà khoa học đưa ra tuổi gần đúng của hóa thạch."
+ },
+ {
+  "w": "proven",
+  "p": "adj",
+  "i": "/ˈpruːvən/",
+  "m": "đã được chứng minh",
+  "e": "The theory is not yet a proven fact.",
+  "t": "Lý thuyết đó chưa phải là sự thật đã được chứng minh."
+ },
+ {
+  "w": "measurable",
+  "p": "adj",
+  "i": "/ˈmeʒərəbəl/",
+  "m": "đo lường được",
+  "e": "The drug produced no measurable effect on the cells.",
+  "t": "Loại thuốc không tạo ra tác động nào đo được trên các tế bào."
+ },
+ {
+  "w": "test subject",
+  "p": "n",
+  "i": "/ˈtest ˌsʌbdʒɪkt/",
+  "m": "đối tượng thử nghiệm",
+  "e": "Each test subject was given a small dose.",
+  "t": "Mỗi đối tượng thử nghiệm được cho một liều nhỏ."
+ },
+ {
+  "w": "burner",
+  "p": "n",
+  "i": "/ˈbɝːnər/",
+  "m": "đèn đốt (phòng thí nghiệm)",
+  "e": "Light the burner carefully before heating the tube.",
+  "t": "Hãy châm đèn đốt cẩn thận trước khi đun ống nghiệm."
+ },
+ {
+  "w": "funnel",
+  "p": "n",
+  "i": "/ˈfʌnəl/",
+  "m": "cái phễu",
+  "e": "Pour the liquid through a funnel into the flask.",
+  "t": "Đổ chất lỏng qua phễu vào bình."
+ },
+ {
+  "w": "dropper",
+  "p": "n",
+  "i": "/ˈdrɑːpər/",
+  "m": "ống nhỏ giọt",
+  "e": "Add the acid slowly with a dropper.",
+  "t": "Thêm axit từ từ bằng ống nhỏ giọt."
+ },
+ {
+  "w": "tongs",
+  "p": "n",
+  "i": "/tɑːŋz/",
+  "m": "cái kẹp gắp",
+  "e": "Use metal tongs to hold the hot test tube.",
+  "t": "Dùng kẹp kim loại để giữ ống nghiệm nóng."
+ },
+ {
+  "w": "glassware",
+  "p": "n",
+  "i": "/ˈɡlæswer/",
+  "m": "dụng cụ thủy tinh",
+  "e": "Wash all the glassware after the experiment.",
+  "t": "Hãy rửa tất cả dụng cụ thủy tinh sau thí nghiệm."
+ },
+ {
+  "w": "gauge",
+  "p": "n",
+  "i": "/ɡeɪdʒ/",
+  "m": "đồng hồ đo, dụng cụ đo",
+  "e": "The pressure gauge showed a sudden rise.",
+  "t": "Đồng hồ đo áp suất cho thấy mức tăng đột ngột."
+ },
+ {
+  "w": "measuring cylinder",
+  "p": "n",
+  "i": "/ˈmeʒərɪŋ ˌsɪlɪndər/",
+  "m": "ống đong",
+  "e": "Read the volume at eye level on the measuring cylinder.",
+  "t": "Đọc thể tích ngang tầm mắt trên ống đong."
+ },
+ {
+  "w": "magnifying glass",
+  "p": "n",
+  "i": "/ˈmæɡnəfaɪɪŋ ˌɡlæs/",
+  "m": "kính lúp",
+  "e": "He examined the insect with a magnifying glass.",
+  "t": "Anh ấy quan sát con côn trùng bằng kính lúp."
  }
 ]

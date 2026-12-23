@@ -718,5 +718,613 @@
   "m": "hành lang di chuyển cho động vật hoang dã",
   "e": "A wildlife corridor lets animals move safely between forests.",
   "t": "Hành lang động vật hoang dã giúp các loài di chuyển an toàn giữa các khu rừng."
+ },
+ {
+  "w": "trophic",
+  "p": "adj",
+  "i": "/ˈtroʊfɪk/",
+  "m": "thuộc bậc dinh dưỡng",
+  "e": "Energy is lost at each trophic level of a food chain.",
+  "t": "Năng lượng bị hao hụt ở mỗi bậc dinh dưỡng của chuỗi thức ăn."
+ },
+ {
+  "w": "mutualism",
+  "p": "n",
+  "i": "/ˈmjuːtʃuəlɪzəm/",
+  "m": "quan hệ hỗ sinh (đôi bên cùng lợi)",
+  "e": "The bond between bees and flowers is a classic case of mutualism.",
+  "t": "Mối quan hệ giữa ong và hoa là ví dụ kinh điển về quan hệ hỗ sinh."
+ },
+ {
+  "w": "commensalism",
+  "p": "n",
+  "i": "/kəˈmensəlɪzəm/",
+  "m": "quan hệ hội sinh",
+  "e": "Barnacles riding on whales are often cited as an example of commensalism.",
+  "t": "Hà bám trên lưng cá voi thường được nêu làm ví dụ về quan hệ hội sinh."
+ },
+ {
+  "w": "parasitic",
+  "p": "adj",
+  "i": "/ˌpærəˈsɪtɪk/",
+  "m": "ký sinh",
+  "e": "Parasitic wasps lay their eggs inside living caterpillars.",
+  "t": "Ong bắp cày ký sinh đẻ trứng bên trong những con sâu bướm còn sống."
+ },
+ {
+  "w": "biota",
+  "p": "n",
+  "i": "/baɪˈoʊtə/",
+  "m": "hệ sinh vật (của một vùng)",
+  "e": "The island's unique biota evolved in almost complete isolation.",
+  "t": "Hệ sinh vật độc đáo của hòn đảo đã tiến hóa trong sự cô lập gần như hoàn toàn."
+ },
+ {
+  "w": "abiotic",
+  "p": "adj",
+  "i": "/ˌeɪbaɪˈɑːtɪk/",
+  "m": "phi sinh học, vô sinh",
+  "e": "Abiotic factors such as temperature and salinity shape where species live.",
+  "t": "Các yếu tố phi sinh học như nhiệt độ và độ mặn quyết định nơi các loài sinh sống."
+ },
+ {
+  "w": "endemism",
+  "p": "n",
+  "i": "/ˈendəmɪzəm/",
+  "m": "tính đặc hữu",
+  "e": "The island is renowned for its remarkably high levels of endemism.",
+  "t": "Hòn đảo nổi tiếng với mức độ đặc hữu cao đáng kinh ngạc."
+ },
+ {
+  "w": "extirpate",
+  "p": "v",
+  "i": "/ˈekstərpeɪt/",
+  "m": "xóa sổ (loài) khỏi một vùng",
+  "e": "Hunting extirpated wolves from most of the region within decades.",
+  "t": "Săn bắn đã xóa sổ loài sói khỏi phần lớn khu vực chỉ trong vài thập kỷ."
+ },
+ {
+  "w": "ecotone",
+  "p": "n",
+  "i": "/ˈekoʊtoʊn/",
+  "m": "vùng chuyển tiếp sinh thái",
+  "e": "The ecotone between forest and grassland supports unusually rich wildlife.",
+  "t": "Vùng chuyển tiếp giữa rừng và đồng cỏ có hệ động vật phong phú khác thường."
+ },
+ {
+  "w": "riparian",
+  "p": "adj",
+  "i": "/rɪˈperiən/",
+  "m": "ven sông, ven bờ",
+  "e": "Riparian vegetation shades the stream and keeps the water cool.",
+  "t": "Thảm thực vật ven sông che bóng cho dòng suối và giữ nước mát."
+ },
+ {
+  "w": "megafauna",
+  "p": "n",
+  "i": "/ˈmeɡəfɔːnə/",
+  "m": "hệ động vật cỡ lớn",
+  "e": "Mammoths and giant sloths were part of the vanished megafauna.",
+  "t": "Voi ma mút và lười khổng lồ thuộc hệ động vật cỡ lớn đã biến mất."
+ },
+ {
+  "w": "biomagnification",
+  "p": "n",
+  "i": "/ˌbaɪoʊˌmæɡnɪfɪˈkeɪʃən/",
+  "m": "sự khuếch đại sinh học",
+  "e": "Through biomagnification, mercury reaches dangerous levels in large predatory fish.",
+  "t": "Thông qua khuếch đại sinh học, thủy ngân tích tụ đến mức nguy hiểm trong các loài cá săn mồi lớn."
+ },
+ {
+  "w": "hypoxia",
+  "p": "n",
+  "i": "/haɪˈpɑːksiə/",
+  "m": "tình trạng thiếu ô-xy",
+  "e": "Hypoxia in coastal waters has suffocated vast numbers of fish.",
+  "t": "Tình trạng thiếu ô-xy ở vùng nước ven biển đã làm chết ngạt vô số cá."
+ },
+ {
+  "w": "non-native",
+  "p": "adj",
+  "i": "/ˌnɑːnˈneɪtɪv/",
+  "m": "ngoại lai, không phải bản địa",
+  "e": "Non-native plants can outcompete local species for light and water.",
+  "t": "Các loài cây ngoại lai có thể lấn át loài bản địa trong việc tranh giành ánh sáng và nước."
+ },
+ {
+  "w": "trophic cascade",
+  "p": "n",
+  "i": "/ˌtroʊfɪk kæˈskeɪd/",
+  "m": "hiệu ứng thác dinh dưỡng",
+  "e": "Removing the top predator set off a trophic cascade through the ecosystem.",
+  "t": "Việc loại bỏ kẻ săn mồi đầu bảng đã gây ra hiệu ứng thác dinh dưỡng trong toàn hệ sinh thái."
+ },
+ {
+  "w": "indicator species",
+  "p": "n",
+  "i": "/ˈɪndɪkeɪtər ˌspiːʃiːz/",
+  "m": "loài chỉ thị",
+  "e": "Lichens serve as a reliable indicator species for air quality.",
+  "t": "Địa y đóng vai trò loài chỉ thị đáng tin cậy cho chất lượng không khí."
+ },
+ {
+  "w": "dead zone",
+  "p": "n",
+  "i": "/ˈded ˌzoʊn/",
+  "m": "vùng chết (nước thiếu ô-xy)",
+  "e": "Fertilizer runoff has created a vast dead zone at the river's mouth.",
+  "t": "Phân bón trôi theo dòng chảy đã tạo ra một vùng chết rộng lớn ở cửa sông."
+ },
+ {
+  "w": "arthropod",
+  "p": "n",
+  "i": "/ˈɑːrθrəpɑːd/",
+  "m": "động vật chân khớp",
+  "e": "Spiders, crabs and insects are all classified as arthropods.",
+  "t": "Nhện, cua và côn trùng đều được xếp vào ngành chân khớp."
+ },
+ {
+  "w": "cetacean",
+  "p": "n",
+  "i": "/sɪˈteɪʃən/",
+  "m": "động vật thuộc bộ cá voi",
+  "e": "Dolphins, porpoises and whales are all cetaceans.",
+  "t": "Cá heo, cá heo chuột và cá voi đều thuộc bộ cá voi."
+ },
+ {
+  "w": "ungulate",
+  "p": "n",
+  "i": "/ˈʌŋɡjələt/",
+  "m": "động vật móng guốc",
+  "e": "Grazing ungulates such as wildebeest migrate across the plains each year.",
+  "t": "Những loài móng guốc ăn cỏ như linh dương đầu bò di cư qua các đồng bằng mỗi năm."
+ },
+ {
+  "w": "subspecies",
+  "p": "n",
+  "i": "/ˈsʌbspiːʃiːz/",
+  "m": "phân loài",
+  "e": "Only a few hundred of this tiger subspecies survive in the wild.",
+  "t": "Chỉ còn vài trăm cá thể của phân loài hổ này sống ngoài tự nhiên."
+ },
+ {
+  "w": "zooplankton",
+  "p": "n",
+  "i": "/ˈzoʊəplæŋktən/",
+  "m": "động vật phù du",
+  "e": "Zooplankton rise toward the surface each night to feed.",
+  "t": "Động vật phù du nổi lên gần mặt nước mỗi đêm để kiếm ăn."
+ },
+ {
+  "w": "phytoplankton",
+  "p": "n",
+  "i": "/ˌfaɪtoʊˈplæŋktən/",
+  "m": "thực vật phù du",
+  "e": "Phytoplankton produce a large share of the oxygen we breathe.",
+  "t": "Thực vật phù du tạo ra một phần lớn lượng ô-xy chúng ta hít thở."
+ },
+ {
+  "w": "estivation",
+  "p": "n",
+  "i": "/ˌestɪˈveɪʃən/",
+  "m": "sự ngủ hè",
+  "e": "Some frogs survive the dry season through estivation underground.",
+  "t": "Một số loài ếch vượt qua mùa khô bằng cách ngủ hè dưới lòng đất."
+ },
+ {
+  "w": "insectivore",
+  "p": "n",
+  "i": "/ɪnˈsektɪvɔːr/",
+  "m": "động vật ăn côn trùng",
+  "e": "Swallows are agile insectivores that feed while flying.",
+  "t": "Chim én là loài ăn côn trùng nhanh nhẹn, kiếm mồi ngay khi đang bay."
+ },
+ {
+  "w": "fledge",
+  "p": "v",
+  "i": "/fledʒ/",
+  "m": "đủ lông cánh để rời tổ",
+  "e": "The chicks usually fledge about three weeks after hatching.",
+  "t": "Chim non thường đủ lông cánh để rời tổ khoảng ba tuần sau khi nở."
+ },
+ {
+  "w": "sexual dimorphism",
+  "p": "n",
+  "i": "/ˌsekʃuəl daɪˈmɔːrfɪzəm/",
+  "m": "lưỡng hình giới tính",
+  "e": "The peacock's tail is a striking example of sexual dimorphism.",
+  "t": "Đuôi công trống là ví dụ nổi bật về lưỡng hình giới tính."
+ },
+ {
+  "w": "thermoregulation",
+  "p": "n",
+  "i": "/ˌθɝːmoʊˌreɡjəˈleɪʃən/",
+  "m": "sự điều hòa thân nhiệt",
+  "e": "An elephant's large ears play a vital role in thermoregulation.",
+  "t": "Đôi tai lớn của voi đóng vai trò thiết yếu trong việc điều hòa thân nhiệt."
+ },
+ {
+  "w": "ectotherm",
+  "p": "n",
+  "i": "/ˈektoʊθɝːm/",
+  "m": "động vật biến nhiệt",
+  "e": "Reptiles are ectotherms that depend on external sources of heat.",
+  "t": "Bò sát là động vật biến nhiệt, phụ thuộc vào nguồn nhiệt bên ngoài."
+ },
+ {
+  "w": "taproot",
+  "p": "n",
+  "i": "/ˈtæpruːt/",
+  "m": "rễ cọc",
+  "e": "A long taproot lets the plant reach water deep underground.",
+  "t": "Rễ cọc dài giúp cây chạm tới nguồn nước sâu dưới lòng đất."
+ },
+ {
+  "w": "tuber",
+  "p": "n",
+  "i": "/ˈtuːbər/",
+  "m": "thân củ",
+  "e": "Potatoes are tubers that store energy for the growing plant.",
+  "t": "Khoai tây là thân củ dự trữ năng lượng cho cây đang lớn."
+ },
+ {
+  "w": "rhizome",
+  "p": "n",
+  "i": "/ˈraɪzoʊm/",
+  "m": "thân rễ",
+  "e": "Bamboo spreads rapidly through an underground network of rhizomes.",
+  "t": "Tre lan nhanh nhờ mạng lưới thân rễ dưới lòng đất."
+ },
+ {
+  "w": "stamen",
+  "p": "n",
+  "i": "/ˈsteɪmən/",
+  "m": "nhị hoa",
+  "e": "Bees brush against the stamens and carry the pollen away.",
+  "t": "Ong cọ vào nhị hoa và mang phấn hoa đi."
+ },
+ {
+  "w": "mycelium",
+  "p": "n",
+  "i": "/maɪˈsiːliəm/",
+  "m": "hệ sợi nấm",
+  "e": "A vast underground mycelium can link the roots of many trees.",
+  "t": "Một hệ sợi nấm rộng lớn dưới lòng đất có thể kết nối rễ của nhiều cây."
+ },
+ {
+  "w": "understory",
+  "p": "n",
+  "i": "/ˈʌndərstɔːri/",
+  "m": "tầng cây dưới tán rừng",
+  "e": "Little sunlight reaches the shady understory of the rainforest.",
+  "t": "Rất ít ánh nắng chiếu tới tầng cây dưới tán râm mát của rừng mưa."
+ },
+ {
+  "w": "leaf litter",
+  "p": "n",
+  "i": "/ˈliːf ˌlɪtər/",
+  "m": "lớp lá rụng (trên nền rừng)",
+  "e": "Countless insects live in the damp leaf litter of the forest floor.",
+  "t": "Vô số côn trùng sống trong lớp lá rụng ẩm ướt trên nền rừng."
+ },
+ {
+  "w": "humus",
+  "p": "n",
+  "i": "/ˈhjuːməs/",
+  "m": "mùn (đất)",
+  "e": "Decaying leaves gradually turn into rich, dark humus.",
+  "t": "Lá mục dần dần biến thành lớp mùn sẫm màu giàu dinh dưỡng."
+ },
+ {
+  "w": "epiphyte",
+  "p": "n",
+  "i": "/ˈepɪfaɪt/",
+  "m": "thực vật biểu sinh",
+  "e": "Orchids and mosses grow as epiphytes on the branches of tall trees.",
+  "t": "Lan và rêu mọc như thực vật biểu sinh trên cành những cây cao."
+ },
+ {
+  "w": "boreal",
+  "p": "adj",
+  "i": "/ˈbɔːriəl/",
+  "m": "thuộc phương bắc (rừng lá kim)",
+  "e": "The boreal forest stretches across the far north of the continent.",
+  "t": "Rừng phương bắc trải dài khắp vùng cực bắc của lục địa."
+ },
+ {
+  "w": "heathland",
+  "p": "n",
+  "i": "/ˈhiːθlænd/",
+  "m": "vùng đất cây thạch nam",
+  "e": "Grazing helps prevent the heathland from turning into woodland.",
+  "t": "Chăn thả giúp ngăn vùng đất thạch nam biến thành rừng cây."
+ },
+ {
+  "w": "dormancy",
+  "p": "n",
+  "i": "/ˈdɔːrmənsi/",
+  "m": "trạng thái ngủ (hạt, cây)",
+  "e": "Some seeds can remain in dormancy for decades before sprouting.",
+  "t": "Một số hạt có thể ở trạng thái ngủ hàng chục năm trước khi nảy mầm."
+ },
+ {
+  "w": "igneous",
+  "p": "adj",
+  "i": "/ˈɪɡniəs/",
+  "m": "(đá) mácma",
+  "e": "Granite is an igneous rock formed from slowly cooling magma.",
+  "t": "Granit là loại đá mácma hình thành từ mắc-ma nguội đi chậm rãi."
+ },
+ {
+  "w": "metamorphic",
+  "p": "adj",
+  "i": "/ˌmetəˈmɔːrfɪk/",
+  "m": "(đá) biến chất",
+  "e": "Marble is a metamorphic rock created from limestone under intense heat.",
+  "t": "Đá cẩm thạch là đá biến chất được tạo ra từ đá vôi dưới nhiệt độ rất cao."
+ },
+ {
+  "w": "strata",
+  "p": "n",
+  "i": "/ˈstreɪtə/",
+  "m": "các tầng đá, các địa tầng",
+  "e": "The canyon walls reveal strata laid down over millions of years.",
+  "t": "Vách hẻm núi để lộ các địa tầng được bồi đắp qua hàng triệu năm."
+ },
+ {
+  "w": "caldera",
+  "p": "n",
+  "i": "/kælˈderə/",
+  "m": "miệng núi lửa sụt (hõm chảo)",
+  "e": "A deep blue lake now fills the ancient caldera.",
+  "t": "Một hồ nước xanh thẳm giờ đây lấp đầy miệng núi lửa sụt cổ xưa."
+ },
+ {
+  "w": "plate tectonics",
+  "p": "n",
+  "i": "/ˌpleɪt tekˈtɑːnɪks/",
+  "m": "thuyết kiến tạo mảng",
+  "e": "Plate tectonics explains why identical fossils appear on distant continents.",
+  "t": "Thuyết kiến tạo mảng giải thích vì sao các hóa thạch giống hệt nhau xuất hiện trên những lục địa cách xa nhau."
+ },
+ {
+  "w": "continental drift",
+  "p": "n",
+  "i": "/ˌkɑːntɪnentəl ˈdrɪft/",
+  "m": "sự trôi dạt lục địa",
+  "e": "Continental drift slowly separated the landmasses over millions of years.",
+  "t": "Sự trôi dạt lục địa đã từ từ tách rời các khối đất liền qua hàng triệu năm."
+ },
+ {
+  "w": "moraine",
+  "p": "n",
+  "i": "/məˈreɪn/",
+  "m": "băng tích",
+  "e": "A ridge of moraine marks the point where the glacier once ended.",
+  "t": "Một dải băng tích đánh dấu nơi sông băng từng kết thúc."
+ },
+ {
+  "w": "subduction",
+  "p": "n",
+  "i": "/səbˈdʌkʃən/",
+  "m": "sự hút chìm (mảng kiến tạo)",
+  "e": "Subduction of the ocean plate fuels the region's many volcanoes.",
+  "t": "Sự hút chìm của mảng đại dương nuôi dưỡng nhiều núi lửa trong khu vực."
+ },
+ {
+  "w": "mesa",
+  "p": "n",
+  "i": "/ˈmeɪsə/",
+  "m": "núi mặt bàn (đỉnh bằng phẳng)",
+  "e": "A flat-topped mesa towered above the desert floor.",
+  "t": "Một ngọn núi mặt bàn đỉnh phẳng sừng sững trên nền sa mạc."
+ },
+ {
+  "w": "petrified",
+  "p": "adj",
+  "i": "/ˈpetrɪfaɪd/",
+  "m": "hóa đá",
+  "e": "Visitors walk among the petrified trunks of an ancient forest.",
+  "t": "Du khách đi giữa những thân cây hóa đá của một khu rừng cổ."
+ },
+ {
+  "w": "karst",
+  "p": "n",
+  "i": "/kɑːrst/",
+  "m": "địa hình các-xtơ (đá vôi)",
+  "e": "The region's karst is riddled with caves and sinkholes.",
+  "t": "Vùng đá vôi các-xtơ ở đây chi chít hang động và hố sụt."
+ },
+ {
+  "w": "permeable",
+  "p": "adj",
+  "i": "/ˈpɝːmiəbəl/",
+  "m": "thấm nước, dễ thấm",
+  "e": "Rainwater sinks quickly through the permeable sandstone.",
+  "t": "Nước mưa thấm nhanh qua lớp sa thạch dễ thấm."
+ },
+ {
+  "w": "lithosphere",
+  "p": "n",
+  "i": "/ˈlɪθəsfɪr/",
+  "m": "thạch quyển",
+  "e": "The lithosphere is broken into roughly a dozen large plates.",
+  "t": "Thạch quyển bị chia cắt thành khoảng một chục mảng lớn."
+ },
+ {
+  "w": "benthic",
+  "p": "adj",
+  "i": "/ˈbenθɪk/",
+  "m": "thuộc tầng đáy (biển, hồ)",
+  "e": "Bottom trawling devastates benthic communities on the seabed.",
+  "t": "Lưới kéo đáy tàn phá các quần xã sinh vật tầng đáy."
+ },
+ {
+  "w": "pelagic",
+  "p": "adj",
+  "i": "/pəˈlædʒɪk/",
+  "m": "sống ở vùng biển khơi",
+  "e": "Tuna are pelagic fish that roam the open ocean.",
+  "t": "Cá ngừ là loài cá khơi lang thang khắp đại dương."
+ },
+ {
+  "w": "upwelling",
+  "p": "n",
+  "i": "/ˈʌpwelɪŋ/",
+  "m": "hiện tượng nước trồi",
+  "e": "Upwelling brings cold, nutrient-rich water up to the surface.",
+  "t": "Hiện tượng nước trồi đưa nước lạnh giàu dinh dưỡng lên mặt biển."
+ },
+ {
+  "w": "gyre",
+  "p": "n",
+  "i": "/dʒaɪr/",
+  "m": "vòng hoàn lưu đại dương",
+  "e": "Floating plastic accumulates in the slowly rotating ocean gyre.",
+  "t": "Rác nhựa trôi nổi tích tụ trong vòng hoàn lưu đại dương xoay chậm."
+ },
+ {
+  "w": "hydrothermal vent",
+  "p": "n",
+  "i": "/ˌhaɪdroʊˈθɝːməl ˈvent/",
+  "m": "miệng phun thủy nhiệt",
+  "e": "Strange creatures thrive around hydrothermal vents on the deep ocean floor.",
+  "t": "Những sinh vật kỳ lạ phát triển mạnh quanh các miệng phun thủy nhiệt dưới đáy đại dương sâu."
+ },
+ {
+  "w": "abyssal",
+  "p": "adj",
+  "i": "/əˈbɪsəl/",
+  "m": "thuộc biển thẳm",
+  "e": "Few creatures can withstand the crushing pressure of the abyssal plain.",
+  "t": "Rất ít sinh vật chịu được áp suất khủng khiếp ở đồng bằng biển thẳm."
+ },
+ {
+  "w": "seagrass",
+  "p": "n",
+  "i": "/ˈsiːɡræs/",
+  "m": "cỏ biển",
+  "e": "Dugongs graze on meadows of seagrass in sheltered bays.",
+  "t": "Bò biển gặm những thảm cỏ biển ở các vịnh kín gió."
+ },
+ {
+  "w": "intertidal",
+  "p": "adj",
+  "i": "/ˌɪntərˈtaɪdəl/",
+  "m": "thuộc vùng gian triều",
+  "e": "Barnacles cling to the rocks in the harsh intertidal zone.",
+  "t": "Hà bám chặt vào đá ở vùng gian triều khắc nghiệt."
+ },
+ {
+  "w": "headwaters",
+  "p": "n",
+  "i": "/ˈhedwɔːtərz/",
+  "m": "thượng nguồn",
+  "e": "The river's headwaters lie high in the snowy mountains.",
+  "t": "Thượng nguồn con sông nằm cao trên những ngọn núi phủ tuyết."
+ },
+ {
+  "w": "catchment",
+  "p": "n",
+  "i": "/ˈkætʃmənt/",
+  "m": "lưu vực (sông)",
+  "e": "Deforestation in the catchment has increased flooding further downstream.",
+  "t": "Nạn phá rừng ở lưu vực đã làm lũ lụt ở hạ lưu gia tăng."
+ },
+ {
+  "w": "oxbow lake",
+  "p": "n",
+  "i": "/ˈɑːksboʊ ˌleɪk/",
+  "m": "hồ móng ngựa",
+  "e": "When the river bend was cut off, it formed an oxbow lake.",
+  "t": "Khi khúc uốn của sông bị cắt rời, nó tạo thành một hồ móng ngựa."
+ },
+ {
+  "w": "translocation",
+  "p": "n",
+  "i": "/ˌtrænzloʊˈkeɪʃən/",
+  "m": "sự di dời (động vật) đến nơi mới",
+  "e": "The translocation of rhinos to a safer reserve took months of planning.",
+  "t": "Việc di dời tê giác tới khu bảo tồn an toàn hơn mất nhiều tháng chuẩn bị."
+ },
+ {
+  "w": "bushmeat",
+  "p": "n",
+  "i": "/ˈbʊʃmiːt/",
+  "m": "thịt thú rừng",
+  "e": "Demand for bushmeat is emptying the forests of large mammals.",
+  "t": "Nhu cầu thịt thú rừng đang khiến các khu rừng vắng bóng thú lớn."
+ },
+ {
+  "w": "overharvest",
+  "p": "v",
+  "i": "/ˌoʊvərˈhɑːrvɪst/",
+  "m": "khai thác quá mức",
+  "e": "Wild ginseng has been overharvested almost to the point of extinction.",
+  "t": "Nhân sâm hoang dã đã bị khai thác quá mức đến mức gần tuyệt chủng."
+ },
+ {
+  "w": "red list",
+  "p": "n",
+  "i": "/ˈred ˌlɪst/",
+  "m": "sách đỏ, danh sách đỏ",
+  "e": "The vulture has been added to the red list of threatened species.",
+  "t": "Loài kền kền đã được đưa vào sách đỏ các loài bị đe dọa."
+ },
+ {
+  "w": "biodiversity hotspot",
+  "p": "n",
+  "i": "/ˌbaɪoʊdaɪˈvɝːsəti ˈhɑːtspɑːt/",
+  "m": "điểm nóng đa dạng sinh học",
+  "e": "The mountains are recognized as a global biodiversity hotspot.",
+  "t": "Dãy núi được công nhận là một điểm nóng đa dạng sinh học toàn cầu."
+ },
+ {
+  "w": "biosphere reserve",
+  "p": "n",
+  "i": "/ˈbaɪoʊsfɪr rɪˌzɝːv/",
+  "m": "khu dự trữ sinh quyển",
+  "e": "The mangrove forest was declared a biosphere reserve.",
+  "t": "Rừng ngập mặn đã được công nhận là khu dự trữ sinh quyển."
+ },
+ {
+  "w": "agroforestry",
+  "p": "n",
+  "i": "/ˌæɡroʊˈfɔːrəstri/",
+  "m": "nông lâm kết hợp",
+  "e": "Agroforestry combines food crops and trees on the same land.",
+  "t": "Nông lâm kết hợp là trồng xen cây lương thực và cây rừng trên cùng một mảnh đất."
+ },
+ {
+  "w": "no-take zone",
+  "p": "n",
+  "i": "/ˌnoʊˈteɪk ˌzoʊn/",
+  "m": "vùng cấm khai thác (thủy sản)",
+  "e": "Fish numbers doubled inside the no-take zone within five years.",
+  "t": "Số lượng cá trong vùng cấm khai thác đã tăng gấp đôi chỉ trong năm năm."
+ },
+ {
+  "w": "aquaculture",
+  "p": "n",
+  "i": "/ˈækwəkʌltʃər/",
+  "m": "nuôi trồng thủy sản",
+  "e": "Shrimp aquaculture has destroyed large areas of coastal mangroves.",
+  "t": "Nghề nuôi tôm đã phá hủy nhiều diện tích rừng ngập mặn ven biển."
+ },
+ {
+  "w": "fluvial",
+  "p": "adj",
+  "i": "/ˈfluːviəl/",
+  "m": "thuộc sông ngòi, do sông tạo ra",
+  "e": "Fluvial erosion has carved a deep valley through the plateau.",
+  "t": "Xói mòn do dòng sông đã khoét một thung lũng sâu xuyên qua cao nguyên."
+ },
+ {
+  "w": "siltation",
+  "p": "n",
+  "i": "/sɪlˈteɪʃən/",
+  "m": "sự bồi lắng phù sa",
+  "e": "Siltation has reduced the reservoir's capacity by nearly half.",
+  "t": "Sự bồi lắng phù sa đã làm dung tích hồ chứa giảm gần một nửa."
  }
 ]

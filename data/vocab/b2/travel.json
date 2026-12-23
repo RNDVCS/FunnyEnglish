@@ -718,5 +718,645 @@
   "m": "dịch vụ phục vụ tại phòng",
   "e": "We ordered breakfast from room service.",
   "t": "Chúng tôi gọi bữa sáng qua dịch vụ phục vụ tại phòng."
+ },
+ {
+  "w": "airliner",
+  "p": "n",
+  "i": "/ˈerˌlaɪnər/",
+  "m": "máy bay chở khách cỡ lớn",
+  "e": "The new airliner can carry over four hundred passengers.",
+  "t": "Chiếc máy bay chở khách mới có thể chở hơn bốn trăm hành khách."
+ },
+ {
+  "w": "co-pilot",
+  "p": "n",
+  "i": "/ˈkoʊˌpaɪlət/",
+  "m": "cơ phó, phi công phụ",
+  "e": "The co-pilot took control while the captain rested.",
+  "t": "Cơ phó nắm quyền điều khiển trong khi cơ trưởng nghỉ ngơi."
+ },
+ {
+  "w": "autopilot",
+  "p": "n",
+  "i": "/ˈɔːtoʊˌpaɪlət/",
+  "m": "chế độ lái tự động",
+  "e": "The plane flew on autopilot for most of the journey.",
+  "t": "Máy bay bay ở chế độ lái tự động trong phần lớn hành trình."
+ },
+ {
+  "w": "boarding",
+  "p": "n",
+  "i": "/ˈbɔːrdɪŋ/",
+  "m": "việc lên máy bay, lên tàu",
+  "e": "Boarding will begin thirty minutes before departure.",
+  "t": "Việc lên máy bay sẽ bắt đầu ba mươi phút trước giờ khởi hành."
+ },
+ {
+  "w": "descent",
+  "p": "n",
+  "i": "/dɪˈsent/",
+  "m": "sự hạ độ cao (máy bay)",
+  "e": "Please fasten your seatbelts as we begin our descent.",
+  "t": "Xin quý khách thắt dây an toàn vì chúng ta bắt đầu hạ độ cao."
+ },
+ {
+  "w": "airsick",
+  "p": "adj",
+  "i": "/ˈersɪk/",
+  "m": "say máy bay",
+  "e": "She felt airsick during the bumpy flight.",
+  "t": "Cô ấy bị say máy bay trong chuyến bay xóc nảy."
+ },
+ {
+  "w": "recline",
+  "p": "v",
+  "i": "/rɪˈklaɪn/",
+  "m": "ngả (ghế) ra sau",
+  "e": "Please do not recline your seat during meals.",
+  "t": "Xin vui lòng không ngả ghế trong bữa ăn."
+ },
+ {
+  "w": "armrest",
+  "p": "n",
+  "i": "/ˈɑːrmrest/",
+  "m": "tay vịn (ghế)",
+  "e": "We argued politely over the shared armrest.",
+  "t": "Chúng tôi lịch sự tranh nhau chiếc tay vịn chung."
+ },
+ {
+  "w": "lavatory",
+  "p": "n",
+  "i": "/ˈlævətɔːri/",
+  "m": "nhà vệ sinh (trên máy bay)",
+  "e": "The lavatory is at the back of the cabin.",
+  "t": "Nhà vệ sinh ở cuối khoang hành khách."
+ },
+ {
+  "w": "glider",
+  "p": "n",
+  "i": "/ˈɡlaɪdər/",
+  "m": "tàu lượn (không động cơ)",
+  "e": "The glider floated silently above the green hills.",
+  "t": "Chiếc tàu lượn lặng lẽ bay trên những ngọn đồi xanh."
+ },
+ {
+  "w": "seaplane",
+  "p": "n",
+  "i": "/ˈsiːpleɪn/",
+  "m": "thủy phi cơ",
+  "e": "We took a seaplane to the remote island resort.",
+  "t": "Chúng tôi đi thủy phi cơ đến khu nghỉ dưỡng trên đảo xa."
+ },
+ {
+  "w": "in-flight",
+  "p": "adj",
+  "i": "/ˌɪnˈflaɪt/",
+  "m": "trên chuyến bay",
+  "e": "The in-flight meals were surprisingly tasty.",
+  "t": "Các bữa ăn trên chuyến bay ngon một cách bất ngờ."
+ },
+ {
+  "w": "rebook",
+  "p": "v",
+  "i": "/ˌriːˈbʊk/",
+  "m": "đặt lại (vé, chỗ)",
+  "e": "The airline rebooked us on the next flight.",
+  "t": "Hãng bay đã đặt lại cho chúng tôi chuyến bay kế tiếp."
+ },
+ {
+  "w": "arrivals",
+  "p": "n",
+  "i": "/əˈraɪvəlz/",
+  "m": "khu vực đến (sân bay)",
+  "e": "My cousin will meet me in arrivals.",
+  "t": "Anh họ tôi sẽ đón tôi ở khu vực đến."
+ },
+ {
+  "w": "departures",
+  "p": "n",
+  "i": "/dɪˈpɑːrtʃərz/",
+  "m": "khu vực đi, bảng giờ khởi hành",
+  "e": "Check the departures screen for your gate number.",
+  "t": "Hãy xem màn hình giờ khởi hành để biết số cửa ra máy bay."
+ },
+ {
+  "w": "check-out",
+  "p": "n",
+  "i": "/ˈtʃekaʊt/",
+  "m": "việc trả phòng (khách sạn)",
+  "e": "Check-out is at noon, but we can keep your bags.",
+  "t": "Giờ trả phòng là buổi trưa, nhưng chúng tôi có thể giữ hành lý cho bạn."
+ },
+ {
+  "w": "bellboy",
+  "p": "n",
+  "i": "/ˈbelbɔɪ/",
+  "m": "nhân viên khuân hành lý khách sạn",
+  "e": "The bellboy carried our suitcases to the room.",
+  "t": "Nhân viên khuân hành lý mang vali của chúng tôi lên phòng."
+ },
+ {
+  "w": "valet",
+  "p": "n",
+  "i": "/væˈleɪ/",
+  "m": "nhân viên đỗ xe hộ",
+  "e": "A valet parked our car outside the hotel.",
+  "t": "Một nhân viên đỗ xe hộ đã đậu xe của chúng tôi bên ngoài khách sạn."
+ },
+ {
+  "w": "keycard",
+  "p": "n",
+  "i": "/ˈkiːkɑːrd/",
+  "m": "thẻ khóa phòng",
+  "e": "My keycard stopped working, so I went to reception.",
+  "t": "Thẻ khóa phòng của tôi bị hỏng nên tôi xuống quầy lễ tân."
+ },
+ {
+  "w": "self-catering",
+  "p": "adj",
+  "i": "/ˌself ˈkeɪtərɪŋ/",
+  "m": "tự nấu ăn (chỗ ở)",
+  "e": "We rented a self-catering apartment with a small kitchen.",
+  "t": "Chúng tôi thuê một căn hộ tự nấu ăn có bếp nhỏ."
+ },
+ {
+  "w": "caravan",
+  "p": "n",
+  "i": "/ˈkærəvæn/",
+  "m": "xe nhà di động kéo theo",
+  "e": "They spent the summer touring Scotland in a caravan.",
+  "t": "Họ dành cả mùa hè đi khắp Scotland bằng xe nhà di động."
+ },
+ {
+  "w": "chalet",
+  "p": "n",
+  "i": "/ʃæˈleɪ/",
+  "m": "nhà gỗ trên núi (nghỉ dưỡng)",
+  "e": "We stayed in a cosy chalet near the ski slopes.",
+  "t": "Chúng tôi ở trong một ngôi nhà gỗ ấm cúng gần đường trượt tuyết."
+ },
+ {
+  "w": "poolside",
+  "p": "n",
+  "i": "/ˈpuːlsaɪd/",
+  "m": "khu vực bên hồ bơi",
+  "e": "Guests can order drinks at the poolside.",
+  "t": "Khách có thể gọi đồ uống ở khu vực bên hồ bơi."
+ },
+ {
+  "w": "beachfront",
+  "p": "n",
+  "i": "/ˈbiːtʃfrʌnt/",
+  "m": "khu đất sát bãi biển",
+  "e": "Hotels along the beachfront are fully booked in summer.",
+  "t": "Các khách sạn sát bãi biển kín phòng vào mùa hè."
+ },
+ {
+  "w": "seafront",
+  "p": "n",
+  "i": "/ˈsiːfrʌnt/",
+  "m": "đường, khu ven biển",
+  "e": "We walked along the seafront after dinner.",
+  "t": "Chúng tôi đi dạo dọc khu ven biển sau bữa tối."
+ },
+ {
+  "w": "sunbed",
+  "p": "n",
+  "i": "/ˈsʌnbed/",
+  "m": "ghế nằm tắm nắng",
+  "e": "Every sunbed by the pool was taken by nine.",
+  "t": "Mọi ghế tắm nắng cạnh hồ bơi đều có người trước chín giờ."
+ },
+ {
+  "w": "parasol",
+  "p": "n",
+  "i": "/ˈpærəsɔːl/",
+  "m": "ô che nắng (bãi biển)",
+  "e": "We sat under a parasol to escape the heat.",
+  "t": "Chúng tôi ngồi dưới chiếc ô che nắng để tránh cái nóng."
+ },
+ {
+  "w": "campground",
+  "p": "n",
+  "i": "/ˈkæmpɡraʊnd/",
+  "m": "khu cắm trại",
+  "e": "The campground has hot showers and a small shop.",
+  "t": "Khu cắm trại có vòi sen nước nóng và một cửa hàng nhỏ."
+ },
+ {
+  "w": "hammock",
+  "p": "n",
+  "i": "/ˈhæmək/",
+  "m": "cái võng",
+  "e": "He spent the afternoon reading in a hammock.",
+  "t": "Anh ấy dành cả buổi chiều đọc sách trên võng."
+ },
+ {
+  "w": "bed-and-breakfast",
+  "p": "n",
+  "i": "/ˌbed ən ˈbrekfəst/",
+  "m": "nhà nghỉ có phục vụ bữa sáng",
+  "e": "We found a charming bed-and-breakfast in the village.",
+  "t": "Chúng tôi tìm được một nhà nghỉ kèm bữa sáng rất dễ thương trong làng."
+ },
+ {
+  "w": "holidaymaker",
+  "p": "n",
+  "i": "/ˈhɑːlədeɪˌmeɪkər/",
+  "m": "người đi nghỉ mát",
+  "e": "Thousands of holidaymakers crowded the beaches this weekend.",
+  "t": "Hàng nghìn người đi nghỉ mát đổ về các bãi biển cuối tuần này."
+ },
+ {
+  "w": "scuba",
+  "p": "n",
+  "i": "/ˈskuːbə/",
+  "m": "lặn có bình dưỡng khí",
+  "e": "She learned scuba during her trip to Thailand.",
+  "t": "Cô ấy học lặn có bình dưỡng khí trong chuyến đi Thái Lan."
+ },
+ {
+  "w": "zipline",
+  "p": "n",
+  "i": "/ˈzɪplaɪn/",
+  "m": "đu dây trượt (trò mạo hiểm)",
+  "e": "The zipline carried us high above the rainforest.",
+  "t": "Đường đu dây đưa chúng tôi bay cao trên rừng mưa nhiệt đới."
+ },
+ {
+  "w": "whale-watching",
+  "p": "n",
+  "i": "/ˈweɪl ˌwɑːtʃɪŋ/",
+  "m": "hoạt động ngắm cá voi",
+  "e": "Whale-watching is the main attraction of this coastal town.",
+  "t": "Ngắm cá voi là điểm hút khách chính của thị trấn ven biển này."
+ },
+ {
+  "w": "boardwalk",
+  "p": "n",
+  "i": "/ˈbɔːrdwɔːk/",
+  "m": "lối đi lát gỗ",
+  "e": "A wooden boardwalk leads through the wetlands.",
+  "t": "Một lối đi lát gỗ dẫn xuyên qua vùng đất ngập nước."
+ },
+ {
+  "w": "off-road",
+  "p": "adj",
+  "i": "/ˌɔːf ˈroʊd/",
+  "m": "địa hình, đi ngoài đường nhựa",
+  "e": "We hired an off-road vehicle to cross the desert.",
+  "t": "Chúng tôi thuê một chiếc xe địa hình để băng qua sa mạc."
+ },
+ {
+  "w": "longitude",
+  "p": "n",
+  "i": "/ˈlɑːndʒətuːd/",
+  "m": "kinh độ",
+  "e": "The ship reported its exact latitude and longitude.",
+  "t": "Con tàu báo cáo chính xác vĩ độ và kinh độ của mình."
+ },
+ {
+  "w": "orienteering",
+  "p": "n",
+  "i": "/ˌɔːriənˈtɪrɪŋ/",
+  "m": "môn chạy định hướng bằng bản đồ",
+  "e": "Orienteering teaches you to read a map and compass.",
+  "t": "Môn chạy định hướng dạy bạn cách đọc bản đồ và la bàn."
+ },
+ {
+  "w": "disoriented",
+  "p": "adj",
+  "i": "/dɪsˈɔːrientɪd/",
+  "m": "mất phương hướng",
+  "e": "After the long flight I felt tired and disoriented.",
+  "t": "Sau chuyến bay dài, tôi thấy mệt và mất phương hướng."
+ },
+ {
+  "w": "northbound",
+  "p": "adj",
+  "i": "/ˈnɔːrθbaʊnd/",
+  "m": "đi về hướng bắc",
+  "e": "The northbound train leaves from platform two.",
+  "t": "Chuyến tàu đi về hướng bắc khởi hành từ sân ga số hai."
+ },
+ {
+  "w": "overboard",
+  "p": "adv",
+  "i": "/ˈoʊvərbɔːrd/",
+  "m": "rơi khỏi tàu xuống nước",
+  "e": "A passenger fell overboard during the storm.",
+  "t": "Một hành khách đã rơi khỏi tàu xuống biển trong cơn bão."
+ },
+ {
+  "w": "aboard",
+  "p": "adv",
+  "i": "/əˈbɔːrd/",
+  "m": "trên tàu, trên máy bay",
+  "e": "All the passengers are now safely aboard.",
+  "t": "Tất cả hành khách giờ đã lên tàu an toàn."
+ },
+ {
+  "w": "lifebuoy",
+  "p": "n",
+  "i": "/ˈlaɪfbɔɪ/",
+  "m": "phao cứu sinh hình tròn",
+  "e": "The crew threw a lifebuoy to the swimmer.",
+  "t": "Thủy thủ đoàn ném phao cứu sinh cho người đang bơi."
+ },
+ {
+  "w": "speedboat",
+  "p": "n",
+  "i": "/ˈspiːdboʊt/",
+  "m": "xuồng cao tốc",
+  "e": "A speedboat took us across the bay in minutes.",
+  "t": "Một chiếc xuồng cao tốc đưa chúng tôi qua vịnh chỉ trong vài phút."
+ },
+ {
+  "w": "catamaran",
+  "p": "n",
+  "i": "/ˌkætəməˈræn/",
+  "m": "thuyền hai thân",
+  "e": "We sailed around the islands on a catamaran.",
+  "t": "Chúng tôi đi thuyền hai thân vòng quanh các hòn đảo."
+ },
+ {
+  "w": "hovercraft",
+  "p": "n",
+  "i": "/ˈhʌvərkræft/",
+  "m": "tàu đệm khí",
+  "e": "The hovercraft glided easily over the shallow water.",
+  "t": "Tàu đệm khí lướt nhẹ nhàng trên vùng nước nông."
+ },
+ {
+  "w": "tollbooth",
+  "p": "n",
+  "i": "/ˈtoʊlbuːθ/",
+  "m": "trạm thu phí",
+  "e": "Traffic slowed as we approached the tollbooth.",
+  "t": "Xe cộ chậm lại khi chúng tôi tới gần trạm thu phí."
+ },
+ {
+  "w": "flyover",
+  "p": "n",
+  "i": "/ˈflaɪoʊvər/",
+  "m": "cầu vượt (đường bộ)",
+  "e": "A new flyover has reduced traffic at the junction.",
+  "t": "Cây cầu vượt mới đã giảm ùn tắc ở nút giao."
+ },
+ {
+  "w": "monorail",
+  "p": "n",
+  "i": "/ˈmɑːnəreɪl/",
+  "m": "tàu một ray",
+  "e": "A monorail links the airport to the city center.",
+  "t": "Một tuyến tàu một ray nối sân bay với trung tâm thành phố."
+ },
+ {
+  "w": "seaport",
+  "p": "n",
+  "i": "/ˈsiːpɔːrt/",
+  "m": "cảng biển",
+  "e": "The city grew rich as a busy seaport.",
+  "t": "Thành phố trở nên giàu có nhờ là một cảng biển nhộn nhịp."
+ },
+ {
+  "w": "expressway",
+  "p": "n",
+  "i": "/ɪkˈspresweɪ/",
+  "m": "đường cao tốc",
+  "e": "The new expressway cut the journey time in half.",
+  "t": "Đường cao tốc mới rút ngắn một nửa thời gian di chuyển."
+ },
+ {
+  "w": "railcard",
+  "p": "n",
+  "i": "/ˈreɪlkɑːrd/",
+  "m": "thẻ giảm giá vé tàu",
+  "e": "Students can save money with a railcard.",
+  "t": "Sinh viên có thể tiết kiệm tiền nhờ thẻ giảm giá vé tàu."
+ },
+ {
+  "w": "locomotive",
+  "p": "n",
+  "i": "/ˌloʊkəˈmoʊtɪv/",
+  "m": "đầu máy xe lửa",
+  "e": "An old steam locomotive pulls the tourist train.",
+  "t": "Một đầu máy hơi nước cũ kéo đoàn tàu du lịch."
+ },
+ {
+  "w": "pothole",
+  "p": "n",
+  "i": "/ˈpɑːthoʊl/",
+  "m": "ổ gà (trên đường)",
+  "e": "The car hit a deep pothole and got a flat tire.",
+  "t": "Chiếc xe sập ổ gà sâu và bị xẹp lốp."
+ },
+ {
+  "w": "snowplow",
+  "p": "n",
+  "i": "/ˈsnoʊplaʊ/",
+  "m": "xe ủi tuyết",
+  "e": "A snowplow cleared the mountain road before dawn.",
+  "t": "Một chiếc xe ủi tuyết dọn sạch đường núi trước bình minh."
+ },
+ {
+  "w": "tuk-tuk",
+  "p": "n",
+  "i": "/ˈtʊk tʊk/",
+  "m": "xe lam ba bánh chở khách",
+  "e": "We took a noisy tuk-tuk back to our hotel.",
+  "t": "Chúng tôi đi một chiếc xe lam ồn ào về khách sạn."
+ },
+ {
+  "w": "park-and-ride",
+  "p": "n",
+  "i": "/ˌpɑːrk ən ˈraɪd/",
+  "m": "bãi gửi xe để đi xe buýt vào phố",
+  "e": "Leave your car at the park-and-ride outside town.",
+  "t": "Hãy gửi xe ở bãi đỗ trung chuyển ngoài thị trấn."
+ },
+ {
+  "w": "smartcard",
+  "p": "n",
+  "i": "/ˈsmɑːrtkɑːrd/",
+  "m": "thẻ thông minh (đi tàu xe)",
+  "e": "Tap your smartcard on the reader as you enter.",
+  "t": "Hãy chạm thẻ thông minh vào đầu đọc khi bạn đi vào."
+ },
+ {
+  "w": "roadblock",
+  "p": "n",
+  "i": "/ˈroʊdblɑːk/",
+  "m": "rào chắn đường",
+  "e": "Police set up a roadblock on the main highway.",
+  "t": "Cảnh sát dựng rào chắn trên quốc lộ chính."
+ },
+ {
+  "w": "bumper-to-bumper",
+  "p": "adj",
+  "i": "/ˌbʌmpər tə ˈbʌmpər/",
+  "m": "nối đuôi nhau, kẹt cứng",
+  "e": "Traffic was bumper-to-bumper all the way to the coast.",
+  "t": "Xe cộ nối đuôi nhau suốt chặng đường ra biển."
+ },
+ {
+  "w": "renewal",
+  "p": "n",
+  "i": "/rɪˈnuːəl/",
+  "m": "sự gia hạn (giấy tờ)",
+  "e": "Passport renewal can take several weeks in summer.",
+  "t": "Việc gia hạn hộ chiếu có thể mất vài tuần vào mùa hè."
+ },
+ {
+  "w": "valid",
+  "p": "adj",
+  "i": "/ˈvælɪd/",
+  "m": "còn hiệu lực",
+  "e": "Your passport must be valid for six more months.",
+  "t": "Hộ chiếu của bạn phải còn hiệu lực thêm sáu tháng."
+ },
+ {
+  "w": "e-ticket",
+  "p": "n",
+  "i": "/ˈiː ˌtɪkɪt/",
+  "m": "vé điện tử",
+  "e": "Show your e-ticket on your phone at the gate.",
+  "t": "Hãy trình vé điện tử trên điện thoại ở cửa ra máy bay."
+ },
+ {
+  "w": "passport-sized",
+  "p": "adj",
+  "i": "/ˈpæspɔːrt saɪzd/",
+  "m": "cỡ ảnh hộ chiếu",
+  "e": "The visa form needs two passport-sized photos.",
+  "t": "Mẫu đơn xin thị thực cần hai ảnh cỡ hộ chiếu."
+ },
+ {
+  "w": "windshield",
+  "p": "n",
+  "i": "/ˈwɪndʃiːld/",
+  "m": "kính chắn gió (ô tô)",
+  "e": "Rain poured down the windshield as we drove.",
+  "t": "Mưa đổ xuống kính chắn gió khi chúng tôi lái xe."
+ },
+ {
+  "w": "tanker",
+  "p": "n",
+  "i": "/ˈtæŋkər/",
+  "m": "tàu chở dầu, xe bồn",
+  "e": "An oil tanker was anchored outside the harbor.",
+  "t": "Một tàu chở dầu thả neo bên ngoài cảng."
+ },
+ {
+  "w": "boulevard",
+  "p": "n",
+  "i": "/ˈbʊləvɑːrd/",
+  "m": "đại lộ",
+  "e": "Small cafes line the wide boulevard in the old quarter.",
+  "t": "Những quán cà phê nhỏ nằm dọc đại lộ rộng trong khu phố cổ."
+ },
+ {
+  "w": "cabin crew",
+  "p": "n",
+  "i": "/ˈkæbɪn kruː/",
+  "m": "tiếp viên, phi hành đoàn khoang khách",
+  "e": "The cabin crew served drinks shortly after takeoff.",
+  "t": "Tiếp viên phục vụ đồ uống ngay sau khi cất cánh."
+ },
+ {
+  "w": "hand luggage",
+  "p": "n",
+  "i": "/ˈhænd ˌlʌɡɪdʒ/",
+  "m": "hành lý xách tay",
+  "e": "Liquids in your hand luggage must be in small bottles.",
+  "t": "Chất lỏng trong hành lý xách tay phải đựng trong chai nhỏ."
+ },
+ {
+  "w": "window seat",
+  "p": "n",
+  "i": "/ˈwɪndoʊ siːt/",
+  "m": "ghế cạnh cửa sổ",
+  "e": "I always ask for a window seat on long flights.",
+  "t": "Tôi luôn xin ghế cạnh cửa sổ trên các chuyến bay dài."
+ },
+ {
+  "w": "life jacket",
+  "p": "n",
+  "i": "/ˈlaɪf ˌdʒækɪt/",
+  "m": "áo phao cứu sinh",
+  "e": "Your life jacket is under your seat.",
+  "t": "Áo phao cứu sinh của quý khách ở dưới ghế ngồi."
+ },
+ {
+  "w": "business class",
+  "p": "n",
+  "i": "/ˈbɪznəs klæs/",
+  "m": "hạng thương gia",
+  "e": "Her company paid for her to fly business class.",
+  "t": "Công ty trả tiền để cô ấy bay hạng thương gia."
+ },
+ {
+  "w": "check-in desk",
+  "p": "n",
+  "i": "/ˈtʃekɪn desk/",
+  "m": "quầy làm thủ tục",
+  "e": "There was a long queue at the check-in desk.",
+  "t": "Có một hàng dài ở quầy làm thủ tục."
+ },
+ {
+  "w": "package holiday",
+  "p": "n",
+  "i": "/ˈpækɪdʒ ˌhɑːlədeɪ/",
+  "m": "kỳ nghỉ trọn gói",
+  "e": "A package holiday includes flights, hotel and transfers.",
+  "t": "Kỳ nghỉ trọn gói bao gồm vé máy bay, khách sạn và đưa đón."
+ },
+ {
+  "w": "cable car",
+  "p": "n",
+  "i": "/ˈkeɪbəl kɑːr/",
+  "m": "cáp treo",
+  "e": "We rode the cable car to the top of the mountain.",
+  "t": "Chúng tôi đi cáp treo lên đỉnh núi."
+ },
+ {
+  "w": "tourist attraction",
+  "p": "n",
+  "i": "/ˈtʊrɪst əˌtrækʃən/",
+  "m": "điểm thu hút khách du lịch",
+  "e": "The old bridge is the town's main tourist attraction.",
+  "t": "Cây cầu cổ là điểm thu hút khách du lịch chính của thị trấn."
+ },
+ {
+  "w": "high season",
+  "p": "n",
+  "i": "/ˈhaɪ ˌsiːzən/",
+  "m": "mùa cao điểm du lịch",
+  "e": "Hotel prices double during the high season.",
+  "t": "Giá khách sạn tăng gấp đôi vào mùa cao điểm."
+ },
+ {
+  "w": "streetcar",
+  "p": "n",
+  "i": "/ˈstriːtkɑːr/",
+  "m": "xe điện chạy trên phố",
+  "e": "The old streetcar rattled slowly down the hill.",
+  "t": "Chiếc xe điện cũ lạch cạch chạy chậm xuống dốc."
+ },
+ {
+  "w": "trolleybus",
+  "p": "n",
+  "i": "/ˈtrɑːlibʌs/",
+  "m": "xe buýt điện chạy bằng dây trên cao",
+  "e": "The city still runs a few electric trolleybus routes.",
+  "t": "Thành phố vẫn còn vài tuyến xe buýt điện chạy dây."
+ },
+ {
+  "w": "pedicab",
+  "p": "n",
+  "i": "/ˈpedikæb/",
+  "m": "xe xích lô",
+  "e": "We toured the old town by pedicab.",
+  "t": "Chúng tôi dạo quanh phố cổ bằng xích lô."
  }
 ]

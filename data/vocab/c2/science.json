@@ -718,5 +718,597 @@
   "m": "hướng đi bế tắc",
   "e": "The theory proved to be a blind alley after years of work.",
   "t": "Sau nhiều năm nghiên cứu, lý thuyết đó hóa ra là một hướng đi bế tắc."
+ },
+ {
+  "w": "entanglement",
+  "p": "n",
+  "i": "/ɪnˈtæŋɡəlmənt/",
+  "m": "sự vướng víu (lượng tử)",
+  "e": "Quantum entanglement links particles even across vast distances.",
+  "t": "Sự vướng víu lượng tử liên kết các hạt ngay cả qua những khoảng cách khổng lồ."
+ },
+ {
+  "w": "wave-particle duality",
+  "p": "n",
+  "i": "/ˌweɪv ˌpɑːrtɪkəl duˈæləti/",
+  "m": "lưỡng tính sóng hạt",
+  "e": "Wave-particle duality means light behaves as both a wave and a particle.",
+  "t": "Lưỡng tính sóng hạt nghĩa là ánh sáng vừa có tính chất sóng vừa có tính chất hạt."
+ },
+ {
+  "w": "relativistic",
+  "p": "adj",
+  "i": "/ˌrelətɪˈvɪstɪk/",
+  "m": "tương đối tính, gần tốc độ ánh sáng",
+  "e": "At relativistic speeds, time itself appears to slow down.",
+  "t": "Ở tốc độ tương đối tính, chính thời gian dường như chậm lại."
+ },
+ {
+  "w": "boson",
+  "p": "n",
+  "i": "/ˈboʊsɑːn/",
+  "m": "hạt boson",
+  "e": "The discovery of the boson confirmed a prediction made decades earlier.",
+  "t": "Việc phát hiện hạt boson đã xác nhận một dự đoán đưa ra từ nhiều thập kỷ trước."
+ },
+ {
+  "w": "neutrino",
+  "p": "n",
+  "i": "/nuːˈtriːnoʊ/",
+  "m": "hạt neutrino",
+  "e": "A neutrino can pass straight through the entire planet.",
+  "t": "Hạt neutrino có thể xuyên thẳng qua toàn bộ hành tinh."
+ },
+ {
+  "w": "spacetime",
+  "p": "n",
+  "i": "/ˈspeɪstaɪm/",
+  "m": "không thời gian",
+  "e": "Massive objects bend the fabric of spacetime around them.",
+  "t": "Các vật thể khối lượng lớn làm cong cấu trúc không thời gian quanh chúng."
+ },
+ {
+  "w": "diffraction",
+  "p": "n",
+  "i": "/dɪˈfrækʃən/",
+  "m": "sự nhiễu xạ",
+  "e": "Diffraction causes light to spread out after passing through a narrow slit.",
+  "t": "Hiện tượng nhiễu xạ khiến ánh sáng tỏa rộng sau khi đi qua một khe hẹp."
+ },
+ {
+  "w": "oscillation",
+  "p": "n",
+  "i": "/ˌɑːsəˈleɪʃən/",
+  "m": "sự dao động",
+  "e": "Each oscillation of the tiny crystal keeps the watch accurate.",
+  "t": "Mỗi dao động của tinh thể nhỏ xíu giúp đồng hồ chạy chính xác."
+ },
+ {
+  "w": "quark",
+  "p": "n",
+  "i": "/kwɔːrk/",
+  "m": "hạt quark",
+  "e": "Every proton contains three smaller particles, and each is called a quark.",
+  "t": "Mỗi proton chứa ba hạt nhỏ hơn, và mỗi hạt được gọi là quark."
+ },
+ {
+  "w": "critical mass",
+  "p": "n",
+  "i": "/ˌkrɪtɪkəl ˈmæs/",
+  "m": "khối lượng tới hạn",
+  "e": "A chain reaction begins only when the fuel reaches critical mass.",
+  "t": "Phản ứng dây chuyền chỉ bắt đầu khi nhiên liệu đạt khối lượng tới hạn."
+ },
+ {
+  "w": "radioactive decay",
+  "p": "n",
+  "i": "/ˌreɪdioʊˌæktɪv dɪˈkeɪ/",
+  "m": "sự phân rã phóng xạ",
+  "e": "Radioactive decay slowly turns uranium into lead over billions of years.",
+  "t": "Phân rã phóng xạ dần dần biến urani thành chì qua hàng tỷ năm."
+ },
+ {
+  "w": "gravitational wave",
+  "p": "n",
+  "i": "/ˌɡrævɪˌteɪʃənəl ˈweɪv/",
+  "m": "sóng hấp dẫn",
+  "e": "Two colliding black holes produced a detectable gravitational wave.",
+  "t": "Hai hố đen va chạm đã tạo ra một sóng hấp dẫn có thể phát hiện được."
+ },
+ {
+  "w": "covalent",
+  "p": "adj",
+  "i": "/koʊˈveɪlənt/",
+  "m": "cộng hóa trị",
+  "e": "Atoms in a water molecule share electrons through covalent bonds.",
+  "t": "Các nguyên tử trong phân tử nước dùng chung electron qua liên kết cộng hóa trị."
+ },
+ {
+  "w": "titration",
+  "p": "n",
+  "i": "/taɪˈtreɪʃən/",
+  "m": "phép chuẩn độ",
+  "e": "Titration allowed the students to measure the exact concentration of the acid.",
+  "t": "Phép chuẩn độ giúp học sinh đo chính xác nồng độ của axit."
+ },
+ {
+  "w": "isomer",
+  "p": "n",
+  "i": "/ˈaɪsəmər/",
+  "m": "chất đồng phân",
+  "e": "Each isomer has the same atoms arranged in a different way.",
+  "t": "Mỗi chất đồng phân có cùng các nguyên tử nhưng sắp xếp theo cách khác nhau."
+ },
+ {
+  "w": "reactant",
+  "p": "n",
+  "i": "/riˈæktənt/",
+  "m": "chất phản ứng",
+  "e": "The reaction stops once one reactant has been used up.",
+  "t": "Phản ứng dừng lại khi một chất phản ứng đã được dùng hết."
+ },
+ {
+  "w": "solubility",
+  "p": "n",
+  "i": "/ˌsɑːljəˈbɪləti/",
+  "m": "độ tan, độ hòa tan",
+  "e": "The solubility of sugar increases as the water gets hotter.",
+  "t": "Độ tan của đường tăng lên khi nước nóng hơn."
+ },
+ {
+  "w": "exothermic",
+  "p": "adj",
+  "i": "/ˌeksoʊˈθɝːmɪk/",
+  "m": "tỏa nhiệt",
+  "e": "Burning fuel is an exothermic reaction that releases heat.",
+  "t": "Đốt nhiên liệu là phản ứng tỏa nhiệt, giải phóng nhiệt lượng."
+ },
+ {
+  "w": "endothermic",
+  "p": "adj",
+  "i": "/ˌendoʊˈθɝːmɪk/",
+  "m": "thu nhiệt",
+  "e": "Instant cold packs rely on an endothermic reaction.",
+  "t": "Túi chườm lạnh tức thì dựa vào một phản ứng thu nhiệt."
+ },
+ {
+  "w": "crystalline",
+  "p": "adj",
+  "i": "/ˈkrɪstəlɪn/",
+  "m": "(có cấu trúc) tinh thể",
+  "e": "Diamonds have a rigid crystalline structure of carbon atoms.",
+  "t": "Kim cương có cấu trúc tinh thể cứng gồm các nguyên tử cacbon."
+ },
+ {
+  "w": "amorphous",
+  "p": "adj",
+  "i": "/əˈmɔːrfəs/",
+  "m": "vô định hình",
+  "e": "Glass is an amorphous solid with no regular internal structure.",
+  "t": "Thủy tinh là chất rắn vô định hình, không có cấu trúc bên trong đều đặn."
+ },
+ {
+  "w": "electrochemical",
+  "p": "adj",
+  "i": "/ɪˌlektroʊˈkemɪkəl/",
+  "m": "(thuộc) điện hóa",
+  "e": "Batteries store energy by means of electrochemical reactions.",
+  "t": "Pin lưu trữ năng lượng nhờ các phản ứng điện hóa."
+ },
+ {
+  "w": "graphene",
+  "p": "n",
+  "i": "/ˈɡræfiːn/",
+  "m": "graphen (vật liệu cacbon)",
+  "e": "Graphene is a single layer of carbon atoms, yet incredibly strong.",
+  "t": "Graphen là một lớp nguyên tử cacbon duy nhất nhưng lại cực kỳ bền."
+ },
+ {
+  "w": "photochemical",
+  "p": "adj",
+  "i": "/ˌfoʊtoʊˈkemɪkəl/",
+  "m": "(thuộc) quang hóa",
+  "e": "Photochemical smog forms when sunlight reacts with car exhaust.",
+  "t": "Khói mù quang hóa hình thành khi ánh sáng mặt trời phản ứng với khí thải xe."
+ },
+ {
+  "w": "redshift",
+  "p": "n",
+  "i": "/ˈredʃɪft/",
+  "m": "dịch chuyển đỏ",
+  "e": "The redshift of distant galaxies shows that the universe is expanding.",
+  "t": "Dịch chuyển đỏ của các thiên hà xa xôi cho thấy vũ trụ đang giãn nở."
+ },
+ {
+  "w": "parallax",
+  "p": "n",
+  "i": "/ˈpærəlæks/",
+  "m": "thị sai",
+  "e": "Astronomers use parallax to measure the distance to nearby stars.",
+  "t": "Các nhà thiên văn dùng thị sai để đo khoảng cách tới các ngôi sao gần."
+ },
+ {
+  "w": "equinox",
+  "p": "n",
+  "i": "/ˈiːkwənɑːks/",
+  "m": "điểm phân (xuân phân, thu phân)",
+  "e": "At the equinox, day and night are roughly equal in length.",
+  "t": "Vào ngày phân, ngày và đêm dài gần bằng nhau."
+ },
+ {
+  "w": "solstice",
+  "p": "n",
+  "i": "/ˈsɑːlstɪs/",
+  "m": "điểm chí (hạ chí, đông chí)",
+  "e": "The summer solstice brings the longest day of the year.",
+  "t": "Hạ chí mang đến ngày dài nhất trong năm."
+ },
+ {
+  "w": "accretion",
+  "p": "n",
+  "i": "/əˈkriːʃən/",
+  "m": "sự bồi tụ",
+  "e": "Planets formed through the slow accretion of dust and rock.",
+  "t": "Các hành tinh hình thành nhờ sự bồi tụ chậm chạp của bụi và đá."
+ },
+ {
+  "w": "magnetosphere",
+  "p": "n",
+  "i": "/mæɡˈniːtəsfɪr/",
+  "m": "từ quyển",
+  "e": "The magnetosphere shields the planet from harmful solar particles.",
+  "t": "Từ quyển che chắn hành tinh khỏi các hạt mặt trời có hại."
+ },
+ {
+  "w": "astrophysical",
+  "p": "adj",
+  "i": "/ˌæstroʊˈfɪzɪkəl/",
+  "m": "(thuộc) vật lý thiên văn",
+  "e": "Black holes are among the most extreme astrophysical objects known.",
+  "t": "Hố đen là một trong những thiên thể cực đoan nhất mà vật lý thiên văn từng biết."
+ },
+ {
+  "w": "interplanetary",
+  "p": "adj",
+  "i": "/ˌɪntərˈplænəteri/",
+  "m": "giữa các hành tinh",
+  "e": "Interplanetary travel would expose astronauts to dangerous radiation.",
+  "t": "Du hành giữa các hành tinh sẽ khiến phi hành gia tiếp xúc với bức xạ nguy hiểm."
+ },
+ {
+  "w": "multiverse",
+  "p": "n",
+  "i": "/ˈmʌltivɝːs/",
+  "m": "đa vũ trụ",
+  "e": "Some physicists believe our universe is one of many in a multiverse.",
+  "t": "Một số nhà vật lý tin rằng vũ trụ của chúng ta là một trong nhiều vũ trụ của một đa vũ trụ."
+ },
+ {
+  "w": "supermassive",
+  "p": "adj",
+  "i": "/ˌsuːpərˈmæsɪv/",
+  "m": "siêu khối lượng",
+  "e": "A supermassive black hole lies at the heart of most galaxies.",
+  "t": "Một hố đen siêu khối lượng nằm ở trung tâm của hầu hết các thiên hà."
+ },
+ {
+  "w": "gravitational lensing",
+  "p": "n",
+  "i": "/ˌɡrævɪˌteɪʃənəl ˈlenzɪŋ/",
+  "m": "hiệu ứng thấu kính hấp dẫn",
+  "e": "Gravitational lensing bends light from galaxies hidden behind massive clusters.",
+  "t": "Hiệu ứng thấu kính hấp dẫn bẻ cong ánh sáng từ những thiên hà bị che khuất phía sau các cụm khổng lồ."
+ },
+ {
+  "w": "neurotransmitter",
+  "p": "n",
+  "i": "/ˌnʊroʊˈtrænsmɪtər/",
+  "m": "chất dẫn truyền thần kinh",
+  "e": "Dopamine is a neurotransmitter linked to pleasure and motivation.",
+  "t": "Dopamine là chất dẫn truyền thần kinh liên quan đến khoái cảm và động lực."
+ },
+ {
+  "w": "synapse",
+  "p": "n",
+  "i": "/ˈsɪnæps/",
+  "m": "khớp thần kinh, xi-náp",
+  "e": "Signals jump across each synapse in a fraction of a second.",
+  "t": "Tín hiệu truyền qua mỗi khớp thần kinh trong chưa đầy một giây."
+ },
+ {
+  "w": "organelle",
+  "p": "n",
+  "i": "/ˌɔːrɡəˈnel/",
+  "m": "bào quan",
+  "e": "Each organelle performs a specific job inside the cell.",
+  "t": "Mỗi bào quan đảm nhận một nhiệm vụ cụ thể bên trong tế bào."
+ },
+ {
+  "w": "phenotype",
+  "p": "n",
+  "i": "/ˈfiːnətaɪp/",
+  "m": "kiểu hình",
+  "e": "Diet and climate can shape an organism's phenotype as much as its genes.",
+  "t": "Chế độ ăn và khí hậu có thể định hình kiểu hình của sinh vật không kém gì gen."
+ },
+ {
+  "w": "allele",
+  "p": "n",
+  "i": "/əˈliːl/",
+  "m": "alen (dạng của một gen)",
+  "e": "A child who inherits two copies of the faulty allele develops the disease.",
+  "t": "Đứa trẻ thừa hưởng hai bản sao của alen lỗi sẽ mắc bệnh."
+ },
+ {
+  "w": "epigenetics",
+  "p": "n",
+  "i": "/ˌepɪdʒəˈnetɪks/",
+  "m": "di truyền biểu sinh",
+  "e": "Epigenetics explores how lifestyle can switch genes on or off.",
+  "t": "Di truyền biểu sinh nghiên cứu cách lối sống có thể bật hoặc tắt các gen."
+ },
+ {
+  "w": "speciation",
+  "p": "n",
+  "i": "/ˌspiːʃiˈeɪʃən/",
+  "m": "sự hình thành loài mới",
+  "e": "Isolation on separate islands often leads to speciation.",
+  "t": "Sự cách ly trên các hòn đảo riêng biệt thường dẫn tới sự hình thành loài mới."
+ },
+ {
+  "w": "mitosis",
+  "p": "n",
+  "i": "/maɪˈtoʊsɪs/",
+  "m": "sự nguyên phân",
+  "e": "During mitosis, one cell divides into two identical copies.",
+  "t": "Trong quá trình nguyên phân, một tế bào phân chia thành hai bản sao giống hệt nhau."
+ },
+ {
+  "w": "pathogenic",
+  "p": "adj",
+  "i": "/ˌpæθəˈdʒenɪk/",
+  "m": "gây bệnh",
+  "e": "Only a small fraction of bacteria are actually pathogenic.",
+  "t": "Chỉ một phần nhỏ vi khuẩn thực sự gây bệnh."
+ },
+ {
+  "w": "microbiome",
+  "p": "n",
+  "i": "/ˌmaɪkroʊˈbaɪoʊm/",
+  "m": "hệ vi sinh vật (trong cơ thể)",
+  "e": "A healthy gut microbiome may protect against several diseases.",
+  "t": "Hệ vi sinh vật đường ruột khỏe mạnh có thể bảo vệ khỏi một số bệnh."
+ },
+ {
+  "w": "neuroplasticity",
+  "p": "n",
+  "i": "/ˌnʊroʊplæˈstɪsəti/",
+  "m": "tính dẻo thần kinh",
+  "e": "Neuroplasticity allows the brain to rewire itself after an injury.",
+  "t": "Tính dẻo thần kinh cho phép não bộ tự tái kết nối sau chấn thương."
+ },
+ {
+  "w": "biomarker",
+  "p": "n",
+  "i": "/ˈbaɪoʊˌmɑːrkər/",
+  "m": "dấu ấn sinh học",
+  "e": "Researchers found a blood biomarker that predicts the disease early.",
+  "t": "Các nhà nghiên cứu tìm ra một dấu ấn sinh học trong máu giúp dự đoán bệnh sớm."
+ },
+ {
+  "w": "bioluminescence",
+  "p": "n",
+  "i": "/ˌbaɪoʊˌluːməˈnesəns/",
+  "m": "sự phát quang sinh học",
+  "e": "Deep sea creatures use bioluminescence to attract their prey.",
+  "t": "Sinh vật biển sâu dùng khả năng phát quang sinh học để dụ con mồi."
+ },
+ {
+  "w": "morphology",
+  "p": "n",
+  "i": "/mɔːrˈfɑːlədʒi/",
+  "m": "hình thái (học)",
+  "e": "The morphology of the skull suggests a link to early birds.",
+  "t": "Hình thái của hộp sọ gợi ý mối liên hệ với loài chim thời kỳ đầu."
+ },
+ {
+  "w": "mass extinction",
+  "p": "n",
+  "i": "/ˌmæs ɪkˈstɪŋkʃən/",
+  "m": "sự tuyệt chủng hàng loạt",
+  "e": "An asteroid impact probably triggered the mass extinction of dinosaurs.",
+  "t": "Một vụ va chạm tiểu hành tinh có lẽ đã gây ra cuộc tuyệt chủng hàng loạt của khủng long."
+ },
+ {
+  "w": "gene expression",
+  "p": "n",
+  "i": "/ˈdʒiːn ɪkˌspreʃən/",
+  "m": "sự biểu hiện gen",
+  "e": "Stress can alter gene expression in ways that last for years.",
+  "t": "Căng thẳng có thể làm thay đổi sự biểu hiện gen theo cách kéo dài nhiều năm."
+ },
+ {
+  "w": "falsification",
+  "p": "n",
+  "i": "/ˌfɔːlsəfɪˈkeɪʃən/",
+  "m": "sự làm giả (dữ liệu)",
+  "e": "The falsification of results led to the paper being withdrawn.",
+  "t": "Việc làm giả kết quả đã khiến bài báo bị rút lại."
+ },
+ {
+  "w": "reductionism",
+  "p": "n",
+  "i": "/rɪˈdʌkʃənɪzəm/",
+  "m": "chủ nghĩa giản lược",
+  "e": "Critics argue that reductionism ignores how complex systems really behave.",
+  "t": "Những người phê phán cho rằng chủ nghĩa giản lược bỏ qua cách các hệ phức tạp thực sự vận hành."
+ },
+ {
+  "w": "inductive",
+  "p": "adj",
+  "i": "/ɪnˈdʌktɪv/",
+  "m": "quy nạp",
+  "e": "Inductive reasoning moves from specific observations to general laws.",
+  "t": "Suy luận quy nạp đi từ những quan sát cụ thể đến các quy luật chung."
+ },
+ {
+  "w": "deductive",
+  "p": "adj",
+  "i": "/dɪˈdʌktɪv/",
+  "m": "suy diễn",
+  "e": "Deductive logic draws certain conclusions from general premises.",
+  "t": "Logic suy diễn rút ra kết luận chắc chắn từ những tiền đề chung."
+ },
+ {
+  "w": "confounder",
+  "p": "n",
+  "i": "/kənˈfaʊndər/",
+  "m": "yếu tố gây nhiễu",
+  "e": "Smoking turned out to be a hidden confounder in the original study.",
+  "t": "Hút thuốc hóa ra là một yếu tố gây nhiễu tiềm ẩn trong nghiên cứu ban đầu."
+ },
+ {
+  "w": "meta-analysis",
+  "p": "n",
+  "i": "/ˌmetəəˈnæləsɪs/",
+  "m": "phân tích tổng hợp",
+  "e": "A meta-analysis of forty trials found no clear benefit.",
+  "t": "Một phân tích tổng hợp bốn mươi thử nghiệm không tìm thấy lợi ích rõ ràng."
+ },
+ {
+  "w": "cohort",
+  "p": "n",
+  "i": "/ˈkoʊhɔːrt/",
+  "m": "đoàn hệ, nhóm đối tượng nghiên cứu",
+  "e": "The researchers followed a cohort of ten thousand children for decades.",
+  "t": "Các nhà nghiên cứu theo dõi một đoàn hệ gồm mười nghìn trẻ em trong nhiều thập kỷ."
+ },
+ {
+  "w": "cross-sectional",
+  "p": "adj",
+  "i": "/ˌkrɔːsˈsekʃənəl/",
+  "m": "cắt ngang (kiểu nghiên cứu)",
+  "e": "A cross-sectional survey captures data at a single point in time.",
+  "t": "Một khảo sát cắt ngang thu thập dữ liệu tại một thời điểm duy nhất."
+ },
+ {
+  "w": "parsimony",
+  "p": "n",
+  "i": "/ˈpɑːrsəmoʊni/",
+  "m": "tính tối giản (trong lý giải)",
+  "e": "The principle of parsimony favors the simplest explanation that fits the evidence.",
+  "t": "Nguyên tắc tối giản ưu tiên lời giải thích đơn giản nhất phù hợp với bằng chứng."
+ },
+ {
+  "w": "provisional",
+  "p": "adj",
+  "i": "/prəˈvɪʒənəl/",
+  "m": "tạm thời, chưa phải cuối cùng",
+  "e": "All scientific knowledge is provisional and open to revision.",
+  "t": "Mọi tri thức khoa học đều mang tính tạm thời và có thể được điều chỉnh."
+ },
+ {
+  "w": "tentative",
+  "p": "adj",
+  "i": "/ˈtentətɪv/",
+  "m": "dè dặt, chưa chắc chắn",
+  "e": "The authors offered only a tentative explanation for the anomaly.",
+  "t": "Các tác giả chỉ đưa ra một lời giải thích dè dặt cho hiện tượng bất thường."
+ },
+ {
+  "w": "statistically significant",
+  "p": "adj",
+  "i": "/stəˌtɪstɪkli sɪɡˈnɪfɪkənt/",
+  "m": "có ý nghĩa thống kê",
+  "e": "The difference between the two groups was not statistically significant.",
+  "t": "Sự khác biệt giữa hai nhóm không có ý nghĩa thống kê."
+ },
+ {
+  "w": "thought experiment",
+  "p": "n",
+  "i": "/ˈθɔːt ɪkˌsperəmənt/",
+  "m": "thí nghiệm tưởng tượng",
+  "e": "The thought experiment imagines a cat that is both alive and dead.",
+  "t": "Thí nghiệm tưởng tượng này hình dung một con mèo vừa sống vừa chết."
+ },
+ {
+  "w": "first principles",
+  "p": "n",
+  "i": "/ˌfɝːst ˈprɪnsəpəlz/",
+  "m": "các nguyên lý cơ bản",
+  "e": "She derived the formula from first principles rather than memorizing it.",
+  "t": "Cô ấy suy ra công thức từ các nguyên lý cơ bản thay vì học thuộc."
+ },
+ {
+  "w": "selection bias",
+  "p": "n",
+  "i": "/sɪˈlekʃən ˌbaɪəs/",
+  "m": "thiên lệch chọn mẫu",
+  "e": "Recruiting only healthy volunteers introduced selection bias into the trial.",
+  "t": "Việc chỉ tuyển tình nguyện viên khỏe mạnh đã gây ra thiên lệch chọn mẫu trong thử nghiệm."
+ },
+ {
+  "w": "a priori",
+  "p": "phr",
+  "i": "/ˌeɪ priˈɔːraɪ/",
+  "m": "tiên nghiệm, có trước kinh nghiệm",
+  "e": "We had no a priori reason to expect such a result.",
+  "t": "Chúng tôi không có lý do tiên nghiệm nào để kỳ vọng một kết quả như vậy."
+ },
+ {
+  "w": "autoclave",
+  "p": "n",
+  "i": "/ˈɔːtəkleɪv/",
+  "m": "nồi hấp tiệt trùng",
+  "e": "All instruments are sterilized in an autoclave after use.",
+  "t": "Mọi dụng cụ đều được tiệt trùng trong nồi hấp sau khi sử dụng."
+ },
+ {
+  "w": "spectrometer",
+  "p": "n",
+  "i": "/spekˈtrɑːmətər/",
+  "m": "máy quang phổ",
+  "e": "The spectrometer identified traces of lead in the water sample.",
+  "t": "Máy quang phổ phát hiện dấu vết chì trong mẫu nước."
+ },
+ {
+  "w": "chromatography",
+  "p": "n",
+  "i": "/ˌkroʊməˈtɑːɡrəfi/",
+  "m": "phương pháp sắc ký",
+  "e": "Chromatography separated the ink into several different dyes.",
+  "t": "Sắc ký đã tách mực thành nhiều loại thuốc nhuộm khác nhau."
+ },
+ {
+  "w": "assay",
+  "p": "n",
+  "i": "/ˈæseɪ/",
+  "m": "phép xét nghiệm phân tích",
+  "e": "A new assay can detect the virus within minutes.",
+  "t": "Một phép xét nghiệm mới có thể phát hiện virus trong vài phút."
+ },
+ {
+  "w": "agar",
+  "p": "n",
+  "i": "/ˈɑːɡər/",
+  "m": "thạch agar (môi trường nuôi cấy)",
+  "e": "Bacteria were grown on plates of nutrient agar.",
+  "t": "Vi khuẩn được nuôi trên các đĩa thạch dinh dưỡng."
+ },
+ {
+  "w": "aseptic",
+  "p": "adj",
+  "i": "/eɪˈseptɪk/",
+  "m": "vô trùng",
+  "e": "Aseptic technique prevents samples from becoming contaminated.",
+  "t": "Kỹ thuật vô trùng ngăn mẫu bị nhiễm bẩn."
+ },
+ {
+  "w": "in vivo",
+  "p": "phr",
+  "i": "/ɪn ˈviːvoʊ/",
+  "m": "trên cơ thể sống",
+  "e": "The compound worked in cell cultures but failed in vivo.",
+  "t": "Hợp chất này hiệu quả trong nuôi cấy tế bào nhưng thất bại trên cơ thể sống."
  }
 ]

@@ -718,5 +718,701 @@
   "m": "điểm quan sát thuận lợi",
   "e": "The hilltop offers an excellent vantage point over the bay.",
   "t": "Đỉnh đồi là một điểm quan sát tuyệt vời để nhìn ra vịnh."
+ },
+ {
+  "w": "hangar",
+  "p": "n",
+  "i": "/ˈhæŋər/",
+  "m": "nhà chứa máy bay",
+  "e": "The damaged aircraft was towed into the hangar for repairs.",
+  "t": "Chiếc máy bay hư hỏng được kéo vào nhà chứa máy bay để sửa chữa."
+ },
+ {
+  "w": "airfield",
+  "p": "n",
+  "i": "/ˈerfiːld/",
+  "m": "sân bay nhỏ, bãi đáp",
+  "e": "The small plane landed on a grass airfield near the farm.",
+  "t": "Chiếc máy bay nhỏ hạ cánh xuống một bãi đáp cỏ gần nông trại."
+ },
+ {
+  "w": "aircrew",
+  "p": "n",
+  "i": "/ˈerkruː/",
+  "m": "tổ bay",
+  "e": "Strict rules limit how many hours aircrew can work.",
+  "t": "Các quy định nghiêm ngặt giới hạn số giờ tổ bay được phép làm việc."
+ },
+ {
+  "w": "jetway",
+  "p": "n",
+  "i": "/ˈdʒetweɪ/",
+  "m": "ống lồng nối cửa máy bay",
+  "e": "Passengers walked straight from the gate through the jetway.",
+  "t": "Hành khách đi thẳng từ cửa ra qua ống lồng lên máy bay."
+ },
+ {
+  "w": "airside",
+  "p": "n",
+  "i": "/ˈersaɪd/",
+  "m": "khu vực sau kiểm tra an ninh",
+  "e": "Once you are airside, you cannot return to the check-in hall.",
+  "t": "Khi đã qua khu vực kiểm tra an ninh, bạn không thể quay lại sảnh làm thủ tục."
+ },
+ {
+  "w": "taxiway",
+  "p": "n",
+  "i": "/ˈtæksiweɪ/",
+  "m": "đường lăn (sân bay)",
+  "e": "The jet waited on the taxiway for permission to take off.",
+  "t": "Chiếc máy bay chờ trên đường lăn để được phép cất cánh."
+ },
+ {
+  "w": "de-icing",
+  "p": "n",
+  "i": "/ˌdiːˈaɪsɪŋ/",
+  "m": "việc phá băng (cho máy bay)",
+  "e": "Our flight was delayed because the wings needed de-icing.",
+  "t": "Chuyến bay của chúng tôi bị hoãn vì cánh máy bay cần phá băng."
+ },
+ {
+  "w": "aviator",
+  "p": "n",
+  "i": "/ˈeɪvieɪtər/",
+  "m": "phi công (thời kỳ đầu hàng không)",
+  "e": "The young aviator crossed the ocean in a tiny plane.",
+  "t": "Viên phi công trẻ đã vượt đại dương trên một chiếc máy bay tí hon."
+ },
+ {
+  "w": "supersonic",
+  "p": "adj",
+  "i": "/ˌsuːpərˈsɑːnɪk/",
+  "m": "siêu thanh",
+  "e": "Supersonic passenger jets could cross the Atlantic in three hours.",
+  "t": "Máy bay chở khách siêu thanh có thể vượt Đại Tây Dương trong ba giờ."
+ },
+ {
+  "w": "pressurized",
+  "p": "adj",
+  "i": "/ˈpreʃəraɪzd/",
+  "m": "được điều áp",
+  "e": "The cabin is pressurized so that passengers can breathe normally.",
+  "t": "Khoang hành khách được điều áp để hành khách thở bình thường."
+ },
+ {
+  "w": "galley",
+  "p": "n",
+  "i": "/ˈɡæli/",
+  "m": "khu bếp trên máy bay hoặc tàu",
+  "e": "The flight attendants prepared hot meals in the galley.",
+  "t": "Các tiếp viên chuẩn bị bữa ăn nóng trong khu bếp máy bay."
+ },
+ {
+  "w": "grounded",
+  "p": "adj",
+  "i": "/ˈɡraʊndɪd/",
+  "m": "bị cấm bay, phải nằm đất",
+  "e": "All flights were grounded because of the volcanic ash.",
+  "t": "Mọi chuyến bay bị đình chỉ vì tro núi lửa."
+ },
+ {
+  "w": "near-miss",
+  "p": "n",
+  "i": "/ˌnɪr ˈmɪs/",
+  "m": "vụ suýt va chạm",
+  "e": "Investigators are examining a near-miss between two passenger jets.",
+  "t": "Các điều tra viên đang xem xét vụ suýt va chạm giữa hai máy bay chở khách."
+ },
+ {
+  "w": "jetliner",
+  "p": "n",
+  "i": "/ˈdʒetˌlaɪnər/",
+  "m": "máy bay phản lực chở khách",
+  "e": "The airline has ordered twenty new jetliners for long routes.",
+  "t": "Hãng bay đã đặt mua hai mươi máy bay phản lực mới cho các đường bay dài."
+ },
+ {
+  "w": "self-check-in",
+  "p": "n",
+  "i": "/ˌself ˈtʃekɪn/",
+  "m": "tự làm thủ tục (tại máy)",
+  "e": "Self-check-in kiosks have shortened the queues at the airport.",
+  "t": "Các ki-ốt tự làm thủ tục đã rút ngắn hàng chờ ở sân bay."
+ },
+ {
+  "w": "occupancy",
+  "p": "n",
+  "i": "/ˈɑːkjəpənsi/",
+  "m": "công suất phòng, tỷ lệ lấp đầy",
+  "e": "Hotel occupancy reached record levels during the festival.",
+  "t": "Công suất phòng khách sạn đạt mức kỷ lục trong dịp lễ hội."
+ },
+ {
+  "w": "hotelier",
+  "p": "n",
+  "i": "/hoʊˈteljeɪ/",
+  "m": "chủ khách sạn",
+  "e": "Local hoteliers complained that the new tax would drive tourists away.",
+  "t": "Các chủ khách sạn địa phương than phiền rằng thuế mới sẽ đẩy du khách đi."
+ },
+ {
+  "w": "innkeeper",
+  "p": "n",
+  "i": "/ˈɪnˌkiːpər/",
+  "m": "chủ quán trọ",
+  "e": "The innkeeper offered us a warm meal and a dry bed.",
+  "t": "Ông chủ quán trọ mời chúng tôi một bữa ăn nóng và chiếc giường khô ráo."
+ },
+ {
+  "w": "no-show",
+  "p": "n",
+  "i": "/ˈnoʊ ʃoʊ/",
+  "m": "khách đặt chỗ nhưng không đến",
+  "e": "Airlines overbook flights because they expect some no-shows.",
+  "t": "Các hãng bay bán vé vượt số ghế vì họ dự tính có khách không đến."
+ },
+ {
+  "w": "timeshare",
+  "p": "n",
+  "i": "/ˈtaɪmʃer/",
+  "m": "căn hộ nghỉ dưỡng sở hữu chung theo thời gian",
+  "e": "They bought a timeshare that gives them one week each summer.",
+  "t": "Họ mua một căn hộ sở hữu chung cho phép họ ở một tuần mỗi mùa hè."
+ },
+ {
+  "w": "chambermaid",
+  "p": "n",
+  "i": "/ˈtʃeɪmbərmeɪd/",
+  "m": "nữ nhân viên dọn phòng",
+  "e": "The chambermaid changed the towels while we were at breakfast.",
+  "t": "Nhân viên dọn phòng thay khăn tắm trong lúc chúng tôi ăn sáng."
+ },
+ {
+  "w": "accommodating",
+  "p": "adj",
+  "i": "/əˈkɑːmədeɪtɪŋ/",
+  "m": "chiều khách, sẵn lòng giúp đỡ",
+  "e": "The staff were very accommodating when we arrived late at night.",
+  "t": "Nhân viên rất chiều khách khi chúng tôi đến muộn vào ban đêm."
+ },
+ {
+  "w": "yurt",
+  "p": "n",
+  "i": "/jʊrt/",
+  "m": "lều tròn kiểu du mục",
+  "e": "We spent two nights in a traditional yurt on the steppe.",
+  "t": "Chúng tôi ngủ hai đêm trong một chiếc lều tròn truyền thống trên thảo nguyên."
+ },
+ {
+  "w": "ecotourist",
+  "p": "n",
+  "i": "/ˈiːkoʊˌtʊrɪst/",
+  "m": "khách du lịch sinh thái",
+  "e": "The rainforest lodge attracts ecotourists from all over the world.",
+  "t": "Nhà nghỉ giữa rừng mưa thu hút khách du lịch sinh thái từ khắp thế giới."
+ },
+ {
+  "w": "couchsurfing",
+  "p": "n",
+  "i": "/ˈkaʊtʃˌsɜːrfɪŋ/",
+  "m": "ở nhờ miễn phí nhà người bản xứ",
+  "e": "Couchsurfing allowed him to travel cheaply and meet local families.",
+  "t": "Việc ở nhờ nhà dân giúp anh ấy du lịch rẻ và gặp gỡ các gia đình địa phương."
+ },
+ {
+  "w": "house-sitting",
+  "p": "n",
+  "i": "/ˈhaʊs ˌsɪtɪŋ/",
+  "m": "trông nhà hộ (đổi lấy chỗ ở)",
+  "e": "House-sitting lets travelers stay abroad for free in exchange for pet care.",
+  "t": "Trông nhà hộ giúp du khách ở nước ngoài miễn phí để đổi lấy việc chăm thú cưng."
+ },
+ {
+  "w": "sunseeker",
+  "p": "n",
+  "i": "/ˈsʌnˌsiːkər/",
+  "m": "người đi tìm nắng ấm",
+  "e": "Every winter, sunseekers flock to the southern coast.",
+  "t": "Mỗi mùa đông, những người tìm nắng ấm đổ về bờ biển phía nam."
+ },
+ {
+  "w": "escorted",
+  "p": "adj",
+  "i": "/ɪˈskɔːrtɪd/",
+  "m": "có hướng dẫn viên đi kèm",
+  "e": "Older travelers often prefer an escorted tour with a guide.",
+  "t": "Du khách lớn tuổi thường thích tour có hướng dẫn viên đi kèm."
+ },
+ {
+  "w": "abseiling",
+  "p": "n",
+  "i": "/ˈæbsaɪlɪŋ/",
+  "m": "đu dây xuống vách đá",
+  "e": "The adventure package includes abseiling and kayaking.",
+  "t": "Gói phiêu lưu bao gồm đu dây xuống vách đá và chèo thuyền kayak."
+ },
+ {
+  "w": "backcountry",
+  "p": "n",
+  "i": "/ˈbækˌkʌntri/",
+  "m": "vùng hoang dã hẻo lánh",
+  "e": "Hikers must carry a permit to camp in the backcountry.",
+  "t": "Người đi bộ đường dài phải có giấy phép để cắm trại ở vùng hoang dã."
+ },
+ {
+  "w": "self-guided",
+  "p": "adj",
+  "i": "/ˌself ˈɡaɪdɪd/",
+  "m": "tự khám phá, không có hướng dẫn viên",
+  "e": "The museum offers a self-guided audio tour in ten languages.",
+  "t": "Bảo tàng cung cấp tour tự tham quan bằng thuyết minh âm thanh với mười ngôn ngữ."
+ },
+ {
+  "w": "coordinates",
+  "p": "n",
+  "i": "/koʊˈɔːrdɪnəts/",
+  "m": "tọa độ",
+  "e": "The rescue team sent the exact coordinates to the helicopter.",
+  "t": "Đội cứu hộ gửi tọa độ chính xác cho trực thăng."
+ },
+ {
+  "w": "waypoint",
+  "p": "n",
+  "i": "/ˈweɪpɔɪnt/",
+  "m": "điểm mốc trên lộ trình",
+  "e": "He entered each waypoint of the hike into his navigation app.",
+  "t": "Anh ấy nhập từng điểm mốc của chuyến đi bộ vào ứng dụng định vị."
+ },
+ {
+  "w": "bearing",
+  "p": "n",
+  "i": "/ˈberɪŋ/",
+  "m": "phương vị, hướng (la bàn)",
+  "e": "She took a compass bearing and set off across the moor.",
+  "t": "Cô ấy lấy phương vị bằng la bàn rồi lên đường băng qua đồng hoang."
+ },
+ {
+  "w": "heading",
+  "p": "n",
+  "i": "/ˈhedɪŋ/",
+  "m": "hướng đi (tàu, máy bay)",
+  "e": "The pilot changed heading to avoid the storm.",
+  "t": "Phi công đổi hướng bay để tránh cơn bão."
+ },
+ {
+  "w": "nautical",
+  "p": "adj",
+  "i": "/ˈnɔːtɪkəl/",
+  "m": "thuộc về hàng hải",
+  "e": "The museum holds a fine collection of old nautical charts.",
+  "t": "Bảo tàng lưu giữ một bộ sưu tập hải đồ cổ rất đẹp."
+ },
+ {
+  "w": "knot",
+  "p": "n",
+  "i": "/nɑːt/",
+  "m": "hải lý một giờ (đơn vị tốc độ)",
+  "e": "The ferry was cruising at a steady twenty knots.",
+  "t": "Chiếc phà đang chạy đều ở tốc độ hai mươi hải lý một giờ."
+ },
+ {
+  "w": "astray",
+  "p": "adv",
+  "i": "/əˈstreɪ/",
+  "m": "lạc đường, đi sai hướng",
+  "e": "Without a map, the hikers soon went astray in the fog.",
+  "t": "Không có bản đồ, nhóm người đi bộ nhanh chóng lạc đường trong sương mù."
+ },
+ {
+  "w": "signage",
+  "p": "n",
+  "i": "/ˈsaɪnɪdʒ/",
+  "m": "hệ thống biển báo, biển chỉ dẫn",
+  "e": "Poor signage made the station very confusing for visitors.",
+  "t": "Hệ thống biển chỉ dẫn kém khiến nhà ga rất khó hiểu với khách."
+ },
+ {
+  "w": "helm",
+  "p": "n",
+  "i": "/helm/",
+  "m": "bánh lái, tay lái (tàu thuyền)",
+  "e": "The captain took the helm as they entered the narrow channel.",
+  "t": "Thuyền trưởng cầm lái khi tàu đi vào luồng hẹp."
+ },
+ {
+  "w": "rudder",
+  "p": "n",
+  "i": "/ˈrʌdər/",
+  "m": "bánh lái (tàu, máy bay)",
+  "e": "A broken rudder left the yacht drifting helplessly.",
+  "t": "Bánh lái gãy khiến chiếc du thuyền trôi dạt bất lực."
+ },
+ {
+  "w": "hull",
+  "p": "n",
+  "i": "/hʌl/",
+  "m": "thân tàu",
+  "e": "Divers inspected the hull for damage after the collision.",
+  "t": "Thợ lặn kiểm tra thân tàu xem có hư hại sau vụ va chạm không."
+ },
+ {
+  "w": "stern",
+  "p": "n",
+  "i": "/stɜːrn/",
+  "m": "đuôi tàu",
+  "e": "We sat at the stern and watched the coast disappear.",
+  "t": "Chúng tôi ngồi ở đuôi tàu và nhìn bờ biển khuất dần."
+ },
+ {
+  "w": "buoy",
+  "p": "n",
+  "i": "/ˈbuːi/",
+  "m": "phao tiêu, phao đánh dấu",
+  "e": "A red buoy marks the entrance to the harbor.",
+  "t": "Một chiếc phao đỏ đánh dấu lối vào bến cảng."
+ },
+ {
+  "w": "beacon",
+  "p": "n",
+  "i": "/ˈbiːkən/",
+  "m": "đèn hiệu, tín hiệu dẫn đường",
+  "e": "The emergency beacon helped rescuers locate the sinking boat.",
+  "t": "Đèn hiệu khẩn cấp giúp lực lượng cứu hộ xác định vị trí con thuyền đang chìm."
+ },
+ {
+  "w": "off-course",
+  "p": "adj",
+  "i": "/ˌɔːf ˈkɔːrs/",
+  "m": "chệch hướng, đi sai lộ trình",
+  "e": "Strong winds blew the small plane badly off-course.",
+  "t": "Gió mạnh thổi chiếc máy bay nhỏ chệch hướng nghiêm trọng."
+ },
+ {
+  "w": "mariner",
+  "p": "n",
+  "i": "/ˈmærɪnər/",
+  "m": "thủy thủ, người đi biển",
+  "e": "Experienced mariners avoid these waters in the stormy season.",
+  "t": "Những người đi biển dày dạn tránh vùng biển này vào mùa bão."
+ },
+ {
+  "w": "skipper",
+  "p": "n",
+  "i": "/ˈskɪpər/",
+  "m": "thuyền trưởng (thuyền nhỏ)",
+  "e": "The skipper warned us that the sea would be rough.",
+  "t": "Thuyền trưởng cảnh báo chúng tôi rằng biển sẽ động."
+ },
+ {
+  "w": "porthole",
+  "p": "n",
+  "i": "/ˈpɔːrthoʊl/",
+  "m": "cửa sổ tròn trên tàu",
+  "e": "Through the porthole we could see dolphins jumping.",
+  "t": "Qua ô cửa sổ tròn, chúng tôi có thể thấy cá heo nhảy lên."
+ },
+ {
+  "w": "gangway",
+  "p": "n",
+  "i": "/ˈɡæŋweɪ/",
+  "m": "cầu lên xuống tàu",
+  "e": "Passengers walked down the gangway onto the busy quay.",
+  "t": "Hành khách đi xuống cầu tàu ra bến cảng đông đúc."
+ },
+ {
+  "w": "capsize",
+  "p": "v",
+  "i": "/ˈkæpsaɪz/",
+  "m": "lật úp (thuyền)",
+  "e": "The overloaded boat capsized just a mile from shore.",
+  "t": "Chiếc thuyền chở quá tải bị lật úp chỉ cách bờ một dặm."
+ },
+ {
+  "w": "wharf",
+  "p": "n",
+  "i": "/wɔːrf/",
+  "m": "cầu cảng, bến tàu",
+  "e": "Fishing boats unload their catch at the wharf every morning.",
+  "t": "Thuyền đánh cá dỡ mẻ cá ở cầu cảng mỗi sáng."
+ },
+ {
+  "w": "shipyard",
+  "p": "n",
+  "i": "/ˈʃɪpjɑːrd/",
+  "m": "xưởng đóng tàu",
+  "e": "The new cruise ship was built in a shipyard in Finland.",
+  "t": "Con tàu du lịch mới được đóng tại một xưởng đóng tàu ở Phần Lan."
+ },
+ {
+  "w": "barge",
+  "p": "n",
+  "i": "/bɑːrdʒ/",
+  "m": "sà lan",
+  "e": "We spent a relaxing week on a barge along the canals.",
+  "t": "Chúng tôi trải qua một tuần thư thái trên sà lan dọc các con kênh."
+ },
+ {
+  "w": "freighter",
+  "p": "n",
+  "i": "/ˈfreɪtər/",
+  "m": "tàu chở hàng",
+  "e": "A few adventurous travelers cross the ocean on cargo freighters.",
+  "t": "Một vài du khách ưa mạo hiểm vượt đại dương trên tàu chở hàng."
+ },
+ {
+  "w": "interchange",
+  "p": "n",
+  "i": "/ˈɪntərtʃeɪndʒ/",
+  "m": "nút giao thông khác mức, điểm trung chuyển",
+  "e": "The accident happened at a busy motorway interchange.",
+  "t": "Vụ tai nạn xảy ra tại một nút giao cao tốc đông đúc."
+ },
+ {
+  "w": "viaduct",
+  "p": "n",
+  "i": "/ˈvaɪədʌkt/",
+  "m": "cầu cạn (nhiều nhịp)",
+  "e": "The train crossed a stone viaduct high above the valley.",
+  "t": "Đoàn tàu băng qua một cây cầu cạn bằng đá cao trên thung lũng."
+ },
+ {
+  "w": "turnstile",
+  "p": "n",
+  "i": "/ˈtɜːrnstaɪl/",
+  "m": "cửa xoay soát vé",
+  "e": "Commuters pushed through the turnstiles at the metro station.",
+  "t": "Người đi làm chen qua các cửa xoay soát vé ở ga tàu điện."
+ },
+ {
+  "w": "travelator",
+  "p": "n",
+  "i": "/ˈtrævəleɪtər/",
+  "m": "băng chuyền đi bộ",
+  "e": "A long travelator carries passengers between the two terminals.",
+  "t": "Một băng chuyền đi bộ dài đưa hành khách giữa hai nhà ga."
+ },
+ {
+  "w": "tailback",
+  "p": "n",
+  "i": "/ˈteɪlbæk/",
+  "m": "dòng xe ùn tắc kéo dài",
+  "e": "The crash caused a ten mile tailback on the motorway.",
+  "t": "Vụ va chạm gây ra dòng xe ùn tắc dài mười dặm trên cao tốc."
+ },
+ {
+  "w": "lay-by",
+  "p": "n",
+  "i": "/ˈleɪ baɪ/",
+  "m": "chỗ tạm dừng xe bên đường",
+  "e": "We pulled into a lay-by to check the map.",
+  "t": "Chúng tôi tấp vào chỗ dừng xe bên đường để xem bản đồ."
+ },
+ {
+  "w": "standstill",
+  "p": "n",
+  "i": "/ˈstændstɪl/",
+  "m": "tình trạng đứng im, tê liệt",
+  "e": "Heavy snow brought the city's transport to a standstill.",
+  "t": "Tuyết rơi dày khiến giao thông thành phố tê liệt."
+ },
+ {
+  "w": "derail",
+  "p": "v",
+  "i": "/dɪˈreɪl/",
+  "m": "trật bánh (tàu hỏa)",
+  "e": "The train derailed after heavy rain washed away the tracks.",
+  "t": "Đoàn tàu bị trật bánh sau khi mưa lớn cuốn trôi đường ray."
+ },
+ {
+  "w": "ticketless",
+  "p": "adj",
+  "i": "/ˈtɪkɪtləs/",
+  "m": "không cần vé giấy",
+  "e": "Most airlines now operate a ticketless booking system.",
+  "t": "Hầu hết các hãng bay nay vận hành hệ thống đặt chỗ không cần vé giấy."
+ },
+ {
+  "w": "step-free",
+  "p": "adj",
+  "i": "/ˌstep ˈfriː/",
+  "m": "không có bậc thang (dễ tiếp cận)",
+  "e": "Only half of the stations offer step-free access to the platforms.",
+  "t": "Chỉ một nửa số ga có lối đi không bậc thang ra sân ga."
+ },
+ {
+  "w": "unscheduled",
+  "p": "adj",
+  "i": "/ʌnˈskedʒuːld/",
+  "m": "ngoài lịch trình, đột xuất",
+  "e": "The plane made an unscheduled stop to refuel.",
+  "t": "Máy bay hạ cánh đột xuất để tiếp nhiên liệu."
+ },
+ {
+  "w": "e-passport",
+  "p": "n",
+  "i": "/ˈiː ˌpæspɔːrt/",
+  "m": "hộ chiếu điện tử",
+  "e": "An e-passport contains a chip with the holder's photo.",
+  "t": "Hộ chiếu điện tử có một con chip chứa ảnh của người mang."
+ },
+ {
+  "w": "confiscate",
+  "p": "v",
+  "i": "/ˈkɑːnfɪskeɪt/",
+  "m": "tịch thu",
+  "e": "Security staff confiscated his scissors at the checkpoint.",
+  "t": "Nhân viên an ninh tịch thu chiếc kéo của anh ấy tại điểm kiểm soát."
+ },
+ {
+  "w": "frisk",
+  "p": "v",
+  "i": "/frɪsk/",
+  "m": "khám người, rà soát người",
+  "e": "A guard frisked each passenger before they boarded.",
+  "t": "Một nhân viên an ninh khám người từng hành khách trước khi lên máy bay."
+ },
+ {
+  "w": "watchlist",
+  "p": "n",
+  "i": "/ˈwɑːtʃlɪst/",
+  "m": "danh sách theo dõi",
+  "e": "His name appeared on a security watchlist at the border.",
+  "t": "Tên anh ta xuất hiện trong danh sách theo dõi an ninh ở biên giới."
+ },
+ {
+  "w": "e-gate",
+  "p": "n",
+  "i": "/ˈiː ɡeɪt/",
+  "m": "cổng kiểm soát hộ chiếu tự động",
+  "e": "Travelers with chipped passports can use the e-gates.",
+  "t": "Du khách có hộ chiếu gắn chip có thể dùng cổng kiểm soát tự động."
+ },
+ {
+  "w": "visa-exempt",
+  "p": "adj",
+  "i": "/ˈviːzə ɪɡˌzempt/",
+  "m": "được miễn thị thực",
+  "e": "Citizens of visa-exempt countries can stay for ninety days.",
+  "t": "Công dân các nước được miễn thị thực có thể lưu trú chín mươi ngày."
+ },
+ {
+  "w": "residency",
+  "p": "n",
+  "i": "/ˈrezɪdənsi/",
+  "m": "quyền cư trú",
+  "e": "After five years she applied for permanent residency.",
+  "t": "Sau năm năm, cô ấy nộp đơn xin quyền cư trú vĩnh viễn."
+ },
+ {
+  "w": "onward",
+  "p": "adj",
+  "i": "/ˈɑːnwərd/",
+  "m": "tiếp theo, đi tiếp",
+  "e": "You may need proof of an onward flight to enter.",
+  "t": "Bạn có thể cần bằng chứng về chuyến bay đi tiếp để được nhập cảnh."
+ },
+ {
+  "w": "fingerprinting",
+  "p": "n",
+  "i": "/ˈfɪŋɡərˌprɪntɪŋ/",
+  "m": "việc lấy dấu vân tay",
+  "e": "Fingerprinting is now standard for foreign visitors at the border.",
+  "t": "Việc lấy dấu vân tay nay là thủ tục chuẩn với khách nước ngoài ở biên giới."
+ },
+ {
+  "w": "non-transferable",
+  "p": "adj",
+  "i": "/ˌnɑːn trænsˈfɜːrəbəl/",
+  "m": "không được chuyển nhượng",
+  "e": "Airline tickets are usually non-transferable to another passenger.",
+  "t": "Vé máy bay thường không được chuyển nhượng cho hành khách khác."
+ },
+ {
+  "w": "pre-booked",
+  "p": "adj",
+  "i": "/ˌpriːˈbʊkt/",
+  "m": "đã đặt trước",
+  "e": "A pre-booked taxi was waiting for us at the airport.",
+  "t": "Một chiếc taxi đã đặt trước đang chờ chúng tôi ở sân bay."
+ },
+ {
+  "w": "air traffic control",
+  "p": "n",
+  "i": "/ˌer ˈtræfɪk kənˌtroʊl/",
+  "m": "kiểm soát không lưu",
+  "e": "Air traffic control ordered the pilot to circle the airport.",
+  "t": "Bộ phận kiểm soát không lưu yêu cầu phi công bay vòng quanh sân bay."
+ },
+ {
+  "w": "landing gear",
+  "p": "n",
+  "i": "/ˈlændɪŋ ɡɪr/",
+  "m": "càng đáp (máy bay)",
+  "e": "The pilot landed safely despite a fault in the landing gear.",
+  "t": "Phi công hạ cánh an toàn dù càng đáp bị lỗi."
+ },
+ {
+  "w": "cruising altitude",
+  "p": "n",
+  "i": "/ˈkruːzɪŋ ˌæltɪtuːd/",
+  "m": "độ cao bay bằng",
+  "e": "Once we reached cruising altitude, the seatbelt sign went off.",
+  "t": "Khi đạt độ cao bay bằng, đèn báo thắt dây an toàn tắt."
+ },
+ {
+  "w": "emergency landing",
+  "p": "n",
+  "i": "/ɪˈmɜːrdʒənsi ˌlændɪŋ/",
+  "m": "hạ cánh khẩn cấp",
+  "e": "The jet made an emergency landing after an engine failed.",
+  "t": "Chiếc máy bay phải hạ cánh khẩn cấp sau khi một động cơ hỏng."
+ },
+ {
+  "w": "transit visa",
+  "p": "n",
+  "i": "/ˈtrænzɪt ˌviːzə/",
+  "m": "thị thực quá cảnh",
+  "e": "Some nationalities need a transit visa even to change planes.",
+  "t": "Một số quốc tịch cần thị thực quá cảnh ngay cả khi chỉ đổi máy bay."
+ },
+ {
+  "w": "border crossing",
+  "p": "n",
+  "i": "/ˈbɔːrdər ˌkrɔːsɪŋ/",
+  "m": "cửa khẩu biên giới",
+  "e": "Long queues of trucks formed at the border crossing.",
+  "t": "Những hàng xe tải dài xếp ở cửa khẩu biên giới."
+ },
+ {
+  "w": "residence permit",
+  "p": "n",
+  "i": "/ˈrezɪdəns ˌpɜːrmɪt/",
+  "m": "giấy phép cư trú",
+  "e": "Foreign students must apply for a residence permit on arrival.",
+  "t": "Sinh viên nước ngoài phải xin giấy phép cư trú khi đến nơi."
+ },
+ {
+  "w": "high-speed rail",
+  "p": "n",
+  "i": "/ˌhaɪ spiːd ˈreɪl/",
+  "m": "đường sắt cao tốc",
+  "e": "High-speed rail has replaced many short domestic flights.",
+  "t": "Đường sắt cao tốc đã thay thế nhiều chuyến bay nội địa ngắn."
+ },
+ {
+  "w": "hard shoulder",
+  "p": "n",
+  "i": "/ˌhɑːrd ˈʃoʊldər/",
+  "m": "làn dừng khẩn cấp (cao tốc)",
+  "e": "Only stop on the hard shoulder in an emergency.",
+  "t": "Chỉ dừng ở làn khẩn cấp khi có sự cố."
+ },
+ {
+  "w": "travel advisory",
+  "p": "n",
+  "i": "/ˈtrævəl ədˌvaɪzəri/",
+  "m": "khuyến cáo đi lại",
+  "e": "The government issued a travel advisory after the riots.",
+  "t": "Chính phủ đưa ra khuyến cáo đi lại sau các vụ bạo loạn."
  }
 ]

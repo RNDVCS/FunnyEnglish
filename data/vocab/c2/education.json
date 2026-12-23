@@ -718,5 +718,557 @@
   "m": "người học nhanh, tiếp thu nhanh",
   "e": "As a quick study, she mastered the new software in a day.",
   "t": "Vốn tiếp thu nhanh, cô thành thạo phần mềm mới chỉ trong một ngày."
+ },
+ {
+  "w": "constructivism",
+  "p": "n",
+  "i": "/kənˈstrʌktɪvɪzəm/",
+  "m": "thuyết kiến tạo (giáo dục)",
+  "e": "The theory of constructivism holds that learners build knowledge through experience.",
+  "t": "Thuyết kiến tạo cho rằng người học tự xây dựng kiến thức qua trải nghiệm."
+ },
+ {
+  "w": "behaviorism",
+  "p": "n",
+  "i": "/bɪˈheɪvjərɪzəm/",
+  "m": "thuyết hành vi",
+  "e": "Classroom reward charts owe a great deal to behaviorism.",
+  "t": "Bảng khen thưởng trong lớp học chịu ảnh hưởng rất nhiều từ thuyết hành vi."
+ },
+ {
+  "w": "kinesthetic",
+  "p": "adj",
+  "i": "/ˌkɪnəsˈθetɪk/",
+  "m": "(học) qua vận động cơ thể",
+  "e": "Building models suits pupils with a kinesthetic learning style.",
+  "t": "Lắp ráp mô hình phù hợp với học sinh có phong cách học qua vận động."
+ },
+ {
+  "w": "auditory",
+  "p": "adj",
+  "i": "/ˈɔːdətɔːri/",
+  "m": "thuộc thính giác",
+  "e": "Some children have difficulty processing auditory information quickly.",
+  "t": "Một số trẻ gặp khó khăn khi xử lý nhanh thông tin qua thính giác."
+ },
+ {
+  "w": "multisensory",
+  "p": "adj",
+  "i": "/ˌmʌltiˈsensəri/",
+  "m": "đa giác quan",
+  "e": "Dyslexic pupils benefit greatly from multisensory teaching methods.",
+  "t": "Học sinh mắc chứng khó đọc được lợi rất nhiều từ phương pháp dạy đa giác quan."
+ },
+ {
+  "w": "scaffold",
+  "p": "v",
+  "i": "/ˈskæfoʊld/",
+  "m": "hỗ trợ từng bước (trong dạy học)",
+  "e": "Skilled teachers scaffold difficult tasks by breaking them into steps.",
+  "t": "Giáo viên giỏi hỗ trợ từng bước các nhiệm vụ khó bằng cách chia nhỏ chúng."
+ },
+ {
+  "w": "cross-curricular",
+  "p": "adj",
+  "i": "/ˌkrɔːs kəˈrɪkjələr/",
+  "m": "liên môn",
+  "e": "The project has strong cross-curricular links with history and art.",
+  "t": "Dự án có liên kết liên môn chặt chẽ với lịch sử và mỹ thuật."
+ },
+ {
+  "w": "orthography",
+  "p": "n",
+  "i": "/ɔːrˈθɑːɡrəfi/",
+  "m": "hệ thống chính tả",
+  "e": "English orthography is notoriously difficult for young learners.",
+  "t": "Hệ thống chính tả tiếng Anh nổi tiếng là khó với người học nhỏ tuổi."
+ },
+ {
+  "w": "oracy",
+  "p": "n",
+  "i": "/ˈɔːrəsi/",
+  "m": "năng lực diễn đạt bằng lời",
+  "e": "The school places as much weight on oracy as on literacy.",
+  "t": "Nhà trường coi trọng năng lực diễn đạt bằng lời ngang với năng lực đọc viết."
+ },
+ {
+  "w": "phonemic",
+  "p": "adj",
+  "i": "/fəˈniːmɪk/",
+  "m": "thuộc âm vị",
+  "e": "Early phonemic awareness strongly predicts later reading success.",
+  "t": "Nhận thức âm vị sớm là dấu hiệu dự báo mạnh cho khả năng đọc tốt về sau."
+ },
+ {
+  "w": "norm-referenced",
+  "p": "adj",
+  "i": "/ˈnɔːrm ˌrefərənst/",
+  "m": "(đánh giá) so với chuẩn nhóm",
+  "e": "In a norm-referenced test, each score is compared with other candidates.",
+  "t": "Trong bài kiểm tra theo chuẩn nhóm, mỗi điểm số được so với các thí sinh khác."
+ },
+ {
+  "w": "criterion-referenced",
+  "p": "adj",
+  "i": "/kraɪˈtɪriən ˌrefərənst/",
+  "m": "(đánh giá) theo tiêu chí cố định",
+  "e": "A driving test is criterion-referenced, so in theory everyone can pass.",
+  "t": "Bài thi lái xe được đánh giá theo tiêu chí, nên về lý thuyết ai cũng có thể đỗ."
+ },
+ {
+  "w": "invigilation",
+  "p": "n",
+  "i": "/ɪnˌvɪdʒəˈleɪʃən/",
+  "m": "việc coi thi",
+  "e": "Strict invigilation makes cheating almost impossible.",
+  "t": "Việc coi thi nghiêm ngặt khiến gian lận gần như không thể."
+ },
+ {
+  "w": "value-added",
+  "p": "adj",
+  "i": "/ˌvæljuː ˈædɪd/",
+  "m": "(chỉ số) giá trị gia tăng, đo mức tiến bộ",
+  "e": "League tables now include value-added scores that measure pupil progress.",
+  "t": "Bảng xếp hạng giờ có điểm giá trị gia tăng đo mức tiến bộ của học sinh."
+ },
+ {
+  "w": "provost",
+  "p": "n",
+  "i": "/ˈproʊvoʊst/",
+  "m": "phó hiệu trưởng phụ trách học thuật",
+  "e": "The provost oversees all academic matters at the university.",
+  "t": "Phó hiệu trưởng học thuật giám sát mọi vấn đề học thuật của trường."
+ },
+ {
+  "w": "bursar",
+  "p": "n",
+  "i": "/ˈbɝːsər/",
+  "m": "trưởng phòng tài vụ (của trường)",
+  "e": "Outstanding fees must be paid to the bursar before graduation.",
+  "t": "Học phí còn nợ phải được nộp cho phòng tài vụ trước khi tốt nghiệp."
+ },
+ {
+  "w": "adjunct",
+  "p": "n",
+  "i": "/ˈædʒʌŋkt/",
+  "m": "giảng viên thỉnh giảng theo hợp đồng",
+  "e": "She works as an adjunct at three different colleges.",
+  "t": "Cô ấy làm giảng viên thỉnh giảng ở ba trường cao đẳng khác nhau."
+ },
+ {
+  "w": "postdoctoral",
+  "p": "adj",
+  "i": "/ˌpoʊstˈdɑːktərəl/",
+  "m": "sau tiến sĩ",
+  "e": "He spent two years on a postdoctoral fellowship abroad.",
+  "t": "Anh ấy dành hai năm cho học bổng nghiên cứu sau tiến sĩ ở nước ngoài."
+ },
+ {
+  "w": "viva",
+  "p": "n",
+  "i": "/ˈvaɪvə/",
+  "m": "buổi bảo vệ luận án vấn đáp",
+  "e": "She passed her viva with only minor corrections.",
+  "t": "Cô ấy bảo vệ luận án thành công, chỉ phải sửa vài lỗi nhỏ."
+ },
+ {
+  "w": "collegiate",
+  "p": "adj",
+  "i": "/kəˈliːdʒət/",
+  "m": "gồm các học viện thành viên, thuộc đại học",
+  "e": "The university has a collegiate system of more than thirty colleges.",
+  "t": "Trường đại học có hệ thống gồm hơn ba mươi học viện thành viên."
+ },
+ {
+  "w": "deferral",
+  "p": "n",
+  "i": "/dɪˈfɝːəl/",
+  "m": "sự hoãn nhập học",
+  "e": "She requested a deferral so she could work for a year.",
+  "t": "Cô ấy xin hoãn nhập học để có thể đi làm một năm."
+ },
+ {
+  "w": "mortarboard",
+  "p": "n",
+  "i": "/ˈmɔːrtərbɔːrd/",
+  "m": "mũ tốt nghiệp vuông",
+  "e": "Each graduate wore a black gown and a mortarboard.",
+  "t": "Mỗi tân khoa mặc áo choàng đen và đội mũ vuông tốt nghiệp."
+ },
+ {
+  "w": "professoriate",
+  "p": "n",
+  "i": "/ˌproʊfəˈsɔːriət/",
+  "m": "đội ngũ giáo sư",
+  "e": "Critics say the professoriate is becoming older and less diverse.",
+  "t": "Giới phê bình cho rằng đội ngũ giáo sư đang già đi và kém đa dạng hơn."
+ },
+ {
+  "w": "graduand",
+  "p": "n",
+  "i": "/ˈɡrædʒuænd/",
+  "m": "người sắp được trao bằng",
+  "e": "Each graduand walked across the stage to shake the chancellor's hand.",
+  "t": "Mỗi người sắp nhận bằng bước qua sân khấu để bắt tay hiệu trưởng."
+ },
+ {
+  "w": "exegesis",
+  "p": "n",
+  "i": "/ˌeksəˈdʒiːsɪs/",
+  "m": "sự chú giải, diễn giải văn bản",
+  "e": "The seminar offered a careful exegesis of the poem.",
+  "t": "Buổi seminar đưa ra một bản chú giải cẩn thận về bài thơ."
+ },
+ {
+  "w": "plagiarist",
+  "p": "n",
+  "i": "/ˈpleɪdʒərɪst/",
+  "m": "kẻ đạo văn",
+  "e": "The plagiarist was expelled after copying an entire chapter.",
+  "t": "Kẻ đạo văn bị đuổi học sau khi sao chép nguyên một chương."
+ },
+ {
+  "w": "metacognitive",
+  "p": "adj",
+  "i": "/ˌmetəˈkɑːɡnətɪv/",
+  "m": "thuộc siêu nhận thức",
+  "e": "Teaching metacognitive strategies helps students monitor their own learning.",
+  "t": "Dạy các chiến lược siêu nhận thức giúp học sinh tự giám sát việc học của mình."
+ },
+ {
+  "w": "self-efficacy",
+  "p": "n",
+  "i": "/ˌself ˈefɪkəsi/",
+  "m": "niềm tin vào năng lực bản thân",
+  "e": "Small successes gradually build a pupil's sense of self-efficacy.",
+  "t": "Những thành công nhỏ dần dần xây dựng niềm tin vào năng lực của học sinh."
+ },
+ {
+  "w": "giftedness",
+  "p": "n",
+  "i": "/ˈɡɪftɪdnəs/",
+  "m": "năng khiếu, tài năng thiên bẩm",
+  "e": "Researchers disagree about how giftedness should be measured.",
+  "t": "Các nhà nghiên cứu bất đồng về cách đo lường năng khiếu."
+ },
+ {
+  "w": "dyscalculia",
+  "p": "n",
+  "i": "/ˌdɪskælˈkjuːliə/",
+  "m": "chứng khó học toán",
+  "e": "Children with dyscalculia struggle to understand basic numbers.",
+  "t": "Trẻ mắc chứng khó học toán gặp khó khăn khi hiểu các con số cơ bản."
+ },
+ {
+  "w": "dyspraxia",
+  "p": "n",
+  "i": "/dɪsˈpræksiə/",
+  "m": "chứng rối loạn phối hợp vận động",
+  "e": "Pupils with dyspraxia often find handwriting slow and tiring.",
+  "t": "Học sinh mắc chứng rối loạn phối hợp vận động thường thấy viết tay chậm và mệt."
+ },
+ {
+  "w": "neurodivergent",
+  "p": "adj",
+  "i": "/ˌnʊroʊdaɪˈvɝːdʒənt/",
+  "m": "có thần kinh khác biệt (tự kỷ, ADHD…)",
+  "e": "Schools are adapting their classrooms for neurodivergent pupils.",
+  "t": "Các trường đang điều chỉnh lớp học cho học sinh có thần kinh khác biệt."
+ },
+ {
+  "w": "hyperactivity",
+  "p": "n",
+  "i": "/ˌhaɪpərækˈtɪvəti/",
+  "m": "chứng tăng động",
+  "e": "Signs of hyperactivity include fidgeting and constant talking.",
+  "t": "Dấu hiệu của chứng tăng động gồm ngọ nguậy và nói liên tục."
+ },
+ {
+  "w": "sensory",
+  "p": "adj",
+  "i": "/ˈsensəri/",
+  "m": "thuộc giác quan",
+  "e": "The school built a quiet sensory room for autistic pupils.",
+  "t": "Trường xây một phòng giác quan yên tĩnh cho học sinh tự kỷ."
+ },
+ {
+  "w": "sophomoric",
+  "p": "adj",
+  "i": "/ˌsɑːfəˈmɔːrɪk/",
+  "m": "non nớt mà ra vẻ hiểu biết",
+  "e": "His essay was full of sophomoric jokes and empty claims.",
+  "t": "Bài luận của anh ta đầy những câu đùa non nớt và khẳng định rỗng tuếch."
+ },
+ {
+  "w": "jejune",
+  "p": "adj",
+  "i": "/dʒɪˈdʒuːn/",
+  "m": "ngây ngô, nông cạn",
+  "e": "The examiner dismissed the argument as jejune and poorly researched.",
+  "t": "Giám khảo gạt bỏ lập luận đó vì cho là nông cạn và nghiên cứu sơ sài."
+ },
+ {
+  "w": "educable",
+  "p": "adj",
+  "i": "/ˈedʒəkəbəl/",
+  "m": "có thể giáo dục được",
+  "e": "Early reformers insisted that every child was educable.",
+  "t": "Các nhà cải cách thời đầu khẳng định mọi trẻ em đều có thể giáo dục được."
+ },
+ {
+  "w": "dog-eared",
+  "p": "adj",
+  "i": "/ˈdɔːɡ ˌɪrd/",
+  "m": "(sách) quăn mép",
+  "e": "She still owns the dog-eared grammar book she used at school.",
+  "t": "Cô ấy vẫn giữ cuốn sách ngữ pháp quăn mép từ thời đi học."
+ },
+ {
+  "w": "educationalist",
+  "p": "n",
+  "i": "/ˌedʒəˈkeɪʃənəlɪst/",
+  "m": "nhà giáo dục học",
+  "e": "The educationalist argued that play is the real work of childhood.",
+  "t": "Nhà giáo dục học lập luận rằng vui chơi mới là công việc thật sự của tuổi thơ."
+ },
+ {
+  "w": "crammer",
+  "p": "n",
+  "i": "/ˈkræmər/",
+  "m": "trường luyện thi cấp tốc",
+  "e": "His parents sent him to a crammer to retake his exams.",
+  "t": "Bố mẹ gửi cậu ấy đến một trường luyện thi để thi lại."
+ },
+ {
+  "w": "practicum",
+  "p": "n",
+  "i": "/ˈpræktɪkəm/",
+  "m": "đợt thực tập chuyên môn",
+  "e": "Trainee teachers complete a practicum in a local school.",
+  "t": "Giáo sinh hoàn thành đợt thực tập tại một trường địa phương."
+ },
+ {
+  "w": "baccalaureate",
+  "p": "n",
+  "i": "/ˌbækəˈlɔːriət/",
+  "m": "bằng tú tài (chương trình tú tài)",
+  "e": "Students who pass the baccalaureate can apply to universities worldwide.",
+  "t": "Học sinh đỗ bằng tú tài có thể nộp đơn vào các trường đại học trên toàn thế giới."
+ },
+ {
+  "w": "magisterial",
+  "p": "adj",
+  "i": "/ˌmædʒəˈstɪriəl/",
+  "m": "(công trình) uyên bác, có thẩm quyền",
+  "e": "Her magisterial study of the period took twenty years to write.",
+  "t": "Công trình nghiên cứu uyên bác của bà về thời kỳ đó mất hai mươi năm để viết."
+ },
+ {
+  "w": "academician",
+  "p": "n",
+  "i": "/ˌækədəˈmɪʃən/",
+  "m": "viện sĩ",
+  "e": "He was elected an academician for his work in physics.",
+  "t": "Ông được bầu làm viện sĩ nhờ những công trình vật lý."
+ },
+ {
+  "w": "learned",
+  "p": "adj",
+  "i": "/ˈlɝːnɪd/",
+  "m": "uyên bác, thông thái",
+  "e": "He was a learned man who could read Greek and Latin.",
+  "t": "Ông là người uyên bác, đọc được tiếng Hy Lạp và Latinh."
+ },
+ {
+  "w": "semiliterate",
+  "p": "adj",
+  "i": "/ˌsemiˈlɪtərət/",
+  "m": "biết chữ lõm bõm",
+  "e": "Many workers were semiliterate and could barely sign their names.",
+  "t": "Nhiều công nhân chỉ biết chữ lõm bõm và hầu như chỉ ký được tên mình."
+ },
+ {
+  "w": "smattering",
+  "p": "n",
+  "i": "/ˈsmætərɪŋ/",
+  "m": "vốn hiểu biết sơ sài, chút ít",
+  "e": "He has a smattering of German from his school days.",
+  "t": "Anh ấy biết chút ít tiếng Đức từ thời đi học."
+ },
+ {
+  "w": "research-intensive",
+  "p": "adj",
+  "i": "/rɪˈsɝːtʃ ɪnˌtensɪv/",
+  "m": "chú trọng nghiên cứu",
+  "e": "Funding is concentrated in a handful of research-intensive universities.",
+  "t": "Kinh phí tập trung vào một số ít trường đại học chú trọng nghiên cứu."
+ },
+ {
+  "w": "need-blind",
+  "p": "adj",
+  "i": "/ˌniːd ˈblaɪnd/",
+  "m": "(tuyển sinh) không xét khả năng tài chính",
+  "e": "The college has a need-blind admissions policy.",
+  "t": "Trường có chính sách tuyển sinh không xét đến khả năng tài chính."
+ },
+ {
+  "w": "merit-based",
+  "p": "adj",
+  "i": "/ˈmerɪt ˌbeɪst/",
+  "m": "dựa trên thành tích",
+  "e": "Most of the scholarships are merit-based rather than linked to income.",
+  "t": "Phần lớn học bổng dựa trên thành tích chứ không gắn với thu nhập."
+ },
+ {
+  "w": "lexicon",
+  "p": "n",
+  "i": "/ˈleksɪkɑːn/",
+  "m": "vốn từ vựng",
+  "e": "A child's lexicon expands rapidly between the ages of two and five.",
+  "t": "Vốn từ của trẻ mở rộng nhanh chóng trong độ tuổi từ hai đến năm."
+ },
+ {
+  "w": "edutainment",
+  "p": "n",
+  "i": "/ˌedʒuˈteɪnmənt/",
+  "m": "hình thức vừa học vừa giải trí",
+  "e": "Museums increasingly rely on edutainment to attract young visitors.",
+  "t": "Các bảo tàng ngày càng dựa vào hình thức vừa học vừa chơi để thu hút khách trẻ."
+ },
+ {
+  "w": "credentialed",
+  "p": "adj",
+  "i": "/krəˈdenʃəld/",
+  "m": "có bằng cấp, chứng chỉ chính thức",
+  "e": "Only credentialed teachers may work in state schools.",
+  "t": "Chỉ những giáo viên có chứng chỉ hành nghề mới được dạy ở trường công."
+ },
+ {
+  "w": "grammar-translation",
+  "p": "adj",
+  "i": "/ˌɡræmər trænsˈleɪʃən/",
+  "m": "(phương pháp) ngữ pháp dịch",
+  "e": "Latin was traditionally taught by the grammar-translation method.",
+  "t": "Tiếng Latinh theo truyền thống được dạy bằng phương pháp ngữ pháp dịch."
+ },
+ {
+  "w": "intramural",
+  "p": "adj",
+  "i": "/ˌɪntrəˈmjʊrəl/",
+  "m": "(hoạt động) nội bộ trường",
+  "e": "He played intramural basketball throughout his college years.",
+  "t": "Anh ấy chơi bóng rổ giải nội bộ trường suốt những năm đại học."
+ },
+ {
+  "w": "teachable moment",
+  "p": "n",
+  "i": "/ˈtiːtʃəbəl ˌmoʊmənt/",
+  "m": "khoảnh khắc dạy học tự nhiên",
+  "e": "A child's question about a rainbow can become a teachable moment.",
+  "t": "Câu hỏi của một đứa trẻ về cầu vồng có thể trở thành dịp dạy học tự nhiên."
+ },
+ {
+  "w": "discovery learning",
+  "p": "n",
+  "i": "/dɪˈskʌvəri ˌlɝːnɪŋ/",
+  "m": "phương pháp học qua khám phá",
+  "e": "Critics argue that pure discovery learning leaves weaker pupils behind.",
+  "t": "Giới phê bình cho rằng học thuần túy qua khám phá khiến học sinh yếu bị bỏ lại phía sau."
+ },
+ {
+  "w": "direct instruction",
+  "p": "n",
+  "i": "/dəˌrekt ɪnˈstrʌkʃən/",
+  "m": "phương pháp giảng dạy trực tiếp",
+  "e": "Phonics is usually taught through direct instruction and regular practice.",
+  "t": "Ngữ âm thường được dạy bằng giảng giải trực tiếp và luyện tập đều đặn."
+ },
+ {
+  "w": "team teaching",
+  "p": "n",
+  "i": "/ˈtiːm ˌtiːtʃɪŋ/",
+  "m": "hình thức đồng giảng dạy",
+  "e": "Team teaching allows two specialists to share one large class.",
+  "t": "Đồng giảng dạy cho phép hai chuyên gia cùng đứng một lớp đông."
+ },
+ {
+  "w": "self-fulfilling prophecy",
+  "p": "n",
+  "i": "/ˌself fʊlˌfɪlɪŋ ˈprɑːfəsi/",
+  "m": "lời tiên tri tự ứng nghiệm",
+  "e": "Low expectations can become a self-fulfilling prophecy for struggling pupils.",
+  "t": "Kỳ vọng thấp có thể trở thành lời tiên tri tự ứng nghiệm với học sinh yếu."
+ },
+ {
+  "w": "learned helplessness",
+  "p": "n",
+  "i": "/ˌlɝːnd ˈhelpləsnəs/",
+  "m": "sự bất lực tập nhiễm",
+  "e": "Repeated failure can lead to learned helplessness in the classroom.",
+  "t": "Thất bại lặp đi lặp lại có thể dẫn đến sự bất lực tập nhiễm trong lớp học."
+ },
+ {
+  "w": "halo effect",
+  "p": "n",
+  "i": "/ˈheɪloʊ ɪˌfekt/",
+  "m": "hiệu ứng hào quang",
+  "e": "Because of the halo effect, neat handwriting may earn higher marks.",
+  "t": "Do hiệu ứng hào quang, chữ viết đẹp có thể được chấm điểm cao hơn."
+ },
+ {
+  "w": "cognitive load",
+  "p": "n",
+  "i": "/ˌkɑːɡnətɪv ˈloʊd/",
+  "m": "tải nhận thức",
+  "e": "Presenting too much information at once increases cognitive load.",
+  "t": "Đưa quá nhiều thông tin cùng lúc làm tăng tải nhận thức."
+ },
+ {
+  "w": "executive function",
+  "p": "n",
+  "i": "/ɪɡˌzekjətɪv ˈfʌŋkʃən/",
+  "m": "chức năng điều hành (của não)",
+  "e": "Planning ahead and controlling impulses both depend on executive function.",
+  "t": "Việc lập kế hoạch và kiềm chế xung động đều phụ thuộc vào chức năng điều hành."
+ },
+ {
+  "w": "attention deficit",
+  "p": "n",
+  "i": "/əˈtenʃən ˌdefəsɪt/",
+  "m": "chứng thiếu hụt chú ý",
+  "e": "Pupils with an attention deficit may need frequent short breaks.",
+  "t": "Học sinh mắc chứng thiếu hụt chú ý có thể cần những quãng nghỉ ngắn thường xuyên."
+ },
+ {
+  "w": "academic probation",
+  "p": "n",
+  "i": "/ˌækəˌdemɪk proʊˈbeɪʃən/",
+  "m": "diện cảnh cáo học vụ",
+  "e": "Students with very low grades are placed on academic probation.",
+  "t": "Sinh viên có điểm rất thấp bị đưa vào diện cảnh cáo học vụ."
+ },
+ {
+  "w": "on the spectrum",
+  "p": "phr",
+  "i": "/ɑːn ðə ˈspektrəm/",
+  "m": "thuộc phổ tự kỷ",
+  "e": "Their younger son is on the spectrum and attends a special unit.",
+  "t": "Con trai út của họ thuộc phổ tự kỷ và học ở một đơn vị chuyên biệt."
+ },
+ {
+  "w": "publish or perish",
+  "p": "n",
+  "i": "/ˌpʌblɪʃ ɔːr ˈperɪʃ/",
+  "m": "áp lực phải công bố nghiên cứu liên tục",
+  "e": "The culture of publish or perish puts young researchers under huge pressure.",
+  "t": "Văn hóa phải liên tục công bố nghiên cứu đặt các nhà khoa học trẻ dưới áp lực khổng lồ."
+ },
+ {
+  "w": "wing it",
+  "p": "v",
+  "i": "/ˈwɪŋ ɪt/",
+  "m": "ứng biến, làm liều không chuẩn bị",
+  "e": "He had not revised, so he decided to wing it in the exam.",
+  "t": "Cậu ấy chưa ôn bài nên quyết định vào thi theo kiểu ứng biến."
  }
 ]

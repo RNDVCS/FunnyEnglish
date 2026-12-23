@@ -718,5 +718,549 @@
   "m": "nhãn hiệu thương mại",
   "e": "The company registered its new logo as a trademark.",
   "t": "Công ty đã đăng ký logo mới của mình làm nhãn hiệu thương mại."
+ },
+ {
+  "w": "revival",
+  "p": "n",
+  "i": "/rɪˈvaɪvəl/",
+  "m": "sự hồi phục, sự hồi sinh (kinh tế)",
+  "e": "Tourism has brought a revival to the local economy.",
+  "t": "Du lịch đã mang lại sự hồi phục cho nền kinh tế địa phương."
+ },
+ {
+  "w": "year-on-year",
+  "p": "adj",
+  "i": "/ˌjɪr ɑn ˈjɪr/",
+  "m": "so với cùng kỳ năm trước",
+  "e": "The shop reported a sharp year-on-year rise in sales.",
+  "t": "Cửa hàng báo cáo doanh số tăng mạnh so với cùng kỳ năm trước."
+ },
+ {
+  "w": "recession-hit",
+  "p": "adj",
+  "i": "/rɪˈsɛʃən ˌhɪt/",
+  "m": "bị suy thoái kinh tế tác động",
+  "e": "Many recession-hit families have stopped eating out.",
+  "t": "Nhiều gia đình bị suy thoái tác động đã thôi đi ăn ngoài."
+ },
+ {
+  "w": "middle-income",
+  "p": "adj",
+  "i": "/ˌmɪdəl ˈɪnkʌm/",
+  "m": "có thu nhập trung bình",
+  "e": "Vietnam is now classed as a middle-income country.",
+  "t": "Việt Nam hiện được xếp vào nhóm nước có thu nhập trung bình."
+ },
+ {
+  "w": "gross",
+  "p": "adj",
+  "i": "/ɡroʊs/",
+  "m": "gộp, tổng (trước khi trừ thuế, phí)",
+  "e": "Her gross salary is much higher than what she takes home.",
+  "t": "Lương gộp của cô ấy cao hơn nhiều so với số tiền thực nhận."
+ },
+ {
+  "w": "downgrade",
+  "p": "v",
+  "i": "/ˌdaʊnˈɡreɪd/",
+  "m": "hạ bậc, hạ mức xếp hạng",
+  "e": "Experts expect the agency to downgrade the bank's credit rating.",
+  "t": "Giới chuyên gia dự đoán cơ quan này sẽ hạ bậc tín nhiệm của ngân hàng."
+ },
+ {
+  "w": "borrowing",
+  "p": "n",
+  "i": "/ˈbɑroʊɪŋ/",
+  "m": "việc vay nợ, khoản vay",
+  "e": "Government borrowing has risen sharply since the pandemic.",
+  "t": "Khoản vay nợ của chính phủ đã tăng mạnh kể từ đại dịch."
+ },
+ {
+  "w": "lending",
+  "p": "n",
+  "i": "/ˈlɛndɪŋ/",
+  "m": "hoạt động cho vay",
+  "e": "Banks have cut their lending to small businesses.",
+  "t": "Các ngân hàng đã cắt giảm hoạt động cho vay đối với doanh nghiệp nhỏ."
+ },
+ {
+  "w": "saver",
+  "p": "n",
+  "i": "/ˈseɪvər/",
+  "m": "người gửi tiết kiệm",
+  "e": "A careful saver compares interest rates before choosing a bank.",
+  "t": "Người gửi tiết kiệm cẩn thận sẽ so sánh lãi suất trước khi chọn ngân hàng."
+ },
+ {
+  "w": "debit",
+  "p": "n",
+  "i": "/ˈdɛbɪt/",
+  "m": "khoản ghi nợ, khoản bị trừ",
+  "e": "The debit appeared on my bank statement the next day.",
+  "t": "Khoản bị trừ xuất hiện trên sao kê ngân hàng của tôi vào hôm sau."
+ },
+ {
+  "w": "vault",
+  "p": "n",
+  "i": "/vɔlt/",
+  "m": "hầm bạc, kho tiền ngân hàng",
+  "e": "The gold bars are stored in a vault beneath the bank.",
+  "t": "Những thỏi vàng được cất trong một kho tiền bên dưới ngân hàng."
+ },
+ {
+  "w": "moneylender",
+  "p": "n",
+  "i": "/ˈmʌniˌlɛndər/",
+  "m": "người cho vay nặng lãi",
+  "e": "Poor farmers often borrow from a local moneylender.",
+  "t": "Nông dân nghèo thường vay tiền của một người cho vay nặng lãi trong vùng."
+ },
+ {
+  "w": "payer",
+  "p": "n",
+  "i": "/ˈpeɪər/",
+  "m": "người trả tiền, người nộp tiền",
+  "e": "Every late payer has to pay an extra fee.",
+  "t": "Mọi người trả tiền trễ hạn đều phải đóng thêm một khoản phí."
+ },
+ {
+  "w": "fixed-rate",
+  "p": "adj",
+  "i": "/ˌfɪkst ˈreɪt/",
+  "m": "có lãi suất cố định",
+  "e": "We chose a fixed-rate mortgage to keep our payments stable.",
+  "t": "Chúng tôi chọn khoản vay mua nhà lãi suất cố định để giữ khoản trả ổn định."
+ },
+ {
+  "w": "taxman",
+  "p": "n",
+  "i": "/ˈtæksmæn/",
+  "m": "cơ quan thuế, người thu thuế (khẩu ngữ)",
+  "e": "Almost half of his bonus went to the taxman.",
+  "t": "Gần một nửa tiền thưởng của anh ấy đã vào tay cơ quan thuế."
+ },
+ {
+  "w": "crypto",
+  "p": "n",
+  "i": "/ˈkrɪptoʊ/",
+  "m": "tiền mã hóa",
+  "e": "Many young people have put their savings into crypto.",
+  "t": "Nhiều người trẻ đã dồn tiền tiết kiệm vào tiền mã hóa."
+ },
+ {
+  "w": "insurer",
+  "p": "n",
+  "i": "/ɪnˈʃʊrər/",
+  "m": "công ty bảo hiểm",
+  "e": "The insurer refused to pay for the flood damage.",
+  "t": "Công ty bảo hiểm từ chối chi trả thiệt hại do lũ lụt."
+ },
+ {
+  "w": "investing",
+  "p": "n",
+  "i": "/ɪnˈvɛstɪŋ/",
+  "m": "việc đầu tư",
+  "e": "Investing in shares always carries some risk.",
+  "t": "Đầu tư vào cổ phiếu luôn tiềm ẩn một số rủi ro."
+ },
+ {
+  "w": "trading",
+  "p": "n",
+  "i": "/ˈtreɪdɪŋ/",
+  "m": "giao dịch mua bán (chứng khoán)",
+  "e": "Trading was suspended after the company's shares collapsed.",
+  "t": "Giao dịch bị tạm ngừng sau khi cổ phiếu của công ty lao dốc."
+ },
+ {
+  "w": "payout",
+  "p": "n",
+  "i": "/ˈpeɪˌaʊt/",
+  "m": "khoản chi trả",
+  "e": "Shareholders will receive a record payout this year.",
+  "t": "Các cổ đông sẽ nhận khoản chi trả kỷ lục trong năm nay."
+ },
+ {
+  "w": "undervalued",
+  "p": "adj",
+  "i": "/ˌʌndərˈvæljud/",
+  "m": "bị định giá thấp",
+  "e": "Some analysts believe the company's shares are undervalued.",
+  "t": "Một số nhà phân tích cho rằng cổ phiếu của công ty đang bị định giá thấp."
+ },
+ {
+  "w": "reinvest",
+  "p": "v",
+  "i": "/ˌriɪnˈvɛst/",
+  "m": "tái đầu tư",
+  "e": "The owners decided to reinvest the profits in new machines.",
+  "t": "Các chủ sở hữu quyết định tái đầu tư lợi nhuận vào máy móc mới."
+ },
+ {
+  "w": "accountancy",
+  "p": "n",
+  "i": "/əˈkaʊntənsi/",
+  "m": "nghề kế toán, ngành kế toán",
+  "e": "She chose a career in accountancy after university.",
+  "t": "Cô ấy chọn theo nghề kế toán sau khi học xong đại học."
+ },
+ {
+  "w": "bookkeeping",
+  "p": "n",
+  "i": "/ˈbʊkˌkipɪŋ/",
+  "m": "việc ghi chép sổ sách kế toán",
+  "e": "Careful bookkeeping helps small firms avoid tax problems.",
+  "t": "Ghi chép sổ sách cẩn thận giúp các công ty nhỏ tránh rắc rối về thuế."
+ },
+ {
+  "w": "deduction",
+  "p": "n",
+  "i": "/dɪˈdʌkʃən/",
+  "m": "khoản khấu trừ",
+  "e": "Each tax deduction reduces the amount you have to pay.",
+  "t": "Mỗi khoản khấu trừ thuế làm giảm số tiền bạn phải nộp."
+ },
+ {
+  "w": "pre-tax",
+  "p": "adj",
+  "i": "/ˌpriˈtæks/",
+  "m": "trước thuế",
+  "e": "The bank reported a large pre-tax profit last year.",
+  "t": "Ngân hàng báo lãi trước thuế lớn trong năm ngoái."
+ },
+ {
+  "w": "payable",
+  "p": "adj",
+  "i": "/ˈpeɪəbəl/",
+  "m": "phải trả, phải nộp",
+  "e": "The full fee is payable before the course begins.",
+  "t": "Toàn bộ học phí phải được nộp trước khi khóa học bắt đầu."
+ },
+ {
+  "w": "billing",
+  "p": "n",
+  "i": "/ˈbɪlɪŋ/",
+  "m": "việc lập hóa đơn, thanh toán",
+  "e": "Please call our billing department about the mistake.",
+  "t": "Vui lòng gọi bộ phận thanh toán của chúng tôi về sai sót này."
+ },
+ {
+  "w": "treasurer",
+  "p": "n",
+  "i": "/ˈtrɛʒərər/",
+  "m": "thủ quỹ",
+  "e": "The club treasurer keeps a record of every payment.",
+  "t": "Thủ quỹ câu lạc bộ ghi chép lại mọi khoản thanh toán."
+ },
+ {
+  "w": "evasion",
+  "p": "n",
+  "i": "/ɪˈveɪʒən/",
+  "m": "sự trốn tránh (thuế)",
+  "e": "The businessman was sent to prison for tax evasion.",
+  "t": "Doanh nhân đó đã bị bỏ tù vì tội trốn thuế."
+ },
+ {
+  "w": "co-founder",
+  "p": "n",
+  "i": "/ˌkoʊˈfaʊndər/",
+  "m": "người đồng sáng lập",
+  "e": "She is the co-founder of a popular delivery app.",
+  "t": "Cô ấy là người đồng sáng lập một ứng dụng giao hàng nổi tiếng."
+ },
+ {
+  "w": "branding",
+  "p": "n",
+  "i": "/ˈbrændɪŋ/",
+  "m": "việc xây dựng thương hiệu",
+  "e": "Clever branding helped the small company stand out.",
+  "t": "Cách xây dựng thương hiệu khéo léo đã giúp công ty nhỏ nổi bật."
+ },
+ {
+  "w": "rebrand",
+  "p": "v",
+  "i": "/ˌriˈbrænd/",
+  "m": "đổi mới nhận diện thương hiệu",
+  "e": "The airline plans to rebrand itself next spring.",
+  "t": "Hãng hàng không dự định đổi mới thương hiệu vào mùa xuân tới."
+ },
+ {
+  "w": "bidder",
+  "p": "n",
+  "i": "/ˈbɪdər/",
+  "m": "người trả giá, bên dự thầu",
+  "e": "The old factory was sold to the highest bidder.",
+  "t": "Nhà máy cũ đã được bán cho người trả giá cao nhất."
+ },
+ {
+  "w": "family-owned",
+  "p": "adj",
+  "i": "/ˌfæməli ˈoʊnd/",
+  "m": "do gia đình sở hữu",
+  "e": "It is one of the oldest family-owned firms in the country.",
+  "t": "Đây là một trong những công ty gia đình lâu đời nhất cả nước."
+ },
+ {
+  "w": "restructure",
+  "p": "v",
+  "i": "/riˈstrʌktʃər/",
+  "m": "tái cơ cấu",
+  "e": "The company must restructure its debts to survive.",
+  "t": "Công ty phải tái cơ cấu các khoản nợ để tồn tại."
+ },
+ {
+  "w": "hoarding",
+  "p": "n",
+  "i": "/ˈhɔrdɪŋ/",
+  "m": "sự tích trữ, găm hàng",
+  "e": "Panic buying led to the hoarding of rice and oil.",
+  "t": "Việc mua hoảng loạn dẫn đến tình trạng găm gạo và dầu ăn."
+ },
+ {
+  "w": "smuggler",
+  "p": "n",
+  "i": "/ˈsmʌɡlər/",
+  "m": "kẻ buôn lậu",
+  "e": "Border guards caught a smuggler carrying cheap cigarettes.",
+  "t": "Lực lượng biên phòng bắt được một kẻ buôn lậu mang thuốc lá giá rẻ."
+ },
+ {
+  "w": "barrel",
+  "p": "n",
+  "i": "/ˈbærəl/",
+  "m": "thùng (đơn vị đo dầu thô)",
+  "e": "The price of crude oil fell below sixty dollars a barrel.",
+  "t": "Giá dầu thô giảm xuống dưới sáu mươi đô la một thùng."
+ },
+ {
+  "w": "free-trade",
+  "p": "adj",
+  "i": "/ˌfriˈtreɪd/",
+  "m": "(thuộc) thương mại tự do",
+  "e": "The two countries signed a free-trade agreement last month.",
+  "t": "Hai nước đã ký hiệp định thương mại tự do vào tháng trước."
+ },
+ {
+  "w": "tariff-free",
+  "p": "adj",
+  "i": "/ˈtærɪf ˌfri/",
+  "m": "miễn thuế quan",
+  "e": "The deal gives farmers tariff-free access to European markets.",
+  "t": "Thỏa thuận giúp nông dân tiếp cận thị trường châu Âu mà không chịu thuế quan."
+ },
+ {
+  "w": "listed",
+  "p": "adj",
+  "i": "/ˈlɪstɪd/",
+  "m": "được niêm yết (trên sàn chứng khoán)",
+  "e": "Listed companies must publish their results every year.",
+  "t": "Các công ty niêm yết phải công bố kết quả kinh doanh hằng năm."
+ },
+ {
+  "w": "backer",
+  "p": "n",
+  "i": "/ˈbækər/",
+  "m": "nhà tài trợ, người rót vốn",
+  "e": "The startup lost its main backer last week.",
+  "t": "Công ty khởi nghiệp đã mất nhà rót vốn chính vào tuần trước."
+ },
+ {
+  "w": "self-made",
+  "p": "adj",
+  "i": "/ˌsɛlf ˈmeɪd/",
+  "m": "tự lập, tự làm nên cơ nghiệp",
+  "e": "He is a self-made businessman who started with nothing.",
+  "t": "Ông ấy là một doanh nhân tự lập, khởi nghiệp từ hai bàn tay trắng."
+ },
+ {
+  "w": "money-making",
+  "p": "adj",
+  "i": "/ˈmʌniˌmeɪkɪŋ/",
+  "m": "sinh lời, hái ra tiền",
+  "e": "The festival has become a money-making event for the town.",
+  "t": "Lễ hội đã trở thành sự kiện hái ra tiền cho thị trấn."
+ },
+ {
+  "w": "cost-saving",
+  "p": "adj",
+  "i": "/ˈkɔstˌseɪvɪŋ/",
+  "m": "giúp tiết kiệm chi phí",
+  "e": "The firm introduced several cost-saving measures this year.",
+  "t": "Công ty đã áp dụng một số biện pháp tiết kiệm chi phí trong năm nay."
+ },
+ {
+  "w": "low-interest",
+  "p": "adj",
+  "i": "/ˌloʊ ˈɪntrəst/",
+  "m": "lãi suất thấp",
+  "e": "The government offers low-interest loans to young farmers.",
+  "t": "Chính phủ cho nông dân trẻ vay với lãi suất thấp."
+ },
+ {
+  "w": "accounts",
+  "p": "n",
+  "i": "/əˈkaʊnts/",
+  "m": "sổ sách kế toán, báo cáo tài chính",
+  "e": "The accounts showed that the shop was losing money.",
+  "t": "Sổ sách cho thấy cửa hàng đang thua lỗ."
+ },
+ {
+  "w": "finances",
+  "p": "n",
+  "i": "/ˈfaɪˌnænsɪz/",
+  "m": "tình hình tài chính",
+  "e": "The new manager quickly sorted out the club's finances.",
+  "t": "Người quản lý mới nhanh chóng chấn chỉnh tình hình tài chính của câu lạc bộ."
+ },
+ {
+  "w": "mint",
+  "p": "v",
+  "i": "/mɪnt/",
+  "m": "đúc (tiền)",
+  "e": "The central bank will mint a new gold coin.",
+  "t": "Ngân hàng trung ương sẽ đúc một đồng xu vàng mới."
+ },
+ {
+  "w": "freefall",
+  "p": "n",
+  "i": "/ˈfriˌfɔl/",
+  "m": "sự lao dốc không phanh",
+  "e": "The currency went into freefall after the election.",
+  "t": "Đồng tiền lao dốc không phanh sau cuộc bầu cử."
+ },
+ {
+  "w": "carmaker",
+  "p": "n",
+  "i": "/ˈkɑrˌmeɪkər/",
+  "m": "hãng sản xuất ô tô",
+  "e": "The carmaker plans to open a new factory in Mexico.",
+  "t": "Hãng ô tô dự định mở một nhà máy mới ở Mexico."
+ },
+ {
+  "w": "oil-rich",
+  "p": "adj",
+  "i": "/ˌɔɪl ˈrɪtʃ/",
+  "m": "giàu dầu mỏ",
+  "e": "Many oil-rich nations are trying to diversify their economies.",
+  "t": "Nhiều quốc gia giàu dầu mỏ đang cố đa dạng hóa nền kinh tế."
+ },
+ {
+  "w": "boomtown",
+  "p": "n",
+  "i": "/ˈbumˌtaʊn/",
+  "m": "thị trấn phát triển nóng",
+  "e": "The small fishing village became a boomtown almost overnight.",
+  "t": "Làng chài nhỏ trở thành một thị trấn phát triển nóng gần như chỉ sau một đêm."
+ },
+ {
+  "w": "debt-free",
+  "p": "adj",
+  "i": "/ˌdɛt ˈfri/",
+  "m": "không còn nợ",
+  "e": "After years of hard work, they are finally debt-free.",
+  "t": "Sau nhiều năm làm việc chăm chỉ, cuối cùng họ đã hết nợ."
+ },
+ {
+  "w": "e-wallet",
+  "p": "n",
+  "i": "/ˈiˌwɑlɪt/",
+  "m": "ví điện tử",
+  "e": "Many shops in Hanoi accept payment by e-wallet.",
+  "t": "Nhiều cửa hàng ở Hà Nội chấp nhận thanh toán bằng ví điện tử."
+ },
+ {
+  "w": "taxpaying",
+  "p": "adj",
+  "i": "/ˈtæksˌpeɪɪŋ/",
+  "m": "có đóng thuế",
+  "e": "Ordinary taxpaying citizens should not pay for the bank's mistakes.",
+  "t": "Những công dân đóng thuế bình thường không nên trả giá cho sai lầm của ngân hàng."
+ },
+ {
+  "w": "price-cutting",
+  "p": "n",
+  "i": "/ˈpraɪsˌkʌtɪŋ/",
+  "m": "việc giảm giá để cạnh tranh",
+  "e": "Aggressive price-cutting by supermarkets has hurt small shops.",
+  "t": "Việc các siêu thị giảm giá ồ ạt đã gây hại cho các cửa hàng nhỏ."
+ },
+ {
+  "w": "stock exchange",
+  "p": "n",
+  "i": "/ˈstɑk ɪksˌtʃeɪndʒ/",
+  "m": "sở giao dịch chứng khoán",
+  "e": "The company plans to list its shares on the stock exchange.",
+  "t": "Công ty dự định niêm yết cổ phiếu trên sở giao dịch chứng khoán."
+ },
+ {
+  "w": "share price",
+  "p": "n",
+  "i": "/ˈʃɛr ˌpraɪs/",
+  "m": "giá cổ phiếu",
+  "e": "The share price jumped after the good news.",
+  "t": "Giá cổ phiếu tăng vọt sau tin tốt."
+ },
+ {
+  "w": "savings account",
+  "p": "n",
+  "i": "/ˈseɪvɪŋz əˌkaʊnt/",
+  "m": "tài khoản tiết kiệm",
+  "e": "She puts part of her salary into a savings account.",
+  "t": "Cô ấy gửi một phần lương vào tài khoản tiết kiệm."
+ },
+ {
+  "w": "tax return",
+  "p": "n",
+  "i": "/ˈtæks rɪˌtɜrn/",
+  "m": "tờ khai thuế",
+  "e": "Every freelancer must file a tax return each year.",
+  "t": "Mọi người làm nghề tự do đều phải nộp tờ khai thuế hằng năm."
+ },
+ {
+  "w": "cash flow",
+  "p": "n",
+  "i": "/ˈkæʃ ˌfloʊ/",
+  "m": "dòng tiền",
+  "e": "Many small businesses fail because of poor cash flow.",
+  "t": "Nhiều doanh nghiệp nhỏ thất bại vì dòng tiền kém."
+ },
+ {
+  "w": "business plan",
+  "p": "n",
+  "i": "/ˈbɪznəs ˌplæn/",
+  "m": "kế hoạch kinh doanh",
+  "e": "The bank asked to see our business plan before lending.",
+  "t": "Ngân hàng yêu cầu xem kế hoạch kinh doanh của chúng tôi trước khi cho vay."
+ },
+ {
+  "w": "trading partner",
+  "p": "n",
+  "i": "/ˈtreɪdɪŋ ˌpɑrtnər/",
+  "m": "đối tác thương mại",
+  "e": "China is the country's largest trading partner.",
+  "t": "Trung Quốc là đối tác thương mại lớn nhất của nước này."
+ },
+ {
+  "w": "lump sum",
+  "p": "n",
+  "i": "/ˌlʌmp ˈsʌm/",
+  "m": "khoản tiền trả một lần",
+  "e": "She received a lump sum when she retired.",
+  "t": "Bà ấy nhận một khoản tiền trọn gói khi nghỉ hưu."
+ },
+ {
+  "w": "housing market",
+  "p": "n",
+  "i": "/ˈhaʊzɪŋ ˌmɑrkɪt/",
+  "m": "thị trường nhà ở",
+  "e": "The housing market slowed as interest rates rose.",
+  "t": "Thị trường nhà ở chững lại khi lãi suất tăng."
+ },
+ {
+  "w": "consumer spending",
+  "p": "n",
+  "i": "/kənˈsumər ˌspɛndɪŋ/",
+  "m": "chi tiêu tiêu dùng",
+  "e": "Consumer spending usually rises before the Lunar New Year.",
+  "t": "Chi tiêu tiêu dùng thường tăng trước Tết Nguyên đán."
  }
 ]

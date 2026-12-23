@@ -718,5 +718,581 @@
   "m": "quyền phản hồi",
   "e": "The newspaper gave the accused businessman a right of reply.",
   "t": "Tờ báo trao cho doanh nhân bị cáo buộc quyền phản hồi."
+ },
+ {
+  "w": "photojournalism",
+  "p": "n",
+  "i": "/ˌfoʊtoʊˈdʒɝːnəlɪzəm/",
+  "m": "phóng sự ảnh, báo ảnh",
+  "e": "Her photojournalism from the war zone won international awards.",
+  "t": "Những phóng sự ảnh của cô từ vùng chiến sự đã giành giải thưởng quốc tế."
+ },
+ {
+  "w": "newsgathering",
+  "p": "n",
+  "i": "/ˈnuːzˌɡæðərɪŋ/",
+  "m": "việc thu thập tin tức",
+  "e": "Budget cuts have badly damaged local newsgathering across the country.",
+  "t": "Việc cắt giảm ngân sách đã làm tổn hại nặng nề hoạt động thu thập tin địa phương khắp cả nước."
+ },
+ {
+  "w": "newswire",
+  "p": "n",
+  "i": "/ˈnuːzwaɪɚ/",
+  "m": "dịch vụ điện tin của hãng thông tấn",
+  "e": "The story was picked up from a newswire within minutes.",
+  "t": "Câu chuyện được lấy từ một hãng điện tin chỉ trong vài phút."
+ },
+ {
+  "w": "bureau",
+  "p": "n",
+  "i": "/ˈbjʊroʊ/",
+  "m": "văn phòng đại diện (của tòa báo)",
+  "e": "The newspaper has closed its bureau in the capital to save money.",
+  "t": "Tờ báo đã đóng văn phòng đại diện ở thủ đô để tiết kiệm tiền."
+ },
+ {
+  "w": "allegedly",
+  "p": "adv",
+  "i": "/əˈledʒɪdli/",
+  "m": "được cho là (chưa chứng minh)",
+  "e": "The politician allegedly accepted gifts from a construction company.",
+  "t": "Chính trị gia được cho là đã nhận quà từ một công ty xây dựng."
+ },
+ {
+  "w": "misrepresentation",
+  "p": "n",
+  "i": "/ˌmɪsreprɪzenˈteɪʃən/",
+  "m": "sự xuyên tạc, trình bày sai lệch",
+  "e": "The professor complained about the misrepresentation of her research.",
+  "t": "Giáo sư phàn nàn về việc nghiên cứu của bà bị trình bày sai lệch."
+ },
+ {
+  "w": "sensationalize",
+  "p": "v",
+  "i": "/senˈseɪʃənəlaɪz/",
+  "m": "giật gân hóa, thổi phồng",
+  "e": "Tabloids tend to sensationalize even minor celebrity disputes.",
+  "t": "Báo lá cải có xu hướng giật gân hóa cả những mâu thuẫn nhỏ của người nổi tiếng."
+ },
+ {
+  "w": "human-interest",
+  "p": "adj",
+  "i": "/ˌhjuːmən ˈɪntrəst/",
+  "m": "(tin) về đời sống con người",
+  "e": "The paper ended with a human-interest story about a rescued dog.",
+  "t": "Tờ báo kết thúc bằng một câu chuyện đời thường về chú chó được cứu."
+ },
+ {
+  "w": "clarification",
+  "p": "n",
+  "i": "/ˌklerəfɪˈkeɪʃən/",
+  "m": "lời đính chính, sự làm rõ",
+  "e": "The magazine published a clarification after readers complained.",
+  "t": "Tạp chí đã đăng lời đính chính sau khi độc giả phàn nàn."
+ },
+ {
+  "w": "unsourced",
+  "p": "adj",
+  "i": "/ʌnˈsɔːrst/",
+  "m": "không rõ nguồn",
+  "e": "Editors removed several unsourced claims from the article.",
+  "t": "Biên tập viên đã gỡ bỏ một số tuyên bố không rõ nguồn khỏi bài báo."
+ },
+ {
+  "w": "impartially",
+  "p": "adv",
+  "i": "/ɪmˈpɑːrʃəli/",
+  "m": "một cách khách quan, vô tư",
+  "e": "Public broadcasters are required to report elections impartially.",
+  "t": "Các đài truyền hình công cộng phải đưa tin về bầu cử một cách khách quan."
+ },
+ {
+  "w": "media-savvy",
+  "p": "adj",
+  "i": "/ˈmiːdiə ˌsævi/",
+  "m": "khéo xử lý truyền thông",
+  "e": "The young candidate proved remarkably media-savvy during the campaign.",
+  "t": "Ứng viên trẻ tỏ ra cực kỳ khéo léo với truyền thông trong chiến dịch."
+ },
+ {
+  "w": "telecast",
+  "p": "n",
+  "i": "/ˈtelɪkæst/",
+  "m": "buổi truyền hình, chương trình phát sóng",
+  "e": "The awards telecast attracted its smallest audience in years.",
+  "t": "Buổi truyền hình lễ trao giải có lượng khán giả ít nhất trong nhiều năm."
+ },
+ {
+  "w": "airplay",
+  "p": "n",
+  "i": "/ˈerpleɪ/",
+  "m": "lượt phát trên sóng (bài hát)",
+  "e": "The song received heavy airplay on stations across Europe.",
+  "t": "Bài hát được phát rất nhiều trên các đài khắp châu Âu."
+ },
+ {
+  "w": "showrunner",
+  "p": "n",
+  "i": "/ˈʃoʊˌrʌnɚ/",
+  "m": "người điều hành sản xuất phim bộ",
+  "e": "The showrunner insisted on writing every episode herself.",
+  "t": "Người điều hành sản xuất kiên quyết tự viết mọi tập phim."
+ },
+ {
+  "w": "narration",
+  "p": "n",
+  "i": "/næˈreɪʃən/",
+  "m": "lời bình, lời dẫn truyện",
+  "e": "The documentary features narration by a famous actor.",
+  "t": "Bộ phim tài liệu có lời bình của một diễn viên nổi tiếng."
+ },
+ {
+  "w": "listenership",
+  "p": "n",
+  "i": "/ˈlɪsənɚʃɪp/",
+  "m": "lượng thính giả",
+  "e": "The station has seen its listenership double since the relaunch.",
+  "t": "Lượng thính giả của đài đã tăng gấp đôi kể từ khi tái khởi động."
+ },
+ {
+  "w": "telethon",
+  "p": "n",
+  "i": "/ˈteləθɑːn/",
+  "m": "chương trình truyền hình quyên góp",
+  "e": "The annual telethon raised millions for hospitals treating sick children.",
+  "t": "Chương trình truyền hình quyên góp thường niên đã gây quỹ hàng triệu cho các bệnh viện nhi."
+ },
+ {
+  "w": "telenovela",
+  "p": "n",
+  "i": "/ˌteləˈnoʊvelə/",
+  "m": "phim bộ dài tập kiểu Mỹ Latinh",
+  "e": "My grandmother never misses an episode of her favorite telenovela.",
+  "t": "Bà tôi không bao giờ bỏ lỡ tập nào của bộ phim dài tập yêu thích."
+ },
+ {
+  "w": "binge-watching",
+  "p": "n",
+  "i": "/ˈbɪndʒ ˌwɑːtʃɪŋ/",
+  "m": "việc cày phim liền mạch",
+  "e": "Streaming services have made binge-watching a national habit.",
+  "t": "Các dịch vụ phát trực tuyến đã biến việc cày phim thành thói quen của cả nước."
+ },
+ {
+  "w": "off-camera",
+  "p": "adj",
+  "i": "/ˌɔːf ˈkæmərə/",
+  "m": "ngoài ống kính",
+  "e": "His off-camera behavior shocked the production staff.",
+  "t": "Cách cư xử ngoài ống kính của anh ta khiến ê-kíp sản xuất sửng sốt."
+ },
+ {
+  "w": "behind-the-scenes",
+  "p": "adj",
+  "i": "/bɪˌhaɪnd ðə ˈsiːnz/",
+  "m": "(thuộc) hậu trường",
+  "e": "The documentary offers a behind-the-scenes look at a busy newsroom.",
+  "t": "Bộ phim tài liệu mang đến cái nhìn hậu trường về một tòa soạn bận rộn."
+ },
+ {
+  "w": "imprint",
+  "p": "n",
+  "i": "/ˈɪmprɪnt/",
+  "m": "nhãn xuất bản (thuộc nhà xuất bản)",
+  "e": "The novel appeared under a small literary imprint.",
+  "t": "Cuốn tiểu thuyết ra mắt dưới một nhãn xuất bản văn học nhỏ."
+ },
+ {
+  "w": "serialize",
+  "p": "v",
+  "i": "/ˈsɪriəlaɪz/",
+  "m": "đăng nhiều kỳ",
+  "e": "The newspaper agreed to serialize the memoir over six weeks.",
+  "t": "Tờ báo đồng ý đăng cuốn hồi ký nhiều kỳ trong sáu tuần."
+ },
+ {
+  "w": "ghostwrite",
+  "p": "v",
+  "i": "/ˈɡoʊstraɪt/",
+  "m": "viết thuê, viết hộ (đứng tên người khác)",
+  "e": "A journalist was hired to ghostwrite the autobiography of the footballer.",
+  "t": "Một nhà báo được thuê để viết hộ cuốn tự truyện của cầu thủ."
+ },
+ {
+  "w": "blurb",
+  "p": "n",
+  "i": "/blɝːb/",
+  "m": "lời giới thiệu ở bìa sách",
+  "e": "The blurb on the back cover promised a gripping thriller.",
+  "t": "Lời giới thiệu ở bìa sau hứa hẹn một cuốn truyện ly kỳ hấp dẫn."
+ },
+ {
+  "w": "typeface",
+  "p": "n",
+  "i": "/ˈtaɪpfeɪs/",
+  "m": "kiểu chữ in",
+  "e": "The newspaper redesigned its front page with a modern typeface.",
+  "t": "Tờ báo thiết kế lại trang nhất với một kiểu chữ hiện đại."
+ },
+ {
+  "w": "typography",
+  "p": "n",
+  "i": "/taɪˈpɑːɡrəfi/",
+  "m": "nghệ thuật trình bày chữ",
+  "e": "Good typography makes long articles much easier to read.",
+  "t": "Cách trình bày chữ tốt giúp bài viết dài dễ đọc hơn nhiều."
+ },
+ {
+  "w": "abridged",
+  "p": "adj",
+  "i": "/əˈbrɪdʒd/",
+  "m": "(bản) rút gọn",
+  "e": "Students read an abridged version of the classic novel.",
+  "t": "Học sinh đọc bản rút gọn của cuốn tiểu thuyết kinh điển."
+ },
+ {
+  "w": "fanzine",
+  "p": "n",
+  "i": "/ˈfænziːn/",
+  "m": "tạp chí do người hâm mộ làm",
+  "e": "He started a punk fanzine with a photocopier and some friends.",
+  "t": "Anh ấy làm một tạp chí punk của người hâm mộ với chiếc máy photocopy và vài người bạn."
+ },
+ {
+  "w": "gazette",
+  "p": "n",
+  "i": "/ɡəˈzet/",
+  "m": "tờ báo, công báo",
+  "e": "The local gazette still publishes births, marriages and deaths.",
+  "t": "Tờ báo địa phương vẫn đăng tin sinh, cưới và tử."
+ },
+ {
+  "w": "sidebar",
+  "p": "n",
+  "i": "/ˈsaɪdbɑːr/",
+  "m": "khung tin phụ bên lề",
+  "e": "A sidebar next to the main story explained the key terms.",
+  "t": "Một khung tin phụ bên cạnh bài chính giải thích các thuật ngữ quan trọng."
+ },
+ {
+  "w": "pamphlet",
+  "p": "n",
+  "i": "/ˈpæmflət/",
+  "m": "tập sách mỏng, truyền đơn",
+  "e": "Activists handed every passerby a pamphlet about the new law.",
+  "t": "Các nhà hoạt động phát cho mỗi người qua đường một tập tài liệu về luật mới."
+ },
+ {
+  "w": "subeditor",
+  "p": "n",
+  "i": "/ˌsʌbˈedɪtɚ/",
+  "m": "biên tập viên sửa bài, đặt tít",
+  "e": "The subeditor cut the story and wrote a sharper headline.",
+  "t": "Biên tập viên cắt ngắn bài và viết một cái tít sắc sảo hơn."
+ },
+ {
+  "w": "tagline",
+  "p": "n",
+  "i": "/ˈtæɡlaɪn/",
+  "m": "câu khẩu hiệu ngắn (thương hiệu)",
+  "e": "The campaign needed a tagline that customers would remember.",
+  "t": "Chiến dịch cần một câu khẩu hiệu mà khách hàng sẽ nhớ."
+ },
+ {
+  "w": "telemarketing",
+  "p": "n",
+  "i": "/ˌteləˈmɑːrkɪtɪŋ/",
+  "m": "tiếp thị qua điện thoại",
+  "e": "Many people find telemarketing calls during dinner extremely annoying.",
+  "t": "Nhiều người thấy các cuộc gọi tiếp thị qua điện thoại vào bữa tối cực kỳ khó chịu."
+ },
+ {
+  "w": "adman",
+  "p": "n",
+  "i": "/ˈædmæn/",
+  "m": "dân làm quảng cáo",
+  "e": "The veteran adman created some of the most famous slogans of the decade.",
+  "t": "Tay quảng cáo kỳ cựu đã tạo ra vài khẩu hiệu nổi tiếng nhất thập kỷ."
+ },
+ {
+  "w": "buzzword",
+  "p": "n",
+  "i": "/ˈbʌzwɝːd/",
+  "m": "từ thời thượng",
+  "e": "Sustainability has become the latest buzzword in advertising.",
+  "t": "Tính bền vững đã trở thành từ thời thượng mới nhất trong quảng cáo."
+ },
+ {
+  "w": "endorser",
+  "p": "n",
+  "i": "/ɪnˈdɔːrsɚ/",
+  "m": "người quảng bá, bảo chứng sản phẩm",
+  "e": "The sportswear brand dropped its most famous endorser after the scandal.",
+  "t": "Hãng đồ thể thao đã chấm dứt hợp đồng với người quảng bá nổi tiếng nhất sau vụ bê bối."
+ },
+ {
+  "w": "cold-calling",
+  "p": "n",
+  "i": "/ˈkoʊld ˌkɔːlɪŋ/",
+  "m": "gọi điện chào hàng không hẹn trước",
+  "e": "The firm was fined for aggressive cold-calling of elderly customers.",
+  "t": "Công ty bị phạt vì gọi điện chào hàng quấy rầy khách hàng cao tuổi."
+ },
+ {
+  "w": "micro-influencer",
+  "p": "n",
+  "i": "/ˌmaɪkroʊ ˈɪnfluənsɚ/",
+  "m": "người có ảnh hưởng quy mô nhỏ",
+  "e": "Brands increasingly pay a micro-influencer rather than a celebrity.",
+  "t": "Các thương hiệu ngày càng trả tiền cho người có ảnh hưởng nhỏ thay vì người nổi tiếng."
+ },
+ {
+  "w": "intrude",
+  "p": "v",
+  "i": "/ɪnˈtruːd/",
+  "m": "xâm phạm (đời tư)",
+  "e": "Photographers should not intrude on a family at a funeral.",
+  "t": "Các nhiếp ảnh gia không nên xâm phạm sự riêng tư của một gia đình trong đám tang."
+ },
+ {
+  "w": "leaker",
+  "p": "n",
+  "i": "/ˈliːkɚ/",
+  "m": "người làm rò rỉ thông tin",
+  "e": "The government launched an inquiry to identify the leaker.",
+  "t": "Chính phủ mở một cuộc điều tra để tìm ra người làm rò rỉ thông tin."
+ },
+ {
+  "w": "discretion",
+  "p": "n",
+  "i": "/dɪˈskreʃən/",
+  "m": "sự thận trọng, kín đáo",
+  "e": "Editors must use discretion when publishing images of victims.",
+  "t": "Biên tập viên phải thận trọng khi đăng hình ảnh nạn nhân."
+ },
+ {
+  "w": "distasteful",
+  "p": "adj",
+  "i": "/dɪsˈteɪstfəl/",
+  "m": "khiếm nhã, gây phản cảm",
+  "e": "Many readers found the cartoon distasteful and demanded an apology.",
+  "t": "Nhiều độc giả thấy bức tranh biếm họa phản cảm và đòi một lời xin lỗi."
+ },
+ {
+  "w": "incitement",
+  "p": "n",
+  "i": "/ɪnˈsaɪtmənt/",
+  "m": "sự kích động",
+  "e": "The broadcaster was investigated for incitement to violence.",
+  "t": "Đài truyền hình bị điều tra vì tội kích động bạo lực."
+ },
+ {
+  "w": "obscene",
+  "p": "adj",
+  "i": "/əbˈsiːn/",
+  "m": "tục tĩu, khiêu dâm",
+  "e": "The magazine was banned for printing obscene images.",
+  "t": "Tạp chí bị cấm vì in những hình ảnh khiêu dâm."
+ },
+ {
+  "w": "royalty-free",
+  "p": "adj",
+  "i": "/ˌrɔɪəlti ˈfriː/",
+  "m": "miễn phí bản quyền",
+  "e": "The blog uses only royalty-free photos to avoid legal problems.",
+  "t": "Blog chỉ dùng ảnh miễn phí bản quyền để tránh rắc rối pháp lý."
+ },
+ {
+  "w": "monetization",
+  "p": "n",
+  "i": "/ˌmɑːnɪtəˈzeɪʃən/",
+  "m": "việc kiếm tiền từ nội dung",
+  "e": "The platform changed its rules on monetization for small creators.",
+  "t": "Nền tảng đã thay đổi quy định kiếm tiền cho các nhà sáng tạo nhỏ."
+ },
+ {
+  "w": "user-generated",
+  "p": "adj",
+  "i": "/ˌjuːzɚ ˈdʒenəreɪtɪd/",
+  "m": "do người dùng tạo ra",
+  "e": "The site relies almost entirely on user-generated videos.",
+  "t": "Trang web gần như hoàn toàn dựa vào video do người dùng tạo ra."
+ },
+ {
+  "w": "doxxing",
+  "p": "n",
+  "i": "/ˈdɑːksɪŋ/",
+  "m": "việc tung thông tin cá nhân lên mạng",
+  "e": "The journalist became a victim of doxxing after her investigation.",
+  "t": "Nữ nhà báo bị tung thông tin cá nhân lên mạng sau cuộc điều tra."
+ },
+ {
+  "w": "long-form",
+  "p": "adj",
+  "i": "/ˈlɔːŋ fɔːrm/",
+  "m": "(bài viết) dài, chuyên sâu",
+  "e": "The magazine is famous for its long-form investigative journalism.",
+  "t": "Tạp chí nổi tiếng với các bài báo điều tra dài và chuyên sâu."
+ },
+ {
+  "w": "microblogging",
+  "p": "n",
+  "i": "/ˈmaɪkroʊˌblɑːɡɪŋ/",
+  "m": "việc viết blog ngắn (mạng xã hội)",
+  "e": "Microblogging sites allow news to spread in seconds.",
+  "t": "Các trang blog ngắn cho phép tin tức lan truyền trong vài giây."
+ },
+ {
+  "w": "cyberstalking",
+  "p": "n",
+  "i": "/ˈsaɪbɚˌstɔːkɪŋ/",
+  "m": "sự đeo bám, quấy rối qua mạng",
+  "e": "New laws make cyberstalking a criminal offense.",
+  "t": "Luật mới quy định việc đeo bám qua mạng là tội hình sự."
+ },
+ {
+  "w": "catfishing",
+  "p": "n",
+  "i": "/ˈkætfɪʃɪŋ/",
+  "m": "việc giả danh trên mạng để lừa tình",
+  "e": "The documentary exposed a case of catfishing on a dating app.",
+  "t": "Bộ phim tài liệu phơi bày một vụ giả danh lừa tình trên ứng dụng hẹn hò."
+ },
+ {
+  "w": "live-tweet",
+  "p": "v",
+  "i": "/ˌlaɪv ˈtwiːt/",
+  "m": "đăng tweet trực tiếp về sự kiện",
+  "e": "Reporters were allowed to live-tweet the court hearing.",
+  "t": "Các phóng viên được phép đăng tweet trực tiếp về phiên tòa."
+ },
+ {
+  "w": "press officer",
+  "p": "n",
+  "i": "/ˈpres ˌɔːfɪsɚ/",
+  "m": "cán bộ phụ trách báo chí",
+  "e": "The press officer promised to send a statement by noon.",
+  "t": "Cán bộ phụ trách báo chí hứa sẽ gửi tuyên bố trước buổi trưa."
+ },
+ {
+  "w": "media outlet",
+  "p": "n",
+  "i": "/ˈmiːdiə ˌaʊtlet/",
+  "m": "cơ quan truyền thông",
+  "e": "Every major media outlet sent a reporter to the trial.",
+  "t": "Mọi cơ quan truyền thông lớn đều cử phóng viên đến phiên tòa."
+ },
+ {
+  "w": "news desk",
+  "p": "n",
+  "i": "/ˈnuːz desk/",
+  "m": "ban tin tức (tòa soạn)",
+  "e": "She spent ten years on the foreign news desk.",
+  "t": "Cô ấy đã làm mười năm ở ban tin quốc tế."
+ },
+ {
+  "w": "editorial board",
+  "p": "n",
+  "i": "/ˌedɪˈtɔːriəl bɔːrd/",
+  "m": "ban biên tập",
+  "e": "The editorial board decided to endorse neither candidate.",
+  "t": "Ban biên tập quyết định không ủng hộ ứng viên nào."
+ },
+ {
+  "w": "print run",
+  "p": "n",
+  "i": "/ˈprɪnt rʌn/",
+  "m": "số lượng in một đợt",
+  "e": "The first print run of the novel sold out in a week.",
+  "t": "Đợt in đầu tiên của cuốn tiểu thuyết bán hết trong một tuần."
+ },
+ {
+  "w": "literary agent",
+  "p": "n",
+  "i": "/ˈlɪtəreri ˌeɪdʒənt/",
+  "m": "người đại diện văn học",
+  "e": "Her literary agent sent the manuscript to twelve publishers.",
+  "t": "Người đại diện văn học của cô gửi bản thảo đến mười hai nhà xuất bản."
+ },
+ {
+  "w": "brand ambassador",
+  "p": "n",
+  "i": "/ˈbrænd æmˌbæsədɚ/",
+  "m": "đại sứ thương hiệu",
+  "e": "The tennis star became a brand ambassador for a luxury watchmaker.",
+  "t": "Ngôi sao quần vợt trở thành đại sứ thương hiệu cho một hãng đồng hồ xa xỉ."
+ },
+ {
+  "w": "focus group",
+  "p": "n",
+  "i": "/ˈfoʊkəs ɡruːp/",
+  "m": "nhóm khảo sát ý kiến",
+  "e": "The advert was tested on a focus group before launch.",
+  "t": "Mẫu quảng cáo được thử nghiệm với một nhóm khảo sát trước khi ra mắt."
+ },
+ {
+  "w": "target market",
+  "p": "n",
+  "i": "/ˈtɑːrɡɪt ˌmɑːrkɪt/",
+  "m": "thị trường mục tiêu",
+  "e": "Teenagers are the main target market for the new energy drink.",
+  "t": "Thanh thiếu niên là thị trường mục tiêu chính của loại nước tăng lực mới."
+ },
+ {
+  "w": "phone hacking",
+  "p": "n",
+  "i": "/ˈfoʊn ˌhækɪŋ/",
+  "m": "việc nghe lén điện thoại",
+  "e": "The tabloid closed after the phone hacking scandal.",
+  "t": "Tờ báo lá cải đóng cửa sau vụ bê bối nghe lén điện thoại."
+ },
+ {
+  "w": "public domain",
+  "p": "n",
+  "i": "/ˌpʌblɪk doʊˈmeɪn/",
+  "m": "phạm vi công cộng (hết bản quyền)",
+  "e": "Many classic novels are now in the public domain.",
+  "t": "Nhiều tiểu thuyết kinh điển nay đã thuộc phạm vi công cộng."
+ },
+ {
+  "w": "trigger warning",
+  "p": "n",
+  "i": "/ˈtrɪɡɚ ˌwɔːrnɪŋ/",
+  "m": "cảnh báo nội dung gây sốc",
+  "e": "The podcast begins with a trigger warning about violence.",
+  "t": "Podcast bắt đầu bằng lời cảnh báo nội dung về bạo lực."
+ },
+ {
+  "w": "online presence",
+  "p": "n",
+  "i": "/ˌɑːnlaɪn ˈprezəns/",
+  "m": "sự hiện diện trên mạng",
+  "e": "Small newspapers are struggling to build an online presence.",
+  "t": "Các tờ báo nhỏ đang chật vật xây dựng sự hiện diện trên mạng."
+ },
+ {
+  "w": "camera-shy",
+  "p": "adj",
+  "i": "/ˈkæmərə ʃaɪ/",
+  "m": "ngại ống kính, tránh báo chí",
+  "e": "The camera-shy billionaire rarely gives interviews to the press.",
+  "t": "Vị tỷ phú ngại ống kính hiếm khi trả lời phỏng vấn báo chí."
+ },
+ {
+  "w": "outtake",
+  "p": "n",
+  "i": "/ˈaʊtteɪk/",
+  "m": "cảnh quay bị loại",
+  "e": "The funniest outtake from the show went viral online.",
+  "t": "Cảnh quay bị loại hài hước nhất của chương trình đã lan truyền khắp mạng."
+ },
+ {
+  "w": "editorship",
+  "p": "n",
+  "i": "/ˈedɪtɚʃɪp/",
+  "m": "cương vị tổng biên tập",
+  "e": "Under her editorship the newspaper doubled its circulation.",
+  "t": "Dưới thời bà làm tổng biên tập, tờ báo đã tăng gấp đôi số phát hành."
  }
 ]
