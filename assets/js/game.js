@@ -41,7 +41,9 @@
     '<div id="fishCards" class="fishcards"></div>' +
     '<div id="dock" class="dock">' +
       '<button class="dbtn" id="bHint" title="Gợi ý (Tab)" aria-label="Gợi ý">💡</button>' +
+      // 2 ô gõ giống hệt nhau: một ô đang dùng (id="typer"), một ô dự phòng ẩn — xem freshTyper()
       '<input id="typer" type="text" autocomplete="off" autocorrect="off" autocapitalize="none" spellcheck="false" enterkeyhint="send" aria-label="Ô gõ chữ">' +
+      '<input id="typer2" class="off" tabindex="-1" type="text" autocomplete="off" autocorrect="off" autocapitalize="none" spellcheck="false" enterkeyhint="send" aria-label="Ô gõ chữ">' +
       '<button class="dbtn" id="bFire" title="Bắn (Enter)" aria-label="Bắn">🎯</button>' +
     '</div>' +
     '<div id="toast" class="toast"></div>' +
@@ -49,7 +51,7 @@
 
   var $ = function (s) { return document.querySelector(s); };
   var elScore = $('#score'), elTotal = $('#total'), elProg = $('#prog'), elTimer = $('#timer'), elCombo = $('#combo');
-  var elPanel = $('#panel'), elCards = $('#cards'), elCardsOk = $('#cardsOk'), elDock = $('#dock'), typer = $('#typer');
+  var elPanel = $('#panel'), elCards = $('#cards'), elCardsOk = $('#cardsOk'), elDock = $('#dock'), typer = $('#typer'), typerAlt = $('#typer2');
   var elFishCards = $('#fishCards');
   var elOverlay = $('#overlay'), elToast = $('#toast'), bSound = $('#bSound'), bPause = $('#bPause'), bHint = $('#bHint'), bFire = $('#bFire');
 
@@ -1294,16 +1296,36 @@
   // Chế độ gõ từng chữ: ô gõ hiển thị đúng phần chữ đã bắn (buf). Nhưng khi bàn phím đang "ghép chữ"
   // (bàn phím điện thoại như Gboard/Laban Key, bộ gõ tiếng Việt kiểu gạch chân…) thì KHÔNG được ghi đè ô gõ:
   // bàn phím sẽ chèn lại chữ cũ, tự khóa sang cá khác và không xóa được. Lúc đó chỉ đọc phần thay đổi so với
-  // lần trước (seen), nhớ chữ nào đã được nhận (acc) để phím xóa gỡ đúng chữ đó, và dọn ô gõ khi ghép xong.
-  var buf = '', seen = '', acc = [], composing = false;
+  // lần trước (seen), nhớ chữ nào đã được nhận (acc) để phím xóa gỡ đúng chữ đó.
+  // Muốn dọn ô gõ giữa lúc ghép chữ (vd vừa bắn xong một con cá) thì chuyển sang ô dự phòng: bàn phím chốt chữ
+  // ở ô cũ, ô mới chỉ chứa phần chữ đã nhận, bàn phím vẫn mở vì con trỏ đi thẳng từ ô này sang ô kia.
+  var buf = '', seen = '', acc = [], composing = false, freshT = 0;
   var imeWarned = false;
   function syncTyper() {
     if (!mode || mode.kind !== 'char') return;
     buf = mode.typedText();
-    if (composing) return;
+    if (composing) { if (typer.value !== buf && !freshT) freshT = setTimeout(freshTyper, 0); return; }
     if (typer.value !== buf) typer.value = buf;
     seen = typer.value;
     acc = seen.split('').map(function () { return true; });
+  }
+  function freshTyper() {
+    freshT = 0;
+    if (!mode || mode.kind !== 'char') return;
+    if (!composing) { syncTyper(); return; }
+    buf = mode.typedText();
+    if (typer.value === buf) return;
+    var old = typer, nu = typerAlt;
+    old.id = 'typer2'; nu.id = 'typer';
+    nu.placeholder = old.placeholder;
+    nu.value = buf; seen = buf; acc = buf.split('').map(function () { return true; });
+    typer = nu; typerAlt = old;
+    composing = false;
+    nu.classList.remove('off'); nu.tabIndex = 0;
+    nu.focus();
+    try { nu.setSelectionRange(buf.length, buf.length); } catch (e) {}
+    old.classList.add('off'); old.tabIndex = -1;
+    old.value = '';
   }
   function clearTyper() { buf = ''; seen = ''; acc = []; typer.value = ''; }
   function readChars() {
@@ -1324,7 +1346,12 @@
     toast('⚠️ Có vẻ bộ gõ tiếng Việt đang bật. Hãy tắt Unikey/EVKey (chuyển sang <b>E</b>) để gõ tiếng Anh.', 6000);
   }
 
-  typer.addEventListener('input', function () {
+  function onTyper(type, fn) {
+    [typer, typerAlt].forEach(function (el) {
+      el.addEventListener(type, function (e) { if (e.target === typer) fn(e); });
+    });
+  }
+  onTyper('input', function () {
     if (S.state !== 'playing') { seen = typer.value; acc = seen.split('').map(function () { return false; }); syncTyper(); return; }
     var v = typer.value;
     if (mode.kind === 'char') {
@@ -1335,8 +1362,8 @@
       if (mode.spaceFire && /\S\s/.test(v)) mode.spaceFire(v);
     }
   });
-  typer.addEventListener('compositionstart', function () { composing = true; });
-  typer.addEventListener('compositionend', function () {
+  onTyper('compositionstart', function () { composing = true; });
+  onTyper('compositionend', function () {
     composing = false;
     // trình duyệt có thể cập nhật giá trị cuối cùng ngay sau sự kiện này
     setTimeout(function () {
@@ -1345,7 +1372,7 @@
       syncTyper();
     }, 0);
   });
-  typer.addEventListener('keydown', function (e) {
+  onTyper('keydown', function (e) {
     if (e.isComposing) return; // Enter/Esc lúc đang ghép chữ là để bộ gõ chốt chữ
     if (e.key === 'Enter') {
       e.preventDefault();

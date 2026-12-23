@@ -134,7 +134,7 @@ File `.nojekyll` đã có sẵn để GitHub bỏ qua bước build Jekyll, nên
 
 Nên dùng **Chrome / Edge / Safari** vì có giọng đọc tiếng Anh tốt. Firefox trên Linux có thể không có giọng đọc. Chế độ Giọng thật không phụ thuộc giọng đọc của máy.
 
-Khi chơi các chế độ phải gõ chữ, nhớ **tắt bộ gõ tiếng Việt** (Unikey/EVKey, chuyển sang chế độ E). Game sẽ nhắc nếu phát hiện bộ gõ đang bật.
+Khi chơi các chế độ phải gõ chữ, nhớ **tắt bộ gõ tiếng Việt** (Unikey/EVKey, chuyển sang chế độ E). Game sẽ nhắc nếu phát hiện bộ gõ đang bật. Bàn phím điện thoại có "ghép chữ" (chữ gạch chân khi đang gõ, như Gboard hay Laban Key) vẫn chơi được Gõ theo từ: bắn trúng là ô gõ trống ngay, chữ gõ sai tự biến mất, không cần Enter hay dấu cách.
 
 ## Sửa hoặc thêm dữ liệu
 
