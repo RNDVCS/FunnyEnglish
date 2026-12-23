@@ -478,5 +478,245 @@
   "m": "người lạnh lùng, khó gần",
   "e": "Her new boyfriend seemed a bit of a cold fish at first.",
   "t": "Lúc đầu bạn trai mới của cô ấy có vẻ là người hơi lạnh lùng, khó gần."
+ },
+ {
+  "w": "benevolent",
+  "p": "adj",
+  "i": "/bəˈnevələnt/",
+  "m": "nhân từ, tốt bụng",
+  "e": "A benevolent neighbor quietly paid for the boy's school trip.",
+  "t": "Một người hàng xóm nhân từ đã lặng lẽ trả tiền chuyến đi học của cậu bé."
+ },
+ {
+  "w": "smug",
+  "p": "adj",
+  "i": "/smʌɡ/",
+  "m": "tự mãn, đắc ý",
+  "e": "He gave a smug smile after winning the argument.",
+  "t": "Anh ta nở nụ cười tự mãn sau khi thắng cuộc tranh luận."
+ },
+ {
+  "w": "narcissistic",
+  "p": "adj",
+  "i": "/ˌnɑːrsɪˈsɪstɪk/",
+  "m": "ái kỷ, tự yêu bản thân thái quá",
+  "e": "Her narcissistic boyfriend talks about nothing but himself.",
+  "t": "Gã bạn trai ái kỷ của cô chẳng nói gì ngoài chuyện bản thân."
+ },
+ {
+  "w": "boorish",
+  "p": "adj",
+  "i": "/ˈbʊrɪʃ/",
+  "m": "thô lỗ, cục cằn",
+  "e": "His boorish behavior at the wedding embarrassed everyone.",
+  "t": "Cách cư xử thô lỗ của anh ta ở đám cưới khiến mọi người ngượng ngùng."
+ },
+ {
+  "w": "impetuous",
+  "p": "adj",
+  "i": "/ɪmˈpetʃuəs/",
+  "m": "hấp tấp, bốc đồng",
+  "e": "In an impetuous moment, she quit her job and moved abroad.",
+  "t": "Trong một phút bốc đồng, cô bỏ việc và chuyển ra nước ngoài."
+ },
+ {
+  "w": "headstrong",
+  "p": "adj",
+  "i": "/ˈhedstrɔːŋ/",
+  "m": "cứng đầu, bướng bỉnh",
+  "e": "The headstrong teenager refused to listen to any advice.",
+  "t": "Cậu thiếu niên cứng đầu không chịu nghe bất kỳ lời khuyên nào."
+ },
+ {
+  "w": "sullen",
+  "p": "adj",
+  "i": "/ˈsʌlən/",
+  "m": "hờn dỗi, sưng sỉa",
+  "e": "He sat in sullen silence throughout the family dinner.",
+  "t": "Cậu ngồi im lặng, mặt sưng sỉa suốt bữa tối gia đình."
+ },
+ {
+  "w": "jovial",
+  "p": "adj",
+  "i": "/ˈdʒoʊviəl/",
+  "m": "vui tính, hồ hởi",
+  "e": "Our jovial landlord always greets us with a joke.",
+  "t": "Ông chủ nhà vui tính luôn chào chúng tôi bằng một câu đùa."
+ },
+ {
+  "w": "sheepish",
+  "p": "adj",
+  "i": "/ˈʃiːpɪʃ/",
+  "m": "ngượng nghịu, bẽn lẽn (vì có lỗi)",
+  "e": "He gave a sheepish grin when caught eating the cake.",
+  "t": "Cậu cười ngượng nghịu khi bị bắt gặp đang ăn bánh."
+ },
+ {
+  "w": "brazen",
+  "p": "adj",
+  "i": "/ˈbreɪzən/",
+  "m": "trơ tráo, mặt dày",
+  "e": "She told a brazen lie right in front of her teacher.",
+  "t": "Cô ta nói dối trơ tráo ngay trước mặt giáo viên."
+ },
+ {
+  "w": "callous",
+  "p": "adj",
+  "i": "/ˈkæləs/",
+  "m": "nhẫn tâm, vô cảm",
+  "e": "His callous remarks about her illness shocked us all.",
+  "t": "Những lời nhận xét vô cảm của anh ta về bệnh tình của cô khiến tất cả chúng tôi sửng sốt."
+ },
+ {
+  "w": "wily",
+  "p": "adj",
+  "i": "/ˈwaɪli/",
+  "m": "ranh mãnh, xảo quyệt",
+  "e": "Her wily grandfather always found a way to win at cards.",
+  "t": "Ông nội ranh mãnh của cô lúc nào cũng tìm được cách thắng bài."
+ },
+ {
+  "w": "astute",
+  "p": "adj",
+  "i": "/əˈstuːt/",
+  "m": "sắc sảo, tinh tường",
+  "e": "She is an astute judge of character.",
+  "t": "Cô ấy rất tinh tường trong việc nhìn người."
+ },
+ {
+  "w": "endearing",
+  "p": "adj",
+  "i": "/ɪnˈdɪrɪŋ/",
+  "m": "đáng yêu, dễ mến",
+  "e": "His clumsy attempts to dance were rather endearing.",
+  "t": "Những lần cố nhảy múa vụng về của anh ấy khá đáng yêu."
+ },
+ {
+  "w": "smitten",
+  "p": "adj",
+  "i": "/ˈsmɪtən/",
+  "m": "say mê, phải lòng",
+  "e": "He was completely smitten with the girl next door.",
+  "t": "Anh hoàn toàn say mê cô gái nhà bên."
+ },
+ {
+  "w": "unrequited",
+  "p": "adj",
+  "i": "/ˌʌnrɪˈkwaɪtɪd/",
+  "m": "(tình yêu) đơn phương, không được đáp lại",
+  "e": "She suffered years of unrequited love for her best friend.",
+  "t": "Cô chịu đựng nhiều năm yêu đơn phương người bạn thân nhất."
+ },
+ {
+  "w": "idiosyncrasy",
+  "p": "n",
+  "i": "/ˌɪdiəˈsɪŋkrəsi/",
+  "m": "nét riêng, thói quen kỳ quặc",
+  "e": "Wearing odd socks every day is my uncle's harmless idiosyncrasy.",
+  "t": "Đi tất lệch mỗi ngày là một thói quen kỳ quặc vô hại của chú tôi."
+ },
+ {
+  "w": "foible",
+  "p": "n",
+  "i": "/ˈfɔɪbəl/",
+  "m": "tật xấu nhỏ, nhược điểm vặt",
+  "e": "Talking too loudly on the phone is her only foible.",
+  "t": "Nói điện thoại quá to là tật xấu nhỏ duy nhất của cô ấy."
+ },
+ {
+  "w": "equanimity",
+  "p": "n",
+  "i": "/ˌekwəˈnɪməti/",
+  "m": "sự điềm tĩnh, bình thản",
+  "e": "She accepted the bad news with remarkable equanimity.",
+  "t": "Cô đón nhận tin xấu với sự điềm tĩnh đáng nể."
+ },
+ {
+  "w": "rancor",
+  "p": "n",
+  "i": "/ˈræŋkɚ/",
+  "m": "mối oán hận, hận thù",
+  "e": "They parted without any rancor after the divorce.",
+  "t": "Họ chia tay mà không chút oán hận sau vụ ly hôn."
+ },
+ {
+  "w": "crony",
+  "p": "n",
+  "i": "/ˈkroʊni/",
+  "m": "bạn chí cốt lâu năm",
+  "e": "Grandpa plays chess every afternoon with an old crony.",
+  "t": "Chiều nào ông cũng chơi cờ với một ông bạn chí cốt."
+ },
+ {
+  "w": "nemesis",
+  "p": "n",
+  "i": "/ˈneməsɪs/",
+  "m": "kẻ thù truyền kiếp, khắc tinh",
+  "e": "In high school, the class bully was my nemesis.",
+  "t": "Hồi cấp ba, đứa hay bắt nạt trong lớp là khắc tinh của tôi."
+ },
+ {
+  "w": "stickler",
+  "p": "n",
+  "i": "/ˈstɪklɚ/",
+  "m": "người khắt khe (về nguyên tắc)",
+  "e": "My boss is a stickler for punctuality.",
+  "t": "Sếp tôi là người cực kỳ khắt khe về giờ giấc."
+ },
+ {
+  "w": "worrywart",
+  "p": "n",
+  "i": "/ˈwɝːiwɔːrt/",
+  "m": "người hay lo lắng vô cớ",
+  "e": "Don't be such a worrywart, everything will be fine.",
+  "t": "Đừng lo lắng vô cớ thế, mọi chuyện sẽ ổn thôi."
+ },
+ {
+  "w": "lone wolf",
+  "p": "n",
+  "i": "/ˌloʊn ˈwʊlf/",
+  "m": "người thích hành động một mình",
+  "e": "He has always been a lone wolf who avoids group activities.",
+  "t": "Anh ấy luôn là người đơn độc, né tránh các hoạt động tập thể."
+ },
+ {
+  "w": "shun",
+  "p": "v",
+  "i": "/ʃʌn/",
+  "m": "xa lánh, tránh xa",
+  "e": "After the scandal, his former friends began to shun him.",
+  "t": "Sau vụ bê bối, những người bạn cũ bắt đầu xa lánh anh ta."
+ },
+ {
+  "w": "jilt",
+  "p": "v",
+  "i": "/dʒɪlt/",
+  "m": "bỏ rơi người yêu, từ hôn",
+  "e": "It is cruel to jilt someone just days before the wedding.",
+  "t": "Thật tàn nhẫn khi bỏ rơi ai đó chỉ vài ngày trước đám cưới."
+ },
+ {
+  "w": "belittle",
+  "p": "v",
+  "i": "/bɪˈlɪtəl/",
+  "m": "coi thường, hạ thấp",
+  "e": "A good friend would never belittle your achievements.",
+  "t": "Một người bạn tốt sẽ không bao giờ coi thường thành tích của bạn."
+ },
+ {
+  "w": "woo",
+  "p": "v",
+  "i": "/wuː/",
+  "m": "tán tỉnh, theo đuổi",
+  "e": "He tried to woo her with poems and flowers.",
+  "t": "Anh cố theo đuổi cô bằng thơ và hoa."
+ },
+ {
+  "w": "head over heels",
+  "p": "phr",
+  "i": "/ˌhed oʊvɚ ˈhiːlz/",
+  "m": "yêu say đắm, yêu cuồng nhiệt",
+  "e": "They fell head over heels in love on their first date.",
+  "t": "Họ yêu nhau say đắm ngay từ buổi hẹn đầu tiên."
  }
 ]

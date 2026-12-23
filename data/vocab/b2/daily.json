@@ -478,5 +478,245 @@
   "m": "cú đêm, người hay thức khuya",
   "e": "My sister is a night owl who rarely sleeps before two.",
   "t": "Chị tôi là cú đêm, hiếm khi ngủ trước hai giờ."
+ },
+ {
+  "w": "eventful",
+  "p": "adj",
+  "i": "/ɪˈvɛntfəl/",
+  "m": "nhiều sự kiện, sôi động",
+  "e": "Yesterday was an eventful day for our whole family.",
+  "t": "Hôm qua là một ngày nhiều chuyện xảy ra với cả gia đình tôi."
+ },
+ {
+  "w": "deodorant",
+  "p": "n",
+  "i": "/diˈoʊdərənt/",
+  "m": "lăn khử mùi",
+  "e": "He puts on deodorant after his morning shower.",
+  "t": "Anh ấy dùng lăn khử mùi sau khi tắm buổi sáng."
+ },
+ {
+  "w": "planner",
+  "p": "n",
+  "i": "/ˈplænər/",
+  "m": "sổ kế hoạch",
+  "e": "She writes every appointment in her weekly planner.",
+  "t": "Cô ấy ghi mọi cuộc hẹn vào sổ kế hoạch tuần."
+ },
+ {
+  "w": "rushed",
+  "p": "adj",
+  "i": "/rʌʃt/",
+  "m": "vội vã, hấp tấp",
+  "e": "We had a rushed breakfast because we woke up late.",
+  "t": "Chúng tôi ăn sáng vội vã vì dậy muộn."
+ },
+ {
+  "w": "bleach",
+  "p": "n",
+  "i": "/bliːtʃ/",
+  "m": "thuốc tẩy",
+  "e": "Never mix bleach with other cleaning products.",
+  "t": "Đừng bao giờ trộn thuốc tẩy với các chất tẩy rửa khác."
+ },
+ {
+  "w": "sponge",
+  "p": "n",
+  "i": "/spʌndʒ/",
+  "m": "miếng bọt biển (để rửa)",
+  "e": "I wash the dishes with a soft sponge.",
+  "t": "Tôi rửa bát bằng một miếng bọt biển mềm."
+ },
+ {
+  "w": "broom",
+  "p": "n",
+  "i": "/bruːm/",
+  "m": "cái chổi",
+  "e": "Grab the broom and sweep the kitchen floor, please.",
+  "t": "Lấy cái chổi và quét sàn bếp giúp mình nhé."
+ },
+ {
+  "w": "dustpan",
+  "p": "n",
+  "i": "/ˈdʌstpæn/",
+  "m": "cái hốt rác",
+  "e": "She swept the crumbs into a dustpan.",
+  "t": "Cô ấy quét vụn bánh vào cái hốt rác."
+ },
+ {
+  "w": "sleepwalk",
+  "p": "v",
+  "i": "/ˈsliːpwɔːk/",
+  "m": "mộng du",
+  "e": "My little brother tends to sleepwalk when he is stressed.",
+  "t": "Em trai tôi hay bị mộng du khi căng thẳng."
+ },
+ {
+  "w": "mouthwash",
+  "p": "n",
+  "i": "/ˈmaʊθwɑːʃ/",
+  "m": "nước súc miệng",
+  "e": "He uses mouthwash after brushing his teeth.",
+  "t": "Anh ấy dùng nước súc miệng sau khi đánh răng."
+ },
+ {
+  "w": "dusk",
+  "p": "n",
+  "i": "/dʌsk/",
+  "m": "lúc chạng vạng",
+  "e": "The street lights come on at dusk.",
+  "t": "Đèn đường bật sáng lúc chạng vạng."
+ },
+ {
+  "w": "clothesline",
+  "p": "n",
+  "i": "/ˈkloʊzlaɪn/",
+  "m": "dây phơi quần áo",
+  "e": "She hung the wet towels on the clothesline.",
+  "t": "Cô ấy phơi những chiếc khăn ướt lên dây phơi."
+ },
+ {
+  "w": "shaver",
+  "p": "n",
+  "i": "/ˈʃeɪvər/",
+  "m": "máy cạo râu",
+  "e": "My dad uses an electric shaver every morning.",
+  "t": "Bố tôi dùng máy cạo râu điện mỗi sáng."
+ },
+ {
+  "w": "day-to-day",
+  "p": "adj",
+  "i": "/ˌdeɪ tə ˈdeɪ/",
+  "m": "hằng ngày, thường nhật",
+  "e": "Cooking is part of my day-to-day routine.",
+  "t": "Nấu ăn là một phần trong nếp sinh hoạt hằng ngày của tôi."
+ },
+ {
+  "w": "dishcloth",
+  "p": "n",
+  "i": "/ˈdɪʃklɔːθ/",
+  "m": "khăn lau bát đĩa",
+  "e": "Wipe the table with a clean dishcloth.",
+  "t": "Hãy lau bàn bằng một chiếc khăn sạch."
+ },
+ {
+  "w": "filthy",
+  "p": "adj",
+  "i": "/ˈfɪlθi/",
+  "m": "bẩn thỉu, rất bẩn",
+  "e": "The oven was filthy, so I cleaned it all morning.",
+  "t": "Lò nướng bẩn kinh khủng nên tôi lau chùi cả buổi sáng."
+ },
+ {
+  "w": "weeknight",
+  "p": "n",
+  "i": "/ˈwiːknaɪt/",
+  "m": "buổi tối ngày thường",
+  "e": "We rarely go out on a weeknight.",
+  "t": "Chúng tôi hiếm khi ra ngoài vào tối ngày thường."
+ },
+ {
+  "w": "breather",
+  "p": "n",
+  "i": "/ˈbriːðər/",
+  "m": "lúc nghỉ xả hơi",
+  "e": "Let's take a quick breather before we clean the garage.",
+  "t": "Hãy nghỉ xả hơi một chút trước khi dọn nhà để xe."
+ },
+ {
+  "w": "reschedule",
+  "p": "v",
+  "i": "/riˈskɛdʒuːl/",
+  "m": "dời lịch, sắp xếp lại lịch",
+  "e": "I had to reschedule my dentist appointment.",
+  "t": "Tôi phải dời lịch hẹn nha sĩ."
+ },
+ {
+  "w": "keychain",
+  "p": "n",
+  "i": "/ˈkiːtʃeɪn/",
+  "m": "móc chìa khóa",
+  "e": "All my house keys are on one keychain.",
+  "t": "Tất cả chìa khóa nhà tôi đều ở trên một chiếc móc."
+ },
+ {
+  "w": "sleepover",
+  "p": "n",
+  "i": "/ˈsliːpoʊvər/",
+  "m": "buổi ngủ lại nhà bạn",
+  "e": "My daughter invited three friends to a sleepover.",
+  "t": "Con gái tôi mời ba người bạn đến ngủ lại qua đêm."
+ },
+ {
+  "w": "half-asleep",
+  "p": "adj",
+  "i": "/ˌhæf əˈsliːp/",
+  "m": "ngái ngủ, nửa tỉnh nửa mê",
+  "e": "I was still half-asleep when the phone rang.",
+  "t": "Tôi vẫn còn ngái ngủ khi điện thoại reo."
+ },
+ {
+  "w": "flask",
+  "p": "n",
+  "i": "/flæsk/",
+  "m": "bình giữ nhiệt",
+  "e": "He carries a flask of hot coffee to work.",
+  "t": "Anh ấy mang theo một bình cà phê nóng đi làm."
+ },
+ {
+  "w": "hurriedly",
+  "p": "adv",
+  "i": "/ˈhɝːidli/",
+  "m": "một cách vội vàng",
+  "e": "She dressed hurriedly and ran to catch the bus.",
+  "t": "Cô ấy vội vàng mặc quần áo rồi chạy đi bắt xe buýt."
+ },
+ {
+  "w": "bathrobe",
+  "p": "n",
+  "i": "/ˈbæθroʊb/",
+  "m": "áo choàng tắm",
+  "e": "He wandered around the house in his bathrobe.",
+  "t": "Anh ấy đi lại quanh nhà trong chiếc áo choàng tắm."
+ },
+ {
+  "w": "run late",
+  "p": "phr",
+  "i": "/rʌn leɪt/",
+  "m": "bị trễ, đến muộn",
+  "e": "Please call me if you run late this evening.",
+  "t": "Hãy gọi cho mình nếu tối nay bạn đến muộn."
+ },
+ {
+  "w": "kill time",
+  "p": "phr",
+  "i": "/kɪl taɪm/",
+  "m": "giết thời gian",
+  "e": "I read a magazine to kill time at the dentist.",
+  "t": "Tôi đọc tạp chí để giết thời gian ở phòng khám nha khoa."
+ },
+ {
+  "w": "get around to",
+  "p": "phr",
+  "i": "/ɡɛt əˈraʊnd tuː/",
+  "m": "rốt cuộc cũng làm (việc bị trì hoãn)",
+  "e": "I never get around to cleaning my car.",
+  "t": "Tôi chẳng bao giờ thu xếp được thời gian để rửa xe."
+ },
+ {
+  "w": "drop off",
+  "p": "phr",
+  "i": "/drɑːp ɔːf/",
+  "m": "đưa (ai) đến, thả xuống",
+  "e": "I drop off my son at school every morning.",
+  "t": "Sáng nào tôi cũng đưa con trai đến trường."
+ },
+ {
+  "w": "hit the sack",
+  "p": "phr",
+  "i": "/hɪt ðə sæk/",
+  "m": "đi ngủ (thân mật)",
+  "e": "I'm so tired that I'm going to hit the sack.",
+  "t": "Tôi mệt quá nên đi ngủ đây."
  }
 ]

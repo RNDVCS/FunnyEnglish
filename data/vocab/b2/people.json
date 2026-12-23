@@ -478,5 +478,245 @@
   "m": "làm ai thất vọng",
   "e": "I promised to help, and I won't let you down.",
   "t": "Tôi đã hứa giúp và tôi sẽ không làm bạn thất vọng."
+ },
+ {
+  "w": "persistent",
+  "p": "adj",
+  "i": "/pərˈsɪstənt/",
+  "m": "kiên trì, bền bỉ",
+  "e": "She is persistent and never gives up easily.",
+  "t": "Cô ấy rất kiên trì và không dễ bỏ cuộc."
+ },
+ {
+  "w": "immature",
+  "p": "adj",
+  "i": "/ˌɪməˈtʊr/",
+  "m": "chưa chín chắn, trẻ con",
+  "e": "He is too immature to handle a serious relationship.",
+  "t": "Anh ấy quá non nớt để có một mối quan hệ nghiêm túc."
+ },
+ {
+  "w": "greedy",
+  "p": "adj",
+  "i": "/ˈɡriːdi/",
+  "m": "tham lam",
+  "e": "Don't be greedy and share the snacks with your sister.",
+  "t": "Đừng tham lam, hãy chia đồ ăn vặt cho em gái."
+ },
+ {
+  "w": "envious",
+  "p": "adj",
+  "i": "/ˈɛnviəs/",
+  "m": "ghen tị, đố kỵ",
+  "e": "She was envious of her friend's new job.",
+  "t": "Cô ấy ghen tị với công việc mới của bạn mình."
+ },
+ {
+  "w": "strong-willed",
+  "p": "adj",
+  "i": "/ˌstrɔːŋ ˈwɪld/",
+  "m": "có ý chí mạnh mẽ, cứng cỏi",
+  "e": "My grandmother is a strong-willed woman who raised six children alone.",
+  "t": "Bà tôi là người phụ nữ cứng cỏi đã một mình nuôi sáu người con."
+ },
+ {
+  "w": "good-natured",
+  "p": "adj",
+  "i": "/ˌɡʊd ˈneɪtʃərd/",
+  "m": "hiền hậu, tốt tính",
+  "e": "Our new neighbor is a good-natured old man.",
+  "t": "Người hàng xóm mới của chúng tôi là một ông cụ hiền hậu."
+ },
+ {
+  "w": "self-centered",
+  "p": "adj",
+  "i": "/ˌsɛlf ˈsɛntərd/",
+  "m": "ích kỷ, chỉ nghĩ đến bản thân",
+  "e": "He is so self-centered that he never asks about others.",
+  "t": "Anh ta ích kỷ đến mức chẳng bao giờ hỏi han người khác."
+ },
+ {
+  "w": "chubby",
+  "p": "adj",
+  "i": "/ˈtʃʌbi/",
+  "m": "mũm mĩm, bụ bẫm",
+  "e": "The baby has lovely chubby cheeks.",
+  "t": "Em bé có đôi má bụ bẫm đáng yêu."
+ },
+ {
+  "w": "well-built",
+  "p": "adj",
+  "i": "/ˌwɛl ˈbɪlt/",
+  "m": "vạm vỡ, to khỏe",
+  "e": "Her brother is tall and well-built.",
+  "t": "Anh trai cô ấy cao lớn và vạm vỡ."
+ },
+ {
+  "w": "tanned",
+  "p": "adj",
+  "i": "/tænd/",
+  "m": "rám nắng",
+  "e": "He came back from the beach looking tanned and relaxed.",
+  "t": "Anh ấy trở về từ bãi biển với làn da rám nắng và vẻ thư thái."
+ },
+ {
+  "w": "dimple",
+  "p": "n",
+  "i": "/ˈdɪmpəl/",
+  "m": "lúm đồng tiền",
+  "e": "She has a cute dimple when she smiles.",
+  "t": "Cô ấy có lúm đồng tiền dễ thương khi cười."
+ },
+ {
+  "w": "youthful",
+  "p": "adj",
+  "i": "/ˈjuːθfəl/",
+  "m": "trẻ trung",
+  "e": "My aunt still looks youthful at sixty.",
+  "t": "Dì tôi trông vẫn trẻ trung ở tuổi sáu mươi."
+ },
+ {
+  "w": "engagement",
+  "p": "n",
+  "i": "/ɪnˈɡeɪdʒmənt/",
+  "m": "sự đính hôn, lễ đính hôn",
+  "e": "They announced their engagement at the family dinner.",
+  "t": "Họ thông báo chuyện đính hôn trong bữa tối gia đình."
+ },
+ {
+  "w": "fiance",
+  "p": "n",
+  "i": "/ˌfiːɑːnˈseɪ/",
+  "m": "vị hôn phu",
+  "e": "She introduced her fiance to her parents.",
+  "t": "Cô ấy giới thiệu vị hôn phu với bố mẹ."
+ },
+ {
+  "w": "buddy",
+  "p": "n",
+  "i": "/ˈbʌdi/",
+  "m": "bạn thân, bạn chí cốt",
+  "e": "He went fishing with his old buddy from school.",
+  "t": "Anh ấy đi câu cá với người bạn cũ thời đi học."
+ },
+ {
+  "w": "crush",
+  "p": "n",
+  "i": "/krʌʃ/",
+  "m": "sự cảm nắng, thích thầm",
+  "e": "She has a crush on a boy in her class.",
+  "t": "Cô ấy đang thầm thích một cậu bạn trong lớp."
+ },
+ {
+  "w": "flirt",
+  "p": "v",
+  "i": "/flɝːt/",
+  "m": "tán tỉnh",
+  "e": "He likes to flirt with everyone at parties.",
+  "t": "Anh ta thích tán tỉnh mọi người ở các bữa tiệc."
+ },
+ {
+  "w": "gloomy",
+  "p": "adj",
+  "i": "/ˈɡluːmi/",
+  "m": "u sầu, buồn bã",
+  "e": "Why do you look so gloomy today?",
+  "t": "Sao hôm nay trông bạn u sầu thế?"
+ },
+ {
+  "w": "nostalgic",
+  "p": "adj",
+  "i": "/nɑːˈstældʒɪk/",
+  "m": "hoài niệm, nhớ về quá khứ",
+  "e": "Old photos always make me feel nostalgic.",
+  "t": "Những bức ảnh cũ luôn khiến tôi thấy hoài niệm."
+ },
+ {
+  "w": "irritated",
+  "p": "adj",
+  "i": "/ˈɪrəteɪtɪd/",
+  "m": "bực mình, khó chịu",
+  "e": "She got irritated when he kept interrupting her.",
+  "t": "Cô ấy bực mình khi anh ta cứ ngắt lời cô."
+ },
+ {
+  "w": "astonished",
+  "p": "adj",
+  "i": "/əˈstɑːnɪʃt/",
+  "m": "kinh ngạc, sửng sốt",
+  "e": "We were astonished by how much she had changed.",
+  "t": "Chúng tôi sửng sốt vì cô ấy đã thay đổi nhiều đến thế."
+ },
+ {
+  "w": "puzzled",
+  "p": "adj",
+  "i": "/ˈpʌzəld/",
+  "m": "bối rối, khó hiểu",
+  "e": "He looked puzzled by her strange answer.",
+  "t": "Anh ấy trông bối rối trước câu trả lời kỳ lạ của cô."
+ },
+ {
+  "w": "blush",
+  "p": "v",
+  "i": "/blʌʃ/",
+  "m": "đỏ mặt",
+  "e": "She tends to blush when people praise her.",
+  "t": "Cô ấy hay đỏ mặt khi được người khác khen."
+ },
+ {
+  "w": "frown",
+  "p": "v",
+  "i": "/fraʊn/",
+  "m": "cau mày",
+  "e": "Why do you frown every time I mention him?",
+  "t": "Sao lần nào tôi nhắc đến anh ấy bạn cũng cau mày vậy?"
+ },
+ {
+  "w": "grin",
+  "p": "v",
+  "i": "/ɡrɪn/",
+  "m": "cười toe toét",
+  "e": "He couldn't help but grin at the good news.",
+  "t": "Anh ấy không nhịn được cười toe toét trước tin vui."
+ },
+ {
+  "w": "giggle",
+  "p": "v",
+  "i": "/ˈɡɪɡəl/",
+  "m": "cười khúc khích",
+  "e": "The girls began to giggle at the back of the room.",
+  "t": "Các cô bé bắt đầu cười khúc khích ở cuối phòng."
+ },
+ {
+  "w": "shrug",
+  "p": "v",
+  "i": "/ʃrʌɡ/",
+  "m": "nhún vai",
+  "e": "Don't just shrug, tell me what you think.",
+  "t": "Đừng chỉ nhún vai, hãy nói cho tôi biết bạn nghĩ gì."
+ },
+ {
+  "w": "make up",
+  "p": "phr",
+  "i": "/meɪk ʌp/",
+  "m": "làm lành, làm hòa",
+  "e": "After every argument, my parents make up quickly.",
+  "t": "Sau mỗi lần cãi nhau, bố mẹ tôi lại nhanh chóng làm lành."
+ },
+ {
+  "w": "ask out",
+  "p": "phr",
+  "i": "/æsk aʊt/",
+  "m": "rủ (ai) đi hẹn hò",
+  "e": "He finally found the courage to ask out his classmate.",
+  "t": "Cuối cùng cậu ấy cũng đủ can đảm để rủ bạn cùng lớp đi hẹn hò."
+ },
+ {
+  "w": "fed up",
+  "p": "adj",
+  "i": "/ˌfɛd ˈʌp/",
+  "m": "chán ngấy, phát ngán",
+  "e": "I'm fed up with his constant complaints.",
+  "t": "Tôi chán ngấy những lời phàn nàn liên tục của anh ta."
  }
 ]

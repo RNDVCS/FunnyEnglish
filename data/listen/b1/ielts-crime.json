@@ -125,5 +125,64 @@
     "m": "tình nguyện viên"
    }
   ]
+ },
+ {
+  "title": "Reporting a Stolen Bike",
+  "vi": "Báo mất xe đạp",
+  "type": "enquiry",
+  "sp": [
+   {
+    "n": "Police Officer",
+    "g": "m"
+   },
+   {
+    "n": "Nga",
+    "g": "f"
+   }
+  ],
+  "text": "A: Westside Police Station. How can I help you? B: Hello, I'd like to report a [stolen] bicycle. A: I'm sorry to hear that. Can I take your name first? B: Nga Pham. A: And when did it happen? B: Yesterday evening, between six and eight. I [locked] it outside the sports center on Bridge Street. A: Can you [describe] the bike? B: It's a red mountain bike with a black seat and a small basket on the front. A: Do you know the [brand]? B: Yes, it's a Giant. It cost me about four hundred dollars. A: Are there any security [cameras] near there? B: I think there's one above the entrance. A: Good, we'll check the [recording]. Did anyone see anything? B: The [receptionist] saw two young men near the bike rack. A: That's helpful. I'll give you a crime number for your [insurance] company. B: Thank you so much.",
+  "tr": "A: Đồn cảnh sát Westside xin nghe. Tôi có thể giúp gì cho chị? B: Chào anh, tôi muốn báo mất một chiếc xe đạp bị đánh cắp. A: Tôi rất tiếc. Trước tiên cho tôi xin tên chị? B: Phạm Nga. A: Chuyện xảy ra khi nào ạ? B: Tối hôm qua, từ sáu đến tám giờ. Tôi đã khóa xe bên ngoài trung tâm thể thao trên phố Bridge. A: Chị có thể mô tả chiếc xe không? B: Đó là một chiếc xe đạp leo núi màu đỏ, yên đen và có một cái giỏ nhỏ phía trước. A: Chị có biết nhãn hiệu không? B: Có, là xe Giant. Tôi mua nó khoảng bốn trăm đô la. A: Gần đó có camera an ninh nào không? B: Tôi nghĩ có một cái phía trên lối vào. A: Tốt, chúng tôi sẽ kiểm tra đoạn ghi hình. Có ai nhìn thấy gì không? B: Cô lễ tân thấy hai thanh niên ở gần chỗ để xe đạp. A: Thông tin đó rất có ích. Tôi sẽ đưa chị số hồ sơ vụ việc để gửi cho công ty bảo hiểm. B: Cảm ơn anh rất nhiều.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˈstoʊlən/",
+    "m": "bị đánh cắp"
+   },
+   {
+    "p": "v",
+    "i": "/lɑkt/",
+    "m": "đã khóa"
+   },
+   {
+    "p": "v",
+    "i": "/dɪˈskraɪb/",
+    "m": "mô tả"
+   },
+   {
+    "p": "n",
+    "i": "/brænd/",
+    "m": "nhãn hiệu"
+   },
+   {
+    "p": "n",
+    "i": "/ˈkæmərəz/",
+    "m": "máy quay, camera"
+   },
+   {
+    "p": "n",
+    "i": "/rɪˈkɔrdɪŋ/",
+    "m": "đoạn ghi hình"
+   },
+   {
+    "p": "n",
+    "i": "/rɪˈsɛpʃənɪst/",
+    "m": "nhân viên lễ tân"
+   },
+   {
+    "p": "n",
+    "i": "/ɪnˈʃʊrəns/",
+    "m": "bảo hiểm"
+   }
+  ]
  }
 ]

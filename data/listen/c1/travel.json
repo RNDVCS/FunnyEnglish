@@ -189,5 +189,69 @@
     "m": "bắt đầu (chuyến đi)"
    }
   ]
+ },
+ {
+  "title": "Planning a Trip Without the Crowds",
+  "vi": "Lên kế hoạch cho chuyến đi tránh đám đông",
+  "type": "conversation",
+  "sp": [
+   {
+    "n": "Ethan",
+    "g": "m"
+   },
+   {
+    "n": "Trang",
+    "g": "f"
+   }
+  ],
+  "text": "A: So, I've been looking at flights to Venice for our anniversary. What do you think? B: It's [picturesque], obviously, but I'm a bit torn. I keep reading about how [overcrowded] it gets in summer. A: Well, we could go in the [off-season]. November's supposed to be lovely, and much quieter. B: Maybe. My worry is that we'd be adding to the problem. Locals are being priced out of their own city by short-term rentals. A: That's true, but tourism also [sustains] thousands of jobs there. Staying away doesn't necessarily help anyone. B: Fair point. I suppose it's more about how we travel than where. Stay longer, spend money in [family-run] places, that sort of thing. A: Exactly. Or we could look somewhere less [touristy] altogether. There are some gorgeous [secluded] villages in the mountains nearby. B: Ooh, now you're talking. Somewhere we can hike during the day and eat in a cozy little [inn] at night. A: And we could still spend a day or two in Venice at the end. B: Perfect compromise. Let's see if there's a train rather than a [connecting] flight, though.",
+  "tr": "A: Vậy là anh đang xem vé máy bay đi Venice cho dịp kỷ niệm của mình. Em thấy sao? B: Đẹp như tranh thì khỏi nói rồi, nhưng em hơi phân vân. Em cứ đọc thấy nơi đó đông nghẹt người vào mùa hè. A: Thì mình có thể đi vào mùa thấp điểm. Nghe nói tháng Mười Một rất đẹp và yên tĩnh hơn nhiều. B: Có thể. Em lo là mình sẽ làm vấn đề tệ thêm. Người dân địa phương đang bị đẩy khỏi chính thành phố của họ vì dịch vụ cho thuê ngắn hạn làm giá nhà tăng vọt. A: Đúng vậy, nhưng du lịch cũng nuôi sống hàng nghìn việc làm ở đó. Tránh không đến chưa chắc đã giúp được ai. B: Cũng có lý. Chắc vấn đề nằm ở cách mình đi du lịch hơn là đi đâu. Ở lâu hơn, chi tiền ở những nơi do gia đình tự kinh doanh, đại loại vậy. A: Chính xác. Hoặc mình có thể tìm hẳn một nơi ít khách du lịch hơn. Có mấy ngôi làng hẻo lánh tuyệt đẹp trên núi gần đó. B: Ồ, giờ thì nghe hấp dẫn rồi đấy. Một nơi mình có thể đi bộ đường dài ban ngày và buổi tối ăn ở một quán trọ nhỏ ấm cúng. A: Và cuối chuyến mình vẫn có thể dành một hai ngày ở Venice. B: Một sự thỏa hiệp hoàn hảo. Nhưng xem thử có tàu hỏa không, thay vì bay nối chuyến nhé.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˌpɪktʃəˈrɛsk/",
+    "m": "đẹp như tranh"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌoʊvərˈkraʊdɪd/",
+    "m": "đông nghẹt, quá tải"
+   },
+   {
+    "p": "n",
+    "i": "/ˈɔfˌsizən/",
+    "m": "mùa thấp điểm"
+   },
+   {
+    "p": "v",
+    "i": "/səˈsteɪnz/",
+    "m": "duy trì, nuôi sống"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈfæməliˌrʌn/",
+    "m": "do gia đình tự kinh doanh"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈtʊrɪsti/",
+    "m": "đông khách du lịch, thương mại hóa"
+   },
+   {
+    "p": "adj",
+    "i": "/sɪˈkludɪd/",
+    "m": "hẻo lánh, biệt lập"
+   },
+   {
+    "p": "n",
+    "i": "/ɪn/",
+    "m": "quán trọ"
+   },
+   {
+    "p": "adj",
+    "i": "/kəˈnɛktɪŋ/",
+    "m": "nối chuyến"
+   }
+  ]
  }
 ]

@@ -174,5 +174,64 @@
     "m": "minh bạch"
    }
   ]
+ },
+ {
+  "title": "Too Much for a Black-Tie Gala?",
+  "vi": "Có quá lố cho buổi dạ tiệc trang trọng không?",
+  "type": "conversation",
+  "sp": [
+   {
+    "n": "Chloe",
+    "g": "f"
+   },
+   {
+    "n": "Huy",
+    "g": "m"
+   }
+  ],
+  "text": "A: Be honest with me. Is this dress too much? The invitation said black tie, not fancy dress. B: Honestly? It's certainly [eye-catching]. Whether that's a compliment depends on how many sequins you think one person can carry. A: So you think it's [garish]. B: I didn't say that. I'd simply describe it as [flamboyant] in a way that might upstage the hosts. A: Coming from a man who once wore a velvet cape to a christening, I'll take that with a pinch of salt. B: That cape was [impeccable], thank you very much. It just happened to be ahead of its time. A: Fine. What about the navy one, then? It's more [demure], but I feel a bit [frumpy] in it. B: Frumpy? Not in the slightest. With the right earrings and a decent pair of heels, you'd look positively [resplendent]. A: You don't think it's a little [drab] for a gala? B: Not at all. Understatement is never a faux pas, whereas dressing up as a disco ball usually is.",
+  "tr": "A: Nói thật với mình đi. Cái váy này có quá lố không? Thiệp mời ghi là trang phục dạ tiệc chứ có phải hóa trang đâu. B: Nói thật hả? Nó chắc chắn là bắt mắt rồi. Đó có phải lời khen hay không thì tùy cậu nghĩ một người có thể đeo bao nhiêu kim sa. A: Vậy là cậu thấy nó lòe loẹt. B: Mình đâu có nói thế. Mình chỉ muốn nói là nó rực rỡ phô trương đến mức có thể lấn át cả chủ tiệc. A: Nghe câu đó từ một người từng khoác áo choàng nhung đi dự lễ rửa tội thì mình sẽ không tin hoàn toàn đâu. B: Cái áo choàng đó hoàn hảo không chê vào đâu được nhé. Chỉ là nó đi trước thời đại thôi. A: Thôi được. Thế còn cái màu xanh navy thì sao? Nó kín đáo nhã nhặn hơn, nhưng mặc vào mình thấy hơi quê mùa. B: Quê mùa ư? Không hề. Với đôi khuyên tai phù hợp và một đôi giày cao gót tử tế, trông cậu sẽ thật lộng lẫy. A: Cậu không thấy nó hơi xỉn màu tẻ nhạt cho một buổi dạ tiệc à? B: Hoàn toàn không. Ăn mặc giản dị chưa bao giờ là thất thố, còn ăn mặc như quả cầu đèn sàn nhảy thì thường là có đấy.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˈaɪˌkætʃɪŋ/",
+    "m": "bắt mắt"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈɡɛrɪʃ/",
+    "m": "lòe loẹt"
+   },
+   {
+    "p": "adj",
+    "i": "/flæmˈbɔɪənt/",
+    "m": "rực rỡ, phô trương"
+   },
+   {
+    "p": "adj",
+    "i": "/ɪmˈpɛkəbəl/",
+    "m": "hoàn hảo, không chê được"
+   },
+   {
+    "p": "adj",
+    "i": "/dɪˈmjʊr/",
+    "m": "kín đáo, nhã nhặn"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈfrʌmpi/",
+    "m": "quê mùa, lỗi mốt"
+   },
+   {
+    "p": "adj",
+    "i": "/rɪˈsplɛndənt/",
+    "m": "lộng lẫy, rực rỡ"
+   },
+   {
+    "p": "adj",
+    "i": "/dræb/",
+    "m": "xỉn màu, tẻ nhạt"
+   }
+  ]
  }
 ]

@@ -184,5 +184,64 @@
     "m": "hết hạn"
    }
   ]
+ },
+ {
+  "title": "Sharing the Housework",
+  "vi": "Chia sẻ việc nhà",
+  "type": "conversation",
+  "sp": [
+   {
+    "n": "Mai",
+    "g": "f"
+   },
+   {
+    "n": "Tom",
+    "g": "m"
+   }
+  ],
+  "text": "A: Tom, have you got a minute? I don't want to make a big deal of it, but the kitchen's been a bit of a [disaster] lately. B: Ah. Is this about the pans I left to [soak] on Sunday? In my defense, I was absolutely shattered. A: Partly, yes. It's not just you, though. I think we've all let the [upkeep] slide since Jess moved in. B: Fair enough. To be honest, I find the whole cleaning thing incredibly [tedious], so I tend to put it off. A: Don't we all? I was wondering whether a rota might help. Nothing too rigid, just a rough idea of who does what. B: I'm not against it in principle, but rotas have a way of turning into a source of [resentment]. Remember our last apartment? A: True, that got pretty ugly. What if we kept it flexible and swapped jobs whenever someone's [pressed] for time? B: That could work. And maybe we could [declutter] the counters first, because half the mess is just stuff with nowhere to go. A: Deal. I'll draft something tonight and we can [tweak] it at the weekend.",
+  "tr": "A: Tom, cậu có rảnh một phút không? Tớ không muốn làm to chuyện, nhưng dạo này căn bếp hơi bị bừa bộn kinh khủng. B: À. Có phải chuyện mấy cái chảo tớ để ngâm hôm Chủ nhật không? Nói để bào chữa thì hôm đó tớ mệt rã rời. A: Một phần thôi. Nhưng không chỉ mình cậu đâu. Tớ nghĩ từ khi Jess dọn đến, cả nhà mình đều lơ là việc giữ gìn nhà cửa. B: Cũng đúng. Thật lòng mà nói, tớ thấy việc dọn dẹp cực kỳ tẻ nhạt nên hay lần lữa. A: Ai mà chẳng thế? Tớ đang nghĩ không biết một bảng phân công có giúp được không. Không cần quá cứng nhắc, chỉ là phân chia đại khái ai làm việc gì. B: Về nguyên tắc thì tớ không phản đối, nhưng bảng phân công hay trở thành nguồn cơn của sự bực bội. Cậu nhớ căn hộ trước của tụi mình chứ? A: Đúng thật, lần đó căng lắm. Hay mình cứ để linh hoạt và đổi việc cho nhau mỗi khi có ai bị gấp gáp về thời gian? B: Được đấy. Và có lẽ mình nên dọn bớt đồ trên mặt bếp trước, vì một nửa sự bừa bộn chỉ là đồ đạc không có chỗ để. A: Chốt vậy. Tối nay tớ sẽ soạn thử rồi cuối tuần mình chỉnh lại.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/dɪˈzæstər/",
+    "m": "mớ hỗn độn, thảm họa"
+   },
+   {
+    "p": "v",
+    "i": "/soʊk/",
+    "m": "ngâm (trong nước)"
+   },
+   {
+    "p": "n",
+    "i": "/ˈʌpˌkip/",
+    "m": "việc giữ gìn, bảo quản"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈtidiəs/",
+    "m": "tẻ nhạt, chán ngắt"
+   },
+   {
+    "p": "n",
+    "i": "/rɪˈzɛntmənt/",
+    "m": "sự bực bội, oán giận"
+   },
+   {
+    "p": "adj",
+    "i": "/prɛst/",
+    "m": "bị gấp gáp (về thời gian)"
+   },
+   {
+    "p": "v",
+    "i": "/diˈklʌtər/",
+    "m": "dọn bớt đồ bừa bộn"
+   },
+   {
+    "p": "v",
+    "i": "/twik/",
+    "m": "chỉnh sửa chút ít"
+   }
+  ]
  }
 ]

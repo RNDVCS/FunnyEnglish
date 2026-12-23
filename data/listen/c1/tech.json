@@ -184,5 +184,69 @@
     "m": "sự giám sát"
    }
   ]
+ },
+ {
+  "title": "Is Your Smart Speaker Listening?",
+  "vi": "Loa thông minh có đang nghe lén bạn?",
+  "type": "conversation",
+  "sp": [
+   {
+    "n": "Priya",
+    "g": "f"
+   },
+   {
+    "n": "Duc",
+    "g": "m"
+   }
+  ],
+  "text": "A: Duc, I noticed you've got one of those smart speakers now. Doesn't it bother you that it's always listening? B: Not really. It only starts recording when you say the wake word. At least, that's what the company [claims]. A: That's a lot of trust to place in one company. B: Fair enough. But I'm not sure my conversations are that [riveting]. What would they even do with them? A: It's not about one conversation. It's the [metadata], when you're home, what you buy, what music you play. Put together, it's an incredibly detailed [profile]. B: Hmm, I hadn't thought of it that way. Still, the [convenience] is hard to give up. I can turn off the lights with my hands full. A: I get that. I'm not saying throw it away. Just check the privacy settings and delete your recordings now and then. B: You can do that? A: Yes, it's buried in the app somewhere. And keep the [firmware] up to date, because old versions can have [vulnerabilities]. B: Okay, I'll go through it tonight. You've made me slightly [paranoid] now, though. A: A healthy bit of [skepticism] never hurt anyone.",
+  "tr": "A: Đức, tớ thấy cậu có một cái loa thông minh rồi à. Cậu không thấy phiền khi nó lúc nào cũng nghe sao? B: Không hẳn. Nó chỉ bắt đầu ghi âm khi cậu nói từ đánh thức. Ít nhất thì công ty khẳng định như vậy. A: Như thế là đặt quá nhiều niềm tin vào một công ty. B: Cũng đúng. Nhưng tớ không chắc mấy cuộc trò chuyện của tớ hấp dẫn đến thế. Họ thì làm được gì với chúng chứ? A: Vấn đề không nằm ở một cuộc trò chuyện. Mà là siêu dữ liệu, khi nào cậu ở nhà, cậu mua gì, cậu nghe nhạc gì. Gộp lại thì đó là một hồ sơ cực kỳ chi tiết. B: Ừm, tớ chưa nghĩ theo hướng đó. Nhưng sự tiện lợi thì khó từ bỏ lắm. Tớ có thể tắt đèn ngay cả khi tay đang bận. A: Tớ hiểu. Tớ không bảo cậu vứt nó đi. Chỉ cần kiểm tra cài đặt quyền riêng tư và thỉnh thoảng xóa các bản ghi âm thôi. B: Làm thế được à? A: Được, nó nằm đâu đó sâu trong ứng dụng. Và nhớ cập nhật phần mềm của thiết bị, vì các phiên bản cũ có thể có lỗ hổng bảo mật. B: Được rồi, tối nay tớ sẽ xem lại. Nhưng giờ cậu làm tớ hơi lo sợ thái quá rồi đấy. A: Một chút hoài nghi lành mạnh chẳng hại ai bao giờ.",
+  "g": [
+   {
+    "p": "v",
+    "i": "/kleɪmz/",
+    "m": "khẳng định, tuyên bố"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈrɪvɪtɪŋ/",
+    "m": "hấp dẫn, lôi cuốn"
+   },
+   {
+    "p": "n",
+    "i": "/ˈmɛtəˌdeɪtə/",
+    "m": "siêu dữ liệu"
+   },
+   {
+    "p": "n",
+    "i": "/ˈproʊfaɪl/",
+    "m": "hồ sơ (về một người)"
+   },
+   {
+    "p": "n",
+    "i": "/kənˈvinjəns/",
+    "m": "sự tiện lợi"
+   },
+   {
+    "p": "n",
+    "i": "/ˈfɝmˌwɛr/",
+    "m": "phần mềm cài sẵn trong thiết bị"
+   },
+   {
+    "p": "n",
+    "i": "/ˌvʌlnərəˈbɪlətiz/",
+    "m": "lỗ hổng bảo mật"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈpærəˌnɔɪd/",
+    "m": "lo sợ thái quá, đa nghi"
+   },
+   {
+    "p": "n",
+    "i": "/ˈskɛptɪˌsɪzəm/",
+    "m": "sự hoài nghi"
+   }
+  ]
  }
 ]

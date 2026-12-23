@@ -478,5 +478,101 @@
   "m": "truyện giả tưởng",
   "e": "Fantasy stories are full of magic and strange creatures.",
   "t": "Truyện giả tưởng đầy phép thuật và những sinh vật kỳ lạ."
+ },
+ {
+  "w": "collection",
+  "p": "n",
+  "i": "/kəˈlekʃən/",
+  "m": "bộ sưu tập",
+  "e": "The museum has a famous collection of paintings.",
+  "t": "Bảo tàng có một bộ sưu tập tranh nổi tiếng."
+ },
+ {
+  "w": "disappointing",
+  "p": "adj",
+  "i": "/ˌdɪsəˈpɔɪntɪŋ/",
+  "m": "đáng thất vọng",
+  "e": "The ending of the movie was disappointing.",
+  "t": "Cái kết của bộ phim thật đáng thất vọng."
+ },
+ {
+  "w": "enjoyable",
+  "p": "adj",
+  "i": "/ɪnˈdʒɔɪəbəl/",
+  "m": "thú vị, dễ chịu",
+  "e": "We had a very enjoyable evening at the theater.",
+  "t": "Chúng tôi đã có một buổi tối rất thú vị ở nhà hát."
+ },
+ {
+  "w": "interval",
+  "p": "n",
+  "i": "/ˈɪntərvəl/",
+  "m": "giờ nghỉ giải lao (buổi diễn)",
+  "e": "We bought drinks during the interval.",
+  "t": "Chúng tôi mua đồ uống trong giờ nghỉ giải lao."
+ },
+ {
+  "w": "historical",
+  "p": "adj",
+  "i": "/hɪˈstɔːrɪkəl/",
+  "m": "(thuộc) lịch sử",
+  "e": "She enjoys reading historical novels.",
+  "t": "Cô ấy thích đọc tiểu thuyết lịch sử."
+ },
+ {
+  "w": "folk music",
+  "p": "n",
+  "i": "/ˈfoʊk ˌmjuːzɪk/",
+  "m": "nhạc dân gian",
+  "e": "She loves listening to traditional folk music.",
+  "t": "Cô ấy thích nghe nhạc dân gian truyền thống."
+ },
+ {
+  "w": "based on",
+  "p": "phr",
+  "i": "/ˈbeɪst ɑːn/",
+  "m": "dựa trên",
+  "e": "The film is based on a true story.",
+  "t": "Bộ phim dựa trên một câu chuyện có thật."
+ },
+ {
+  "w": "in pencil",
+  "p": "phr",
+  "i": "/ɪn ˈpensəl/",
+  "m": "bằng bút chì",
+  "e": "The artist made the first sketch in pencil.",
+  "t": "Họa sĩ vẽ bản phác thảo đầu tiên bằng bút chì."
+ },
+ {
+  "w": "nightclub",
+  "p": "n",
+  "i": "/ˈnaɪtklʌb/",
+  "m": "hộp đêm",
+  "e": "The band plays at a nightclub every Friday.",
+  "t": "Ban nhạc chơi ở một hộp đêm vào mỗi thứ Sáu."
+ },
+ {
+  "w": "trick",
+  "p": "n",
+  "i": "/trɪk/",
+  "m": "trò ảo thuật, mánh khóe",
+  "e": "The magician showed us an amazing card trick.",
+  "t": "Ảo thuật gia cho chúng tôi xem một trò ảo thuật bài tuyệt vời."
+ },
+ {
+  "w": "silence",
+  "p": "n",
+  "i": "/ˈsaɪləns/",
+  "m": "sự im lặng",
+  "e": "The audience watched the play in silence.",
+  "t": "Khán giả xem vở kịch trong im lặng."
+ },
+ {
+  "w": "be over",
+  "p": "phr",
+  "i": "/bi ˈoʊvər/",
+  "m": "kết thúc",
+  "e": "The concert will be over before midnight.",
+  "t": "Buổi hòa nhạc sẽ kết thúc trước nửa đêm."
  }
 ]

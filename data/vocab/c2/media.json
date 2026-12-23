@@ -478,5 +478,245 @@
   "m": "sự phán xét của truyền thông",
   "e": "The footballer complained that he faced trial by media before any charges.",
   "t": "Cầu thủ phàn nàn rằng anh đã bị truyền thông phán xét trước cả khi bị buộc tội."
+ },
+ {
+  "w": "calumny",
+  "p": "n",
+  "i": "/ˈkæləmni/",
+  "m": "lời vu khống",
+  "e": "The minister dismissed the newspaper's allegations as malicious calumny.",
+  "t": "Bộ trưởng gạt bỏ các cáo buộc của tờ báo, coi đó là lời vu khống ác ý."
+ },
+ {
+  "w": "obloquy",
+  "p": "n",
+  "i": "/ˈɑːbləkwi/",
+  "m": "sự bêu xấu, lăng mạ công khai",
+  "e": "After the scandal broke, she endured months of public obloquy.",
+  "t": "Sau khi vụ bê bối vỡ lở, bà phải chịu đựng nhiều tháng trời bị công chúng bêu xấu."
+ },
+ {
+  "w": "vituperative",
+  "p": "adj",
+  "i": "/vaɪˈtuːpərətɪv/",
+  "m": "đầy lời lẽ cay độc, chửi bới",
+  "e": "The columnist launched a vituperative attack on the new mayor.",
+  "t": "Nhà bình luận tung ra một đòn công kích đầy lời lẽ cay độc nhắm vào tân thị trưởng."
+ },
+ {
+  "w": "polemicist",
+  "p": "n",
+  "i": "/pəˈlemɪsɪst/",
+  "m": "cây bút luận chiến",
+  "e": "As a polemicist, he relished provoking readers with outrageous claims.",
+  "t": "Là một cây bút luận chiến, ông thích khiêu khích độc giả bằng những tuyên bố gây sốc."
+ },
+ {
+  "w": "syndication",
+  "p": "n",
+  "i": "/ˌsɪndɪˈkeɪʃən/",
+  "m": "sự phát hành đồng loạt trên nhiều báo, đài",
+  "e": "Her weekly column reached millions of readers through syndication.",
+  "t": "Chuyên mục hằng tuần của bà đến với hàng triệu độc giả nhờ được phát hành đồng loạt trên nhiều báo."
+ },
+ {
+  "w": "hagiographic",
+  "p": "adj",
+  "i": "/ˌhæɡiəˈɡræfɪk/",
+  "m": "tâng bốc, ca tụng quá mức",
+  "e": "Critics found the documentary hagiographic and unwilling to question its subject.",
+  "t": "Giới phê bình thấy bộ phim tài liệu tâng bốc quá mức và né tránh chất vấn nhân vật chính."
+ },
+ {
+  "w": "mendacity",
+  "p": "n",
+  "i": "/menˈdæsəti/",
+  "m": "sự dối trá",
+  "e": "The investigation exposed the sheer mendacity of the official statements.",
+  "t": "Cuộc điều tra phơi bày sự dối trá trắng trợn trong các tuyên bố chính thức."
+ },
+ {
+  "w": "tittle-tattle",
+  "p": "n",
+  "i": "/ˈtɪtəl ˌtætəl/",
+  "m": "chuyện ngồi lê đôi mách",
+  "e": "Serious newspapers should not waste space on celebrity tittle-tattle.",
+  "t": "Các tờ báo nghiêm túc không nên phí chỗ cho chuyện ngồi lê đôi mách về người nổi tiếng."
+ },
+ {
+  "w": "virality",
+  "p": "n",
+  "i": "/vaɪˈræləti/",
+  "m": "khả năng lan truyền nhanh trên mạng",
+  "e": "Outrage, not accuracy, is often the engine of online virality.",
+  "t": "Sự phẫn nộ, chứ không phải tính chính xác, thường là động lực khiến nội dung lan truyền trên mạng."
+ },
+ {
+  "w": "listicle",
+  "p": "n",
+  "i": "/ˈlɪstɪkəl/",
+  "m": "bài viết dạng danh sách",
+  "e": "The website publishes a shallow listicle about celebrities every hour.",
+  "t": "Trang web cứ mỗi giờ lại đăng một bài dạng danh sách nông cạn về người nổi tiếng."
+ },
+ {
+  "w": "lede",
+  "p": "n",
+  "i": "/liːd/",
+  "m": "đoạn mở đầu của bài báo",
+  "e": "A strong lede should tell readers at once why the story matters.",
+  "t": "Một đoạn mở đầu hay phải cho độc giả thấy ngay vì sao câu chuyện quan trọng."
+ },
+ {
+  "w": "dateline",
+  "p": "n",
+  "i": "/ˈdeɪtlaɪn/",
+  "m": "dòng ghi nơi và ngày đưa tin",
+  "e": "The dateline showed that the report had been filed from the border.",
+  "t": "Dòng ghi nơi đưa tin cho thấy bài phóng sự được gửi về từ vùng biên giới."
+ },
+ {
+  "w": "excoriate",
+  "p": "v",
+  "i": "/ɪkˈskɔːrieɪt/",
+  "m": "chỉ trích gay gắt",
+  "e": "Media critics excoriate the network for its biased election coverage.",
+  "t": "Giới phê bình truyền thông chỉ trích gay gắt đài truyền hình vì đưa tin bầu cử thiên lệch."
+ },
+ {
+  "w": "pillory",
+  "p": "v",
+  "i": "/ˈpɪləri/",
+  "m": "bêu riếu, công kích công khai",
+  "e": "The tabloids continue to pillory the coach after every defeat.",
+  "t": "Báo lá cải tiếp tục bêu riếu huấn luyện viên sau mỗi trận thua."
+ },
+ {
+  "w": "misattribute",
+  "p": "v",
+  "i": "/ˌmɪsəˈtrɪbjuːt/",
+  "m": "gán nhầm (lời nói, tác phẩm) cho ai",
+  "e": "Viral posts often misattribute inspiring quotes to famous scientists.",
+  "t": "Các bài đăng lan truyền thường gán nhầm những câu nói truyền cảm hứng cho các nhà khoa học nổi tiếng."
+ },
+ {
+  "w": "garble",
+  "p": "v",
+  "i": "/ˈɡɑːrbəl/",
+  "m": "làm sai lệch, cắt xén lộn xộn",
+  "e": "Hasty translations can garble a politician's words beyond recognition.",
+  "t": "Những bản dịch vội vàng có thể làm sai lệch lời của chính trị gia đến mức không nhận ra."
+ },
+ {
+  "w": "voyeuristic",
+  "p": "adj",
+  "i": "/ˌvɔɪəˈrɪstɪk/",
+  "m": "tọc mạch, thích nhòm ngó đời tư",
+  "e": "The coverage of the funeral felt intrusive and voyeuristic.",
+  "t": "Việc đưa tin về tang lễ tạo cảm giác xâm phạm và tọc mạch."
+ },
+ {
+  "w": "unattributed",
+  "p": "adj",
+  "i": "/ˌʌnəˈtrɪbjuːtɪd/",
+  "m": "không nêu rõ nguồn",
+  "e": "The article relied heavily on unattributed quotes from anonymous officials.",
+  "t": "Bài báo dựa nhiều vào những trích dẫn không nêu nguồn từ các quan chức giấu tên."
+ },
+ {
+  "w": "embargoed",
+  "p": "adj",
+  "i": "/ɪmˈbɑːrɡoʊd/",
+  "m": "chưa được phép công bố trước giờ định",
+  "e": "Journalists received the embargoed report a day before its release.",
+  "t": "Các nhà báo nhận bản báo cáo chưa được phép công bố một ngày trước khi phát hành."
+ },
+ {
+  "w": "puffery",
+  "p": "n",
+  "i": "/ˈpʌfəri/",
+  "m": "lời quảng cáo thổi phồng",
+  "e": "Most of the advertisement was harmless puffery about the product's quality.",
+  "t": "Phần lớn quảng cáo chỉ là lời thổi phồng vô hại về chất lượng sản phẩm."
+ },
+ {
+  "w": "bowdlerize",
+  "p": "v",
+  "i": "/ˈboʊdləraɪz/",
+  "m": "cắt bỏ đoạn nhạy cảm (kiểm duyệt)",
+  "e": "The broadcaster chose to bowdlerize the film for daytime viewers.",
+  "t": "Đài truyền hình quyết định cắt bỏ các đoạn nhạy cảm của bộ phim cho khán giả ban ngày."
+ },
+ {
+  "w": "samizdat",
+  "p": "n",
+  "i": "/ˈsɑːmɪzdɑːt/",
+  "m": "ấn phẩm in chui, lưu hành bí mật",
+  "e": "Banned novels circulated secretly as samizdat under the old regime.",
+  "t": "Dưới chế độ cũ, những cuốn tiểu thuyết bị cấm được lưu hành lén lút dưới dạng ấn phẩm in chui."
+ },
+ {
+  "w": "pamphleteer",
+  "p": "n",
+  "i": "/ˌpæmfləˈtɪr/",
+  "m": "người viết truyền đơn, bài đả kích",
+  "e": "The fiery pamphleteer was jailed for criticizing the king in print.",
+  "t": "Người viết bài đả kích hăng hái ấy bị bỏ tù vì chỉ trích nhà vua trên báo in."
+ },
+ {
+  "w": "uncorroborated",
+  "p": "adj",
+  "i": "/ˌʌnkəˈrɑːbəreɪtɪd/",
+  "m": "chưa được kiểm chứng",
+  "e": "Responsible editors refuse to print uncorroborated claims from a single source.",
+  "t": "Các biên tập viên có trách nhiệm từ chối đăng những tuyên bố chưa được kiểm chứng từ một nguồn duy nhất."
+ },
+ {
+  "w": "factoid",
+  "p": "n",
+  "i": "/ˈfæktɔɪd/",
+  "m": "thông tin sai được tin như thật",
+  "e": "That popular factoid about goldfish memory is simply untrue.",
+  "t": "Thông tin phổ biến về trí nhớ của cá vàng ấy đơn giản là không đúng."
+ },
+ {
+  "w": "yellow journalism",
+  "p": "n",
+  "i": "/ˌjeloʊ ˈdʒɝːnəlɪzəm/",
+  "m": "lối làm báo giật gân, lá cải",
+  "e": "The scandal sheet was notorious for its yellow journalism.",
+  "t": "Tờ báo lá cải ấy khét tiếng vì lối làm báo giật gân."
+ },
+ {
+  "w": "rumor mill",
+  "p": "n",
+  "i": "/ˈruːmɚ ˌmɪl/",
+  "m": "lò tin đồn",
+  "e": "The rumor mill went into overdrive after the anchor's sudden absence.",
+  "t": "Lò tin đồn hoạt động hết công suất sau khi người dẫn chương trình đột ngột vắng mặt."
+ },
+ {
+  "w": "false equivalence",
+  "p": "n",
+  "i": "/ˌfɔːls ɪˈkwɪvələns/",
+  "m": "sự đánh đồng khập khiễng",
+  "e": "Giving fringe views equal airtime can create a false equivalence.",
+  "t": "Dành thời lượng ngang nhau cho các quan điểm cực đoan có thể tạo ra sự đánh đồng khập khiễng."
+ },
+ {
+  "w": "above the fold",
+  "p": "phr",
+  "i": "/əˌbʌv ðə ˈfoʊld/",
+  "m": "ở nửa trên trang nhất (vị trí nổi bật)",
+  "e": "The editor placed the corruption story above the fold.",
+  "t": "Biên tập viên đặt câu chuyện tham nhũng ở nửa trên trang nhất."
+ },
+ {
+  "w": "think piece",
+  "p": "n",
+  "i": "/ˈθɪŋk ˌpiːs/",
+  "m": "bài bình luận phân tích sâu",
+  "e": "She wrote a thoughtful think piece on the decline of local news.",
+  "t": "Cô viết một bài bình luận sâu sắc về sự suy tàn của báo chí địa phương."
  }
 ]

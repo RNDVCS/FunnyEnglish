@@ -478,5 +478,29 @@
   "m": "kế toán",
   "e": "He works in the accounting department of a bank.",
   "t": "Anh ấy làm việc ở phòng kế toán của một ngân hàng."
+ },
+ {
+  "w": "lottery",
+  "p": "n",
+  "i": "/ˈlɑːtəri/",
+  "m": "xổ số",
+  "e": "He won a lot of money in the lottery.",
+  "t": "Anh ấy đã trúng rất nhiều tiền xổ số."
+ },
+ {
+  "w": "by sea",
+  "p": "phr",
+  "i": "/baɪ ˈsiː/",
+  "m": "bằng đường biển",
+  "e": "Most of our goods are shipped by sea.",
+  "t": "Phần lớn hàng hóa của chúng tôi được vận chuyển bằng đường biển."
+ },
+ {
+  "w": "by air",
+  "p": "phr",
+  "i": "/baɪ ˈer/",
+  "m": "bằng đường hàng không",
+  "e": "Fresh flowers are usually sent by air.",
+  "t": "Hoa tươi thường được gửi bằng đường hàng không."
  }
 ]

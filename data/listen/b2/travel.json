@@ -194,5 +194,64 @@
     "m": "giới thiệu"
    }
   ]
+ },
+ {
+  "title": "Our Flight Has Been Canceled",
+  "vi": "Chuyến bay của chúng ta bị hủy rồi",
+  "type": "conversation",
+  "sp": [
+   {
+    "n": "Mai",
+    "g": "f"
+   },
+   {
+    "n": "Jack",
+    "g": "m"
+   }
+  ],
+  "text": "A: Jack, look at the board. Our flight to Bangkok has been [canceled]. B: You're kidding. Did they say why? A: Some technical problem. B: Let me check the app. They're offering a seat tomorrow morning, or one tonight with a [layover] in Singapore. A: How long is the stop? B: Six hours, and we'd land at three in the morning. A: That's awful, but if we wait until tomorrow, we'll lose a whole day of our [itinerary]. B: True. We'd miss the [guided] tour of the Grand Palace, and that's already paid for. A: Exactly. What about the extra night here? B: Our [insurance] should cover it, but let's not bother. We'll take the night flight. A: Fine. I can sleep on the plane. B: You always say that, and then you complain you're [exhausted]. A: Fair point. But at least we won't miss any [sightseeing]. B: I'll book it now. Can you message the [guesthouse] and tell them we'll arrive late? A: Sure. I'll ask them to leave the key at reception.",
+  "tr": "A: Jack, nhìn bảng thông báo kìa. Chuyến bay đi Bangkok của chúng ta bị hủy rồi. B: Cậu đùa à. Họ có nói lý do không? A: Do trục trặc kỹ thuật gì đó. B: Để mình xem trên ứng dụng. Họ đưa ra một chỗ vào sáng mai, hoặc một chuyến tối nay có quá cảnh ở Singapore. A: Dừng ở đó bao lâu? B: Sáu tiếng, và chúng ta sẽ hạ cánh lúc ba giờ sáng. A: Tệ thật, nhưng nếu đợi đến mai thì chúng ta mất trọn một ngày trong lịch trình. B: Đúng thế. Chúng ta sẽ lỡ chuyến tham quan có hướng dẫn viên ở Cung điện Hoàng gia, mà tour đó đã trả tiền rồi. A: Chính xác. Thế còn thêm một đêm ở đây thì sao? B: Bảo hiểm của chúng ta chắc sẽ chi trả, nhưng thôi khỏi rắc rối. Chúng ta đi chuyến đêm. A: Được. Mình có thể ngủ trên máy bay. B: Lần nào cậu cũng nói thế, rồi sau đó lại than là kiệt sức. A: Cũng đúng. Nhưng ít ra chúng ta sẽ không bỏ lỡ buổi tham quan nào. B: Mình đặt vé ngay đây. Cậu nhắn cho nhà nghỉ báo là chúng ta sẽ đến muộn nhé? A: Được. Mình sẽ nhờ họ để chìa khóa ở quầy lễ tân.",
+  "g": [
+   {
+    "p": "v",
+    "i": "/ˈkænsəld/",
+    "m": "bị hủy"
+   },
+   {
+    "p": "n",
+    "i": "/ˈleɪˌoʊvɚ/",
+    "m": "chặng quá cảnh"
+   },
+   {
+    "p": "n",
+    "i": "/aɪˈtɪnəˌrɛri/",
+    "m": "lịch trình"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈɡaɪdɪd/",
+    "m": "có hướng dẫn viên"
+   },
+   {
+    "p": "n",
+    "i": "/ɪnˈʃʊrəns/",
+    "m": "bảo hiểm"
+   },
+   {
+    "p": "adj",
+    "i": "/ɪɡˈzɔstɪd/",
+    "m": "kiệt sức"
+   },
+   {
+    "p": "n",
+    "i": "/ˈsaɪtˌsiɪŋ/",
+    "m": "việc tham quan"
+   },
+   {
+    "p": "n",
+    "i": "/ˈɡɛstˌhaʊs/",
+    "m": "nhà nghỉ"
+   }
+  ]
  }
 ]

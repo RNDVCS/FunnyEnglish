@@ -478,5 +478,245 @@
   "m": "bất khả chiến bại",
   "e": "After twenty wins in a row, the team seemed invincible.",
   "t": "Sau hai mươi trận thắng liên tiếp, đội bóng dường như bất khả chiến bại."
+ },
+ {
+  "w": "penalty shootout",
+  "p": "n",
+  "i": "/ˌpenəlti ˈʃuːtaʊt/",
+  "m": "loạt sút luân lưu",
+  "e": "The final was decided by a dramatic penalty shootout.",
+  "t": "Trận chung kết được định đoạt bằng loạt sút luân lưu kịch tính."
+ },
+ {
+  "w": "clean sheet",
+  "p": "n",
+  "i": "/ˌkliːn ˈʃiːt/",
+  "m": "trận giữ sạch lưới",
+  "e": "Our goalkeeper kept a clean sheet for the fifth match in a row.",
+  "t": "Thủ môn của chúng tôi giữ sạch lưới trận thứ năm liên tiếp."
+ },
+ {
+  "w": "contact sport",
+  "p": "n",
+  "i": "/ˈkɑːntækt ˌspɔːrt/",
+  "m": "môn thể thao có va chạm",
+  "e": "Rugby is a contact sport, so injuries are quite common.",
+  "t": "Bóng bầu dục là môn thể thao va chạm nên chấn thương khá phổ biến."
+ },
+ {
+  "w": "season ticket",
+  "p": "n",
+  "i": "/ˈsiːzən ˌtɪkɪt/",
+  "m": "vé xem cả mùa giải",
+  "e": "My dad has had a season ticket for the club for twenty years.",
+  "t": "Bố tôi đã mua vé cả mùa của câu lạc bộ suốt hai mươi năm."
+ },
+ {
+  "w": "black belt",
+  "p": "n",
+  "i": "/ˌblæk ˈbelt/",
+  "m": "đai đen (võ thuật)",
+  "e": "She earned her black belt in karate at the age of sixteen.",
+  "t": "Cô ấy đạt đai đen karate năm mười sáu tuổi."
+ },
+ {
+  "w": "bounce back",
+  "p": "phr",
+  "i": "/ˌbaʊns ˈbæk/",
+  "m": "lấy lại phong độ, phục hồi",
+  "e": "The team bounced back from defeat with a convincing win.",
+  "t": "Đội bóng lấy lại phong độ sau thất bại bằng một chiến thắng thuyết phục."
+ },
+ {
+  "w": "edge out",
+  "p": "phr",
+  "i": "/ˌedʒ ˈaʊt/",
+  "m": "thắng sát nút",
+  "e": "The young runner edged out the champion by a fraction of a second.",
+  "t": "Vận động viên trẻ thắng sát nút nhà vô địch chỉ trong tích tắc."
+ },
+ {
+  "w": "pull a muscle",
+  "p": "phr",
+  "i": "/ˌpʊl ə ˈmʌsəl/",
+  "m": "bị căng cơ",
+  "e": "Warm up properly or you might pull a muscle.",
+  "t": "Hãy khởi động kỹ, nếu không bạn có thể bị căng cơ."
+ },
+ {
+  "w": "jump the gun",
+  "p": "phr",
+  "i": "/ˌdʒʌmp ðə ˈɡʌn/",
+  "m": "xuất phát sớm, hành động quá vội",
+  "e": "The sprinter jumped the gun and was disqualified from the race.",
+  "t": "Vận động viên chạy nước rút xuất phát sớm và bị loại khỏi cuộc đua."
+ },
+ {
+  "w": "killer instinct",
+  "p": "n",
+  "i": "/ˌkɪlər ˈɪnstɪŋkt/",
+  "m": "bản năng quyết thắng",
+  "e": "Great champions show a killer instinct in the final moments of a match.",
+  "t": "Các nhà vô địch vĩ đại thể hiện bản năng quyết thắng ở những phút cuối trận."
+ },
+ {
+  "w": "volley",
+  "p": "n",
+  "i": "/ˈvɑːli/",
+  "m": "cú vô lê",
+  "e": "He scored a stunning volley from outside the penalty area.",
+  "t": "Anh ấy ghi bàn bằng một cú vô lê tuyệt đẹp từ ngoài vòng cấm."
+ },
+ {
+  "w": "backhand",
+  "p": "n",
+  "i": "/ˈbækhænd/",
+  "m": "cú trái tay",
+  "e": "Her powerful backhand is her greatest weapon on the court.",
+  "t": "Cú trái tay uy lực là vũ khí lợi hại nhất của cô ấy trên sân."
+ },
+ {
+  "w": "dunk",
+  "p": "v",
+  "i": "/dʌŋk/",
+  "m": "úp rổ",
+  "e": "The crowd went wild when he dunked the ball in the last second.",
+  "t": "Khán giả phát cuồng khi anh ấy úp rổ ở giây cuối cùng."
+ },
+ {
+  "w": "silverware",
+  "p": "n",
+  "i": "/ˈsɪlvərwer/",
+  "m": "cúp, danh hiệu",
+  "e": "The club has not won any silverware for ten years.",
+  "t": "Câu lạc bộ đã không giành được danh hiệu nào trong mười năm."
+ },
+ {
+  "w": "stride",
+  "p": "n",
+  "i": "/straɪd/",
+  "m": "sải chân, bước dài",
+  "e": "The runner lengthened her stride as she approached the finish line.",
+  "t": "Vận động viên kéo dài sải chân khi đến gần vạch đích."
+ },
+ {
+  "w": "freestyle",
+  "p": "n",
+  "i": "/ˈfriːstaɪl/",
+  "m": "bơi tự do",
+  "e": "He won gold in the men's freestyle at the national championships.",
+  "t": "Anh ấy giành huy chương vàng nội dung bơi tự do nam tại giải vô địch quốc gia."
+ },
+ {
+  "w": "caddie",
+  "p": "n",
+  "i": "/ˈkædi/",
+  "m": "người vác gậy golf",
+  "e": "The golfer asked his caddie which club to use.",
+  "t": "Người chơi golf hỏi người vác gậy nên dùng cây gậy nào."
+ },
+ {
+  "w": "handicap",
+  "p": "n",
+  "i": "/ˈhændikæp/",
+  "m": "điểm chấp (golf)",
+  "e": "My golf handicap has dropped since I started taking lessons.",
+  "t": "Điểm chấp golf của tôi đã giảm từ khi tôi bắt đầu học."
+ },
+ {
+  "w": "equestrian",
+  "p": "adj",
+  "i": "/ɪˈkwestriən/",
+  "m": "(thuộc) môn cưỡi ngựa",
+  "e": "She trains horses for equestrian competitions.",
+  "t": "Cô ấy huấn luyện ngựa cho các cuộc thi cưỡi ngựa."
+ },
+ {
+  "w": "heckle",
+  "p": "v",
+  "i": "/ˈhekəl/",
+  "m": "la ó, chế nhạo",
+  "e": "Some fans began to heckle the referee after the penalty.",
+  "t": "Một số cổ động viên bắt đầu la ó trọng tài sau quả phạt đền."
+ },
+ {
+  "w": "heavyweight",
+  "p": "n",
+  "i": "/ˈheviweɪt/",
+  "m": "võ sĩ hạng nặng",
+  "e": "The heavyweight champion defended his title in front of a huge crowd.",
+  "t": "Nhà vô địch hạng nặng bảo vệ đai trước đám đông khổng lồ."
+ },
+ {
+  "w": "toned",
+  "p": "adj",
+  "i": "/toʊnd/",
+  "m": "săn chắc",
+  "e": "Swimming keeps your arms and shoulders strong and toned.",
+  "t": "Bơi lội giúp tay và vai khỏe và săn chắc."
+ },
+ {
+  "w": "crossbar",
+  "p": "n",
+  "i": "/ˈkrɔːsbɑːr/",
+  "m": "xà ngang (khung thành)",
+  "e": "His shot hit the crossbar and bounced away.",
+  "t": "Cú sút của anh ấy dội xà ngang bật ra ngoài."
+ },
+ {
+  "w": "standings",
+  "p": "n",
+  "i": "/ˈstændɪŋz/",
+  "m": "bảng xếp hạng",
+  "e": "After the win, the team moved to the top of the standings.",
+  "t": "Sau chiến thắng, đội bóng vươn lên đầu bảng xếp hạng."
+ },
+ {
+  "w": "tie-breaker",
+  "p": "n",
+  "i": "/ˈtaɪ ˌbreɪkər/",
+  "m": "loạt phân định thắng thua",
+  "e": "The first set was decided by a tense tie-breaker.",
+  "t": "Set đầu tiên được định đoạt bằng loạt tie-break căng thẳng."
+ },
+ {
+  "w": "nail-biting",
+  "p": "adj",
+  "i": "/ˈneɪl ˌbaɪtɪŋ/",
+  "m": "gay cấn, nghẹt thở",
+  "e": "It was a nail-biting finish, with both teams level until the end.",
+  "t": "Đó là một cái kết nghẹt thở, hai đội hòa nhau đến phút chót."
+ },
+ {
+  "w": "rout",
+  "p": "n",
+  "i": "/raʊt/",
+  "m": "trận thua tan tác",
+  "e": "The match turned into a rout as the visitors scored seven goals.",
+  "t": "Trận đấu biến thành cuộc thảm bại khi đội khách ghi bảy bàn."
+ },
+ {
+  "w": "match-fixing",
+  "p": "n",
+  "i": "/ˈmætʃ ˌfɪksɪŋ/",
+  "m": "dàn xếp tỷ số",
+  "e": "Several players were banned for life for match-fixing.",
+  "t": "Một số cầu thủ bị cấm thi đấu vĩnh viễn vì dàn xếp tỷ số."
+ },
+ {
+  "w": "formation",
+  "p": "n",
+  "i": "/fɔːrˈmeɪʃən/",
+  "m": "đội hình",
+  "e": "The coach changed the formation at half-time to strengthen the defense.",
+  "t": "Huấn luyện viên thay đổi đội hình giữa hiệp để củng cố hàng phòng ngự."
+ },
+ {
+  "w": "cardio",
+  "p": "n",
+  "i": "/ˈkɑːrdioʊ/",
+  "m": "bài tập tim mạch",
+  "e": "I do thirty minutes of cardio on the treadmill every morning.",
+  "t": "Mỗi sáng tôi tập tim mạch ba mươi phút trên máy chạy bộ."
  }
 ]

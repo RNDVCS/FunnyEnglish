@@ -189,5 +189,64 @@
     "m": "nông thôn"
    }
   ]
+ },
+ {
+  "title": "Helping Out at the Food Bank",
+  "vi": "Giúp một tay ở ngân hàng thực phẩm",
+  "type": "conversation",
+  "sp": [
+   {
+    "n": "Hanh",
+    "g": "f"
+   },
+   {
+    "n": "Peter",
+    "g": "m"
+   }
+  ],
+  "text": "A: Peter, you look tired. Busy weekend? B: Yes, but in a good way. I've started [volunteering] at the food bank on Saturdays. A: Really? I didn't know we had one in this neighborhood. Who [relies] on it? B: All sorts of people. Some are [homeless], but many have jobs. Rents have gone up so much that lots of working families are facing real [hardship]. A: That's awful. I'd [assumed] it was mainly for unemployed people. B: So had I. Some people also come in just for a chat, because [isolation] is a big problem, especially for the elderly. A: What do you actually do there? B: I sort donations and pack boxes. It's hard work, but the atmosphere is lovely. A: I'd love to get [involved]. Do they need more help? B: Definitely. They're short of drivers for deliveries, and they're planning a [fundraising] concert next month. A: I could drive. I've got a car and my Sunday mornings are free. B: Perfect. Come with me on Saturday and I'll introduce you to the manager.",
+  "tr": "A: Peter, trông anh mệt thế. Cuối tuần bận lắm à? B: Ừ, nhưng là bận theo kiểu tích cực. Anh bắt đầu làm tình nguyện ở ngân hàng thực phẩm vào các ngày thứ Bảy. A: Thật à? Em không biết khu mình có một chỗ như thế. Ai dựa vào đó để sống vậy? B: Đủ kiểu người. Có người vô gia cư, nhưng nhiều người vẫn có việc làm. Tiền thuê nhà tăng cao đến mức nhiều gia đình đi làm đang gặp cảnh khó khăn thực sự. A: Thật tệ. Em cứ cho rằng chỗ đó chủ yếu dành cho người thất nghiệp. B: Anh cũng từng nghĩ thế. Có người còn đến chỉ để trò chuyện, vì sự cô đơn là một vấn đề lớn, nhất là với người cao tuổi. A: Thế anh thực sự làm gì ở đó? B: Anh phân loại đồ quyên góp và đóng thùng. Công việc vất vả nhưng không khí rất dễ chịu. A: Em rất muốn tham gia. Họ có cần thêm người không? B: Chắc chắn rồi. Họ đang thiếu tài xế đi giao hàng, và họ đang lên kế hoạch cho một buổi hòa nhạc gây quỹ vào tháng sau. A: Em có thể lái xe. Em có ô tô và sáng Chủ nhật em rảnh. B: Tuyệt quá. Thứ Bảy đi cùng anh nhé, anh sẽ giới thiệu em với người quản lý.",
+  "g": [
+   {
+    "p": "v",
+    "i": "/ˌvɑlənˈtɪrɪŋ/",
+    "m": "làm tình nguyện"
+   },
+   {
+    "p": "v",
+    "i": "/rɪˈlaɪz/",
+    "m": "dựa vào, trông cậy vào"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈhoʊmləs/",
+    "m": "vô gia cư"
+   },
+   {
+    "p": "n",
+    "i": "/ˈhɑrdʃɪp/",
+    "m": "cảnh khó khăn"
+   },
+   {
+    "p": "v",
+    "i": "/əˈsumd/",
+    "m": "cho rằng, đinh ninh"
+   },
+   {
+    "p": "n",
+    "i": "/ˌaɪsəˈleɪʃən/",
+    "m": "sự cô đơn, cô lập"
+   },
+   {
+    "p": "adj",
+    "i": "/ɪnˈvɑlvd/",
+    "m": "tham gia"
+   },
+   {
+    "p": "n",
+    "i": "/ˈfʌndˌreɪzɪŋ/",
+    "m": "việc gây quỹ"
+   }
+  ]
  }
 ]

@@ -135,5 +135,69 @@
     "m": "khiêm nhường"
    }
   ]
+ },
+ {
+  "title": "Discussion: Adult Children Living at Home",
+  "vi": "Thảo luận: Con cái trưởng thành sống cùng bố mẹ",
+  "type": "discussion",
+  "sp": [
+   {
+    "n": "Isla",
+    "g": "f"
+   },
+   {
+    "n": "Khanh",
+    "g": "m"
+   }
+  ],
+  "text": "A: Have you looked at the survey on adult children living with their parents? It frames the trend as a sign of [infantilization]. B: I have, and I found that framing rather [ethnocentric]. In many cultures multigenerational living is the norm, not a failure to grow up. A: That's a fair criticism. The sample was drawn entirely from one Western country, so its conclusions can hardly be [generalized]. B: Exactly. The questions were rather [loaded] as well. They asked about dependency but never about mutual support, like grandparents providing childcare. A: So the study may [inadvertently] treat as a problem arrangements that are actually beneficial. B: That's my reading. Though I'd concede that soaring rents are a genuine [impetus], not merely cultural preference. A: Agreed. Perhaps we should distinguish between people who choose to live together and those who are [compelled] to. B: Good idea. The qualitative studies suggest the latter often experience more [friction] and lower wellbeing. A: Then our essay could argue that the arrangement itself matters less than whether it's voluntary. B: Nicely put. That's a far more [tenable] thesis than the survey's.",
+  "tr": "A: Cậu đã xem cuộc khảo sát về con cái trưởng thành sống cùng bố mẹ chưa? Nó coi xu hướng này là dấu hiệu của sự trẻ con hóa. B: Xem rồi, và tớ thấy cách nhìn đó khá lấy văn hóa của mình làm trung tâm. Ở nhiều nền văn hóa, nhiều thế hệ sống chung là chuyện bình thường, chứ không phải là không chịu trưởng thành. A: Lời phê bình đó xác đáng. Mẫu khảo sát được lấy hoàn toàn từ một nước phương Tây, nên các kết luận của nó khó mà khái quát hóa được. B: Chính xác. Các câu hỏi cũng khá mang tính dẫn dắt. Họ hỏi về sự phụ thuộc nhưng không bao giờ hỏi về sự hỗ trợ lẫn nhau, như ông bà trông cháu chẳng hạn. A: Vậy nghiên cứu này có thể đã vô tình coi những cách sống thực ra có lợi là một vấn đề. B: Tớ hiểu là vậy. Dù tớ thừa nhận giá thuê nhà tăng vọt là một động lực thực sự, chứ không chỉ là sở thích văn hóa. A: Đồng ý. Có lẽ ta nên phân biệt giữa những người chọn sống cùng nhau và những người buộc phải làm thế. B: Ý hay. Các nghiên cứu định tính cho thấy nhóm thứ hai thường gặp nhiều xích mích hơn và có mức độ hạnh phúc thấp hơn. A: Vậy bài luận của chúng ta có thể lập luận rằng bản thân cách sống không quan trọng bằng việc nó có tự nguyện hay không. B: Nói hay lắm. Đó là một luận điểm đứng vững hơn nhiều so với luận điểm của cuộc khảo sát.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ɪnˌfæntələˈzeɪʃən/",
+    "m": "sự trẻ con hóa"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌɛθnoʊˈsɛntrɪk/",
+    "m": "lấy văn hóa mình làm trung tâm"
+   },
+   {
+    "p": "v",
+    "i": "/ˈdʒɛnərəˌlaɪzd/",
+    "m": "được khái quát hóa"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈloʊdɪd/",
+    "m": "mang tính dẫn dắt (câu hỏi)"
+   },
+   {
+    "p": "adv",
+    "i": "/ˌɪnədˈvɜrtəntli/",
+    "m": "một cách vô tình"
+   },
+   {
+    "p": "n",
+    "i": "/ˈɪmpətəs/",
+    "m": "động lực thúc đẩy"
+   },
+   {
+    "p": "v",
+    "i": "/kəmˈpɛld/",
+    "m": "bị buộc phải"
+   },
+   {
+    "p": "n",
+    "i": "/ˈfrɪkʃən/",
+    "m": "sự xích mích, va chạm"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈtɛnəbəl/",
+    "m": "có thể đứng vững"
+   }
+  ]
  }
 ]

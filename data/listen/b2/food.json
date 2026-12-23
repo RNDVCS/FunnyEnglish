@@ -199,5 +199,64 @@
     "m": "đồ ăn mang về"
    }
   ]
+ },
+ {
+  "title": "Planning a Dinner Party",
+  "vi": "Lên thực đơn cho bữa tiệc tối",
+  "type": "conversation",
+  "sp": [
+   {
+    "n": "Lan",
+    "g": "f"
+   },
+   {
+    "n": "Tom",
+    "g": "m"
+   }
+  ],
+  "text": "A: Tom, I'm hosting a dinner on Friday and I need help with the menu. Mai's coming, and she's [vegan] now. B: No problem. What about a vegetable curry? It's [filling], and nobody misses the meat. A: Good idea, but it can't be too spicy. My dad won't touch anything with chili in it. B: Then I'll make it creamy with coconut milk instead. It won't be [bland], I promise. A: Perfect. Should we have an [appetizer] as well? B: How about vegetable dumplings? You can help me [knead] the dough. A: Sure, as long as you don't laugh at my cooking skills. What about dessert? B: Fresh mango. It's perfectly [ripe] at the moment, and it's healthier than cake. A: My brother will complain, though. He's always [craving] chocolate. B: Fine, I'll pick up some dark chocolate too. And any [leftovers] can go home with your guests. A: You're a lifesaver, Tom.",
+  "tr": "A: Tom ơi, thứ Sáu này mình tổ chức một bữa tối và cần cậu giúp lên thực đơn. Mai sẽ đến, mà giờ bạn ấy ăn chay thuần rồi. B: Không sao. Món cà ri rau củ thì sao? Món đó ăn rất chắc bụng, và chẳng ai thấy thiếu thịt cả. A: Ý hay, nhưng không được cay quá. Bố mình không động vào món nào có ớt đâu. B: Vậy mình sẽ nấu cho béo ngậy bằng nước cốt dừa thay vào đó. Mình hứa sẽ không nhạt nhẽo đâu. A: Tuyệt. Chúng ta có nên làm thêm món khai vị không? B: Làm bánh há cảo nhân rau thì sao? Cậu có thể giúp mình nhào bột. A: Được thôi, miễn là cậu đừng cười tài nấu nướng của mình. Còn món tráng miệng thì sao? B: Xoài tươi. Bây giờ xoài đang chín ngon, mà lại lành mạnh hơn bánh ngọt. A: Nhưng em trai mình sẽ phàn nàn đấy. Nó lúc nào cũng thèm sô-cô-la. B: Được rồi, mình sẽ mua thêm ít sô-cô-la đen. Còn đồ ăn thừa thì khách có thể mang về. A: Cậu đúng là cứu tinh của mình, Tom.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˈviɡən/",
+    "m": "ăn chay thuần"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈfɪlɪŋ/",
+    "m": "chắc bụng, no lâu"
+   },
+   {
+    "p": "adj",
+    "i": "/blænd/",
+    "m": "nhạt nhẽo"
+   },
+   {
+    "p": "n",
+    "i": "/ˈæpəˌtaɪzɚ/",
+    "m": "món khai vị"
+   },
+   {
+    "p": "v",
+    "i": "/nid/",
+    "m": "nhào (bột)"
+   },
+   {
+    "p": "adj",
+    "i": "/raɪp/",
+    "m": "chín"
+   },
+   {
+    "p": "v",
+    "i": "/ˈkreɪvɪŋ/",
+    "m": "thèm"
+   },
+   {
+    "p": "n",
+    "i": "/ˈlɛftˌoʊvɚz/",
+    "m": "đồ ăn thừa"
+   }
+  ]
  }
 ]

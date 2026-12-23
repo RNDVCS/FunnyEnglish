@@ -130,5 +130,73 @@
     "m": "sự đô thị hóa"
    }
   ]
+ },
+ {
+  "title": "Regeneration or Displacement?",
+  "vi": "Tái thiết hay đẩy người dân đi?",
+  "type": "discussion",
+  "sp": [
+   {
+    "n": "Tutor",
+    "g": "m"
+   },
+   {
+    "n": "Chloe",
+    "g": "f"
+   },
+   {
+    "n": "Bao",
+    "g": "m"
+   }
+  ],
+  "text": "A: So, you've both been looking at the regeneration of the old riverside district. What have you found so far? B: The physical changes are striking. Old [derelict] warehouses have become apartments and cafes, and the streets feel much safer. C: But that's only half the picture. Rents have nearly doubled, and many long-term residents have been [displaced]. A: So you're [interpreting] the same changes quite differently. That's fine, as long as each claim is grounded in evidence. B: I'll admit my sources are mostly from the city council, and they're bound to present it [favorably]. C: Whereas I've relied on interviews with tenants who were forced out, which isn't exactly [impartial] either. A: Good, you're both aware of the bias. How could you get a more [objective] measure? C: We could track [census] data over ten years. That would show who actually lives there now. B: And maybe look at whether local shops survived or were [priced] out. A: Excellent. Then your report can [evaluate] whether the benefits outweigh the social costs. C: So we don't necessarily have to choose a side? A: Not at the start. Let the data guide your conclusion.",
+  "tr": "A: Vậy là hai em đã nghiên cứu về việc tái thiết khu ven sông cũ. Đến giờ các em tìm thấy gì? B: Những thay đổi về hạ tầng rất đáng chú ý. Những nhà kho cũ bỏ hoang đã trở thành căn hộ và quán cà phê, và đường phố có cảm giác an toàn hơn nhiều. C: Nhưng đó mới chỉ là một nửa bức tranh. Giá thuê đã tăng gần gấp đôi, và nhiều cư dân lâu năm đã bị buộc phải rời đi. A: Vậy là các em đang diễn giải cùng những thay đổi đó theo cách khá khác nhau. Điều đó không sao, miễn là mỗi nhận định đều dựa trên bằng chứng. B: Em thừa nhận là nguồn của em chủ yếu đến từ hội đồng thành phố, và chắc chắn họ sẽ trình bày theo hướng có lợi. C: Còn em thì dựa vào phỏng vấn những người thuê nhà bị buộc phải chuyển đi, mà như thế cũng chẳng hẳn là khách quan. A: Tốt, cả hai em đều nhận thức được sự thiên lệch. Làm thế nào để có một thước đo khách quan hơn? C: Bọn em có thể theo dõi dữ liệu điều tra dân số trong mười năm. Điều đó sẽ cho thấy ai thực sự đang sống ở đó bây giờ. B: Và có thể xem các cửa hàng địa phương còn trụ lại được hay đã bị giá cả đẩy đi. A: Tuyệt vời. Khi đó báo cáo của các em có thể đánh giá xem lợi ích có vượt quá cái giá xã hội hay không. C: Vậy là bọn em không nhất thiết phải chọn phe ạ? A: Lúc đầu thì chưa. Hãy để dữ liệu dẫn dắt kết luận của các em.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˈdɛrəˌlɪkt/",
+    "m": "bỏ hoang, đổ nát"
+   },
+   {
+    "p": "v",
+    "i": "/dɪsˈpleɪst/",
+    "m": "bị buộc phải rời đi"
+   },
+   {
+    "p": "v",
+    "i": "/ɪnˈtɝprɪtɪŋ/",
+    "m": "diễn giải"
+   },
+   {
+    "p": "adv",
+    "i": "/ˈfeɪvərəbli/",
+    "m": "theo hướng có lợi"
+   },
+   {
+    "p": "adj",
+    "i": "/ɪmˈpɑrʃəl/",
+    "m": "khách quan, không thiên vị"
+   },
+   {
+    "p": "adj",
+    "i": "/əbˈdʒɛktɪv/",
+    "m": "khách quan"
+   },
+   {
+    "p": "n",
+    "i": "/ˈsɛnsəs/",
+    "m": "điều tra dân số"
+   },
+   {
+    "p": "v",
+    "i": "/praɪst/",
+    "m": "bị đẩy đi (vì giá quá cao)"
+   },
+   {
+    "p": "v",
+    "i": "/ɪˈvæljuˌeɪt/",
+    "m": "đánh giá"
+   }
+  ]
  }
 ]

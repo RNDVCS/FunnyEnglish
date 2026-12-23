@@ -189,5 +189,59 @@
     "m": "trộm cắp vặt trong cửa hàng"
    }
   ]
+ },
+ {
+  "title": "Returning a Faulty Coffee Machine",
+  "vi": "Trả lại chiếc máy pha cà phê bị lỗi",
+  "type": "conversation",
+  "sp": [
+   {
+    "n": "Sales Assistant",
+    "g": "m"
+   },
+   {
+    "n": "Hoa",
+    "g": "f"
+   }
+  ],
+  "text": "A: Good afternoon. How can I help? B: Hi. I bought this coffee machine here last week, and it's already [faulty]. It leaks every time I use it. A: I'm sorry about that. Do you have the [receipt]? B: Yes, here it is. I'd like a [refund], please, not a replacement. A: Let me check. Hmm, it was bought in the sale, so it isn't [refundable]. But I can exchange it or give you a store [voucher]. B: Really? Nobody mentioned that at the checkout. And it's still under [guarantee], isn't it? A: It is, for two years. That means we can repair or replace it. B: Honestly, I don't want the same model again. The online reviews say it's really [flimsy]. A: I understand. Let me have a word with my manager. B: Sure, I'll wait here. A: Good news. Since it broke so quickly, she's agreed to give you your money back. B: That's great. Thanks for sorting it out. A: You're welcome. It should appear in your account within five working days.",
+  "tr": "A: Chào chị. Tôi có thể giúp gì cho chị? B: Chào anh. Tuần trước tôi mua chiếc máy pha cà phê này ở đây, mà nó đã bị lỗi rồi. Lần nào dùng nó cũng rò nước. A: Tôi rất tiếc về chuyện đó. Chị có mang hóa đơn không? B: Có, đây ạ. Tôi muốn được hoàn tiền, chứ không muốn đổi cái khác. A: Để tôi kiểm tra. Hừm, sản phẩm này được mua trong đợt giảm giá nên không được hoàn tiền. Nhưng tôi có thể đổi cho chị hoặc đưa chị một phiếu mua hàng của cửa hàng. B: Thật sao? Lúc thanh toán chẳng ai nói với tôi điều đó cả. Mà máy vẫn còn trong thời gian bảo hành, đúng không? A: Đúng vậy, bảo hành hai năm. Nghĩa là chúng tôi có thể sửa hoặc thay máy mới. B: Thật lòng thì tôi không muốn lấy lại đúng mẫu này nữa. Các bài đánh giá trên mạng nói nó rất kém chắc chắn. A: Tôi hiểu. Để tôi trao đổi với quản lý. B: Vâng, tôi sẽ đợi ở đây. A: Tin vui đây. Vì máy hỏng quá nhanh nên chị ấy đồng ý hoàn tiền cho chị. B: Tuyệt quá. Cảm ơn anh đã giải quyết giúp. A: Không có gì ạ. Tiền sẽ về tài khoản của chị trong vòng năm ngày làm việc.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˈfɔlti/",
+    "m": "bị lỗi"
+   },
+   {
+    "p": "n",
+    "i": "/rɪˈsit/",
+    "m": "hóa đơn"
+   },
+   {
+    "p": "n",
+    "i": "/ˈriˌfʌnd/",
+    "m": "khoản hoàn tiền"
+   },
+   {
+    "p": "adj",
+    "i": "/rɪˈfʌndəbəl/",
+    "m": "có thể hoàn tiền"
+   },
+   {
+    "p": "n",
+    "i": "/ˈvaʊtʃɚ/",
+    "m": "phiếu mua hàng"
+   },
+   {
+    "p": "n",
+    "i": "/ˌɡɛrənˈti/",
+    "m": "sự bảo hành"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈflɪmzi/",
+    "m": "mỏng manh, kém chắc chắn"
+   }
+  ]
  }
 ]

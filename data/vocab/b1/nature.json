@@ -478,5 +478,61 @@
   "m": "nổi, trôi",
   "e": "Dry leaves float slowly down the river.",
   "t": "Những chiếc lá khô trôi chậm xuôi dòng sông."
+ },
+ {
+  "w": "bull",
+  "p": "n",
+  "i": "/bʊl/",
+  "m": "bò đực",
+  "e": "The farmer keeps a big black bull.",
+  "t": "Người nông dân nuôi một con bò đực đen to lớn."
+ },
+ {
+  "w": "calf",
+  "p": "n",
+  "i": "/kæf/",
+  "m": "con bê",
+  "e": "The cow stood next to her newborn calf.",
+  "t": "Con bò cái đứng cạnh con bê mới sinh."
+ },
+ {
+  "w": "hut",
+  "p": "n",
+  "i": "/hʌt/",
+  "m": "túp lều",
+  "e": "We stayed in a wooden hut in the forest.",
+  "t": "Chúng tôi ở trong một túp lều gỗ trong rừng."
+ },
+ {
+  "w": "keeper",
+  "p": "n",
+  "i": "/ˈkiːpər/",
+  "m": "người trông coi (vườn thú)",
+  "e": "The zoo keeper feeds the lions every afternoon.",
+  "t": "Người trông coi vườn thú cho sư tử ăn mỗi chiều."
+ },
+ {
+  "w": "pig",
+  "p": "n",
+  "i": "/pɪɡ/",
+  "m": "con lợn",
+  "e": "A fat pig was sleeping in the mud.",
+  "t": "Một con lợn béo đang ngủ trong bùn."
+ },
+ {
+  "w": "southern",
+  "p": "adj",
+  "i": "/ˈsʌðərn/",
+  "m": "(thuộc) phía nam",
+  "e": "Many rare birds live in the southern forests.",
+  "t": "Nhiều loài chim quý hiếm sống trong các khu rừng phía nam."
+ },
+ {
+  "w": "rubbish bin",
+  "p": "n",
+  "i": "/ˈrʌbɪʃ bɪn/",
+  "m": "thùng rác",
+  "e": "Please put your litter in the rubbish bin.",
+  "t": "Vui lòng bỏ rác vào thùng rác."
  }
 ]

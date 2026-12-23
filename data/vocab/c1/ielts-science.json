@@ -318,5 +318,85 @@
   "m": "nguồn tài trợ công",
   "e": "Basic research depends heavily on public funding because profits are uncertain.",
   "t": "Nghiên cứu cơ bản phụ thuộc nhiều vào nguồn tài trợ công vì lợi nhuận không chắc chắn."
+ },
+ {
+  "w": "unmanned",
+  "p": "adj",
+  "i": "/ʌnˈmænd/",
+  "m": "không người lái",
+  "e": "An unmanned spacecraft is far cheaper than a crewed mission.",
+  "t": "Một tàu vũ trụ không người lái rẻ hơn nhiều so với một sứ mệnh có phi hành đoàn."
+ },
+ {
+  "w": "tangible",
+  "p": "adj",
+  "i": "/ˈtændʒəbəl/",
+  "m": "hữu hình, cụ thể",
+  "e": "Taxpayers want to see tangible benefits from expensive space programs.",
+  "t": "Người nộp thuế muốn thấy những lợi ích cụ thể từ các chương trình không gian tốn kém."
+ },
+ {
+  "w": "ethicist",
+  "p": "n",
+  "i": "/ˈeθɪsɪst/",
+  "m": "nhà đạo đức học",
+  "e": "One leading ethicist warned that gene editing could widen social inequality.",
+  "t": "Một nhà đạo đức học hàng đầu cảnh báo rằng chỉnh sửa gen có thể làm gia tăng bất bình đẳng xã hội."
+ },
+ {
+  "w": "untested",
+  "p": "adj",
+  "i": "/ʌnˈtestɪd/",
+  "m": "chưa được kiểm chứng",
+  "e": "Patients should not be given untested drugs without their consent.",
+  "t": "Không nên cho bệnh nhân dùng thuốc chưa được kiểm chứng mà không có sự đồng ý của họ."
+ },
+ {
+  "w": "layperson",
+  "p": "n",
+  "i": "/ˈleɪˌpɜːrsən/",
+  "m": "người không chuyên",
+  "e": "Scientists should explain their findings in terms a layperson can understand.",
+  "t": "Các nhà khoa học nên giải thích phát hiện của mình bằng những từ ngữ mà người không chuyên có thể hiểu."
+ },
+ {
+  "w": "popularize",
+  "p": "v",
+  "i": "/ˈpɑːpjələraɪz/",
+  "m": "phổ biến hóa, đại chúng hóa",
+  "e": "Television documentaries have helped to popularize science among young people.",
+  "t": "Phim tài liệu truyền hình đã góp phần phổ biến khoa học đến giới trẻ."
+ },
+ {
+  "w": "viability",
+  "p": "n",
+  "i": "/ˌvaɪəˈbɪləti/",
+  "m": "tính khả thi",
+  "e": "Researchers are testing the commercial viability of lab-grown meat.",
+  "t": "Các nhà nghiên cứu đang thử nghiệm tính khả thi thương mại của thịt nuôi cấy trong phòng thí nghiệm."
+ },
+ {
+  "w": "ethical implications",
+  "p": "n",
+  "i": "/ˌeθɪkəl ˌɪmplɪˈkeɪʃənz/",
+  "m": "những hệ lụy về đạo đức",
+  "e": "The ethical implications of cloning humans are deeply troubling.",
+  "t": "Những hệ lụy đạo đức của việc nhân bản người là vô cùng đáng lo ngại."
+ },
+ {
+  "w": "cost-benefit analysis",
+  "p": "n",
+  "i": "/ˌkɔːst ˈbenɪfɪt əˌnæləsɪs/",
+  "m": "phân tích chi phí và lợi ích",
+  "e": "A careful cost-benefit analysis should come before any major space project.",
+  "t": "Cần có một phân tích chi phí và lợi ích cẩn thận trước bất kỳ dự án không gian lớn nào."
+ },
+ {
+  "w": "intellectual property",
+  "p": "n",
+  "i": "/ˌɪntəˌlektʃuəl ˈprɑːpərti/",
+  "m": "sở hữu trí tuệ",
+  "e": "Strong intellectual property laws encourage companies to invest in research.",
+  "t": "Luật sở hữu trí tuệ chặt chẽ khuyến khích các công ty đầu tư vào nghiên cứu."
  }
 ]

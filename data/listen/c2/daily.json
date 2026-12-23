@@ -194,5 +194,64 @@
     "m": "sờn cũ"
    }
   ]
+ },
+ {
+  "title": "Up at the Crack of Dawn",
+  "vi": "Dậy từ tờ mờ sáng",
+  "type": "conversation",
+  "sp": [
+   {
+    "n": "Mai",
+    "g": "f"
+   },
+   {
+    "n": "Tom",
+    "g": "m"
+   }
+  ],
+  "text": "A: You were up at the crack of dawn again. Please tell me you haven't joined one of those early-rising cults. B: Guilty as charged, I'm afraid. Cold shower, journaling, ten minutes of meditation. It's all meant to cure my [procrastination]. A: And has it? Because from where I'm standing, you spent most of last night [dithering] over which podcast to fall asleep to. B: Fair point. Though I'd argue the routine itself isn't the problem. It's that by nine o'clock I'm already [frazzled] from all the self-improvement. A: So the cure is more exhausting than the disease. That's rather on brand for you. B: Says the woman who hits snooze five times and then [trudges] to the station looking thoroughly [bleary-eyed]. A: I prefer to think of it as pacing myself. Besides, a little [torpor] first thing in the morning never hurt anyone. B: Maybe not, but the daily [grind] doesn't wait for you to wake up properly. A: True. Still, I'd rather be late and sane than punctual and [insufferable]. B: I'll choose to take that as a compliment.",
+  "tr": "A: Cậu lại dậy từ tờ mờ sáng rồi. Làm ơn nói với tớ là cậu chưa gia nhập mấy cái hội sùng bái dậy sớm đó đi. B: Tớ xin nhận tội. Tắm nước lạnh, viết nhật ký, thiền mười phút. Tất cả là để chữa cái tật trì hoãn của tớ. A: Thế đã chữa được chưa? Vì theo những gì tớ thấy thì tối qua cậu dành gần hết thời gian để lưỡng lự xem nên nghe podcast nào cho dễ ngủ. B: Công nhận. Dù vậy tớ cho rằng bản thân thói quen không phải là vấn đề. Vấn đề là mới chín giờ tớ đã kiệt sức vì đủ thứ hoạt động tự hoàn thiện bản thân rồi. A: Vậy là thuốc chữa còn mệt hơn cả bệnh. Đúng là rất đúng chất cậu. B: Nói thế mà là người bấm báo thức lại năm lần rồi lê bước ra ga với đôi mắt nhắm mắt mở. A: Tớ thích coi đó là giữ sức hơn. Với lại, sáng sớm hơi uể oải một chút thì có hại gì ai đâu. B: Có thể là không, nhưng vòng quay cơm áo hằng ngày đâu có chờ cậu tỉnh hẳn. A: Đúng thế. Nhưng tớ thà đi muộn mà tỉnh táo còn hơn đúng giờ mà khó ưa không chịu nổi. B: Tớ sẽ chọn coi đó là một lời khen.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/proʊˌkræstəˈneɪʃən/",
+    "m": "sự trì hoãn, chần chừ"
+   },
+   {
+    "p": "v",
+    "i": "/ˈdɪðərɪŋ/",
+    "m": "lưỡng lự, do dự"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈfræzəld/",
+    "m": "kiệt sức, rối bời"
+   },
+   {
+    "p": "v",
+    "i": "/ˈtrʌdʒɪz/",
+    "m": "lê bước nặng nhọc"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈblɪriˌaɪd/",
+    "m": "mắt nhắm mắt mở, ngái ngủ"
+   },
+   {
+    "p": "n",
+    "i": "/ˈtɔrpər/",
+    "m": "trạng thái uể oải, lờ đờ"
+   },
+   {
+    "p": "n",
+    "i": "/ɡraɪnd/",
+    "m": "vòng quay công việc nhàm chán"
+   },
+   {
+    "p": "adj",
+    "i": "/ɪnˈsʌfərəbəl/",
+    "m": "khó chịu không chịu nổi"
+   }
+  ]
  }
 ]

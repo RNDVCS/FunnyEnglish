@@ -310,5 +310,21 @@
   "m": "chương trình truyền hình",
   "e": "What is your favorite TV show?",
   "t": "Chương trình truyền hình yêu thích của bạn là gì?"
+ },
+ {
+  "w": "newsstand",
+  "p": "n",
+  "i": "/ˈnuːzˌstænd/",
+  "m": "quầy báo",
+  "e": "I bought a magazine at the newsstand.",
+  "t": "Tôi mua một cuốn tạp chí ở quầy báo."
+ },
+ {
+  "w": "postmark",
+  "p": "n",
+  "i": "/ˈpoʊstˌmɑːrk/",
+  "m": "dấu bưu điện",
+  "e": "The postmark shows the letter came from Hue.",
+  "t": "Dấu bưu điện cho thấy lá thư được gửi từ Huế."
  }
 ]

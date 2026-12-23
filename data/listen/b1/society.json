@@ -174,5 +174,64 @@
     "m": "phần bình luận"
    }
   ]
+ },
+ {
+  "title": "Helping at the Soup Kitchen",
+  "vi": "Phụ giúp ở bếp ăn từ thiện",
+  "type": "conversation",
+  "sp": [
+   {
+    "n": "Huong",
+    "g": "f"
+   },
+   {
+    "n": "Alex",
+    "g": "m"
+   }
+  ],
+  "text": "A: Alex, are you free on Saturday morning? B: I think so. Why? A: I [volunteer] at a soup kitchen in my district, and we need some extra help this week. B: What do you do there? A: We cook and serve free meals for [homeless] people and old people who live alone. B: Who pays for the food? Is it the [government]? A: No, it's run by a local [charity]. Shops and restaurants [donate] food, and people give money too. B: How many people come? A: Around a hundred every Saturday. It's sad that there's so much [poverty] in a big city. B: I agree. I've always wanted to do something for the [community]. A: Great! You don't need any experience. Just bring an apron and a big smile. B: What time should I [arrive]? A: Seven o'clock. It's early, but you'll feel great afterwards. B: Count me in.",
+  "tr": "A: Alex, sáng thứ Bảy cậu có rảnh không? B: Chắc là có. Sao thế? A: Tớ làm tình nguyện ở một bếp ăn từ thiện trong quận, và tuần này bọn tớ cần thêm người giúp. B: Ở đó cậu làm gì? A: Bọn tớ nấu và phát bữa ăn miễn phí cho người vô gia cư và người già sống một mình. B: Ai trả tiền thức ăn? Có phải chính phủ không? A: Không, bếp do một tổ chức từ thiện địa phương điều hành. Các cửa hàng và nhà hàng quyên góp thức ăn, và mọi người cũng góp tiền. B: Có bao nhiêu người đến? A: Khoảng một trăm người mỗi thứ Bảy. Thật buồn khi ở thành phố lớn lại có nhiều cảnh nghèo đói như vậy. B: Tớ đồng ý. Tớ luôn muốn làm điều gì đó cho cộng đồng. A: Tuyệt! Cậu không cần kinh nghiệm gì đâu. Chỉ cần mang tạp dề và một nụ cười thật tươi. B: Mấy giờ tớ nên có mặt? A: Bảy giờ. Hơi sớm, nhưng sau đó cậu sẽ thấy rất vui. B: Tính cả tớ nhé.",
+  "g": [
+   {
+    "p": "v",
+    "i": "/ˌvɑlənˈtɪr/",
+    "m": "làm tình nguyện"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈhoʊmləs/",
+    "m": "vô gia cư"
+   },
+   {
+    "p": "n",
+    "i": "/ˈɡʌvərnmənt/",
+    "m": "chính phủ"
+   },
+   {
+    "p": "n",
+    "i": "/ˈtʃærəti/",
+    "m": "tổ chức từ thiện"
+   },
+   {
+    "p": "v",
+    "i": "/ˈdoʊneɪt/",
+    "m": "quyên góp"
+   },
+   {
+    "p": "n",
+    "i": "/ˈpɑvərti/",
+    "m": "sự nghèo đói"
+   },
+   {
+    "p": "n",
+    "i": "/kəˈmjunəti/",
+    "m": "cộng đồng"
+   },
+   {
+    "p": "v",
+    "i": "/əˈraɪv/",
+    "m": "đến nơi, có mặt"
+   }
+  ]
  }
 ]

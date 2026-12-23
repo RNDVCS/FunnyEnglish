@@ -478,5 +478,221 @@
   "m": "phòng đôi",
   "e": "We booked a double room with a sea view.",
   "t": "Chúng tôi đã đặt một phòng đôi nhìn ra biển."
+ },
+ {
+  "w": "northeast",
+  "p": "n",
+  "i": "/ˌnɔːrθˈiːst/",
+  "m": "phía đông bắc",
+  "e": "The village is in the northeast of the country.",
+  "t": "Ngôi làng nằm ở phía đông bắc của đất nước."
+ },
+ {
+  "w": "northwest",
+  "p": "n",
+  "i": "/ˌnɔːrθˈwest/",
+  "m": "phía tây bắc",
+  "e": "We drove to the mountains in the northwest.",
+  "t": "Chúng tôi lái xe đến vùng núi ở phía tây bắc."
+ },
+ {
+  "w": "southeast",
+  "p": "n",
+  "i": "/ˌsaʊθˈiːst/",
+  "m": "phía đông nam",
+  "e": "A strong wind is coming from the southeast.",
+  "t": "Một cơn gió mạnh đang thổi đến từ hướng đông nam."
+ },
+ {
+  "w": "southwest",
+  "p": "n",
+  "i": "/ˌsaʊθˈwest/",
+  "m": "phía tây nam",
+  "e": "The airport is to the southwest of the city.",
+  "t": "Sân bay nằm ở phía tây nam thành phố."
+ },
+ {
+  "w": "signpost",
+  "p": "n",
+  "i": "/ˈsaɪnpoʊst/",
+  "m": "cột chỉ đường",
+  "e": "Follow the signpost to the old castle.",
+  "t": "Hãy đi theo cột chỉ đường đến lâu đài cổ."
+ },
+ {
+  "w": "van",
+  "p": "n",
+  "i": "/væn/",
+  "m": "xe tải nhỏ, xe thùng",
+  "e": "They moved all their furniture in a van.",
+  "t": "Họ chuyển toàn bộ đồ đạc bằng một chiếc xe tải nhỏ."
+ },
+ {
+  "w": "windscreen",
+  "p": "n",
+  "i": "/ˈwɪndskriːn/",
+  "m": "kính chắn gió (ô tô)",
+  "e": "Heavy rain was pouring down the windscreen.",
+  "t": "Mưa to đang trút xuống kính chắn gió."
+ },
+ {
+  "w": "turning",
+  "p": "n",
+  "i": "/ˈtɜːrnɪŋ/",
+  "m": "chỗ rẽ, ngã rẽ",
+  "e": "Take the second turning on the left.",
+  "t": "Hãy rẽ vào ngã rẽ thứ hai bên trái."
+ },
+ {
+  "w": "nearby",
+  "p": "adv",
+  "i": "/ˌnɪrˈbaɪ/",
+  "m": "ở gần đây",
+  "e": "Excuse me, is there a bank nearby?",
+  "t": "Xin lỗi, có ngân hàng nào ở gần đây không?"
+ },
+ {
+  "w": "safely",
+  "p": "adv",
+  "i": "/ˈseɪfli/",
+  "m": "(một cách) an toàn",
+  "e": "Please drive safely in the heavy rain.",
+  "t": "Hãy lái xe an toàn dưới trời mưa to."
+ },
+ {
+  "w": "permitted",
+  "p": "adj",
+  "i": "/pərˈmɪtɪd/",
+  "m": "được phép",
+  "e": "Pets are not permitted on the train.",
+  "t": "Thú cưng không được phép lên tàu."
+ },
+ {
+  "w": "on board",
+  "p": "phr",
+  "i": "/ɑːn ˈbɔːrd/",
+  "m": "trên tàu, trên máy bay",
+  "e": "There were two hundred passengers on board.",
+  "t": "Có hai trăm hành khách trên máy bay."
+ },
+ {
+  "w": "on vacation",
+  "p": "phr",
+  "i": "/ɑːn veɪˈkeɪʃən/",
+  "m": "đang đi nghỉ",
+  "e": "My family will be on vacation next week.",
+  "t": "Tuần tới gia đình tôi sẽ đi nghỉ."
+ },
+ {
+  "w": "single room",
+  "p": "n",
+  "i": "/ˈsɪŋɡəl ruːm/",
+  "m": "phòng đơn",
+  "e": "I'd like to book a single room for two nights.",
+  "t": "Tôi muốn đặt một phòng đơn trong hai đêm."
+ },
+ {
+  "w": "backpacking",
+  "p": "n",
+  "i": "/ˈbækpækɪŋ/",
+  "m": "du lịch ba lô",
+  "e": "They went backpacking around Asia last summer.",
+  "t": "Họ đã đi du lịch ba lô vòng quanh châu Á vào mùa hè năm ngoái."
+ },
+ {
+  "w": "direct",
+  "p": "adj",
+  "i": "/dəˈrekt/",
+  "m": "thẳng (không dừng), trực tiếp",
+  "e": "Is there a direct flight to London?",
+  "t": "Có chuyến bay thẳng đến Luân Đôn không?"
+ },
+ {
+  "w": "eastern",
+  "p": "adj",
+  "i": "/ˈiːstərn/",
+  "m": "(thuộc) phía đông",
+  "e": "We visited a small town in the eastern mountains.",
+  "t": "Chúng tôi đã ghé thăm một thị trấn nhỏ ở vùng núi phía đông."
+ },
+ {
+  "w": "entry",
+  "p": "n",
+  "i": "/ˈentri/",
+  "m": "sự vào cửa, lối vào",
+  "e": "Entry to the museum is free on Sundays.",
+  "t": "Vào cửa bảo tàng miễn phí vào các ngày Chủ nhật."
+ },
+ {
+  "w": "handlebars",
+  "p": "n",
+  "i": "/ˈhændəlbɑːrz/",
+  "m": "tay lái (xe đạp, xe máy)",
+  "e": "Hold the handlebars with both hands.",
+  "t": "Hãy cầm tay lái bằng cả hai tay."
+ },
+ {
+  "w": "jet",
+  "p": "n",
+  "i": "/dʒet/",
+  "m": "máy bay phản lực",
+  "e": "A huge jet flew low over our house.",
+  "t": "Một chiếc máy bay phản lực khổng lồ bay thấp qua nhà chúng tôi."
+ },
+ {
+  "w": "incredible",
+  "p": "adj",
+  "i": "/ɪnˈkredəbəl/",
+  "m": "tuyệt vời, khó tin",
+  "e": "The view from the mountain top was incredible.",
+  "t": "Quang cảnh từ đỉnh núi thật tuyệt vời."
+ },
+ {
+  "w": "charter",
+  "p": "adj",
+  "i": "/ˈtʃɑːrtər/",
+  "m": "(chuyến bay) thuê riêng",
+  "e": "We flew to the island on a charter flight.",
+  "t": "Chúng tôi bay ra đảo trên một chuyến bay thuê riêng."
+ },
+ {
+  "w": "location",
+  "p": "n",
+  "i": "/loʊˈkeɪʃən/",
+  "m": "vị trí, địa điểm",
+  "e": "The hotel is in a perfect location near the beach.",
+  "t": "Khách sạn nằm ở vị trí lý tưởng gần bãi biển."
+ },
+ {
+  "w": "get in",
+  "p": "phr",
+  "i": "/ɡet ˈɪn/",
+  "m": "lên (xe), vào",
+  "e": "Get in the car, or we'll be late!",
+  "t": "Lên xe đi, không thì chúng ta sẽ muộn!"
+ },
+ {
+  "w": "pavement",
+  "p": "n",
+  "i": "/ˈpeɪvmənt/",
+  "m": "vỉa hè",
+  "e": "Always walk on the pavement, not in the road.",
+  "t": "Luôn đi bộ trên vỉa hè, không đi dưới lòng đường."
+ },
+ {
+  "w": "parking",
+  "p": "n",
+  "i": "/ˈpɑːrkɪŋ/",
+  "m": "việc đỗ xe",
+  "e": "Parking is free at the hotel.",
+  "t": "Đỗ xe ở khách sạn được miễn phí."
+ },
+ {
+  "w": "road sign",
+  "p": "n",
+  "i": "/ˈroʊd saɪn/",
+  "m": "biển báo giao thông",
+  "e": "Drivers must obey every road sign.",
+  "t": "Tài xế phải tuân theo mọi biển báo giao thông."
  }
 ]

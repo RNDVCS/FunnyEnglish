@@ -318,5 +318,85 @@
   "m": "hậu quả ngoài ý muốn",
   "e": "Releasing genetically modified mosquitoes could have unintended consequences for ecosystems.",
   "t": "Việc thả muỗi biến đổi gen có thể gây ra những hậu quả ngoài ý muốn cho hệ sinh thái."
+ },
+ {
+  "w": "curiosity-driven",
+  "p": "adj",
+  "i": "/ˌkjʊriˈɑːsəti ˌdrɪvən/",
+  "m": "xuất phát từ sự tò mò (nghiên cứu)",
+  "e": "Many breakthroughs began as curiosity-driven research with no obvious application.",
+  "t": "Nhiều đột phá khởi đầu từ những nghiên cứu xuất phát từ sự tò mò, không có ứng dụng rõ ràng."
+ },
+ {
+  "w": "falsifiability",
+  "p": "n",
+  "i": "/ˌfɔːlsəˌfaɪəˈbɪləti/",
+  "m": "tính có thể bác bỏ (của giả thuyết)",
+  "e": "Popper argued that falsifiability separates genuine science from pseudoscience.",
+  "t": "Popper cho rằng tính có thể bác bỏ là thứ phân biệt khoa học thực thụ với ngụy khoa học."
+ },
+ {
+  "w": "gain-of-function",
+  "p": "adj",
+  "i": "/ˌɡeɪn əv ˈfʌŋkʃən/",
+  "m": "tăng cường chức năng (mầm bệnh)",
+  "e": "Critics want tighter controls on gain-of-function experiments with dangerous viruses.",
+  "t": "Giới phê bình muốn kiểm soát chặt hơn các thí nghiệm tăng cường chức năng trên virus nguy hiểm."
+ },
+ {
+  "w": "reductionist",
+  "p": "adj",
+  "i": "/rɪˈdʌkʃənɪst/",
+  "m": "giản lược hóa",
+  "e": "A purely reductionist approach cannot explain consciousness, some philosophers argue.",
+  "t": "Một số triết gia cho rằng cách tiếp cận thuần túy giản lược không thể giải thích được ý thức."
+ },
+ {
+  "w": "longitudinal",
+  "p": "adj",
+  "i": "/ˌlɑːndʒəˈtuːdənəl/",
+  "m": "theo dõi dài hạn (nghiên cứu)",
+  "e": "A longitudinal study followed the same children for over thirty years.",
+  "t": "Một nghiên cứu theo dõi dài hạn đã quan sát cùng một nhóm trẻ trong hơn ba mươi năm."
+ },
+ {
+  "w": "anti-science",
+  "p": "adj",
+  "i": "/ˌænti ˈsaɪəns/",
+  "m": "bài khoa học",
+  "e": "Anti-science sentiment spread rapidly during the vaccine debate.",
+  "t": "Tâm lý bài khoa học lan nhanh trong cuộc tranh luận về vắc xin."
+ },
+ {
+  "w": "techno-fix",
+  "p": "n",
+  "i": "/ˈteknoʊ ˌfɪks/",
+  "m": "giải pháp công nghệ chữa cháy",
+  "e": "Geoengineering is often criticized as a risky techno-fix for climate change.",
+  "t": "Địa kỹ thuật khí hậu thường bị chỉ trích là một giải pháp công nghệ chữa cháy đầy rủi ro cho biến đổi khí hậu."
+ },
+ {
+  "w": "conflict of interest",
+  "p": "n",
+  "i": "/ˌkɑːnflɪkt əv ˈɪntrəst/",
+  "m": "xung đột lợi ích",
+  "e": "Researchers must declare any conflict of interest when publishing industry-funded studies.",
+  "t": "Các nhà nghiên cứu phải khai báo mọi xung đột lợi ích khi công bố các nghiên cứu do doanh nghiệp tài trợ."
+ },
+ {
+  "w": "citizen science",
+  "p": "n",
+  "i": "/ˌsɪtɪzən ˈsaɪəns/",
+  "m": "khoa học cộng đồng (dân tham gia nghiên cứu)",
+  "e": "Through citizen science, volunteers help astronomers classify millions of galaxies.",
+  "t": "Thông qua khoa học cộng đồng, các tình nguyện viên giúp giới thiên văn phân loại hàng triệu thiên hà."
+ },
+ {
+  "w": "scientific literacy",
+  "p": "n",
+  "i": "/ˌsaɪənˈtɪfɪk ˈlɪtərəsi/",
+  "m": "hiểu biết khoa học phổ thông",
+  "e": "Improving scientific literacy helps citizens resist misleading health claims.",
+  "t": "Nâng cao hiểu biết khoa học giúp người dân cưỡng lại những tuyên bố sức khỏe gây hiểu lầm."
  }
 ]

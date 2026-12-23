@@ -189,5 +189,69 @@
     "m": "liên doanh, dự án kinh doanh"
    }
   ]
+ },
+ {
+  "title": "The Four-Day Week Trial",
+  "vi": "Thử nghiệm tuần làm việc bốn ngày",
+  "type": "conversation",
+  "sp": [
+   {
+    "n": "Rachel",
+    "g": "f"
+   },
+   {
+    "n": "Khoa",
+    "g": "m"
+   }
+  ],
+  "text": "A: Have you read the email about the four-day week trial? I'm genuinely excited. B: I've read it. I'm a bit more [skeptical], to be honest. Squeezing five days of work into four sounds like a recipe for [burnout]. A: That's not quite how it's meant to work, though. The idea is to cut out pointless meetings and boost [productivity]. B: In theory, yes. But our clients still expect answers on Fridays. Someone will have to be on call. A: True, we'd need to [stagger] our days off. B: And what happens to [appraisals]? If output is measured differently, some people could look worse on paper. A: I think that's exactly what the trial is for. They'll track results for six months before deciding anything. B: Fair enough. I suppose I'm worried it'll turn into [unpaid] overtime on Thursday nights. A: That's a legitimate concern. You should raise it at the [consultation] meeting next week. B: I might. If they can guarantee realistic [workloads], I'd be happy to give it a go. A: See? You're halfway to being a [convert] already.",
+  "tr": "A: Anh đọc email về đợt thử nghiệm tuần làm việc bốn ngày chưa? Em thực sự rất hào hứng. B: Anh đọc rồi. Nói thật, anh thì hoài nghi hơn một chút. Dồn năm ngày làm việc vào bốn ngày nghe như công thức dẫn đến kiệt sức. A: Nhưng ý tưởng đâu phải vậy. Mục đích là cắt bỏ những cuộc họp vô ích và nâng cao năng suất. B: Về lý thuyết thì đúng. Nhưng khách hàng vẫn mong được trả lời vào thứ Sáu. Sẽ phải có người trực. A: Đúng, mình sẽ cần bố trí ngày nghỉ so le nhau. B: Còn việc đánh giá nhân viên thì sao? Nếu kết quả công việc được đo theo cách khác, một số người có thể trông kém hơn trên giấy tờ. A: Em nghĩ đó chính là mục đích của đợt thử nghiệm. Họ sẽ theo dõi kết quả trong sáu tháng trước khi quyết định bất cứ điều gì. B: Cũng được. Chắc anh chỉ lo nó sẽ biến thành làm thêm giờ không lương vào các tối thứ Năm. A: Đó là mối lo chính đáng. Anh nên nêu ra ở buổi họp lấy ý kiến tuần tới. B: Có thể anh sẽ nêu. Nếu họ đảm bảo khối lượng công việc hợp lý, anh sẵn lòng thử. A: Thấy chưa? Anh sắp thành người ủng hộ rồi đấy.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˈskɛptɪkəl/",
+    "m": "hoài nghi"
+   },
+   {
+    "p": "n",
+    "i": "/ˈbɝnˌaʊt/",
+    "m": "sự kiệt sức"
+   },
+   {
+    "p": "n",
+    "i": "/ˌproʊdʌkˈtɪvəti/",
+    "m": "năng suất"
+   },
+   {
+    "p": "v",
+    "i": "/ˈstæɡər/",
+    "m": "bố trí so le, lệch nhau"
+   },
+   {
+    "p": "n",
+    "i": "/əˈpreɪzəlz/",
+    "m": "việc đánh giá nhân viên"
+   },
+   {
+    "p": "adj",
+    "i": "/ʌnˈpeɪd/",
+    "m": "không được trả lương"
+   },
+   {
+    "p": "n",
+    "i": "/ˌkɑnsəlˈteɪʃən/",
+    "m": "sự lấy ý kiến, tham vấn"
+   },
+   {
+    "p": "n",
+    "i": "/ˈwɝkˌloʊdz/",
+    "m": "khối lượng công việc"
+   },
+   {
+    "p": "n",
+    "i": "/ˈkɑnvɝt/",
+    "m": "người đổi ý sang ủng hộ"
+   }
+  ]
  }
 ]

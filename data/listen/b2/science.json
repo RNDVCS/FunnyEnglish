@@ -184,5 +184,64 @@
     "m": "nhà vật lý"
    }
   ]
+ },
+ {
+  "title": "Watching a Meteor Shower",
+  "vi": "Ngắm mưa sao băng",
+  "type": "interview",
+  "sp": [
+   {
+    "n": "Host",
+    "g": "m"
+   },
+   {
+    "n": "Elena Rossi",
+    "g": "f"
+   }
+  ],
+  "text": "A: There's a meteor shower tonight, and my guest is astronomer Elena Rossi. Elena, what exactly will people see? B: Bright streaks of light across the sky. They're tiny pieces of dust left behind by a [comet], and they burn up when they hit our atmosphere. A: Will we need a [telescope]? B: Not at all. The naked eye is best, because you can [observe] a much wider area of the sky. A: Does anything ever reach the [surface]? B: Occasionally. Larger pieces survive and land as meteorites. A few have even left a [crater]. A: Should we be worried about a big asteroid hitting Earth? B: The risk is very small. Researchers [track] thousands of objects, and none of them is in a dangerous [orbit] at the moment. A: That's reassuring. Any tips for tonight? B: Get away from city lights, give your eyes twenty minutes to adjust, and be patient. The best time is just before dawn. A: And if it's cloudy? B: Then I'm afraid the shower won't be [visible]. Try again tomorrow night.",
+  "tr": "A: Tối nay có mưa sao băng, và khách mời của tôi là nhà thiên văn học Elena Rossi. Elena, chính xác thì mọi người sẽ thấy gì? B: Những vệt sáng rực vụt qua bầu trời. Đó là những mảnh bụi nhỏ xíu do một sao chổi để lại, và chúng bốc cháy khi lao vào bầu khí quyển của chúng ta. A: Chúng ta có cần kính thiên văn không? B: Hoàn toàn không. Mắt thường là tốt nhất, vì bạn có thể quan sát một vùng trời rộng hơn nhiều. A: Có mảnh nào rơi được xuống bề mặt Trái Đất không? B: Thỉnh thoảng có. Những mảnh lớn hơn sống sót và rơi xuống thành thiên thạch. Một vài mảnh thậm chí còn để lại hố va chạm. A: Chúng ta có nên lo về việc một tiểu hành tinh lớn đâm vào Trái Đất không? B: Nguy cơ rất nhỏ. Các nhà nghiên cứu theo dõi hàng nghìn thiên thể, và hiện tại không có cái nào nằm trên quỹ đạo nguy hiểm. A: Thật yên tâm. Chị có lời khuyên nào cho tối nay không? B: Hãy tránh xa ánh đèn thành phố, cho mắt hai mươi phút để thích nghi, và kiên nhẫn. Thời điểm đẹp nhất là ngay trước bình minh. A: Thế nếu trời nhiều mây thì sao? B: Vậy thì e là sẽ không nhìn thấy mưa sao băng đâu. Hãy thử lại vào tối mai nhé.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈkɑmɪt/",
+    "m": "sao chổi"
+   },
+   {
+    "p": "n",
+    "i": "/ˈtɛləˌskoʊp/",
+    "m": "kính thiên văn"
+   },
+   {
+    "p": "v",
+    "i": "/əbˈzɝv/",
+    "m": "quan sát"
+   },
+   {
+    "p": "n",
+    "i": "/ˈsɝfəs/",
+    "m": "bề mặt"
+   },
+   {
+    "p": "n",
+    "i": "/ˈkreɪtɚ/",
+    "m": "hố va chạm"
+   },
+   {
+    "p": "v",
+    "i": "/træk/",
+    "m": "theo dõi"
+   },
+   {
+    "p": "n",
+    "i": "/ˈɔrbɪt/",
+    "m": "quỹ đạo"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈvɪzəbəl/",
+    "m": "có thể nhìn thấy"
+   }
+  ]
  }
 ]

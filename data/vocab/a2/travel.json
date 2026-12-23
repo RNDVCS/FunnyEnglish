@@ -318,5 +318,133 @@
   "m": "vé khứ hồi",
   "e": "I bought a return ticket to Hanoi.",
   "t": "Tôi đã mua một vé khứ hồi đi Hà Nội."
+ },
+ {
+  "w": "bicycle",
+  "p": "n",
+  "i": "/ˈbaɪsɪkəl/",
+  "m": "xe đạp",
+  "e": "My father rides his bicycle to work.",
+  "t": "Bố tôi đạp xe đạp đi làm."
+ },
+ {
+  "w": "crossing",
+  "p": "n",
+  "i": "/ˈkrɔːsɪŋ/",
+  "m": "chuyến vượt (sông, biển)",
+  "e": "The ferry crossing takes about an hour.",
+  "t": "Chuyến phà qua sông mất khoảng một tiếng."
+ },
+ {
+  "w": "roundabout",
+  "p": "n",
+  "i": "/ˈraʊndəˌbaʊt/",
+  "m": "vòng xuyến, bùng binh",
+  "e": "Turn right at the next roundabout.",
+  "t": "Rẽ phải ở vòng xuyến tiếp theo."
+ },
+ {
+  "w": "tire",
+  "p": "n",
+  "i": "/taɪɚ/",
+  "m": "lốp xe",
+  "e": "My bike has a flat tire.",
+  "t": "Xe đạp của tôi bị xẹp lốp."
+ },
+ {
+  "w": "underground",
+  "p": "adj",
+  "i": "/ˈʌndɚˌɡraʊnd/",
+  "m": "ngầm, dưới lòng đất",
+  "e": "The city is building an underground railway.",
+  "t": "Thành phố đang xây một tuyến đường sắt ngầm."
+ },
+ {
+  "w": "cycle",
+  "p": "v",
+  "i": "/ˈsaɪkəl/",
+  "m": "đạp xe",
+  "e": "I cycle to school every morning.",
+  "t": "Tôi đạp xe đến trường mỗi sáng."
+ },
+ {
+  "w": "ski",
+  "p": "v",
+  "i": "/skiː/",
+  "m": "trượt tuyết",
+  "e": "We want to ski in Japan this winter.",
+  "t": "Chúng tôi muốn đi trượt tuyết ở Nhật Bản mùa đông này."
+ },
+ {
+  "w": "tourist information",
+  "p": "n",
+  "i": "/ˌtʊrɪst ˌɪnfɚˈmeɪʃən/",
+  "m": "(quầy) thông tin du lịch",
+  "e": "Ask at the tourist information office for a map.",
+  "t": "Hãy hỏi ở văn phòng thông tin du lịch để lấy bản đồ."
+ },
+ {
+  "w": "city center",
+  "p": "n",
+  "i": "/ˌsɪti ˈsɛntɚ/",
+  "m": "trung tâm thành phố",
+  "e": "Our hotel is in the city center.",
+  "t": "Khách sạn của chúng tôi ở trung tâm thành phố."
+ },
+ {
+  "w": "train station",
+  "p": "n",
+  "i": "/ˈtreɪn ˌsteɪʃən/",
+  "m": "ga tàu hỏa",
+  "e": "Let's meet at the train station at noon.",
+  "t": "Hẹn gặp nhau ở ga tàu lúc trưa nhé."
+ },
+ {
+  "w": "gas station",
+  "p": "n",
+  "i": "/ˈɡæs ˌsteɪʃən/",
+  "m": "trạm xăng",
+  "e": "We need to stop at a gas station soon.",
+  "t": "Chúng ta cần sớm dừng lại ở một trạm xăng."
+ },
+ {
+  "w": "sailboat",
+  "p": "n",
+  "i": "/ˈseɪlˌboʊt/",
+  "m": "thuyền buồm",
+  "e": "We went out on a small sailboat.",
+  "t": "Chúng tôi ra khơi trên một chiếc thuyền buồm nhỏ."
+ },
+ {
+  "w": "houseboat",
+  "p": "n",
+  "i": "/ˈhaʊsˌboʊt/",
+  "m": "nhà thuyền",
+  "e": "We spent a night on a houseboat.",
+  "t": "Chúng tôi đã ở một đêm trên nhà thuyền."
+ },
+ {
+  "w": "lifeboat",
+  "p": "n",
+  "i": "/ˈlaɪfˌboʊt/",
+  "m": "xuồng cứu sinh",
+  "e": "Everyone got into the lifeboat quickly.",
+  "t": "Mọi người nhanh chóng lên xuồng cứu sinh."
+ },
+ {
+  "w": "headlight",
+  "p": "n",
+  "i": "/ˈhɛdˌlaɪt/",
+  "m": "đèn pha (xe)",
+  "e": "Turn on your headlight when it gets dark.",
+  "t": "Hãy bật đèn pha khi trời tối."
+ },
+ {
+  "w": "walkway",
+  "p": "n",
+  "i": "/ˈwɔːkˌweɪ/",
+  "m": "lối đi bộ",
+  "e": "There is a covered walkway to the station.",
+  "t": "Có một lối đi bộ có mái che dẫn tới nhà ga."
  }
 ]

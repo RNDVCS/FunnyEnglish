@@ -130,5 +130,64 @@
     "m": "đăng ký"
    }
   ]
+ },
+ {
+  "title": "Booking a Place at a Coding Club",
+  "vi": "Đăng ký chỗ ở câu lạc bộ lập trình",
+  "type": "enquiry",
+  "sp": [
+   {
+    "n": "Sarah",
+    "g": "f"
+   },
+   {
+    "n": "Long",
+    "g": "m"
+   }
+  ],
+  "text": "A: Hello, Bright Kids Coding Club, Sarah speaking. B: Hi, I'm calling about your Saturday classes for children. A: Sure. How old is your child? B: My son is eleven. He loves computer games and wants to make his own. A: Perfect. In the junior group they learn to [design] simple games and [program] small robots. They also learn about online [safety]. B: Does he need any [experience]? A: Not at all. We start with the basics. B: What time are the classes? A: From nine to half past eleven, at Riverside Library. B: Should he bring his own [laptop]? A: No, we [provide] all the equipment. B: And how much does it cost? A: Sixty dollars for eight weeks. B: That's [reasonable]. Can I book a place now? A: Of course. What's your son's name? B: Minh Tran. A: And your phone number? B: Oh nine one two, four five six, seven eight nine. A: Thanks. We'll [send] you a message to confirm.",
+  "tr": "A: Xin chào, Câu lạc bộ Lập trình Bright Kids, Sarah xin nghe. B: Chào chị, tôi gọi để hỏi về các lớp học thứ Bảy dành cho trẻ em. A: Vâng. Con anh bao nhiêu tuổi ạ? B: Con trai tôi mười một tuổi. Cháu rất thích trò chơi điện tử và muốn tự làm trò chơi. A: Tuyệt quá. Ở nhóm thiếu nhi, các em học thiết kế trò chơi đơn giản và lập trình robot nhỏ. Các em cũng được học về an toàn trên mạng. B: Cháu có cần kinh nghiệm gì không? A: Hoàn toàn không ạ. Chúng tôi bắt đầu từ những điều cơ bản. B: Lớp học lúc mấy giờ ạ? A: Từ chín giờ đến mười một giờ rưỡi, tại Thư viện Riverside. B: Cháu có nên mang máy tính xách tay riêng không? A: Không cần ạ, chúng tôi cung cấp mọi thiết bị. B: Thế học phí bao nhiêu? A: Sáu mươi đô la cho tám tuần. B: Giá vậy là hợp lý. Tôi đặt chỗ ngay bây giờ được không? A: Tất nhiên. Con trai anh tên gì ạ? B: Trần Minh. A: Còn số điện thoại của anh? B: Không chín một hai, bốn năm sáu, bảy tám chín. A: Cảm ơn anh. Chúng tôi sẽ gửi tin nhắn để xác nhận.",
+  "g": [
+   {
+    "p": "v",
+    "i": "/dɪˈzaɪn/",
+    "m": "thiết kế"
+   },
+   {
+    "p": "v",
+    "i": "/ˈproʊɡræm/",
+    "m": "lập trình"
+   },
+   {
+    "p": "n",
+    "i": "/ˈseɪfti/",
+    "m": "sự an toàn"
+   },
+   {
+    "p": "n",
+    "i": "/ɪkˈspɪriəns/",
+    "m": "kinh nghiệm"
+   },
+   {
+    "p": "n",
+    "i": "/ˈlæpˌtɑp/",
+    "m": "máy tính xách tay"
+   },
+   {
+    "p": "v",
+    "i": "/prəˈvaɪd/",
+    "m": "cung cấp"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈrizənəbəl/",
+    "m": "hợp lý (về giá)"
+   },
+   {
+    "p": "v",
+    "i": "/sɛnd/",
+    "m": "gửi"
+   }
+  ]
  }
 ]

@@ -478,5 +478,245 @@
   "m": "đọc nhiều, hiểu rộng",
   "e": "Our teacher is well-read and knows a lot about history.",
   "t": "Thầy giáo chúng tôi đọc nhiều và hiểu biết rộng về lịch sử."
+ },
+ {
+  "w": "minor",
+  "p": "v",
+  "i": "/ˈmaɪnər/",
+  "m": "học ngành phụ",
+  "e": "Many students choose to minor in a foreign language.",
+  "t": "Nhiều sinh viên chọn học ngành phụ là một ngoại ngữ."
+ },
+ {
+  "w": "conjugate",
+  "p": "v",
+  "i": "/ˈkɑːndʒəɡeɪt/",
+  "m": "chia (động từ)",
+  "e": "We learned how to conjugate irregular verbs today.",
+  "t": "Hôm nay chúng tôi học cách chia động từ bất quy tắc."
+ },
+ {
+  "w": "define",
+  "p": "v",
+  "i": "/dɪˈfaɪn/",
+  "m": "định nghĩa",
+  "e": "Can you define this word in your own words?",
+  "t": "Bạn có thể định nghĩa từ này bằng lời của mình không?"
+ },
+ {
+  "w": "erase",
+  "p": "v",
+  "i": "/ɪˈreɪs/",
+  "m": "xóa, tẩy",
+  "e": "Please erase the board after the lesson.",
+  "t": "Hãy xóa bảng sau giờ học."
+ },
+ {
+  "w": "rewrite",
+  "p": "v",
+  "i": "/ˌriːˈraɪt/",
+  "m": "viết lại",
+  "e": "The teacher asked me to rewrite my essay.",
+  "t": "Cô giáo yêu cầu tôi viết lại bài luận."
+ },
+ {
+  "w": "flunk",
+  "p": "v",
+  "i": "/flʌŋk/",
+  "m": "thi trượt, thi rớt",
+  "e": "He was afraid he would flunk the math exam.",
+  "t": "Cậu ấy sợ mình sẽ trượt bài thi toán."
+ },
+ {
+  "w": "oral",
+  "p": "adj",
+  "i": "/ˈɔːrəl/",
+  "m": "vấn đáp, bằng lời nói",
+  "e": "We have an oral exam in English next week.",
+  "t": "Tuần sau chúng tôi có bài thi vấn đáp tiếng Anh."
+ },
+ {
+  "w": "multiple-choice",
+  "p": "adj",
+  "i": "/ˌmʌltəpəl ˈtʃɔɪs/",
+  "m": "trắc nghiệm",
+  "e": "The test has forty multiple-choice questions.",
+  "t": "Bài kiểm tra có bốn mươi câu hỏi trắc nghiệm."
+ },
+ {
+  "w": "brainy",
+  "p": "adj",
+  "i": "/ˈbreɪni/",
+  "m": "thông minh, sáng dạ",
+  "e": "My brainy cousin won a scholarship to study abroad.",
+  "t": "Người anh họ sáng dạ của tôi giành học bổng du học."
+ },
+ {
+  "w": "dyslexic",
+  "p": "adj",
+  "i": "/dɪsˈlɛksɪk/",
+  "m": "mắc chứng khó đọc",
+  "e": "Dyslexic students may need extra time in exams.",
+  "t": "Học sinh mắc chứng khó đọc có thể cần thêm thời gian khi thi."
+ },
+ {
+  "w": "note-taking",
+  "p": "n",
+  "i": "/ˈnoʊt ˌteɪkɪŋ/",
+  "m": "việc ghi chép",
+  "e": "Good note-taking skills help you prepare for exams.",
+  "t": "Kỹ năng ghi chép tốt giúp bạn chuẩn bị cho kỳ thi."
+ },
+ {
+  "w": "worksheet",
+  "p": "n",
+  "i": "/ˈwɝːkʃiːt/",
+  "m": "phiếu bài tập",
+  "e": "Complete the worksheet before the end of class.",
+  "t": "Hãy hoàn thành phiếu bài tập trước khi hết giờ."
+ },
+ {
+  "w": "flashcard",
+  "p": "n",
+  "i": "/ˈflæʃkɑːrd/",
+  "m": "thẻ ghi nhớ (học từ)",
+  "e": "I review new words with a flashcard app.",
+  "t": "Tôi ôn từ mới bằng một ứng dụng thẻ ghi nhớ."
+ },
+ {
+  "w": "midterm",
+  "p": "n",
+  "i": "/ˈmɪdtɝːm/",
+  "m": "bài thi giữa kỳ",
+  "e": "I have to study hard for my history midterm.",
+  "t": "Tôi phải học chăm cho bài thi giữa kỳ môn lịch sử."
+ },
+ {
+  "w": "recess",
+  "p": "n",
+  "i": "/ˈriːsɛs/",
+  "m": "giờ ra chơi",
+  "e": "The children play football during recess.",
+  "t": "Bọn trẻ chơi bóng đá trong giờ ra chơi."
+ },
+ {
+  "w": "bookworm",
+  "p": "n",
+  "i": "/ˈbʊkwɝːm/",
+  "m": "mọt sách",
+  "e": "My sister is a real bookworm who reads every night.",
+  "t": "Chị tôi đúng là một con mọt sách, tối nào cũng đọc."
+ },
+ {
+  "w": "calculus",
+  "p": "n",
+  "i": "/ˈkælkjələs/",
+  "m": "môn giải tích",
+  "e": "Calculus is the hardest subject in my course.",
+  "t": "Giải tích là môn khó nhất trong khóa học của tôi."
+ },
+ {
+  "w": "sociology",
+  "p": "n",
+  "i": "/ˌsoʊsiˈɑːlədʒi/",
+  "m": "xã hội học",
+  "e": "She is studying sociology at university.",
+  "t": "Cô ấy đang học ngành xã hội học ở đại học."
+ },
+ {
+  "w": "thesaurus",
+  "p": "n",
+  "i": "/θɪˈsɔːrəs/",
+  "m": "từ điển đồng nghĩa",
+  "e": "Use a thesaurus to find a better word.",
+  "t": "Hãy dùng từ điển đồng nghĩa để tìm một từ hay hơn."
+ },
+ {
+  "w": "dictation",
+  "p": "n",
+  "i": "/dɪkˈteɪʃən/",
+  "m": "bài chính tả",
+  "e": "The teacher gave us a short dictation in class.",
+  "t": "Cô giáo cho chúng tôi một bài chính tả ngắn trên lớp."
+ },
+ {
+  "w": "prodigy",
+  "p": "n",
+  "i": "/ˈprɑːdədʒi/",
+  "m": "thần đồng",
+  "e": "The young math prodigy entered university at fourteen.",
+  "t": "Thần đồng toán học nhỏ tuổi ấy vào đại học năm mười bốn tuổi."
+ },
+ {
+  "w": "truant",
+  "p": "n",
+  "i": "/ˈtruːənt/",
+  "m": "học sinh trốn học",
+  "e": "A truant was caught playing video games during school hours.",
+  "t": "Một học sinh trốn học bị bắt gặp chơi điện tử trong giờ học."
+ },
+ {
+  "w": "highlighter",
+  "p": "n",
+  "i": "/ˈhaɪlaɪtər/",
+  "m": "bút dạ quang đánh dấu",
+  "e": "She marked the key points with a yellow highlighter.",
+  "t": "Cô ấy đánh dấu các ý chính bằng bút dạ quang màu vàng."
+ },
+ {
+  "w": "auditorium",
+  "p": "n",
+  "i": "/ˌɔːdɪˈtɔːriəm/",
+  "m": "hội trường",
+  "e": "The graduation ceremony was held in the school auditorium.",
+  "t": "Lễ tốt nghiệp được tổ chức tại hội trường của trường."
+ },
+ {
+  "w": "study group",
+  "p": "n",
+  "i": "/ˈstʌdi ɡruːp/",
+  "m": "nhóm học tập",
+  "e": "We formed a study group to prepare for the finals.",
+  "t": "Chúng tôi lập một nhóm học tập để chuẩn bị cho kỳ thi cuối kỳ."
+ },
+ {
+  "w": "teacher's pet",
+  "p": "n",
+  "i": "/ˌtiːtʃərz ˈpɛt/",
+  "m": "học trò cưng",
+  "e": "Everyone calls him the teacher's pet.",
+  "t": "Ai cũng gọi cậu ấy là học trò cưng của thầy."
+ },
+ {
+  "w": "learn by heart",
+  "p": "phr",
+  "i": "/ˌlɝːn baɪ ˈhɑːrt/",
+  "m": "học thuộc lòng",
+  "e": "Some things you simply have to learn by heart.",
+  "t": "Có những thứ bạn đơn giản là phải học thuộc lòng."
+ },
+ {
+  "w": "sail through",
+  "p": "phr",
+  "i": "/ˌseɪl ˈθruː/",
+  "m": "vượt qua dễ dàng (kỳ thi)",
+  "e": "With enough practice, you will sail through the test.",
+  "t": "Luyện tập đủ thì bạn sẽ vượt qua bài kiểm tra dễ dàng."
+ },
+ {
+  "w": "read up on",
+  "p": "phr",
+  "i": "/ˌriːd ˈʌp ɑːn/",
+  "m": "đọc tìm hiểu kỹ về",
+  "e": "I need to read up on the topic before the seminar.",
+  "t": "Tôi cần đọc tìm hiểu kỹ về chủ đề trước buổi hội thảo."
+ },
+ {
+  "w": "pop quiz",
+  "p": "n",
+  "i": "/ˈpɑːp kwɪz/",
+  "m": "bài kiểm tra bất ngờ",
+  "e": "The teacher surprised us with a pop quiz today.",
+  "t": "Hôm nay cô giáo bất ngờ cho chúng tôi làm bài kiểm tra."
  }
 ]

@@ -478,5 +478,245 @@
   "m": "điện toán đám mây",
   "e": "Cloud computing allows small firms to rent powerful servers cheaply.",
   "t": "Điện toán đám mây cho phép các công ty nhỏ thuê máy chủ mạnh với giá rẻ."
+ },
+ {
+  "w": "synchronize",
+  "p": "v",
+  "i": "/ˈsɪŋkrənaɪz/",
+  "m": "đồng bộ hóa",
+  "e": "The app will synchronize your contacts across all devices.",
+  "t": "Ứng dụng sẽ đồng bộ danh bạ của bạn trên mọi thiết bị."
+ },
+ {
+  "w": "lag",
+  "p": "n",
+  "i": "/læɡ/",
+  "m": "độ trễ",
+  "e": "There is a slight lag between the video and the sound.",
+  "t": "Có một độ trễ nhỏ giữa hình và tiếng."
+ },
+ {
+  "w": "buffering",
+  "p": "n",
+  "i": "/ˈbʌfərɪŋ/",
+  "m": "sự tải đệm (video)",
+  "e": "Constant buffering made the movie impossible to enjoy.",
+  "t": "Việc tải đệm liên tục khiến không thể thưởng thức bộ phim."
+ },
+ {
+  "w": "peripheral",
+  "p": "n",
+  "i": "/pəˈrɪfərəl/",
+  "m": "thiết bị ngoại vi",
+  "e": "A printer is a common peripheral for home computers.",
+  "t": "Máy in là một thiết bị ngoại vi phổ biến của máy tính gia đình."
+ },
+ {
+  "w": "plug-in",
+  "p": "n",
+  "i": "/ˈplʌɡ ɪn/",
+  "m": "trình cắm thêm, phần mở rộng",
+  "e": "You need to install a plug-in to play this video.",
+  "t": "Bạn cần cài một trình cắm thêm để phát video này."
+ },
+ {
+  "w": "freeware",
+  "p": "n",
+  "i": "/ˈfriːwer/",
+  "m": "phần mềm miễn phí",
+  "e": "This photo editor is freeware, so you can download it at no cost.",
+  "t": "Trình chỉnh ảnh này là phần mềm miễn phí, nên bạn có thể tải về không mất tiền."
+ },
+ {
+  "w": "personalization",
+  "p": "n",
+  "i": "/ˌpɜːrsənələˈzeɪʃən/",
+  "m": "sự cá nhân hóa",
+  "e": "Online stores use personalization to recommend products you might like.",
+  "t": "Các cửa hàng trực tuyến dùng tính năng cá nhân hóa để gợi ý sản phẩm bạn có thể thích."
+ },
+ {
+  "w": "analytics",
+  "p": "n",
+  "i": "/ˌænəˈlɪtɪks/",
+  "m": "phân tích dữ liệu",
+  "e": "The website uses analytics to track how visitors behave.",
+  "t": "Trang web dùng công cụ phân tích dữ liệu để theo dõi hành vi khách truy cập."
+ },
+ {
+  "w": "metadata",
+  "p": "n",
+  "i": "/ˈmetədeɪtə/",
+  "m": "siêu dữ liệu",
+  "e": "Each photo contains metadata showing when and where it was taken.",
+  "t": "Mỗi bức ảnh chứa siêu dữ liệu cho biết nó được chụp khi nào và ở đâu."
+ },
+ {
+  "w": "emulator",
+  "p": "n",
+  "i": "/ˈemjəleɪtər/",
+  "m": "trình giả lập",
+  "e": "He uses an emulator to play old console games on his laptop.",
+  "t": "Anh ấy dùng trình giả lập để chơi các trò chơi máy console cũ trên laptop."
+ },
+ {
+  "w": "supercomputer",
+  "p": "n",
+  "i": "/ˈsuːpərkəmˌpjuːtər/",
+  "m": "siêu máy tính",
+  "e": "The supercomputer can perform billions of calculations per second.",
+  "t": "Siêu máy tính có thể thực hiện hàng tỷ phép tính mỗi giây."
+ },
+ {
+  "w": "humanoid",
+  "p": "n",
+  "i": "/ˈhjuːmənɔɪd/",
+  "m": "rô-bốt hình người",
+  "e": "The company has built a humanoid that can climb stairs.",
+  "t": "Công ty đã chế tạo một rô-bốt hình người có thể leo cầu thang."
+ },
+ {
+  "w": "autonomous",
+  "p": "adj",
+  "i": "/ɔːˈtɑːnəməs/",
+  "m": "tự hành, tự vận hành",
+  "e": "Autonomous vehicles are already being tested on city streets.",
+  "t": "Xe tự hành đã được thử nghiệm trên đường phố."
+ },
+ {
+  "w": "fiber-optic",
+  "p": "adj",
+  "i": "/ˌfaɪbər ˈɑːptɪk/",
+  "m": "bằng cáp quang",
+  "e": "The town finally got fiber-optic internet last year.",
+  "t": "Thị trấn cuối cùng cũng có internet cáp quang vào năm ngoái."
+ },
+ {
+  "w": "clunky",
+  "p": "adj",
+  "i": "/ˈklʌŋki/",
+  "m": "cồng kềnh, khó dùng",
+  "e": "The old software was clunky and kept crashing.",
+  "t": "Phần mềm cũ rất khó dùng và liên tục bị treo."
+ },
+ {
+  "w": "futuristic",
+  "p": "adj",
+  "i": "/ˌfjuːtʃəˈrɪstɪk/",
+  "m": "mang phong cách tương lai",
+  "e": "The new airport has a sleek, futuristic design.",
+  "t": "Sân bay mới có thiết kế bóng bẩy, mang phong cách tương lai."
+ },
+ {
+  "w": "rollout",
+  "p": "n",
+  "i": "/ˈroʊlaʊt/",
+  "m": "sự triển khai",
+  "e": "The rollout of the new network will take two years.",
+  "t": "Việc triển khai mạng mới sẽ mất hai năm."
+ },
+ {
+  "w": "crowdfunding",
+  "p": "n",
+  "i": "/ˈkraʊdfʌndɪŋ/",
+  "m": "gọi vốn cộng đồng",
+  "e": "They raised money for their invention through crowdfunding.",
+  "t": "Họ huy động tiền cho phát minh của mình qua hình thức gọi vốn cộng đồng."
+ },
+ {
+  "w": "workaround",
+  "p": "n",
+  "i": "/ˈwɜːrkəraʊnd/",
+  "m": "cách xử lý tạm thời",
+  "e": "Until the bug is fixed, try this simple workaround.",
+  "t": "Cho đến khi lỗi được sửa, hãy thử cách xử lý tạm thời đơn giản này."
+ },
+ {
+  "w": "keystroke",
+  "p": "n",
+  "i": "/ˈkiːstroʊk/",
+  "m": "lần gõ phím",
+  "e": "The spyware secretly records every keystroke you make.",
+  "t": "Phần mềm gián điệp bí mật ghi lại mọi lần gõ phím của bạn."
+ },
+ {
+  "w": "neural network",
+  "p": "phr",
+  "i": "/ˈnʊrəl ˌnetwɜːrk/",
+  "m": "mạng nơ-ron (nhân tạo)",
+  "e": "The neural network learned to recognize faces in photos.",
+  "t": "Mạng nơ-ron đã học cách nhận diện khuôn mặt trong ảnh."
+ },
+ {
+  "w": "voice assistant",
+  "p": "phr",
+  "i": "/ˈvɔɪs əˌsɪstənt/",
+  "m": "trợ lý giọng nói",
+  "e": "I asked my voice assistant to set an alarm for six.",
+  "t": "Tôi nhờ trợ lý giọng nói đặt báo thức lúc sáu giờ."
+ },
+ {
+  "w": "data center",
+  "p": "phr",
+  "i": "/ˈdeɪtə ˌsentər/",
+  "m": "trung tâm dữ liệu",
+  "e": "The new data center uses huge amounts of electricity.",
+  "t": "Trung tâm dữ liệu mới tiêu thụ lượng điện khổng lồ."
+ },
+ {
+  "w": "source code",
+  "p": "phr",
+  "i": "/ˈsɔːrs koʊd/",
+  "m": "mã nguồn",
+  "e": "The company refused to share the source code of its app.",
+  "t": "Công ty từ chối chia sẻ mã nguồn ứng dụng của mình."
+ },
+ {
+  "w": "quantum computing",
+  "p": "phr",
+  "i": "/ˌkwɑːntəm kəmˈpjuːtɪŋ/",
+  "m": "điện toán lượng tử",
+  "e": "Quantum computing could one day break today's encryption.",
+  "t": "Điện toán lượng tử một ngày nào đó có thể phá được các phương pháp mã hóa hiện nay."
+ },
+ {
+  "w": "user experience",
+  "p": "phr",
+  "i": "/ˌjuːzər ɪkˈspɪriəns/",
+  "m": "trải nghiệm người dùng",
+  "e": "The redesign greatly improved the user experience of the app.",
+  "t": "Bản thiết kế lại đã cải thiện đáng kể trải nghiệm người dùng của ứng dụng."
+ },
+ {
+  "w": "battery life",
+  "p": "phr",
+  "i": "/ˈbætəri laɪf/",
+  "m": "thời lượng pin",
+  "e": "This laptop has an impressive battery life of twelve hours.",
+  "t": "Chiếc laptop này có thời lượng pin ấn tượng tới mười hai tiếng."
+ },
+ {
+  "w": "boot up",
+  "p": "phr",
+  "i": "/ˌbuːt ˈʌp/",
+  "m": "khởi động (máy tính)",
+  "e": "My old computer takes ages to boot up.",
+  "t": "Chiếc máy tính cũ của tôi khởi động mất cả buổi."
+ },
+ {
+  "w": "data mining",
+  "p": "phr",
+  "i": "/ˈdeɪtə ˌmaɪnɪŋ/",
+  "m": "khai phá dữ liệu",
+  "e": "Retailers use data mining to predict what customers will buy.",
+  "t": "Các nhà bán lẻ dùng kỹ thuật khai phá dữ liệu để dự đoán khách hàng sẽ mua gì."
+ },
+ {
+  "w": "legacy system",
+  "p": "phr",
+  "i": "/ˈleɡəsi ˌsɪstəm/",
+  "m": "hệ thống cũ vẫn đang dùng",
+  "e": "The bank still relies on a legacy system built decades ago.",
+  "t": "Ngân hàng vẫn dựa vào một hệ thống cũ được xây dựng từ nhiều thập kỷ trước."
  }
 ]

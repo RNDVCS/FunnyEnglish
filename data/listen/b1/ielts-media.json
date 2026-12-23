@@ -135,5 +135,64 @@
     "m": "cuộc phỏng vấn"
    }
   ]
+ },
+ {
+  "title": "Tickets for a TV Quiz Show",
+  "vi": "Vé xem ghi hình chương trình đố vui",
+  "type": "enquiry",
+  "sp": [
+   {
+    "n": "Studio Assistant",
+    "g": "f"
+   },
+   {
+    "n": "Phong",
+    "g": "m"
+   }
+  ],
+  "text": "A: Hello, Channel Seven audience tickets. How can I help you? B: Hi, I'd like to be in the [audience] for the quiz show Brain Race. A: Lovely. We're [recording] new episodes on Tuesday the ninth and Thursday the eleventh. B: Thursday's better for me. How much do the [tickets] cost? A: They're [free], but you must book in advance. Doors open at six and filming starts at seven. How many people? B: Two, me and my wife. Is there an age [limit]? A: Yes, everyone must be over sixteen. Can I have your name? B: Phong Vu. A: Thanks. Please bring photo ID, and don't wear clothes with big [logos], because they look bad on [camera]. B: Can we take photos inside the [studio]? A: No, I'm afraid phones must be switched off. The studio is in Media City, next to the river. B: Great. See you on Thursday.",
+  "tr": "A: Xin chào, bộ phận vé khán giả Kênh Bảy xin nghe. Tôi có thể giúp gì cho anh? B: Chào chị, tôi muốn làm khán giả cho chương trình đố vui Brain Race. A: Hay quá. Chúng tôi sẽ ghi hình các tập mới vào thứ Ba ngày mùng chín và thứ Năm ngày mười một. B: Thứ Năm thì tiện cho tôi hơn. Vé giá bao nhiêu ạ? A: Vé miễn phí, nhưng anh phải đặt trước. Cửa mở lúc sáu giờ và bắt đầu quay lúc bảy giờ. Anh đi mấy người ạ? B: Hai người, tôi và vợ tôi. Có giới hạn độ tuổi không chị? A: Có, mọi người phải trên mười sáu tuổi. Cho tôi xin tên anh? B: Vũ Phong. A: Cảm ơn anh. Anh nhớ mang giấy tờ tùy thân có ảnh, và đừng mặc quần áo có logo lớn, vì lên hình trông không đẹp. B: Chúng tôi có được chụp ảnh trong trường quay không? A: Tiếc là không, điện thoại phải tắt. Trường quay ở khu Media City, cạnh bờ sông. B: Tuyệt. Hẹn gặp vào thứ Năm.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈɔdiəns/",
+    "m": "khán giả"
+   },
+   {
+    "p": "v",
+    "i": "/rɪˈkɔrdɪŋ/",
+    "m": "ghi hình"
+   },
+   {
+    "p": "n",
+    "i": "/ˈtɪkɪts/",
+    "m": "vé"
+   },
+   {
+    "p": "adj",
+    "i": "/fri/",
+    "m": "miễn phí"
+   },
+   {
+    "p": "n",
+    "i": "/ˈlɪmɪt/",
+    "m": "giới hạn"
+   },
+   {
+    "p": "n",
+    "i": "/ˈloʊɡoʊz/",
+    "m": "logo, biểu tượng"
+   },
+   {
+    "p": "n",
+    "i": "/ˈkæmərə/",
+    "m": "máy quay (on camera: lên hình)"
+   },
+   {
+    "p": "n",
+    "i": "/ˈstudioʊ/",
+    "m": "trường quay"
+   }
+  ]
  }
 ]

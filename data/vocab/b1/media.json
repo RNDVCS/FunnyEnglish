@@ -478,5 +478,29 @@
   "m": "chi tiết",
   "e": "The newspaper did not give any details about the accident.",
   "t": "Tờ báo không đưa ra chi tiết nào về vụ tai nạn."
+ },
+ {
+  "w": "pause",
+  "p": "v",
+  "i": "/pɔːz/",
+  "m": "tạm dừng",
+  "e": "You can pause the video at any time.",
+  "t": "Bạn có thể tạm dừng video bất cứ lúc nào."
+ },
+ {
+  "w": "turn up",
+  "p": "phr",
+  "i": "/tɜːrn ˈʌp/",
+  "m": "vặn to (âm lượng)",
+  "e": "Can you turn up the radio, please?",
+  "t": "Bạn vặn to đài lên được không?"
+ },
+ {
+  "w": "pass on",
+  "p": "phr",
+  "i": "/pæs ˈɑːn/",
+  "m": "chuyển lời, chuyển tiếp (tin)",
+  "e": "I'll pass on your message to the manager.",
+  "t": "Tôi sẽ chuyển lời nhắn của bạn tới quản lý."
  }
 ]

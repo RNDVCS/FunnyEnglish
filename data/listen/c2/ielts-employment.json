@@ -125,5 +125,64 @@
     "m": "mang tính bóc lột"
    }
   ]
+ },
+ {
+  "title": "Discussion: Evaluating the Four-Day Week Trial",
+  "vi": "Thảo luận: Đánh giá thử nghiệm tuần làm việc bốn ngày",
+  "type": "discussion",
+  "sp": [
+   {
+    "n": "Tutor",
+    "g": "f"
+   },
+   {
+    "n": "Omar",
+    "g": "m"
+   }
+  ],
+  "text": "A: Omar, your draft on the four-day working week leans heavily on the recent national trial. How confident are you in its findings? B: Fairly confident. Productivity held steady at most firms, and staff reported far less [burnout]. A: Did you consider which companies took part? B: I did, actually. They [volunteered], so they were probably sympathetic to the idea from the outset, which is a limitation I should flag. A: Quite. There's also the Hawthorne effect, since employees who know they're being observed may work harder simply to keep the [perk]. B: I hadn't thought of that. So the gains might be [transient] rather than permanent? A: Possibly. The trial only lasted six months, which is hardly long enough to draw [definitive] conclusions. B: Then perhaps I should examine countries where shorter weeks are more [entrenched], to see whether the effects persist. A: That would strengthen it considerably. And don't overlook sectors like healthcare, where a shorter week might simply mean chronic [understaffing]. B: Good point. I'll make the argument more [nuanced] and acknowledge that the model may suit some industries far better than others.",
+  "tr": "A: Omar, bản nháp của em về tuần làm việc bốn ngày dựa rất nhiều vào cuộc thử nghiệm toàn quốc gần đây. Em tin tưởng các phát hiện của nó đến mức nào? B: Khá tin tưởng ạ. Năng suất vẫn ổn định ở hầu hết các công ty, và nhân viên cho biết họ ít bị kiệt sức hơn nhiều. A: Em đã xem xét những công ty nào tham gia chưa? B: Thực ra em có xem ạ. Họ tự nguyện tham gia, nên có lẽ ngay từ đầu họ đã có thiện cảm với ý tưởng này, đó là một hạn chế em nên nêu rõ. A: Đúng vậy. Còn có cả hiệu ứng Hawthorne nữa, vì nhân viên biết mình đang bị quan sát có thể làm việc chăm chỉ hơn chỉ để giữ được phúc lợi đó. B: Em chưa nghĩ đến điều đó. Vậy những lợi ích đó có thể chỉ là nhất thời chứ không lâu dài ạ? A: Có thể. Cuộc thử nghiệm chỉ kéo dài sáu tháng, khó mà đủ lâu để rút ra kết luận chắc chắn. B: Vậy có lẽ em nên xem xét những quốc gia mà tuần làm việc ngắn hơn đã bám rễ sâu hơn, để xem tác động có duy trì được không. A: Như thế sẽ làm bài viết vững hơn đáng kể. Và đừng bỏ qua các ngành như y tế, nơi tuần làm việc ngắn hơn có thể chỉ đồng nghĩa với tình trạng thiếu nhân sự kinh niên. B: Ý hay ạ. Em sẽ làm cho lập luận có nhiều sắc thái hơn và thừa nhận rằng mô hình này có thể phù hợp với một số ngành hơn hẳn những ngành khác.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈbɜrnˌaʊt/",
+    "m": "sự kiệt sức (vì công việc)"
+   },
+   {
+    "p": "v",
+    "i": "/ˌvɑlənˈtɪrd/",
+    "m": "tự nguyện tham gia"
+   },
+   {
+    "p": "n",
+    "i": "/pɜrk/",
+    "m": "phúc lợi, đặc quyền"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈtrænʃənt/",
+    "m": "nhất thời, ngắn ngủi"
+   },
+   {
+    "p": "adj",
+    "i": "/dɪˈfɪnətɪv/",
+    "m": "dứt khoát, chắc chắn"
+   },
+   {
+    "p": "adj",
+    "i": "/ɪnˈtrɛntʃt/",
+    "m": "bám rễ sâu, ăn sâu"
+   },
+   {
+    "p": "n",
+    "i": "/ˌʌndərˈstæfɪŋ/",
+    "m": "tình trạng thiếu nhân sự"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈnuˌɑnst/",
+    "m": "có sắc thái, tinh tế"
+   }
+  ]
  }
 ]

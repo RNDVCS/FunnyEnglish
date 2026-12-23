@@ -478,5 +478,245 @@
   "m": "không dây cắm",
   "e": "This cordless vacuum cleaner is easy to carry around.",
   "t": "Chiếc máy hút bụi không dây này rất dễ mang đi khắp nơi."
+ },
+ {
+  "w": "decode",
+  "p": "v",
+  "i": "/diːˈkoʊd/",
+  "m": "giải mã",
+  "e": "Special software is needed to decode the message.",
+  "t": "Cần phần mềm đặc biệt để giải mã tin nhắn này."
+ },
+ {
+  "w": "sync",
+  "p": "v",
+  "i": "/sɪŋk/",
+  "m": "đồng bộ hóa",
+  "e": "My phone syncs my photos with my laptop automatically.",
+  "t": "Điện thoại tự động đồng bộ ảnh của tôi với máy tính xách tay."
+ },
+ {
+  "w": "zoom",
+  "p": "v",
+  "i": "/zuːm/",
+  "m": "phóng to, thu nhỏ (màn hình)",
+  "e": "You can zoom in to see the map more clearly.",
+  "t": "Bạn có thể phóng to để xem bản đồ rõ hơn."
+ },
+ {
+  "w": "undo",
+  "p": "v",
+  "i": "/ʌnˈduː/",
+  "m": "hoàn tác",
+  "e": "You can undo the last change by pressing these two keys.",
+  "t": "Bạn có thể hoàn tác thay đổi gần nhất bằng cách nhấn hai phím này."
+ },
+ {
+  "w": "refresh",
+  "p": "v",
+  "i": "/rɪˈfreʃ/",
+  "m": "làm mới, tải lại (trang)",
+  "e": "Refresh the page if the video does not load.",
+  "t": "Hãy tải lại trang nếu video không hiện lên."
+ },
+ {
+  "w": "unzip",
+  "p": "v",
+  "i": "/ʌnˈzɪp/",
+  "m": "giải nén (tệp)",
+  "e": "You need to unzip the file before you open it.",
+  "t": "Bạn cần giải nén tệp trước khi mở nó."
+ },
+ {
+  "w": "redial",
+  "p": "v",
+  "i": "/ˌriːˈdaɪəl/",
+  "m": "gọi lại (số vừa gọi)",
+  "e": "The line was busy, so I redialed the number.",
+  "t": "Máy bận nên tôi gọi lại số đó."
+ },
+ {
+  "w": "unsubscribe",
+  "p": "v",
+  "i": "/ˌʌnsəbˈskraɪb/",
+  "m": "hủy đăng ký",
+  "e": "I unsubscribed from the newsletter because it sent too many emails.",
+  "t": "Tôi đã hủy đăng ký bản tin vì nó gửi quá nhiều email."
+ },
+ {
+  "w": "analog",
+  "p": "adj",
+  "i": "/ˈænəlɔːɡ/",
+  "m": "kiểu cơ, không kỹ thuật số",
+  "e": "My grandfather still prefers his old analog watch.",
+  "t": "Ông tôi vẫn thích chiếc đồng hồ kim cũ của mình."
+ },
+ {
+  "w": "low-tech",
+  "p": "adj",
+  "i": "/ˌloʊ ˈtek/",
+  "m": "công nghệ thấp, đơn giản",
+  "e": "Sometimes a low-tech solution like paper works best.",
+  "t": "Đôi khi một giải pháp đơn giản như giấy bút lại hiệu quả nhất."
+ },
+ {
+  "w": "pirated",
+  "p": "adj",
+  "i": "/ˈpaɪrətɪd/",
+  "m": "lậu, vi phạm bản quyền",
+  "e": "It is illegal to sell pirated software.",
+  "t": "Bán phần mềm lậu là phạm pháp."
+ },
+ {
+  "w": "earbuds",
+  "p": "n",
+  "i": "/ˈɪrbʌdz/",
+  "m": "tai nghe nhét tai",
+  "e": "She listens to music through wireless earbuds.",
+  "t": "Cô ấy nghe nhạc qua tai nghe nhét tai không dây."
+ },
+ {
+  "w": "antivirus",
+  "p": "n",
+  "i": "/ˈæntiˌvaɪrəs/",
+  "m": "phần mềm diệt virus",
+  "e": "Make sure your antivirus is always up to date.",
+  "t": "Hãy đảm bảo phần mềm diệt virus của bạn luôn được cập nhật."
+ },
+ {
+  "w": "toolbar",
+  "p": "n",
+  "i": "/ˈtuːlbɑːr/",
+  "m": "thanh công cụ",
+  "e": "The print button is on the toolbar at the top.",
+  "t": "Nút in nằm trên thanh công cụ ở phía trên."
+ },
+ {
+  "w": "vlog",
+  "p": "n",
+  "i": "/vlɑːɡ/",
+  "m": "nhật ký dạng video",
+  "e": "He posts a travel vlog every week.",
+  "t": "Anh ấy đăng một video nhật ký du lịch mỗi tuần."
+ },
+ {
+  "w": "coder",
+  "p": "n",
+  "i": "/ˈkoʊdər/",
+  "m": "người viết mã, lập trình viên",
+  "e": "The company is looking for an experienced coder.",
+  "t": "Công ty đang tìm một lập trình viên có kinh nghiệm."
+ },
+ {
+  "w": "e-reader",
+  "p": "n",
+  "i": "/ˈiː ˌriːdər/",
+  "m": "máy đọc sách điện tử",
+  "e": "I can carry hundreds of books on my e-reader.",
+  "t": "Tôi có thể mang theo hàng trăm cuốn sách trên máy đọc sách điện tử."
+ },
+ {
+  "w": "pop-up",
+  "p": "n",
+  "i": "/ˈpɑːp ʌp/",
+  "m": "cửa sổ bật lên (quảng cáo)",
+  "e": "Annoying pop-ups kept appearing on the website.",
+  "t": "Những cửa sổ quảng cáo khó chịu liên tục bật lên trên trang web."
+ },
+ {
+  "w": "stylus",
+  "p": "n",
+  "i": "/ˈstaɪləs/",
+  "m": "bút cảm ứng",
+  "e": "Artists often draw on tablets with a stylus.",
+  "t": "Các họa sĩ thường vẽ trên máy tính bảng bằng bút cảm ứng."
+ },
+ {
+  "w": "ringtone",
+  "p": "n",
+  "i": "/ˈrɪŋtoʊn/",
+  "m": "nhạc chuông",
+  "e": "I didn't recognize my new ringtone at first.",
+  "t": "Lúc đầu tôi không nhận ra nhạc chuông mới của mình."
+ },
+ {
+  "w": "gigabyte",
+  "p": "n",
+  "i": "/ˈɡɪɡəbaɪt/",
+  "m": "gigabyte (đơn vị dung lượng)",
+  "e": "This phone has a hundred gigabytes of storage.",
+  "t": "Chiếc điện thoại này có một trăm gigabyte bộ nhớ."
+ },
+ {
+  "w": "thumbnail",
+  "p": "n",
+  "i": "/ˈθʌmneɪl/",
+  "m": "ảnh thu nhỏ",
+  "e": "Click on a thumbnail to see the full picture.",
+  "t": "Nhấn vào ảnh thu nhỏ để xem toàn bộ bức ảnh."
+ },
+ {
+  "w": "avatar",
+  "p": "n",
+  "i": "/ˈævətɑːr/",
+  "m": "ảnh đại diện (trên mạng)",
+  "e": "She changed her avatar to a picture of her cat.",
+  "t": "Cô ấy đổi ảnh đại diện thành hình con mèo của mình."
+ },
+ {
+  "w": "autocorrect",
+  "p": "n",
+  "i": "/ˈɔːtoʊkəˌrekt/",
+  "m": "tính năng tự sửa chính tả",
+  "e": "Autocorrect changed my message into something very strange.",
+  "t": "Tính năng tự sửa lỗi đã biến tin nhắn của tôi thành một thứ rất kỳ quặc."
+ },
+ {
+  "w": "power bank",
+  "p": "n",
+  "i": "/ˈpaʊər bæŋk/",
+  "m": "sạc dự phòng",
+  "e": "Always bring a power bank when you travel.",
+  "t": "Luôn mang theo sạc dự phòng khi đi du lịch."
+ },
+ {
+  "w": "memory card",
+  "p": "n",
+  "i": "/ˈmeməri kɑːrd/",
+  "m": "thẻ nhớ",
+  "e": "The memory card in my camera is full.",
+  "t": "Thẻ nhớ trong máy ảnh của tôi đã đầy."
+ },
+ {
+  "w": "log out",
+  "p": "phr",
+  "i": "/ˌlɔːɡ ˈaʊt/",
+  "m": "đăng xuất",
+  "e": "Remember to log out when you use a public computer.",
+  "t": "Nhớ đăng xuất khi bạn dùng máy tính công cộng."
+ },
+ {
+  "w": "airplane mode",
+  "p": "n",
+  "i": "/ˈerpleɪn moʊd/",
+  "m": "chế độ máy bay",
+  "e": "Please switch your phone to airplane mode.",
+  "t": "Vui lòng chuyển điện thoại sang chế độ máy bay."
+ },
+ {
+  "w": "error message",
+  "p": "n",
+  "i": "/ˈerər ˌmesɪdʒ/",
+  "m": "thông báo lỗi",
+  "e": "An error message appeared when I tried to save the file.",
+  "t": "Một thông báo lỗi hiện ra khi tôi cố lưu tệp."
+ },
+ {
+  "w": "webinar",
+  "p": "n",
+  "i": "/ˈwebɪnɑːr/",
+  "m": "hội thảo trực tuyến",
+  "e": "More than five hundred people joined the free webinar.",
+  "t": "Hơn năm trăm người đã tham gia buổi hội thảo trực tuyến miễn phí."
  }
 ]

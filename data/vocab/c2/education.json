@@ -478,5 +478,245 @@
   "m": "trường phái tư tưởng",
   "e": "One school of thought holds that children learn best through play.",
   "t": "Một trường phái cho rằng trẻ em học tốt nhất qua vui chơi."
+ },
+ {
+  "w": "recapitulate",
+  "p": "v",
+  "i": "/ˌriːkəˈpɪtʃəleɪt/",
+  "m": "tóm tắt lại, nhắc lại ý chính",
+  "e": "Let me briefly recapitulate the main points of today's lecture.",
+  "t": "Để tôi tóm tắt lại những ý chính của bài giảng hôm nay."
+ },
+ {
+  "w": "fathom",
+  "p": "v",
+  "i": "/ˈfæðəm/",
+  "m": "hiểu thấu, lĩnh hội",
+  "e": "I could not fathom the professor's explanation of quantum theory.",
+  "t": "Tôi không tài nào hiểu thấu lời giải thích của giáo sư về thuyết lượng tử."
+ },
+ {
+  "w": "glean",
+  "p": "v",
+  "i": "/ɡliːn/",
+  "m": "thu lượm (thông tin) từng chút",
+  "e": "Students can glean useful tips from past exam papers.",
+  "t": "Học sinh có thể thu lượm những mẹo hữu ích từ các đề thi cũ."
+ },
+ {
+  "w": "enlighten",
+  "p": "v",
+  "i": "/ɪnˈlaɪtən/",
+  "m": "khai sáng, giải thích cho hiểu",
+  "e": "Could you enlighten me about how the grading system works?",
+  "t": "Bạn có thể giải thích cho tôi hiểu hệ thống chấm điểm hoạt động thế nào không?"
+ },
+ {
+  "w": "home-school",
+  "p": "v",
+  "i": "/ˈhoʊm skuːl/",
+  "m": "tự dạy con học tại nhà",
+  "e": "Some parents decide to home-school their children after bad experiences at school.",
+  "t": "Một số phụ huynh quyết định tự dạy con tại nhà sau những trải nghiệm tồi tệ ở trường."
+ },
+ {
+  "w": "hothouse",
+  "p": "v",
+  "i": "/ˈhɑːthaʊs/",
+  "m": "ép học sớm, nhồi nhét kiến thức (trẻ)",
+  "e": "Some ambitious parents hothouse their toddlers with flashcards and tutors.",
+  "t": "Một số phụ huynh tham vọng ép con nhỏ học sớm bằng thẻ học và gia sư."
+ },
+ {
+  "w": "parse",
+  "p": "v",
+  "i": "/pɑːrs/",
+  "m": "phân tích (ngữ pháp câu)",
+  "e": "Students learned to parse complex sentences into their basic parts.",
+  "t": "Học sinh học cách phân tích những câu phức thành các thành phần cơ bản."
+ },
+ {
+  "w": "intelligentsia",
+  "p": "n",
+  "i": "/ɪnˌtelɪˈdʒentsiə/",
+  "m": "giới trí thức",
+  "e": "The university has long been home to the nation's intelligentsia.",
+  "t": "Trường đại học từ lâu đã là nơi hội tụ giới trí thức của quốc gia."
+ },
+ {
+  "w": "egghead",
+  "p": "n",
+  "i": "/ˈeɡhed/",
+  "m": "mọt sách, kẻ trí thức (giễu)",
+  "e": "He was teased as an egghead for always reading in class.",
+  "t": "Cậu bị trêu là mọt sách vì lúc nào cũng đọc sách trong lớp."
+ },
+ {
+  "w": "savant",
+  "p": "n",
+  "i": "/sæˈvɑːnt/",
+  "m": "nhà thông thái, học giả uyên bác",
+  "e": "The old savant could recite entire books from memory.",
+  "t": "Nhà thông thái già có thể đọc thuộc lòng cả cuốn sách."
+ },
+ {
+  "w": "swot",
+  "p": "n",
+  "i": "/swɑːt/",
+  "m": "kẻ học gạo (tiếng Anh Anh)",
+  "e": "My classmates called me a swot because I loved homework.",
+  "t": "Bạn cùng lớp gọi tôi là đồ học gạo vì tôi thích làm bài tập về nhà."
+ },
+ {
+  "w": "compendium",
+  "p": "n",
+  "i": "/kəmˈpendiəm/",
+  "m": "sách tổng hợp, bản tóm lược đầy đủ",
+  "e": "The textbook is a compendium of grammar rules and examples.",
+  "t": "Cuốn sách giáo khoa là một bộ tổng hợp các quy tắc ngữ pháp và ví dụ."
+ },
+ {
+  "w": "endowment",
+  "p": "n",
+  "i": "/ɪnˈdaʊmənt/",
+  "m": "quỹ hiến tặng (cho trường)",
+  "e": "The college's huge endowment funds hundreds of scholarships.",
+  "t": "Quỹ hiến tặng khổng lồ của trường cấp vốn cho hàng trăm suất học bổng."
+ },
+ {
+  "w": "symposium",
+  "p": "n",
+  "i": "/sɪmˈpoʊziəm/",
+  "m": "hội thảo chuyên đề",
+  "e": "Scholars from ten countries attended the symposium on early childhood education.",
+  "t": "Các học giả từ mười quốc gia đã dự hội thảo chuyên đề về giáo dục mầm non."
+ },
+ {
+  "w": "sophistry",
+  "p": "n",
+  "i": "/ˈsɑːfɪstri/",
+  "m": "lối ngụy biện",
+  "e": "The debate judges were not fooled by his clever sophistry.",
+  "t": "Ban giám khảo cuộc tranh biện không bị lừa bởi lối ngụy biện khéo léo của anh ta."
+ },
+ {
+  "w": "cognition",
+  "p": "n",
+  "i": "/kɑːɡˈnɪʃən/",
+  "m": "nhận thức (quá trình tư duy)",
+  "e": "Sleep plays a vital role in learning and cognition.",
+  "t": "Giấc ngủ đóng vai trò thiết yếu trong việc học tập và nhận thức."
+ },
+ {
+  "w": "taskmaster",
+  "p": "n",
+  "i": "/ˈtæskˌmæstɚ/",
+  "m": "người giao việc khắt khe",
+  "e": "Our piano teacher was a strict taskmaster who demanded daily practice.",
+  "t": "Cô giáo dạy piano của chúng tôi rất khắt khe, đòi hỏi luyện tập mỗi ngày."
+ },
+ {
+  "w": "disciple",
+  "p": "n",
+  "i": "/dɪˈsaɪpəl/",
+  "m": "môn đồ, học trò theo thầy",
+  "e": "Plato was the most famous disciple of Socrates.",
+  "t": "Platon là môn đồ nổi tiếng nhất của Socrates."
+ },
+ {
+  "w": "etymology",
+  "p": "n",
+  "i": "/ˌetəˈmɑːlədʒi/",
+  "m": "nguồn gốc của từ, từ nguyên",
+  "e": "Knowing the etymology of a word helps you remember its meaning.",
+  "t": "Biết nguồn gốc của một từ giúp bạn nhớ nghĩa của nó."
+ },
+ {
+  "w": "syllogism",
+  "p": "n",
+  "i": "/ˈsɪlədʒɪzəm/",
+  "m": "tam đoạn luận",
+  "e": "Our logic teacher began the class with a simple syllogism.",
+  "t": "Thầy dạy logic bắt đầu buổi học bằng một tam đoạn luận đơn giản."
+ },
+ {
+  "w": "schoolmarm",
+  "p": "n",
+  "i": "/ˈskuːlmɑːrm/",
+  "m": "cô giáo nghiêm khắc, cổ hủ",
+  "e": "She corrected our grammar like a stern old schoolmarm.",
+  "t": "Bà ấy sửa ngữ pháp cho chúng tôi như một cô giáo già khó tính."
+ },
+ {
+  "w": "scholarly",
+  "p": "adj",
+  "i": "/ˈskɑːlɚli/",
+  "m": "mang tính học thuật, uyên bác",
+  "e": "The professor has published dozens of scholarly articles on ancient history.",
+  "t": "Vị giáo sư đã xuất bản hàng chục bài báo học thuật về lịch sử cổ đại."
+ },
+ {
+  "w": "convoluted",
+  "p": "adj",
+  "i": "/ˈkɑːnvəluːtɪd/",
+  "m": "rối rắm, phức tạp khó hiểu",
+  "e": "The instructions for the assignment were hopelessly convoluted.",
+  "t": "Hướng dẫn làm bài tập rối rắm đến mức vô vọng."
+ },
+ {
+  "w": "lucid",
+  "p": "adj",
+  "i": "/ˈluːsɪd/",
+  "m": "sáng sủa, rõ ràng dễ hiểu",
+  "e": "Her lucid explanation made the difficult theory easy to grasp.",
+  "t": "Lời giải thích rõ ràng của cô khiến lý thuyết khó trở nên dễ nắm bắt."
+ },
+ {
+  "w": "slapdash",
+  "p": "adj",
+  "i": "/ˈslæpdæʃ/",
+  "m": "cẩu thả, làm ẩu",
+  "e": "The teacher returned his slapdash essay with a failing grade.",
+  "t": "Giáo viên trả lại bài luận làm ẩu của cậu với điểm trượt."
+ },
+ {
+  "w": "scrupulous",
+  "p": "adj",
+  "i": "/ˈskruːpjələs/",
+  "m": "tỉ mỉ, kỹ lưỡng",
+  "e": "Good researchers pay scrupulous attention to their sources.",
+  "t": "Các nhà nghiên cứu giỏi chú ý tỉ mỉ đến nguồn tư liệu của mình."
+ },
+ {
+  "w": "unlettered",
+  "p": "adj",
+  "i": "/ʌnˈletɚd/",
+  "m": "thất học, không biết chữ",
+  "e": "His unlettered grandparents insisted that all their children attend school.",
+  "t": "Ông bà không biết chữ của anh nhất quyết cho tất cả con cái đi học."
+ },
+ {
+  "w": "class clown",
+  "p": "n",
+  "i": "/ˌklæs ˈklaʊn/",
+  "m": "cây hài của lớp",
+  "e": "Our class clown could make even the strictest teacher laugh.",
+  "t": "Cây hài của lớp chúng tôi có thể khiến ngay cả giáo viên nghiêm khắc nhất bật cười."
+ },
+ {
+  "w": "food for thought",
+  "p": "n",
+  "i": "/ˌfuːd fɚ ˈθɔːt/",
+  "m": "điều đáng suy ngẫm",
+  "e": "The guest lecture gave the students plenty of food for thought.",
+  "t": "Bài giảng của khách mời mang lại cho sinh viên nhiều điều đáng suy ngẫm."
+ },
+ {
+  "w": "quick study",
+  "p": "n",
+  "i": "/ˌkwɪk ˈstʌdi/",
+  "m": "người học nhanh, tiếp thu nhanh",
+  "e": "As a quick study, she mastered the new software in a day.",
+  "t": "Vốn tiếp thu nhanh, cô thành thạo phần mềm mới chỉ trong một ngày."
  }
 ]

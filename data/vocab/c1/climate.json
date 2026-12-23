@@ -478,5 +478,245 @@
   "m": "sắp xảy ra",
   "e": "Residents were warned that a powerful storm was imminent.",
   "t": "Người dân được cảnh báo rằng một cơn bão mạnh sắp ập đến."
+ },
+ {
+  "w": "lash",
+  "p": "v",
+  "i": "/læʃ/",
+  "m": "quất mạnh, đập mạnh (mưa, gió)",
+  "e": "Strong winds continued to lash the coast throughout the night.",
+  "t": "Gió mạnh tiếp tục quất vào bờ biển suốt đêm."
+ },
+ {
+  "w": "swelter",
+  "p": "v",
+  "i": "/ˈsweltər/",
+  "m": "chịu nóng ngột ngạt",
+  "e": "Millions of people continue to swelter in the record heat.",
+  "t": "Hàng triệu người tiếp tục oằn mình trong cái nóng kỷ lục."
+ },
+ {
+  "w": "dissipate",
+  "p": "v",
+  "i": "/ˈdɪsəpeɪt/",
+  "m": "tan dần, suy yếu dần",
+  "e": "The storm is expected to dissipate before it reaches land.",
+  "t": "Cơn bão được dự báo sẽ suy yếu dần trước khi vào đất liền."
+ },
+ {
+  "w": "stockpile",
+  "p": "v",
+  "i": "/ˈstɑːkpaɪl/",
+  "m": "tích trữ",
+  "e": "Families began to stockpile food and water before the typhoon.",
+  "t": "Các gia đình bắt đầu tích trữ lương thực và nước trước cơn bão."
+ },
+ {
+  "w": "ration",
+  "p": "v",
+  "i": "/ˈræʃən/",
+  "m": "phân phối hạn chế, hạn chế dùng",
+  "e": "The city had to ration water during the long drought.",
+  "t": "Thành phố đã phải hạn chế cấp nước trong đợt hạn hán kéo dài."
+ },
+ {
+  "w": "electrify",
+  "p": "v",
+  "i": "/ɪˈlektrəfaɪ/",
+  "m": "điện khí hóa",
+  "e": "The city plans to electrify its entire bus fleet within ten years.",
+  "t": "Thành phố dự định điện khí hóa toàn bộ đội xe buýt trong vòng mười năm."
+ },
+ {
+  "w": "biomass",
+  "p": "n",
+  "i": "/ˈbaɪoʊmæs/",
+  "m": "sinh khối (làm nhiên liệu)",
+  "e": "The power plant burns biomass such as rice husks and wood chips.",
+  "t": "Nhà máy điện đốt sinh khối như trấu và dăm gỗ."
+ },
+ {
+  "w": "sequestration",
+  "p": "n",
+  "i": "/ˌsiːkwəˈstreɪʃən/",
+  "m": "sự thu giữ (khí carbon)",
+  "e": "Forests play a vital role in carbon sequestration.",
+  "t": "Rừng đóng vai trò thiết yếu trong việc thu giữ carbon."
+ },
+ {
+  "w": "plume",
+  "p": "n",
+  "i": "/pluːm/",
+  "m": "cột (khói, bụi)",
+  "e": "A huge plume of smoke rose above the burning forest.",
+  "t": "Một cột khói khổng lồ bốc lên trên khu rừng đang cháy."
+ },
+ {
+  "w": "salinization",
+  "p": "n",
+  "i": "/ˌsælənəˈzeɪʃən/",
+  "m": "sự nhiễm mặn",
+  "e": "Salinization is destroying rice fields in the Mekong Delta.",
+  "t": "Tình trạng nhiễm mặn đang tàn phá các cánh đồng lúa ở đồng bằng sông Cửu Long."
+ },
+ {
+  "w": "dike",
+  "p": "n",
+  "i": "/daɪk/",
+  "m": "con đê",
+  "e": "Villagers worked through the night to strengthen the dike.",
+  "t": "Dân làng làm việc suốt đêm để gia cố con đê."
+ },
+ {
+  "w": "floodgate",
+  "p": "n",
+  "i": "/ˈflʌdɡeɪt/",
+  "m": "cửa xả lũ",
+  "e": "Engineers opened the floodgate to release water from the dam.",
+  "t": "Các kỹ sư mở cửa xả lũ để xả nước từ đập."
+ },
+ {
+  "w": "aquifer",
+  "p": "n",
+  "i": "/ˈækwəfər/",
+  "m": "tầng ngậm nước",
+  "e": "Farmers are pumping water from the aquifer faster than rain can refill it.",
+  "t": "Nông dân đang bơm nước từ tầng ngậm nước nhanh hơn tốc độ mưa bù lại."
+ },
+ {
+  "w": "floodplain",
+  "p": "n",
+  "i": "/ˈflʌdpleɪn/",
+  "m": "vùng bãi bồi ngập lũ",
+  "e": "Building homes on a floodplain is extremely risky.",
+  "t": "Xây nhà trên vùng bãi bồi ngập lũ là cực kỳ rủi ro."
+ },
+ {
+  "w": "shoreline",
+  "p": "n",
+  "i": "/ˈʃɔːrlaɪn/",
+  "m": "đường bờ biển",
+  "e": "Rising seas are slowly eating away at the shoreline.",
+  "t": "Mực nước biển dâng đang dần bào mòn đường bờ biển."
+ },
+ {
+  "w": "dire",
+  "p": "adj",
+  "i": "/daɪr/",
+  "m": "nghiêm trọng, thảm khốc",
+  "e": "Scientists issued a dire warning about rising temperatures.",
+  "t": "Các nhà khoa học đưa ra lời cảnh báo nghiêm trọng về nhiệt độ gia tăng."
+ },
+ {
+  "w": "bleak",
+  "p": "adj",
+  "i": "/bliːk/",
+  "m": "ảm đạm, u ám",
+  "e": "Without urgent action, the future of coral reefs looks bleak.",
+  "t": "Nếu không hành động khẩn cấp, tương lai của các rạn san hô trông thật ảm đạm."
+ },
+ {
+  "w": "unseasonably",
+  "p": "adv",
+  "i": "/ʌnˈsiːzənəbli/",
+  "m": "bất thường so với mùa",
+  "e": "It has been unseasonably warm for the middle of December.",
+  "t": "Trời ấm bất thường so với giữa tháng Mười Hai."
+ },
+ {
+  "w": "flood-prone",
+  "p": "adj",
+  "i": "/ˈflʌd proʊn/",
+  "m": "dễ bị ngập lụt",
+  "e": "The government is moving families away from flood-prone areas.",
+  "t": "Chính phủ đang di dời các gia đình khỏi những vùng dễ ngập lụt."
+ },
+ {
+  "w": "zero-emission",
+  "p": "adj",
+  "i": "/ˌzɪroʊ ɪˈmɪʃən/",
+  "m": "không phát thải",
+  "e": "Only zero-emission vehicles will be allowed in the city center.",
+  "t": "Chỉ những phương tiện không phát thải mới được phép vào trung tâm thành phố."
+ },
+ {
+  "w": "storm-battered",
+  "p": "adj",
+  "i": "/ˈstɔːrm ˌbætərd/",
+  "m": "bị bão tàn phá",
+  "e": "Aid finally reached the storm-battered island on Tuesday.",
+  "t": "Hàng cứu trợ cuối cùng đã đến được hòn đảo bị bão tàn phá vào thứ Ba."
+ },
+ {
+  "w": "bear the brunt",
+  "p": "phr",
+  "i": "/ˌber ðə ˈbrʌnt/",
+  "m": "hứng chịu nặng nề nhất",
+  "e": "Poor coastal communities bear the brunt of rising sea levels.",
+  "t": "Các cộng đồng nghèo ven biển hứng chịu nặng nề nhất việc nước biển dâng."
+ },
+ {
+  "w": "make landfall",
+  "p": "phr",
+  "i": "/ˌmeɪk ˈlændfɔːl/",
+  "m": "đổ bộ vào đất liền",
+  "e": "The typhoon is expected to make landfall early on Sunday.",
+  "t": "Cơn bão dự kiến sẽ đổ bộ vào đất liền sáng sớm Chủ nhật."
+ },
+ {
+  "w": "brace for",
+  "p": "phr",
+  "i": "/ˈbreɪs fɔːr/",
+  "m": "chuẩn bị đối phó với",
+  "e": "Residents were told to brace for strong winds and flooding.",
+  "t": "Người dân được yêu cầu chuẩn bị đối phó với gió mạnh và lũ lụt."
+ },
+ {
+  "w": "ride out",
+  "p": "phr",
+  "i": "/ˌraɪd ˈaʊt/",
+  "m": "trụ vững qua (cơn bão)",
+  "e": "Many families chose to ride out the storm at home.",
+  "t": "Nhiều gia đình chọn ở nhà để trụ qua cơn bão."
+ },
+ {
+  "w": "food security",
+  "p": "phr",
+  "i": "/ˈfuːd sɪˌkjʊrəti/",
+  "m": "an ninh lương thực",
+  "e": "Droughts pose a growing threat to food security in the region.",
+  "t": "Hạn hán ngày càng đe dọa an ninh lương thực trong khu vực."
+ },
+ {
+  "w": "carbon credit",
+  "p": "phr",
+  "i": "/ˈkɑːrbən ˌkredɪt/",
+  "m": "tín chỉ carbon",
+  "e": "Each carbon credit allows a company to emit one ton of carbon dioxide.",
+  "t": "Mỗi tín chỉ carbon cho phép một công ty thải ra một tấn khí CO2."
+ },
+ {
+  "w": "crop failure",
+  "p": "phr",
+  "i": "/ˈkrɑːp ˌfeɪljər/",
+  "m": "mất mùa",
+  "e": "Years of drought led to widespread crop failure.",
+  "t": "Nhiều năm hạn hán đã dẫn đến mất mùa trên diện rộng."
+ },
+ {
+  "w": "feedback loop",
+  "p": "phr",
+  "i": "/ˈfiːdbæk luːp/",
+  "m": "vòng phản hồi",
+  "e": "Melting ice creates a feedback loop that speeds up warming.",
+  "t": "Băng tan tạo ra một vòng phản hồi khiến trái đất nóng lên nhanh hơn."
+ },
+ {
+  "w": "smolder",
+  "p": "v",
+  "i": "/ˈsmoʊldər/",
+  "m": "cháy âm ỉ",
+  "e": "Parts of the forest continued to smolder for weeks after the fire.",
+  "t": "Nhiều khu vực của khu rừng tiếp tục cháy âm ỉ hàng tuần sau vụ hỏa hoạn."
  }
 ]

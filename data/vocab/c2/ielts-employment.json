@@ -318,5 +318,85 @@
   "m": "việc làm cầm chừng",
   "e": "Quiet quitting reflects widespread disillusionment with demanding employers.",
   "t": "Xu hướng làm việc cầm chừng phản ánh sự vỡ mộng lan rộng với những nhà tuyển dụng đòi hỏi quá cao."
+ },
+ {
+  "w": "flexicurity",
+  "p": "n",
+  "i": "/ˌfleksɪˈkjʊrəti/",
+  "m": "mô hình việc làm linh hoạt kèm an sinh",
+  "e": "Denmark is often praised for its model of flexicurity in the labor market.",
+  "t": "Đan Mạch thường được ca ngợi nhờ mô hình thị trường lao động vừa linh hoạt vừa bảo đảm an sinh."
+ },
+ {
+  "w": "delayering",
+  "p": "n",
+  "i": "/diːˈleɪərɪŋ/",
+  "m": "việc cắt giảm tầng nấc quản lý",
+  "e": "The company's delayering removed several levels of middle management.",
+  "t": "Việc cắt giảm tầng nấc quản lý của công ty đã loại bỏ nhiều cấp quản lý trung gian."
+ },
+ {
+  "w": "churn",
+  "p": "n",
+  "i": "/tʃɝːn/",
+  "m": "tỷ lệ nhân viên nghỉ việc và thay mới",
+  "e": "High staff churn in call centers drives up recruitment costs.",
+  "t": "Tỷ lệ nhân viên nghỉ việc cao ở các trung tâm chăm sóc khách hàng đẩy chi phí tuyển dụng lên."
+ },
+ {
+  "w": "reskilling",
+  "p": "n",
+  "i": "/riːˈskɪlɪŋ/",
+  "m": "việc đào tạo lại kỹ năng cho nghề mới",
+  "e": "Governments must fund large-scale reskilling for workers displaced by automation.",
+  "t": "Các chính phủ phải tài trợ chương trình đào tạo lại kỹ năng quy mô lớn cho người lao động bị tự động hóa thay thế."
+ },
+ {
+  "w": "indentured",
+  "p": "adj",
+  "i": "/ɪnˈdentʃɚd/",
+  "m": "làm công theo giao kèo, trừ nợ",
+  "e": "Migrant workers in some countries live in conditions close to indentured servitude.",
+  "t": "Lao động nhập cư ở một số nước sống trong điều kiện gần như làm công trừ nợ."
+ },
+ {
+  "w": "work-to-rule",
+  "p": "n",
+  "i": "/ˌwɝːk tə ˈruːl/",
+  "m": "lãn công kiểu chỉ làm đúng quy định",
+  "e": "Train drivers began a work-to-rule that caused widespread delays.",
+  "t": "Các lái tàu bắt đầu lãn công kiểu chỉ làm đúng quy định, gây chậm trễ trên diện rộng."
+ },
+ {
+  "w": "pink-collar",
+  "p": "adj",
+  "i": "/ˌpɪŋk ˈkɑːlɚ/",
+  "m": "(nghề) thường do phụ nữ đảm nhận",
+  "e": "Pink-collar jobs such as nursing and childcare remain chronically underpaid.",
+  "t": "Những nghề thường do phụ nữ đảm nhận như điều dưỡng và trông trẻ vẫn bị trả lương thấp kéo dài."
+ },
+ {
+  "w": "in-work poverty",
+  "p": "n",
+  "i": "/ˌɪn wɝːk ˈpɑːvɚti/",
+  "m": "cảnh nghèo dù có việc làm",
+  "e": "Millions of families now experience in-work poverty despite holding several jobs.",
+  "t": "Hàng triệu gia đình hiện rơi vào cảnh nghèo dù có việc làm, thậm chí làm nhiều việc cùng lúc."
+ },
+ {
+  "w": "occupational segregation",
+  "p": "n",
+  "i": "/ˌɑːkjəˈpeɪʃənəl ˌseɡrɪˈɡeɪʃən/",
+  "m": "sự phân hóa nghề nghiệp theo giới, sắc tộc",
+  "e": "Occupational segregation explains much of the persistent gap between male and female earnings.",
+  "t": "Sự phân hóa nghề nghiệp theo giới giải thích phần lớn khoảng cách thu nhập dai dẳng giữa nam và nữ."
+ },
+ {
+  "w": "knowledge worker",
+  "p": "n",
+  "i": "/ˈnɑːlɪdʒ ˌwɝːkɚ/",
+  "m": "lao động tri thức",
+  "e": "A knowledge worker can often do the job from anywhere with an internet connection.",
+  "t": "Một lao động tri thức thường có thể làm việc ở bất cứ đâu có kết nối internet."
  }
 ]

@@ -478,5 +478,245 @@
   "m": "loài gặm nhấm",
   "e": "The squirrel is a small rodent with a bushy tail.",
   "t": "Sóc là một loài gặm nhấm nhỏ có chiếc đuôi rậm."
+ },
+ {
+  "w": "prowl",
+  "p": "v",
+  "i": "/praʊl/",
+  "m": "rình mò, lảng vảng (săn mồi)",
+  "e": "At night, foxes prowl around the farm looking for food.",
+  "t": "Ban đêm, cáo lảng vảng quanh trang trại để kiếm ăn."
+ },
+ {
+  "w": "pounce",
+  "p": "v",
+  "i": "/paʊns/",
+  "m": "vồ, chộp",
+  "e": "The cat waited patiently, ready to pounce on the mouse.",
+  "t": "Con mèo kiên nhẫn chờ đợi, sẵn sàng vồ lấy con chuột."
+ },
+ {
+  "w": "swoop",
+  "p": "v",
+  "i": "/swuːp/",
+  "m": "sà xuống, lao xuống",
+  "e": "We watched an eagle swoop down to catch a fish.",
+  "t": "Chúng tôi nhìn một con đại bàng sà xuống bắt cá."
+ },
+ {
+  "w": "lurk",
+  "p": "v",
+  "i": "/lɜːrk/",
+  "m": "ẩn nấp, rình rập",
+  "e": "Crocodiles lurk beneath the surface of the muddy river.",
+  "t": "Cá sấu ẩn nấp dưới mặt nước của dòng sông đục ngầu."
+ },
+ {
+  "w": "gnaw",
+  "p": "v",
+  "i": "/nɔː/",
+  "m": "gặm, gặm nhấm",
+  "e": "Rats had begun to gnaw through the wooden door.",
+  "t": "Lũ chuột đã bắt đầu gặm thủng cánh cửa gỗ."
+ },
+ {
+  "w": "wilt",
+  "p": "v",
+  "i": "/wɪlt/",
+  "m": "héo rũ",
+  "e": "Without water, the flowers will wilt within a day.",
+  "t": "Không có nước, hoa sẽ héo rũ trong vòng một ngày."
+ },
+ {
+  "w": "molt",
+  "p": "v",
+  "i": "/moʊlt/",
+  "m": "thay lông, lột xác",
+  "e": "Many birds molt their feathers at the end of summer.",
+  "t": "Nhiều loài chim thay lông vào cuối mùa hè."
+ },
+ {
+  "w": "solitary",
+  "p": "adj",
+  "i": "/ˈsɑːləteri/",
+  "m": "sống đơn độc",
+  "e": "Unlike lions, tigers are solitary animals.",
+  "t": "Không giống sư tử, hổ là loài sống đơn độc."
+ },
+ {
+  "w": "docile",
+  "p": "adj",
+  "i": "/ˈdɑːsəl/",
+  "m": "hiền lành, dễ bảo",
+  "e": "These cows are docile and easy to handle.",
+  "t": "Những con bò này hiền lành và dễ điều khiển."
+ },
+ {
+  "w": "ferocious",
+  "p": "adj",
+  "i": "/fəˈroʊʃəs/",
+  "m": "hung dữ, dữ tợn",
+  "e": "The guard dog looked ferocious but was actually very friendly.",
+  "t": "Con chó canh nhà trông dữ tợn nhưng thật ra rất thân thiện."
+ },
+ {
+  "w": "elusive",
+  "p": "adj",
+  "i": "/ɪˈluːsɪv/",
+  "m": "khó bắt gặp, khó nắm bắt",
+  "e": "Snow leopards are so elusive that few people ever see one.",
+  "t": "Báo tuyết rất khó bắt gặp đến mức hiếm ai từng nhìn thấy một con."
+ },
+ {
+  "w": "untamed",
+  "p": "adj",
+  "i": "/ʌnˈteɪmd/",
+  "m": "hoang sơ, chưa thuần hóa",
+  "e": "The island is famous for its untamed beauty.",
+  "t": "Hòn đảo nổi tiếng với vẻ đẹp hoang sơ."
+ },
+ {
+  "w": "majestic",
+  "p": "adj",
+  "i": "/məˈdʒestɪk/",
+  "m": "hùng vĩ, uy nghi",
+  "e": "We gazed up at the majestic peaks of the Himalayas.",
+  "t": "Chúng tôi ngước nhìn những đỉnh núi hùng vĩ của dãy Himalaya."
+ },
+ {
+  "w": "jagged",
+  "p": "adj",
+  "i": "/ˈdʒæɡɪd/",
+  "m": "lởm chởm",
+  "e": "Waves crashed against the jagged rocks below the cliff.",
+  "t": "Sóng đập vào những tảng đá lởm chởm dưới vách đá."
+ },
+ {
+  "w": "archipelago",
+  "p": "n",
+  "i": "/ˌɑːrkəˈpeləɡoʊ/",
+  "m": "quần đảo",
+  "e": "Ha Long Bay contains an archipelago of nearly two thousand islands.",
+  "t": "Vịnh Hạ Long có một quần đảo gồm gần hai nghìn hòn đảo."
+ },
+ {
+  "w": "tributary",
+  "p": "n",
+  "i": "/ˈtrɪbjəteri/",
+  "m": "nhánh sông, phụ lưu",
+  "e": "This small stream is a tributary of the Mekong.",
+  "t": "Con suối nhỏ này là một phụ lưu của sông Mê Kông."
+ },
+ {
+  "w": "tundra",
+  "p": "n",
+  "i": "/ˈtʌndrə/",
+  "m": "lãnh nguyên",
+  "e": "Reindeer travel across the frozen tundra in search of food.",
+  "t": "Tuần lộc băng qua vùng lãnh nguyên băng giá để tìm thức ăn."
+ },
+ {
+  "w": "algae",
+  "p": "n",
+  "i": "/ˈældʒiː/",
+  "m": "tảo",
+  "e": "Warm water caused algae to spread across the lake.",
+  "t": "Nước ấm khiến tảo lan rộng khắp mặt hồ."
+ },
+ {
+  "w": "plankton",
+  "p": "n",
+  "i": "/ˈplæŋktən/",
+  "m": "sinh vật phù du",
+  "e": "Some whales survive by eating tiny plankton in the ocean.",
+  "t": "Một số loài cá voi sống nhờ ăn những sinh vật phù du nhỏ bé trong đại dương."
+ },
+ {
+  "w": "crustacean",
+  "p": "n",
+  "i": "/krʌˈsteɪʃən/",
+  "m": "loài giáp xác",
+  "e": "A crab is a crustacean with a hard outer shell.",
+  "t": "Cua là một loài giáp xác có lớp vỏ cứng bên ngoài."
+ },
+ {
+  "w": "parasite",
+  "p": "n",
+  "i": "/ˈpærəsaɪt/",
+  "m": "vật ký sinh",
+  "e": "The parasite lives inside the fish and slowly weakens it.",
+  "t": "Vật ký sinh sống bên trong con cá và làm nó yếu dần."
+ },
+ {
+  "w": "cocoon",
+  "p": "n",
+  "i": "/kəˈkuːn/",
+  "m": "cái kén",
+  "e": "The caterpillar spins a cocoon before turning into a moth.",
+  "t": "Sâu bướm nhả tơ làm kén trước khi hóa thành bướm đêm."
+ },
+ {
+  "w": "hatchling",
+  "p": "n",
+  "i": "/ˈhætʃlɪŋ/",
+  "m": "con non mới nở",
+  "e": "Each turtle hatchling must race to the sea before birds catch it.",
+  "t": "Mỗi con rùa con mới nở phải chạy ra biển trước khi bị chim bắt."
+ },
+ {
+  "w": "lair",
+  "p": "n",
+  "i": "/ler/",
+  "m": "hang ổ (thú dữ)",
+  "e": "The bear returned to its lair high in the hills.",
+  "t": "Con gấu quay về hang ổ của nó trên đồi cao."
+ },
+ {
+  "w": "niche",
+  "p": "n",
+  "i": "/niːʃ/",
+  "m": "ổ sinh thái, vị trí riêng",
+  "e": "Every species occupies its own niche in the ecosystem.",
+  "t": "Mỗi loài chiếm một vị trí riêng trong hệ sinh thái."
+ },
+ {
+  "w": "courtship",
+  "p": "n",
+  "i": "/ˈkɔːrtʃɪp/",
+  "m": "sự tán tỉnh (trước giao phối)",
+  "e": "The male bird performs a colorful dance during courtship.",
+  "t": "Chim trống trình diễn một điệu nhảy sặc sỡ khi tán tỉnh."
+ },
+ {
+  "w": "carcass",
+  "p": "n",
+  "i": "/ˈkɑːrkəs/",
+  "m": "xác động vật",
+  "e": "Vultures gathered around the carcass of a dead zebra.",
+  "t": "Kền kền tụ tập quanh xác một con ngựa vằn."
+ },
+ {
+  "w": "metamorphosis",
+  "p": "n",
+  "i": "/ˌmetəˈmɔːrfəsɪs/",
+  "m": "sự biến thái (sinh học)",
+  "e": "A tadpole undergoes metamorphosis to become a frog.",
+  "t": "Nòng nọc trải qua quá trình biến thái để trở thành ếch."
+ },
+ {
+  "w": "torrent",
+  "p": "n",
+  "i": "/ˈtɔːrənt/",
+  "m": "dòng nước chảy xiết",
+  "e": "After the storm, the stream became a raging torrent.",
+  "t": "Sau cơn bão, con suối trở thành một dòng nước chảy xiết dữ dội."
+ },
+ {
+  "w": "prey on",
+  "p": "phr",
+  "i": "/ˈpreɪ ɑːn/",
+  "m": "săn bắt làm mồi",
+  "e": "Owls prey on mice and other small animals.",
+  "t": "Cú săn chuột và các loài động vật nhỏ khác làm mồi."
  }
 ]

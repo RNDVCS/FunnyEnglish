@@ -318,5 +318,69 @@
   "m": "tươi cười, mỉm cười",
   "e": "A smiling girl opened the door for us.",
   "t": "Một cô bé tươi cười ra mở cửa cho chúng tôi."
+ },
+ {
+  "w": "daddy",
+  "p": "n",
+  "i": "/ˈdædi/",
+  "m": "bố, ba (cách trẻ con gọi)",
+  "e": "The little girl ran to her daddy.",
+  "t": "Cô bé chạy đến chỗ bố."
+ },
+ {
+  "w": "mommy",
+  "p": "n",
+  "i": "/ˈmɑːmi/",
+  "m": "mẹ (cách trẻ con gọi)",
+  "e": "Mommy, can I have some ice cream?",
+  "t": "Mẹ ơi, con ăn kem được không?"
+ },
+ {
+  "w": "forgetful",
+  "p": "adj",
+  "i": "/fɚˈɡɛtfəl/",
+  "m": "hay quên",
+  "e": "My grandfather is getting a bit forgetful.",
+  "t": "Ông tôi bắt đầu hơi hay quên."
+ },
+ {
+  "w": "playful",
+  "p": "adj",
+  "i": "/ˈpleɪfəl/",
+  "m": "tinh nghịch, ham chơi",
+  "e": "Our new puppy is very playful.",
+  "t": "Chú chó con mới của chúng tôi rất tinh nghịch."
+ },
+ {
+  "w": "stepmom",
+  "p": "n",
+  "i": "/ˈstɛpˌmɑːm/",
+  "m": "mẹ kế",
+  "e": "She gets on well with her stepmom.",
+  "t": "Cô ấy rất hợp với mẹ kế."
+ },
+ {
+  "w": "stepdad",
+  "p": "n",
+  "i": "/ˈstɛpˌdæd/",
+  "m": "bố dượng",
+  "e": "His stepdad taught him how to swim.",
+  "t": "Bố dượng đã dạy cậu ấy bơi."
+ },
+ {
+  "w": "schoolgirl",
+  "p": "n",
+  "i": "/ˈskuːlˌɡɝːl/",
+  "m": "nữ sinh",
+  "e": "A schoolgirl helped the old man cross the road.",
+  "t": "Một cô nữ sinh đã giúp ông cụ qua đường."
+ },
+ {
+  "w": "schoolboy",
+  "p": "n",
+  "i": "/ˈskuːlˌbɔɪ/",
+  "m": "nam sinh",
+  "e": "The schoolboy was late for class again.",
+  "t": "Cậu nam sinh lại đi học muộn."
  }
 ]

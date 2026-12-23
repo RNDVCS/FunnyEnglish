@@ -318,5 +318,85 @@
   "m": "đáng đồng tiền bát gạo",
   "e": "Taxpayers expect public projects to offer value for money.",
   "t": "Người nộp thuế mong đợi các dự án công xứng đáng với số tiền bỏ ra."
+ },
+ {
+  "w": "ineffective",
+  "p": "adj",
+  "i": "/ˌɪnɪˈfektɪv/",
+  "m": "không hiệu quả",
+  "e": "Many people believe that banning junk food adverts would be ineffective.",
+  "t": "Nhiều người tin rằng cấm quảng cáo đồ ăn vặt sẽ không hiệu quả."
+ },
+ {
+  "w": "counterproductive",
+  "p": "adj",
+  "i": "/ˌkaʊntərprəˈdʌktɪv/",
+  "m": "phản tác dụng",
+  "e": "Raising taxes too sharply could be counterproductive for the economy.",
+  "t": "Tăng thuế quá mạnh có thể gây phản tác dụng cho nền kinh tế."
+ },
+ {
+  "w": "mismanage",
+  "p": "v",
+  "i": "/ˌmɪsˈmænɪdʒ/",
+  "m": "quản lý yếu kém",
+  "e": "Critics claim the government continues to mismanage public funds.",
+  "t": "Những người chỉ trích cho rằng chính phủ tiếp tục quản lý yếu kém công quỹ."
+ },
+ {
+  "w": "implementation",
+  "p": "n",
+  "i": "/ˌɪmpləmenˈteɪʃən/",
+  "m": "sự thực thi, triển khai",
+  "e": "The implementation of the new policy will take several years.",
+  "t": "Việc triển khai chính sách mới sẽ mất vài năm."
+ },
+ {
+  "w": "decision-making",
+  "p": "n",
+  "i": "/dɪˈsɪʒən ˌmeɪkɪŋ/",
+  "m": "việc ra quyết định",
+  "e": "Citizens should be involved in local decision-making.",
+  "t": "Người dân nên được tham gia vào việc ra quyết định ở địa phương."
+ },
+ {
+  "w": "tuition-free",
+  "p": "adj",
+  "i": "/tuˈɪʃən ˌfriː/",
+  "m": "miễn học phí",
+  "e": "Some countries offer tuition-free university education to all citizens.",
+  "t": "Một số quốc gia cung cấp giáo dục đại học miễn học phí cho mọi công dân."
+ },
+ {
+  "w": "government spending",
+  "p": "n",
+  "i": "/ˈɡʌvərnmənt ˌspendɪŋ/",
+  "m": "chi tiêu chính phủ",
+  "e": "Government spending on healthcare has risen every year.",
+  "t": "Chi tiêu của chính phủ cho y tế đã tăng hằng năm."
+ },
+ {
+  "w": "public awareness",
+  "p": "n",
+  "i": "/ˌpʌblɪk əˈwernəs/",
+  "m": "nhận thức của công chúng",
+  "e": "The campaign aims to raise public awareness of road safety.",
+  "t": "Chiến dịch nhằm nâng cao nhận thức của công chúng về an toàn giao thông."
+ },
+ {
+  "w": "national security",
+  "p": "n",
+  "i": "/ˌnæʃənəl sɪˈkjʊrəti/",
+  "m": "an ninh quốc gia",
+  "e": "The government says the new law is necessary for national security.",
+  "t": "Chính phủ nói rằng luật mới là cần thiết cho an ninh quốc gia."
+ },
+ {
+  "w": "social care",
+  "p": "n",
+  "i": "/ˌsoʊʃəl ˈker/",
+  "m": "dịch vụ chăm sóc xã hội",
+  "e": "An aging population needs more funding for social care.",
+  "t": "Dân số già hóa cần thêm kinh phí cho dịch vụ chăm sóc xã hội."
  }
 ]

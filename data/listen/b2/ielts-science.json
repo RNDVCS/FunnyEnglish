@@ -130,5 +130,64 @@
     "m": "khoản tài trợ (nghiên cứu)"
    }
   ]
+ },
+ {
+  "title": "Booking a School Trip to a Science Centre",
+  "vi": "Đặt chuyến tham quan trung tâm khoa học cho học sinh",
+  "type": "enquiry",
+  "sp": [
+   {
+    "n": "Bookings Officer",
+    "g": "f"
+   },
+   {
+    "n": "Hieu",
+    "g": "m"
+   }
+  ],
+  "text": "A: Discovery Science Centre, group bookings. Anna speaking. B: Hello, I teach at Hillside School, and I'd like to book a school [trip] for my class. A: Of course. How many students? B: Thirty-two, aged twelve and thirteen. Oh, sorry, four will be away on a sports tour, so it's twenty-eight. A: Twenty-eight. And the date? B: Thursday the third of March. A: That's fine. Entry is six pounds fifty per student, and teachers are free. For [safety] reasons, we need one adult for every ten children. B: So three adults. Do the students get to do any hands-on [experiments]? A: Yes, we run two [workshops]. In one, students [program] small robots, and in the other, they make slime. B: The robots, please. Is that [included] in the price? A: No, it's two pounds extra, but our planetarium show at eleven is free. Please arrive by half past nine, before the [galleries] get busy. B: Where should our coach drop us off? A: At the main entrance on Newton Road. We'll need a [deposit] of fifty pounds to confirm the booking.",
+  "tr": "A: Trung tâm Khoa học Discovery, bộ phận đặt chỗ theo đoàn. Anna nghe đây. B: Chào chị, tôi là giáo viên ở trường Hillside, và tôi muốn đặt một chuyến tham quan cho lớp tôi. A: Vâng ạ. Có bao nhiêu học sinh? B: Ba mươi hai em, mười hai và mười ba tuổi. À, xin lỗi, bốn em sẽ đi thi đấu thể thao, nên chỉ còn hai mươi tám em. A: Hai mươi tám em. Còn ngày đi? B: Thứ Năm ngày mùng ba tháng Ba. A: Được ạ. Vé vào cửa là sáu bảng năm mươi một học sinh, giáo viên được miễn phí. Vì lý do an toàn, chúng tôi cần một người lớn đi kèm cho mỗi mười em. B: Vậy là ba người lớn. Học sinh có được tự tay làm thí nghiệm không chị? A: Có, chúng tôi có hai buổi thực hành. Ở một buổi, học sinh lập trình cho những con rô-bốt nhỏ, còn ở buổi kia, các em làm chất nhờn slime. B: Cho chúng tôi buổi rô-bốt nhé. Buổi đó đã bao gồm trong giá vé chưa? A: Chưa, phụ thu hai bảng, nhưng buổi chiếu cung thiên văn lúc mười một giờ thì miễn phí. Thầy cô vui lòng đến trước chín rưỡi, trước khi các phòng trưng bày đông khách. B: Xe khách của chúng tôi nên dừng ở đâu? A: Ở lối vào chính trên đường Newton. Chúng tôi cần khoản đặt cọc năm mươi bảng để xác nhận đặt chỗ.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/trɪp/",
+    "m": "chuyến tham quan"
+   },
+   {
+    "p": "n",
+    "i": "/ˈseɪfti/",
+    "m": "sự an toàn"
+   },
+   {
+    "p": "n",
+    "i": "/ɪkˈspɛrəmənts/",
+    "m": "thí nghiệm"
+   },
+   {
+    "p": "n",
+    "i": "/ˈwɝkˌʃɑps/",
+    "m": "buổi thực hành"
+   },
+   {
+    "p": "v",
+    "i": "/ˈproʊˌɡræm/",
+    "m": "lập trình"
+   },
+   {
+    "p": "adj",
+    "i": "/ɪnˈkludɪd/",
+    "m": "được bao gồm"
+   },
+   {
+    "p": "n",
+    "i": "/ˈɡæləriz/",
+    "m": "phòng trưng bày"
+   },
+   {
+    "p": "n",
+    "i": "/dɪˈpɑzɪt/",
+    "m": "tiền đặt cọc"
+   }
+  ]
  }
 ]

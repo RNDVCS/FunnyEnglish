@@ -318,5 +318,85 @@
   "m": "lao động nhập cư",
   "e": "Migrant workers often send money home to their families.",
   "t": "Lao động nhập cư thường gửi tiền về cho gia đình."
+ },
+ {
+  "w": "xenophobic",
+  "p": "adj",
+  "i": "/ˌzenəˈfoʊbɪk/",
+  "m": "bài ngoại",
+  "e": "Globalization can sometimes provoke xenophobic attitudes towards immigrants.",
+  "t": "Toàn cầu hóa đôi khi có thể khơi dậy thái độ bài ngoại đối với người nhập cư."
+ },
+ {
+  "w": "fair-trade",
+  "p": "adj",
+  "i": "/ˌfer ˈtreɪd/",
+  "m": "(theo) thương mại công bằng",
+  "e": "Buying fair-trade coffee helps farmers in poorer countries.",
+  "t": "Mua cà phê thương mại công bằng giúp đỡ nông dân ở các nước nghèo hơn."
+ },
+ {
+  "w": "linguistic",
+  "p": "adj",
+  "i": "/lɪŋˈɡwɪstɪk/",
+  "m": "(thuộc) ngôn ngữ",
+  "e": "The spread of English threatens linguistic diversity around the world.",
+  "t": "Sự lan rộng của tiếng Anh đe dọa sự đa dạng ngôn ngữ trên thế giới."
+ },
+ {
+  "w": "anti-globalization",
+  "p": "adj",
+  "i": "/ˌænti ˌɡloʊbələˈzeɪʃən/",
+  "m": "chống toàn cầu hóa",
+  "e": "Anti-globalization protesters gathered outside the trade summit.",
+  "t": "Những người biểu tình chống toàn cầu hóa tụ tập bên ngoài hội nghị thượng đỉnh thương mại."
+ },
+ {
+  "w": "culturally",
+  "p": "adv",
+  "i": "/ˈkʌltʃərəli/",
+  "m": "về mặt văn hóa",
+  "e": "Big cities are becoming more culturally diverse every year.",
+  "t": "Các thành phố lớn ngày càng đa dạng hơn về mặt văn hóa."
+ },
+ {
+  "w": "second-generation",
+  "p": "adj",
+  "i": "/ˌsekənd ˌdʒenəˈreɪʃən/",
+  "m": "thế hệ thứ hai (người nhập cư)",
+  "e": "Many second-generation immigrants cannot speak the language of their parents.",
+  "t": "Nhiều người nhập cư thế hệ thứ hai không nói được ngôn ngữ của cha mẹ mình."
+ },
+ {
+  "w": "localized",
+  "p": "adj",
+  "i": "/ˈloʊkəlaɪzd/",
+  "m": "được bản địa hóa",
+  "e": "Global brands often sell localized products to suit local tastes.",
+  "t": "Các thương hiệu toàn cầu thường bán sản phẩm được bản địa hóa để phù hợp khẩu vị địa phương."
+ },
+ {
+  "w": "multinational corporation",
+  "p": "n",
+  "i": "/ˌmʌltiˌnæʃənəl ˌkɔːrpəˈreɪʃən/",
+  "m": "tập đoàn đa quốc gia",
+  "e": "A multinational corporation can move production to wherever labor is cheapest.",
+  "t": "Một tập đoàn đa quốc gia có thể chuyển sản xuất tới bất cứ nơi nào có nhân công rẻ nhất."
+ },
+ {
+  "w": "fast-food chain",
+  "p": "n",
+  "i": "/ˌfæst ˈfuːd tʃeɪn/",
+  "m": "chuỗi đồ ăn nhanh",
+  "e": "You can find the same fast-food chain in almost every country.",
+  "t": "Bạn có thể thấy cùng một chuỗi đồ ăn nhanh ở hầu hết mọi quốc gia."
+ },
+ {
+  "w": "international cooperation",
+  "p": "n",
+  "i": "/ˌɪntərˌnæʃənəl koʊˌɑːpəˈreɪʃən/",
+  "m": "sự hợp tác quốc tế",
+  "e": "Climate change can only be solved through international cooperation.",
+  "t": "Biến đổi khí hậu chỉ có thể được giải quyết thông qua hợp tác quốc tế."
  }
 ]

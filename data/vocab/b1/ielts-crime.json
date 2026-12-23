@@ -318,5 +318,21 @@
   "m": "tội phạm đường phố",
   "e": "Better street lighting can help to reduce street crime.",
   "t": "Chiếu sáng đường phố tốt hơn có thể giúp giảm tội phạm đường phố."
+ },
+ {
+  "w": "policewoman",
+  "p": "n",
+  "i": "/pəˈliːswʊmən/",
+  "m": "nữ cảnh sát",
+  "e": "A policewoman arrested the thief outside the bank.",
+  "t": "Một nữ cảnh sát đã bắt tên trộm bên ngoài ngân hàng."
+ },
+ {
+  "w": "prohibited",
+  "p": "adj",
+  "i": "/proʊˈhɪbɪtɪd/",
+  "m": "bị cấm",
+  "e": "Selling alcohol to children is prohibited.",
+  "t": "Việc bán rượu cho trẻ em bị cấm."
  }
 ]

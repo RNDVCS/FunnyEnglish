@@ -478,5 +478,245 @@
   "m": "hết tác dụng, dịu dần",
   "e": "The pain will return when the medicine wears off.",
   "t": "Cơn đau sẽ trở lại khi thuốc hết tác dụng."
+ },
+ {
+  "w": "limp",
+  "p": "v",
+  "i": "/lɪmp/",
+  "m": "đi khập khiễng",
+  "e": "He began to limp after twisting his ankle.",
+  "t": "Anh ấy bắt đầu đi khập khiễng sau khi bị trẹo mắt cá chân."
+ },
+ {
+  "w": "sting",
+  "p": "v",
+  "i": "/stɪŋ/",
+  "m": "làm rát, châm chích",
+  "e": "This cream may sting a little at first.",
+  "t": "Loại kem này có thể hơi rát lúc đầu."
+ },
+ {
+  "w": "relieve",
+  "p": "v",
+  "i": "/rɪˈliːv/",
+  "m": "làm dịu, giảm (đau)",
+  "e": "These tablets will relieve your headache quickly.",
+  "t": "Những viên thuốc này sẽ nhanh chóng làm dịu cơn đau đầu của bạn."
+ },
+ {
+  "w": "worsen",
+  "p": "v",
+  "i": "/ˈwɝːsən/",
+  "m": "trở nên tệ hơn, nặng thêm",
+  "e": "His cough began to worsen during the night.",
+  "t": "Cơn ho của anh ấy bắt đầu nặng hơn trong đêm."
+ },
+ {
+  "w": "stutter",
+  "p": "v",
+  "i": "/ˈstʌtər/",
+  "m": "nói lắp",
+  "e": "He used to stutter when he felt nervous.",
+  "t": "Anh ấy từng nói lắp mỗi khi lo lắng."
+ },
+ {
+  "w": "paralyzed",
+  "p": "adj",
+  "i": "/ˈpærəlaɪzd/",
+  "m": "bị liệt",
+  "e": "After the accident, his legs were paralyzed.",
+  "t": "Sau tai nạn, hai chân anh ấy bị liệt."
+ },
+ {
+  "w": "breathless",
+  "p": "adj",
+  "i": "/ˈbrɛθləs/",
+  "m": "hụt hơi, khó thở",
+  "e": "Climbing the stairs leaves my grandfather breathless.",
+  "t": "Leo cầu thang khiến ông tôi hụt hơi."
+ },
+ {
+  "w": "painless",
+  "p": "adj",
+  "i": "/ˈpeɪnləs/",
+  "m": "không đau",
+  "e": "The dentist promised that the treatment would be painless.",
+  "t": "Nha sĩ hứa rằng việc điều trị sẽ không đau."
+ },
+ {
+  "w": "stuffy",
+  "p": "adj",
+  "i": "/ˈstʌfi/",
+  "m": "nghẹt (mũi)",
+  "e": "I have a stuffy nose and a sore throat.",
+  "t": "Tôi bị nghẹt mũi và đau họng."
+ },
+ {
+  "w": "color-blind",
+  "p": "adj",
+  "i": "/ˈkʌlər blaɪnd/",
+  "m": "mù màu",
+  "e": "He is color-blind and cannot tell red from green.",
+  "t": "Anh ấy bị mù màu và không phân biệt được đỏ với xanh lá."
+ },
+ {
+  "w": "capsule",
+  "p": "n",
+  "i": "/ˈkæpsəl/",
+  "m": "viên nang",
+  "e": "Take one capsule with water after each meal.",
+  "t": "Uống một viên nang với nước sau mỗi bữa ăn."
+ },
+ {
+  "w": "sling",
+  "p": "n",
+  "i": "/slɪŋ/",
+  "m": "băng đeo tay",
+  "e": "She wore her broken arm in a sling for weeks.",
+  "t": "Cô ấy đeo cánh tay gãy trong băng treo suốt nhiều tuần."
+ },
+ {
+  "w": "midwife",
+  "p": "n",
+  "i": "/ˈmɪdwaɪf/",
+  "m": "nữ hộ sinh",
+  "e": "The midwife helped deliver the baby at home.",
+  "t": "Nữ hộ sinh đã giúp đỡ đẻ em bé tại nhà."
+ },
+ {
+  "w": "lump",
+  "p": "n",
+  "i": "/lʌmp/",
+  "m": "cục u, chỗ sưng",
+  "e": "She found a small lump on her neck.",
+  "t": "Cô ấy phát hiện một cục u nhỏ trên cổ."
+ },
+ {
+  "w": "nosebleed",
+  "p": "n",
+  "i": "/ˈnoʊzbliːd/",
+  "m": "chảy máu cam",
+  "e": "The hot weather gave him a nosebleed.",
+  "t": "Thời tiết nóng khiến cậu ấy bị chảy máu cam."
+ },
+ {
+  "w": "splinter",
+  "p": "n",
+  "i": "/ˈsplɪntər/",
+  "m": "cái dằm, mảnh gỗ đâm vào da",
+  "e": "My mom removed a splinter from my finger.",
+  "t": "Mẹ tôi đã lấy cái dằm ra khỏi ngón tay tôi."
+ },
+ {
+  "w": "digestion",
+  "p": "n",
+  "i": "/daɪˈdʒɛstʃən/",
+  "m": "sự tiêu hóa",
+  "e": "Ginger tea is good for digestion.",
+  "t": "Trà gừng tốt cho tiêu hóa."
+ },
+ {
+  "w": "organ",
+  "p": "n",
+  "i": "/ˈɔːrɡən/",
+  "m": "cơ quan, nội tạng",
+  "e": "Smoking damages almost every organ in the body.",
+  "t": "Hút thuốc gây hại cho hầu hết mọi cơ quan trong cơ thể."
+ },
+ {
+  "w": "skull",
+  "p": "n",
+  "i": "/skʌl/",
+  "m": "hộp sọ",
+  "e": "A helmet protects your skull in a crash.",
+  "t": "Mũ bảo hiểm bảo vệ hộp sọ của bạn khi va chạm."
+ },
+ {
+  "w": "jaw",
+  "p": "n",
+  "i": "/dʒɔː/",
+  "m": "hàm",
+  "e": "He broke his jaw in a cycling accident.",
+  "t": "Anh ấy bị gãy hàm trong một tai nạn xe đạp."
+ },
+ {
+  "w": "vein",
+  "p": "n",
+  "i": "/veɪn/",
+  "m": "tĩnh mạch",
+  "e": "The nurse took blood from a vein in my arm.",
+  "t": "Y tá lấy máu từ tĩnh mạch ở cánh tay tôi."
+ },
+ {
+  "w": "cavity",
+  "p": "n",
+  "i": "/ˈkævəti/",
+  "m": "lỗ sâu răng",
+  "e": "Eating too many sweets can cause a cavity.",
+  "t": "Ăn quá nhiều đồ ngọt có thể gây sâu răng."
+ },
+ {
+  "w": "acne",
+  "p": "n",
+  "i": "/ˈækni/",
+  "m": "mụn trứng cá",
+  "e": "Many teenagers suffer from acne.",
+  "t": "Nhiều thanh thiếu niên bị mụn trứng cá."
+ },
+ {
+  "w": "hiccups",
+  "p": "n",
+  "i": "/ˈhɪkʌps/",
+  "m": "nấc cụt",
+  "e": "Drinking water slowly can help stop hiccups.",
+  "t": "Uống nước từ từ có thể giúp hết nấc cụt."
+ },
+ {
+  "w": "heartburn",
+  "p": "n",
+  "i": "/ˈhɑːrtbɝːn/",
+  "m": "chứng ợ nóng",
+  "e": "Spicy food often gives me heartburn.",
+  "t": "Đồ ăn cay thường khiến tôi bị ợ nóng."
+ },
+ {
+  "w": "hay fever",
+  "p": "n",
+  "i": "/ˈheɪ ˌfiːvər/",
+  "m": "dị ứng phấn hoa",
+  "e": "My hay fever gets worse every spring.",
+  "t": "Bệnh dị ứng phấn hoa của tôi nặng hơn mỗi mùa xuân."
+ },
+ {
+  "w": "emergency room",
+  "p": "n",
+  "i": "/ɪˈmɝːdʒənsi ruːm/",
+  "m": "phòng cấp cứu",
+  "e": "They rushed him to the emergency room last night.",
+  "t": "Đêm qua họ vội đưa anh ấy vào phòng cấp cứu."
+ },
+ {
+  "w": "intensive care",
+  "p": "n",
+  "i": "/ɪnˈtɛnsɪv kɛr/",
+  "m": "khoa hồi sức tích cực",
+  "e": "She spent two days in intensive care after surgery.",
+  "t": "Cô ấy nằm hai ngày ở khoa hồi sức tích cực sau phẫu thuật."
+ },
+ {
+  "w": "hearing aid",
+  "p": "n",
+  "i": "/ˈhɪrɪŋ eɪd/",
+  "m": "máy trợ thính",
+  "e": "My grandfather wears a hearing aid in his left ear.",
+  "t": "Ông tôi đeo máy trợ thính ở tai trái."
+ },
+ {
+  "w": "out of shape",
+  "p": "phr",
+  "i": "/ˌaʊt əv ˈʃeɪp/",
+  "m": "xuống sức, thể lực kém",
+  "e": "I got out of shape after months without exercise.",
+  "t": "Tôi bị xuống sức sau nhiều tháng không tập thể dục."
  }
 ]

@@ -169,5 +169,64 @@
     "m": "gắn bó, thân thiết"
    }
   ]
+ },
+ {
+  "title": "Viewing an Apartment",
+  "vi": "Đi xem căn hộ cho thuê",
+  "type": "conversation",
+  "sp": [
+   {
+    "n": "Landlord",
+    "g": "m"
+   },
+   {
+    "n": "Mai",
+    "g": "f"
+   }
+  ],
+  "text": "A: Good morning, you must be Mai. Come in, this is the living room. B: Oh, it's lovely and bright. Does the apartment come with [furniture]? A: Yes, everything you see is included. The kitchen has a new [fridge] and a microwave. B: Great. But it gets really cold here in winter. Is there any [heating]? A: There's a heater in each bedroom, and the hot water works perfectly. B: And is the building quiet? I work from home, so I need some [peace]. A: Very quiet. Most of the [neighbors] are elderly people. B: Sounds perfect. When could I [move] in? A: From the first of next month, if you sign the [contract] this week. B: Can I think about it until tomorrow? I'd like to [discuss] it with my sister. A: Of course. Just give me a call.",
+  "tr": "A: Chào buổi sáng, chắc cô là Mai. Mời vào, đây là phòng khách. B: Ồ, phòng đẹp và sáng sủa quá. Căn hộ có sẵn đồ nội thất không ạ? A: Có, mọi thứ cô thấy đều đi kèm. Nhà bếp có tủ lạnh mới và lò vi sóng. B: Tuyệt. Nhưng mùa đông ở đây lạnh lắm. Có hệ thống sưởi không ạ? A: Mỗi phòng ngủ có một máy sưởi, và nước nóng chạy rất tốt. B: Thế tòa nhà có yên tĩnh không ạ? Tôi làm việc ở nhà nên cần sự yên tĩnh. A: Rất yên tĩnh. Phần lớn hàng xóm là người lớn tuổi. B: Nghe thật hoàn hảo. Khi nào tôi có thể chuyển vào ạ? A: Từ mùng một tháng sau, nếu cô ký hợp đồng trong tuần này. B: Tôi có thể suy nghĩ đến ngày mai không ạ? Tôi muốn bàn với chị gái. A: Tất nhiên. Cứ gọi điện cho tôi nhé.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈfɝnɪtʃər/",
+    "m": "đồ nội thất"
+   },
+   {
+    "p": "n",
+    "i": "/frɪdʒ/",
+    "m": "tủ lạnh"
+   },
+   {
+    "p": "n",
+    "i": "/ˈhitɪŋ/",
+    "m": "hệ thống sưởi"
+   },
+   {
+    "p": "n",
+    "i": "/pis/",
+    "m": "sự yên tĩnh"
+   },
+   {
+    "p": "n",
+    "i": "/ˈneɪbərz/",
+    "m": "hàng xóm"
+   },
+   {
+    "p": "v",
+    "i": "/muv/",
+    "m": "chuyển (vào ở)"
+   },
+   {
+    "p": "n",
+    "i": "/ˈkɑntrækt/",
+    "m": "hợp đồng"
+   },
+   {
+    "p": "v",
+    "i": "/dɪˈskʌs/",
+    "m": "bàn bạc"
+   }
+  ]
  }
 ]

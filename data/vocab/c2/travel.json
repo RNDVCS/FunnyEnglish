@@ -478,5 +478,245 @@
   "m": "nơi khỉ ho cò gáy",
   "e": "Our bus broke down in the middle of nowhere.",
   "t": "Xe buýt của chúng tôi bị hỏng giữa nơi khỉ ho cò gáy."
+ },
+ {
+  "w": "knapsack",
+  "p": "n",
+  "i": "/ˈnæpˌsæk/",
+  "m": "ba lô, túi đeo lưng",
+  "e": "He set off with nothing but a knapsack and a map.",
+  "t": "Anh lên đường chỉ với một chiếc ba lô và một tấm bản đồ."
+ },
+ {
+  "w": "valise",
+  "p": "n",
+  "i": "/vəˈlis/",
+  "m": "va li nhỏ, túi du lịch",
+  "e": "She packed a small valise for the weekend in the country.",
+  "t": "Cô xếp một chiếc va li nhỏ cho chuyến cuối tuần về miền quê."
+ },
+ {
+  "w": "memento",
+  "p": "n",
+  "i": "/məˈmɛntoʊ/",
+  "m": "vật kỷ niệm",
+  "e": "He kept the old ticket as a memento of the journey.",
+  "t": "Anh giữ lại tấm vé cũ làm vật kỷ niệm của chuyến đi."
+ },
+ {
+  "w": "seafaring",
+  "p": "adj",
+  "i": "/ˈsiˌfɛrɪŋ/",
+  "m": "(thuộc) nghề đi biển",
+  "e": "The islanders come from a long seafaring tradition.",
+  "t": "Người dân trên đảo có truyền thống đi biển lâu đời."
+ },
+ {
+  "w": "marooned",
+  "p": "adj",
+  "i": "/məˈrund/",
+  "m": "bị mắc kẹt, bị bỏ lại (nơi hẻo lánh)",
+  "e": "The storm left hundreds of tourists marooned on the island.",
+  "t": "Cơn bão khiến hàng trăm du khách bị mắc kẹt trên đảo."
+ },
+ {
+  "w": "adrift",
+  "p": "adj",
+  "i": "/əˈdrɪft/",
+  "m": "trôi dạt, lênh đênh",
+  "e": "After the engine failed, the boat was adrift for two days.",
+  "t": "Sau khi động cơ hỏng, con thuyền trôi dạt suốt hai ngày."
+ },
+ {
+  "w": "ashore",
+  "p": "adv",
+  "i": "/əˈʃɔr/",
+  "m": "lên bờ, trên bờ",
+  "e": "Cruise passengers were allowed ashore for a few hours.",
+  "t": "Hành khách tàu du lịch được phép lên bờ trong vài giờ."
+ },
+ {
+  "w": "starboard",
+  "p": "n",
+  "i": "/ˈstɑrbərd/",
+  "m": "mạn phải (tàu, máy bay)",
+  "e": "The ship turned sharply to starboard to avoid the rocks.",
+  "t": "Con tàu ngoặt gấp sang mạn phải để tránh đá ngầm."
+ },
+ {
+  "w": "ply",
+  "p": "v",
+  "i": "/plaɪ/",
+  "m": "chạy thường xuyên (một tuyến)",
+  "e": "Small ferries ply between the islands every hour.",
+  "t": "Những chiếc phà nhỏ chạy qua lại giữa các đảo mỗi giờ."
+ },
+ {
+  "w": "antipodes",
+  "p": "n",
+  "i": "/ænˈtɪpəˌdiz/",
+  "m": "nơi đối cực (bên kia trái đất)",
+  "e": "They flew to the antipodes to escape the northern winter.",
+  "t": "Họ bay sang tận bên kia trái đất để trốn mùa đông phương bắc."
+ },
+ {
+  "w": "bivouac",
+  "p": "n",
+  "i": "/ˈbɪvuˌæk/",
+  "m": "chỗ cắm trại tạm ngoài trời",
+  "e": "The climbers spent a freezing night in a makeshift bivouac.",
+  "t": "Các nhà leo núi trải qua một đêm giá buốt trong chỗ trú tạm bợ ngoài trời."
+ },
+ {
+  "w": "overbook",
+  "p": "v",
+  "i": "/ˌoʊvərˈbʊk/",
+  "m": "nhận đặt chỗ vượt số chỗ",
+  "e": "Airlines often overbook flights because some passengers never show up.",
+  "t": "Các hãng bay thường bán vé vượt số chỗ vì một số hành khách không bao giờ đến."
+ },
+ {
+  "w": "switchback",
+  "p": "n",
+  "i": "/ˈswɪtʃˌbæk/",
+  "m": "khúc cua tay áo (đường đèo)",
+  "e": "The road climbs the mountain in one long switchback after another.",
+  "t": "Con đường leo lên núi qua hết khúc cua tay áo dài này đến khúc khác."
+ },
+ {
+  "w": "airstrip",
+  "p": "n",
+  "i": "/ˈɛrˌstrɪp/",
+  "m": "đường băng dã chiến",
+  "e": "The tiny plane landed on a dirt airstrip in the jungle.",
+  "t": "Chiếc máy bay nhỏ hạ cánh xuống một đường băng đất giữa rừng."
+ },
+ {
+  "w": "causeway",
+  "p": "n",
+  "i": "/ˈkɔzˌweɪ/",
+  "m": "đường đắp cao qua vùng nước",
+  "e": "At low tide, you can walk across the causeway to the island.",
+  "t": "Khi thủy triều xuống, bạn có thể đi bộ qua con đường đắp để ra đảo."
+ },
+ {
+  "w": "turnpike",
+  "p": "n",
+  "i": "/ˈtɜrnˌpaɪk/",
+  "m": "đường cao tốc thu phí",
+  "e": "We drove north on the turnpike for three hours.",
+  "t": "Chúng tôi lái xe về phía bắc trên đường cao tốc thu phí suốt ba tiếng."
+ },
+ {
+  "w": "funicular",
+  "p": "n",
+  "i": "/fjuˈnɪkjələr/",
+  "m": "tàu leo núi kéo bằng cáp",
+  "e": "A funicular carries visitors to the top of the hill.",
+  "t": "Một tuyến tàu kéo cáp đưa du khách lên đỉnh đồi."
+ },
+ {
+  "w": "jetty",
+  "p": "n",
+  "i": "/ˈdʒɛti/",
+  "m": "cầu tàu nhỏ, bến nhô ra biển",
+  "e": "Fishing boats were tied up along the wooden jetty.",
+  "t": "Những chiếc thuyền đánh cá được buộc dọc cầu tàu gỗ."
+ },
+ {
+  "w": "bellhop",
+  "p": "n",
+  "i": "/ˈbɛlˌhɑp/",
+  "m": "nhân viên khuân hành lý khách sạn",
+  "e": "A bellhop carried our heavy suitcases up to the room.",
+  "t": "Một nhân viên khách sạn mang những chiếc va li nặng của chúng tôi lên phòng."
+ },
+ {
+  "w": "travel-weary",
+  "p": "adj",
+  "i": "/ˈtrævəlˌwɪri/",
+  "m": "mệt mỏi vì đi đường",
+  "e": "The travel-weary passengers finally reached their hotel at midnight.",
+  "t": "Những hành khách mệt nhoài vì đi đường cuối cùng cũng đến khách sạn lúc nửa đêm."
+ },
+ {
+  "w": "homeward",
+  "p": "adv",
+  "i": "/ˈhoʊmwərd/",
+  "m": "về nhà, hướng về quê nhà",
+  "e": "After a month abroad, we were finally homeward bound.",
+  "t": "Sau một tháng ở nước ngoài, cuối cùng chúng tôi cũng trên đường về nhà."
+ },
+ {
+  "w": "straphanger",
+  "p": "n",
+  "i": "/ˈstræpˌhæŋər/",
+  "m": "khách đi tàu xe phải đứng bám tay vịn",
+  "e": "Every morning he rides the subway as a weary straphanger.",
+  "t": "Mỗi sáng anh đi tàu điện ngầm, mệt mỏi đứng bám tay vịn."
+ },
+ {
+  "w": "digital nomad",
+  "p": "phr",
+  "i": "/ˌdɪdʒətəl ˈnoʊmæd/",
+  "m": "dân du mục kỹ thuật số",
+  "e": "As a digital nomad, he works from a different country each month.",
+  "t": "Là một dân du mục kỹ thuật số, anh làm việc ở một quốc gia khác mỗi tháng."
+ },
+ {
+  "w": "beaten track",
+  "p": "phr",
+  "i": "/ˌbitən ˈtræk/",
+  "m": "tuyến du lịch quen thuộc, lối mòn",
+  "e": "We wanted to visit villages far off the beaten track.",
+  "t": "Chúng tôi muốn tới những ngôi làng xa khỏi các tuyến du lịch quen thuộc."
+ },
+ {
+  "w": "port of call",
+  "p": "phr",
+  "i": "/ˌpɔrt əv ˈkɔl/",
+  "m": "điểm dừng chân, cảng ghé",
+  "e": "Our first port of call was a small fishing town.",
+  "t": "Điểm dừng chân đầu tiên của chúng tôi là một thị trấn chài nhỏ."
+ },
+ {
+  "w": "shoulder season",
+  "p": "phr",
+  "i": "/ˈʃoʊldər ˌsizən/",
+  "m": "mùa giáp vụ (giữa cao và thấp điểm)",
+  "e": "Prices are lower and crowds thinner in the shoulder season.",
+  "t": "Vào mùa giáp vụ, giá cả rẻ hơn và du khách thưa hơn."
+ },
+ {
+  "w": "far afield",
+  "p": "phr",
+  "i": "/ˌfɑr əˈfild/",
+  "m": "ở xa, từ nơi xa xôi",
+  "e": "Visitors come from as far afield as Canada and Brazil.",
+  "t": "Du khách đến từ những nơi xa xôi như Canada và Brazil."
+ },
+ {
+  "w": "hither and thither",
+  "p": "phr",
+  "i": "/ˌhɪðər ənd ˈθɪðər/",
+  "m": "đây đó, khắp nơi",
+  "e": "Tourists wandered hither and thither through the narrow streets.",
+  "t": "Du khách lang thang đây đó qua những con phố hẹp."
+ },
+ {
+  "w": "sea legs",
+  "p": "phr",
+  "i": "/ˈsi ˌlɛgz/",
+  "m": "khả năng quen sóng khi đi biển",
+  "e": "It took me two days to find my sea legs.",
+  "t": "Tôi mất hai ngày mới quen được sóng biển."
+ },
+ {
+  "w": "frequent flier",
+  "p": "phr",
+  "i": "/ˌfrikwənt ˈflaɪər/",
+  "m": "khách bay thường xuyên",
+  "e": "As a frequent flier, he rarely pays for seat upgrades.",
+  "t": "Là khách bay thường xuyên, anh hiếm khi phải trả tiền nâng hạng ghế."
  }
 ]

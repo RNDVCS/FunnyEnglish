@@ -130,5 +130,64 @@
     "m": "phiếu khảo sát"
    }
   ]
+ },
+ {
+  "title": "Applying for a Parking Permit",
+  "vi": "Xin giấy phép đỗ xe cho cư dân",
+  "type": "enquiry",
+  "sp": [
+   {
+    "n": "Council Officer",
+    "g": "m"
+   },
+   {
+    "n": "Thao",
+    "g": "f"
+   }
+  ],
+  "text": "A: Westford Council, parking services. David speaking. B: Hi. I've just moved to Lime Street, and I'd like a resident parking [permit]. A: Certainly. Is that for one [vehicle]? B: Yes. Well, actually two. My husband has a car as well. A: The first permit is ninety pounds a year, and a second one is a hundred and twenty. B: Is there any [reduction] for electric cars? A: Yes, electric cars are [eligible] for half price. B: Mine's electric, so that helps. What documents do you need? A: Proof of address, such as a council tax bill, and the car's [registration] document showing your new address. B: Oh. My husband's car is still registered at our old flat. A: Then he'll have to update that first. It's [mandatory], I'm afraid. B: OK. And how long does it all take? A: About ten working days. B: I can't afford a [fine] every day until then. A: We can give you a [temporary] permit. Just collect it from the town hall. It closes early on Wednesdays, though. B: Then I'll come on Thursday morning.",
+  "tr": "A: Hội đồng Westford, bộ phận dịch vụ đỗ xe. David nghe đây. B: Chào anh. Tôi vừa chuyển đến phố Lime, và tôi muốn xin giấy phép đỗ xe dành cho cư dân. A: Vâng. Giấy phép cho một phương tiện phải không chị? B: Vâng. À, thật ra là hai. Chồng tôi cũng có một chiếc ô tô. A: Giấy phép thứ nhất là chín mươi bảng một năm, còn giấy phép thứ hai là một trăm hai mươi bảng. B: Ô tô điện có được giảm giá không anh? A: Có, ô tô điện đủ điều kiện được giảm một nửa giá. B: Xe của tôi là xe điện, vậy cũng đỡ. Anh cần những giấy tờ gì? A: Giấy tờ chứng minh địa chỉ, chẳng hạn như hóa đơn thuế hội đồng, và giấy đăng ký xe có ghi địa chỉ mới của chị. B: Ôi. Xe của chồng tôi vẫn đăng ký ở căn hộ cũ. A: Vậy anh ấy phải cập nhật thông tin đó trước. Tôi e rằng việc này là bắt buộc. B: Vâng. Thế toàn bộ thủ tục mất bao lâu? A: Khoảng mười ngày làm việc. B: Tôi không thể ngày nào cũng bị phạt cho đến lúc đó được. A: Chúng tôi có thể cấp cho chị một giấy phép tạm thời. Chị chỉ cần đến nhận ở tòa thị chính. Nhưng thứ Tư tòa thị chính đóng cửa sớm. B: Vậy tôi sẽ đến vào sáng thứ Năm.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈpɝmɪt/",
+    "m": "giấy phép"
+   },
+   {
+    "p": "n",
+    "i": "/ˈvihɪkəl/",
+    "m": "phương tiện, xe"
+   },
+   {
+    "p": "n",
+    "i": "/rɪˈdʌkʃən/",
+    "m": "sự giảm giá"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈɛlɪdʒəbəl/",
+    "m": "đủ điều kiện"
+   },
+   {
+    "p": "n",
+    "i": "/ˌrɛdʒɪˈstreɪʃən/",
+    "m": "sự đăng ký"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈmændəˌtɔri/",
+    "m": "bắt buộc"
+   },
+   {
+    "p": "n",
+    "i": "/faɪn/",
+    "m": "tiền phạt"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈtɛmpəˌrɛri/",
+    "m": "tạm thời"
+   }
+  ]
  }
 ]

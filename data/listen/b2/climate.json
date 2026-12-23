@@ -189,5 +189,64 @@
     "m": "sống sót"
    }
   ]
+ },
+ {
+  "title": "Living With Longer Heatwaves",
+  "vi": "Sống chung với những đợt nắng nóng kéo dài",
+  "type": "interview",
+  "sp": [
+   {
+    "n": "Host",
+    "g": "f"
+   },
+   {
+    "n": "Martin Cole",
+    "g": "m"
+   }
+  ],
+  "text": "A: This summer's [heatwave] broke temperature records across the region. With me is climate scientist Martin Cole. Martin, was this unusual? B: Unfortunately, it's becoming normal. Heatwaves are now longer and more [intense] than they were thirty years ago. A: Why is that? B: Mainly because of [greenhouse] gases. As they trap more heat, extreme weather becomes far more likely. A: Who's most at risk? B: Elderly people, outdoor workers and anyone in crowded cities. High [humidity] makes it even worse, because sweat can't cool the body down. A: What should people do to protect themselves? B: Simple [precautions] help a lot. Drink plenty of water, stay indoors at midday, and check on older neighbors. A: And can cities [adapt]? B: Definitely. Planting trees and painting roofs white can lower temperatures by several degrees. A: Some people say these [predictions] are exaggerated. B: I understand the doubt, but the data is clear. If we don't cut emissions, heatwaves will become even more [destructive]. A: A worrying thought. Martin, thank you.",
+  "tr": "A: Đợt nắng nóng mùa hè này đã phá vỡ kỷ lục nhiệt độ trên khắp khu vực. Cùng tôi hôm nay là nhà khoa học khí hậu Martin Cole. Martin, điều này có bất thường không? B: Đáng tiếc là nó đang dần trở thành bình thường. Các đợt nắng nóng giờ kéo dài hơn và gay gắt hơn so với ba mươi năm trước. A: Vì sao vậy? B: Chủ yếu là do khí nhà kính. Khi chúng giữ lại nhiều nhiệt hơn, thời tiết cực đoan càng dễ xảy ra hơn nhiều. A: Ai là người gặp nguy hiểm nhất? B: Người cao tuổi, người làm việc ngoài trời và bất kỳ ai sống ở các thành phố đông đúc. Độ ẩm cao còn làm tình hình tồi tệ hơn, vì mồ hôi không thể làm mát cơ thể. A: Mọi người nên làm gì để tự bảo vệ mình? B: Những biện pháp phòng ngừa đơn giản giúp ích rất nhiều. Uống nhiều nước, ở trong nhà vào giữa trưa, và hỏi thăm những người hàng xóm lớn tuổi. A: Còn các thành phố có thể thích nghi không? B: Chắc chắn rồi. Trồng cây và sơn mái nhà màu trắng có thể làm giảm nhiệt độ vài độ. A: Có người nói những dự báo này bị phóng đại. B: Tôi hiểu sự nghi ngờ đó, nhưng dữ liệu rất rõ ràng. Nếu chúng ta không cắt giảm khí thải, các đợt nắng nóng sẽ còn có sức tàn phá lớn hơn nữa. A: Một suy nghĩ đáng lo ngại. Cảm ơn anh, Martin.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈhitˌweɪv/",
+    "m": "đợt nắng nóng"
+   },
+   {
+    "p": "adj",
+    "i": "/ɪnˈtɛns/",
+    "m": "gay gắt, dữ dội"
+   },
+   {
+    "p": "n",
+    "i": "/ˈɡrinˌhaʊs/",
+    "m": "nhà kính"
+   },
+   {
+    "p": "n",
+    "i": "/hjuˈmɪdəti/",
+    "m": "độ ẩm"
+   },
+   {
+    "p": "n",
+    "i": "/prɪˈkɔʃənz/",
+    "m": "biện pháp phòng ngừa"
+   },
+   {
+    "p": "v",
+    "i": "/əˈdæpt/",
+    "m": "thích nghi"
+   },
+   {
+    "p": "n",
+    "i": "/prɪˈdɪkʃənz/",
+    "m": "những dự báo"
+   },
+   {
+    "p": "adj",
+    "i": "/dɪˈstrʌktɪv/",
+    "m": "có sức tàn phá"
+   }
+  ]
  }
 ]

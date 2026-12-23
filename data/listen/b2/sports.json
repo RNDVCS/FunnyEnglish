@@ -189,5 +189,64 @@
     "m": "khán giả"
    }
   ]
+ },
+ {
+  "title": "Back on Track After Injury",
+  "vi": "Trở lại đường chạy sau chấn thương",
+  "type": "interview",
+  "sp": [
+   {
+    "n": "Host",
+    "g": "f"
+   },
+   {
+    "n": "Bao",
+    "g": "m"
+   }
+  ],
+  "text": "A: My guest today is Bao, who came second in last month's city marathon, just a year after a serious knee injury. Congratulations, Bao. B: Thank you. Being [runner-up] still feels a bit unreal. A: Let's go back to the injury. What happened? B: I fell during a training run and badly damaged my knee. The doctors said I might never compete again. A: That must have been [devastating]. How did you stay motivated? B: Honestly, some days I didn't. But my coach kept reminding me that every [setback] is temporary. A: Did you change the way you train? B: Completely. I spend much more time on [stretching] now, and I never skip my warm-up. A: Tell us about the race itself. When did you realize you could win a medal? B: Around the thirty-kilometer mark. I passed my biggest [rival], and the [spectators] started shouting my name. A: But you couldn't quite [overtake] the leader. B: No, he was simply stronger on the final hill. Next, I'm hoping to [qualify] for the national team.",
+  "tr": "A: Khách mời hôm nay của tôi là Bảo, người đã về nhì trong cuộc thi marathon thành phố tháng trước, chỉ một năm sau chấn thương đầu gối nghiêm trọng. Xin chúc mừng anh, Bảo. B: Cảm ơn chị. Giành ngôi á quân đến giờ tôi vẫn thấy hơi khó tin. A: Hãy quay lại chuyện chấn thương. Chuyện gì đã xảy ra? B: Tôi bị ngã trong một buổi chạy tập và làm đầu gối tổn thương nặng. Các bác sĩ nói có thể tôi sẽ không bao giờ thi đấu được nữa. A: Hẳn là điều đó rất đau đớn. Làm sao anh giữ được động lực? B: Thật lòng mà nói, có những ngày tôi không giữ được. Nhưng huấn luyện viên luôn nhắc tôi rằng mọi trở ngại đều chỉ là tạm thời. A: Anh có thay đổi cách tập luyện không? B: Hoàn toàn thay đổi. Giờ tôi dành nhiều thời gian hơn hẳn cho việc giãn cơ, và không bao giờ bỏ qua phần khởi động. A: Hãy kể cho chúng tôi về chính cuộc đua. Khi nào anh nhận ra mình có thể giành huy chương? B: Khoảng mốc ba mươi cây số. Tôi vượt qua đối thủ lớn nhất của mình, và khán giả bắt đầu hô vang tên tôi. A: Nhưng anh đã không thể vượt qua người dẫn đầu. B: Đúng vậy, anh ấy đơn giản là khỏe hơn ở con dốc cuối cùng. Sắp tới, tôi hy vọng sẽ giành được suất vào đội tuyển quốc gia.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˌrʌnɚˈʌp/",
+    "m": "người về nhì, á quân"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈdɛvəˌsteɪtɪŋ/",
+    "m": "đau đớn, suy sụp"
+   },
+   {
+    "p": "n",
+    "i": "/ˈsɛtˌbæk/",
+    "m": "trở ngại, thất bại"
+   },
+   {
+    "p": "n",
+    "i": "/ˈstrɛtʃɪŋ/",
+    "m": "việc giãn cơ"
+   },
+   {
+    "p": "n",
+    "i": "/ˈraɪvəl/",
+    "m": "đối thủ"
+   },
+   {
+    "p": "n",
+    "i": "/ˈspɛkˌteɪtɚz/",
+    "m": "khán giả"
+   },
+   {
+    "p": "v",
+    "i": "/ˌoʊvɚˈteɪk/",
+    "m": "vượt qua"
+   },
+   {
+    "p": "v",
+    "i": "/ˈkwɑləˌfaɪ/",
+    "m": "giành suất, đủ điều kiện"
+   }
+  ]
  }
 ]

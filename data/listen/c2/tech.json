@@ -199,5 +199,69 @@
     "m": "từ bỏ"
    }
   ]
+ },
+ {
+  "title": "Interview: The Right to Repair",
+  "vi": "Phỏng vấn: Quyền được tự sửa chữa",
+  "type": "interview",
+  "sp": [
+   {
+    "n": "Host",
+    "g": "f"
+   },
+   {
+    "n": "Marcus Bell",
+    "g": "m"
+   }
+  ],
+  "text": "A: Marcus Bell, you've called the modern smartphone a masterpiece of built-in [obsolescence]. Isn't that a little unfair? B: Perhaps a little. Manufacturers would say they're simply innovating, but when the battery can't be replaced and an update makes a three-year-old phone [glitchy], it's hard not to be suspicious. A: So you support the right-to-repair movement? B: Wholeheartedly. I grew up watching my father [tinker] with radios at the kitchen table, whereas today you'd need special tools just to open the case. A: Some would call that a rather [nostalgic] view. Devices are vastly more complex now. B: That's true, and I'm hardly a [technophobe]. I'd simply like products designed so they can be [retrofitted] and repaired rather than thrown away. A: Is there any sign of the industry [relenting]? B: Some, yes. A few manufacturers offer modular designs, though it's still a [nascent] market, and I suspect legislation will achieve more than goodwill. A: And what can ordinary consumers do in the meantime? B: Resist the urge to upgrade every year. The latest model is rarely as [revolutionary] as its marketing suggests.",
+  "tr": "A: Marcus Bell, anh từng gọi chiếc điện thoại thông minh hiện đại là một kiệt tác của sự lỗi thời được cài sẵn. Như vậy có hơi bất công không? B: Có lẽ hơi bất công một chút. Các nhà sản xuất sẽ nói họ chỉ đang đổi mới, nhưng khi pin không thể thay và một bản cập nhật khiến chiếc điện thoại ba năm tuổi hay trục trặc thì khó mà không nghi ngờ. A: Vậy anh ủng hộ phong trào đòi quyền tự sửa chữa? B: Hết lòng ủng hộ. Tôi lớn lên khi nhìn bố mày mò sửa đài bên bàn bếp, còn ngày nay chỉ để mở được vỏ máy thôi bạn cũng cần dụng cụ chuyên dụng. A: Có người sẽ gọi đó là một cách nhìn khá hoài cổ. Các thiết bị bây giờ phức tạp hơn rất nhiều. B: Đúng vậy, và tôi đâu phải người sợ công nghệ. Tôi chỉ muốn sản phẩm được thiết kế để có thể nâng cấp và sửa chữa thay vì vứt đi. A: Có dấu hiệu nào cho thấy ngành công nghiệp này đang nhượng bộ không? B: Có, một chút. Vài nhà sản xuất đã có thiết kế dạng mô-đun, dù đó vẫn là một thị trường mới manh nha, và tôi ngờ rằng luật pháp sẽ làm được nhiều hơn thiện chí. A: Vậy trong lúc chờ đợi, người tiêu dùng bình thường có thể làm gì? B: Cưỡng lại ham muốn nâng cấp mỗi năm. Mẫu mới nhất hiếm khi mang tính cách mạng như quảng cáo của nó gợi ý.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˌɑbsəˈlɛsəns/",
+    "m": "sự lỗi thời"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈɡlɪtʃi/",
+    "m": "hay trục trặc"
+   },
+   {
+    "p": "v",
+    "i": "/ˈtɪŋkər/",
+    "m": "mày mò sửa chữa"
+   },
+   {
+    "p": "adj",
+    "i": "/nɑˈstældʒɪk/",
+    "m": "hoài cổ"
+   },
+   {
+    "p": "n",
+    "i": "/ˈtɛknəˌfoʊb/",
+    "m": "người sợ công nghệ"
+   },
+   {
+    "p": "v",
+    "i": "/ˈrɛtroʊˌfɪtɪd/",
+    "m": "được nâng cấp, lắp thêm"
+   },
+   {
+    "p": "v",
+    "i": "/rɪˈlɛntɪŋ/",
+    "m": "nhượng bộ, dịu đi"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈneɪsənt/",
+    "m": "mới manh nha"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌrɛvəˈluʃəˌnɛri/",
+    "m": "mang tính cách mạng"
+   }
+  ]
  }
 ]

@@ -478,5 +478,245 @@
   "m": "xuất sắc, giỏi vượt trội",
   "e": "He excels at mathematics but struggles with essay writing.",
   "t": "Cậu ấy học rất giỏi toán nhưng gặp khó khăn với việc viết luận."
+ },
+ {
+  "w": "bursary",
+  "p": "n",
+  "i": "/ˈbɝːsəri/",
+  "m": "học bổng hỗ trợ (sinh hoạt phí)",
+  "e": "She received a bursary to cover her living costs at college.",
+  "t": "Cô ấy nhận được học bổng để trang trải chi phí sinh hoạt khi học đại học."
+ },
+ {
+  "w": "credential",
+  "p": "n",
+  "i": "/krəˈdenʃəl/",
+  "m": "bằng cấp, chứng chỉ",
+  "e": "Teachers need the right credentials to work in public schools.",
+  "t": "Giáo viên cần có đủ bằng cấp phù hợp để dạy ở trường công."
+ },
+ {
+  "w": "interdisciplinary",
+  "p": "adj",
+  "i": "/ˌɪntərˈdɪsəplɪneri/",
+  "m": "liên ngành",
+  "e": "The university offers an interdisciplinary course combining biology and computer science.",
+  "t": "Trường đại học mở một khóa học liên ngành kết hợp sinh học và khoa học máy tính."
+ },
+ {
+  "w": "invigilator",
+  "p": "n",
+  "i": "/ɪnˈvɪdʒɪleɪtər/",
+  "m": "giám thị (phòng thi)",
+  "e": "The invigilator told the students to put down their pens.",
+  "t": "Giám thị yêu cầu thí sinh đặt bút xuống."
+ },
+ {
+  "w": "resit",
+  "p": "n",
+  "i": "/ˈriːsɪt/",
+  "m": "kỳ thi lại",
+  "e": "Students who fail the module can take a resit in August.",
+  "t": "Sinh viên trượt học phần có thể thi lại vào tháng Tám."
+ },
+ {
+  "w": "admissions",
+  "p": "n",
+  "i": "/ədˈmɪʃənz/",
+  "m": "(công tác) tuyển sinh",
+  "e": "The admissions office received thousands of applications this year.",
+  "t": "Phòng tuyển sinh đã nhận hàng nghìn hồ sơ trong năm nay."
+ },
+ {
+  "w": "dyslexia",
+  "p": "n",
+  "i": "/dɪsˈleksiə/",
+  "m": "chứng khó đọc",
+  "e": "Children with dyslexia may need extra time to read and write.",
+  "t": "Trẻ mắc chứng khó đọc có thể cần thêm thời gian để đọc và viết."
+ },
+ {
+  "w": "unruly",
+  "p": "adj",
+  "i": "/ʌnˈruːli/",
+  "m": "ngỗ nghịch, khó bảo",
+  "e": "The new teacher struggled to control the unruly class.",
+  "t": "Thầy giáo mới vất vả kiểm soát lớp học ngỗ nghịch."
+ },
+ {
+  "w": "eloquent",
+  "p": "adj",
+  "i": "/ˈeləkwənt/",
+  "m": "hùng hồn, lưu loát",
+  "e": "She gave an eloquent speech at the graduation ceremony.",
+  "t": "Cô ấy có bài phát biểu hùng hồn tại lễ tốt nghiệp."
+ },
+ {
+  "w": "retain",
+  "p": "v",
+  "i": "/rɪˈteɪn/",
+  "m": "ghi nhớ, lưu giữ (kiến thức)",
+  "e": "Students retain more information when they teach it to others.",
+  "t": "Học sinh nhớ được nhiều hơn khi giảng lại cho người khác."
+ },
+ {
+  "w": "phonics",
+  "p": "n",
+  "i": "/ˈfɑːnɪks/",
+  "m": "phương pháp học đọc theo âm",
+  "e": "Young children learn to read through phonics in their first year at school.",
+  "t": "Trẻ nhỏ học đọc qua phương pháp ghép âm trong năm đầu đi học."
+ },
+ {
+  "w": "argumentative",
+  "p": "adj",
+  "i": "/ˌɑːrɡjəˈmentətɪv/",
+  "m": "(bài văn) nghị luận",
+  "e": "For homework, we must write an argumentative essay about school uniforms.",
+  "t": "Bài tập về nhà là viết một bài văn nghị luận về đồng phục học sinh."
+ },
+ {
+  "w": "concise",
+  "p": "adj",
+  "i": "/kənˈsaɪs/",
+  "m": "ngắn gọn, súc tích",
+  "e": "Keep your answers concise and stick to the question.",
+  "t": "Hãy trả lời ngắn gọn và bám sát câu hỏi."
+ },
+ {
+  "w": "open-book",
+  "p": "adj",
+  "i": "/ˌoʊpən ˈbʊk/",
+  "m": "(thi) được mở tài liệu",
+  "e": "In an open-book exam, you may use your notes and textbooks.",
+  "t": "Trong kỳ thi mở tài liệu, bạn được dùng vở ghi và sách giáo khoa."
+ },
+ {
+  "w": "fieldwork",
+  "p": "n",
+  "i": "/ˈfiːldwɝːk/",
+  "m": "nghiên cứu thực địa",
+  "e": "Geography students spend two weeks doing fieldwork on the coast.",
+  "t": "Sinh viên địa lý dành hai tuần đi thực địa ở vùng ven biển."
+ },
+ {
+  "w": "fraternity",
+  "p": "n",
+  "i": "/frəˈtɝːnəti/",
+  "m": "hội nam sinh viên (ở Mỹ)",
+  "e": "He joined a fraternity during his first year at college.",
+  "t": "Anh ấy gia nhập một hội nam sinh viên trong năm đầu đại học."
+ },
+ {
+  "w": "induction",
+  "p": "n",
+  "i": "/ɪnˈdʌkʃən/",
+  "m": "buổi định hướng (cho người mới)",
+  "e": "All new students must attend an induction on their first day.",
+  "t": "Mọi sinh viên mới phải dự buổi định hướng vào ngày đầu tiên."
+ },
+ {
+  "w": "finals",
+  "p": "n",
+  "i": "/ˈfaɪnəlz/",
+  "m": "kỳ thi cuối khóa",
+  "e": "She is studying day and night for her finals.",
+  "t": "Cô ấy học ngày học đêm cho kỳ thi cuối khóa."
+ },
+ {
+  "w": "merit",
+  "p": "n",
+  "i": "/ˈmerɪt/",
+  "m": "thành tích, năng lực thực sự",
+  "e": "Scholarships are awarded on merit, not on family income.",
+  "t": "Học bổng được trao dựa trên thành tích, không dựa vào thu nhập gia đình."
+ },
+ {
+  "w": "mock exam",
+  "p": "n",
+  "i": "/ˌmɑːk ɪɡˈzæm/",
+  "m": "kỳ thi thử",
+  "e": "Our teacher gave us a mock exam a month before the real one.",
+  "t": "Cô giáo cho chúng tôi thi thử một tháng trước kỳ thi thật."
+ },
+ {
+  "w": "pass mark",
+  "p": "n",
+  "i": "/ˈpæs ˌmɑːrk/",
+  "m": "điểm đạt, điểm sàn",
+  "e": "The pass mark for the final test is sixty percent.",
+  "t": "Điểm đạt của bài kiểm tra cuối kỳ là sáu mươi phần trăm."
+ },
+ {
+  "w": "personal statement",
+  "p": "n",
+  "i": "/ˌpɝːsənəl ˈsteɪtmənt/",
+  "m": "bài luận cá nhân (hồ sơ tuyển sinh)",
+  "e": "She rewrote her personal statement five times before applying to university.",
+  "t": "Cô ấy viết lại bài luận cá nhân năm lần trước khi nộp đơn vào đại học."
+ },
+ {
+  "w": "reading list",
+  "p": "n",
+  "i": "/ˈriːdɪŋ ˌlɪst/",
+  "m": "danh sách tài liệu cần đọc",
+  "e": "The professor handed out a long reading list on the first day.",
+  "t": "Giáo sư phát một danh sách tài liệu cần đọc dài vào buổi đầu tiên."
+ },
+ {
+  "w": "scrape through",
+  "p": "phr",
+  "i": "/ˌskreɪp ˈθruː/",
+  "m": "đỗ vớt, suýt trượt",
+  "e": "He barely studied and only just scraped through his exams.",
+  "t": "Cậu ấy hầu như không học và chỉ đỗ vớt các kỳ thi."
+ },
+ {
+  "w": "with flying colors",
+  "p": "phr",
+  "i": "/wɪð ˌflaɪɪŋ ˈkʌlərz/",
+  "m": "(đỗ) xuất sắc",
+  "e": "She passed all her final exams with flying colors.",
+  "t": "Cô ấy vượt qua tất cả các kỳ thi cuối khóa một cách xuất sắc."
+ },
+ {
+  "w": "late bloomer",
+  "p": "n",
+  "i": "/ˌleɪt ˈbluːmər/",
+  "m": "người thành công muộn",
+  "e": "He was a late bloomer who only began to enjoy studying at university.",
+  "t": "Anh ấy là người thành công muộn, chỉ bắt đầu thích học khi lên đại học."
+ },
+ {
+  "w": "case study",
+  "p": "n",
+  "i": "/ˈkeɪs ˌstʌdi/",
+  "m": "nghiên cứu điển hình",
+  "e": "Each student must write a case study of a local business.",
+  "t": "Mỗi sinh viên phải viết một bài nghiên cứu điển hình về một doanh nghiệp địa phương."
+ },
+ {
+  "w": "liberal arts",
+  "p": "n",
+  "i": "/ˌlɪbərəl ˈɑːrts/",
+  "m": "giáo dục khai phóng (khối xã hội, nhân văn)",
+  "e": "She chose a liberal arts degree to study history, literature and philosophy.",
+  "t": "Cô ấy chọn ngành giáo dục khai phóng để học lịch sử, văn học và triết học."
+ },
+ {
+  "w": "term paper",
+  "p": "n",
+  "i": "/ˈtɝːm ˌpeɪpər/",
+  "m": "bài luận cuối kỳ",
+  "e": "I have to submit my term paper on climate policy by Friday.",
+  "t": "Tôi phải nộp bài luận cuối kỳ về chính sách khí hậu trước thứ Sáu."
+ },
+ {
+  "w": "standardized test",
+  "p": "n",
+  "i": "/ˌstændərdaɪzd ˈtest/",
+  "m": "bài kiểm tra chuẩn hóa",
+  "e": "Critics argue that standardized tests measure memory rather than real understanding.",
+  "t": "Những người phản đối cho rằng các bài kiểm tra chuẩn hóa đo trí nhớ hơn là sự hiểu biết thực sự."
  }
 ]

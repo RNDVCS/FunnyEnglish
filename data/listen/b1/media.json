@@ -179,5 +179,64 @@
     "m": "giới thiệu, khuyên dùng"
    }
   ]
+ },
+ {
+  "title": "Is This News Real?",
+  "vi": "Tin này có thật không?",
+  "type": "conversation",
+  "sp": [
+   {
+    "n": "Hieu",
+    "g": "m"
+   },
+   {
+    "n": "Chloe",
+    "g": "f"
+   }
+  ],
+  "text": "A: Chloe, did you see this? It says chocolate can help you lose weight! B: Really? Where did you read that? A: My cousin posted it online. It's got thousands of [comments]. B: Hmm, I'm not sure it's true. What's the [source]? A: A website called Health News Today. B: I've never heard of it. Does it say who the [author] is? A: No, it doesn't. And the [headline] is all in capital letters. B: That's a bad sign. A lot of [fake] news looks exactly like this. A: But so many people have [shared] it. B: That doesn't mean it's true. Stories like this [spread] quickly because they're surprising. A: So how can I check? B: Look for the same story on a [trusted] news website. If you can't find it, don't believe it. A: Fair enough. I'll be more careful next time.",
+  "tr": "A: Chloe, cậu xem cái này chưa? Nó nói sô-cô-la có thể giúp giảm cân đấy! B: Thật à? Cậu đọc ở đâu thế? A: Anh họ tớ đăng lên mạng. Nó có hàng nghìn bình luận. B: Hừm, tớ không chắc là thật đâu. Nguồn tin là gì? A: Một trang web tên là Health News Today. B: Tớ chưa nghe bao giờ. Có ghi tác giả là ai không? A: Không có. Mà tiêu đề còn viết toàn chữ in hoa. B: Dấu hiệu xấu đấy. Rất nhiều tin giả trông y hệt thế này. A: Nhưng có quá trời người đã chia sẻ nó. B: Thế không có nghĩa là nó đúng. Những tin kiểu này lan truyền nhanh vì chúng gây bất ngờ. A: Vậy làm sao tớ kiểm tra được? B: Tìm cùng tin đó trên một trang báo đáng tin cậy. Nếu không thấy thì đừng tin. A: Công nhận. Lần sau tớ sẽ cẩn thận hơn.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈkɑmɛnts/",
+    "m": "lời bình luận"
+   },
+   {
+    "p": "n",
+    "i": "/sɔrs/",
+    "m": "nguồn tin"
+   },
+   {
+    "p": "n",
+    "i": "/ˈɔθər/",
+    "m": "tác giả"
+   },
+   {
+    "p": "n",
+    "i": "/ˈhɛdˌlaɪn/",
+    "m": "tiêu đề (bài báo)"
+   },
+   {
+    "p": "adj",
+    "i": "/feɪk/",
+    "m": "giả, giả mạo"
+   },
+   {
+    "p": "v",
+    "i": "/ʃɛrd/",
+    "m": "chia sẻ"
+   },
+   {
+    "p": "v",
+    "i": "/sprɛd/",
+    "m": "lan truyền"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈtrʌstɪd/",
+    "m": "đáng tin cậy"
+   }
+  ]
  }
 ]

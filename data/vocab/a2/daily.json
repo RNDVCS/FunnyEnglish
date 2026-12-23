@@ -318,5 +318,77 @@
   "m": "tủ quần áo",
   "e": "She hung her new dress in the wardrobe.",
   "t": "Cô ấy treo chiếc váy mới vào tủ quần áo."
+ },
+ {
+  "w": "relaxing",
+  "p": "adj",
+  "i": "/rɪˈlæksɪŋ/",
+  "m": "thư giãn, dễ chịu",
+  "e": "A warm bath is very relaxing.",
+  "t": "Tắm nước ấm rất thư giãn."
+ },
+ {
+  "w": "lunchbox",
+  "p": "n",
+  "i": "/ˈlʌntʃˌbɑːks/",
+  "m": "hộp cơm trưa",
+  "e": "Don't forget your lunchbox today!",
+  "t": "Hôm nay đừng quên hộp cơm trưa nhé!"
+ },
+ {
+  "w": "dinnertime",
+  "p": "n",
+  "i": "/ˈdɪnɚˌtaɪm/",
+  "m": "giờ ăn tối",
+  "e": "Please come home before dinnertime.",
+  "t": "Hãy về nhà trước giờ ăn tối nhé."
+ },
+ {
+  "w": "playtime",
+  "p": "n",
+  "i": "/ˈpleɪˌtaɪm/",
+  "m": "giờ chơi, giờ ra chơi",
+  "e": "The children love playtime after lunch.",
+  "t": "Bọn trẻ rất thích giờ chơi sau bữa trưa."
+ },
+ {
+  "w": "bedside",
+  "p": "n",
+  "i": "/ˈbɛdˌsaɪd/",
+  "m": "đầu giường, cạnh giường",
+  "e": "My phone is on the bedside table.",
+  "t": "Điện thoại của tôi ở trên tủ đầu giường."
+ },
+ {
+  "w": "bathtime",
+  "p": "n",
+  "i": "/ˈbæθˌtaɪm/",
+  "m": "giờ tắm",
+  "e": "My little brother hates bathtime.",
+  "t": "Em trai tôi rất ghét giờ tắm."
+ },
+ {
+  "w": "wash up",
+  "p": "phr",
+  "i": "/ˌwɑːʃ ˈʌp/",
+  "m": "rửa tay mặt",
+  "e": "Go and wash up before dinner.",
+  "t": "Đi rửa tay mặt trước bữa tối đi."
+ },
+ {
+  "w": "good afternoon",
+  "p": "int",
+  "i": "/ɡʊd ˌæftɚˈnuːn/",
+  "m": "chào buổi chiều",
+  "e": "Good afternoon, how can I help you?",
+  "t": "Chào buổi chiều, tôi có thể giúp gì cho bạn?"
+ },
+ {
+  "w": "in a minute",
+  "p": "phr",
+  "i": "/ɪn ə ˈmɪnɪt/",
+  "m": "lát nữa, một chút nữa",
+  "e": "I'll be ready in a minute.",
+  "t": "Một lát nữa là mình xong."
  }
 ]

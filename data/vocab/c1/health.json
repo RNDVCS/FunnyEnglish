@@ -478,5 +478,245 @@
   "m": "hợp vệ sinh",
   "e": "Hospitals must keep every surface clean and hygienic.",
   "t": "Bệnh viện phải giữ mọi bề mặt sạch sẽ và hợp vệ sinh."
+ },
+ {
+  "w": "pins and needles",
+  "p": "phr",
+  "i": "/ˌpɪnz ən ˈniːdəlz/",
+  "m": "cảm giác tê rần như kim châm",
+  "e": "After sitting cross-legged for an hour, I had pins and needles in my feet.",
+  "t": "Sau một tiếng ngồi xếp bằng, chân tôi tê rần như kim châm."
+ },
+ {
+  "w": "shake off",
+  "p": "phr",
+  "i": "/ˌʃeɪk ˈɔːf/",
+  "m": "dứt được (bệnh), khỏi hẳn",
+  "e": "I just cannot seem to shake off this cold.",
+  "t": "Tôi dường như không thể dứt được cơn cảm lạnh này."
+ },
+ {
+  "w": "flare up",
+  "p": "phr",
+  "i": "/ˌfler ˈʌp/",
+  "m": "tái phát, bùng lên",
+  "e": "His back pain tends to flare up in cold weather.",
+  "t": "Chứng đau lưng của ông ấy hay tái phát khi trời lạnh."
+ },
+ {
+  "w": "break out in",
+  "p": "phr",
+  "i": "/ˌbreɪk ˈaʊt ɪn/",
+  "m": "bỗng nổi (mẩn, mồ hôi)",
+  "e": "Some people break out in a rash after eating shellfish.",
+  "t": "Một số người bị nổi mẩn sau khi ăn hải sản có vỏ."
+ },
+ {
+  "w": "benign",
+  "p": "adj",
+  "i": "/bɪˈnaɪn/",
+  "m": "lành tính",
+  "e": "Luckily, the tumor turned out to be benign.",
+  "t": "May mắn là khối u hóa ra lành tính."
+ },
+ {
+  "w": "complication",
+  "p": "n",
+  "i": "/ˌkɑːmplɪˈkeɪʃən/",
+  "m": "biến chứng",
+  "e": "The surgery went well and there were no complications.",
+  "t": "Ca phẫu thuật diễn ra tốt đẹp và không có biến chứng."
+ },
+ {
+  "w": "hospice",
+  "p": "n",
+  "i": "/ˈhɑːspɪs/",
+  "m": "nhà chăm sóc bệnh nhân giai đoạn cuối",
+  "e": "She spent her final weeks in a peaceful hospice by the sea.",
+  "t": "Bà trải qua những tuần cuối đời tại một nhà chăm sóc yên bình bên biển."
+ },
+ {
+  "w": "splint",
+  "p": "n",
+  "i": "/splɪnt/",
+  "m": "nẹp (cố định xương)",
+  "e": "The nurse put a splint on his broken finger.",
+  "t": "Y tá nẹp ngón tay bị gãy của anh ấy."
+ },
+ {
+  "w": "ulcer",
+  "p": "n",
+  "i": "/ˈʌlsər/",
+  "m": "vết loét",
+  "e": "Stress and spicy food can make a stomach ulcer worse.",
+  "t": "Căng thẳng và đồ cay có thể làm bệnh loét dạ dày nặng hơn."
+ },
+ {
+  "w": "eczema",
+  "p": "n",
+  "i": "/ˈeksəmə/",
+  "m": "bệnh chàm (da)",
+  "e": "My son has eczema, so his skin often gets dry and red.",
+  "t": "Con trai tôi bị chàm nên da thường khô và đỏ."
+ },
+ {
+  "w": "seizure",
+  "p": "n",
+  "i": "/ˈsiːʒər/",
+  "m": "cơn co giật",
+  "e": "The boy had a seizure and was rushed to the hospital.",
+  "t": "Cậu bé lên cơn co giật và được đưa gấp vào bệnh viện."
+ },
+ {
+  "w": "coma",
+  "p": "n",
+  "i": "/ˈkoʊmə/",
+  "m": "tình trạng hôn mê",
+  "e": "After the accident, he was in a coma for two weeks.",
+  "t": "Sau tai nạn, anh ấy hôn mê suốt hai tuần."
+ },
+ {
+  "w": "paralysis",
+  "p": "n",
+  "i": "/pəˈræləsɪs/",
+  "m": "chứng liệt",
+  "e": "The spinal injury caused paralysis in both of his legs.",
+  "t": "Chấn thương cột sống khiến anh ấy bị liệt cả hai chân."
+ },
+ {
+  "w": "prosthetic",
+  "p": "adj",
+  "i": "/prɑːsˈθetɪk/",
+  "m": "(thuộc) bộ phận giả",
+  "e": "The athlete runs on a prosthetic leg made of carbon.",
+  "t": "Vận động viên chạy bằng một chiếc chân giả làm từ sợi carbon."
+ },
+ {
+  "w": "transfusion",
+  "p": "n",
+  "i": "/trænsˈfjuːʒən/",
+  "m": "sự truyền máu",
+  "e": "He lost a lot of blood and needed a transfusion.",
+  "t": "Anh ấy mất nhiều máu và cần được truyền máu."
+ },
+ {
+  "w": "anesthetic",
+  "p": "n",
+  "i": "/ˌænəsˈθetɪk/",
+  "m": "thuốc gây mê, thuốc gây tê",
+  "e": "The dentist gave me a local anesthetic before the filling.",
+  "t": "Nha sĩ tiêm thuốc gây tê cục bộ cho tôi trước khi trám răng."
+ },
+ {
+  "w": "sedative",
+  "p": "n",
+  "i": "/ˈsedətɪv/",
+  "m": "thuốc an thần",
+  "e": "The doctor gave her a mild sedative to help her sleep.",
+  "t": "Bác sĩ cho cô ấy một liều thuốc an thần nhẹ để dễ ngủ."
+ },
+ {
+  "w": "booster",
+  "p": "n",
+  "i": "/ˈbuːstər/",
+  "m": "mũi tiêm nhắc lại",
+  "e": "Adults should get a tetanus booster every ten years.",
+  "t": "Người lớn nên tiêm nhắc lại vắc-xin uốn ván mười năm một lần."
+ },
+ {
+  "w": "syringe",
+  "p": "n",
+  "i": "/səˈrɪndʒ/",
+  "m": "ống tiêm",
+  "e": "The nurse filled the syringe carefully before the injection.",
+  "t": "Y tá cẩn thận bơm thuốc vào ống tiêm trước khi tiêm."
+ },
+ {
+  "w": "biopsy",
+  "p": "n",
+  "i": "/ˈbaɪɑːpsi/",
+  "m": "sinh thiết",
+  "e": "The doctor took a biopsy to check whether the lump was cancer.",
+  "t": "Bác sĩ làm sinh thiết để kiểm tra khối u có phải ung thư không."
+ },
+ {
+  "w": "pediatrician",
+  "p": "n",
+  "i": "/ˌpiːdiəˈtrɪʃən/",
+  "m": "bác sĩ nhi khoa",
+  "e": "We took the baby to the pediatrician for her vaccinations.",
+  "t": "Chúng tôi đưa em bé đến bác sĩ nhi để tiêm chủng."
+ },
+ {
+  "w": "dermatologist",
+  "p": "n",
+  "i": "/ˌdɝːməˈtɑːlədʒɪst/",
+  "m": "bác sĩ da liễu",
+  "e": "A dermatologist can help if your acne does not improve.",
+  "t": "Bác sĩ da liễu có thể giúp nếu mụn của bạn không đỡ."
+ },
+ {
+  "w": "lightheaded",
+  "p": "adj",
+  "i": "/ˌlaɪtˈhedɪd/",
+  "m": "choáng váng, lâng lâng",
+  "e": "I felt lightheaded after standing up too quickly.",
+  "t": "Tôi thấy choáng váng sau khi đứng dậy quá nhanh."
+ },
+ {
+  "w": "throb",
+  "p": "v",
+  "i": "/θrɑːb/",
+  "m": "đau nhức giật giật",
+  "e": "My head was throbbing after the long flight.",
+  "t": "Đầu tôi đau nhức giật giật sau chuyến bay dài."
+ },
+ {
+  "w": "spasm",
+  "p": "n",
+  "i": "/ˈspæzəm/",
+  "m": "cơn co thắt (cơ)",
+  "e": "A sudden muscle spasm in his back made him cry out.",
+  "t": "Một cơn co thắt cơ đột ngột ở lưng khiến anh ấy kêu lên."
+ },
+ {
+  "w": "palpitations",
+  "p": "n",
+  "i": "/ˌpælpɪˈteɪʃənz/",
+  "m": "chứng hồi hộp, tim đập nhanh",
+  "e": "Drinking too much coffee gives me palpitations.",
+  "t": "Uống quá nhiều cà phê khiến tim tôi đập nhanh."
+ },
+ {
+  "w": "gland",
+  "p": "n",
+  "i": "/ɡlænd/",
+  "m": "tuyến (trong cơ thể)",
+  "e": "The glands in my neck are swollen because of the infection.",
+  "t": "Các tuyến ở cổ tôi bị sưng do nhiễm trùng."
+ },
+ {
+  "w": "hormone",
+  "p": "n",
+  "i": "/ˈhɔːrmoʊn/",
+  "m": "hoóc-môn, nội tiết tố",
+  "e": "Stress hormones can affect your sleep and appetite.",
+  "t": "Hoóc-môn căng thẳng có thể ảnh hưởng đến giấc ngủ và sự thèm ăn."
+ },
+ {
+  "w": "bloodstream",
+  "p": "n",
+  "i": "/ˈblʌdstriːm/",
+  "m": "dòng máu",
+  "e": "The medicine enters the bloodstream within minutes.",
+  "t": "Thuốc đi vào máu chỉ trong vài phút."
+ },
+ {
+  "w": "digestive",
+  "p": "adj",
+  "i": "/daɪˈdʒestɪv/",
+  "m": "(thuộc) tiêu hóa",
+  "e": "A diet rich in fiber keeps your digestive system healthy.",
+  "t": "Chế độ ăn giàu chất xơ giúp hệ tiêu hóa khỏe mạnh."
  }
 ]

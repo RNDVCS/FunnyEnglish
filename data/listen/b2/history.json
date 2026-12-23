@@ -199,5 +199,64 @@
     "m": "thời đại"
    }
   ]
+ },
+ {
+  "title": "A Visit to the Imperial City",
+  "vi": "Tham quan Kinh thành Huế",
+  "type": "conversation",
+  "sp": [
+   {
+    "n": "Nam",
+    "g": "m"
+   },
+   {
+    "n": "Emma",
+    "g": "f"
+   }
+  ],
+  "text": "A: So this is the Imperial City in Hue. The Nguyen [dynasty] ruled Vietnam from here for nearly a hundred and fifty years. B: It's huge! Was it built as a [fortress]? A: Partly, yes. That's why there's a moat all the way around it. B: And who actually lived inside? A: The emperor, his family and their [servants]. Ordinary people weren't allowed in at all. B: Some of the buildings look quite new. Were they [destroyed] in the war? A: Many were. For the past thirty years, experts have been working hard to [restore] them. B: How do they know what everything looked like? A: From old photographs, drawings and [artifacts] found on the site. B: That's fascinating. Who was the last emperor? A: Bao Dai. He gave up the [throne] in nineteen forty-five, and that was a real turning point. B: I had no idea. Can we see the royal [tombs] as well? A: Definitely, but they're outside the city. Let's rent bikes and go tomorrow morning.",
+  "tr": "A: Đây là Kinh thành Huế. Triều Nguyễn đã cai trị Việt Nam từ đây trong gần một trăm năm mươi năm. B: Rộng quá! Nó được xây như một pháo đài à? A: Một phần là vậy. Vì thế mới có hào nước bao quanh suốt cả vòng thành. B: Thế ai thực sự sống ở bên trong? A: Nhà vua, gia đình và những người hầu của họ. Dân thường hoàn toàn không được vào. B: Một số công trình trông khá mới. Chúng bị phá hủy trong chiến tranh à? A: Nhiều công trình là như vậy. Ba mươi năm qua, các chuyên gia đã làm việc miệt mài để trùng tu chúng. B: Làm sao họ biết mọi thứ trước đây trông như thế nào? A: Dựa vào ảnh cũ, bản vẽ và các hiện vật tìm thấy tại chỗ. B: Thú vị thật. Ai là vị vua cuối cùng? A: Bảo Đại. Ông thoái vị vào năm một nghìn chín trăm bốn mươi lăm, và đó là một bước ngoặt thực sự. B: Mình chưa hề biết điều đó. Chúng ta có thể đi xem lăng tẩm của các vua nữa không? A: Chắc chắn rồi, nhưng lăng nằm ngoài kinh thành. Sáng mai mình thuê xe đạp đi nhé.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈdaɪnəsti/",
+    "m": "triều đại"
+   },
+   {
+    "p": "n",
+    "i": "/ˈfɔrtrəs/",
+    "m": "pháo đài"
+   },
+   {
+    "p": "n",
+    "i": "/ˈsɝvənts/",
+    "m": "người hầu"
+   },
+   {
+    "p": "v",
+    "i": "/dɪˈstrɔɪd/",
+    "m": "bị phá hủy"
+   },
+   {
+    "p": "v",
+    "i": "/rɪˈstɔr/",
+    "m": "trùng tu, phục dựng"
+   },
+   {
+    "p": "n",
+    "i": "/ˈɑrtəˌfækts/",
+    "m": "hiện vật"
+   },
+   {
+    "p": "n",
+    "i": "/θroʊn/",
+    "m": "ngai vàng"
+   },
+   {
+    "p": "n",
+    "i": "/tumz/",
+    "m": "lăng mộ"
+   }
+  ]
  }
 ]

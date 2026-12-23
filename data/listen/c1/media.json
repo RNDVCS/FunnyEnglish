@@ -179,5 +179,69 @@
     "m": "chính thống"
    }
   ]
+ },
+ {
+  "title": "Inside a Fact-Checking Team",
+  "vi": "Bên trong một nhóm kiểm chứng thông tin",
+  "type": "interview",
+  "sp": [
+   {
+    "n": "Host",
+    "g": "m"
+   },
+   {
+    "n": "Nadia Hassan",
+    "g": "f"
+   }
+  ],
+  "text": "A: My guest today runs a fact-checking team at a national newspaper. Nadia Hassan, welcome. How much [misinformation] crosses your desk each week? B: Hundreds of claims. We can only check a fraction, so we prioritize the ones spreading fastest or likely to cause real harm. A: What's the most common kind? B: Surprisingly, it's not complete fabrication. It's usually genuine footage or quotes taken out of [context]. That's harder to spot, because it's partly true. A: Some people accuse fact-checkers themselves of [bias]. How do you respond? B: It's a fair challenge. That's why we publish our sources and methods, so readers can [verify] our conclusions themselves. A: Do [corrections] actually change people's minds? B: Sometimes. But a correction rarely travels as far as the original [sensational] claim. That's the frustrating part. A: So what can ordinary readers do? B: Pause before sharing. Check whether a [reputable] outlet is reporting the same thing. And be especially [suspicious] of anything designed to make you furious. A: Because anger spreads faster than facts? B: Exactly. Outrage is very good for [engagement], unfortunately. A: Nadia, thank you.",
+  "tr": "A: Khách mời hôm nay của tôi điều hành một nhóm kiểm chứng thông tin tại một tờ báo quốc gia. Nadia Hassan, chào mừng chị. Mỗi tuần có bao nhiêu thông tin sai lệch đến tay chị? B: Hàng trăm tuyên bố. Chúng tôi chỉ kiểm tra được một phần nhỏ, nên ưu tiên những tuyên bố đang lan nhanh nhất hoặc có thể gây hại thực sự. A: Loại phổ biến nhất là gì? B: Thật bất ngờ, đó không phải là thông tin bịa đặt hoàn toàn. Thường là đoạn phim hoặc câu trích dẫn có thật nhưng bị tách khỏi ngữ cảnh. Loại này khó phát hiện hơn, vì nó đúng một phần. A: Một số người cáo buộc chính những người kiểm chứng thông tin là thiên vị. Chị phản hồi thế nào? B: Đó là một chất vấn chính đáng. Vì vậy chúng tôi công bố nguồn và phương pháp của mình, để độc giả có thể tự kiểm chứng kết luận. A: Những bản đính chính có thực sự làm người ta đổi ý không? B: Đôi khi. Nhưng một bản đính chính hiếm khi lan xa bằng tuyên bố giật gân ban đầu. Đó là điều đáng bực mình. A: Vậy độc giả bình thường có thể làm gì? B: Dừng lại trước khi chia sẻ. Kiểm tra xem có cơ quan báo chí uy tín nào đưa tin tương tự không. Và đặc biệt nghi ngờ bất cứ thứ gì được tạo ra để khiến bạn giận dữ. A: Vì cơn giận lan nhanh hơn sự thật? B: Chính xác. Đáng tiếc là sự phẫn nộ rất có lợi cho lượng tương tác. A: Nadia, xin cảm ơn chị.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˌmɪsɪnfərˈmeɪʃən/",
+    "m": "thông tin sai lệch"
+   },
+   {
+    "p": "n",
+    "i": "/ˈkɑntɛkst/",
+    "m": "ngữ cảnh"
+   },
+   {
+    "p": "n",
+    "i": "/ˈbaɪəs/",
+    "m": "sự thiên vị"
+   },
+   {
+    "p": "v",
+    "i": "/ˈvɛrəˌfaɪ/",
+    "m": "kiểm chứng, xác minh"
+   },
+   {
+    "p": "n",
+    "i": "/kəˈrɛkʃənz/",
+    "m": "bản đính chính"
+   },
+   {
+    "p": "adj",
+    "i": "/sɛnˈseɪʃənəl/",
+    "m": "giật gân"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈrɛpjətəbəl/",
+    "m": "có uy tín"
+   },
+   {
+    "p": "adj",
+    "i": "/səˈspɪʃəs/",
+    "m": "nghi ngờ, ngờ vực"
+   },
+   {
+    "p": "n",
+    "i": "/ɪnˈɡeɪdʒmənt/",
+    "m": "lượng tương tác"
+   }
+  ]
  }
 ]

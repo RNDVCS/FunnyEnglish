@@ -478,5 +478,245 @@
   "m": "đợt mua sắm thả ga",
   "e": "She went on a shopping spree after getting her bonus.",
   "t": "Cô ấy đi mua sắm thả ga sau khi nhận tiền thưởng."
+ },
+ {
+  "w": "wishlist",
+  "p": "n",
+  "i": "/ˈwɪʃlɪst/",
+  "m": "danh sách đồ muốn mua",
+  "e": "I added the headphones to my online wishlist.",
+  "t": "Tôi đã thêm chiếc tai nghe vào danh sách đồ muốn mua trên mạng."
+ },
+ {
+  "w": "in-store",
+  "p": "adj",
+  "i": "/ˌɪn ˈstɔːr/",
+  "m": "tại cửa hàng",
+  "e": "The in-store price is lower than the online price.",
+  "t": "Giá tại cửa hàng thấp hơn giá trên mạng."
+ },
+ {
+  "w": "catalog",
+  "p": "n",
+  "i": "/ˈkætəlɔːɡ/",
+  "m": "danh mục sản phẩm, ca-ta-lô",
+  "e": "She ordered a sofa from the furniture catalog.",
+  "t": "Cô ấy đặt một chiếc sofa từ ca-ta-lô đồ nội thất."
+ },
+ {
+  "w": "must-have",
+  "p": "n",
+  "i": "/ˈmʌst hæv/",
+  "m": "món đồ phải có",
+  "e": "This bag is the must-have of the season.",
+  "t": "Chiếc túi này là món đồ phải có của mùa này."
+ },
+ {
+  "w": "pawnshop",
+  "p": "n",
+  "i": "/ˈpɔːnʃɑːp/",
+  "m": "tiệm cầm đồ",
+  "e": "He sold his old watch at a pawnshop.",
+  "t": "Anh ấy bán chiếc đồng hồ cũ ở tiệm cầm đồ."
+ },
+ {
+  "w": "resell",
+  "p": "v",
+  "i": "/ˌriːˈsɛl/",
+  "m": "bán lại",
+  "e": "Some people buy concert tickets just to resell them.",
+  "t": "Một số người mua vé hòa nhạc chỉ để bán lại."
+ },
+ {
+  "w": "shoddy",
+  "p": "adj",
+  "i": "/ˈʃɑːdi/",
+  "m": "kém chất lượng, làm ẩu",
+  "e": "Cheap shoes are often made with shoddy materials.",
+  "t": "Giày rẻ tiền thường được làm từ vật liệu kém chất lượng."
+ },
+ {
+  "w": "flimsy",
+  "p": "adj",
+  "i": "/ˈflɪmzi/",
+  "m": "mỏng manh, ọp ẹp",
+  "e": "This plastic chair looks too flimsy to sit on.",
+  "t": "Chiếc ghế nhựa này trông quá ọp ẹp để ngồi."
+ },
+ {
+  "w": "sturdy",
+  "p": "adj",
+  "i": "/ˈstɝːdi/",
+  "m": "chắc chắn, bền",
+  "e": "We need a sturdy suitcase for the long trip.",
+  "t": "Chúng tôi cần một chiếc vali chắc chắn cho chuyến đi dài."
+ },
+ {
+  "w": "bargain-hunter",
+  "p": "n",
+  "i": "/ˈbɑːrɡən ˌhʌntər/",
+  "m": "người săn hàng giảm giá",
+  "e": "Every bargain-hunter in town came to the big sale.",
+  "t": "Mọi người săn hàng giảm giá trong thị trấn đều đến đợt bán hạ giá lớn."
+ },
+ {
+  "w": "cheapskate",
+  "p": "n",
+  "i": "/ˈtʃiːpskeɪt/",
+  "m": "kẻ keo kiệt",
+  "e": "Don't be a cheapskate and leave a proper tip.",
+  "t": "Đừng keo kiệt thế, hãy để lại tiền boa tử tế."
+ },
+ {
+  "w": "unsold",
+  "p": "adj",
+  "i": "/ʌnˈsoʊld/",
+  "m": "chưa bán được, ế",
+  "e": "The shop gave away its unsold bread at closing time.",
+  "t": "Cửa hàng cho đi số bánh mì ế vào giờ đóng cửa."
+ },
+ {
+  "w": "branded",
+  "p": "adj",
+  "i": "/ˈbrændɪd/",
+  "m": "có thương hiệu",
+  "e": "Branded clothes usually cost much more.",
+  "t": "Quần áo có thương hiệu thường đắt hơn nhiều."
+ },
+ {
+  "w": "premium",
+  "p": "adj",
+  "i": "/ˈpriːmiəm/",
+  "m": "cao cấp",
+  "e": "This store only sells premium coffee beans.",
+  "t": "Cửa hàng này chỉ bán hạt cà phê cao cấp."
+ },
+ {
+  "w": "complimentary",
+  "p": "adj",
+  "i": "/ˌkɑːmplɪˈmɛntəri/",
+  "m": "miễn phí, tặng kèm",
+  "e": "Every customer receives a complimentary gift bag.",
+  "t": "Mỗi khách hàng đều nhận được một túi quà tặng miễn phí."
+ },
+ {
+  "w": "negotiable",
+  "p": "adj",
+  "i": "/nɪˈɡoʊʃiəbəl/",
+  "m": "có thể thương lượng",
+  "e": "The price of the used car is negotiable.",
+  "t": "Giá của chiếc xe cũ có thể thương lượng."
+ },
+ {
+  "w": "clerk",
+  "p": "n",
+  "i": "/klɝːk/",
+  "m": "nhân viên cửa hàng",
+  "e": "The clerk helped me find the right size.",
+  "t": "Nhân viên cửa hàng giúp tôi tìm đúng cỡ."
+ },
+ {
+  "w": "flyer",
+  "p": "n",
+  "i": "/ˈflaɪər/",
+  "m": "tờ rơi quảng cáo",
+  "e": "A flyer about the new supermarket came in the mail.",
+  "t": "Một tờ rơi về siêu thị mới được gửi đến qua thư."
+ },
+ {
+  "w": "late-night",
+  "p": "adj",
+  "i": "/ˌleɪt ˈnaɪt/",
+  "m": "vào đêm muộn, mở cửa khuya",
+  "e": "The mall offers late-night shopping on Fridays.",
+  "t": "Trung tâm thương mại mở cửa mua sắm đến khuya vào các ngày thứ Sáu."
+ },
+ {
+  "w": "pre-order",
+  "p": "v",
+  "i": "/ˌpriː ˈɔːrdər/",
+  "m": "đặt hàng trước",
+  "e": "You can pre-order the new phone from today.",
+  "t": "Bạn có thể đặt trước điện thoại mới từ hôm nay."
+ },
+ {
+  "w": "assortment",
+  "p": "n",
+  "i": "/əˈsɔːrtmənt/",
+  "m": "sự đa dạng, nhiều loại",
+  "e": "The bakery sells a wide assortment of cakes.",
+  "t": "Tiệm bánh bán rất nhiều loại bánh ngọt khác nhau."
+ },
+ {
+  "w": "dented",
+  "p": "adj",
+  "i": "/ˈdɛntɪd/",
+  "m": "bị móp, bị lõm",
+  "e": "They sell dented cans at half price.",
+  "t": "Họ bán những lon bị móp với nửa giá."
+ },
+ {
+  "w": "spender",
+  "p": "n",
+  "i": "/ˈspɛndər/",
+  "m": "người tiêu tiền",
+  "e": "My brother is a big spender when it comes to gadgets.",
+  "t": "Anh trai tôi rất mạnh tay chi tiêu khi mua đồ công nghệ."
+ },
+ {
+  "w": "mass-produced",
+  "p": "adj",
+  "i": "/ˌmæs prəˈduːst/",
+  "m": "sản xuất hàng loạt",
+  "e": "Mass-produced furniture is cheaper than handmade furniture.",
+  "t": "Đồ nội thất sản xuất hàng loạt rẻ hơn đồ làm thủ công."
+ },
+ {
+  "w": "custom-made",
+  "p": "adj",
+  "i": "/ˌkʌstəm ˈmeɪd/",
+  "m": "đặt làm riêng",
+  "e": "He ordered a custom-made bookshelf for his study.",
+  "t": "Anh ấy đặt làm riêng một giá sách cho phòng làm việc."
+ },
+ {
+  "w": "rip off",
+  "p": "phr",
+  "i": "/rɪp ˈɔːf/",
+  "m": "chặt chém, lừa giá",
+  "e": "Tourist shops often rip off foreign visitors.",
+  "t": "Các cửa hàng du lịch thường chặt chém khách nước ngoài."
+ },
+ {
+  "w": "dirt cheap",
+  "p": "adj",
+  "i": "/ˌdɝːt ˈtʃiːp/",
+  "m": "rẻ như cho",
+  "e": "These shirts were dirt cheap at the market.",
+  "t": "Những chiếc áo này rẻ như cho ở chợ."
+ },
+ {
+  "w": "fitting room",
+  "p": "n",
+  "i": "/ˈfɪtɪŋ ruːm/",
+  "m": "phòng thử đồ",
+  "e": "You can try the jeans on in the fitting room.",
+  "t": "Bạn có thể mặc thử quần jeans trong phòng thử đồ."
+ },
+ {
+  "w": "thrift store",
+  "p": "n",
+  "i": "/ˈθrɪft stɔːr/",
+  "m": "cửa hàng đồ cũ",
+  "e": "I found this jacket at a thrift store.",
+  "t": "Tôi tìm được chiếc áo khoác này ở một cửa hàng đồ cũ."
+ },
+ {
+  "w": "gift card",
+  "p": "n",
+  "i": "/ˈɡɪft kɑːrd/",
+  "m": "thẻ quà tặng",
+  "e": "She gave me a gift card for my birthday.",
+  "t": "Cô ấy tặng tôi một thẻ quà tặng nhân dịp sinh nhật."
  }
 ]

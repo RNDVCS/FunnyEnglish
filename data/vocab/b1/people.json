@@ -478,5 +478,293 @@
   "m": "đang yêu",
   "e": "They fell in love when they were at college.",
   "t": "Họ yêu nhau khi đang học đại học."
+ },
+ {
+  "w": "crazy",
+  "p": "adj",
+  "i": "/ˈkreɪzi/",
+  "m": "điên rồ, phát điên",
+  "e": "My little brother drives me crazy sometimes.",
+  "t": "Đôi khi em trai tôi làm tôi phát điên."
+ },
+ {
+  "w": "excitement",
+  "p": "n",
+  "i": "/ɪkˈsaɪtmənt/",
+  "m": "sự phấn khích",
+  "e": "The children were jumping with excitement.",
+  "t": "Bọn trẻ nhảy cẫng lên vì phấn khích."
+ },
+ {
+  "w": "fear",
+  "p": "n",
+  "i": "/fɪr/",
+  "m": "nỗi sợ",
+  "e": "She has a fear of deep water.",
+  "t": "Cô ấy sợ nước sâu."
+ },
+ {
+  "w": "feeling",
+  "p": "n",
+  "i": "/ˈfiːlɪŋ/",
+  "m": "cảm giác, cảm xúc",
+  "e": "I have a feeling that something is wrong.",
+  "t": "Tôi có cảm giác rằng có điều gì đó không ổn."
+ },
+ {
+  "w": "fond",
+  "p": "adj",
+  "i": "/fɑːnd/",
+  "m": "thích, quý mến",
+  "e": "My grandmother is very fond of cats.",
+  "t": "Bà tôi rất quý mèo."
+ },
+ {
+  "w": "fool",
+  "p": "n",
+  "i": "/fuːl/",
+  "m": "kẻ ngốc",
+  "e": "I felt like a fool when I fell over.",
+  "t": "Tôi thấy mình như một kẻ ngốc khi bị ngã."
+ },
+ {
+  "w": "frighten",
+  "p": "v",
+  "i": "/ˈfraɪtən/",
+  "m": "làm sợ hãi",
+  "e": "Loud noises frighten my little dog.",
+  "t": "Những tiếng ồn lớn làm con chó nhỏ của tôi sợ hãi."
+ },
+ {
+  "w": "greeting",
+  "p": "n",
+  "i": "/ˈɡriːtɪŋ/",
+  "m": "lời chào",
+  "e": "A smile is the best greeting in any language.",
+  "t": "Nụ cười là lời chào tốt nhất trong mọi ngôn ngữ."
+ },
+ {
+  "w": "happiness",
+  "p": "n",
+  "i": "/ˈhæpinəs/",
+  "m": "hạnh phúc",
+  "e": "Money cannot always buy you happiness.",
+  "t": "Tiền không phải lúc nào cũng mua được hạnh phúc."
+ },
+ {
+  "w": "hopeful",
+  "p": "adj",
+  "i": "/ˈhoʊpfəl/",
+  "m": "đầy hy vọng",
+  "e": "We are hopeful that she will get better.",
+  "t": "Chúng tôi hy vọng rằng cô ấy sẽ khỏe lại."
+ },
+ {
+  "w": "impressed",
+  "p": "adj",
+  "i": "/ɪmˈprest/",
+  "m": "có ấn tượng tốt",
+  "e": "I was impressed by her excellent English.",
+  "t": "Tôi rất ấn tượng với tiếng Anh xuất sắc của cô ấy."
+ },
+ {
+  "w": "joke",
+  "p": "n",
+  "i": "/dʒoʊk/",
+  "m": "chuyện cười, lời nói đùa",
+  "e": "He told a funny joke at dinner.",
+  "t": "Anh ấy kể một chuyện cười thú vị trong bữa tối."
+ },
+ {
+  "w": "lady",
+  "p": "n",
+  "i": "/ˈleɪdi/",
+  "m": "quý bà, người phụ nữ",
+  "e": "An old lady asked me for directions.",
+  "t": "Một bà cụ hỏi đường tôi."
+ },
+ {
+  "w": "dislike",
+  "p": "v",
+  "i": "/dɪsˈlaɪk/",
+  "m": "không thích",
+  "e": "Many children dislike eating vegetables.",
+  "t": "Nhiều trẻ em không thích ăn rau."
+ },
+ {
+  "w": "look forward to",
+  "p": "phr",
+  "i": "/lʊk ˈfɔːrwərd tuː/",
+  "m": "mong chờ",
+  "e": "I look forward to seeing you again.",
+  "t": "Tôi mong được gặp lại bạn."
+ },
+ {
+  "w": "feel like",
+  "p": "phr",
+  "i": "/ˈfiːl laɪk/",
+  "m": "muốn, thấy thích (làm gì)",
+  "e": "I don't feel like going out tonight.",
+  "t": "Tối nay tôi không muốn ra ngoài."
+ },
+ {
+  "w": "male",
+  "p": "adj",
+  "i": "/meɪl/",
+  "m": "(thuộc) nam, giống đực",
+  "e": "Most of the teachers at my school are male.",
+  "t": "Hầu hết giáo viên ở trường tôi là nam."
+ },
+ {
+  "w": "mate",
+  "p": "n",
+  "i": "/meɪt/",
+  "m": "bạn, bạn thân",
+  "e": "He is my best mate from school.",
+  "t": "Cậu ấy là bạn thân nhất của tôi từ thời đi học."
+ },
+ {
+  "w": "sir",
+  "p": "n",
+  "i": "/sɜːr/",
+  "m": "thưa ông, thưa ngài",
+  "e": "Excuse me, sir, can I help you?",
+  "t": "Xin lỗi, thưa ông, tôi có thể giúp gì cho ông?"
+ },
+ {
+  "w": "wise",
+  "p": "adj",
+  "i": "/waɪz/",
+  "m": "khôn ngoan, thông thái",
+  "e": "My grandfather is a kind and wise man.",
+  "t": "Ông tôi là một người tốt bụng và thông thái."
+ },
+ {
+  "w": "stupid",
+  "p": "adj",
+  "i": "/ˈstuːpɪd/",
+  "m": "ngớ ngẩn, ngốc nghếch",
+  "e": "I made a stupid mistake in the test.",
+  "t": "Tôi đã mắc một lỗi ngớ ngẩn trong bài kiểm tra."
+ },
+ {
+  "w": "terrified",
+  "p": "adj",
+  "i": "/ˈterəfaɪd/",
+  "m": "vô cùng sợ hãi",
+  "e": "My little sister is terrified of spiders.",
+  "t": "Em gái tôi vô cùng sợ nhện."
+ },
+ {
+  "w": "shocked",
+  "p": "adj",
+  "i": "/ʃɑːkt/",
+  "m": "bị sốc, choáng váng",
+  "e": "We were shocked to hear the sad news.",
+  "t": "Chúng tôi bị sốc khi nghe tin buồn."
+ },
+ {
+  "w": "satisfied",
+  "p": "adj",
+  "i": "/ˈsætɪsfaɪd/",
+  "m": "hài lòng",
+  "e": "Are you satisfied with your exam results?",
+  "t": "Bạn có hài lòng với kết quả thi của mình không?"
+ },
+ {
+  "w": "stressed",
+  "p": "adj",
+  "i": "/strest/",
+  "m": "căng thẳng",
+  "e": "I always feel stressed before an exam.",
+  "t": "Tôi luôn cảm thấy căng thẳng trước kỳ thi."
+ },
+ {
+  "w": "tear",
+  "p": "n",
+  "i": "/tɪr/",
+  "m": "nước mắt",
+  "e": "A tear ran slowly down her cheek.",
+  "t": "Một giọt nước mắt chầm chậm lăn trên má cô ấy."
+ },
+ {
+  "w": "scream",
+  "p": "v",
+  "i": "/skriːm/",
+  "m": "hét lên, la hét",
+  "e": "The children began to scream with excitement.",
+  "t": "Bọn trẻ bắt đầu hét lên vì phấn khích."
+ },
+ {
+  "w": "regret",
+  "p": "v",
+  "i": "/rɪˈɡret/",
+  "m": "hối tiếc",
+  "e": "You will regret it if you don't go.",
+  "t": "Bạn sẽ hối tiếc nếu bạn không đi."
+ },
+ {
+  "w": "personal",
+  "p": "adj",
+  "i": "/ˈpɜːrsənəl/",
+  "m": "cá nhân, riêng tư",
+  "e": "She never talks about her personal life.",
+  "t": "Cô ấy không bao giờ nói về đời tư của mình."
+ },
+ {
+  "w": "willing",
+  "p": "adj",
+  "i": "/ˈwɪlɪŋ/",
+  "m": "sẵn lòng",
+  "e": "He is always willing to help others.",
+  "t": "Anh ấy luôn sẵn lòng giúp đỡ người khác."
+ },
+ {
+  "w": "unsure",
+  "p": "adj",
+  "i": "/ʌnˈʃʊr/",
+  "m": "không chắc chắn",
+  "e": "I'm unsure what to say to her.",
+  "t": "Tôi không chắc nên nói gì với cô ấy."
+ },
+ {
+  "w": "uninterested",
+  "p": "adj",
+  "i": "/ʌnˈɪntrəstɪd/",
+  "m": "không quan tâm, thờ ơ",
+  "e": "He seemed uninterested in our conversation.",
+  "t": "Anh ấy có vẻ không quan tâm đến cuộc trò chuyện của chúng tôi."
+ },
+ {
+  "w": "romance",
+  "p": "n",
+  "i": "/roʊˈmæns/",
+  "m": "chuyện tình, mối tình",
+  "e": "Their romance began when they were at college.",
+  "t": "Chuyện tình của họ bắt đầu khi họ học đại học."
+ },
+ {
+  "w": "talent",
+  "p": "n",
+  "i": "/ˈtælənt/",
+  "m": "tài năng, năng khiếu",
+  "e": "She has a real talent for music.",
+  "t": "Cô ấy thực sự có năng khiếu âm nhạc."
+ },
+ {
+  "w": "on purpose",
+  "p": "phr",
+  "i": "/ɑːn ˈpɜːrpəs/",
+  "m": "cố ý, cố tình",
+  "e": "I'm sure he didn't break it on purpose.",
+  "t": "Tôi chắc là cậu ấy không cố ý làm vỡ nó."
+ },
+ {
+  "w": "keep on",
+  "p": "phr",
+  "i": "/kiːp ˈɑːn/",
+  "m": "cứ tiếp tục",
+  "e": "If you keep on trying, you will succeed.",
+  "t": "Nếu bạn cứ tiếp tục cố gắng, bạn sẽ thành công."
  }
 ]

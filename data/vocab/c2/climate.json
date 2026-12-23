@@ -478,5 +478,245 @@
   "m": "vượt qua sóng gió",
   "e": "Few small farms can weather the storm when floods destroy a harvest.",
   "t": "Ít trang trại nhỏ nào vượt qua nổi sóng gió khi lũ lụt phá hủy cả một vụ mùa."
+ },
+ {
+  "w": "leaden",
+  "p": "adj",
+  "i": "/ˈlɛdən/",
+  "m": "xám xịt, nặng trĩu (bầu trời)",
+  "e": "A leaden sky promised yet another day of rain.",
+  "t": "Bầu trời xám xịt báo hiệu thêm một ngày mưa nữa."
+ },
+ {
+  "w": "lowering",
+  "p": "adj",
+  "i": "/ˈlaʊərɪŋ/",
+  "m": "u ám, vần vũ (mây, trời)",
+  "e": "We hurried home beneath dark, lowering clouds.",
+  "t": "Chúng tôi vội về nhà dưới những đám mây đen vần vũ."
+ },
+ {
+  "w": "miasma",
+  "p": "n",
+  "i": "/maɪˈæzmə/",
+  "m": "luồng khí độc, hôi thối",
+  "e": "A foul miasma rose from the stagnant floodwater.",
+  "t": "Một luồng khí hôi thối bốc lên từ dòng nước lũ tù đọng."
+ },
+ {
+  "w": "pall",
+  "p": "n",
+  "i": "/pɔl/",
+  "m": "màn khói dày đặc bao phủ",
+  "e": "A thick pall of smoke hung over the burning forest.",
+  "t": "Một màn khói dày đặc bao phủ khu rừng đang cháy."
+ },
+ {
+  "w": "inferno",
+  "p": "n",
+  "i": "/ɪnˈfɜrnoʊ/",
+  "m": "biển lửa",
+  "e": "Strong winds turned the brush fire into a raging inferno.",
+  "t": "Gió mạnh đã biến đám cháy bụi cây thành một biển lửa dữ dội."
+ },
+ {
+  "w": "ember",
+  "p": "n",
+  "i": "/ˈɛmbər/",
+  "m": "than hồng, tàn lửa",
+  "e": "A single ember carried by the wind can start a new fire.",
+  "t": "Chỉ một tàn lửa bị gió cuốn đi cũng có thể gây ra đám cháy mới."
+ },
+ {
+  "w": "icecap",
+  "p": "n",
+  "i": "/ˈaɪsˌkæp/",
+  "m": "chỏm băng",
+  "e": "The polar icecap is shrinking faster than scientists predicted.",
+  "t": "Chỏm băng ở cực đang thu hẹp nhanh hơn các nhà khoa học dự đoán."
+ },
+ {
+  "w": "floe",
+  "p": "n",
+  "i": "/floʊ/",
+  "m": "mảng băng trôi",
+  "e": "A polar bear stood alone on a drifting floe.",
+  "t": "Một con gấu Bắc Cực đứng trơ trọi trên một mảng băng trôi."
+ },
+ {
+  "w": "anticyclone",
+  "p": "n",
+  "i": "/ˌæntiˈsaɪkloʊn/",
+  "m": "vùng áp cao",
+  "e": "A stubborn anticyclone brought weeks of dry, still weather.",
+  "t": "Một vùng áp cao dai dẳng mang lại nhiều tuần thời tiết khô ráo, lặng gió."
+ },
+ {
+  "w": "barometric",
+  "p": "adj",
+  "i": "/ˌbærəˈmɛtrɪk/",
+  "m": "(thuộc) khí áp",
+  "e": "A sudden drop in barometric pressure warned of the storm.",
+  "t": "Khí áp giảm đột ngột là dấu hiệu cảnh báo cơn bão."
+ },
+ {
+  "w": "paleoclimate",
+  "p": "n",
+  "i": "/ˌpeɪlioʊˈklaɪmət/",
+  "m": "cổ khí hậu",
+  "e": "Tree rings help scientists reconstruct the paleoclimate of a region.",
+  "t": "Vòng gỗ giúp các nhà khoa học tái dựng cổ khí hậu của một vùng."
+ },
+ {
+  "w": "denier",
+  "p": "n",
+  "i": "/dɪˈnaɪər/",
+  "m": "người phủ nhận (biến đổi khí hậu)",
+  "e": "Even the most stubborn climate denier cannot ignore these floods.",
+  "t": "Ngay cả người phủ nhận biến đổi khí hậu ngoan cố nhất cũng không thể làm ngơ những trận lũ này."
+ },
+ {
+  "w": "runaway",
+  "p": "adj",
+  "i": "/ˈrʌnəˌweɪ/",
+  "m": "mất kiểm soát, phi mã",
+  "e": "Scientists fear runaway warming once the permafrost thaws.",
+  "t": "Các nhà khoa học lo ngại hiện tượng ấm lên mất kiểm soát khi lớp băng vĩnh cửu tan."
+ },
+ {
+  "w": "ominous",
+  "p": "adj",
+  "i": "/ˈɑmənəs/",
+  "m": "đáng ngại, báo điềm xấu",
+  "e": "An ominous silence fell just before the hurricane struck.",
+  "t": "Một sự im lặng đáng sợ bao trùm ngay trước khi cơn bão ập đến."
+ },
+ {
+  "w": "existential",
+  "p": "adj",
+  "i": "/ˌɛgzɪˈstɛnʃəl/",
+  "m": "(mang tính) sống còn",
+  "e": "Rising seas pose an existential threat to low-lying islands.",
+  "t": "Mực nước biển dâng là mối đe dọa sống còn đối với các đảo thấp."
+ },
+ {
+  "w": "obliterate",
+  "p": "v",
+  "i": "/əˈblɪtəˌreɪt/",
+  "m": "xóa sổ, phá hủy hoàn toàn",
+  "e": "A single tsunami can obliterate an entire coastal village.",
+  "t": "Chỉ một trận sóng thần có thể xóa sổ cả một ngôi làng ven biển."
+ },
+ {
+  "w": "decimate",
+  "p": "v",
+  "i": "/ˈdɛsəˌmeɪt/",
+  "m": "làm suy giảm nghiêm trọng",
+  "e": "Prolonged drought could decimate the region's cattle herds.",
+  "t": "Hạn hán kéo dài có thể làm đàn gia súc trong vùng suy giảm nghiêm trọng."
+ },
+ {
+  "w": "pelt",
+  "p": "v",
+  "i": "/pɛlt/",
+  "m": "trút xối xả (mưa, mưa đá)",
+  "e": "Rain continued to pelt the coast throughout the night.",
+  "t": "Mưa tiếp tục trút xối xả xuống bờ biển suốt đêm."
+ },
+ {
+  "w": "snowbound",
+  "p": "adj",
+  "i": "/ˈsnoʊˌbaʊnd/",
+  "m": "bị tuyết vây hãm",
+  "e": "The blizzard left the mountain village snowbound for a week.",
+  "t": "Trận bão tuyết khiến ngôi làng miền núi bị tuyết vây hãm suốt một tuần."
+ },
+ {
+  "w": "frostbitten",
+  "p": "adj",
+  "i": "/ˈfrɔstˌbɪtən/",
+  "m": "bị tê cóng, bỏng lạnh",
+  "e": "Rescuers found the climber with badly frostbitten fingers.",
+  "t": "Đội cứu hộ tìm thấy nhà leo núi với những ngón tay bị tê cóng nặng."
+ },
+ {
+  "w": "shrivel",
+  "p": "v",
+  "i": "/ˈʃrɪvəl/",
+  "m": "héo quắt, teo lại",
+  "e": "Without rain, the crops began to shrivel in the fields.",
+  "t": "Không có mưa, cây trồng bắt đầu héo quắt trên đồng."
+ },
+ {
+  "w": "scorch",
+  "p": "v",
+  "i": "/skɔrtʃ/",
+  "m": "thiêu đốt, làm cháy sém",
+  "e": "The relentless sun will scorch any plant left unwatered.",
+  "t": "Mặt trời gay gắt sẽ thiêu cháy bất kỳ cây nào không được tưới."
+ },
+ {
+  "w": "tempest",
+  "p": "n",
+  "i": "/ˈtɛmpɪst/",
+  "m": "cơn bão dữ dội",
+  "e": "The tempest raged across the sea for three days.",
+  "t": "Cơn bão dữ dội hoành hành trên biển suốt ba ngày."
+ },
+ {
+  "w": "hailstone",
+  "p": "n",
+  "i": "/ˈheɪlˌstoʊn/",
+  "m": "hạt mưa đá",
+  "e": "A hailstone the size of a golf ball smashed the windshield.",
+  "t": "Một hạt mưa đá to bằng quả bóng gôn đã làm vỡ kính chắn gió."
+ },
+ {
+  "w": "desalination",
+  "p": "n",
+  "i": "/diˌsæləˈneɪʃən/",
+  "m": "sự khử muối nước biển",
+  "e": "The city now relies on desalination for much of its drinking water.",
+  "t": "Thành phố hiện dựa vào việc khử muối nước biển để có phần lớn nước uống."
+ },
+ {
+  "w": "jet stream",
+  "p": "phr",
+  "i": "/ˈdʒɛt ˌstrim/",
+  "m": "dòng tia (luồng gió mạnh trên cao)",
+  "e": "A weakened jet stream can trap heat over a region for weeks.",
+  "t": "Một dòng tia suy yếu có thể giữ hơi nóng trên một vùng suốt nhiều tuần."
+ },
+ {
+  "w": "heat island",
+  "p": "phr",
+  "i": "/ˈhit ˌaɪlənd/",
+  "m": "đảo nhiệt đô thị",
+  "e": "Concrete and asphalt turn the city into a heat island.",
+  "t": "Bê tông và nhựa đường biến thành phố thành một đảo nhiệt."
+ },
+ {
+  "w": "wind chill",
+  "p": "phr",
+  "i": "/ˈwɪnd ˌtʃɪl/",
+  "m": "cảm giác lạnh tăng do gió",
+  "e": "With the wind chill, it feels far colder than it is.",
+  "t": "Tính cả cái lạnh do gió, trời có cảm giác lạnh hơn nhiều so với thực tế."
+ },
+ {
+  "w": "ice core",
+  "p": "phr",
+  "i": "/ˈaɪs ˌkɔr/",
+  "m": "lõi băng (mẫu khoan)",
+  "e": "Each ice core holds a record of ancient air.",
+  "t": "Mỗi lõi băng lưu giữ dấu vết của không khí thời cổ đại."
+ },
+ {
+  "w": "carbon offset",
+  "p": "phr",
+  "i": "/ˈkɑrbən ˌɔfsɛt/",
+  "m": "tín chỉ bù trừ carbon",
+  "e": "She bought a carbon offset to balance the emissions from her flight.",
+  "t": "Cô mua tín chỉ bù trừ carbon để cân bằng lượng khí thải từ chuyến bay."
  }
 ]

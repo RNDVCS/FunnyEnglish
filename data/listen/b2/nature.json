@@ -189,5 +189,64 @@
     "m": "biến mất"
    }
   ]
+ },
+ {
+  "title": "Saving Sea Turtles",
+  "vi": "Cứu loài rùa biển",
+  "type": "interview",
+  "sp": [
+   {
+    "n": "Host",
+    "g": "m"
+   },
+   {
+    "n": "Phuong",
+    "g": "f"
+   }
+  ],
+  "text": "A: I'm joined by marine biologist Phuong, who has spent ten years protecting sea turtles on Con Dao. Phuong, why are these animals [endangered]? B: Their nesting beaches are disappearing, plastic is everywhere in the ocean, and [poachers] still steal their eggs to sell. A: What does your team actually do? B: In the nesting season, we patrol the beaches every night. When a female lays her eggs, we move them to a protected area so they can [hatch] safely. A: How many of the babies survive? B: Sadly, very few. Once they reach the water, they're easy [prey] for birds and fish. A: Are [coral] reefs important for them too? B: Yes. Reefs provide food and shelter. When the water gets too warm, the coral dies and the whole [ecosystem] suffers. A: Is there any good news? B: Definitely. Local fishermen used to see turtles as a [nuisance], but now they help us protect them. A: What can listeners do? B: Avoid single-use plastic. And never use bright lights on the beach at night, because they [confuse] the baby turtles.",
+  "tr": "A: Cùng tôi hôm nay là nhà sinh vật biển Phương, người đã dành mười năm bảo vệ rùa biển ở Côn Đảo. Chị Phương, vì sao loài vật này lại có nguy cơ tuyệt chủng? B: Những bãi biển nơi chúng làm tổ đang biến mất, rác nhựa tràn ngập đại dương, và những kẻ săn trộm vẫn lấy trộm trứng của chúng để bán. A: Nhóm của chị thực sự làm những gì? B: Vào mùa làm tổ, chúng tôi tuần tra các bãi biển mỗi đêm. Khi một con rùa cái đẻ trứng, chúng tôi chuyển trứng đến khu vực được bảo vệ để chúng nở an toàn. A: Có bao nhiêu rùa con sống sót? B: Đáng buồn là rất ít. Khi đã xuống nước, chúng là con mồi dễ dàng cho chim và cá. A: Các rạn san hô có quan trọng với chúng không? B: Có chứ. Rạn san hô cung cấp thức ăn và nơi trú ẩn. Khi nước quá ấm, san hô chết và cả hệ sinh thái bị ảnh hưởng. A: Có tin vui nào không? B: Chắc chắn rồi. Ngư dân địa phương trước đây coi rùa là thứ phiền toái, nhưng giờ họ giúp chúng tôi bảo vệ chúng. A: Thính giả có thể làm gì? B: Tránh dùng đồ nhựa dùng một lần. Và đừng bao giờ dùng đèn sáng trên bãi biển vào ban đêm, vì chúng làm rùa con bị lạc hướng.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ɪnˈdeɪndʒɚd/",
+    "m": "có nguy cơ tuyệt chủng"
+   },
+   {
+    "p": "n",
+    "i": "/ˈpoʊtʃɚz/",
+    "m": "kẻ săn trộm"
+   },
+   {
+    "p": "v",
+    "i": "/hætʃ/",
+    "m": "nở (trứng)"
+   },
+   {
+    "p": "n",
+    "i": "/preɪ/",
+    "m": "con mồi"
+   },
+   {
+    "p": "n",
+    "i": "/ˈkɔrəl/",
+    "m": "san hô"
+   },
+   {
+    "p": "n",
+    "i": "/ˈikoʊˌsɪstəm/",
+    "m": "hệ sinh thái"
+   },
+   {
+    "p": "n",
+    "i": "/ˈnusəns/",
+    "m": "điều phiền toái"
+   },
+   {
+    "p": "v",
+    "i": "/kənˈfjuz/",
+    "m": "làm lạc hướng"
+   }
+  ]
  }
 ]

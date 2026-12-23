@@ -194,5 +194,64 @@
     "m": "chủ nhà"
    }
   ]
+ },
+ {
+  "title": "Viewing an Apartment",
+  "vi": "Đi xem căn hộ",
+  "type": "conversation",
+  "sp": [
+   {
+    "n": "Realtor",
+    "g": "f"
+   },
+   {
+    "n": "Duc",
+    "g": "m"
+   }
+  ],
+  "text": "A: So this is the living room. It's really [roomy], and it gets the sun all afternoon. B: It's lovely. Is the furniture included? A: Yes, the apartment comes fully furnished, and there's a [built-in] wardrobe in each bedroom. B: Great. Has there ever been a problem with [damp]? A: Not that I know of. The owner repainted all the walls last spring. B: OK. And does the [boiler] work properly? Winters here get freezing. A: It's brand new, and there's a radiator in every room. B: How much are the [utilities] each month? A: Usually around eighty dollars, including internet. B: That's reasonable. I've got a [toddler], so safety matters to me. A: Of course. The owner's happy to put a gate at the top of the [staircase]. B: That would be great. Is there anywhere he could play outside? A: There's a shared [courtyard] at the back, and the park is only five minutes away. B: Perfect. Can my wife see it on Saturday? A: Sure, but I wouldn't wait too long. Two other families are coming tomorrow.",
+  "tr": "A: Đây là phòng khách. Phòng rất rộng rãi và có nắng cả buổi chiều. B: Đẹp quá. Đồ nội thất có đi kèm không chị? A: Có, căn hộ được trang bị đầy đủ nội thất, và mỗi phòng ngủ đều có tủ quần áo âm tường. B: Tuyệt. Ở đây đã bao giờ bị ẩm mốc chưa? A: Theo tôi biết thì chưa. Mùa xuân năm ngoái chủ nhà đã sơn lại toàn bộ tường. B: Vâng. Thế nồi hơi sưởi có chạy tốt không? Mùa đông ở đây lạnh cóng. A: Nồi hơi mới tinh, và phòng nào cũng có lò sưởi. B: Tiền điện nước mỗi tháng khoảng bao nhiêu ạ? A: Thường khoảng tám mươi đô la, gồm cả internet. B: Vậy là hợp lý. Tôi có một bé mới biết đi, nên an toàn rất quan trọng với tôi. A: Tất nhiên rồi. Chủ nhà sẵn lòng lắp một cánh cổng chắn ở đầu cầu thang. B: Thế thì tốt quá. Có chỗ nào để bé chơi ngoài trời không chị? A: Có một sân trong dùng chung ở phía sau, và công viên chỉ cách năm phút. B: Tuyệt quá. Thứ Bảy vợ tôi đến xem được không? A: Được chứ, nhưng tôi khuyên anh đừng chần chừ lâu. Ngày mai có hai gia đình khác đến xem.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˈrumi/",
+    "m": "rộng rãi"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈbɪltˌɪn/",
+    "m": "âm tường, gắn liền"
+   },
+   {
+    "p": "n",
+    "i": "/dæmp/",
+    "m": "sự ẩm thấp, ẩm mốc"
+   },
+   {
+    "p": "n",
+    "i": "/ˈbɔɪlɚ/",
+    "m": "nồi hơi sưởi"
+   },
+   {
+    "p": "n",
+    "i": "/juˈtɪlətiz/",
+    "m": "chi phí điện nước"
+   },
+   {
+    "p": "n",
+    "i": "/ˈtɑdlɚ/",
+    "m": "trẻ mới biết đi"
+   },
+   {
+    "p": "n",
+    "i": "/ˈstɛrˌkeɪs/",
+    "m": "cầu thang"
+   },
+   {
+    "p": "n",
+    "i": "/ˈkɔrtˌjɑrd/",
+    "m": "sân trong"
+   }
+  ]
  }
 ]

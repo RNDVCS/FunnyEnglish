@@ -130,5 +130,69 @@
     "m": "người sống ở nước ngoài"
    }
   ]
+ },
+ {
+  "title": "Global Coffee Chains in Hanoi",
+  "vi": "Các chuỗi cà phê toàn cầu ở Hà Nội",
+  "type": "discussion",
+  "sp": [
+   {
+    "n": "Sam",
+    "g": "m"
+   },
+   {
+    "n": "Yen",
+    "g": "f"
+   }
+  ],
+  "text": "A: Yen, I've drafted the introduction for our case study on global coffee chains in Hanoi. Could you take a look? B: Sure. Overall it's good, but I think you're overstating the [homogenization] argument. Hanoi's local coffee culture is thriving. A: Is it, though? Every new mall seems to have the same [multinational] brands. B: In malls, yes. But independent cafes have actually multiplied. If anything, the chains have had to [adapt] to local tastes, not the other way round. A: That's true. One chain even sells egg coffee now. B: Exactly. So maybe our argument should be about [hybrid] culture rather than cultural loss. A: I could live with that. But we'd need evidence beyond a few [anecdotal] examples. B: Agreed. What if we interviewed some cafe owners and asked how [competition] has affected them? A: Good idea, though the sample would be small and probably not [representative]. B: True. We could [supplement] it with official business registration data to show the overall trend. A: Nice. Combining qualitative and quantitative sources should make our findings more [robust]. B: And let's acknowledge the limitations honestly. Examiners appreciate that.",
+  "tr": "A: Yến, tớ đã soạn phần mở đầu cho nghiên cứu điển hình về các chuỗi cà phê toàn cầu ở Hà Nội. Cậu xem giúp tớ được không? B: Được chứ. Nhìn chung là ổn, nhưng tớ nghĩ cậu đang phóng đại lập luận về sự đồng nhất hóa. Văn hóa cà phê địa phương ở Hà Nội đang phát triển mạnh. A: Thật vậy sao? Trung tâm thương mại mới nào cũng có những thương hiệu đa quốc gia giống nhau. B: Trong trung tâm thương mại thì đúng. Nhưng các quán cà phê độc lập thực ra lại tăng lên gấp bội. Nếu có gì thì chính các chuỗi phải thích nghi với khẩu vị địa phương, chứ không phải ngược lại. A: Đúng thật. Có một chuỗi giờ còn bán cả cà phê trứng. B: Chính xác. Vậy có lẽ lập luận của mình nên nói về văn hóa lai ghép hơn là sự mất mát văn hóa. A: Tớ chấp nhận được. Nhưng mình sẽ cần bằng chứng vượt ra ngoài vài ví dụ mang tính giai thoại. B: Đồng ý. Hay mình phỏng vấn một số chủ quán cà phê và hỏi xem sự cạnh tranh đã ảnh hưởng đến họ thế nào? A: Ý hay, dù mẫu sẽ nhỏ và có lẽ không mang tính đại diện. B: Đúng. Mình có thể bổ sung bằng dữ liệu đăng ký kinh doanh chính thức để cho thấy xu hướng chung. A: Hay đấy. Kết hợp nguồn định tính và định lượng sẽ khiến kết quả của mình vững chắc hơn. B: Và mình hãy thừa nhận các hạn chế một cách trung thực. Giám khảo đánh giá cao điều đó.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/həˌmɑdʒənəˈzeɪʃən/",
+    "m": "sự đồng nhất hóa"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌmʌltiˈnæʃənəl/",
+    "m": "đa quốc gia"
+   },
+   {
+    "p": "v",
+    "i": "/əˈdæpt/",
+    "m": "thích nghi"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈhaɪbrɪd/",
+    "m": "lai ghép, pha trộn"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌænɪkˈdoʊtəl/",
+    "m": "mang tính giai thoại"
+   },
+   {
+    "p": "n",
+    "i": "/ˌkɑmpəˈtɪʃən/",
+    "m": "sự cạnh tranh"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌrɛprɪˈzɛntətɪv/",
+    "m": "mang tính đại diện"
+   },
+   {
+    "p": "v",
+    "i": "/ˈsʌpləˌmɛnt/",
+    "m": "bổ sung"
+   },
+   {
+    "p": "adj",
+    "i": "/roʊˈbʌst/",
+    "m": "vững chắc, đáng tin"
+   }
+  ]
  }
 ]

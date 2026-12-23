@@ -478,5 +478,245 @@
   "m": "người trông nom nhà cửa",
   "e": "The caretaker checks the empty house every week during winter.",
   "t": "Người trông nhà kiểm tra căn nhà trống mỗi tuần trong mùa đông."
+ },
+ {
+  "w": "odds and ends",
+  "p": "phr",
+  "i": "/ˌɑːdz ən ˈendz/",
+  "m": "đồ lặt vặt",
+  "e": "The garage is full of odds and ends we never use.",
+  "t": "Nhà để xe đầy những đồ lặt vặt mà chúng tôi chẳng bao giờ dùng."
+ },
+ {
+  "w": "fix up",
+  "p": "phr",
+  "i": "/ˌfɪks ˈʌp/",
+  "m": "sửa sang (nhà cửa)",
+  "e": "They plan to fix up the old farmhouse before winter.",
+  "t": "Họ định sửa sang lại ngôi nhà trang trại cũ trước mùa đông."
+ },
+ {
+  "w": "settle in",
+  "p": "phr",
+  "i": "/ˌsetəl ˈɪn/",
+  "m": "ổn định, quen chỗ ở mới",
+  "e": "It took the children a few weeks to settle in.",
+  "t": "Bọn trẻ mất vài tuần để quen với chỗ ở mới."
+ },
+ {
+  "w": "empty nester",
+  "p": "n",
+  "i": "/ˌempti ˈnestər/",
+  "m": "cha mẹ có con đã ra ở riêng",
+  "e": "As empty nesters, they moved to a smaller apartment by the sea.",
+  "t": "Khi con cái đã ra ở riêng, họ chuyển đến một căn hộ nhỏ hơn gần biển."
+ },
+ {
+  "w": "property ladder",
+  "p": "n",
+  "i": "/ˈprɑːpərti ˌlædər/",
+  "m": "nấc thang sở hữu nhà đất",
+  "e": "Young couples find it hard to get onto the property ladder.",
+  "t": "Các cặp đôi trẻ thấy khó mua được căn nhà đầu tiên."
+ },
+ {
+  "w": "next of kin",
+  "p": "phr",
+  "i": "/ˌnekst əv ˈkɪn/",
+  "m": "người thân gần nhất",
+  "e": "The hospital form asked me to name my next of kin.",
+  "t": "Mẫu đơn của bệnh viện yêu cầu tôi ghi tên người thân gần nhất."
+ },
+ {
+  "w": "cobweb",
+  "p": "n",
+  "i": "/ˈkɑːbweb/",
+  "m": "mạng nhện",
+  "e": "The attic was full of dust and old cobwebs.",
+  "t": "Gác mái đầy bụi và mạng nhện cũ."
+ },
+ {
+  "w": "unclog",
+  "p": "v",
+  "i": "/ʌnˈklɑːɡ/",
+  "m": "thông (chỗ bị tắc)",
+  "e": "We used baking soda to unclog the kitchen sink.",
+  "t": "Chúng tôi dùng muối nở để thông bồn rửa bát bị tắc."
+ },
+ {
+  "w": "drip",
+  "p": "v",
+  "i": "/drɪp/",
+  "m": "nhỏ giọt",
+  "e": "The bathroom faucet has been dripping all night.",
+  "t": "Vòi nước trong phòng tắm nhỏ giọt suốt đêm."
+ },
+ {
+  "w": "dingy",
+  "p": "adj",
+  "i": "/ˈdɪndʒi/",
+  "m": "tối tăm, xập xệ",
+  "e": "He rented a dingy basement apartment with tiny windows.",
+  "t": "Anh ấy thuê một căn hộ dưới tầng hầm tối tăm với cửa sổ bé xíu."
+ },
+ {
+  "w": "penthouse",
+  "p": "n",
+  "i": "/ˈpenthaʊs/",
+  "m": "căn hộ áp mái cao cấp",
+  "e": "The singer lives in a luxury penthouse overlooking the city.",
+  "t": "Ca sĩ đó sống trong một căn hộ áp mái sang trọng nhìn ra thành phố."
+ },
+ {
+  "w": "conservatory",
+  "p": "n",
+  "i": "/kənˈsɝːvətɔːri/",
+  "m": "phòng kính (gắn với nhà)",
+  "e": "We have breakfast in the glass conservatory at the back of the house.",
+  "t": "Chúng tôi ăn sáng trong phòng kính ở phía sau nhà."
+ },
+ {
+  "w": "wiring",
+  "p": "n",
+  "i": "/ˈwaɪərɪŋ/",
+  "m": "hệ thống dây điện",
+  "e": "The old house needs new wiring before we move in.",
+  "t": "Ngôi nhà cũ cần đi lại hệ thống dây điện trước khi chúng tôi dọn vào."
+ },
+ {
+  "w": "infestation",
+  "p": "n",
+  "i": "/ˌɪnfesˈteɪʃən/",
+  "m": "nạn (gián, chuột) phá hoại",
+  "e": "The landlord finally dealt with the cockroach infestation in the kitchen.",
+  "t": "Chủ nhà cuối cùng cũng xử lý nạn gián trong bếp."
+ },
+ {
+  "w": "shutters",
+  "p": "n",
+  "i": "/ˈʃʌtərz/",
+  "m": "cửa chớp",
+  "e": "She opened the wooden shutters to let the morning light in.",
+  "t": "Cô ấy mở cửa chớp gỗ để đón ánh nắng buổi sáng."
+ },
+ {
+  "w": "bedding",
+  "p": "n",
+  "i": "/ˈbedɪŋ/",
+  "m": "chăn ga gối đệm",
+  "e": "Wash your bedding in hot water once a week.",
+  "t": "Hãy giặt chăn ga gối bằng nước nóng mỗi tuần một lần."
+ },
+ {
+  "w": "locksmith",
+  "p": "n",
+  "i": "/ˈlɑːksmɪθ/",
+  "m": "thợ khóa",
+  "e": "I locked myself out and had to call a locksmith.",
+  "t": "Tôi tự khóa mình ở ngoài và phải gọi thợ khóa."
+ },
+ {
+  "w": "nosy",
+  "p": "adj",
+  "i": "/ˈnoʊzi/",
+  "m": "tọc mạch, hay dòm ngó",
+  "e": "Our nosy neighbor always asks who is visiting us.",
+  "t": "Bà hàng xóm tọc mạch luôn hỏi ai đang đến thăm nhà tôi."
+ },
+ {
+  "w": "house-sit",
+  "p": "v",
+  "i": "/ˈhaʊs ˌsɪt/",
+  "m": "trông nhà hộ",
+  "e": "My cousin will house-sit for us while we are abroad.",
+  "t": "Em họ tôi sẽ trông nhà giúp khi chúng tôi ở nước ngoài."
+ },
+ {
+  "w": "house-hunting",
+  "p": "n",
+  "i": "/ˈhaʊs ˌhʌntɪŋ/",
+  "m": "việc đi tìm nhà",
+  "e": "We spent every weekend house-hunting in the suburbs.",
+  "t": "Chúng tôi dành mọi cuối tuần đi tìm nhà ở ngoại ô."
+ },
+ {
+  "w": "south-facing",
+  "p": "adj",
+  "i": "/ˌsaʊθ ˈfeɪsɪŋ/",
+  "m": "hướng nam",
+  "e": "The south-facing living room gets sunshine all afternoon.",
+  "t": "Phòng khách hướng nam có nắng suốt buổi chiều."
+ },
+ {
+  "w": "extension",
+  "p": "n",
+  "i": "/ɪkˈstenʃən/",
+  "m": "phần nhà xây thêm",
+  "e": "They built an extension to make room for the new baby.",
+  "t": "Họ xây thêm một phần nhà để có chỗ cho em bé sắp chào đời."
+ },
+ {
+  "w": "fuse",
+  "p": "n",
+  "i": "/fjuːz/",
+  "m": "cầu chì",
+  "e": "The lights went out because a fuse had blown.",
+  "t": "Đèn tắt vì cầu chì bị cháy."
+ },
+ {
+  "w": "creak",
+  "p": "v",
+  "i": "/kriːk/",
+  "m": "kêu cót két",
+  "e": "The old floorboards creak whenever someone walks upstairs.",
+  "t": "Sàn gỗ cũ kêu cót két mỗi khi có người đi trên lầu."
+ },
+ {
+  "w": "hinge",
+  "p": "n",
+  "i": "/hɪndʒ/",
+  "m": "bản lề",
+  "e": "The cupboard door squeaks because the hinge needs oil.",
+  "t": "Cửa tủ kêu cót két vì bản lề cần tra dầu."
+ },
+ {
+  "w": "ajar",
+  "p": "adj",
+  "i": "/əˈdʒɑːr/",
+  "m": "hé mở, khép hờ",
+  "e": "She left the bedroom door ajar so she could hear the baby.",
+  "t": "Cô ấy để cửa phòng ngủ khép hờ để nghe thấy tiếng em bé."
+ },
+ {
+  "w": "squabble",
+  "p": "v",
+  "i": "/ˈskwɑːbəl/",
+  "m": "cãi vặt",
+  "e": "The twins squabble constantly over the television remote.",
+  "t": "Cặp sinh đôi suốt ngày cãi vặt vì cái điều khiển tivi."
+ },
+ {
+  "w": "furnished",
+  "p": "adj",
+  "i": "/ˈfɝːnɪʃt/",
+  "m": "có sẵn đồ đạc",
+  "e": "We rented a fully furnished apartment near the university.",
+  "t": "Chúng tôi thuê một căn hộ đầy đủ đồ đạc gần trường đại học."
+ },
+ {
+  "w": "cul-de-sac",
+  "p": "n",
+  "i": "/ˈkʌl də ˌsæk/",
+  "m": "ngõ cụt (khu dân cư)",
+  "e": "Their house sits at the end of a quiet cul-de-sac.",
+  "t": "Nhà họ nằm ở cuối một ngõ cụt yên tĩnh."
+ },
+ {
+  "w": "condensation",
+  "p": "n",
+  "i": "/ˌkɑːndenˈseɪʃən/",
+  "m": "hơi nước đọng",
+  "e": "Condensation forms on the windows on cold winter mornings.",
+  "t": "Hơi nước đọng trên cửa sổ vào những buổi sáng mùa đông lạnh giá."
  }
 ]

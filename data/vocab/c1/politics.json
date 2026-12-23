@@ -478,5 +478,245 @@
   "m": "theo đường lối cải cách",
   "e": "The reformist candidate promised to fight corruption in government.",
   "t": "Ứng viên theo đường lối cải cách hứa sẽ chống tham nhũng trong chính phủ."
+ },
+ {
+  "w": "candidacy",
+  "p": "n",
+  "i": "/ˈkændɪdəsi/",
+  "m": "việc ra ứng cử",
+  "e": "The former general announced his candidacy for the presidency.",
+  "t": "Cựu tướng lĩnh tuyên bố ra ứng cử tổng thống."
+ },
+ {
+  "w": "by-election",
+  "p": "n",
+  "i": "/ˈbaɪ ɪˌlekʃən/",
+  "m": "cuộc bầu cử bổ sung",
+  "e": "The ruling party lost the by-election in a surprise result.",
+  "t": "Đảng cầm quyền thua cuộc bầu cử bổ sung với kết quả bất ngờ."
+ },
+ {
+  "w": "devolve",
+  "p": "v",
+  "i": "/dɪˈvɑːlv/",
+  "m": "chuyển giao quyền lực xuống dưới",
+  "e": "The plan would devolve more power to regional governments.",
+  "t": "Kế hoạch sẽ chuyển giao nhiều quyền lực hơn cho chính quyền các vùng."
+ },
+ {
+  "w": "federalism",
+  "p": "n",
+  "i": "/ˈfedərəlɪzəm/",
+  "m": "chế độ liên bang",
+  "e": "Under federalism, states keep control over education and policing.",
+  "t": "Theo chế độ liên bang, các bang giữ quyền kiểm soát giáo dục và an ninh trật tự."
+ },
+ {
+  "w": "centralize",
+  "p": "v",
+  "i": "/ˈsentrəlaɪz/",
+  "m": "tập trung hóa quyền lực",
+  "e": "The new leader moved quickly to centralize power in the capital.",
+  "t": "Nhà lãnh đạo mới nhanh chóng tập trung quyền lực về thủ đô."
+ },
+ {
+  "w": "authoritarianism",
+  "p": "n",
+  "i": "/əˌθɔːrəˈteriənɪzəm/",
+  "m": "chủ nghĩa độc đoán",
+  "e": "Historians warn that economic crises can open the door to authoritarianism.",
+  "t": "Các nhà sử học cảnh báo rằng khủng hoảng kinh tế có thể mở đường cho chủ nghĩa độc đoán."
+ },
+ {
+  "w": "topple",
+  "p": "v",
+  "i": "/ˈtɑːpəl/",
+  "m": "lật đổ",
+  "e": "Mass protests eventually helped to topple the military government.",
+  "t": "Các cuộc biểu tình lớn cuối cùng đã góp phần lật đổ chính quyền quân sự."
+ },
+ {
+  "w": "insurgency",
+  "p": "n",
+  "i": "/ɪnˈsɜːrdʒənsi/",
+  "m": "cuộc nổi dậy vũ trang",
+  "e": "The army has struggled to contain the insurgency in the north.",
+  "t": "Quân đội đã chật vật kiềm chế cuộc nổi dậy vũ trang ở phía bắc."
+ },
+ {
+  "w": "repression",
+  "p": "n",
+  "i": "/rɪˈpreʃən/",
+  "m": "sự đàn áp",
+  "e": "Journalists fled the country to escape political repression.",
+  "t": "Các nhà báo trốn khỏi đất nước để thoát khỏi sự đàn áp chính trị."
+ },
+ {
+  "w": "defector",
+  "p": "n",
+  "i": "/dɪˈfektər/",
+  "m": "người đào tẩu",
+  "e": "The defector gave investigators details about the secret police.",
+  "t": "Người đào tẩu cung cấp cho các điều tra viên thông tin chi tiết về lực lượng mật vụ."
+ },
+ {
+  "w": "conservatism",
+  "p": "n",
+  "i": "/kənˈsɜːrvətɪzəm/",
+  "m": "chủ nghĩa bảo thủ",
+  "e": "Rural voters tend to favor social conservatism and traditional values.",
+  "t": "Cử tri nông thôn có xu hướng ủng hộ chủ nghĩa bảo thủ xã hội và các giá trị truyền thống."
+ },
+ {
+  "w": "abstention",
+  "p": "n",
+  "i": "/əbˈstenʃən/",
+  "m": "phiếu trắng, sự không bỏ phiếu",
+  "e": "The motion passed with ten votes in favor and one abstention.",
+  "t": "Kiến nghị được thông qua với mười phiếu thuận và một phiếu trắng."
+ },
+ {
+  "w": "enfranchise",
+  "p": "v",
+  "i": "/ɪnˈfræntʃaɪz/",
+  "m": "trao quyền bầu cử",
+  "e": "The reform will enfranchise millions of young voters.",
+  "t": "Cuộc cải cách sẽ trao quyền bầu cử cho hàng triệu cử tri trẻ."
+ },
+ {
+  "w": "gerrymandering",
+  "p": "n",
+  "i": "/ˈdʒerimændərɪŋ/",
+  "m": "chia lại khu bầu cử để trục lợi",
+  "e": "Opposition leaders accused the government of gerrymandering to win more seats.",
+  "t": "Các lãnh đạo phe đối lập cáo buộc chính phủ chia lại khu bầu cử để giành thêm ghế."
+ },
+ {
+  "w": "decree",
+  "p": "n",
+  "i": "/dɪˈkriː/",
+  "m": "sắc lệnh",
+  "e": "The president issued a decree banning all public gatherings.",
+  "t": "Tổng thống ban hành sắc lệnh cấm mọi cuộc tụ tập nơi công cộng."
+ },
+ {
+  "w": "establishment",
+  "p": "n",
+  "i": "/ɪˈstæblɪʃmənt/",
+  "m": "giới cầm quyền, tầng lớp chóp bu",
+  "e": "The outsider candidate promised to challenge the political establishment.",
+  "t": "Ứng viên ngoài giới chính trị hứa sẽ thách thức giới cầm quyền."
+ },
+ {
+  "w": "oligarchy",
+  "p": "n",
+  "i": "/ˈɑːlɪɡɑːrki/",
+  "m": "chế độ đầu sỏ",
+  "e": "Critics say the country is run by a small, wealthy oligarchy.",
+  "t": "Những người chỉ trích nói rằng đất nước bị điều hành bởi một nhóm đầu sỏ nhỏ và giàu có."
+ },
+ {
+  "w": "overrule",
+  "p": "v",
+  "i": "/ˌoʊvərˈruːl/",
+  "m": "bác bỏ (quyết định cấp dưới)",
+  "e": "The supreme court can overrule decisions made by lower courts.",
+  "t": "Tòa án tối cao có thể bác bỏ các quyết định của tòa án cấp dưới."
+ },
+ {
+  "w": "backtrack",
+  "p": "v",
+  "i": "/ˈbæktræk/",
+  "m": "rút lại, thay đổi lập trường",
+  "e": "The government was forced to backtrack on its plans to raise fuel taxes.",
+  "t": "Chính phủ buộc phải rút lại kế hoạch tăng thuế nhiên liệu."
+ },
+ {
+  "w": "renege",
+  "p": "v",
+  "i": "/rɪˈneɡ/",
+  "m": "nuốt lời, bội ước",
+  "e": "Voters were angry when the party chose to renege on its promises.",
+  "t": "Cử tri tức giận khi đảng quyết định nuốt lời hứa."
+ },
+ {
+  "w": "secession",
+  "p": "n",
+  "i": "/sɪˈseʃən/",
+  "m": "sự ly khai",
+  "e": "The region held a vote on secession from the federation.",
+  "t": "Khu vực tổ chức bỏ phiếu về việc ly khai khỏi liên bang."
+ },
+ {
+  "w": "democratization",
+  "p": "n",
+  "i": "/dɪˌmɑːkrətəˈzeɪʃən/",
+  "m": "quá trình dân chủ hóa",
+  "e": "Free elections marked an important step in the country's democratization.",
+  "t": "Các cuộc bầu cử tự do đánh dấu một bước quan trọng trong quá trình dân chủ hóa của đất nước."
+ },
+ {
+  "w": "approval rating",
+  "p": "n",
+  "i": "/əˈpruːvəl ˌreɪtɪŋ/",
+  "m": "tỷ lệ ủng hộ",
+  "e": "The president's approval rating dropped after the scandal.",
+  "t": "Tỷ lệ ủng hộ tổng thống giảm sau vụ bê bối."
+ },
+ {
+  "w": "campaign trail",
+  "p": "n",
+  "i": "/kæmˈpeɪn treɪl/",
+  "m": "chặng đường vận động tranh cử",
+  "e": "On the campaign trail, she visited dozens of small towns.",
+  "t": "Trên chặng đường vận động tranh cử, bà đã đến thăm hàng chục thị trấn nhỏ."
+ },
+ {
+  "w": "pressure group",
+  "p": "n",
+  "i": "/ˈpreʃər ɡruːp/",
+  "m": "nhóm gây áp lực",
+  "e": "An environmental pressure group is lobbying parliament to ban plastic bags.",
+  "t": "Một nhóm gây áp lực về môi trường đang vận động quốc hội cấm túi nhựa."
+ },
+ {
+  "w": "checks and balances",
+  "p": "n",
+  "i": "/ˌtʃeks ən ˈbælənsɪz/",
+  "m": "cơ chế kiểm soát và cân bằng quyền lực",
+  "e": "A strong system of checks and balances prevents any leader from abusing power.",
+  "t": "Một hệ thống kiểm soát và cân bằng quyền lực vững chắc ngăn bất kỳ nhà lãnh đạo nào lạm quyền."
+ },
+ {
+  "w": "state of emergency",
+  "p": "n",
+  "i": "/ˌsteɪt əv ɪˈmɜːrdʒənsi/",
+  "m": "tình trạng khẩn cấp",
+  "e": "The government declared a state of emergency after the riots.",
+  "t": "Chính phủ ban bố tình trạng khẩn cấp sau các cuộc bạo loạn."
+ },
+ {
+  "w": "power struggle",
+  "p": "n",
+  "i": "/ˈpaʊər ˌstrʌɡəl/",
+  "m": "cuộc tranh giành quyền lực",
+  "e": "A bitter power struggle broke out after the leader's death.",
+  "t": "Một cuộc tranh giành quyền lực gay gắt nổ ra sau khi nhà lãnh đạo qua đời."
+ },
+ {
+  "w": "political will",
+  "p": "n",
+  "i": "/pəˌlɪtɪkəl ˈwɪl/",
+  "m": "quyết tâm chính trị",
+  "e": "Experts say the reform failed because of a lack of political will.",
+  "t": "Các chuyên gia nói cải cách thất bại vì thiếu quyết tâm chính trị."
+ },
+ {
+  "w": "proportional representation",
+  "p": "n",
+  "i": "/prəˌpɔːrʃənəl ˌreprɪzenˈteɪʃən/",
+  "m": "chế độ đại diện tỷ lệ",
+  "e": "Under proportional representation, smaller parties can win seats more easily.",
+  "t": "Theo chế độ đại diện tỷ lệ, các đảng nhỏ hơn có thể giành ghế dễ dàng hơn."
  }
 ]

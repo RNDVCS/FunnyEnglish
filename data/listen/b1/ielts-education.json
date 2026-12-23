@@ -125,5 +125,64 @@
     "m": "chỗ ở, ký túc xá"
    }
   ]
+ },
+ {
+  "title": "Signing Up for an Evening Course",
+  "vi": "Đăng ký khóa học buổi tối",
+  "type": "enquiry",
+  "sp": [
+   {
+    "n": "Receptionist",
+    "g": "m"
+   },
+   {
+    "n": "Hanh",
+    "g": "f"
+   }
+  ],
+  "text": "A: Good afternoon, City Language Center. How can I help you? B: Hello. I'd like some information about your evening [courses]. A: Of course. Which language are you interested in? B: Spanish. I'm a complete [beginner]. A: We have a class for beginners on Mondays and Wednesdays, from half past six to eight. B: When does it start? A: On the fourteenth of March, and it [lasts] for ten weeks. B: And how much is it? A: The [fee] is one hundred and eighty dollars, including the [textbook]. Students get ten percent off. B: Great, I'm at university. How can I [register]? A: I can take your details now. What's your name? B: Hanh Nguyen. A: Thank you, Hanh. Please bring your student [card] on the first evening. B: No problem. Where's the classroom? A: Room twelve, on the second floor of the main [building].",
+  "tr": "A: Chào buổi chiều, Trung tâm Ngoại ngữ Thành phố xin nghe. Tôi có thể giúp gì cho chị? B: Chào anh. Tôi muốn biết thông tin về các khóa học buổi tối. A: Vâng. Chị quan tâm đến ngôn ngữ nào ạ? B: Tiếng Tây Ban Nha. Tôi hoàn toàn mới bắt đầu. A: Chúng tôi có một lớp cho người mới bắt đầu vào thứ Hai và thứ Tư, từ sáu giờ rưỡi đến tám giờ. B: Khi nào lớp khai giảng ạ? A: Ngày mười bốn tháng Ba, và kéo dài mười tuần. B: Học phí bao nhiêu ạ? A: Học phí là một trăm tám mươi đô la, đã bao gồm sách giáo khoa. Sinh viên được giảm mười phần trăm. B: Tuyệt quá, tôi đang học đại học. Tôi đăng ký thế nào ạ? A: Tôi có thể ghi thông tin của chị ngay bây giờ. Chị tên gì ạ? B: Nguyễn Hạnh. A: Cảm ơn chị Hạnh. Buổi tối đầu tiên chị nhớ mang theo thẻ sinh viên nhé. B: Không vấn đề gì. Lớp học ở đâu ạ? A: Phòng mười hai, trên tầng hai của tòa nhà chính.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈkɔrsɪz/",
+    "m": "khóa học"
+   },
+   {
+    "p": "n",
+    "i": "/bɪˈɡɪnər/",
+    "m": "người mới bắt đầu"
+   },
+   {
+    "p": "v",
+    "i": "/læsts/",
+    "m": "kéo dài"
+   },
+   {
+    "p": "n",
+    "i": "/fi/",
+    "m": "học phí"
+   },
+   {
+    "p": "n",
+    "i": "/ˈtɛkstˌbʊk/",
+    "m": "sách giáo khoa"
+   },
+   {
+    "p": "v",
+    "i": "/ˈrɛdʒɪstər/",
+    "m": "đăng ký"
+   },
+   {
+    "p": "n",
+    "i": "/kɑrd/",
+    "m": "thẻ"
+   },
+   {
+    "p": "n",
+    "i": "/ˈbɪldɪŋ/",
+    "m": "tòa nhà"
+   }
+  ]
  }
 ]

@@ -478,5 +478,245 @@
   "m": "lâu đời, kéo dài từ lâu",
   "e": "The treaty ended a long-standing dispute over fishing rights.",
   "t": "Hiệp ước đã chấm dứt một tranh chấp kéo dài từ lâu về quyền đánh bắt cá."
+ },
+ {
+  "w": "attache",
+  "p": "n",
+  "i": "/ˌætəˈʃeɪ/",
+  "m": "tùy viên ngoại giao",
+  "e": "The military attache at the embassy was asked to leave the country.",
+  "t": "Tùy viên quân sự tại đại sứ quán bị yêu cầu rời khỏi đất nước."
+ },
+ {
+  "w": "entourage",
+  "p": "n",
+  "i": "/ˈɑːntʊrɑːʒ/",
+  "m": "đoàn tùy tùng",
+  "e": "The president arrived with a large entourage of advisers and bodyguards.",
+  "t": "Tổng thống đến cùng một đoàn tùy tùng đông đảo gồm cố vấn và vệ sĩ."
+ },
+ {
+  "w": "motorcade",
+  "p": "n",
+  "i": "/ˈmoʊtərkeɪd/",
+  "m": "đoàn xe hộ tống",
+  "e": "Crowds lined the streets to watch the royal motorcade pass.",
+  "t": "Đám đông xếp hàng dọc các con phố để xem đoàn xe hoàng gia đi qua."
+ },
+ {
+  "w": "ceremonial",
+  "p": "adj",
+  "i": "/ˌserəˈmoʊniəl/",
+  "m": "theo nghi lễ",
+  "e": "The visiting leader was welcomed with a ceremonial guard of honor.",
+  "t": "Nhà lãnh đạo đến thăm được chào đón bằng đội danh dự theo nghi lễ."
+ },
+ {
+  "w": "appease",
+  "p": "v",
+  "i": "/əˈpiːz/",
+  "m": "xoa dịu, nhân nhượng",
+  "e": "Critics claimed the deal was designed to appease a hostile neighbor.",
+  "t": "Những người chỉ trích cho rằng thỏa thuận được đưa ra nhằm xoa dịu một nước láng giềng thù địch."
+ },
+ {
+  "w": "tact",
+  "p": "n",
+  "i": "/tækt/",
+  "m": "sự khéo léo, tế nhị",
+  "e": "The ambassador handled the sensitive talks with great tact.",
+  "t": "Vị đại sứ xử lý cuộc đàm phán nhạy cảm với sự khéo léo tuyệt vời."
+ },
+ {
+  "w": "containment",
+  "p": "n",
+  "i": "/kənˈteɪnmənt/",
+  "m": "chính sách ngăn chặn",
+  "e": "The policy of containment aimed to stop the spread of communism.",
+  "t": "Chính sách ngăn chặn nhằm ngăn sự lan rộng của chủ nghĩa cộng sản."
+ },
+ {
+  "w": "nonproliferation",
+  "p": "n",
+  "i": "/ˌnɑːnprəˌlɪfəˈreɪʃən/",
+  "m": "sự không phổ biến vũ khí hạt nhân",
+  "e": "Dozens of countries signed the nuclear nonproliferation agreement.",
+  "t": "Hàng chục quốc gia đã ký thỏa thuận không phổ biến vũ khí hạt nhân."
+ },
+ {
+  "w": "warhead",
+  "p": "n",
+  "i": "/ˈwɔːrhed/",
+  "m": "đầu đạn",
+  "e": "Each missile can carry a single nuclear warhead.",
+  "t": "Mỗi tên lửa có thể mang một đầu đạn hạt nhân."
+ },
+ {
+  "w": "annexation",
+  "p": "n",
+  "i": "/ˌænekˈseɪʃən/",
+  "m": "sự sáp nhập lãnh thổ",
+  "e": "Most nations refused to recognize the annexation of the territory.",
+  "t": "Hầu hết các quốc gia từ chối công nhận việc sáp nhập vùng lãnh thổ đó."
+ },
+ {
+  "w": "self-determination",
+  "p": "n",
+  "i": "/ˌself dɪˌtɜːrmɪˈneɪʃən/",
+  "m": "quyền dân tộc tự quyết",
+  "e": "The treaty recognized the people's right to self-determination.",
+  "t": "Hiệp ước công nhận quyền tự quyết của nhân dân."
+ },
+ {
+  "w": "expulsion",
+  "p": "n",
+  "i": "/ɪkˈspʌlʃən/",
+  "m": "sự trục xuất",
+  "e": "The spy scandal led to the expulsion of four diplomats.",
+  "t": "Vụ bê bối gián điệp dẫn đến việc trục xuất bốn nhà ngoại giao."
+ },
+ {
+  "w": "backchannel",
+  "p": "n",
+  "i": "/ˈbækˌtʃænəl/",
+  "m": "kênh liên lạc ngầm",
+  "e": "Secret talks were held through a backchannel in a neutral country.",
+  "t": "Các cuộc đàm phán bí mật được tiến hành qua một kênh ngầm ở một nước trung lập."
+ },
+ {
+  "w": "coercion",
+  "p": "n",
+  "i": "/koʊˈɜːrʒən/",
+  "m": "sự cưỡng ép",
+  "e": "The smaller nation accused its neighbor of economic coercion.",
+  "t": "Quốc gia nhỏ hơn cáo buộc nước láng giềng cưỡng ép về kinh tế."
+ },
+ {
+  "w": "provocation",
+  "p": "n",
+  "i": "/ˌprɑːvəˈkeɪʃən/",
+  "m": "sự khiêu khích",
+  "e": "The missile test was seen as a deliberate provocation.",
+  "t": "Vụ thử tên lửa bị coi là một hành động khiêu khích có chủ ý."
+ },
+ {
+  "w": "flashpoint",
+  "p": "n",
+  "i": "/ˈflæʃpɔɪnt/",
+  "m": "điểm nóng xung đột",
+  "e": "The disputed islands have become a dangerous regional flashpoint.",
+  "t": "Những hòn đảo tranh chấp đã trở thành một điểm nóng nguy hiểm trong khu vực."
+ },
+ {
+  "w": "roadmap",
+  "p": "n",
+  "i": "/ˈroʊdmæp/",
+  "m": "lộ trình",
+  "e": "The two governments agreed on a roadmap for peace.",
+  "t": "Hai chính phủ đã thống nhất một lộ trình hướng tới hòa bình."
+ },
+ {
+  "w": "intergovernmental",
+  "p": "adj",
+  "i": "/ˌɪntərˌɡʌvərnˈmentəl/",
+  "m": "liên chính phủ",
+  "e": "The intergovernmental panel will report to the member countries next year.",
+  "t": "Ủy ban liên chính phủ sẽ báo cáo với các nước thành viên vào năm tới."
+ },
+ {
+  "w": "non-interference",
+  "p": "n",
+  "i": "/ˌnɑːn ɪntərˈfɪrəns/",
+  "m": "sự không can thiệp",
+  "e": "The bloc follows a strict policy of non-interference in internal affairs.",
+  "t": "Khối này theo đuổi chính sách nghiêm ngặt không can thiệp vào công việc nội bộ."
+ },
+ {
+  "w": "isolationist",
+  "p": "adj",
+  "i": "/ˌaɪsəˈleɪʃənɪst/",
+  "m": "theo chủ nghĩa biệt lập",
+  "e": "The new government adopted a more isolationist foreign policy.",
+  "t": "Chính phủ mới áp dụng chính sách đối ngoại mang tính biệt lập hơn."
+ },
+ {
+  "w": "multipolar",
+  "p": "adj",
+  "i": "/ˌmʌltiˈpoʊlər/",
+  "m": "đa cực",
+  "e": "Many analysts believe we are entering a multipolar world.",
+  "t": "Nhiều nhà phân tích tin rằng chúng ta đang bước vào một thế giới đa cực."
+ },
+ {
+  "w": "rebuke",
+  "p": "v",
+  "i": "/rɪˈbjuːk/",
+  "m": "khiển trách, quở trách",
+  "e": "The foreign ministry summoned the ambassador to rebuke him publicly.",
+  "t": "Bộ ngoại giao triệu tập đại sứ để khiển trách ông ấy công khai."
+ },
+ {
+  "w": "red carpet",
+  "p": "n",
+  "i": "/ˌred ˈkɑːrpɪt/",
+  "m": "thảm đỏ, sự đón tiếp trọng thể",
+  "e": "The visiting queen was greeted on the red carpet at the airport.",
+  "t": "Nữ hoàng đến thăm được chào đón trên thảm đỏ tại sân bay."
+ },
+ {
+  "w": "arms control",
+  "p": "n",
+  "i": "/ˈɑːrmz kənˌtroʊl/",
+  "m": "kiểm soát vũ khí",
+  "e": "The two superpowers resumed talks on arms control.",
+  "t": "Hai siêu cường nối lại các cuộc đàm phán về kiểm soát vũ khí."
+ },
+ {
+  "w": "buffer zone",
+  "p": "n",
+  "i": "/ˈbʌfər zoʊn/",
+  "m": "vùng đệm",
+  "e": "Peacekeeping troops patrol the buffer zone between the two armies.",
+  "t": "Lực lượng gìn giữ hòa bình tuần tra vùng đệm giữa hai đội quân."
+ },
+ {
+  "w": "border dispute",
+  "p": "n",
+  "i": "/ˈbɔːrdər dɪˌspjuːt/",
+  "m": "tranh chấp biên giới",
+  "e": "The neighbors finally settled a border dispute that had lasted decades.",
+  "t": "Hai nước láng giềng cuối cùng đã giải quyết tranh chấp biên giới kéo dài hàng thập kỷ."
+ },
+ {
+  "w": "negotiating table",
+  "p": "n",
+  "i": "/nɪˈɡoʊʃieɪtɪŋ ˌteɪbəl/",
+  "m": "bàn đàm phán",
+  "e": "Mediators are trying to bring both sides back to the negotiating table.",
+  "t": "Các nhà hòa giải đang cố đưa hai bên trở lại bàn đàm phán."
+ },
+ {
+  "w": "balance of power",
+  "p": "n",
+  "i": "/ˌbæləns əv ˈpaʊər/",
+  "m": "cán cân quyền lực",
+  "e": "The alliance shifted the balance of power in the region.",
+  "t": "Liên minh đã làm thay đổi cán cân quyền lực trong khu vực."
+ },
+ {
+  "w": "sphere of influence",
+  "p": "n",
+  "i": "/ˌsfɪr əv ˈɪnfluəns/",
+  "m": "phạm vi ảnh hưởng",
+  "e": "The superpower regards the neighboring states as its sphere of influence.",
+  "t": "Siêu cường coi các quốc gia láng giềng là phạm vi ảnh hưởng của mình."
+ },
+ {
+  "w": "diplomatic incident",
+  "p": "n",
+  "i": "/ˌdɪpləˌmætɪk ˈɪnsɪdənt/",
+  "m": "sự cố ngoại giao",
+  "e": "The leader's careless remark sparked a diplomatic incident.",
+  "t": "Lời nhận xét thiếu thận trọng của nhà lãnh đạo đã gây ra một sự cố ngoại giao."
  }
 ]

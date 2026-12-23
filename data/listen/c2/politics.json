@@ -174,5 +174,64 @@
     "m": "cuộc tranh luận, diễn ngôn"
    }
   ]
+ },
+ {
+  "title": "Interview: Twenty Years in the Senate",
+  "vi": "Phỏng vấn: Hai mươi năm ở Thượng viện",
+  "type": "interview",
+  "sp": [
+   {
+    "n": "Host",
+    "g": "m"
+   },
+   {
+    "n": "Ruth Abara",
+    "g": "f"
+   }
+  ],
+  "text": "A: Ruth Abara, after twenty years in the Senate you've written a memoir that is, shall we say, unsparing about your former colleagues. B: I'd call it candid rather than unsparing. I simply describe what I saw, which was too much [grandstanding] for the cameras and far too little genuine negotiation. A: You're particularly critical of the [mudslinging] that dominates modern campaigns. B: Yes. When every disagreement is framed as a moral battle, compromise starts to look like betrayal, and nobody wants to be branded a [turncoat] for working across the aisle. A: But wasn't [bipartisan] cooperation always something of a myth? B: It was never as rosy as people remember, I'll grant you. But we used to [equivocate] less and listen more. A: Some critics say you were part of the problem. You were hardly a [centrist] yourself. B: That's a fair charge, and I address it in the book. I was a [firebrand] in my early years, and I said things I'm not proud of. A: So what changed? B: Losing a close vote, frankly. It taught me that [demagoguery] wins headlines but rarely wins lasting change.",
+  "tr": "A: Bà Ruth Abara, sau hai mươi năm ở Thượng viện, bà đã viết một cuốn hồi ký mà, nói thế nào nhỉ, chẳng nương tay chút nào với các đồng nghiệp cũ. B: Tôi sẽ gọi nó là thẳng thắn hơn là không nương tay. Tôi chỉ mô tả những gì mình thấy, đó là quá nhiều trò làm màu trước ống kính và quá ít đàm phán thực chất. A: Bà đặc biệt chỉ trích lối bôi nhọ lẫn nhau đang thống trị các chiến dịch tranh cử hiện đại. B: Đúng vậy. Khi mọi bất đồng đều bị coi là một cuộc chiến đạo đức thì thỏa hiệp bắt đầu trông như sự phản bội, và chẳng ai muốn bị gắn mác kẻ trở cờ vì hợp tác với phe bên kia. A: Nhưng chẳng phải sự hợp tác lưỡng đảng xưa nay vẫn luôn phần nào là chuyện hoang đường sao? B: Tôi thừa nhận nó chưa bao giờ tươi đẹp như người ta nhớ. Nhưng chúng tôi từng ít nói nước đôi hơn và lắng nghe nhiều hơn. A: Một số nhà phê bình nói bà cũng là một phần của vấn đề. Bản thân bà đâu phải người theo đường lối trung dung. B: Đó là một lời buộc tội xác đáng, và tôi có đề cập trong sách. Những năm đầu tôi là một người hăng máu cấp tiến, và tôi đã nói những điều mình không tự hào. A: Vậy điều gì đã thay đổi? B: Nói thật là việc thua một cuộc bỏ phiếu sít sao. Nó dạy tôi rằng thủ đoạn mị dân giành được tít báo nhưng hiếm khi tạo ra thay đổi lâu dài.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈɡrændˌstændɪŋ/",
+    "m": "trò làm màu, phô diễn"
+   },
+   {
+    "p": "n",
+    "i": "/ˈmʌdˌslɪŋɪŋ/",
+    "m": "sự bôi nhọ lẫn nhau"
+   },
+   {
+    "p": "n",
+    "i": "/ˈtɜrnˌkoʊt/",
+    "m": "kẻ trở cờ, phản bội"
+   },
+   {
+    "p": "adj",
+    "i": "/baɪˈpɑrtəzən/",
+    "m": "lưỡng đảng"
+   },
+   {
+    "p": "v",
+    "i": "/ɪˈkwɪvəˌkeɪt/",
+    "m": "nói nước đôi"
+   },
+   {
+    "p": "n",
+    "i": "/ˈsɛntrɪst/",
+    "m": "người theo đường lối trung dung"
+   },
+   {
+    "p": "n",
+    "i": "/ˈfaɪərˌbrænd/",
+    "m": "người hăng máu, cấp tiến"
+   },
+   {
+    "p": "n",
+    "i": "/ˌdɛməˈɡɑɡəri/",
+    "m": "thủ đoạn mị dân"
+   }
+  ]
  }
 ]

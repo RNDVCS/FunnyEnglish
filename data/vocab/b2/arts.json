@@ -478,5 +478,245 @@
   "m": "bán hết vé",
   "e": "Tickets for the show usually sell out within hours.",
   "t": "Vé xem buổi diễn thường bán hết chỉ trong vài giờ."
+ },
+ {
+  "w": "brushstroke",
+  "p": "n",
+  "i": "/ˈbrʌʃstroʊk/",
+  "m": "nét cọ",
+  "e": "You can see every brushstroke in this painting.",
+  "t": "Bạn có thể thấy từng nét cọ trong bức tranh này."
+ },
+ {
+  "w": "potter",
+  "p": "n",
+  "i": "/ˈpɑːtər/",
+  "m": "thợ gốm",
+  "e": "The potter shaped the clay into a beautiful bowl.",
+  "t": "Người thợ gốm nặn đất sét thành một chiếc bát đẹp."
+ },
+ {
+  "w": "chorus",
+  "p": "n",
+  "i": "/ˈkɔːrəs/",
+  "m": "điệp khúc",
+  "e": "Everyone sang along when the chorus started.",
+  "t": "Mọi người cùng hát theo khi đến đoạn điệp khúc."
+ },
+ {
+  "w": "chord",
+  "p": "n",
+  "i": "/kɔːrd/",
+  "m": "hợp âm",
+  "e": "He taught me three simple chords on the guitar.",
+  "t": "Anh ấy dạy tôi ba hợp âm đơn giản trên đàn ghi-ta."
+ },
+ {
+  "w": "tempo",
+  "p": "n",
+  "i": "/ˈtempoʊ/",
+  "m": "nhịp độ (bản nhạc)",
+  "e": "The song starts slowly and then the tempo increases.",
+  "t": "Bài hát bắt đầu chậm rồi nhịp độ tăng dần."
+ },
+ {
+  "w": "solo",
+  "p": "n",
+  "i": "/ˈsoʊloʊ/",
+  "m": "đoạn độc tấu, bài đơn ca",
+  "e": "She played a beautiful violin solo at the concert.",
+  "t": "Cô ấy chơi một đoạn độc tấu vĩ cầm tuyệt đẹp trong buổi hòa nhạc."
+ },
+ {
+  "w": "pianist",
+  "p": "n",
+  "i": "/ˈpiːənɪst/",
+  "m": "nghệ sĩ dương cầm",
+  "e": "The young pianist played without looking at any music.",
+  "t": "Nghệ sĩ dương cầm trẻ chơi mà không cần nhìn bản nhạc."
+ },
+ {
+  "w": "recital",
+  "p": "n",
+  "i": "/rɪˈsaɪtl/",
+  "m": "buổi biểu diễn độc tấu",
+  "e": "My daughter has her first piano recital on Sunday.",
+  "t": "Con gái tôi có buổi biểu diễn piano đầu tiên vào Chủ nhật."
+ },
+ {
+  "w": "props",
+  "p": "n",
+  "i": "/prɑːps/",
+  "m": "đạo cụ (sân khấu, phim)",
+  "e": "The actors made all the props for the play themselves.",
+  "t": "Các diễn viên tự làm tất cả đạo cụ cho vở kịch."
+ },
+ {
+  "w": "intermission",
+  "p": "n",
+  "i": "/ˌɪntərˈmɪʃn/",
+  "m": "giờ giải lao (giữa buổi diễn)",
+  "e": "We bought drinks during the intermission.",
+  "t": "Chúng tôi mua đồ uống trong giờ giải lao."
+ },
+ {
+  "w": "parody",
+  "p": "n",
+  "i": "/ˈpærədi/",
+  "m": "tác phẩm nhại (để gây cười)",
+  "e": "The show is a funny parody of old spy movies.",
+  "t": "Chương trình là một tác phẩm nhại hài hước các phim điệp viên cũ."
+ },
+ {
+  "w": "rhyme",
+  "p": "n",
+  "i": "/raɪm/",
+  "m": "vần (thơ)",
+  "e": "Children love poems with simple rhymes.",
+  "t": "Trẻ em thích những bài thơ có vần đơn giản."
+ },
+ {
+  "w": "fable",
+  "p": "n",
+  "i": "/ˈfeɪbl/",
+  "m": "truyện ngụ ngôn",
+  "e": "Every fable ends with a lesson about life.",
+  "t": "Mỗi truyện ngụ ngôn đều kết thúc bằng một bài học về cuộc sống."
+ },
+ {
+  "w": "screenwriter",
+  "p": "n",
+  "i": "/ˈskriːnraɪtər/",
+  "m": "nhà biên kịch phim",
+  "e": "The screenwriter spent two years on the script.",
+  "t": "Nhà biên kịch đã dành hai năm cho kịch bản."
+ },
+ {
+  "w": "cameo",
+  "p": "n",
+  "i": "/ˈkæmioʊ/",
+  "m": "vai khách mời ngắn",
+  "e": "The director makes a short cameo in his own film.",
+  "t": "Đạo diễn xuất hiện chớp nhoáng trong chính bộ phim của mình."
+ },
+ {
+  "w": "predictable",
+  "p": "adj",
+  "i": "/prɪˈdɪktəbl/",
+  "m": "dễ đoán, nhàm",
+  "e": "The film was enjoyable, but the ending was predictable.",
+  "t": "Bộ phim khá thú vị, nhưng cái kết thì dễ đoán."
+ },
+ {
+  "w": "poetic",
+  "p": "adj",
+  "i": "/poʊˈetɪk/",
+  "m": "giàu chất thơ, nên thơ",
+  "e": "The film is full of poetic images of the countryside.",
+  "t": "Bộ phim tràn ngập những hình ảnh nên thơ về vùng nông thôn."
+ },
+ {
+  "w": "iconic",
+  "p": "adj",
+  "i": "/aɪˈkɑːnɪk/",
+  "m": "mang tính biểu tượng",
+  "e": "Her red dress in the film became iconic.",
+  "t": "Chiếc váy đỏ của cô trong phim đã trở thành biểu tượng."
+ },
+ {
+  "w": "renowned",
+  "p": "adj",
+  "i": "/rɪˈnaʊnd/",
+  "m": "nổi tiếng, lừng danh",
+  "e": "The museum is renowned for its collection of modern art.",
+  "t": "Bảo tàng nổi tiếng với bộ sưu tập nghệ thuật hiện đại."
+ },
+ {
+  "w": "award-winning",
+  "p": "adj",
+  "i": "/əˈwɔːrd ˌwɪnɪŋ/",
+  "m": "từng đoạt giải",
+  "e": "We watched an award-winning documentary about the ocean.",
+  "t": "Chúng tôi xem một bộ phim tài liệu từng đoạt giải về đại dương."
+ },
+ {
+  "w": "animated",
+  "p": "adj",
+  "i": "/ˈænɪmeɪtɪd/",
+  "m": "(phim) hoạt hình",
+  "e": "My kids watch animated films every weekend.",
+  "t": "Các con tôi xem phim hoạt hình mỗi cuối tuần."
+ },
+ {
+  "w": "overrated",
+  "p": "adj",
+  "i": "/ˌoʊvərˈreɪtɪd/",
+  "m": "được đánh giá quá cao",
+  "e": "In my opinion, that famous painting is overrated.",
+  "t": "Theo tôi, bức tranh nổi tiếng đó được đánh giá quá cao."
+ },
+ {
+  "w": "captivate",
+  "p": "v",
+  "i": "/ˈkæptɪveɪt/",
+  "m": "làm say mê, thu hút",
+  "e": "The singer's voice captivated the whole audience.",
+  "t": "Giọng ca của ca sĩ làm say mê toàn bộ khán giả."
+ },
+ {
+  "w": "showcase",
+  "p": "v",
+  "i": "/ˈʃoʊkeɪs/",
+  "m": "giới thiệu, trưng bày (tài năng)",
+  "e": "The festival showcases the work of young filmmakers.",
+  "t": "Liên hoan phim giới thiệu tác phẩm của các nhà làm phim trẻ."
+ },
+ {
+  "w": "standing ovation",
+  "p": "n",
+  "i": "/ˌstændɪŋ oʊˈveɪʃn/",
+  "m": "tràng pháo tay đứng dậy",
+  "e": "The orchestra received a standing ovation at the end.",
+  "t": "Dàn nhạc nhận được tràng pháo tay đứng dậy ở cuối buổi."
+ },
+ {
+  "w": "lead role",
+  "p": "n",
+  "i": "/ˌliːd ˈroʊl/",
+  "m": "vai chính",
+  "e": "She got the lead role in the school play.",
+  "t": "Cô ấy được giao vai chính trong vở kịch của trường."
+ },
+ {
+  "w": "plot twist",
+  "p": "n",
+  "i": "/ˈplɑːt twɪst/",
+  "m": "tình tiết bất ngờ",
+  "e": "Nobody expected the plot twist at the end of the book.",
+  "t": "Không ai ngờ đến tình tiết bất ngờ ở cuối cuốn sách."
+ },
+ {
+  "w": "short story",
+  "p": "n",
+  "i": "/ˌʃɔːrt ˈstɔːri/",
+  "m": "truyện ngắn",
+  "e": "He has written a collection of short stories about village life.",
+  "t": "Ông đã viết một tập truyện ngắn về cuộc sống làng quê."
+ },
+ {
+  "w": "still life",
+  "p": "n",
+  "i": "/ˌstɪl ˈlaɪf/",
+  "m": "tranh tĩnh vật",
+  "e": "She painted a still life of fruit and flowers.",
+  "t": "Cô ấy vẽ một bức tranh tĩnh vật về hoa quả."
+ },
+ {
+  "w": "opening night",
+  "p": "n",
+  "i": "/ˌoʊpənɪŋ ˈnaɪt/",
+  "m": "đêm công diễn đầu tiên",
+  "e": "Tickets for the opening night sold out in an hour.",
+  "t": "Vé đêm công diễn đầu tiên đã bán hết trong một giờ."
  }
 ]

@@ -478,5 +478,245 @@
   "m": "món ăn kèm",
   "e": "We served the fish with a side dish of salad.",
   "t": "Chúng tôi phục vụ món cá kèm một đĩa salad."
+ },
+ {
+  "w": "dice",
+  "p": "v",
+  "i": "/daɪs/",
+  "m": "thái hạt lựu",
+  "e": "Dice the onions and fry them in a little oil.",
+  "t": "Thái hạt lựu hành tây rồi phi với một ít dầu."
+ },
+ {
+  "w": "deep-fry",
+  "p": "v",
+  "i": "/ˌdiːp ˈfraɪ/",
+  "m": "chiên ngập dầu",
+  "e": "They deep-fry the fish until it turns golden.",
+  "t": "Họ chiên ngập dầu con cá cho đến khi vàng ruộm."
+ },
+ {
+  "w": "blend",
+  "p": "v",
+  "i": "/blɛnd/",
+  "m": "xay nhuyễn, trộn đều",
+  "e": "Blend the soup until it is completely smooth.",
+  "t": "Xay súp cho đến khi thật mịn."
+ },
+ {
+  "w": "preheat",
+  "p": "v",
+  "i": "/ˌpriːˈhiːt/",
+  "m": "làm nóng trước (lò nướng)",
+  "e": "Preheat the oven before you put the cake in.",
+  "t": "Hãy làm nóng lò trước khi cho bánh vào."
+ },
+ {
+  "w": "scramble",
+  "p": "v",
+  "i": "/ˈskræmbəl/",
+  "m": "đánh tơi (trứng) khi chiên",
+  "e": "I usually scramble eggs for breakfast.",
+  "t": "Tôi thường làm trứng bác cho bữa sáng."
+ },
+ {
+  "w": "carve",
+  "p": "v",
+  "i": "/kɑːrv/",
+  "m": "lạng, thái (thịt chín)",
+  "e": "Dad will carve the turkey at dinner.",
+  "t": "Bố sẽ lạng thịt gà tây trong bữa tối."
+ },
+ {
+  "w": "munch",
+  "p": "v",
+  "i": "/mʌntʃ/",
+  "m": "nhai rau ráu, nhai ngon lành",
+  "e": "The children like to munch popcorn during movies.",
+  "t": "Bọn trẻ thích nhai bỏng ngô khi xem phim."
+ },
+ {
+  "w": "flavorful",
+  "p": "adj",
+  "i": "/ˈfleɪvərfəl/",
+  "m": "đậm đà, nhiều hương vị",
+  "e": "This soup is light but very flavorful.",
+  "t": "Món súp này thanh nhưng rất đậm đà."
+ },
+ {
+  "w": "fattening",
+  "p": "adj",
+  "i": "/ˈfætənɪŋ/",
+  "m": "dễ gây béo",
+  "e": "Fried snacks are tasty but very fattening.",
+  "t": "Đồ ăn vặt chiên rán ngon nhưng rất dễ gây béo."
+ },
+ {
+  "w": "filling",
+  "p": "adj",
+  "i": "/ˈfɪlɪŋ/",
+  "m": "no lâu, chắc bụng",
+  "e": "A bowl of rice noodles is cheap and filling.",
+  "t": "Một tô bún vừa rẻ vừa no lâu."
+ },
+ {
+  "w": "well-done",
+  "p": "adj",
+  "i": "/ˌwɛl ˈdʌn/",
+  "m": "chín kỹ (thịt)",
+  "e": "I like my steak well-done, not pink.",
+  "t": "Tôi thích bít tết chín kỹ, không còn hồng."
+ },
+ {
+  "w": "fluffy",
+  "p": "adj",
+  "i": "/ˈflʌfi/",
+  "m": "xốp, bông mềm",
+  "e": "These pancakes are light and fluffy.",
+  "t": "Những chiếc bánh kếp này nhẹ và xốp."
+ },
+ {
+  "w": "gluten-free",
+  "p": "adj",
+  "i": "/ˌɡluːtən ˈfriː/",
+  "m": "không chứa gluten",
+  "e": "The bakery now sells gluten-free bread.",
+  "t": "Tiệm bánh giờ có bán bánh mì không chứa gluten."
+ },
+ {
+  "w": "canned",
+  "p": "adj",
+  "i": "/kænd/",
+  "m": "đóng hộp",
+  "e": "We keep some canned food for emergencies.",
+  "t": "Chúng tôi trữ một ít đồ hộp phòng khi khẩn cấp."
+ },
+ {
+  "w": "stuffed",
+  "p": "adj",
+  "i": "/stʌft/",
+  "m": "no căng bụng",
+  "e": "No more dessert for me, I'm stuffed!",
+  "t": "Tôi không ăn tráng miệng nữa đâu, no căng bụng rồi!"
+ },
+ {
+  "w": "cinnamon",
+  "p": "n",
+  "i": "/ˈsɪnəmən/",
+  "m": "quế",
+  "e": "She sprinkled cinnamon on top of the apple pie.",
+  "t": "Cô ấy rắc quế lên trên chiếc bánh táo."
+ },
+ {
+  "w": "lentils",
+  "p": "n",
+  "i": "/ˈlɛntəlz/",
+  "m": "đậu lăng",
+  "e": "Lentils are a cheap source of protein.",
+  "t": "Đậu lăng là một nguồn đạm rẻ tiền."
+ },
+ {
+  "w": "syrup",
+  "p": "n",
+  "i": "/ˈsɪrəp/",
+  "m": "xi-rô",
+  "e": "He poured maple syrup over his pancakes.",
+  "t": "Anh ấy rưới xi-rô phong lên bánh kếp."
+ },
+ {
+  "w": "mustard",
+  "p": "n",
+  "i": "/ˈmʌstərd/",
+  "m": "mù tạt",
+  "e": "Would you like some mustard on your hot dog?",
+  "t": "Bạn có muốn thêm chút mù tạt vào bánh mì xúc xích không?"
+ },
+ {
+  "w": "gravy",
+  "p": "n",
+  "i": "/ˈɡreɪvi/",
+  "m": "nước sốt thịt",
+  "e": "Pour some gravy over the potatoes.",
+  "t": "Rưới chút nước sốt thịt lên khoai tây."
+ },
+ {
+  "w": "pickle",
+  "p": "n",
+  "i": "/ˈpɪkəl/",
+  "m": "dưa muối, đồ ngâm chua",
+  "e": "I always remove the pickle from my burger.",
+  "t": "Tôi luôn bỏ miếng dưa chua ra khỏi bánh burger."
+ },
+ {
+  "w": "prawn",
+  "p": "n",
+  "i": "/prɔːn/",
+  "m": "tôm (loại lớn)",
+  "e": "She ordered a prawn salad for lunch.",
+  "t": "Cô ấy gọi món salad tôm cho bữa trưa."
+ },
+ {
+  "w": "oyster",
+  "p": "n",
+  "i": "/ˈɔɪstər/",
+  "m": "con hàu",
+  "e": "He tried a raw oyster for the first time.",
+  "t": "Anh ấy lần đầu thử ăn hàu sống."
+ },
+ {
+  "w": "porridge",
+  "p": "n",
+  "i": "/ˈpɔːrɪdʒ/",
+  "m": "cháo",
+  "e": "When I am sick, my mother cooks me rice porridge.",
+  "t": "Khi tôi ốm, mẹ nấu cháo cho tôi."
+ },
+ {
+  "w": "smoothie",
+  "p": "n",
+  "i": "/ˈsmuːði/",
+  "m": "sinh tố",
+  "e": "I drink a mango smoothie every morning.",
+  "t": "Sáng nào tôi cũng uống một ly sinh tố xoài."
+ },
+ {
+  "w": "lid",
+  "p": "n",
+  "i": "/lɪd/",
+  "m": "nắp, vung",
+  "e": "Put the lid on the pot to keep the soup warm.",
+  "t": "Đậy vung nồi lại để giữ súp nóng."
+ },
+ {
+  "w": "apron",
+  "p": "n",
+  "i": "/ˈeɪprən/",
+  "m": "tạp dề",
+  "e": "The chef wore a white apron over his clothes.",
+  "t": "Đầu bếp đeo chiếc tạp dề trắng bên ngoài quần áo."
+ },
+ {
+  "w": "napkin",
+  "p": "n",
+  "i": "/ˈnæpkɪn/",
+  "m": "khăn ăn",
+  "e": "Please wipe your mouth with a napkin.",
+  "t": "Hãy lau miệng bằng khăn ăn."
+ },
+ {
+  "w": "thirst",
+  "p": "n",
+  "i": "/θɝːst/",
+  "m": "cơn khát",
+  "e": "He drank three glasses of water to satisfy his thirst.",
+  "t": "Anh ấy uống ba cốc nước cho đỡ khát."
+ },
+ {
+  "w": "doggy bag",
+  "p": "n",
+  "i": "/ˈdɔːɡi bæɡ/",
+  "m": "túi đựng đồ ăn thừa mang về",
+  "e": "Could we have a doggy bag for the leftovers?",
+  "t": "Chúng tôi có thể xin túi để mang đồ ăn thừa về không?"
  }
 ]

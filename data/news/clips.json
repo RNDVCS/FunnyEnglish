@@ -1,5 +1,505 @@
 [
  {
+  "id": "lv-little-red-hen-a1",
+  "level": "a1",
+  "topic": "food",
+  "kind": "news",
+  "title": "The Little Red Hen",
+  "vi": "Cô gà mái đỏ nhỏ",
+  "sents": [
+   "She found it was a wheat seed and that, if planted, it would grow up and when ripe it could be made into flour and then into [bread].",
+   "When she discovered that, she knew it ought to be planted.",
+   "She was so busy hunting food for herself and her [family] that, naturally, she thought she ought not to take time to [plant] it.",
+   "So she thought of the Pig—upon whom time must hang heavily and of the Cat who had nothing to do, and of the great [fat] Rat with his idle hours, and she called loudly:",
+   "\"Who will plant the seed?\"",
+   "But the Pig said, \"Not I,\" and the Cat said, \"Not I,\" and the Rat said, \"Not I.\"",
+   "\"Well, then,\" said the Little Red Hen, \"I will.\"",
+   "And she did.",
+   "Then she went on with her daily duties through the long [summer] days, scratching for worms and feeding her chicks, while the Pig grew fat, and the Cat grew fat, and the Rat grew fat, and the wheat grew [tall] and ready for harvest.",
+   "So one day the Little Red Hen chanced to notice how large the wheat was and that the grain was ripe, so she ran about calling briskly: \"Who will [cut] the wheat?\"",
+   "The Pig said, \"Not I,\" the Cat said, \"Not I,\" and the Rat said, \"Not I.\"",
+   "\"Well, then,\" said the Little Red Hen, \"I will.\"",
+   "And she did."
+  ],
+  "times": [
+   [
+    0.18,
+    7.73
+   ],
+   [
+    8.48,
+    11.65
+   ],
+   [
+    11.64,
+    18.85
+   ],
+   [
+    19.1,
+    29.52
+   ],
+   [
+    29.42,
+    32.13
+   ],
+   [
+    32.7,
+    39.93
+   ],
+   [
+    40.82,
+    43.91
+   ],
+   [
+    44.26,
+    45.43
+   ],
+   [
+    46.4,
+    60.39
+   ],
+   [
+    61.64,
+    70.75
+   ],
+   [
+    71.16,
+    78.37
+   ],
+   [
+    78.8,
+    82.01
+   ],
+   [
+    82.5,
+    83.71
+   ]
+  ],
+  "tr": "Cô gà mái biết đó là một hạt lúa mì, và nếu được gieo xuống, nó sẽ lớn lên; khi chín, nó có thể được làm thành bột rồi thành bánh mì. Khi phát hiện ra điều đó, cô biết hạt này cần được đem trồng. Cô bận kiếm thức ăn cho bản thân và gia đình đến mức, lẽ dĩ nhiên, cô nghĩ mình không nên mất thời gian đi trồng nó. Vì thế cô nghĩ đến chú Lợn — kẻ rảnh rỗi đến phát chán, đến cô Mèo chẳng có việc gì làm, và đến lão Chuột béo ú với bao giờ nhàn rỗi, rồi cô gọi to: “Ai sẽ trồng hạt giống này?” Nhưng Lợn nói: “Không phải tôi”, Mèo nói: “Không phải tôi”, và Chuột nói: “Không phải tôi.” “Thế thì,” Gà Mái Đỏ Nhỏ nói, “tôi sẽ làm.” Và cô đã làm thật. Rồi cô tiếp tục công việc hằng ngày suốt những ngày hè dài, bới tìm giun và cho đàn con ăn, trong khi Lợn béo ra, Mèo béo ra, Chuột béo ra, còn cây lúa mì thì lớn cao và sẵn sàng cho mùa gặt. Một hôm, Gà Mái Đỏ Nhỏ tình cờ để ý thấy cây lúa mì đã lớn thế nào và hạt đã chín, nên cô chạy khắp nơi gọi lanh lảnh: “Ai sẽ cắt lúa mì?” Lợn nói: “Không phải tôi”, Mèo nói: “Không phải tôi”, và Chuột nói: “Không phải tôi.” “Thế thì,” Gà Mái Đỏ Nhỏ nói, “tôi sẽ làm.” Và cô đã làm thật.",
+  "audio": "audio/lv-little-red-hen.mp3",
+  "dur": 83.96,
+  "src": {
+   "name": "LibriVox · Kayray's Storytime",
+   "url": "https://librivox.org/kayrays-storytime-by-various/",
+   "date": "2012-01-20",
+   "credit": "Người đọc: Kara Shallenberg (LibriVox). Truyện cổ Anh “The Little Red Hen”, bản kể của Florence White Williams (1918), theo Project Gutenberg.",
+   "license": "Phạm vi công cộng (LibriVox)"
+  },
+  "fmt": "story",
+  "g": [
+   {
+    "p": "n",
+    "i": "/brɛd/",
+    "m": "bánh mì"
+   },
+   {
+    "p": "n",
+    "i": "/ˈfæməli/",
+    "m": "gia đình"
+   },
+   {
+    "p": "v",
+    "i": "/plænt/",
+    "m": "trồng, gieo"
+   },
+   {
+    "p": "adj",
+    "i": "/fæt/",
+    "m": "béo, mập"
+   },
+   {
+    "p": "n",
+    "i": "/ˈsʌmɚ/",
+    "m": "mùa hè"
+   },
+   {
+    "p": "adj",
+    "i": "/tɔl/",
+    "m": "cao"
+   },
+   {
+    "p": "v",
+    "i": "/kʌt/",
+    "m": "cắt, gặt"
+   }
+  ]
+ },
+ {
+  "id": "lv-red-riding-hood-a1",
+  "level": "a1",
+  "topic": "people",
+  "kind": "news",
+  "title": "Little Red Riding-Hood",
+  "vi": "Cô bé quàng khăn đỏ",
+  "sents": [
+   "\"Good [morning], dear grandmother,\" she said.",
+   "\"How are you feeling today?\"",
+   "\"Very [bad] indeed, my dear,\" answered the wolf, trying to hide himself under the bedclothes.",
+   "\"How strange and hoarse your [voice] sounds, grandmother,\" said the little girl.",
+   "\"I have got a bad [cold], my dear,\" said the wicked wolf.",
+   "\"Grandmother, what very bright [eyes] you have!\" went on Red Riding-Hood, surprised to see how strange her grandmother looked in her nightclothes.",
+   "\"The better to see you with, my dear,\" said the wolf.",
+   "\"Grandmother, what very big [ears] you have!\"",
+   "\"The better to hear you with, my child.\"",
+   "\"Grandmother, what very long [arms] you have!\"",
+   "\"The better to hug you with, my dear.\"",
+   "\"But, grandmother, what great big [teeth] you have,\" said Red Riding-Hood, who was beginning to get frightened.",
+   "\"The better to eat you with,\" roared the wolf, suddenly jumping out of bed.",
+   "He seized hold of poor Little Red Riding-Hood, and was just about to eat her up, when there was a great noise outside, and the door burst open and in rushed the wood-cutters, who had seen the wolf talking to the little girl in the wood, and came to see what mischief he was up to.",
+   "They killed the wicked wolf quite dead; and so Little Red Riding-Hood was saved, and ran home to tell her mother all about her terrible adventure."
+  ],
+  "times": [
+   [
+    0.18,
+    2.65
+   ],
+   [
+    2.6,
+    4.13
+   ],
+   [
+    4.58,
+    9.99
+   ],
+   [
+    10.38,
+    14.17
+   ],
+   [
+    14.46,
+    17.73
+   ],
+   [
+    18.76,
+    26.49
+   ],
+   [
+    27.06,
+    29.77
+   ],
+   [
+    30.7,
+    33.45
+   ],
+   [
+    33.86,
+    36.15
+   ],
+   [
+    37.22,
+    40.09
+   ],
+   [
+    40.36,
+    42.53
+   ],
+   [
+    43.14,
+    48.97
+   ],
+   [
+    49.22,
+    53.99
+   ],
+   [
+    54.28,
+    69.05
+   ],
+   [
+    69.5,
+    78.33
+   ]
+  ],
+  "tr": "“Chào buổi sáng, bà yêu quý,” cô bé nói. “Hôm nay bà thấy trong người thế nào ạ?” “Tệ lắm cháu ạ,” con sói đáp, cố giấu mình dưới chăn. “Giọng bà nghe lạ và khàn quá, bà ơi,” cô bé nói. “Bà bị cảm nặng, cháu yêu ạ,” con sói độc ác nói. “Bà ơi, mắt bà sáng quá!” Cô bé Quàng Khăn Đỏ nói tiếp, ngạc nhiên khi thấy bà trông thật lạ trong bộ đồ ngủ. “Để bà nhìn cháu cho rõ, cháu yêu,” con sói nói. “Bà ơi, tai bà to quá!” “Để bà nghe cháu cho rõ, cháu ạ.” “Bà ơi, tay bà dài quá!” “Để bà ôm cháu cho chặt, cháu yêu.” “Nhưng bà ơi, răng bà to quá,” cô bé Quàng Khăn Đỏ nói, bắt đầu thấy sợ. “Để bà ăn thịt cháu cho dễ,” con sói gầm lên, bất ngờ nhảy ra khỏi giường. Nó tóm lấy cô bé Quàng Khăn Đỏ tội nghiệp và đang định ăn thịt cô thì bên ngoài có tiếng động lớn, cánh cửa bật mở và những người tiều phu ùa vào — họ đã thấy con sói nói chuyện với cô bé trong rừng và đến xem nó định giở trò gì. Họ giết chết con sói độc ác; thế là cô bé Quàng Khăn Đỏ được cứu, và chạy về nhà kể cho mẹ nghe về cuộc phiêu lưu đáng sợ của mình.",
+  "audio": "audio/lv-red-riding-hood.mp3",
+  "dur": 78.58,
+  "src": {
+   "name": "LibriVox · Favorite Fairy Tales",
+   "url": "https://librivox.org/favorite-fairy-tales-by-logan-marshall/",
+   "date": "2018-01-23",
+   "credit": "Người đọc: Evan Smith (LibriVox). Truyện “Little Red Riding-Hood” trong tuyển tập Favorite Fairy Tales do Logan Marshall biên soạn (1917), theo Project Gutenberg.",
+   "license": "Phạm vi công cộng (LibriVox)"
+  },
+  "fmt": "story",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈmɔrnɪŋ/",
+    "m": "buổi sáng"
+   },
+   {
+    "p": "adj",
+    "i": "/bæd/",
+    "m": "tệ, không khỏe"
+   },
+   {
+    "p": "n",
+    "i": "/vɔɪs/",
+    "m": "giọng nói"
+   },
+   {
+    "p": "n",
+    "i": "/koʊld/",
+    "m": "cảm lạnh"
+   },
+   {
+    "p": "n",
+    "i": "/aɪz/",
+    "m": "đôi mắt"
+   },
+   {
+    "p": "n",
+    "i": "/ɪrz/",
+    "m": "đôi tai"
+   },
+   {
+    "p": "n",
+    "i": "/ɑrmz/",
+    "m": "cánh tay"
+   },
+   {
+    "p": "n",
+    "i": "/tiθ/",
+    "m": "răng"
+   }
+  ]
+ },
+ {
+  "id": "lv-three-bears-a1",
+  "level": "a1",
+  "topic": "home",
+  "kind": "news",
+  "title": "The Three Bears",
+  "vi": "Ba chú gấu",
+  "sents": [
+   "One day they made the porridge for their [breakfast], and poured it into their porridge-pots, and then went out in the wood for a walk while the porridge for their breakfast was cooling.",
+   "And while they were out walking, a little Old Woman came to the [house] in the wood and peeped inside.",
+   "First she peeped through the keyhole; then she peeped through the [window].",
+   "Then she lifted the latch and peeped through the doorway; and, seeing nobody in the house, she walked in.",
+   "And when she saw the porridge cooling on the [table] she was very pleased, for she had walked a long way, and was getting hungry.",
+   "So first she tasted the porridge of the Great, Huge Bear, but that was too [hot].",
+   "Then she tasted the porridge of the Middle-Sized Bear, but that was too [cold].",
+   "And then she tasted the porridge of the Little, Small, Wee Bear, and that was neither too hot nor too cold, but just right.",
+   "And she liked it so much that she ate it all up!",
+   "Then the little Old Woman sat down in the chair of the Great, Huge Bear, but that was too [hard].",
+   "Then she sat down in the chair of the Middle-Sized Bear, but that was too [soft].",
+   "Then she sat down in the chair of the Little, Small, Wee Bear, and that was neither too hard nor too soft, but just right.",
+   "And she liked it so much that she sat in it until suddenly the bottom came out, and she fell down plump upon the ground."
+  ],
+  "times": [
+   [
+    0.18,
+    9.31
+   ],
+   [
+    9.32,
+    14.97
+   ],
+   [
+    15.58,
+    19.43
+   ],
+   [
+    19.8,
+    25.51
+   ],
+   [
+    25.76,
+    32.81
+   ],
+   [
+    33.48,
+    38.41
+   ],
+   [
+    38.92,
+    43.39
+   ],
+   [
+    43.68,
+    50.54
+   ],
+   [
+    50.44,
+    54.15
+   ],
+   [
+    55.04,
+    60.49
+   ],
+   [
+    60.9,
+    65.57
+   ],
+   [
+    65.84,
+    73.17
+   ],
+   [
+    73.48,
+    80.35
+   ]
+  ],
+  "tr": "Một hôm, ba chú gấu nấu cháo cho bữa sáng, đổ cháo vào bát của mình, rồi ra rừng đi dạo trong lúc chờ cháo nguội. Trong khi chúng đi dạo, một bà cụ nhỏ bé đến ngôi nhà trong rừng và nhìn trộm vào trong. Đầu tiên bà nhìn qua lỗ khóa, rồi nhìn qua cửa sổ. Sau đó bà nhấc then cửa, nhìn qua khung cửa, và thấy trong nhà không có ai, bà bước vào. Khi thấy cháo đang nguội trên bàn, bà rất vui, vì bà đã đi một quãng đường dài và đang thấy đói. Thế là trước tiên bà nếm cháo của Gấu To Lớn, nhưng cháo nóng quá. Rồi bà nếm cháo của Gấu Cỡ Vừa, nhưng cháo nguội quá. Rồi bà nếm cháo của Gấu Bé Tí Teo, và cháo không nóng quá cũng không nguội quá, mà vừa đúng ý. Bà thích đến nỗi ăn sạch cả bát! Sau đó bà cụ ngồi lên ghế của Gấu To Lớn, nhưng ghế cứng quá. Rồi bà ngồi lên ghế của Gấu Cỡ Vừa, nhưng ghế mềm quá. Rồi bà ngồi lên ghế của Gấu Bé Tí Teo, và chiếc ghế không cứng quá cũng không mềm quá, mà vừa đúng ý. Bà thích đến nỗi ngồi mãi trên đó cho đến khi đáy ghế bỗng bung ra, và bà ngã phịch xuống đất.",
+  "audio": "audio/lv-three-bears.mp3",
+  "dur": 80.59,
+  "src": {
+   "name": "LibriVox · Favorite Fairy Tales",
+   "url": "https://librivox.org/favorite-fairy-tales-by-logan-marshall/",
+   "date": "2018-01-23",
+   "credit": "Người đọc: Evan Smith (LibriVox). Truyện “The Three Bears” (Robert Southey) trong tuyển tập Favorite Fairy Tales do Logan Marshall biên soạn (1917), theo Project Gutenberg.",
+   "license": "Phạm vi công cộng (LibriVox)"
+  },
+  "fmt": "story",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈbrɛkfəst/",
+    "m": "bữa sáng"
+   },
+   {
+    "p": "n",
+    "i": "/haʊs/",
+    "m": "ngôi nhà"
+   },
+   {
+    "p": "n",
+    "i": "/ˈwɪndoʊ/",
+    "m": "cửa sổ"
+   },
+   {
+    "p": "n",
+    "i": "/ˈteɪbəl/",
+    "m": "cái bàn"
+   },
+   {
+    "p": "adj",
+    "i": "/hɑt/",
+    "m": "nóng"
+   },
+   {
+    "p": "adj",
+    "i": "/koʊld/",
+    "m": "lạnh, nguội"
+   },
+   {
+    "p": "adj",
+    "i": "/hɑrd/",
+    "m": "cứng"
+   },
+   {
+    "p": "adj",
+    "i": "/sɔft/",
+    "m": "mềm"
+   }
+  ]
+ },
+ {
+  "id": "lv-three-pigs-a1",
+  "level": "a1",
+  "topic": "daily",
+  "kind": "news",
+  "title": "The Three Little Pigs: Up at Five",
+  "vi": "Ba chú heo con: Dậy từ lúc năm giờ",
+  "sents": [
+   "When he found that he could not, with all his huffing and puffing, blow the house down, he said, \"Little Pig, I know where there is a nice [field] of turnips.\"",
+   "\"Where?\" said the little Pig.",
+   "\"Oh, in Mistress Smith's home-field; and if you will be ready tomorrow [morning], I will call for you, and we will go together and get some for [dinner].\"",
+   "\"Very well,\" said the little Pig, \"I will be ready.",
+   "What [time] do you mean to go?\"",
+   "\"Oh, at [six] o'clock.\"",
+   "Well, the little Pig got up at [five], and got the turnips and was home again before six.",
+   "When the Wolf came he said, \"Little Pig, are you ready?\"",
+   "\"Ready!\" said the little Pig, \"I have been and come [back] again, and got a nice potful for dinner.\""
+  ],
+  "times": [
+   [
+    0.18,
+    13.01
+   ],
+   [
+    13.32,
+    15.27
+   ],
+   [
+    15.46,
+    28.94
+   ],
+   [
+    28.84,
+    33.11
+   ],
+   [
+    33.1,
+    34.84
+   ],
+   [
+    34.74,
+    36.75
+   ],
+   [
+    38.04,
+    47.05
+   ],
+   [
+    47.56,
+    52.07
+   ],
+   [
+    52.76,
+    59.35
+   ]
+  ],
+  "tr": "Khi thấy dù có thổi phù phù thế nào cũng không thổi đổ được ngôi nhà, con Sói nói: “Heo con ơi, ta biết chỗ có một cánh đồng củ cải rất ngon.” “Ở đâu?” chú heo con hỏi. “Ồ, ở cánh đồng nhà bà Smith; nếu sáng mai em sẵn sàng, ta sẽ ghé gọi em, rồi chúng ta cùng đi lấy ít củ cải về ăn tối.” “Được thôi,” chú heo con nói, “em sẽ sẵn sàng. Anh định đi lúc mấy giờ?” “Ồ, lúc sáu giờ.” Thế là chú heo con dậy từ lúc năm giờ, đi lấy củ cải và về đến nhà trước sáu giờ. Khi con Sói đến, nó hỏi: “Heo con ơi, em sẵn sàng chưa?” “Sẵn sàng ư!” chú heo con nói, “em đã đi rồi về rồi, và lấy được cả một nồi đầy để ăn tối.”",
+  "audio": "audio/lv-three-pigs.mp3",
+  "dur": 59.59,
+  "src": {
+   "name": "LibriVox · The Golden Goose Book",
+   "url": "https://librivox.org/the-golden-goose-book-by-l-leslie-brooke-2/",
+   "date": "2013-09-08",
+   "credit": "Người đọc: Phil Chenevert (LibriVox). Truyện “The Three Little Pigs” trong The Golden Goose Book của L. Leslie Brooke (1905), theo Project Gutenberg.",
+   "license": "Phạm vi công cộng (LibriVox)"
+  },
+  "fmt": "story",
+  "g": [
+   {
+    "p": "n",
+    "i": "/fild/",
+    "m": "cánh đồng"
+   },
+   {
+    "p": "n",
+    "i": "/ˈmɔrnɪŋ/",
+    "m": "buổi sáng"
+   },
+   {
+    "p": "n",
+    "i": "/ˈdɪnɚ/",
+    "m": "bữa tối"
+   },
+   {
+    "p": "n",
+    "i": "/taɪm/",
+    "m": "giờ, thời gian"
+   },
+   {
+    "p": "num",
+    "i": "/sɪks/",
+    "m": "sáu"
+   },
+   {
+    "p": "num",
+    "i": "/faɪv/",
+    "m": "năm"
+   },
+   {
+    "p": "adv",
+    "i": "/bæk/",
+    "m": "trở lại, về"
+   }
+  ]
+ },
+ {
   "id": "voa-george-washington-a1",
   "level": "a1",
   "topic": "politics",
@@ -630,6 +1130,861 @@
     "p": "n",
     "i": "/lænd/",
     "m": "đất, vùng đất"
+   }
+  ]
+ },
+ {
+  "id": "lv-golden-egg-a2",
+  "level": "a2",
+  "topic": "economy",
+  "kind": "news",
+  "title": "The Goose and the Golden Egg",
+  "vi": "Con ngỗng đẻ trứng vàng",
+  "sents": [
+   "There was once a Countryman who possessed the most [wonderful] Goose you can imagine, for every day when he visited the [nest], the Goose had laid a beautiful, glittering, golden egg.",
+   "The Countryman took the eggs to [market] and soon began to get [rich].",
+   "But it was not long before he grew impatient with the Goose because she gave him only a single golden egg a day.",
+   "He was not getting rich [fast] enough.",
+   "Then one day, after he had finished [counting] his money, the idea came to him that he could get all the golden eggs at once by killing the Goose and cutting it open.",
+   "But when the deed was done, not a single golden egg did he find, and his precious Goose was [dead].",
+   "Those who have plenty want more and so [lose] all they have."
+  ],
+  "times": [
+   [
+    0.18,
+    14.63
+   ],
+   [
+    16.06,
+    20.43
+   ],
+   [
+    21.12,
+    30.35
+   ],
+   [
+    31.24,
+    34.21
+   ],
+   [
+    35.28,
+    47.63
+   ],
+   [
+    48.5,
+    59.35
+   ],
+   [
+    60.54,
+    67.93
+   ]
+  ],
+  "tr": "Ngày xưa có một người nông dân sở hữu con Ngỗng tuyệt vời nhất mà bạn có thể tưởng tượng, vì ngày nào ông đến xem tổ, con Ngỗng cũng đã đẻ một quả trứng vàng đẹp lấp lánh. Người nông dân mang trứng ra chợ bán và chẳng bao lâu đã bắt đầu giàu lên. Nhưng không lâu sau, ông trở nên sốt ruột với con Ngỗng vì mỗi ngày nó chỉ đẻ cho ông đúng một quả trứng vàng. Ông giàu lên chưa đủ nhanh. Rồi một hôm, sau khi đếm tiền xong, ông nảy ra ý định có thể lấy hết trứng vàng một lúc bằng cách giết con Ngỗng và mổ bụng nó ra. Nhưng khi việc đã làm xong, ông chẳng tìm thấy một quả trứng vàng nào, còn con Ngỗng quý giá của ông thì đã chết. Kẻ có nhiều lại muốn nhiều hơn, rốt cuộc mất hết những gì mình có.",
+  "audio": "audio/lv-golden-egg.mp3",
+  "dur": 68.18,
+  "src": {
+   "name": "LibriVox · The Aesop for Children",
+   "url": "https://librivox.org/the-aesop-for-children-by-aesop/",
+   "date": "2013-08-25",
+   "credit": "Người đọc: lewildesen (LibriVox). Truyện ngụ ngôn Aesop trong The Aesop for Children (1919, tranh minh họa của Milo Winter), theo Project Gutenberg.",
+   "license": "Phạm vi công cộng (LibriVox)"
+  },
+  "fmt": "story",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˈwʌndɚfəl/",
+    "m": "tuyệt vời"
+   },
+   {
+    "p": "n",
+    "i": "/nɛst/",
+    "m": "tổ (chim)"
+   },
+   {
+    "p": "n",
+    "i": "/ˈmɑrkɪt/",
+    "m": "chợ"
+   },
+   {
+    "p": "adj",
+    "i": "/rɪtʃ/",
+    "m": "giàu"
+   },
+   {
+    "p": "adv",
+    "i": "/fæst/",
+    "m": "nhanh"
+   },
+   {
+    "p": "v",
+    "i": "/ˈkaʊntɪŋ/",
+    "m": "đếm"
+   },
+   {
+    "p": "adj",
+    "i": "/dɛd/",
+    "m": "chết"
+   },
+   {
+    "p": "v",
+    "i": "/luz/",
+    "m": "mất"
+   }
+  ]
+ },
+ {
+  "id": "lv-little-red-hen-a2",
+  "level": "a2",
+  "topic": "food",
+  "kind": "news",
+  "title": "The Little Red Hen",
+  "vi": "Cô gà mái đỏ nhỏ",
+  "sents": [
+   "She found it was a wheat seed and that, if planted, it would [grow] up and when ripe it could be made into flour and then into bread.",
+   "When she [discovered] that, she knew it ought to be planted.",
+   "She was so [busy] hunting food for herself and her family that, naturally, she thought she ought not to take time to plant it.",
+   "So she thought of the Pig—upon whom time must hang heavily and of the Cat who had nothing to do, and of the great fat Rat with his idle hours, and she called [loudly]:",
+   "\"Who will plant the seed?\"",
+   "But the Pig said, \"Not I,\" and the Cat said, \"Not I,\" and the Rat said, \"Not I.\"",
+   "\"Well, then,\" said the Little Red Hen, \"I will.\"",
+   "And she did.",
+   "Then she went on with her [daily] duties through the long summer days, scratching for worms and feeding her chicks, while the Pig grew fat, and the Cat grew fat, and the Rat grew fat, and the wheat grew tall and ready for [harvest].",
+   "So one day the Little Red Hen chanced to [notice] how large the wheat was and that the grain was ripe, so she ran about calling briskly: \"Who will [cut] the wheat?\"",
+   "The Pig said, \"Not I,\" the Cat said, \"Not I,\" and the Rat said, \"Not I.\"",
+   "\"Well, then,\" said the Little Red Hen, \"I will.\"",
+   "And she did."
+  ],
+  "times": [
+   [
+    0.18,
+    7.73
+   ],
+   [
+    8.48,
+    11.65
+   ],
+   [
+    11.64,
+    18.85
+   ],
+   [
+    19.1,
+    29.52
+   ],
+   [
+    29.42,
+    32.13
+   ],
+   [
+    32.7,
+    39.93
+   ],
+   [
+    40.82,
+    43.91
+   ],
+   [
+    44.26,
+    45.43
+   ],
+   [
+    46.4,
+    60.39
+   ],
+   [
+    61.64,
+    70.75
+   ],
+   [
+    71.16,
+    78.37
+   ],
+   [
+    78.8,
+    82.01
+   ],
+   [
+    82.5,
+    83.71
+   ]
+  ],
+  "tr": "Cô gà mái biết đó là một hạt lúa mì, và nếu được gieo xuống, nó sẽ lớn lên; khi chín, nó có thể được làm thành bột rồi thành bánh mì. Khi phát hiện ra điều đó, cô biết hạt này cần được đem trồng. Cô bận kiếm thức ăn cho bản thân và gia đình đến mức, lẽ dĩ nhiên, cô nghĩ mình không nên mất thời gian đi trồng nó. Vì thế cô nghĩ đến chú Lợn — kẻ rảnh rỗi đến phát chán, đến cô Mèo chẳng có việc gì làm, và đến lão Chuột béo ú với bao giờ nhàn rỗi, rồi cô gọi to: “Ai sẽ trồng hạt giống này?” Nhưng Lợn nói: “Không phải tôi”, Mèo nói: “Không phải tôi”, và Chuột nói: “Không phải tôi.” “Thế thì,” Gà Mái Đỏ Nhỏ nói, “tôi sẽ làm.” Và cô đã làm thật. Rồi cô tiếp tục công việc hằng ngày suốt những ngày hè dài, bới tìm giun và cho đàn con ăn, trong khi Lợn béo ra, Mèo béo ra, Chuột béo ra, còn cây lúa mì thì lớn cao và sẵn sàng cho mùa gặt. Một hôm, Gà Mái Đỏ Nhỏ tình cờ để ý thấy cây lúa mì đã lớn thế nào và hạt đã chín, nên cô chạy khắp nơi gọi lanh lảnh: “Ai sẽ cắt lúa mì?” Lợn nói: “Không phải tôi”, Mèo nói: “Không phải tôi”, và Chuột nói: “Không phải tôi.” “Thế thì,” Gà Mái Đỏ Nhỏ nói, “tôi sẽ làm.” Và cô đã làm thật.",
+  "audio": "audio/lv-little-red-hen.mp3",
+  "dur": 83.96,
+  "src": {
+   "name": "LibriVox · Kayray's Storytime",
+   "url": "https://librivox.org/kayrays-storytime-by-various/",
+   "date": "2012-01-20",
+   "credit": "Người đọc: Kara Shallenberg (LibriVox). Truyện cổ Anh “The Little Red Hen”, bản kể của Florence White Williams (1918), theo Project Gutenberg.",
+   "license": "Phạm vi công cộng (LibriVox)"
+  },
+  "fmt": "story",
+  "g": [
+   {
+    "p": "v",
+    "i": "/ɡroʊ/",
+    "m": "mọc, lớn lên"
+   },
+   {
+    "p": "v",
+    "i": "/dɪˈskʌvɚd/",
+    "m": "phát hiện ra"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈbɪzi/",
+    "m": "bận rộn"
+   },
+   {
+    "p": "adv",
+    "i": "/ˈlaʊdli/",
+    "m": "to, lớn tiếng"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈdeɪli/",
+    "m": "hằng ngày"
+   },
+   {
+    "p": "n",
+    "i": "/ˈhɑrvɪst/",
+    "m": "mùa gặt, sự thu hoạch"
+   },
+   {
+    "p": "v",
+    "i": "/ˈnoʊtɪs/",
+    "m": "để ý, nhận thấy"
+   },
+   {
+    "p": "v",
+    "i": "/kʌt/",
+    "m": "cắt, gặt"
+   }
+  ]
+ },
+ {
+  "id": "lv-peter-rabbit-a2",
+  "level": "a2",
+  "topic": "nature",
+  "kind": "news",
+  "title": "The Tale of Peter Rabbit",
+  "vi": "Chuyện chú thỏ Peter",
+  "sents": [
+   "Once upon a time there were four little Rabbits, and their names were—",
+   "Flopsy, Mopsy, Cottontail, and Peter.",
+   "They lived with their Mother in a sand-bank, underneath the root of a very big fir-tree.",
+   "'Now my dears,' said old Mrs. Rabbit one morning, 'you may go into the [fields] or down the lane, but don't go into Mr. McGregor's garden: your Father had an [accident] there; he was put in a pie by Mrs. McGregor.'",
+   "'Now run along, and don't get into mischief.",
+   "I am going out.'",
+   "Then old Mrs. Rabbit took a [basket] and her [umbrella], and went through the wood to the baker's.",
+   "She bought a loaf of brown [bread] and five currant buns.",
+   "Flopsy, Mopsy, and Cottontail, who were good little bunnies, went down the lane to gather blackberries:",
+   "But Peter, who was very naughty, ran straight away to Mr. McGregor's garden, and squeezed under the [gate]!",
+   "First he ate some lettuces and some French [beans]; and then he ate some radishes;",
+   "And then, feeling rather [sick], he went to look for some parsley.",
+   "But round the end of a cucumber frame, whom should he meet but Mr. McGregor!"
+  ],
+  "times": [
+   [
+    0.18,
+    4.32
+   ],
+   [
+    4.22,
+    7.41
+   ],
+   [
+    7.92,
+    12.85
+   ],
+   [
+    13.34,
+    26.47
+   ],
+   [
+    27.48,
+    29.65
+   ],
+   [
+    29.58,
+    31.52
+   ],
+   [
+    31.42,
+    36.53
+   ],
+   [
+    36.68,
+    39.93
+   ],
+   [
+    40.74,
+    46.12
+   ],
+   [
+    46.02,
+    54.03
+   ],
+   [
+    54.82,
+    61.17
+   ],
+   [
+    61.66,
+    66.15
+   ],
+   [
+    66.62,
+    71.63
+   ]
+  ],
+  "tr": "Ngày xửa ngày xưa có bốn chú thỏ con, tên là Flopsy, Mopsy, Cottontail và Peter. Chúng sống cùng Mẹ trong một bờ cát, bên dưới rễ của một cây linh sam rất to. “Nào các con yêu,” một buổi sáng bà Thỏ già nói, “các con có thể ra cánh đồng hoặc xuống con đường nhỏ, nhưng đừng vào vườn của ông McGregor: Bố các con đã gặp tai nạn ở đó; ông ấy bị bà McGregor cho vào bánh nướng.” “Giờ thì đi chơi đi, và đừng nghịch ngợm gây chuyện nhé. Mẹ ra ngoài đây.” Rồi bà Thỏ già cầm một chiếc giỏ và cái ô, đi xuyên qua khu rừng đến tiệm bánh. Bà mua một ổ bánh mì nâu và năm chiếc bánh nho. Flopsy, Mopsy và Cottontail, những chú thỏ ngoan, đi xuống con đường nhỏ để hái quả mâm xôi. Nhưng Peter, vốn rất nghịch ngợm, chạy thẳng đến vườn của ông McGregor và chui qua dưới cánh cổng! Đầu tiên chú ăn ít rau diếp và ít đậu que; rồi chú ăn ít củ cải đỏ; và rồi, cảm thấy hơi khó chịu trong bụng, chú đi tìm ít rau mùi tây. Nhưng vừa vòng qua cuối luống dưa chuột, chú gặp ai nếu không phải là ông McGregor!",
+  "audio": "audio/lv-peter-rabbit.mp3",
+  "dur": 71.86,
+  "src": {
+   "name": "LibriVox · Kayray's Storytime",
+   "url": "https://librivox.org/kayrays-storytime-by-various/",
+   "date": "2012-01-20",
+   "credit": "Người đọc: Kara Shallenberg (LibriVox). Truyện “The Tale of Peter Rabbit” của Beatrix Potter (1902), theo Project Gutenberg.",
+   "license": "Phạm vi công cộng (LibriVox)"
+  },
+  "fmt": "story",
+  "g": [
+   {
+    "p": "n",
+    "i": "/fildz/",
+    "m": "cánh đồng"
+   },
+   {
+    "p": "n",
+    "i": "/ˈæksədənt/",
+    "m": "tai nạn"
+   },
+   {
+    "p": "n",
+    "i": "/ˈbæskɪt/",
+    "m": "cái giỏ"
+   },
+   {
+    "p": "n",
+    "i": "/ʌmˈbrɛlə/",
+    "m": "cái ô, cái dù"
+   },
+   {
+    "p": "n",
+    "i": "/brɛd/",
+    "m": "bánh mì"
+   },
+   {
+    "p": "n",
+    "i": "/ɡeɪt/",
+    "m": "cổng"
+   },
+   {
+    "p": "n",
+    "i": "/binz/",
+    "m": "đậu (French beans: đậu que)"
+   },
+   {
+    "p": "adj",
+    "i": "/sɪk/",
+    "m": "buồn nôn, khó chịu"
+   }
+  ]
+ },
+ {
+  "id": "lv-red-riding-hood-a2",
+  "level": "a2",
+  "topic": "people",
+  "kind": "news",
+  "title": "Little Red Riding-Hood",
+  "vi": "Cô bé quàng khăn đỏ",
+  "sents": [
+   "\"Good morning, dear grandmother,\" she said.",
+   "\"How are you [feeling] today?\"",
+   "\"Very bad indeed, my dear,\" answered the wolf, trying to [hide] himself under the bedclothes.",
+   "\"How [strange] and hoarse your voice sounds, grandmother,\" said the little girl.",
+   "\"I have got a bad cold, my dear,\" said the [wicked] wolf.",
+   "\"Grandmother, what very bright eyes you have!\" went on Red Riding-Hood, [surprised] to see how strange her grandmother looked in her nightclothes.",
+   "\"The better to see you with, my dear,\" said the wolf.",
+   "\"Grandmother, what very big ears you have!\"",
+   "\"The better to hear you with, my child.\"",
+   "\"Grandmother, what very long arms you have!\"",
+   "\"The better to [hug] you with, my dear.\"",
+   "\"But, grandmother, what great big teeth you have,\" said Red Riding-Hood, who was beginning to get [frightened].",
+   "\"The better to eat you with,\" roared the wolf, suddenly jumping out of bed.",
+   "He seized hold of poor Little Red Riding-Hood, and was just about to eat her up, when there was a great [noise] outside, and the door burst open and in rushed the wood-cutters, who had seen the wolf talking to the little girl in the wood, and came to see what mischief he was up to.",
+   "They killed the wicked wolf quite dead; and so Little Red Riding-Hood was saved, and ran home to tell her mother all about her terrible [adventure]."
+  ],
+  "times": [
+   [
+    0.18,
+    2.65
+   ],
+   [
+    2.6,
+    4.13
+   ],
+   [
+    4.58,
+    9.99
+   ],
+   [
+    10.38,
+    14.17
+   ],
+   [
+    14.46,
+    17.73
+   ],
+   [
+    18.76,
+    26.49
+   ],
+   [
+    27.06,
+    29.77
+   ],
+   [
+    30.7,
+    33.45
+   ],
+   [
+    33.86,
+    36.15
+   ],
+   [
+    37.22,
+    40.09
+   ],
+   [
+    40.36,
+    42.53
+   ],
+   [
+    43.14,
+    48.97
+   ],
+   [
+    49.22,
+    53.99
+   ],
+   [
+    54.28,
+    69.05
+   ],
+   [
+    69.5,
+    78.33
+   ]
+  ],
+  "tr": "“Chào buổi sáng, bà yêu quý,” cô bé nói. “Hôm nay bà thấy trong người thế nào ạ?” “Tệ lắm cháu ạ,” con sói đáp, cố giấu mình dưới chăn. “Giọng bà nghe lạ và khàn quá, bà ơi,” cô bé nói. “Bà bị cảm nặng, cháu yêu ạ,” con sói độc ác nói. “Bà ơi, mắt bà sáng quá!” Cô bé Quàng Khăn Đỏ nói tiếp, ngạc nhiên khi thấy bà trông thật lạ trong bộ đồ ngủ. “Để bà nhìn cháu cho rõ, cháu yêu,” con sói nói. “Bà ơi, tai bà to quá!” “Để bà nghe cháu cho rõ, cháu ạ.” “Bà ơi, tay bà dài quá!” “Để bà ôm cháu cho chặt, cháu yêu.” “Nhưng bà ơi, răng bà to quá,” cô bé Quàng Khăn Đỏ nói, bắt đầu thấy sợ. “Để bà ăn thịt cháu cho dễ,” con sói gầm lên, bất ngờ nhảy ra khỏi giường. Nó tóm lấy cô bé Quàng Khăn Đỏ tội nghiệp và đang định ăn thịt cô thì bên ngoài có tiếng động lớn, cánh cửa bật mở và những người tiều phu ùa vào — họ đã thấy con sói nói chuyện với cô bé trong rừng và đến xem nó định giở trò gì. Họ giết chết con sói độc ác; thế là cô bé Quàng Khăn Đỏ được cứu, và chạy về nhà kể cho mẹ nghe về cuộc phiêu lưu đáng sợ của mình.",
+  "audio": "audio/lv-red-riding-hood.mp3",
+  "dur": 78.58,
+  "src": {
+   "name": "LibriVox · Favorite Fairy Tales",
+   "url": "https://librivox.org/favorite-fairy-tales-by-logan-marshall/",
+   "date": "2018-01-23",
+   "credit": "Người đọc: Evan Smith (LibriVox). Truyện “Little Red Riding-Hood” trong tuyển tập Favorite Fairy Tales do Logan Marshall biên soạn (1917), theo Project Gutenberg.",
+   "license": "Phạm vi công cộng (LibriVox)"
+  },
+  "fmt": "story",
+  "g": [
+   {
+    "p": "v",
+    "i": "/ˈfilɪŋ/",
+    "m": "cảm thấy (trong người)"
+   },
+   {
+    "p": "v",
+    "i": "/haɪd/",
+    "m": "giấu, trốn"
+   },
+   {
+    "p": "adj",
+    "i": "/streɪndʒ/",
+    "m": "lạ, kỳ lạ"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈwɪkɪd/",
+    "m": "độc ác"
+   },
+   {
+    "p": "adj",
+    "i": "/sɚˈpraɪzd/",
+    "m": "ngạc nhiên"
+   },
+   {
+    "p": "v",
+    "i": "/hʌɡ/",
+    "m": "ôm"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈfraɪtənd/",
+    "m": "sợ hãi"
+   },
+   {
+    "p": "n",
+    "i": "/nɔɪz/",
+    "m": "tiếng động"
+   },
+   {
+    "p": "n",
+    "i": "/ədˈvɛntʃɚ/",
+    "m": "cuộc phiêu lưu"
+   }
+  ]
+ },
+ {
+  "id": "lv-three-bears-a2",
+  "level": "a2",
+  "topic": "home",
+  "kind": "news",
+  "title": "The Three Bears",
+  "vi": "Ba chú gấu",
+  "sents": [
+   "One day they made the porridge for their breakfast, and poured it into their porridge-pots, and then went out in the wood for a [walk] while the porridge for their breakfast was cooling.",
+   "And while they were out walking, a little Old Woman came to the house in the wood and peeped [inside].",
+   "First she peeped through the keyhole; then she peeped through the window.",
+   "Then she lifted the latch and peeped through the doorway; and, seeing [nobody] in the house, she walked in.",
+   "And when she saw the porridge cooling on the table she was very [pleased], for she had walked a long way, and was getting [hungry].",
+   "So first she [tasted] the porridge of the Great, Huge Bear, but that was too hot.",
+   "Then she tasted the porridge of the Middle-Sized Bear, but that was too cold.",
+   "And then she tasted the porridge of the Little, Small, Wee Bear, and that was neither too hot nor too cold, but just right.",
+   "And she liked it so much that she ate it all up!",
+   "Then the little Old Woman sat down in the chair of the Great, Huge Bear, but that was too hard.",
+   "Then she sat down in the chair of the Middle-Sized Bear, but that was too soft.",
+   "Then she sat down in the chair of the Little, Small, Wee Bear, and that was neither too hard nor too soft, but just right.",
+   "And she liked it so much that she sat in it until [suddenly] the bottom came out, and she fell down plump upon the [ground]."
+  ],
+  "times": [
+   [
+    0.18,
+    9.31
+   ],
+   [
+    9.32,
+    14.97
+   ],
+   [
+    15.58,
+    19.43
+   ],
+   [
+    19.8,
+    25.51
+   ],
+   [
+    25.76,
+    32.81
+   ],
+   [
+    33.48,
+    38.41
+   ],
+   [
+    38.92,
+    43.39
+   ],
+   [
+    43.68,
+    50.54
+   ],
+   [
+    50.44,
+    54.15
+   ],
+   [
+    55.04,
+    60.49
+   ],
+   [
+    60.9,
+    65.57
+   ],
+   [
+    65.84,
+    73.17
+   ],
+   [
+    73.48,
+    80.35
+   ]
+  ],
+  "tr": "Một hôm, ba chú gấu nấu cháo cho bữa sáng, đổ cháo vào bát của mình, rồi ra rừng đi dạo trong lúc chờ cháo nguội. Trong khi chúng đi dạo, một bà cụ nhỏ bé đến ngôi nhà trong rừng và nhìn trộm vào trong. Đầu tiên bà nhìn qua lỗ khóa, rồi nhìn qua cửa sổ. Sau đó bà nhấc then cửa, nhìn qua khung cửa, và thấy trong nhà không có ai, bà bước vào. Khi thấy cháo đang nguội trên bàn, bà rất vui, vì bà đã đi một quãng đường dài và đang thấy đói. Thế là trước tiên bà nếm cháo của Gấu To Lớn, nhưng cháo nóng quá. Rồi bà nếm cháo của Gấu Cỡ Vừa, nhưng cháo nguội quá. Rồi bà nếm cháo của Gấu Bé Tí Teo, và cháo không nóng quá cũng không nguội quá, mà vừa đúng ý. Bà thích đến nỗi ăn sạch cả bát! Sau đó bà cụ ngồi lên ghế của Gấu To Lớn, nhưng ghế cứng quá. Rồi bà ngồi lên ghế của Gấu Cỡ Vừa, nhưng ghế mềm quá. Rồi bà ngồi lên ghế của Gấu Bé Tí Teo, và chiếc ghế không cứng quá cũng không mềm quá, mà vừa đúng ý. Bà thích đến nỗi ngồi mãi trên đó cho đến khi đáy ghế bỗng bung ra, và bà ngã phịch xuống đất.",
+  "audio": "audio/lv-three-bears.mp3",
+  "dur": 80.59,
+  "src": {
+   "name": "LibriVox · Favorite Fairy Tales",
+   "url": "https://librivox.org/favorite-fairy-tales-by-logan-marshall/",
+   "date": "2018-01-23",
+   "credit": "Người đọc: Evan Smith (LibriVox). Truyện “The Three Bears” (Robert Southey) trong tuyển tập Favorite Fairy Tales do Logan Marshall biên soạn (1917), theo Project Gutenberg.",
+   "license": "Phạm vi công cộng (LibriVox)"
+  },
+  "fmt": "story",
+  "g": [
+   {
+    "p": "n",
+    "i": "/wɔk/",
+    "m": "cuộc đi dạo"
+   },
+   {
+    "p": "adv",
+    "i": "/ˌɪnˈsaɪd/",
+    "m": "vào bên trong"
+   },
+   {
+    "p": "pron",
+    "i": "/ˈnoʊbɑdi/",
+    "m": "không ai"
+   },
+   {
+    "p": "adj",
+    "i": "/plizd/",
+    "m": "vui, hài lòng"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈhʌŋɡri/",
+    "m": "đói"
+   },
+   {
+    "p": "v",
+    "i": "/ˈteɪstɪd/",
+    "m": "nếm"
+   },
+   {
+    "p": "adv",
+    "i": "/ˈsʌdənli/",
+    "m": "bỗng nhiên, đột ngột"
+   },
+   {
+    "p": "n",
+    "i": "/ɡraʊnd/",
+    "m": "mặt đất"
+   }
+  ]
+ },
+ {
+  "id": "lv-three-pigs-a2",
+  "level": "a2",
+  "topic": "daily",
+  "kind": "news",
+  "title": "The Three Little Pigs: Up at Five",
+  "vi": "Ba chú heo con: Dậy từ lúc năm giờ",
+  "sents": [
+   "When he found that he could not, with all his huffing and puffing, [blow] the house down, he said, \"Little Pig, I know where there is a nice field of [turnips].\"",
+   "\"Where?\" said the little Pig.",
+   "\"Oh, in Mistress Smith's home-field; and if you will be [ready] tomorrow morning, I will call for you, and we will go [together] and get some for dinner.\"",
+   "\"Very well,\" said the little Pig, \"I will be ready.",
+   "What time do you [mean] to go?\"",
+   "\"Oh, at six o'clock.\"",
+   "Well, the little Pig got up at five, and got the turnips and was home again [before] six.",
+   "When the Wolf came he said, \"Little Pig, are you ready?\"",
+   "\"Ready!\" said the little Pig, \"I have been and come back again, and got a nice potful for dinner.\""
+  ],
+  "times": [
+   [
+    0.18,
+    13.01
+   ],
+   [
+    13.32,
+    15.27
+   ],
+   [
+    15.46,
+    28.94
+   ],
+   [
+    28.84,
+    33.11
+   ],
+   [
+    33.1,
+    34.84
+   ],
+   [
+    34.74,
+    36.75
+   ],
+   [
+    38.04,
+    47.05
+   ],
+   [
+    47.56,
+    52.07
+   ],
+   [
+    52.76,
+    59.35
+   ]
+  ],
+  "tr": "Khi thấy dù có thổi phù phù thế nào cũng không thổi đổ được ngôi nhà, con Sói nói: “Heo con ơi, ta biết chỗ có một cánh đồng củ cải rất ngon.” “Ở đâu?” chú heo con hỏi. “Ồ, ở cánh đồng nhà bà Smith; nếu sáng mai em sẵn sàng, ta sẽ ghé gọi em, rồi chúng ta cùng đi lấy ít củ cải về ăn tối.” “Được thôi,” chú heo con nói, “em sẽ sẵn sàng. Anh định đi lúc mấy giờ?” “Ồ, lúc sáu giờ.” Thế là chú heo con dậy từ lúc năm giờ, đi lấy củ cải và về đến nhà trước sáu giờ. Khi con Sói đến, nó hỏi: “Heo con ơi, em sẵn sàng chưa?” “Sẵn sàng ư!” chú heo con nói, “em đã đi rồi về rồi, và lấy được cả một nồi đầy để ăn tối.”",
+  "audio": "audio/lv-three-pigs.mp3",
+  "dur": 59.59,
+  "src": {
+   "name": "LibriVox · The Golden Goose Book",
+   "url": "https://librivox.org/the-golden-goose-book-by-l-leslie-brooke-2/",
+   "date": "2013-09-08",
+   "credit": "Người đọc: Phil Chenevert (LibriVox). Truyện “The Three Little Pigs” trong The Golden Goose Book của L. Leslie Brooke (1905), theo Project Gutenberg.",
+   "license": "Phạm vi công cộng (LibriVox)"
+  },
+  "fmt": "story",
+  "g": [
+   {
+    "p": "v",
+    "i": "/bloʊ/",
+    "m": "thổi (blow down: thổi đổ)"
+   },
+   {
+    "p": "n",
+    "i": "/ˈtɝnəps/",
+    "m": "củ cải"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈrɛdi/",
+    "m": "sẵn sàng"
+   },
+   {
+    "p": "adv",
+    "i": "/təˈɡɛðɚ/",
+    "m": "cùng nhau"
+   },
+   {
+    "p": "v",
+    "i": "/min/",
+    "m": "định, có ý định"
+   },
+   {
+    "p": "prep",
+    "i": "/bɪˈfɔr/",
+    "m": "trước (khi)"
+   }
+  ]
+ },
+ {
+  "id": "lv-town-mouse-a2",
+  "level": "a2",
+  "topic": "daily",
+  "kind": "news",
+  "title": "The Town Mouse and the Country Mouse",
+  "vi": "Chuột thành phố và chuột đồng quê",
+  "sents": [
+   "In her sleep the Country Mouse [dreamed] she was a Town Mouse with all the luxuries and delights of city life that her friend had described for her.",
+   "So the next day when the Town Mouse asked the Country Mouse to go [home] with her, she gladly said yes.",
+   "When they reached the mansion in which the Town Mouse lived, they found on the tables in the [dining] rooms the leavings of a very fine banquet.",
+   "There were sweetmeats and jellies, pastries, [delicious] cheeses, indeed, the most tempting foods that a Mouse can imagine.",
+   "But just as the Country Mouse was about to nibble a dainty bit of pastry, she heard a Cat mew [loudly] and scratch at the door.",
+   "In great [fear] the Mice scurried to a hiding place, where they lay quite still for a long time, hardly daring to breathe.",
+   "When at last they ventured back to the feast, the door opened [suddenly] and in came the servants to clear the table, followed by the House Dog.",
+   "The Country Mouse stopped in the Town Mouse's den only long enough to pick up her carpet bag and [umbrella].",
+   "\"You may have luxuries and dainties that I have not,\" she said as she hurried away, \"but I prefer my plain food and [simple] life in the country with the peace and security that go with it.\"",
+   "Poverty with security is better than plenty in the midst of fear and uncertainty."
+  ],
+  "times": [
+   [
+    0.18,
+    9.27
+   ],
+   [
+    9.66,
+    15.93
+   ],
+   [
+    16.54,
+    24.87
+   ],
+   [
+    25.02,
+    31.95
+   ],
+   [
+    32.12,
+    40.85
+   ],
+   [
+    42.08,
+    48.85
+   ],
+   [
+    49.36,
+    57.03
+   ],
+   [
+    57.46,
+    63.21
+   ],
+   [
+    63.76,
+    74.65
+   ],
+   [
+    75.42,
+    80.39
+   ]
+  ],
+  "tr": "Trong giấc ngủ, Chuột Đồng Quê mơ thấy mình là Chuột Thành Phố, với mọi xa hoa và thú vui của cuộc sống thành thị mà bạn mình đã kể. Vì thế hôm sau, khi Chuột Thành Phố rủ Chuột Đồng Quê về nhà cùng mình, cô vui vẻ nhận lời. Khi đến tòa dinh thự nơi Chuột Thành Phố sống, chúng thấy trên những chiếc bàn trong phòng ăn là phần thức ăn còn thừa của một bữa tiệc rất thịnh soạn. Có kẹo mứt và thạch, bánh ngọt, phô mai thơm ngon — quả thật là những món hấp dẫn nhất mà một con chuột có thể tưởng tượng ra. Nhưng ngay khi Chuột Đồng Quê định nhấm nháp một mẩu bánh ngọt xinh xắn, cô nghe thấy một con Mèo kêu meo meo thật to và cào vào cửa. Quá sợ hãi, hai con chuột chạy vội đến chỗ trốn, nằm im thin thít một lúc lâu, gần như không dám thở. Khi cuối cùng chúng liều quay lại bữa tiệc, cánh cửa bất ngờ mở ra và những người hầu bước vào dọn bàn, theo sau là con Chó giữ nhà. Chuột Đồng Quê chỉ dừng lại ở hang của Chuột Thành Phố đủ lâu để lấy túi xách và chiếc ô của mình. “Bạn có thể có những thứ xa hoa và món ngon mà tôi không có,” cô vừa nói vừa vội vã rời đi, “nhưng tôi thích thức ăn đạm bạc và cuộc sống giản dị ở đồng quê, cùng với sự bình yên và an toàn đi kèm.” Nghèo mà an toàn còn hơn giàu có giữa nỗi sợ hãi và bất an.",
+  "audio": "audio/lv-town-mouse.mp3",
+  "dur": 80.64,
+  "src": {
+   "name": "LibriVox · The Aesop for Children",
+   "url": "https://librivox.org/the-aesop-for-children-by-aesop/",
+   "date": "2013-08-25",
+   "credit": "Người đọc: Frances Brown (LibriVox). Truyện ngụ ngôn Aesop trong The Aesop for Children (1919, tranh minh họa của Milo Winter), theo Project Gutenberg.",
+   "license": "Phạm vi công cộng (LibriVox)"
+  },
+  "fmt": "story",
+  "g": [
+   {
+    "p": "v",
+    "i": "/drimd/",
+    "m": "mơ, mơ thấy"
+   },
+   {
+    "p": "adv",
+    "i": "/hoʊm/",
+    "m": "về nhà"
+   },
+   {
+    "p": "n",
+    "i": "/ˈdaɪnɪŋ/",
+    "m": "việc ăn uống (dining room: phòng ăn)"
+   },
+   {
+    "p": "adj",
+    "i": "/dɪˈlɪʃəs/",
+    "m": "ngon"
+   },
+   {
+    "p": "adv",
+    "i": "/ˈlaʊdli/",
+    "m": "to, ầm ĩ"
+   },
+   {
+    "p": "n",
+    "i": "/fɪr/",
+    "m": "nỗi sợ hãi"
+   },
+   {
+    "p": "adv",
+    "i": "/ˈsʌdənli/",
+    "m": "bất ngờ, đột ngột"
+   },
+   {
+    "p": "n",
+    "i": "/ʌmˈbrɛlə/",
+    "m": "cái ô, cái dù"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈsɪmpəl/",
+    "m": "giản dị, đơn giản"
    }
   ]
  },
@@ -1640,6 +2995,556 @@
     "p": "adv",
     "i": "/təˈɡɛðɚ/",
     "m": "cùng nhau"
+   }
+  ]
+ },
+ {
+  "id": "lv-emperor-clothes-b1",
+  "level": "b1",
+  "topic": "fashion",
+  "kind": "news",
+  "title": "The Emperor's New Clothes",
+  "vi": "Bộ quần áo mới của hoàng đế",
+  "sents": [
+   "Many, many years ago lived an emperor, who thought so much of new [clothes] that he spent all his money in order to obtain them; his only ambition was to be always well [dressed].",
+   "He did not care for his [soldiers], and the theatre did not amuse him; the only thing, in fact, he thought anything of was to drive out and show a new suit of clothes.",
+   "He had a [coat] for every hour of the day; and as one would say of a king \"He is in his cabinet,\" so one could say of him, \"The emperor is in his dressing-room.\"",
+   "The great city where he resided was very gay; every day many [strangers] from all parts of the globe arrived.",
+   "One day two swindlers came to this city; they made people believe that they were weavers, and declared they could manufacture the finest [cloth] to be imagined.",
+   "Their colours and [patterns], they said, were not only exceptionally beautiful, but the clothes made of their material possessed the wonderful quality of being invisible to any man who was unfit for his office or unpardonably [stupid]."
+  ],
+  "times": [
+   [
+    0.18,
+    16.33
+   ],
+   [
+    16.76,
+    28.29
+   ],
+   [
+    28.82,
+    39.83
+   ],
+   [
+    40.28,
+    48.01
+   ],
+   [
+    48.34,
+    61.03
+   ],
+   [
+    61.56,
+    78.51
+   ]
+  ],
+  "tr": "Ngày xửa ngày xưa, có một vị hoàng đế mê quần áo mới đến mức tiêu hết tiền bạc để sắm chúng; tham vọng duy nhất của ông là lúc nào cũng ăn mặc thật đẹp. Ông chẳng quan tâm đến binh lính, cũng chẳng thấy kịch hát có gì vui; thật ra, điều duy nhất ông để tâm là ngồi xe đi dạo để khoe một bộ quần áo mới. Ông có một chiếc áo khoác cho mỗi giờ trong ngày; và nếu người ta hay nói về một vị vua rằng “Đức vua đang ở trong phòng họp”, thì về ông người ta có thể nói: “Hoàng đế đang ở trong phòng thay đồ.” Kinh thành nơi ông ở rất nhộn nhịp; ngày nào cũng có nhiều người lạ từ khắp nơi trên thế giới đến. Một hôm, có hai tên lừa đảo đến kinh thành; chúng làm cho mọi người tin rằng chúng là thợ dệt, và tuyên bố rằng chúng có thể dệt ra loại vải đẹp nhất mà người ta có thể tưởng tượng. Chúng nói màu sắc và hoa văn của vải không chỉ đẹp lạ thường, mà quần áo may từ chất liệu ấy còn có một đặc tính kỳ diệu: kẻ nào không xứng với chức vụ của mình hoặc ngu ngốc hết chỗ nói thì sẽ không nhìn thấy chúng.",
+  "audio": "audio/lv-emperor-clothes.mp3",
+  "dur": 78.76,
+  "src": {
+   "name": "LibriVox · The Emperor's New Clothes",
+   "url": "https://librivox.org/the-emperors-new-clothes-by-hans-christian-andersen/",
+   "date": "2013-11-22",
+   "credit": "Người đọc: Phil Chenevert (LibriVox). Truyện của Hans Christian Andersen (bản dịch tiếng Anh “The Emperor's New Suit” trong Fairy Tales of Hans Christian Andersen, Project Gutenberg).",
+   "license": "Phạm vi công cộng (LibriVox)"
+  },
+  "fmt": "story",
+  "g": [
+   {
+    "p": "n",
+    "i": "/kloʊðz/",
+    "m": "quần áo"
+   },
+   {
+    "p": "adj",
+    "i": "/drɛst/",
+    "m": "ăn mặc (well dressed: mặc đẹp)"
+   },
+   {
+    "p": "n",
+    "i": "/ˈsoʊldʒɚz/",
+    "m": "binh lính"
+   },
+   {
+    "p": "n",
+    "i": "/koʊt/",
+    "m": "áo khoác"
+   },
+   {
+    "p": "n",
+    "i": "/ˈstreɪndʒɚz/",
+    "m": "người lạ"
+   },
+   {
+    "p": "n",
+    "i": "/klɔθ/",
+    "m": "vải"
+   },
+   {
+    "p": "n",
+    "i": "/ˈpætɚnz/",
+    "m": "hoa văn, họa tiết"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈstupɪd/",
+    "m": "ngu ngốc"
+   }
+  ]
+ },
+ {
+  "id": "lv-farmer-sons-b1",
+  "level": "b1",
+  "topic": "work",
+  "kind": "news",
+  "title": "The Farmer and His Sons",
+  "vi": "Người nông dân và các con trai",
+  "sents": [
+   "A rich old farmer, who felt that he had not many more days to live, called his sons to his [bedside].",
+   "\"My sons,\" he said, \"heed what I have to say to you.",
+   "Do not on any account part with the estate that has belonged to our family for so many [generations].",
+   "Somewhere on it is hidden a rich [treasure].",
+   "I do not know the [exact] spot, but it is there, and you will surely find it.",
+   "Spare no energy and leave no spot unturned in your [search].\"",
+   "The father died, and no sooner was he in his grave than the sons set to work [digging] with all their might, turning up every foot of ground with their spades, and going over the whole farm two or three times.",
+   "No hidden gold did they find; but at [harvest] time when they had settled their accounts and had pocketed a rich [profit] far greater than that of any of their neighbors, they understood that the treasure their father had told them about was the wealth of a bountiful crop, and that in their industry had they found the treasure.",
+   "Industry is itself a treasure."
+  ],
+  "times": [
+   [
+    0.18,
+    7.85
+   ],
+   [
+    8.44,
+    12.75
+   ],
+   [
+    13.06,
+    20.09
+   ],
+   [
+    20.98,
+    24.71
+   ],
+   [
+    25.32,
+    31.09
+   ],
+   [
+    31.5,
+    36.27
+   ],
+   [
+    37.56,
+    52.75
+   ],
+   [
+    53.84,
+    78.29
+   ],
+   [
+    79.84,
+    83.47
+   ]
+  ],
+  "tr": "Một lão nông giàu có, cảm thấy mình không còn sống được bao lâu nữa, gọi các con trai đến bên giường. “Các con,” ông nói, “hãy nghe kỹ những gì cha sắp nói. Dù thế nào cũng đừng bán đi mảnh đất đã thuộc về gia đình ta qua bao nhiêu thế hệ. Ở đâu đó trên mảnh đất ấy có chôn giấu một kho báu lớn. Cha không biết chính xác chỗ nào, nhưng nó ở đó, và các con chắc chắn sẽ tìm thấy. Đừng tiếc sức, và đừng bỏ sót chỗ nào khi tìm kiếm.” Người cha qua đời, và ông vừa được chôn cất xong thì các con trai đã bắt tay vào đào bới bằng tất cả sức lực, lật từng tấc đất bằng xẻng, đào khắp cả trang trại hai ba lượt. Họ chẳng tìm thấy vàng giấu nào; nhưng đến mùa gặt, khi đã tính toán sổ sách xong và bỏ túi một khoản lời lớn hơn hẳn mọi người hàng xóm, họ mới hiểu rằng kho báu cha nói chính là sự sung túc của một vụ mùa bội thu, và chính nhờ chăm chỉ cần cù mà họ đã tìm thấy kho báu. Sự cần cù tự nó đã là một kho báu.",
+  "audio": "audio/lv-farmer-sons.mp3",
+  "dur": 83.7,
+  "src": {
+   "name": "LibriVox · The Aesop for Children",
+   "url": "https://librivox.org/the-aesop-for-children-by-aesop/",
+   "date": "2013-08-25",
+   "credit": "Người đọc: lewildesen (LibriVox). Truyện ngụ ngôn Aesop trong The Aesop for Children (1919, tranh minh họa của Milo Winter), theo Project Gutenberg.",
+   "license": "Phạm vi công cộng (LibriVox)"
+  },
+  "fmt": "story",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈbɛdˌsaɪd/",
+    "m": "bên giường"
+   },
+   {
+    "p": "n",
+    "i": "/ˌdʒɛnəˈreɪʃənz/",
+    "m": "thế hệ"
+   },
+   {
+    "p": "n",
+    "i": "/ˈtrɛʒɚ/",
+    "m": "kho báu"
+   },
+   {
+    "p": "adj",
+    "i": "/ɪɡˈzækt/",
+    "m": "chính xác"
+   },
+   {
+    "p": "n",
+    "i": "/sɝtʃ/",
+    "m": "sự tìm kiếm"
+   },
+   {
+    "p": "v",
+    "i": "/ˈdɪɡɪŋ/",
+    "m": "đào, xới"
+   },
+   {
+    "p": "n",
+    "i": "/ˈhɑrvɪst/",
+    "m": "mùa gặt, vụ thu hoạch"
+   },
+   {
+    "p": "n",
+    "i": "/ˈprɑfɪt/",
+    "m": "tiền lời, lợi nhuận"
+   }
+  ]
+ },
+ {
+  "id": "lv-golden-egg-b1",
+  "level": "b1",
+  "topic": "economy",
+  "kind": "news",
+  "title": "The Goose and the Golden Egg",
+  "vi": "Con ngỗng đẻ trứng vàng",
+  "sents": [
+   "There was once a Countryman who [possessed] the most wonderful Goose you can imagine, for every day when he visited the nest, the Goose had laid a beautiful, [glittering], golden egg.",
+   "The Countryman took the eggs to market and soon began to get rich.",
+   "But it was not long before he grew [impatient] with the Goose because she gave him only a single golden egg a day.",
+   "He was not getting rich fast enough.",
+   "Then one day, after he had finished counting his money, the [idea] came to him that he could get all the golden eggs at once by killing the Goose and cutting it open.",
+   "But when the [deed] was done, not a single golden egg did he find, and his [precious] Goose was dead.",
+   "Those who have [plenty] want more and so lose all they have."
+  ],
+  "times": [
+   [
+    0.18,
+    14.63
+   ],
+   [
+    16.06,
+    20.43
+   ],
+   [
+    21.12,
+    30.35
+   ],
+   [
+    31.24,
+    34.21
+   ],
+   [
+    35.28,
+    47.63
+   ],
+   [
+    48.5,
+    59.35
+   ],
+   [
+    60.54,
+    67.93
+   ]
+  ],
+  "tr": "Ngày xưa có một người nông dân sở hữu con Ngỗng tuyệt vời nhất mà bạn có thể tưởng tượng, vì ngày nào ông đến xem tổ, con Ngỗng cũng đã đẻ một quả trứng vàng đẹp lấp lánh. Người nông dân mang trứng ra chợ bán và chẳng bao lâu đã bắt đầu giàu lên. Nhưng không lâu sau, ông trở nên sốt ruột với con Ngỗng vì mỗi ngày nó chỉ đẻ cho ông đúng một quả trứng vàng. Ông giàu lên chưa đủ nhanh. Rồi một hôm, sau khi đếm tiền xong, ông nảy ra ý định có thể lấy hết trứng vàng một lúc bằng cách giết con Ngỗng và mổ bụng nó ra. Nhưng khi việc đã làm xong, ông chẳng tìm thấy một quả trứng vàng nào, còn con Ngỗng quý giá của ông thì đã chết. Kẻ có nhiều lại muốn nhiều hơn, rốt cuộc mất hết những gì mình có.",
+  "audio": "audio/lv-golden-egg.mp3",
+  "dur": 68.18,
+  "src": {
+   "name": "LibriVox · The Aesop for Children",
+   "url": "https://librivox.org/the-aesop-for-children-by-aesop/",
+   "date": "2013-08-25",
+   "credit": "Người đọc: lewildesen (LibriVox). Truyện ngụ ngôn Aesop trong The Aesop for Children (1919, tranh minh họa của Milo Winter), theo Project Gutenberg.",
+   "license": "Phạm vi công cộng (LibriVox)"
+  },
+  "fmt": "story",
+  "g": [
+   {
+    "p": "v",
+    "i": "/pəˈzɛst/",
+    "m": "sở hữu"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈɡlɪtɚɪŋ/",
+    "m": "lấp lánh"
+   },
+   {
+    "p": "adj",
+    "i": "/ɪmˈpeɪʃənt/",
+    "m": "sốt ruột, thiếu kiên nhẫn"
+   },
+   {
+    "p": "n",
+    "i": "/aɪˈdiə/",
+    "m": "ý nghĩ, ý định"
+   },
+   {
+    "p": "n",
+    "i": "/did/",
+    "m": "việc làm, hành động"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈprɛʃəs/",
+    "m": "quý giá"
+   },
+   {
+    "p": "pron",
+    "i": "/ˈplɛnti/",
+    "m": "nhiều, dư dả"
+   }
+  ]
+ },
+ {
+  "id": "lv-peter-rabbit-b1",
+  "level": "b1",
+  "topic": "nature",
+  "kind": "news",
+  "title": "The Tale of Peter Rabbit",
+  "vi": "Chuyện chú thỏ Peter",
+  "sents": [
+   "Once upon a time there were four little Rabbits, and their names were—",
+   "Flopsy, Mopsy, Cottontail, and Peter.",
+   "They lived with their Mother in a sand-bank, underneath the [root] of a very big fir-tree.",
+   "'Now my dears,' said old Mrs. Rabbit one morning, 'you may go into the fields or down the lane, but don't go into Mr. McGregor's garden: your Father had an accident there; he was put in a pie by Mrs. McGregor.'",
+   "'Now run along, and don't get into [mischief].",
+   "I am going out.'",
+   "Then old Mrs. Rabbit took a basket and her umbrella, and went through the wood to the baker's.",
+   "She bought a [loaf] of brown bread and five currant buns.",
+   "Flopsy, Mopsy, and Cottontail, who were good little bunnies, went down the lane to [gather] blackberries:",
+   "But Peter, who was very [naughty], ran straight away to Mr. McGregor's garden, and [squeezed] under the gate!",
+   "First he ate some lettuces and some French beans; and then he ate some [radishes];",
+   "And then, feeling rather sick, he went to look for some [parsley].",
+   "But round the end of a cucumber frame, whom should he meet but Mr. McGregor!"
+  ],
+  "times": [
+   [
+    0.18,
+    4.32
+   ],
+   [
+    4.22,
+    7.41
+   ],
+   [
+    7.92,
+    12.85
+   ],
+   [
+    13.34,
+    26.47
+   ],
+   [
+    27.48,
+    29.65
+   ],
+   [
+    29.58,
+    31.52
+   ],
+   [
+    31.42,
+    36.53
+   ],
+   [
+    36.68,
+    39.93
+   ],
+   [
+    40.74,
+    46.12
+   ],
+   [
+    46.02,
+    54.03
+   ],
+   [
+    54.82,
+    61.17
+   ],
+   [
+    61.66,
+    66.15
+   ],
+   [
+    66.62,
+    71.63
+   ]
+  ],
+  "tr": "Ngày xửa ngày xưa có bốn chú thỏ con, tên là Flopsy, Mopsy, Cottontail và Peter. Chúng sống cùng Mẹ trong một bờ cát, bên dưới rễ của một cây linh sam rất to. “Nào các con yêu,” một buổi sáng bà Thỏ già nói, “các con có thể ra cánh đồng hoặc xuống con đường nhỏ, nhưng đừng vào vườn của ông McGregor: Bố các con đã gặp tai nạn ở đó; ông ấy bị bà McGregor cho vào bánh nướng.” “Giờ thì đi chơi đi, và đừng nghịch ngợm gây chuyện nhé. Mẹ ra ngoài đây.” Rồi bà Thỏ già cầm một chiếc giỏ và cái ô, đi xuyên qua khu rừng đến tiệm bánh. Bà mua một ổ bánh mì nâu và năm chiếc bánh nho. Flopsy, Mopsy và Cottontail, những chú thỏ ngoan, đi xuống con đường nhỏ để hái quả mâm xôi. Nhưng Peter, vốn rất nghịch ngợm, chạy thẳng đến vườn của ông McGregor và chui qua dưới cánh cổng! Đầu tiên chú ăn ít rau diếp và ít đậu que; rồi chú ăn ít củ cải đỏ; và rồi, cảm thấy hơi khó chịu trong bụng, chú đi tìm ít rau mùi tây. Nhưng vừa vòng qua cuối luống dưa chuột, chú gặp ai nếu không phải là ông McGregor!",
+  "audio": "audio/lv-peter-rabbit.mp3",
+  "dur": 71.86,
+  "src": {
+   "name": "LibriVox · Kayray's Storytime",
+   "url": "https://librivox.org/kayrays-storytime-by-various/",
+   "date": "2012-01-20",
+   "credit": "Người đọc: Kara Shallenberg (LibriVox). Truyện “The Tale of Peter Rabbit” của Beatrix Potter (1902), theo Project Gutenberg.",
+   "license": "Phạm vi công cộng (LibriVox)"
+  },
+  "fmt": "story",
+  "g": [
+   {
+    "p": "n",
+    "i": "/rut/",
+    "m": "rễ cây"
+   },
+   {
+    "p": "n",
+    "i": "/ˈmɪstʃɪf/",
+    "m": "trò nghịch ngợm, rắc rối"
+   },
+   {
+    "p": "n",
+    "i": "/loʊf/",
+    "m": "ổ (bánh mì)"
+   },
+   {
+    "p": "v",
+    "i": "/ˈɡæðɚ/",
+    "m": "hái, thu nhặt"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈnɔti/",
+    "m": "nghịch ngợm, hư"
+   },
+   {
+    "p": "v",
+    "i": "/skwizd/",
+    "m": "lách, chui (qua chỗ hẹp)"
+   },
+   {
+    "p": "n",
+    "i": "/ˈrædɪʃɪz/",
+    "m": "củ cải đỏ"
+   },
+   {
+    "p": "n",
+    "i": "/ˈpɑrsli/",
+    "m": "rau mùi tây"
+   }
+  ]
+ },
+ {
+  "id": "lv-town-mouse-b1",
+  "level": "b1",
+  "topic": "daily",
+  "kind": "news",
+  "title": "The Town Mouse and the Country Mouse",
+  "vi": "Chuột thành phố và chuột đồng quê",
+  "sents": [
+   "In her sleep the Country Mouse dreamed she was a Town Mouse with all the [luxuries] and delights of city life that her friend had [described] for her.",
+   "So the next day when the Town Mouse asked the Country Mouse to go home with her, she gladly said yes.",
+   "When they reached the [mansion] in which the Town Mouse lived, they found on the tables in the dining rooms the leavings of a very fine [banquet].",
+   "There were sweetmeats and jellies, pastries, delicious cheeses, indeed, the most [tempting] foods that a Mouse can imagine.",
+   "But just as the Country Mouse was about to [nibble] a dainty bit of pastry, she heard a Cat mew loudly and scratch at the door.",
+   "In great fear the Mice scurried to a [hiding] place, where they lay quite still for a long time, hardly daring to breathe.",
+   "When at last they ventured back to the feast, the door opened suddenly and in came the [servants] to clear the table, followed by the House Dog.",
+   "The Country Mouse stopped in the Town Mouse's den only long enough to pick up her carpet bag and umbrella.",
+   "\"You may have luxuries and dainties that I have not,\" she said as she hurried away, \"but I [prefer] my plain food and simple life in the country with the peace and security that go with it.\"",
+   "Poverty with security is better than plenty in the midst of fear and uncertainty."
+  ],
+  "times": [
+   [
+    0.18,
+    9.27
+   ],
+   [
+    9.66,
+    15.93
+   ],
+   [
+    16.54,
+    24.87
+   ],
+   [
+    25.02,
+    31.95
+   ],
+   [
+    32.12,
+    40.85
+   ],
+   [
+    42.08,
+    48.85
+   ],
+   [
+    49.36,
+    57.03
+   ],
+   [
+    57.46,
+    63.21
+   ],
+   [
+    63.76,
+    74.65
+   ],
+   [
+    75.42,
+    80.39
+   ]
+  ],
+  "tr": "Trong giấc ngủ, Chuột Đồng Quê mơ thấy mình là Chuột Thành Phố, với mọi xa hoa và thú vui của cuộc sống thành thị mà bạn mình đã kể. Vì thế hôm sau, khi Chuột Thành Phố rủ Chuột Đồng Quê về nhà cùng mình, cô vui vẻ nhận lời. Khi đến tòa dinh thự nơi Chuột Thành Phố sống, chúng thấy trên những chiếc bàn trong phòng ăn là phần thức ăn còn thừa của một bữa tiệc rất thịnh soạn. Có kẹo mứt và thạch, bánh ngọt, phô mai thơm ngon — quả thật là những món hấp dẫn nhất mà một con chuột có thể tưởng tượng ra. Nhưng ngay khi Chuột Đồng Quê định nhấm nháp một mẩu bánh ngọt xinh xắn, cô nghe thấy một con Mèo kêu meo meo thật to và cào vào cửa. Quá sợ hãi, hai con chuột chạy vội đến chỗ trốn, nằm im thin thít một lúc lâu, gần như không dám thở. Khi cuối cùng chúng liều quay lại bữa tiệc, cánh cửa bất ngờ mở ra và những người hầu bước vào dọn bàn, theo sau là con Chó giữ nhà. Chuột Đồng Quê chỉ dừng lại ở hang của Chuột Thành Phố đủ lâu để lấy túi xách và chiếc ô của mình. “Bạn có thể có những thứ xa hoa và món ngon mà tôi không có,” cô vừa nói vừa vội vã rời đi, “nhưng tôi thích thức ăn đạm bạc và cuộc sống giản dị ở đồng quê, cùng với sự bình yên và an toàn đi kèm.” Nghèo mà an toàn còn hơn giàu có giữa nỗi sợ hãi và bất an.",
+  "audio": "audio/lv-town-mouse.mp3",
+  "dur": 80.64,
+  "src": {
+   "name": "LibriVox · The Aesop for Children",
+   "url": "https://librivox.org/the-aesop-for-children-by-aesop/",
+   "date": "2013-08-25",
+   "credit": "Người đọc: Frances Brown (LibriVox). Truyện ngụ ngôn Aesop trong The Aesop for Children (1919, tranh minh họa của Milo Winter), theo Project Gutenberg.",
+   "license": "Phạm vi công cộng (LibriVox)"
+  },
+  "fmt": "story",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈlʌkʃəriz/",
+    "m": "những thứ xa hoa"
+   },
+   {
+    "p": "v",
+    "i": "/dɪˈskraɪbd/",
+    "m": "mô tả, kể lại"
+   },
+   {
+    "p": "n",
+    "i": "/ˈmænʃən/",
+    "m": "dinh thự"
+   },
+   {
+    "p": "n",
+    "i": "/ˈbæŋkwɪt/",
+    "m": "bữa tiệc lớn"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈtɛmptɪŋ/",
+    "m": "hấp dẫn, gây thèm"
+   },
+   {
+    "p": "v",
+    "i": "/ˈnɪbəl/",
+    "m": "nhấm nháp, gặm"
+   },
+   {
+    "p": "n",
+    "i": "/ˈhaɪdɪŋ/",
+    "m": "sự ẩn nấp (hiding place: chỗ trốn)"
+   },
+   {
+    "p": "n",
+    "i": "/ˈsɝvənts/",
+    "m": "người hầu"
+   },
+   {
+    "p": "v",
+    "i": "/prɪˈfɝ/",
+    "m": "thích hơn"
    }
   ]
  },
@@ -3114,6 +5019,931 @@
     "p": "n",
     "i": "/kənˈsɝn/",
     "m": "mối quan ngại"
+   }
+  ]
+ },
+ {
+  "id": "lv-emperor-clothes-b2",
+  "level": "b2",
+  "topic": "fashion",
+  "kind": "news",
+  "title": "The Emperor's New Clothes",
+  "vi": "Bộ quần áo mới của hoàng đế",
+  "sents": [
+   "Many, many years ago lived an emperor, who thought so much of new clothes that he spent all his money in order to obtain them; his only [ambition] was to be always well dressed.",
+   "He did not care for his soldiers, and the theatre did not [amuse] him; the only thing, in fact, he thought anything of was to drive out and show a new suit of clothes.",
+   "He had a coat for every hour of the day; and as one would say of a king \"He is in his cabinet,\" so one could say of him, \"The emperor is in his dressing-room.\"",
+   "The great city where he [resided] was very gay; every day many strangers from all parts of the globe arrived.",
+   "One day two [swindlers] came to this city; they made people believe that they were [weavers], and declared they could manufacture the finest cloth to be imagined.",
+   "Their colours and patterns, they said, were not only [exceptionally] beautiful, but the clothes made of their material possessed the wonderful quality of being [invisible] to any man who was unfit for his office or unpardonably stupid."
+  ],
+  "times": [
+   [
+    0.18,
+    16.33
+   ],
+   [
+    16.76,
+    28.29
+   ],
+   [
+    28.82,
+    39.83
+   ],
+   [
+    40.28,
+    48.01
+   ],
+   [
+    48.34,
+    61.03
+   ],
+   [
+    61.56,
+    78.51
+   ]
+  ],
+  "tr": "Ngày xửa ngày xưa, có một vị hoàng đế mê quần áo mới đến mức tiêu hết tiền bạc để sắm chúng; tham vọng duy nhất của ông là lúc nào cũng ăn mặc thật đẹp. Ông chẳng quan tâm đến binh lính, cũng chẳng thấy kịch hát có gì vui; thật ra, điều duy nhất ông để tâm là ngồi xe đi dạo để khoe một bộ quần áo mới. Ông có một chiếc áo khoác cho mỗi giờ trong ngày; và nếu người ta hay nói về một vị vua rằng “Đức vua đang ở trong phòng họp”, thì về ông người ta có thể nói: “Hoàng đế đang ở trong phòng thay đồ.” Kinh thành nơi ông ở rất nhộn nhịp; ngày nào cũng có nhiều người lạ từ khắp nơi trên thế giới đến. Một hôm, có hai tên lừa đảo đến kinh thành; chúng làm cho mọi người tin rằng chúng là thợ dệt, và tuyên bố rằng chúng có thể dệt ra loại vải đẹp nhất mà người ta có thể tưởng tượng. Chúng nói màu sắc và hoa văn của vải không chỉ đẹp lạ thường, mà quần áo may từ chất liệu ấy còn có một đặc tính kỳ diệu: kẻ nào không xứng với chức vụ của mình hoặc ngu ngốc hết chỗ nói thì sẽ không nhìn thấy chúng.",
+  "audio": "audio/lv-emperor-clothes.mp3",
+  "dur": 78.76,
+  "src": {
+   "name": "LibriVox · The Emperor's New Clothes",
+   "url": "https://librivox.org/the-emperors-new-clothes-by-hans-christian-andersen/",
+   "date": "2013-11-22",
+   "credit": "Người đọc: Phil Chenevert (LibriVox). Truyện của Hans Christian Andersen (bản dịch tiếng Anh “The Emperor's New Suit” trong Fairy Tales of Hans Christian Andersen, Project Gutenberg).",
+   "license": "Phạm vi công cộng (LibriVox)"
+  },
+  "fmt": "story",
+  "g": [
+   {
+    "p": "n",
+    "i": "/æmˈbɪʃən/",
+    "m": "tham vọng, hoài bão"
+   },
+   {
+    "p": "v",
+    "i": "/əˈmjuz/",
+    "m": "làm cho vui, giải trí"
+   },
+   {
+    "p": "v",
+    "i": "/rɪˈzaɪdɪd/",
+    "m": "cư ngụ, sống"
+   },
+   {
+    "p": "n",
+    "i": "/ˈswɪndlɚz/",
+    "m": "kẻ lừa đảo"
+   },
+   {
+    "p": "n",
+    "i": "/ˈwivɚz/",
+    "m": "thợ dệt"
+   },
+   {
+    "p": "adv",
+    "i": "/ˌɛksəˈsɛpʃənəli/",
+    "m": "đặc biệt, khác thường"
+   },
+   {
+    "p": "adj",
+    "i": "/ɪnˈvɪzəbəl/",
+    "m": "vô hình, không nhìn thấy được"
+   }
+  ]
+ },
+ {
+  "id": "lv-farmer-sons-b2",
+  "level": "b2",
+  "topic": "work",
+  "kind": "news",
+  "title": "The Farmer and His Sons",
+  "vi": "Người nông dân và các con trai",
+  "sents": [
+   "A rich old farmer, who felt that he had not many more days to live, called his sons to his bedside.",
+   "\"My sons,\" he said, \"[heed] what I have to say to you.",
+   "Do not on any account part with the [estate] that has belonged to our family for so many generations.",
+   "Somewhere on it is [hidden] a rich treasure.",
+   "I do not know the exact spot, but it is there, and you will surely find it.",
+   "Spare no energy and leave no spot unturned in your search.\"",
+   "The father died, and no sooner was he in his [grave] than the sons set to work digging with all their might, turning up every foot of ground with their [spades], and going over the whole farm two or three times.",
+   "No hidden gold did they find; but at harvest time when they had settled their accounts and had pocketed a rich profit far greater than that of any of their neighbors, they understood that the treasure their father had told them about was the wealth of a [bountiful] crop, and that in their [industry] had they found the treasure.",
+   "Industry is itself a treasure."
+  ],
+  "times": [
+   [
+    0.18,
+    7.85
+   ],
+   [
+    8.44,
+    12.75
+   ],
+   [
+    13.06,
+    20.09
+   ],
+   [
+    20.98,
+    24.71
+   ],
+   [
+    25.32,
+    31.09
+   ],
+   [
+    31.5,
+    36.27
+   ],
+   [
+    37.56,
+    52.75
+   ],
+   [
+    53.84,
+    78.29
+   ],
+   [
+    79.84,
+    83.47
+   ]
+  ],
+  "tr": "Một lão nông giàu có, cảm thấy mình không còn sống được bao lâu nữa, gọi các con trai đến bên giường. “Các con,” ông nói, “hãy nghe kỹ những gì cha sắp nói. Dù thế nào cũng đừng bán đi mảnh đất đã thuộc về gia đình ta qua bao nhiêu thế hệ. Ở đâu đó trên mảnh đất ấy có chôn giấu một kho báu lớn. Cha không biết chính xác chỗ nào, nhưng nó ở đó, và các con chắc chắn sẽ tìm thấy. Đừng tiếc sức, và đừng bỏ sót chỗ nào khi tìm kiếm.” Người cha qua đời, và ông vừa được chôn cất xong thì các con trai đã bắt tay vào đào bới bằng tất cả sức lực, lật từng tấc đất bằng xẻng, đào khắp cả trang trại hai ba lượt. Họ chẳng tìm thấy vàng giấu nào; nhưng đến mùa gặt, khi đã tính toán sổ sách xong và bỏ túi một khoản lời lớn hơn hẳn mọi người hàng xóm, họ mới hiểu rằng kho báu cha nói chính là sự sung túc của một vụ mùa bội thu, và chính nhờ chăm chỉ cần cù mà họ đã tìm thấy kho báu. Sự cần cù tự nó đã là một kho báu.",
+  "audio": "audio/lv-farmer-sons.mp3",
+  "dur": 83.7,
+  "src": {
+   "name": "LibriVox · The Aesop for Children",
+   "url": "https://librivox.org/the-aesop-for-children-by-aesop/",
+   "date": "2013-08-25",
+   "credit": "Người đọc: lewildesen (LibriVox). Truyện ngụ ngôn Aesop trong The Aesop for Children (1919, tranh minh họa của Milo Winter), theo Project Gutenberg.",
+   "license": "Phạm vi công cộng (LibriVox)"
+  },
+  "fmt": "story",
+  "g": [
+   {
+    "p": "v",
+    "i": "/hid/",
+    "m": "chú ý, nghe theo"
+   },
+   {
+    "p": "n",
+    "i": "/ɪˈsteɪt/",
+    "m": "điền trang, ruộng đất"
+   },
+   {
+    "p": "v",
+    "i": "/ˈhɪdən/",
+    "m": "được cất giấu"
+   },
+   {
+    "p": "n",
+    "i": "/ɡreɪv/",
+    "m": "mồ, mộ"
+   },
+   {
+    "p": "n",
+    "i": "/speɪdz/",
+    "m": "cái xẻng"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈbaʊntɪfəl/",
+    "m": "dồi dào, bội thu"
+   },
+   {
+    "p": "n",
+    "i": "/ˈɪndəstri/",
+    "m": "sự cần cù, siêng năng"
+   }
+  ]
+ },
+ {
+  "id": "nasa-only-on-earth-b2",
+  "level": "b2",
+  "topic": "nature",
+  "kind": "news",
+  "title": "NASA's Curious Universe: Into the Amazon Rainforest",
+  "vi": "Vũ trụ kỳ thú của NASA: Bước vào rừng mưa Amazon",
+  "sents": [
+   "NASA scientists, today, are actually [spread] all over the world.",
+   "We have a team of people out studying snow in the high [mountains] in Colorado.",
+   "We’re about to send off a team to the mud flats on the South side of the Everglades national park to understand how mangroves that were [damaged] by hurricane Irma have [recovered] in the last two years.",
+   "We’re sending teams of people to Africa to understand how [dust] that blows from Africa makes its way all the way around the globe and fertilizes places as far away as the Amazon.",
+   "My first trip into the Amazon, I remember sort of being [overwhelmed], not just by the kind of emotion of arriving finally at the forest frontier, but also the activity.",
+   "As you step into the forest, you’re struck by the fact that the forest environment is, it’s cooler, it’s more [humid] and it’s alive with sounds.",
+   "You get the chorus and calls of birds and primates, frogs and other [species] that just remind you that you’re stepping into a world that has thousands and thousands of species, many of which we’ve not even discovered or described.",
+   "It’s a real sense of awe I think that we find in the natural world, and there are many different places you can find it."
+  ],
+  "times": [
+   [
+    0.18,
+    3.1
+   ],
+   [
+    3.0,
+    7.99
+   ],
+   [
+    8.06,
+    18.39
+   ],
+   [
+    18.92,
+    30.19
+   ],
+   [
+    30.74,
+    41.95
+   ],
+   [
+    42.52,
+    52.99
+   ],
+   [
+    54.44,
+    71.11
+   ],
+   [
+    72.04,
+    77.71
+   ]
+  ],
+  "tr": "Ngày nay, các nhà khoa học NASA thực ra có mặt ở khắp nơi trên thế giới. Chúng tôi có một nhóm đang nghiên cứu tuyết trên những dãy núi cao ở Colorado. Chúng tôi sắp cử một nhóm đến các bãi bùn ở phía nam Vườn quốc gia Everglades để tìm hiểu những cánh rừng ngập mặn bị cơn bão Irma tàn phá đã phục hồi ra sao trong hai năm qua. Chúng tôi đang cử các nhóm sang châu Phi để tìm hiểu cách bụi thổi từ châu Phi đi vòng quanh địa cầu và bón màu mỡ cho những nơi xa xôi như rừng Amazon. Chuyến đi đầu tiên vào rừng Amazon, tôi nhớ mình như bị choáng ngợp, không chỉ bởi cảm xúc khi cuối cùng cũng đặt chân đến biên giới của khu rừng, mà còn bởi sự sôi động. Khi bước vào rừng, bạn sẽ ngỡ ngàng vì môi trường trong rừng mát hơn, ẩm hơn và tràn ngập âm thanh. Bạn nghe thấy dàn đồng ca và tiếng kêu của chim chóc và loài linh trưởng, của ếch nhái và những loài khác, nhắc bạn rằng bạn đang bước vào một thế giới có hàng nghìn, hàng nghìn loài, nhiều loài trong số đó chúng ta còn chưa phát hiện hay mô tả. Đó là một cảm giác kính phục thật sự mà tôi nghĩ chúng ta tìm thấy trong thế giới tự nhiên, và có rất nhiều nơi khác nhau để bạn tìm thấy nó.",
+  "audio": "audio/nasa-only-on-earth.mp3",
+  "dur": 77.95,
+  "src": {
+   "name": "NASA · NASA's Curious Universe",
+   "url": "https://www.nasa.gov/podcasts/curious-universe/only-on-earth/",
+   "date": "2020-04-12",
+   "credit": "Tập “Only on Earth”. Dẫn chương trình: Padi Boyd. Doug Morton, nhà khoa học Trái Đất của NASA. Lời văn theo bản ghi chính thức của NASA.",
+   "license": "Phạm vi công cộng (NASA)"
+  },
+  "fmt": "doc",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/sprɛd/",
+    "m": "trải rộng, phân bố khắp"
+   },
+   {
+    "p": "n",
+    "i": "/ˈmaʊntənz/",
+    "m": "núi, dãy núi"
+   },
+   {
+    "p": "v",
+    "i": "/ˈdæmɪdʒd/",
+    "m": "bị tàn phá, hư hại"
+   },
+   {
+    "p": "v",
+    "i": "/rɪˈkʌvɚd/",
+    "m": "phục hồi"
+   },
+   {
+    "p": "n",
+    "i": "/dʌst/",
+    "m": "bụi"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌoʊvɚˈwɛlmd/",
+    "m": "choáng ngợp"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈhjumɪd/",
+    "m": "ẩm ướt"
+   },
+   {
+    "p": "n",
+    "i": "/ˈspiʃiz/",
+    "m": "loài (sinh vật)"
+   }
+  ]
+ },
+ {
+  "id": "nasa-space-laundry-b2",
+  "level": "b2",
+  "topic": "daily",
+  "kind": "news",
+  "title": "Space Hygiene: Clothes Without a Washing Machine",
+  "vi": "Vệ sinh ngoài không gian: Quần áo khi không có máy giặt",
+  "sents": [
+   "I have a lot of [laundry] to do, for sure.",
+   "And, I mean, [honestly], like maybe two times I’ll wear a shirt, but then it’s going right in the wash.",
+   "That’s kinda me.",
+   "What is it like in space?",
+   "For space, they have their daily wear, they also get exercise clothing and sleepwear.",
+   "But, they [definitely] do not get to change it every day.",
+   "Your shirt, your daily shirt is one every seven days.",
+   "Underwear’s every one to two days, I mean two to three days for underwear, you’re gonna re-wear it.",
+   "And then your exercise clothes, again, usually one every five days, and you’re just hanging that up to dry when it’s all [sweaty] and then you get that reclaimed and you’re gonna re-wear it.",
+   "But again, space or stowage, let me be [careful] with the word I use.",
+   "Stowage is a very [complicated] thing on the space station.",
+   "You do not have a lot of space.",
+   "So, we really have to be mindful of that.",
+   "So, your towel, like we mentioned, the towels, you get one and you have to [reuse] them.",
+   "So, same thing with your clothes.",
+   "And, there is no [washing] machine.",
+   "So, after you can’t use it anymore, you’re gonna be throwing it away."
+  ],
+  "times": [
+   [
+    0.18,
+    2.81
+   ],
+   [
+    2.98,
+    9.42
+   ],
+   [
+    9.32,
+    10.38
+   ],
+   [
+    10.28,
+    11.39
+   ],
+   [
+    11.46,
+    17.17
+   ],
+   [
+    18.02,
+    22.17
+   ],
+   [
+    22.36,
+    25.67
+   ],
+   [
+    26.76,
+    32.55
+   ],
+   [
+    33.04,
+    43.11
+   ],
+   [
+    43.66,
+    48.06
+   ],
+   [
+    47.96,
+    52.36
+   ],
+   [
+    52.26,
+    53.98
+   ],
+   [
+    53.88,
+    56.82
+   ],
+   [
+    56.72,
+    60.46
+   ],
+   [
+    60.36,
+    61.95
+   ],
+   [
+    62.08,
+    64.09
+   ],
+   [
+    65.58,
+    70.05
+   ]
+  ],
+  "tr": "Tôi có cả đống đồ cần giặt, chắc chắn rồi. Và, nói thật, có lẽ tôi mặc một chiếc áo hai lần là nó vào thẳng máy giặt. Tôi là vậy đó. Còn ngoài không gian thì sao? Ngoài không gian, họ có quần áo mặc hằng ngày, họ cũng có đồ tập thể dục và đồ ngủ. Nhưng chắc chắn họ không được thay đồ mỗi ngày. Áo của bạn, chiếc áo mặc hằng ngày, là bảy ngày một chiếc. Đồ lót thì một đến hai ngày, à không, hai đến ba ngày một bộ, và bạn sẽ mặc lại nó. Còn đồ tập thì thường là năm ngày một bộ, và bạn chỉ việc treo lên cho khô khi nó ướt đẫm mồ hôi, rồi phần nước đó được thu hồi lại, và bạn sẽ mặc lại. Nhưng một lần nữa, chỗ trống hay chỗ cất đồ — để tôi cẩn thận với từ mình dùng. Việc cất xếp đồ đạc là chuyện rất phức tạp trên trạm vũ trụ. Bạn không có nhiều chỗ. Vì thế chúng tôi thật sự phải lưu tâm đến điều đó. Như khăn tắm chẳng hạn, như chúng tôi đã nói, mỗi người được một chiếc và phải dùng đi dùng lại. Quần áo cũng vậy. Và không có máy giặt. Nên khi không thể dùng được nữa, bạn sẽ vứt nó đi.",
+  "audio": "audio/nasa-space-laundry.mp3",
+  "dur": 70.3,
+  "src": {
+   "name": "NASA · Houston We Have a Podcast",
+   "url": "https://www.nasa.gov/podcasts/houston-we-have-a-podcast/space-hygiene/",
+   "date": "2020-05-15",
+   "credit": "Tập 144 “Space Hygiene”. Dẫn chương trình: Gary Jordan. Khách mời: Elisca Hicks và Mike Berrill, giảng viên huấn luyện hệ thống phi hành đoàn, Trung tâm Vũ trụ Johnson (NASA). Lời văn theo bản ghi chính thức của NASA.",
+   "license": "Phạm vi công cộng (NASA)"
+  },
+  "fmt": "podcast",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈlɔndri/",
+    "m": "quần áo cần giặt"
+   },
+   {
+    "p": "adv",
+    "i": "/ˈɑnəstli/",
+    "m": "thành thật mà nói"
+   },
+   {
+    "p": "adv",
+    "i": "/ˈdɛfənətli/",
+    "m": "chắc chắn, dứt khoát"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈswɛti/",
+    "m": "đẫm mồ hôi"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈkɛrfəl/",
+    "m": "cẩn thận"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈkɑmpləˌkeɪtɪd/",
+    "m": "phức tạp"
+   },
+   {
+    "p": "v",
+    "i": "/riˈjuz/",
+    "m": "dùng lại, tái sử dụng"
+   },
+   {
+    "p": "n",
+    "i": "/ˈwɑʃɪŋ/",
+    "m": "sự giặt (washing machine: máy giặt)"
+   }
+  ]
+ },
+ {
+  "id": "noaa-ocean-lessons-b2",
+  "level": "b2",
+  "topic": "education",
+  "kind": "news",
+  "title": "NOAA Ocean Podcast: Lessons from Kindergarten to High School",
+  "vi": "Podcast Đại dương NOAA: Bài học từ mẫu giáo đến trung học",
+  "sents": [
+   "I’d like to take a closer look at the last one you [mentioned], Oysters in the Chesapeake.",
+   "What would educators expect to find if they go to the education [section] of the Ocean Service website and select the Oysters in the Chesapeake learning sequence?",
+   "They’re going to find three [primary] units of organization: an elementary unit, middle school unit, and a high school unit.",
+   "Within each one of those units are modules that are [organized] according to grade level.",
+   "Each one of those grade-level bands is going to focus on a different [aspect] of the world relating to oysters.",
+   "We’re just using the oyster as a model here, and this model could be [expanded] out to almost any different kind of organism in the ecosystems they live in.",
+   "For example, for [kindergarten], we’re really looking at understanding water and water quality that the oyster lives in.",
+   "When you get to higher grade bands, we’re trying to understand more about the animal itself, and sort of how they live in their [ecosystem]."
+  ],
+  "times": [
+   [
+    0.18,
+    4.37
+   ],
+   [
+    4.52,
+    12.79
+   ],
+   [
+    13.2,
+    22.23
+   ],
+   [
+    22.4,
+    27.97
+   ],
+   [
+    28.16,
+    38.81
+   ],
+   [
+    39.14,
+    48.53
+   ],
+   [
+    48.64,
+    57.17
+   ],
+   [
+    57.42,
+    68.41
+   ]
+  ],
+  "tr": "Tôi muốn tìm hiểu kỹ hơn về chương trình cuối cùng anh vừa nhắc tới, “Hàu ở vịnh Chesapeake”. Giáo viên có thể mong đợi tìm thấy gì nếu họ vào mục giáo dục trên trang web của Cục Đại dương và chọn chuỗi bài học “Hàu ở vịnh Chesapeake”? Họ sẽ thấy ba phần chính: một phần cho bậc tiểu học, một phần cho trung học cơ sở và một phần cho trung học phổ thông. Trong mỗi phần có các học phần được sắp xếp theo khối lớp. Mỗi nhóm khối lớp sẽ tập trung vào một khía cạnh khác nhau của thế giới liên quan đến con hàu. Chúng tôi chỉ dùng con hàu làm mô hình ở đây, và mô hình này có thể mở rộng ra cho hầu như bất kỳ loài sinh vật nào khác trong hệ sinh thái nơi chúng sống. Ví dụ, ở bậc mẫu giáo, chúng tôi thật sự chú trọng vào việc tìm hiểu về nước và chất lượng nước nơi con hàu sinh sống. Khi lên các khối lớp cao hơn, chúng tôi cố gắng tìm hiểu thêm về bản thân con vật, và đại loại là cách chúng sống trong hệ sinh thái của mình.",
+  "audio": "audio/noaa-ocean-lessons.mp3",
+  "dur": 68.65,
+  "src": {
+   "name": "NOAA Ocean Podcast",
+   "url": "https://oceanservice.noaa.gov/podcast/apr20/education-resources.html",
+   "date": "2020-04",
+   "credit": "Tập 34 “Education Resources”, Cục Đại dương Quốc gia (NOAA). Khách mời: Bruce Moravchik, điều phối viên chương trình giáo dục của NOAA. Lời văn theo bản ghi chính thức của NOAA, chỉnh theo lời nói thực tế.",
+   "license": "Phạm vi công cộng (NOAA)"
+  },
+  "fmt": "interview",
+  "g": [
+   {
+    "p": "v",
+    "i": "/ˈmɛnʃənd/",
+    "m": "nhắc đến, đề cập"
+   },
+   {
+    "p": "n",
+    "i": "/ˈsɛkʃən/",
+    "m": "mục, phần (trang web)"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈpraɪˌmɛri/",
+    "m": "chính, chủ yếu"
+   },
+   {
+    "p": "v",
+    "i": "/ˈɔrɡəˌnaɪzd/",
+    "m": "được sắp xếp"
+   },
+   {
+    "p": "n",
+    "i": "/ˈæspɛkt/",
+    "m": "khía cạnh"
+   },
+   {
+    "p": "v",
+    "i": "/ɪkˈspændɪd/",
+    "m": "mở rộng"
+   },
+   {
+    "p": "n",
+    "i": "/ˈkɪndɚˌɡɑrtən/",
+    "m": "mẫu giáo"
+   },
+   {
+    "p": "n",
+    "i": "/ˈikoʊˌsɪstəm/",
+    "m": "hệ sinh thái"
+   }
+  ]
+ },
+ {
+  "id": "noaa-ocean-today-b2",
+  "level": "b2",
+  "topic": "media",
+  "kind": "news",
+  "title": "NOAA Ocean Podcast: Making Science Videos",
+  "vi": "Podcast Đại dương NOAA: Làm video khoa học",
+  "sents": [
+   "So what’s your [role] in creating Ocean Today videos?",
+   "My job is to work with the [amazing] team that we have here at NOAA to develop videos that spark curiosity and wonder with our [audience].",
+   "We focus on ocean literacy, what’s happening in the ocean, and our [interaction] with the ocean.",
+   "So I’m learning something new every single day and I think one of the most interesting and fun aspects of my job is to figure out how to take [complex] science, create short videos that could be one to three minutes long, that [simplify] the science, and then integrate some fun and exciting aspects of how those are presented.",
+   "Because I’m [convinced] that if they’re not fun to watch and engaging and highly [professional], it won’t draw as many people or draw them in to the excitement of everything that’s happening in the ocean."
+  ],
+  "times": [
+   [
+    0.18,
+    3.37
+   ],
+   [
+    3.98,
+    16.69
+   ],
+   [
+    16.96,
+    23.68
+   ],
+   [
+    23.58,
+    49.3
+   ],
+   [
+    49.2,
+    62.69
+   ]
+  ],
+  "tr": "Vậy vai trò của anh trong việc làm các video Ocean Today là gì? Công việc của tôi là làm việc với đội ngũ tuyệt vời mà chúng tôi có ở NOAA để phát triển những video khơi dậy sự tò mò và cảm giác kỳ diệu nơi khán giả. Chúng tôi tập trung vào hiểu biết về đại dương, những gì đang diễn ra trong đại dương, và sự tương tác của chúng ta với đại dương. Vì vậy ngày nào tôi cũng học được điều mới, và tôi nghĩ một trong những khía cạnh thú vị và vui nhất trong công việc của tôi là tìm cách lấy những kiến thức khoa học phức tạp, làm thành những video ngắn, có thể chỉ dài một đến ba phút, giúp đơn giản hóa khoa học, rồi lồng ghép những yếu tố vui nhộn và hấp dẫn vào cách trình bày. Bởi vì tôi tin chắc rằng nếu video không vui, không cuốn hút và không thật chuyên nghiệp, thì nó sẽ không thu hút được nhiều người, hay không kéo họ vào sự hào hứng trước mọi điều đang diễn ra trong đại dương.",
+  "audio": "audio/noaa-ocean-today.mp3",
+  "dur": 62.93,
+  "src": {
+   "name": "NOAA Ocean Podcast",
+   "url": "https://oceanservice.noaa.gov/podcast/mar21/nop44-ocean-today.html",
+   "date": "2021-03",
+   "credit": "Tập 44 “Explore Your Ocean with NOAA Ocean Today”. Dẫn chương trình: Troy Kitch. Khách mời: Kurt Mann, nhà sản xuất điều hành chương trình video NOAA Ocean Today. Lời văn theo bản ghi chính thức của NOAA, chỉnh theo lời nói thực tế.",
+   "license": "Phạm vi công cộng (NOAA)"
+  },
+  "fmt": "interview",
+  "g": [
+   {
+    "p": "n",
+    "i": "/roʊl/",
+    "m": "vai trò"
+   },
+   {
+    "p": "adj",
+    "i": "/əˈmeɪzɪŋ/",
+    "m": "tuyệt vời"
+   },
+   {
+    "p": "n",
+    "i": "/ˈɔdiəns/",
+    "m": "khán giả, người xem"
+   },
+   {
+    "p": "n",
+    "i": "/ˌɪntɚˈækʃən/",
+    "m": "sự tương tác"
+   },
+   {
+    "p": "adj",
+    "i": "/kəmˈplɛks/",
+    "m": "phức tạp"
+   },
+   {
+    "p": "v",
+    "i": "/ˈsɪmpləˌfaɪ/",
+    "m": "đơn giản hóa"
+   },
+   {
+    "p": "adj",
+    "i": "/kənˈvɪnst/",
+    "m": "tin chắc"
+   },
+   {
+    "p": "adj",
+    "i": "/prəˈfɛʃənəl/",
+    "m": "chuyên nghiệp"
+   }
+  ]
+ },
+ {
+  "id": "noaa-population-center-b2",
+  "level": "b2",
+  "topic": "society",
+  "kind": "news",
+  "title": "NOAA Ocean Podcast: How America's Population Moved West",
+  "vi": "Podcast Đại dương NOAA: Dân số nước Mỹ dịch chuyển về phía tây",
+  "sents": [
+   "Where was the first center of population?",
+   "The first center of population was actually on the eastern [shore] of Maryland in Kent County back in 1790.",
+   "That was the center of the 13 original [colonies].",
+   "Over the intervening years, it’s moved west, really all the way through about 1920, pretty much due west.",
+   "And then, starting about 100 years ago, it started to move southwest.",
+   "It’s moved west over time through Maryland and then into West Virginia, Ohio, Indiana, Illinois, and then into Missouri.",
+   "Over the years, its location has been affected by the changing times as patterns of [migration] have changed and our transportation networks have [evolved].",
+   "Think about the [impact] of the Transcontinental Railroad in 1869.",
+   "Or the interstate [highway] system that was built in the 20th century.",
+   "It allowed people to move west, and people did move west until about 1920.",
+   "But for the last 100 years or so, the center of populations have been [trending] to the southwest, and that’s really due to the rise of the growth in population in the Southwest, in the Sun Belt.",
+   "This was supported by the advent of technologies like air conditioning and us building water infrastructure.",
+   "Now, that westward growth has slowed in recent decades, and now that we’re facing [droughts] and things like power grid disruptions, we’ll see if those trends continue, if people continue to live in those places or if they need to move, start moving elsewhere."
+  ],
+  "times": [
+   [
+    0.18,
+    2.19
+   ],
+   [
+    2.32,
+    8.83
+   ],
+   [
+    8.78,
+    12.05
+   ],
+   [
+    12.26,
+    18.71
+   ],
+   [
+    18.84,
+    23.27
+   ],
+   [
+    23.84,
+    31.97
+   ],
+   [
+    31.96,
+    40.31
+   ],
+   [
+    40.4,
+    44.56
+   ],
+   [
+    44.46,
+    48.45
+   ],
+   [
+    48.5,
+    55.07
+   ],
+   [
+    55.26,
+    66.03
+   ],
+   [
+    66.08,
+    72.63
+   ],
+   [
+    73.16,
+    85.67
+   ]
+  ],
+  "tr": "Trung tâm dân số đầu tiên nằm ở đâu? Trung tâm dân số đầu tiên thật ra nằm trên bờ biển phía đông của bang Maryland, ở hạt Kent, vào năm 1790. Đó là trung tâm của 13 thuộc địa ban đầu. Trong những năm sau đó, nó dịch chuyển về phía tây, gần như thẳng hướng tây, cho đến tận khoảng năm 1920. Rồi bắt đầu từ khoảng 100 năm trước, nó bắt đầu dịch chuyển về phía tây nam. Theo thời gian, nó đã dịch chuyển về phía tây, qua Maryland rồi vào Tây Virginia, Ohio, Indiana, Illinois, và sau đó vào Missouri. Qua nhiều năm, vị trí của nó chịu ảnh hưởng của thời cuộc đổi thay, khi các xu hướng di cư thay đổi và mạng lưới giao thông của chúng ta phát triển. Hãy nghĩ đến tác động của tuyến Đường sắt Xuyên lục địa năm 1869. Hay hệ thống đường cao tốc liên bang được xây dựng trong thế kỷ 20. Chúng cho phép người dân di chuyển về phía tây, và người dân đã thực sự chuyển về phía tây cho đến khoảng năm 1920. Nhưng trong khoảng 100 năm qua, trung tâm dân số có xu hướng dịch về phía tây nam, và đó thực sự là do dân số tăng ở vùng Tây Nam, vùng Vành đai Mặt trời. Điều này được hỗ trợ nhờ sự ra đời của những công nghệ như máy điều hòa không khí và việc chúng ta xây dựng hạ tầng cấp nước. Giờ đây, đà tăng trưởng về phía tây đã chậm lại trong những thập kỷ gần đây, và khi chúng ta đang đối mặt với hạn hán và những vấn đề như sự cố lưới điện, chúng ta sẽ xem liệu những xu hướng đó có tiếp diễn không, liệu người dân có tiếp tục sống ở những nơi đó hay họ sẽ cần chuyển đi, bắt đầu chuyển đến nơi khác.",
+  "audio": "audio/noaa-population-center.mp3",
+  "dur": 85.92,
+  "src": {
+   "name": "NOAA Ocean Podcast",
+   "url": "https://oceanservice.noaa.gov/podcast/sep22/nop58-center-population.html",
+   "date": "2022-09",
+   "credit": "Tập 58 “Capturing Snapshots of the U.S. Population”. Dẫn chương trình: Marissa Anderson. Khách mời: Galen Scott, Cơ quan Đo đạc Trắc địa Quốc gia (NOAA). Lời văn theo bản ghi chính thức của NOAA, chỉnh theo lời nói thực tế.",
+   "license": "Phạm vi công cộng (NOAA)"
+  },
+  "fmt": "interview",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ʃɔr/",
+    "m": "bờ (biển, hồ)"
+   },
+   {
+    "p": "n",
+    "i": "/ˈkɑləniz/",
+    "m": "thuộc địa"
+   },
+   {
+    "p": "n",
+    "i": "/maɪˈɡreɪʃən/",
+    "m": "sự di cư"
+   },
+   {
+    "p": "v",
+    "i": "/ɪˈvɑlvd/",
+    "m": "phát triển, tiến hóa"
+   },
+   {
+    "p": "n",
+    "i": "/ˈɪmpækt/",
+    "m": "tác động, ảnh hưởng"
+   },
+   {
+    "p": "n",
+    "i": "/ˈhaɪˌweɪ/",
+    "m": "đường cao tốc, quốc lộ"
+   },
+   {
+    "p": "v",
+    "i": "/ˈtrɛndɪŋ/",
+    "m": "có xu hướng (dịch chuyển)"
+   },
+   {
+    "p": "n",
+    "i": "/draʊts/",
+    "m": "hạn hán"
+   }
+  ]
+ },
+ {
+  "id": "reagan-challenger-b2",
+  "level": "b2",
+  "topic": "society",
+  "kind": "news",
+  "title": "Reagan's Challenger Address (1986): We're Still Pioneers",
+  "vi": "Diễn văn của Reagan về tàu Challenger (1986): Chúng ta vẫn là những người tiên phong",
+  "sents": [
+   "We've grown used to [wonders] in this century.",
+   "It's hard to dazzle us.",
+   "But for 25 years the United States space program has been doing just that.",
+   "We've grown used to the idea of space, and perhaps we forget that we've only just begun.",
+   "We're still [pioneers].",
+   "They, the members of the Challenger crew, were pioneers.",
+   "And I want to say something to the schoolchildren of America who were watching the live [coverage] of the shuttle's takeoff.",
+   "I know it's hard to understand, but sometimes [painful] things like this happen.",
+   "It's all part of the process of [exploration] and discovery.",
+   "It's all part of taking a chance and expanding man's [horizons].",
+   "The future doesn't belong to the faint-hearted; it belongs to the brave.",
+   "The Challenger crew was pulling us into the future, and we'll continue to follow them.",
+   "I've always had great [faith] in and respect for our space program, and what happened today does nothing to diminish it.",
+   "We don't hide our space program.",
+   "We don't keep [secrets] and cover things up.",
+   "We do it all upfront and in public.",
+   "That's the way freedom is, and we wouldn't change it for a minute."
+  ],
+  "times": [
+   [
+    0.18,
+    2.57
+   ],
+   [
+    2.84,
+    4.47
+   ],
+   [
+    4.7,
+    9.13
+   ],
+   [
+    9.38,
+    15.05
+   ],
+   [
+    15.38,
+    16.73
+   ],
+   [
+    17.5,
+    21.05
+   ],
+   [
+    21.74,
+    27.43
+   ],
+   [
+    27.9,
+    32.55
+   ],
+   [
+    32.9,
+    36.11
+   ],
+   [
+    36.64,
+    41.01
+   ],
+   [
+    42.04,
+    46.53
+   ],
+   [
+    47.04,
+    52.65
+   ],
+   [
+    53.64,
+    60.49
+   ],
+   [
+    60.74,
+    63.13
+   ],
+   [
+    63.08,
+    65.39
+   ],
+   [
+    65.78,
+    68.23
+   ],
+   [
+    68.76,
+    71.91
+   ]
+  ],
+  "tr": "Chúng ta đã quen với những điều kỳ diệu trong thế kỷ này. Thật khó để làm chúng ta choáng ngợp. Nhưng suốt 25 năm qua, chương trình không gian của Hoa Kỳ đã làm được đúng điều đó. Chúng ta đã quen với ý niệm về không gian, và có lẽ chúng ta quên rằng mình chỉ mới bắt đầu. Chúng ta vẫn là những người tiên phong. Họ, các thành viên phi hành đoàn Challenger, là những người tiên phong. Và tôi muốn nói đôi điều với các em học sinh trên khắp nước Mỹ, những em đã xem truyền hình trực tiếp cảnh tàu con thoi cất cánh. Tôi biết điều này thật khó hiểu, nhưng đôi khi những chuyện đau lòng như thế này vẫn xảy ra. Tất cả đều là một phần của quá trình khám phá và phát hiện. Tất cả đều là một phần của việc dám mạo hiểm và mở rộng tầm nhìn của con người. Tương lai không thuộc về những kẻ nhút nhát; nó thuộc về những người dũng cảm. Phi hành đoàn Challenger đã kéo chúng ta tiến vào tương lai, và chúng ta sẽ tiếp tục đi theo họ. Tôi luôn tin tưởng và tôn trọng sâu sắc chương trình không gian của chúng ta, và những gì xảy ra hôm nay không hề làm giảm đi điều đó. Chúng ta không che giấu chương trình không gian của mình. Chúng ta không giữ bí mật hay che đậy mọi chuyện. Chúng ta làm mọi việc một cách công khai, minh bạch. Tự do là như thế, và chúng ta sẽ không thay đổi điều đó dù chỉ một phút.",
+  "audio": "audio/reagan-challenger.mp3",
+  "dur": 72.15,
+  "src": {
+   "name": "Cục Lưu trữ Quốc gia Hoa Kỳ · Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:President_Ronald_Reagan%27s_Address_to_the_Nation_on_the_Explosion_of_The_Space_Shuttle_Challenger_from_the_Oval_Office_-_DPLA_-_0f2ec85660d45e2ed94bb8dc3579d2e4.mp3",
+   "date": "1986-01-28",
+   "credit": "Tổng thống Ronald Reagan — Diễn văn gửi quốc dân về thảm họa tàu con thoi Challenger, Phòng Bầu dục, 28/1/1986. Bản ghi âm của Cơ quan Truyền thông Nhà Trắng. Lời văn theo The American Presidency Project (UC Santa Barbara).",
+   "license": "Phạm vi công cộng (tác phẩm của Chính phủ Hoa Kỳ)"
+  },
+  "fmt": "speech",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈwʌndɚz/",
+    "m": "điều kỳ diệu"
+   },
+   {
+    "p": "n",
+    "i": "/ˌpaɪəˈnɪrz/",
+    "m": "người tiên phong"
+   },
+   {
+    "p": "n",
+    "i": "/ˈkʌvərɪdʒ/",
+    "m": "sự đưa tin, phát sóng (trực tiếp)"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈpeɪnfəl/",
+    "m": "đau lòng"
+   },
+   {
+    "p": "n",
+    "i": "/ˌɛkspləˈreɪʃən/",
+    "m": "sự thám hiểm, khám phá"
+   },
+   {
+    "p": "n",
+    "i": "/həˈraɪzənz/",
+    "m": "tầm nhìn, chân trời"
+   },
+   {
+    "p": "n",
+    "i": "/feɪθ/",
+    "m": "niềm tin"
+   },
+   {
+    "p": "n",
+    "i": "/ˈsikrəts/",
+    "m": "điều bí mật"
    }
   ]
  },
@@ -4671,6 +7501,1066 @@
   ]
  },
  {
+  "id": "ike-farewell-c1",
+  "level": "c1",
+  "topic": "politics",
+  "kind": "news",
+  "title": "Eisenhower's Farewell Address (1961): The Military-Industrial Complex",
+  "vi": "Diễn văn từ biệt của Eisenhower (1961): Tổ hợp công nghiệp – quân sự",
+  "sents": [
+   "This conjunction of an [immense] military establishment and a large arms industry is new in the American experience.",
+   "The total influence — economic, political, even [spiritual] — is felt in every city, every State house, every office of the Federal government.",
+   "We recognize the [imperative] need for this development.",
+   "Yet we must not fail to [comprehend] its grave implications.",
+   "Our toil, resources and [livelihood] are all involved; so is the very structure of our society.",
+   "In the councils of government, we must [guard] against the acquisition of unwarranted influence, whether sought or unsought, by the military-industrial complex.",
+   "The potential for the [disastrous] rise of misplaced power exists and will persist.",
+   "We must never let the weight of this combination [endanger] our liberties or democratic processes.",
+   "We should take nothing for granted.",
+   "Only an alert and [knowledgeable] citizenry can compel the proper meshing of the huge industrial and military machinery of defense with our peaceful methods and goals, so that security and liberty may prosper together."
+  ],
+  "times": [
+   [
+    0.18,
+    7.75
+   ],
+   [
+    9.02,
+    18.97
+   ],
+   [
+    20.0,
+    23.19
+   ],
+   [
+    23.18,
+    28.27
+   ],
+   [
+    28.76,
+    35.81
+   ],
+   [
+    36.86,
+    48.11
+   ],
+   [
+    48.58,
+    54.55
+   ],
+   [
+    55.5,
+    61.23
+   ],
+   [
+    61.9,
+    63.55
+   ],
+   [
+    64.54,
+    80.51
+   ]
+  ],
+  "tr": "Sự kết hợp giữa một bộ máy quân sự khổng lồ và một ngành công nghiệp vũ khí lớn là điều mới mẻ trong lịch sử nước Mỹ. Tầm ảnh hưởng toàn diện của nó — về kinh tế, chính trị, thậm chí cả tinh thần — được cảm nhận ở mọi thành phố, mọi tòa nghị viện bang, mọi cơ quan của chính phủ liên bang. Chúng ta thừa nhận nhu cầu cấp thiết của sự phát triển này. Nhưng chúng ta không được phép không hiểu những hệ lụy nghiêm trọng của nó. Công sức lao động, tài nguyên và sinh kế của chúng ta đều bị cuốn vào; ngay cả cấu trúc xã hội của chúng ta cũng vậy. Trong các cơ quan chính quyền, chúng ta phải đề phòng việc tổ hợp công nghiệp – quân sự giành lấy ảnh hưởng không chính đáng, dù nó có chủ ý tìm kiếm hay không. Nguy cơ quyền lực đặt sai chỗ trỗi dậy một cách tai hại đang tồn tại và sẽ còn kéo dài. Chúng ta không bao giờ được để sức nặng của sự kết hợp này đe dọa các quyền tự do hay các tiến trình dân chủ của chúng ta. Chúng ta không nên coi bất cứ điều gì là đương nhiên. Chỉ có những công dân tỉnh táo và hiểu biết mới có thể buộc cỗ máy quốc phòng công nghiệp và quân sự khổng lồ ăn khớp đúng cách với những phương thức và mục tiêu hòa bình của chúng ta, để an ninh và tự do cùng nhau thịnh vượng.",
+  "audio": "audio/ike-farewell.mp3",
+  "dur": 80.74,
+  "src": {
+   "name": "Thư viện Tổng thống Eisenhower · Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Eisenhower_farewell_address.ogg",
+   "date": "1961-01-17",
+   "credit": "Tổng thống Dwight D. Eisenhower — Diễn văn từ biệt gửi nhân dân Mỹ, phát thanh và truyền hình từ Phòng Bầu dục, 17/1/1961. Lời văn theo The American Presidency Project (UC Santa Barbara).",
+   "license": "Phạm vi công cộng (tác phẩm của Chính phủ Hoa Kỳ)"
+  },
+  "fmt": "speech",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ɪˈmɛns/",
+    "m": "to lớn, khổng lồ"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈspɪrɪtʃuəl/",
+    "m": "(thuộc) tinh thần"
+   },
+   {
+    "p": "adj",
+    "i": "/ɪmˈpɛrətɪv/",
+    "m": "cấp thiết, bắt buộc"
+   },
+   {
+    "p": "v",
+    "i": "/ˌkɑmprɪˈhɛnd/",
+    "m": "hiểu thấu, lĩnh hội"
+   },
+   {
+    "p": "n",
+    "i": "/ˈlaɪvliˌhʊd/",
+    "m": "sinh kế, kế sinh nhai"
+   },
+   {
+    "p": "v",
+    "i": "/ɡɑrd/",
+    "m": "đề phòng (guard against)"
+   },
+   {
+    "p": "adj",
+    "i": "/dɪˈzæstrəs/",
+    "m": "tai hại, thảm khốc"
+   },
+   {
+    "p": "v",
+    "i": "/ɪnˈdeɪndʒɚ/",
+    "m": "gây nguy hiểm, đe dọa"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈnɑlɪdʒəbəl/",
+    "m": "hiểu biết, am hiểu"
+   }
+  ]
+ },
+ {
+  "id": "jfk-rice-space-jobs-c1",
+  "level": "c1",
+  "topic": "economy",
+  "kind": "news",
+  "title": "JFK at Rice University (1962): New Jobs on the New Frontier",
+  "vi": "JFK tại Đại học Rice (1962): Việc làm mới trên biên cương mới",
+  "sents": [
+   "And finally, the space effort itself, while still in its [infancy], has already created a great number of new companies, and tens of thousands of new jobs.",
+   "Space and related industries are generating new demands in [investment] and [skilled] personnel, and this city and this State, and this region, will share greatly in this growth.",
+   "What was once the furthest [outpost] on the old [frontier] of the West will be the furthest outpost on the new frontier of science and space.",
+   "Houston, your City of Houston, with its Manned Spacecraft Center, will become the heart of a large [scientific] and engineering community.",
+   "During the next five years the National Aeronautics and Space Administration expects to double the number of scientists and engineers in this area, to increase its outlays for [salaries] and expenses to $60 million a year; to invest some $200 million in plant and laboratory [facilities]; and to direct or contract for new space efforts over $1 billion from this Center in this City."
+  ],
+  "times": [
+   [
+    0.18,
+    11.07
+   ],
+   [
+    11.82,
+    24.63
+   ],
+   [
+    24.9,
+    34.75
+   ],
+   [
+    35.56,
+    50.49
+   ],
+   [
+    50.9,
+    79.01
+   ]
+  ],
+  "tr": "Và cuối cùng, bản thân nỗ lực chinh phục không gian, dù vẫn đang ở giai đoạn sơ khai, đã tạo ra rất nhiều công ty mới và hàng chục nghìn việc làm mới. Ngành không gian và các ngành liên quan đang tạo ra những nhu cầu mới về vốn đầu tư và nhân lực lành nghề, và thành phố này, bang này, khu vực này sẽ được hưởng rất nhiều từ sự tăng trưởng ấy. Nơi từng là tiền đồn xa nhất trên biên cương cũ của miền Tây sẽ trở thành tiền đồn xa nhất trên biên cương mới của khoa học và không gian. Houston, thành phố Houston của các bạn, với Trung tâm Tàu vũ trụ có người lái, sẽ trở thành trái tim của một cộng đồng khoa học và kỹ thuật lớn. Trong năm năm tới, Cơ quan Hàng không và Vũ trụ Quốc gia dự kiến tăng gấp đôi số nhà khoa học và kỹ sư ở khu vực này, nâng khoản chi cho lương và chi phí lên 60 triệu đô la mỗi năm, đầu tư khoảng 200 triệu đô la vào nhà xưởng và phòng thí nghiệm, đồng thời trực tiếp điều hành hoặc ký hợp đồng cho các dự án không gian mới trị giá hơn 1 tỉ đô la từ Trung tâm này, tại thành phố này.",
+  "audio": "audio/jfk-rice-space-jobs.mp3",
+  "dur": 79.26,
+  "src": {
+   "name": "Thư viện Tổng thống John F. Kennedy · Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Jfk_rice_university_we_choose_to_go_to_the_moon.ogg",
+   "date": "1962-09-12",
+   "credit": "Tổng thống John F. Kennedy — Diễn văn về nỗ lực chinh phục không gian của quốc gia, Đại học Rice, Houston, 12/9/1962. Lời văn theo The American Presidency Project (UC Santa Barbara).",
+   "license": "Phạm vi công cộng (tác phẩm của Chính phủ Hoa Kỳ)"
+  },
+  "fmt": "speech",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈɪnfənsi/",
+    "m": "giai đoạn sơ khai"
+   },
+   {
+    "p": "n",
+    "i": "/ɪnˈvɛstmənt/",
+    "m": "vốn đầu tư, sự đầu tư"
+   },
+   {
+    "p": "adj",
+    "i": "/skɪld/",
+    "m": "lành nghề, có tay nghề"
+   },
+   {
+    "p": "n",
+    "i": "/ˈaʊtˌpoʊst/",
+    "m": "tiền đồn"
+   },
+   {
+    "p": "n",
+    "i": "/frʌnˈtɪr/",
+    "m": "biên cương, vùng biên"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌsaɪənˈtɪfɪk/",
+    "m": "(thuộc) khoa học"
+   },
+   {
+    "p": "n",
+    "i": "/ˈsæləriz/",
+    "m": "tiền lương"
+   },
+   {
+    "p": "n",
+    "i": "/fəˈsɪlətiz/",
+    "m": "cơ sở vật chất"
+   }
+  ]
+ },
+ {
+  "id": "nasa-only-on-earth-c1",
+  "level": "c1",
+  "topic": "nature",
+  "kind": "news",
+  "title": "NASA's Curious Universe: Into the Amazon Rainforest",
+  "vi": "Vũ trụ kỳ thú của NASA: Bước vào rừng mưa Amazon",
+  "sents": [
+   "NASA scientists, today, are actually spread all over the world.",
+   "We have a team of people out studying snow in the high mountains in Colorado.",
+   "We’re about to send off a team to the mud flats on the South side of the Everglades national park to understand how [mangroves] that were damaged by hurricane Irma have recovered in the last two years.",
+   "We’re sending teams of people to Africa to understand how dust that blows from Africa makes its way all the way around the globe and [fertilizes] places as far away as the Amazon.",
+   "My first trip into the Amazon, I remember sort of being [overwhelmed], not just by the kind of emotion of arriving finally at the forest [frontier], but also the activity.",
+   "As you step into the forest, you’re struck by the fact that the forest environment is, it’s cooler, it’s more [humid] and it’s alive with sounds.",
+   "You get the [chorus] and calls of birds and [primates], frogs and other species that just remind you that you’re stepping into a world that has thousands and thousands of species, many of which we’ve not even discovered or described.",
+   "It’s a real sense of [awe] I think that we find in the natural world, and there are many different places you can find it."
+  ],
+  "times": [
+   [
+    0.18,
+    3.1
+   ],
+   [
+    3.0,
+    7.99
+   ],
+   [
+    8.06,
+    18.39
+   ],
+   [
+    18.92,
+    30.19
+   ],
+   [
+    30.74,
+    41.95
+   ],
+   [
+    42.52,
+    52.99
+   ],
+   [
+    54.44,
+    71.11
+   ],
+   [
+    72.04,
+    77.71
+   ]
+  ],
+  "tr": "Ngày nay, các nhà khoa học NASA thực ra có mặt ở khắp nơi trên thế giới. Chúng tôi có một nhóm đang nghiên cứu tuyết trên những dãy núi cao ở Colorado. Chúng tôi sắp cử một nhóm đến các bãi bùn ở phía nam Vườn quốc gia Everglades để tìm hiểu những cánh rừng ngập mặn bị cơn bão Irma tàn phá đã phục hồi ra sao trong hai năm qua. Chúng tôi đang cử các nhóm sang châu Phi để tìm hiểu cách bụi thổi từ châu Phi đi vòng quanh địa cầu và bón màu mỡ cho những nơi xa xôi như rừng Amazon. Chuyến đi đầu tiên vào rừng Amazon, tôi nhớ mình như bị choáng ngợp, không chỉ bởi cảm xúc khi cuối cùng cũng đặt chân đến biên giới của khu rừng, mà còn bởi sự sôi động. Khi bước vào rừng, bạn sẽ ngỡ ngàng vì môi trường trong rừng mát hơn, ẩm hơn và tràn ngập âm thanh. Bạn nghe thấy dàn đồng ca và tiếng kêu của chim chóc và loài linh trưởng, của ếch nhái và những loài khác, nhắc bạn rằng bạn đang bước vào một thế giới có hàng nghìn, hàng nghìn loài, nhiều loài trong số đó chúng ta còn chưa phát hiện hay mô tả. Đó là một cảm giác kính phục thật sự mà tôi nghĩ chúng ta tìm thấy trong thế giới tự nhiên, và có rất nhiều nơi khác nhau để bạn tìm thấy nó.",
+  "audio": "audio/nasa-only-on-earth.mp3",
+  "dur": 77.95,
+  "src": {
+   "name": "NASA · NASA's Curious Universe",
+   "url": "https://www.nasa.gov/podcasts/curious-universe/only-on-earth/",
+   "date": "2020-04-12",
+   "credit": "Tập “Only on Earth”. Dẫn chương trình: Padi Boyd. Doug Morton, nhà khoa học Trái Đất của NASA. Lời văn theo bản ghi chính thức của NASA.",
+   "license": "Phạm vi công cộng (NASA)"
+  },
+  "fmt": "doc",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈmæŋɡroʊvz/",
+    "m": "cây đước, rừng ngập mặn"
+   },
+   {
+    "p": "v",
+    "i": "/ˈfɝtəˌlaɪzɪz/",
+    "m": "bón màu mỡ cho"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌoʊvɚˈwɛlmd/",
+    "m": "choáng ngợp"
+   },
+   {
+    "p": "n",
+    "i": "/frʌnˈtɪr/",
+    "m": "vùng biên, ranh giới"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈhjumɪd/",
+    "m": "ẩm ướt"
+   },
+   {
+    "p": "n",
+    "i": "/ˈkɔrəs/",
+    "m": "dàn đồng ca"
+   },
+   {
+    "p": "n",
+    "i": "/ˈpraɪˌmeɪts/",
+    "m": "loài linh trưởng"
+   },
+   {
+    "p": "n",
+    "i": "/ɔ/",
+    "m": "sự kính sợ, kinh ngạc"
+   }
+  ]
+ },
+ {
+  "id": "nasa-space-food-c1",
+  "level": "c1",
+  "topic": "food",
+  "kind": "news",
+  "title": "Space Food: Meals Without a Fridge",
+  "vi": "Đồ ăn trong không gian: Bữa ăn không cần tủ lạnh",
+  "sents": [
+   "It’s one way of [preserving] a food product.",
+   "So everything that we send to the International Space Station, it has to be shelf-stable.",
+   "We don’t have [refrigerators].",
+   "We don’t have [freezers].",
+   "We only had that for a short period of time during Skylab days, and that was like our early stab at a space station-type vehicle.",
+   "Right now, we don’t have the power to support those type of preservation, so refrigerators or freezers.",
+   "So everything is shelf-stable, meaning that we have to preserve the foods before we send them off Earth.",
+   "So the primary methods are thermostabilized, which is [essentially] canning, but in a [flexible] pouch.",
+   "So if you’ve seen MRE pouches that the military uses.",
+   "Yeah, meals ready to eat.",
+   "They’re just like these brown [rectangular] packages.",
+   "Yeah, so we use the same technology, basically a canning system.",
+   "So a giant [pressure] cooker, you kill any [bacteria] using heat as well as pressure."
+  ],
+  "times": [
+   [
+    0.18,
+    2.27
+   ],
+   [
+    2.34,
+    6.33
+   ],
+   [
+    6.68,
+    7.98
+   ],
+   [
+    7.88,
+    8.92
+   ],
+   [
+    8.82,
+    16.22
+   ],
+   [
+    16.12,
+    23.59
+   ],
+   [
+    23.62,
+    28.64
+   ],
+   [
+    28.54,
+    36.01
+   ],
+   [
+    36.08,
+    39.33
+   ],
+   [
+    39.42,
+    40.46
+   ],
+   [
+    40.36,
+    43.75
+   ],
+   [
+    43.72,
+    47.72
+   ],
+   [
+    47.62,
+    52.75
+   ]
+  ],
+  "tr": "Đó là một cách để bảo quản thực phẩm. Mọi thứ chúng tôi gửi lên Trạm Vũ trụ Quốc tế đều phải bảo quản được ở nhiệt độ thường. Chúng tôi không có tủ lạnh. Chúng tôi không có tủ đông. Chúng tôi chỉ có chúng trong một thời gian ngắn vào thời Skylab, và đó giống như lần thử đầu tiên của chúng tôi với một con tàu kiểu trạm vũ trụ. Hiện nay, chúng tôi không có đủ điện để duy trì những kiểu bảo quản đó, tức là tủ lạnh hay tủ đông. Vì thế mọi thứ đều phải để được ở nhiệt độ thường, nghĩa là chúng tôi phải bảo quản thực phẩm trước khi gửi chúng rời Trái Đất. Các phương pháp chính là tiệt trùng bằng nhiệt, về cơ bản là đóng hộp nhưng trong một chiếc túi mềm. Giống như những túi MRE mà quân đội dùng, nếu bạn từng thấy. Vâng, khẩu phần ăn liền. Chúng giống như những gói hình chữ nhật màu nâu. Đúng vậy, chúng tôi dùng cùng một công nghệ, về cơ bản là một hệ thống đóng hộp. Một nồi áp suất khổng lồ, bạn tiêu diệt mọi vi khuẩn bằng nhiệt và áp suất.",
+  "audio": "audio/nasa-space-food.mp3",
+  "dur": 52.98,
+  "src": {
+   "name": "NASA · Houston We Have a Podcast",
+   "url": "https://www.nasa.gov/podcasts/houston-we-have-a-podcast/space-food/",
+   "date": "2017-07",
+   "credit": "Tập 4 “Space Food”. Dẫn chương trình: Gary Jordan. Khách mời: Takiyah Sirmons, nhà khoa học thực phẩm, Trung tâm Vũ trụ Johnson (NASA). Lời văn theo bản ghi chính thức của NASA, chỉnh theo lời nói thực tế.",
+   "license": "Phạm vi công cộng (NASA)"
+  },
+  "fmt": "podcast",
+  "g": [
+   {
+    "p": "v",
+    "i": "/prɪˈzɝvɪŋ/",
+    "m": "bảo quản"
+   },
+   {
+    "p": "n",
+    "i": "/rɪˈfrɪdʒəˌreɪtɚz/",
+    "m": "tủ lạnh"
+   },
+   {
+    "p": "n",
+    "i": "/ˈfrizɚz/",
+    "m": "tủ đông"
+   },
+   {
+    "p": "adv",
+    "i": "/ɪˈsɛnʃəli/",
+    "m": "về cơ bản, về bản chất"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈflɛksəbəl/",
+    "m": "mềm dẻo, dễ uốn"
+   },
+   {
+    "p": "adj",
+    "i": "/rɛkˈtæŋɡjəlɚ/",
+    "m": "hình chữ nhật"
+   },
+   {
+    "p": "n",
+    "i": "/ˈprɛʃɚ/",
+    "m": "áp suất (pressure cooker: nồi áp suất)"
+   },
+   {
+    "p": "n",
+    "i": "/bækˈtɪriə/",
+    "m": "vi khuẩn"
+   }
+  ]
+ },
+ {
+  "id": "nasa-space-laundry-c1",
+  "level": "c1",
+  "topic": "daily",
+  "kind": "news",
+  "title": "Space Hygiene: Clothes Without a Washing Machine",
+  "vi": "Vệ sinh ngoài không gian: Quần áo khi không có máy giặt",
+  "sents": [
+   "I have a lot of [laundry] to do, for sure.",
+   "And, I mean, honestly, like maybe two times I’ll wear a shirt, but then it’s going right in the wash.",
+   "That’s kinda me.",
+   "What is it like in space?",
+   "For space, they have their daily wear, they also get exercise clothing and [sleepwear].",
+   "But, they definitely do not get to change it every day.",
+   "Your shirt, your daily shirt is one every seven days.",
+   "Underwear’s every one to two days, I mean two to three days for underwear, you’re gonna re-wear it.",
+   "And then your exercise clothes, again, usually one every five days, and you’re just hanging that up to dry when it’s all sweaty and then you get that [reclaimed] and you’re gonna re-wear it.",
+   "But again, space or [stowage], let me be careful with the word I use.",
+   "Stowage is a very [complicated] thing on the space station.",
+   "You do not have a lot of space.",
+   "So, we really have to be [mindful] of that.",
+   "So, your towel, like we mentioned, the towels, you get one and you have to [reuse] them.",
+   "So, same thing with your clothes.",
+   "And, there is no washing machine.",
+   "So, after you can’t use it anymore, you’re gonna be throwing it away."
+  ],
+  "times": [
+   [
+    0.18,
+    2.81
+   ],
+   [
+    2.98,
+    9.42
+   ],
+   [
+    9.32,
+    10.38
+   ],
+   [
+    10.28,
+    11.39
+   ],
+   [
+    11.46,
+    17.17
+   ],
+   [
+    18.02,
+    22.17
+   ],
+   [
+    22.36,
+    25.67
+   ],
+   [
+    26.76,
+    32.55
+   ],
+   [
+    33.04,
+    43.11
+   ],
+   [
+    43.66,
+    48.06
+   ],
+   [
+    47.96,
+    52.36
+   ],
+   [
+    52.26,
+    53.98
+   ],
+   [
+    53.88,
+    56.82
+   ],
+   [
+    56.72,
+    60.46
+   ],
+   [
+    60.36,
+    61.95
+   ],
+   [
+    62.08,
+    64.09
+   ],
+   [
+    65.58,
+    70.05
+   ]
+  ],
+  "tr": "Tôi có cả đống đồ cần giặt, chắc chắn rồi. Và, nói thật, có lẽ tôi mặc một chiếc áo hai lần là nó vào thẳng máy giặt. Tôi là vậy đó. Còn ngoài không gian thì sao? Ngoài không gian, họ có quần áo mặc hằng ngày, họ cũng có đồ tập thể dục và đồ ngủ. Nhưng chắc chắn họ không được thay đồ mỗi ngày. Áo của bạn, chiếc áo mặc hằng ngày, là bảy ngày một chiếc. Đồ lót thì một đến hai ngày, à không, hai đến ba ngày một bộ, và bạn sẽ mặc lại nó. Còn đồ tập thì thường là năm ngày một bộ, và bạn chỉ việc treo lên cho khô khi nó ướt đẫm mồ hôi, rồi phần nước đó được thu hồi lại, và bạn sẽ mặc lại. Nhưng một lần nữa, chỗ trống hay chỗ cất đồ — để tôi cẩn thận với từ mình dùng. Việc cất xếp đồ đạc là chuyện rất phức tạp trên trạm vũ trụ. Bạn không có nhiều chỗ. Vì thế chúng tôi thật sự phải lưu tâm đến điều đó. Như khăn tắm chẳng hạn, như chúng tôi đã nói, mỗi người được một chiếc và phải dùng đi dùng lại. Quần áo cũng vậy. Và không có máy giặt. Nên khi không thể dùng được nữa, bạn sẽ vứt nó đi.",
+  "audio": "audio/nasa-space-laundry.mp3",
+  "dur": 70.3,
+  "src": {
+   "name": "NASA · Houston We Have a Podcast",
+   "url": "https://www.nasa.gov/podcasts/houston-we-have-a-podcast/space-hygiene/",
+   "date": "2020-05-15",
+   "credit": "Tập 144 “Space Hygiene”. Dẫn chương trình: Gary Jordan. Khách mời: Elisca Hicks và Mike Berrill, giảng viên huấn luyện hệ thống phi hành đoàn, Trung tâm Vũ trụ Johnson (NASA). Lời văn theo bản ghi chính thức của NASA.",
+   "license": "Phạm vi công cộng (NASA)"
+  },
+  "fmt": "podcast",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈlɔndri/",
+    "m": "quần áo cần giặt"
+   },
+   {
+    "p": "n",
+    "i": "/ˈslipˌwɛr/",
+    "m": "đồ ngủ"
+   },
+   {
+    "p": "v",
+    "i": "/rɪˈkleɪmd/",
+    "m": "được thu hồi (để tái chế)"
+   },
+   {
+    "p": "n",
+    "i": "/ˈstoʊɪdʒ/",
+    "m": "việc cất xếp đồ, chỗ chứa đồ"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈkɑmpləˌkeɪtɪd/",
+    "m": "phức tạp"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈmaɪndfəl/",
+    "m": "lưu tâm, để ý"
+   },
+   {
+    "p": "v",
+    "i": "/riˈjuz/",
+    "m": "dùng lại, tái sử dụng"
+   }
+  ]
+ },
+ {
+  "id": "noaa-ocean-lessons-c1",
+  "level": "c1",
+  "topic": "education",
+  "kind": "news",
+  "title": "NOAA Ocean Podcast: Lessons from Kindergarten to High School",
+  "vi": "Podcast Đại dương NOAA: Bài học từ mẫu giáo đến trung học",
+  "sents": [
+   "I’d like to take a closer look at the last one you mentioned, Oysters in the Chesapeake.",
+   "What would [educators] expect to find if they go to the education section of the Ocean Service website and select the Oysters in the Chesapeake learning [sequence]?",
+   "They’re going to find three primary units of organization: an [elementary] unit, middle school unit, and a high school unit.",
+   "Within each one of those units are [modules] that are organized according to grade level.",
+   "Each one of those grade-level bands is going to focus on a different aspect of the world [relating] to oysters.",
+   "We’re just using the oyster as a model here, and this model could be expanded out to almost any different kind of [organism] in the ecosystems they live in.",
+   "For example, for [kindergarten], we’re really looking at understanding water and water quality that the oyster lives in.",
+   "When you get to higher grade bands, we’re trying to understand more about the animal itself, and sort of how they live in their [ecosystem]."
+  ],
+  "times": [
+   [
+    0.18,
+    4.37
+   ],
+   [
+    4.52,
+    12.79
+   ],
+   [
+    13.2,
+    22.23
+   ],
+   [
+    22.4,
+    27.97
+   ],
+   [
+    28.16,
+    38.81
+   ],
+   [
+    39.14,
+    48.53
+   ],
+   [
+    48.64,
+    57.17
+   ],
+   [
+    57.42,
+    68.41
+   ]
+  ],
+  "tr": "Tôi muốn tìm hiểu kỹ hơn về chương trình cuối cùng anh vừa nhắc tới, “Hàu ở vịnh Chesapeake”. Giáo viên có thể mong đợi tìm thấy gì nếu họ vào mục giáo dục trên trang web của Cục Đại dương và chọn chuỗi bài học “Hàu ở vịnh Chesapeake”? Họ sẽ thấy ba phần chính: một phần cho bậc tiểu học, một phần cho trung học cơ sở và một phần cho trung học phổ thông. Trong mỗi phần có các học phần được sắp xếp theo khối lớp. Mỗi nhóm khối lớp sẽ tập trung vào một khía cạnh khác nhau của thế giới liên quan đến con hàu. Chúng tôi chỉ dùng con hàu làm mô hình ở đây, và mô hình này có thể mở rộng ra cho hầu như bất kỳ loài sinh vật nào khác trong hệ sinh thái nơi chúng sống. Ví dụ, ở bậc mẫu giáo, chúng tôi thật sự chú trọng vào việc tìm hiểu về nước và chất lượng nước nơi con hàu sinh sống. Khi lên các khối lớp cao hơn, chúng tôi cố gắng tìm hiểu thêm về bản thân con vật, và đại loại là cách chúng sống trong hệ sinh thái của mình.",
+  "audio": "audio/noaa-ocean-lessons.mp3",
+  "dur": 68.65,
+  "src": {
+   "name": "NOAA Ocean Podcast",
+   "url": "https://oceanservice.noaa.gov/podcast/apr20/education-resources.html",
+   "date": "2020-04",
+   "credit": "Tập 34 “Education Resources”, Cục Đại dương Quốc gia (NOAA). Khách mời: Bruce Moravchik, điều phối viên chương trình giáo dục của NOAA. Lời văn theo bản ghi chính thức của NOAA, chỉnh theo lời nói thực tế.",
+   "license": "Phạm vi công cộng (NOAA)"
+  },
+  "fmt": "interview",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈɛdʒəˌkeɪtɚz/",
+    "m": "nhà giáo dục, giáo viên"
+   },
+   {
+    "p": "n",
+    "i": "/ˈsikwəns/",
+    "m": "chuỗi (bài học)"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌɛləˈmɛntəri/",
+    "m": "(bậc) tiểu học"
+   },
+   {
+    "p": "n",
+    "i": "/ˈmɑdʒulz/",
+    "m": "học phần"
+   },
+   {
+    "p": "v",
+    "i": "/rɪˈleɪtɪŋ/",
+    "m": "liên quan (đến)"
+   },
+   {
+    "p": "n",
+    "i": "/ˈɔrɡəˌnɪzəm/",
+    "m": "sinh vật"
+   },
+   {
+    "p": "n",
+    "i": "/ˈkɪndɚˌɡɑrtən/",
+    "m": "mẫu giáo"
+   },
+   {
+    "p": "n",
+    "i": "/ˈikoʊˌsɪstəm/",
+    "m": "hệ sinh thái"
+   }
+  ]
+ },
+ {
+  "id": "noaa-ocean-today-c1",
+  "level": "c1",
+  "topic": "media",
+  "kind": "news",
+  "title": "NOAA Ocean Podcast: Making Science Videos",
+  "vi": "Podcast Đại dương NOAA: Làm video khoa học",
+  "sents": [
+   "So what’s your role in creating Ocean Today videos?",
+   "My job is to work with the amazing team that we have here at NOAA to develop videos that spark [curiosity] and wonder with our audience.",
+   "We focus on ocean [literacy], what’s happening in the ocean, and our [interaction] with the ocean.",
+   "So I’m learning something new every single day and I think one of the most interesting and fun aspects of my job is to figure out how to take complex science, create short videos that could be one to three minutes long, that [simplify] the science, and then [integrate] some fun and exciting aspects of how those are presented.",
+   "Because I’m [convinced] that if they’re not fun to watch and [engaging] and highly professional, it won’t draw as many people or draw them in to the excitement of everything that’s happening in the ocean."
+  ],
+  "times": [
+   [
+    0.18,
+    3.37
+   ],
+   [
+    3.98,
+    16.69
+   ],
+   [
+    16.96,
+    23.68
+   ],
+   [
+    23.58,
+    49.3
+   ],
+   [
+    49.2,
+    62.69
+   ]
+  ],
+  "tr": "Vậy vai trò của anh trong việc làm các video Ocean Today là gì? Công việc của tôi là làm việc với đội ngũ tuyệt vời mà chúng tôi có ở NOAA để phát triển những video khơi dậy sự tò mò và cảm giác kỳ diệu nơi khán giả. Chúng tôi tập trung vào hiểu biết về đại dương, những gì đang diễn ra trong đại dương, và sự tương tác của chúng ta với đại dương. Vì vậy ngày nào tôi cũng học được điều mới, và tôi nghĩ một trong những khía cạnh thú vị và vui nhất trong công việc của tôi là tìm cách lấy những kiến thức khoa học phức tạp, làm thành những video ngắn, có thể chỉ dài một đến ba phút, giúp đơn giản hóa khoa học, rồi lồng ghép những yếu tố vui nhộn và hấp dẫn vào cách trình bày. Bởi vì tôi tin chắc rằng nếu video không vui, không cuốn hút và không thật chuyên nghiệp, thì nó sẽ không thu hút được nhiều người, hay không kéo họ vào sự hào hứng trước mọi điều đang diễn ra trong đại dương.",
+  "audio": "audio/noaa-ocean-today.mp3",
+  "dur": 62.93,
+  "src": {
+   "name": "NOAA Ocean Podcast",
+   "url": "https://oceanservice.noaa.gov/podcast/mar21/nop44-ocean-today.html",
+   "date": "2021-03",
+   "credit": "Tập 44 “Explore Your Ocean with NOAA Ocean Today”. Dẫn chương trình: Troy Kitch. Khách mời: Kurt Mann, nhà sản xuất điều hành chương trình video NOAA Ocean Today. Lời văn theo bản ghi chính thức của NOAA, chỉnh theo lời nói thực tế.",
+   "license": "Phạm vi công cộng (NOAA)"
+  },
+  "fmt": "interview",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˌkjʊriˈɑsəti/",
+    "m": "sự tò mò"
+   },
+   {
+    "p": "n",
+    "i": "/ˈlɪtɚəsi/",
+    "m": "hiểu biết, kiến thức (về một lĩnh vực)"
+   },
+   {
+    "p": "n",
+    "i": "/ˌɪntɚˈækʃən/",
+    "m": "sự tương tác"
+   },
+   {
+    "p": "v",
+    "i": "/ˈsɪmpləˌfaɪ/",
+    "m": "đơn giản hóa"
+   },
+   {
+    "p": "v",
+    "i": "/ˈɪntəˌɡreɪt/",
+    "m": "lồng ghép, tích hợp"
+   },
+   {
+    "p": "adj",
+    "i": "/kənˈvɪnst/",
+    "m": "tin chắc"
+   },
+   {
+    "p": "adj",
+    "i": "/ɪnˈɡeɪdʒɪŋ/",
+    "m": "cuốn hút, hấp dẫn"
+   }
+  ]
+ },
+ {
+  "id": "noaa-population-center-c1",
+  "level": "c1",
+  "topic": "society",
+  "kind": "news",
+  "title": "NOAA Ocean Podcast: How America's Population Moved West",
+  "vi": "Podcast Đại dương NOAA: Dân số nước Mỹ dịch chuyển về phía tây",
+  "sents": [
+   "Where was the first center of population?",
+   "The first center of population was actually on the eastern shore of Maryland in Kent County back in 1790.",
+   "That was the center of the 13 original [colonies].",
+   "Over the [intervening] years, it’s moved west, really all the way through about 1920, pretty much due west.",
+   "And then, starting about 100 years ago, it started to move southwest.",
+   "It’s moved west over time through Maryland and then into West Virginia, Ohio, Indiana, Illinois, and then into Missouri.",
+   "Over the years, its location has been affected by the changing times as patterns of [migration] have changed and our transportation networks have evolved.",
+   "Think about the impact of the Transcontinental Railroad in 1869.",
+   "Or the [interstate] highway system that was built in the 20th century.",
+   "It allowed people to move west, and people did move west until about 1920.",
+   "But for the last 100 years or so, the center of populations have been [trending] to the southwest, and that’s really due to the rise of the growth in population in the Southwest, in the Sun Belt.",
+   "This was supported by the [advent] of technologies like air conditioning and us building water [infrastructure].",
+   "Now, that westward growth has slowed in recent decades, and now that we’re facing droughts and things like power grid [disruptions], we’ll see if those trends continue, if people continue to live in those places or if they need to move, start moving elsewhere."
+  ],
+  "times": [
+   [
+    0.18,
+    2.19
+   ],
+   [
+    2.32,
+    8.83
+   ],
+   [
+    8.78,
+    12.05
+   ],
+   [
+    12.26,
+    18.71
+   ],
+   [
+    18.84,
+    23.27
+   ],
+   [
+    23.84,
+    31.97
+   ],
+   [
+    31.96,
+    40.31
+   ],
+   [
+    40.4,
+    44.56
+   ],
+   [
+    44.46,
+    48.45
+   ],
+   [
+    48.5,
+    55.07
+   ],
+   [
+    55.26,
+    66.03
+   ],
+   [
+    66.08,
+    72.63
+   ],
+   [
+    73.16,
+    85.67
+   ]
+  ],
+  "tr": "Trung tâm dân số đầu tiên nằm ở đâu? Trung tâm dân số đầu tiên thật ra nằm trên bờ biển phía đông của bang Maryland, ở hạt Kent, vào năm 1790. Đó là trung tâm của 13 thuộc địa ban đầu. Trong những năm sau đó, nó dịch chuyển về phía tây, gần như thẳng hướng tây, cho đến tận khoảng năm 1920. Rồi bắt đầu từ khoảng 100 năm trước, nó bắt đầu dịch chuyển về phía tây nam. Theo thời gian, nó đã dịch chuyển về phía tây, qua Maryland rồi vào Tây Virginia, Ohio, Indiana, Illinois, và sau đó vào Missouri. Qua nhiều năm, vị trí của nó chịu ảnh hưởng của thời cuộc đổi thay, khi các xu hướng di cư thay đổi và mạng lưới giao thông của chúng ta phát triển. Hãy nghĩ đến tác động của tuyến Đường sắt Xuyên lục địa năm 1869. Hay hệ thống đường cao tốc liên bang được xây dựng trong thế kỷ 20. Chúng cho phép người dân di chuyển về phía tây, và người dân đã thực sự chuyển về phía tây cho đến khoảng năm 1920. Nhưng trong khoảng 100 năm qua, trung tâm dân số có xu hướng dịch về phía tây nam, và đó thực sự là do dân số tăng ở vùng Tây Nam, vùng Vành đai Mặt trời. Điều này được hỗ trợ nhờ sự ra đời của những công nghệ như máy điều hòa không khí và việc chúng ta xây dựng hạ tầng cấp nước. Giờ đây, đà tăng trưởng về phía tây đã chậm lại trong những thập kỷ gần đây, và khi chúng ta đang đối mặt với hạn hán và những vấn đề như sự cố lưới điện, chúng ta sẽ xem liệu những xu hướng đó có tiếp diễn không, liệu người dân có tiếp tục sống ở những nơi đó hay họ sẽ cần chuyển đi, bắt đầu chuyển đến nơi khác.",
+  "audio": "audio/noaa-population-center.mp3",
+  "dur": 85.92,
+  "src": {
+   "name": "NOAA Ocean Podcast",
+   "url": "https://oceanservice.noaa.gov/podcast/sep22/nop58-center-population.html",
+   "date": "2022-09",
+   "credit": "Tập 58 “Capturing Snapshots of the U.S. Population”. Dẫn chương trình: Marissa Anderson. Khách mời: Galen Scott, Cơ quan Đo đạc Trắc địa Quốc gia (NOAA). Lời văn theo bản ghi chính thức của NOAA, chỉnh theo lời nói thực tế.",
+   "license": "Phạm vi công cộng (NOAA)"
+  },
+  "fmt": "interview",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈkɑləniz/",
+    "m": "thuộc địa"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌɪntɚˈvinɪŋ/",
+    "m": "(khoảng thời gian) xen giữa, sau đó"
+   },
+   {
+    "p": "n",
+    "i": "/maɪˈɡreɪʃən/",
+    "m": "sự di cư"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈɪntɚˌsteɪt/",
+    "m": "liên bang, giữa các bang"
+   },
+   {
+    "p": "v",
+    "i": "/ˈtrɛndɪŋ/",
+    "m": "có xu hướng (dịch chuyển)"
+   },
+   {
+    "p": "n",
+    "i": "/ˈædvɛnt/",
+    "m": "sự ra đời, sự xuất hiện"
+   },
+   {
+    "p": "n",
+    "i": "/ˈɪnfrəˌstrʌktʃɚ/",
+    "m": "cơ sở hạ tầng"
+   },
+   {
+    "p": "n",
+    "i": "/dɪsˈrʌpʃənz/",
+    "m": "sự gián đoạn, sự cố"
+   }
+  ]
+ },
+ {
+  "id": "reagan-challenger-c1",
+  "level": "c1",
+  "topic": "society",
+  "kind": "news",
+  "title": "Reagan's Challenger Address (1986): We're Still Pioneers",
+  "vi": "Diễn văn của Reagan về tàu Challenger (1986): Chúng ta vẫn là những người tiên phong",
+  "sents": [
+   "We've grown used to wonders in this century.",
+   "It's hard to [dazzle] us.",
+   "But for 25 years the United States space program has been doing just that.",
+   "We've grown used to the idea of space, and perhaps we forget that we've only just begun.",
+   "We're still [pioneers].",
+   "They, the members of the Challenger crew, were pioneers.",
+   "And I want to say something to the schoolchildren of America who were watching the live [coverage] of the shuttle's takeoff.",
+   "I know it's hard to understand, but sometimes painful things like this happen.",
+   "It's all part of the process of exploration and [discovery].",
+   "It's all part of taking a chance and expanding man's [horizons].",
+   "The future doesn't belong to the faint-hearted; it belongs to the [brave].",
+   "The Challenger crew was pulling us into the future, and we'll continue to follow them.",
+   "I've always had great faith in and respect for our space program, and what happened today does nothing to [diminish] it.",
+   "We don't hide our space program.",
+   "We don't keep secrets and cover things up.",
+   "We do it all [upfront] and in public.",
+   "That's the way freedom is, and we wouldn't change it for a minute."
+  ],
+  "times": [
+   [
+    0.18,
+    2.57
+   ],
+   [
+    2.84,
+    4.47
+   ],
+   [
+    4.7,
+    9.13
+   ],
+   [
+    9.38,
+    15.05
+   ],
+   [
+    15.38,
+    16.73
+   ],
+   [
+    17.5,
+    21.05
+   ],
+   [
+    21.74,
+    27.43
+   ],
+   [
+    27.9,
+    32.55
+   ],
+   [
+    32.9,
+    36.11
+   ],
+   [
+    36.64,
+    41.01
+   ],
+   [
+    42.04,
+    46.53
+   ],
+   [
+    47.04,
+    52.65
+   ],
+   [
+    53.64,
+    60.49
+   ],
+   [
+    60.74,
+    63.13
+   ],
+   [
+    63.08,
+    65.39
+   ],
+   [
+    65.78,
+    68.23
+   ],
+   [
+    68.76,
+    71.91
+   ]
+  ],
+  "tr": "Chúng ta đã quen với những điều kỳ diệu trong thế kỷ này. Thật khó để làm chúng ta choáng ngợp. Nhưng suốt 25 năm qua, chương trình không gian của Hoa Kỳ đã làm được đúng điều đó. Chúng ta đã quen với ý niệm về không gian, và có lẽ chúng ta quên rằng mình chỉ mới bắt đầu. Chúng ta vẫn là những người tiên phong. Họ, các thành viên phi hành đoàn Challenger, là những người tiên phong. Và tôi muốn nói đôi điều với các em học sinh trên khắp nước Mỹ, những em đã xem truyền hình trực tiếp cảnh tàu con thoi cất cánh. Tôi biết điều này thật khó hiểu, nhưng đôi khi những chuyện đau lòng như thế này vẫn xảy ra. Tất cả đều là một phần của quá trình khám phá và phát hiện. Tất cả đều là một phần của việc dám mạo hiểm và mở rộng tầm nhìn của con người. Tương lai không thuộc về những kẻ nhút nhát; nó thuộc về những người dũng cảm. Phi hành đoàn Challenger đã kéo chúng ta tiến vào tương lai, và chúng ta sẽ tiếp tục đi theo họ. Tôi luôn tin tưởng và tôn trọng sâu sắc chương trình không gian của chúng ta, và những gì xảy ra hôm nay không hề làm giảm đi điều đó. Chúng ta không che giấu chương trình không gian của mình. Chúng ta không giữ bí mật hay che đậy mọi chuyện. Chúng ta làm mọi việc một cách công khai, minh bạch. Tự do là như thế, và chúng ta sẽ không thay đổi điều đó dù chỉ một phút.",
+  "audio": "audio/reagan-challenger.mp3",
+  "dur": 72.15,
+  "src": {
+   "name": "Cục Lưu trữ Quốc gia Hoa Kỳ · Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:President_Ronald_Reagan%27s_Address_to_the_Nation_on_the_Explosion_of_The_Space_Shuttle_Challenger_from_the_Oval_Office_-_DPLA_-_0f2ec85660d45e2ed94bb8dc3579d2e4.mp3",
+   "date": "1986-01-28",
+   "credit": "Tổng thống Ronald Reagan — Diễn văn gửi quốc dân về thảm họa tàu con thoi Challenger, Phòng Bầu dục, 28/1/1986. Bản ghi âm của Cơ quan Truyền thông Nhà Trắng. Lời văn theo The American Presidency Project (UC Santa Barbara).",
+   "license": "Phạm vi công cộng (tác phẩm của Chính phủ Hoa Kỳ)"
+  },
+  "fmt": "speech",
+  "g": [
+   {
+    "p": "v",
+    "i": "/ˈdæzəl/",
+    "m": "làm choáng ngợp, làm lóa mắt"
+   },
+   {
+    "p": "n",
+    "i": "/ˌpaɪəˈnɪrz/",
+    "m": "người tiên phong"
+   },
+   {
+    "p": "n",
+    "i": "/ˈkʌvərɪdʒ/",
+    "m": "sự đưa tin, phát sóng (trực tiếp)"
+   },
+   {
+    "p": "n",
+    "i": "/dɪˈskʌvəri/",
+    "m": "sự phát hiện, khám phá"
+   },
+   {
+    "p": "n",
+    "i": "/həˈraɪzənz/",
+    "m": "tầm nhìn, chân trời"
+   },
+   {
+    "p": "adj",
+    "i": "/breɪv/",
+    "m": "dũng cảm (the brave: người dũng cảm)"
+   },
+   {
+    "p": "v",
+    "i": "/dɪˈmɪnɪʃ/",
+    "m": "làm giảm bớt"
+   },
+   {
+    "p": "adv",
+    "i": "/ˈʌpˈfrʌnt/",
+    "m": "công khai, thẳng thắn"
+   }
+  ]
+ },
+ {
   "id": "voa-mars-helicopter-c1",
   "level": "c1",
   "topic": "science",
@@ -5394,6 +9284,336 @@
     "p": "adv",
     "i": "/ˈstɛdəli/",
     "m": "vững vàng, đều đặn"
+   }
+  ]
+ },
+ {
+  "id": "ike-farewell-c2",
+  "level": "c2",
+  "topic": "politics",
+  "kind": "news",
+  "title": "Eisenhower's Farewell Address (1961): The Military-Industrial Complex",
+  "vi": "Diễn văn từ biệt của Eisenhower (1961): Tổ hợp công nghiệp – quân sự",
+  "sents": [
+   "This [conjunction] of an immense military establishment and a large arms industry is new in the American experience.",
+   "The total influence — economic, political, even spiritual — is felt in every city, every State house, every office of the Federal government.",
+   "We recognize the imperative need for this development.",
+   "Yet we must not fail to comprehend its grave [implications].",
+   "Our [toil], resources and livelihood are all involved; so is the very structure of our society.",
+   "In the councils of government, we must guard against the [acquisition] of [unwarranted] influence, whether sought or unsought, by the military-industrial complex.",
+   "The potential for the disastrous rise of misplaced power exists and will [persist].",
+   "We must never let the weight of this combination endanger our [liberties] or democratic processes.",
+   "We should take nothing for granted.",
+   "Only an alert and knowledgeable [citizenry] can compel the proper meshing of the huge industrial and military machinery of defense with our peaceful methods and goals, so that security and liberty may [prosper] together."
+  ],
+  "times": [
+   [
+    0.18,
+    7.75
+   ],
+   [
+    9.02,
+    18.97
+   ],
+   [
+    20.0,
+    23.19
+   ],
+   [
+    23.18,
+    28.27
+   ],
+   [
+    28.76,
+    35.81
+   ],
+   [
+    36.86,
+    48.11
+   ],
+   [
+    48.58,
+    54.55
+   ],
+   [
+    55.5,
+    61.23
+   ],
+   [
+    61.9,
+    63.55
+   ],
+   [
+    64.54,
+    80.51
+   ]
+  ],
+  "tr": "Sự kết hợp giữa một bộ máy quân sự khổng lồ và một ngành công nghiệp vũ khí lớn là điều mới mẻ trong lịch sử nước Mỹ. Tầm ảnh hưởng toàn diện của nó — về kinh tế, chính trị, thậm chí cả tinh thần — được cảm nhận ở mọi thành phố, mọi tòa nghị viện bang, mọi cơ quan của chính phủ liên bang. Chúng ta thừa nhận nhu cầu cấp thiết của sự phát triển này. Nhưng chúng ta không được phép không hiểu những hệ lụy nghiêm trọng của nó. Công sức lao động, tài nguyên và sinh kế của chúng ta đều bị cuốn vào; ngay cả cấu trúc xã hội của chúng ta cũng vậy. Trong các cơ quan chính quyền, chúng ta phải đề phòng việc tổ hợp công nghiệp – quân sự giành lấy ảnh hưởng không chính đáng, dù nó có chủ ý tìm kiếm hay không. Nguy cơ quyền lực đặt sai chỗ trỗi dậy một cách tai hại đang tồn tại và sẽ còn kéo dài. Chúng ta không bao giờ được để sức nặng của sự kết hợp này đe dọa các quyền tự do hay các tiến trình dân chủ của chúng ta. Chúng ta không nên coi bất cứ điều gì là đương nhiên. Chỉ có những công dân tỉnh táo và hiểu biết mới có thể buộc cỗ máy quốc phòng công nghiệp và quân sự khổng lồ ăn khớp đúng cách với những phương thức và mục tiêu hòa bình của chúng ta, để an ninh và tự do cùng nhau thịnh vượng.",
+  "audio": "audio/ike-farewell.mp3",
+  "dur": 80.74,
+  "src": {
+   "name": "Thư viện Tổng thống Eisenhower · Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Eisenhower_farewell_address.ogg",
+   "date": "1961-01-17",
+   "credit": "Tổng thống Dwight D. Eisenhower — Diễn văn từ biệt gửi nhân dân Mỹ, phát thanh và truyền hình từ Phòng Bầu dục, 17/1/1961. Lời văn theo The American Presidency Project (UC Santa Barbara).",
+   "license": "Phạm vi công cộng (tác phẩm của Chính phủ Hoa Kỳ)"
+  },
+  "fmt": "speech",
+  "g": [
+   {
+    "p": "n",
+    "i": "/kənˈdʒʌŋkʃən/",
+    "m": "sự kết hợp"
+   },
+   {
+    "p": "n",
+    "i": "/ˌɪmpləˈkeɪʃənz/",
+    "m": "hệ lụy, hàm ý"
+   },
+   {
+    "p": "n",
+    "i": "/tɔɪl/",
+    "m": "công sức lao động vất vả"
+   },
+   {
+    "p": "n",
+    "i": "/ˌækwəˈzɪʃən/",
+    "m": "sự giành được, thu được"
+   },
+   {
+    "p": "adj",
+    "i": "/ʌnˈwɔrəntɪd/",
+    "m": "không chính đáng, vô căn cứ"
+   },
+   {
+    "p": "v",
+    "i": "/pɚˈsɪst/",
+    "m": "kéo dài, dai dẳng"
+   },
+   {
+    "p": "n",
+    "i": "/ˈlɪbɚtiz/",
+    "m": "các quyền tự do"
+   },
+   {
+    "p": "n",
+    "i": "/ˈsɪtəzənri/",
+    "m": "toàn thể công dân"
+   },
+   {
+    "p": "v",
+    "i": "/ˈprɑspɚ/",
+    "m": "thịnh vượng, phát đạt"
+   }
+  ]
+ },
+ {
+  "id": "jfk-rice-space-jobs-c2",
+  "level": "c2",
+  "topic": "economy",
+  "kind": "news",
+  "title": "JFK at Rice University (1962): New Jobs on the New Frontier",
+  "vi": "JFK tại Đại học Rice (1962): Việc làm mới trên biên cương mới",
+  "sents": [
+   "And finally, the space effort itself, while still in its [infancy], has already created a great number of new companies, and tens of thousands of new jobs.",
+   "Space and related industries are [generating] new demands in investment and skilled [personnel], and this city and this State, and this region, will share greatly in this growth.",
+   "What was once the furthest [outpost] on the old frontier of the West will be the furthest outpost on the new frontier of science and space.",
+   "Houston, your City of Houston, with its Manned Spacecraft Center, will become the heart of a large scientific and [engineering] community.",
+   "During the next five years the National Aeronautics and Space Administration expects to double the number of scientists and engineers in this area, to increase its [outlays] for salaries and [expenses] to $60 million a year; to invest some $200 million in plant and laboratory facilities; and to direct or contract for new space efforts over $1 billion from this Center in this City."
+  ],
+  "times": [
+   [
+    0.18,
+    11.07
+   ],
+   [
+    11.82,
+    24.63
+   ],
+   [
+    24.9,
+    34.75
+   ],
+   [
+    35.56,
+    50.49
+   ],
+   [
+    50.9,
+    79.01
+   ]
+  ],
+  "tr": "Và cuối cùng, bản thân nỗ lực chinh phục không gian, dù vẫn đang ở giai đoạn sơ khai, đã tạo ra rất nhiều công ty mới và hàng chục nghìn việc làm mới. Ngành không gian và các ngành liên quan đang tạo ra những nhu cầu mới về vốn đầu tư và nhân lực lành nghề, và thành phố này, bang này, khu vực này sẽ được hưởng rất nhiều từ sự tăng trưởng ấy. Nơi từng là tiền đồn xa nhất trên biên cương cũ của miền Tây sẽ trở thành tiền đồn xa nhất trên biên cương mới của khoa học và không gian. Houston, thành phố Houston của các bạn, với Trung tâm Tàu vũ trụ có người lái, sẽ trở thành trái tim của một cộng đồng khoa học và kỹ thuật lớn. Trong năm năm tới, Cơ quan Hàng không và Vũ trụ Quốc gia dự kiến tăng gấp đôi số nhà khoa học và kỹ sư ở khu vực này, nâng khoản chi cho lương và chi phí lên 60 triệu đô la mỗi năm, đầu tư khoảng 200 triệu đô la vào nhà xưởng và phòng thí nghiệm, đồng thời trực tiếp điều hành hoặc ký hợp đồng cho các dự án không gian mới trị giá hơn 1 tỉ đô la từ Trung tâm này, tại thành phố này.",
+  "audio": "audio/jfk-rice-space-jobs.mp3",
+  "dur": 79.26,
+  "src": {
+   "name": "Thư viện Tổng thống John F. Kennedy · Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Jfk_rice_university_we_choose_to_go_to_the_moon.ogg",
+   "date": "1962-09-12",
+   "credit": "Tổng thống John F. Kennedy — Diễn văn về nỗ lực chinh phục không gian của quốc gia, Đại học Rice, Houston, 12/9/1962. Lời văn theo The American Presidency Project (UC Santa Barbara).",
+   "license": "Phạm vi công cộng (tác phẩm của Chính phủ Hoa Kỳ)"
+  },
+  "fmt": "speech",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈɪnfənsi/",
+    "m": "giai đoạn sơ khai"
+   },
+   {
+    "p": "v",
+    "i": "/ˈdʒɛnəˌreɪtɪŋ/",
+    "m": "tạo ra, làm phát sinh"
+   },
+   {
+    "p": "n",
+    "i": "/ˌpɝsəˈnɛl/",
+    "m": "nhân sự, nhân lực"
+   },
+   {
+    "p": "n",
+    "i": "/ˈaʊtˌpoʊst/",
+    "m": "tiền đồn"
+   },
+   {
+    "p": "n",
+    "i": "/ˌɛndʒəˈnɪrɪŋ/",
+    "m": "kỹ thuật, ngành kỹ sư"
+   },
+   {
+    "p": "n",
+    "i": "/ˈaʊtˌleɪz/",
+    "m": "khoản chi tiêu"
+   },
+   {
+    "p": "n",
+    "i": "/ɪkˈspɛnsɪz/",
+    "m": "chi phí"
+   }
+  ]
+ },
+ {
+  "id": "nasa-space-food-c2",
+  "level": "c2",
+  "topic": "food",
+  "kind": "news",
+  "title": "Space Food: Meals Without a Fridge",
+  "vi": "Đồ ăn trong không gian: Bữa ăn không cần tủ lạnh",
+  "sents": [
+   "It’s one way of preserving a food product.",
+   "So everything that we send to the International Space Station, it has to be shelf-stable.",
+   "We don’t have refrigerators.",
+   "We don’t have freezers.",
+   "We only had that for a short period of time during Skylab days, and that was like our early [stab] at a space station-type vehicle.",
+   "Right now, we don’t have the power to support those type of [preservation], so refrigerators or freezers.",
+   "So everything is shelf-stable, meaning that we have to preserve the foods before we send them off Earth.",
+   "So the primary methods are thermostabilized, which is [essentially] canning, but in a flexible pouch.",
+   "So if you’ve seen MRE [pouches] that the military uses.",
+   "Yeah, meals ready to eat.",
+   "They’re just like these brown [rectangular] packages.",
+   "Yeah, so we use the same technology, basically a canning system.",
+   "So a giant pressure [cooker], you kill any [bacteria] using heat as well as pressure."
+  ],
+  "times": [
+   [
+    0.18,
+    2.27
+   ],
+   [
+    2.34,
+    6.33
+   ],
+   [
+    6.68,
+    7.98
+   ],
+   [
+    7.88,
+    8.92
+   ],
+   [
+    8.82,
+    16.22
+   ],
+   [
+    16.12,
+    23.59
+   ],
+   [
+    23.62,
+    28.64
+   ],
+   [
+    28.54,
+    36.01
+   ],
+   [
+    36.08,
+    39.33
+   ],
+   [
+    39.42,
+    40.46
+   ],
+   [
+    40.36,
+    43.75
+   ],
+   [
+    43.72,
+    47.72
+   ],
+   [
+    47.62,
+    52.75
+   ]
+  ],
+  "tr": "Đó là một cách để bảo quản thực phẩm. Mọi thứ chúng tôi gửi lên Trạm Vũ trụ Quốc tế đều phải bảo quản được ở nhiệt độ thường. Chúng tôi không có tủ lạnh. Chúng tôi không có tủ đông. Chúng tôi chỉ có chúng trong một thời gian ngắn vào thời Skylab, và đó giống như lần thử đầu tiên của chúng tôi với một con tàu kiểu trạm vũ trụ. Hiện nay, chúng tôi không có đủ điện để duy trì những kiểu bảo quản đó, tức là tủ lạnh hay tủ đông. Vì thế mọi thứ đều phải để được ở nhiệt độ thường, nghĩa là chúng tôi phải bảo quản thực phẩm trước khi gửi chúng rời Trái Đất. Các phương pháp chính là tiệt trùng bằng nhiệt, về cơ bản là đóng hộp nhưng trong một chiếc túi mềm. Giống như những túi MRE mà quân đội dùng, nếu bạn từng thấy. Vâng, khẩu phần ăn liền. Chúng giống như những gói hình chữ nhật màu nâu. Đúng vậy, chúng tôi dùng cùng một công nghệ, về cơ bản là một hệ thống đóng hộp. Một nồi áp suất khổng lồ, bạn tiêu diệt mọi vi khuẩn bằng nhiệt và áp suất.",
+  "audio": "audio/nasa-space-food.mp3",
+  "dur": 52.98,
+  "src": {
+   "name": "NASA · Houston We Have a Podcast",
+   "url": "https://www.nasa.gov/podcasts/houston-we-have-a-podcast/space-food/",
+   "date": "2017-07",
+   "credit": "Tập 4 “Space Food”. Dẫn chương trình: Gary Jordan. Khách mời: Takiyah Sirmons, nhà khoa học thực phẩm, Trung tâm Vũ trụ Johnson (NASA). Lời văn theo bản ghi chính thức của NASA, chỉnh theo lời nói thực tế.",
+   "license": "Phạm vi công cộng (NASA)"
+  },
+  "fmt": "podcast",
+  "g": [
+   {
+    "p": "n",
+    "i": "/stæb/",
+    "m": "lần thử, nỗ lực (early stab: thử đầu)"
+   },
+   {
+    "p": "n",
+    "i": "/ˌprɛzɚˈveɪʃən/",
+    "m": "sự bảo quản"
+   },
+   {
+    "p": "adv",
+    "i": "/ɪˈsɛnʃəli/",
+    "m": "về cơ bản, về bản chất"
+   },
+   {
+    "p": "n",
+    "i": "/ˈpaʊtʃɪz/",
+    "m": "túi nhỏ (đựng thực phẩm)"
+   },
+   {
+    "p": "adj",
+    "i": "/rɛkˈtæŋɡjəlɚ/",
+    "m": "hình chữ nhật"
+   },
+   {
+    "p": "n",
+    "i": "/ˈkʊkɚ/",
+    "m": "nồi (pressure cooker: nồi áp suất)"
+   },
+   {
+    "p": "n",
+    "i": "/bækˈtɪriə/",
+    "m": "vi khuẩn"
    }
   ]
  }

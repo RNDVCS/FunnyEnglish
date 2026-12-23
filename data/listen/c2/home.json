@@ -174,5 +174,64 @@
     "m": "vượt qua, xoay xở"
    }
   ]
+ },
+ {
+  "title": "Should Mom Sell the Family Home?",
+  "vi": "Mẹ có nên bán ngôi nhà của gia đình?",
+  "type": "conversation",
+  "sp": [
+   {
+    "n": "Lan",
+    "g": "f"
+   },
+   {
+    "n": "Minh",
+    "g": "m"
+   }
+  ],
+  "text": "A: So, did you manage to broach the subject of selling the house with Mom? B: I tried. She said she'd sooner be carried out of it feet first, which I took as a no. A: Typical. Honestly, the place is far too [cavernous] for one person, and half the rooms smell [musty] because nobody's opened a window since Dad died. B: I know, but you can't blame her for being attached. She's lived there for forty years, and every [alcove] is crammed with keepsakes. A: Keepsakes is a generous word for it. The attic is basically a museum of [paraphernalia] nobody has looked at since the eighties. B: Fair enough, though I suspect it's less about the stuff and more about [relinquishing] her role as the family [matriarch]. A: That's rather perceptive of you. So what do you suggest, then? B: Perhaps we don't push the sale at all. We could help her [revamp] the ground floor so she can live there comfortably, and let her decide in her own time. A: You're far too soft on her. Though I'll admit that forcing her out would probably [backfire] spectacularly. B: Exactly. Nobody in this family has ever responded well to being told what to do.",
+  "tr": "A: Thế anh đã mở lời được chuyện bán nhà với mẹ chưa? B: Anh có thử rồi. Mẹ bảo mẹ thà bị khiêng ra khỏi nhà còn hơn, nên anh hiểu là không. A: Đúng kiểu mẹ. Nói thật, căn nhà quá rộng thênh thang cho một người, mà nửa số phòng có mùi ẩm mốc vì từ khi bố mất chẳng ai mở cửa sổ. B: Anh biết, nhưng em không thể trách mẹ vì quá gắn bó. Mẹ sống ở đó bốn mươi năm rồi, hốc tường nào cũng chất đầy kỷ vật. A: Gọi là kỷ vật thì hơi rộng lượng đấy. Gác mái về cơ bản là một bảo tàng đồ đạc lỉnh kỉnh mà chẳng ai ngó tới từ những năm tám mươi. B: Cũng đúng, nhưng anh ngờ rằng chuyện này không nằm ở đồ đạc mà ở việc mẹ phải buông bỏ vai trò người phụ nữ trụ cột của gia đình. A: Anh nhận xét sâu sắc đấy. Vậy anh đề xuất gì? B: Có lẽ mình đừng thúc ép chuyện bán nhà nữa. Mình có thể giúp mẹ sửa sang tầng trệt để mẹ sống thoải mái, rồi để mẹ tự quyết định khi nào sẵn sàng. A: Anh quá mềm mỏng với mẹ. Dù em thừa nhận ép mẹ rời đi chắc sẽ phản tác dụng một cách ngoạn mục. B: Chính xác. Trong nhà mình chưa ai từng phản ứng tốt khi bị bảo phải làm gì cả.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˈkævərnəs/",
+    "m": "rộng thênh thang, trống trải"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈmʌsti/",
+    "m": "có mùi ẩm mốc"
+   },
+   {
+    "p": "n",
+    "i": "/ˈælkoʊv/",
+    "m": "hốc tường"
+   },
+   {
+    "p": "n",
+    "i": "/ˌpærəfərˈneɪljə/",
+    "m": "đồ đạc lỉnh kỉnh"
+   },
+   {
+    "p": "v",
+    "i": "/rɪˈlɪŋkwɪʃɪŋ/",
+    "m": "từ bỏ, buông bỏ"
+   },
+   {
+    "p": "n",
+    "i": "/ˈmeɪtriˌɑrk/",
+    "m": "người phụ nữ trụ cột gia đình"
+   },
+   {
+    "p": "v",
+    "i": "/riˈvæmp/",
+    "m": "sửa sang, cải tạo"
+   },
+   {
+    "p": "v",
+    "i": "/ˈbækˌfaɪər/",
+    "m": "phản tác dụng"
+   }
+  ]
  }
 ]

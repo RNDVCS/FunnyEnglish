@@ -135,5 +135,64 @@
     "m": "hiện vật trưng bày"
    }
   ]
+ },
+ {
+  "title": "Booking a Class Trip to the Science Museum",
+  "vi": "Đặt chuyến tham quan bảo tàng khoa học cho lớp",
+  "type": "enquiry",
+  "sp": [
+   {
+    "n": "Booking Clerk",
+    "g": "m"
+   },
+   {
+    "n": "Thuy",
+    "g": "f"
+   }
+  ],
+  "text": "A: Good morning, National Science Museum bookings. How can I help? B: Hello, I'm a teacher at Green Hill School. I'd like to book a [visit] for my class. A: Certainly. How many students? B: Thirty-two, aged about thirteen, plus three teachers. We'd like to come on Friday the twentieth of October. A: Let me check. Yes, that's fine. Would you like to add a [workshop]? B: What kinds are there? A: This month there's one on [electricity] and one on space. In the space one, students build a small [rocket]. B: Oh, they'd love that. How much is it? A: Entry is free for schools, and the workshop is three dollars per student. It starts at ten and [lasts] an hour. B: Great. Is there somewhere to eat [packed] lunches? A: Yes, there's a picnic area on the ground floor. B: And can students take [photos]? A: Yes, but not in the planetarium. I'll [email] you a confirmation today.",
+  "tr": "A: Chào buổi sáng, bộ phận đặt chỗ Bảo tàng Khoa học Quốc gia xin nghe. Tôi có thể giúp gì ạ? B: Chào anh, tôi là giáo viên Trường Green Hill. Tôi muốn đặt một chuyến tham quan cho lớp tôi. A: Vâng. Có bao nhiêu học sinh ạ? B: Ba mươi hai em, khoảng mười ba tuổi, cùng ba giáo viên. Chúng tôi muốn đến vào thứ Sáu, ngày hai mươi tháng Mười. A: Để tôi kiểm tra. Vâng, ngày đó được ạ. Chị có muốn thêm một buổi học thực hành không? B: Có những loại nào ạ? A: Tháng này có một buổi về điện và một buổi về vũ trụ. Ở buổi vũ trụ, học sinh sẽ tự làm một tên lửa nhỏ. B: Ồ, các em sẽ thích lắm. Giá bao nhiêu ạ? A: Trường học được vào cửa miễn phí, còn buổi thực hành là ba đô la mỗi học sinh. Buổi học bắt đầu lúc mười giờ và kéo dài một tiếng. B: Tuyệt quá. Có chỗ nào để ăn đồ ăn trưa mang theo không ạ? A: Có, có khu ăn dã ngoại ở tầng trệt. B: Học sinh có được chụp ảnh không ạ? A: Được, nhưng không được chụp trong phòng chiếu thiên văn. Hôm nay tôi sẽ gửi email xác nhận cho chị.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈvɪzɪt/",
+    "m": "chuyến tham quan"
+   },
+   {
+    "p": "n",
+    "i": "/ˈwɝkˌʃɑp/",
+    "m": "buổi học thực hành"
+   },
+   {
+    "p": "n",
+    "i": "/ɪˌlɛkˈtrɪsəti/",
+    "m": "điện"
+   },
+   {
+    "p": "n",
+    "i": "/ˈrɑkɪt/",
+    "m": "tên lửa"
+   },
+   {
+    "p": "v",
+    "i": "/læsts/",
+    "m": "kéo dài"
+   },
+   {
+    "p": "adj",
+    "i": "/pækt/",
+    "m": "mang theo (packed lunch)"
+   },
+   {
+    "p": "n",
+    "i": "/ˈfoʊtoʊz/",
+    "m": "ảnh"
+   },
+   {
+    "p": "v",
+    "i": "/ˈiˌmeɪl/",
+    "m": "gửi email"
+   }
+  ]
  }
 ]

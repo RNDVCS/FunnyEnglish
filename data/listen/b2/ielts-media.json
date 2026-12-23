@@ -135,5 +135,64 @@
     "m": "người xem"
    }
   ]
+ },
+ {
+  "title": "Tickets for a TV Show Recording",
+  "vi": "Đặt vé xem ghi hình chương trình truyền hình",
+  "type": "enquiry",
+  "sp": [
+   {
+    "n": "Audience Services",
+    "g": "m"
+   },
+   {
+    "n": "Quynh",
+    "g": "f"
+   }
+  ],
+  "text": "A: Northside TV Audience Services, Ben speaking. B: Hello. I'd like tickets for a recording of the quiz show Brain Race. A: Of course. Tickets are free, but places are [limited]. Which date would you like? B: Tuesday the eighth, please, for four people. A: Sorry, Tuesday's fully booked, but we have seats on Thursday the tenth. B: Thursday's fine. Oh, wait, make that three. My son's only fourteen. A: Yes, the minimum age is sixteen. Please arrive an hour early for [security] checks. The recording starts at seven and lasts about two and a half hours. B: That's long! Is there an [interval]? A: A short one. Phones must be switched off, and you can't take [photographs] inside. B: Is there a [dress] code? A: Nothing formal, but avoid clothes with large [logos], because they look strange on camera. B: Will we be [visible] when it's [broadcast]? A: Possibly, when the cameras show the audience laughing. Now, the studio is in Media Park, on Canal Street. Can I take your name? B: It's Quynh Do.",
+  "tr": "A: Bộ phận Dịch vụ Khán giả đài Northside TV, Ben nghe đây. B: Chào anh. Tôi muốn đặt vé xem ghi hình chương trình đố vui Brain Race. A: Vâng ạ. Vé miễn phí, nhưng số chỗ có hạn. Chị muốn xem ngày nào? B: Thứ Ba ngày mùng tám, cho bốn người. A: Xin lỗi, thứ Ba đã kín chỗ rồi, nhưng chúng tôi còn chỗ vào thứ Năm ngày mùng mười. B: Thứ Năm cũng được. À, khoan đã, cho tôi ba người thôi. Con trai tôi mới mười bốn tuổi. A: Đúng vậy, độ tuổi tối thiểu là mười sáu. Chị vui lòng đến sớm một tiếng để kiểm tra an ninh. Buổi ghi hình bắt đầu lúc bảy giờ và kéo dài khoảng hai tiếng rưỡi. B: Lâu thế! Có giờ nghỉ giữa chừng không anh? A: Có một lần nghỉ ngắn. Điện thoại phải tắt, và chị không được chụp ảnh bên trong. B: Có quy định về trang phục không? A: Không cần trang trọng, nhưng tránh quần áo có logo lớn, vì lên hình trông sẽ rất lạ. B: Chúng tôi có xuất hiện trên màn hình khi chương trình được phát sóng không? A: Có thể, khi máy quay lia đến khán giả đang cười. Bây giờ, trường quay nằm trong khu Media Park, trên phố Canal. Cho tôi xin tên chị? B: Tôi là Quỳnh Đỗ.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˈlɪmɪtɪd/",
+    "m": "có hạn"
+   },
+   {
+    "p": "n",
+    "i": "/sɪˈkjʊrəti/",
+    "m": "an ninh"
+   },
+   {
+    "p": "n",
+    "i": "/ˈɪntɚvəl/",
+    "m": "giờ nghỉ giữa buổi"
+   },
+   {
+    "p": "n",
+    "i": "/ˈfoʊtəˌɡræfs/",
+    "m": "ảnh"
+   },
+   {
+    "p": "n",
+    "i": "/drɛs/",
+    "m": "trang phục"
+   },
+   {
+    "p": "n",
+    "i": "/ˈloʊɡoʊz/",
+    "m": "biểu trưng, logo"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈvɪzəbəl/",
+    "m": "có thể nhìn thấy"
+   },
+   {
+    "p": "v",
+    "i": "/ˈbrɔdˌkæst/",
+    "m": "phát sóng"
+   }
+  ]
  }
 ]

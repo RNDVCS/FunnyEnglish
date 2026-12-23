@@ -478,5 +478,37 @@
   "m": "chiếm, bắt giữ",
   "e": "The enemy captured the castle after a long battle.",
   "t": "Kẻ thù chiếm được lâu đài sau một trận đánh dài."
+ },
+ {
+  "w": "air force",
+  "p": "n",
+  "i": "/ˈer fɔːrs/",
+  "m": "không quân",
+  "e": "My grandfather was a pilot in the air force.",
+  "t": "Ông tôi từng là phi công trong lực lượng không quân."
+ },
+ {
+  "w": "soul",
+  "p": "n",
+  "i": "/soʊl/",
+  "m": "linh hồn",
+  "e": "Many people believe the soul lives on after death.",
+  "t": "Nhiều người tin rằng linh hồn vẫn còn sau khi chết."
+ },
+ {
+  "w": "set out",
+  "p": "phr",
+  "i": "/set ˈaʊt/",
+  "m": "lên đường, khởi hành",
+  "e": "The explorers set out to find a new land.",
+  "t": "Các nhà thám hiểm lên đường đi tìm vùng đất mới."
+ },
+ {
+  "w": "at sea",
+  "p": "phr",
+  "i": "/æt ˈsiː/",
+  "m": "trên biển, lênh đênh trên biển",
+  "e": "The sailors spent many months at sea.",
+  "t": "Các thủy thủ đã lênh đênh trên biển nhiều tháng."
  }
 ]

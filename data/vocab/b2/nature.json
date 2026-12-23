@@ -478,5 +478,245 @@
   "m": "nảy mầm",
   "e": "The seeds began to sprout after a few days of rain.",
   "t": "Hạt giống bắt đầu nảy mầm sau vài ngày mưa."
+ },
+ {
+  "w": "primate",
+  "p": "n",
+  "i": "/ˈpraɪmeɪt/",
+  "m": "động vật linh trưởng",
+  "e": "Chimpanzees are the primates closest to humans.",
+  "t": "Tinh tinh là loài linh trưởng gần với con người nhất."
+ },
+ {
+  "w": "hive",
+  "p": "n",
+  "i": "/haɪv/",
+  "m": "tổ ong",
+  "e": "The bees flew back to their hive.",
+  "t": "Những con ong bay trở về tổ."
+ },
+ {
+  "w": "cub",
+  "p": "n",
+  "i": "/kʌb/",
+  "m": "con non (sư tử, gấu, hổ)",
+  "e": "The lioness carried her cub to safety.",
+  "t": "Sư tử cái tha con non đến nơi an toàn."
+ },
+ {
+  "w": "tusk",
+  "p": "n",
+  "i": "/tʌsk/",
+  "m": "ngà (voi)",
+  "e": "Elephants are still killed for their tusks.",
+  "t": "Voi vẫn bị giết để lấy ngà."
+ },
+ {
+  "w": "antler",
+  "p": "n",
+  "i": "/ˈæntlər/",
+  "m": "gạc (hươu, nai)",
+  "e": "The male deer has large antlers.",
+  "t": "Con hươu đực có cặp gạc lớn."
+ },
+ {
+  "w": "feather",
+  "p": "n",
+  "i": "/ˈfeðər/",
+  "m": "lông vũ",
+  "e": "The parrot has bright green feathers.",
+  "t": "Con vẹt có bộ lông xanh lá rực rỡ."
+ },
+ {
+  "w": "paw",
+  "p": "n",
+  "i": "/pɔː/",
+  "m": "bàn chân (có móng) của thú",
+  "e": "The cat licked its paw after eating.",
+  "t": "Con mèo liếm chân sau khi ăn."
+ },
+ {
+  "w": "bark",
+  "p": "n",
+  "i": "/bɑːrk/",
+  "m": "vỏ cây",
+  "e": "The deer had eaten the bark off the young trees.",
+  "t": "Bầy hươu đã ăn hết vỏ của những cây non."
+ },
+ {
+  "w": "twig",
+  "p": "n",
+  "i": "/twɪɡ/",
+  "m": "cành con, nhánh nhỏ",
+  "e": "The bird built its nest from dry twigs.",
+  "t": "Con chim làm tổ bằng những cành cây khô nhỏ."
+ },
+ {
+  "w": "thorn",
+  "p": "n",
+  "i": "/θɔːrn/",
+  "m": "gai (cây)",
+  "e": "Be careful, the roses have sharp thorns.",
+  "t": "Cẩn thận, hoa hồng có gai nhọn đấy."
+ },
+ {
+  "w": "petal",
+  "p": "n",
+  "i": "/ˈpetl/",
+  "m": "cánh hoa",
+  "e": "The wind blew the petals off the flowers.",
+  "t": "Gió thổi bay những cánh hoa."
+ },
+ {
+  "w": "stem",
+  "p": "n",
+  "i": "/stem/",
+  "m": "thân, cuống (hoa, cây nhỏ)",
+  "e": "Cut the stems before you put the flowers in water.",
+  "t": "Hãy cắt cuống trước khi cắm hoa vào nước."
+ },
+ {
+  "w": "bud",
+  "p": "n",
+  "i": "/bʌd/",
+  "m": "nụ, chồi",
+  "e": "The first buds appear on the trees in early spring.",
+  "t": "Những chồi non đầu tiên xuất hiện trên cây vào đầu xuân."
+ },
+ {
+  "w": "bamboo",
+  "p": "n",
+  "i": "/ˌbæmˈbuː/",
+  "m": "cây tre",
+  "e": "Pandas eat bamboo for most of the day.",
+  "t": "Gấu trúc ăn tre gần như cả ngày."
+ },
+ {
+  "w": "savanna",
+  "p": "n",
+  "i": "/səˈvænə/",
+  "m": "thảo nguyên nhiệt đới",
+  "e": "Zebras and giraffes live on the African savanna.",
+  "t": "Ngựa vằn và hươu cao cổ sống trên thảo nguyên châu Phi."
+ },
+ {
+  "w": "dune",
+  "p": "n",
+  "i": "/duːn/",
+  "m": "cồn cát",
+  "e": "The wind slowly moves the sand dunes across the desert.",
+  "t": "Gió từ từ di chuyển những cồn cát khắp sa mạc."
+ },
+ {
+  "w": "oasis",
+  "p": "n",
+  "i": "/oʊˈeɪsɪs/",
+  "m": "ốc đảo",
+  "e": "The travelers finally reached an oasis with fresh water.",
+  "t": "Những người lữ hành cuối cùng đã đến một ốc đảo có nước ngọt."
+ },
+ {
+  "w": "slope",
+  "p": "n",
+  "i": "/sloʊp/",
+  "m": "sườn dốc",
+  "e": "Wild goats climbed the steep slope with ease.",
+  "t": "Những con dê rừng leo lên sườn dốc một cách dễ dàng."
+ },
+ {
+  "w": "boulder",
+  "p": "n",
+  "i": "/ˈboʊldər/",
+  "m": "tảng đá lớn",
+  "e": "A huge boulder blocked the mountain path.",
+  "t": "Một tảng đá khổng lồ chắn ngang con đường núi."
+ },
+ {
+  "w": "tame",
+  "p": "adj",
+  "i": "/teɪm/",
+  "m": "đã thuần, dạn người",
+  "e": "The park birds are tame enough to eat from your hand.",
+  "t": "Chim trong công viên dạn đến mức ăn từ tay bạn."
+ },
+ {
+  "w": "abundant",
+  "p": "adj",
+  "i": "/əˈbʌndənt/",
+  "m": "dồi dào, phong phú",
+  "e": "Fish are abundant in these clear waters.",
+  "t": "Cá rất dồi dào ở vùng nước trong này."
+ },
+ {
+  "w": "scarce",
+  "p": "adj",
+  "i": "/skers/",
+  "m": "khan hiếm",
+  "e": "Food becomes scarce for animals in winter.",
+  "t": "Thức ăn trở nên khan hiếm với động vật vào mùa đông."
+ },
+ {
+  "w": "dense",
+  "p": "adj",
+  "i": "/dens/",
+  "m": "rậm rạp, dày đặc",
+  "e": "Tigers hide in the dense forest.",
+  "t": "Hổ ẩn mình trong khu rừng rậm rạp."
+ },
+ {
+  "w": "roar",
+  "p": "v",
+  "i": "/rɔːr/",
+  "m": "gầm, rống",
+  "e": "We heard a lion roar in the distance.",
+  "t": "Chúng tôi nghe thấy tiếng sư tử gầm ở đằng xa."
+ },
+ {
+  "w": "howl",
+  "p": "v",
+  "i": "/haʊl/",
+  "m": "hú, tru",
+  "e": "Wolves howled at the moon all night.",
+  "t": "Bầy sói tru dưới trăng suốt đêm."
+ },
+ {
+  "w": "crawl",
+  "p": "v",
+  "i": "/krɔːl/",
+  "m": "bò, trườn",
+  "e": "A huge spider crawled across the floor.",
+  "t": "Một con nhện khổng lồ bò ngang sàn nhà."
+ },
+ {
+  "w": "buzz",
+  "p": "v",
+  "i": "/bʌz/",
+  "m": "kêu vo ve",
+  "e": "Bees were buzzing around the flowers.",
+  "t": "Những con ong bay vo ve quanh những bông hoa."
+ },
+ {
+  "w": "rot",
+  "p": "v",
+  "i": "/rɑːt/",
+  "m": "mục, thối rữa",
+  "e": "Fallen leaves rot and make the soil richer.",
+  "t": "Lá rụng mục đi và làm đất màu mỡ hơn."
+ },
+ {
+  "w": "national park",
+  "p": "n",
+  "i": "/ˌnæʃənl ˈpɑːrk/",
+  "m": "vườn quốc gia",
+  "e": "Cuc Phuong was the first national park in Vietnam.",
+  "t": "Cúc Phương là vườn quốc gia đầu tiên của Việt Nam."
+ },
+ {
+  "w": "nature reserve",
+  "p": "n",
+  "i": "/ˈneɪtʃər rɪˌzɜːrv/",
+  "m": "khu bảo tồn thiên nhiên",
+  "e": "Hunting is not allowed in the nature reserve.",
+  "t": "Săn bắn bị cấm trong khu bảo tồn thiên nhiên."
  }
 ]

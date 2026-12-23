@@ -318,5 +318,77 @@
   "m": "thứ hai, (về) nhì",
   "e": "Our team finished second in the race.",
   "t": "Đội chúng tôi về nhì trong cuộc đua."
+ },
+ {
+  "w": "skate",
+  "p": "v",
+  "i": "/skeɪt/",
+  "m": "trượt băng, trượt patin",
+  "e": "Can you skate on the ice?",
+  "t": "Bạn có biết trượt băng không?"
+ },
+ {
+  "w": "skateboarding",
+  "p": "n",
+  "i": "/ˈskeɪtbɔːrdɪŋ/",
+  "m": "môn trượt ván",
+  "e": "My brother loves skateboarding in the park.",
+  "t": "Anh trai tôi rất thích trượt ván ở công viên."
+ },
+ {
+  "w": "skip",
+  "p": "v",
+  "i": "/skɪp/",
+  "m": "nhảy dây",
+  "e": "The girls like to skip with a rope.",
+  "t": "Các bạn gái thích nhảy dây."
+ },
+ {
+  "w": "kite",
+  "p": "n",
+  "i": "/kaɪt/",
+  "m": "con diều",
+  "e": "We fly a kite on windy days.",
+  "t": "Chúng tôi thả diều vào những ngày nhiều gió."
+ },
+ {
+  "w": "hooray",
+  "p": "int",
+  "i": "/həˈreɪ/",
+  "m": "hoan hô",
+  "e": "Hooray, our team won the match!",
+  "t": "Hoan hô, đội mình thắng trận rồi!"
+ },
+ {
+  "w": "ice skates",
+  "p": "n",
+  "i": "/ˈaɪs skeɪts/",
+  "m": "giày trượt băng",
+  "e": "I got new ice skates for my birthday.",
+  "t": "Tôi được tặng đôi giày trượt băng mới vào dịp sinh nhật."
+ },
+ {
+  "w": "roller skates",
+  "p": "n",
+  "i": "/ˈroʊlər skeɪts/",
+  "m": "giày trượt patin",
+  "e": "Put on your roller skates and helmet.",
+  "t": "Hãy mang giày trượt patin và đội mũ bảo hiểm vào."
+ },
+ {
+  "w": "roller skating",
+  "p": "n",
+  "i": "/ˈroʊlər ˌskeɪtɪŋ/",
+  "m": "môn trượt patin",
+  "e": "Roller skating is my favorite hobby.",
+  "t": "Trượt patin là sở thích yêu thích của tôi."
+ },
+ {
+  "w": "tennis racket",
+  "p": "n",
+  "i": "/ˈtenɪs ˌrækɪt/",
+  "m": "vợt tennis",
+  "e": "She hits the ball with her tennis racket.",
+  "t": "Cô ấy đánh bóng bằng cây vợt tennis của mình."
  }
 ]

@@ -478,5 +478,245 @@
   "m": "thả lỏng sau khi tập",
   "e": "Always cool down with gentle stretches after a run.",
   "t": "Luôn thả lỏng bằng các động tác giãn cơ nhẹ sau khi chạy."
+ },
+ {
+  "w": "outscore",
+  "p": "v",
+  "i": "/ˌaʊtˈskɔːr/",
+  "m": "ghi nhiều điểm hơn",
+  "e": "Our team managed to outscore the champions in the second half.",
+  "t": "Đội chúng tôi đã ghi nhiều điểm hơn nhà vô địch trong hiệp hai."
+ },
+ {
+  "w": "pedal",
+  "p": "v",
+  "i": "/ˈpɛdəl/",
+  "m": "đạp (xe)",
+  "e": "She had to pedal hard to climb the steep hill.",
+  "t": "Cô ấy phải đạp thật mạnh để leo lên con dốc."
+ },
+ {
+  "w": "punch",
+  "p": "v",
+  "i": "/pʌntʃ/",
+  "m": "đấm",
+  "e": "Boxers learn to punch quickly and accurately.",
+  "t": "Các võ sĩ quyền anh học cách đấm nhanh và chính xác."
+ },
+ {
+  "w": "crouch",
+  "p": "v",
+  "i": "/kraʊtʃ/",
+  "m": "cúi người, khom người",
+  "e": "Runners crouch at the starting line before the race.",
+  "t": "Các vận động viên chạy khom người ở vạch xuất phát trước cuộc đua."
+ },
+ {
+  "w": "somersault",
+  "p": "v",
+  "i": "/ˈsʌmərsɔːlt/",
+  "m": "nhào lộn",
+  "e": "The gymnast can somersault in the air twice.",
+  "t": "Vận động viên thể dục dụng cụ có thể nhào lộn hai vòng trên không."
+ },
+ {
+  "w": "glide",
+  "p": "v",
+  "i": "/ɡlaɪd/",
+  "m": "lướt nhẹ",
+  "e": "The skaters glide smoothly across the ice.",
+  "t": "Những người trượt băng lướt nhẹ nhàng trên mặt băng."
+ },
+ {
+  "w": "sporting",
+  "p": "adj",
+  "i": "/ˈspɔːrtɪŋ/",
+  "m": "thuộc về thể thao",
+  "e": "The final was the biggest sporting event of the year.",
+  "t": "Trận chung kết là sự kiện thể thao lớn nhất năm."
+ },
+ {
+  "w": "head-to-head",
+  "p": "adj",
+  "i": "/ˌhɛd tə ˈhɛd/",
+  "m": "đối đầu trực tiếp",
+  "e": "The two rivals will meet in a head-to-head match.",
+  "t": "Hai đối thủ sẽ gặp nhau trong một trận đối đầu trực tiếp."
+ },
+ {
+  "w": "world-class",
+  "p": "adj",
+  "i": "/ˌwɝːld ˈklæs/",
+  "m": "đẳng cấp thế giới",
+  "e": "She has become a world-class tennis player.",
+  "t": "Cô ấy đã trở thành một tay vợt đẳng cấp thế giới."
+ },
+ {
+  "w": "seeded",
+  "p": "adj",
+  "i": "/ˈsiːdɪd/",
+  "m": "là hạt giống (trong giải đấu)",
+  "e": "The seeded players do not meet in the early rounds.",
+  "t": "Các tay vợt hạt giống không gặp nhau ở những vòng đầu."
+ },
+ {
+  "w": "skillful",
+  "p": "adj",
+  "i": "/ˈskɪlfəl/",
+  "m": "khéo léo, điêu luyện",
+  "e": "He is a skillful player with excellent ball control.",
+  "t": "Anh ấy là một cầu thủ điêu luyện với khả năng kiểm soát bóng tuyệt vời."
+ },
+ {
+  "w": "agile",
+  "p": "adj",
+  "i": "/ˈædʒəl/",
+  "m": "nhanh nhẹn, linh hoạt",
+  "e": "Goalkeepers need to be agile and quick.",
+  "t": "Thủ môn cần phải nhanh nhẹn và linh hoạt."
+ },
+ {
+  "w": "scoreless",
+  "p": "adj",
+  "i": "/ˈskɔːrləs/",
+  "m": "không có bàn thắng",
+  "e": "The first half was scoreless, but the second was exciting.",
+  "t": "Hiệp một không có bàn thắng nào, nhưng hiệp hai thì rất hấp dẫn."
+ },
+ {
+  "w": "puck",
+  "p": "n",
+  "i": "/pʌk/",
+  "m": "bóng khúc côn cầu (dạng đĩa)",
+  "e": "The player hit the puck into the net.",
+  "t": "Cầu thủ đánh quả bóng khúc côn cầu vào lưới."
+ },
+ {
+  "w": "hoop",
+  "p": "n",
+  "i": "/huːp/",
+  "m": "vòng rổ",
+  "e": "He threw the ball through the hoop from far away.",
+  "t": "Anh ấy ném bóng vào rổ từ rất xa."
+ },
+ {
+  "w": "shuttlecock",
+  "p": "n",
+  "i": "/ˈʃʌtəlkɑːk/",
+  "m": "quả cầu lông",
+  "e": "She hit the shuttlecock over the net.",
+  "t": "Cô ấy đánh quả cầu lông qua lưới."
+ },
+ {
+  "w": "baton",
+  "p": "n",
+  "i": "/bəˈtɑːn/",
+  "m": "gậy tiếp sức",
+  "e": "The runner dropped the baton during the relay race.",
+  "t": "Vận động viên đánh rơi gậy trong cuộc chạy tiếp sức."
+ },
+ {
+  "w": "triathlon",
+  "p": "n",
+  "i": "/traɪˈæθlɑːn/",
+  "m": "ba môn phối hợp",
+  "e": "A triathlon includes swimming, cycling and running.",
+  "t": "Ba môn phối hợp gồm bơi, đạp xe và chạy bộ."
+ },
+ {
+  "w": "canoe",
+  "p": "n",
+  "i": "/kəˈnuː/",
+  "m": "xuồng ca-nô",
+  "e": "We paddled a canoe down the river.",
+  "t": "Chúng tôi chèo xuồng xuôi dòng sông."
+ },
+ {
+  "w": "paragliding",
+  "p": "n",
+  "i": "/ˈpærəˌɡlaɪdɪŋ/",
+  "m": "môn dù lượn",
+  "e": "Paragliding over the mountains was an amazing experience.",
+  "t": "Bay dù lượn trên núi là một trải nghiệm tuyệt vời."
+ },
+ {
+  "w": "aerobics",
+  "p": "n",
+  "i": "/ɛˈroʊbɪks/",
+  "m": "thể dục nhịp điệu",
+  "e": "My mother goes to aerobics three times a week.",
+  "t": "Mẹ tôi đi tập thể dục nhịp điệu ba lần một tuần."
+ },
+ {
+  "w": "cheerleader",
+  "p": "n",
+  "i": "/ˈtʃɪrliːdər/",
+  "m": "thành viên đội cổ vũ",
+  "e": "My sister is a cheerleader for the school team.",
+  "t": "Chị tôi là thành viên đội cổ vũ của đội tuyển trường."
+ },
+ {
+  "w": "dumbbell",
+  "p": "n",
+  "i": "/ˈdʌmbɛl/",
+  "m": "quả tạ tay",
+  "e": "He lifts a heavy dumbbell every morning.",
+  "t": "Sáng nào anh ấy cũng nâng một quả tạ tay nặng."
+ },
+ {
+  "w": "archer",
+  "p": "n",
+  "i": "/ˈɑːrtʃər/",
+  "m": "cung thủ",
+  "e": "The archer hit the center of the target.",
+  "t": "Cung thủ bắn trúng hồng tâm."
+ },
+ {
+  "w": "own goal",
+  "p": "n",
+  "i": "/ˌoʊn ˈɡoʊl/",
+  "m": "bàn phản lưới nhà",
+  "e": "The defender scored an own goal by mistake.",
+  "t": "Hậu vệ vô tình đá phản lưới nhà."
+ },
+ {
+  "w": "fair play",
+  "p": "n",
+  "i": "/ˌfɛr ˈpleɪ/",
+  "m": "tinh thần thi đấu cao thượng",
+  "e": "The team won an award for fair play.",
+  "t": "Đội bóng giành giải thưởng về tinh thần thi đấu cao thượng."
+ },
+ {
+  "w": "pull out",
+  "p": "phr",
+  "i": "/pʊl ˈaʊt/",
+  "m": "rút lui (khỏi cuộc thi)",
+  "e": "She had to pull out of the race because of injury.",
+  "t": "Cô ấy phải rút lui khỏi cuộc đua vì chấn thương."
+ },
+ {
+  "w": "scuba diving",
+  "p": "n",
+  "i": "/ˈskuːbə ˌdaɪvɪŋ/",
+  "m": "lặn có bình dưỡng khí",
+  "e": "We went scuba diving near the coral reef.",
+  "t": "Chúng tôi đi lặn có bình dưỡng khí gần rạn san hô."
+ },
+ {
+  "w": "knock out",
+  "p": "phr",
+  "i": "/nɑːk ˈaʊt/",
+  "m": "hạ đo ván",
+  "e": "The champion tried to knock out his opponent in the first round.",
+  "t": "Nhà vô địch cố hạ đo ván đối thủ ngay hiệp đầu."
+ },
+ {
+  "w": "jockey",
+  "p": "n",
+  "i": "/ˈdʒɑːki/",
+  "m": "nài ngựa, người cưỡi ngựa đua",
+  "e": "The jockey rode the horse to an easy victory.",
+  "t": "Nài ngựa đã cưỡi chú ngựa giành chiến thắng dễ dàng."
  }
 ]

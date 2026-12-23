@@ -174,5 +174,64 @@
     "m": "điều kiện tiên quyết"
    }
   ]
+ },
+ {
+  "title": "When the Replication Fails",
+  "vi": "Khi thí nghiệm lặp lại thất bại",
+  "type": "conversation",
+  "sp": [
+   {
+    "n": "Hannah",
+    "g": "f"
+   },
+   {
+    "n": "Tuan",
+    "g": "m"
+   }
+  ],
+  "text": "A: Have you seen the replication results? Our headline finding has more or less evaporated. B: I was afraid you'd say that. Is there any chance their methodology was [flawed]? A: I'd love to think so, but it was a [double-blind] trial with three times our sample size. If anything, ours was the [anomalous] result. B: So we may have been [cherry-picking] without realizing it, running analyses until something looked significant. A: That's a rather brutal way of putting it, but I can't honestly [refute] it. B: Well, the question is what we do now. Do we issue a correction or quietly hope nobody notices? A: You're joking, I hope. If we can't [corroborate] our own claims, we have an obligation to say so publicly. B: I was joking, mostly. Though I suspect our funders won't be thrilled to learn that their [seminal] study was a statistical fluke. A: Probably not. But a [spurious] result left uncorrected would do far more damage in the long run. B: Agreed. Let's draft the statement tonight, before I lose my nerve.",
+  "tr": "A: Anh xem kết quả thí nghiệm lặp lại chưa? Phát hiện chủ chốt của chúng ta gần như tan biến rồi. B: Tôi đã sợ chị sẽ nói thế. Có khả năng nào phương pháp của họ có sai sót không? A: Tôi cũng muốn nghĩ vậy lắm, nhưng đó là thử nghiệm mù đôi với cỡ mẫu gấp ba lần của chúng ta. Nếu có gì thì kết quả của chúng ta mới là bất thường. B: Vậy có thể chúng ta đã chọn lọc dữ liệu có lợi mà không nhận ra, cứ chạy phân tích cho đến khi có gì đó trông có ý nghĩa thống kê. A: Nói vậy thì hơi phũ, nhưng thành thật mà nói tôi không thể bác bỏ điều đó. B: Vậy câu hỏi là giờ chúng ta làm gì. Đăng đính chính hay lặng lẽ hy vọng không ai để ý? A: Tôi mong là anh đang đùa. Nếu không thể chứng thực chính những khẳng định của mình, chúng ta có nghĩa vụ phải nói công khai. B: Phần lớn là đùa thôi. Dù tôi ngờ rằng nhà tài trợ sẽ chẳng vui gì khi biết nghiên cứu mang tính nền tảng của họ chỉ là một sự ngẫu nhiên thống kê. A: Chắc là không. Nhưng một kết quả sai lệch không được đính chính sẽ gây hại nhiều hơn nhiều về lâu dài. B: Đồng ý. Tối nay mình soạn tuyên bố luôn, trước khi tôi mất hết can đảm.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/flɔd/",
+    "m": "có sai sót"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌdʌbəlˈblaɪnd/",
+    "m": "mù đôi (thử nghiệm)"
+   },
+   {
+    "p": "adj",
+    "i": "/əˈnɑmələs/",
+    "m": "bất thường"
+   },
+   {
+    "p": "v",
+    "i": "/ˈtʃɛriˌpɪkɪŋ/",
+    "m": "chọn lọc dữ liệu có lợi"
+   },
+   {
+    "p": "v",
+    "i": "/rɪˈfjut/",
+    "m": "bác bỏ"
+   },
+   {
+    "p": "v",
+    "i": "/kəˈrɑbəˌreɪt/",
+    "m": "chứng thực, xác nhận"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈsɛmənəl/",
+    "m": "mang tính nền tảng, đột phá"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈspjʊriəs/",
+    "m": "sai lệch, không xác thực"
+   }
+  ]
  }
 ]

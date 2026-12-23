@@ -140,5 +140,69 @@
     "m": "đạo đức, tinh thần (làm việc)"
    }
   ]
+ },
+ {
+  "title": "Designing a Survey for Delivery Riders",
+  "vi": "Thiết kế bảng hỏi cho tài xế giao hàng",
+  "type": "discussion",
+  "sp": [
+   {
+    "n": "Minh Chau",
+    "g": "f"
+   },
+   {
+    "n": "Ryan",
+    "g": "m"
+   }
+  ],
+  "text": "A: Ryan, I've had a look at the questionnaire for our gig economy project. I think some of the questions might be a bit [leading]. B: Really? Which ones? A: Question four, for example. Do you agree that delivery apps [exploit] their riders? That practically tells people what to answer. B: Hmm, fair point. I suppose I let my own opinion creep in. How would you [rephrase] it? A: Something neutral, like, how would you describe your working conditions? Then give a scale from very poor to very good. B: That's better. Though I'm worried riders won't be completely [candid] if they think the company might see their answers. A: That's why we need to guarantee [anonymity]. We should state it clearly at the top of the form. B: Agreed. And should we include questions about [flexibility]? A lot of riders say that's the main reason they do the job. A: Definitely. Otherwise our findings would be rather [one-sided]. The trade-off between freedom and security is the heart of the debate. B: Okay, I'll revise the draft tonight. Could we [pilot] it with a few riders before sending it out? A: Good idea. It'll help us spot anything [ambiguous].",
+  "tr": "A: Ryan, tớ xem bảng hỏi cho dự án về kinh tế việc làm tự do của mình rồi. Tớ nghĩ một số câu hỏi hơi mang tính dẫn dắt. B: Thật à? Những câu nào? A: Ví dụ câu bốn. Bạn có đồng ý rằng các ứng dụng giao hàng bóc lột tài xế của họ không? Như thế gần như là bảo người ta phải trả lời gì rồi. B: Ừm, cũng đúng. Chắc tớ đã để ý kiến cá nhân len vào. Cậu sẽ diễn đạt lại thế nào? A: Một câu trung lập, kiểu như bạn mô tả điều kiện làm việc của mình thế nào? Rồi đưa ra thang điểm từ rất kém đến rất tốt. B: Như thế tốt hơn. Nhưng tớ lo là tài xế sẽ không hoàn toàn thẳng thắn nếu họ nghĩ công ty có thể xem câu trả lời của họ. A: Vì vậy mình cần đảm bảo tính ẩn danh. Mình nên ghi rõ điều đó ở đầu phiếu. B: Đồng ý. Mà mình có nên thêm câu hỏi về sự linh hoạt không? Nhiều tài xế nói đó là lý do chính họ làm công việc này. A: Chắc chắn rồi. Nếu không thì kết quả của mình sẽ khá phiến diện. Sự đánh đổi giữa tự do và sự ổn định chính là cốt lõi của cuộc tranh luận. B: Được, tối nay tớ sẽ sửa bản nháp. Mình có thể thử nghiệm nó với vài tài xế trước khi gửi đi không? A: Ý hay. Như thế sẽ giúp mình phát hiện những chỗ còn mơ hồ.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˈlidɪŋ/",
+    "m": "mang tính dẫn dắt (câu hỏi)"
+   },
+   {
+    "p": "v",
+    "i": "/ɪkˈsplɔɪt/",
+    "m": "bóc lột"
+   },
+   {
+    "p": "v",
+    "i": "/riˈfreɪz/",
+    "m": "diễn đạt lại"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈkændɪd/",
+    "m": "thẳng thắn, thành thật"
+   },
+   {
+    "p": "n",
+    "i": "/ˌænəˈnɪməti/",
+    "m": "sự ẩn danh"
+   },
+   {
+    "p": "n",
+    "i": "/ˌflɛksəˈbɪləti/",
+    "m": "sự linh hoạt"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌwʌnˈsaɪdɪd/",
+    "m": "phiến diện, một chiều"
+   },
+   {
+    "p": "v",
+    "i": "/ˈpaɪlət/",
+    "m": "thử nghiệm trước"
+   },
+   {
+    "p": "adj",
+    "i": "/æmˈbɪɡjuəs/",
+    "m": "mơ hồ, tối nghĩa"
+   }
+  ]
  }
 ]

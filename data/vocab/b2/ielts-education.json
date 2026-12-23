@@ -318,5 +318,85 @@
   "m": "không đủ trình độ",
   "e": "Many rural schools still rely on underqualified teachers.",
   "t": "Nhiều trường học ở nông thôn vẫn phải dựa vào những giáo viên không đủ trình độ."
+ },
+ {
+  "w": "memorization",
+  "p": "n",
+  "i": "/ˌmeməraɪˈzeɪʃən/",
+  "m": "sự học thuộc lòng",
+  "e": "Many teachers argue that memorization alone does not lead to real understanding.",
+  "t": "Nhiều giáo viên cho rằng chỉ học thuộc lòng thì không dẫn đến hiểu biết thực sự."
+ },
+ {
+  "w": "exam-focused",
+  "p": "adj",
+  "i": "/ɪɡˈzæm ˌfoʊkəst/",
+  "m": "chú trọng thi cử",
+  "e": "An exam-focused system leaves little time for creativity.",
+  "t": "Một hệ thống chú trọng thi cử để lại rất ít thời gian cho sự sáng tạo."
+ },
+ {
+  "w": "broaden",
+  "p": "v",
+  "i": "/ˈbrɔːdən/",
+  "m": "mở rộng (tầm nhìn, hiểu biết)",
+  "e": "Studying abroad can broaden the horizons of young people.",
+  "t": "Du học có thể mở rộng tầm nhìn của người trẻ."
+ },
+ {
+  "w": "stimulating",
+  "p": "adj",
+  "i": "/ˈstɪmjəleɪtɪŋ/",
+  "m": "kích thích tư duy, lôi cuốn",
+  "e": "A stimulating classroom environment encourages pupils to ask questions.",
+  "t": "Một môi trường lớp học kích thích tư duy khuyến khích học sinh đặt câu hỏi."
+ },
+ {
+  "w": "underfunding",
+  "p": "n",
+  "i": "/ˌʌndərˈfʌndɪŋ/",
+  "m": "sự thiếu kinh phí",
+  "e": "Years of underfunding have left many schools in poor condition.",
+  "t": "Nhiều năm thiếu kinh phí đã khiến nhiều trường học xuống cấp."
+ },
+ {
+  "w": "home-schooling",
+  "p": "n",
+  "i": "/ˌhoʊm ˈskuːlɪŋ/",
+  "m": "việc học tại nhà",
+  "e": "Home-schooling gives parents more control over what children learn.",
+  "t": "Việc học tại nhà giúp cha mẹ kiểm soát nhiều hơn những gì con cái học."
+ },
+ {
+  "w": "demotivated",
+  "p": "adj",
+  "i": "/ˌdiːˈmoʊtɪveɪtɪd/",
+  "m": "mất động lực",
+  "e": "Students quickly become demotivated when lessons are too difficult.",
+  "t": "Học sinh nhanh chóng mất động lực khi bài học quá khó."
+ },
+ {
+  "w": "corporal punishment",
+  "p": "n",
+  "i": "/ˌkɔːrpərəl ˈpʌnɪʃmənt/",
+  "m": "hình phạt thân thể",
+  "e": "Corporal punishment has been banned in schools in many countries.",
+  "t": "Hình phạt thân thể đã bị cấm trong trường học ở nhiều quốc gia."
+ },
+ {
+  "w": "learning difficulties",
+  "p": "n",
+  "i": "/ˈlɜːrnɪŋ ˌdɪfɪkəltiz/",
+  "m": "khó khăn trong học tập",
+  "e": "Children with learning difficulties need extra support in class.",
+  "t": "Trẻ gặp khó khăn trong học tập cần được hỗ trợ thêm trên lớp."
+ },
+ {
+  "w": "academic pressure",
+  "p": "n",
+  "i": "/ˌækəˈdemɪk ˈpreʃər/",
+  "m": "áp lực học tập",
+  "e": "Intense academic pressure can harm the mental health of teenagers.",
+  "t": "Áp lực học tập quá lớn có thể gây hại cho sức khỏe tinh thần của thanh thiếu niên."
  }
 ]

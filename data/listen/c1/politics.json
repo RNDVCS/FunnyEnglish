@@ -189,5 +189,69 @@
     "m": "niềm tin"
    }
   ]
+ },
+ {
+  "title": "Should Sixteen-Year-Olds Vote?",
+  "vi": "Có nên cho người mười sáu tuổi đi bầu?",
+  "type": "conversation",
+  "sp": [
+   {
+    "n": "Hien",
+    "g": "f"
+   },
+   {
+    "n": "Kevin",
+    "g": "m"
+   }
+  ],
+  "text": "A: Did you hear they're debating lowering the voting age to sixteen? I think it's long overdue. B: Really? I'm not convinced. At sixteen, most people haven't paid taxes or lived independently. I'm not sure they're [informed] enough. A: But plenty of adults vote without being informed, and nobody questions their [eligibility]. B: Fair point. Still, teenagers can be easily [swayed] by whatever's trending online. A: So can their parents! Anyway, decisions on climate and education affect young people for decades. Surely they deserve a [voice]. B: I see the logic. My worry is that it's a [cynical] move by parties who assume young people will vote for them. A: Maybe, but that cuts both ways. And there's evidence that people who vote early tend to keep voting. It becomes a habit. B: That's interesting. If it boosted [turnout] in the long run, that would be a strong argument. A: Exactly. Combine it with proper civic education in schools, and you'd have a far more [engaged] electorate. B: All right, I'm less [opposed] than I was. But I'd want that education in place first. A: That's a reasonable [condition].",
+  "tr": "A: Anh có nghe là người ta đang tranh luận về việc hạ tuổi bầu cử xuống mười sáu không? Em nghĩ việc đó lẽ ra phải làm từ lâu rồi. B: Thật à? Anh chưa bị thuyết phục. Ở tuổi mười sáu, phần lớn chưa đóng thuế hay sống tự lập. Anh không chắc các em ấy đủ hiểu biết. A: Nhưng nhiều người lớn đi bầu mà chẳng hiểu biết gì, và có ai đặt câu hỏi về tư cách bầu cử của họ đâu. B: Cũng có lý. Nhưng thanh thiếu niên dễ bị chi phối bởi bất cứ thứ gì đang thịnh hành trên mạng. A: Bố mẹ chúng cũng vậy thôi! Dù sao thì các quyết định về khí hậu và giáo dục ảnh hưởng đến người trẻ trong nhiều thập kỷ. Chắc chắn họ xứng đáng có tiếng nói. B: Anh hiểu lập luận đó. Anh chỉ lo đó là một nước đi đầy toan tính của những đảng cho rằng người trẻ sẽ bầu cho họ. A: Có thể, nhưng điều đó đúng với cả hai phía. Và có bằng chứng cho thấy người đi bầu sớm thường sẽ tiếp tục đi bầu. Nó trở thành thói quen. B: Thú vị đấy. Nếu về lâu dài nó làm tăng tỷ lệ cử tri đi bầu thì đó sẽ là một lập luận mạnh. A: Chính xác. Kết hợp với giáo dục công dân bài bản ở trường, mình sẽ có một cử tri đoàn tích cực tham gia hơn nhiều. B: Thôi được, anh bớt phản đối hơn trước rồi. Nhưng anh muốn chương trình giáo dục đó được triển khai trước đã. A: Đó là một điều kiện hợp lý.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ɪnˈfɔrmd/",
+    "m": "hiểu biết, nắm được thông tin"
+   },
+   {
+    "p": "n",
+    "i": "/ˌɛlɪdʒəˈbɪləti/",
+    "m": "tư cách, điều kiện hợp lệ"
+   },
+   {
+    "p": "v",
+    "i": "/sweɪd/",
+    "m": "bị chi phối, lung lay"
+   },
+   {
+    "p": "n",
+    "i": "/vɔɪs/",
+    "m": "tiếng nói"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈsɪnɪkəl/",
+    "m": "đầy toan tính, vụ lợi"
+   },
+   {
+    "p": "n",
+    "i": "/ˈtɝnˌaʊt/",
+    "m": "tỷ lệ cử tri đi bầu"
+   },
+   {
+    "p": "adj",
+    "i": "/ɪnˈɡeɪdʒd/",
+    "m": "tích cực tham gia"
+   },
+   {
+    "p": "adj",
+    "i": "/əˈpoʊzd/",
+    "m": "phản đối"
+   },
+   {
+    "p": "n",
+    "i": "/kənˈdɪʃən/",
+    "m": "điều kiện"
+   }
+  ]
  }
 ]

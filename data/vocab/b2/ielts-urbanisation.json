@@ -318,5 +318,85 @@
   "m": "không gian sống",
   "e": "Young families in cities often have very little living space.",
   "t": "Các gia đình trẻ ở thành phố thường có rất ít không gian sống."
+ },
+ {
+  "w": "demolition",
+  "p": "n",
+  "i": "/ˌdeməˈlɪʃən/",
+  "m": "sự phá dỡ (công trình)",
+  "e": "Many historic buildings face demolition to make way for offices.",
+  "t": "Nhiều tòa nhà lịch sử đứng trước nguy cơ bị phá dỡ để nhường chỗ cho văn phòng."
+ },
+ {
+  "w": "high-density",
+  "p": "adj",
+  "i": "/ˌhaɪ ˈdensəti/",
+  "m": "mật độ cao",
+  "e": "High-density housing allows more people to live near their workplaces.",
+  "t": "Nhà ở mật độ cao cho phép nhiều người sống gần nơi làm việc hơn."
+ },
+ {
+  "w": "homeownership",
+  "p": "n",
+  "i": "/ˈhoʊmˌoʊnərʃɪp/",
+  "m": "việc sở hữu nhà",
+  "e": "Rising prices have put homeownership out of reach for many young adults.",
+  "t": "Giá nhà tăng cao khiến nhiều người trẻ không thể sở hữu nhà."
+ },
+ {
+  "w": "eyesore",
+  "p": "n",
+  "i": "/ˈaɪsɔːr/",
+  "m": "thứ chướng mắt",
+  "e": "Local residents consider the abandoned factory an eyesore.",
+  "t": "Cư dân địa phương coi nhà máy bỏ hoang là một thứ chướng mắt."
+ },
+ {
+  "w": "modernization",
+  "p": "n",
+  "i": "/ˌmɑːdərnəˈzeɪʃən/",
+  "m": "sự hiện đại hóa",
+  "e": "The modernization of the old city center attracted new businesses.",
+  "t": "Việc hiện đại hóa khu trung tâm cũ đã thu hút các doanh nghiệp mới."
+ },
+ {
+  "w": "rush-hour",
+  "p": "adj",
+  "i": "/ˈrʌʃ ˌaʊər/",
+  "m": "(vào) giờ cao điểm",
+  "e": "Rush-hour traffic makes commuting stressful for millions of workers.",
+  "t": "Giao thông giờ cao điểm khiến việc đi làm trở nên căng thẳng với hàng triệu người."
+ },
+ {
+  "w": "slow-paced",
+  "p": "adj",
+  "i": "/ˌsloʊ ˈpeɪst/",
+  "m": "(nhịp sống) chậm rãi",
+  "e": "Some people move to the countryside for a slow-paced lifestyle.",
+  "t": "Một số người chuyển về nông thôn để có lối sống chậm rãi."
+ },
+ {
+  "w": "town planning",
+  "p": "n",
+  "i": "/ˌtaʊn ˈplænɪŋ/",
+  "m": "quy hoạch đô thị",
+  "e": "Good town planning can reduce traffic and pollution.",
+  "t": "Quy hoạch đô thị tốt có thể giảm ùn tắc và ô nhiễm."
+ },
+ {
+  "w": "property prices",
+  "p": "n",
+  "i": "/ˈprɑːpərti ˌpraɪsɪz/",
+  "m": "giá bất động sản",
+  "e": "Property prices in the capital have doubled in ten years.",
+  "t": "Giá bất động sản ở thủ đô đã tăng gấp đôi trong mười năm."
+ },
+ {
+  "w": "tower block",
+  "p": "n",
+  "i": "/ˈtaʊər blɑːk/",
+  "m": "tòa chung cư cao tầng",
+  "e": "The family lives on the twentieth floor of a tower block.",
+  "t": "Gia đình ấy sống ở tầng hai mươi của một tòa chung cư cao tầng."
  }
 ]

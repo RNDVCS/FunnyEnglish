@@ -169,5 +169,69 @@
     "m": "quyên góp"
    }
   ]
+ },
+ {
+  "title": "Getting Ready for the Typhoon",
+  "vi": "Chuẩn bị đón bão",
+  "type": "conversation",
+  "sp": [
+   {
+    "n": "Lan",
+    "g": "f"
+   },
+   {
+    "n": "Peter",
+    "g": "m"
+   }
+  ],
+  "text": "A: Peter, have you heard the weather [forecast]? A big typhoon is coming tomorrow night. B: Really? I had no idea. Is it going to be [dangerous]? A: They say it'll be quite [severe], with strong winds and heavy rain. B: Should we be worried about [floods]? Our street was under water last year. A: Yes, the city has [warned] people near the river to be careful. B: So what should I do to prepare? A: Buy some bottled water and food, and charge your phone. There might be a [blackout]. B: Good idea. I'll get some [candles] too. A: And move your motorbike inside. Last time the wind caused a lot of [damage] on our street. B: What if it gets really bad? A: Then you can [shelter] at the community hall. It's safe and dry there. B: Thanks, Lan. I'll go to the shops right now.",
+  "tr": "A: Peter, anh đã nghe dự báo thời tiết chưa? Một cơn bão lớn sẽ đến vào tối mai. B: Thật à? Tôi không biết gì cả. Nó có nguy hiểm không? A: Người ta nói bão sẽ khá dữ dội, có gió mạnh và mưa lớn. B: Chúng ta có nên lo về lũ lụt không? Năm ngoái phố mình bị ngập. A: Có, thành phố đã cảnh báo người dân gần sông phải cẩn thận. B: Vậy tôi nên chuẩn bị những gì? A: Mua ít nước đóng chai và đồ ăn, rồi sạc điện thoại. Có thể sẽ mất điện. B: Ý hay đấy. Tôi cũng sẽ mua ít nến. A: Và dắt xe máy vào trong nhà. Lần trước gió gây nhiều thiệt hại trên phố mình lắm. B: Nếu tình hình thật sự tệ thì sao? A: Thì anh có thể đến trú ở nhà văn hóa. Ở đó an toàn và khô ráo. B: Cảm ơn chị Lan. Tôi sẽ đi mua đồ ngay bây giờ.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈfɔrˌkæst/",
+    "m": "bản dự báo"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈdeɪndʒərəs/",
+    "m": "nguy hiểm"
+   },
+   {
+    "p": "adj",
+    "i": "/səˈvɪr/",
+    "m": "dữ dội, nghiêm trọng"
+   },
+   {
+    "p": "n",
+    "i": "/flʌdz/",
+    "m": "lũ lụt"
+   },
+   {
+    "p": "v",
+    "i": "/wɔrnd/",
+    "m": "cảnh báo"
+   },
+   {
+    "p": "n",
+    "i": "/ˈblækˌaʊt/",
+    "m": "sự mất điện"
+   },
+   {
+    "p": "n",
+    "i": "/ˈkændəlz/",
+    "m": "nến"
+   },
+   {
+    "p": "n",
+    "i": "/ˈdæmɪdʒ/",
+    "m": "thiệt hại"
+   },
+   {
+    "p": "v",
+    "i": "/ˈʃɛltər/",
+    "m": "trú ẩn"
+   }
+  ]
  }
 ]

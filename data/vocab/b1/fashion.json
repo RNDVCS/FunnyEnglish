@@ -478,5 +478,61 @@
   "m": "nhà thiết kế thời trang",
   "e": "My sister wants to become a fashion designer.",
   "t": "Chị tôi muốn trở thành nhà thiết kế thời trang."
+ },
+ {
+  "w": "chin",
+  "p": "n",
+  "i": "/tʃɪn/",
+  "m": "cằm",
+  "e": "He has a small beard on his chin.",
+  "t": "Anh ấy có một chòm râu nhỏ ở cằm."
+ },
+ {
+  "w": "by hand",
+  "p": "phr",
+  "i": "/baɪ ˈhænd/",
+  "m": "bằng tay, thủ công",
+  "e": "This sweater was knitted by hand.",
+  "t": "Chiếc áo len này được đan bằng tay."
+ },
+ {
+  "w": "pants",
+  "p": "n",
+  "i": "/pænts/",
+  "m": "quần dài",
+  "e": "He was wearing black pants and a white shirt.",
+  "t": "Anh ấy mặc quần dài đen và áo sơ mi trắng."
+ },
+ {
+  "w": "pin",
+  "p": "n",
+  "i": "/pɪn/",
+  "m": "đinh ghim",
+  "e": "She used a pin to hold the fabric together.",
+  "t": "Cô ấy dùng đinh ghim để giữ hai mảnh vải lại với nhau."
+ },
+ {
+  "w": "underpants",
+  "p": "n",
+  "i": "/ˈʌndərpænts/",
+  "m": "quần lót (nam)",
+  "e": "I packed socks and underpants for the trip.",
+  "t": "Tôi đã xếp tất và quần lót cho chuyến đi."
+ },
+ {
+  "w": "uncomfortable",
+  "p": "adj",
+  "i": "/ʌnˈkʌmftərbəl/",
+  "m": "không thoải mái, khó chịu",
+  "e": "These new shoes are very uncomfortable.",
+  "t": "Đôi giày mới này đi rất khó chịu."
+ },
+ {
+  "w": "out of date",
+  "p": "phr",
+  "i": "/ˌaʊt əv ˈdeɪt/",
+  "m": "lỗi thời, lạc mốt",
+  "e": "Those jeans look a bit out of date now.",
+  "t": "Chiếc quần jean đó giờ trông hơi lỗi thời."
  }
 ]

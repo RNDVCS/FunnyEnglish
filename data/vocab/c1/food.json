@@ -478,5 +478,245 @@
   "m": "cái muôi, vá múc canh",
   "e": "She served the soup with a large wooden ladle.",
   "t": "Cô ấy múc súp bằng một chiếc muôi gỗ lớn."
+ },
+ {
+  "w": "shelf life",
+  "p": "n",
+  "i": "/ˈʃelf ˌlaɪf/",
+  "m": "thời hạn sử dụng",
+  "e": "Fresh bread has a short shelf life of only a few days.",
+  "t": "Bánh mì tươi có hạn sử dụng ngắn, chỉ vài ngày."
+ },
+ {
+  "w": "pick at",
+  "p": "phr",
+  "i": "/ˈpɪk æt/",
+  "m": "ăn nhấm nháp, ăn uể oải",
+  "e": "She was so nervous that she only picked at her dinner.",
+  "t": "Cô ấy hồi hộp đến mức chỉ ăn nhấm nháp bữa tối."
+ },
+ {
+  "w": "street food",
+  "p": "n",
+  "i": "/ˈstriːt ˌfuːd/",
+  "m": "đồ ăn đường phố",
+  "e": "Vietnam is famous for its cheap and delicious street food.",
+  "t": "Việt Nam nổi tiếng với đồ ăn đường phố rẻ và ngon."
+ },
+ {
+  "w": "signature dish",
+  "p": "n",
+  "i": "/ˈsɪɡnətʃər ˌdɪʃ/",
+  "m": "món ăn đặc trưng",
+  "e": "The chef's signature dish is slow-cooked duck with orange sauce.",
+  "t": "Món đặc trưng của đầu bếp là vịt hầm chậm sốt cam."
+ },
+ {
+  "w": "finger food",
+  "p": "n",
+  "i": "/ˈfɪŋɡər ˌfuːd/",
+  "m": "đồ ăn nhẹ (cầm tay ăn)",
+  "e": "We served finger food such as mini sandwiches at the party.",
+  "t": "Chúng tôi phục vụ đồ ăn nhẹ như bánh mì kẹp nhỏ tại bữa tiệc."
+ },
+ {
+  "w": "leftover",
+  "p": "n",
+  "i": "/ˈleftoʊvər/",
+  "m": "đồ ăn thừa",
+  "e": "We had the leftovers from Sunday's roast for lunch.",
+  "t": "Chúng tôi ăn trưa bằng phần thịt quay còn thừa từ Chủ nhật."
+ },
+ {
+  "w": "glutton",
+  "p": "n",
+  "i": "/ˈɡlʌtən/",
+  "m": "người tham ăn",
+  "e": "I am a glutton when it comes to chocolate cake.",
+  "t": "Tôi rất tham ăn mỗi khi có bánh sô-cô-la."
+ },
+ {
+  "w": "binge",
+  "p": "v",
+  "i": "/bɪndʒ/",
+  "m": "ăn uống vô độ",
+  "e": "Many people binge on junk food when they feel stressed.",
+  "t": "Nhiều người ăn uống vô độ đồ ăn vặt khi căng thẳng."
+ },
+ {
+  "w": "relish",
+  "p": "n",
+  "i": "/ˈrelɪʃ/",
+  "m": "sự thích thú (khi ăn)",
+  "e": "The children ate their pancakes with obvious relish.",
+  "t": "Bọn trẻ ăn bánh kếp một cách thích thú thấy rõ."
+ },
+ {
+  "w": "ravenous",
+  "p": "adj",
+  "i": "/ˈrævənəs/",
+  "m": "đói cồn cào",
+  "e": "After the long hike, we were absolutely ravenous.",
+  "t": "Sau chuyến đi bộ đường dài, chúng tôi đói cồn cào."
+ },
+ {
+  "w": "platter",
+  "p": "n",
+  "i": "/ˈplætər/",
+  "m": "đĩa lớn (bày đồ ăn)",
+  "e": "The waiter brought a huge platter of grilled seafood.",
+  "t": "Người phục vụ mang ra một đĩa lớn hải sản nướng."
+ },
+ {
+  "w": "eatery",
+  "p": "n",
+  "i": "/ˈiːtəri/",
+  "m": "quán ăn",
+  "e": "This small eatery serves the best noodles in town.",
+  "t": "Quán ăn nhỏ này bán món mì ngon nhất thị trấn."
+ },
+ {
+  "w": "allergen",
+  "p": "n",
+  "i": "/ˈælərdʒən/",
+  "m": "chất gây dị ứng",
+  "e": "Restaurants must label common allergens such as nuts and milk.",
+  "t": "Nhà hàng phải ghi rõ các chất gây dị ứng phổ biến như hạt và sữa."
+ },
+ {
+  "w": "antioxidant",
+  "p": "n",
+  "i": "/ˌæntiˈɑːksɪdənt/",
+  "m": "chất chống ôxy hóa",
+  "e": "Berries are rich in antioxidants that protect the body.",
+  "t": "Các loại quả mọng giàu chất chống ôxy hóa giúp bảo vệ cơ thể."
+ },
+ {
+  "w": "ripen",
+  "p": "v",
+  "i": "/ˈraɪpən/",
+  "m": "chín (trái cây)",
+  "e": "Leave the bananas on the counter to ripen for a few days.",
+  "t": "Để chuối trên kệ bếp vài ngày cho chín."
+ },
+ {
+  "w": "crumbly",
+  "p": "adj",
+  "i": "/ˈkrʌmbli/",
+  "m": "bở, dễ vụn",
+  "e": "The cake turned out dry and crumbly because I overbaked it.",
+  "t": "Bánh bị khô và bở vụn vì tôi nướng quá lâu."
+ },
+ {
+  "w": "gooey",
+  "p": "adj",
+  "i": "/ˈɡuːi/",
+  "m": "dẻo quánh, chảy dính",
+  "e": "The kids love warm cookies with gooey chocolate inside.",
+  "t": "Bọn trẻ thích bánh quy nóng có nhân sô-cô-la chảy dẻo bên trong."
+ },
+ {
+  "w": "lumpy",
+  "p": "adj",
+  "i": "/ˈlʌmpi/",
+  "m": "vón cục",
+  "e": "Stir the sauce constantly so it does not become lumpy.",
+  "t": "Khuấy nước sốt liên tục để nó không bị vón cục."
+ },
+ {
+  "w": "charred",
+  "p": "adj",
+  "i": "/tʃɑːrd/",
+  "m": "cháy sém",
+  "e": "The vegetables were slightly charred on the grill.",
+  "t": "Rau củ hơi cháy sém trên vỉ nướng."
+ },
+ {
+  "w": "blanch",
+  "p": "v",
+  "i": "/blæntʃ/",
+  "m": "chần (qua nước sôi)",
+  "e": "Blanch the green beans in boiling water for a minute.",
+  "t": "Chần đậu cô-ve trong nước sôi khoảng một phút."
+ },
+ {
+  "w": "shred",
+  "p": "v",
+  "i": "/ʃred/",
+  "m": "thái sợi, xé nhỏ",
+  "e": "Shred the cabbage finely for the salad.",
+  "t": "Thái nhỏ bắp cải để làm món salad."
+ },
+ {
+  "w": "sift",
+  "p": "v",
+  "i": "/sɪft/",
+  "m": "rây (bột)",
+  "e": "Sift the flour before adding it to the eggs.",
+  "t": "Rây bột trước khi cho vào trứng."
+ },
+ {
+  "w": "skewer",
+  "p": "n",
+  "i": "/ˈskjuːər/",
+  "m": "xiên que",
+  "e": "We grilled chicken and peppers on wooden skewers.",
+  "t": "Chúng tôi nướng gà và ớt chuông trên xiên que gỗ."
+ },
+ {
+  "w": "spatula",
+  "p": "n",
+  "i": "/ˈspætʃələ/",
+  "m": "xẻng lật (dụng cụ bếp)",
+  "e": "Use a spatula to turn the pancake over gently.",
+  "t": "Dùng xẻng lật để lật chiếc bánh kếp nhẹ nhàng."
+ },
+ {
+  "w": "colander",
+  "p": "n",
+  "i": "/ˈkɑːləndər/",
+  "m": "rổ (để ráo nước)",
+  "e": "Pour the cooked pasta into a colander to drain.",
+  "t": "Đổ mì ống đã nấu vào rổ cho ráo nước."
+ },
+ {
+  "w": "fasting",
+  "p": "n",
+  "i": "/ˈfæstɪŋ/",
+  "m": "sự nhịn ăn",
+  "e": "Intermittent fasting has become a popular way to control weight.",
+  "t": "Nhịn ăn gián đoạn đã trở thành cách kiểm soát cân nặng phổ biến."
+ },
+ {
+  "w": "hangover",
+  "p": "n",
+  "i": "/ˈhæŋoʊvər/",
+  "m": "cơn mệt sau khi say rượu",
+  "e": "He woke up with a terrible hangover after the wedding.",
+  "t": "Anh ấy tỉnh dậy mệt lả vì dư âm say rượu sau đám cưới."
+ },
+ {
+  "w": "sweetener",
+  "p": "n",
+  "i": "/ˈswiːtənər/",
+  "m": "chất làm ngọt",
+  "e": "I use honey as a natural sweetener in my tea.",
+  "t": "Tôi dùng mật ong làm chất tạo ngọt tự nhiên cho trà."
+ },
+ {
+  "w": "legume",
+  "p": "n",
+  "i": "/ˈleɡjuːm/",
+  "m": "cây họ đậu",
+  "e": "Lentils and other legumes are an excellent source of protein.",
+  "t": "Đậu lăng và các loại đậu khác là nguồn đạm tuyệt vời."
+ },
+ {
+  "w": "refined",
+  "p": "adj",
+  "i": "/rɪˈfaɪnd/",
+  "m": "tinh luyện (đường, bột)",
+  "e": "Doctors advise us to cut down on refined sugar.",
+  "t": "Bác sĩ khuyên chúng ta nên giảm đường tinh luyện."
  }
 ]

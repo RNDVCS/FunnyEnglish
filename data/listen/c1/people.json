@@ -184,5 +184,64 @@
     "m": "sự nuôi dạy, giáo dưỡng"
    }
   ]
+ },
+ {
+  "title": "Giving a Friend the Benefit of the Doubt",
+  "vi": "Tin tưởng một người bạn thêm lần nữa",
+  "type": "conversation",
+  "sp": [
+   {
+    "n": "Lan",
+    "g": "f"
+   },
+   {
+    "n": "Daniel",
+    "g": "m"
+   }
+  ],
+  "text": "A: Have you heard from Huong lately? She hasn't replied to any of my messages in weeks. B: Only briefly. To be honest, she seemed a bit [aloof] when I bumped into her. Since the promotion, she's barely made time for anyone. A: I wouldn't go that far. I think she's just swamped. You know how [conscientious] she is about work. B: Maybe. But there's busy, and there's [dismissive]. She didn't even ask how my new job was going. A: That does sound unlike her. Still, I can't help thinking something else is going on. She's always been quite [insecure] underneath all that confidence. B: Hmm, I suppose that would explain why she's trying so hard to prove herself. A: Exactly. And if we just write her off, we'll only make her feel more [isolated]. B: Fair enough. I don't want to hold a [grudge] over something so [petty]. A: Why don't we invite her to dinner on Friday? No pressure, just the three of us. B: Good idea. I'll text her, but if she cancels again, I might be a little less [forgiving]. A: That's fair. Let's give her the benefit of the doubt this once.",
+  "tr": "A: Dạo này cậu có tin tức gì của Hương không? Mấy tuần nay cô ấy không trả lời tin nhắn nào của tớ cả. B: Chỉ chút ít thôi. Nói thật, lúc tình cờ gặp, tớ thấy cô ấy hơi lạnh nhạt. Từ khi được thăng chức, cô ấy hầu như chẳng dành thời gian cho ai. A: Tớ không nghĩ đến mức đó đâu. Chắc cô ấy chỉ đang ngập đầu trong công việc thôi. Cậu biết cô ấy tận tâm với công việc thế nào mà. B: Có thể. Nhưng bận là một chuyện, còn thờ ơ là chuyện khác. Cô ấy còn chẳng hỏi công việc mới của tớ thế nào. A: Nghe đúng là không giống cô ấy. Nhưng tớ vẫn cứ nghĩ là có chuyện gì khác. Bên dưới vẻ tự tin ấy, cô ấy vốn luôn khá bất an. B: Ừm, tớ đoán điều đó giải thích vì sao cô ấy cố gắng chứng tỏ bản thân nhiều đến vậy. A: Chính xác. Và nếu tụi mình gạt cô ấy ra, cô ấy sẽ chỉ càng thấy bị cô lập hơn. B: Cũng đúng. Tớ không muốn để bụng một chuyện vặt vãnh như vậy. A: Sao mình không mời cô ấy ăn tối thứ Sáu nhỉ? Không áp lực gì, chỉ ba đứa mình thôi. B: Ý hay đấy. Tớ sẽ nhắn cho cô ấy, nhưng nếu cô ấy lại hủy, có khi tớ sẽ không dễ bỏ qua nữa đâu. A: Thế cũng phải. Lần này cứ tin cô ấy thêm một lần đã.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/əˈluf/",
+    "m": "lạnh nhạt, xa cách"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌkɑnʃiˈɛnʃəs/",
+    "m": "tận tâm, chu đáo"
+   },
+   {
+    "p": "adj",
+    "i": "/dɪsˈmɪsɪv/",
+    "m": "thờ ơ, coi nhẹ người khác"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌɪnsɪˈkjʊr/",
+    "m": "bất an, thiếu tự tin"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈaɪsəˌleɪtɪd/",
+    "m": "bị cô lập, lẻ loi"
+   },
+   {
+    "p": "n",
+    "i": "/ɡrʌdʒ/",
+    "m": "mối hận, sự để bụng"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈpɛti/",
+    "m": "vặt vãnh, nhỏ nhặt"
+   },
+   {
+    "p": "adj",
+    "i": "/fərˈɡɪvɪŋ/",
+    "m": "dễ tha thứ, khoan dung"
+   }
+  ]
  }
 ]

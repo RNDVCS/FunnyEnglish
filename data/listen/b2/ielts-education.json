@@ -130,5 +130,64 @@
     "m": "hạn chót nộp bài"
    }
   ]
+ },
+ {
+  "title": "Enrolling on an Evening Course",
+  "vi": "Đăng ký khóa học buổi tối",
+  "type": "enquiry",
+  "sp": [
+   {
+    "n": "Receptionist",
+    "g": "f"
+   },
+   {
+    "n": "Daniel",
+    "g": "m"
+   }
+  ],
+  "text": "A: Riverside College, good morning. How can I help? B: Hello. I'm calling about the evening Spanish course for [beginners]. Are there still places? A: The Tuesday group is full, I'm afraid, but there's a Thursday group from seven to nine. B: Thursday's fine. How long does it last? A: Ten weeks, starting on the fifth of October. The [fee] is one hundred and twenty pounds, including books. B: Is there a [discount] for students? A: Yes, fifteen percent if you show your student card. B: Great. Do I need any previous [experience]? A: None at all, though there's a short [assessment] on the first evening to check your level. Can I take your name? B: Daniel Hughes. A: And your address? B: Twenty-four Mill Lane. Oh, sorry, I've just moved. It's eighteen Station Road now. A: No problem. You'll need to pay a [deposit] of thirty pounds by Friday to [secure] your place. B: I'll do it online today. Is there [parking] at the college? A: Yes, but it fills up quickly, so the bus is probably easier.",
+  "tr": "A: Trường Riverside xin nghe, chào buổi sáng. Tôi có thể giúp gì cho anh? B: Chào chị. Tôi gọi để hỏi về khóa tiếng Tây Ban Nha buổi tối cho người mới bắt đầu. Còn chỗ không ạ? A: Tôi e là lớp thứ Ba đã kín chỗ, nhưng có lớp thứ Năm từ bảy đến chín giờ. B: Thứ Năm cũng được. Khóa học kéo dài bao lâu ạ? A: Mười tuần, bắt đầu từ ngày năm tháng Mười. Học phí là một trăm hai mươi bảng, đã bao gồm sách. B: Sinh viên có được giảm giá không chị? A: Có, giảm mười lăm phần trăm nếu anh xuất trình thẻ sinh viên. B: Tuyệt. Tôi có cần kinh nghiệm học trước đó không? A: Hoàn toàn không, nhưng buổi tối đầu tiên sẽ có một bài kiểm tra ngắn để xác định trình độ của anh. Cho tôi xin tên anh? B: Daniel Hughes. A: Còn địa chỉ của anh? B: Số hai mươi bốn đường Mill Lane. À, xin lỗi, tôi vừa chuyển nhà. Giờ là số mười tám đường Station Road. A: Không sao. Anh cần đặt cọc ba mươi bảng trước thứ Sáu để giữ chỗ. B: Hôm nay tôi sẽ thanh toán trực tuyến. Trường có chỗ đỗ xe không ạ? A: Có, nhưng chỗ đỗ kín rất nhanh, nên đi xe buýt có lẽ tiện hơn.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/bɪˈɡɪnɚz/",
+    "m": "người mới bắt đầu"
+   },
+   {
+    "p": "n",
+    "i": "/fi/",
+    "m": "học phí, lệ phí"
+   },
+   {
+    "p": "n",
+    "i": "/ˈdɪskaʊnt/",
+    "m": "sự giảm giá"
+   },
+   {
+    "p": "n",
+    "i": "/ɪkˈspɪriəns/",
+    "m": "kinh nghiệm"
+   },
+   {
+    "p": "n",
+    "i": "/əˈsɛsmənt/",
+    "m": "bài đánh giá trình độ"
+   },
+   {
+    "p": "n",
+    "i": "/dɪˈpɑzɪt/",
+    "m": "tiền đặt cọc"
+   },
+   {
+    "p": "v",
+    "i": "/sɪˈkjʊr/",
+    "m": "giữ chắc (chỗ)"
+   },
+   {
+    "p": "n",
+    "i": "/ˈpɑrkɪŋ/",
+    "m": "chỗ đỗ xe"
+   }
+  ]
  }
 ]

@@ -11,8 +11,8 @@ Game bắn cá để học tiếng Anh. Chạy hoàn toàn trên trình duyệt 
 | ⌨️ **Gõ theo từ** | Chữ hiện dưới con cá. Gõ đúng chữ thì súng bắn từng phát. Gõ hết từ thì bắt được cá: **thẻ xanh bên phải** hiện **nghĩa, phiên âm IPA, loại từ, câu ví dụ** và đọc to từ đó. Cá bơi mất thì **thẻ đỏ bên trái** nhắc lại từ bị lỡ. |
 | 🔍 **Đoán từ ẩn** | Dưới cá chỉ có **chữ cái đầu + loại từ (danh từ / động từ / tính từ…) + nghĩa tiếng Việt**. Nhớ ra từ thì gõ rồi nhấn Enter. Phím `Tab` hoặc 💡 hiện thêm một chữ cái (điểm của từ đó bị giảm). |
 | 🧩 **Ghép câu** | Cho câu tiếng Việt. Bắn các con cá theo đúng thứ tự từ để ghép thành câu tiếng Anh: bấm vào cá, hoặc gõ từ rồi **Dấu cách / Enter**. Gõ **liền cả câu** cũng được: từng từ đúng được bắn ngay, **dừng ở từ sai** (từ sai được bôi đen để sửa), từ đúng mà chưa có cá thì **tự bắn khi cá bơi ra**. Có nút 🔊 nghe câu mẫu và 💡 chỉ ra con cá đúng. |
-| 🎧 **Nghe điền từ** | Máy đọc bài nghe theo **dạng bài của đề Cambridge/IELTS**: bản tin, thông báo, tin nhắn thoại, bài nói, radio, podcast, câu chuyện, hướng dẫn viên, quảng cáo, dự báo thời tiết, bài nhận xét, bài phát biểu; riêng IELTS có bài giảng, giới thiệu địa điểm, bài luận mẫu và bài nói mẫu. Bắn con cá mang từ đúng để điền vào ô trống đang sáng; điền đúng thì **thẻ xanh** hiện nghĩa của từ. Có nút nghe lại câu, nghe cả bài, đổi tốc độ. |
-| 🎙️ **Giọng thật** | Như Nghe điền từ, nhưng là **bản ghi âm thật**: bản tin VOA, phát biểu tại Hội nghị Thượng đỉnh về Khí hậu 2021 và Đại hội đồng Liên Hợp Quốc 2015. Chữ đang được nói sẽ sáng lên theo giọng đọc. Có ghi nguồn và giấy phép của từng bài. |
+| 🎧 **Nghe điền từ** | Máy đọc bài nghe theo **dạng bài của đề Cambridge/IELTS**: bản tin, thông báo, tin nhắn thoại, bài nói, radio, podcast, câu chuyện, hướng dẫn viên, quảng cáo, dự báo thời tiết, bài nhận xét, bài phát biểu; riêng IELTS có bài giảng, giới thiệu địa điểm, bài luận mẫu và bài nói mẫu. Có cả **hội thoại 2–3 người** (hội thoại, phỏng vấn; IELTS có hỏi thông tin kiểu Listening Section 1 và thảo luận kiểu Section 3): mỗi người đọc bằng một giọng nam/nữ riêng, tên người nói hiện trước từng lượt lời. Bắn con cá mang từ đúng để điền vào ô trống đang sáng; điền đúng thì **thẻ xanh** hiện nghĩa của từ. Có nút nghe lại câu, nghe cả bài, đổi tốc độ. |
+| 🎙️ **Giọng thật** | Như Nghe điền từ, nhưng là **bản ghi âm thật**: bản tin VOA, podcast và phỏng vấn của NASA và NOAA, truyện đọc LibriVox (truyện cổ tích, ngụ ngôn Aesop), diễn văn lịch sử của các Tổng thống Kennedy, Eisenhower và Reagan, phát biểu tại Hội nghị Thượng đỉnh về Khí hậu 2021 và Đại hội đồng Liên Hợp Quốc 2015. Mỗi bài có nhãn dạng bài (📻 bản tin, 🎧 podcast, 🎙️ phỏng vấn, 📖 truyện đọc, 🏛️ diễn văn lịch sử…). Chữ đang được nói sẽ sáng lên theo giọng đọc. Có ghi nguồn và giấy phép của từng bài. |
 
 **Tự phát bài nghe:** vào bài nghe, game đếm ngược 3 giây rồi tự bắt đầu và đọc bài; bấm *Bài tiếp theo* thì cũng đếm 3 giây rồi tự phát. Trình duyệt chỉ cho phát tiếng khi bạn đã bấm vào trang, nên nếu mở thẳng đường dẫn (không qua trang chủ) game sẽ chờ bạn bấm **Bắt đầu** một lần.
 
@@ -33,7 +33,7 @@ Giao diện **dùng tốt trên điện thoại**: trang chủ gọn (mỗi ch�
 
   B1–C2 theo bảng [IELTS and the CEFR](https://ielts.org/about-ielts/ielts-in-cefr-scale). IELTS không công bố mức cho A1–A2, nên hai mức này chỉ là ước tính.
 * **Chủ đề:**
-  * 22 chủ đề chung, có ở mọi cấp: Đời sống hằng ngày, Nhà cửa & Gia đình, Con người & Cảm xúc, Ẩm thực, Mua sắm & Tiền bạc, Thời trang & Ngoại hình, Sức khỏe, Thể thao & Sở thích, Giáo dục, Công việc & Kinh doanh, Du lịch & Giao thông, Thiên nhiên & Môi trường, Khí hậu & Thiên tai, Khoa học & Vũ trụ, Công nghệ, Nghệ thuật & Giải trí, Lịch sử & Văn hóa, Báo chí & Truyền thông, Xã hội & Thời sự, Kinh tế & Tài chính, Chính trị & Pháp luật, Hội nghị & Ngoại giao.
+  * 23 chủ đề chung, có ở mọi cấp: 🔤 **Từ cốt lõi** (từ quan trọng của cấp đó nhưng không thuộc riêng chủ đề nào: mạo từ, đại từ, giới từ, liên từ, từ chỉ thời gian, động từ và tính từ chung; từ B2 trở lên là từ nối và từ học thuật chung), Đời sống hằng ngày, Nhà cửa & Gia đình, Con người & Cảm xúc, Ẩm thực, Mua sắm & Tiền bạc, Thời trang & Ngoại hình, Sức khỏe, Thể thao & Sở thích, Giáo dục, Công việc & Kinh doanh, Du lịch & Giao thông, Thiên nhiên & Môi trường, Khí hậu & Thiên tai, Khoa học & Vũ trụ, Công nghệ, Nghệ thuật & Giải trí, Lịch sử & Văn hóa, Báo chí & Truyền thông, Xã hội & Thời sự, Kinh tế & Tài chính, Chính trị & Pháp luật, Hội nghị & Ngoại giao.
   * 🎓 **Chuyên sâu IELTS**, 12 chủ đề hay gặp trong đề thi, chỉ có từ **B1 đến C2**: Môi trường & Năng lượng, Giáo dục & Học thuật, Công nghệ & Đời sống số, Sức khỏe cộng đồng, Tội phạm & Hình phạt, Toàn cầu hóa & Văn hóa, Đô thị hóa & Nhà ở, Việc làm & Kinh tế, Chính phủ & Chi tiêu công, Truyền thông & Quảng cáo, Gia đình & Thế hệ, Khoa học & Nghiên cứu. Từ vựng là từ học thuật và collocation. Bài nghe gồm bài giảng (Listening Section 4), bài luận mẫu (Writing Task 2), và giới thiệu địa điểm (Listening Section 2, ở B1–B2) hoặc bài nói mẫu (Speaking Part 2, ở C1–C2).
   * Hoặc chơi trộn: 🎲 **Hỗn hợp** (mọi chủ đề có ở cấp đó) hay 🎓 **IELTS tổng hợp** (12 chủ đề IELTS).
 * **Điểm:** điểm theo cấp độ, nhân thêm theo combo (tối đa ×3). Cá vàng 🟡 được ×2. Bắn sai bị trừ điểm.
@@ -43,15 +43,16 @@ Giao diện **dùng tốt trên điện thoại**: trang chủ gọn (mỗi ch�
 
 ## Nội dung có sẵn
 
-* **8.921 từ vựng**, không trùng giữa các cấp và các chủ đề:
-  * 7.001 từ chung (22 chủ đề ở mỗi cấp): A1 858, A2 863, B1 1.320, B2 1.320, C1 1.320, C2 1.320;
-  * 1.920 từ IELTS: 4 cấp × 12 chủ đề × 40 từ.
+* **12.276 từ vựng**, không trùng giữa các cấp và các chủ đề:
+  * 9.974 từ chung (23 chủ đề ở mỗi cấp, kể cả Từ cốt lõi): A1 1.082, A2 1.051, B1 1.722, B2 2.039, C1 2.040, C2 2.040;
+  * 2.302 từ IELTS: B1 502, B2/C1/C2 mỗi cấp 600 (12 chủ đề × 50 từ).
 
   Mỗi từ có phiên âm IPA (Anh-Mỹ), loại từ, nghĩa tiếng Việt, câu ví dụ và bản dịch. Câu ví dụ cũng là đề của chế độ Ghép câu. Mỗi lượt chơi bốc ngẫu nhiên từ kho của tổ hợp đó, ưu tiên từ bạn hay bắn trượt.
-* **672 bài nghe đọc bằng giọng máy**, 4.803 chỗ trống, chỗ trống nào cũng có nghĩa tiếng Việt:
-  * mỗi chủ đề chung có 4 bài ở mỗi cấp, mỗi chủ đề IELTS có 3 bài;
-  * theo dạng bài: bản tin 233, thông báo 21, tin nhắn thoại 23, bài nói 39, chương trình radio 36, podcast 33, câu chuyện 16, hướng dẫn viên 17, quảng cáo 16, dự báo thời tiết 3, bài nhận xét 31, bài phát biểu 44, bài giảng 64, bài luận mẫu 48, bài nói mẫu 24, giới thiệu địa điểm 24.
-* **57 bài Giọng thật** từ 28 đoạn ghi âm (khoảng 10 MB). Cùng một đoạn ghi âm được dùng ở 2–3 cấp, mỗi cấp có bộ chỗ trống riêng theo độ khó. Số bài theo cấp: A1 6, A2 9, B1 13, B2 13, C1 10, C2 6.
+* **876 bài nghe đọc bằng giọng máy**, 6.432 chỗ trống, chỗ trống nào cũng có nghĩa tiếng Việt:
+  * mỗi chủ đề chung có 5 bài ở mỗi cấp (4 bài một giọng và 1 hội thoại), Từ cốt lõi có 4 bài, mỗi chủ đề IELTS có 4 bài (3 bài một giọng và 1 hội thoại);
+  * bài một giọng: bản tin 233, thông báo 23, tin nhắn thoại 26, bài nói 43, chương trình radio 39, podcast 37, câu chuyện 19, hướng dẫn viên 17, quảng cáo 16, dự báo thời tiết 3, bài nhận xét 31, bài phát biểu 46, bài giảng 67, bài luận mẫu 48, bài nói mẫu 24, giới thiệu địa điểm 24;
+  * **180 bài hội thoại 2–3 giọng**: hội thoại 96, phỏng vấn 36, hỏi thông tin (IELTS Listening 1) 24, thảo luận (IELTS Listening 3) 24.
+* **93 bài Giọng thật** từ 46 đoạn ghi âm (khoảng 18 MB). Cùng một đoạn ghi âm được dùng ở 2–3 cấp, mỗi cấp có bộ chỗ trống riêng theo độ khó. Số bài theo cấp: A1 10, A2 16, B1 18, B2 21, C1 19, C2 9. Theo dạng: bản tin 38, phát biểu 19, truyện đọc 18, diễn văn lịch sử 6, phỏng vấn 6, podcast 4, phóng sự 2.
 
 > Các bài nghe bằng giọng máy là **bài mới viết theo dạng bài của đề thi**, không chép lời của kênh nào. Bài Giọng thật chỉ dùng nguồn được phép phát lại (xem [Nguồn ghi âm thật](#nguồn-ghi-âm-thật-và-bản-quyền)).
 
@@ -96,11 +97,11 @@ Ví dụ:
 * `/play/listen/c1/ielts/` là Nghe điền từ, cấp C1, IELTS tổng hợp.
 * `/play/news/b2/climate/` là Giọng thật, cấp B2, chủ đề Khí hậu.
 
-Có tổng cộng **806 trang**:
-* 4 chế độ chơi × 190 tổ hợp cấp–chủ đề = 760 trang;
-* 46 trang Giọng thật, chỉ tạo cho những tổ hợp có bài ghi âm.
+Có tổng cộng **861 trang**:
+* 4 chế độ chơi × 196 tổ hợp cấp–chủ đề = 784 trang;
+* 77 trang Giọng thật, chỉ tạo cho những tổ hợp có bài ghi âm.
 
-Mỗi trang đã **nhúng sẵn đúng phần dữ liệu nó cần** (trung bình khoảng 19 KB), không phải tải thêm file JSON. Phần JS/CSS dùng chung chỉ tải một lần rồi được trình duyệt cache, nên mở trang rất nhanh. Trang chủ làm mờ các tổ hợp chưa có dữ liệu, ví dụ IELTS ở A1 hoặc Giọng thật ở chủ đề chưa có bài.
+Mỗi trang đã **nhúng sẵn đúng phần dữ liệu nó cần** (trung bình khoảng 29 KB; trang Hỗn hợp của C1 lớn nhất, khoảng 650 KB), không phải tải thêm file JSON. Phần JS/CSS dùng chung chỉ tải một lần rồi được trình duyệt cache, nên mở trang rất nhanh. Trang chủ làm mờ các tổ hợp chưa có dữ liệu, ví dụ IELTS ở A1 hoặc Giọng thật ở chủ đề chưa có bài.
 
 ## Đưa lên GitHub Pages (miễn phí)
 
@@ -140,14 +141,14 @@ Dữ liệu gốc nằm trong `data/`. Các trang trong `play/` là **file sinh 
    "e": "We arrived at the airport early.", "t": "Chúng tôi đến sân bay sớm."}
 ]
 ```
-* `w`: từ. Có thể là cụm từ (collocation). Số cụm nhiều chữ nên ≤ 15% số từ của file chủ đề chung (ít nhất 4) và ≤ 30% của file IELTS (ít nhất 8).
+* `w`: từ, viết thường. Có thể là cụm từ (collocation) tối đa 3 chữ. Số cụm nhiều chữ nên ≤ 15% số từ của file chủ đề chung (ít nhất 4) và ≤ 30% của file IELTS (ít nhất 8).
 * `p`: loại từ. Dùng một trong `n v adj adv prep pron conj det num int phr`.
 * `i`: phiên âm IPA.
 * `m`: nghĩa tiếng Việt.
 * `e`: câu ví dụ. Câu này cũng được dùng cho chế độ Ghép câu nên không được chứa chữ số, dấu ngoặc kép hay dấu chấm phẩy.
 * `t`: bản dịch của câu ví dụ.
 
-Mỗi file có tối thiểu A1 16, A2 24, B1–C2 32 từ (IELTS 28), tối đa 60 từ. Hiện các file chung có 34–40 từ ở A1, 30–40 ở A2 và 60 từ từ B1 trở lên; file IELTS có 40 từ.
+Mỗi file có tối thiểu A1 16, A2 24, B1–C2 32 từ (IELTS 28), tối đa 300 từ. Hiện các file chung có 34–61 từ ở A1, 30–65 ở A2, 61–96 ở B1 và 90 từ từ B2 trở lên; file Từ cốt lõi có 139 (A1), 67 (A2), 194 (B1) và khoảng 60 từ (B2–C2); file IELTS có 40–49 từ ở B1 và 50 từ từ B2 trở lên. A1–B1 đã dùng gần hết danh sách của Cambridge; phần còn thiếu chủ yếu là cách viết Anh-Anh của từ đã có (colour, centre…), chữ viết tắt và từ phải viết hoa (tên tháng, thứ).
 
 **Bài nghe giọng máy**: `data/listen/<cấp>/<chủ-đề>.json`
 ```json
@@ -159,9 +160,20 @@ Mỗi file có tối thiểu A1 16, A2 24, B1–C2 32 từ (IELTS 28), tối đa
 ]
 ```
 * Từ nằm trong `[ngoặc vuông]` sẽ thành chỗ trống. Mỗi bài có 5–10 chỗ trống, mỗi chỗ trống là một từ.
-* `type`: dạng bài, một trong `news announce message talk radio podcast story guide ad weather review speech lecture essay longturn tour` (nhãn và biểu tượng nằm ở `genres` trong `assets/js/catalog.js`).
+* `type`: dạng bài, một trong `news announce message talk radio podcast story guide ad weather review speech lecture essay longturn tour`, hoặc dạng hội thoại `conversation interview enquiry discussion` (nhãn và biểu tượng nằm ở `genres` trong `assets/js/catalog.js`).
 * `g`: nghĩa của từng chỗ trống, **đúng thứ tự** chỗ trống trong bài: `p` loại từ, `i` IPA của đúng dạng từ trong ô (ví dụ *opened*, *cities*), `m` nghĩa tiếng Việt ngắn (nên ≤ 40 ký tự). Dùng cho thẻ xanh khi điền đúng và danh sách từ ở màn tổng kết.
 * Mỗi file chủ đề chung cần ít nhất 4 bài, file IELTS ít nhất 3 bài; tên bài không trùng trong một file.
+
+**Hội thoại** (`type` là `conversation`, `interview`, `enquiry` hoặc `discussion`) có thêm trường `sp` liệt kê người nói, và mỗi lượt lời trong `text` mở đầu bằng nhãn `A:`, `B:`, `C:`:
+```json
+{"title": "Booking a Table", "vi": "Đặt bàn ở nhà hàng", "type": "conversation",
+ "sp": [{"n": "Waiter", "g": "m"}, {"n": "Linh", "g": "f"}],
+ "text": "A: Good evening. Do you have a [reservation]? B: Yes, a table for two under the name Linh. ...",
+ "tr": "A: Chào buổi tối. Chị đã đặt bàn chưa? B: Rồi, bàn cho hai người tên Linh. ...", "g": ["..."]}
+```
+* `sp`: 2–3 người nói. `n` là tên hoặc vai hiện trên màn hình (≤ 24 ký tự), `g` là `f` (giọng nữ) hoặc `m` (giọng nam). `A` ứng với `sp[0]`, `B` với `sp[1]`, `C` với `sp[2]`.
+* `text` và `tr` đều bắt đầu bằng `A: `; cần ít nhất 4 lượt lời của ít nhất 2 người. Nhãn không được đọc thành tiếng và không tính vào độ dài bài.
+* Máy chọn giọng nữ/nam có sẵn trong trình duyệt theo `g`. Nếu máy chỉ có một giọng, game đổi cao độ để phân biệt người nói.
 
 **Bài Giọng thật**: `data/news/clips.json`, kèm file âm thanh trong `audio/`
 ```json
@@ -177,7 +189,8 @@ Mỗi file có tối thiểu A1 16, A2 24, B1–C2 32 từ (IELTS 28), tối đa
 ```
 * `sents`: từng câu của đoạn ghi âm, chỗ trống đặt trong `[ngoặc vuông]`.
 * `times`: giây bắt đầu và giây kết thúc của từng câu trong file mp3. Số phần tử phải bằng số câu trong `sents`.
-* `kind`: `news` cho bản tin, `conf` cho phát biểu hoặc hội nghị.
+* `kind`: `news` khi lời văn lấy từ bản chính thức (bản tin, bản ghi podcast, văn bản sách), `conf` khi lời văn lấy từ nhận dạng giọng nói đã soát lại (phát biểu, hội nghị).
+* `fmt` (tùy chọn): nhãn dạng bài hiện trong game, một trong `news conf podcast interview story speech lesson doc` (danh sách ở `clipFmts` trong `assets/js/catalog.js`). Không có thì lấy theo `kind`.
 * `g`: nghĩa của từng chỗ trống, cùng định dạng như bài nghe giọng máy. `tools/audio/finalize.py` lấy từ `tools/audio/gloss.json`.
 
 Đừng tự gõ tay mục này. Dùng bộ công cụ trong [`tools/audio/`](tools/audio/README.md): nó căn thời gian từng câu bằng nhận dạng giọng nói (faster-whisper), cắt đoạn mp3 và chọn chỗ trống theo độ khó của từng cấp.
@@ -195,8 +208,11 @@ Muốn **thêm chủ đề mới**: thêm một dòng vào `topics` trong `asset
 
 Chỉ dùng những bản ghi được phép phát lại:
 
-* **VOA Learning English**: 18 đoạn. Nội dung *do VOA tự sản xuất* thuộc phạm vi công cộng, chỉ cần ghi nguồn. Bài VOA chuyển thể từ AP, Reuters hay AFP thì bị loại.
+* **VOA Learning English**: 18 đoạn (bản tin). Nội dung *do VOA tự sản xuất* thuộc phạm vi công cộng, chỉ cần ghi nguồn. Bài VOA chuyển thể từ AP, Reuters hay AFP thì bị loại.
 * **Bài phát biểu của Chính phủ Hoa Kỳ**: 10 đoạn, gồm Hội nghị Thượng đỉnh các nhà lãnh đạo về Khí hậu (4/2021) và Đại hội đồng Liên Hợp Quốc lần thứ 70 (9/2015). Đây là tác phẩm của chính phủ Mỹ nên thuộc phạm vi công cộng. Video lấy từ Wikimedia Commons. Lời văn lấy theo bản ghi chính thức trên trang lưu trữ của Nhà Trắng.
+* **Diễn văn lịch sử của Tổng thống Mỹ**: 3 đoạn, gồm John F. Kennedy tại Đại học Rice (1962), Dwight D. Eisenhower từ biệt (1961) và Ronald Reagan về tàu Challenger (1986). Bản ghi của các thư viện tổng thống và Cục Lưu trữ Quốc gia, lấy từ Wikimedia Commons; là tác phẩm của chính phủ Mỹ nên thuộc phạm vi công cộng.
+* **NASA** (*Houston We Have a Podcast*, *NASA's Curious Universe*): 3 đoạn, và **NOAA Ocean Podcast**: 3 đoạn. Podcast của cơ quan liên bang Mỹ thuộc phạm vi công cộng. Lời văn theo bản ghi (transcript) đăng kèm từng tập.
+* **LibriVox**: 11 đoạn truyện đọc (truyện cổ tích, ngụ ngôn Aesop, Peter Rabbit, Bộ quần áo mới của hoàng đế). Bản ghi LibriVox được hiến tặng vào phạm vi công cộng, và chỉ đọc sách đã hết bản quyền. Mỗi bài ghi tên người đọc.
 
 Mỗi bài đều hiện tên nguồn, đường link, ngày và giấy phép, cả lúc chơi lẫn ở màn tổng kết.
 

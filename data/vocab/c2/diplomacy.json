@@ -478,5 +478,245 @@
   "m": "nguyên nhân tranh chấp",
   "e": "The tiny island has long been a bone of contention between the neighbors.",
   "t": "Hòn đảo nhỏ từ lâu đã là nguyên nhân tranh chấp giữa hai nước láng giềng."
+ },
+ {
+  "w": "revanchism",
+  "p": "n",
+  "i": "/rəˈvɑːnʃɪzəm/",
+  "m": "chủ nghĩa phục thù, đòi lại lãnh thổ",
+  "e": "Neighboring states watched the rise of revanchism in the region with alarm.",
+  "t": "Các nước láng giềng lo ngại theo dõi sự trỗi dậy của chủ nghĩa phục thù trong khu vực."
+ },
+ {
+  "w": "irredentism",
+  "p": "n",
+  "i": "/ˌɪrɪˈdentɪzəm/",
+  "m": "chủ nghĩa đòi thu hồi lãnh thổ",
+  "e": "Irredentism over the disputed province has poisoned relations for decades.",
+  "t": "Chủ trương đòi thu hồi tỉnh đang tranh chấp đã đầu độc quan hệ hai nước suốt nhiều thập kỷ."
+ },
+ {
+  "w": "demarche",
+  "p": "n",
+  "i": "/deɪˈmɑːrʃ/",
+  "m": "công hàm phản đối chính thức",
+  "e": "The foreign ministry delivered a formal demarche protesting the border incident.",
+  "t": "Bộ Ngoại giao trao một công hàm phản đối chính thức về sự cố biên giới."
+ },
+ {
+  "w": "aide-memoire",
+  "p": "n",
+  "i": "/ˌeɪd memˈwɑːr/",
+  "m": "bị vong lục",
+  "e": "The envoy left an aide-memoire summarizing his government's position.",
+  "t": "Đặc phái viên để lại một bị vong lục tóm tắt lập trường của chính phủ mình."
+ },
+ {
+  "w": "legation",
+  "p": "n",
+  "i": "/lɪˈɡeɪʃən/",
+  "m": "công sứ quán",
+  "e": "Before the war, the country kept only a small legation in the capital.",
+  "t": "Trước chiến tranh, nước ấy chỉ duy trì một công sứ quán nhỏ ở thủ đô."
+ },
+ {
+  "w": "doyen",
+  "p": "n",
+  "i": "/ˈdɔɪən/",
+  "m": "người niên trưởng, trưởng đoàn ngoại giao",
+  "e": "As doyen of the diplomatic corps, she welcomed the new ambassadors.",
+  "t": "Với tư cách là trưởng đoàn ngoại giao, bà chào đón các tân đại sứ."
+ },
+ {
+  "w": "extraterritorial",
+  "p": "adj",
+  "i": "/ˌekstrəˌterəˈtɔːriəl/",
+  "m": "có hiệu lực ngoài lãnh thổ",
+  "e": "Critics objected to the extraterritorial reach of the new sanctions law.",
+  "t": "Giới phê bình phản đối phạm vi áp dụng ngoài lãnh thổ của luật trừng phạt mới."
+ },
+ {
+  "w": "consular",
+  "p": "adj",
+  "i": "/ˈkɑːnsəlɚ/",
+  "m": "thuộc lãnh sự",
+  "e": "Stranded tourists asked the embassy for urgent consular assistance.",
+  "t": "Những du khách bị mắc kẹt đề nghị đại sứ quán hỗ trợ lãnh sự khẩn cấp."
+ },
+ {
+  "w": "normalization",
+  "p": "n",
+  "i": "/ˌnɔːrmələˈzeɪʃən/",
+  "m": "sự bình thường hóa (quan hệ)",
+  "e": "The agreement paved the way for the normalization of diplomatic relations.",
+  "t": "Thỏa thuận mở đường cho việc bình thường hóa quan hệ ngoại giao."
+ },
+ {
+  "w": "entente",
+  "p": "n",
+  "i": "/ɑːnˈtɑːnt/",
+  "m": "sự hiệp thương, liên minh thân thiện",
+  "e": "The two former rivals formed a cautious entente against a common threat.",
+  "t": "Hai đối thủ cũ thiết lập một mối hiệp thương thận trọng để chống lại mối đe dọa chung."
+ },
+ {
+  "w": "protectorate",
+  "p": "n",
+  "i": "/prəˈtektərət/",
+  "m": "xứ bảo hộ",
+  "e": "The island remained a protectorate until it won independence.",
+  "t": "Hòn đảo vẫn là xứ bảo hộ cho đến khi giành được độc lập."
+ },
+ {
+  "w": "suzerainty",
+  "p": "n",
+  "i": "/ˈsuːzərənti/",
+  "m": "quyền tôn chủ",
+  "e": "The small kingdom accepted the suzerainty of its powerful neighbor.",
+  "t": "Vương quốc nhỏ chấp nhận quyền tôn chủ của nước láng giềng hùng mạnh."
+ },
+ {
+  "w": "hegemon",
+  "p": "n",
+  "i": "/ˈhedʒəmɑːn/",
+  "m": "cường quốc bá chủ",
+  "e": "No single hegemon now dominates the global order as before.",
+  "t": "Không còn cường quốc bá chủ nào thống trị trật tự toàn cầu như trước nữa."
+ },
+ {
+  "w": "unipolar",
+  "p": "adj",
+  "i": "/ˌjuːnɪˈpoʊlɚ/",
+  "m": "đơn cực",
+  "e": "Many analysts argue that the unipolar moment of the last century is over.",
+  "t": "Nhiều nhà phân tích cho rằng thời khắc đơn cực của thế kỷ trước đã chấm dứt."
+ },
+ {
+  "w": "denuclearize",
+  "p": "v",
+  "i": "/diːˈnuːkliəraɪz/",
+  "m": "phi hạt nhân hóa",
+  "e": "Negotiators pressed the regime to denuclearize in exchange for aid.",
+  "t": "Các nhà đàm phán gây sức ép buộc chế độ này phi hạt nhân hóa để đổi lấy viện trợ."
+ },
+ {
+  "w": "comity",
+  "p": "n",
+  "i": "/ˈkɑːməti/",
+  "m": "phép lịch sự, tôn trọng giữa các quốc gia",
+  "e": "International comity requires states to respect each other's laws.",
+  "t": "Phép lịch sự quốc tế đòi hỏi các quốc gia tôn trọng luật pháp của nhau."
+ },
+ {
+  "w": "unilateralism",
+  "p": "n",
+  "i": "/ˌjuːnɪˈlætərəlɪzəm/",
+  "m": "chủ nghĩa đơn phương",
+  "e": "Allies grew frustrated with the superpower's growing unilateralism.",
+  "t": "Các đồng minh ngày càng bực bội trước chủ nghĩa đơn phương ngày một tăng của siêu cường."
+ },
+ {
+  "w": "belligerent",
+  "p": "n",
+  "i": "/bəˈlɪdʒərənt/",
+  "m": "bên tham chiến",
+  "e": "Neutral observers urged each belligerent to protect civilian lives.",
+  "t": "Các quan sát viên trung lập kêu gọi mỗi bên tham chiến bảo vệ sinh mạng dân thường."
+ },
+ {
+  "w": "warmonger",
+  "p": "n",
+  "i": "/ˈwɔːrˌmʌŋɡɚ/",
+  "m": "kẻ hiếu chiến, kích động chiến tranh",
+  "e": "Protesters denounced the defense minister as a reckless warmonger.",
+  "t": "Người biểu tình lên án bộ trưởng quốc phòng là một kẻ hiếu chiến liều lĩnh."
+ },
+ {
+  "w": "capitulate",
+  "p": "v",
+  "i": "/kəˈpɪtʃəleɪt/",
+  "m": "đầu hàng, khuất phục",
+  "e": "The besieged government refused to capitulate to the enemy's demands.",
+  "t": "Chính phủ bị vây hãm từ chối khuất phục trước những yêu sách của kẻ thù."
+ },
+ {
+  "w": "tinderbox",
+  "p": "n",
+  "i": "/ˈtɪndɚbɑːks/",
+  "m": "nơi dễ bùng nổ xung đột",
+  "e": "Ethnic tensions have turned the border region into a tinderbox.",
+  "t": "Căng thẳng sắc tộc đã biến vùng biên giới thành một thùng thuốc súng."
+ },
+ {
+  "w": "sherpa",
+  "p": "n",
+  "i": "/ˈʃɝːpə/",
+  "m": "quan chức trù bị hội nghị thượng đỉnh",
+  "e": "Each leader's sherpa spent weeks drafting the summit declaration.",
+  "t": "Quan chức trù bị của mỗi nhà lãnh đạo mất hàng tuần soạn thảo tuyên bố hội nghị thượng đỉnh."
+ },
+ {
+  "w": "sidelines",
+  "p": "n",
+  "i": "/ˈsaɪdlaɪnz/",
+  "m": "bên lề (hội nghị)",
+  "e": "The two presidents met briefly on the sidelines of the summit.",
+  "t": "Hai tổng thống gặp nhau chớp nhoáng bên lề hội nghị thượng đỉnh."
+ },
+ {
+  "w": "readout",
+  "p": "n",
+  "i": "/ˈriːdaʊt/",
+  "m": "bản tóm tắt chính thức cuộc hội đàm",
+  "e": "According to the official readout, the call lasted almost an hour.",
+  "t": "Theo bản tóm tắt chính thức, cuộc điện đàm kéo dài gần một giờ."
+ },
+ {
+  "w": "parley",
+  "p": "n",
+  "i": "/ˈpɑːrli/",
+  "m": "cuộc đàm phán với đối phương",
+  "e": "Commanders from both sides agreed to a parley under a white flag.",
+  "t": "Chỉ huy hai bên đồng ý một cuộc đàm phán dưới lá cờ trắng."
+ },
+ {
+  "w": "casus belli",
+  "p": "n",
+  "i": "/ˌkeɪsəs ˈbelaɪ/",
+  "m": "cớ gây chiến",
+  "e": "The sinking of the ship was used as a casus belli.",
+  "t": "Vụ đánh chìm con tàu đã bị lấy làm cớ gây chiến."
+ },
+ {
+  "w": "gunboat diplomacy",
+  "p": "n",
+  "i": "/ˈɡʌnboʊt dɪˌploʊməsi/",
+  "m": "ngoại giao pháo hạm",
+  "e": "Sending warships to the strait was condemned as gunboat diplomacy.",
+  "t": "Việc đưa tàu chiến tới eo biển bị lên án là ngoại giao pháo hạm."
+ },
+ {
+  "w": "modus vivendi",
+  "p": "n",
+  "i": "/ˌmoʊdəs vɪˈvendi/",
+  "m": "thỏa hiệp tạm thời để chung sống",
+  "e": "The rival powers reached a modus vivendi that kept the peace for decades.",
+  "t": "Các cường quốc đối địch đạt được một thỏa hiệp chung sống giúp giữ hòa bình suốt nhiều thập kỷ."
+ },
+ {
+  "w": "proxy war",
+  "p": "n",
+  "i": "/ˈprɑːksi ˌwɔːr/",
+  "m": "chiến tranh ủy nhiệm",
+  "e": "The civil war soon turned into a proxy war between two superpowers.",
+  "t": "Cuộc nội chiến chẳng mấy chốc biến thành cuộc chiến tranh ủy nhiệm giữa hai siêu cường."
+ },
+ {
+  "w": "rogue state",
+  "p": "n",
+  "i": "/ˌroʊɡ ˈsteɪt/",
+  "m": "nhà nước bất hảo",
+  "e": "The summit discussed how to stop a rogue state from acquiring weapons.",
+  "t": "Hội nghị thượng đỉnh thảo luận cách ngăn một nhà nước bất hảo sở hữu vũ khí."
  }
 ]

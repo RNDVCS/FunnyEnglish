@@ -478,5 +478,245 @@
   "m": "cần cù, siêng năng",
   "e": "The factory relies on a small team of industrious workers.",
   "t": "Nhà máy dựa vào một đội ngũ nhỏ những công nhân cần cù."
+ },
+ {
+  "w": "subsidiary",
+  "p": "n",
+  "i": "/səbˈsɪdieri/",
+  "m": "công ty con",
+  "e": "The bank opened a new subsidiary in Singapore last year.",
+  "t": "Ngân hàng đã mở một công ty con mới ở Singapore vào năm ngoái."
+ },
+ {
+  "w": "liaison",
+  "p": "n",
+  "i": "/ˈliːəzɑːn/",
+  "m": "người liên lạc, đầu mối phối hợp",
+  "e": "She acts as a liaison between the sales and design teams.",
+  "t": "Cô ấy làm đầu mối liên lạc giữa nhóm bán hàng và nhóm thiết kế."
+ },
+ {
+  "w": "mentorship",
+  "p": "n",
+  "i": "/ˈmentɔːrʃɪp/",
+  "m": "sự dìu dắt, kèm cặp",
+  "e": "Young employees benefit greatly from mentorship by senior staff.",
+  "t": "Nhân viên trẻ được lợi rất nhiều từ sự dìu dắt của nhân viên lâu năm."
+ },
+ {
+  "w": "consultancy",
+  "p": "n",
+  "i": "/kənˈsʌltənsi/",
+  "m": "công ty tư vấn",
+  "e": "He left the bank to start his own consultancy.",
+  "t": "Anh ấy rời ngân hàng để mở công ty tư vấn riêng."
+ },
+ {
+  "w": "benchmark",
+  "p": "n",
+  "i": "/ˈbentʃmɑːrk/",
+  "m": "chuẩn mực, mốc so sánh",
+  "e": "Last year's sales figures will serve as a benchmark.",
+  "t": "Số liệu doanh số năm ngoái sẽ được dùng làm mốc so sánh."
+ },
+ {
+  "w": "adept",
+  "p": "adj",
+  "i": "/əˈdept/",
+  "m": "thành thạo, khéo léo",
+  "e": "She is adept at handling difficult customers.",
+  "t": "Cô ấy rất khéo léo trong việc xử lý những khách hàng khó tính."
+ },
+ {
+  "w": "resourceful",
+  "p": "adj",
+  "i": "/rɪˈsɔːrsfəl/",
+  "m": "tháo vát",
+  "e": "Our team leader is resourceful and never gives up easily.",
+  "t": "Trưởng nhóm của chúng tôi rất tháo vát và không bao giờ dễ bỏ cuộc."
+ },
+ {
+  "w": "cutthroat",
+  "p": "adj",
+  "i": "/ˈkʌtθroʊt/",
+  "m": "khốc liệt, tàn nhẫn",
+  "e": "Advertising is a cutthroat business with very long hours.",
+  "t": "Quảng cáo là một ngành cạnh tranh khốc liệt với giờ làm rất dài."
+ },
+ {
+  "w": "laborious",
+  "p": "adj",
+  "i": "/ləˈbɔːriəs/",
+  "m": "tốn công, vất vả",
+  "e": "Entering all the data by hand was a laborious process.",
+  "t": "Nhập toàn bộ dữ liệu bằng tay là một quá trình tốn công."
+ },
+ {
+  "w": "downsizing",
+  "p": "n",
+  "i": "/ˈdaʊnsaɪzɪŋ/",
+  "m": "sự cắt giảm nhân sự",
+  "e": "Hundreds of workers lost their jobs during the downsizing.",
+  "t": "Hàng trăm công nhân đã mất việc trong đợt cắt giảm nhân sự."
+ },
+ {
+  "w": "entrepreneurship",
+  "p": "n",
+  "i": "/ˌɑːntrəprəˈnɜːrʃɪp/",
+  "m": "hoạt động khởi nghiệp, kinh doanh",
+  "e": "The university offers a popular course in entrepreneurship.",
+  "t": "Trường đại học có một khóa học về khởi nghiệp rất được ưa chuộng."
+ },
+ {
+  "w": "backlog",
+  "p": "n",
+  "i": "/ˈbæklɑːɡ/",
+  "m": "công việc tồn đọng",
+  "e": "We have a huge backlog of orders after the holiday.",
+  "t": "Chúng tôi có một lượng lớn đơn hàng tồn đọng sau kỳ nghỉ."
+ },
+ {
+  "w": "favoritism",
+  "p": "n",
+  "i": "/ˈfeɪvərɪtɪzəm/",
+  "m": "sự thiên vị",
+  "e": "Staff accused the manager of favoritism in giving promotions.",
+  "t": "Nhân viên cáo buộc quản lý thiên vị trong việc thăng chức."
+ },
+ {
+  "w": "reprimand",
+  "p": "v",
+  "i": "/ˈreprɪmænd/",
+  "m": "khiển trách",
+  "e": "The supervisor had to reprimand him for arriving late again.",
+  "t": "Người giám sát đã phải khiển trách anh ta vì lại đến muộn."
+ },
+ {
+  "w": "succession",
+  "p": "n",
+  "i": "/səkˈseʃən/",
+  "m": "sự kế nhiệm",
+  "e": "The company has no clear plan for succession at the top.",
+  "t": "Công ty không có kế hoạch rõ ràng cho việc kế nhiệm ở vị trí lãnh đạo."
+ },
+ {
+  "w": "retention",
+  "p": "n",
+  "i": "/rɪˈtenʃən/",
+  "m": "việc giữ chân (nhân viên)",
+  "e": "Better pay has improved staff retention at the factory.",
+  "t": "Lương cao hơn đã giúp nhà máy giữ chân nhân viên tốt hơn."
+ },
+ {
+  "w": "ergonomic",
+  "p": "adj",
+  "i": "/ˌɜːrɡəˈnɑːmɪk/",
+  "m": "thiết kế tiện dụng (công thái học)",
+  "e": "The office bought ergonomic chairs to prevent back pain.",
+  "t": "Văn phòng đã mua ghế công thái học để phòng đau lưng."
+ },
+ {
+  "w": "telecommuting",
+  "p": "n",
+  "i": "/ˈtelɪkəmjuːtɪŋ/",
+  "m": "việc làm việc từ xa",
+  "e": "Telecommuting saves employees hours of travel every week.",
+  "t": "Làm việc từ xa giúp nhân viên tiết kiệm hàng giờ đi lại mỗi tuần."
+ },
+ {
+  "w": "debrief",
+  "p": "v",
+  "i": "/ˌdiːˈbriːf/",
+  "m": "họp tổng kết, nghe báo cáo lại",
+  "e": "The manager will debrief the team after the client meeting.",
+  "t": "Quản lý sẽ họp tổng kết với nhóm sau buổi gặp khách hàng."
+ },
+ {
+  "w": "reshuffle",
+  "p": "v",
+  "i": "/ˌriːˈʃʌfəl/",
+  "m": "cải tổ, sắp xếp lại",
+  "e": "The new director decided to reshuffle the management team.",
+  "t": "Giám đốc mới quyết định cải tổ đội ngũ quản lý."
+ },
+ {
+  "w": "track record",
+  "p": "phr",
+  "i": "/ˈtræk ˌrekərd/",
+  "m": "thành tích đã có",
+  "e": "She has an excellent track record in sales.",
+  "t": "Cô ấy có thành tích xuất sắc trong lĩnh vực bán hàng."
+ },
+ {
+  "w": "team player",
+  "p": "phr",
+  "i": "/ˈtiːm ˌpleɪər/",
+  "m": "người có tinh thần đồng đội",
+  "e": "We are looking for a reliable team player with strong skills.",
+  "t": "Chúng tôi đang tìm một người đáng tin cậy, có tinh thần đồng đội và kỹ năng tốt."
+ },
+ {
+  "w": "chain of command",
+  "p": "phr",
+  "i": "/ˌtʃeɪn əv kəˈmænd/",
+  "m": "hệ thống cấp bậc",
+  "e": "Complaints must go through the proper chain of command.",
+  "t": "Các khiếu nại phải đi qua đúng hệ thống cấp bậc."
+ },
+ {
+  "w": "pay cut",
+  "p": "phr",
+  "i": "/ˈpeɪ kʌt/",
+  "m": "sự cắt giảm lương",
+  "e": "All staff agreed to take a pay cut to save jobs.",
+  "t": "Toàn bộ nhân viên đồng ý giảm lương để giữ việc làm."
+ },
+ {
+  "w": "occupational hazard",
+  "p": "phr",
+  "i": "/ˌɑːkjəˈpeɪʃənəl ˈhæzərd/",
+  "m": "rủi ro nghề nghiệp",
+  "e": "Back pain is an occupational hazard for truck drivers.",
+  "t": "Đau lưng là rủi ro nghề nghiệp của tài xế xe tải."
+ },
+ {
+  "w": "career break",
+  "p": "phr",
+  "i": "/kəˈrɪr breɪk/",
+  "m": "thời gian tạm nghỉ việc",
+  "e": "He took a career break to travel around South America.",
+  "t": "Anh ấy tạm nghỉ việc một thời gian để du lịch khắp Nam Mỹ."
+ },
+ {
+  "w": "office politics",
+  "p": "phr",
+  "i": "/ˈɔːfɪs ˌpɑːlətɪks/",
+  "m": "chuyện đấu đá nơi công sở",
+  "e": "She hates office politics and just wants to do her job.",
+  "t": "Cô ấy ghét chuyện đấu đá nơi công sở và chỉ muốn làm tốt việc của mình."
+ },
+ {
+  "w": "constructive criticism",
+  "p": "phr",
+  "i": "/kənˈstrʌktɪv ˈkrɪtɪsɪzəm/",
+  "m": "lời góp ý mang tính xây dựng",
+  "e": "Good managers give constructive criticism rather than simple blame.",
+  "t": "Người quản lý giỏi đưa ra góp ý mang tính xây dựng thay vì chỉ trách móc."
+ },
+ {
+  "w": "exit interview",
+  "p": "phr",
+  "i": "/ˈeɡzɪt ˌɪntərvjuː/",
+  "m": "buổi phỏng vấn khi nghỉ việc",
+  "e": "During her exit interview, she explained why she was leaving.",
+  "t": "Trong buổi phỏng vấn nghỉ việc, cô ấy giải thích lý do mình ra đi."
+ },
+ {
+  "w": "caseload",
+  "p": "n",
+  "i": "/ˈkeɪsloʊd/",
+  "m": "khối lượng hồ sơ phụ trách",
+  "e": "Each social worker in the city has a heavy caseload.",
+  "t": "Mỗi nhân viên công tác xã hội trong thành phố phải phụ trách rất nhiều hồ sơ."
  }
 ]

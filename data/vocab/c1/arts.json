@@ -478,5 +478,245 @@
   "m": "gợi suy nghĩ, đáng suy ngẫm",
   "e": "The exhibition offers a thought-provoking look at modern life.",
   "t": "Triển lãm mang đến một góc nhìn đáng suy ngẫm về cuộc sống hiện đại."
+ },
+ {
+  "w": "romanticize",
+  "p": "v",
+  "i": "/roʊˈmæntəsaɪz/",
+  "m": "lãng mạn hóa, tô hồng",
+  "e": "The film tends to romanticize life in the countryside.",
+  "t": "Bộ phim có xu hướng tô hồng cuộc sống ở nông thôn."
+ },
+ {
+  "w": "serenade",
+  "p": "v",
+  "i": "/ˌserəˈneɪd/",
+  "m": "hát tặng (dưới cửa sổ người yêu)",
+  "e": "He hired a band to serenade his wife on their anniversary.",
+  "t": "Anh ấy thuê một ban nhạc hát tặng vợ nhân ngày kỷ niệm cưới."
+ },
+ {
+  "w": "ad-lib",
+  "p": "v",
+  "i": "/ˌædˈlɪb/",
+  "m": "ứng khẩu, nói ngẫu hứng",
+  "e": "When she forgot her lines, she had to ad-lib.",
+  "t": "Khi quên lời thoại, cô ấy đành phải ứng khẩu."
+ },
+ {
+  "w": "remaster",
+  "p": "v",
+  "i": "/ˌriːˈmæstər/",
+  "m": "làm lại bản gốc (nâng chất lượng)",
+  "e": "The studio plans to remaster the classic album for its anniversary.",
+  "t": "Hãng thu âm dự định làm lại bản gốc album kinh điển nhân dịp kỷ niệm."
+ },
+ {
+  "w": "engrave",
+  "p": "v",
+  "i": "/ɪnˈɡreɪv/",
+  "m": "khắc, chạm khắc",
+  "e": "The jeweler will engrave your names inside the ring.",
+  "t": "Thợ kim hoàn sẽ khắc tên hai bạn vào bên trong chiếc nhẫn."
+ },
+ {
+  "w": "formulaic",
+  "p": "adj",
+  "i": "/ˌfɔːrmjəˈleɪɪk/",
+  "m": "rập khuôn, theo công thức",
+  "e": "Critics found the plot predictable and formulaic.",
+  "t": "Giới phê bình thấy cốt truyện dễ đoán và rập khuôn."
+ },
+ {
+  "w": "pretentious",
+  "p": "adj",
+  "i": "/prɪˈtenʃəs/",
+  "m": "làm màu, ra vẻ sâu sắc",
+  "e": "Some viewers found the film pretentious and hard to follow.",
+  "t": "Một số khán giả thấy bộ phim làm màu và khó theo dõi."
+ },
+ {
+  "w": "melodramatic",
+  "p": "adj",
+  "i": "/ˌmelədrəˈmætɪk/",
+  "m": "sướt mướt, cường điệu",
+  "e": "The ending was too melodramatic for my taste.",
+  "t": "Đoạn kết quá sướt mướt so với khẩu vị của tôi."
+ },
+ {
+  "w": "whimsical",
+  "p": "adj",
+  "i": "/ˈwɪmzɪkəl/",
+  "m": "ngộ nghĩnh, bay bổng kỳ lạ",
+  "e": "Her illustrations have a whimsical, dreamlike quality.",
+  "t": "Tranh minh họa của cô ấy mang nét ngộ nghĩnh, mơ màng."
+ },
+ {
+  "w": "haunting",
+  "p": "adj",
+  "i": "/ˈhɔːntɪŋ/",
+  "m": "da diết, ám ảnh",
+  "e": "The film opens with a haunting melody played on the violin.",
+  "t": "Bộ phim mở đầu bằng một giai điệu da diết chơi trên đàn vi-ô-lông."
+ },
+ {
+  "w": "riveting",
+  "p": "adj",
+  "i": "/ˈrɪvɪtɪŋ/",
+  "m": "cuốn hút, lôi cuốn",
+  "e": "Her performance in the final act was absolutely riveting.",
+  "t": "Màn trình diễn của cô ấy ở hồi cuối thật sự lôi cuốn."
+ },
+ {
+  "w": "harrowing",
+  "p": "adj",
+  "i": "/ˈhæroʊɪŋ/",
+  "m": "đau thương, kinh hoàng",
+  "e": "The documentary tells the harrowing story of a family at war.",
+  "t": "Bộ phim tài liệu kể câu chuyện đau thương của một gia đình trong chiến tranh."
+ },
+ {
+  "w": "figurative",
+  "p": "adj",
+  "i": "/ˈfɪɡjərətɪv/",
+  "m": "theo nghĩa bóng, giàu hình ảnh",
+  "e": "The poem is full of figurative language and vivid images.",
+  "t": "Bài thơ đầy ngôn ngữ ẩn dụ và hình ảnh sống động."
+ },
+ {
+  "w": "minimalist",
+  "p": "adj",
+  "i": "/ˈmɪnəməlɪst/",
+  "m": "tối giản",
+  "e": "The gallery displays minimalist sculptures made of steel and glass.",
+  "t": "Phòng tranh trưng bày những tác phẩm điêu khắc tối giản bằng thép và kính."
+ },
+ {
+  "w": "impressionism",
+  "p": "n",
+  "i": "/ɪmˈpreʃənɪzəm/",
+  "m": "trường phái ấn tượng",
+  "e": "Monet is one of the founders of impressionism.",
+  "t": "Monet là một trong những người sáng lập trường phái ấn tượng."
+ },
+ {
+  "w": "symbolism",
+  "p": "n",
+  "i": "/ˈsɪmbəlɪzəm/",
+  "m": "tính biểu tượng",
+  "e": "The novel is rich in religious symbolism.",
+  "t": "Cuốn tiểu thuyết giàu tính biểu tượng tôn giáo."
+ },
+ {
+  "w": "motif",
+  "p": "n",
+  "i": "/moʊˈtiːf/",
+  "m": "họa tiết, mô-típ",
+  "e": "The lotus flower is a common motif in Vietnamese art.",
+  "t": "Hoa sen là họa tiết phổ biến trong nghệ thuật Việt Nam."
+ },
+ {
+  "w": "flashback",
+  "p": "n",
+  "i": "/ˈflæʃbæk/",
+  "m": "cảnh hồi tưởng",
+  "e": "The story of his childhood is told in a flashback.",
+  "t": "Câu chuyện thời thơ ấu của anh được kể qua một cảnh hồi tưởng."
+ },
+ {
+  "w": "cliffhanger",
+  "p": "n",
+  "i": "/ˈklɪfhæŋər/",
+  "m": "đoạn kết bỏ lửng gây tò mò",
+  "e": "The first season ended on a dramatic cliffhanger.",
+  "t": "Mùa đầu tiên kết thúc bằng một đoạn bỏ lửng đầy kịch tính."
+ },
+ {
+  "w": "prequel",
+  "p": "n",
+  "i": "/ˈpriːkwəl/",
+  "m": "phần tiền truyện",
+  "e": "The prequel shows how the villain became so cruel.",
+  "t": "Phần tiền truyện cho thấy kẻ phản diện đã trở nên tàn ác như thế nào."
+ },
+ {
+  "w": "biopic",
+  "p": "n",
+  "i": "/ˈbaɪoʊpɪk/",
+  "m": "phim tiểu sử",
+  "e": "The biopic follows the singer from poverty to global fame.",
+  "t": "Bộ phim tiểu sử theo chân nữ ca sĩ từ nghèo khó đến danh tiếng toàn cầu."
+ },
+ {
+  "w": "matinee",
+  "p": "n",
+  "i": "/ˌmætəˈneɪ/",
+  "m": "suất diễn ban ngày",
+  "e": "Tickets for the afternoon matinee are much cheaper.",
+  "t": "Vé suất diễn buổi chiều rẻ hơn nhiều."
+ },
+ {
+  "w": "rendition",
+  "p": "n",
+  "i": "/renˈdɪʃən/",
+  "m": "phần thể hiện, phần trình bày",
+  "e": "She gave a moving rendition of the national anthem.",
+  "t": "Cô ấy đã thể hiện bài quốc ca đầy xúc động."
+ },
+ {
+  "w": "busker",
+  "p": "n",
+  "i": "/ˈbʌskər/",
+  "m": "nghệ sĩ đường phố",
+  "e": "A talented busker was playing guitar outside the station.",
+  "t": "Một nghệ sĩ đường phố tài năng đang chơi guitar bên ngoài nhà ga."
+ },
+ {
+  "w": "self-portrait",
+  "p": "n",
+  "i": "/ˌself ˈpɔːrtrət/",
+  "m": "bức chân dung tự họa",
+  "e": "Van Gogh painted this self-portrait shortly before his death.",
+  "t": "Van Gogh vẽ bức chân dung tự họa này không lâu trước khi qua đời."
+ },
+ {
+  "w": "artistry",
+  "p": "n",
+  "i": "/ˈɑːrtɪstri/",
+  "m": "tài nghệ, sự điêu luyện",
+  "e": "Visitors admired the artistry of the hand-woven silk.",
+  "t": "Du khách trầm trồ trước sự điêu luyện của tấm lụa dệt tay."
+ },
+ {
+  "w": "slapstick",
+  "p": "n",
+  "i": "/ˈslæpstɪk/",
+  "m": "hài hình thể",
+  "e": "Children love the slapstick humor of old silent films.",
+  "t": "Trẻ em thích lối hài hình thể trong những bộ phim câm xưa."
+ },
+ {
+  "w": "sonnet",
+  "p": "n",
+  "i": "/ˈsɑːnɪt/",
+  "m": "thơ xô-nê (mười bốn dòng)",
+  "e": "Shakespeare wrote a famous sonnet about the beauty of summer.",
+  "t": "Shakespeare đã viết một bài thơ xô-nê nổi tiếng về vẻ đẹp của mùa hè."
+ },
+ {
+  "w": "cult classic",
+  "p": "phr",
+  "i": "/ˌkʌlt ˈklæsɪk/",
+  "m": "tác phẩm được hâm mộ cuồng nhiệt",
+  "e": "The film flopped at first but later became a cult classic.",
+  "t": "Bộ phim ban đầu thất bại nhưng sau đó trở thành tác phẩm được hâm mộ cuồng nhiệt."
+ },
+ {
+  "w": "rave review",
+  "p": "phr",
+  "i": "/ˌreɪv rɪˈvjuː/",
+  "m": "lời khen ngợi nồng nhiệt",
+  "e": "Her debut novel received a rave review in the national press.",
+  "t": "Tiểu thuyết đầu tay của cô nhận được lời khen nồng nhiệt trên báo chí quốc gia."
  }
 ]

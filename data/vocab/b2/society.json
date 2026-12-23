@@ -478,5 +478,245 @@
   "m": "sự phân biệt giới tính",
   "e": "Women still face sexism in many workplaces.",
   "t": "Phụ nữ vẫn phải đối mặt với nạn phân biệt giới tính ở nhiều nơi làm việc."
+ },
+ {
+  "w": "benefits",
+  "p": "n",
+  "i": "/ˈbenɪfɪts/",
+  "m": "trợ cấp xã hội",
+  "e": "Many unemployed families rely on government benefits to survive.",
+  "t": "Nhiều gia đình thất nghiệp sống nhờ vào trợ cấp của chính phủ."
+ },
+ {
+  "w": "prejudiced",
+  "p": "adj",
+  "i": "/ˈpredʒədɪst/",
+  "m": "có định kiến",
+  "e": "Some employers are still prejudiced against older workers.",
+  "t": "Một số nhà tuyển dụng vẫn có định kiến với người lao động lớn tuổi."
+ },
+ {
+  "w": "non-profit",
+  "p": "adj",
+  "i": "/ˌnɑːnˈprɑːfɪt/",
+  "m": "phi lợi nhuận",
+  "e": "She works for a non-profit organization that helps homeless people.",
+  "t": "Cô ấy làm việc cho một tổ chức phi lợi nhuận giúp đỡ người vô gia cư."
+ },
+ {
+  "w": "antisocial",
+  "p": "adj",
+  "i": "/ˌæntiˈsoʊʃəl/",
+  "m": "gây rối, phản xã hội",
+  "e": "Residents complained about antisocial behavior in the park at night.",
+  "t": "Cư dân phàn nàn về hành vi gây rối trong công viên vào ban đêm."
+ },
+ {
+  "w": "outcast",
+  "p": "n",
+  "i": "/ˈaʊtkæst/",
+  "m": "người bị xã hội ruồng bỏ",
+  "e": "After the scandal, he became an outcast in his own village.",
+  "t": "Sau vụ bê bối, anh ta trở thành kẻ bị ruồng bỏ ngay trong làng mình."
+ },
+ {
+  "w": "feminist",
+  "p": "n",
+  "i": "/ˈfemənɪst/",
+  "m": "nhà nữ quyền",
+  "e": "As a feminist, she campaigns for equal rights for women.",
+  "t": "Là một nhà nữ quyền, cô ấy vận động cho quyền bình đẳng của phụ nữ."
+ },
+ {
+  "w": "working-class",
+  "p": "adj",
+  "i": "/ˌwɜːrkɪŋ ˈklæs/",
+  "m": "thuộc tầng lớp lao động",
+  "e": "He grew up in a working-class family in the north.",
+  "t": "Anh ấy lớn lên trong một gia đình lao động ở miền bắc."
+ },
+ {
+  "w": "accessibility",
+  "p": "n",
+  "i": "/əkˌsesəˈbɪləti/",
+  "m": "khả năng tiếp cận (cho người khuyết tật)",
+  "e": "The council improved accessibility for wheelchair users at the station.",
+  "t": "Hội đồng đã cải thiện khả năng tiếp cận cho người đi xe lăn tại nhà ga."
+ },
+ {
+  "w": "millennial",
+  "p": "n",
+  "i": "/mɪˈleniəl/",
+  "m": "người thuộc thế hệ thiên niên kỷ",
+  "e": "A typical millennial spends hours on social media every day.",
+  "t": "Một người thuộc thế hệ thiên niên kỷ điển hình dành hàng giờ mỗi ngày trên mạng xã hội."
+ },
+ {
+  "w": "sit-in",
+  "p": "n",
+  "i": "/ˈsɪt ɪn/",
+  "m": "cuộc biểu tình ngồi",
+  "e": "Students staged a sit-in to protest against higher fees.",
+  "t": "Sinh viên tổ chức một cuộc biểu tình ngồi để phản đối việc tăng học phí."
+ },
+ {
+  "w": "penniless",
+  "p": "adj",
+  "i": "/ˈpeniləs/",
+  "m": "không một xu dính túi",
+  "e": "He arrived in the city penniless but full of hope.",
+  "t": "Anh ấy đến thành phố không một xu dính túi nhưng đầy hy vọng."
+ },
+ {
+  "w": "refuge",
+  "p": "n",
+  "i": "/ˈrefjuːdʒ/",
+  "m": "nơi trú ẩn, nhà tạm lánh",
+  "e": "The charity runs a refuge for women escaping violence.",
+  "t": "Tổ chức từ thiện điều hành một nhà tạm lánh cho phụ nữ thoát khỏi bạo lực."
+ },
+ {
+  "w": "injustice",
+  "p": "n",
+  "i": "/ɪnˈdʒʌstɪs/",
+  "m": "sự bất công",
+  "e": "The film shows the injustice suffered by poor farmers.",
+  "t": "Bộ phim cho thấy sự bất công mà những người nông dân nghèo phải chịu."
+ },
+ {
+  "w": "collective",
+  "p": "adj",
+  "i": "/kəˈlektɪv/",
+  "m": "tập thể, chung",
+  "e": "Keeping our streets clean is a collective responsibility.",
+  "t": "Giữ cho đường phố sạch sẽ là trách nhiệm chung."
+ },
+ {
+  "w": "helpline",
+  "p": "n",
+  "i": "/ˈhelplaɪn/",
+  "m": "đường dây hỗ trợ",
+  "e": "Young people can call the free helpline at any time.",
+  "t": "Người trẻ có thể gọi đường dây hỗ trợ miễn phí bất cứ lúc nào."
+ },
+ {
+  "w": "bystander",
+  "p": "n",
+  "i": "/ˈbaɪstændər/",
+  "m": "người ngoài cuộc, người đứng xem",
+  "e": "Not a single bystander tried to help the injured man.",
+  "t": "Không một người đứng xem nào cố giúp người đàn ông bị thương."
+ },
+ {
+  "w": "morality",
+  "p": "n",
+  "i": "/məˈræləti/",
+  "m": "đạo đức, luân lý",
+  "e": "Religion still shapes public morality in many countries.",
+  "t": "Tôn giáo vẫn định hình đạo đức xã hội ở nhiều quốc gia."
+ },
+ {
+  "w": "raffle",
+  "p": "n",
+  "i": "/ˈræfəl/",
+  "m": "xổ số gây quỹ",
+  "e": "The school held a raffle to raise money for charity.",
+  "t": "Trường tổ chức xổ số để gây quỹ từ thiện."
+ },
+ {
+  "w": "multiracial",
+  "p": "adj",
+  "i": "/ˌmʌltiˈreɪʃəl/",
+  "m": "đa chủng tộc",
+  "e": "Singapore is a multiracial society with four official languages.",
+  "t": "Singapore là một xã hội đa chủng tộc với bốn ngôn ngữ chính thức."
+ },
+ {
+  "w": "harass",
+  "p": "v",
+  "i": "/həˈræs/",
+  "m": "quấy rối",
+  "e": "It is illegal to harass people because of their religion.",
+  "t": "Quấy rối người khác vì tôn giáo của họ là phạm pháp."
+ },
+ {
+  "w": "emigrant",
+  "p": "n",
+  "i": "/ˈemɪɡrənt/",
+  "m": "người di cư (ra nước ngoài)",
+  "e": "Every emigrant dreams of returning home one day.",
+  "t": "Người di cư nào cũng mơ một ngày được trở về quê hương."
+ },
+ {
+  "w": "counseling",
+  "p": "n",
+  "i": "/ˈkaʊnsəlɪŋ/",
+  "m": "sự tư vấn tâm lý",
+  "e": "The center offers free counseling to families in crisis.",
+  "t": "Trung tâm cung cấp dịch vụ tư vấn miễn phí cho các gia đình gặp khủng hoảng."
+ },
+ {
+  "w": "deportation",
+  "p": "n",
+  "i": "/ˌdiːpɔːrˈteɪʃən/",
+  "m": "sự trục xuất",
+  "e": "The illegal workers now face deportation to their home country.",
+  "t": "Những lao động bất hợp pháp giờ đối mặt với việc bị trục xuất về nước."
+ },
+ {
+  "w": "greed",
+  "p": "n",
+  "i": "/ɡriːd/",
+  "m": "lòng tham",
+  "e": "Many people blame corporate greed for rising inequality.",
+  "t": "Nhiều người đổ lỗi cho lòng tham của các tập đoàn về tình trạng bất bình đẳng gia tăng."
+ },
+ {
+  "w": "equal opportunities",
+  "p": "n",
+  "i": "/ˌiːkwəl ˌɑːpərˈtuːnətiz/",
+  "m": "cơ hội bình đẳng",
+  "e": "The law guarantees equal opportunities for men and women.",
+  "t": "Luật pháp bảo đảm cơ hội bình đẳng cho nam và nữ."
+ },
+ {
+  "w": "asylum seeker",
+  "p": "n",
+  "i": "/əˈsaɪləm ˌsiːkər/",
+  "m": "người xin tị nạn",
+  "e": "The asylum seeker waited two years for a decision.",
+  "t": "Người xin tị nạn đã chờ hai năm để có quyết định."
+ },
+ {
+  "w": "social services",
+  "p": "n",
+  "i": "/ˌsoʊʃəl ˈsɜːrvɪsɪz/",
+  "m": "cơ quan dịch vụ xã hội",
+  "e": "Social services stepped in to protect the neglected children.",
+  "t": "Cơ quan dịch vụ xã hội đã can thiệp để bảo vệ những đứa trẻ bị bỏ bê."
+ },
+ {
+  "w": "soup kitchen",
+  "p": "n",
+  "i": "/ˈsuːp ˌkɪtʃən/",
+  "m": "bếp ăn từ thiện",
+  "e": "Volunteers serve hot meals at the soup kitchen every evening.",
+  "t": "Các tình nguyện viên phục vụ bữa ăn nóng tại bếp ăn từ thiện mỗi tối."
+ },
+ {
+  "w": "sleep rough",
+  "p": "phr",
+  "i": "/ˌsliːp ˈrʌf/",
+  "m": "ngủ ngoài đường, ngủ vỉa hè",
+  "e": "Thousands of people sleep rough in the capital every winter.",
+  "t": "Hàng nghìn người phải ngủ ngoài đường ở thủ đô mỗi mùa đông."
+ },
+ {
+  "w": "community spirit",
+  "p": "n",
+  "i": "/kəˈmjuːnəti ˌspɪrɪt/",
+  "m": "tinh thần cộng đồng",
+  "e": "The flood brought out a strong community spirit in the town.",
+  "t": "Trận lũ đã khơi dậy tinh thần cộng đồng mạnh mẽ trong thị trấn."
  }
 ]

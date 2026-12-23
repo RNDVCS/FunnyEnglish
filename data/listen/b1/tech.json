@@ -174,5 +174,59 @@
     "m": "sự bảo mật"
    }
   ]
+ },
+ {
+  "title": "Helping Grandma with Her Phone",
+  "vi": "Giúp bà dùng điện thoại",
+  "type": "conversation",
+  "sp": [
+   {
+    "n": "Grandma",
+    "g": "f"
+   },
+   {
+    "n": "Tuan",
+    "g": "m"
+   }
+  ],
+  "text": "A: Tuan, can you help me? My new phone is terribly slow. B: Sure, Grandma. Let me have a look. Oh, the [battery] is almost empty. A: But I [charged] it last night, I promise! B: Then maybe too many apps are running. You've got about thirty open. A: Really? I didn't know I had to close them. B: Don't worry. There's also an [update] waiting, so I'll [install] it now. A: Will I lose all my photos? B: No, they're safe. But I'll make a [backup] anyway, just in case. A: Thank you, dear. And how do I [connect] to the Wi-Fi at home? B: Go to Settings, choose your network and type the [password]. It's on the back of the router. A: That sounds easy. Could you write it down for me? B: Of course. And if you ever forget, just give me a video call.",
+  "tr": "A: Tuấn ơi, cháu giúp bà được không? Cái điện thoại mới của bà chậm kinh khủng. B: Được ạ, bà ơi. Để cháu xem nào. Ôi, pin gần hết rồi. A: Nhưng bà đã sạc nó tối qua mà, thật đấy! B: Vậy chắc là có quá nhiều ứng dụng đang chạy. Bà đang mở khoảng ba mươi cái. A: Thật à? Bà không biết là phải đóng chúng lại. B: Bà đừng lo. Còn có một bản cập nhật đang chờ nữa, để cháu cài đặt luôn. A: Bà có bị mất hết ảnh không? B: Không đâu, ảnh vẫn an toàn. Nhưng cháu vẫn sẽ sao lưu, cho chắc ăn. A: Cảm ơn cháu yêu. Thế bà kết nối Wi-Fi ở nhà thế nào? B: Bà vào phần Cài đặt, chọn mạng nhà mình rồi gõ mật khẩu. Mật khẩu ở mặt sau cục phát Wi-Fi. A: Nghe dễ nhỉ. Cháu viết ra giấy cho bà được không? B: Tất nhiên ạ. Còn nếu bà quên thì cứ gọi video cho cháu.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈbætəri/",
+    "m": "pin"
+   },
+   {
+    "p": "v",
+    "i": "/tʃɑrdʒd/",
+    "m": "đã sạc (pin)"
+   },
+   {
+    "p": "n",
+    "i": "/ˈʌpˌdeɪt/",
+    "m": "bản cập nhật"
+   },
+   {
+    "p": "v",
+    "i": "/ɪnˈstɔl/",
+    "m": "cài đặt"
+   },
+   {
+    "p": "n",
+    "i": "/ˈbækˌʌp/",
+    "m": "bản sao lưu"
+   },
+   {
+    "p": "v",
+    "i": "/kəˈnɛkt/",
+    "m": "kết nối"
+   },
+   {
+    "p": "n",
+    "i": "/ˈpæsˌwɝd/",
+    "m": "mật khẩu"
+   }
+  ]
  }
 ]

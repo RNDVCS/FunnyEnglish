@@ -174,5 +174,69 @@
     "m": "biết ơn"
    }
   ]
+ },
+ {
+  "title": "My Sister's Engagement",
+  "vi": "Chị gái tôi đính hôn",
+  "type": "conversation",
+  "sp": [
+   {
+    "n": "Lan",
+    "g": "f"
+   },
+   {
+    "n": "David",
+    "g": "m"
+   }
+  ],
+  "text": "A: Guess what, David? My sister Thu has just got [engaged]! B: Really? That's fantastic news. Who's the lucky man? A: His name's Khoa. They met at university about five years ago. B: So what's he like? A: He's really [easygoing] and funny. He's also very [generous] and always brings presents for my parents. B: He sounds lovely. Do you get on well with him? A: Yes, now I do. At first I was a bit [jealous], because my sister spent all her free time with him. B: That's natural. You two were always very [close] as children. A: Exactly. But he's kind and [reliable], and he makes her happy. B: So when's the [wedding]? A: Next spring, and I'm going to be a bridesmaid! B: Wow, you must be so [proud]. Don't forget to [invite] me!",
+  "tr": "A: Đoán xem nào, David? Chị Thu của tớ vừa đính hôn đấy! B: Thật à? Tin tuyệt quá. Chàng trai may mắn là ai thế? A: Anh ấy tên là Khoa. Họ quen nhau ở trường đại học khoảng năm năm trước. B: Thế anh ấy là người thế nào? A: Anh ấy rất dễ tính và vui tính. Anh ấy cũng rất hào phóng và luôn mang quà cho bố mẹ tớ. B: Nghe dễ mến quá. Cậu có hợp với anh ấy không? A: Có, giờ thì có. Lúc đầu tớ hơi ghen tị, vì chị tớ dành hết thời gian rảnh cho anh ấy. B: Chuyện đó bình thường mà. Hồi nhỏ hai chị em lúc nào cũng rất thân. A: Đúng thế. Nhưng anh ấy tốt bụng và đáng tin cậy, và anh ấy làm chị ấy hạnh phúc. B: Vậy khi nào đám cưới? A: Mùa xuân năm sau, và tớ sẽ làm phù dâu! B: Ồ, chắc cậu tự hào lắm. Đừng quên mời tớ nhé!",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ɪnˈɡeɪdʒd/",
+    "m": "đã đính hôn"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌiziˈɡoʊɪŋ/",
+    "m": "dễ tính"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈdʒɛnərəs/",
+    "m": "hào phóng"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈdʒɛləs/",
+    "m": "ghen tị"
+   },
+   {
+    "p": "adj",
+    "i": "/kloʊs/",
+    "m": "thân thiết"
+   },
+   {
+    "p": "adj",
+    "i": "/rɪˈlaɪəbəl/",
+    "m": "đáng tin cậy"
+   },
+   {
+    "p": "n",
+    "i": "/ˈwɛdɪŋ/",
+    "m": "đám cưới"
+   },
+   {
+    "p": "adj",
+    "i": "/praʊd/",
+    "m": "tự hào"
+   },
+   {
+    "p": "v",
+    "i": "/ɪnˈvaɪt/",
+    "m": "mời"
+   }
+  ]
  }
 ]

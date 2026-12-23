@@ -199,5 +199,64 @@
     "m": "khó tìm thấy"
    }
   ]
+ },
+ {
+  "title": "Starlings Over the Marsh",
+  "vi": "Đàn sáo trên đầm lầy",
+  "type": "conversation",
+  "sp": [
+   {
+    "n": "Ingrid",
+    "g": "f"
+   },
+   {
+    "n": "Quang",
+    "g": "m"
+   }
+  ],
+  "text": "A: There they are. Look at that [murmuration] over the reed beds, thousands of starlings moving like a single creature. B: Extraordinary. And to think the farmer once wanted to drain this marsh and plant barley. A: He did, until the rewilding project bought him out. Ten years ago this whole valley was [parched] grazing land. B: I'd hardly have believed it. The hedgerows are positively [teeming] with life now. A: Mind you, not everyone's thrilled. The neighbors complain about [feral] pigs rooting up their gardens. B: Well, that's the trouble with letting nature take its course. It doesn't always respect property lines. A: True. Still, I'd take a few churned-up lawns over another field of [denuded] soil any day. B: Spoken like someone who doesn't own a lawn. A: Guilty. But look at the [lichen] on those old oaks. It only thrives where the air is clean. B: All right, I'm convinced. Though I'll be more convinced once this [inclement] wind dies down and I can feel my fingers again. Shall we head back past the [tarn]?",
+  "tr": "A: Chúng kia rồi. Nhìn đàn sáo đang lượn thành hình trên bãi lau kìa, hàng nghìn con chim chuyển động như một sinh vật duy nhất. B: Phi thường thật. Vậy mà người nông dân từng muốn tháo cạn đầm lầy này để trồng lúa mạch. A: Ông ấy từng muốn thật, cho đến khi dự án tái hoang dã mua lại đất của ông ấy. Mười năm trước cả thung lũng này chỉ là bãi chăn thả khô cằn. B: Tôi khó mà tin nổi. Giờ các hàng rào cây xanh đầy ắp sự sống. A: Nhưng không phải ai cũng vui đâu. Hàng xóm phàn nàn về những con lợn hoang ủi tung vườn nhà họ. B: Chà, đó là rắc rối khi để thiên nhiên tự vận hành. Nó đâu phải lúc nào cũng tôn trọng ranh giới đất đai. A: Đúng thế. Nhưng tôi thà chịu vài bãi cỏ bị cày xới còn hơn thêm một cánh đồng đất trơ trụi. B: Đúng là giọng của người không có bãi cỏ nào. A: Tôi xin nhận. Nhưng nhìn lớp địa y trên mấy cây sồi già kia xem. Nó chỉ phát triển ở nơi không khí trong lành. B: Được rồi, tôi bị thuyết phục rồi. Dù tôi sẽ còn bị thuyết phục hơn khi cơn gió khắc nghiệt này lặng đi và tôi cảm nhận lại được các ngón tay. Mình quay về qua cái hồ nhỏ trên núi nhé?",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˌmɜrməˈreɪʃən/",
+    "m": "đàn chim sáo lượn thành hình"
+   },
+   {
+    "p": "adj",
+    "i": "/pɑrtʃt/",
+    "m": "khô cằn"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈtimɪŋ/",
+    "m": "đầy ắp, nhung nhúc"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈfɛrəl/",
+    "m": "hoang dã (vốn là vật nuôi)"
+   },
+   {
+    "p": "adj",
+    "i": "/dɪˈnudɪd/",
+    "m": "trơ trụi"
+   },
+   {
+    "p": "n",
+    "i": "/ˈlaɪkən/",
+    "m": "địa y"
+   },
+   {
+    "p": "adj",
+    "i": "/ɪnˈklɛmənt/",
+    "m": "khắc nghiệt (thời tiết)"
+   },
+   {
+    "p": "n",
+    "i": "/tɑrn/",
+    "m": "hồ nhỏ trên núi"
+   }
+  ]
  }
 ]

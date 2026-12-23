@@ -478,5 +478,245 @@
   "m": "khoe khoang",
   "e": "He likes to boast about his expensive car.",
   "t": "Anh ta thích khoe khoang về chiếc xe đắt tiền của mình."
+ },
+ {
+  "w": "meticulous",
+  "p": "adj",
+  "i": "/məˈtɪkjələs/",
+  "m": "tỉ mỉ, kỹ lưỡng",
+  "e": "My sister is meticulous and plans every detail of her trips.",
+  "t": "Chị tôi rất tỉ mỉ và lên kế hoạch từng chi tiết cho các chuyến đi."
+ },
+ {
+  "w": "obstinate",
+  "p": "adj",
+  "i": "/ˈɑːbstənət/",
+  "m": "bướng bỉnh, cố chấp",
+  "e": "My grandfather is too obstinate to admit he needs glasses.",
+  "t": "Ông tôi quá cố chấp để thừa nhận mình cần đeo kính."
+ },
+ {
+  "w": "complacent",
+  "p": "adj",
+  "i": "/kəmˈpleɪsənt/",
+  "m": "tự mãn, chủ quan",
+  "e": "Success can make people complacent about their own weaknesses.",
+  "t": "Thành công có thể khiến con người chủ quan với điểm yếu của mình."
+ },
+ {
+  "w": "aloof",
+  "p": "adj",
+  "i": "/əˈluːf/",
+  "m": "xa cách, lạnh nhạt",
+  "e": "At first he seemed aloof, but he was actually just shy.",
+  "t": "Lúc đầu anh ấy có vẻ xa cách, nhưng thật ra chỉ là nhút nhát."
+ },
+ {
+  "w": "amiable",
+  "p": "adj",
+  "i": "/ˈeɪmiəbəl/",
+  "m": "hòa nhã, dễ mến",
+  "e": "Our new manager is an amiable man who greets everyone warmly.",
+  "t": "Quản lý mới của chúng tôi là người hòa nhã, chào hỏi mọi người niềm nở."
+ },
+ {
+  "w": "altruistic",
+  "p": "adj",
+  "i": "/ˌæltruˈɪstɪk/",
+  "m": "vị tha",
+  "e": "Her decision to donate a kidney to a stranger was purely altruistic.",
+  "t": "Quyết định hiến thận cho người lạ của cô ấy hoàn toàn vì lòng vị tha."
+ },
+ {
+  "w": "shrewd",
+  "p": "adj",
+  "i": "/ʃruːd/",
+  "m": "khôn ngoan, sắc sảo",
+  "e": "She is a shrewd judge of character and rarely trusts strangers.",
+  "t": "Cô ấy nhìn người rất sắc sảo và hiếm khi tin người lạ."
+ },
+ {
+  "w": "perceptive",
+  "p": "adj",
+  "i": "/pərˈseptɪv/",
+  "m": "tinh ý, nhạy bén",
+  "e": "Children are often more perceptive than adults realize.",
+  "t": "Trẻ em thường tinh ý hơn người lớn nghĩ."
+ },
+ {
+  "w": "tenacious",
+  "p": "adj",
+  "i": "/təˈneɪʃəs/",
+  "m": "kiên trì, bền bỉ",
+  "e": "She is tenacious and never gives up on a goal.",
+  "t": "Cô ấy rất kiên trì và không bao giờ từ bỏ mục tiêu."
+ },
+ {
+  "w": "outspoken",
+  "p": "adj",
+  "i": "/aʊtˈspoʊkən/",
+  "m": "thẳng thắn, dám nói",
+  "e": "My outspoken aunt always tells people exactly what she thinks.",
+  "t": "Bà dì thẳng tính của tôi luôn nói thẳng điều bà nghĩ."
+ },
+ {
+  "w": "self-assured",
+  "p": "adj",
+  "i": "/ˌself əˈʃʊrd/",
+  "m": "tự tin, vững vàng",
+  "e": "She has grown into a calm and self-assured young woman.",
+  "t": "Cô ấy đã trở thành một thiếu nữ điềm tĩnh và tự tin."
+ },
+ {
+  "w": "irritable",
+  "p": "adj",
+  "i": "/ˈɪrɪtəbəl/",
+  "m": "dễ cáu, cáu kỉnh",
+  "e": "Lack of sleep makes me irritable with everyone around me.",
+  "t": "Thiếu ngủ khiến tôi dễ cáu với mọi người xung quanh."
+ },
+ {
+  "w": "fickle",
+  "p": "adj",
+  "i": "/ˈfɪkəl/",
+  "m": "hay thay đổi, thất thường",
+  "e": "He is so fickle that he changes his mind every hour.",
+  "t": "Anh ta thất thường đến mức cứ mỗi giờ lại đổi ý."
+ },
+ {
+  "w": "bubbly",
+  "p": "adj",
+  "i": "/ˈbʌbli/",
+  "m": "sôi nổi, hoạt bát",
+  "e": "Her bubbly personality makes her popular at parties.",
+  "t": "Tính cách sôi nổi khiến cô ấy được yêu mến ở các bữa tiệc."
+ },
+ {
+  "w": "domineering",
+  "p": "adj",
+  "i": "/ˌdɑːməˈnɪrɪŋ/",
+  "m": "hống hách, thích áp đặt",
+  "e": "His domineering father decided everything for him, even his career.",
+  "t": "Người cha độc đoán quyết định mọi thứ thay anh, kể cả nghề nghiệp."
+ },
+ {
+  "w": "condescending",
+  "p": "adj",
+  "i": "/ˌkɑːndɪˈsendɪŋ/",
+  "m": "trịch thượng, kẻ cả",
+  "e": "I hate his condescending tone when he explains simple things.",
+  "t": "Tôi ghét giọng điệu kẻ cả của anh ta khi giải thích những điều đơn giản."
+ },
+ {
+  "w": "banter",
+  "p": "n",
+  "i": "/ˈbæntər/",
+  "m": "lời trêu đùa vui vẻ",
+  "e": "The friendly banter between the two brothers made everyone laugh.",
+  "t": "Những câu trêu đùa vui vẻ giữa hai anh em khiến mọi người bật cười."
+ },
+ {
+  "w": "small talk",
+  "p": "n",
+  "i": "/ˈsmɔːl ˌtɔːk/",
+  "m": "chuyện xã giao",
+  "e": "I find small talk with strangers at parties quite exhausting.",
+  "t": "Tôi thấy nói chuyện xã giao với người lạ ở tiệc khá mệt mỏi."
+ },
+ {
+  "w": "feud",
+  "p": "n",
+  "i": "/fjuːd/",
+  "m": "mối thù dai dẳng",
+  "e": "The family feud began over a piece of land decades ago.",
+  "t": "Mối thù trong gia đình bắt đầu từ một mảnh đất từ nhiều thập kỷ trước."
+ },
+ {
+  "w": "demeanor",
+  "p": "n",
+  "i": "/dɪˈmiːnər/",
+  "m": "thái độ, phong thái",
+  "e": "Despite the bad news, she kept a calm demeanor.",
+  "t": "Dù nhận tin xấu, cô ấy vẫn giữ phong thái bình tĩnh."
+ },
+ {
+  "w": "mannerism",
+  "p": "n",
+  "i": "/ˈmænərɪzəm/",
+  "m": "điệu bộ, cử chỉ quen thuộc",
+  "e": "He has the same mannerisms as his father when he talks.",
+  "t": "Anh ấy có những điệu bộ giống hệt bố khi nói chuyện."
+ },
+ {
+  "w": "contempt",
+  "p": "n",
+  "i": "/kənˈtempt/",
+  "m": "sự khinh miệt",
+  "e": "She looked at the bully with open contempt.",
+  "t": "Cô ấy nhìn kẻ bắt nạt với vẻ khinh miệt ra mặt."
+ },
+ {
+  "w": "heartbreak",
+  "p": "n",
+  "i": "/ˈhɑːrtbreɪk/",
+  "m": "nỗi đau tan vỡ (tình cảm)",
+  "e": "It took him a long time to recover from the heartbreak.",
+  "t": "Anh ấy mất nhiều thời gian để vượt qua nỗi đau tan vỡ."
+ },
+ {
+  "w": "midlife crisis",
+  "p": "n",
+  "i": "/ˌmɪdlaɪf ˈkraɪsɪs/",
+  "m": "khủng hoảng tuổi trung niên",
+  "e": "At fifty, my uncle had a midlife crisis and bought a sports car.",
+  "t": "Ở tuổi năm mươi, chú tôi khủng hoảng tuổi trung niên và mua một chiếc xe thể thao."
+ },
+ {
+  "w": "reciprocate",
+  "p": "v",
+  "i": "/rɪˈsɪprəkeɪt/",
+  "m": "đáp lại (tình cảm)",
+  "e": "He loved her deeply, but she did not reciprocate his feelings.",
+  "t": "Anh ấy yêu cô say đắm, nhưng cô không đáp lại tình cảm ấy."
+ },
+ {
+  "w": "yearn",
+  "p": "v",
+  "i": "/jɝːn/",
+  "m": "khao khát, mong mỏi",
+  "e": "After years abroad, she yearned to see her family again.",
+  "t": "Sau nhiều năm ở nước ngoài, cô ấy khao khát được gặp lại gia đình."
+ },
+ {
+  "w": "sulk",
+  "p": "v",
+  "i": "/sʌlk/",
+  "m": "hờn dỗi",
+  "e": "He sulked in his room after losing the argument.",
+  "t": "Cậu ấy hờn dỗi trong phòng sau khi thua cuộc tranh cãi."
+ },
+ {
+  "w": "gloat",
+  "p": "v",
+  "i": "/ɡloʊt/",
+  "m": "hả hê (trước thất bại của người khác)",
+  "e": "It is unkind to gloat over a friend's mistake.",
+  "t": "Hả hê trước sai lầm của bạn bè là không tử tế."
+ },
+ {
+  "w": "patch up",
+  "p": "phr",
+  "i": "/ˌpætʃ ˈʌp/",
+  "m": "hàn gắn, làm lành",
+  "e": "After weeks of silence, the two friends decided to patch up their differences.",
+  "t": "Sau nhiều tuần im lặng, hai người bạn quyết định làm lành với nhau."
+ },
+ {
+  "w": "break the ice",
+  "p": "phr",
+  "i": "/ˌbreɪk ði ˈaɪs/",
+  "m": "phá tan sự ngượng ngùng",
+  "e": "A funny story helped break the ice at the start of dinner.",
+  "t": "Một câu chuyện vui giúp phá tan sự ngượng ngùng lúc đầu bữa tối."
  }
 ]

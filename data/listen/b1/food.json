@@ -174,5 +174,64 @@
     "m": "tiền boa"
    }
   ]
+ },
+ {
+  "title": "Making Spring Rolls Together",
+  "vi": "Cùng nhau làm chả giò",
+  "type": "conversation",
+  "sp": [
+   {
+    "n": "Minh",
+    "g": "m"
+   },
+   {
+    "n": "Sophie",
+    "g": "f"
+   }
+  ],
+  "text": "A: Sophie, would you like to help me make spring rolls? B: I'd love to. Shall I [peel] the carrots? A: Yes, please, and then cut them into thin pieces. B: Sure. Are we using pork or shrimp? A: Neither. My cousin is [vegetarian], so we're using tofu and mushrooms. B: Good idea. And what are these green [leaves]? A: They're fresh [herbs], mint and basil. They give the rolls a lovely [flavor]. B: Mmm, they smell great. Do we eat the rolls [raw]? A: No, we [fry] them in hot oil until they're golden and crispy. B: And what's in the dipping [sauce]? A: Fish sauce, lime, sugar and chili. B: Hang on, fish sauce isn't vegetarian! A: Oh, you're right. We'll use soy sauce instead.",
+  "tr": "A: Sophie, cậu có muốn giúp tớ làm chả giò không? B: Tớ rất thích. Để tớ gọt vỏ cà rốt nhé? A: Ừ, nhờ cậu, rồi cắt thành sợi mỏng. B: Được thôi. Mình dùng thịt heo hay tôm? A: Không dùng cả hai. Em họ tớ ăn chay, nên mình dùng đậu phụ và nấm. B: Ý hay đấy. Còn mấy cái lá xanh này là gì thế? A: Là rau thơm tươi, bạc hà và húng quế. Chúng làm cho chả giò có hương vị rất thơm ngon. B: Ừm, thơm quá. Mình ăn chả giò sống à? A: Không, mình chiên trong dầu nóng cho đến khi vàng giòn. B: Thế nước chấm có gì? A: Nước mắm, chanh, đường và ớt. B: Khoan đã, nước mắm đâu phải đồ chay! A: Ồ, cậu nói đúng. Mình sẽ dùng xì dầu thay vậy.",
+  "g": [
+   {
+    "p": "v",
+    "i": "/pil/",
+    "m": "gọt vỏ"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌvɛdʒəˈtɛriən/",
+    "m": "ăn chay"
+   },
+   {
+    "p": "n",
+    "i": "/livz/",
+    "m": "lá cây"
+   },
+   {
+    "p": "n",
+    "i": "/ɝbz/",
+    "m": "rau thơm"
+   },
+   {
+    "p": "n",
+    "i": "/ˈfleɪvər/",
+    "m": "hương vị"
+   },
+   {
+    "p": "adj",
+    "i": "/rɔ/",
+    "m": "sống, chưa nấu chín"
+   },
+   {
+    "p": "v",
+    "i": "/fraɪ/",
+    "m": "chiên, rán"
+   },
+   {
+    "p": "n",
+    "i": "/sɔs/",
+    "m": "nước chấm"
+   }
+  ]
  }
 ]

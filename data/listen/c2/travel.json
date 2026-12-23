@@ -199,5 +199,69 @@
     "m": "có đạo đức"
    }
   ]
+ },
+ {
+  "title": "Interview: A Travel Writer's Confession",
+  "vi": "Phỏng vấn: Lời thú nhận của một nhà văn du ký",
+  "type": "interview",
+  "sp": [
+   {
+    "n": "Presenter",
+    "g": "f"
+   },
+   {
+    "n": "Daniel Marsh",
+    "g": "m"
+   }
+  ],
+  "text": "A: Daniel Marsh, your new [travelogue] is rather unusual. It's essentially an argument against the very genre you write in. B: Guilty as charged. For years I chased the [untrodden] path and wrote breathless articles about hidden gems. Then I went back to one of them and found it completely overrun. A: And you hold yourself partly responsible? B: Partly, yes. Travel writers like to think of themselves as [intrepid] explorers, but we're often the advance guard of [overtourism]. A: Isn't that a little harsh? People have always been drawn to [far-flung] places. B: Of course, and I'd never begrudge anyone their [wanderlust]. What troubles me is the idea that a place only matters once it's been photographed and shared. A: So what's the alternative? Stay at home? B: Not at all. Travel more slowly, I'd say. Spend a month in one town rather than a day in ten, and allow yourself to [meander]. A: That sounds rather [idyllic], but most people only get two weeks of vacation a year. B: Fair enough. Then perhaps the answer is to choose the quiet [backwater] over the bucket list, and to leave each place as you found it.",
+  "tr": "A: Daniel Marsh, cuốn ký sự du lịch mới của anh khá khác thường. Về cơ bản nó là một lập luận chống lại chính thể loại mà anh đang viết. B: Tôi xin nhận tội. Nhiều năm liền tôi theo đuổi những con đường chưa có dấu chân người và viết những bài báo hào hứng về các viên ngọc ẩn giấu. Rồi tôi quay lại một nơi trong số đó và thấy nó bị khách du lịch tràn ngập hoàn toàn. A: Và anh tự nhận một phần trách nhiệm? B: Một phần, đúng vậy. Những người viết du ký thích coi mình là những nhà thám hiểm gan dạ, nhưng chúng tôi thường là đội tiên phong của tình trạng du lịch quá tải. A: Như vậy có hơi khắt khe không? Con người xưa nay vẫn luôn bị cuốn hút bởi những nơi xa xôi. B: Tất nhiên, và tôi chẳng bao giờ trách ai vì khát khao xê dịch. Điều khiến tôi bận tâm là quan niệm rằng một nơi chỉ có giá trị khi đã được chụp ảnh và chia sẻ. A: Vậy giải pháp thay thế là gì? Ở nhà sao? B: Hoàn toàn không. Theo tôi, hãy đi chậm hơn. Dành một tháng ở một thị trấn thay vì mỗi nơi một ngày qua mười nơi, và cho phép mình thong thả lang thang. A: Nghe thì thơ mộng thật, nhưng phần lớn mọi người chỉ có hai tuần nghỉ phép mỗi năm. B: Cũng phải. Vậy có lẽ câu trả lời là chọn một chốn hẻo lánh yên tĩnh thay vì danh sách những nơi phải đến, và để lại mỗi nơi như lúc mình tìm thấy nó.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈtrævəˌlɔɡ/",
+    "m": "ký sự du lịch"
+   },
+   {
+    "p": "adj",
+    "i": "/ʌnˈtrɑdən/",
+    "m": "chưa có dấu chân người"
+   },
+   {
+    "p": "adj",
+    "i": "/ɪnˈtrɛpɪd/",
+    "m": "gan dạ, dũng cảm"
+   },
+   {
+    "p": "n",
+    "i": "/ˌoʊvərˈtʊrɪzəm/",
+    "m": "du lịch quá tải"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌfɑrˈflʌŋ/",
+    "m": "xa xôi"
+   },
+   {
+    "p": "n",
+    "i": "/ˈwɑndərˌlʌst/",
+    "m": "khát khao xê dịch"
+   },
+   {
+    "p": "v",
+    "i": "/miˈændər/",
+    "m": "lang thang thong thả"
+   },
+   {
+    "p": "adj",
+    "i": "/aɪˈdɪlɪk/",
+    "m": "thơ mộng, yên bình"
+   },
+   {
+    "p": "n",
+    "i": "/ˈbækˌwɔtər/",
+    "m": "chốn hẻo lánh, ít người biết"
+   }
+  ]
  }
 ]

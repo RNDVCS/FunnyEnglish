@@ -174,5 +174,64 @@
     "m": "cưỡng lại"
    }
   ]
+ },
+ {
+  "title": "Buy Now, Worry Later",
+  "vi": "Mua trước, lo sau",
+  "type": "conversation",
+  "sp": [
+   {
+    "n": "Vy",
+    "g": "f"
+   },
+   {
+    "n": "Marcus",
+    "g": "m"
+   }
+  ],
+  "text": "A: Marcus, you've got another parcel. That's the third this week! B: I know, I know. But I'm paying for it in installments, so it hardly feels like spending. A: That's exactly what worries me about those buy-now-pay-later apps. They make it far too easy to [splurge] without thinking. B: To be fair, there's no interest if you pay on time. It's actually quite a sensible way to [budget]. A: If you pay on time. Miss one [repayment] and the late fees start piling up. It could hurt your credit score, too. B: Hmm, I hadn't really considered that. Though I'd hardly call myself [extravagant]. These are mostly things I need. A: Really? A third pair of sneakers? B: Okay, that one was a bit [impulsive]. A: That's how they hook you. Those flash sales are [deliberately] designed to make you feel you're missing out. B: Fair enough. Maybe I should cancel a few [subscriptions] and keep track of what I actually owe. A: Good plan. And perhaps wait a day before clicking buy. If you still want it tomorrow, it's probably not a [whim]. B: Wise words. Remind me of that next Black Friday.",
+  "tr": "A: Marcus, anh lại có bưu kiện nữa này. Tuần này là cái thứ ba rồi đấy! B: Biết rồi, biết rồi. Nhưng anh trả góp mà, nên chẳng có cảm giác là đang tiêu tiền. A: Đó chính là điều em lo về mấy ứng dụng mua trước trả sau. Chúng khiến người ta vung tiền chẳng cần suy nghĩ một cách quá dễ dàng. B: Công bằng mà nói, trả đúng hạn thì không mất lãi. Thực ra đó là một cách khá hợp lý để cân đối chi tiêu. A: Nếu trả đúng hạn thôi. Lỡ một kỳ trả nợ là phí trễ hạn bắt đầu chồng chất. Còn có thể ảnh hưởng đến điểm tín dụng nữa. B: Ừm, anh chưa thực sự nghĩ đến chuyện đó. Nhưng anh đâu đến nỗi hoang phí. Phần lớn là đồ anh cần mà. A: Thật không? Đôi giày thể thao thứ ba á? B: Thôi được, cái đó thì hơi bốc đồng. A: Họ dụ người ta như thế đấy. Mấy đợt giảm giá chớp nhoáng được thiết kế có chủ ý để khiến mình sợ bỏ lỡ. B: Cũng đúng. Có lẽ anh nên hủy bớt vài gói đăng ký và theo dõi xem mình thực sự đang nợ bao nhiêu. A: Kế hoạch hay đấy. Và có lẽ nên đợi một ngày rồi hãy bấm mua. Nếu sang hôm sau vẫn muốn thì chắc đó không phải ý thích nhất thời. B: Chí lý. Nhớ nhắc anh câu đó vào dịp Black Friday tới nhé.",
+  "g": [
+   {
+    "p": "v",
+    "i": "/splɝdʒ/",
+    "m": "vung tiền, tiêu hoang"
+   },
+   {
+    "p": "v",
+    "i": "/ˈbʌdʒɪt/",
+    "m": "cân đối chi tiêu"
+   },
+   {
+    "p": "n",
+    "i": "/rɪˈpeɪmənt/",
+    "m": "kỳ trả nợ, khoản trả nợ"
+   },
+   {
+    "p": "adj",
+    "i": "/ɪkˈstrævəɡənt/",
+    "m": "hoang phí, phung phí"
+   },
+   {
+    "p": "adj",
+    "i": "/ɪmˈpʌlsɪv/",
+    "m": "bốc đồng"
+   },
+   {
+    "p": "adv",
+    "i": "/dɪˈlɪbərətli/",
+    "m": "một cách có chủ ý"
+   },
+   {
+    "p": "n",
+    "i": "/səbˈskrɪpʃənz/",
+    "m": "gói đăng ký dịch vụ"
+   },
+   {
+    "p": "n",
+    "i": "/wɪm/",
+    "m": "ý thích nhất thời"
+   }
+  ]
  }
 ]

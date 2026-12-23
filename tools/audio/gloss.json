@@ -2082,5 +2082,1487 @@
    "i": "/ˈstɛdəli/",
    "m": "vững vàng, đều đặn"
   }
+ ],
+ "lv-little-red-hen-a1": [
+  {
+   "p": "n",
+   "i": "/brɛd/",
+   "m": "bánh mì"
+  },
+  {
+   "p": "n",
+   "i": "/ˈfæməli/",
+   "m": "gia đình"
+  },
+  {
+   "p": "v",
+   "i": "/plænt/",
+   "m": "trồng, gieo"
+  },
+  {
+   "p": "adj",
+   "i": "/fæt/",
+   "m": "béo, mập"
+  },
+  {
+   "p": "n",
+   "i": "/ˈsʌmɚ/",
+   "m": "mùa hè"
+  },
+  {
+   "p": "adj",
+   "i": "/tɔl/",
+   "m": "cao"
+  },
+  {
+   "p": "v",
+   "i": "/kʌt/",
+   "m": "cắt, gặt"
+  }
+ ],
+ "lv-little-red-hen-a2": [
+  {
+   "p": "v",
+   "i": "/ɡroʊ/",
+   "m": "mọc, lớn lên"
+  },
+  {
+   "p": "v",
+   "i": "/dɪˈskʌvɚd/",
+   "m": "phát hiện ra"
+  },
+  {
+   "p": "adj",
+   "i": "/ˈbɪzi/",
+   "m": "bận rộn"
+  },
+  {
+   "p": "adv",
+   "i": "/ˈlaʊdli/",
+   "m": "to, lớn tiếng"
+  },
+  {
+   "p": "adj",
+   "i": "/ˈdeɪli/",
+   "m": "hằng ngày"
+  },
+  {
+   "p": "n",
+   "i": "/ˈhɑrvɪst/",
+   "m": "mùa gặt, sự thu hoạch"
+  },
+  {
+   "p": "v",
+   "i": "/ˈnoʊtɪs/",
+   "m": "để ý, nhận thấy"
+  },
+  {
+   "p": "v",
+   "i": "/kʌt/",
+   "m": "cắt, gặt"
+  }
+ ],
+ "lv-three-bears-a1": [
+  {
+   "p": "n",
+   "i": "/ˈbrɛkfəst/",
+   "m": "bữa sáng"
+  },
+  {
+   "p": "n",
+   "i": "/haʊs/",
+   "m": "ngôi nhà"
+  },
+  {
+   "p": "n",
+   "i": "/ˈwɪndoʊ/",
+   "m": "cửa sổ"
+  },
+  {
+   "p": "n",
+   "i": "/ˈteɪbəl/",
+   "m": "cái bàn"
+  },
+  {
+   "p": "adj",
+   "i": "/hɑt/",
+   "m": "nóng"
+  },
+  {
+   "p": "adj",
+   "i": "/koʊld/",
+   "m": "lạnh, nguội"
+  },
+  {
+   "p": "adj",
+   "i": "/hɑrd/",
+   "m": "cứng"
+  },
+  {
+   "p": "adj",
+   "i": "/sɔft/",
+   "m": "mềm"
+  }
+ ],
+ "lv-three-bears-a2": [
+  {
+   "p": "n",
+   "i": "/wɔk/",
+   "m": "cuộc đi dạo"
+  },
+  {
+   "p": "adv",
+   "i": "/ˌɪnˈsaɪd/",
+   "m": "vào bên trong"
+  },
+  {
+   "p": "pron",
+   "i": "/ˈnoʊbɑdi/",
+   "m": "không ai"
+  },
+  {
+   "p": "adj",
+   "i": "/plizd/",
+   "m": "vui, hài lòng"
+  },
+  {
+   "p": "adj",
+   "i": "/ˈhʌŋɡri/",
+   "m": "đói"
+  },
+  {
+   "p": "v",
+   "i": "/ˈteɪstɪd/",
+   "m": "nếm"
+  },
+  {
+   "p": "adv",
+   "i": "/ˈsʌdənli/",
+   "m": "bỗng nhiên, đột ngột"
+  },
+  {
+   "p": "n",
+   "i": "/ɡraʊnd/",
+   "m": "mặt đất"
+  }
+ ],
+ "nasa-space-laundry-b2": [
+  {
+   "p": "n",
+   "i": "/ˈlɔndri/",
+   "m": "quần áo cần giặt"
+  },
+  {
+   "p": "adv",
+   "i": "/ˈɑnəstli/",
+   "m": "thành thật mà nói"
+  },
+  {
+   "p": "adv",
+   "i": "/ˈdɛfənətli/",
+   "m": "chắc chắn, dứt khoát"
+  },
+  {
+   "p": "adj",
+   "i": "/ˈswɛti/",
+   "m": "đẫm mồ hôi"
+  },
+  {
+   "p": "adj",
+   "i": "/ˈkɛrfəl/",
+   "m": "cẩn thận"
+  },
+  {
+   "p": "adj",
+   "i": "/ˈkɑmpləˌkeɪtɪd/",
+   "m": "phức tạp"
+  },
+  {
+   "p": "v",
+   "i": "/riˈjuz/",
+   "m": "dùng lại, tái sử dụng"
+  },
+  {
+   "p": "n",
+   "i": "/ˈwɑʃɪŋ/",
+   "m": "sự giặt (washing machine: máy giặt)"
+  }
+ ],
+ "nasa-space-laundry-c1": [
+  {
+   "p": "n",
+   "i": "/ˈlɔndri/",
+   "m": "quần áo cần giặt"
+  },
+  {
+   "p": "n",
+   "i": "/ˈslipˌwɛr/",
+   "m": "đồ ngủ"
+  },
+  {
+   "p": "v",
+   "i": "/rɪˈkleɪmd/",
+   "m": "được thu hồi (để tái chế)"
+  },
+  {
+   "p": "n",
+   "i": "/ˈstoʊɪdʒ/",
+   "m": "việc cất xếp đồ, chỗ chứa đồ"
+  },
+  {
+   "p": "adj",
+   "i": "/ˈkɑmpləˌkeɪtɪd/",
+   "m": "phức tạp"
+  },
+  {
+   "p": "adj",
+   "i": "/ˈmaɪndfəl/",
+   "m": "lưu tâm, để ý"
+  },
+  {
+   "p": "v",
+   "i": "/riˈjuz/",
+   "m": "dùng lại, tái sử dụng"
+  }
+ ],
+ "lv-emperor-clothes-b1": [
+  {
+   "p": "n",
+   "i": "/kloʊðz/",
+   "m": "quần áo"
+  },
+  {
+   "p": "adj",
+   "i": "/drɛst/",
+   "m": "ăn mặc (well dressed: mặc đẹp)"
+  },
+  {
+   "p": "n",
+   "i": "/ˈsoʊldʒɚz/",
+   "m": "binh lính"
+  },
+  {
+   "p": "n",
+   "i": "/koʊt/",
+   "m": "áo khoác"
+  },
+  {
+   "p": "n",
+   "i": "/ˈstreɪndʒɚz/",
+   "m": "người lạ"
+  },
+  {
+   "p": "n",
+   "i": "/klɔθ/",
+   "m": "vải"
+  },
+  {
+   "p": "n",
+   "i": "/ˈpætɚnz/",
+   "m": "hoa văn, họa tiết"
+  },
+  {
+   "p": "adj",
+   "i": "/ˈstupɪd/",
+   "m": "ngu ngốc"
+  }
+ ],
+ "lv-emperor-clothes-b2": [
+  {
+   "p": "n",
+   "i": "/æmˈbɪʃən/",
+   "m": "tham vọng, hoài bão"
+  },
+  {
+   "p": "v",
+   "i": "/əˈmjuz/",
+   "m": "làm cho vui, giải trí"
+  },
+  {
+   "p": "v",
+   "i": "/rɪˈzaɪdɪd/",
+   "m": "cư ngụ, sống"
+  },
+  {
+   "p": "n",
+   "i": "/ˈswɪndlɚz/",
+   "m": "kẻ lừa đảo"
+  },
+  {
+   "p": "n",
+   "i": "/ˈwivɚz/",
+   "m": "thợ dệt"
+  },
+  {
+   "p": "adv",
+   "i": "/ˌɛksəˈsɛpʃənəli/",
+   "m": "đặc biệt, khác thường"
+  },
+  {
+   "p": "adj",
+   "i": "/ɪnˈvɪzəbəl/",
+   "m": "vô hình, không nhìn thấy được"
+  }
+ ],
+ "jfk-rice-space-jobs-c1": [
+  {
+   "p": "n",
+   "i": "/ˈɪnfənsi/",
+   "m": "giai đoạn sơ khai"
+  },
+  {
+   "p": "n",
+   "i": "/ɪnˈvɛstmənt/",
+   "m": "vốn đầu tư, sự đầu tư"
+  },
+  {
+   "p": "adj",
+   "i": "/skɪld/",
+   "m": "lành nghề, có tay nghề"
+  },
+  {
+   "p": "n",
+   "i": "/ˈaʊtˌpoʊst/",
+   "m": "tiền đồn"
+  },
+  {
+   "p": "n",
+   "i": "/frʌnˈtɪr/",
+   "m": "biên cương, vùng biên"
+  },
+  {
+   "p": "adj",
+   "i": "/ˌsaɪənˈtɪfɪk/",
+   "m": "(thuộc) khoa học"
+  },
+  {
+   "p": "n",
+   "i": "/ˈsæləriz/",
+   "m": "tiền lương"
+  },
+  {
+   "p": "n",
+   "i": "/fəˈsɪlətiz/",
+   "m": "cơ sở vật chất"
+  }
+ ],
+ "jfk-rice-space-jobs-c2": [
+  {
+   "p": "n",
+   "i": "/ˈɪnfənsi/",
+   "m": "giai đoạn sơ khai"
+  },
+  {
+   "p": "v",
+   "i": "/ˈdʒɛnəˌreɪtɪŋ/",
+   "m": "tạo ra, làm phát sinh"
+  },
+  {
+   "p": "n",
+   "i": "/ˌpɝsəˈnɛl/",
+   "m": "nhân sự, nhân lực"
+  },
+  {
+   "p": "n",
+   "i": "/ˈaʊtˌpoʊst/",
+   "m": "tiền đồn"
+  },
+  {
+   "p": "n",
+   "i": "/ˌɛndʒəˈnɪrɪŋ/",
+   "m": "kỹ thuật, ngành kỹ sư"
+  },
+  {
+   "p": "n",
+   "i": "/ˈaʊtˌleɪz/",
+   "m": "khoản chi tiêu"
+  },
+  {
+   "p": "n",
+   "i": "/ɪkˈspɛnsɪz/",
+   "m": "chi phí"
+  }
+ ],
+ "noaa-ocean-lessons-b2": [
+  {
+   "p": "v",
+   "i": "/ˈmɛnʃənd/",
+   "m": "nhắc đến, đề cập"
+  },
+  {
+   "p": "n",
+   "i": "/ˈsɛkʃən/",
+   "m": "mục, phần (trang web)"
+  },
+  {
+   "p": "adj",
+   "i": "/ˈpraɪˌmɛri/",
+   "m": "chính, chủ yếu"
+  },
+  {
+   "p": "v",
+   "i": "/ˈɔrɡəˌnaɪzd/",
+   "m": "được sắp xếp"
+  },
+  {
+   "p": "n",
+   "i": "/ˈæspɛkt/",
+   "m": "khía cạnh"
+  },
+  {
+   "p": "v",
+   "i": "/ɪkˈspændɪd/",
+   "m": "mở rộng"
+  },
+  {
+   "p": "n",
+   "i": "/ˈkɪndɚˌɡɑrtən/",
+   "m": "mẫu giáo"
+  },
+  {
+   "p": "n",
+   "i": "/ˈikoʊˌsɪstəm/",
+   "m": "hệ sinh thái"
+  }
+ ],
+ "noaa-ocean-lessons-c1": [
+  {
+   "p": "n",
+   "i": "/ˈɛdʒəˌkeɪtɚz/",
+   "m": "nhà giáo dục, giáo viên"
+  },
+  {
+   "p": "n",
+   "i": "/ˈsikwəns/",
+   "m": "chuỗi (bài học)"
+  },
+  {
+   "p": "adj",
+   "i": "/ˌɛləˈmɛntəri/",
+   "m": "(bậc) tiểu học"
+  },
+  {
+   "p": "n",
+   "i": "/ˈmɑdʒulz/",
+   "m": "học phần"
+  },
+  {
+   "p": "v",
+   "i": "/rɪˈleɪtɪŋ/",
+   "m": "liên quan (đến)"
+  },
+  {
+   "p": "n",
+   "i": "/ˈɔrɡəˌnɪzəm/",
+   "m": "sinh vật"
+  },
+  {
+   "p": "n",
+   "i": "/ˈkɪndɚˌɡɑrtən/",
+   "m": "mẫu giáo"
+  },
+  {
+   "p": "n",
+   "i": "/ˈikoʊˌsɪstəm/",
+   "m": "hệ sinh thái"
+  }
+ ],
+ "noaa-ocean-today-b2": [
+  {
+   "p": "n",
+   "i": "/roʊl/",
+   "m": "vai trò"
+  },
+  {
+   "p": "adj",
+   "i": "/əˈmeɪzɪŋ/",
+   "m": "tuyệt vời"
+  },
+  {
+   "p": "n",
+   "i": "/ˈɔdiəns/",
+   "m": "khán giả, người xem"
+  },
+  {
+   "p": "n",
+   "i": "/ˌɪntɚˈækʃən/",
+   "m": "sự tương tác"
+  },
+  {
+   "p": "adj",
+   "i": "/kəmˈplɛks/",
+   "m": "phức tạp"
+  },
+  {
+   "p": "v",
+   "i": "/ˈsɪmpləˌfaɪ/",
+   "m": "đơn giản hóa"
+  },
+  {
+   "p": "adj",
+   "i": "/kənˈvɪnst/",
+   "m": "tin chắc"
+  },
+  {
+   "p": "adj",
+   "i": "/prəˈfɛʃənəl/",
+   "m": "chuyên nghiệp"
+  }
+ ],
+ "noaa-ocean-today-c1": [
+  {
+   "p": "n",
+   "i": "/ˌkjʊriˈɑsəti/",
+   "m": "sự tò mò"
+  },
+  {
+   "p": "n",
+   "i": "/ˈlɪtɚəsi/",
+   "m": "hiểu biết, kiến thức (về một lĩnh vực)"
+  },
+  {
+   "p": "n",
+   "i": "/ˌɪntɚˈækʃən/",
+   "m": "sự tương tác"
+  },
+  {
+   "p": "v",
+   "i": "/ˈsɪmpləˌfaɪ/",
+   "m": "đơn giản hóa"
+  },
+  {
+   "p": "v",
+   "i": "/ˈɪntəˌɡreɪt/",
+   "m": "lồng ghép, tích hợp"
+  },
+  {
+   "p": "adj",
+   "i": "/kənˈvɪnst/",
+   "m": "tin chắc"
+  },
+  {
+   "p": "adj",
+   "i": "/ɪnˈɡeɪdʒɪŋ/",
+   "m": "cuốn hút, hấp dẫn"
+  }
+ ],
+ "noaa-population-center-b2": [
+  {
+   "p": "n",
+   "i": "/ʃɔr/",
+   "m": "bờ (biển, hồ)"
+  },
+  {
+   "p": "n",
+   "i": "/ˈkɑləniz/",
+   "m": "thuộc địa"
+  },
+  {
+   "p": "n",
+   "i": "/maɪˈɡreɪʃən/",
+   "m": "sự di cư"
+  },
+  {
+   "p": "v",
+   "i": "/ɪˈvɑlvd/",
+   "m": "phát triển, tiến hóa"
+  },
+  {
+   "p": "n",
+   "i": "/ˈɪmpækt/",
+   "m": "tác động, ảnh hưởng"
+  },
+  {
+   "p": "n",
+   "i": "/ˈhaɪˌweɪ/",
+   "m": "đường cao tốc, quốc lộ"
+  },
+  {
+   "p": "v",
+   "i": "/ˈtrɛndɪŋ/",
+   "m": "có xu hướng (dịch chuyển)"
+  },
+  {
+   "p": "n",
+   "i": "/draʊts/",
+   "m": "hạn hán"
+  }
+ ],
+ "noaa-population-center-c1": [
+  {
+   "p": "n",
+   "i": "/ˈkɑləniz/",
+   "m": "thuộc địa"
+  },
+  {
+   "p": "adj",
+   "i": "/ˌɪntɚˈvinɪŋ/",
+   "m": "(khoảng thời gian) xen giữa, sau đó"
+  },
+  {
+   "p": "n",
+   "i": "/maɪˈɡreɪʃən/",
+   "m": "sự di cư"
+  },
+  {
+   "p": "adj",
+   "i": "/ˈɪntɚˌsteɪt/",
+   "m": "liên bang, giữa các bang"
+  },
+  {
+   "p": "v",
+   "i": "/ˈtrɛndɪŋ/",
+   "m": "có xu hướng (dịch chuyển)"
+  },
+  {
+   "p": "n",
+   "i": "/ˈædvɛnt/",
+   "m": "sự ra đời, sự xuất hiện"
+  },
+  {
+   "p": "n",
+   "i": "/ˈɪnfrəˌstrʌktʃɚ/",
+   "m": "cơ sở hạ tầng"
+  },
+  {
+   "p": "n",
+   "i": "/dɪsˈrʌpʃənz/",
+   "m": "sự gián đoạn, sự cố"
+  }
+ ],
+ "lv-peter-rabbit-a2": [
+  {
+   "p": "n",
+   "i": "/fildz/",
+   "m": "cánh đồng"
+  },
+  {
+   "p": "n",
+   "i": "/ˈæksədənt/",
+   "m": "tai nạn"
+  },
+  {
+   "p": "n",
+   "i": "/ˈbæskɪt/",
+   "m": "cái giỏ"
+  },
+  {
+   "p": "n",
+   "i": "/ʌmˈbrɛlə/",
+   "m": "cái ô, cái dù"
+  },
+  {
+   "p": "n",
+   "i": "/brɛd/",
+   "m": "bánh mì"
+  },
+  {
+   "p": "n",
+   "i": "/ɡeɪt/",
+   "m": "cổng"
+  },
+  {
+   "p": "n",
+   "i": "/binz/",
+   "m": "đậu (French beans: đậu que)"
+  },
+  {
+   "p": "adj",
+   "i": "/sɪk/",
+   "m": "buồn nôn, khó chịu"
+  }
+ ],
+ "lv-peter-rabbit-b1": [
+  {
+   "p": "n",
+   "i": "/rut/",
+   "m": "rễ cây"
+  },
+  {
+   "p": "n",
+   "i": "/ˈmɪstʃɪf/",
+   "m": "trò nghịch ngợm, rắc rối"
+  },
+  {
+   "p": "n",
+   "i": "/loʊf/",
+   "m": "ổ (bánh mì)"
+  },
+  {
+   "p": "v",
+   "i": "/ˈɡæðɚ/",
+   "m": "hái, thu nhặt"
+  },
+  {
+   "p": "adj",
+   "i": "/ˈnɔti/",
+   "m": "nghịch ngợm, hư"
+  },
+  {
+   "p": "v",
+   "i": "/skwizd/",
+   "m": "lách, chui (qua chỗ hẹp)"
+  },
+  {
+   "p": "n",
+   "i": "/ˈrædɪʃɪz/",
+   "m": "củ cải đỏ"
+  },
+  {
+   "p": "n",
+   "i": "/ˈpɑrsli/",
+   "m": "rau mùi tây"
+  }
+ ],
+ "reagan-challenger-b2": [
+  {
+   "p": "n",
+   "i": "/ˈwʌndɚz/",
+   "m": "điều kỳ diệu"
+  },
+  {
+   "p": "n",
+   "i": "/ˌpaɪəˈnɪrz/",
+   "m": "người tiên phong"
+  },
+  {
+   "p": "n",
+   "i": "/ˈkʌvərɪdʒ/",
+   "m": "sự đưa tin, phát sóng (trực tiếp)"
+  },
+  {
+   "p": "adj",
+   "i": "/ˈpeɪnfəl/",
+   "m": "đau lòng"
+  },
+  {
+   "p": "n",
+   "i": "/ˌɛkspləˈreɪʃən/",
+   "m": "sự thám hiểm, khám phá"
+  },
+  {
+   "p": "n",
+   "i": "/həˈraɪzənz/",
+   "m": "tầm nhìn, chân trời"
+  },
+  {
+   "p": "n",
+   "i": "/feɪθ/",
+   "m": "niềm tin"
+  },
+  {
+   "p": "n",
+   "i": "/ˈsikrəts/",
+   "m": "điều bí mật"
+  }
+ ],
+ "reagan-challenger-c1": [
+  {
+   "p": "v",
+   "i": "/ˈdæzəl/",
+   "m": "làm choáng ngợp, làm lóa mắt"
+  },
+  {
+   "p": "n",
+   "i": "/ˌpaɪəˈnɪrz/",
+   "m": "người tiên phong"
+  },
+  {
+   "p": "n",
+   "i": "/ˈkʌvərɪdʒ/",
+   "m": "sự đưa tin, phát sóng (trực tiếp)"
+  },
+  {
+   "p": "n",
+   "i": "/dɪˈskʌvəri/",
+   "m": "sự phát hiện, khám phá"
+  },
+  {
+   "p": "n",
+   "i": "/həˈraɪzənz/",
+   "m": "tầm nhìn, chân trời"
+  },
+  {
+   "p": "adj",
+   "i": "/breɪv/",
+   "m": "dũng cảm (the brave: người dũng cảm)"
+  },
+  {
+   "p": "v",
+   "i": "/dɪˈmɪnɪʃ/",
+   "m": "làm giảm bớt"
+  },
+  {
+   "p": "adv",
+   "i": "/ˈʌpˈfrʌnt/",
+   "m": "công khai, thẳng thắn"
+  }
+ ],
+ "nasa-space-food-c1": [
+  {
+   "p": "v",
+   "i": "/prɪˈzɝvɪŋ/",
+   "m": "bảo quản"
+  },
+  {
+   "p": "n",
+   "i": "/rɪˈfrɪdʒəˌreɪtɚz/",
+   "m": "tủ lạnh"
+  },
+  {
+   "p": "n",
+   "i": "/ˈfrizɚz/",
+   "m": "tủ đông"
+  },
+  {
+   "p": "adv",
+   "i": "/ɪˈsɛnʃəli/",
+   "m": "về cơ bản, về bản chất"
+  },
+  {
+   "p": "adj",
+   "i": "/ˈflɛksəbəl/",
+   "m": "mềm dẻo, dễ uốn"
+  },
+  {
+   "p": "adj",
+   "i": "/rɛkˈtæŋɡjəlɚ/",
+   "m": "hình chữ nhật"
+  },
+  {
+   "p": "n",
+   "i": "/ˈprɛʃɚ/",
+   "m": "áp suất (pressure cooker: nồi áp suất)"
+  },
+  {
+   "p": "n",
+   "i": "/bækˈtɪriə/",
+   "m": "vi khuẩn"
+  }
+ ],
+ "nasa-space-food-c2": [
+  {
+   "p": "n",
+   "i": "/stæb/",
+   "m": "lần thử, nỗ lực (early stab: thử đầu)"
+  },
+  {
+   "p": "n",
+   "i": "/ˌprɛzɚˈveɪʃən/",
+   "m": "sự bảo quản"
+  },
+  {
+   "p": "adv",
+   "i": "/ɪˈsɛnʃəli/",
+   "m": "về cơ bản, về bản chất"
+  },
+  {
+   "p": "n",
+   "i": "/ˈpaʊtʃɪz/",
+   "m": "túi nhỏ (đựng thực phẩm)"
+  },
+  {
+   "p": "adj",
+   "i": "/rɛkˈtæŋɡjəlɚ/",
+   "m": "hình chữ nhật"
+  },
+  {
+   "p": "n",
+   "i": "/ˈkʊkɚ/",
+   "m": "nồi (pressure cooker: nồi áp suất)"
+  },
+  {
+   "p": "n",
+   "i": "/bækˈtɪriə/",
+   "m": "vi khuẩn"
+  }
+ ],
+ "ike-farewell-c1": [
+  {
+   "p": "adj",
+   "i": "/ɪˈmɛns/",
+   "m": "to lớn, khổng lồ"
+  },
+  {
+   "p": "adj",
+   "i": "/ˈspɪrɪtʃuəl/",
+   "m": "(thuộc) tinh thần"
+  },
+  {
+   "p": "adj",
+   "i": "/ɪmˈpɛrətɪv/",
+   "m": "cấp thiết, bắt buộc"
+  },
+  {
+   "p": "v",
+   "i": "/ˌkɑmprɪˈhɛnd/",
+   "m": "hiểu thấu, lĩnh hội"
+  },
+  {
+   "p": "n",
+   "i": "/ˈlaɪvliˌhʊd/",
+   "m": "sinh kế, kế sinh nhai"
+  },
+  {
+   "p": "v",
+   "i": "/ɡɑrd/",
+   "m": "đề phòng (guard against)"
+  },
+  {
+   "p": "adj",
+   "i": "/dɪˈzæstrəs/",
+   "m": "tai hại, thảm khốc"
+  },
+  {
+   "p": "v",
+   "i": "/ɪnˈdeɪndʒɚ/",
+   "m": "gây nguy hiểm, đe dọa"
+  },
+  {
+   "p": "adj",
+   "i": "/ˈnɑlɪdʒəbəl/",
+   "m": "hiểu biết, am hiểu"
+  }
+ ],
+ "ike-farewell-c2": [
+  {
+   "p": "n",
+   "i": "/kənˈdʒʌŋkʃən/",
+   "m": "sự kết hợp"
+  },
+  {
+   "p": "n",
+   "i": "/ˌɪmpləˈkeɪʃənz/",
+   "m": "hệ lụy, hàm ý"
+  },
+  {
+   "p": "n",
+   "i": "/tɔɪl/",
+   "m": "công sức lao động vất vả"
+  },
+  {
+   "p": "n",
+   "i": "/ˌækwəˈzɪʃən/",
+   "m": "sự giành được, thu được"
+  },
+  {
+   "p": "adj",
+   "i": "/ʌnˈwɔrəntɪd/",
+   "m": "không chính đáng, vô căn cứ"
+  },
+  {
+   "p": "v",
+   "i": "/pɚˈsɪst/",
+   "m": "kéo dài, dai dẳng"
+  },
+  {
+   "p": "n",
+   "i": "/ˈlɪbɚtiz/",
+   "m": "các quyền tự do"
+  },
+  {
+   "p": "n",
+   "i": "/ˈsɪtəzənri/",
+   "m": "toàn thể công dân"
+  },
+  {
+   "p": "v",
+   "i": "/ˈprɑspɚ/",
+   "m": "thịnh vượng, phát đạt"
+  }
+ ],
+ "nasa-only-on-earth-b2": [
+  {
+   "p": "adj",
+   "i": "/sprɛd/",
+   "m": "trải rộng, phân bố khắp"
+  },
+  {
+   "p": "n",
+   "i": "/ˈmaʊntənz/",
+   "m": "núi, dãy núi"
+  },
+  {
+   "p": "v",
+   "i": "/ˈdæmɪdʒd/",
+   "m": "bị tàn phá, hư hại"
+  },
+  {
+   "p": "v",
+   "i": "/rɪˈkʌvɚd/",
+   "m": "phục hồi"
+  },
+  {
+   "p": "n",
+   "i": "/dʌst/",
+   "m": "bụi"
+  },
+  {
+   "p": "adj",
+   "i": "/ˌoʊvɚˈwɛlmd/",
+   "m": "choáng ngợp"
+  },
+  {
+   "p": "adj",
+   "i": "/ˈhjumɪd/",
+   "m": "ẩm ướt"
+  },
+  {
+   "p": "n",
+   "i": "/ˈspiʃiz/",
+   "m": "loài (sinh vật)"
+  }
+ ],
+ "nasa-only-on-earth-c1": [
+  {
+   "p": "n",
+   "i": "/ˈmæŋɡroʊvz/",
+   "m": "cây đước, rừng ngập mặn"
+  },
+  {
+   "p": "v",
+   "i": "/ˈfɝtəˌlaɪzɪz/",
+   "m": "bón màu mỡ cho"
+  },
+  {
+   "p": "adj",
+   "i": "/ˌoʊvɚˈwɛlmd/",
+   "m": "choáng ngợp"
+  },
+  {
+   "p": "n",
+   "i": "/frʌnˈtɪr/",
+   "m": "vùng biên, ranh giới"
+  },
+  {
+   "p": "adj",
+   "i": "/ˈhjumɪd/",
+   "m": "ẩm ướt"
+  },
+  {
+   "p": "n",
+   "i": "/ˈkɔrəs/",
+   "m": "dàn đồng ca"
+  },
+  {
+   "p": "n",
+   "i": "/ˈpraɪˌmeɪts/",
+   "m": "loài linh trưởng"
+  },
+  {
+   "p": "n",
+   "i": "/ɔ/",
+   "m": "sự kính sợ, kinh ngạc"
+  }
+ ],
+ "lv-town-mouse-a2": [
+  {
+   "p": "v",
+   "i": "/drimd/",
+   "m": "mơ, mơ thấy"
+  },
+  {
+   "p": "adv",
+   "i": "/hoʊm/",
+   "m": "về nhà"
+  },
+  {
+   "p": "n",
+   "i": "/ˈdaɪnɪŋ/",
+   "m": "việc ăn uống (dining room: phòng ăn)"
+  },
+  {
+   "p": "adj",
+   "i": "/dɪˈlɪʃəs/",
+   "m": "ngon"
+  },
+  {
+   "p": "adv",
+   "i": "/ˈlaʊdli/",
+   "m": "to, ầm ĩ"
+  },
+  {
+   "p": "n",
+   "i": "/fɪr/",
+   "m": "nỗi sợ hãi"
+  },
+  {
+   "p": "adv",
+   "i": "/ˈsʌdənli/",
+   "m": "bất ngờ, đột ngột"
+  },
+  {
+   "p": "n",
+   "i": "/ʌmˈbrɛlə/",
+   "m": "cái ô, cái dù"
+  },
+  {
+   "p": "adj",
+   "i": "/ˈsɪmpəl/",
+   "m": "giản dị, đơn giản"
+  }
+ ],
+ "lv-town-mouse-b1": [
+  {
+   "p": "n",
+   "i": "/ˈlʌkʃəriz/",
+   "m": "những thứ xa hoa"
+  },
+  {
+   "p": "v",
+   "i": "/dɪˈskraɪbd/",
+   "m": "mô tả, kể lại"
+  },
+  {
+   "p": "n",
+   "i": "/ˈmænʃən/",
+   "m": "dinh thự"
+  },
+  {
+   "p": "n",
+   "i": "/ˈbæŋkwɪt/",
+   "m": "bữa tiệc lớn"
+  },
+  {
+   "p": "adj",
+   "i": "/ˈtɛmptɪŋ/",
+   "m": "hấp dẫn, gây thèm"
+  },
+  {
+   "p": "v",
+   "i": "/ˈnɪbəl/",
+   "m": "nhấm nháp, gặm"
+  },
+  {
+   "p": "n",
+   "i": "/ˈhaɪdɪŋ/",
+   "m": "sự ẩn nấp (hiding place: chỗ trốn)"
+  },
+  {
+   "p": "n",
+   "i": "/ˈsɝvənts/",
+   "m": "người hầu"
+  },
+  {
+   "p": "v",
+   "i": "/prɪˈfɝ/",
+   "m": "thích hơn"
+  }
+ ],
+ "lv-red-riding-hood-a1": [
+  {
+   "p": "n",
+   "i": "/ˈmɔrnɪŋ/",
+   "m": "buổi sáng"
+  },
+  {
+   "p": "adj",
+   "i": "/bæd/",
+   "m": "tệ, không khỏe"
+  },
+  {
+   "p": "n",
+   "i": "/vɔɪs/",
+   "m": "giọng nói"
+  },
+  {
+   "p": "n",
+   "i": "/koʊld/",
+   "m": "cảm lạnh"
+  },
+  {
+   "p": "n",
+   "i": "/aɪz/",
+   "m": "đôi mắt"
+  },
+  {
+   "p": "n",
+   "i": "/ɪrz/",
+   "m": "đôi tai"
+  },
+  {
+   "p": "n",
+   "i": "/ɑrmz/",
+   "m": "cánh tay"
+  },
+  {
+   "p": "n",
+   "i": "/tiθ/",
+   "m": "răng"
+  }
+ ],
+ "lv-red-riding-hood-a2": [
+  {
+   "p": "v",
+   "i": "/ˈfilɪŋ/",
+   "m": "cảm thấy (trong người)"
+  },
+  {
+   "p": "v",
+   "i": "/haɪd/",
+   "m": "giấu, trốn"
+  },
+  {
+   "p": "adj",
+   "i": "/streɪndʒ/",
+   "m": "lạ, kỳ lạ"
+  },
+  {
+   "p": "adj",
+   "i": "/ˈwɪkɪd/",
+   "m": "độc ác"
+  },
+  {
+   "p": "adj",
+   "i": "/sɚˈpraɪzd/",
+   "m": "ngạc nhiên"
+  },
+  {
+   "p": "v",
+   "i": "/hʌɡ/",
+   "m": "ôm"
+  },
+  {
+   "p": "adj",
+   "i": "/ˈfraɪtənd/",
+   "m": "sợ hãi"
+  },
+  {
+   "p": "n",
+   "i": "/nɔɪz/",
+   "m": "tiếng động"
+  },
+  {
+   "p": "n",
+   "i": "/ədˈvɛntʃɚ/",
+   "m": "cuộc phiêu lưu"
+  }
+ ],
+ "lv-golden-egg-a2": [
+  {
+   "p": "adj",
+   "i": "/ˈwʌndɚfəl/",
+   "m": "tuyệt vời"
+  },
+  {
+   "p": "n",
+   "i": "/nɛst/",
+   "m": "tổ (chim)"
+  },
+  {
+   "p": "n",
+   "i": "/ˈmɑrkɪt/",
+   "m": "chợ"
+  },
+  {
+   "p": "adj",
+   "i": "/rɪtʃ/",
+   "m": "giàu"
+  },
+  {
+   "p": "adv",
+   "i": "/fæst/",
+   "m": "nhanh"
+  },
+  {
+   "p": "v",
+   "i": "/ˈkaʊntɪŋ/",
+   "m": "đếm"
+  },
+  {
+   "p": "adj",
+   "i": "/dɛd/",
+   "m": "chết"
+  },
+  {
+   "p": "v",
+   "i": "/luz/",
+   "m": "mất"
+  }
+ ],
+ "lv-golden-egg-b1": [
+  {
+   "p": "v",
+   "i": "/pəˈzɛst/",
+   "m": "sở hữu"
+  },
+  {
+   "p": "adj",
+   "i": "/ˈɡlɪtɚɪŋ/",
+   "m": "lấp lánh"
+  },
+  {
+   "p": "adj",
+   "i": "/ɪmˈpeɪʃənt/",
+   "m": "sốt ruột, thiếu kiên nhẫn"
+  },
+  {
+   "p": "n",
+   "i": "/aɪˈdiə/",
+   "m": "ý nghĩ, ý định"
+  },
+  {
+   "p": "n",
+   "i": "/did/",
+   "m": "việc làm, hành động"
+  },
+  {
+   "p": "adj",
+   "i": "/ˈprɛʃəs/",
+   "m": "quý giá"
+  },
+  {
+   "p": "pron",
+   "i": "/ˈplɛnti/",
+   "m": "nhiều, dư dả"
+  }
+ ],
+ "lv-farmer-sons-b1": [
+  {
+   "p": "n",
+   "i": "/ˈbɛdˌsaɪd/",
+   "m": "bên giường"
+  },
+  {
+   "p": "n",
+   "i": "/ˌdʒɛnəˈreɪʃənz/",
+   "m": "thế hệ"
+  },
+  {
+   "p": "n",
+   "i": "/ˈtrɛʒɚ/",
+   "m": "kho báu"
+  },
+  {
+   "p": "adj",
+   "i": "/ɪɡˈzækt/",
+   "m": "chính xác"
+  },
+  {
+   "p": "n",
+   "i": "/sɝtʃ/",
+   "m": "sự tìm kiếm"
+  },
+  {
+   "p": "v",
+   "i": "/ˈdɪɡɪŋ/",
+   "m": "đào, xới"
+  },
+  {
+   "p": "n",
+   "i": "/ˈhɑrvɪst/",
+   "m": "mùa gặt, vụ thu hoạch"
+  },
+  {
+   "p": "n",
+   "i": "/ˈprɑfɪt/",
+   "m": "tiền lời, lợi nhuận"
+  }
+ ],
+ "lv-farmer-sons-b2": [
+  {
+   "p": "v",
+   "i": "/hid/",
+   "m": "chú ý, nghe theo"
+  },
+  {
+   "p": "n",
+   "i": "/ɪˈsteɪt/",
+   "m": "điền trang, ruộng đất"
+  },
+  {
+   "p": "v",
+   "i": "/ˈhɪdən/",
+   "m": "được cất giấu"
+  },
+  {
+   "p": "n",
+   "i": "/ɡreɪv/",
+   "m": "mồ, mộ"
+  },
+  {
+   "p": "n",
+   "i": "/speɪdz/",
+   "m": "cái xẻng"
+  },
+  {
+   "p": "adj",
+   "i": "/ˈbaʊntɪfəl/",
+   "m": "dồi dào, bội thu"
+  },
+  {
+   "p": "n",
+   "i": "/ˈɪndəstri/",
+   "m": "sự cần cù, siêng năng"
+  }
+ ],
+ "lv-three-pigs-a1": [
+  {
+   "p": "n",
+   "i": "/fild/",
+   "m": "cánh đồng"
+  },
+  {
+   "p": "n",
+   "i": "/ˈmɔrnɪŋ/",
+   "m": "buổi sáng"
+  },
+  {
+   "p": "n",
+   "i": "/ˈdɪnɚ/",
+   "m": "bữa tối"
+  },
+  {
+   "p": "n",
+   "i": "/taɪm/",
+   "m": "giờ, thời gian"
+  },
+  {
+   "p": "num",
+   "i": "/sɪks/",
+   "m": "sáu"
+  },
+  {
+   "p": "num",
+   "i": "/faɪv/",
+   "m": "năm"
+  },
+  {
+   "p": "adv",
+   "i": "/bæk/",
+   "m": "trở lại, về"
+  }
+ ],
+ "lv-three-pigs-a2": [
+  {
+   "p": "v",
+   "i": "/bloʊ/",
+   "m": "thổi (blow down: thổi đổ)"
+  },
+  {
+   "p": "n",
+   "i": "/ˈtɝnəps/",
+   "m": "củ cải"
+  },
+  {
+   "p": "adj",
+   "i": "/ˈrɛdi/",
+   "m": "sẵn sàng"
+  },
+  {
+   "p": "adv",
+   "i": "/təˈɡɛðɚ/",
+   "m": "cùng nhau"
+  },
+  {
+   "p": "v",
+   "i": "/min/",
+   "m": "định, có ý định"
+  },
+  {
+   "p": "prep",
+   "i": "/bɪˈfɔr/",
+   "m": "trước (khi)"
+  }
  ]
 }

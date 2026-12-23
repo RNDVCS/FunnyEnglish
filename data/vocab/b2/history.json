@@ -478,5 +478,245 @@
   "m": "chiến trường",
   "e": "The famous battlefield is now a peaceful rice field.",
   "t": "Chiến trường nổi tiếng nay đã là một cánh đồng lúa yên bình."
+ },
+ {
+  "w": "empress",
+  "p": "n",
+  "i": "/ˈemprəs/",
+  "m": "nữ hoàng, hoàng hậu",
+  "e": "The empress ruled the country for forty years.",
+  "t": "Nữ hoàng trị vì đất nước trong bốn mươi năm."
+ },
+ {
+  "w": "aristocrat",
+  "p": "n",
+  "i": "/əˈrɪstəkræt/",
+  "m": "nhà quý tộc",
+  "e": "The palace was built for a wealthy aristocrat.",
+  "t": "Cung điện được xây cho một nhà quý tộc giàu có."
+ },
+ {
+  "w": "servant",
+  "p": "n",
+  "i": "/ˈsɜːrvənt/",
+  "m": "người hầu",
+  "e": "The royal family had hundreds of servants.",
+  "t": "Hoàng gia có hàng trăm người hầu."
+ },
+ {
+  "w": "moat",
+  "p": "n",
+  "i": "/moʊt/",
+  "m": "hào (quanh thành)",
+  "e": "A deep moat surrounded the old citadel.",
+  "t": "Một con hào sâu bao quanh tòa thành cổ."
+ },
+ {
+  "w": "settlement",
+  "p": "n",
+  "i": "/ˈsetlmənt/",
+  "m": "khu định cư",
+  "e": "Archaeologists found the remains of an ancient settlement.",
+  "t": "Các nhà khảo cổ tìm thấy dấu tích của một khu định cư cổ."
+ },
+ {
+  "w": "epic",
+  "p": "n",
+  "i": "/ˈepɪk/",
+  "m": "sử thi",
+  "e": "The epic tells the story of a brave warrior.",
+  "t": "Bản sử thi kể câu chuyện về một chiến binh dũng cảm."
+ },
+ {
+  "w": "admiral",
+  "p": "n",
+  "i": "/ˈædmərəl/",
+  "m": "đô đốc",
+  "e": "The admiral led his ships into battle.",
+  "t": "Vị đô đốc dẫn các chiến thuyền ra trận."
+ },
+ {
+  "w": "commander",
+  "p": "n",
+  "i": "/kəˈmændər/",
+  "m": "người chỉ huy",
+  "e": "The commander ordered his men to retreat.",
+  "t": "Viên chỉ huy ra lệnh cho quân lính rút lui."
+ },
+ {
+  "w": "cavalry",
+  "p": "n",
+  "i": "/ˈkævlri/",
+  "m": "kỵ binh",
+  "e": "The cavalry attacked the enemy from the hills.",
+  "t": "Kỵ binh tấn công quân địch từ trên đồi."
+ },
+ {
+  "w": "spear",
+  "p": "n",
+  "i": "/spɪr/",
+  "m": "ngọn giáo",
+  "e": "Ancient hunters used spears to catch fish.",
+  "t": "Những người săn bắn thời cổ dùng giáo để bắt cá."
+ },
+ {
+  "w": "cannon",
+  "p": "n",
+  "i": "/ˈkænən/",
+  "m": "khẩu đại bác",
+  "e": "Old cannons still stand on the walls of the fortress.",
+  "t": "Những khẩu đại bác cũ vẫn còn trên tường pháo đài."
+ },
+ {
+  "w": "chariot",
+  "p": "n",
+  "i": "/ˈtʃæriət/",
+  "m": "xe ngựa chiến",
+  "e": "The ancient Romans loved watching chariot races.",
+  "t": "Người La Mã cổ đại rất thích xem đua xe ngựa chiến."
+ },
+ {
+  "w": "mandarin",
+  "p": "n",
+  "i": "/ˈmændərɪn/",
+  "m": "quan lại (thời phong kiến)",
+  "e": "Mandarins had to pass difficult exams to serve the king.",
+  "t": "Các quan lại phải vượt qua những kỳ thi khó để phục vụ nhà vua."
+ },
+ {
+  "w": "traitor",
+  "p": "n",
+  "i": "/ˈtreɪtər/",
+  "m": "kẻ phản bội",
+  "e": "The general was called a traitor for helping the enemy.",
+  "t": "Viên tướng bị gọi là kẻ phản bội vì giúp đỡ quân địch."
+ },
+ {
+  "w": "millennium",
+  "p": "n",
+  "i": "/mɪˈleniəm/",
+  "m": "thiên niên kỷ, một nghìn năm",
+  "e": "The temple has stood here for almost a millennium.",
+  "t": "Ngôi đền đã đứng ở đây gần một nghìn năm."
+ },
+ {
+  "w": "proclaim",
+  "p": "v",
+  "i": "/prəˈkleɪm/",
+  "m": "tuyên bố, công bố",
+  "e": "The young prince was proclaimed king in front of a huge crowd.",
+  "t": "Hoàng tử trẻ được tuyên bố lên ngôi vua trước một đám đông khổng lồ."
+ },
+ {
+  "w": "raid",
+  "p": "v",
+  "i": "/reɪd/",
+  "m": "đột kích, tấn công bất ngờ",
+  "e": "Pirates often raided villages along the coast.",
+  "t": "Cướp biển thường đột kích các ngôi làng dọc bờ biển."
+ },
+ {
+  "w": "execute",
+  "p": "v",
+  "i": "/ˈeksɪkjuːt/",
+  "m": "xử tử",
+  "e": "The rebel leaders were captured and executed.",
+  "t": "Những thủ lĩnh nổi dậy bị bắt và bị xử tử."
+ },
+ {
+  "w": "banish",
+  "p": "v",
+  "i": "/ˈbænɪʃ/",
+  "m": "đày, trục xuất",
+  "e": "The king banished his brother to a distant island.",
+  "t": "Nhà vua đày em trai mình ra một hòn đảo xa xôi."
+ },
+ {
+  "w": "descend",
+  "p": "v",
+  "i": "/dɪˈsend/",
+  "m": "là dòng dõi, hậu duệ (của)",
+  "e": "She claims to be descended from an ancient royal family.",
+  "t": "Cô ấy tự nhận là hậu duệ của một hoàng tộc cổ xưa."
+ },
+ {
+  "w": "glorious",
+  "p": "adj",
+  "i": "/ˈɡlɔːriəs/",
+  "m": "vẻ vang, huy hoàng",
+  "e": "The museum tells the story of the nation's glorious past.",
+  "t": "Bảo tàng kể câu chuyện về quá khứ vẻ vang của dân tộc."
+ },
+ {
+  "w": "brutal",
+  "p": "adj",
+  "i": "/ˈbruːtl/",
+  "m": "tàn bạo",
+  "e": "Millions of people suffered under the brutal regime.",
+  "t": "Hàng triệu người đã chịu khổ dưới chế độ tàn bạo."
+ },
+ {
+  "w": "sovereign",
+  "p": "adj",
+  "i": "/ˈsɑːvrən/",
+  "m": "có chủ quyền",
+  "e": "After many years of struggle, it became a sovereign nation.",
+  "t": "Sau nhiều năm đấu tranh, nước này trở thành một quốc gia có chủ quyền."
+ },
+ {
+  "w": "decisive",
+  "p": "adj",
+  "i": "/dɪˈsaɪsɪv/",
+  "m": "mang tính quyết định",
+  "e": "It was the decisive battle of the war.",
+  "t": "Đó là trận đánh mang tính quyết định của cuộc chiến."
+ },
+ {
+  "w": "turbulent",
+  "p": "adj",
+  "i": "/ˈtɜːrbjələnt/",
+  "m": "đầy biến động, hỗn loạn",
+  "e": "The country went through a turbulent period after the revolution.",
+  "t": "Đất nước trải qua một giai đoạn đầy biến động sau cuộc cách mạng."
+ },
+ {
+  "w": "post-war",
+  "p": "adj",
+  "i": "/ˌpoʊst ˈwɔːr/",
+  "m": "(thời) hậu chiến",
+  "e": "Life was very hard in the post-war years.",
+  "t": "Cuộc sống rất khó khăn trong những năm hậu chiến."
+ },
+ {
+  "w": "golden age",
+  "p": "n",
+  "i": "/ˌɡoʊldən ˈeɪdʒ/",
+  "m": "thời kỳ hoàng kim",
+  "e": "The dynasty's golden age lasted almost a century.",
+  "t": "Thời kỳ hoàng kim của triều đại kéo dài gần một thế kỷ."
+ },
+ {
+  "w": "trade route",
+  "p": "n",
+  "i": "/ˈtreɪd ruːt/",
+  "m": "tuyến đường thương mại",
+  "e": "The town grew rich because it was on a major trade route.",
+  "t": "Thị trấn trở nên giàu có vì nằm trên một tuyến đường thương mại lớn."
+ },
+ {
+  "w": "royal court",
+  "p": "n",
+  "i": "/ˌrɔɪəl ˈkɔːrt/",
+  "m": "triều đình",
+  "e": "Poets and musicians performed at the royal court.",
+  "t": "Các nhà thơ và nhạc công biểu diễn tại triều đình."
+ },
+ {
+  "w": "prisoner of war",
+  "p": "n",
+  "i": "/ˌprɪznər əv ˈwɔːr/",
+  "m": "tù binh chiến tranh",
+  "e": "His grandfather was a prisoner of war for three years.",
+  "t": "Ông của anh ấy từng là tù binh chiến tranh suốt ba năm."
  }
 ]

@@ -318,5 +318,29 @@
   "m": "màu xám",
   "e": "My grandfather wears a gray sweater.",
   "t": "Ông tôi mặc một chiếc áo len màu xám."
+ },
+ {
+  "w": "trousers",
+  "p": "n",
+  "i": "/ˈtraʊzərz/",
+  "m": "quần dài",
+  "e": "He is wearing black trousers today.",
+  "t": "Hôm nay anh ấy mặc quần dài màu đen."
+ },
+ {
+  "w": "ugly",
+  "p": "adj",
+  "i": "/ˈʌɡli/",
+  "m": "xấu xí",
+  "e": "I don't like this ugly hat.",
+  "t": "Tôi không thích cái mũ xấu xí này."
+ },
+ {
+  "w": "take off",
+  "p": "phr",
+  "i": "/ˌteɪk ˈɔːf/",
+  "m": "cởi ra (quần áo, giày)",
+  "e": "Please take off your shoes here.",
+  "t": "Làm ơn cởi giày ra ở đây."
  }
 ]

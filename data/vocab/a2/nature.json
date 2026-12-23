@@ -318,5 +318,93 @@
   "m": "nhiều lá, rợp bóng cây",
   "e": "We walked along a quiet leafy street.",
   "t": "Chúng tôi đi dọc một con phố yên tĩnh rợp bóng cây."
+ },
+ {
+  "w": "camp",
+  "p": "v",
+  "i": "/kæmp/",
+  "m": "cắm trại",
+  "e": "We like to camp near the lake in summer.",
+  "t": "Chúng tôi thích cắm trại gần hồ vào mùa hè."
+ },
+ {
+  "w": "stripe",
+  "p": "n",
+  "i": "/straɪp/",
+  "m": "sọc, vằn",
+  "e": "There is a white stripe on the cat's back.",
+  "t": "Có một vệt sọc trắng trên lưng con mèo."
+ },
+ {
+  "w": "hilltop",
+  "p": "n",
+  "i": "/ˈhɪlˌtɑːp/",
+  "m": "đỉnh đồi",
+  "e": "We had a picnic on the hilltop.",
+  "t": "Chúng tôi đi dã ngoại trên đỉnh đồi."
+ },
+ {
+  "w": "goldfish",
+  "p": "n",
+  "i": "/ˈɡoʊldˌfɪʃ/",
+  "m": "cá vàng",
+  "e": "My sister keeps two goldfish in a bowl.",
+  "t": "Chị tôi nuôi hai con cá vàng trong một chiếc bình."
+ },
+ {
+  "w": "catfish",
+  "p": "n",
+  "i": "/ˈkætˌfɪʃ/",
+  "m": "cá trê, cá da trơn",
+  "e": "Grandpa caught a big catfish in the river.",
+  "t": "Ông bắt được một con cá trê to dưới sông."
+ },
+ {
+  "w": "birdsong",
+  "p": "n",
+  "i": "/ˈbɝːdˌsɔːŋ/",
+  "m": "tiếng chim hót",
+  "e": "I woke up to the sound of birdsong.",
+  "t": "Tôi thức dậy bởi tiếng chim hót."
+ },
+ {
+  "w": "seashell",
+  "p": "n",
+  "i": "/ˈsiːˌʃɛl/",
+  "m": "vỏ sò, vỏ ốc biển",
+  "e": "She found a pretty seashell on the beach.",
+  "t": "Cô bé tìm thấy một chiếc vỏ sò xinh xắn trên bãi biển."
+ },
+ {
+  "w": "seabird",
+  "p": "n",
+  "i": "/ˈsiːˌbɝːd/",
+  "m": "chim biển",
+  "e": "A white seabird flew over our boat.",
+  "t": "Một con chim biển màu trắng bay qua thuyền của chúng tôi."
+ },
+ {
+  "w": "firefly",
+  "p": "n",
+  "i": "/ˈfaɪɚˌflaɪ/",
+  "m": "con đom đóm",
+  "e": "We saw a firefly in the garden last night.",
+  "t": "Tối qua chúng tôi thấy một con đom đóm trong vườn."
+ },
+ {
+  "w": "lakeside",
+  "p": "n",
+  "i": "/ˈleɪkˌsaɪd/",
+  "m": "bờ hồ, ven hồ",
+  "e": "We walked along the lakeside after dinner.",
+  "t": "Chúng tôi đi dạo ven hồ sau bữa tối."
+ },
+ {
+  "w": "starry",
+  "p": "adj",
+  "i": "/ˈstɑːri/",
+  "m": "đầy sao",
+  "e": "We looked up at the starry sky.",
+  "t": "Chúng tôi ngước nhìn bầu trời đầy sao."
  }
 ]

@@ -140,5 +140,73 @@
     "m": "may mắn, có đặc ân"
    }
   ]
+ },
+ {
+  "title": "Researching Grandparents as Carers",
+  "vi": "Nghiên cứu về ông bà chăm cháu",
+  "type": "discussion",
+  "sp": [
+   {
+    "n": "Nhung",
+    "g": "f"
+   },
+   {
+    "n": "Felix",
+    "g": "m"
+   },
+   {
+    "n": "Tutor",
+    "g": "m"
+   }
+  ],
+  "text": "A: So for our project on grandparents raising grandchildren, I think interviews are the way to go. Numbers alone won't capture the emotional side. B: I'm not against interviews, but with only eight families, how can we claim our findings are [typical]? A: We're not trying to be typical. We want depth, to understand how these families [negotiate] roles and responsibilities. C: That's a perfectly valid aim, Nhung. But Felix has a point. You'll need to be careful not to [overgeneralize] in your conclusions. B: What if we combined them? A short survey for the broad picture, then interviews to explore the most interesting patterns. A: That could work, though it doubles the workload. C: It does, so keep the survey [brief]. What's your main research question? A: Whether relying on grandparents for childcare strengthens family [bonds] or creates [tension]. B: I suspect it's both. Grandparents often disagree with parents about [discipline], for instance. C: Good. Then make sure your interview questions allow for [ambivalence]. People rarely feel just one thing about their family. A: Great point. We should interview the grandparents themselves too, not just the parents. B: Agreed. Their perspective is usually [overlooked].",
+  "tr": "A: Vậy với dự án về ông bà nuôi cháu, tớ nghĩ phỏng vấn là cách tốt nhất. Chỉ con số thôi sẽ không nắm bắt được khía cạnh cảm xúc. B: Tớ không phản đối phỏng vấn, nhưng chỉ với tám gia đình, làm sao mình khẳng định kết quả là điển hình được? A: Mình đâu cố gắng để điển hình. Mình muốn chiều sâu, để hiểu các gia đình này thương lượng vai trò và trách nhiệm như thế nào. C: Đó là một mục tiêu hoàn toàn hợp lý, Nhung. Nhưng Felix nói cũng có lý. Các em cần cẩn thận để không khái quát hóa quá mức trong phần kết luận. B: Hay là mình kết hợp cả hai? Một khảo sát ngắn để có bức tranh tổng thể, rồi phỏng vấn để tìm hiểu những xu hướng thú vị nhất. A: Có thể được, dù khối lượng công việc sẽ tăng gấp đôi. C: Đúng vậy, nên hãy giữ khảo sát thật ngắn gọn. Câu hỏi nghiên cứu chính của các em là gì? A: Liệu việc dựa vào ông bà trông cháu làm gắn kết gia đình bền chặt hơn hay gây ra căng thẳng. B: Tớ đoán là cả hai. Ví dụ, ông bà thường bất đồng với bố mẹ về cách dạy dỗ con cái. C: Tốt. Vậy hãy đảm bảo câu hỏi phỏng vấn chừa chỗ cho những cảm xúc lẫn lộn. Người ta hiếm khi chỉ có một cảm xúc duy nhất về gia đình mình. A: Ý rất hay ạ. Mình cũng nên phỏng vấn chính ông bà, chứ không chỉ bố mẹ. B: Đồng ý. Góc nhìn của họ thường bị bỏ qua.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˈtɪpɪkəl/",
+    "m": "điển hình"
+   },
+   {
+    "p": "v",
+    "i": "/nɪˈɡoʊʃiˌeɪt/",
+    "m": "thương lượng, dàn xếp"
+   },
+   {
+    "p": "v",
+    "i": "/ˌoʊvərˈdʒɛnərəˌlaɪz/",
+    "m": "khái quát hóa quá mức"
+   },
+   {
+    "p": "adj",
+    "i": "/brif/",
+    "m": "ngắn gọn"
+   },
+   {
+    "p": "n",
+    "i": "/bɑndz/",
+    "m": "sự gắn kết"
+   },
+   {
+    "p": "n",
+    "i": "/ˈtɛnʃən/",
+    "m": "sự căng thẳng"
+   },
+   {
+    "p": "n",
+    "i": "/ˈdɪsəplɪn/",
+    "m": "cách dạy dỗ, kỷ luật"
+   },
+   {
+    "p": "n",
+    "i": "/æmˈbɪvələns/",
+    "m": "cảm xúc lẫn lộn, mâu thuẫn"
+   },
+   {
+    "p": "v",
+    "i": "/ˌoʊvərˈlʊkt/",
+    "m": "bị bỏ qua, xem nhẹ"
+   }
+  ]
  }
 ]

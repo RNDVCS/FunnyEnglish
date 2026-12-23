@@ -135,5 +135,64 @@
     "m": "lưu trữ"
    }
   ]
+ },
+ {
+  "title": "Booking a Laptop Repair",
+  "vi": "Đặt lịch sửa máy tính xách tay",
+  "type": "enquiry",
+  "sp": [
+   {
+    "n": "Technician",
+    "g": "m"
+   },
+   {
+    "n": "Hana",
+    "g": "f"
+   }
+  ],
+  "text": "A: Fix-It Computers, Sam speaking. B: Hi. My laptop won't [charge] properly, and the screen keeps going black. Can you repair it? A: Probably. Is it still under [warranty]? B: No, it's about four years old. A: OK. First we'd run a [diagnostic] test. That's twenty-five pounds, but we take it off the bill if you go ahead with the repair. B: That's fair. Will I lose my [data]? A: It's unlikely, but I'd make a [backup] before you bring it in, just in case. B: Good idea. Can I drop it off on Wednesday afternoon? A: Sorry, we close at one on Wednesdays. How about Thursday? We open at half past eight. B: Thursday's fine, but I'll come at ten. Where exactly are you? A: Forty-one Queen Street, opposite the library. And your name? B: Hana Lee. A: Thanks, Hana. We'll send you a [quote] before we do any work. B: Perfect. Do you also sell [refurbished] laptops, in case it's too expensive to fix? A: We do, from about two hundred pounds, with a one-year [guarantee].",
+  "tr": "A: Cửa hàng Fix-It Computers, Sam nghe đây. B: Chào anh. Máy tính xách tay của tôi không sạc được bình thường, và màn hình cứ bị tối đen. Anh sửa được không? A: Chắc là được. Máy còn trong thời gian bảo hành không chị? B: Không, máy dùng được khoảng bốn năm rồi. A: Vâng. Trước tiên chúng tôi sẽ chạy kiểm tra chẩn đoán lỗi. Phí là hai mươi lăm bảng, nhưng chúng tôi sẽ trừ vào hóa đơn nếu chị đồng ý sửa. B: Hợp lý đấy. Tôi có bị mất dữ liệu không? A: Khó xảy ra, nhưng chị nên sao lưu dữ liệu trước khi mang máy đến cho chắc. B: Ý hay. Chiều thứ Tư tôi mang máy đến được không? A: Xin lỗi, thứ Tư chúng tôi đóng cửa lúc một giờ. Thứ Năm thì sao ạ? Chúng tôi mở cửa lúc tám rưỡi. B: Thứ Năm được, nhưng tôi sẽ đến lúc mười giờ. Chính xác thì cửa hàng ở đâu ạ? A: Số bốn mươi mốt phố Queen, đối diện thư viện. Còn tên chị là gì? B: Hana Lee. A: Cảm ơn chị Hana. Chúng tôi sẽ gửi báo giá trước khi tiến hành sửa. B: Tuyệt. Cửa hàng có bán máy tính xách tay tân trang không, phòng khi sửa quá đắt? A: Có, giá từ khoảng hai trăm bảng, bảo hành một năm.",
+  "g": [
+   {
+    "p": "v",
+    "i": "/tʃɑrdʒ/",
+    "m": "sạc (pin)"
+   },
+   {
+    "p": "n",
+    "i": "/ˈwɔrənti/",
+    "m": "sự bảo hành"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌdaɪəɡˈnɑstɪk/",
+    "m": "chẩn đoán (lỗi)"
+   },
+   {
+    "p": "n",
+    "i": "/ˈdeɪtə/",
+    "m": "dữ liệu"
+   },
+   {
+    "p": "n",
+    "i": "/ˈbækˌʌp/",
+    "m": "bản sao lưu"
+   },
+   {
+    "p": "n",
+    "i": "/kwoʊt/",
+    "m": "bảng báo giá"
+   },
+   {
+    "p": "adj",
+    "i": "/riˈfɝbɪʃt/",
+    "m": "được tân trang lại"
+   },
+   {
+    "p": "n",
+    "i": "/ˌɡɛrənˈti/",
+    "m": "sự bảo hành"
+   }
+  ]
  }
 ]

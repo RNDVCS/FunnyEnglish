@@ -179,5 +179,69 @@
     "m": "thanh lịch"
    }
   ]
+ },
+ {
+  "title": "What to Wear for the Interview",
+  "vi": "Mặc gì đi phỏng vấn",
+  "type": "conversation",
+  "sp": [
+   {
+    "n": "Ben",
+    "g": "m"
+   },
+   {
+    "n": "Ngoc",
+    "g": "f"
+   }
+  ],
+  "text": "A: Ngoc, can I ask your advice? I've got a job interview on Friday and I don't know what to wear. B: Sure. What kind of company is it? A: It's a design company, so it's quite [casual]. B: Then you don't need a suit. How about dark pants and a [plain] white shirt? A: Isn't that a bit boring? I like this one with the [pattern] on it. B: It's nice, but it's too [loose] for you. Try the blue one. It's more [fitted]. A: OK, how does it look? B: Much better. It really [suits] you, and the color [goes] with your eyes. A: Ha, thanks. Should I wear sneakers? B: No, wear your brown leather shoes. You want to look [smart], but not too formal. A: Great. I feel much more [confident] now.",
+  "tr": "A: Ngọc ơi, cho tớ hỏi ý kiến được không? Thứ Sáu tớ có buổi phỏng vấn xin việc mà không biết mặc gì. B: Được chứ. Đó là công ty kiểu gì? A: Là công ty thiết kế, nên khá thoải mái. B: Vậy cậu không cần mặc com-lê. Thế quần sẫm màu với áo sơ mi trắng trơn thì sao? A: Thế có hơi nhàm không? Tớ thích cái áo có họa tiết này. B: Cũng đẹp, nhưng nó rộng quá so với cậu. Thử cái màu xanh đi. Nó vừa người hơn. A: Được, trông thế nào? B: Đẹp hơn nhiều. Nó rất hợp với cậu, và màu áo hợp với mắt cậu. A: Ha, cảm ơn. Tớ có nên đi giày thể thao không? B: Không, đi đôi giày da nâu ấy. Cậu muốn trông chỉn chu nhưng không quá trang trọng. A: Tuyệt. Giờ tớ thấy tự tin hơn nhiều rồi.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˈkæʒuəl/",
+    "m": "thoải mái, giản dị"
+   },
+   {
+    "p": "adj",
+    "i": "/pleɪn/",
+    "m": "trơn, không họa tiết"
+   },
+   {
+    "p": "n",
+    "i": "/ˈpætərn/",
+    "m": "họa tiết"
+   },
+   {
+    "p": "adj",
+    "i": "/lus/",
+    "m": "rộng, lùng thùng"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈfɪtɪd/",
+    "m": "vừa vặn, ôm dáng"
+   },
+   {
+    "p": "v",
+    "i": "/suts/",
+    "m": "hợp với (ai)"
+   },
+   {
+    "p": "v",
+    "i": "/ɡoʊz/",
+    "m": "hợp với (go with)"
+   },
+   {
+    "p": "adj",
+    "i": "/smɑrt/",
+    "m": "lịch sự, chỉn chu"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈkɑnfɪdənt/",
+    "m": "tự tin"
+   }
+  ]
  }
 ]

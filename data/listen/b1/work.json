@@ -174,5 +174,64 @@
     "m": "hội nghị"
    }
   ]
+ },
+ {
+  "title": "A Job Interview at a Hotel",
+  "vi": "Phỏng vấn xin việc ở khách sạn",
+  "type": "interview",
+  "sp": [
+   {
+    "n": "Manager",
+    "g": "m"
+   },
+   {
+    "n": "Thao",
+    "g": "f"
+   }
+  ],
+  "text": "A: Good morning, Thao. Please have a seat. So, you've applied for the [position] of receptionist. B: That's right. I saw the advertisement on your website. A: Can you tell me about your [experience]? B: Well, I worked at a small hotel in Da Nang for two years. I answered the phone, dealt with [bookings] and helped guests with their problems. A: Why did you leave? B: My family moved to Hanoi. Also, I'm looking for more [responsibility]. A: What are your strengths? B: I'm friendly and well [organized], and I speak English and a little Korean. A: Excellent. This job involves some evenings and weekends. Is that a problem? B: Not at all. My [schedule] is quite flexible. A: Good. The [salary] is twelve million dong a month, plus a bonus at the end of the year. B: That sounds fine. When will I hear from you? A: We'll [contact] all the candidates by Friday. B: Thank you very much for your time.",
+  "tr": "A: Chào buổi sáng, Thảo. Mời em ngồi. Vậy là em ứng tuyển vị trí lễ tân. B: Vâng ạ. Em thấy quảng cáo tuyển dụng trên trang web của công ty. A: Em có thể kể về kinh nghiệm của mình không? B: Dạ, em đã làm ở một khách sạn nhỏ ở Đà Nẵng hai năm. Em nghe điện thoại, xử lý việc đặt phòng và giúp khách giải quyết các vấn đề. A: Vì sao em nghỉ việc ở đó? B: Gia đình em chuyển ra Hà Nội. Ngoài ra, em muốn được đảm nhận nhiều trách nhiệm hơn. A: Điểm mạnh của em là gì? B: Em thân thiện, làm việc ngăn nắp, và em nói được tiếng Anh cùng một ít tiếng Hàn. A: Rất tốt. Công việc này cần làm một số buổi tối và cuối tuần. Như vậy có vấn đề gì không? B: Hoàn toàn không ạ. Lịch của em khá linh hoạt. A: Tốt. Lương là mười hai triệu đồng một tháng, cộng thêm thưởng cuối năm. B: Vậy là ổn ạ. Khi nào em sẽ nhận được tin ạ? A: Chúng tôi sẽ liên lạc với tất cả ứng viên trước thứ Sáu. B: Em cảm ơn anh rất nhiều vì đã dành thời gian.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/pəˈzɪʃən/",
+    "m": "vị trí công việc"
+   },
+   {
+    "p": "n",
+    "i": "/ɪkˈspɪriəns/",
+    "m": "kinh nghiệm"
+   },
+   {
+    "p": "n",
+    "i": "/ˈbʊkɪŋz/",
+    "m": "việc đặt phòng"
+   },
+   {
+    "p": "n",
+    "i": "/rɪˌspɑnsəˈbɪləti/",
+    "m": "trách nhiệm"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈɔrɡəˌnaɪzd/",
+    "m": "ngăn nắp, có tổ chức"
+   },
+   {
+    "p": "n",
+    "i": "/ˈskɛdʒul/",
+    "m": "lịch làm việc"
+   },
+   {
+    "p": "n",
+    "i": "/ˈsæləri/",
+    "m": "tiền lương"
+   },
+   {
+    "p": "v",
+    "i": "/ˈkɑntækt/",
+    "m": "liên lạc"
+   }
+  ]
  }
 ]

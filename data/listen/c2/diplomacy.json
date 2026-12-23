@@ -184,5 +184,64 @@
     "m": "xoa dịu, tháo ngòi"
    }
   ]
+ },
+ {
+  "title": "Interview: Diplomacy Behind Closed Doors",
+  "vi": "Phỏng vấn: Ngoại giao sau cánh cửa đóng kín",
+  "type": "interview",
+  "sp": [
+   {
+    "n": "Presenter",
+    "g": "f"
+   },
+   {
+    "n": "Ambassador Tran",
+    "g": "m"
+   }
+  ],
+  "text": "A: Ambassador Tran, you spent most of your career negotiating behind closed doors. How much of diplomacy actually happens in public? B: Remarkably little. The summit and the handshake are largely theater, and the real work is done months earlier by some discreet [emissary] nobody has heard of. A: Your memoir describes one negotiation that reached a total [impasse]. How did you break the deadlock? B: Mostly by letting both sides save face. When positions become [intransigent], you look for a formula that allows each leader to claim victory at home. A: Isn't that a little cynical? B: I'd call it pragmatic, since pride has started more wars than principle. A [conciliatory] gesture, even a purely symbolic one, can [mollify] an angry public. A: And when the other side resorts to [brinkmanship]? B: You stay calm and avoid drawing red lines you aren't prepared to enforce. Bluffing is the quickest way to squander your credibility. A: Given today's rather [frosty] relations between the major powers, are you optimistic? B: Cautiously so. Even at the height of the Cold War, there were people quietly working toward [rapprochement], and I suspect there still are.",
+  "tr": "A: Thưa đại sứ Trần, ông đã dành phần lớn sự nghiệp để đàm phán sau cánh cửa đóng kín. Bao nhiêu phần của hoạt động ngoại giao thực sự diễn ra công khai? B: Ít đến ngạc nhiên. Hội nghị thượng đỉnh và cái bắt tay phần lớn chỉ là trình diễn, còn công việc thực sự đã được hoàn tất từ nhiều tháng trước bởi một đặc phái viên kín tiếng nào đó mà chẳng ai biết tên. A: Hồi ký của ông mô tả một cuộc đàm phán rơi vào thế bế tắc hoàn toàn. Ông đã phá vỡ thế giằng co đó bằng cách nào? B: Chủ yếu là để cả hai bên giữ được thể diện. Khi lập trường trở nên cứng rắn không khoan nhượng, ta tìm một công thức cho phép mỗi nhà lãnh đạo tuyên bố chiến thắng ở trong nước. A: Như vậy có hơi thực dụng quá không? B: Tôi gọi đó là thực tế, vì lòng kiêu hãnh đã gây ra nhiều cuộc chiến hơn là nguyên tắc. Một cử chỉ hòa giải, dù chỉ thuần túy mang tính biểu tượng, cũng có thể xoa dịu một công chúng đang giận dữ. A: Còn khi phía bên kia dùng chiến thuật bên miệng hố chiến tranh thì sao? B: Ta giữ bình tĩnh và tránh vạch ra những lằn ranh đỏ mà mình không sẵn sàng bảo vệ. Hù dọa là cách nhanh nhất để phung phí uy tín của mình. A: Với quan hệ khá lạnh nhạt giữa các cường quốc hiện nay, ông có lạc quan không? B: Lạc quan một cách thận trọng. Ngay cả ở đỉnh điểm Chiến tranh Lạnh vẫn có những người lặng lẽ thúc đẩy sự xích lại gần nhau, và tôi ngờ rằng bây giờ vẫn còn những người như vậy.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈɛməˌsɛri/",
+    "m": "đặc phái viên, sứ giả"
+   },
+   {
+    "p": "n",
+    "i": "/ˈɪmˌpæs/",
+    "m": "thế bế tắc"
+   },
+   {
+    "p": "adj",
+    "i": "/ɪnˈtrænzədʒənt/",
+    "m": "cứng rắn, không khoan nhượng"
+   },
+   {
+    "p": "adj",
+    "i": "/kənˈsɪliəˌtɔri/",
+    "m": "mang tính hòa giải"
+   },
+   {
+    "p": "v",
+    "i": "/ˈmɑləˌfaɪ/",
+    "m": "xoa dịu"
+   },
+   {
+    "p": "n",
+    "i": "/ˈbrɪŋkmənˌʃɪp/",
+    "m": "chiến thuật bên miệng hố chiến tranh"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈfrɔsti/",
+    "m": "lạnh nhạt"
+   },
+   {
+    "p": "n",
+    "i": "/ˌræproʊʃˈmɑn/",
+    "m": "sự xích lại gần nhau"
+   }
+  ]
  }
 ]

@@ -478,5 +478,245 @@
   "m": "nhất định phải xem",
   "e": "The old town is a must-see attraction for every visitor.",
   "t": "Phố cổ là điểm tham quan nhất định phải ghé đối với mọi du khách."
+ },
+ {
+  "w": "hospitable",
+  "p": "adj",
+  "i": "/hɑːˈspɪtəbəl/",
+  "m": "hiếu khách, mến khách",
+  "e": "The villagers were incredibly hospitable to foreign visitors.",
+  "t": "Dân làng vô cùng hiếu khách với du khách nước ngoài."
+ },
+ {
+  "w": "serene",
+  "p": "adj",
+  "i": "/səˈriːn/",
+  "m": "thanh bình, tĩnh lặng",
+  "e": "We spent a serene afternoon by the mountain lake.",
+  "t": "Chúng tôi đã có một buổi chiều thanh bình bên hồ trên núi."
+ },
+ {
+  "w": "sun-drenched",
+  "p": "adj",
+  "i": "/ˈsʌn drentʃt/",
+  "m": "ngập tràn nắng",
+  "e": "They rented a cottage on a sun-drenched Greek island.",
+  "t": "Họ thuê một ngôi nhà nhỏ trên một hòn đảo Hy Lạp ngập tràn nắng."
+ },
+ {
+  "w": "off-the-beaten-track",
+  "p": "adj",
+  "i": "/ˌɔːf ðə ˌbiːtən ˈtræk/",
+  "m": "hẻo lánh, ít người lui tới",
+  "e": "We prefer off-the-beaten-track villages to crowded resorts.",
+  "t": "Chúng tôi thích những ngôi làng hẻo lánh hơn các khu nghỉ dưỡng đông đúc."
+ },
+ {
+  "w": "atmospheric",
+  "p": "adj",
+  "i": "/ˌætməsˈfɪrɪk/",
+  "m": "có không khí đặc biệt, gợi cảm xúc",
+  "e": "The old town is full of atmospheric little cafes.",
+  "t": "Phố cổ đầy những quán cà phê nhỏ mang không khí rất riêng."
+ },
+ {
+  "w": "tacky",
+  "p": "adj",
+  "i": "/ˈtæki/",
+  "m": "rẻ tiền, kém sang",
+  "e": "The beach was lined with shops selling tacky souvenirs.",
+  "t": "Dọc bãi biển là các cửa hàng bán đồ lưu niệm rẻ tiền."
+ },
+ {
+  "w": "acclimate",
+  "p": "v",
+  "i": "/ˈækləmeɪt/",
+  "m": "thích nghi (khí hậu, độ cao)",
+  "e": "Spend a few days in the town to acclimate before climbing.",
+  "t": "Hãy ở thị trấn vài ngày để cơ thể thích nghi trước khi leo núi."
+ },
+ {
+  "w": "overstay",
+  "p": "v",
+  "i": "/ˌoʊvərˈsteɪ/",
+  "m": "ở quá hạn",
+  "e": "Tourists who overstay their visa may face heavy fines.",
+  "t": "Du khách ở quá hạn thị thực có thể bị phạt nặng."
+ },
+ {
+  "w": "moor",
+  "p": "v",
+  "i": "/mʊr/",
+  "m": "neo, buộc (thuyền)",
+  "e": "Fishermen moor their boats in the small harbor at night.",
+  "t": "Ngư dân neo thuyền trong bến cảng nhỏ vào ban đêm."
+ },
+ {
+  "w": "tout",
+  "p": "n",
+  "i": "/taʊt/",
+  "m": "cò mồi, kẻ chèo kéo khách",
+  "e": "A ticket tout outside the station tried to cheat us.",
+  "t": "Một tay cò vé bên ngoài nhà ga đã cố lừa chúng tôi."
+ },
+ {
+  "w": "escapade",
+  "p": "n",
+  "i": "/ˈeskəpeɪd/",
+  "m": "chuyến phiêu lưu nho nhỏ",
+  "e": "Our weekend escapade in the mountains ended with a flat tire.",
+  "t": "Chuyến phiêu lưu cuối tuần trên núi của chúng tôi kết thúc bằng một chiếc lốp xẹp."
+ },
+ {
+  "w": "airspace",
+  "p": "n",
+  "i": "/ˈerspeɪs/",
+  "m": "không phận",
+  "e": "The flight was diverted after the country closed its airspace.",
+  "t": "Chuyến bay bị chuyển hướng sau khi nước này đóng cửa không phận."
+ },
+ {
+  "w": "tarmac",
+  "p": "n",
+  "i": "/ˈtɑːrmæk/",
+  "m": "đường băng (mặt nhựa)",
+  "e": "Our plane sat on the tarmac for two hours before takeoff.",
+  "t": "Máy bay của chúng tôi nằm chờ trên đường băng hai tiếng trước khi cất cánh."
+ },
+ {
+  "w": "concourse",
+  "p": "n",
+  "i": "/ˈkɑːnkɔːrs/",
+  "m": "sảnh lớn (nhà ga, sân bay)",
+  "e": "We met under the big clock in the station concourse.",
+  "t": "Chúng tôi gặp nhau dưới chiếc đồng hồ lớn ở sảnh nhà ga."
+ },
+ {
+  "w": "waterfront",
+  "p": "n",
+  "i": "/ˈwɔːtərfrʌnt/",
+  "m": "khu ven sông, ven biển",
+  "e": "Our hotel has wonderful views across the waterfront.",
+  "t": "Khách sạn của chúng tôi có tầm nhìn tuyệt đẹp ra khu ven sông."
+ },
+ {
+  "w": "hamlet",
+  "p": "n",
+  "i": "/ˈhæmlət/",
+  "m": "thôn, xóm nhỏ",
+  "e": "We stayed overnight in a tiny hamlet high in the mountains.",
+  "t": "Chúng tôi nghỉ qua đêm ở một xóm nhỏ trên núi cao."
+ },
+ {
+  "w": "glamping",
+  "p": "n",
+  "i": "/ˈɡlæmpɪŋ/",
+  "m": "cắm trại sang trọng",
+  "e": "Glamping lets you enjoy nature without giving up comfort.",
+  "t": "Cắm trại sang trọng cho phép bạn tận hưởng thiên nhiên mà không phải từ bỏ sự tiện nghi."
+ },
+ {
+  "w": "motorhome",
+  "p": "n",
+  "i": "/ˈmoʊtərhoʊm/",
+  "m": "nhà di động, xe cắm trại",
+  "e": "They spent the summer touring the coast in a motorhome.",
+  "t": "Họ dành cả mùa hè đi dọc bờ biển bằng một chiếc xe nhà di động."
+ },
+ {
+  "w": "jet-setter",
+  "p": "n",
+  "i": "/ˈdʒet ˌsetər/",
+  "m": "người giàu hay du lịch khắp nơi",
+  "e": "He lives like a jet-setter, flying abroad almost every weekend.",
+  "t": "Anh ta sống như giới thượng lưu, gần như cuối tuần nào cũng bay ra nước ngoài."
+ },
+ {
+  "w": "panorama",
+  "p": "n",
+  "i": "/ˌpænəˈræmə/",
+  "m": "toàn cảnh",
+  "e": "From the summit, a stunning panorama of the valley opened up.",
+  "t": "Từ đỉnh núi, toàn cảnh tuyệt đẹp của thung lũng hiện ra."
+ },
+ {
+  "w": "hitch",
+  "p": "v",
+  "i": "/hɪtʃ/",
+  "m": "đi nhờ xe",
+  "e": "We had to hitch a ride to the nearest town.",
+  "t": "Chúng tôi phải đi nhờ xe đến thị trấn gần nhất."
+ },
+ {
+  "w": "red-eye flight",
+  "p": "phr",
+  "i": "/ˈred aɪ ˌflaɪt/",
+  "m": "chuyến bay đêm",
+  "e": "I took the red-eye flight and went straight to a meeting.",
+  "t": "Tôi đi chuyến bay đêm rồi đến thẳng một cuộc họp."
+ },
+ {
+  "w": "frequent flyer",
+  "p": "phr",
+  "i": "/ˌfriːkwənt ˈflaɪər/",
+  "m": "khách bay thường xuyên",
+  "e": "As a frequent flyer, she gets free access to airport lounges.",
+  "t": "Là khách bay thường xuyên, cô ấy được vào phòng chờ sân bay miễn phí."
+ },
+ {
+  "w": "heritage site",
+  "p": "phr",
+  "i": "/ˈherɪtɪdʒ saɪt/",
+  "m": "khu di sản",
+  "e": "Hoi An is a famous heritage site in central Vietnam.",
+  "t": "Hội An là một khu di sản nổi tiếng ở miền Trung Việt Nam."
+ },
+ {
+  "w": "tour operator",
+  "p": "phr",
+  "i": "/ˈtʊr ˌɑːpəreɪtər/",
+  "m": "công ty lữ hành",
+  "e": "We booked the whole trip through a local tour operator.",
+  "t": "Chúng tôi đặt toàn bộ chuyến đi qua một công ty lữ hành địa phương."
+ },
+ {
+  "w": "scenic route",
+  "p": "phr",
+  "i": "/ˈsiːnɪk ruːt/",
+  "m": "tuyến đường ngắm cảnh",
+  "e": "Let's take the scenic route along the coast instead of the highway.",
+  "t": "Mình đi tuyến đường ngắm cảnh dọc bờ biển thay vì đường cao tốc nhé."
+ },
+ {
+  "w": "passport control",
+  "p": "phr",
+  "i": "/ˈpæspɔːrt kənˌtroʊl/",
+  "m": "khu kiểm soát hộ chiếu",
+  "e": "The line at passport control took almost an hour.",
+  "t": "Hàng chờ ở khu kiểm soát hộ chiếu mất gần một tiếng."
+ },
+ {
+  "w": "boutique hotel",
+  "p": "phr",
+  "i": "/buːˈtiːk hoʊˌtel/",
+  "m": "khách sạn nhỏ phong cách riêng",
+  "e": "We stayed in a charming boutique hotel near the old quarter.",
+  "t": "Chúng tôi ở một khách sạn nhỏ xinh xắn gần khu phố cổ."
+ },
+ {
+  "w": "jet off",
+  "p": "phr",
+  "i": "/ˈdʒet ɔːf/",
+  "m": "bay đi (du lịch)",
+  "e": "Next week, they jet off to Bali for their honeymoon.",
+  "t": "Tuần sau, họ sẽ bay sang Bali hưởng tuần trăng mật."
+ },
+ {
+  "w": "vantage point",
+  "p": "phr",
+  "i": "/ˈvæntɪdʒ pɔɪnt/",
+  "m": "điểm quan sát thuận lợi",
+  "e": "The hilltop offers an excellent vantage point over the bay.",
+  "t": "Đỉnh đồi là một điểm quan sát tuyệt vời để nhìn ra vịnh."
  }
 ]

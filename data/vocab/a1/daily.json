@@ -318,5 +318,77 @@
   "m": "đi ngủ",
   "e": "Children should go to bed early.",
   "t": "Trẻ em nên đi ngủ sớm."
+ },
+ {
+  "w": "hi",
+  "p": "int",
+  "i": "/haɪ/",
+  "m": "xin chào (thân mật)",
+  "e": "Hi, my name is Lily.",
+  "t": "Xin chào, mình tên là Lily."
+ },
+ {
+  "w": "bye",
+  "p": "int",
+  "i": "/baɪ/",
+  "m": "tạm biệt",
+  "e": "Bye, see you tomorrow!",
+  "t": "Tạm biệt, hẹn gặp lại ngày mai!"
+ },
+ {
+  "w": "wake",
+  "p": "v",
+  "i": "/weɪk/",
+  "m": "đánh thức",
+  "e": "The noise didn't wake the baby.",
+  "t": "Tiếng ồn không đánh thức em bé."
+ },
+ {
+  "w": "awake",
+  "p": "adj",
+  "i": "/əˈweɪk/",
+  "m": "thức, tỉnh (không ngủ)",
+  "e": "Are you still awake?",
+  "t": "Bạn vẫn còn thức à?"
+ },
+ {
+  "w": "get undressed",
+  "p": "v",
+  "i": "/ɡet ʌnˈdrest/",
+  "m": "cởi quần áo",
+  "e": "I get undressed and take a shower.",
+  "t": "Tôi cởi quần áo rồi đi tắm."
+ },
+ {
+  "w": "good night",
+  "p": "int",
+  "i": "/ɡʊd ˈnaɪt/",
+  "m": "chúc ngủ ngon",
+  "e": "Good night, Mom, sleep well!",
+  "t": "Chúc mẹ ngủ ngon!"
+ },
+ {
+  "w": "how often",
+  "p": "adv",
+  "i": "/haʊ ˈɔːfən/",
+  "m": "bao lâu một lần",
+  "e": "How often do you play tennis?",
+  "t": "Bạn chơi quần vợt bao lâu một lần?"
+ },
+ {
+  "w": "all the time",
+  "p": "phr",
+  "i": "/ˌɔːl ðə ˈtaɪm/",
+  "m": "lúc nào cũng, suốt",
+  "e": "My little brother talks all the time.",
+  "t": "Em trai tôi lúc nào cũng nói luôn miệng."
+ },
+ {
+  "w": "by myself",
+  "p": "adv",
+  "i": "/baɪ maɪˈself/",
+  "m": "một mình, tự mình",
+  "e": "I can walk to school by myself.",
+  "t": "Tôi có thể tự đi bộ đến trường một mình."
  }
 ]

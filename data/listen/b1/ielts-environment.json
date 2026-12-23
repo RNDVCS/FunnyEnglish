@@ -130,5 +130,59 @@
     "m": "tạo ra, sản xuất"
    }
   ]
+ },
+ {
+  "title": "Joining the Garden Compost Scheme",
+  "vi": "Đăng ký chương trình ủ phân hữu cơ",
+  "type": "enquiry",
+  "sp": [
+   {
+    "n": "Council Officer",
+    "g": "f"
+   },
+   {
+    "n": "Daniel",
+    "g": "m"
+   }
+  ],
+  "text": "A: Good morning, Greenfield Council. How can I help? B: Hi, I'd like to join the new garden [compost] scheme. A: Certainly. Can I have your name, please? B: Daniel Hughes. A: And your address? B: Forty-two Maple Road. A: Thanks. We'll [deliver] a brown bin to you next Tuesday. You can put fruit and vegetable [waste] in it, and also grass and leaves. B: What about meat? A: No, I'm afraid not, because it [attracts] rats. B: OK. How often do you collect it? A: Every two weeks, on Thursday mornings. Please leave the bin outside by seven. B: Is there a [charge]? A: Twenty pounds a year, but it's free for people over sixty-five. B: Fine. And what happens to the waste? A: It's turned into [fertilizer] for local farms and parks. B: That's great for the [environment]. Thanks for your help.",
+  "tr": "A: Chào buổi sáng, Hội đồng thành phố Greenfield xin nghe. Tôi có thể giúp gì ạ? B: Chào chị, tôi muốn tham gia chương trình ủ phân hữu cơ từ rác vườn mới. A: Vâng. Cho tôi xin tên anh ạ. B: Daniel Hughes. A: Còn địa chỉ ạ? B: Số bốn mươi hai đường Maple. A: Cảm ơn anh. Thứ Ba tới chúng tôi sẽ giao một thùng rác màu nâu đến nhà anh. Anh có thể bỏ rác thải rau củ quả vào đó, cả cỏ và lá cây nữa. B: Còn thịt thì sao? A: Không được ạ, vì thịt thu hút chuột. B: Được. Bao lâu thì các chị thu gom một lần? A: Hai tuần một lần, vào sáng thứ Năm. Anh vui lòng để thùng ra ngoài trước bảy giờ. B: Có mất phí không? A: Hai mươi bảng một năm, nhưng miễn phí cho người trên sáu mươi lăm tuổi. B: Được. Thế rác được xử lý thế nào? A: Nó được biến thành phân bón cho các trang trại và công viên địa phương. B: Thật tốt cho môi trường. Cảm ơn chị đã giúp đỡ.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈkɑmpoʊst/",
+    "m": "phân ủ hữu cơ"
+   },
+   {
+    "p": "v",
+    "i": "/dɪˈlɪvər/",
+    "m": "giao (hàng)"
+   },
+   {
+    "p": "n",
+    "i": "/weɪst/",
+    "m": "rác thải"
+   },
+   {
+    "p": "v",
+    "i": "/əˈtrækts/",
+    "m": "thu hút"
+   },
+   {
+    "p": "n",
+    "i": "/tʃɑrdʒ/",
+    "m": "khoản phí"
+   },
+   {
+    "p": "n",
+    "i": "/ˈfɝtəˌlaɪzər/",
+    "m": "phân bón"
+   },
+   {
+    "p": "n",
+    "i": "/ɪnˈvaɪrənmənt/",
+    "m": "môi trường"
+   }
+  ]
  }
 ]

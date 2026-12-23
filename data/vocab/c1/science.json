@@ -478,5 +478,245 @@
   "m": "có hệ thống",
   "e": "The team carried out a systematic study of the samples.",
   "t": "Nhóm đã tiến hành một nghiên cứu có hệ thống về các mẫu vật."
+ },
+ {
+  "w": "statistical",
+  "p": "adj",
+  "i": "/stəˈtɪstɪkəl/",
+  "m": "thuộc thống kê",
+  "e": "There was no statistical difference between the two groups.",
+  "t": "Không có sự khác biệt về mặt thống kê giữa hai nhóm."
+ },
+ {
+  "w": "reproducible",
+  "p": "adj",
+  "i": "/ˌriːprəˈduːsəbəl/",
+  "m": "có thể lặp lại được",
+  "e": "Good results must be reproducible in other laboratories.",
+  "t": "Kết quả tốt phải có thể lặp lại được ở các phòng thí nghiệm khác."
+ },
+ {
+  "w": "alkaline",
+  "p": "adj",
+  "i": "/ˈælkəlaɪn/",
+  "m": "có tính kiềm",
+  "e": "This plant grows best in slightly alkaline soil.",
+  "t": "Loại cây này phát triển tốt nhất trong đất hơi kiềm."
+ },
+ {
+  "w": "carcinogenic",
+  "p": "adj",
+  "i": "/ˌkɑːrsɪnəˈdʒenɪk/",
+  "m": "gây ung thư",
+  "e": "Some chemicals in cigarette smoke are highly carcinogenic.",
+  "t": "Một số hóa chất trong khói thuốc lá có khả năng gây ung thư cao."
+ },
+ {
+  "w": "cosmic",
+  "p": "adj",
+  "i": "/ˈkɑːzmɪk/",
+  "m": "thuộc vũ trụ",
+  "e": "Earth is constantly hit by cosmic rays from deep space.",
+  "t": "Trái đất liên tục bị các tia vũ trụ từ không gian sâu thẳm chiếu tới."
+ },
+ {
+  "w": "kinetic",
+  "p": "adj",
+  "i": "/kɪˈnetɪk/",
+  "m": "thuộc chuyển động, động năng",
+  "e": "A moving car has a great deal of kinetic energy.",
+  "t": "Một chiếc ô tô đang chạy có rất nhiều động năng."
+ },
+ {
+  "w": "malleable",
+  "p": "adj",
+  "i": "/ˈmæliəbəl/",
+  "m": "dễ dát mỏng, dễ uốn",
+  "e": "Gold is so malleable that it can be beaten into thin sheets.",
+  "t": "Vàng dễ dát mỏng đến mức có thể đập thành những lá mỏng."
+ },
+ {
+  "w": "brittle",
+  "p": "adj",
+  "i": "/ˈbrɪtəl/",
+  "m": "giòn, dễ gãy",
+  "e": "The plastic becomes brittle and cracks in very cold weather.",
+  "t": "Nhựa trở nên giòn và nứt vỡ khi trời rất lạnh."
+ },
+ {
+  "w": "porous",
+  "p": "adj",
+  "i": "/ˈpɔːrəs/",
+  "m": "xốp, có nhiều lỗ nhỏ",
+  "e": "Water passes easily through porous rock such as sandstone.",
+  "t": "Nước dễ dàng thấm qua đá xốp như đá sa thạch."
+ },
+ {
+  "w": "opaque",
+  "p": "adj",
+  "i": "/oʊˈpeɪk/",
+  "m": "mờ đục, không trong suốt",
+  "e": "Light cannot pass through an opaque material like wood.",
+  "t": "Ánh sáng không thể đi qua vật liệu không trong suốt như gỗ."
+ },
+ {
+  "w": "translucent",
+  "p": "adj",
+  "i": "/trænsˈluːsənt/",
+  "m": "trong mờ",
+  "e": "The lamp has a translucent cover that softens the light.",
+  "t": "Chiếc đèn có lớp chụp trong mờ giúp ánh sáng dịu hơn."
+ },
+ {
+  "w": "oscillate",
+  "p": "v",
+  "i": "/ˈɑːsəleɪt/",
+  "m": "dao động",
+  "e": "The pendulum continued to oscillate back and forth for hours.",
+  "t": "Con lắc tiếp tục dao động qua lại hàng giờ liền."
+ },
+ {
+  "w": "solidify",
+  "p": "v",
+  "i": "/səˈlɪdəfaɪ/",
+  "m": "đông đặc, hóa rắn",
+  "e": "As the lava cools, it begins to solidify into rock.",
+  "t": "Khi dung nham nguội đi, nó bắt đầu đông đặc thành đá."
+ },
+ {
+  "w": "neutralize",
+  "p": "v",
+  "i": "/ˈnuːtrəlaɪz/",
+  "m": "trung hòa",
+  "e": "Adding baking soda can neutralize the acid.",
+  "t": "Thêm muối nở có thể trung hòa axit."
+ },
+ {
+  "w": "theorize",
+  "p": "v",
+  "i": "/ˈθiːəraɪz/",
+  "m": "đưa ra giả thuyết",
+  "e": "Researchers theorize that the planet once had liquid water.",
+  "t": "Các nhà nghiên cứu cho rằng hành tinh này từng có nước ở dạng lỏng."
+ },
+ {
+  "w": "dataset",
+  "p": "n",
+  "i": "/ˈdeɪtəset/",
+  "m": "bộ dữ liệu",
+  "e": "The team analyzed a dataset of over a million patients.",
+  "t": "Nhóm đã phân tích một bộ dữ liệu gồm hơn một triệu bệnh nhân."
+ },
+ {
+  "w": "causality",
+  "p": "n",
+  "i": "/kɔːˈzæləti/",
+  "m": "quan hệ nhân quả",
+  "e": "Correlation alone does not prove causality.",
+  "t": "Chỉ riêng sự tương quan thì không chứng minh được quan hệ nhân quả."
+ },
+ {
+  "w": "parameter",
+  "p": "n",
+  "i": "/pəˈræmətər/",
+  "m": "thông số, tham số",
+  "e": "Each parameter of the experiment was carefully controlled.",
+  "t": "Mọi thông số của thí nghiệm đều được kiểm soát cẩn thận."
+ },
+ {
+  "w": "calibration",
+  "p": "n",
+  "i": "/ˌkæləˈbreɪʃən/",
+  "m": "sự hiệu chuẩn",
+  "e": "The scale needs regular calibration to stay accurate.",
+  "t": "Chiếc cân cần được hiệu chuẩn thường xuyên để luôn chính xác."
+ },
+ {
+  "w": "paradigm",
+  "p": "n",
+  "i": "/ˈpærədaɪm/",
+  "m": "mô hình tư duy, hệ hình",
+  "e": "Einstein's theory created a new paradigm in physics.",
+  "t": "Thuyết của Einstein đã tạo ra một hệ hình mới trong vật lý."
+ },
+ {
+  "w": "laureate",
+  "p": "n",
+  "i": "/ˈlɔːriət/",
+  "m": "người đoạt giải (Nobel)",
+  "e": "The Nobel laureate gave a lecture on quantum physics.",
+  "t": "Nhà khoa học đoạt giải Nobel đã có bài giảng về vật lý lượng tử."
+ },
+ {
+  "w": "solvent",
+  "p": "n",
+  "i": "/ˈsɑːlvənt/",
+  "m": "dung môi",
+  "e": "Water is the most common solvent on Earth.",
+  "t": "Nước là dung môi phổ biến nhất trên Trái đất."
+ },
+ {
+  "w": "heredity",
+  "p": "n",
+  "i": "/həˈredəti/",
+  "m": "sự di truyền",
+  "e": "Heredity plays a major role in determining eye color.",
+  "t": "Di truyền đóng vai trò lớn trong việc quyết định màu mắt."
+ },
+ {
+  "w": "meteorite",
+  "p": "n",
+  "i": "/ˈmiːtiəraɪt/",
+  "m": "thiên thạch",
+  "e": "Scientists found tiny crystals inside the meteorite.",
+  "t": "Các nhà khoa học tìm thấy những tinh thể nhỏ bên trong thiên thạch."
+ },
+ {
+  "w": "magnetism",
+  "p": "n",
+  "i": "/ˈmæɡnətɪzəm/",
+  "m": "từ tính",
+  "e": "Some birds use the Earth's magnetism to navigate.",
+  "t": "Một số loài chim dùng từ tính của Trái đất để định hướng."
+ },
+ {
+  "w": "fission",
+  "p": "n",
+  "i": "/ˈfɪʃən/",
+  "m": "sự phân hạch",
+  "e": "Nuclear power plants produce energy through fission.",
+  "t": "Nhà máy điện hạt nhân tạo ra năng lượng thông qua phản ứng phân hạch."
+ },
+ {
+  "w": "buoyancy",
+  "p": "n",
+  "i": "/ˈbɔɪənsi/",
+  "m": "lực nổi",
+  "e": "Salt water increases buoyancy, so swimmers float more easily.",
+  "t": "Nước mặn làm tăng lực nổi nên người bơi nổi dễ hơn."
+ },
+ {
+  "w": "neuroscience",
+  "p": "n",
+  "i": "/ˈnʊroʊˌsaɪəns/",
+  "m": "khoa học thần kinh",
+  "e": "Advances in neuroscience help us understand how we learn.",
+  "t": "Những tiến bộ trong khoa học thần kinh giúp chúng ta hiểu cách mình học tập."
+ },
+ {
+  "w": "sample size",
+  "p": "phr",
+  "i": "/ˈsæmpəl saɪz/",
+  "m": "cỡ mẫu",
+  "e": "The study was criticized for its small sample size.",
+  "t": "Nghiên cứu bị chỉ trích vì cỡ mẫu nhỏ."
+ },
+ {
+  "w": "boiling point",
+  "p": "phr",
+  "i": "/ˈbɔɪlɪŋ pɔɪnt/",
+  "m": "điểm sôi",
+  "e": "The boiling point of water drops at high altitude.",
+  "t": "Điểm sôi của nước giảm khi ở độ cao lớn."
  }
 ]

@@ -478,5 +478,45 @@
   "m": "bão tuyết",
   "e": "The snowstorm closed all the roads for two days.",
   "t": "Trận bão tuyết làm đóng cửa mọi con đường suốt hai ngày."
+ },
+ {
+  "w": "burning",
+  "p": "adj",
+  "i": "/ˈbɜːrnɪŋ/",
+  "m": "nóng như thiêu",
+  "e": "We walked for hours under the burning sun.",
+  "t": "Chúng tôi đi bộ hàng giờ dưới cái nắng như thiêu đốt."
+ },
+ {
+  "w": "centigrade",
+  "p": "adj",
+  "i": "/ˈsentəɡreɪd/",
+  "m": "(độ) C, bách phân",
+  "e": "Water boils at one hundred degrees centigrade.",
+  "t": "Nước sôi ở một trăm độ C."
+ },
+ {
+  "w": "get wet",
+  "p": "phr",
+  "i": "/ɡet ˈwet/",
+  "m": "bị ướt",
+  "e": "Take an umbrella so you don't get wet.",
+  "t": "Hãy mang ô để không bị ướt."
+ },
+ {
+  "w": "due to",
+  "p": "phr",
+  "i": "/ˈduː tuː/",
+  "m": "do, vì",
+  "e": "Many schools closed due to the heavy snow.",
+  "t": "Nhiều trường học đóng cửa do tuyết rơi dày."
+ },
+ {
+  "w": "northern",
+  "p": "adj",
+  "i": "/ˈnɔːrðərn/",
+  "m": "(thuộc) phía bắc",
+  "e": "Northern areas often get snow in winter.",
+  "t": "Các vùng phía bắc thường có tuyết vào mùa đông."
  }
 ]

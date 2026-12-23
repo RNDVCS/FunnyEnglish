@@ -478,5 +478,245 @@
   "m": "không mang nhãn hiệu",
   "e": "Generic products are often just as good as famous brands.",
   "t": "Các sản phẩm không mang nhãn hiệu thường tốt không kém các thương hiệu nổi tiếng."
+ },
+ {
+  "w": "frivolous",
+  "p": "adj",
+  "i": "/ˈfrɪvələs/",
+  "m": "phù phiếm, vô bổ",
+  "e": "She stopped buying frivolous items and started saving for a car.",
+  "t": "Cô ấy thôi mua những món đồ vô bổ và bắt đầu tiết kiệm mua xe."
+ },
+ {
+  "w": "extortionate",
+  "p": "adj",
+  "i": "/ɪkˈstɔːrʃənət/",
+  "m": "(giá) cắt cổ",
+  "e": "The hotel charges extortionate prices for snacks in the minibar.",
+  "t": "Khách sạn tính giá cắt cổ cho đồ ăn vặt trong tủ lạnh mini."
+ },
+ {
+  "w": "knock-down",
+  "p": "adj",
+  "i": "/ˈnɑːk ˌdaʊn/",
+  "m": "(giá) rất rẻ, hạ mạnh",
+  "e": "The shop is selling last year's models at knock-down prices.",
+  "t": "Cửa hàng đang bán các mẫu năm ngoái với giá rất rẻ."
+ },
+ {
+  "w": "hawker",
+  "p": "n",
+  "i": "/ˈhɔːkər/",
+  "m": "người bán hàng rong",
+  "e": "Hawkers sell fruit and snacks along the busy road.",
+  "t": "Những người bán hàng rong bán trái cây và đồ ăn vặt dọc con đường đông đúc."
+ },
+ {
+  "w": "sought-after",
+  "p": "adj",
+  "i": "/ˈsɑːt ˌæftər/",
+  "m": "được săn đón, được ưa chuộng",
+  "e": "These handmade bags are highly sought-after by tourists.",
+  "t": "Những chiếc túi thủ công này rất được khách du lịch săn đón."
+ },
+ {
+  "w": "shoestring",
+  "p": "n",
+  "i": "/ˈʃuːstrɪŋ/",
+  "m": "(với) ngân sách rất eo hẹp",
+  "e": "Most students have to live on a shoestring.",
+  "t": "Hầu hết sinh viên phải sống với ngân sách rất eo hẹp."
+ },
+ {
+  "w": "pawn",
+  "p": "v",
+  "i": "/pɔːn/",
+  "m": "cầm đồ, cầm cố",
+  "e": "He had to pawn his watch to pay the rent.",
+  "t": "Anh ấy phải cầm chiếc đồng hồ để trả tiền thuê nhà."
+ },
+ {
+  "w": "budget-friendly",
+  "p": "adj",
+  "i": "/ˌbʌdʒɪt ˈfrendli/",
+  "m": "hợp túi tiền",
+  "e": "This supermarket offers plenty of budget-friendly options for families.",
+  "t": "Siêu thị này có nhiều lựa chọn hợp túi tiền cho các gia đình."
+ },
+ {
+  "w": "promotional",
+  "p": "adj",
+  "i": "/prəˈmoʊʃənəl/",
+  "m": "(thuộc) khuyến mãi, quảng bá",
+  "e": "The store is giving away promotional gifts with every purchase.",
+  "t": "Cửa hàng đang tặng quà khuyến mãi cho mỗi lần mua hàng."
+ },
+ {
+  "w": "proprietor",
+  "p": "n",
+  "i": "/prəˈpraɪətər/",
+  "m": "chủ cửa hàng, chủ sở hữu",
+  "e": "The proprietor of the bakery greets every customer by name.",
+  "t": "Chủ tiệm bánh chào từng khách hàng bằng tên."
+ },
+ {
+  "w": "top-notch",
+  "p": "adj",
+  "i": "/ˌtɑːp ˈnɑːtʃ/",
+  "m": "hảo hạng, xuất sắc",
+  "e": "The shop is small, but its customer service is top-notch.",
+  "t": "Cửa hàng nhỏ, nhưng dịch vụ khách hàng thì tuyệt hảo."
+ },
+ {
+  "w": "substandard",
+  "p": "adj",
+  "i": "/ˌsʌbˈstændərd/",
+  "m": "kém chất lượng, dưới chuẩn",
+  "e": "Customers complained about substandard goods and asked for refunds.",
+  "t": "Khách hàng phàn nàn về hàng kém chất lượng và đòi hoàn tiền."
+ },
+ {
+  "w": "preorder",
+  "p": "v",
+  "i": "/ˌpriːˈɔːrdər/",
+  "m": "đặt mua trước",
+  "e": "Fans can preorder the new phone a month before its release.",
+  "t": "Người hâm mộ có thể đặt trước điện thoại mới một tháng trước khi ra mắt."
+ },
+ {
+  "w": "outgoings",
+  "p": "n",
+  "i": "/ˈaʊtˌɡoʊɪŋz/",
+  "m": "các khoản chi tiêu",
+  "e": "Write down all your monthly outgoings to see where your money goes.",
+  "t": "Hãy ghi lại mọi khoản chi hằng tháng để biết tiền của bạn đi đâu."
+ },
+ {
+  "w": "miser",
+  "p": "n",
+  "i": "/ˈmaɪzər/",
+  "m": "kẻ keo kiệt, người hà tiện",
+  "e": "The old miser refused to spend money even on heating.",
+  "t": "Ông già keo kiệt từ chối tiêu tiền ngay cả cho việc sưởi ấm."
+ },
+ {
+  "w": "superstore",
+  "p": "n",
+  "i": "/ˈsuːpərstɔːr/",
+  "m": "đại siêu thị",
+  "e": "A huge superstore opened on the edge of town.",
+  "t": "Một đại siêu thị khổng lồ đã khai trương ở rìa thị trấn."
+ },
+ {
+  "w": "itemize",
+  "p": "v",
+  "i": "/ˈaɪtəmaɪz/",
+  "m": "liệt kê từng khoản",
+  "e": "Please itemize the bill so we can check each charge.",
+  "t": "Vui lòng liệt kê từng khoản trên hóa đơn để chúng tôi kiểm tra."
+ },
+ {
+  "w": "tab",
+  "p": "n",
+  "i": "/tæb/",
+  "m": "hóa đơn ghi nợ (trả sau)",
+  "e": "Put the drinks on my tab and I will pay later.",
+  "t": "Cứ ghi đồ uống vào hóa đơn của tôi, tôi sẽ trả sau."
+ },
+ {
+  "w": "undercut",
+  "p": "v",
+  "i": "/ˌʌndərˈkʌt/",
+  "m": "bán rẻ hơn (đối thủ)",
+  "e": "Online shops often undercut local stores on price.",
+  "t": "Các cửa hàng trực tuyến thường bán rẻ hơn cửa hàng địa phương."
+ },
+ {
+  "w": "denomination",
+  "p": "n",
+  "i": "/dɪˌnɑːmɪˈneɪʃən/",
+  "m": "mệnh giá (tiền)",
+  "e": "The ticket machine accepts coins and notes of any denomination.",
+  "t": "Máy bán vé nhận tiền xu và tiền giấy mọi mệnh giá."
+ },
+ {
+  "w": "price-conscious",
+  "p": "adj",
+  "i": "/ˈpraɪs ˌkɑːnʃəs/",
+  "m": "chú ý đến giá cả",
+  "e": "Price-conscious shoppers compare offers online before they buy.",
+  "t": "Những người mua sắm chú ý đến giá cả thường so sánh ưu đãi trên mạng trước khi mua."
+ },
+ {
+  "w": "make ends meet",
+  "p": "phr",
+  "i": "/ˌmeɪk ˌendz ˈmiːt/",
+  "m": "xoay xở đủ sống",
+  "e": "Many families struggle to make ends meet when prices rise.",
+  "t": "Nhiều gia đình chật vật xoay xở cho đủ sống khi giá cả tăng."
+ },
+ {
+  "w": "impulse buy",
+  "p": "n",
+  "i": "/ˈɪmpʌls ˌbaɪ/",
+  "m": "món đồ mua theo hứng",
+  "e": "The expensive headphones were an impulse buy that I regret.",
+  "t": "Chiếc tai nghe đắt tiền là món đồ mua theo hứng mà tôi hối tiếc."
+ },
+ {
+  "w": "garage sale",
+  "p": "n",
+  "i": "/ɡəˈrɑːʒ ˌseɪl/",
+  "m": "buổi bán đồ cũ tại nhà",
+  "e": "We sold our old furniture at a garage sale last weekend.",
+  "t": "Chúng tôi bán đồ đạc cũ tại buổi bán đồ cũ ở nhà cuối tuần trước."
+ },
+ {
+  "w": "fine print",
+  "p": "n",
+  "i": "/ˈfaɪn ˌprɪnt/",
+  "m": "điều khoản in chữ nhỏ",
+  "e": "Always read the fine print before you sign up for a deal.",
+  "t": "Hãy luôn đọc các điều khoản in nhỏ trước khi đăng ký một ưu đãi."
+ },
+ {
+  "w": "limited edition",
+  "p": "n",
+  "i": "/ˌlɪmɪtɪd ɪˈdɪʃən/",
+  "m": "phiên bản giới hạn",
+  "e": "Collectors queued all night to buy the limited edition sneakers.",
+  "t": "Các nhà sưu tầm xếp hàng cả đêm để mua đôi giày phiên bản giới hạn."
+ },
+ {
+  "w": "cut back on",
+  "p": "phr",
+  "i": "/ˌkʌt ˈbæk ɑːn/",
+  "m": "cắt giảm (chi tiêu)",
+  "e": "We need to cut back on eating out this month.",
+  "t": "Tháng này chúng ta cần cắt giảm việc ăn ngoài."
+ },
+ {
+  "w": "break the bank",
+  "p": "phr",
+  "i": "/ˌbreɪk ðə ˈbæŋk/",
+  "m": "tốn quá nhiều tiền",
+  "e": "A thoughtful gift does not have to break the bank.",
+  "t": "Một món quà chu đáo không nhất thiết phải tốn nhiều tiền."
+ },
+ {
+  "w": "foot the bill",
+  "p": "phr",
+  "i": "/ˌfʊt ðə ˈbɪl/",
+  "m": "chi trả, gánh chi phí",
+  "e": "My parents offered to foot the bill for the wedding.",
+  "t": "Bố mẹ tôi đề nghị chi trả toàn bộ chi phí đám cưới."
+ },
+ {
+  "w": "loose change",
+  "p": "n",
+  "i": "/ˌluːs ˈtʃeɪndʒ/",
+  "m": "tiền lẻ",
+  "e": "I keep loose change in a jar by the door.",
+  "t": "Tôi để tiền lẻ trong một cái lọ cạnh cửa."
  }
 ]

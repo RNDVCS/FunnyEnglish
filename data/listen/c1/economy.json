@@ -184,5 +184,69 @@
     "m": "một cách rộng hơn"
    }
   ]
+ },
+ {
+  "title": "Why Prices Still Feel High",
+  "vi": "Vì sao giá cả vẫn có cảm giác đắt đỏ",
+  "type": "interview",
+  "sp": [
+   {
+    "n": "Host",
+    "g": "f"
+   },
+   {
+    "n": "Vu Hoang Long",
+    "g": "m"
+   }
+  ],
+  "text": "A: With prices still climbing, I'm joined by economist Vu Hoang Long. Long, why does everything feel so expensive, even though official [inflation] has fallen? B: That's a common [misconception]. Lower inflation means prices are rising more slowly, not that they're falling. The increases of the last two years haven't gone away. A: So wages simply haven't kept up? B: For many households, no. Their [disposable] income has been squeezed, especially among pensioners. A: The central bank has raised interest rates several times. Has it worked? B: Largely, yes, but it's a [blunt] instrument. Higher rates cool demand, but they also hit borrowers hard, particularly young families with big mortgages. A: Some commentators are predicting a [recession]. Should we be [alarmed]? B: Growth has certainly been [sluggish]. But unemployment remains low, so I'd describe the outlook as cautious rather than [gloomy]. A: What would you advise the government to do? B: Avoid [blanket] subsidies, which are costly and help the wealthy as much as the poor. Instead, target support at the most vulnerable families. A: Long, thank you.",
+  "tr": "A: Khi giá cả vẫn đang leo thang, cùng tôi hôm nay là nhà kinh tế học Vũ Hoàng Long. Anh Long, vì sao mọi thứ có cảm giác đắt đỏ như vậy, dù lạm phát chính thức đã giảm? B: Đó là một hiểu lầm phổ biến. Lạm phát thấp hơn nghĩa là giá tăng chậm hơn, chứ không phải giá đang giảm. Những đợt tăng giá trong hai năm qua vẫn chưa mất đi. A: Vậy là lương đơn giản không theo kịp? B: Với nhiều hộ gia đình thì không. Thu nhập khả dụng của họ đã bị bóp nghẹt, đặc biệt là ở những người hưu trí. A: Ngân hàng trung ương đã tăng lãi suất nhiều lần. Điều đó có hiệu quả không? B: Phần lớn là có, nhưng đó là một công cụ thô. Lãi suất cao hơn làm hạ nhiệt nhu cầu, nhưng cũng giáng đòn mạnh vào người đi vay, đặc biệt là các gia đình trẻ có khoản vay mua nhà lớn. A: Một số nhà bình luận đang dự đoán một cuộc suy thoái. Chúng ta có nên lo ngại không? B: Tăng trưởng chắc chắn đang ì ạch. Nhưng tỷ lệ thất nghiệp vẫn thấp, nên tôi sẽ mô tả triển vọng là thận trọng hơn là ảm đạm. A: Anh sẽ khuyên chính phủ làm gì? B: Tránh trợ cấp tràn lan, vừa tốn kém vừa giúp người giàu chẳng kém gì người nghèo. Thay vào đó, hãy hỗ trợ có trọng tâm cho những gia đình dễ tổn thương nhất. A: Anh Long, xin cảm ơn anh.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ɪnˈfleɪʃən/",
+    "m": "lạm phát"
+   },
+   {
+    "p": "n",
+    "i": "/ˌmɪskənˈsɛpʃən/",
+    "m": "quan niệm sai lầm, hiểu lầm"
+   },
+   {
+    "p": "adj",
+    "i": "/dɪˈspoʊzəbəl/",
+    "m": "khả dụng (thu nhập)"
+   },
+   {
+    "p": "adj",
+    "i": "/blʌnt/",
+    "m": "thô, thiếu tinh tế"
+   },
+   {
+    "p": "n",
+    "i": "/rɪˈsɛʃən/",
+    "m": "suy thoái kinh tế"
+   },
+   {
+    "p": "adj",
+    "i": "/əˈlɑrmd/",
+    "m": "lo ngại, hoảng hốt"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈslʌɡɪʃ/",
+    "m": "ì ạch, chậm chạp"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈɡlumi/",
+    "m": "ảm đạm"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈblæŋkɪt/",
+    "m": "tràn lan, áp dụng đại trà"
+   }
+  ]
  }
 ]

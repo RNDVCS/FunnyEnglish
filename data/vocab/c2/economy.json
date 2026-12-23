@@ -478,5 +478,245 @@
   "m": "chu kỳ bùng nổ và suy sụp",
   "e": "The region's economy has endured decades of boom and bust.",
   "t": "Nền kinh tế của khu vực đã trải qua hàng chục năm bùng nổ rồi suy sụp."
+ },
+ {
+  "w": "disinflation",
+  "p": "n",
+  "i": "/ˌdɪsɪnˈfleɪʃən/",
+  "m": "sự giảm tốc lạm phát",
+  "e": "The central bank welcomed the gradual disinflation seen in recent months.",
+  "t": "Ngân hàng trung ương hoan nghênh việc lạm phát giảm tốc dần trong những tháng gần đây."
+ },
+ {
+  "w": "amortize",
+  "p": "v",
+  "i": "/ˈæmɚtaɪz/",
+  "m": "khấu hao, trả dần (nợ)",
+  "e": "The company will amortize the cost of the new equipment over ten years.",
+  "t": "Công ty sẽ khấu hao chi phí thiết bị mới trong mười năm."
+ },
+ {
+  "w": "debase",
+  "p": "v",
+  "i": "/dɪˈbeɪs/",
+  "m": "làm mất giá (tiền tệ)",
+  "e": "Printing money recklessly will debase the national currency.",
+  "t": "In tiền một cách liều lĩnh sẽ làm đồng tiền quốc gia mất giá."
+ },
+ {
+  "w": "securitization",
+  "p": "n",
+  "i": "/sɪˌkjʊrətəˈzeɪʃən/",
+  "m": "sự chứng khoán hóa",
+  "e": "The securitization of risky mortgages helped trigger the financial crisis.",
+  "t": "Việc chứng khoán hóa các khoản vay thế chấp rủi ro đã góp phần châm ngòi cuộc khủng hoảng tài chính."
+ },
+ {
+  "w": "remunerative",
+  "p": "adj",
+  "i": "/rɪˈmjuːnərətɪv/",
+  "m": "sinh lời, được trả công hậu",
+  "e": "Few farmers find growing rice a remunerative business nowadays.",
+  "t": "Ngày nay ít nông dân thấy trồng lúa là một nghề sinh lời."
+ },
+ {
+  "w": "rentier",
+  "p": "n",
+  "i": "/ˈrɑːntieɪ/",
+  "m": "người sống bằng lợi tức",
+  "e": "The economist warned against a system that rewards the rentier over the worker.",
+  "t": "Nhà kinh tế học cảnh báo về một hệ thống ưu đãi kẻ sống bằng lợi tức hơn người lao động."
+ },
+ {
+  "w": "monopsony",
+  "p": "n",
+  "i": "/məˈnɑːpsəni/",
+  "m": "độc quyền mua",
+  "e": "As the only employer in town, the mill enjoyed a monopsony over local labor.",
+  "t": "Là nơi tuyển dụng duy nhất trong thị trấn, nhà máy nắm độc quyền mua sức lao động địa phương."
+ },
+ {
+  "w": "divest",
+  "p": "v",
+  "i": "/daɪˈvest/",
+  "m": "thoái vốn, bán bớt cổ phần",
+  "e": "The pension fund decided to divest its holdings in coal companies.",
+  "t": "Quỹ hưu trí quyết định thoái vốn khỏi các công ty than."
+ },
+ {
+  "w": "asset-stripping",
+  "p": "n",
+  "i": "/ˈæset ˌstrɪpɪŋ/",
+  "m": "việc thâu tóm để bán tháo tài sản",
+  "e": "Workers feared the takeover was simply a prelude to asset-stripping.",
+  "t": "Công nhân lo rằng vụ thâu tóm chỉ là màn dạo đầu cho việc bán tháo tài sản công ty."
+ },
+ {
+  "w": "monetarism",
+  "p": "n",
+  "i": "/ˈmɑːnətərɪzəm/",
+  "m": "chủ nghĩa tiền tệ",
+  "e": "Monetarism holds that controlling the money supply is the key to stable prices.",
+  "t": "Chủ nghĩa tiền tệ cho rằng kiểm soát lượng cung tiền là chìa khóa để ổn định giá cả."
+ },
+ {
+  "w": "neoliberalism",
+  "p": "n",
+  "i": "/ˌniːoʊˈlɪbərəlɪzəm/",
+  "m": "chủ nghĩa tân tự do",
+  "e": "Critics blame neoliberalism for widening the gap between rich and poor.",
+  "t": "Giới phê bình đổ lỗi cho chủ nghĩa tân tự do vì làm khoảng cách giàu nghèo ngày càng nới rộng."
+ },
+ {
+  "w": "double-dip",
+  "p": "adj",
+  "i": "/ˌdʌbəl ˈdɪp/",
+  "m": "(suy thoái) kép, hai đáy",
+  "e": "Economists fear a double-dip recession if interest rates rise too quickly.",
+  "t": "Các nhà kinh tế lo ngại một cuộc suy thoái kép nếu lãi suất tăng quá nhanh."
+ },
+ {
+  "w": "languish",
+  "p": "v",
+  "i": "/ˈlæŋɡwɪʃ/",
+  "m": "trì trệ, ì ạch",
+  "e": "Share prices continue to languish despite the cut in interest rates.",
+  "t": "Giá cổ phiếu tiếp tục ì ạch dù lãi suất đã được cắt giảm."
+ },
+ {
+  "w": "illiquid",
+  "p": "adj",
+  "i": "/ɪˈlɪkwɪd/",
+  "m": "khó chuyển thành tiền mặt",
+  "e": "Property is an illiquid asset that can take months to sell.",
+  "t": "Bất động sản là tài sản khó chuyển thành tiền mặt, có thể mất hàng tháng mới bán được."
+ },
+ {
+  "w": "fungible",
+  "p": "adj",
+  "i": "/ˈfʌndʒəbəl/",
+  "m": "có thể thay thế lẫn nhau (về giá trị)",
+  "e": "Money is fungible, so one dollar is as good as any other.",
+  "t": "Tiền có tính thay thế lẫn nhau, nên đồng đô la này cũng tốt như bất kỳ đồng nào khác."
+ },
+ {
+  "w": "financialization",
+  "p": "n",
+  "i": "/faɪˌnænʃələˈzeɪʃən/",
+  "m": "sự tài chính hóa",
+  "e": "The financialization of housing has turned homes into investment products.",
+  "t": "Sự tài chính hóa thị trường nhà ở đã biến nhà cửa thành sản phẩm đầu tư."
+ },
+ {
+  "w": "flotation",
+  "p": "n",
+  "i": "/floʊˈteɪʃən/",
+  "m": "việc niêm yết cổ phiếu lần đầu",
+  "e": "The flotation of the firm on the stock exchange raised enormous sums.",
+  "t": "Việc niêm yết công ty trên sàn chứng khoán đã huy động được những khoản tiền khổng lồ."
+ },
+ {
+  "w": "buyback",
+  "p": "n",
+  "i": "/ˈbaɪbæk/",
+  "m": "việc mua lại cổ phiếu",
+  "e": "The board announced a share buyback to reward loyal investors.",
+  "t": "Hội đồng quản trị công bố kế hoạch mua lại cổ phiếu để thưởng cho các nhà đầu tư trung thành."
+ },
+ {
+  "w": "write-off",
+  "p": "n",
+  "i": "/ˈraɪt ˌɔːf/",
+  "m": "khoản xóa sổ (nợ, tài sản)",
+  "e": "The bank recorded a huge write-off on its failed property loans.",
+  "t": "Ngân hàng ghi nhận một khoản xóa sổ khổng lồ đối với các khoản cho vay bất động sản thất bại."
+ },
+ {
+  "w": "forbearance",
+  "p": "n",
+  "i": "/fɔːrˈberəns/",
+  "m": "sự khoan hoãn (trả nợ)",
+  "e": "Lenders offered forbearance to borrowers who lost their jobs during the pandemic.",
+  "t": "Các bên cho vay khoan hoãn nợ cho những người vay bị mất việc trong đại dịch."
+ },
+ {
+  "w": "conditionality",
+  "p": "n",
+  "i": "/kənˌdɪʃəˈnæləti/",
+  "m": "các điều kiện kèm theo khoản vay",
+  "e": "The loan came with strict conditionality, including deep cuts to public spending.",
+  "t": "Khoản vay đi kèm những điều kiện khắt khe, bao gồm cắt giảm sâu chi tiêu công."
+ },
+ {
+  "w": "peg",
+  "p": "v",
+  "i": "/peɡ/",
+  "m": "neo (tỷ giá)",
+  "e": "Several small nations peg their currencies to the dollar.",
+  "t": "Một số quốc gia nhỏ neo tỷ giá đồng tiền của mình vào đồng đô la."
+ },
+ {
+  "w": "frothy",
+  "p": "adj",
+  "i": "/ˈfrɔːθi/",
+  "m": "sôi sục, có dấu hiệu bong bóng",
+  "e": "Analysts warned that the housing market had become dangerously frothy.",
+  "t": "Các nhà phân tích cảnh báo thị trường nhà đất đã sôi sục đến mức nguy hiểm."
+ },
+ {
+  "w": "tailwind",
+  "p": "n",
+  "i": "/ˈteɪlwɪnd/",
+  "m": "yếu tố thuận lợi",
+  "e": "Cheap energy provided a powerful tailwind for manufacturers last year.",
+  "t": "Năng lượng giá rẻ là yếu tố thuận lợi mạnh mẽ cho các nhà sản xuất năm ngoái."
+ },
+ {
+  "w": "underperform",
+  "p": "v",
+  "i": "/ˌʌndɚpɚˈfɔːrm/",
+  "m": "hoạt động kém hơn kỳ vọng",
+  "e": "Actively managed funds often underperform the broader market over time.",
+  "t": "Các quỹ quản lý chủ động thường hoạt động kém hơn thị trường chung theo thời gian."
+ },
+ {
+  "w": "opportunity cost",
+  "p": "n",
+  "i": "/ˌɑːpɚˈtuːnəti ˌkɔːst/",
+  "m": "chi phí cơ hội",
+  "e": "The opportunity cost of studying full time is the salary you give up.",
+  "t": "Chi phí cơ hội của việc học toàn thời gian là khoản lương bạn phải bỏ qua."
+ },
+ {
+  "w": "diminishing returns",
+  "p": "n",
+  "i": "/dɪˌmɪnɪʃɪŋ rɪˈtɝːnz/",
+  "m": "lợi suất giảm dần",
+  "e": "Beyond a certain point, extra fertilizer brings diminishing returns.",
+  "t": "Vượt quá một ngưỡng nhất định, bón thêm phân chỉ mang lại lợi suất giảm dần."
+ },
+ {
+  "w": "invisible hand",
+  "p": "n",
+  "i": "/ɪnˌvɪzəbəl ˈhænd/",
+  "m": "bàn tay vô hình (của thị trường)",
+  "e": "Free marketeers trust the invisible hand to allocate resources efficiently.",
+  "t": "Những người ủng hộ thị trường tự do tin rằng bàn tay vô hình sẽ phân bổ nguồn lực hiệu quả."
+ },
+ {
+  "w": "golden parachute",
+  "p": "n",
+  "i": "/ˌɡoʊldən ˈpærəʃuːt/",
+  "m": "khoản đền bù hậu hĩnh khi sếp rời đi",
+  "e": "The departing chief executive walked away with a lavish golden parachute.",
+  "t": "Vị tổng giám đốc ra đi mang theo một khoản đền bù thôi việc hậu hĩnh."
+ },
+ {
+  "w": "shore up",
+  "p": "phr",
+  "i": "/ˌʃɔːr ˈʌp/",
+  "m": "củng cố, chống đỡ",
+  "e": "The government acted swiftly to shore up confidence in the banks.",
+  "t": "Chính phủ đã hành động nhanh chóng để củng cố niềm tin vào các ngân hàng."
  }
 ]

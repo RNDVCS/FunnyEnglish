@@ -478,5 +478,245 @@
   "m": "người thua mà cay cú",
   "e": "Nobody likes a sore loser who blames the referee for every defeat.",
   "t": "Chẳng ai ưa kẻ thua cay cú đổ lỗi cho trọng tài sau mỗi trận thua."
+ },
+ {
+  "w": "dexterity",
+  "p": "n",
+  "i": "/dekˈsterəti/",
+  "m": "sự khéo léo, nhanh nhẹn",
+  "e": "The goalkeeper showed amazing dexterity in saving the shot.",
+  "t": "Thủ môn thể hiện sự khéo léo đáng kinh ngạc khi cản phá cú sút."
+ },
+ {
+  "w": "consummate",
+  "p": "adj",
+  "i": "/ˈkɑːnsəmət/",
+  "m": "tài ba, lão luyện, hoàn hảo",
+  "e": "She is a consummate professional both on and off the court.",
+  "t": "Cô ấy là một vận động viên chuyên nghiệp hoàn hảo cả trong lẫn ngoài sân đấu."
+ },
+ {
+  "w": "titleholder",
+  "p": "n",
+  "i": "/ˈtaɪtəlˌhoʊldɚ/",
+  "m": "nhà đương kim vô địch",
+  "e": "The titleholder was knocked out in the very first round.",
+  "t": "Nhà đương kim vô địch bị loại ngay từ vòng đầu tiên."
+ },
+ {
+  "w": "dethrone",
+  "p": "v",
+  "i": "/dɪˈθroʊn/",
+  "m": "truất ngôi, hạ bệ (nhà vô địch)",
+  "e": "The young challenger hopes to dethrone the world champion.",
+  "t": "Kẻ thách thức trẻ tuổi hy vọng sẽ truất ngôi nhà vô địch thế giới."
+ },
+ {
+  "w": "outfox",
+  "p": "v",
+  "i": "/ˌaʊtˈfɑːks/",
+  "m": "cao tay hơn, khôn hơn (đối thủ)",
+  "e": "The veteran coach managed to outfox his younger rival.",
+  "t": "Vị huấn luyện viên kỳ cựu đã cao tay hơn đối thủ trẻ tuổi."
+ },
+ {
+  "w": "outlast",
+  "p": "v",
+  "i": "/ˌaʊtˈlæst/",
+  "m": "trụ lâu hơn, bền bỉ hơn",
+  "e": "The marathon runner managed to outlast all his competitors.",
+  "t": "Vận động viên marathon đã trụ lâu hơn tất cả các đối thủ."
+ },
+ {
+  "w": "streak",
+  "p": "n",
+  "i": "/striːk/",
+  "m": "chuỗi (thắng, thua) liên tiếp",
+  "e": "The team extended its winning streak to twelve matches.",
+  "t": "Đội bóng kéo dài chuỗi trận thắng lên mười hai trận."
+ },
+ {
+  "w": "jinx",
+  "p": "n",
+  "i": "/dʒɪŋks/",
+  "m": "vận xui, lời nguyền đen đủi",
+  "e": "Fans believe there is a jinx on the team's away games.",
+  "t": "Người hâm mộ tin rằng có vận xui đeo bám các trận sân khách của đội."
+ },
+ {
+  "w": "fluke",
+  "p": "n",
+  "i": "/fluːk/",
+  "m": "sự ăn may, may mắn ngẫu nhiên",
+  "e": "Critics called the victory a fluke, but they won again.",
+  "t": "Giới phê bình gọi chiến thắng đó là ăn may, nhưng họ lại thắng lần nữa."
+ },
+ {
+  "w": "showdown",
+  "p": "n",
+  "i": "/ˈʃoʊdaʊn/",
+  "m": "cuộc đọ sức quyết định",
+  "e": "The two unbeaten teams meet in Saturday's showdown.",
+  "t": "Hai đội bất bại sẽ gặp nhau trong cuộc đọ sức quyết định hôm thứ Bảy."
+ },
+ {
+  "w": "infraction",
+  "p": "n",
+  "i": "/ɪnˈfrækʃən/",
+  "m": "sự vi phạm (luật)",
+  "e": "The referee awarded a penalty for a minor infraction.",
+  "t": "Trọng tài cho hưởng phạt đền vì một lỗi vi phạm nhỏ."
+ },
+ {
+  "w": "grit",
+  "p": "n",
+  "i": "/ɡrɪt/",
+  "m": "sự gan góc, bền chí",
+  "e": "They won the match through sheer grit and determination.",
+  "t": "Họ thắng trận nhờ sự gan góc và quyết tâm."
+ },
+ {
+  "w": "gusto",
+  "p": "n",
+  "i": "/ˈɡʌstoʊ/",
+  "m": "sự hăng say, nhiệt tình",
+  "e": "The crowd sang the team anthem with great gusto.",
+  "t": "Đám đông hát bài ca của đội đầy hăng say."
+ },
+ {
+  "w": "diehard",
+  "p": "n",
+  "i": "/ˈdaɪhɑːrd/",
+  "m": "người hâm mộ trung thành, cuồng nhiệt",
+  "e": "Even a diehard like my father left before the final whistle.",
+  "t": "Ngay cả một người hâm mộ trung thành như bố tôi cũng bỏ về trước tiếng còi mãn cuộc."
+ },
+ {
+  "w": "onlooker",
+  "p": "n",
+  "i": "/ˈɑːnˌlʊkɚ/",
+  "m": "người đứng xem",
+  "e": "Every onlooker gasped as the gymnast slipped from the beam.",
+  "t": "Mọi người đứng xem đều sửng sốt khi vận động viên thể dục trượt khỏi xà."
+ },
+ {
+  "w": "jubilation",
+  "p": "n",
+  "i": "/ˌdʒuːbəˈleɪʃən/",
+  "m": "niềm hân hoan, vui mừng tột độ",
+  "e": "There were scenes of wild jubilation after the final goal.",
+  "t": "Những cảnh hân hoan cuồng nhiệt diễn ra sau bàn thắng cuối cùng."
+ },
+ {
+  "w": "debacle",
+  "p": "n",
+  "i": "/deɪˈbɑːkəl/",
+  "m": "thất bại thảm hại",
+  "e": "The coach resigned after the humiliating debacle in the final.",
+  "t": "Huấn luyện viên từ chức sau thất bại thảm hại đầy nhục nhã ở trận chung kết."
+ },
+ {
+  "w": "has-been",
+  "p": "n",
+  "i": "/ˈhæz bɪn/",
+  "m": "người đã hết thời",
+  "e": "Critics dismissed the aging boxer as a has-been.",
+  "t": "Giới phê bình coi võ sĩ đứng tuổi như một kẻ đã hết thời."
+ },
+ {
+  "w": "swansong",
+  "p": "n",
+  "i": "/ˈswɑːnsɔːŋ/",
+  "m": "màn trình diễn cuối trước khi giải nghệ",
+  "e": "The championship final proved to be his glorious swansong.",
+  "t": "Trận chung kết hóa ra là màn trình diễn cuối cùng huy hoàng của anh."
+ },
+ {
+  "w": "accolade",
+  "p": "n",
+  "i": "/ˈækəleɪd/",
+  "m": "sự vinh danh, ca ngợi",
+  "e": "Player of the year is the highest accolade in the sport.",
+  "t": "Danh hiệu cầu thủ của năm là sự vinh danh cao quý nhất trong môn thể thao này."
+ },
+ {
+  "w": "unassailable",
+  "p": "adj",
+  "i": "/ˌʌnəˈseɪləbəl/",
+  "m": "vững chắc, không thể bị lật đổ",
+  "e": "A late goal gave them an unassailable lead.",
+  "t": "Bàn thắng muộn giúp họ dẫn trước vững chắc, không thể bị lật ngược."
+ },
+ {
+  "w": "insurmountable",
+  "p": "adj",
+  "i": "/ˌɪnsɚˈmaʊntəbəl/",
+  "m": "không thể vượt qua",
+  "e": "Trailing by six points, the visitors faced an insurmountable task.",
+  "t": "Bị dẫn sáu điểm, đội khách đối mặt với nhiệm vụ không thể vượt qua."
+ },
+ {
+  "w": "elated",
+  "p": "adj",
+  "i": "/iˈleɪtɪd/",
+  "m": "phấn khởi, hân hoan",
+  "e": "The players were elated after qualifying for the final.",
+  "t": "Các cầu thủ phấn khởi tột độ sau khi lọt vào trận chung kết."
+ },
+ {
+  "w": "ignominious",
+  "p": "adj",
+  "i": "/ˌɪɡnəˈmɪniəs/",
+  "m": "nhục nhã, ê chề",
+  "e": "The champions suffered an ignominious defeat to a village team.",
+  "t": "Nhà vô địch chịu thất bại nhục nhã trước một đội bóng làng."
+ },
+ {
+  "w": "clutch",
+  "p": "adj",
+  "i": "/klʌtʃ/",
+  "m": "quyết định vào thời khắc gay cấn",
+  "e": "She sank a clutch shot in the final seconds.",
+  "t": "Cô ghi một cú ném quyết định trong những giây cuối cùng."
+ },
+ {
+  "w": "sudden death",
+  "p": "n",
+  "i": "/ˌsʌdən ˈdeθ/",
+  "m": "luật bàn thắng vàng, ai ghi trước thắng",
+  "e": "After a tied score, the final went to sudden death.",
+  "t": "Sau tỉ số hòa, trận chung kết bước vào luật bàn thắng vàng."
+ },
+ {
+  "w": "nerves of steel",
+  "p": "n",
+  "i": "/ˌnɝːvz əv ˈstiːl/",
+  "m": "thần kinh thép",
+  "e": "Taking the final penalty requires nerves of steel.",
+  "t": "Đá quả phạt đền cuối cùng đòi hỏi thần kinh thép."
+ },
+ {
+  "w": "in the zone",
+  "p": "phr",
+  "i": "/ɪn ðə ˈzoʊn/",
+  "m": "đang thăng hoa, tập trung cao độ",
+  "e": "When she is in the zone, she rarely misses a shot.",
+  "t": "Khi đang thăng hoa, cô hiếm khi ném trượt."
+ },
+ {
+  "w": "go the distance",
+  "p": "phr",
+  "i": "/ˌɡoʊ ðə ˈdɪstəns/",
+  "m": "trụ đến cùng, đấu đủ hiệp",
+  "e": "Few expected the underdog to go the distance against the champion.",
+  "t": "Ít ai ngờ võ sĩ yếu thế lại trụ được đến cùng trước nhà vô địch."
+ },
+ {
+  "w": "bragging rights",
+  "p": "n",
+  "i": "/ˈbræɡɪŋ ˌraɪts/",
+  "m": "quyền được khoe khoang (vì thắng)",
+  "e": "The two rival schools play each year for bragging rights.",
+  "t": "Hai trường đối thủ thi đấu hằng năm để giành quyền được khoe khoang."
  }
 ]

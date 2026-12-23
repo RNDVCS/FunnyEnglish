@@ -318,5 +318,21 @@
   "m": "nặng, nghiêm trọng",
   "e": "He hurt his leg badly.",
   "t": "Anh ấy bị thương ở chân khá nặng."
+ },
+ {
+  "w": "feet",
+  "p": "n",
+  "i": "/fiːt/",
+  "m": "bàn chân (số nhiều của foot)",
+  "e": "My feet hurt after the long walk.",
+  "t": "Chân tôi đau sau chuyến đi bộ dài."
+ },
+ {
+  "w": "teeth",
+  "p": "n",
+  "i": "/tiːθ/",
+  "m": "răng (số nhiều của tooth)",
+  "e": "Brush your teeth before bed.",
+  "t": "Hãy đánh răng trước khi đi ngủ."
  }
 ]

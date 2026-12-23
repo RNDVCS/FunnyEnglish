@@ -34,6 +34,7 @@
       { id: 'c2', name: 'C2', desc: 'Thành thạo', exam: 'C2 Proficiency', ielts: '8.5–9.0', points: 40 }
     ],
     topics: [
+      { id: 'core', name: 'Từ cốt lõi', icon: '🔤' },
       { id: 'daily', name: 'Đời sống hằng ngày', icon: '☕' },
       { id: 'home', name: 'Nhà cửa & Gia đình', icon: '🏡' },
       { id: 'people', name: 'Con người & Cảm xúc', icon: '💗' },
@@ -90,6 +91,12 @@
       // hội thoại nhiều giọng (cần trường "sp")
       conversation: ['💬', 'Hội thoại'], interview: ['🎙️', 'Phỏng vấn'],
       enquiry: ['☎️', 'Hỏi thông tin (IELTS Listening 1)'], discussion: ['👥', 'Thảo luận (IELTS Listening 3)']
+    },
+    // Dạng bài Giọng thật: trường "fmt" của bài (mặc định theo "kind": news → bản tin, conf → phát biểu)
+    clipFmts: {
+      news: ['📻', 'Bản tin'], conf: ['🎤', 'Phát biểu · họp báo'], podcast: ['🎧', 'Podcast'],
+      interview: ['🎙️', 'Phỏng vấn'], story: ['📖', 'Truyện đọc'], speech: ['🏛️', 'Diễn văn lịch sử'],
+      lesson: ['🧑‍🏫', 'Bài học tiếng Anh'], doc: ['🎞️', 'Phóng sự · tài liệu']
     },
     pos: {
       n: 'danh từ', v: 'động từ', adj: 'tính từ', adv: 'trạng từ',

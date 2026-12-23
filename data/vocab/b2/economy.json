@@ -478,5 +478,245 @@
   "m": "nhà bán buôn",
   "e": "Shops buy their goods in bulk from a wholesaler.",
   "t": "Các cửa hàng mua hàng số lượng lớn từ nhà bán buôn."
+ },
+ {
+  "w": "capitalist",
+  "p": "n",
+  "i": "/ˈkæpɪtəlɪst/",
+  "m": "nhà tư bản",
+  "e": "As a capitalist, he believes the market should be free.",
+  "t": "Là một nhà tư bản, ông ấy tin rằng thị trường nên được tự do."
+ },
+ {
+  "w": "logistics",
+  "p": "n",
+  "i": "/ləˈdʒɪstɪks/",
+  "m": "hậu cần, vận chuyển và phân phối",
+  "e": "The company spends a lot on logistics and transport.",
+  "t": "Công ty chi nhiều tiền cho hậu cần và vận tải."
+ },
+ {
+  "w": "stockbroker",
+  "p": "n",
+  "i": "/ˈstɑːkbroʊkər/",
+  "m": "người môi giới chứng khoán",
+  "e": "Her uncle works as a stockbroker in New York.",
+  "t": "Chú của cô ấy làm môi giới chứng khoán ở New York."
+ },
+ {
+  "w": "withdrawal",
+  "p": "n",
+  "i": "/wɪðˈdrɔːəl/",
+  "m": "sự rút tiền",
+  "e": "You can make a cash withdrawal at any branch.",
+  "t": "Bạn có thể rút tiền mặt tại bất kỳ chi nhánh nào."
+ },
+ {
+  "w": "taxable",
+  "p": "adj",
+  "i": "/ˈtæksəbəl/",
+  "m": "phải chịu thuế",
+  "e": "Income from your second job is also taxable.",
+  "t": "Thu nhập từ công việc thứ hai của bạn cũng phải chịu thuế."
+ },
+ {
+  "w": "underdeveloped",
+  "p": "adj",
+  "i": "/ˌʌndərdɪˈveləpt/",
+  "m": "kém phát triển",
+  "e": "Investment is badly needed in underdeveloped regions.",
+  "t": "Các vùng kém phát triển rất cần được đầu tư."
+ },
+ {
+  "w": "industrialization",
+  "p": "n",
+  "i": "/ɪnˌdʌstriələˈzeɪʃən/",
+  "m": "sự công nghiệp hóa",
+  "e": "Rapid industrialization changed the country within one generation.",
+  "t": "Công nghiệp hóa nhanh chóng đã thay đổi đất nước chỉ trong một thế hệ."
+ },
+ {
+  "w": "mining",
+  "p": "n",
+  "i": "/ˈmaɪnɪŋ/",
+  "m": "ngành khai mỏ",
+  "e": "Coal mining was once the main industry in this area.",
+  "t": "Khai thác than từng là ngành công nghiệp chính ở vùng này."
+ },
+ {
+  "w": "capacity",
+  "p": "n",
+  "i": "/kəˈpæsəti/",
+  "m": "công suất, năng lực sản xuất",
+  "e": "The new factory will double the company's production capacity.",
+  "t": "Nhà máy mới sẽ tăng gấp đôi công suất sản xuất của công ty."
+ },
+ {
+  "w": "inventory",
+  "p": "n",
+  "i": "/ˈɪnvəntɔːri/",
+  "m": "hàng tồn kho",
+  "e": "The shop checks its inventory at the end of every month.",
+  "t": "Cửa hàng kiểm tra hàng tồn kho vào cuối mỗi tháng."
+ },
+ {
+  "w": "freight",
+  "p": "n",
+  "i": "/freɪt/",
+  "m": "hàng hóa vận chuyển",
+  "e": "Most freight in the region is carried by rail.",
+  "t": "Phần lớn hàng hóa trong vùng được vận chuyển bằng đường sắt."
+ },
+ {
+  "w": "returns",
+  "p": "n",
+  "i": "/rɪˈtɜːrnz/",
+  "m": "lợi nhuận (từ đầu tư)",
+  "e": "Investors expect high returns from the new technology fund.",
+  "t": "Các nhà đầu tư kỳ vọng lợi nhuận cao từ quỹ công nghệ mới."
+ },
+ {
+  "w": "loss-making",
+  "p": "adj",
+  "i": "/ˈlɔːs ˌmeɪkɪŋ/",
+  "m": "làm ăn thua lỗ",
+  "e": "The government sold the loss-making airline to a private buyer.",
+  "t": "Chính phủ đã bán hãng hàng không thua lỗ cho một người mua tư nhân."
+ },
+ {
+  "w": "economically",
+  "p": "adv",
+  "i": "/ˌekəˈnɑːmɪkli/",
+  "m": "về mặt kinh tế",
+  "e": "The region is economically dependent on tourism.",
+  "t": "Vùng này phụ thuộc vào du lịch về mặt kinh tế."
+ },
+ {
+  "w": "struggling",
+  "p": "adj",
+  "i": "/ˈstrʌɡlɪŋ/",
+  "m": "đang gặp khó khăn",
+  "e": "The bank refused to lend money to the struggling company.",
+  "t": "Ngân hàng từ chối cho công ty đang gặp khó khăn vay tiền."
+ },
+ {
+  "w": "slowdown",
+  "p": "n",
+  "i": "/ˈsloʊdaʊn/",
+  "m": "sự chững lại, suy giảm tốc độ",
+  "e": "Economists predict a slowdown in growth next year.",
+  "t": "Các nhà kinh tế dự đoán tăng trưởng sẽ chững lại vào năm tới."
+ },
+ {
+  "w": "ownership",
+  "p": "n",
+  "i": "/ˈoʊnərʃɪp/",
+  "m": "quyền sở hữu",
+  "e": "Home ownership has become difficult for young people.",
+  "t": "Việc sở hữu nhà đã trở nên khó khăn với người trẻ."
+ },
+ {
+  "w": "distributor",
+  "p": "n",
+  "i": "/dɪˈstrɪbjətər/",
+  "m": "nhà phân phối",
+  "e": "The distributor delivers our products to shops across the country.",
+  "t": "Nhà phân phối giao sản phẩm của chúng tôi đến các cửa hàng trên khắp cả nước."
+ },
+ {
+  "w": "repay",
+  "p": "v",
+  "i": "/rɪˈpeɪ/",
+  "m": "trả lại (tiền nợ)",
+  "e": "It took him ten years to repay the bank loan.",
+  "t": "Anh ấy mất mười năm để trả hết khoản vay ngân hàng."
+ },
+ {
+  "w": "outlook",
+  "p": "n",
+  "i": "/ˈaʊtlʊk/",
+  "m": "triển vọng",
+  "e": "The economic outlook for next year is quite positive.",
+  "t": "Triển vọng kinh tế năm tới khá tích cực."
+ },
+ {
+  "w": "interest-free",
+  "p": "adj",
+  "i": "/ˌɪntrəst ˈfriː/",
+  "m": "không tính lãi",
+  "e": "The store offers interest-free loans on new furniture.",
+  "t": "Cửa hàng cho vay không lãi suất khi mua đồ nội thất mới."
+ },
+ {
+  "w": "cutback",
+  "p": "n",
+  "i": "/ˈkʌtbæk/",
+  "m": "sự cắt giảm (chi tiêu)",
+  "e": "The cutback in public spending closed several libraries.",
+  "t": "Việc cắt giảm chi tiêu công đã khiến một số thư viện phải đóng cửa."
+ },
+ {
+  "w": "stake",
+  "p": "n",
+  "i": "/steɪk/",
+  "m": "cổ phần",
+  "e": "The bank bought a large stake in the airline.",
+  "t": "Ngân hàng đã mua một lượng lớn cổ phần của hãng hàng không."
+ },
+ {
+  "w": "go bankrupt",
+  "p": "phr",
+  "i": "/ɡoʊ ˈbæŋkrʌpt/",
+  "m": "phá sản",
+  "e": "Many small shops may go bankrupt if prices keep rising.",
+  "t": "Nhiều cửa hàng nhỏ có thể phá sản nếu giá cả tiếp tục tăng."
+ },
+ {
+  "w": "break even",
+  "p": "phr",
+  "i": "/ˌbreɪk ˈiːvən/",
+  "m": "hòa vốn",
+  "e": "The new restaurant hopes to break even within two years.",
+  "t": "Nhà hàng mới hy vọng hòa vốn trong vòng hai năm."
+ },
+ {
+  "w": "bail out",
+  "p": "v",
+  "i": "/ˌbeɪl ˈaʊt/",
+  "m": "cứu trợ tài chính",
+  "e": "The government had to bail out the failing banks.",
+  "t": "Chính phủ đã phải cứu trợ tài chính cho các ngân hàng đang sụp đổ."
+ },
+ {
+  "w": "supply and demand",
+  "p": "n",
+  "i": "/səˌplaɪ ənd dɪˈmænd/",
+  "m": "cung và cầu",
+  "e": "Prices are usually set by supply and demand.",
+  "t": "Giá cả thường được quyết định bởi cung và cầu."
+ },
+ {
+  "w": "raw materials",
+  "p": "n",
+  "i": "/ˌrɔː məˈtɪriəlz/",
+  "m": "nguyên liệu thô",
+  "e": "The factory imports most of its raw materials from abroad.",
+  "t": "Nhà máy nhập khẩu phần lớn nguyên liệu thô từ nước ngoài."
+ },
+ {
+  "w": "free market",
+  "p": "n",
+  "i": "/ˌfriː ˈmɑːrkɪt/",
+  "m": "thị trường tự do",
+  "e": "Supporters of the free market want fewer government rules.",
+  "t": "Những người ủng hộ thị trường tự do muốn chính phủ ít đặt ra luật lệ hơn."
+ },
+ {
+  "w": "trademark",
+  "p": "n",
+  "i": "/ˈtreɪdmɑːrk/",
+  "m": "nhãn hiệu thương mại",
+  "e": "The company registered its new logo as a trademark.",
+  "t": "Công ty đã đăng ký logo mới của mình làm nhãn hiệu thương mại."
  }
 ]

@@ -189,5 +189,64 @@
     "m": "phim truyền hình dài tập"
    }
   ]
+ },
+ {
+  "title": "A Young Lacquer Painter",
+  "vi": "Một họa sĩ sơn mài trẻ",
+  "type": "interview",
+  "sp": [
+   {
+    "n": "Host",
+    "g": "f"
+   },
+   {
+    "n": "Tuan",
+    "g": "m"
+   }
+  ],
+  "text": "A: My guest today is Tuan, whose first solo [exhibition] opened at the city gallery last week. Welcome, Tuan. Why did you choose lacquer? It's such a traditional technique. B: My grandfather was a lacquer artist, so I grew up surrounded by it. But I wanted to make it feel [contemporary]. A: Your work is quite [abstract]. Do visitors expect something more traditional? B: Sometimes. Older people look for temples and landscapes, while younger ones simply respond to the colors and shapes. A: How long does one painting take? B: Months. You apply a [layer], let it dry, and then [polish] it by hand. Some pieces have over twenty. A: That takes enormous patience. Where does your [inspiration] come from? B: Mostly from the city at night. I love the way the lights [reflect] on wet streets. A: One critic has called your painting of Long Bien Bridge a [masterpiece]. B: That's very generous. Honestly, I'm never completely happy with my work. I always notice the mistakes.",
+  "tr": "A: Khách mời hôm nay của tôi là Tuấn, người vừa khai mạc triển lãm cá nhân đầu tiên tại phòng tranh thành phố tuần trước. Chào mừng anh, Tuấn. Vì sao anh chọn sơn mài? Đó là một kỹ thuật rất truyền thống. B: Ông tôi là một nghệ nhân sơn mài, nên tôi lớn lên giữa những bức tranh ấy. Nhưng tôi muốn làm cho nó mang hơi thở đương đại. A: Tác phẩm của anh khá trừu tượng. Người xem có mong đợi điều gì đó truyền thống hơn không? B: Đôi khi có. Người lớn tuổi tìm kiếm hình ảnh chùa chiền và phong cảnh, còn người trẻ thì đơn giản là đón nhận màu sắc và hình khối. A: Một bức tranh mất bao lâu để hoàn thành? B: Vài tháng. Anh phủ một lớp sơn, để khô, rồi đánh bóng bằng tay. Có những tác phẩm có hơn hai mươi lớp. A: Điều đó đòi hỏi sự kiên nhẫn rất lớn. Cảm hứng của anh đến từ đâu? B: Chủ yếu là từ thành phố về đêm. Tôi rất thích cách ánh đèn phản chiếu trên những con phố ướt mưa. A: Một nhà phê bình đã gọi bức tranh cầu Long Biên của anh là một kiệt tác. B: Đó là lời khen rất hào phóng. Thật lòng mà nói, tôi chưa bao giờ hoàn toàn hài lòng với tác phẩm của mình. Tôi luôn nhận ra những lỗi sai.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˌɛksəˈbɪʃən/",
+    "m": "triển lãm"
+   },
+   {
+    "p": "adj",
+    "i": "/kənˈtɛmpəˌrɛri/",
+    "m": "đương đại"
+   },
+   {
+    "p": "adj",
+    "i": "/æbˈstrækt/",
+    "m": "trừu tượng"
+   },
+   {
+    "p": "n",
+    "i": "/ˈleɪɚ/",
+    "m": "lớp (sơn)"
+   },
+   {
+    "p": "v",
+    "i": "/ˈpɑlɪʃ/",
+    "m": "đánh bóng"
+   },
+   {
+    "p": "n",
+    "i": "/ˌɪnspəˈreɪʃən/",
+    "m": "cảm hứng"
+   },
+   {
+    "p": "v",
+    "i": "/rɪˈflɛkt/",
+    "m": "phản chiếu"
+   },
+   {
+    "p": "n",
+    "i": "/ˈmæstɚˌpis/",
+    "m": "kiệt tác"
+   }
+  ]
  }
 ]

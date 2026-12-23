@@ -174,5 +174,59 @@
     "m": "hãng hàng không"
    }
   ]
+ },
+ {
+  "title": "Buying a Train Ticket",
+  "vi": "Mua vé tàu hỏa",
+  "type": "conversation",
+  "sp": [
+   {
+    "n": "Ticket Clerk",
+    "g": "m"
+   },
+   {
+    "n": "Anna",
+    "g": "f"
+   }
+  ],
+  "text": "A: Good morning. Where would you like to go? B: Hi. I'd like a ticket to Hue on the next train, please. A: One-way or [return]? B: Return, please. I'm coming back on Sunday. A: The next train [departs] at a quarter past ten. Would you like a seat or a bed? B: Just a seat. It's not an [overnight] trip, is it? A: No, it arrives at about six this evening. B: And how much is the [fare]? A: Eight hundred thousand dong for a return ticket. B: OK. Can I pay by card? A: Of course. Here you are. It's [platform] three, so please be there ten minutes early. B: Is there anywhere I can leave my [luggage] until then? A: Yes, there's an office next to the café. Oh, and there's a short [delay] today because of the rain. B: Oh well. Thanks for your help.",
+  "tr": "A: Chào buổi sáng. Chị muốn đi đâu ạ? B: Chào anh. Tôi muốn mua một vé đi Huế trên chuyến tàu sớm nhất. A: Vé một chiều hay khứ hồi ạ? B: Khứ hồi. Chủ nhật tôi sẽ quay về. A: Chuyến tàu tiếp theo khởi hành lúc mười giờ mười lăm. Chị muốn ghế ngồi hay giường nằm? B: Ghế ngồi thôi. Đây đâu phải chuyến đi qua đêm, phải không? A: Không ạ, tàu đến nơi vào khoảng sáu giờ tối nay. B: Thế giá vé bao nhiêu? A: Tám trăm nghìn đồng cho vé khứ hồi. B: Được. Tôi trả bằng thẻ được không? A: Tất nhiên. Vé của chị đây. Tàu ở sân ga số ba, chị nhớ có mặt sớm mười phút nhé. B: Có chỗ nào để tôi gửi hành lý đến lúc đó không? A: Có, có một phòng gửi đồ ngay cạnh quán cà phê. À, hôm nay tàu sẽ bị trễ một chút vì trời mưa. B: Đành vậy. Cảm ơn anh đã giúp.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/rɪˈtɝn/",
+    "m": "vé khứ hồi"
+   },
+   {
+    "p": "v",
+    "i": "/dɪˈpɑrts/",
+    "m": "khởi hành"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌoʊvərˈnaɪt/",
+    "m": "qua đêm"
+   },
+   {
+    "p": "n",
+    "i": "/fɛr/",
+    "m": "giá vé"
+   },
+   {
+    "p": "n",
+    "i": "/ˈplætfɔrm/",
+    "m": "sân ga"
+   },
+   {
+    "p": "n",
+    "i": "/ˈlʌɡɪdʒ/",
+    "m": "hành lý"
+   },
+   {
+    "p": "n",
+    "i": "/dɪˈleɪ/",
+    "m": "sự chậm trễ"
+   }
+  ]
  }
 ]

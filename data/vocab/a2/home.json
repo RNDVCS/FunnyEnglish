@@ -318,5 +318,93 @@
   "m": "phòng dành cho khách",
   "e": "Our aunt sleeps in the guest room.",
   "t": "Dì của chúng tôi ngủ trong phòng dành cho khách."
+ },
+ {
+  "w": "refrigerator",
+  "p": "n",
+  "i": "/rɪˈfrɪdʒəˌreɪtɚ/",
+  "m": "tủ lạnh",
+  "e": "We bought a new refrigerator for the kitchen.",
+  "t": "Chúng tôi mua một chiếc tủ lạnh mới cho nhà bếp."
+ },
+ {
+  "w": "cooker",
+  "p": "n",
+  "i": "/ˈkʊkɚ/",
+  "m": "nồi nấu (điện)",
+  "e": "My mother cooks rice in a rice cooker.",
+  "t": "Mẹ tôi nấu cơm bằng nồi cơm điện."
+ },
+ {
+  "w": "washing-up",
+  "p": "n",
+  "i": "/ˌwɑːʃɪŋ ˈʌp/",
+  "m": "việc rửa bát đĩa",
+  "e": "Dad always does the washing-up after dinner.",
+  "t": "Bố luôn rửa bát đĩa sau bữa tối."
+ },
+ {
+  "w": "dollhouse",
+  "p": "n",
+  "i": "/ˈdɑːlˌhaʊs/",
+  "m": "nhà búp bê",
+  "e": "My daughter plays with her dollhouse every day.",
+  "t": "Con gái tôi chơi với ngôi nhà búp bê mỗi ngày."
+ },
+ {
+  "w": "houseplant",
+  "p": "n",
+  "i": "/ˈhaʊsˌplænt/",
+  "m": "cây cảnh trong nhà",
+  "e": "Water the houseplant once a week.",
+  "t": "Tưới cây cảnh trong nhà mỗi tuần một lần."
+ },
+ {
+  "w": "treehouse",
+  "p": "n",
+  "i": "/ˈtriːˌhaʊs/",
+  "m": "nhà trên cây",
+  "e": "Dad built a treehouse in our garden.",
+  "t": "Bố đã làm một ngôi nhà trên cây trong vườn nhà mình."
+ },
+ {
+  "w": "playroom",
+  "p": "n",
+  "i": "/ˈpleɪˌruːm/",
+  "m": "phòng chơi (của trẻ em)",
+  "e": "The children's toys are in the playroom.",
+  "t": "Đồ chơi của bọn trẻ ở trong phòng chơi."
+ },
+ {
+  "w": "highchair",
+  "p": "n",
+  "i": "/ˈhaɪˌtʃɛr/",
+  "m": "ghế ăn (của em bé)",
+  "e": "The baby is eating in her highchair.",
+  "t": "Em bé đang ngồi ăn trên ghế ăn của mình."
+ },
+ {
+  "w": "birdcage",
+  "p": "n",
+  "i": "/ˈbɝːdˌkeɪdʒ/",
+  "m": "lồng chim",
+  "e": "Grandpa hangs the birdcage near the window.",
+  "t": "Ông treo lồng chim gần cửa sổ."
+ },
+ {
+  "w": "farmhouse",
+  "p": "n",
+  "i": "/ˈfɑːrmˌhaʊs/",
+  "m": "nhà ở trang trại",
+  "e": "My uncle lives in an old farmhouse.",
+  "t": "Chú tôi sống trong một ngôi nhà cũ ở trang trại."
+ },
+ {
+  "w": "juicer",
+  "p": "n",
+  "i": "/ˈdʒuːsɚ/",
+  "m": "máy ép trái cây",
+  "e": "We make fresh orange juice with a juicer.",
+  "t": "Chúng tôi làm nước cam tươi bằng máy ép trái cây."
  }
 ]

@@ -478,5 +478,245 @@
   "m": "nàng thơ, nguồn cảm hứng",
   "e": "The painter's wife served as his muse for over forty years.",
   "t": "Vợ của họa sĩ là nàng thơ của ông suốt hơn bốn mươi năm."
+ },
+ {
+  "w": "bathos",
+  "p": "n",
+  "i": "/ˈbeɪˌθɑs/",
+  "m": "sự tụt hứng lố bịch (cao cả hóa tầm thường)",
+  "e": "The film's tragic ending collapsed into unintended bathos.",
+  "t": "Cái kết bi thảm của bộ phim vô tình tụt xuống thành sự lố bịch hụt hẫng."
+ },
+ {
+  "w": "picaresque",
+  "p": "adj",
+  "i": "/ˌpɪkəˈrɛsk/",
+  "m": "(truyện) phiêu lưu của kẻ lang bạt",
+  "e": "It is a picaresque novel about a charming young rogue.",
+  "t": "Đó là một tiểu thuyết phiêu lưu kể về một gã lang bạt trẻ tuổi đầy sức hút."
+ },
+ {
+  "w": "epistolary",
+  "p": "adj",
+  "i": "/ɪˈpɪstəˌlɛri/",
+  "m": "(viết) dưới dạng thư từ",
+  "e": "The story is told in epistolary form, through letters between sisters.",
+  "t": "Câu chuyện được kể dưới dạng thư từ, qua những lá thư giữa hai chị em."
+ },
+ {
+  "w": "bildungsroman",
+  "p": "n",
+  "i": "/ˈbɪldʊŋzroʊˌmɑn/",
+  "m": "tiểu thuyết về quá trình trưởng thành",
+  "e": "Her debut is a moving bildungsroman set in rural Vietnam.",
+  "t": "Tác phẩm đầu tay của cô là một tiểu thuyết trưởng thành cảm động lấy bối cảnh nông thôn Việt Nam."
+ },
+ {
+  "w": "novella",
+  "p": "n",
+  "i": "/noʊˈvɛlə/",
+  "m": "truyện vừa",
+  "e": "He wrote the novella in a single feverish month.",
+  "t": "Ông viết cuốn truyện vừa ấy chỉ trong một tháng miệt mài."
+ },
+ {
+  "w": "vignette",
+  "p": "n",
+  "i": "/vɪnˈjɛt/",
+  "m": "đoạn văn, cảnh ngắn khắc họa",
+  "e": "Each chapter offers a brief vignette of village life.",
+  "t": "Mỗi chương mang đến một bức phác họa ngắn về cuộc sống làng quê."
+ },
+ {
+  "w": "canon",
+  "p": "n",
+  "i": "/ˈkænən/",
+  "m": "kho tác phẩm kinh điển",
+  "e": "Her novels are now part of the literary canon.",
+  "t": "Các tiểu thuyết của bà giờ đã thuộc về kho văn học kinh điển."
+ },
+ {
+  "w": "coda",
+  "p": "n",
+  "i": "/ˈkoʊdə/",
+  "m": "đoạn kết (bản nhạc, tác phẩm)",
+  "e": "The symphony ends with a quiet, haunting coda.",
+  "t": "Bản giao hưởng khép lại bằng một đoạn kết lặng lẽ, ám ảnh."
+ },
+ {
+  "w": "oxymoron",
+  "p": "n",
+  "i": "/ˌɑksɪˈmɔrˌɑn/",
+  "m": "phép nghịch hợp",
+  "e": "The phrase deafening silence is a classic oxymoron.",
+  "t": "Cụm từ im lặng đến chói tai là một ví dụ kinh điển của phép nghịch hợp."
+ },
+ {
+  "w": "etching",
+  "p": "n",
+  "i": "/ˈɛtʃɪŋ/",
+  "m": "tranh khắc axit",
+  "e": "The museum owns a rare etching by Rembrandt.",
+  "t": "Bảo tàng sở hữu một bức tranh khắc axit hiếm của Rembrandt."
+ },
+ {
+  "w": "patina",
+  "p": "n",
+  "i": "/pəˈtinə/",
+  "m": "lớp gỉ, lớp bóng của thời gian",
+  "e": "The bronze statue had acquired a green patina over centuries.",
+  "t": "Bức tượng đồng đã phủ một lớp gỉ xanh qua nhiều thế kỷ."
+ },
+ {
+  "w": "gaudy",
+  "p": "adj",
+  "i": "/ˈgɔdi/",
+  "m": "lòe loẹt",
+  "e": "The hotel lobby was decorated in gaudy gold and pink.",
+  "t": "Sảnh khách sạn được trang trí bằng màu vàng và hồng lòe loẹt."
+ },
+ {
+  "w": "baroque",
+  "p": "adj",
+  "i": "/bəˈroʊk/",
+  "m": "(phong cách) ba-rốc, cầu kỳ",
+  "e": "The church is famous for its baroque ceiling paintings.",
+  "t": "Nhà thờ nổi tiếng với những bức tranh trần theo phong cách ba-rốc."
+ },
+ {
+  "w": "fugue",
+  "p": "n",
+  "i": "/fjug/",
+  "m": "fuga (thể nhạc phức điệu)",
+  "e": "The organist played a complex fugue by Bach.",
+  "t": "Nghệ sĩ đàn ống chơi một bản fuga phức tạp của Bach."
+ },
+ {
+  "w": "requiem",
+  "p": "n",
+  "i": "/ˈrɛkwiəm/",
+  "m": "khúc cầu hồn",
+  "e": "The choir performed a requiem in memory of the victims.",
+  "t": "Dàn hợp xướng trình diễn một khúc cầu hồn để tưởng nhớ các nạn nhân."
+ },
+ {
+  "w": "dissonance",
+  "p": "n",
+  "i": "/ˈdɪsənəns/",
+  "m": "sự nghịch tai, bất hòa âm",
+  "e": "The composer used dissonance to create a sense of unease.",
+  "t": "Nhà soạn nhạc dùng những âm nghịch tai để tạo cảm giác bất an."
+ },
+ {
+  "w": "syncopation",
+  "p": "n",
+  "i": "/ˌsɪŋkəˈpeɪʃən/",
+  "m": "nhịp đảo phách",
+  "e": "Jazz is known for its lively syncopation.",
+  "t": "Nhạc jazz nổi tiếng với những nhịp đảo phách sôi động."
+ },
+ {
+  "w": "falsetto",
+  "p": "n",
+  "i": "/fɔlˈsɛtoʊ/",
+  "m": "giọng gió, giọng kim",
+  "e": "He sang the chorus in a soaring falsetto.",
+  "t": "Anh hát đoạn điệp khúc bằng giọng gió vút cao."
+ },
+ {
+  "w": "tragicomedy",
+  "p": "n",
+  "i": "/ˌtrædʒɪˈkɑmədi/",
+  "m": "bi hài kịch",
+  "e": "The play is a tragicomedy about a failing family business.",
+  "t": "Vở kịch là một bi hài kịch về cơ nghiệp gia đình đang lụn bại."
+ },
+ {
+  "w": "cognoscenti",
+  "p": "n",
+  "i": "/ˌkɑnjəˈʃɛnti/",
+  "m": "giới sành sỏi",
+  "e": "The exhibition was praised by the cognoscenti but ignored by the public.",
+  "t": "Triển lãm được giới sành sỏi khen ngợi nhưng bị công chúng thờ ơ."
+ },
+ {
+  "w": "masterstroke",
+  "p": "n",
+  "i": "/ˈmæstərˌstroʊk/",
+  "m": "nước đi thiên tài",
+  "e": "Casting an unknown actor in the lead was a masterstroke.",
+  "t": "Chọn một diễn viên vô danh vào vai chính là một nước đi thiên tài."
+ },
+ {
+  "w": "verve",
+  "p": "n",
+  "i": "/vɜrv/",
+  "m": "sự hăng say, nhiệt huyết",
+  "e": "The young orchestra played with tremendous verve.",
+  "t": "Dàn nhạc trẻ chơi với nhiệt huyết tràn trề."
+ },
+ {
+  "w": "sublime",
+  "p": "adj",
+  "i": "/səˈblaɪm/",
+  "m": "tuyệt mỹ, siêu phàm",
+  "e": "Her performance in the final act was simply sublime.",
+  "t": "Màn trình diễn của cô ở hồi cuối đơn giản là tuyệt mỹ."
+ },
+ {
+  "w": "montage",
+  "p": "n",
+  "i": "/mɑnˈtɑʒ/",
+  "m": "đoạn dựng ghép cảnh (phim)",
+  "e": "A short montage shows the hero growing from boy to man.",
+  "t": "Một đoạn dựng ghép ngắn cho thấy người hùng lớn lên từ cậu bé thành người đàn ông."
+ },
+ {
+  "w": "stream of consciousness",
+  "p": "phr",
+  "i": "/ˌstrim əv ˈkɑnʃəsnəs/",
+  "m": "(lối viết) dòng ý thức",
+  "e": "The novel is written as a stream of consciousness.",
+  "t": "Cuốn tiểu thuyết được viết theo lối dòng ý thức."
+ },
+ {
+  "w": "unreliable narrator",
+  "p": "phr",
+  "i": "/ˌʌnrɪˌlaɪəbəl ˈnærˌeɪtər/",
+  "m": "người kể chuyện không đáng tin",
+  "e": "Readers slowly realize they are listening to an unreliable narrator.",
+  "t": "Người đọc dần nhận ra mình đang nghe một người kể chuyện không đáng tin."
+ },
+ {
+  "w": "purple prose",
+  "p": "phr",
+  "i": "/ˌpɜrpəl ˈproʊz/",
+  "m": "lối văn hoa mỹ sáo rỗng",
+  "e": "The editor cut pages of purple prose from the manuscript.",
+  "t": "Biên tập viên đã cắt bỏ hàng trang văn hoa mỹ sáo rỗng khỏi bản thảo."
+ },
+ {
+  "w": "trompe l'oeil",
+  "p": "phr",
+  "i": "/ˌtrɔmp ˈlɔɪ/",
+  "m": "tranh đánh lừa thị giác",
+  "e": "A trompe l'oeil mural makes the wall look like an open window.",
+  "t": "Bức tranh tường đánh lừa thị giác khiến bức tường trông như một ô cửa sổ mở."
+ },
+ {
+  "w": "a cappella",
+  "p": "phr",
+  "i": "/ˌɑ kəˈpɛlə/",
+  "m": "hát không nhạc đệm",
+  "e": "The choir sang the old hymn a cappella.",
+  "t": "Dàn hợp xướng hát bài thánh ca cổ không có nhạc đệm."
+ },
+ {
+  "w": "prima donna",
+  "p": "phr",
+  "i": "/ˌprimə ˈdɑnə/",
+  "m": "ngôi sao kiêu kỳ, khó chiều",
+  "e": "The director refused to tolerate a prima donna on set.",
+  "t": "Đạo diễn không chấp nhận một ngôi sao kiêu kỳ khó chiều trên trường quay."
  }
 ]

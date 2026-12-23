@@ -318,5 +318,85 @@
   "m": "(làm từ) thảo dược",
   "e": "Some people prefer herbal medicine to modern drugs.",
   "t": "Một số người thích thuốc thảo dược hơn thuốc tây hiện đại."
+ },
+ {
+  "w": "overeating",
+  "p": "n",
+  "i": "/ˌoʊvərˈiːtɪŋ/",
+  "m": "việc ăn quá nhiều",
+  "e": "Overeating combined with a lack of exercise leads to obesity.",
+  "t": "Ăn quá nhiều cùng với việc thiếu vận động dẫn đến béo phì."
+ },
+ {
+  "w": "unhygienic",
+  "p": "adj",
+  "i": "/ˌʌnhaɪˈdʒenɪk/",
+  "m": "mất vệ sinh",
+  "e": "Street food prepared in unhygienic conditions can cause illness.",
+  "t": "Đồ ăn đường phố được chế biến trong điều kiện mất vệ sinh có thể gây bệnh."
+ },
+ {
+  "w": "health-related",
+  "p": "adj",
+  "i": "/ˈhelθ rɪˌleɪtɪd/",
+  "m": "liên quan đến sức khỏe",
+  "e": "Many health-related problems are caused by a poor diet.",
+  "t": "Nhiều vấn đề liên quan đến sức khỏe là do chế độ ăn uống kém."
+ },
+ {
+  "w": "tobacco",
+  "p": "n",
+  "i": "/təˈbækoʊ/",
+  "m": "thuốc lá (sản phẩm)",
+  "e": "The government has raised taxes on tobacco to discourage smoking.",
+  "t": "Chính phủ đã tăng thuế thuốc lá để hạn chế việc hút thuốc."
+ },
+ {
+  "w": "vaping",
+  "p": "n",
+  "i": "/ˈveɪpɪŋ/",
+  "m": "việc hút thuốc lá điện tử",
+  "e": "Vaping is becoming increasingly popular among teenagers.",
+  "t": "Hút thuốc lá điện tử ngày càng phổ biến trong giới thanh thiếu niên."
+ },
+ {
+  "w": "antibiotics",
+  "p": "n",
+  "i": "/ˌæntibaɪˈɑːtɪks/",
+  "m": "thuốc kháng sinh",
+  "e": "Doctors warn that taking too many antibiotics is dangerous.",
+  "t": "Các bác sĩ cảnh báo rằng dùng quá nhiều thuốc kháng sinh là nguy hiểm."
+ },
+ {
+  "w": "calorie intake",
+  "p": "n",
+  "i": "/ˈkæləri ˌɪnteɪk/",
+  "m": "lượng calo nạp vào",
+  "e": "People who want to lose weight should reduce their calorie intake.",
+  "t": "Những người muốn giảm cân nên giảm lượng calo nạp vào."
+ },
+ {
+  "w": "binge drinking",
+  "p": "n",
+  "i": "/ˈbɪndʒ ˌdrɪŋkɪŋ/",
+  "m": "uống rượu bia quá độ",
+  "e": "Binge drinking among young people is a growing concern.",
+  "t": "Tình trạng uống rượu bia quá độ ở người trẻ là mối lo ngại ngày càng tăng."
+ },
+ {
+  "w": "lifestyle choices",
+  "p": "n",
+  "i": "/ˈlaɪfstaɪl ˌtʃɔɪsɪz/",
+  "m": "lựa chọn lối sống",
+  "e": "Poor lifestyle choices increase the risk of heart problems.",
+  "t": "Những lựa chọn lối sống không lành mạnh làm tăng nguy cơ mắc bệnh tim."
+ },
+ {
+  "w": "general practitioner",
+  "p": "n",
+  "i": "/ˌdʒenərəl prækˈtɪʃənər/",
+  "m": "bác sĩ đa khoa",
+  "e": "You should see a general practitioner if the pain continues.",
+  "t": "Bạn nên đi khám bác sĩ đa khoa nếu cơn đau tiếp diễn."
  }
 ]

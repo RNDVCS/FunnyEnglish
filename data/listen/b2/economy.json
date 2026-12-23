@@ -189,5 +189,64 @@
     "m": "toàn cầu hóa"
    }
   ]
+ },
+ {
+  "title": "Should We Buy a Home Now?",
+  "vi": "Có nên mua nhà bây giờ không?",
+  "type": "conversation",
+  "sp": [
+   {
+    "n": "Thu",
+    "g": "f"
+   },
+   {
+    "n": "Quan",
+    "g": "m"
+   }
+  ],
+  "text": "A: Quan, have you seen the electricity bill? It's gone up again. B: Everything has. [Inflation] is the highest it's been in ten years. A: I'm starting to worry about our plan to buy an apartment next year. B: Me too. The bank's raised [interest] rates twice since the summer, so our monthly payments would be much higher. A: Should we wait, then? Some experts say a [recession] is coming. B: If that happens, property prices might [decline], and we could get a better deal. A: True, but what if one of us loses our job? Your company's already cutting staff. B: Only at the factory. My job's pretty [secure]. A: I'd still feel safer with more [savings]. Why don't we eat out less and put an extra five hundred dollars aside every month? B: Good idea. And we could sell the second car. A: Then let's review everything in six months. If the market's [steady] by then, we'll start looking. B: Deal. I'll also ask my brother. He works in [finance], so he might have some advice.",
+  "tr": "A: Quân ơi, anh xem hóa đơn tiền điện chưa? Lại tăng nữa rồi. B: Cái gì cũng tăng. Lạm phát đang ở mức cao nhất trong mười năm qua. A: Em bắt đầu lo về kế hoạch mua căn hộ vào năm sau của chúng mình. B: Anh cũng vậy. Từ mùa hè đến giờ ngân hàng đã tăng lãi suất hai lần, nên tiền trả góp hằng tháng của mình sẽ cao hơn nhiều. A: Vậy mình có nên đợi không? Một số chuyên gia nói sắp có suy thoái kinh tế. B: Nếu điều đó xảy ra, giá nhà đất có thể giảm, và mình có thể mua được giá hời hơn. A: Đúng, nhưng nếu một trong hai đứa mất việc thì sao? Công ty anh đang cắt giảm nhân sự rồi. B: Chỉ ở nhà máy thôi. Công việc của anh khá ổn định. A: Em vẫn thấy yên tâm hơn nếu có nhiều tiền tiết kiệm hơn. Sao mình không bớt ăn ngoài và để dành thêm năm trăm đô mỗi tháng? B: Ý hay đấy. Mình cũng có thể bán chiếc xe thứ hai. A: Vậy sáu tháng nữa mình xem xét lại mọi thứ. Nếu lúc đó thị trường ổn định, mình sẽ bắt đầu tìm nhà. B: Chốt nhé. Anh cũng sẽ hỏi anh trai anh. Anh ấy làm trong ngành tài chính, nên chắc sẽ có lời khuyên.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ɪnˈfleɪʃən/",
+    "m": "lạm phát"
+   },
+   {
+    "p": "n",
+    "i": "/ˈɪntrəst/",
+    "m": "lãi (lãi suất)"
+   },
+   {
+    "p": "n",
+    "i": "/rɪˈsɛʃən/",
+    "m": "suy thoái kinh tế"
+   },
+   {
+    "p": "v",
+    "i": "/dɪˈklaɪn/",
+    "m": "giảm"
+   },
+   {
+    "p": "adj",
+    "i": "/sɪˈkjʊr/",
+    "m": "ổn định, chắc chắn"
+   },
+   {
+    "p": "n",
+    "i": "/ˈseɪvɪŋz/",
+    "m": "tiền tiết kiệm"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈstɛdi/",
+    "m": "ổn định"
+   },
+   {
+    "p": "n",
+    "i": "/ˈfaɪnæns/",
+    "m": "tài chính"
+   }
+  ]
  }
 ]

@@ -194,5 +194,59 @@
     "m": "quét"
    }
   ]
+ },
+ {
+  "title": "Sharing the Housework",
+  "vi": "Chia việc nhà",
+  "type": "conversation",
+  "sp": [
+   {
+    "n": "Minh",
+    "g": "m"
+   },
+   {
+    "n": "Sophie",
+    "g": "f"
+   }
+  ],
+  "text": "A: Sophie, have you got a minute? I think we need to talk about the [chores]. B: Sure. Is this about the dishes again? A: Partly. The sink's been full since Monday, and I always end up doing everything. B: Sorry, Minh. My week's been really [hectic]. A: I know, and I'm not blaming you. I just think we need a proper system. B: Fair enough. How about a weekly schedule? You could [vacuum] and take the trash out, and I'll [scrub] the bathroom. A: Fair. What about the kitchen? B: Let's take turns. Whoever cooks doesn't do the dishes. A: Great idea. And could we also get rid of the [clutter] in the hallway? I nearly tripped over your boxes. B: Oh, those are full of old clothes for the thrift store. I keep forgetting to take them. A: I'll help you carry them on Saturday. B: Deal. I'll set a [reminder] on my phone so I don't forget. A: Perfect. And afterwards we can order takeout and just [unwind]. B: Now you're talking.",
+  "tr": "A: Sophie, cậu rảnh một chút không? Mình nghĩ chúng ta cần nói chuyện về việc nhà. B: Được chứ. Lại chuyện rửa bát à? A: Một phần thôi. Bồn rửa đã đầy từ thứ Hai, và lúc nào mình cũng là người làm hết mọi thứ. B: Xin lỗi nhé, Minh. Tuần này của mình bận tối mắt. A: Mình biết, và mình không trách cậu đâu. Mình chỉ nghĩ chúng ta cần một cách phân công đàng hoàng. B: Cũng phải. Hay là lập một lịch hằng tuần nhé? Cậu có thể hút bụi và đổ rác, còn mình sẽ cọ rửa phòng tắm. A: Công bằng đấy. Thế còn nhà bếp? B: Mình thay phiên nhau đi. Ai nấu thì người kia rửa bát. A: Ý hay đấy. Mà chúng ta có thể dọn bớt đống đồ bừa bộn ở hành lang không? Mình suýt vấp phải mấy cái thùng của cậu. B: À, mấy thùng đó toàn quần áo cũ để mang ra cửa hàng đồ cũ. Mình cứ quên mang đi. A: Thứ Bảy mình sẽ giúp cậu khiêng. B: Chốt nhé. Mình sẽ đặt lời nhắc trên điện thoại để khỏi quên. A: Tuyệt. Xong việc thì mình gọi đồ ăn mang về và thư giãn thôi. B: Thế mới phải chứ.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/tʃɔrz/",
+    "m": "việc nhà"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈhɛktɪk/",
+    "m": "bận rộn, hối hả"
+   },
+   {
+    "p": "v",
+    "i": "/ˈvækjum/",
+    "m": "hút bụi"
+   },
+   {
+    "p": "v",
+    "i": "/skrʌb/",
+    "m": "cọ rửa"
+   },
+   {
+    "p": "n",
+    "i": "/ˈklʌtɚ/",
+    "m": "đồ đạc bừa bộn"
+   },
+   {
+    "p": "n",
+    "i": "/rɪˈmaɪndɚ/",
+    "m": "lời nhắc"
+   },
+   {
+    "p": "v",
+    "i": "/ʌnˈwaɪnd/",
+    "m": "thư giãn"
+   }
+  ]
  }
 ]

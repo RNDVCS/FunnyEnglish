@@ -478,5 +478,245 @@
   "m": "không có lãi, thua lỗ",
   "e": "The airline closed several unprofitable routes to cut costs.",
   "t": "Hãng hàng không đã đóng một số đường bay không có lãi để cắt giảm chi phí."
+ },
+ {
+  "w": "debtor",
+  "p": "n",
+  "i": "/ˈdetər/",
+  "m": "con nợ",
+  "e": "The bank agreed to give the struggling debtor more time to pay.",
+  "t": "Ngân hàng đồng ý cho con nợ đang gặp khó khăn thêm thời gian để trả."
+ },
+ {
+  "w": "foreclosure",
+  "p": "n",
+  "i": "/fɔːrˈkloʊʒər/",
+  "m": "sự tịch biên tài sản thế chấp",
+  "e": "Thousands of homeowners faced foreclosure when the housing market collapsed.",
+  "t": "Hàng nghìn chủ nhà đối mặt với việc bị tịch biên nhà khi thị trường nhà đất sụp đổ."
+ },
+ {
+  "w": "repossess",
+  "p": "v",
+  "i": "/ˌriːpəˈzes/",
+  "m": "thu hồi tài sản do không trả nợ",
+  "e": "The bank can repossess your car if you miss several payments.",
+  "t": "Ngân hàng có thể thu hồi xe của bạn nếu bạn bỏ lỡ vài kỳ thanh toán."
+ },
+ {
+  "w": "bust",
+  "p": "n",
+  "i": "/bʌst/",
+  "m": "thời kỳ suy sụp kinh tế",
+  "e": "The region has suffered through cycles of boom and bust.",
+  "t": "Khu vực này đã trải qua những chu kỳ bùng nổ và suy sụp."
+ },
+ {
+  "w": "meltdown",
+  "p": "n",
+  "i": "/ˈmeltdaʊn/",
+  "m": "sự sụp đổ tài chính",
+  "e": "The financial meltdown wiped out the savings of millions of families.",
+  "t": "Cuộc sụp đổ tài chính đã xóa sạch tiền tiết kiệm của hàng triệu gia đình."
+ },
+ {
+  "w": "prudence",
+  "p": "n",
+  "i": "/ˈpruːdəns/",
+  "m": "sự thận trọng trong chi tiêu",
+  "e": "The minister praised the prudence of cutting debt during good years.",
+  "t": "Bộ trưởng ca ngợi sự thận trọng khi cắt giảm nợ trong những năm thuận lợi."
+ },
+ {
+  "w": "overvalued",
+  "p": "adj",
+  "i": "/ˌoʊvərˈvæljuːd/",
+  "m": "bị định giá quá cao",
+  "e": "Many analysts warned that the currency was seriously overvalued.",
+  "t": "Nhiều nhà phân tích cảnh báo rằng đồng tiền đang bị định giá quá cao nghiêm trọng."
+ },
+ {
+  "w": "export-led",
+  "p": "adj",
+  "i": "/ˈekspɔːrt led/",
+  "m": "dựa vào xuất khẩu",
+  "e": "The country achieved rapid export-led growth in the nineties.",
+  "t": "Đất nước đạt được tăng trưởng nhanh dựa vào xuất khẩu trong thập niên chín mươi."
+ },
+ {
+  "w": "liquidation",
+  "p": "n",
+  "i": "/ˌlɪkwɪˈdeɪʃən/",
+  "m": "sự thanh lý (công ty phá sản)",
+  "e": "The airline went into liquidation after failing to find a buyer.",
+  "t": "Hãng hàng không phải thanh lý sau khi không tìm được người mua."
+ },
+ {
+  "w": "jitters",
+  "p": "n",
+  "i": "/ˈdʒɪtərz/",
+  "m": "tâm lý lo sợ, bồn chồn",
+  "e": "Fears of a trade war caused jitters on the stock market.",
+  "t": "Nỗi lo về chiến tranh thương mại gây ra tâm lý bất an trên thị trường chứng khoán."
+ },
+ {
+  "w": "refinance",
+  "p": "v",
+  "i": "/ˌriːˈfaɪnæns/",
+  "m": "tái cấp vốn, vay đảo nợ",
+  "e": "The company plans to refinance its debt at a lower interest rate.",
+  "t": "Công ty dự định đảo nợ với lãi suất thấp hơn."
+ },
+ {
+  "w": "recoup",
+  "p": "v",
+  "i": "/rɪˈkuːp/",
+  "m": "gỡ lại, thu hồi (vốn, khoản lỗ)",
+  "e": "Investors may take years to recoup their losses.",
+  "t": "Các nhà đầu tư có thể mất nhiều năm để gỡ lại khoản lỗ."
+ },
+ {
+  "w": "outflow",
+  "p": "n",
+  "i": "/ˈaʊtfloʊ/",
+  "m": "dòng tiền, vốn chảy ra",
+  "e": "Political instability triggered a massive outflow of foreign capital.",
+  "t": "Bất ổn chính trị gây ra dòng vốn nước ngoài rút ra ồ ạt."
+ },
+ {
+  "w": "dumping",
+  "p": "n",
+  "i": "/ˈdʌmpɪŋ/",
+  "m": "sự bán phá giá",
+  "e": "The government imposed duties to stop the dumping of cheap steel.",
+  "t": "Chính phủ áp thuế để ngăn chặn việc bán phá giá thép giá rẻ."
+ },
+ {
+  "w": "budgetary",
+  "p": "adj",
+  "i": "/ˈbʌdʒɪteri/",
+  "m": "thuộc về ngân sách",
+  "e": "The hospital closed two wards because of budgetary pressures.",
+  "t": "Bệnh viện đóng cửa hai khoa vì áp lực ngân sách."
+ },
+ {
+  "w": "oversupply",
+  "p": "n",
+  "i": "/ˌoʊvərsəˈplaɪ/",
+  "m": "tình trạng cung vượt cầu",
+  "e": "An oversupply of oil caused prices to fall sharply.",
+  "t": "Tình trạng dư thừa dầu khiến giá giảm mạnh."
+ },
+ {
+  "w": "competitiveness",
+  "p": "n",
+  "i": "/kəmˈpetətɪvnəs/",
+  "m": "năng lực cạnh tranh",
+  "e": "High labor costs have reduced the competitiveness of local manufacturers.",
+  "t": "Chi phí lao động cao đã làm giảm năng lực cạnh tranh của các nhà sản xuất trong nước."
+ },
+ {
+  "w": "microfinance",
+  "p": "n",
+  "i": "/ˈmaɪkroʊˌfaɪnæns/",
+  "m": "tài chính vi mô",
+  "e": "Microfinance has helped many rural women start small businesses.",
+  "t": "Tài chính vi mô đã giúp nhiều phụ nữ nông thôn khởi nghiệp kinh doanh nhỏ."
+ },
+ {
+  "w": "nominal",
+  "p": "adj",
+  "i": "/ˈnɑːmɪnəl/",
+  "m": "danh nghĩa (chưa tính lạm phát)",
+  "e": "Nominal wages rose, but prices increased even faster.",
+  "t": "Lương danh nghĩa tăng, nhưng giá cả còn tăng nhanh hơn."
+ },
+ {
+  "w": "redistribution",
+  "p": "n",
+  "i": "/ˌriːdɪstrɪˈbjuːʃən/",
+  "m": "sự tái phân phối",
+  "e": "Higher taxes on the rich would allow some redistribution of wealth.",
+  "t": "Thuế cao hơn đối với người giàu sẽ cho phép tái phân phối một phần của cải."
+ },
+ {
+  "w": "regressive",
+  "p": "adj",
+  "i": "/rɪˈɡresɪv/",
+  "m": "lũy thoái (thuế)",
+  "e": "Critics argue that sales taxes are regressive because they hit the poor hardest.",
+  "t": "Những người phản đối cho rằng thuế doanh thu mang tính lũy thoái vì đánh nặng nhất vào người nghèo."
+ },
+ {
+  "w": "turmoil",
+  "p": "n",
+  "i": "/ˈtɜːrmɔɪl/",
+  "m": "sự hỗn loạn, rối ren",
+  "e": "Global markets were thrown into turmoil by the banking crisis.",
+  "t": "Thị trường toàn cầu rơi vào hỗn loạn vì cuộc khủng hoảng ngân hàng."
+ },
+ {
+  "w": "turnaround",
+  "p": "n",
+  "i": "/ˈtɜːrnəraʊnd/",
+  "m": "sự xoay chuyển, phục hồi",
+  "e": "Tourism drove a remarkable economic turnaround in the region.",
+  "t": "Du lịch đã tạo nên sự phục hồi kinh tế đáng kể cho khu vực."
+ },
+ {
+  "w": "venture capital",
+  "p": "n",
+  "i": "/ˌventʃər ˈkæpɪtəl/",
+  "m": "vốn đầu tư mạo hiểm",
+  "e": "The startup raised millions in venture capital last year.",
+  "t": "Công ty khởi nghiệp đã huy động được hàng triệu đô vốn đầu tư mạo hiểm năm ngoái."
+ },
+ {
+  "w": "credit rating",
+  "p": "n",
+  "i": "/ˈkredɪt ˌreɪtɪŋ/",
+  "m": "xếp hạng tín nhiệm",
+  "e": "The country's credit rating was downgraded after the election.",
+  "t": "Xếp hạng tín nhiệm của quốc gia bị hạ sau cuộc bầu cử."
+ },
+ {
+  "w": "consumer confidence",
+  "p": "n",
+  "i": "/kənˌsuːmər ˈkɑːnfɪdəns/",
+  "m": "niềm tin người tiêu dùng",
+  "e": "Consumer confidence fell to its lowest level in ten years.",
+  "t": "Niềm tin của người tiêu dùng giảm xuống mức thấp nhất trong mười năm."
+ },
+ {
+  "w": "labor market",
+  "p": "n",
+  "i": "/ˈleɪbər ˌmɑːrkɪt/",
+  "m": "thị trường lao động",
+  "e": "A tight labor market has pushed wages higher.",
+  "t": "Thị trường lao động khan hiếm đã đẩy tiền lương lên cao hơn."
+ },
+ {
+  "w": "emerging market",
+  "p": "n",
+  "i": "/ɪˌmɜːrdʒɪŋ ˈmɑːrkɪt/",
+  "m": "thị trường mới nổi",
+  "e": "Vietnam is widely seen as a promising emerging market for investors.",
+  "t": "Việt Nam được nhiều người coi là một thị trường mới nổi đầy hứa hẹn đối với các nhà đầu tư."
+ },
+ {
+  "w": "debt relief",
+  "p": "n",
+  "i": "/ˈdet rɪˌliːf/",
+  "m": "việc xóa, giảm nợ",
+  "e": "Campaigners called for debt relief for the world's poorest nations.",
+  "t": "Các nhà vận động kêu gọi xóa nợ cho những quốc gia nghèo nhất thế giới."
+ },
+ {
+  "w": "planned economy",
+  "p": "n",
+  "i": "/ˌplænd ɪˈkɑːnəmi/",
+  "m": "nền kinh tế kế hoạch hóa",
+  "e": "In a planned economy, the state decides what factories produce.",
+  "t": "Trong nền kinh tế kế hoạch hóa, nhà nước quyết định các nhà máy sản xuất gì."
  }
 ]

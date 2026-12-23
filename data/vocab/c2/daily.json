@@ -478,5 +478,245 @@
   "m": "guồng quay công việc hằng ngày",
   "e": "A weekend by the sea was a welcome escape from the daily grind.",
   "t": "Một kỳ nghỉ cuối tuần bên biển là lối thoát dễ chịu khỏi guồng quay hằng ngày."
+ },
+ {
+  "w": "banal",
+  "p": "adj",
+  "i": "/bəˈnɑːl/",
+  "m": "tầm thường, nhạt nhẽo",
+  "e": "Their conversation rarely rose above banal remarks about the weather.",
+  "t": "Cuộc trò chuyện của họ hiếm khi vượt quá những nhận xét tầm thường về thời tiết."
+ },
+ {
+  "w": "wearisome",
+  "p": "adj",
+  "i": "/ˈwɪrisəm/",
+  "m": "gây mệt mỏi, chán ngán",
+  "e": "Queuing at the post office every week soon grew wearisome.",
+  "t": "Việc xếp hàng ở bưu điện mỗi tuần chẳng mấy chốc trở nên chán ngán."
+ },
+ {
+  "w": "forty winks",
+  "p": "n",
+  "i": "/ˌfɔːrti ˈwɪŋks/",
+  "m": "giấc ngủ ngắn, chợp mắt một lát",
+  "e": "Grandpa likes to catch forty winks after lunch.",
+  "t": "Ông thích chợp mắt một lát sau bữa trưa."
+ },
+ {
+  "w": "rouse",
+  "p": "v",
+  "i": "/raʊz/",
+  "m": "đánh thức, gọi dậy",
+  "e": "Even the loud alarm failed to rouse him from sleep.",
+  "t": "Ngay cả chuông báo thức inh ỏi cũng không đánh thức được anh ấy."
+ },
+ {
+  "w": "ingrained",
+  "p": "adj",
+  "i": "/ɪnˈɡreɪnd/",
+  "m": "ăn sâu, thâm căn cố đế",
+  "e": "Checking my phone first thing is a deeply ingrained habit.",
+  "t": "Xem điện thoại ngay khi thức dậy là một thói quen đã ăn sâu."
+ },
+ {
+  "w": "grubby",
+  "p": "adj",
+  "i": "/ˈɡrʌbi/",
+  "m": "bẩn thỉu, lấm lem",
+  "e": "The children came home with grubby hands and muddy knees.",
+  "t": "Bọn trẻ về nhà với đôi tay lấm lem và đầu gối dính bùn."
+ },
+ {
+  "w": "disarray",
+  "p": "n",
+  "i": "/ˌdɪsəˈreɪ/",
+  "m": "tình trạng bừa bộn, lộn xộn",
+  "e": "After the party, the living room was in complete disarray.",
+  "t": "Sau bữa tiệc, phòng khách bừa bộn hoàn toàn."
+ },
+ {
+  "w": "topsy-turvy",
+  "p": "adj",
+  "i": "/ˌtɑːpsi ˈtɝːvi/",
+  "m": "đảo lộn, lộn tùng phèo",
+  "e": "The new baby turned our quiet routine completely topsy-turvy.",
+  "t": "Em bé mới chào đời đã làm nếp sống yên ả của chúng tôi đảo lộn hoàn toàn."
+ },
+ {
+  "w": "breakneck",
+  "p": "adj",
+  "i": "/ˈbreɪknek/",
+  "m": "chóng mặt, cực nhanh (tốc độ)",
+  "e": "City dwellers often live at a breakneck pace.",
+  "t": "Cư dân thành phố thường sống với nhịp độ chóng mặt."
+ },
+ {
+  "w": "loiter",
+  "p": "v",
+  "i": "/ˈlɔɪtɚ/",
+  "m": "la cà, lảng vảng",
+  "e": "Teenagers often loiter outside the shop after school.",
+  "t": "Bọn thiếu niên thường la cà trước cửa hàng sau giờ học."
+ },
+ {
+  "w": "bane",
+  "p": "n",
+  "i": "/beɪn/",
+  "m": "nỗi khổ, cái họa thường trực",
+  "e": "Early morning traffic is the bane of my life.",
+  "t": "Kẹt xe sáng sớm là nỗi khổ của đời tôi."
+ },
+ {
+  "w": "pet peeve",
+  "p": "n",
+  "i": "/ˌpet ˈpiːv/",
+  "m": "điều đặc biệt khó chịu (với ai)",
+  "e": "My biggest pet peeve is people chewing with their mouths open.",
+  "t": "Điều tôi ghét nhất là người khác nhai mà há miệng."
+ },
+ {
+  "w": "gripe",
+  "p": "n",
+  "i": "/ɡraɪp/",
+  "m": "lời phàn nàn, điều ca cẩm",
+  "e": "His only gripe about the apartment is the noisy neighbors.",
+  "t": "Điều duy nhất anh ấy phàn nàn về căn hộ là hàng xóm ồn ào."
+ },
+ {
+  "w": "irk",
+  "p": "v",
+  "i": "/ɝːk/",
+  "m": "làm bực mình, làm khó chịu",
+  "e": "Little things like dripping taps irk my father.",
+  "t": "Những chuyện nhỏ như vòi nước nhỏ giọt làm bố tôi bực mình."
+ },
+ {
+  "w": "tetchy",
+  "p": "adj",
+  "i": "/ˈtetʃi/",
+  "m": "cáu kỉnh, dễ cáu",
+  "e": "I am always tetchy until I have had my coffee.",
+  "t": "Tôi luôn cáu kỉnh cho đến khi được uống cà phê."
+ },
+ {
+  "w": "out of sorts",
+  "p": "phr",
+  "i": "/ˌaʊt əv ˈsɔːrts/",
+  "m": "hơi mệt, không được khỏe trong người",
+  "e": "She has felt a bit out of sorts all week.",
+  "t": "Cả tuần nay cô ấy thấy trong người hơi khó chịu."
+ },
+ {
+  "w": "jaded",
+  "p": "adj",
+  "i": "/ˈdʒeɪdɪd/",
+  "m": "chán chường, mệt mỏi vì quá quen",
+  "e": "Years of commuting had left him jaded and irritable.",
+  "t": "Nhiều năm đi làm xa đã khiến anh chán chường và dễ cáu."
+ },
+ {
+  "w": "happenstance",
+  "p": "n",
+  "i": "/ˈhæpənstæns/",
+  "m": "sự tình cờ",
+  "e": "We met by happenstance at the corner bakery.",
+  "t": "Chúng tôi gặp nhau tình cờ ở tiệm bánh đầu góc phố."
+ },
+ {
+  "w": "kerfuffle",
+  "p": "n",
+  "i": "/kɚˈfʌfəl/",
+  "m": "sự om sòm, náo loạn (nhỏ)",
+  "e": "There was a kerfuffle over who had taken the last parking space.",
+  "t": "Đã có một trận om sòm về chuyện ai lấy mất chỗ đỗ xe cuối cùng."
+ },
+ {
+  "w": "snag",
+  "p": "n",
+  "i": "/snæɡ/",
+  "m": "trở ngại nhỏ, vướng mắc bất ngờ",
+  "e": "The only snag is that the shop closes at noon.",
+  "t": "Vướng mắc duy nhất là cửa hàng đóng cửa lúc trưa."
+ },
+ {
+  "w": "reverie",
+  "p": "n",
+  "i": "/ˈrevəri/",
+  "m": "sự mơ màng, mộng tưởng",
+  "e": "The ringing phone jolted her out of her reverie.",
+  "t": "Tiếng điện thoại reo làm cô giật mình thoát khỏi cơn mơ màng."
+ },
+ {
+  "w": "like clockwork",
+  "p": "phr",
+  "i": "/laɪk ˈklɑːkwɝːk/",
+  "m": "đều đặn như máy, trơn tru",
+  "e": "Every morning he leaves the house at seven like clockwork.",
+  "t": "Sáng nào anh ấy cũng rời nhà lúc bảy giờ, đều đặn như máy."
+ },
+ {
+  "w": "small hours",
+  "p": "n",
+  "i": "/ˈsmɔːl ˌaʊɚz/",
+  "m": "lúc khuya khoắt, giờ sau nửa đêm",
+  "e": "She often works on her novel into the small hours.",
+  "t": "Cô thường viết tiểu thuyết đến tận lúc khuya khoắt."
+ },
+ {
+  "w": "nightcap",
+  "p": "n",
+  "i": "/ˈnaɪtkæp/",
+  "m": "ly rượu uống trước khi ngủ",
+  "e": "He likes a small nightcap before going to bed.",
+  "t": "Ông thích nhâm nhi một ly rượu nhỏ trước khi đi ngủ."
+ },
+ {
+  "w": "incessant",
+  "p": "adj",
+  "i": "/ɪnˈsesənt/",
+  "m": "không ngớt, liên miên",
+  "e": "The incessant barking next door kept us awake.",
+  "t": "Tiếng chó sủa không ngớt nhà bên khiến chúng tôi mất ngủ."
+ },
+ {
+  "w": "interminable",
+  "p": "adj",
+  "i": "/ɪnˈtɝːmɪnəbəl/",
+  "m": "dài lê thê, tưởng chừng bất tận",
+  "e": "We stood in an interminable line at the bank.",
+  "t": "Chúng tôi đứng chờ trong một hàng dài lê thê ở ngân hàng."
+ },
+ {
+  "w": "tardy",
+  "p": "adj",
+  "i": "/ˈtɑːrdi/",
+  "m": "chậm trễ, muộn giờ",
+  "e": "He is notoriously tardy for every appointment.",
+  "t": "Anh ta nổi tiếng là lần hẹn nào cũng đến muộn."
+ },
+ {
+  "w": "hubbub",
+  "p": "n",
+  "i": "/ˈhʌbʌb/",
+  "m": "sự ồn ào, huyên náo",
+  "e": "I could barely hear her over the hubbub of the market.",
+  "t": "Tôi hầu như không nghe được cô ấy nói giữa tiếng huyên náo của khu chợ."
+ },
+ {
+  "w": "jam-packed",
+  "p": "adj",
+  "i": "/ˌdʒæm ˈpækt/",
+  "m": "kín mít, chật cứng",
+  "e": "My schedule is jam-packed with meetings this week.",
+  "t": "Lịch của tôi tuần này kín mít các cuộc họp."
+ },
+ {
+  "w": "diversion",
+  "p": "n",
+  "i": "/dɪˈvɝːʒən/",
+  "m": "thú tiêu khiển, trò giải trí",
+  "e": "Crossword puzzles are a pleasant diversion on long evenings.",
+  "t": "Giải ô chữ là một thú tiêu khiển dễ chịu vào những buổi tối dài."
  }
 ]

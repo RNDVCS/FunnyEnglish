@@ -174,5 +174,69 @@
     "m": "phòng tắm vòi sen"
    }
   ]
+ },
+ {
+  "title": "School Radio Meets a Young Swimmer",
+  "vi": "Đài phát thanh trường gặp gỡ kình ngư nhí",
+  "type": "interview",
+  "sp": [
+   {
+    "n": "Trang",
+    "g": "f"
+   },
+   {
+    "n": "Duc",
+    "g": "m"
+   }
+  ],
+  "text": "A: Welcome back to School Radio. Today I'm talking to Duc, who won a gold [medal] at the city swimming championship last weekend. Congratulations, Duc! B: Thanks, Trang. I'm still really [excited] about it. A: How did you feel before the race? B: Honestly, very nervous. The other swimmers were older and more [experienced] than me. A: How often do you [train]? B: Every morning before school, from five to half past six. On Saturdays I also go to the gym to build my [strength]. A: Wow, that takes a lot of [effort]. How do you find time for homework? B: My [coach] always says school comes first, so I plan my time carefully. A: What's your next goal? B: I want to [compete] in the national championship next year. A: Any advice for students who want to start swimming? B: Be [patient] and don't give up when it gets hard. A: Great advice. Good luck, Duc!",
+  "tr": "A: Chào mừng các bạn trở lại với Đài phát thanh trường. Hôm nay mình trò chuyện với Đức, người đã giành huy chương vàng tại giải vô địch bơi lội thành phố cuối tuần trước. Chúc mừng Đức nhé! B: Cảm ơn Trang. Mình vẫn còn rất phấn khích. A: Trước cuộc đua bạn cảm thấy thế nào? B: Thật lòng thì rất hồi hộp. Các bạn bơi khác lớn tuổi hơn và nhiều kinh nghiệm hơn mình. A: Bạn tập luyện thường xuyên thế nào? B: Sáng nào cũng tập trước giờ học, từ năm giờ đến sáu giờ rưỡi. Thứ Bảy mình còn đến phòng gym để tăng sức mạnh. A: Ồ, việc đó đòi hỏi nhiều nỗ lực thật. Bạn lấy đâu ra thời gian làm bài tập? B: Huấn luyện viên của mình luôn nói việc học là trên hết, nên mình sắp xếp thời gian rất cẩn thận. A: Mục tiêu tiếp theo của bạn là gì? B: Mình muốn thi đấu ở giải vô địch quốc gia năm sau. A: Bạn có lời khuyên nào cho các bạn muốn bắt đầu học bơi không? B: Hãy kiên nhẫn và đừng bỏ cuộc khi gặp khó khăn. A: Lời khuyên tuyệt vời. Chúc Đức may mắn!",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈmɛdəl/",
+    "m": "huy chương"
+   },
+   {
+    "p": "adj",
+    "i": "/ɪkˈsaɪtɪd/",
+    "m": "phấn khích"
+   },
+   {
+    "p": "adj",
+    "i": "/ɪkˈspɪriənst/",
+    "m": "giàu kinh nghiệm"
+   },
+   {
+    "p": "v",
+    "i": "/treɪn/",
+    "m": "tập luyện"
+   },
+   {
+    "p": "n",
+    "i": "/strɛŋkθ/",
+    "m": "sức mạnh, thể lực"
+   },
+   {
+    "p": "n",
+    "i": "/ˈɛfərt/",
+    "m": "nỗ lực"
+   },
+   {
+    "p": "n",
+    "i": "/koʊtʃ/",
+    "m": "huấn luyện viên"
+   },
+   {
+    "p": "v",
+    "i": "/kəmˈpit/",
+    "m": "thi đấu"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈpeɪʃənt/",
+    "m": "kiên nhẫn"
+   }
+  ]
  }
 ]

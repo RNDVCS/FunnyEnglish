@@ -478,5 +478,77 @@
   "m": "chuẩn bị, sửa soạn",
   "e": "It takes me twenty minutes to get ready for school.",
   "t": "Tôi mất hai mươi phút để chuẩn bị đi học."
+ },
+ {
+  "w": "annoy",
+  "p": "v",
+  "i": "/əˈnɔɪ/",
+  "m": "làm khó chịu, làm phiền",
+  "e": "Loud music from next door annoys me.",
+  "t": "Tiếng nhạc to từ nhà bên cạnh làm tôi khó chịu."
+ },
+ {
+  "w": "bell",
+  "p": "n",
+  "i": "/bel/",
+  "m": "cái chuông",
+  "e": "Someone rang the bell, so I opened the door.",
+  "t": "Có người bấm chuông nên tôi ra mở cửa."
+ },
+ {
+  "w": "lighter",
+  "p": "n",
+  "i": "/ˈlaɪtər/",
+  "m": "cái bật lửa",
+  "e": "Do you have a lighter for the candles?",
+  "t": "Bạn có bật lửa để thắp nến không?"
+ },
+ {
+  "w": "embarrassing",
+  "p": "adj",
+  "i": "/ɪmˈbærəsɪŋ/",
+  "m": "gây ngượng ngùng",
+  "e": "Falling over in front of everyone was so embarrassing.",
+  "t": "Ngã trước mặt mọi người thật là ngượng."
+ },
+ {
+  "w": "fancy",
+  "p": "v",
+  "i": "/ˈfænsi/",
+  "m": "muốn, thích (làm gì)",
+  "e": "Do you fancy going to the cinema tonight?",
+  "t": "Tối nay bạn có muốn đi xem phim không?"
+ },
+ {
+  "w": "chill out",
+  "p": "phr",
+  "i": "/tʃɪl ˈaʊt/",
+  "m": "thư giãn, nghỉ ngơi",
+  "e": "I like to chill out with music after work.",
+  "t": "Tôi thích thư giãn với âm nhạc sau giờ làm."
+ },
+ {
+  "w": "parcel",
+  "p": "n",
+  "i": "/ˈpɑːrsəl/",
+  "m": "bưu kiện, gói hàng",
+  "e": "A parcel arrived for you this morning.",
+  "t": "Sáng nay có một bưu kiện gửi cho bạn."
+ },
+ {
+  "w": "tube",
+  "p": "n",
+  "i": "/tuːb/",
+  "m": "tuýp, ống (kem đánh răng…)",
+  "e": "Squeeze the tube of toothpaste from the bottom.",
+  "t": "Hãy bóp tuýp kem đánh răng từ dưới lên."
+ },
+ {
+  "w": "parking space",
+  "p": "n",
+  "i": "/ˈpɑːrkɪŋ speɪs/",
+  "m": "chỗ đỗ xe",
+  "e": "It's hard to find a parking space downtown.",
+  "t": "Rất khó tìm chỗ đỗ xe ở trung tâm thành phố."
  }
 ]

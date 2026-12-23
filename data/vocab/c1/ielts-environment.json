@@ -318,5 +318,85 @@
   "m": "tác động môi trường",
   "e": "Every new airport should undergo a thorough assessment of its environmental impact.",
   "t": "Mỗi sân bay mới cần được đánh giá kỹ lưỡng về tác động môi trường."
+ },
+ {
+  "w": "incinerate",
+  "p": "v",
+  "i": "/ɪnˈsɪnəreɪt/",
+  "m": "đốt (rác) thành tro",
+  "e": "Some cities incinerate household garbage to generate electricity.",
+  "t": "Một số thành phố đốt rác sinh hoạt để tạo ra điện."
+ },
+ {
+  "w": "overexploit",
+  "p": "v",
+  "i": "/ˌoʊvərɪkˈsplɔɪt/",
+  "m": "khai thác quá mức",
+  "e": "If we overexploit fish stocks, they may never recover.",
+  "t": "Nếu chúng ta khai thác quá mức nguồn cá, chúng có thể không bao giờ phục hồi."
+ },
+ {
+  "w": "ecologically",
+  "p": "adv",
+  "i": "/ˌiːkəˈlɑːdʒɪkli/",
+  "m": "về mặt sinh thái",
+  "e": "Wetlands are among the most ecologically valuable areas on earth.",
+  "t": "Đất ngập nước là một trong những khu vực có giá trị sinh thái cao nhất trên trái đất."
+ },
+ {
+  "w": "carbon-intensive",
+  "p": "adj",
+  "i": "/ˌkɑːrbən ɪnˈtensɪv/",
+  "m": "thải nhiều carbon",
+  "e": "Governments should tax carbon-intensive industries such as steel and cement.",
+  "t": "Các chính phủ nên đánh thuế các ngành thải nhiều carbon như thép và xi măng."
+ },
+ {
+  "w": "alarming",
+  "p": "adj",
+  "i": "/əˈlɑːrmɪŋ/",
+  "m": "đáng báo động",
+  "e": "Tropical forests are disappearing at an alarming rate.",
+  "t": "Rừng nhiệt đới đang biến mất với tốc độ đáng báo động."
+ },
+ {
+  "w": "agrochemical",
+  "p": "n",
+  "i": "/ˌæɡroʊˈkemɪkəl/",
+  "m": "hóa chất nông nghiệp",
+  "e": "Farmers are being urged to reduce their agrochemical use.",
+  "t": "Nông dân đang được kêu gọi giảm sử dụng hóa chất nông nghiệp."
+ },
+ {
+  "w": "irreparably",
+  "p": "adv",
+  "i": "/ɪˈrepərəbli/",
+  "m": "không thể khắc phục được",
+  "e": "Many coral reefs have already been irreparably damaged.",
+  "t": "Nhiều rạn san hô đã bị hủy hoại không thể khắc phục được."
+ },
+ {
+  "w": "intensive farming",
+  "p": "n",
+  "i": "/ɪnˌtensɪv ˈfɑːrmɪŋ/",
+  "m": "thâm canh nông nghiệp",
+  "e": "Intensive farming has boosted yields but degraded the soil.",
+  "t": "Thâm canh đã giúp tăng năng suất nhưng làm thoái hóa đất."
+ },
+ {
+  "w": "ecological balance",
+  "p": "n",
+  "i": "/ˌiːkəˌlɑːdʒɪkəl ˈbæləns/",
+  "m": "cân bằng sinh thái",
+  "e": "Introducing foreign species can upset the ecological balance of an island.",
+  "t": "Việc du nhập các loài ngoại lai có thể phá vỡ cân bằng sinh thái của một hòn đảo."
+ },
+ {
+  "w": "illegal logging",
+  "p": "n",
+  "i": "/ɪˌliːɡəl ˈlɔːɡɪŋ/",
+  "m": "khai thác gỗ trái phép",
+  "e": "Illegal logging is destroying the habitat of many rare animals.",
+  "t": "Khai thác gỗ trái phép đang phá hủy môi trường sống của nhiều loài động vật quý hiếm."
  }
 ]

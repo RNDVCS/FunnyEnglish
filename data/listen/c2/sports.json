@@ -174,5 +174,64 @@
     "m": "thấm thía, cảm động"
    }
   ]
+ },
+ {
+  "title": "Five Nil at Home",
+  "vi": "Thua năm bàn trên sân nhà",
+  "type": "conversation",
+  "sp": [
+   {
+    "n": "Nam",
+    "g": "m"
+   },
+   {
+    "n": "Grace",
+    "g": "f"
+   }
+  ],
+  "text": "A: Well, that was an unmitigated [debacle]. Five nil at home to a team that nearly went down last season. B: I'd call it character-building, if I were feeling charitable. Which I'm not. A: Our defense was [lackluster] from the first whistle. They looked as if they'd never been introduced. B: And the new striker? Forty million, and he spent ninety minutes looking thoroughly [crestfallen] whenever the ball came near him. A: To be fair, he hardly got a decent pass. Our midfield was [outclassed] in every department. B: True, although I'm not sure the manager's tactics helped. Playing three at the back against a side that [nimble] was always going to be a gamble. A: You're not going to start calling for his head, are you? It's only October. B: I'm not saying he should go. I'm merely saying that one more [drubbing] like that and the board will lose patience. A: Fair enough. Still, we've had worse starts and staged a [resurgence] before. B: Spoken like a true [diehard]. Same time next Saturday, then?",
+  "tr": "A: Chà, đúng là một thất bại thảm hại không thể chối cãi. Thua năm bàn không gỡ trên sân nhà trước một đội suýt xuống hạng mùa trước. B: Nếu đang rộng lượng thì tôi sẽ gọi đó là trận rèn luyện bản lĩnh. Mà tôi thì không rộng lượng chút nào. A: Hàng thủ của mình chơi nhạt nhòa ngay từ tiếng còi đầu tiên. Trông họ cứ như chưa từng được giới thiệu với nhau. B: Còn tiền đạo mới thì sao? Bốn mươi triệu, vậy mà anh ta dành chín mươi phút với vẻ mặt cụp đuôi thất vọng mỗi khi bóng đến gần. A: Công bằng mà nói, anh ta gần như chẳng nhận được đường chuyền tử tế nào. Hàng tiền vệ của mình bị lấn lướt hoàn toàn ở mọi mặt. B: Đúng, dù tôi không chắc chiến thuật của huấn luyện viên có giúp ích gì. Chơi ba trung vệ trước một đội nhanh nhẹn như thế lúc nào cũng là canh bạc. A: Cậu không định đòi sa thải ông ấy đấy chứ? Mới tháng Mười thôi mà. B: Tôi không nói ông ấy nên ra đi. Tôi chỉ nói là thêm một trận thua đậm như thế nữa thì ban lãnh đạo sẽ hết kiên nhẫn. A: Cũng phải. Nhưng mình từng khởi đầu tệ hơn mà vẫn vực dậy được đấy thôi. B: Đúng là giọng của một cổ động viên trung thành. Thứ Bảy tuần sau gặp lại giờ này nhé?",
+  "g": [
+   {
+    "p": "n",
+    "i": "/dɪˈbɑkəl/",
+    "m": "thất bại thảm hại"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈlækˌlʌstər/",
+    "m": "nhạt nhòa, kém cỏi"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈkrɛstˌfɔlən/",
+    "m": "thất vọng, cụp đuôi"
+   },
+   {
+    "p": "v",
+    "i": "/ˌaʊtˈklæst/",
+    "m": "bị lấn lướt hoàn toàn"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈnɪmbəl/",
+    "m": "nhanh nhẹn"
+   },
+   {
+    "p": "n",
+    "i": "/ˈdrʌbɪŋ/",
+    "m": "trận thua đậm"
+   },
+   {
+    "p": "n",
+    "i": "/rɪˈsɜrdʒəns/",
+    "m": "sự vực dậy, hồi sinh"
+   },
+   {
+    "p": "n",
+    "i": "/ˈdaɪˌhɑrd/",
+    "m": "người hâm mộ trung thành"
+   }
+  ]
  }
 ]

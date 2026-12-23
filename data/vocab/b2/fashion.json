@@ -478,5 +478,245 @@
   "m": "xắn lên, cuộn lên",
   "e": "He rolled up his sleeves and started cooking.",
   "t": "Anh ấy xắn tay áo lên và bắt đầu nấu ăn."
+ },
+ {
+  "w": "trim",
+  "p": "v",
+  "i": "/trɪm/",
+  "m": "tỉa, cắt tỉa",
+  "e": "Could you just trim the ends of my hair?",
+  "t": "Bạn chỉ cần tỉa phần ngọn tóc cho tôi thôi được không?"
+ },
+ {
+  "w": "pose",
+  "p": "v",
+  "i": "/poʊz/",
+  "m": "tạo dáng",
+  "e": "The models had to pose for hours in the cold.",
+  "t": "Các người mẫu phải tạo dáng hàng giờ trong cái lạnh."
+ },
+ {
+  "w": "blow-dry",
+  "p": "v",
+  "i": "/ˈbloʊ draɪ/",
+  "m": "sấy tạo kiểu tóc",
+  "e": "She takes twenty minutes to blow-dry her long hair.",
+  "t": "Cô ấy mất hai mươi phút để sấy mái tóc dài."
+ },
+ {
+  "w": "smartly",
+  "p": "adv",
+  "i": "/ˈsmɑːrtli/",
+  "m": "chỉnh tề, bảnh bao",
+  "e": "He was smartly dressed for the job interview.",
+  "t": "Anh ấy ăn mặc chỉnh tề cho buổi phỏng vấn xin việc."
+ },
+ {
+  "w": "oversized",
+  "p": "adj",
+  "i": "/ˌoʊvərˈsaɪzd/",
+  "m": "quá khổ, ngoại cỡ",
+  "e": "Oversized sweaters are very popular this winter.",
+  "t": "Những chiếc áo len quá khổ đang rất thịnh hành mùa đông này."
+ },
+ {
+  "w": "cropped",
+  "p": "adj",
+  "i": "/krɑːpt/",
+  "m": "cắt ngắn, dáng lửng",
+  "e": "She wore a cropped jacket with high-waisted jeans.",
+  "t": "Cô ấy mặc áo khoác lửng với quần jeans cạp cao."
+ },
+ {
+  "w": "high-heeled",
+  "p": "adj",
+  "i": "/ˌhaɪ ˈhiːld/",
+  "m": "cao gót",
+  "e": "It is hard to walk in high-heeled shoes all day.",
+  "t": "Đi giày cao gót cả ngày thật khó."
+ },
+ {
+  "w": "plaid",
+  "p": "adj",
+  "i": "/plæd/",
+  "m": "kẻ ca-rô",
+  "e": "He wore a plaid shirt and jeans.",
+  "t": "Anh ấy mặc áo sơ mi ca-rô và quần jeans."
+ },
+ {
+  "w": "beige",
+  "p": "adj",
+  "i": "/beɪʒ/",
+  "m": "màu be",
+  "e": "She chose a simple beige coat for the autumn.",
+  "t": "Cô ấy chọn một chiếc áo khoác màu be đơn giản cho mùa thu."
+ },
+ {
+  "w": "black-tie",
+  "p": "adj",
+  "i": "/ˌblæk ˈtaɪ/",
+  "m": "yêu cầu trang phục dạ tiệc",
+  "e": "The invitation says it is a black-tie event.",
+  "t": "Thiệp mời ghi rằng đây là sự kiện yêu cầu trang phục dạ tiệc."
+ },
+ {
+  "w": "dressy",
+  "p": "adj",
+  "i": "/ˈdrɛsi/",
+  "m": "diện, trang trọng (quần áo)",
+  "e": "That dress is too dressy for a picnic.",
+  "t": "Chiếc váy đó quá diện cho một buổi dã ngoại."
+ },
+ {
+  "w": "sweatpants",
+  "p": "n",
+  "i": "/ˈswɛtpænts/",
+  "m": "quần nỉ thể thao",
+  "e": "On weekends, I wear sweatpants all day.",
+  "t": "Cuối tuần tôi mặc quần nỉ cả ngày."
+ },
+ {
+  "w": "jumpsuit",
+  "p": "n",
+  "i": "/ˈdʒʌmpsuːt/",
+  "m": "bộ áo liền quần",
+  "e": "She looked elegant in a black jumpsuit.",
+  "t": "Cô ấy trông thanh lịch trong bộ áo liền quần màu đen."
+ },
+ {
+  "w": "shawl",
+  "p": "n",
+  "i": "/ʃɔːl/",
+  "m": "khăn choàng",
+  "e": "My grandmother wrapped a wool shawl around her shoulders.",
+  "t": "Bà tôi quấn chiếc khăn choàng len quanh vai."
+ },
+ {
+  "w": "beanie",
+  "p": "n",
+  "i": "/ˈbiːni/",
+  "m": "mũ len trùm đầu",
+  "e": "He always wears a beanie when it is cold.",
+  "t": "Anh ấy luôn đội mũ len khi trời lạnh."
+ },
+ {
+  "w": "bun",
+  "p": "n",
+  "i": "/bʌn/",
+  "m": "búi tóc",
+  "e": "She tied her hair in a neat bun.",
+  "t": "Cô ấy búi tóc gọn gàng."
+ },
+ {
+  "w": "bangs",
+  "p": "n",
+  "i": "/bæŋz/",
+  "m": "tóc mái",
+  "e": "She cut her bangs short for the summer.",
+  "t": "Cô ấy cắt tóc mái ngắn cho mùa hè."
+ },
+ {
+  "w": "highlights",
+  "p": "n",
+  "i": "/ˈhaɪlaɪts/",
+  "m": "tóc nhuộm highlight",
+  "e": "She got blonde highlights at the salon.",
+  "t": "Cô ấy nhuộm highlight vàng ở tiệm làm tóc."
+ },
+ {
+  "w": "suede",
+  "p": "n",
+  "i": "/sweɪd/",
+  "m": "da lộn",
+  "e": "These boots are made of soft suede.",
+  "t": "Đôi bốt này được làm từ da lộn mềm."
+ },
+ {
+  "w": "satin",
+  "p": "n",
+  "i": "/ˈsætən/",
+  "m": "vải sa-tanh",
+  "e": "The bride wore a long dress made of white satin.",
+  "t": "Cô dâu mặc chiếc váy dài làm từ vải sa-tanh trắng."
+ },
+ {
+  "w": "cufflinks",
+  "p": "n",
+  "i": "/ˈkʌflɪŋks/",
+  "m": "khuy măng sét",
+  "e": "He wore silver cufflinks to the wedding.",
+  "t": "Anh ấy đeo khuy măng sét bạc đến đám cưới."
+ },
+ {
+  "w": "eyeliner",
+  "p": "n",
+  "i": "/ˈaɪlaɪnər/",
+  "m": "bút kẻ mắt",
+  "e": "She put on some eyeliner before the party.",
+  "t": "Cô ấy kẻ mắt trước bữa tiệc."
+ },
+ {
+  "w": "tweezers",
+  "p": "n",
+  "i": "/ˈtwiːzərz/",
+  "m": "cái nhíp",
+  "e": "She used tweezers to shape her eyebrows.",
+  "t": "Cô ấy dùng nhíp để tỉa lông mày."
+ },
+ {
+  "w": "craze",
+  "p": "n",
+  "i": "/kreɪz/",
+  "m": "cơn sốt, trào lưu",
+  "e": "Bucket hats became the latest craze among teenagers.",
+  "t": "Mũ tai bèo trở thành trào lưu mới nhất trong giới trẻ."
+ },
+ {
+  "w": "skincare",
+  "p": "n",
+  "i": "/ˈskɪnkɛr/",
+  "m": "việc chăm sóc da",
+  "e": "Her skincare routine takes only five minutes.",
+  "t": "Quy trình chăm sóc da của cô ấy chỉ mất năm phút."
+ },
+ {
+  "w": "loafers",
+  "p": "n",
+  "i": "/ˈloʊfərz/",
+  "m": "giày lười",
+  "e": "He wore brown loafers without socks.",
+  "t": "Anh ấy đi giày lười màu nâu không tất."
+ },
+ {
+  "w": "hanger",
+  "p": "n",
+  "i": "/ˈhæŋər/",
+  "m": "móc treo quần áo",
+  "e": "Hang your shirt on a hanger so it won't wrinkle.",
+  "t": "Hãy treo áo sơ mi lên móc để nó không bị nhăn."
+ },
+ {
+  "w": "trench coat",
+  "p": "n",
+  "i": "/ˈtrɛntʃ koʊt/",
+  "m": "áo măng tô",
+  "e": "He looked stylish in his long trench coat.",
+  "t": "Anh ấy trông sành điệu trong chiếc áo măng tô dài."
+ },
+ {
+  "w": "slip on",
+  "p": "phr",
+  "i": "/slɪp ˈɑːn/",
+  "m": "xỏ vào, mặc vội",
+  "e": "I'll just slip on my shoes and meet you outside.",
+  "t": "Mình xỏ giày vào rồi gặp bạn ở ngoài nhé."
+ },
+ {
+  "w": "take in",
+  "p": "phr",
+  "i": "/teɪk ˈɪn/",
+  "m": "bóp (quần áo) cho vừa",
+  "e": "The tailor can take in the waist of these trousers.",
+  "t": "Thợ may có thể bóp eo chiếc quần này lại."
  }
 ]

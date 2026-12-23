@@ -135,5 +135,64 @@
     "m": "gươm (con dao hai lưỡi)"
    }
   ]
+ },
+ {
+  "title": "Discussion: Bias in Hiring Algorithms",
+  "vi": "Thảo luận: Thiên kiến trong thuật toán tuyển dụng",
+  "type": "discussion",
+  "sp": [
+   {
+    "n": "Tutor",
+    "g": "m"
+   },
+   {
+    "n": "Ngoc Anh",
+    "g": "f"
+   }
+  ],
+  "text": "A: Your essay plan on algorithmic hiring tools is promising, Ngoc Anh, but I'm a little concerned about your sources. B: Oh? I thought the vendor's white paper was quite thorough. A: Thorough, perhaps, but hardly [impartial]. A company selling the software has every incentive to downplay [algorithmic] bias. B: That's true. I suppose I took their claims of fairness rather [uncritically]. A: It happens to all of us. Have you looked at the independent audit published last year? B: I skimmed it. It found the system penalized applicants with career gaps, which [disproportionately] affects women. A: Precisely. And the developers couldn't explain why, because the model is essentially [inscrutable]. That lack of transparency deserves a section of its own. B: So I should restructure the essay around [opacity] and accountability rather than efficiency? A: I'd certainly foreground it, though be careful not to tip into blanket pessimism. The audit also suggests the bias can be [mitigated] with better training data. B: Right. So a nuanced conclusion, then. The technology isn't inherently [discriminatory], but deploying it without scrutiny is reckless.",
+  "tr": "A: Dàn ý bài luận của em về các công cụ tuyển dụng dựa trên thuật toán khá hứa hẹn, Ngọc Anh, nhưng tôi hơi lo về các nguồn tài liệu của em. B: Vậy ạ? Em tưởng sách trắng của nhà cung cấp khá kỹ lưỡng. A: Có thể kỹ lưỡng, nhưng khó mà khách quan. Một công ty bán phần mềm có đủ mọi động cơ để giảm nhẹ thiên kiến thuật toán. B: Đúng thật. Em nghĩ là em đã tiếp nhận những tuyên bố về tính công bằng của họ khá thiếu phản biện. A: Chuyện đó ai cũng từng gặp. Em đã xem bản kiểm toán độc lập công bố năm ngoái chưa? B: Em mới đọc lướt. Nó phát hiện hệ thống đánh giá thấp những ứng viên có khoảng nghỉ trong sự nghiệp, điều này ảnh hưởng đến phụ nữ một cách không tương xứng. A: Chính xác. Và các nhà phát triển không giải thích được tại sao, vì về cơ bản mô hình đó là một hộp đen khó hiểu. Sự thiếu minh bạch đó xứng đáng có một phần riêng. B: Vậy em nên tái cấu trúc bài luận xoay quanh sự thiếu minh bạch và trách nhiệm giải trình thay vì hiệu quả ạ? A: Tôi chắc chắn sẽ đặt nó lên hàng đầu, dù em nên cẩn thận đừng rơi vào sự bi quan một chiều. Bản kiểm toán cũng gợi ý rằng thiên kiến có thể được giảm thiểu nhờ dữ liệu huấn luyện tốt hơn. B: Vâng. Vậy là một kết luận có sắc thái. Bản thân công nghệ không mang tính phân biệt đối xử, nhưng triển khai nó mà không giám sát kỹ là liều lĩnh.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ɪmˈpɑrʃəl/",
+    "m": "khách quan, vô tư"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌælɡəˈrɪðmɪk/",
+    "m": "thuộc về thuật toán"
+   },
+   {
+    "p": "adv",
+    "i": "/ʌnˈkrɪtɪkli/",
+    "m": "một cách thiếu phản biện"
+   },
+   {
+    "p": "adv",
+    "i": "/ˌdɪsprəˈpɔrʃənətli/",
+    "m": "một cách không tương xứng"
+   },
+   {
+    "p": "adj",
+    "i": "/ɪnˈskrutəbəl/",
+    "m": "khó hiểu, bí ẩn"
+   },
+   {
+    "p": "n",
+    "i": "/oʊˈpæsəti/",
+    "m": "sự thiếu minh bạch"
+   },
+   {
+    "p": "v",
+    "i": "/ˈmɪtəˌɡeɪtɪd/",
+    "m": "được giảm thiểu"
+   },
+   {
+    "p": "adj",
+    "i": "/dɪˈskrɪmənəˌtɔri/",
+    "m": "mang tính phân biệt đối xử"
+   }
+  ]
  }
 ]

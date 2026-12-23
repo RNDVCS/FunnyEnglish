@@ -135,5 +135,59 @@
     "m": "hiệu quả"
    }
   ]
+ },
+ {
+  "title": "A Free Bus Pass for Dad",
+  "vi": "Thẻ xe buýt miễn phí cho bố",
+  "type": "enquiry",
+  "sp": [
+   {
+    "n": "Council Officer",
+    "g": "m"
+   },
+   {
+    "n": "Mai Linh",
+    "g": "f"
+   }
+  ],
+  "text": "A: Good morning, Eastwood Council, public services. How can I help? B: Hi, I'm calling about the free bus [pass] for older people. It's for my father. A: Of course. How old is he? B: He's sixty-seven. A: Then he can have one. Every [resident] over sixty-five can travel free of [charge] on local buses. B: That's great. How does he [apply]? A: He can fill in a form online, or visit our office on King Street. B: He isn't very good with computers. When are you open? A: Monday to Friday, from nine to five. B: And what [documents] does he need? A: Proof of [age], like his passport, and a recent bill with his address on it. Oh, and one passport photo. B: How long does it take? A: About two weeks. We'll [post] the pass to his home. B: Does it work on trains too? A: Only on local buses, I'm afraid. B: OK. Thanks for your help.",
+  "tr": "A: Chào buổi sáng, Hội đồng Eastwood, bộ phận dịch vụ công xin nghe. Tôi có thể giúp gì ạ? B: Chào anh, tôi gọi để hỏi về thẻ xe buýt miễn phí cho người cao tuổi. Thẻ này là cho bố tôi. A: Vâng. Ông bao nhiêu tuổi ạ? B: Bố tôi sáu mươi bảy tuổi. A: Vậy ông được cấp thẻ. Mọi cư dân trên sáu mươi lăm tuổi đều được đi xe buýt nội thành miễn phí. B: Tuyệt quá. Bố tôi nộp đơn thế nào ạ? A: Ông có thể điền mẫu đơn trên mạng, hoặc đến văn phòng của chúng tôi trên phố King. B: Bố tôi không giỏi dùng máy tính lắm. Văn phòng mở cửa khi nào ạ? A: Từ thứ Hai đến thứ Sáu, từ chín giờ đến năm giờ. B: Ông cần những giấy tờ gì ạ? A: Giấy tờ chứng minh tuổi, như hộ chiếu, và một hóa đơn gần đây có ghi địa chỉ. À, thêm một ảnh hộ chiếu nữa. B: Mất bao lâu ạ? A: Khoảng hai tuần. Chúng tôi sẽ gửi thẻ qua bưu điện đến nhà ông. B: Thẻ có dùng được trên tàu hỏa không ạ? A: Tiếc là chỉ dùng cho xe buýt nội thành thôi. B: Vâng. Cảm ơn anh đã giúp.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/pæs/",
+    "m": "thẻ đi xe"
+   },
+   {
+    "p": "n",
+    "i": "/ˈrɛzɪdənt/",
+    "m": "cư dân"
+   },
+   {
+    "p": "n",
+    "i": "/tʃɑrdʒ/",
+    "m": "phí (free of charge)"
+   },
+   {
+    "p": "v",
+    "i": "/əˈplaɪ/",
+    "m": "nộp đơn"
+   },
+   {
+    "p": "n",
+    "i": "/ˈdɑkjəmənts/",
+    "m": "giấy tờ"
+   },
+   {
+    "p": "n",
+    "i": "/eɪdʒ/",
+    "m": "tuổi"
+   },
+   {
+    "p": "v",
+    "i": "/poʊst/",
+    "m": "gửi qua bưu điện"
+   }
+  ]
  }
 ]

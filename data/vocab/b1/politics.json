@@ -478,5 +478,53 @@
   "m": "phù hiệu, huy hiệu",
   "e": "Every police officer wears a badge with their name.",
   "t": "Mỗi cảnh sát đều đeo một phù hiệu có tên của mình."
+ },
+ {
+  "w": "general",
+  "p": "adj",
+  "i": "/ˈdʒenərəl/",
+  "m": "chung, tổng (tổng tuyển cử)",
+  "e": "The general election will take place next spring.",
+  "t": "Cuộc tổng tuyển cử sẽ diễn ra vào mùa xuân tới."
+ },
+ {
+  "w": "call for",
+  "p": "phr",
+  "i": "/ˈkɔːl fɔːr/",
+  "m": "kêu gọi, đòi hỏi",
+  "e": "Many people call for stricter gun laws.",
+  "t": "Nhiều người kêu gọi luật súng nghiêm ngặt hơn."
+ },
+ {
+  "w": "break in",
+  "p": "phr",
+  "i": "/breɪk ˈɪn/",
+  "m": "đột nhập",
+  "e": "Thieves tried to break in through the window.",
+  "t": "Bọn trộm đã cố đột nhập qua cửa sổ."
+ },
+ {
+  "w": "permit",
+  "p": "v",
+  "i": "/pərˈmɪt/",
+  "m": "cho phép",
+  "e": "The law does not permit smoking in restaurants.",
+  "t": "Luật pháp không cho phép hút thuốc trong nhà hàng."
+ },
+ {
+  "w": "give in",
+  "p": "phr",
+  "i": "/ɡɪv ˈɪn/",
+  "m": "nhượng bộ, chịu thua",
+  "e": "The government refused to give in to the protesters.",
+  "t": "Chính phủ từ chối nhượng bộ những người biểu tình."
+ },
+ {
+  "w": "customs officer",
+  "p": "n",
+  "i": "/ˈkʌstəmz ˌɑːfɪsər/",
+  "m": "nhân viên hải quan",
+  "e": "The customs officer checked our bags carefully.",
+  "t": "Nhân viên hải quan kiểm tra hành lý của chúng tôi rất kỹ."
  }
 ]

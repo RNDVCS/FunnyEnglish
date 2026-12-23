@@ -318,5 +318,29 @@
   "m": "đối diện",
   "e": "The hotel is opposite the park.",
   "t": "Khách sạn ở đối diện công viên."
+ },
+ {
+  "w": "car park",
+  "p": "n",
+  "i": "/ˈkɑːr pɑːrk/",
+  "m": "bãi đỗ xe",
+  "e": "Dad leaves the car in the car park.",
+  "t": "Bố để xe ô tô ở bãi đỗ xe."
+ },
+ {
+  "w": "get back",
+  "p": "v",
+  "i": "/ˌɡet ˈbæk/",
+  "m": "trở về",
+  "e": "We get back from our holiday on Sunday.",
+  "t": "Chủ nhật này chúng tôi đi nghỉ về."
+ },
+ {
+  "w": "left-hand",
+  "p": "adj",
+  "i": "/ˈleft hænd/",
+  "m": "bên tay trái",
+  "e": "The bank is on the left-hand side.",
+  "t": "Ngân hàng ở phía bên tay trái."
  }
 ]

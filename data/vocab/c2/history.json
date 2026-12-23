@@ -478,5 +478,245 @@
   "m": "thuở xa xưa",
   "e": "In the days of yore, travelers crossed these mountains on horseback.",
   "t": "Thuở xa xưa, lữ khách vượt qua những ngọn núi này trên lưng ngựa."
+ },
+ {
+  "w": "crusade",
+  "p": "n",
+  "i": "/kruˈseɪd/",
+  "m": "cuộc thập tự chinh",
+  "e": "Thousands of knights set out on the crusade, but few returned.",
+  "t": "Hàng nghìn hiệp sĩ lên đường thập tự chinh, nhưng ít người trở về."
+ },
+ {
+  "w": "conquistador",
+  "p": "n",
+  "i": "/kɑnˈkistəˌdɔr/",
+  "m": "kẻ chinh phạt (người Tây Ban Nha)",
+  "e": "Each conquistador hoped to find gold and glory in the New World.",
+  "t": "Mỗi kẻ chinh phạt Tây Ban Nha đều mong tìm thấy vàng và vinh quang ở Tân Thế giới."
+ },
+ {
+  "w": "potentate",
+  "p": "n",
+  "i": "/ˈpoʊtənˌteɪt/",
+  "m": "vua chúa, kẻ cầm quyền tối cao",
+  "e": "The potentate ruled his vast kingdom from a marble palace.",
+  "t": "Vị quân vương cai trị vương quốc rộng lớn của mình từ một cung điện cẩm thạch."
+ },
+ {
+  "w": "dowager",
+  "p": "n",
+  "i": "/ˈdaʊədʒər/",
+  "m": "thái hậu, quả phụ quý tộc",
+  "e": "The dowager empress held real power behind the throne.",
+  "t": "Thái hậu nắm thực quyền đằng sau ngai vàng."
+ },
+ {
+  "w": "courtier",
+  "p": "n",
+  "i": "/ˈkɔrtiər/",
+  "m": "triều thần, cận thần",
+  "e": "Every courtier competed for the king's attention.",
+  "t": "Mọi cận thần đều tranh giành sự chú ý của nhà vua."
+ },
+ {
+  "w": "pretender",
+  "p": "n",
+  "i": "/prɪˈtɛndər/",
+  "m": "kẻ tự xưng có quyền kế vị",
+  "e": "The young pretender gathered an army to claim the crown.",
+  "t": "Kẻ tự xưng kế vị trẻ tuổi tập hợp một đội quân để đòi ngai vàng."
+ },
+ {
+  "w": "peasantry",
+  "p": "n",
+  "i": "/ˈpɛzəntri/",
+  "m": "giai cấp nông dân",
+  "e": "Heavy taxes drove the peasantry to the brink of revolt.",
+  "t": "Thuế nặng đã đẩy giai cấp nông dân đến bờ vực nổi dậy."
+ },
+ {
+  "w": "abolitionist",
+  "p": "n",
+  "i": "/ˌæbəˈlɪʃənɪst/",
+  "m": "người đấu tranh bãi bỏ chế độ nô lệ",
+  "e": "She was a fearless abolitionist who helped slaves escape.",
+  "t": "Bà là một người đấu tranh bãi nô gan dạ, từng giúp nô lệ trốn thoát."
+ },
+ {
+  "w": "centurion",
+  "p": "n",
+  "i": "/sɛnˈtʊriən/",
+  "m": "đội trưởng trong quân La Mã",
+  "e": "A Roman centurion commanded about eighty soldiers.",
+  "t": "Một đội trưởng La Mã chỉ huy khoảng tám mươi binh lính."
+ },
+ {
+  "w": "phalanx",
+  "p": "n",
+  "i": "/ˈfeɪˌlæŋks/",
+  "m": "đội hình bộ binh dày đặc (cổ đại)",
+  "e": "The Greek phalanx advanced slowly behind a wall of shields.",
+  "t": "Đội hình bộ binh Hy Lạp chậm rãi tiến lên sau một bức tường khiên."
+ },
+ {
+  "w": "battlements",
+  "p": "n",
+  "i": "/ˈbætəlmənts/",
+  "m": "tường thành có lỗ châu mai",
+  "e": "Archers fired down from the castle battlements.",
+  "t": "Cung thủ bắn xuống từ tường thành có lỗ châu mai của lâu đài."
+ },
+ {
+  "w": "bastion",
+  "p": "n",
+  "i": "/ˈbæstʃən/",
+  "m": "pháo đài, thành trì",
+  "e": "The fortress was the last bastion of the rebel army.",
+  "t": "Pháo đài là thành trì cuối cùng của quân nổi dậy."
+ },
+ {
+  "w": "catacomb",
+  "p": "n",
+  "i": "/ˈkætəˌkoʊm/",
+  "m": "hầm mộ dưới lòng đất",
+  "e": "Early Christians buried their dead in an underground catacomb.",
+  "t": "Những tín đồ Cơ Đốc thời kỳ đầu chôn cất người chết trong một hầm mộ dưới lòng đất."
+ },
+ {
+  "w": "embalm",
+  "p": "v",
+  "i": "/ɪmˈbɑm/",
+  "m": "ướp xác",
+  "e": "Ancient Egyptians would embalm the bodies of their kings.",
+  "t": "Người Ai Cập cổ đại thường ướp xác các vị vua của họ."
+ },
+ {
+  "w": "codex",
+  "p": "n",
+  "i": "/ˈkoʊˌdɛks/",
+  "m": "sách chép tay cổ",
+  "e": "The ancient codex was written on animal skin.",
+  "t": "Cuốn sách chép tay cổ được viết trên da động vật."
+ },
+ {
+  "w": "cuneiform",
+  "p": "n",
+  "i": "/kjuˈniəˌfɔrm/",
+  "m": "chữ hình nêm",
+  "e": "Scholars spent decades learning to read cuneiform.",
+  "t": "Các học giả mất hàng chục năm để học đọc chữ hình nêm."
+ },
+ {
+  "w": "antebellum",
+  "p": "adj",
+  "i": "/ˌæntiˈbɛləm/",
+  "m": "(thời) trước nội chiến Mỹ",
+  "e": "The family still lives in a grand antebellum mansion.",
+  "t": "Gia đình ấy vẫn sống trong một dinh thự đồ sộ xây từ trước thời nội chiến."
+ },
+ {
+  "w": "mythologize",
+  "p": "v",
+  "i": "/mɪˈθɑləˌdʒaɪz/",
+  "m": "thần thoại hóa",
+  "e": "Nations often mythologize the heroes of their wars of independence.",
+  "t": "Các quốc gia thường thần thoại hóa những anh hùng trong các cuộc chiến giành độc lập."
+ },
+ {
+  "w": "zealot",
+  "p": "n",
+  "i": "/ˈzɛlət/",
+  "m": "kẻ cuồng tín",
+  "e": "A religious zealot set fire to the ancient library.",
+  "t": "Một kẻ cuồng tín tôn giáo đã phóng hỏa thư viện cổ."
+ },
+ {
+  "w": "pantheon",
+  "p": "n",
+  "i": "/ˈpænθiˌɑn/",
+  "m": "hệ thống các vị thần",
+  "e": "Zeus ruled over the Greek pantheon from Mount Olympus.",
+  "t": "Thần Zeus cai quản các vị thần Hy Lạp từ đỉnh Olympus."
+ },
+ {
+  "w": "oracle",
+  "p": "n",
+  "i": "/ˈɔrəkəl/",
+  "m": "nhà tiên tri, nơi phán truyền lời sấm",
+  "e": "Kings traveled far to consult the oracle before going to war.",
+  "t": "Các vị vua lặn lội đường xa để hỏi nhà tiên tri trước khi ra trận."
+ },
+ {
+  "w": "tithe",
+  "p": "n",
+  "i": "/taɪð/",
+  "m": "thuế thập phân (nộp nhà thờ)",
+  "e": "Peasants had to pay a tithe to the church every year.",
+  "t": "Nông dân phải nộp thuế thập phân cho nhà thờ hằng năm."
+ },
+ {
+  "w": "privateer",
+  "p": "n",
+  "i": "/ˌpraɪvəˈtɪr/",
+  "m": "hải tặc được nhà nước cấp phép",
+  "e": "The queen secretly rewarded the privateer for raiding enemy ships.",
+  "t": "Nữ hoàng bí mật ban thưởng cho tên hải tặc được cấp phép vì đã cướp tàu địch."
+ },
+ {
+  "w": "heraldry",
+  "p": "n",
+  "i": "/ˈhɛrəldri/",
+  "m": "huy hiệu học, nghệ thuật huy hiệu",
+  "e": "Lions and eagles were popular symbols in medieval heraldry.",
+  "t": "Sư tử và đại bàng là những biểu tượng phổ biến trong huy hiệu thời trung cổ."
+ },
+ {
+  "w": "scepter",
+  "p": "n",
+  "i": "/ˈsɛptər/",
+  "m": "quyền trượng",
+  "e": "The king held a golden scepter during the coronation.",
+  "t": "Nhà vua cầm cây quyền trượng bằng vàng trong lễ đăng quang."
+ },
+ {
+  "w": "jester",
+  "p": "n",
+  "i": "/ˈdʒɛstər/",
+  "m": "anh hề cung đình",
+  "e": "Only the court jester dared to mock the king.",
+  "t": "Chỉ có anh hề cung đình mới dám chế giễu nhà vua."
+ },
+ {
+  "w": "troubadour",
+  "p": "n",
+  "i": "/ˈtrubəˌdɔr/",
+  "m": "người hát rong thời trung cổ",
+  "e": "A wandering troubadour sang of love and chivalry.",
+  "t": "Một người hát rong lang thang ca ngợi tình yêu và tinh thần hiệp sĩ."
+ },
+ {
+  "w": "battering ram",
+  "p": "phr",
+  "i": "/ˈbætərɪŋ ˌræm/",
+  "m": "cây phá thành",
+  "e": "Soldiers used a battering ram to smash the city gates.",
+  "t": "Binh lính dùng cây phá thành để đập vỡ cổng thành."
+ },
+ {
+  "w": "coat of arms",
+  "p": "phr",
+  "i": "/ˌkoʊt əv ˈɑrmz/",
+  "m": "huy hiệu gia tộc",
+  "e": "The family coat of arms is carved above the door.",
+  "t": "Huy hiệu gia tộc được chạm khắc phía trên cửa."
+ },
+ {
+  "w": "town crier",
+  "p": "phr",
+  "i": "/ˌtaʊn ˈkraɪər/",
+  "m": "người rao tin (thời xưa)",
+  "e": "The town crier announced the news in the market square.",
+  "t": "Người rao tin loan báo tin tức ở quảng trường chợ."
  }
 ]

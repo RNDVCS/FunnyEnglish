@@ -135,5 +135,68 @@
     "m": "tận tâm, có ý thức"
    }
   ]
+ },
+ {
+  "title": "Discussion: Evaluating an Airline's Offsetting Claims",
+  "vi": "Thảo luận: Đánh giá tuyên bố bù trừ khí thải của một hãng bay",
+  "type": "discussion",
+  "sp": [
+   {
+    "n": "Tutor",
+    "g": "f"
+   },
+   {
+    "n": "Jake",
+    "g": "m"
+   },
+   {
+    "n": "Thao",
+    "g": "f"
+   }
+  ],
+  "text": "A: So, how's the case study on corporate carbon offsetting coming along? B: Reasonably well, though we've hit a snag. The airline claims it's on track for net zero, but its figures rely almost entirely on [offsetting] rather than actual cuts. C: Which is why I think we should frame the whole thing as [greenwashing]. Most of the forestry projects it funds are unverified. A: That's a strong claim. Can you substantiate it, or are you relying on campaign groups? C: Partly campaign groups, I admit. But a peer-reviewed study found that many protected forests would never have been felled anyway, so the supposed savings are [illusory]. B: I'm not convinced we can [extrapolate] from one study to every scheme, though. Some projects do deliver genuine carbon [sequestration]. A: Jake makes a fair point. A balanced assessment would acknowledge that, while still interrogating the airline's [methodology]. C: So rather than condemning offsets outright, we evaluate how rigorously each claim is audited? A: Exactly. And do consider the [precautionary] principle. If the benefits are uncertain, should offsets justify continued emissions at all? B: That could be our conclusion, actually. Offsets as a supplement, never a [substitute].",
+  "tr": "A: Thế bài nghiên cứu tình huống về việc bù trừ các-bon của doanh nghiệp tiến triển thế nào rồi? B: Khá ổn ạ, dù bọn em gặp một trở ngại. Hãng hàng không tuyên bố họ đang đi đúng lộ trình đạt phát thải ròng bằng không, nhưng số liệu của họ gần như hoàn toàn dựa vào bù trừ chứ không phải cắt giảm thực sự. C: Đó là lý do em nghĩ chúng ta nên trình bày toàn bộ vấn đề như một trường hợp tẩy xanh. Phần lớn các dự án lâm nghiệp mà họ tài trợ đều chưa được kiểm chứng. A: Đó là một khẳng định mạnh. Em có chứng minh được không, hay em đang dựa vào các nhóm vận động? C: Em thừa nhận một phần là dựa vào các nhóm vận động. Nhưng một nghiên cứu đã qua bình duyệt phát hiện rằng nhiều khu rừng được bảo vệ vốn dĩ sẽ không bao giờ bị chặt, nên khoản cắt giảm được cho là có ấy chỉ là ảo tưởng. B: Nhưng tớ không tin là chúng ta có thể suy rộng từ một nghiên cứu ra mọi chương trình. Một số dự án thực sự giúp hấp thụ các-bon. A: Jake nói có lý đấy. Một đánh giá cân bằng sẽ thừa nhận điều đó, đồng thời vẫn chất vấn phương pháp luận của hãng bay. C: Vậy thay vì lên án thẳng thừng việc bù trừ, chúng ta đánh giá mức độ nghiêm ngặt trong việc kiểm toán từng tuyên bố ạ? A: Chính xác. Và hãy cân nhắc nguyên tắc phòng ngừa. Nếu lợi ích còn chưa chắc chắn thì liệu có nên dùng bù trừ để biện minh cho việc tiếp tục phát thải không? B: Thực ra đó có thể là kết luận của bọn em. Bù trừ chỉ là phần bổ sung, không bao giờ là thứ thay thế.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈɔfˌsɛtɪŋ/",
+    "m": "sự bù trừ (khí thải)"
+   },
+   {
+    "p": "n",
+    "i": "/ˈɡrinˌwɑʃɪŋ/",
+    "m": "tẩy xanh, quảng bá xanh giả"
+   },
+   {
+    "p": "adj",
+    "i": "/ɪˈlusəri/",
+    "m": "hão huyền, ảo tưởng"
+   },
+   {
+    "p": "v",
+    "i": "/ɪkˈstræpəˌleɪt/",
+    "m": "suy rộng, ngoại suy"
+   },
+   {
+    "p": "n",
+    "i": "/ˌsikwəˈstreɪʃən/",
+    "m": "sự hấp thụ, lưu giữ (các-bon)"
+   },
+   {
+    "p": "n",
+    "i": "/ˌmɛθəˈdɑlədʒi/",
+    "m": "phương pháp luận"
+   },
+   {
+    "p": "adj",
+    "i": "/prɪˈkɔʃəˌnɛri/",
+    "m": "phòng ngừa"
+   },
+   {
+    "p": "n",
+    "i": "/ˈsʌbstəˌtut/",
+    "m": "thứ thay thế"
+   }
+  ]
  }
 ]

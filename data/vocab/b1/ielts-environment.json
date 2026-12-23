@@ -318,5 +318,29 @@
   "m": "nước đóng chai",
   "e": "Buying bottled water creates a lot of plastic waste.",
   "t": "Việc mua nước đóng chai tạo ra rất nhiều rác thải nhựa."
+ },
+ {
+  "w": "farming",
+  "p": "n",
+  "i": "/ˈfɑːrmɪŋ/",
+  "m": "nghề nông, canh tác",
+  "e": "Modern farming uses a lot of water and chemicals.",
+  "t": "Nông nghiệp hiện đại sử dụng rất nhiều nước và hóa chất."
+ },
+ {
+  "w": "bottle bank",
+  "p": "n",
+  "i": "/ˈbɑːtəl bæŋk/",
+  "m": "thùng thu gom chai lọ tái chế",
+  "e": "Take your empty jars to the bottle bank.",
+  "t": "Hãy mang những lọ thủy tinh rỗng đến thùng thu gom tái chế."
+ },
+ {
+  "w": "recycled",
+  "p": "adj",
+  "i": "/ˌriːˈsaɪkəld/",
+  "m": "được tái chế",
+  "e": "These shopping bags are made from recycled paper.",
+  "t": "Những chiếc túi mua sắm này được làm từ giấy tái chế."
  }
 ]

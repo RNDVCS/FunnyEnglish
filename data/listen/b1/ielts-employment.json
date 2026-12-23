@@ -140,5 +140,64 @@
     "m": "hợp đồng"
    }
   ]
+ },
+ {
+  "title": "Asking About a Summer Job",
+  "vi": "Hỏi về công việc làm thêm mùa hè",
+  "type": "enquiry",
+  "sp": [
+   {
+    "n": "Helen",
+    "g": "f"
+   },
+   {
+    "n": "Quan",
+    "g": "m"
+   }
+  ],
+  "text": "A: Good afternoon, Sunny Days Summer Camp, Helen speaking. B: Hello, I'm calling about the [part-time] job I saw advertised online. A: Ah yes, the activity leader position. Are you a student? B: Yes, I'm in my second year at university. A: Great. The job runs from the first of July to the end of August. You'd work four days a week, from nine to three. B: What would I have to do? A: You'd [organize] games and sports for children aged eight to twelve. B: That sounds fun. How much does it [pay]? A: Twelve dollars an hour, and lunch is [included]. B: Do I need any special [qualifications]? A: A first aid [certificate] would be useful, but we can give you [training]. B: OK. How do I apply? A: Just email your [resume] to helen at sunnydays dot com before Friday. B: Thank you. I'll do it tonight.",
+  "tr": "A: Chào buổi chiều, Trại hè Sunny Days, Helen xin nghe. B: Chào chị, tôi gọi về công việc bán thời gian tôi thấy quảng cáo trên mạng. A: À vâng, vị trí trưởng nhóm hoạt động. Bạn là sinh viên à? B: Vâng, tôi đang học năm hai đại học. A: Tốt quá. Công việc kéo dài từ mùng một tháng Bảy đến cuối tháng Tám. Bạn sẽ làm bốn ngày một tuần, từ chín giờ đến ba giờ. B: Tôi sẽ phải làm những việc gì ạ? A: Bạn sẽ tổ chức trò chơi và thể thao cho trẻ em từ tám đến mười hai tuổi. B: Nghe vui đấy. Lương thế nào ạ? A: Mười hai đô la một giờ, và được bao bữa trưa. B: Tôi có cần bằng cấp đặc biệt nào không? A: Có chứng chỉ sơ cứu thì sẽ có ích, nhưng chúng tôi có thể đào tạo cho bạn. B: Vâng. Tôi nộp đơn thế nào ạ? A: Bạn chỉ cần gửi sơ yếu lý lịch qua email đến helen a còng sunnydays chấm com trước thứ Sáu. B: Cảm ơn chị. Tối nay tôi sẽ gửi.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˈpɑrtˌtaɪm/",
+    "m": "bán thời gian"
+   },
+   {
+    "p": "v",
+    "i": "/ˈɔrɡəˌnaɪz/",
+    "m": "tổ chức"
+   },
+   {
+    "p": "v",
+    "i": "/peɪ/",
+    "m": "trả lương"
+   },
+   {
+    "p": "v",
+    "i": "/ɪnˈkludɪd/",
+    "m": "được bao gồm"
+   },
+   {
+    "p": "n",
+    "i": "/ˌkwɑləfəˈkeɪʃənz/",
+    "m": "bằng cấp, chứng chỉ"
+   },
+   {
+    "p": "n",
+    "i": "/sərˈtɪfɪkət/",
+    "m": "giấy chứng nhận"
+   },
+   {
+    "p": "n",
+    "i": "/ˈtreɪnɪŋ/",
+    "m": "sự đào tạo"
+   },
+   {
+    "p": "n",
+    "i": "/ˈrɛzəˌmeɪ/",
+    "m": "sơ yếu lý lịch"
+   }
+  ]
  }
 ]

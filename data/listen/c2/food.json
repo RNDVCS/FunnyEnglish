@@ -194,5 +194,64 @@
     "m": "bảo vệ"
    }
   ]
+ },
+ {
+  "title": "Fourteen Courses and Still Hungry",
+  "vi": "Mười bốn món mà vẫn đói",
+  "type": "conversation",
+  "sp": [
+   {
+    "n": "Sophie",
+    "g": "f"
+   },
+   {
+    "n": "Khoa",
+    "g": "m"
+   }
+  ],
+  "text": "A: Well, that was quite an experience. Fourteen courses and I'm still [peckish]. B: I did warn you. When the menu describes a single radish as a meditation on the seasons, you know you're in for a long evening. A: To be fair, the scallop was [sublime]. Perfectly [seared], and the sauce was wonderfully [piquant]. B: Granted. But the foam that followed was utterly [insipid], and the dessert was so [cloying] I could barely finish it. A: You did manage to [polish] off my portion as well, if I remember rightly. B: Purely out of politeness. Besides, at those prices, leaving anything on the plate felt like a moral failing. A: Ah, so that's what's really bothering you. It's the bill, isn't it? B: Let's just say I've had far more [sumptuous] meals at my grandmother's for a fraction of the cost. A: Nobody's disputing your grandmother's cooking. Shall we grab a bowl of noodles on the way home, then? B: Now that's the most sensible suggestion I've heard all night.",
+  "tr": "A: Chà, đúng là một trải nghiệm đáng nhớ. Mười bốn món mà mình vẫn hơi đói. B: Mình đã cảnh báo cậu rồi mà. Khi thực đơn mô tả một củ cải đơn lẻ là sự chiêm nghiệm về các mùa trong năm thì cậu biết buổi tối sẽ dài lắm. A: Công bằng mà nói thì món sò điệp tuyệt hảo. Áp chảo xém mặt hoàn hảo, còn nước sốt thì đậm đà cay nồng tuyệt vời. B: Công nhận. Nhưng món bọt ngay sau đó thì nhạt nhẽo hết sức, còn món tráng miệng ngọt ngấy đến mức mình gần như không ăn nổi. A: Nếu mình nhớ không nhầm thì cậu còn ăn sạch luôn phần của mình đấy. B: Hoàn toàn là vì phép lịch sự. Với lại, với cái giá đó, để thừa thứ gì trên đĩa cũng thấy như một lỗi lầm đạo đức. A: À, hóa ra đó mới là điều làm cậu khó chịu. Là cái hóa đơn, đúng không? B: Cứ cho là mình từng ăn những bữa thịnh soạn hơn nhiều ở nhà bà mình mà chỉ tốn một phần nhỏ số tiền đó. A: Chẳng ai tranh cãi về tài nấu nướng của bà cậu cả. Vậy trên đường về mình ghé ăn bát mì nhé? B: Đó là gợi ý hợp lý nhất mình nghe được cả tối nay.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˈpɛkɪʃ/",
+    "m": "hơi đói"
+   },
+   {
+    "p": "adj",
+    "i": "/səˈblaɪm/",
+    "m": "tuyệt hảo"
+   },
+   {
+    "p": "adj",
+    "i": "/sɪrd/",
+    "m": "được áp chảo xém mặt"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈpikənt/",
+    "m": "đậm đà, cay nồng"
+   },
+   {
+    "p": "adj",
+    "i": "/ɪnˈsɪpɪd/",
+    "m": "nhạt nhẽo"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈklɔɪɪŋ/",
+    "m": "ngọt ngấy"
+   },
+   {
+    "p": "v",
+    "i": "/ˈpɑlɪʃ/",
+    "m": "ăn sạch (polish off)"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈsʌmptʃuəs/",
+    "m": "thịnh soạn, xa hoa"
+   }
+  ]
  }
 ]

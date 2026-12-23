@@ -310,5 +310,29 @@
   "m": "người gác cửa",
   "e": "The doorman opened the hotel door for us.",
   "t": "Người gác cửa mở cửa khách sạn cho chúng tôi."
+ },
+ {
+  "w": "footballer",
+  "p": "n",
+  "i": "/ˈfʊtˌbɔːlɚ/",
+  "m": "cầu thủ bóng đá",
+  "e": "My cousin wants to be a footballer.",
+  "t": "Anh họ tôi muốn trở thành cầu thủ bóng đá."
+ },
+ {
+  "w": "farmhand",
+  "p": "n",
+  "i": "/ˈfɑːrmˌhænd/",
+  "m": "người làm công ở trang trại",
+  "e": "The farmhand feeds the cows every morning.",
+  "t": "Người làm công cho bò ăn mỗi sáng."
+ },
+ {
+  "w": "workweek",
+  "p": "n",
+  "i": "/ˈwɝːkˌwiːk/",
+  "m": "tuần làm việc",
+  "e": "My workweek is from Monday to Friday.",
+  "t": "Tuần làm việc của tôi từ thứ Hai đến thứ Sáu."
  }
 ]

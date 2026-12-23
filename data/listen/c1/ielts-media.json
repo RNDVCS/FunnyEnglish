@@ -140,5 +140,69 @@
     "m": "giật gân"
    }
   ]
+ },
+ {
+  "title": "Measuring Bias in Protest Coverage",
+  "vi": "Đo lường sự thiên lệch khi đưa tin biểu tình",
+  "type": "discussion",
+  "sp": [
+   {
+    "n": "Tutor",
+    "g": "m"
+   },
+   {
+    "n": "Hana",
+    "g": "f"
+   }
+  ],
+  "text": "A: So, Hana, you're analyzing how three newspapers covered the climate protests. How are you measuring bias? B: I'm counting how often each paper uses negative words in its headlines, like chaos or disruption, compared with neutral ones. A: That's a sensible start, but word counts alone can be [misleading]. A neutral headline can still frame the story negatively. B: Good point. Maybe I should also look at which [sources] they quote. If one paper only interviews police and angry commuters, that's revealing. A: Exactly. And what about images? Photos can be just as [persuasive] as words. B: I hadn't considered that. Though it would make the analysis much more [subjective]. A: It would, which is why you'd need clear [categories] decided in advance. Ideally, ask a classmate to code a sample independently, then compare results. B: To check that the coding is [consistent]? A: Precisely. It makes your findings far more [defensible]. B: Should I include online comments too? A: I'd [steer] clear of those. They reflect readers, not editorial decisions, and they'd make the project unmanageable. B: That makes sense. I'll [narrow] my focus to headlines, sources and images.",
+  "tr": "A: Vậy Hana, em đang phân tích cách ba tờ báo đưa tin về các cuộc biểu tình vì khí hậu. Em đo lường sự thiên lệch như thế nào? B: Em đếm xem mỗi tờ báo dùng các từ tiêu cực trong tiêu đề, như hỗn loạn hay gián đoạn, thường xuyên thế nào so với các từ trung lập. A: Khởi đầu như vậy là hợp lý, nhưng chỉ đếm từ có thể gây hiểu lầm. Một tiêu đề trung lập vẫn có thể định hướng câu chuyện theo chiều tiêu cực. B: Ý hay ạ. Có lẽ em cũng nên xem họ trích dẫn những nguồn tin nào. Nếu một tờ chỉ phỏng vấn cảnh sát và những người đi làm đang bực tức, thì điều đó đã nói lên nhiều điều. A: Chính xác. Còn hình ảnh thì sao? Ảnh cũng có sức thuyết phục không kém lời văn. B: Em chưa nghĩ đến điều đó. Nhưng như vậy sẽ khiến việc phân tích chủ quan hơn nhiều. A: Đúng vậy, nên em cần có các hạng mục rõ ràng được xác định từ trước. Lý tưởng nhất là nhờ một bạn cùng lớp mã hóa độc lập một mẫu, rồi so sánh kết quả. B: Để kiểm tra xem việc mã hóa có nhất quán không ạ? A: Chính xác. Điều đó khiến kết quả của em dễ bảo vệ hơn nhiều. B: Em có nên đưa cả bình luận trên mạng vào không? A: Tôi sẽ tránh xa những thứ đó. Chúng phản ánh độc giả, chứ không phải quyết định biên tập, và sẽ khiến dự án vượt khỏi tầm kiểm soát. B: Hợp lý ạ. Em sẽ thu hẹp trọng tâm vào tiêu đề, nguồn tin và hình ảnh.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/mɪsˈlidɪŋ/",
+    "m": "gây hiểu lầm"
+   },
+   {
+    "p": "n",
+    "i": "/ˈsɔrsɪz/",
+    "m": "nguồn tin"
+   },
+   {
+    "p": "adj",
+    "i": "/pərˈsweɪsɪv/",
+    "m": "có sức thuyết phục"
+   },
+   {
+    "p": "adj",
+    "i": "/səbˈdʒɛktɪv/",
+    "m": "chủ quan"
+   },
+   {
+    "p": "n",
+    "i": "/ˈkætəˌɡɔriz/",
+    "m": "hạng mục, phạm trù"
+   },
+   {
+    "p": "adj",
+    "i": "/kənˈsɪstənt/",
+    "m": "nhất quán"
+   },
+   {
+    "p": "adj",
+    "i": "/dɪˈfɛnsəbəl/",
+    "m": "có thể bảo vệ được"
+   },
+   {
+    "p": "v",
+    "i": "/stɪr/",
+    "m": "lái (tránh xa)"
+   },
+   {
+    "p": "v",
+    "i": "/ˈnæroʊ/",
+    "m": "thu hẹp"
+   }
+  ]
  }
 ]

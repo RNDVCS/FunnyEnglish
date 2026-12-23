@@ -179,5 +179,69 @@
     "m": "tổ tiên, ông cha"
    }
   ]
+ },
+ {
+  "title": "Interview: The Hero Who Never Was",
+  "vi": "Phỏng vấn: Người anh hùng chưa từng tồn tại",
+  "type": "interview",
+  "sp": [
+   {
+    "n": "Presenter",
+    "g": "m"
+   },
+   {
+    "n": "Eleanor Vance",
+    "g": "f"
+   }
+  ],
+  "text": "A: Eleanor Vance, your new book sets out to [debunk] a story that almost every schoolchild knows. Why pick that particular fight? B: Because it's a wonderful story and, as far as I can tell, entirely [apocryphal]. There's no contemporary source for it at all, and the earliest version appears two centuries after the event. A: So where did it come from? B: A nineteenth-century chronicler with a flair for drama. He wanted a hero, so he invented one, and later historians copied him without checking the [provenance] of his claims. A: Some critics accuse you of [revisionism] for its own sake. B: I'd dispute that. Questioning received wisdom isn't the same as rewriting the past to suit an agenda, and my aim is simply to separate [lore] from evidence. A: But don't myths serve a purpose? They [foster] a sense of shared identity. B: They certainly do. But a nation that [venerates] a fiction can end up ignoring the far more interesting truth. A: Which is? B: That real people, ordinary [forebears] with no statues, did the hard work. They deserve to be remembered by [posterity] too.",
+  "tr": "A: Eleanor Vance, cuốn sách mới của bà nhằm vạch trần một câu chuyện mà hầu như học sinh nào cũng biết. Tại sao bà lại chọn cuộc chiến đó? B: Vì đó là một câu chuyện tuyệt vời và, theo những gì tôi tìm hiểu được, hoàn toàn là ngụy tạo. Không hề có nguồn tư liệu nào cùng thời, và phiên bản sớm nhất xuất hiện hai thế kỷ sau sự kiện. A: Vậy nó bắt nguồn từ đâu? B: Từ một người chép sử thế kỷ mười chín có khiếu kịch tính. Ông ta muốn có một người anh hùng nên đã bịa ra một người, và các sử gia về sau chép lại mà không kiểm tra nguồn gốc những khẳng định của ông. A: Một số nhà phê bình cáo buộc bà xét lại lịch sử chỉ để xét lại. B: Tôi phản đối điều đó. Đặt câu hỏi với những hiểu biết được thừa nhận không giống với viết lại quá khứ để phục vụ một mục đích, và mục tiêu của tôi chỉ là tách truyền thuyết khỏi bằng chứng. A: Nhưng chẳng phải huyền thoại cũng có tác dụng sao? Chúng nuôi dưỡng cảm giác về một bản sắc chung. B: Chắc chắn là có. Nhưng một dân tộc tôn sùng một điều hư cấu có thể rốt cuộc bỏ qua sự thật thú vị hơn nhiều. A: Sự thật đó là gì? B: Rằng những con người thật, những tiền nhân bình thường không có tượng đài, mới là người làm nên việc khó. Họ cũng xứng đáng được hậu thế ghi nhớ.",
+  "g": [
+   {
+    "p": "v",
+    "i": "/dɪˈbʌŋk/",
+    "m": "vạch trần, bác bỏ"
+   },
+   {
+    "p": "adj",
+    "i": "/əˈpɑkrəfəl/",
+    "m": "ngụy tạo, không xác thực"
+   },
+   {
+    "p": "n",
+    "i": "/ˈprɑvənəns/",
+    "m": "nguồn gốc"
+   },
+   {
+    "p": "n",
+    "i": "/rɪˈvɪʒəˌnɪzəm/",
+    "m": "chủ nghĩa xét lại"
+   },
+   {
+    "p": "n",
+    "i": "/lɔr/",
+    "m": "truyền thuyết, giai thoại"
+   },
+   {
+    "p": "v",
+    "i": "/ˈfɔstər/",
+    "m": "nuôi dưỡng, vun đắp"
+   },
+   {
+    "p": "v",
+    "i": "/ˈvɛnəˌreɪts/",
+    "m": "tôn sùng"
+   },
+   {
+    "p": "n",
+    "i": "/ˈfɔrˌbɛrz/",
+    "m": "tổ tiên, tiền nhân"
+   },
+   {
+    "p": "n",
+    "i": "/pɑˈstɛrəti/",
+    "m": "hậu thế"
+   }
+  ]
  }
 ]

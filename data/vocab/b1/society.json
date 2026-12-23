@@ -478,5 +478,37 @@
   "m": "quận, khu vực",
   "e": "Many poor families live in this district of the city.",
   "t": "Nhiều gia đình nghèo sống ở quận này của thành phố."
+ },
+ {
+  "w": "individual",
+  "p": "adj",
+  "i": "/ˌɪndəˈvɪdʒuəl/",
+  "m": "riêng, từng (cá nhân)",
+  "e": "Every individual citizen has the right to vote.",
+  "t": "Mỗi công dân đều có quyền bỏ phiếu."
+ },
+ {
+  "w": "hand out",
+  "p": "phr",
+  "i": "/hænd ˈaʊt/",
+  "m": "phân phát",
+  "e": "Volunteers hand out free food to homeless people.",
+  "t": "Các tình nguyện viên phát thức ăn miễn phí cho người vô gia cư."
+ },
+ {
+  "w": "prayer",
+  "p": "n",
+  "i": "/prer/",
+  "m": "lời cầu nguyện",
+  "e": "She says a prayer before every meal.",
+  "t": "Cô ấy đọc lời cầu nguyện trước mỗi bữa ăn."
+ },
+ {
+  "w": "social",
+  "p": "adj",
+  "i": "/ˈsoʊʃəl/",
+  "m": "(thuộc) xã hội",
+  "e": "Poverty is a serious social problem.",
+  "t": "Nghèo đói là một vấn đề xã hội nghiêm trọng."
  }
 ]

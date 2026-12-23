@@ -179,5 +179,64 @@
     "m": "khuyên, giới thiệu"
    }
   ]
+ },
+ {
+  "title": "Closing the Old Quarter to Cars",
+  "vi": "Cấm ô tô vào khu phố cổ",
+  "type": "interview",
+  "sp": [
+   {
+    "n": "Host",
+    "g": "f"
+   },
+   {
+    "n": "Councilor Hai",
+    "g": "m"
+   }
+  ],
+  "text": "A: The city council has voted to close the Old Quarter to cars every weekend from next month. With me is Councilor Hai, who [proposed] the plan. Why do it? B: Air pollution in the center is dangerous, and the streets are too crowded to walk safely. We want to give the space back to people. A: Shop owners say they'll lose customers. Did you [consult] them? B: We did. We held six public meetings, and the [majority] of residents supported the idea. A: But the [opposition] says the vote was rushed. B: I disagree. The plan was a key promise in our [campaign], and voters elected us on it. A: What happens to drivers who ignore the ban? B: They'll be fined. But for the first month, police will simply [warn] them. A: And if it fails? B: We'll [review] it after six months and publish the results. A: Some critics claim you're only doing this to win [re-election]. B: That's simply not true. This is about our children's health.",
+  "tr": "A: Hội đồng thành phố vừa bỏ phiếu cấm ô tô vào khu phố cổ vào mỗi cuối tuần, bắt đầu từ tháng sau. Cùng tôi hôm nay là ủy viên hội đồng Hải, người đã đề xuất kế hoạch này. Vì sao lại làm vậy? B: Ô nhiễm không khí ở trung tâm đang ở mức nguy hiểm, và đường phố quá đông đúc để đi bộ an toàn. Chúng tôi muốn trả lại không gian cho người dân. A: Các chủ cửa hàng nói họ sẽ mất khách. Ông có hỏi ý kiến họ không? B: Có. Chúng tôi đã tổ chức sáu cuộc họp công khai, và đa số cư dân ủng hộ ý tưởng này. A: Nhưng phe đối lập nói cuộc bỏ phiếu đã diễn ra quá vội vàng. B: Tôi không đồng ý. Kế hoạch này là một lời hứa chủ chốt trong chiến dịch tranh cử của chúng tôi, và cử tri đã bầu chúng tôi vì điều đó. A: Điều gì sẽ xảy ra với những tài xế phớt lờ lệnh cấm? B: Họ sẽ bị phạt. Nhưng trong tháng đầu tiên, cảnh sát sẽ chỉ nhắc nhở họ. A: Còn nếu kế hoạch thất bại thì sao? B: Chúng tôi sẽ xem xét lại sau sáu tháng và công bố kết quả. A: Một số người chỉ trích cho rằng ông làm vậy chỉ để tái đắc cử. B: Điều đó hoàn toàn không đúng. Đây là vì sức khỏe của con em chúng ta.",
+  "g": [
+   {
+    "p": "v",
+    "i": "/prəˈpoʊzd/",
+    "m": "đề xuất"
+   },
+   {
+    "p": "v",
+    "i": "/kənˈsʌlt/",
+    "m": "hỏi ý kiến"
+   },
+   {
+    "p": "n",
+    "i": "/məˈdʒɔrəti/",
+    "m": "đa số"
+   },
+   {
+    "p": "n",
+    "i": "/ˌɑpəˈzɪʃən/",
+    "m": "phe đối lập"
+   },
+   {
+    "p": "n",
+    "i": "/kæmˈpeɪn/",
+    "m": "chiến dịch tranh cử"
+   },
+   {
+    "p": "v",
+    "i": "/wɔrn/",
+    "m": "cảnh cáo, nhắc nhở"
+   },
+   {
+    "p": "v",
+    "i": "/rɪˈvju/",
+    "m": "xem xét lại"
+   },
+   {
+    "p": "n",
+    "i": "/ˌriɪˈlɛkʃən/",
+    "m": "sự tái đắc cử"
+   }
+  ]
  }
 ]

@@ -478,5 +478,245 @@
   "m": "tội cố ý gây hỏa hoạn",
   "e": "The man was charged with arson after the warehouse fire.",
   "t": "Người đàn ông bị buộc tội cố ý gây hỏa hoạn sau vụ cháy nhà kho."
+ },
+ {
+  "w": "socialism",
+  "p": "n",
+  "i": "/ˈsoʊʃəlɪzəm/",
+  "m": "chủ nghĩa xã hội",
+  "e": "Socialism aims to share wealth more equally among citizens.",
+  "t": "Chủ nghĩa xã hội hướng tới việc chia sẻ của cải công bằng hơn giữa các công dân."
+ },
+ {
+  "w": "extremist",
+  "p": "n",
+  "i": "/ɪkˈstriːmɪst/",
+  "m": "kẻ cực đoan",
+  "e": "Police arrested an extremist who was planning an attack.",
+  "t": "Cảnh sát đã bắt giữ một kẻ cực đoan đang lên kế hoạch tấn công."
+ },
+ {
+  "w": "liberty",
+  "p": "n",
+  "i": "/ˈlɪbərti/",
+  "m": "sự tự do",
+  "e": "Many people died fighting for liberty and democracy.",
+  "t": "Nhiều người đã hy sinh khi chiến đấu vì tự do và dân chủ."
+ },
+ {
+  "w": "communist",
+  "p": "n",
+  "i": "/ˈkɑːmjənɪst/",
+  "m": "người cộng sản",
+  "e": "His grandfather was a communist who fought in the war.",
+  "t": "Ông nội anh ấy là một người cộng sản từng chiến đấu trong chiến tranh."
+ },
+ {
+  "w": "moderate",
+  "p": "adj",
+  "i": "/ˈmɑːdərət/",
+  "m": "ôn hòa (về chính trị)",
+  "e": "Voters prefer moderate politicians to extreme ones.",
+  "t": "Cử tri thích các chính trị gia ôn hòa hơn những người cực đoan."
+ },
+ {
+  "w": "anarchy",
+  "p": "n",
+  "i": "/ˈænərki/",
+  "m": "tình trạng vô chính phủ",
+  "e": "After the government collapsed, the country fell into anarchy.",
+  "t": "Sau khi chính phủ sụp đổ, đất nước rơi vào tình trạng vô chính phủ."
+ },
+ {
+  "w": "councilor",
+  "p": "n",
+  "i": "/ˈkaʊnsələr/",
+  "m": "ủy viên hội đồng (địa phương)",
+  "e": "The local councilor promised to repair the roads.",
+  "t": "Ủy viên hội đồng địa phương hứa sẽ sửa chữa các con đường."
+ },
+ {
+  "w": "recount",
+  "p": "n",
+  "i": "/ˈriːkaʊnt/",
+  "m": "việc kiểm phiếu lại",
+  "e": "The result was so close that a recount was ordered.",
+  "t": "Kết quả sát nút đến mức phải tiến hành kiểm phiếu lại."
+ },
+ {
+  "w": "federal",
+  "p": "adj",
+  "i": "/ˈfedərəl/",
+  "m": "(thuộc) liên bang",
+  "e": "The federal government controls defense and foreign policy.",
+  "t": "Chính phủ liên bang kiểm soát quốc phòng và chính sách đối ngoại."
+ },
+ {
+  "w": "prosecution",
+  "p": "n",
+  "i": "/ˌprɑːsɪˈkjuːʃən/",
+  "m": "bên công tố, bên khởi tố",
+  "e": "The prosecution presented new evidence to the jury.",
+  "t": "Bên công tố đã trình bằng chứng mới trước bồi thẩm đoàn."
+ },
+ {
+  "w": "interrogate",
+  "p": "v",
+  "i": "/ɪnˈterəɡeɪt/",
+  "m": "thẩm vấn",
+  "e": "Detectives will interrogate the suspect again tomorrow morning.",
+  "t": "Các thám tử sẽ thẩm vấn nghi phạm lần nữa vào sáng mai."
+ },
+ {
+  "w": "thug",
+  "p": "n",
+  "i": "/θʌɡ/",
+  "m": "kẻ côn đồ",
+  "e": "A violent thug attacked the shopkeeper and stole his money.",
+  "t": "Một tên côn đồ hung bạo đã tấn công chủ cửa hàng và cướp tiền."
+ },
+ {
+  "w": "mugger",
+  "p": "n",
+  "i": "/ˈmʌɡər/",
+  "m": "kẻ cướp giật",
+  "e": "The mugger grabbed her bag and ran away.",
+  "t": "Tên cướp giật giật lấy túi của cô ấy rồi bỏ chạy."
+ },
+ {
+  "w": "blackmail",
+  "p": "v",
+  "i": "/ˈblækmeɪl/",
+  "m": "tống tiền, uy hiếp",
+  "e": "He tried to blackmail the politician with secret photos.",
+  "t": "Hắn đã cố tống tiền chính trị gia bằng những bức ảnh bí mật."
+ },
+ {
+  "w": "forgery",
+  "p": "n",
+  "i": "/ˈfɔːrdʒəri/",
+  "m": "sự giả mạo, đồ giả",
+  "e": "The painting turned out to be a clever forgery.",
+  "t": "Bức tranh hóa ra là một tác phẩm giả mạo tinh vi."
+ },
+ {
+  "w": "loot",
+  "p": "v",
+  "i": "/luːt/",
+  "m": "cướp bóc, hôi của",
+  "e": "Rioters began to loot shops in the city center.",
+  "t": "Những kẻ bạo loạn bắt đầu cướp phá các cửa hàng ở trung tâm thành phố."
+ },
+ {
+  "w": "stabbing",
+  "p": "n",
+  "i": "/ˈstæbɪŋ/",
+  "m": "vụ đâm dao",
+  "e": "Police are investigating a stabbing outside a nightclub.",
+  "t": "Cảnh sát đang điều tra một vụ đâm dao bên ngoài hộp đêm."
+ },
+ {
+  "w": "gunman",
+  "p": "n",
+  "i": "/ˈɡʌnmən/",
+  "m": "tay súng",
+  "e": "The gunman was arrested after a long chase.",
+  "t": "Tay súng đã bị bắt sau một cuộc truy đuổi dài."
+ },
+ {
+  "w": "sheriff",
+  "p": "n",
+  "i": "/ˈʃerɪf/",
+  "m": "cảnh sát trưởng (quận, ở Mỹ)",
+  "e": "The sheriff and his officers searched the whole town.",
+  "t": "Cảnh sát trưởng và cấp dưới đã lục soát cả thị trấn."
+ },
+ {
+  "w": "solicitor",
+  "p": "n",
+  "i": "/səˈlɪsɪtər/",
+  "m": "luật sư tư vấn (ở Anh)",
+  "e": "You should ask a solicitor before signing the contract.",
+  "t": "Bạn nên hỏi ý kiến luật sư trước khi ký hợp đồng."
+ },
+ {
+  "w": "barrister",
+  "p": "n",
+  "i": "/ˈbærɪstər/",
+  "m": "luật sư tranh tụng (ở Anh)",
+  "e": "The barrister defended her client brilliantly in court.",
+  "t": "Nữ luật sư đã bào chữa xuất sắc cho thân chủ tại tòa."
+ },
+ {
+  "w": "lawful",
+  "p": "adj",
+  "i": "/ˈlɔːfəl/",
+  "m": "hợp pháp",
+  "e": "Peaceful protest is a lawful way to express opinions.",
+  "t": "Biểu tình ôn hòa là một cách hợp pháp để bày tỏ ý kiến."
+ },
+ {
+  "w": "assassination",
+  "p": "n",
+  "i": "/əˌsæsəˈneɪʃən/",
+  "m": "vụ ám sát",
+  "e": "The assassination of the president shocked the world.",
+  "t": "Vụ ám sát tổng thống đã gây chấn động thế giới."
+ },
+ {
+  "w": "presidency",
+  "p": "n",
+  "i": "/ˈprezɪdənsi/",
+  "m": "nhiệm kỳ tổng thống",
+  "e": "During her presidency, the economy grew steadily.",
+  "t": "Trong nhiệm kỳ tổng thống của bà, nền kinh tế tăng trưởng đều đặn."
+ },
+ {
+  "w": "free speech",
+  "p": "n",
+  "i": "/ˌfriː ˈspiːtʃ/",
+  "m": "quyền tự do ngôn luận",
+  "e": "Free speech is protected by the constitution.",
+  "t": "Quyền tự do ngôn luận được hiến pháp bảo vệ."
+ },
+ {
+  "w": "landslide victory",
+  "p": "n",
+  "i": "/ˌlændslaɪd ˈvɪktəri/",
+  "m": "chiến thắng áp đảo",
+  "e": "The opposition party won a landslide victory.",
+  "t": "Đảng đối lập đã giành chiến thắng áp đảo."
+ },
+ {
+  "w": "voter turnout",
+  "p": "n",
+  "i": "/ˈvoʊtər ˌtɜːrnaʊt/",
+  "m": "tỷ lệ cử tri đi bầu",
+  "e": "Voter turnout was low because of the heavy rain.",
+  "t": "Tỷ lệ cử tri đi bầu thấp vì mưa lớn."
+ },
+ {
+  "w": "right to vote",
+  "p": "n",
+  "i": "/ˌraɪt tə ˈvoʊt/",
+  "m": "quyền bầu cử",
+  "e": "Women won the right to vote after years of protest.",
+  "t": "Phụ nữ giành được quyền bầu cử sau nhiều năm đấu tranh."
+ },
+ {
+  "w": "political prisoner",
+  "p": "n",
+  "i": "/pəˌlɪtɪkəl ˈprɪzənər/",
+  "m": "tù nhân chính trị",
+  "e": "The new government released every political prisoner.",
+  "t": "Chính phủ mới đã trả tự do cho mọi tù nhân chính trị."
+ },
+ {
+  "w": "search warrant",
+  "p": "n",
+  "i": "/ˈsɜːrtʃ ˌwɔːrənt/",
+  "m": "lệnh khám xét",
+  "e": "Police need a search warrant to enter the house.",
+  "t": "Cảnh sát cần lệnh khám xét để vào ngôi nhà."
  }
 ]

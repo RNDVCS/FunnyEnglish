@@ -125,5 +125,69 @@
     "m": "vô cùng quý giá"
    }
   ]
+ },
+ {
+  "title": "A Survey on Rural Telemedicine",
+  "vi": "Khảo sát về khám chữa bệnh từ xa ở nông thôn",
+  "type": "discussion",
+  "sp": [
+   {
+    "n": "Tutor",
+    "g": "f"
+   },
+   {
+    "n": "Hoang",
+    "g": "m"
+   }
+  ],
+  "text": "A: Hoang, let's talk about your project on telemedicine in rural clinics. How did the pilot survey go? B: Not as well as I'd hoped. Only about a third of the patients responded, so the sample's quite small. A: That's not unusual. Did you find out why the [uptake] was so low? B: I think it was partly digital [literacy]. Some older patients weren't comfortable filling in an online form. A: Then your method may be [skewing] the results. If only tech-savvy patients reply, they'll naturally be more positive. B: Hmm, I hadn't thought of that. Should I switch to paper questionnaires? A: Or combine them. A few face-to-face interviews would give you richer, more [nuanced] data. B: That makes sense. It'd also help me understand the [pitfalls] patients face, like poor connections. A: Exactly. And in your literature review, try not to rely too heavily on reports by tech companies. They tend to [overstate] the benefits. B: I've noticed that. Most of the independent studies are more [ambivalent]. A: Good. That [tension] could be the most interesting part of your discussion chapter. B: Great, I'll [revise] my plan and send it to you next week.",
+  "tr": "A: Hoàng, mình nói về dự án của em về khám chữa bệnh từ xa ở các phòng khám nông thôn nhé. Khảo sát thử nghiệm thế nào rồi? B: Không được như em mong đợi ạ. Chỉ khoảng một phần ba bệnh nhân trả lời, nên mẫu khá nhỏ. A: Chuyện đó không hiếm. Em có tìm hiểu vì sao tỷ lệ tham gia lại thấp như vậy không? B: Em nghĩ một phần là do kỹ năng số. Một số bệnh nhân lớn tuổi không quen điền biểu mẫu trực tuyến. A: Vậy thì phương pháp của em có thể đang làm lệch kết quả. Nếu chỉ những bệnh nhân rành công nghệ trả lời, đương nhiên họ sẽ có cái nhìn tích cực hơn. B: Ừm, em chưa nghĩ đến điều đó. Em có nên chuyển sang phiếu hỏi trên giấy không ạ? A: Hoặc kết hợp cả hai. Vài cuộc phỏng vấn trực tiếp sẽ cho em dữ liệu phong phú và nhiều sắc thái hơn. B: Hợp lý ạ. Điều đó cũng giúp em hiểu những trở ngại bệnh nhân gặp phải, như kết nối mạng kém. A: Chính xác. Và trong phần tổng quan tài liệu, cố đừng dựa quá nhiều vào báo cáo của các công ty công nghệ. Họ thường phóng đại lợi ích. B: Em cũng để ý thấy vậy. Phần lớn các nghiên cứu độc lập có thái độ nước đôi hơn. A: Tốt. Sự mâu thuẫn đó có thể là phần thú vị nhất trong chương thảo luận của em. B: Tuyệt ạ, em sẽ chỉnh sửa kế hoạch và gửi cô vào tuần sau.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈʌpˌteɪk/",
+    "m": "tỷ lệ tham gia, sử dụng"
+   },
+   {
+    "p": "n",
+    "i": "/ˈlɪtərəsi/",
+    "m": "kỹ năng, năng lực (sử dụng)"
+   },
+   {
+    "p": "v",
+    "i": "/ˈskjuɪŋ/",
+    "m": "làm lệch, làm sai lệch"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈnuˌɑnst/",
+    "m": "nhiều sắc thái"
+   },
+   {
+    "p": "n",
+    "i": "/ˈpɪtˌfɔlz/",
+    "m": "trở ngại, cạm bẫy"
+   },
+   {
+    "p": "v",
+    "i": "/ˌoʊvərˈsteɪt/",
+    "m": "phóng đại"
+   },
+   {
+    "p": "adj",
+    "i": "/æmˈbɪvələnt/",
+    "m": "nước đôi, lưỡng lự"
+   },
+   {
+    "p": "n",
+    "i": "/ˈtɛnʃən/",
+    "m": "sự mâu thuẫn, giằng co"
+   },
+   {
+    "p": "v",
+    "i": "/rɪˈvaɪz/",
+    "m": "chỉnh sửa, sửa đổi"
+   }
+  ]
  }
 ]

@@ -318,5 +318,21 @@
   "m": "sâu răng",
   "e": "Sugary drinks are a major cause of tooth decay.",
   "t": "Đồ uống có đường là nguyên nhân chính gây sâu răng."
+ },
+ {
+  "w": "death",
+  "p": "n",
+  "i": "/deθ/",
+  "m": "cái chết, sự tử vong",
+  "e": "Smoking is a major cause of early death.",
+  "t": "Hút thuốc là nguyên nhân chính gây tử vong sớm."
+ },
+ {
+  "w": "lead to",
+  "p": "phr",
+  "i": "/ˈliːd tuː/",
+  "m": "dẫn đến",
+  "e": "Too much sugar can lead to serious health problems.",
+  "t": "Ăn quá nhiều đường có thể dẫn đến các vấn đề sức khỏe nghiêm trọng."
  }
 ]

@@ -318,5 +318,85 @@
   "m": "sự phát hiện sớm",
   "e": "Regular screening allows for the early detection of many cancers.",
   "t": "Khám sàng lọc định kỳ giúp phát hiện sớm nhiều loại ung thư."
+ },
+ {
+  "w": "misdiagnosis",
+  "p": "n",
+  "i": "/ˌmɪsdaɪəɡˈnoʊsɪs/",
+  "m": "sự chẩn đoán sai",
+  "e": "A misdiagnosis can delay vital treatment for months.",
+  "t": "Một chẩn đoán sai có thể làm chậm trễ việc điều trị thiết yếu hàng tháng trời."
+ },
+ {
+  "w": "undernourished",
+  "p": "adj",
+  "i": "/ˌʌndərˈnɜːrɪʃt/",
+  "m": "thiếu dinh dưỡng",
+  "e": "Millions of children in poorer regions remain seriously undernourished.",
+  "t": "Hàng triệu trẻ em ở các khu vực nghèo vẫn bị thiếu dinh dưỡng nghiêm trọng."
+ },
+ {
+  "w": "non-communicable",
+  "p": "adj",
+  "i": "/ˌnɑːn kəˈmjuːnɪkəbəl/",
+  "m": "không lây nhiễm",
+  "e": "Diabetes and heart disease are major non-communicable illnesses.",
+  "t": "Tiểu đường và bệnh tim là những bệnh không lây nhiễm chủ yếu."
+ },
+ {
+  "w": "diet-related",
+  "p": "adj",
+  "i": "/ˈdaɪət rɪˌleɪtɪd/",
+  "m": "liên quan đến chế độ ăn",
+  "e": "Doctors report a sharp rise in diet-related illnesses among young adults.",
+  "t": "Các bác sĩ ghi nhận sự gia tăng mạnh các bệnh liên quan đến chế độ ăn ở người trẻ."
+ },
+ {
+  "w": "cost-prohibitive",
+  "p": "adj",
+  "i": "/ˌkɔːst proʊˈhɪbətɪv/",
+  "m": "chi phí quá cao, không kham nổi",
+  "e": "For many families, private treatment is simply cost-prohibitive.",
+  "t": "Với nhiều gia đình, điều trị tư nhân đơn giản là quá đắt đỏ để chi trả."
+ },
+ {
+  "w": "mindfulness",
+  "p": "n",
+  "i": "/ˈmaɪndfəlnəs/",
+  "m": "chánh niệm",
+  "e": "Some schools now teach mindfulness to reduce student anxiety.",
+  "t": "Một số trường hiện dạy chánh niệm để giảm lo âu cho học sinh."
+ },
+ {
+  "w": "self-diagnosis",
+  "p": "n",
+  "i": "/ˌself daɪəɡˈnoʊsɪs/",
+  "m": "sự tự chẩn đoán bệnh",
+  "e": "Doctors warn that online self-diagnosis can lead to unnecessary panic.",
+  "t": "Các bác sĩ cảnh báo rằng tự chẩn đoán trên mạng có thể dẫn đến hoảng loạn không cần thiết."
+ },
+ {
+  "w": "organ donation",
+  "p": "n",
+  "i": "/ˈɔːrɡən doʊˌneɪʃən/",
+  "m": "việc hiến tạng",
+  "e": "Several countries have adopted an opt-out system for organ donation.",
+  "t": "Một số quốc gia đã áp dụng hệ thống mặc định đồng ý hiến tạng."
+ },
+ {
+  "w": "substance abuse",
+  "p": "n",
+  "i": "/ˈsʌbstəns əˌbjuːs/",
+  "m": "lạm dụng chất gây nghiện",
+  "e": "Substance abuse among teenagers is often linked to family problems.",
+  "t": "Việc lạm dụng chất gây nghiện ở thanh thiếu niên thường liên quan đến các vấn đề gia đình."
+ },
+ {
+  "w": "health outcomes",
+  "p": "n",
+  "i": "/ˈhelθ ˌaʊtkʌmz/",
+  "m": "kết quả sức khỏe",
+  "e": "Poverty is closely linked to poor health outcomes.",
+  "t": "Nghèo đói có liên hệ chặt chẽ với kết quả sức khỏe kém."
  }
 ]

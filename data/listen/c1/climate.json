@@ -179,5 +179,69 @@
     "m": "sự kiên cường, khả năng chống chịu"
    }
   ]
+ },
+ {
+  "title": "Learning to Live with Floods",
+  "vi": "Học cách sống chung với lũ",
+  "type": "interview",
+  "sp": [
+   {
+    "n": "Host",
+    "g": "m"
+   },
+   {
+    "n": "Pham Thao",
+    "g": "f"
+   }
+  ],
+  "text": "A: This morning I'm joined by urban planner Pham Thao to talk about flooding. Thao, why does the city flood so often now? B: Rainfall has become far more [erratic], and the land itself is slowly sinking because we pump out too much groundwater. A: So higher sea walls won't solve it? B: They help, but they're only part of the answer. Concrete everywhere means rain has nowhere to go. We need to [adapt] the way we build. A: What does that look like in practice? B: Parks that double as flood basins, [permeable] pavements, green roofs. The idea is to let the city soak up water like a sponge. A: Critics argue that's [costly] and slow. B: It's certainly not cheap. But the [aftermath] of a major flood costs far more, in damaged homes and lost business. A: Are some neighborhoods more [vulnerable] than others? B: Absolutely. Poorer areas are often [low-lying], and residents have fewer resources to recover. Any plan must put them first. A: Can we ever [eliminate] the risk entirely? B: Honestly, no. We can reduce it, but some flooding is now [inevitable]. The goal is resilience, not perfection. A: Thao, thank you.",
+  "tr": "A: Sáng nay, cùng tôi là nhà quy hoạch đô thị Phạm Thảo để bàn về ngập lụt. Chị Thảo, vì sao bây giờ thành phố lại ngập thường xuyên như vậy? B: Lượng mưa trở nên thất thường hơn nhiều, và bản thân mặt đất đang lún dần vì chúng ta bơm quá nhiều nước ngầm. A: Vậy đê biển cao hơn sẽ không giải quyết được vấn đề? B: Chúng có ích, nhưng chỉ là một phần của lời giải. Bê tông khắp nơi nghĩa là nước mưa không có chỗ thoát. Chúng ta cần điều chỉnh cách xây dựng. A: Trên thực tế điều đó trông như thế nào? B: Công viên kiêm hồ chứa lũ, vỉa hè thấm nước, mái nhà xanh. Ý tưởng là để thành phố hút nước như một miếng bọt biển. A: Những người phản đối cho rằng cách đó tốn kém và chậm chạp. B: Chắc chắn là không rẻ. Nhưng hậu quả của một trận lụt lớn còn tốn kém hơn nhiều, cả về nhà cửa hư hại lẫn thiệt hại kinh doanh. A: Có khu dân cư nào dễ bị tổn thương hơn những khu khác không? B: Chắc chắn rồi. Các khu nghèo hơn thường nằm ở vùng trũng, và người dân có ít nguồn lực hơn để phục hồi. Bất kỳ kế hoạch nào cũng phải ưu tiên họ. A: Liệu chúng ta có bao giờ loại bỏ hoàn toàn được rủi ro không? B: Thật lòng mà nói thì không. Chúng ta có thể giảm bớt nó, nhưng một mức độ ngập lụt nào đó giờ đã là không thể tránh khỏi. Mục tiêu là khả năng chống chịu, chứ không phải sự hoàn hảo. A: Chị Thảo, xin cảm ơn chị.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ɪˈrætɪk/",
+    "m": "thất thường"
+   },
+   {
+    "p": "v",
+    "i": "/əˈdæpt/",
+    "m": "điều chỉnh, thích nghi"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈpɝmiəbəl/",
+    "m": "thấm nước được"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈkɔstli/",
+    "m": "tốn kém"
+   },
+   {
+    "p": "n",
+    "i": "/ˈæftərˌmæθ/",
+    "m": "hậu quả (sau thảm họa)"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈvʌlnərəbəl/",
+    "m": "dễ bị tổn thương"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈloʊˌlaɪɪŋ/",
+    "m": "thấp trũng"
+   },
+   {
+    "p": "v",
+    "i": "/ɪˈlɪməˌneɪt/",
+    "m": "loại bỏ hoàn toàn"
+   },
+   {
+    "p": "adj",
+    "i": "/ɪˈnɛvɪtəbəl/",
+    "m": "không thể tránh khỏi"
+   }
+  ]
  }
 ]

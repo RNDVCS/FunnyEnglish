@@ -140,5 +140,69 @@
     "m": "một cách sáng suốt"
    }
   ]
+ },
+ {
+  "title": "Discussion: Is Social Prescribing Effective?",
+  "vi": "Thảo luận: Kê đơn xã hội có hiệu quả không?",
+  "type": "discussion",
+  "sp": [
+   {
+    "n": "Freya",
+    "g": "f"
+   },
+   {
+    "n": "Duy",
+    "g": "m"
+   }
+  ],
+  "text": "A: I've been reading up on social prescribing for our seminar, where family doctors refer lonely patients to gardening clubs or choirs instead of writing a prescription. B: I've seen the headlines. Apparently it cuts doctor visits by a third, which sounds almost too good to be true. A: That's my worry. Most evaluations are small and rely on [self-reported] wellbeing, so the results are [susceptible] to all sorts of bias. B: And presumably most of them have no control group? A: Hardly any. Patients who join a choir may simply be more motivated to begin with, which makes [causation] very hard to establish. B: Still, I wouldn't dismiss it entirely. The [qualitative] interviews are quite compelling, with people describing themselves as less isolated and less [reliant] on medication. A: Oh, I'm not dismissing it. I just think we should distinguish between [anecdotal] evidence and robust findings. B: Fair. So perhaps we argue that the approach is promising but [under-researched], and recommend a randomized trial? A: Exactly. We could also note that it risks [medicalizing] ordinary loneliness, which is an interesting ethical point in itself. B: Good idea, though we'll need to [substantiate] that, or the tutor will tear it apart.",
+  "tr": "A: Tớ đang tìm đọc về kê đơn xã hội cho buổi seminar của chúng ta, tức là bác sĩ gia đình giới thiệu những bệnh nhân cô đơn tham gia câu lạc bộ làm vườn hay dàn hợp xướng thay vì kê đơn thuốc. B: Tớ có thấy mấy tít báo rồi. Nghe nói nó giảm được một phần ba số lần đi khám, nghe gần như tốt đến mức khó tin. A: Đó chính là điều tớ lo. Phần lớn các đánh giá đều nhỏ và dựa vào mức độ hạnh phúc do người tham gia tự báo cáo, nên kết quả dễ bị đủ loại thiên lệch tác động. B: Và có lẽ phần lớn trong số đó không có nhóm đối chứng nhỉ? A: Hầu như không có. Những bệnh nhân tham gia dàn hợp xướng có thể vốn đã có động lực hơn ngay từ đầu, khiến việc xác lập quan hệ nhân quả rất khó. B: Dù vậy, tớ sẽ không gạt bỏ nó hoàn toàn. Các cuộc phỏng vấn định tính khá thuyết phục, mọi người kể rằng họ thấy bớt cô lập và bớt phụ thuộc vào thuốc. A: Ồ, tớ không gạt bỏ nó. Tớ chỉ nghĩ chúng ta nên phân biệt giữa bằng chứng mang tính giai thoại và những phát hiện vững chắc. B: Hợp lý. Vậy có lẽ ta lập luận rằng phương pháp này hứa hẹn nhưng chưa được nghiên cứu đầy đủ, và đề xuất một thử nghiệm ngẫu nhiên? A: Chính xác. Ta cũng có thể lưu ý rằng nó có nguy cơ y tế hóa nỗi cô đơn thông thường, bản thân đó đã là một vấn đề đạo đức thú vị. B: Ý hay, dù ta sẽ cần chứng minh điều đó, không thì thầy hướng dẫn sẽ bác bỏ thẳng thừng.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˌsɛlfrɪˈpɔrtɪd/",
+    "m": "do người tham gia tự báo cáo"
+   },
+   {
+    "p": "adj",
+    "i": "/səˈsɛptəbəl/",
+    "m": "dễ bị ảnh hưởng"
+   },
+   {
+    "p": "n",
+    "i": "/kɔˈzeɪʃən/",
+    "m": "quan hệ nhân quả"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈkwɑləˌteɪtɪv/",
+    "m": "định tính"
+   },
+   {
+    "p": "adj",
+    "i": "/rɪˈlaɪənt/",
+    "m": "phụ thuộc"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌænɪkˈdoʊtəl/",
+    "m": "mang tính giai thoại"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌʌndərrɪˈsɜrtʃt/",
+    "m": "chưa được nghiên cứu đầy đủ"
+   },
+   {
+    "p": "v",
+    "i": "/ˈmɛdɪkəˌlaɪzɪŋ/",
+    "m": "y tế hóa"
+   },
+   {
+    "p": "v",
+    "i": "/səbˈstænʃiˌeɪt/",
+    "m": "chứng minh, xác minh"
+   }
+  ]
  }
 ]

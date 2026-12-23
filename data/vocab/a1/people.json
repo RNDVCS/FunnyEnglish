@@ -318,5 +318,77 @@
   "m": "gầy",
   "e": "My uncle is tall and thin.",
   "t": "Chú tôi cao và gầy."
+ },
+ {
+  "w": "grandma",
+  "p": "n",
+  "i": "/ˈɡrænmɑː/",
+  "m": "bà (cách gọi thân mật)",
+  "e": "My grandma tells me funny stories.",
+  "t": "Bà kể cho tôi nghe những câu chuyện vui."
+ },
+ {
+  "w": "grandpa",
+  "p": "n",
+  "i": "/ˈɡrænpɑː/",
+  "m": "ông (cách gọi thân mật)",
+  "e": "Grandpa takes me fishing on Sundays.",
+  "t": "Ông dẫn tôi đi câu cá vào các ngày Chủ nhật."
+ },
+ {
+  "w": "hate",
+  "p": "v",
+  "i": "/heɪt/",
+  "m": "ghét",
+  "e": "I hate getting up early.",
+  "t": "Tôi ghét phải dậy sớm."
+ },
+ {
+  "w": "frightened",
+  "p": "adj",
+  "i": "/ˈfraɪtənd/",
+  "m": "hoảng sợ, sợ hãi",
+  "e": "The little boy is frightened of the dark.",
+  "t": "Cậu bé sợ bóng tối."
+ },
+ {
+  "w": "be called",
+  "p": "v",
+  "i": "/bi ˈkɔːld/",
+  "m": "được gọi là, có tên là",
+  "e": "What will your new puppy be called?",
+  "t": "Chú cún mới của bạn sẽ tên là gì?"
+ },
+ {
+  "w": "don't worry",
+  "p": "int",
+  "i": "/ˌdoʊnt ˈwɝːi/",
+  "m": "đừng lo",
+  "e": "Don't worry, I can help you.",
+  "t": "Đừng lo, mình có thể giúp bạn."
+ },
+ {
+  "w": "oh dear",
+  "p": "int",
+  "i": "/ˌoʊ ˈdɪr/",
+  "m": "ôi trời, trời ơi",
+  "e": "Oh dear, I forgot my homework!",
+  "t": "Ôi trời, mình quên bài tập về nhà rồi!"
+ },
+ {
+  "w": "me too",
+  "p": "phr",
+  "i": "/ˌmiː ˈtuː/",
+  "m": "tôi cũng vậy",
+  "e": "Me too, I love dogs!",
+  "t": "Mình cũng vậy, mình rất thích chó!"
+ },
+ {
+  "w": "go away",
+  "p": "int",
+  "i": "/ˌɡoʊ əˈweɪ/",
+  "m": "đi đi, đi chỗ khác",
+  "e": "Go away, I am angry with you!",
+  "t": "Đi chỗ khác đi, mình đang giận bạn đấy!"
  }
 ]

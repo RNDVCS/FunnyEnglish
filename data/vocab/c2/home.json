@@ -478,5 +478,245 @@
   "m": "sự bị đuổi khỏi nhà",
   "e": "The family faced eviction after falling behind on the rent.",
   "t": "Gia đình ấy đối mặt với nguy cơ bị đuổi khỏi nhà vì nợ tiền thuê."
+ },
+ {
+  "w": "habitation",
+  "p": "n",
+  "i": "/ˌhæbɪˈteɪʃən/",
+  "m": "sự cư trú, việc ở",
+  "e": "The old cottage was declared unfit for human habitation.",
+  "t": "Căn nhà tranh cũ bị tuyên bố không đủ điều kiện cho người ở."
+ },
+ {
+  "w": "ensconce",
+  "p": "v",
+  "i": "/ɪnˈskɑːns/",
+  "m": "ngồi yên vị, an tọa thoải mái",
+  "e": "Every evening Dad likes to ensconce himself in his favorite armchair.",
+  "t": "Tối nào bố cũng thích an tọa trong chiếc ghế bành ưa thích."
+ },
+ {
+  "w": "nestle",
+  "p": "v",
+  "i": "/ˈnesəl/",
+  "m": "nép mình, nằm nép",
+  "e": "The little house seems to nestle among tall pine trees.",
+  "t": "Ngôi nhà nhỏ như nép mình giữa những cây thông cao."
+ },
+ {
+  "w": "rafter",
+  "p": "n",
+  "i": "/ˈræftɚ/",
+  "m": "xà nhà, rui mái",
+  "e": "Bunches of dried herbs hung from every rafter in the kitchen.",
+  "t": "Những bó thảo mộc khô treo trên từng cây xà trong bếp."
+ },
+ {
+  "w": "hoarder",
+  "p": "n",
+  "i": "/ˈhɔːrdɚ/",
+  "m": "người hay tích trữ đồ đạc",
+  "e": "My uncle is a hoarder who never throws anything away.",
+  "t": "Chú tôi là người hay tích trữ đồ, chẳng bao giờ vứt bỏ thứ gì."
+ },
+ {
+  "w": "dank",
+  "p": "adj",
+  "i": "/dæŋk/",
+  "m": "ẩm thấp, lạnh lẽo",
+  "e": "The basement was dank and smelled of old newspapers.",
+  "t": "Tầng hầm ẩm thấp và có mùi báo cũ."
+ },
+ {
+  "w": "musty",
+  "p": "adj",
+  "i": "/ˈmʌsti/",
+  "m": "có mùi ẩm mốc",
+  "e": "The spare bedroom had a musty smell after years of disuse.",
+  "t": "Phòng ngủ cho khách có mùi ẩm mốc sau nhiều năm bỏ không."
+ },
+ {
+  "w": "cavernous",
+  "p": "adj",
+  "i": "/ˈkævɚnəs/",
+  "m": "rộng thênh thang, sâu hun hút",
+  "e": "The cavernous hallway made every footstep echo.",
+  "t": "Hành lang rộng thênh thang khiến mỗi bước chân đều vang vọng."
+ },
+ {
+  "w": "revamp",
+  "p": "v",
+  "i": "/ˌriːˈvæmp/",
+  "m": "cải tạo, làm mới",
+  "e": "They plan to revamp the kitchen before selling the house.",
+  "t": "Họ dự định cải tạo lại căn bếp trước khi bán nhà."
+ },
+ {
+  "w": "grime",
+  "p": "n",
+  "i": "/ɡraɪm/",
+  "m": "lớp bụi bẩn bám lâu ngày",
+  "e": "It took hours to scrub the grime off the oven.",
+  "t": "Phải mất hàng giờ mới cọ sạch lớp bẩn bám trên lò nướng."
+ },
+ {
+  "w": "mildew",
+  "p": "n",
+  "i": "/ˈmɪlduː/",
+  "m": "vết nấm mốc",
+  "e": "Black mildew had spread across the bathroom ceiling.",
+  "t": "Vết mốc đen đã lan khắp trần nhà tắm."
+ },
+ {
+  "w": "vermin",
+  "p": "n",
+  "i": "/ˈvɝːmɪn/",
+  "m": "chuột bọ, sâu bọ gây hại",
+  "e": "Store grain in sealed tins to keep vermin away.",
+  "t": "Hãy đựng ngũ cốc trong hộp kín để tránh chuột bọ."
+ },
+ {
+  "w": "fraternal",
+  "p": "adj",
+  "i": "/frəˈtɝːnəl/",
+  "m": "(song sinh) khác trứng",
+  "e": "Fraternal twins often look no more alike than ordinary siblings.",
+  "t": "Cặp song sinh khác trứng thường chẳng giống nhau hơn anh chị em bình thường."
+ },
+ {
+  "w": "betrothal",
+  "p": "n",
+  "i": "/bɪˈtroʊðəl/",
+  "m": "lễ đính hôn, sự hứa hôn",
+  "e": "Their betrothal was announced at a small family dinner.",
+  "t": "Lễ đính hôn của họ được công bố trong một bữa tối gia đình nhỏ."
+ },
+ {
+  "w": "surrogate",
+  "p": "n",
+  "i": "/ˈsɝːəɡət/",
+  "m": "người mang thai hộ",
+  "e": "The couple had a baby with the help of a surrogate.",
+  "t": "Cặp vợ chồng có con nhờ sự giúp đỡ của người mang thai hộ."
+ },
+ {
+  "w": "manor",
+  "p": "n",
+  "i": "/ˈmænɚ/",
+  "m": "trang viên, dinh thự",
+  "e": "The family has lived in the old manor for generations.",
+  "t": "Gia đình ấy đã sống trong trang viên cổ qua nhiều thế hệ."
+ },
+ {
+  "w": "elope",
+  "p": "v",
+  "i": "/ɪˈloʊp/",
+  "m": "bỏ trốn để kết hôn",
+  "e": "Her parents objected, so the young couple decided to elope.",
+  "t": "Bố mẹ cô phản đối, nên đôi trẻ quyết định bỏ trốn để cưới nhau."
+ },
+ {
+  "w": "brat",
+  "p": "n",
+  "i": "/bræt/",
+  "m": "đứa trẻ hư, nhóc hỗn",
+  "e": "The spoiled brat screamed until his mother bought him candy.",
+  "t": "Thằng nhóc hư gào khóc cho đến khi mẹ mua kẹo cho nó."
+ },
+ {
+  "w": "birthright",
+  "p": "n",
+  "i": "/ˈbɝːθraɪt/",
+  "m": "quyền thừa kế từ khi sinh ra",
+  "e": "The eldest son regarded the family farm as his birthright.",
+  "t": "Người con trai cả coi trang trại của gia đình là quyền thừa kế của mình."
+ },
+ {
+  "w": "creaky",
+  "p": "adj",
+  "i": "/ˈkriːki/",
+  "m": "kêu cót két",
+  "e": "We tiptoed up the creaky stairs so as not to wake anyone.",
+  "t": "Chúng tôi rón rén bước lên cầu thang kêu cót két để không đánh thức ai."
+ },
+ {
+  "w": "lived-in",
+  "p": "adj",
+  "i": "/ˈlɪvd ɪn/",
+  "m": "ấm cúng, có hơi người (nhà cửa)",
+  "e": "The cluttered room had a cozy, lived-in feel.",
+  "t": "Căn phòng bừa bộn mang cảm giác ấm cúng, có hơi người."
+ },
+ {
+  "w": "keepsake",
+  "p": "n",
+  "i": "/ˈkiːpseɪk/",
+  "m": "vật kỷ niệm",
+  "e": "She kept her grandmother's thimble as a keepsake.",
+  "t": "Cô giữ chiếc đê khâu của bà làm vật kỷ niệm."
+ },
+ {
+  "w": "smother",
+  "p": "v",
+  "i": "/ˈsmʌðɚ/",
+  "m": "bao bọc quá mức, làm ngột ngạt",
+  "e": "Some parents smother their children with constant attention.",
+  "t": "Một số bậc cha mẹ bao bọc con cái đến ngột ngạt bằng sự quan tâm liên tục."
+ },
+ {
+  "w": "domesticated",
+  "p": "adj",
+  "i": "/dəˈmestɪkeɪtɪd/",
+  "m": "đảm việc nhà, quen nếp gia đình",
+  "e": "Since getting married, he has become surprisingly domesticated.",
+  "t": "Từ khi lấy vợ, anh ấy trở nên đảm việc nhà đến bất ngờ."
+ },
+ {
+  "w": "clan",
+  "p": "n",
+  "i": "/klæn/",
+  "m": "đại gia đình, dòng họ",
+  "e": "The whole clan gathers at Grandma's house every New Year.",
+  "t": "Cả đại gia đình tụ họp ở nhà bà mỗi dịp năm mới."
+ },
+ {
+  "w": "helicopter parent",
+  "p": "n",
+  "i": "/ˈhelɪkɑːptɚ ˌperənt/",
+  "m": "phụ huynh kiểm soát con quá mức",
+  "e": "A helicopter parent rarely lets their child make mistakes.",
+  "t": "Phụ huynh kiểu trực thăng hiếm khi để con mình mắc lỗi."
+ },
+ {
+  "w": "spitting image",
+  "p": "n",
+  "i": "/ˌspɪtɪŋ ˈɪmɪdʒ/",
+  "m": "giống như đúc, bản sao y hệt",
+  "e": "Little Tom is the spitting image of his grandfather.",
+  "t": "Bé Tom giống ông nội như đúc."
+ },
+ {
+  "w": "creature comforts",
+  "p": "n",
+  "i": "/ˈkriːtʃɚ ˌkʌmfɚts/",
+  "m": "tiện nghi vật chất thường ngày",
+  "e": "After a week of camping, we missed our creature comforts.",
+  "t": "Sau một tuần cắm trại, chúng tôi nhớ những tiện nghi quen thuộc ở nhà."
+ },
+ {
+  "w": "put down roots",
+  "p": "phr",
+  "i": "/ˌpʊt daʊn ˈruːts/",
+  "m": "định cư, an cư lạc nghiệp",
+  "e": "After years of moving, they finally put down roots in a small town.",
+  "t": "Sau nhiều năm chuyển nhà, cuối cùng họ đã định cư ở một thị trấn nhỏ."
+ },
+ {
+  "w": "domestic bliss",
+  "p": "n",
+  "i": "/dəˌmestɪk ˈblɪs/",
+  "m": "hạnh phúc gia đình êm ấm",
+  "e": "The newlyweds settled into a life of domestic bliss.",
+  "t": "Đôi vợ chồng mới cưới bắt đầu cuộc sống gia đình êm ấm hạnh phúc."
  }
 ]

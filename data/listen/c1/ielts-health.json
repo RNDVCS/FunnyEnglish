@@ -130,5 +130,73 @@
     "m": "một cách hết lòng"
    }
   ]
+ },
+ {
+  "title": "Has the Sugar Tax Worked?",
+  "vi": "Thuế đường có hiệu quả không?",
+  "type": "discussion",
+  "sp": [
+   {
+    "n": "Ngan",
+    "g": "f"
+   },
+   {
+    "n": "Oscar",
+    "g": "m"
+   },
+   {
+    "n": "Tutor",
+    "g": "f"
+   }
+  ],
+  "text": "A: Right, so for our assignment on the sugar tax, I think we should argue that it's been broadly effective. B: I'm not so sure. People bought fewer sugary drinks, but there's no clear evidence that [obesity] rates fell. A: That's because it's too early. Weight changes take years to show up in the [statistics]. B: Maybe, but we can't just assume a [causal] link. People might simply have switched to sweets instead. C: That's an important distinction, Oscar. Lower sales aren't the same as better health. A: So should we change our [thesis]? C: Not necessarily. You could argue it's [promising] but unproven. That's a more defensible position. B: I like that. We should also mention that the tax is [regressive]. Poorer families spend a bigger share of their income on it. A: True, although they also suffer most from diet-related illness, so they [arguably] benefit most. C: Good, that's exactly the kind of counterargument examiners look for. Just make sure each claim is backed by a [credible] source. B: Should we include the manufacturers' reports? C: You can, but treat them [critically]. They have obvious vested interests.",
+  "tr": "A: Được rồi, vậy với bài tập về thuế đường, tớ nghĩ mình nên lập luận rằng nhìn chung nó đã hiệu quả. B: Tớ không chắc lắm. Mọi người mua ít đồ uống có đường hơn, nhưng không có bằng chứng rõ ràng là tỷ lệ béo phì giảm. A: Đó là vì còn quá sớm. Thay đổi cân nặng phải mất nhiều năm mới thể hiện trong số liệu thống kê. B: Có thể, nhưng mình không thể cứ mặc định là có quan hệ nhân quả. Người ta có thể chỉ chuyển sang ăn kẹo thay thế. C: Đó là một sự phân biệt quan trọng, Oscar. Doanh số giảm không đồng nghĩa với sức khỏe tốt hơn. A: Vậy bọn em có nên thay đổi luận điểm chính không ạ? C: Không nhất thiết. Các em có thể lập luận rằng nó đầy hứa hẹn nhưng chưa được chứng minh. Đó là một lập trường dễ bảo vệ hơn. B: Em thích cách đó. Mình cũng nên đề cập rằng thuế này mang tính lũy thoái. Các gia đình nghèo hơn dành một phần thu nhập lớn hơn cho đồ uống có đường. A: Đúng, nhưng họ cũng chịu ảnh hưởng nặng nhất từ bệnh liên quan đến ăn uống, nên có thể nói họ được lợi nhiều nhất. C: Tốt, đó chính là kiểu phản biện mà giám khảo tìm kiếm. Chỉ cần đảm bảo mỗi nhận định đều dựa trên một nguồn đáng tin cậy. B: Bọn em có nên đưa báo cáo của các nhà sản xuất vào không ạ? C: Có thể, nhưng hãy xem xét chúng một cách có phê phán. Họ có lợi ích riêng quá rõ ràng.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/oʊˈbisəti/",
+    "m": "béo phì"
+   },
+   {
+    "p": "n",
+    "i": "/stəˈtɪstɪks/",
+    "m": "số liệu thống kê"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈkɔzəl/",
+    "m": "nhân quả"
+   },
+   {
+    "p": "n",
+    "i": "/ˈθisɪs/",
+    "m": "luận điểm chính"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈprɑmɪsɪŋ/",
+    "m": "đầy hứa hẹn"
+   },
+   {
+    "p": "adj",
+    "i": "/rɪˈɡrɛsɪv/",
+    "m": "lũy thoái (đánh nặng người nghèo)"
+   },
+   {
+    "p": "adv",
+    "i": "/ˈɑrɡjuəbli/",
+    "m": "có thể nói là"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈkrɛdəbəl/",
+    "m": "đáng tin cậy"
+   },
+   {
+    "p": "adv",
+    "i": "/ˈkrɪtɪkli/",
+    "m": "một cách có phê phán"
+   }
+  ]
  }
 ]

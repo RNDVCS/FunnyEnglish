@@ -130,5 +130,69 @@
     "m": "biết ơn"
    }
   ]
+ },
+ {
+  "title": "Preparing a Seminar on Standardized Testing",
+  "vi": "Chuẩn bị buổi thảo luận về thi cử chuẩn hóa",
+  "type": "discussion",
+  "sp": [
+   {
+    "n": "Lucy",
+    "g": "f"
+   },
+   {
+    "n": "Khanh",
+    "g": "m"
+   }
+  ],
+  "text": "A: Khanh, have you had a chance to look at the readings for our seminar on standardized testing? B: I've skimmed most of them. I found the Harper article quite one-sided. It argues that tests [stifle] creativity but offers very little evidence. A: I felt the same. It's mostly [anecdotes] from teachers. The international report uses data from thirty countries, so it's far more [comprehensive]. B: True, though large datasets have their own problems. Comparing [attainment] across such different school systems is tricky. A: Fair point. So how should we structure the presentation? I was thinking we could weigh up both sides and then give our own view. B: That makes sense. We could start with the case for testing, things like [accountability] and fairness, since everyone sits the same exam. A: And then the drawbacks, like an [exam-oriented] curriculum and the pressure on students. B: Should we mention more [holistic] alternatives, like portfolios or project work? A: Definitely, but we'll need to be [realistic]. Portfolios are much harder to mark consistently. B: Good point. Shall I draft the introduction while you take the [critique]? A: Sounds good. Let's meet on Thursday to rehearse.",
+  "tr": "A: Khánh, cậu đã kịp xem các bài đọc cho buổi thảo luận về thi cử chuẩn hóa chưa? B: Tớ đọc lướt gần hết rồi. Tớ thấy bài của Harper khá phiến diện. Bài đó lập luận rằng thi cử bóp nghẹt sự sáng tạo nhưng đưa ra rất ít bằng chứng. A: Tớ cũng thấy vậy. Phần lớn chỉ là những câu chuyện kể từ giáo viên. Còn bản báo cáo quốc tế dùng dữ liệu từ ba mươi quốc gia, nên toàn diện hơn nhiều. B: Đúng, nhưng các bộ dữ liệu lớn cũng có vấn đề riêng. So sánh thành tích học tập giữa các hệ thống trường học khác nhau đến vậy là rất khó. A: Cũng có lý. Vậy mình nên bố cục bài thuyết trình thế nào? Tớ nghĩ mình có thể cân nhắc cả hai phía rồi đưa ra quan điểm của mình. B: Hợp lý đấy. Mình có thể bắt đầu với những lập luận ủng hộ thi cử, như trách nhiệm giải trình và sự công bằng, vì ai cũng làm cùng một bài thi. A: Rồi đến những mặt hạn chế, như chương trình học nặng về thi cử và áp lực lên học sinh. B: Mình có nên đề cập đến các phương án thay thế toàn diện hơn, như hồ sơ học tập hay làm dự án không? A: Chắc chắn rồi, nhưng mình cần thực tế. Hồ sơ học tập khó chấm điểm nhất quán hơn nhiều. B: Ý hay. Tớ soạn phần mở đầu còn cậu đảm nhận phần phân tích phê bình nhé? A: Được đấy. Thứ Năm mình gặp nhau để tập dượt nhé.",
+  "g": [
+   {
+    "p": "v",
+    "i": "/ˈstaɪfəl/",
+    "m": "bóp nghẹt, kìm hãm"
+   },
+   {
+    "p": "n",
+    "i": "/ˈænɪkˌdoʊts/",
+    "m": "chuyện kể cá nhân, giai thoại"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌkɑmprɪˈhɛnsɪv/",
+    "m": "toàn diện"
+   },
+   {
+    "p": "n",
+    "i": "/əˈteɪnmənt/",
+    "m": "thành tích học tập"
+   },
+   {
+    "p": "n",
+    "i": "/əˌkaʊntəˈbɪləti/",
+    "m": "trách nhiệm giải trình"
+   },
+   {
+    "p": "adj",
+    "i": "/ɪɡˈzæmˌɔriˌɛntɪd/",
+    "m": "nặng về thi cử"
+   },
+   {
+    "p": "adj",
+    "i": "/hoʊˈlɪstɪk/",
+    "m": "toàn diện, tổng thể"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌriəˈlɪstɪk/",
+    "m": "thực tế"
+   },
+   {
+    "p": "n",
+    "i": "/krɪˈtik/",
+    "m": "phần phân tích phê bình"
+   }
+  ]
  }
 ]

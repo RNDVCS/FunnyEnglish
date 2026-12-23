@@ -478,5 +478,245 @@
   "m": "loài then chốt (trong hệ sinh thái)",
   "e": "Sea otters are a keystone species because they control urchin populations.",
   "t": "Rái cá biển là loài then chốt vì chúng kiểm soát quần thể nhím biển."
+ },
+ {
+  "w": "sylvan",
+  "p": "adj",
+  "i": "/ˈsɪlvən/",
+  "m": "(thuộc) rừng cây, đậm chất rừng",
+  "e": "They walked along a sylvan path shaded by ancient oaks.",
+  "t": "Họ đi dọc một lối mòn giữa rừng được những cây sồi cổ thụ che bóng."
+ },
+ {
+  "w": "rampant",
+  "p": "adj",
+  "i": "/ˈræmpənt/",
+  "m": "mọc um tùm, lan tràn",
+  "e": "The abandoned garden was choked by rampant weeds.",
+  "t": "Khu vườn bỏ hoang bị cỏ dại mọc um tùm bóp nghẹt."
+ },
+ {
+  "w": "impenetrable",
+  "p": "adj",
+  "i": "/ɪmˈpɛnətrəbəl/",
+  "m": "không thể xuyên qua, rậm rạp",
+  "e": "The explorers were halted by impenetrable jungle.",
+  "t": "Các nhà thám hiểm bị chặn lại bởi khu rừng rậm không thể xuyên qua."
+ },
+ {
+  "w": "bramble",
+  "p": "n",
+  "i": "/ˈbræmbəl/",
+  "m": "bụi gai (mâm xôi dại)",
+  "e": "Her sleeve caught on a bramble as she climbed the bank.",
+  "t": "Tay áo cô vướng vào một bụi gai khi cô trèo lên bờ."
+ },
+ {
+  "w": "loam",
+  "p": "n",
+  "i": "/loʊm/",
+  "m": "đất thịt màu mỡ",
+  "e": "Most vegetables thrive in rich, well-drained loam.",
+  "t": "Hầu hết các loại rau phát triển tốt trong đất thịt màu mỡ, thoát nước tốt."
+ },
+ {
+  "w": "peat",
+  "p": "n",
+  "i": "/pit/",
+  "m": "than bùn",
+  "e": "Drained peat releases huge amounts of stored carbon.",
+  "t": "Than bùn bị tháo cạn nước sẽ giải phóng lượng lớn carbon tích trữ."
+ },
+ {
+  "w": "tarn",
+  "p": "n",
+  "i": "/tɑrn/",
+  "m": "hồ nhỏ trên núi",
+  "e": "We swam in a cold tarn high above the valley.",
+  "t": "Chúng tôi bơi trong một hồ núi lạnh giá nằm cao phía trên thung lũng."
+ },
+ {
+  "w": "cove",
+  "p": "n",
+  "i": "/koʊv/",
+  "m": "vịnh nhỏ, vũng",
+  "e": "The boat anchored in a quiet cove sheltered from the wind.",
+  "t": "Con thuyền thả neo trong một vịnh nhỏ yên tĩnh, kín gió."
+ },
+ {
+  "w": "promontory",
+  "p": "n",
+  "i": "/ˈprɑmənˌtɔri/",
+  "m": "mũi đất cao nhô ra biển",
+  "e": "An old lighthouse stands on the rocky promontory.",
+  "t": "Một ngọn hải đăng cổ đứng trên mũi đất đá nhô ra biển."
+ },
+ {
+  "w": "precipice",
+  "p": "n",
+  "i": "/ˈprɛsəpɪs/",
+  "m": "vách đá dựng đứng, bờ vực",
+  "e": "The path ran perilously close to the edge of a precipice.",
+  "t": "Con đường chạy sát mép một vách đá dựng đứng đầy nguy hiểm."
+ },
+ {
+  "w": "chasm",
+  "p": "n",
+  "i": "/ˈkæzəm/",
+  "m": "vực sâu, khe nứt sâu",
+  "e": "A narrow bridge spans the chasm far above the river.",
+  "t": "Một cây cầu hẹp bắc qua vực sâu, cao vút phía trên dòng sông."
+ },
+ {
+  "w": "scree",
+  "p": "n",
+  "i": "/skri/",
+  "m": "đá vụn trên sườn núi",
+  "e": "We slid carefully down a slope of loose scree.",
+  "t": "Chúng tôi thận trọng trượt xuống một sườn dốc toàn đá vụn."
+ },
+ {
+  "w": "steppe",
+  "p": "n",
+  "i": "/stɛp/",
+  "m": "thảo nguyên",
+  "e": "Wild horses once roamed freely across the vast steppe.",
+  "t": "Ngựa hoang từng tự do rong ruổi khắp thảo nguyên mênh mông."
+ },
+ {
+  "w": "biome",
+  "p": "n",
+  "i": "/ˈbaɪˌoʊm/",
+  "m": "quần xã sinh vật lớn",
+  "e": "The tropical rainforest is the richest biome on Earth.",
+  "t": "Rừng mưa nhiệt đới là quần xã sinh vật phong phú nhất trên Trái Đất."
+ },
+ {
+  "w": "crepuscular",
+  "p": "adj",
+  "i": "/krɪˈpʌskjələr/",
+  "m": "hoạt động lúc chạng vạng",
+  "e": "Deer are crepuscular animals, most active at dawn and dusk.",
+  "t": "Hươu là loài hoạt động lúc chạng vạng, năng động nhất vào bình minh và hoàng hôn."
+ },
+ {
+  "w": "fledgling",
+  "p": "n",
+  "i": "/ˈflɛdʒlɪŋ/",
+  "m": "chim non mới tập bay",
+  "e": "A fledgling fluttered clumsily from branch to branch.",
+  "t": "Một chú chim non vụng về chuyền từ cành này sang cành khác."
+ },
+ {
+  "w": "warren",
+  "p": "n",
+  "i": "/ˈwɔrən/",
+  "m": "hệ thống hang thỏ",
+  "e": "The field was riddled with an enormous rabbit warren.",
+  "t": "Cánh đồng chi chít một hệ thống hang thỏ khổng lồ."
+ },
+ {
+  "w": "talon",
+  "p": "n",
+  "i": "/ˈtælən/",
+  "m": "móng vuốt (chim săn mồi)",
+  "e": "Each talon of the eagle is sharp enough to pierce skin.",
+  "t": "Mỗi móng vuốt của đại bàng đều đủ sắc để xuyên qua da."
+ },
+ {
+  "w": "carapace",
+  "p": "n",
+  "i": "/ˈkærəˌpeɪs/",
+  "m": "mai (rùa, cua)",
+  "e": "The tortoise withdrew slowly into its hard carapace.",
+  "t": "Con rùa chậm rãi rụt vào trong chiếc mai cứng của nó."
+ },
+ {
+  "w": "pollinator",
+  "p": "n",
+  "i": "/ˈpɑləˌneɪtər/",
+  "m": "loài thụ phấn",
+  "e": "The bee is the most important pollinator of many crops.",
+  "t": "Ong là loài thụ phấn quan trọng nhất cho nhiều loại cây trồng."
+ },
+ {
+  "w": "predation",
+  "p": "n",
+  "i": "/prɪˈdeɪʃən/",
+  "m": "sự săn mồi, sự bị ăn thịt",
+  "e": "Many chicks do not survive predation in their first weeks.",
+  "t": "Nhiều chim non không thoát khỏi kẻ săn mồi trong những tuần đầu đời."
+ },
+ {
+  "w": "flit",
+  "p": "v",
+  "i": "/flɪt/",
+  "m": "bay chập chờn, lướt nhanh",
+  "e": "Butterflies flit from flower to flower in the meadow.",
+  "t": "Những con bướm bay chập chờn từ bông hoa này sang bông khác trên đồng cỏ."
+ },
+ {
+  "w": "warble",
+  "p": "v",
+  "i": "/ˈwɔrbəl/",
+  "m": "hót líu lo",
+  "e": "Songbirds warble in the hedges at first light.",
+  "t": "Chim hót líu lo trong các bờ rào lúc tờ mờ sáng."
+ },
+ {
+  "w": "gurgle",
+  "p": "v",
+  "i": "/ˈgɜrgəl/",
+  "m": "chảy róc rách, kêu ùng ục",
+  "e": "We could hear the stream gurgle over the stones.",
+  "t": "Chúng tôi có thể nghe tiếng suối róc rách chảy qua những hòn đá."
+ },
+ {
+  "w": "ornithologist",
+  "p": "n",
+  "i": "/ˌɔrnəˈθɑlədʒɪst/",
+  "m": "nhà điểu học",
+  "e": "The ornithologist recorded more than fifty species in one morning.",
+  "t": "Nhà điểu học đã ghi nhận hơn năm mươi loài chỉ trong một buổi sáng."
+ },
+ {
+  "w": "skittish",
+  "p": "adj",
+  "i": "/ˈskɪtɪʃ/",
+  "m": "dễ hoảng sợ, nhát",
+  "e": "The wild ponies were skittish and fled at our approach.",
+  "t": "Những chú ngựa hoang dễ hoảng sợ và bỏ chạy khi chúng tôi lại gần."
+ },
+ {
+  "w": "geyser",
+  "p": "n",
+  "i": "/ˈgaɪzər/",
+  "m": "mạch nước nóng phun",
+  "e": "The geyser shoots boiling water high into the air.",
+  "t": "Mạch nước nóng phun nước sôi vọt cao lên không trung."
+ },
+ {
+  "w": "dawn chorus",
+  "p": "phr",
+  "i": "/ˌdɔn ˈkɔrəs/",
+  "m": "tiếng chim hót rộn ràng lúc bình minh",
+  "e": "We woke early to listen to the dawn chorus.",
+  "t": "Chúng tôi dậy sớm để nghe tiếng chim hót rộn ràng lúc bình minh."
+ },
+ {
+  "w": "bird of prey",
+  "p": "phr",
+  "i": "/ˌbɜrd əv ˈpreɪ/",
+  "m": "chim săn mồi",
+  "e": "The falcon is the fastest bird of prey in the world.",
+  "t": "Chim cắt là loài chim săn mồi nhanh nhất thế giới."
+ },
+ {
+  "w": "wildlife corridor",
+  "p": "phr",
+  "i": "/ˈwaɪldˌlaɪf ˌkɔrədər/",
+  "m": "hành lang di chuyển cho động vật hoang dã",
+  "e": "A wildlife corridor lets animals move safely between forests.",
+  "t": "Hành lang động vật hoang dã giúp các loài di chuyển an toàn giữa các khu rừng."
  }
 ]

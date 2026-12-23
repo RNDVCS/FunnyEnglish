@@ -184,5 +184,69 @@
     "m": "cứu, giải cứu"
    }
   ]
+ },
+ {
+  "title": "Recording Memories Before They Fade",
+  "vi": "Ghi lại ký ức trước khi chúng phai nhạt",
+  "type": "interview",
+  "sp": [
+   {
+    "n": "Host",
+    "g": "f"
+   },
+   {
+    "n": "Tran Quoc Viet",
+    "g": "m"
+   }
+  ],
+  "text": "A: Today I'm talking to historian Tran Quoc Viet, who records the memories of elderly people across the country. Viet, why does oral history matter? B: Because written records only tell part of the story. Official [archives] tend to capture what governments and elites thought mattered. Ordinary lives often go [undocumented]. A: But memory is notoriously [unreliable], isn't it? How do you deal with that? B: You're right, people forget, embellish or [conflate] different events. So we cross-check against letters, photographs and newspapers wherever possible. A: Have you ever found that a story simply didn't hold up? B: Occasionally. But even an inaccurate memory is [revealing]. It shows how people made sense of their past, which is historically significant in itself. A: That's a fascinating [distinction]. Is there a sense of [urgency] to your work? B: Enormously. Many of the people we interview are in their nineties. When they pass away, a whole generation of [firsthand] experience goes with them. A: What happens to the recordings? B: They're transcribed and stored in a public archive, so that their [descendants] and future researchers can listen to them. A: Viet, thank you.",
+  "tr": "A: Hôm nay tôi trò chuyện với nhà sử học Trần Quốc Việt, người ghi lại ký ức của những người cao tuổi trên khắp cả nước. Anh Việt, vì sao lịch sử truyền miệng lại quan trọng? B: Vì tư liệu viết chỉ kể một phần câu chuyện. Các kho lưu trữ chính thức thường ghi lại những gì chính quyền và giới tinh hoa cho là quan trọng. Cuộc sống của người bình thường thường không được ghi chép lại. A: Nhưng trí nhớ vốn nổi tiếng là không đáng tin cậy, phải không? Anh xử lý điều đó thế nào? B: Chị nói đúng, người ta quên, thêm thắt hoặc nhập các sự kiện khác nhau làm một. Vì vậy chúng tôi đối chiếu với thư từ, ảnh và báo chí bất cứ khi nào có thể. A: Đã bao giờ anh phát hiện một câu chuyện hoàn toàn không đứng vững chưa? B: Thỉnh thoảng. Nhưng ngay cả một ký ức không chính xác cũng cho thấy nhiều điều. Nó cho thấy con người đã hiểu quá khứ của mình như thế nào, và bản thân điều đó đã có ý nghĩa lịch sử. A: Đó là một sự phân biệt rất thú vị. Công việc của anh có tính cấp bách không? B: Rất cấp bách. Nhiều người chúng tôi phỏng vấn đã ngoài chín mươi tuổi. Khi họ qua đời, cả một thế hệ trải nghiệm trực tiếp cũng ra đi cùng họ. A: Những bản ghi âm sẽ được xử lý thế nào? B: Chúng được chép lại thành văn bản và lưu trong một kho lưu trữ công cộng, để con cháu họ và các nhà nghiên cứu tương lai có thể nghe. A: Anh Việt, xin cảm ơn anh.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈɑrˌkaɪvz/",
+    "m": "kho lưu trữ"
+   },
+   {
+    "p": "adj",
+    "i": "/ʌnˈdɑkjəˌmɛntɪd/",
+    "m": "không được ghi chép lại"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌʌnrɪˈlaɪəbəl/",
+    "m": "không đáng tin cậy"
+   },
+   {
+    "p": "v",
+    "i": "/kənˈfleɪt/",
+    "m": "nhập làm một, lẫn lộn"
+   },
+   {
+    "p": "adj",
+    "i": "/rɪˈvilɪŋ/",
+    "m": "cho thấy nhiều điều"
+   },
+   {
+    "p": "n",
+    "i": "/dɪˈstɪŋkʃən/",
+    "m": "sự phân biệt"
+   },
+   {
+    "p": "n",
+    "i": "/ˈɝdʒənsi/",
+    "m": "sự cấp bách"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈfɝstˈhænd/",
+    "m": "trực tiếp, tận mắt"
+   },
+   {
+    "p": "n",
+    "i": "/dɪˈsɛndənts/",
+    "m": "con cháu, hậu duệ"
+   }
+  ]
  }
 ]

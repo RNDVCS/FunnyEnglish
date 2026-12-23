@@ -60,6 +60,8 @@ for sp in spec:
             'title': sp['title'], 'vi': t.get('vi', ''), 'sents': bs, 'times': times, 'tr': t.get('tr', ''),
             'audio': 'audio/' + sp['id'] + '.mp3', 'dur': d, 'src': sp['src'],
         }
+        if sp.get('fmt'):
+            staged[cid]['fmt'] = sp['fmt']
         print(cid, lv, d, 's', [c['w'] for c in ch])
 
 json.dump(list(staged.values()), open(staged_file, 'w'), indent=1, ensure_ascii=False)

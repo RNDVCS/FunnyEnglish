@@ -478,5 +478,245 @@
   "m": "món ăn quen thuộc mang lại cảm giác dễ chịu",
   "e": "On cold winter nights, nothing beats a bowl of comfort food.",
   "t": "Vào những đêm đông lạnh giá, không gì bằng một bát món ăn quen thuộc ấm lòng."
+ },
+ {
+  "w": "provisions",
+  "p": "n",
+  "i": "/prəˈvɪʒənz/",
+  "m": "lương thực dự trữ",
+  "e": "We packed enough provisions for a week in the mountains.",
+  "t": "Chúng tôi chuẩn bị đủ lương thực cho một tuần trên núi."
+ },
+ {
+  "w": "haute cuisine",
+  "p": "n",
+  "i": "/ˌoʊt kwɪˈziːn/",
+  "m": "ẩm thực cao cấp (kiểu Pháp)",
+  "e": "The restaurant serves haute cuisine at astronomical prices.",
+  "t": "Nhà hàng phục vụ ẩm thực cao cấp với giá trên trời."
+ },
+ {
+  "w": "tang",
+  "p": "n",
+  "i": "/tæŋ/",
+  "m": "vị chua nồng, vị hăng",
+  "e": "The sauce has a pleasant tang of lime and ginger.",
+  "t": "Nước sốt có vị chua nồng dễ chịu của chanh và gừng."
+ },
+ {
+  "w": "carafe",
+  "p": "n",
+  "i": "/kəˈræf/",
+  "m": "bình rót (nước, rượu)",
+  "e": "The waiter brought a carafe of iced water to our table.",
+  "t": "Người phục vụ mang một bình nước đá đến bàn chúng tôi."
+ },
+ {
+  "w": "swig",
+  "p": "n",
+  "i": "/swɪɡ/",
+  "m": "ngụm lớn, tu một hơi",
+  "e": "He took a long swig of cold lemonade.",
+  "t": "Anh ấy tu một ngụm nước chanh mát lạnh thật dài."
+ },
+ {
+  "w": "tidbit",
+  "p": "n",
+  "i": "/ˈtɪdbɪt/",
+  "m": "miếng ngon nhỏ",
+  "e": "She saved the tastiest tidbit for her little brother.",
+  "t": "Cô để dành miếng ngon nhất cho em trai."
+ },
+ {
+  "w": "sliver",
+  "p": "n",
+  "i": "/ˈslɪvɚ/",
+  "m": "lát mỏng, miếng mỏng",
+  "e": "I'll just have a tiny sliver of cake, thanks.",
+  "t": "Tôi chỉ ăn một lát bánh mỏng thôi, cảm ơn."
+ },
+ {
+  "w": "brine",
+  "p": "n",
+  "i": "/braɪn/",
+  "m": "nước muối (để ngâm, muối chua)",
+  "e": "The cucumbers are soaked in brine for several weeks.",
+  "t": "Dưa chuột được ngâm trong nước muối vài tuần."
+ },
+ {
+  "w": "cornucopia",
+  "p": "n",
+  "i": "/ˌkɔːrnəˈkoʊpiə/",
+  "m": "sự dồi dào, vô vàn",
+  "e": "The market offers a cornucopia of tropical fruits.",
+  "t": "Khu chợ có vô vàn loại trái cây nhiệt đới."
+ },
+ {
+  "w": "revelry",
+  "p": "n",
+  "i": "/ˈrevəlri/",
+  "m": "cuộc chè chén vui chơi",
+  "e": "Sounds of revelry drifted from the restaurant late into the night.",
+  "t": "Tiếng chè chén vui vẻ vọng ra từ nhà hàng đến tận khuya."
+ },
+ {
+  "w": "infuse",
+  "p": "v",
+  "i": "/ɪnˈfjuːz/",
+  "m": "ngâm, hãm cho ngấm hương vị",
+  "e": "Infuse the olive oil with garlic and fresh rosemary.",
+  "t": "Hãy ngâm dầu ô liu với tỏi và hương thảo tươi cho ngấm."
+ },
+ {
+  "w": "congeal",
+  "p": "v",
+  "i": "/kənˈdʒiːl/",
+  "m": "đông lại, đặc quánh lại",
+  "e": "The leftover gravy will congeal as it cools.",
+  "t": "Phần nước sốt thịt thừa sẽ đông lại khi nguội."
+ },
+ {
+  "w": "decant",
+  "p": "v",
+  "i": "/dɪˈkænt/",
+  "m": "gạn, rót sang bình khác",
+  "e": "Decant the wine an hour before serving it.",
+  "t": "Hãy gạn rượu sang bình một tiếng trước khi rót mời."
+ },
+ {
+  "w": "slurp",
+  "p": "v",
+  "i": "/slɝːp/",
+  "m": "húp xì xụp",
+  "e": "It is perfectly polite to slurp noodles in Japan.",
+  "t": "Ở Nhật, húp mì xì xụp là hoàn toàn lịch sự."
+ },
+ {
+  "w": "chomp",
+  "p": "v",
+  "i": "/tʃɑːmp/",
+  "m": "nhai nhồm nhoàm",
+  "e": "The kids chomp on apples while they watch cartoons.",
+  "t": "Bọn trẻ nhai táo nhồm nhoàm trong lúc xem hoạt hình."
+ },
+ {
+  "w": "polish off",
+  "p": "phr",
+  "i": "/ˌpɑːlɪʃ ˈɔːf/",
+  "m": "ăn sạch, chén sạch",
+  "e": "The boys managed to polish off a whole pizza in minutes.",
+  "t": "Bọn con trai chén sạch nguyên một chiếc pizza chỉ trong vài phút."
+ },
+ {
+  "w": "al fresco",
+  "p": "adv",
+  "i": "/æl ˈfreskoʊ/",
+  "m": "ngoài trời (ăn uống)",
+  "e": "On warm evenings we like to dine al fresco.",
+  "t": "Vào những buổi tối ấm áp, chúng tôi thích dùng bữa ngoài trời."
+ },
+ {
+  "w": "piping hot",
+  "p": "adj",
+  "i": "/ˌpaɪpɪŋ ˈhɑːt/",
+  "m": "nóng hổi",
+  "e": "The soup arrived piping hot from the kitchen.",
+  "t": "Món súp được mang ra nóng hổi từ bếp."
+ },
+ {
+  "w": "pig out",
+  "p": "phr",
+  "i": "/ˌpɪɡ ˈaʊt/",
+  "m": "ăn thả cửa, ăn ngấu nghiến",
+  "e": "We tend to pig out on snacks during movie nights.",
+  "t": "Chúng tôi hay ăn vặt thả cửa trong những tối xem phim."
+ },
+ {
+  "w": "luscious",
+  "p": "adj",
+  "i": "/ˈlʌʃəs/",
+  "m": "ngon ngọt, mọng nước",
+  "e": "The market sells luscious ripe mangoes in summer.",
+  "t": "Mùa hè, khu chợ bán những quả xoài chín mọng ngon ngọt."
+ },
+ {
+  "w": "mouthwatering",
+  "p": "adj",
+  "i": "/ˈmaʊθˌwɔːtɚɪŋ/",
+  "m": "hấp dẫn, thơm ngon chảy nước miếng",
+  "e": "A mouthwatering smell of grilled pork filled the street.",
+  "t": "Mùi thịt nướng thơm phức lan khắp con phố."
+ },
+ {
+  "w": "unappetizing",
+  "p": "adj",
+  "i": "/ʌnˈæpətaɪzɪŋ/",
+  "m": "trông chẳng ngon miệng",
+  "e": "The hospital food looked gray and unappetizing.",
+  "t": "Đồ ăn ở bệnh viện trông xám xịt và chẳng ngon miệng chút nào."
+ },
+ {
+  "w": "artisanal",
+  "p": "adj",
+  "i": "/ɑːrˈtɪzənəl/",
+  "m": "thủ công, làm theo lối truyền thống",
+  "e": "The shop sells artisanal cheese made on local farms.",
+  "t": "Cửa hàng bán phô mai thủ công làm ở các trang trại địa phương."
+ },
+ {
+  "w": "tart",
+  "p": "adj",
+  "i": "/tɑːrt/",
+  "m": "chua gắt",
+  "e": "These green apples are too tart to eat raw.",
+  "t": "Những quả táo xanh này quá chua để ăn sống."
+ },
+ {
+  "w": "acrid",
+  "p": "adj",
+  "i": "/ˈækrɪd/",
+  "m": "hăng, khét lẹt (mùi)",
+  "e": "Acrid smoke poured from the burnt pan.",
+  "t": "Khói khét lẹt bốc ra từ chiếc chảo bị cháy."
+ },
+ {
+  "w": "saccharine",
+  "p": "adj",
+  "i": "/ˈsækərɪn/",
+  "m": "ngọt lịm, ngọt quá mức",
+  "e": "The dessert was so saccharine that I couldn't finish it.",
+  "t": "Món tráng miệng ngọt lịm đến mức tôi không ăn hết được."
+ },
+ {
+  "w": "velvety",
+  "p": "adj",
+  "i": "/ˈvelvəti/",
+  "m": "mịn như nhung",
+  "e": "The pumpkin soup had a rich, velvety texture.",
+  "t": "Món súp bí đỏ đậm đà và mịn như nhung."
+ },
+ {
+  "w": "putrid",
+  "p": "adj",
+  "i": "/ˈpjuːtrɪd/",
+  "m": "thối rữa, hôi thối",
+  "e": "A putrid smell came from the forgotten bin of fish scraps.",
+  "t": "Mùi hôi thối bốc ra từ thùng cá vụn bị bỏ quên."
+ },
+ {
+  "w": "replete",
+  "p": "adj",
+  "i": "/rɪˈpliːt/",
+  "m": "no nê, no căng bụng",
+  "e": "Replete after the banquet, the guests dozed in their chairs.",
+  "t": "No nê sau bữa tiệc, các vị khách ngủ gật trên ghế."
+ },
+ {
+  "w": "tipsy",
+  "p": "adj",
+  "i": "/ˈtɪpsi/",
+  "m": "ngà ngà say",
+  "e": "After two glasses of wine, she felt slightly tipsy.",
+  "t": "Sau hai ly rượu vang, cô thấy hơi ngà ngà say."
  }
 ]

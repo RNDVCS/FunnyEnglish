@@ -478,5 +478,245 @@
   "m": "cuốn trôi",
   "e": "The heavy rain could wash away the new road.",
   "t": "Mưa lớn có thể cuốn trôi con đường mới."
+ },
+ {
+  "w": "hail",
+  "p": "n",
+  "i": "/heɪl/",
+  "m": "mưa đá",
+  "e": "Heavy hail damaged many cars in the city.",
+  "t": "Mưa đá lớn làm hư hại nhiều ô tô trong thành phố."
+ },
+ {
+  "w": "meteorology",
+  "p": "n",
+  "i": "/ˌmiːtiəˈrɑːlədʒi/",
+  "m": "khí tượng học",
+  "e": "She studied meteorology because she loves storms.",
+  "t": "Cô ấy học khí tượng học vì yêu thích những cơn bão."
+ },
+ {
+  "w": "barometer",
+  "p": "n",
+  "i": "/bəˈrɑːmɪtər/",
+  "m": "khí áp kế",
+  "e": "The barometer showed that the pressure was falling.",
+  "t": "Khí áp kế cho thấy áp suất đang giảm."
+ },
+ {
+  "w": "whirlwind",
+  "p": "n",
+  "i": "/ˈwɜːrlwɪnd/",
+  "m": "cơn lốc, gió xoáy",
+  "e": "A whirlwind lifted dust high into the air.",
+  "t": "Một cơn lốc cuốn bụi bay cao lên không trung."
+ },
+ {
+  "w": "sandstorm",
+  "p": "n",
+  "i": "/ˈsændstɔːrm/",
+  "m": "bão cát",
+  "e": "All flights were canceled because of a sandstorm.",
+  "t": "Tất cả các chuyến bay bị hủy vì một cơn bão cát."
+ },
+ {
+  "w": "lava",
+  "p": "n",
+  "i": "/ˈlɑːvə/",
+  "m": "dung nham",
+  "e": "Hot lava flowed down the side of the volcano.",
+  "t": "Dung nham nóng chảy xuống sườn núi lửa."
+ },
+ {
+  "w": "breezy",
+  "p": "adj",
+  "i": "/ˈbriːzi/",
+  "m": "có gió nhẹ, mát mẻ",
+  "e": "It will be sunny and breezy on the coast tomorrow.",
+  "t": "Ngày mai ở vùng ven biển trời nắng và có gió nhẹ."
+ },
+ {
+  "w": "sub-zero",
+  "p": "adj",
+  "i": "/ˌsʌb ˈzɪroʊ/",
+  "m": "dưới không độ",
+  "e": "Sub-zero temperatures are expected this weekend.",
+  "t": "Dự kiến nhiệt độ sẽ xuống dưới không độ vào cuối tuần này."
+ },
+ {
+  "w": "flood-hit",
+  "p": "adj",
+  "i": "/ˈflʌd hɪt/",
+  "m": "bị lũ tàn phá",
+  "e": "Volunteers brought food to flood-hit villages.",
+  "t": "Các tình nguyện viên mang thức ăn đến những ngôi làng bị lũ tàn phá."
+ },
+ {
+  "w": "snowdrift",
+  "p": "n",
+  "i": "/ˈsnoʊdrɪft/",
+  "m": "đống tuyết dồn (do gió)",
+  "e": "Our car got stuck in a deep snowdrift.",
+  "t": "Xe của chúng tôi bị kẹt trong một đống tuyết dày."
+ },
+ {
+  "w": "icicle",
+  "p": "n",
+  "i": "/ˈaɪsɪkl/",
+  "m": "cột băng, nhũ băng",
+  "e": "Long icicles hung from the roof all winter.",
+  "t": "Những cột băng dài treo trên mái nhà suốt mùa đông."
+ },
+ {
+  "w": "dew",
+  "p": "n",
+  "i": "/duː/",
+  "m": "sương (đọng trên lá, cỏ)",
+  "e": "The grass was wet with morning dew.",
+  "t": "Cỏ ướt đẫm sương sớm."
+ },
+ {
+  "w": "puddle",
+  "p": "n",
+  "i": "/ˈpʌdl/",
+  "m": "vũng nước",
+  "e": "The children jumped in the puddles after the rain.",
+  "t": "Lũ trẻ nhảy vào các vũng nước sau cơn mưa."
+ },
+ {
+  "w": "fumes",
+  "p": "n",
+  "i": "/fjuːmz/",
+  "m": "khói, khí độc",
+  "e": "Traffic fumes make the city air hard to breathe.",
+  "t": "Khói xe cộ khiến không khí thành phố khó thở."
+ },
+ {
+  "w": "exhaust",
+  "p": "n",
+  "i": "/ɪɡˈzɔːst/",
+  "m": "khí thải (xe cộ)",
+  "e": "Car exhaust is a major cause of air pollution.",
+  "t": "Khí thải ô tô là một nguyên nhân lớn gây ô nhiễm không khí."
+ },
+ {
+  "w": "visibility",
+  "p": "n",
+  "i": "/ˌvɪzəˈbɪləti/",
+  "m": "tầm nhìn",
+  "e": "Thick fog reduced visibility on the roads.",
+  "t": "Sương mù dày đặc làm giảm tầm nhìn trên đường."
+ },
+ {
+  "w": "landfall",
+  "p": "n",
+  "i": "/ˈlændfɔːl/",
+  "m": "sự đổ bộ vào đất liền (bão)",
+  "e": "The typhoon made landfall early this morning.",
+  "t": "Cơn bão đã đổ bộ vào đất liền sáng sớm nay."
+ },
+ {
+  "w": "seawall",
+  "p": "n",
+  "i": "/ˈsiːwɔːl/",
+  "m": "đê biển, tường chắn sóng",
+  "e": "A new seawall protects the town from storm waves.",
+  "t": "Một bức tường chắn sóng mới bảo vệ thị trấn khỏi sóng bão."
+ },
+ {
+  "w": "turbine",
+  "p": "n",
+  "i": "/ˈtɜːrbaɪn/",
+  "m": "tua-bin",
+  "e": "Wind turbines now produce much of the country's electricity.",
+  "t": "Các tua-bin gió hiện sản xuất phần lớn điện năng của đất nước."
+ },
+ {
+  "w": "windswept",
+  "p": "adj",
+  "i": "/ˈwɪndswept/",
+  "m": "lộng gió",
+  "e": "We walked along a cold and windswept beach.",
+  "t": "Chúng tôi đi bộ dọc một bãi biển lạnh và lộng gió."
+ },
+ {
+  "w": "soaked",
+  "p": "adj",
+  "i": "/soʊkt/",
+  "m": "ướt sũng",
+  "e": "I forgot my umbrella and got completely soaked.",
+  "t": "Tôi quên ô và bị ướt sũng hoàn toàn."
+ },
+ {
+  "w": "changeable",
+  "p": "adj",
+  "i": "/ˈtʃeɪndʒəbl/",
+  "m": "hay thay đổi (thời tiết)",
+  "e": "The weather in the mountains is very changeable.",
+  "t": "Thời tiết trên núi rất hay thay đổi."
+ },
+ {
+  "w": "geothermal",
+  "p": "adj",
+  "i": "/ˌdʒiːoʊˈθɜːrml/",
+  "m": "(thuộc) địa nhiệt",
+  "e": "Iceland uses geothermal energy to heat many homes.",
+  "t": "Iceland dùng năng lượng địa nhiệt để sưởi ấm nhiều ngôi nhà."
+ },
+ {
+  "w": "floodwater",
+  "p": "n",
+  "i": "/ˈflʌdwɔːtər/",
+  "m": "nước lũ",
+  "e": "The floodwater reached the second floor of our house.",
+  "t": "Nước lũ dâng tới tầng hai nhà chúng tôi."
+ },
+ {
+  "w": "cold spell",
+  "p": "n",
+  "i": "/ˈkoʊld spel/",
+  "m": "đợt rét",
+  "e": "The cold spell killed many young plants.",
+  "t": "Đợt rét đã làm chết nhiều cây non."
+ },
+ {
+  "w": "early warning",
+  "p": "n",
+  "i": "/ˌɜːrli ˈwɔːrnɪŋ/",
+  "m": "cảnh báo sớm",
+  "e": "An early warning system saved many lives.",
+  "t": "Hệ thống cảnh báo sớm đã cứu sống nhiều người."
+ },
+ {
+  "w": "emergency services",
+  "p": "n",
+  "i": "/ɪˈmɜːrdʒənsi ˌsɜːrvɪsɪz/",
+  "m": "lực lượng cứu hộ khẩn cấp",
+  "e": "The emergency services worked through the night after the flood.",
+  "t": "Các lực lượng cứu hộ khẩn cấp làm việc suốt đêm sau trận lũ."
+ },
+ {
+  "w": "wind farm",
+  "p": "n",
+  "i": "/ˈwɪnd fɑːrm/",
+  "m": "trang trại điện gió",
+  "e": "A huge wind farm was built off the coast.",
+  "t": "Một trang trại điện gió khổng lồ được xây dựng ngoài khơi."
+ },
+ {
+  "w": "die down",
+  "p": "phr",
+  "i": "/ˌdaɪ ˈdaʊn/",
+  "m": "(gió, bão) dịu đi, lắng xuống",
+  "e": "We waited for the wind to die down.",
+  "t": "Chúng tôi đợi gió dịu bớt."
+ },
+ {
+  "w": "clear up",
+  "p": "phr",
+  "i": "/ˌklɪr ˈʌp/",
+  "m": "(trời) quang đãng trở lại",
+  "e": "The sky should clear up by the afternoon.",
+  "t": "Trời sẽ quang đãng trở lại vào buổi chiều."
  }
 ]

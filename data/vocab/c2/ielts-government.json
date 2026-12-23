@@ -318,5 +318,85 @@
   "m": "theo chủ nghĩa tự do cá nhân",
   "e": "Libertarian thinkers argue that the state should interfere as little as possible.",
   "t": "Các nhà tư tưởng theo chủ nghĩa tự do cá nhân cho rằng nhà nước nên can thiệp càng ít càng tốt."
+ },
+ {
+  "w": "maladministration",
+  "p": "n",
+  "i": "/ˌmælədˌmɪnəˈstreɪʃən/",
+  "m": "sự quản lý yếu kém, sai trái",
+  "e": "The ombudsman found clear evidence of maladministration in the housing department.",
+  "t": "Thanh tra viên tìm thấy bằng chứng rõ ràng về sự quản lý yếu kém tại sở nhà ở."
+ },
+ {
+  "w": "sclerotic",
+  "p": "adj",
+  "i": "/skləˈrɑːtɪk/",
+  "m": "trì trệ, xơ cứng",
+  "e": "Reformers promised to shake up the sclerotic state bureaucracy.",
+  "t": "Những người cải cách hứa sẽ chấn chỉnh bộ máy hành chính nhà nước trì trệ, xơ cứng."
+ },
+ {
+  "w": "unwieldy",
+  "p": "adj",
+  "i": "/ʌnˈwiːldi/",
+  "m": "cồng kềnh, khó vận hành",
+  "e": "The ministry has grown too unwieldy to respond quickly to crises.",
+  "t": "Bộ này đã trở nên quá cồng kềnh để có thể ứng phó nhanh với khủng hoảng."
+ },
+ {
+  "w": "subsidiarity",
+  "p": "n",
+  "i": "/səbˌsɪdiˈærəti/",
+  "m": "nguyên tắc giao việc cho cấp thấp nhất có thể",
+  "e": "Under the principle of subsidiarity, decisions should be taken as locally as possible.",
+  "t": "Theo nguyên tắc phân cấp, các quyết định nên được đưa ra ở cấp địa phương gần dân nhất có thể."
+ },
+ {
+  "w": "hypothecate",
+  "p": "v",
+  "i": "/haɪˈpɑːθəkeɪt/",
+  "m": "dành riêng nguồn thu thuế cho một mục đích",
+  "e": "Some economists propose to hypothecate fuel duties for road maintenance.",
+  "t": "Một số nhà kinh tế đề xuất dành riêng nguồn thu thuế nhiên liệu cho việc bảo trì đường sá."
+ },
+ {
+  "w": "overreach",
+  "p": "n",
+  "i": "/ˈoʊvɚriːtʃ/",
+  "m": "sự vượt quá thẩm quyền",
+  "e": "Judges blocked the decree as a clear case of executive overreach.",
+  "t": "Các thẩm phán chặn sắc lệnh vì đây là trường hợp rõ ràng của việc hành pháp vượt quá thẩm quyền."
+ },
+ {
+  "w": "disenchantment",
+  "p": "n",
+  "i": "/ˌdɪsɪnˈtʃæntmənt/",
+  "m": "sự vỡ mộng, chán ngán",
+  "e": "Low turnout reflects deep disenchantment with mainstream political parties.",
+  "t": "Tỷ lệ cử tri đi bầu thấp phản ánh sự chán ngán sâu sắc với các đảng chính trị chủ lưu."
+ },
+ {
+  "w": "regulatory capture",
+  "p": "n",
+  "i": "/ˈreɡjələtɔːri ˌkæptʃɚ/",
+  "m": "việc cơ quan quản lý bị doanh nghiệp chi phối",
+  "e": "Regulatory capture occurs when watchdogs end up serving the industries they oversee.",
+  "t": "Hiện tượng cơ quan quản lý bị chi phối xảy ra khi các cơ quan giám sát lại phục vụ chính những ngành mà họ quản lý."
+ },
+ {
+  "w": "democratic deficit",
+  "p": "n",
+  "i": "/ˌdeməˈkrætɪk ˈdefəsɪt/",
+  "m": "sự thiếu hụt dân chủ",
+  "e": "Critics complain of a democratic deficit in unelected international bodies.",
+  "t": "Giới phê bình than phiền về sự thiếu hụt dân chủ ở các tổ chức quốc tế không do dân bầu."
+ },
+ {
+  "w": "free rider",
+  "p": "n",
+  "i": "/ˌfriː ˈraɪdɚ/",
+  "m": "kẻ hưởng lợi mà không đóng góp",
+  "e": "A free rider enjoys public services without paying any taxes toward them.",
+  "t": "Kẻ ăn theo hưởng các dịch vụ công mà không đóng chút thuế nào cho chúng."
  }
 ]

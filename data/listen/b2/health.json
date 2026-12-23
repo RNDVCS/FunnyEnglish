@@ -199,5 +199,64 @@
     "m": "bị dị ứng"
    }
   ]
+ },
+ {
+  "title": "A Cough That Won't Go Away",
+  "vi": "Cơn ho mãi không dứt",
+  "type": "conversation",
+  "sp": [
+   {
+    "n": "Doctor",
+    "g": "f"
+   },
+   {
+    "n": "Long",
+    "g": "m"
+   }
+  ],
+  "text": "A: Good morning, Long. What seems to be the problem? B: I've had a cough for about three weeks, and now I've got an [itchy] rash on my arms. A: I see. Any other [symptoms]? Fever, headaches? B: No fever, but my nose is always blocked, and I [sneeze] a lot, especially in the morning. A: Have you changed anything recently? A new soap, a pet? B: Actually, my girlfriend moved in last month with her cat. Could I be [allergic] to it? A: That's quite likely. It sounds like an allergy rather than an [infection]. B: Oh no. She adores that cat. Is it serious? A: Usually not, but cat allergies can sometimes lead to [asthma], so I'll arrange a blood test to make sure. B: And how long will the rash take to [heal]? A: About a week if you use this [ointment] twice a day. Try not to scratch it. B: Thanks. Will we have to give the cat away? A: Not necessarily. Keep it out of the bedroom and vacuum often. Come back in two weeks.",
+  "tr": "A: Chào buổi sáng, Long. Anh gặp vấn đề gì vậy? B: Tôi bị ho khoảng ba tuần nay, và giờ thì nổi mẩn ngứa trên hai cánh tay. A: Tôi hiểu rồi. Anh có triệu chứng nào khác không? Sốt, đau đầu chẳng hạn? B: Không sốt, nhưng mũi tôi lúc nào cũng nghẹt, và tôi hắt hơi rất nhiều, nhất là vào buổi sáng. A: Gần đây anh có thay đổi gì không? Xà phòng mới, hay nuôi thú cưng chẳng hạn? B: À, tháng trước bạn gái tôi chuyển đến ở cùng, mang theo con mèo của cô ấy. Liệu tôi có bị dị ứng với nó không? A: Khả năng cao là vậy. Có vẻ như đây là dị ứng chứ không phải nhiễm trùng. B: Ôi không. Cô ấy cưng con mèo đó lắm. Có nghiêm trọng không bác sĩ? A: Thường thì không, nhưng dị ứng lông mèo đôi khi có thể dẫn đến hen suyễn, nên tôi sẽ cho anh xét nghiệm máu để chắc chắn. B: Thế vết mẩn bao lâu thì lành ạ? A: Khoảng một tuần nếu anh bôi thuốc mỡ này ngày hai lần. Cố đừng gãi nhé. B: Cảm ơn bác sĩ. Chúng tôi có phải cho con mèo đi không? A: Không nhất thiết. Đừng để nó vào phòng ngủ và hút bụi thường xuyên. Hai tuần nữa anh quay lại khám nhé.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˈɪtʃi/",
+    "m": "ngứa"
+   },
+   {
+    "p": "n",
+    "i": "/ˈsɪmptəmz/",
+    "m": "triệu chứng"
+   },
+   {
+    "p": "v",
+    "i": "/sniz/",
+    "m": "hắt hơi"
+   },
+   {
+    "p": "adj",
+    "i": "/əˈlɝdʒɪk/",
+    "m": "bị dị ứng"
+   },
+   {
+    "p": "n",
+    "i": "/ɪnˈfɛkʃən/",
+    "m": "sự nhiễm trùng"
+   },
+   {
+    "p": "n",
+    "i": "/ˈæzmə/",
+    "m": "bệnh hen suyễn"
+   },
+   {
+    "p": "v",
+    "i": "/hil/",
+    "m": "lành lại"
+   },
+   {
+    "p": "n",
+    "i": "/ˈɔɪntmənt/",
+    "m": "thuốc mỡ"
+   }
+  ]
  }
 ]

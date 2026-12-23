@@ -478,5 +478,245 @@
   "m": "đã kín chỗ, hết phòng",
   "e": "All the hotels in town were fully booked for the festival.",
   "t": "Tất cả khách sạn trong thị trấn đều đã kín phòng dịp lễ hội."
+ },
+ {
+  "w": "compartment",
+  "p": "n",
+  "i": "/kəmˈpɑːrtmənt/",
+  "m": "khoang (tàu hỏa)",
+  "e": "We shared a train compartment with a friendly couple.",
+  "t": "Chúng tôi ngồi chung khoang tàu với một cặp đôi thân thiện."
+ },
+ {
+  "w": "marina",
+  "p": "n",
+  "i": "/məˈriːnə/",
+  "m": "bến du thuyền",
+  "e": "Expensive yachts were lined up in the marina.",
+  "t": "Những chiếc du thuyền đắt tiền xếp hàng ở bến du thuyền."
+ },
+ {
+  "w": "dock",
+  "p": "n",
+  "i": "/dɑːk/",
+  "m": "bến tàu, cầu cảng",
+  "e": "The ferry was waiting for us at the dock.",
+  "t": "Chiếc phà đang chờ chúng tôi ở bến tàu."
+ },
+ {
+  "w": "hitchhiker",
+  "p": "n",
+  "i": "/ˈhɪtʃhaɪkər/",
+  "m": "người đi nhờ xe",
+  "e": "We stopped to pick up a hitchhiker near the border.",
+  "t": "Chúng tôi dừng lại cho một người đi nhờ xe lên xe gần biên giới."
+ },
+ {
+  "w": "staycation",
+  "p": "n",
+  "i": "/steɪˈkeɪʃn/",
+  "m": "kỳ nghỉ ở nhà hoặc gần nhà",
+  "e": "This summer we are having a staycation to save money.",
+  "t": "Mùa hè này chúng tôi nghỉ ở gần nhà để tiết kiệm tiền."
+ },
+ {
+  "w": "nonstop",
+  "p": "adj",
+  "i": "/ˌnɑːnˈstɑːp/",
+  "m": "(chuyến bay) thẳng, không dừng",
+  "e": "We took a nonstop flight from Hanoi to Paris.",
+  "t": "Chúng tôi đi chuyến bay thẳng từ Hà Nội đến Paris."
+ },
+ {
+  "w": "vacationer",
+  "p": "n",
+  "i": "/veɪˈkeɪʃənər/",
+  "m": "người đi nghỉ mát",
+  "e": "The beach was full of vacationers in August.",
+  "t": "Bãi biển chật kín người đi nghỉ mát vào tháng Tám."
+ },
+ {
+  "w": "jaywalk",
+  "p": "v",
+  "i": "/ˈdʒeɪwɔːk/",
+  "m": "băng qua đường ẩu",
+  "e": "It is dangerous to jaywalk on such a busy street.",
+  "t": "Băng qua đường ẩu trên một con phố đông đúc như vậy rất nguy hiểm."
+ },
+ {
+  "w": "seatbelt",
+  "p": "n",
+  "i": "/ˈsiːtbelt/",
+  "m": "dây an toàn",
+  "e": "Please keep your seatbelt fastened during the flight.",
+  "t": "Vui lòng thắt dây an toàn trong suốt chuyến bay."
+ },
+ {
+  "w": "carousel",
+  "p": "n",
+  "i": "/ˌkerəˈsel/",
+  "m": "băng chuyền hành lý",
+  "e": "Our bags finally appeared on the carousel.",
+  "t": "Hành lý của chúng tôi cuối cùng cũng xuất hiện trên băng chuyền."
+ },
+ {
+  "w": "concierge",
+  "p": "n",
+  "i": "/ˌkɑːnsiˈerʒ/",
+  "m": "nhân viên hỗ trợ khách (khách sạn)",
+  "e": "The concierge booked a table for us at a local restaurant.",
+  "t": "Nhân viên hỗ trợ khách đã đặt bàn cho chúng tôi ở một nhà hàng địa phương."
+ },
+ {
+  "w": "minibar",
+  "p": "n",
+  "i": "/ˈmɪnibɑːr/",
+  "m": "tủ lạnh mini (phòng khách sạn)",
+  "e": "Drinks from the minibar are very expensive.",
+  "t": "Đồ uống trong tủ lạnh mini rất đắt."
+ },
+ {
+  "w": "en-suite",
+  "p": "adj",
+  "i": "/ˌɑːn ˈswiːt/",
+  "m": "(phòng) có phòng tắm riêng",
+  "e": "Every room has an en-suite bathroom.",
+  "t": "Phòng nào cũng có phòng tắm riêng."
+ },
+ {
+  "w": "cobbled",
+  "p": "adj",
+  "i": "/ˈkɑːbld/",
+  "m": "lát đá cuội",
+  "e": "We walked along the narrow cobbled streets of the old town.",
+  "t": "Chúng tôi đi bộ dọc những con phố hẹp lát đá cuội của khu phố cổ."
+ },
+ {
+  "w": "winding",
+  "p": "adj",
+  "i": "/ˈwaɪndɪŋ/",
+  "m": "quanh co, uốn khúc",
+  "e": "A winding road leads up to the village.",
+  "t": "Một con đường quanh co dẫn lên ngôi làng."
+ },
+ {
+  "w": "mileage",
+  "p": "n",
+  "i": "/ˈmaɪlɪdʒ/",
+  "m": "số dặm đã đi",
+  "e": "The rental car comes with unlimited mileage.",
+  "t": "Chiếc xe thuê được đi không giới hạn số dặm."
+ },
+ {
+  "w": "tow",
+  "p": "v",
+  "i": "/toʊ/",
+  "m": "kéo (xe bị hỏng)",
+  "e": "Our car broke down and had to be towed to a garage.",
+  "t": "Xe chúng tôi bị hỏng và phải được kéo đến gara."
+ },
+ {
+  "w": "hiker",
+  "p": "n",
+  "i": "/ˈhaɪkər/",
+  "m": "người đi bộ đường dài",
+  "e": "The mountain path is popular with hikers.",
+  "t": "Con đường núi này được những người đi bộ đường dài ưa thích."
+ },
+ {
+  "w": "trail",
+  "p": "n",
+  "i": "/treɪl/",
+  "m": "đường mòn",
+  "e": "We followed a forest trail to the waterfall.",
+  "t": "Chúng tôi đi theo một con đường mòn trong rừng đến thác nước."
+ },
+ {
+  "w": "paddle",
+  "p": "v",
+  "i": "/ˈpædl/",
+  "m": "chèo (xuồng, thuyền)",
+  "e": "We paddled our canoe slowly down the river.",
+  "t": "Chúng tôi chèo xuồng chậm rãi xuôi dòng sông."
+ },
+ {
+  "w": "trolley",
+  "p": "n",
+  "i": "/ˈtrɑːli/",
+  "m": "xe đẩy hành lý",
+  "e": "Grab a trolley for all these suitcases.",
+  "t": "Hãy lấy một chiếc xe đẩy cho tất cả đống vali này."
+ },
+ {
+  "w": "visa-free",
+  "p": "adj",
+  "i": "/ˌviːzə ˈfriː/",
+  "m": "miễn thị thực",
+  "e": "Citizens of many countries can enjoy visa-free travel here.",
+  "t": "Công dân của nhiều nước được miễn thị thực khi đến đây."
+ },
+ {
+  "w": "chauffeur",
+  "p": "n",
+  "i": "/ʃoʊˈfɜːr/",
+  "m": "tài xế riêng",
+  "e": "A chauffeur met us at the airport.",
+  "t": "Một tài xế riêng đón chúng tôi ở sân bay."
+ },
+ {
+  "w": "rickshaw",
+  "p": "n",
+  "i": "/ˈrɪkʃɔː/",
+  "m": "xe kéo, xích lô",
+  "e": "We took a rickshaw ride around the old market.",
+  "t": "Chúng tôi đi xe kéo một vòng quanh khu chợ cũ."
+ },
+ {
+  "w": "metro",
+  "p": "n",
+  "i": "/ˈmetroʊ/",
+  "m": "tàu điện ngầm",
+  "e": "The quickest way to get downtown is by metro.",
+  "t": "Cách nhanh nhất để vào trung tâm là đi tàu điện ngầm."
+ },
+ {
+  "w": "road trip",
+  "p": "n",
+  "i": "/ˈroʊd trɪp/",
+  "m": "chuyến đi đường dài bằng ô tô",
+  "e": "We went on a road trip along the coast.",
+  "t": "Chúng tôi đi một chuyến du lịch bằng ô tô dọc bờ biển."
+ },
+ {
+  "w": "day trip",
+  "p": "n",
+  "i": "/ˈdeɪ trɪp/",
+  "m": "chuyến đi trong ngày",
+  "e": "We took a day trip to the islands.",
+  "t": "Chúng tôi đi một chuyến trong ngày ra các hòn đảo."
+ },
+ {
+  "w": "baggage claim",
+  "p": "n",
+  "i": "/ˈbæɡɪdʒ kleɪm/",
+  "m": "khu nhận hành lý",
+  "e": "Meet me at baggage claim after you land.",
+  "t": "Gặp tôi ở khu nhận hành lý sau khi bạn hạ cánh."
+ },
+ {
+  "w": "connecting flight",
+  "p": "n",
+  "i": "/kəˌnektɪŋ ˈflaɪt/",
+  "m": "chuyến bay nối chuyến",
+  "e": "We almost missed our connecting flight in Dubai.",
+  "t": "Chúng tôi suýt lỡ chuyến bay nối chuyến ở Dubai."
+ },
+ {
+  "w": "room service",
+  "p": "n",
+  "i": "/ˈruːm ˌsɜːrvɪs/",
+  "m": "dịch vụ phục vụ tại phòng",
+  "e": "We ordered breakfast from room service.",
+  "t": "Chúng tôi gọi bữa sáng qua dịch vụ phục vụ tại phòng."
  }
 ]

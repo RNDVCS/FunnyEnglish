@@ -199,5 +199,64 @@
     "m": "tích tụ dần"
    }
   ]
+ },
+ {
+  "title": "Reading Between the Lines of a Memo",
+  "vi": "Đọc ẩn ý trong một bản thông báo nội bộ",
+  "type": "conversation",
+  "sp": [
+   {
+    "n": "Priya",
+    "g": "f"
+   },
+   {
+    "n": "Long",
+    "g": "m"
+   }
+  ],
+  "text": "A: Did you read the memo about the restructure? Apparently nobody is being laid off, we're merely being realigned. B: I did. It took me three readings to work out that half of marketing is losing their jobs. A: Classic. And did you notice that the people who [spearheaded] the last disastrous reorganization have all been promoted? B: Of course they have. Failing upwards is practically a [prerequisite] for senior management here. A: You sound rather jaded for someone who's only been here two years. B: Jaded is a strong word. Let's say I've learned the ropes, and I know that if I want recognition, I should [schmooze] the right people rather than do my job well. A: That's a bit [cynical], isn't it? Some of us were promoted on merit. B: Present company excepted, naturally. Though you must admit the [nepotism] in finance is hard to ignore. A: Fair point. The director's nephew has the [cushiest] job in the building and spends half the day on his phone. B: Exactly. Meanwhile I'm [snowed] under, and whenever something goes wrong, someone tries to pass the [buck] to me.",
+  "tr": "A: Anh đọc thông báo về đợt tái cơ cấu chưa? Nghe nói chẳng ai bị sa thải cả, chúng ta chỉ đang được sắp xếp lại thôi. B: Đọc rồi. Tôi phải đọc ba lần mới hiểu ra là một nửa phòng marketing sắp mất việc. A: Kinh điển. Mà anh có để ý là những người khởi xướng đợt tái tổ chức thảm họa lần trước đều đã được thăng chức không? B: Tất nhiên là thế rồi. Thất bại mà vẫn được đề bạt gần như là điều kiện tiên quyết để vào ban lãnh đạo ở đây. A: Nghe anh có vẻ chán chường quá so với một người mới làm ở đây hai năm. B: Chán chường thì hơi nặng lời. Cứ cho là tôi đã nắm được luật chơi, và tôi biết nếu muốn được ghi nhận thì nên đi lấy lòng đúng người hơn là làm tốt công việc. A: Thế thì hơi hoài nghi quá đấy, phải không? Có những người trong chúng ta được thăng chức nhờ năng lực mà. B: Tất nhiên là trừ những người có mặt ở đây. Nhưng chị phải thừa nhận thói gia đình trị ở phòng tài chính thì khó mà làm ngơ. A: Cũng đúng. Cháu trai của giám đốc có công việc nhàn hạ nhất cả tòa nhà mà nửa ngày chỉ ngồi lướt điện thoại. B: Chính xác. Trong khi đó tôi thì ngập đầu trong việc, và hễ có chuyện gì trục trặc là lại có người tìm cách đẩy trách nhiệm sang tôi.",
+  "g": [
+   {
+    "p": "v",
+    "i": "/ˈspɪrˌhɛdɪd/",
+    "m": "khởi xướng, dẫn đầu"
+   },
+   {
+    "p": "n",
+    "i": "/priˈrɛkwəzɪt/",
+    "m": "điều kiện tiên quyết"
+   },
+   {
+    "p": "v",
+    "i": "/ʃmuz/",
+    "m": "lấy lòng, tán gẫu nịnh nọt"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈsɪnɪkəl/",
+    "m": "hoài nghi, yếm thế"
+   },
+   {
+    "p": "n",
+    "i": "/ˈnɛpəˌtɪzəm/",
+    "m": "thói gia đình trị"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈkʊʃiɪst/",
+    "m": "nhàn hạ nhất"
+   },
+   {
+    "p": "adj",
+    "i": "/snoʊd/",
+    "m": "ngập đầu (snowed under)"
+   },
+   {
+    "p": "n",
+    "i": "/bʌk/",
+    "m": "trách nhiệm (pass the buck)"
+   }
+  ]
  }
 ]

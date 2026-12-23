@@ -189,5 +189,64 @@
     "m": "sành điệu"
    }
   ]
+ },
+ {
+  "title": "A Designer Who Recycles Clothes",
+  "vi": "Nhà thiết kế tái chế quần áo",
+  "type": "interview",
+  "sp": [
+   {
+    "n": "Host",
+    "g": "m"
+   },
+   {
+    "n": "Thu Ha",
+    "g": "f"
+   }
+  ],
+  "text": "A: Today I'm talking to Thu Ha, a designer who makes clothes entirely from [secondhand] fabric. Thu Ha, how did it all start? B: When I was a student, I couldn't afford new material, so I started cutting up [vintage] dresses from flea markets. A: And now you've got your own label. What makes your designs different? B: Every piece is one of a kind. I might turn an old denim jacket into a skirt, or add [embroidered] patches to cover the holes. A: Some people say recycled clothing looks [scruffy]. What do you say to them? B: I invite them to my shows. When they see the outfits on the [catwalk], they usually change their minds. A: Is cheap, [trendy] clothing really that harmful? B: Absolutely. Cheap clothes [fade] or shrink after a few washes, and millions of tons end up in landfills every year. A: So what's your advice for our listeners? B: Buy less, choose quality, and learn to [alter] what you already own. A good tailor can work miracles. A: Thu Ha, thank you so much.",
+  "tr": "A: Hôm nay tôi trò chuyện với Thu Hà, một nhà thiết kế may quần áo hoàn toàn từ vải đã qua sử dụng. Thu Hà, mọi chuyện bắt đầu thế nào? B: Hồi còn là sinh viên, tôi không đủ tiền mua vải mới, nên tôi bắt đầu cắt những chiếc váy cổ điển mua ở chợ đồ cũ. A: Và giờ chị đã có thương hiệu riêng. Điều gì làm nên sự khác biệt trong thiết kế của chị? B: Mỗi sản phẩm là độc nhất vô nhị. Tôi có thể biến một chiếc áo khoác bò cũ thành chân váy, hoặc đính những miếng vải thêu để che chỗ rách. A: Có người nói quần áo tái chế trông luộm thuộm. Chị nói gì với họ? B: Tôi mời họ đến xem buổi trình diễn của tôi. Khi thấy những bộ trang phục trên sàn diễn, họ thường đổi ý. A: Quần áo rẻ tiền, chạy theo mốt có thực sự gây hại đến thế không? B: Chắc chắn rồi. Quần áo rẻ bị phai màu hoặc co lại sau vài lần giặt, và hằng năm có hàng triệu tấn bị đưa ra bãi rác. A: Vậy lời khuyên của chị dành cho thính giả là gì? B: Mua ít hơn, chọn đồ chất lượng, và học cách sửa lại những gì mình đã có. Một người thợ may giỏi có thể làm nên điều kỳ diệu. A: Thu Hà, cảm ơn chị rất nhiều.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˌsɛkəndˈhænd/",
+    "m": "đã qua sử dụng"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈvɪntɪdʒ/",
+    "m": "cổ điển"
+   },
+   {
+    "p": "adj",
+    "i": "/ɛmˈbrɔɪdɚd/",
+    "m": "được thêu"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈskrʌfi/",
+    "m": "luộm thuộm"
+   },
+   {
+    "p": "n",
+    "i": "/ˈkætˌwɔk/",
+    "m": "sàn diễn thời trang"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈtrɛndi/",
+    "m": "hợp mốt"
+   },
+   {
+    "p": "v",
+    "i": "/feɪd/",
+    "m": "phai màu"
+   },
+   {
+    "p": "v",
+    "i": "/ˈɔltɚ/",
+    "m": "sửa (quần áo)"
+   }
+  ]
  }
 ]

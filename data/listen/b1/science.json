@@ -174,5 +174,64 @@
     "m": "xem xét, tìm hiểu"
    }
   ]
+ },
+ {
+  "title": "Our Plant Experiment",
+  "vi": "Thí nghiệm về cây của chúng mình",
+  "type": "conversation",
+  "sp": [
+   {
+    "n": "Linh",
+    "g": "f"
+   },
+   {
+    "n": "Jack",
+    "g": "m"
+   }
+  ],
+  "text": "A: Jack, have you got the results from our [experiment]? B: Yes. I [measured] the plants every morning for two weeks. A: Great. What did you find? B: The plants by the window grew about twice as tall as the ones in the cupboard. A: So they need [light] to grow well. That's what we [predicted]. B: Exactly. But look, the leaves in the cupboard turned yellow. A: That's because they couldn't make enough food without sunlight. B: Should we draw a [chart] to show the results? A: Good idea. And we need to write a [conclusion] at the end. B: Wait, what about the [temperature]? Was it the same in both places? A: Hmm, I didn't check. It might be warmer by the window. B: Then we can't be sure. Maybe we should [repeat] the test next week. A: You're right. A good scientist always checks twice.",
+  "tr": "A: Jack, cậu có kết quả thí nghiệm của bọn mình chưa? B: Có rồi. Tớ đã đo mấy cái cây mỗi sáng trong hai tuần. A: Tuyệt. Cậu thấy gì? B: Những cây cạnh cửa sổ cao gấp khoảng hai lần những cây trong tủ. A: Vậy là cây cần ánh sáng để phát triển tốt. Đúng như bọn mình dự đoán. B: Chính xác. Nhưng nhìn này, lá của cây trong tủ chuyển sang màu vàng. A: Đó là vì chúng không tạo đủ chất dinh dưỡng khi không có ánh nắng. B: Mình có nên vẽ biểu đồ để thể hiện kết quả không? A: Ý hay đấy. Và mình cần viết phần kết luận ở cuối. B: Khoan, thế còn nhiệt độ thì sao? Ở hai chỗ có giống nhau không? A: Hừm, tớ chưa kiểm tra. Có thể cạnh cửa sổ ấm hơn. B: Vậy thì mình chưa chắc chắn được. Có lẽ tuần sau mình nên làm lại thí nghiệm. A: Cậu nói đúng. Nhà khoa học giỏi luôn kiểm tra hai lần.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ɪkˈspɛrəmənt/",
+    "m": "thí nghiệm"
+   },
+   {
+    "p": "v",
+    "i": "/ˈmɛʒərd/",
+    "m": "đo"
+   },
+   {
+    "p": "n",
+    "i": "/laɪt/",
+    "m": "ánh sáng"
+   },
+   {
+    "p": "v",
+    "i": "/prɪˈdɪktɪd/",
+    "m": "dự đoán"
+   },
+   {
+    "p": "n",
+    "i": "/tʃɑrt/",
+    "m": "biểu đồ"
+   },
+   {
+    "p": "n",
+    "i": "/kənˈkluʒən/",
+    "m": "kết luận"
+   },
+   {
+    "p": "n",
+    "i": "/ˈtɛmpərətʃər/",
+    "m": "nhiệt độ"
+   },
+   {
+    "p": "v",
+    "i": "/rɪˈpit/",
+    "m": "lặp lại"
+   }
+  ]
  }
 ]

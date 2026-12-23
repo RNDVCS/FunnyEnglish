@@ -318,5 +318,85 @@
   "m": "sự tích tụ sinh học",
   "e": "Through bioaccumulation, pesticides become concentrated in predators at the top of food chains.",
   "t": "Thông qua tích tụ sinh học, thuốc trừ sâu tập trung với nồng độ cao ở các loài săn mồi đầu chuỗi thức ăn."
+ },
+ {
+  "w": "environmental degradation",
+  "p": "n",
+  "i": "/ɪnˌvaɪrənˈmentəl ˌdeɡrəˈdeɪʃən/",
+  "m": "sự suy thoái môi trường",
+  "e": "Unchecked industrial growth has led to severe environmental degradation in the delta.",
+  "t": "Tăng trưởng công nghiệp không kiểm soát đã dẫn tới suy thoái môi trường nghiêm trọng ở vùng châu thổ."
+ },
+ {
+  "w": "intergenerational equity",
+  "p": "n",
+  "i": "/ˌɪntɚˌdʒenəˈreɪʃənəl ˈekwəti/",
+  "m": "công bằng giữa các thế hệ",
+  "e": "Climate policy raises profound questions of intergenerational equity.",
+  "t": "Chính sách khí hậu đặt ra những câu hỏi sâu sắc về công bằng giữa các thế hệ."
+ },
+ {
+  "w": "ecosystem services",
+  "p": "n",
+  "i": "/ˈiːkoʊˌsɪstəm ˌsɝːvɪsɪz/",
+  "m": "dịch vụ hệ sinh thái",
+  "e": "Wetlands provide vital ecosystem services such as flood control and water filtration.",
+  "t": "Các vùng đất ngập nước mang lại những dịch vụ hệ sinh thái thiết yếu như kiểm soát lũ và lọc nước."
+ },
+ {
+  "w": "habitat fragmentation",
+  "p": "n",
+  "i": "/ˈhæbɪtæt ˌfræɡmənˈteɪʃən/",
+  "m": "sự chia cắt môi trường sống",
+  "e": "Road building causes habitat fragmentation that isolates animal populations.",
+  "t": "Việc làm đường gây chia cắt môi trường sống, khiến các quần thể động vật bị cô lập."
+ },
+ {
+  "w": "anthropocentric",
+  "p": "adj",
+  "i": "/ˌænθrəpəˈsentrɪk/",
+  "m": "lấy con người làm trung tâm",
+  "e": "An anthropocentric worldview treats nature merely as a resource for humans.",
+  "t": "Thế giới quan lấy con người làm trung tâm coi thiên nhiên chỉ đơn thuần là tài nguyên phục vụ con người."
+ },
+ {
+  "w": "degrowth",
+  "p": "n",
+  "i": "/diːˈɡroʊθ/",
+  "m": "chủ trương giảm tăng trưởng kinh tế",
+  "e": "Advocates of degrowth argue that endless economic expansion is ecologically impossible.",
+  "t": "Những người ủng hộ chủ trương giảm tăng trưởng cho rằng mở rộng kinh tế vô hạn là bất khả thi về mặt sinh thái."
+ },
+ {
+  "w": "irrevocable",
+  "p": "adj",
+  "i": "/ɪˈrevəkəbəl/",
+  "m": "không thể đảo ngược, không thể vãn hồi",
+  "e": "Draining the marshes would cause irrevocable damage to migratory birds.",
+  "t": "Việc tháo cạn đầm lầy sẽ gây thiệt hại không thể vãn hồi cho các loài chim di cư."
+ },
+ {
+  "w": "inexorable",
+  "p": "adj",
+  "i": "/ɪnˈeksərəbəl/",
+  "m": "không thể ngăn cản",
+  "e": "Scientists warn of the inexorable rise in sea levels this century.",
+  "t": "Các nhà khoa học cảnh báo về sự dâng lên không thể ngăn cản của mực nước biển trong thế kỷ này."
+ },
+ {
+  "w": "bycatch",
+  "p": "n",
+  "i": "/ˈbaɪkætʃ/",
+  "m": "sinh vật bị đánh bắt ngoài ý muốn",
+  "e": "Dolphins and turtles often end up as bycatch in industrial fishing nets.",
+  "t": "Cá heo và rùa biển thường bị mắc vào lưới đánh bắt công nghiệp ngoài ý muốn."
+ },
+ {
+  "w": "fly-tipping",
+  "p": "n",
+  "i": "/ˈflaɪ ˌtɪpɪŋ/",
+  "m": "việc đổ rác trái phép",
+  "e": "Local councils are struggling to tackle the rise in fly-tipping.",
+  "t": "Chính quyền địa phương đang chật vật đối phó với tình trạng đổ rác trái phép gia tăng."
  }
 ]

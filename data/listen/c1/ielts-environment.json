@@ -125,5 +125,73 @@
     "m": "chặt chẽ hơn"
    }
   ]
+ },
+ {
+  "title": "Planning a Microplastics Study",
+  "vi": "Lên kế hoạch nghiên cứu vi nhựa",
+  "type": "discussion",
+  "sp": [
+   {
+    "n": "Tutor",
+    "g": "m"
+   },
+   {
+    "n": "Mia",
+    "g": "f"
+   },
+   {
+    "n": "Tuan",
+    "g": "m"
+   }
+  ],
+  "text": "A: So, how's the microplastics project coming along? Have you settled on a sampling method yet? B: Mostly. We're planning to collect water at five points along the river, from the [upstream] site down to the estuary. C: Although I'm still not sure five is enough. The [contamination] could vary a lot depending on the weather. A: That's a valid concern. Heavy rain washes far more [debris] in from the roads. B: We thought we'd sample twice, once in the dry season and once after a storm, to see how much the [runoff] contributes. A: Good. And what about your literature review? Which sources have you found most useful? C: There's a recent study from Thailand that used a very similar method. It's quite [rigorous], but the sample size was small. B: I'd be a bit [cautious] about relying on it, though. It was funded by a plastics manufacturer. A: Well spotted. That doesn't automatically [invalidate] it, but you should mention the potential conflict of interest. C: Fair enough. We'll [acknowledge] it in the limitations section. A: Excellent. Just make sure your conclusions don't go beyond what the data can [support]. B: We won't. Thanks so much.",
+  "tr": "A: Vậy dự án về vi nhựa tiến triển thế nào rồi? Các em đã chốt phương pháp lấy mẫu chưa? B: Gần xong rồi ạ. Bọn em định lấy nước ở năm điểm dọc con sông, từ điểm ở thượng nguồn xuống tận cửa sông. C: Nhưng em vẫn chưa chắc năm điểm là đủ. Mức độ ô nhiễm có thể thay đổi nhiều tùy theo thời tiết. A: Đó là một mối lo hợp lý. Mưa lớn cuốn nhiều rác thải từ đường phố xuống hơn hẳn. B: Bọn em định lấy mẫu hai lần, một lần vào mùa khô và một lần sau cơn bão, để xem nước mưa chảy tràn góp phần bao nhiêu. A: Tốt. Còn phần tổng quan tài liệu thì sao? Các em thấy nguồn nào hữu ích nhất? C: Có một nghiên cứu gần đây ở Thái Lan dùng phương pháp rất giống. Nó khá chặt chẽ, nhưng cỡ mẫu nhỏ. B: Nhưng em sẽ hơi thận trọng khi dựa vào nó. Nó được một nhà sản xuất nhựa tài trợ. A: Phát hiện tốt đấy. Điều đó không tự động làm nó mất giá trị, nhưng các em nên đề cập đến khả năng xung đột lợi ích. C: Vâng ạ. Bọn em sẽ thừa nhận điều đó trong phần hạn chế của nghiên cứu. A: Tuyệt vời. Chỉ cần đảm bảo kết luận của các em không vượt quá những gì dữ liệu có thể chứng minh. B: Bọn em sẽ chú ý. Cảm ơn thầy nhiều ạ.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˈʌpˈstrim/",
+    "m": "ở thượng nguồn"
+   },
+   {
+    "p": "n",
+    "i": "/kənˌtæməˈneɪʃən/",
+    "m": "sự ô nhiễm"
+   },
+   {
+    "p": "n",
+    "i": "/dəˈbri/",
+    "m": "rác thải, mảnh vụn"
+   },
+   {
+    "p": "n",
+    "i": "/ˈrʌnˌɔf/",
+    "m": "nước mưa chảy tràn"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈrɪɡərəs/",
+    "m": "chặt chẽ, nghiêm ngặt"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈkɔʃəs/",
+    "m": "thận trọng"
+   },
+   {
+    "p": "v",
+    "i": "/ɪnˈvælɪˌdeɪt/",
+    "m": "làm mất giá trị"
+   },
+   {
+    "p": "v",
+    "i": "/əkˈnɑlɪdʒ/",
+    "m": "thừa nhận"
+   },
+   {
+    "p": "v",
+    "i": "/səˈpɔrt/",
+    "m": "chứng minh, làm căn cứ cho"
+   }
+  ]
  }
 ]

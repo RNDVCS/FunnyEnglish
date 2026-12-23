@@ -184,5 +184,69 @@
     "m": "sức khỏe, trạng thái an lành"
    }
   ]
+ },
+ {
+  "title": "Why We Sleep Badly",
+  "vi": "Vì sao chúng ta ngủ không ngon",
+  "type": "interview",
+  "sp": [
+   {
+    "n": "Host",
+    "g": "f"
+   },
+   {
+    "n": "Professor Bao",
+    "g": "m"
+   }
+  ],
+  "text": "A: Today we're talking about sleep with Professor Bao, who runs a sleep clinic in Hanoi. Professor, are we really more [sleep-deprived] than previous generations? B: The evidence is mixed, actually. What's clearly changed is how [fragmented] our sleep has become, with phones by the bed and constant alerts. A: Many listeners say they suffer from [insomnia]. When should someone seek help? B: If it lasts more than three months and affects how you function during the day, it's worth seeing a [physician]. The occasional bad night is perfectly normal. A: What about sleeping pills? A lot of people seem to [rely] on them. B: They can help in the short term, but I'm [cautious] about them. People build up a tolerance, and the [dosage] gradually creeps up. A: So what do you recommend instead? B: A form of talking therapy that retrains the brain to link the bed with sleep rather than worry. It's surprisingly effective. A: And can we [compensate] by sleeping in at the weekend? B: Partially. A lie-in can ease [fatigue], but it won't undo a week of poor sleep. Consistency matters far more. A: Professor Bao, thank you.",
+  "tr": "A: Hôm nay chúng ta nói chuyện về giấc ngủ với Giáo sư Bảo, người điều hành một phòng khám giấc ngủ ở Hà Nội. Thưa giáo sư, có thật là chúng ta thiếu ngủ hơn các thế hệ trước? B: Thực ra bằng chứng vẫn chưa thống nhất. Điều rõ ràng đã thay đổi là giấc ngủ của chúng ta trở nên đứt quãng đến mức nào, với điện thoại đặt cạnh giường và thông báo liên tục. A: Nhiều thính giả nói họ bị mất ngủ. Khi nào thì nên tìm đến sự trợ giúp? B: Nếu tình trạng kéo dài hơn ba tháng và ảnh hưởng đến khả năng sinh hoạt ban ngày, thì nên đi gặp bác sĩ. Thỉnh thoảng mất ngủ một đêm là hoàn toàn bình thường. A: Còn thuốc ngủ thì sao? Có vẻ nhiều người phụ thuộc vào chúng. B: Chúng có thể giúp trong ngắn hạn, nhưng tôi khá thận trọng với chúng. Cơ thể dần quen thuốc, và liều lượng cứ thế tăng dần lên. A: Vậy ông khuyên dùng gì thay thế? B: Một dạng liệu pháp trò chuyện giúp não bộ học lại cách gắn chiếc giường với giấc ngủ thay vì nỗi lo âu. Nó hiệu quả đến bất ngờ. A: Vậy chúng ta có thể bù lại bằng cách ngủ nướng vào cuối tuần không? B: Một phần thôi. Ngủ nướng có thể giảm bớt mệt mỏi, nhưng không thể xóa đi cả một tuần ngủ kém. Sự đều đặn quan trọng hơn nhiều. A: Xin cảm ơn Giáo sư Bảo.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˈslipdɪˌpraɪvd/",
+    "m": "thiếu ngủ"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈfræɡˌmɛntɪd/",
+    "m": "đứt quãng, chập chờn"
+   },
+   {
+    "p": "n",
+    "i": "/ɪnˈsɑmniə/",
+    "m": "chứng mất ngủ"
+   },
+   {
+    "p": "n",
+    "i": "/fɪˈzɪʃən/",
+    "m": "bác sĩ"
+   },
+   {
+    "p": "v",
+    "i": "/rɪˈlaɪ/",
+    "m": "dựa vào, phụ thuộc"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈkɔʃəs/",
+    "m": "thận trọng"
+   },
+   {
+    "p": "n",
+    "i": "/ˈdoʊsɪdʒ/",
+    "m": "liều lượng"
+   },
+   {
+    "p": "v",
+    "i": "/ˈkɑmpənˌseɪt/",
+    "m": "bù đắp, bù lại"
+   },
+   {
+    "p": "n",
+    "i": "/fəˈtiɡ/",
+    "m": "sự mệt mỏi"
+   }
+  ]
  }
 ]

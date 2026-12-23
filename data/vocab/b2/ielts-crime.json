@@ -318,5 +318,85 @@
   "m": "sự hiện diện của cảnh sát",
   "e": "A strong police presence makes the streets feel safer.",
   "t": "Sự hiện diện mạnh mẽ của cảnh sát khiến đường phố có cảm giác an toàn hơn."
+ },
+ {
+  "w": "reoffending",
+  "p": "n",
+  "i": "/ˌriːəˈfendɪŋ/",
+  "m": "việc tái phạm",
+  "e": "Education in prison can greatly reduce reoffending.",
+  "t": "Giáo dục trong tù có thể giảm đáng kể tình trạng tái phạm."
+ },
+ {
+  "w": "zero-tolerance",
+  "p": "adj",
+  "i": "/ˌzɪroʊ ˈtɑːlərəns/",
+  "m": "không khoan nhượng",
+  "e": "The city introduced a zero-tolerance policy on drug use.",
+  "t": "Thành phố đã áp dụng chính sách không khoan nhượng với việc sử dụng ma túy."
+ },
+ {
+  "w": "victimless",
+  "p": "adj",
+  "i": "/ˈvɪktɪmləs/",
+  "m": "không có nạn nhân",
+  "e": "Some people wrongly believe that tax fraud is a victimless crime.",
+  "t": "Một số người lầm tưởng rằng gian lận thuế là tội không có nạn nhân."
+ },
+ {
+  "w": "ex-offender",
+  "p": "n",
+  "i": "/ˌeks əˈfendər/",
+  "m": "người từng phạm tội",
+  "e": "It is often hard for an ex-offender to find a job.",
+  "t": "Người từng phạm tội thường khó tìm được việc làm."
+ },
+ {
+  "w": "convicted",
+  "p": "adj",
+  "i": "/kənˈvɪktɪd/",
+  "m": "bị kết án",
+  "e": "A convicted criminal should not be allowed to work with children.",
+  "t": "Tội phạm đã bị kết án không nên được phép làm việc với trẻ em."
+ },
+ {
+  "w": "high-crime",
+  "p": "adj",
+  "i": "/ˌhaɪ ˈkraɪm/",
+  "m": "có tỷ lệ tội phạm cao",
+  "e": "Police patrols have been increased in high-crime neighborhoods.",
+  "t": "Các cuộc tuần tra của cảnh sát đã được tăng cường ở những khu dân cư có tỷ lệ tội phạm cao."
+ },
+ {
+  "w": "gun control",
+  "p": "n",
+  "i": "/ˈɡʌn kənˌtroʊl/",
+  "m": "kiểm soát súng đạn",
+  "e": "Stricter gun control could save thousands of lives.",
+  "t": "Kiểm soát súng đạn chặt chẽ hơn có thể cứu sống hàng nghìn người."
+ },
+ {
+  "w": "knife crime",
+  "p": "n",
+  "i": "/ˈnaɪf kraɪm/",
+  "m": "tội phạm dùng dao",
+  "e": "Knife crime among teenagers has risen sharply in recent years.",
+  "t": "Tội phạm dùng dao ở thanh thiếu niên đã tăng mạnh trong những năm gần đây."
+ },
+ {
+  "w": "behind bars",
+  "p": "phr",
+  "i": "/bɪˌhaɪnd ˈbɑːrz/",
+  "m": "ngồi tù, sau song sắt",
+  "e": "Dangerous criminals should stay behind bars for a long time.",
+  "t": "Tội phạm nguy hiểm nên phải ngồi tù trong thời gian dài."
+ },
+ {
+  "w": "criminal justice system",
+  "p": "n",
+  "i": "/ˌkrɪmɪnəl ˈdʒʌstɪs ˌsɪstəm/",
+  "m": "hệ thống tư pháp hình sự",
+  "e": "The criminal justice system should focus more on rehabilitation.",
+  "t": "Hệ thống tư pháp hình sự nên chú trọng hơn vào việc cải tạo phạm nhân."
  }
 ]

@@ -179,5 +179,64 @@
     "m": "vi phạm (luật)"
    }
   ]
+ },
+ {
+  "title": "The Student Council Election",
+  "vi": "Bầu cử hội học sinh",
+  "type": "conversation",
+  "sp": [
+   {
+    "n": "Khoa",
+    "g": "m"
+   },
+   {
+    "n": "Ivy",
+    "g": "f"
+   }
+  ],
+  "text": "A: Ivy, will you [vote] for me in the student council election? B: Of course! But what are you going to do if you win? A: I've made three main [promises]. First, I want a longer lunch break. B: Ha, everyone will [support] that! What else? A: Second, I think the rule about phones is [unfair]. We should be allowed to use them at break time. B: Hmm, the teachers won't [agree] easily. A: I know, so I'll ask for a one-month trial first. And third, I want more school clubs. B: Who are you [competing] against? A: Lan from the other class. She's very popular. There's a [debate] in the hall on Thursday. B: Are you nervous? A: A bit, but I've written my [speech] carefully. B: You'll be great. I'll tell all my friends about your ideas.",
+  "tr": "A: Ivy, cậu sẽ bỏ phiếu cho tớ trong cuộc bầu cử hội học sinh chứ? B: Tất nhiên rồi! Nhưng nếu thắng thì cậu sẽ làm gì? A: Tớ đưa ra ba lời hứa chính. Thứ nhất, tớ muốn giờ nghỉ trưa dài hơn. B: Ha, ai cũng sẽ ủng hộ điều đó! Còn gì nữa? A: Thứ hai, tớ nghĩ nội quy về điện thoại là không công bằng. Chúng mình nên được dùng điện thoại trong giờ ra chơi. B: Hừm, thầy cô sẽ không dễ đồng ý đâu. A: Tớ biết, nên tớ sẽ đề nghị thử nghiệm một tháng trước. Còn thứ ba, tớ muốn có thêm câu lạc bộ ở trường. B: Cậu cạnh tranh với ai? A: Lan lớp bên cạnh. Bạn ấy rất được yêu mến. Thứ Năm sẽ có một buổi tranh luận ở hội trường. B: Cậu có hồi hộp không? A: Hơi hơi, nhưng tớ đã viết bài phát biểu rất cẩn thận. B: Cậu sẽ làm tốt thôi. Tớ sẽ kể cho tất cả bạn bè nghe về ý tưởng của cậu.",
+  "g": [
+   {
+    "p": "v",
+    "i": "/voʊt/",
+    "m": "bỏ phiếu"
+   },
+   {
+    "p": "n",
+    "i": "/ˈprɑməsɪz/",
+    "m": "lời hứa"
+   },
+   {
+    "p": "v",
+    "i": "/səˈpɔrt/",
+    "m": "ủng hộ"
+   },
+   {
+    "p": "adj",
+    "i": "/ʌnˈfɛr/",
+    "m": "không công bằng"
+   },
+   {
+    "p": "v",
+    "i": "/əˈɡri/",
+    "m": "đồng ý"
+   },
+   {
+    "p": "v",
+    "i": "/kəmˈpitɪŋ/",
+    "m": "cạnh tranh, tranh cử"
+   },
+   {
+    "p": "n",
+    "i": "/dɪˈbeɪt/",
+    "m": "cuộc tranh luận"
+   },
+   {
+    "p": "n",
+    "i": "/spitʃ/",
+    "m": "bài phát biểu"
+   }
+  ]
  }
 ]

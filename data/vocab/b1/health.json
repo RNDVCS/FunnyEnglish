@@ -478,5 +478,69 @@
   "m": "phòng chờ",
   "e": "We sat in the doctor's waiting room for an hour.",
   "t": "Chúng tôi ngồi trong phòng chờ của bác sĩ suốt một tiếng."
+ },
+ {
+  "w": "jog",
+  "p": "v",
+  "i": "/dʒɑːɡ/",
+  "m": "chạy bộ",
+  "e": "I jog in the park every morning.",
+  "t": "Tôi chạy bộ trong công viên mỗi sáng."
+ },
+ {
+  "w": "cheek",
+  "p": "n",
+  "i": "/tʃiːk/",
+  "m": "má",
+  "e": "She kissed her baby on the cheek.",
+  "t": "Cô ấy hôn lên má đứa con nhỏ."
+ },
+ {
+  "w": "heel",
+  "p": "n",
+  "i": "/hiːl/",
+  "m": "gót chân",
+  "e": "My new shoes hurt the back of my heel.",
+  "t": "Đôi giày mới làm đau gót chân tôi."
+ },
+ {
+  "w": "lip",
+  "p": "n",
+  "i": "/lɪp/",
+  "m": "môi",
+  "e": "His lips were dry from the cold wind.",
+  "t": "Môi anh ấy bị khô vì gió lạnh."
+ },
+ {
+  "w": "shock",
+  "p": "n",
+  "i": "/ʃɑːk/",
+  "m": "trạng thái sốc, cú sốc",
+  "e": "The driver was in shock after the accident.",
+  "t": "Người lái xe bị sốc sau vụ tai nạn."
+ },
+ {
+  "w": "take exercise",
+  "p": "phr",
+  "i": "/teɪk ˈeksərsaɪz/",
+  "m": "tập thể dục",
+  "e": "Doctors say we should take exercise every day.",
+  "t": "Các bác sĩ nói chúng ta nên tập thể dục mỗi ngày."
+ },
+ {
+  "w": "go for",
+  "p": "phr",
+  "i": "/ˈɡoʊ fɔːr/",
+  "m": "đi (dạo, bơi, chạy)",
+  "e": "Let's go for a walk after dinner.",
+  "t": "Chúng ta đi dạo sau bữa tối nhé."
+ },
+ {
+  "w": "call in",
+  "p": "phr",
+  "i": "/kɔːl ˈɪn/",
+  "m": "gọi điện báo (nghỉ ốm)",
+  "e": "If you have a fever, call in sick.",
+  "t": "Nếu bị sốt, hãy gọi điện báo nghỉ ốm."
  }
 ]

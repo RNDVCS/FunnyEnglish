@@ -194,5 +194,64 @@
     "m": "già yếu, ốm yếu"
    }
   ]
+ },
+ {
+  "title": "Interview: Hope and Honesty in Palliative Care",
+  "vi": "Phỏng vấn: Hy vọng và sự thẳng thắn trong chăm sóc giảm nhẹ",
+  "type": "interview",
+  "sp": [
+   {
+    "n": "Host",
+    "g": "m"
+   },
+   {
+    "n": "Nguyen Thu Ha",
+    "g": "f"
+   }
+  ],
+  "text": "A: Nguyen Thu Ha, you've worked in palliative care for over twenty years. What do people most misunderstand about your field? B: That it's only about the final days. In fact, it can begin at diagnosis and run alongside treatment aimed at a cure. A: Many patients must find that conversation utterly [harrowing], though. B: They do, and frankly so do many doctors. There's a tendency to [sugarcoat] the [prognosis] because nobody wants to extinguish hope. A: Is that so wrong? B: Not wrong exactly, but it can be counterproductive. Patients who understand their situation can make informed choices, and hope doesn't require pretending the disease isn't [debilitating]. A: You've also written about the [stoicism] of older patients, who often refuse to admit they're in pain. B: Yes, there's a generation that regards complaining as weakness. We have to read the signs, the [pallid] complexion, the [lethargy], and gently coax the truth out of them. A: And for families, what's the hardest part? B: Accepting that comfort is a legitimate goal in itself. Easing someone's suffering is not giving up, and it can [ameliorate] the quality of the time they have left immeasurably.",
+  "tr": "A: Thưa bà Nguyễn Thu Hà, bà đã làm việc trong lĩnh vực chăm sóc giảm nhẹ hơn hai mươi năm. Mọi người hiểu sai điều gì nhiều nhất về lĩnh vực của bà? B: Rằng nó chỉ dành cho những ngày cuối đời. Thực tế, nó có thể bắt đầu ngay từ khi chẩn đoán và song hành với việc điều trị nhằm chữa khỏi bệnh. A: Dù vậy, hẳn nhiều bệnh nhân thấy cuộc trò chuyện đó vô cùng đau đớn. B: Đúng vậy, và nói thẳng là nhiều bác sĩ cũng thế. Người ta có xu hướng nói giảm nói tránh về tiên lượng bệnh vì không ai muốn dập tắt hy vọng. A: Như vậy có sai đến thế không? B: Không hẳn là sai, nhưng có thể phản tác dụng. Những bệnh nhân hiểu rõ tình trạng của mình có thể đưa ra lựa chọn sáng suốt, và hy vọng không đòi hỏi phải giả vờ rằng căn bệnh không gây suy kiệt. A: Bà cũng viết về sự nhẫn nại cam chịu của những bệnh nhân lớn tuổi, những người thường không chịu thừa nhận mình đang đau. B: Vâng, có cả một thế hệ coi việc than phiền là yếu đuối. Chúng tôi phải đọc các dấu hiệu, nước da nhợt nhạt, sự lờ đờ mệt mỏi, rồi nhẹ nhàng gợi để họ nói ra sự thật. A: Còn với gia đình, điều gì khó khăn nhất? B: Chấp nhận rằng sự dễ chịu tự nó đã là một mục tiêu chính đáng. Làm vơi nỗi đau của ai đó không phải là bỏ cuộc, và điều đó có thể cải thiện vô cùng chất lượng quãng thời gian còn lại của họ.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˈhæroʊɪŋ/",
+    "m": "đau đớn, day dứt"
+   },
+   {
+    "p": "v",
+    "i": "/ˈʃʊɡərˌkoʊt/",
+    "m": "nói giảm nói tránh"
+   },
+   {
+    "p": "n",
+    "i": "/prɑɡˈnoʊsɪs/",
+    "m": "tiên lượng bệnh"
+   },
+   {
+    "p": "adj",
+    "i": "/dɪˈbɪləˌteɪtɪŋ/",
+    "m": "gây suy kiệt"
+   },
+   {
+    "p": "n",
+    "i": "/ˈstoʊɪˌsɪzəm/",
+    "m": "sự nhẫn nại, cam chịu"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈpælɪd/",
+    "m": "nhợt nhạt, xanh xao"
+   },
+   {
+    "p": "n",
+    "i": "/ˈlɛθərdʒi/",
+    "m": "sự lờ đờ, mệt mỏi"
+   },
+   {
+    "p": "v",
+    "i": "/əˈmiljəˌreɪt/",
+    "m": "cải thiện, làm tốt hơn"
+   }
+  ]
  }
 ]

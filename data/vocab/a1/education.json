@@ -318,5 +318,13 @@
   "m": "bao nhiêu (đếm được)",
   "e": "How many students are in your class?",
   "t": "Lớp bạn có bao nhiêu học sinh?"
+ },
+ {
+  "w": "tick",
+  "p": "v",
+  "i": "/tɪk/",
+  "m": "đánh dấu tích",
+  "e": "Tick the correct answer, please.",
+  "t": "Hãy đánh dấu tích vào câu trả lời đúng."
  }
 ]

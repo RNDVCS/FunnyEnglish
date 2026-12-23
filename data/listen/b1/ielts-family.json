@@ -135,5 +135,64 @@
     "m": "quầy lễ tân"
    }
   ]
+ },
+ {
+  "title": "Finding an After-School Club",
+  "vi": "Tìm câu lạc bộ sau giờ học cho con",
+  "type": "enquiry",
+  "sp": [
+   {
+    "n": "Grace",
+    "g": "f"
+   },
+   {
+    "n": "Hoang",
+    "g": "m"
+   }
+  ],
+  "text": "A: Hello, Little Stars After-School Club, Grace speaking. B: Hi. My wife and I both work [full-time], so we need [childcare] for our daughter after school. A: Of course. How old is she? B: She's seven. Her name's An. A: Lovely. We look after children from five to eleven, every weekday from three to six. B: What do the children do? A: They do their [homework] first, then there's art, games and a [snack]. B: Sounds great. How much does it cost? A: Eight dollars a day, or thirty-five for a full week. B: And do you [collect] the children from school? A: Yes, a member of [staff] walks them here from Oak Park Primary. B: That's her school! A: Perfect. We just need your phone number and a list of any [allergies]. B: She can't eat eggs. A: Thanks, I'll make a note. When would you like her to [start]? B: Next Monday, if possible.",
+  "tr": "A: Xin chào, Câu lạc bộ sau giờ học Little Stars, Grace xin nghe. B: Chào chị. Vợ chồng tôi đều làm việc toàn thời gian, nên chúng tôi cần người trông con gái sau giờ học. A: Vâng. Cháu bao nhiêu tuổi ạ? B: Cháu bảy tuổi. Cháu tên là An. A: Dễ thương quá. Chúng tôi trông trẻ từ năm đến mười một tuổi, các ngày trong tuần từ ba giờ đến sáu giờ. B: Các cháu làm gì ở đó ạ? A: Đầu tiên các cháu làm bài tập về nhà, sau đó có vẽ, trò chơi và một bữa ăn nhẹ. B: Nghe hay quá. Chi phí bao nhiêu ạ? A: Tám đô la một ngày, hoặc ba mươi lăm đô cho cả tuần. B: Thế các chị có đón các cháu ở trường không? A: Có, một nhân viên sẽ dẫn các cháu đi bộ từ Trường Tiểu học Oak Park đến đây. B: Đó chính là trường của cháu! A: Tuyệt quá. Chúng tôi chỉ cần số điện thoại của anh và danh sách những thứ cháu bị dị ứng. B: Cháu không ăn được trứng. A: Cảm ơn anh, tôi sẽ ghi lại. Anh muốn cháu bắt đầu khi nào ạ? B: Thứ Hai tới, nếu được.",
+  "g": [
+   {
+    "p": "adv",
+    "i": "/ˈfʊlˈtaɪm/",
+    "m": "toàn thời gian"
+   },
+   {
+    "p": "n",
+    "i": "/ˈtʃaɪldˌkɛr/",
+    "m": "việc trông trẻ"
+   },
+   {
+    "p": "n",
+    "i": "/ˈhoʊmˌwɝk/",
+    "m": "bài tập về nhà"
+   },
+   {
+    "p": "n",
+    "i": "/snæk/",
+    "m": "bữa ăn nhẹ"
+   },
+   {
+    "p": "v",
+    "i": "/kəˈlɛkt/",
+    "m": "đón (trẻ)"
+   },
+   {
+    "p": "n",
+    "i": "/stæf/",
+    "m": "nhân viên"
+   },
+   {
+    "p": "n",
+    "i": "/ˈælərdʒiz/",
+    "m": "chứng dị ứng"
+   },
+   {
+    "p": "v",
+    "i": "/stɑrt/",
+    "m": "bắt đầu"
+   }
+  ]
  }
 ]

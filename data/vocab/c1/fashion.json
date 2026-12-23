@@ -478,5 +478,245 @@
   "m": "không vừa vặn",
   "e": "He looked uncomfortable in his ill-fitting borrowed suit.",
   "t": "Anh ấy trông không thoải mái trong bộ com-lê đi mượn không vừa vặn."
+ },
+ {
+  "w": "cosmetic surgery",
+  "p": "n",
+  "i": "/kɑːzˌmetɪk ˈsɝːdʒəri/",
+  "m": "phẫu thuật thẩm mỹ",
+  "e": "More young people are considering cosmetic surgery to change their appearance.",
+  "t": "Ngày càng nhiều người trẻ cân nhắc phẫu thuật thẩm mỹ để thay đổi ngoại hình."
+ },
+ {
+  "w": "in vogue",
+  "p": "phr",
+  "i": "/ɪn ˈvoʊɡ/",
+  "m": "đang thịnh hành, hợp mốt",
+  "e": "Wide-leg trousers are back in vogue this autumn.",
+  "t": "Quần ống rộng lại thịnh hành trong mùa thu này."
+ },
+ {
+  "w": "throw on",
+  "p": "phr",
+  "i": "/ˌθroʊ ˈɑːn/",
+  "m": "mặc vội, khoác vội",
+  "e": "I usually throw on jeans and a sweater at weekends.",
+  "t": "Cuối tuần tôi thường mặc vội quần jean và áo len."
+ },
+ {
+  "w": "mix and match",
+  "p": "phr",
+  "i": "/ˌmɪks ən ˈmætʃ/",
+  "m": "phối đồ linh hoạt",
+  "e": "These basic pieces are easy to mix and match.",
+  "t": "Những món đồ cơ bản này rất dễ phối với nhau."
+ },
+ {
+  "w": "doll up",
+  "p": "phr",
+  "i": "/ˌdɑːl ˈʌp/",
+  "m": "diện đẹp, chưng diện",
+  "e": "She got all dolled up for her best friend's wedding.",
+  "t": "Cô ấy diện thật lộng lẫy cho đám cưới của bạn thân."
+ },
+ {
+  "w": "moisturize",
+  "p": "v",
+  "i": "/ˈmɔɪstʃəraɪz/",
+  "m": "dưỡng ẩm",
+  "e": "Moisturize your skin every night, especially in winter.",
+  "t": "Hãy dưỡng ẩm da mỗi tối, nhất là vào mùa đông."
+ },
+ {
+  "w": "pedicure",
+  "p": "n",
+  "i": "/ˈpedɪkjʊr/",
+  "m": "sự chăm sóc móng chân",
+  "e": "She treated herself to a pedicure before the beach holiday.",
+  "t": "Cô ấy tự thưởng cho mình buổi làm móng chân trước kỳ nghỉ biển."
+ },
+ {
+  "w": "receding",
+  "p": "adj",
+  "i": "/rɪˈsiːdɪŋ/",
+  "m": "(chân tóc) hói dần",
+  "e": "My father has a receding hairline but refuses to wear a hat.",
+  "t": "Bố tôi bị hói dần chân tóc nhưng không chịu đội mũ."
+ },
+ {
+  "w": "stubble",
+  "p": "n",
+  "i": "/ˈstʌbəl/",
+  "m": "râu lởm chởm",
+  "e": "He had not shaved for days and his chin was covered in stubble.",
+  "t": "Anh ấy không cạo râu nhiều ngày và cằm đầy râu lởm chởm."
+ },
+ {
+  "w": "clean-shaven",
+  "p": "adj",
+  "i": "/ˌkliːn ˈʃeɪvən/",
+  "m": "cạo râu nhẵn nhụi",
+  "e": "He looks much younger now that he is clean-shaven.",
+  "t": "Anh ấy trông trẻ hơn hẳn từ khi cạo râu nhẵn nhụi."
+ },
+ {
+  "w": "blemish",
+  "p": "n",
+  "i": "/ˈblemɪʃ/",
+  "m": "vết thâm, khuyết điểm trên da",
+  "e": "This cream helps to hide small blemishes on the skin.",
+  "t": "Loại kem này giúp che những vết thâm nhỏ trên da."
+ },
+ {
+  "w": "freckle",
+  "p": "n",
+  "i": "/ˈfrekəl/",
+  "m": "tàn nhang",
+  "e": "She has red hair and freckles across her nose.",
+  "t": "Cô ấy có mái tóc đỏ và tàn nhang trên sống mũi."
+ },
+ {
+  "w": "striking",
+  "p": "adj",
+  "i": "/ˈstraɪkɪŋ/",
+  "m": "nổi bật, ấn tượng",
+  "e": "She wore a striking red dress to the gala.",
+  "t": "Cô ấy mặc một chiếc váy đỏ nổi bật tới buổi dạ tiệc."
+ },
+ {
+  "w": "smart-casual",
+  "p": "adj",
+  "i": "/ˌsmɑːrt ˈkæʒuəl/",
+  "m": "lịch sự mà thoải mái",
+  "e": "The invitation says the dress code is smart-casual.",
+  "t": "Thiệp mời ghi quy định trang phục là lịch sự mà thoải mái."
+ },
+ {
+  "w": "brooch",
+  "p": "n",
+  "i": "/broʊtʃ/",
+  "m": "trâm cài áo",
+  "e": "Her grandmother pinned a silver brooch to her coat.",
+  "t": "Bà cô ấy cài một chiếc trâm bạc lên áo khoác."
+ },
+ {
+  "w": "gemstone",
+  "p": "n",
+  "i": "/ˈdʒemstoʊn/",
+  "m": "đá quý",
+  "e": "The ring is set with a rare blue gemstone.",
+  "t": "Chiếc nhẫn được gắn một viên đá quý màu xanh hiếm có."
+ },
+ {
+  "w": "sequin",
+  "p": "n",
+  "i": "/ˈsiːkwɪn/",
+  "m": "kim sa (hạt đính lấp lánh)",
+  "e": "Her evening gown was covered in tiny silver sequins.",
+  "t": "Chiếc váy dạ hội của cô ấy được đính đầy kim sa bạc nhỏ xíu."
+ },
+ {
+  "w": "stiletto",
+  "p": "n",
+  "i": "/stɪˈletoʊ/",
+  "m": "giày gót nhọn",
+  "e": "It is hard to walk on cobblestones in stilettos.",
+  "t": "Rất khó đi trên đường lát đá cuội bằng giày gót nhọn."
+ },
+ {
+  "w": "seam",
+  "p": "n",
+  "i": "/siːm/",
+  "m": "đường may",
+  "e": "The seam of my jeans split when I bent down.",
+  "t": "Đường may quần jean của tôi bị bục khi tôi cúi xuống."
+ },
+ {
+  "w": "waistband",
+  "p": "n",
+  "i": "/ˈweɪstbænd/",
+  "m": "cạp quần, lưng quần",
+  "e": "These trousers have an elastic waistband for extra comfort.",
+  "t": "Chiếc quần này có cạp chun để thêm thoải mái."
+ },
+ {
+  "w": "strapless",
+  "p": "adj",
+  "i": "/ˈstræpləs/",
+  "m": "(váy) không dây, cúp ngực",
+  "e": "She chose a strapless gown for the prom.",
+  "t": "Cô ấy chọn một chiếc váy cúp ngực cho buổi dạ hội."
+ },
+ {
+  "w": "photoshoot",
+  "p": "n",
+  "i": "/ˈfoʊtoʊʃuːt/",
+  "m": "buổi chụp ảnh",
+  "e": "The model spent eight hours at the magazine photoshoot.",
+  "t": "Người mẫu đã dành tám tiếng cho buổi chụp ảnh tạp chí."
+ },
+ {
+  "w": "faux",
+  "p": "adj",
+  "i": "/foʊ/",
+  "m": "giả (da, lông)",
+  "e": "Many brands now use faux fur instead of real animal fur.",
+  "t": "Nhiều thương hiệu nay dùng lông giả thay cho lông thú thật."
+ },
+ {
+  "w": "cashmere",
+  "p": "n",
+  "i": "/ˈkæʒmɪr/",
+  "m": "len cashmere",
+  "e": "This soft cashmere sweater keeps me warm without being heavy.",
+  "t": "Chiếc áo len cashmere mềm mại này giữ ấm mà không nặng nề."
+ },
+ {
+  "w": "monochrome",
+  "p": "adj",
+  "i": "/ˈmɑːnəkroʊm/",
+  "m": "đơn sắc",
+  "e": "She prefers a monochrome look, usually all black or all white.",
+  "t": "Cô ấy thích phong cách đơn sắc, thường toàn đen hoặc toàn trắng."
+ },
+ {
+  "w": "flashy",
+  "p": "adj",
+  "i": "/ˈflæʃi/",
+  "m": "hào nhoáng, phô trương",
+  "e": "He likes flashy watches and designer sunglasses.",
+  "t": "Anh ta thích đồng hồ hào nhoáng và kính râm hàng hiệu."
+ },
+ {
+  "w": "tasteful",
+  "p": "adj",
+  "i": "/ˈteɪstfəl/",
+  "m": "trang nhã, có gu",
+  "e": "Her outfit was simple but very tasteful.",
+  "t": "Bộ trang phục của cô ấy đơn giản nhưng rất trang nhã."
+ },
+ {
+  "w": "exfoliate",
+  "p": "v",
+  "i": "/eksˈfoʊlieɪt/",
+  "m": "tẩy tế bào chết",
+  "e": "Exfoliate your face once a week to remove dead skin.",
+  "t": "Hãy tẩy tế bào chết cho da mặt mỗi tuần một lần."
+ },
+ {
+  "w": "pluck",
+  "p": "v",
+  "i": "/plʌk/",
+  "m": "nhổ (lông mày)",
+  "e": "She plucks her eyebrows carefully every morning.",
+  "t": "Cô ấy nhổ lông mày cẩn thận mỗi sáng."
+ },
+ {
+  "w": "muted",
+  "p": "adj",
+  "i": "/ˈmjuːtɪd/",
+  "m": "(màu) dịu, trầm",
+  "e": "Autumn collections often feature muted colors like olive and beige.",
+  "t": "Bộ sưu tập mùa thu thường có những gam màu trầm như xanh ô liu và be."
  }
 ]

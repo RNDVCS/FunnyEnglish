@@ -318,5 +318,85 @@
   "m": "không gian công cộng",
   "e": "Well-designed public space encourages residents to interact with their neighbors.",
   "t": "Không gian công cộng được thiết kế tốt khuyến khích cư dân giao lưu với hàng xóm."
+ },
+ {
+  "w": "blight",
+  "p": "n",
+  "i": "/blaɪt/",
+  "m": "sự xuống cấp, nỗi nhức nhối",
+  "e": "Empty factories have become a blight on the old industrial district.",
+  "t": "Những nhà máy bỏ trống đã trở thành nỗi nhức nhối của khu công nghiệp cũ."
+ },
+ {
+  "w": "low-density",
+  "p": "adj",
+  "i": "/ˌloʊ ˈdensəti/",
+  "m": "mật độ thấp",
+  "e": "Low-density housing on the edge of cities encourages car use.",
+  "t": "Nhà ở mật độ thấp ở rìa thành phố khuyến khích việc sử dụng ô tô."
+ },
+ {
+  "w": "sprawl",
+  "p": "v",
+  "i": "/sprɔːl/",
+  "m": "lan rộng tràn lan",
+  "e": "Without strict planning, cities tend to sprawl into farmland.",
+  "t": "Không có quy hoạch chặt chẽ, các thành phố có xu hướng lan rộng ra đất nông nghiệp."
+ },
+ {
+  "w": "densely",
+  "p": "adv",
+  "i": "/ˈdensli/",
+  "m": "một cách dày đặc",
+  "e": "Disease spreads quickly in densely built neighborhoods with poor sanitation.",
+  "t": "Dịch bệnh lây lan nhanh ở các khu dân cư xây dựng dày đặc và vệ sinh kém."
+ },
+ {
+  "w": "crumbling",
+  "p": "adj",
+  "i": "/ˈkrʌmblɪŋ/",
+  "m": "đổ nát, xuống cấp",
+  "e": "Many cities are struggling to repair crumbling roads and bridges.",
+  "t": "Nhiều thành phố đang chật vật sửa chữa những con đường và cây cầu xuống cấp."
+ },
+ {
+  "w": "periphery",
+  "p": "n",
+  "i": "/pəˈrɪfəri/",
+  "m": "vùng ngoại vi",
+  "e": "Poorer families are often pushed to the periphery of the city.",
+  "t": "Các gia đình nghèo hơn thường bị đẩy ra vùng ngoại vi thành phố."
+ },
+ {
+  "w": "resettlement",
+  "p": "n",
+  "i": "/ˌriːˈsetəlmənt/",
+  "m": "sự tái định cư",
+  "e": "The new highway required the resettlement of thousands of residents.",
+  "t": "Đường cao tốc mới đòi hỏi tái định cư hàng nghìn cư dân."
+ },
+ {
+  "w": "urban decay",
+  "p": "n",
+  "i": "/ˌɜːrbən dɪˈkeɪ/",
+  "m": "sự suy thoái đô thị",
+  "e": "Urban decay set in after the main employers left the city.",
+  "t": "Sự suy thoái đô thị bắt đầu sau khi các doanh nghiệp lớn rời thành phố."
+ },
+ {
+  "w": "car ownership",
+  "p": "n",
+  "i": "/ˈkɑːr ˌoʊnərʃɪp/",
+  "m": "việc sở hữu ô tô",
+  "e": "Rising car ownership has made traffic in the capital far worse.",
+  "t": "Tỷ lệ sở hữu ô tô tăng đã khiến giao thông ở thủ đô tồi tệ hơn nhiều."
+ },
+ {
+  "w": "slum clearance",
+  "p": "n",
+  "i": "/ˈslʌm ˌklɪrəns/",
+  "m": "việc giải tỏa khu ổ chuột",
+  "e": "Slum clearance programs often fail to provide adequate new housing.",
+  "t": "Các chương trình giải tỏa khu ổ chuột thường không cung cấp đủ nhà ở mới phù hợp."
  }
 ]

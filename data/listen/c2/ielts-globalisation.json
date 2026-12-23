@@ -140,5 +140,69 @@
     "m": "nhạy bén, hòa hợp với"
    }
   ]
+ },
+ {
+  "title": "Discussion: Is Globalization Killing Languages?",
+  "vi": "Thảo luận: Toàn cầu hóa có đang giết chết các ngôn ngữ?",
+  "type": "discussion",
+  "sp": [
+   {
+    "n": "Sven",
+    "g": "m"
+   },
+   {
+    "n": "Phuong",
+    "g": "f"
+   }
+  ],
+  "text": "A: I've been going through the sources for our presentation on language death, and I'm not sure the main article holds up. B: The one arguing that English is single-handedly wiping out minority languages? I had my doubts too. A: It's rather [polemical]. The author treats globalization as the sole culprit and ignores national policies that [suppressed] regional languages long before the internet. B: True. Most endangered languages are being displaced by a dominant national language, not English, and that's a crucial [distinction]. A: Exactly. Though I wouldn't dismiss the argument entirely, since global media does put pressure on young people to [assimilate]. B: Agreed, but there's a counterargument too. Some communities use social media to [revitalize] their languages, posting songs and lessons online. A: That's interesting, though the evidence for it is largely [impressionistic]. B: Fair. The linguistic surveys are more reliable, though even they admit that counting speakers is [notoriously] difficult. A: So our stance is that globalization [accelerates] language loss but isn't its root cause? B: Precisely. And we should acknowledge the [limitations] of our sources rather than overstating the case.",
+  "tr": "A: Tớ đang xem lại các nguồn cho bài thuyết trình của chúng ta về sự diệt vong của ngôn ngữ, và tớ không chắc bài báo chính có đứng vững không. B: Bài lập luận rằng một mình tiếng Anh đang xóa sổ các ngôn ngữ thiểu số ấy à? Tớ cũng từng nghi ngờ. A: Nó khá mang tính bút chiến. Tác giả coi toàn cầu hóa là thủ phạm duy nhất và phớt lờ các chính sách quốc gia đã đàn áp các ngôn ngữ vùng miền từ rất lâu trước khi có internet. B: Đúng. Phần lớn các ngôn ngữ đang bị đe dọa đang bị thay thế bởi một ngôn ngữ quốc gia chiếm ưu thế chứ không phải tiếng Anh, và đó là một sự phân biệt quan trọng. A: Chính xác. Dù vậy tớ sẽ không gạt bỏ hoàn toàn lập luận đó, vì truyền thông toàn cầu đúng là gây áp lực buộc giới trẻ phải hòa nhập. B: Đồng ý, nhưng cũng có lập luận ngược lại. Một số cộng đồng dùng mạng xã hội để hồi sinh ngôn ngữ của họ, đăng bài hát và bài học lên mạng. A: Thú vị đấy, dù bằng chứng cho điều đó phần lớn dựa trên ấn tượng chủ quan. B: Công nhận. Các khảo sát ngôn ngữ học đáng tin cậy hơn, dù ngay cả chúng cũng thừa nhận rằng đếm số người nói là việc nổi tiếng khó khăn. A: Vậy lập trường của chúng ta là toàn cầu hóa đẩy nhanh sự mai một ngôn ngữ nhưng không phải nguyên nhân gốc rễ? B: Chính xác. Và chúng ta nên thừa nhận những hạn chế của các nguồn tài liệu thay vì phóng đại vấn đề.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/pəˈlɛmɪkəl/",
+    "m": "mang tính bút chiến"
+   },
+   {
+    "p": "v",
+    "i": "/səˈprɛst/",
+    "m": "đàn áp, kìm hãm"
+   },
+   {
+    "p": "n",
+    "i": "/dɪˈstɪŋkʃən/",
+    "m": "sự phân biệt"
+   },
+   {
+    "p": "v",
+    "i": "/əˈsɪməˌleɪt/",
+    "m": "đồng hóa, hòa nhập"
+   },
+   {
+    "p": "v",
+    "i": "/riˈvaɪtəˌlaɪz/",
+    "m": "hồi sinh, làm sống lại"
+   },
+   {
+    "p": "adj",
+    "i": "/ɪmˌprɛʃəˈnɪstɪk/",
+    "m": "dựa trên ấn tượng chủ quan"
+   },
+   {
+    "p": "adv",
+    "i": "/noʊˈtɔriəsli/",
+    "m": "khét tiếng là, vốn nổi tiếng là"
+   },
+   {
+    "p": "v",
+    "i": "/əkˈsɛləˌreɪts/",
+    "m": "đẩy nhanh"
+   },
+   {
+    "p": "n",
+    "i": "/ˌlɪməˈteɪʃənz/",
+    "m": "những hạn chế"
+   }
+  ]
  }
 ]

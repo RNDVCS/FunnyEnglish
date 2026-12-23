@@ -140,5 +140,68 @@
     "m": "lợi ích, thành quả (pay dividends)"
    }
   ]
+ },
+ {
+  "title": "Discussion: Has the Sugar Tax Worked?",
+  "vi": "Thảo luận: Thuế đường có hiệu quả không?",
+  "type": "discussion",
+  "sp": [
+   {
+    "n": "Tutor",
+    "g": "m"
+   },
+   {
+    "n": "Mai Anh",
+    "g": "f"
+   },
+   {
+    "n": "Rahul",
+    "g": "m"
+   }
+  ],
+  "text": "A: Let's turn to your policy evaluation. You're assessing the tax on sugary drinks, is that right? B: Yes. The government claims it's been a triumph, since manufacturers cut sugar content by almost half. C: Which is true, but that's not the same as reducing obesity. The [ultimate] health outcomes are much harder to measure. A: Indeed. So what does the evidence on obesity actually show? C: It's mixed. One study found a modest decline in childhood obesity, but the authors admit the effect could be [coincidental]. B: I'd also question whether it's purely about health. Critics call it a [regressive] tax, because poorer households spend a larger share of their income on such drinks. A: A legitimate concern, though the revenue was [earmarked] for school sports, which arguably offsets it. C: Arguably. But we found little evidence that the money was spent [transparently], so we can't verify that either. B: Then there's the philosophical objection that it's [paternalistic], the so-called nanny state. A: Do engage with that, but don't let ideology [overshadow] the data. Your job is to weigh the evidence, not to [adjudicate] between political philosophies.",
+  "tr": "A: Chúng ta chuyển sang phần đánh giá chính sách của các em. Các em đang đánh giá thuế đánh vào đồ uống có đường, đúng không? B: Vâng ạ. Chính phủ khẳng định đó là một thắng lợi, vì các nhà sản xuất đã cắt giảm hàm lượng đường gần một nửa. C: Điều đó đúng, nhưng không đồng nghĩa với việc giảm béo phì. Những kết quả sức khỏe sau cùng khó đo lường hơn nhiều. A: Đúng vậy. Thế bằng chứng về béo phì thực sự cho thấy gì? C: Kết quả lẫn lộn ạ. Một nghiên cứu phát hiện tỷ lệ béo phì ở trẻ em giảm nhẹ, nhưng chính các tác giả thừa nhận tác động đó có thể chỉ là trùng hợp. B: Em cũng muốn đặt câu hỏi liệu nó có thuần túy vì sức khỏe không. Những người phản đối gọi đó là thuế lũy thoái, vì các hộ nghèo chi một phần thu nhập lớn hơn cho những loại đồ uống này. A: Một mối lo chính đáng, dù nguồn thu đã được dành riêng cho thể thao học đường, điều mà có thể cho là bù đắp lại. C: Có thể cho là vậy. Nhưng bọn em tìm thấy rất ít bằng chứng cho thấy số tiền đó được chi tiêu minh bạch, nên cũng không thể kiểm chứng điều đó. B: Rồi còn có sự phản đối mang tính triết học rằng chính sách này mang tính gia trưởng, kiểu nhà nước bảo mẫu. A: Hãy phân tích điều đó, nhưng đừng để hệ tư tưởng lấn át dữ liệu. Nhiệm vụ của các em là cân nhắc bằng chứng, không phải phân xử giữa các triết lý chính trị.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˈʌltəmət/",
+    "m": "sau cùng, cuối cùng"
+   },
+   {
+    "p": "adj",
+    "i": "/koʊˌɪnsəˈdɛntəl/",
+    "m": "trùng hợp ngẫu nhiên"
+   },
+   {
+    "p": "adj",
+    "i": "/rɪˈɡrɛsɪv/",
+    "m": "lũy thoái (thuế)"
+   },
+   {
+    "p": "v",
+    "i": "/ˈɪrˌmɑrkt/",
+    "m": "được dành riêng (cho mục đích)"
+   },
+   {
+    "p": "adv",
+    "i": "/trænsˈpɛrəntli/",
+    "m": "một cách minh bạch"
+   },
+   {
+    "p": "adj",
+    "i": "/pəˌtɜrnəˈlɪstɪk/",
+    "m": "mang tính gia trưởng"
+   },
+   {
+    "p": "v",
+    "i": "/ˌoʊvərˈʃædoʊ/",
+    "m": "lấn át, làm lu mờ"
+   },
+   {
+    "p": "v",
+    "i": "/əˈdʒudɪˌkeɪt/",
+    "m": "phân xử"
+   }
+  ]
  }
 ]

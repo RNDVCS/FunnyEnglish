@@ -478,5 +478,245 @@
   "m": "đồng (kim loại)",
   "e": "Electric wires are often made of copper.",
   "t": "Dây điện thường được làm bằng đồng."
+ },
+ {
+  "w": "procedure",
+  "p": "n",
+  "i": "/prəˈsiːdʒər/",
+  "m": "quy trình, thủ tục",
+  "e": "Follow the safety procedure carefully during the experiment.",
+  "t": "Hãy làm đúng quy trình an toàn trong suốt thí nghiệm."
+ },
+ {
+  "w": "proton",
+  "p": "n",
+  "i": "/ˈproʊtɑːn/",
+  "m": "hạt proton",
+  "e": "A hydrogen atom has only one proton.",
+  "t": "Nguyên tử hydro chỉ có một proton."
+ },
+ {
+  "w": "neutron",
+  "p": "n",
+  "i": "/ˈnuːtrɑːn/",
+  "m": "hạt nơ-tron",
+  "e": "Neutrons have no electric charge.",
+  "t": "Nơ-tron không mang điện tích."
+ },
+ {
+  "w": "frequency",
+  "p": "n",
+  "i": "/ˈfriːkwənsi/",
+  "m": "tần số",
+  "e": "Dogs can hear sounds at a very high frequency.",
+  "t": "Chó có thể nghe được âm thanh ở tần số rất cao."
+ },
+ {
+  "w": "beaker",
+  "p": "n",
+  "i": "/ˈbiːkər/",
+  "m": "cốc thí nghiệm",
+  "e": "Pour the liquid slowly into the beaker.",
+  "t": "Hãy rót chất lỏng từ từ vào cốc thí nghiệm."
+ },
+ {
+  "w": "botany",
+  "p": "n",
+  "i": "/ˈbɑːtəni/",
+  "m": "thực vật học",
+  "e": "He studied botany and now works at a plant research center.",
+  "t": "Anh ấy học thực vật học và giờ làm việc tại một trung tâm nghiên cứu thực vật."
+ },
+ {
+  "w": "zoology",
+  "p": "n",
+  "i": "/zoʊˈɑːlədʒi/",
+  "m": "động vật học",
+  "e": "She has a degree in zoology from a famous university.",
+  "t": "Cô ấy có bằng động vật học của một trường đại học danh tiếng."
+ },
+ {
+  "w": "constellation",
+  "p": "n",
+  "i": "/ˌkɑːnstəˈleɪʃn/",
+  "m": "chòm sao",
+  "e": "On a clear night you can see many constellations.",
+  "t": "Vào một đêm quang đãng, bạn có thể thấy nhiều chòm sao."
+ },
+ {
+  "w": "neuron",
+  "p": "n",
+  "i": "/ˈnʊrɑːn/",
+  "m": "tế bào thần kinh, nơ-ron",
+  "e": "The human brain contains billions of neurons.",
+  "t": "Bộ não con người chứa hàng tỷ nơ-ron."
+ },
+ {
+  "w": "chlorophyll",
+  "p": "n",
+  "i": "/ˈklɔːrəfɪl/",
+  "m": "chất diệp lục",
+  "e": "Chlorophyll gives plants their green color.",
+  "t": "Chất diệp lục tạo cho cây màu xanh lá."
+ },
+ {
+  "w": "microorganism",
+  "p": "n",
+  "i": "/ˌmaɪkroʊˈɔːrɡənɪzəm/",
+  "m": "vi sinh vật",
+  "e": "Some microorganisms help us digest our food.",
+  "t": "Một số vi sinh vật giúp chúng ta tiêu hóa thức ăn."
+ },
+ {
+  "w": "anatomy",
+  "p": "n",
+  "i": "/əˈnætəmi/",
+  "m": "giải phẫu học",
+  "e": "Medical students spend years learning human anatomy.",
+  "t": "Sinh viên y khoa mất nhiều năm học giải phẫu học cơ thể người."
+ },
+ {
+  "w": "physiology",
+  "p": "n",
+  "i": "/ˌfɪziˈɑːlədʒi/",
+  "m": "sinh lý học",
+  "e": "Physiology explains how the organs of the body work.",
+  "t": "Sinh lý học giải thích các cơ quan trong cơ thể hoạt động như thế nào."
+ },
+ {
+  "w": "extract",
+  "p": "v",
+  "i": "/ɪkˈstrækt/",
+  "m": "chiết xuất, tách ra",
+  "e": "Scientists extract oil from the seeds of the plant.",
+  "t": "Các nhà khoa học chiết xuất dầu từ hạt của loại cây này."
+ },
+ {
+  "w": "accelerate",
+  "p": "v",
+  "i": "/əkˈseləreɪt/",
+  "m": "tăng tốc",
+  "e": "A falling object accelerates because of gravity.",
+  "t": "Một vật rơi tăng tốc do trọng lực."
+ },
+ {
+  "w": "rotate",
+  "p": "v",
+  "i": "/ˈroʊteɪt/",
+  "m": "quay, xoay quanh trục",
+  "e": "The Earth rotates once every twenty-four hours.",
+  "t": "Trái Đất tự quay một vòng mỗi hai mươi bốn giờ."
+ },
+ {
+  "w": "revolve",
+  "p": "v",
+  "i": "/rɪˈvɑːlv/",
+  "m": "quay quanh (theo quỹ đạo)",
+  "e": "The planets revolve around the sun.",
+  "t": "Các hành tinh quay quanh mặt trời."
+ },
+ {
+  "w": "radiate",
+  "p": "v",
+  "i": "/ˈreɪdieɪt/",
+  "m": "tỏa ra, phát ra",
+  "e": "Heat radiates from the surface of the sun.",
+  "t": "Nhiệt tỏa ra từ bề mặt mặt trời."
+ },
+ {
+  "w": "atomic",
+  "p": "adj",
+  "i": "/əˈtɑːmɪk/",
+  "m": "(thuộc) nguyên tử",
+  "e": "Each element has its own atomic number.",
+  "t": "Mỗi nguyên tố có số hiệu nguyên tử riêng."
+ },
+ {
+  "w": "cellular",
+  "p": "adj",
+  "i": "/ˈseljələr/",
+  "m": "(thuộc) tế bào",
+  "e": "The disease causes damage at a cellular level.",
+  "t": "Căn bệnh gây tổn thương ở cấp độ tế bào."
+ },
+ {
+  "w": "acidic",
+  "p": "adj",
+  "i": "/əˈsɪdɪk/",
+  "m": "có tính axit",
+  "e": "Lemon juice is very acidic.",
+  "t": "Nước chanh có tính axit rất cao."
+ },
+ {
+  "w": "gaseous",
+  "p": "adj",
+  "i": "/ˈɡæsiəs/",
+  "m": "(ở) thể khí",
+  "e": "Water turns into a gaseous state when it boils.",
+  "t": "Nước chuyển sang thể khí khi sôi."
+ },
+ {
+  "w": "infrared",
+  "p": "adj",
+  "i": "/ˌɪnfrəˈred/",
+  "m": "hồng ngoại",
+  "e": "Infrared cameras can see animals in the dark.",
+  "t": "Máy ảnh hồng ngoại có thể nhìn thấy động vật trong bóng tối."
+ },
+ {
+  "w": "ultraviolet",
+  "p": "adj",
+  "i": "/ˌʌltrəˈvaɪələt/",
+  "m": "cực tím",
+  "e": "Ultraviolet light from the sun can damage your skin.",
+  "t": "Tia cực tím từ mặt trời có thể làm hại da của bạn."
+ },
+ {
+  "w": "inorganic",
+  "p": "adj",
+  "i": "/ˌɪnɔːrˈɡænɪk/",
+  "m": "vô cơ",
+  "e": "Rocks and metals are inorganic materials.",
+  "t": "Đá và kim loại là những vật chất vô cơ."
+ },
+ {
+  "w": "weightless",
+  "p": "adj",
+  "i": "/ˈweɪtləs/",
+  "m": "không trọng lượng",
+  "e": "Astronauts feel weightless when they are in orbit.",
+  "t": "Các phi hành gia cảm thấy không trọng lượng khi ở trên quỹ đạo."
+ },
+ {
+  "w": "periodic table",
+  "p": "n",
+  "i": "/ˌpɪriˌɑːdɪk ˈteɪbl/",
+  "m": "bảng tuần hoàn",
+  "e": "Every student learns the periodic table in chemistry class.",
+  "t": "Học sinh nào cũng học bảng tuần hoàn trong giờ hóa học."
+ },
+ {
+  "w": "natural selection",
+  "p": "n",
+  "i": "/ˌnætʃrəl sɪˈlekʃn/",
+  "m": "chọn lọc tự nhiên",
+  "e": "Darwin explained evolution through natural selection.",
+  "t": "Darwin giải thích sự tiến hóa thông qua chọn lọc tự nhiên."
+ },
+ {
+  "w": "lab coat",
+  "p": "n",
+  "i": "/ˈlæb koʊt/",
+  "m": "áo khoác phòng thí nghiệm",
+  "e": "The scientist put on her lab coat and gloves.",
+  "t": "Nhà khoa học mặc áo khoác phòng thí nghiệm và đeo găng tay vào."
+ },
+ {
+  "w": "research paper",
+  "p": "n",
+  "i": "/rɪˈsɜːrtʃ ˌpeɪpər/",
+  "m": "bài báo nghiên cứu",
+  "e": "She published a research paper on bird migration.",
+  "t": "Cô ấy đã công bố một bài báo nghiên cứu về sự di cư của chim."
  }
 ]

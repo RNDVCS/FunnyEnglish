@@ -318,5 +318,85 @@
   "m": "hiệu ứng làm nhụt chí, răn đe",
   "e": "Harsh defamation laws have a chilling effect on investigative journalism.",
   "t": "Luật phỉ báng khắt khe gây hiệu ứng làm nhụt chí đối với báo chí điều tra."
+ },
+ {
+  "w": "dispassionate",
+  "p": "adj",
+  "i": "/dɪˈspæʃənət/",
+  "m": "khách quan, không để cảm xúc chi phối",
+  "e": "Viewers deserve dispassionate reporting rather than emotional opinion dressed up as news.",
+  "t": "Khán giả xứng đáng được nhận những bản tin khách quan thay vì ý kiến cảm tính khoác áo tin tức."
+ },
+ {
+  "w": "jaundiced",
+  "p": "adj",
+  "i": "/ˈdʒɔːndɪst/",
+  "m": "hoài nghi, đầy định kiến",
+  "e": "Years of scandal have given the public a jaundiced view of the press.",
+  "t": "Nhiều năm bê bối đã khiến công chúng có cái nhìn hoài nghi về báo chí."
+ },
+ {
+  "w": "copycat",
+  "p": "adj",
+  "i": "/ˈkɑːpikæt/",
+  "m": "bắt chước theo (vụ việc được đưa tin)",
+  "e": "Detailed coverage of the attack may inspire copycat crimes.",
+  "t": "Việc đưa tin chi tiết về vụ tấn công có thể khơi gợi những tội ác bắt chước."
+ },
+ {
+  "w": "objectification",
+  "p": "n",
+  "i": "/əbˌdʒektɪfɪˈkeɪʃən/",
+  "m": "sự vật hóa con người",
+  "e": "Campaigners criticize advertisers for the routine objectification of women's bodies.",
+  "t": "Các nhà vận động chỉ trích giới quảng cáo vì thường xuyên vật hóa cơ thể phụ nữ."
+ },
+ {
+  "w": "polarization",
+  "p": "n",
+  "i": "/ˌpoʊlərəˈzeɪʃən/",
+  "m": "sự phân cực",
+  "e": "Partisan news channels have contributed to the polarization of public opinion.",
+  "t": "Các kênh tin tức thiên vị đảng phái đã góp phần gây phân cực dư luận."
+ },
+ {
+  "w": "infodemic",
+  "p": "n",
+  "i": "/ˌɪnfoʊˈdemɪk/",
+  "m": "sự bùng phát tràn lan thông tin sai lệch",
+  "e": "During the pandemic, health officials also battled an infodemic of false claims.",
+  "t": "Trong đại dịch, các quan chức y tế còn phải đối phó với cơn bão thông tin sai lệch tràn lan."
+ },
+ {
+  "w": "parasocial",
+  "p": "adj",
+  "i": "/ˌpærəˈsoʊʃəl/",
+  "m": "(quan hệ) một chiều với người nổi tiếng",
+  "e": "Many fans form intense parasocial relationships with online streamers.",
+  "t": "Nhiều người hâm mộ hình thành mối quan hệ một chiều mãnh liệt với các streamer trực tuyến."
+ },
+ {
+  "w": "compassion fatigue",
+  "p": "n",
+  "i": "/kəmˈpæʃən fəˌtiːɡ/",
+  "m": "sự chai lì cảm xúc trước tin đau thương",
+  "e": "Constant images of disaster can lead to compassion fatigue among viewers.",
+  "t": "Hình ảnh thảm họa liên tục có thể khiến khán giả trở nên chai lì cảm xúc."
+ },
+ {
+  "w": "media pluralism",
+  "p": "n",
+  "i": "/ˈmiːdiə ˌplʊrəlɪzəm/",
+  "m": "tính đa nguyên của truyền thông",
+  "e": "Media pluralism suffers when a few companies own most newspapers.",
+  "t": "Tính đa nguyên của truyền thông bị tổn hại khi một vài công ty sở hữu phần lớn các tờ báo."
+ },
+ {
+  "w": "legacy media",
+  "p": "n",
+  "i": "/ˈleɡəsi ˌmiːdiə/",
+  "m": "truyền thông truyền thống",
+  "e": "Legacy media outlets are struggling to compete with social platforms for advertising.",
+  "t": "Các cơ quan truyền thông truyền thống đang chật vật cạnh tranh quảng cáo với mạng xã hội."
  }
 ]

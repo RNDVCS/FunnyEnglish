@@ -478,5 +478,245 @@
   "m": "soạn thảo, lập ra",
   "e": "The lawyer will draw up a new contract for us.",
   "t": "Luật sư sẽ soạn thảo một hợp đồng mới cho chúng tôi."
+ },
+ {
+  "w": "reference",
+  "p": "n",
+  "i": "/ˈrefərəns/",
+  "m": "thư giới thiệu (từ chỗ làm cũ)",
+  "e": "My old boss agreed to write me a reference.",
+  "t": "Sếp cũ của tôi đồng ý viết thư giới thiệu cho tôi."
+ },
+ {
+  "w": "specialize",
+  "p": "v",
+  "i": "/ˈspeʃəlaɪz/",
+  "m": "chuyên về",
+  "e": "Her law firm specializes in family cases.",
+  "t": "Công ty luật của cô ấy chuyên về các vụ việc gia đình."
+ },
+ {
+  "w": "incompetent",
+  "p": "adj",
+  "i": "/ɪnˈkɑːmpɪtənt/",
+  "m": "kém năng lực, bất tài",
+  "e": "The new manager was lazy and incompetent.",
+  "t": "Người quản lý mới vừa lười vừa kém năng lực."
+ },
+ {
+  "w": "briefing",
+  "p": "n",
+  "i": "/ˈbriːfɪŋ/",
+  "m": "buổi giao ban, buổi phổ biến",
+  "e": "The team has a short briefing every Monday morning.",
+  "t": "Cả nhóm có một buổi giao ban ngắn mỗi sáng thứ Hai."
+ },
+ {
+  "w": "evaluation",
+  "p": "n",
+  "i": "/ɪˌvæljuˈeɪʃn/",
+  "m": "sự đánh giá",
+  "e": "Every employee has a performance evaluation once a year.",
+  "t": "Mỗi nhân viên được đánh giá hiệu quả công việc mỗi năm một lần."
+ },
+ {
+  "w": "manpower",
+  "p": "n",
+  "i": "/ˈmænpaʊər/",
+  "m": "nhân lực",
+  "e": "We don't have enough manpower to finish the project.",
+  "t": "Chúng tôi không có đủ nhân lực để hoàn thành dự án."
+ },
+ {
+  "w": "craftsman",
+  "p": "n",
+  "i": "/ˈkræftsmən/",
+  "m": "thợ thủ công lành nghề",
+  "e": "The table was made by a skilled craftsman.",
+  "t": "Chiếc bàn được làm bởi một người thợ thủ công lành nghề."
+ },
+ {
+  "w": "overwork",
+  "p": "v",
+  "i": "/ˌoʊvərˈwɜːrk/",
+  "m": "làm việc quá sức",
+  "e": "Many young doctors overwork and rarely sleep enough.",
+  "t": "Nhiều bác sĩ trẻ làm việc quá sức và hiếm khi ngủ đủ."
+ },
+ {
+  "w": "senior",
+  "p": "adj",
+  "i": "/ˈsiːniər/",
+  "m": "cấp cao, có thâm niên",
+  "e": "He was promoted to a senior position last month.",
+  "t": "Anh ấy được thăng lên một vị trí cấp cao vào tháng trước."
+ },
+ {
+  "w": "junior",
+  "p": "adj",
+  "i": "/ˈdʒuːniər/",
+  "m": "cấp dưới, cấp thấp",
+  "e": "Junior staff often do the most boring tasks.",
+  "t": "Nhân viên cấp dưới thường làm những việc nhàm chán nhất."
+ },
+ {
+  "w": "entry-level",
+  "p": "adj",
+  "i": "/ˌentri ˈlevl/",
+  "m": "dành cho người mới vào nghề",
+  "e": "She applied for an entry-level job in marketing.",
+  "t": "Cô ấy nộp đơn vào một vị trí dành cho người mới trong ngành tiếp thị."
+ },
+ {
+  "w": "timesheet",
+  "p": "n",
+  "i": "/ˈtaɪmʃiːt/",
+  "m": "bảng chấm công",
+  "e": "Please fill in your timesheet before Friday.",
+  "t": "Vui lòng điền bảng chấm công của bạn trước thứ Sáu."
+ },
+ {
+  "w": "photocopier",
+  "p": "n",
+  "i": "/ˈfoʊtoʊkɑːpiər/",
+  "m": "máy photocopy",
+  "e": "The photocopier on our floor is broken again.",
+  "t": "Máy photocopy ở tầng chúng tôi lại hỏng rồi."
+ },
+ {
+  "w": "jobseeker",
+  "p": "n",
+  "i": "/ˈdʒɑːbsiːkər/",
+  "m": "người tìm việc",
+  "e": "The website offers free advice to every jobseeker.",
+  "t": "Trang web cung cấp lời khuyên miễn phí cho mọi người tìm việc."
+ },
+ {
+  "w": "demotion",
+  "p": "n",
+  "i": "/dɪˈmoʊʃn/",
+  "m": "sự giáng chức",
+  "e": "He accepted a demotion so that he could keep his job.",
+  "t": "Anh ấy chấp nhận bị giáng chức để giữ được công việc."
+ },
+ {
+  "w": "seniority",
+  "p": "n",
+  "i": "/ˌsiːniˈɔːrəti/",
+  "m": "thâm niên",
+  "e": "In this company, pay depends on seniority.",
+  "t": "Ở công ty này, lương phụ thuộc vào thâm niên."
+ },
+ {
+  "w": "superior",
+  "p": "n",
+  "i": "/suːˈpɪriər/",
+  "m": "cấp trên",
+  "e": "You should report the problem to your superior.",
+  "t": "Bạn nên báo cáo vấn đề với cấp trên của mình."
+ },
+ {
+  "w": "administrator",
+  "p": "n",
+  "i": "/ədˈmɪnɪstreɪtər/",
+  "m": "nhân viên hành chính",
+  "e": "The school administrator handles all the paperwork.",
+  "t": "Nhân viên hành chính của trường xử lý mọi giấy tờ."
+ },
+ {
+  "w": "foreman",
+  "p": "n",
+  "i": "/ˈfɔːrmən/",
+  "m": "đốc công, quản đốc",
+  "e": "The foreman told the workers to take a break.",
+  "t": "Đốc công bảo các công nhân nghỉ giải lao."
+ },
+ {
+  "w": "roster",
+  "p": "n",
+  "i": "/ˈrɑːstər/",
+  "m": "bảng phân ca, lịch trực",
+  "e": "Check the roster to see when you are working.",
+  "t": "Hãy xem bảng phân ca để biết khi nào bạn làm việc."
+ },
+ {
+  "w": "minutes",
+  "p": "n",
+  "i": "/ˈmɪnɪts/",
+  "m": "biên bản cuộc họp",
+  "e": "Who is taking the minutes at today's meeting?",
+  "t": "Ai sẽ ghi biên bản cuộc họp hôm nay?"
+ },
+ {
+  "w": "go-getter",
+  "p": "n",
+  "i": "/ˈɡoʊ ˌɡetər/",
+  "m": "người năng nổ, tháo vát",
+  "e": "Our new sales manager is a real go-getter.",
+  "t": "Trưởng phòng kinh doanh mới của chúng tôi thật sự là người năng nổ."
+ },
+ {
+  "w": "collaborator",
+  "p": "n",
+  "i": "/kəˈlæbəreɪtər/",
+  "m": "cộng sự, người cộng tác",
+  "e": "She thanked her collaborators for their hard work.",
+  "t": "Cô ấy cảm ơn các cộng sự vì sự chăm chỉ của họ."
+ },
+ {
+  "w": "authorize",
+  "p": "v",
+  "i": "/ˈɔːθəraɪz/",
+  "m": "phê duyệt, cho phép",
+  "e": "Only the manager can authorize extra payments.",
+  "t": "Chỉ người quản lý mới có thể phê duyệt các khoản chi thêm."
+ },
+ {
+  "w": "job description",
+  "p": "n",
+  "i": "/ˈdʒɑːb dɪˌskrɪpʃn/",
+  "m": "bản mô tả công việc",
+  "e": "Read the job description carefully before you apply.",
+  "t": "Hãy đọc kỹ bản mô tả công việc trước khi nộp đơn."
+ },
+ {
+  "w": "notice period",
+  "p": "n",
+  "i": "/ˈnoʊtɪs ˌpɪriəd/",
+  "m": "thời gian báo trước khi nghỉ việc",
+  "e": "My contract has a notice period of one month.",
+  "t": "Hợp đồng của tôi quy định thời gian báo trước là một tháng."
+ },
+ {
+  "w": "annual leave",
+  "p": "n",
+  "i": "/ˌænjuəl ˈliːv/",
+  "m": "nghỉ phép năm",
+  "e": "Full-time staff get four weeks of annual leave.",
+  "t": "Nhân viên toàn thời gian được bốn tuần nghỉ phép năm."
+ },
+ {
+  "w": "call in sick",
+  "p": "phr",
+  "i": "/ˌkɔːl ɪn ˈsɪk/",
+  "m": "gọi điện báo ốm (nghỉ làm)",
+  "e": "Two people called in sick this morning.",
+  "t": "Sáng nay có hai người gọi điện báo ốm."
+ },
+ {
+  "w": "burn out",
+  "p": "phr",
+  "i": "/ˌbɜːrn ˈaʊt/",
+  "m": "kiệt sức (vì làm việc quá nhiều)",
+  "e": "If you work every weekend, you will burn out.",
+  "t": "Nếu bạn làm việc mọi cuối tuần, bạn sẽ kiệt sức."
+ },
+ {
+  "w": "temp",
+  "p": "n",
+  "i": "/temp/",
+  "m": "nhân viên làm tạm thời",
+  "e": "She worked as a temp before finding a permanent job.",
+  "t": "Cô ấy làm nhân viên tạm thời trước khi tìm được việc lâu dài."
  }
 ]

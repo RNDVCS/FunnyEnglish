@@ -194,5 +194,69 @@
     "m": "xóa bỏ, hàn gắn"
    }
   ]
+ },
+ {
+  "title": "Interview: Why Friendships Fade",
+  "vi": "Phỏng vấn: Vì sao tình bạn phai nhạt",
+  "type": "interview",
+  "sp": [
+   {
+    "n": "Host",
+    "g": "f"
+   },
+   {
+    "n": "Professor Reyes",
+    "g": "m"
+   }
+  ],
+  "text": "A: Professor Reyes, your new book argues that most friendships don't end with a dramatic falling-out. So how do they end? B: Quietly, for the most part. Nobody is [vindictive] and nobody slams a door. The invitations simply stop, and people drift apart through sheer neglect. A: That sounds rather bleak. Is there anything we can do to [forestall] it? B: Well, the research suggests that small, regular gestures matter far more than grand ones. A [gregarious] acquaintance who calls once a year is less of a friend than a quiet one who turns up every Tuesday. A: You also write about what you call the [disingenuous] apology. What exactly do you mean? B: It's the kind of apology that subtly blames the other person for being hurt. It tends to deepen the [rancor] rather than dispel it. A: And is genuine reconciliation common? B: More common than you'd think, actually. Many people find that an [estranged] friend becomes a [confidant] again once both of them have mellowed a little. A: So there's hope for even the most [cantankerous] among us, then. B: I'd like to think so, provided we're willing to swallow our pride and make the first [overture].",
+  "tr": "A: Thưa giáo sư Reyes, cuốn sách mới của ông cho rằng phần lớn tình bạn không kết thúc bằng một cuộc cãi vã kịch tính. Vậy chúng kết thúc như thế nào? B: Phần lớn là lặng lẽ. Không ai thù hằn, cũng chẳng ai đóng sầm cửa. Những lời mời đơn giản là ngừng lại, và người ta xa nhau chỉ vì lơ là. A: Nghe có vẻ khá ảm đạm. Chúng ta có thể làm gì để ngăn chặn điều đó từ trước không? B: Các nghiên cứu cho thấy những cử chỉ nhỏ, đều đặn quan trọng hơn nhiều so với những hành động lớn lao. Một người quen hòa đồng mỗi năm gọi điện một lần còn kém thân hơn một người trầm lặng tuần nào cũng ghé qua vào thứ Ba. A: Ông cũng viết về cái mà ông gọi là lời xin lỗi không thành thật. Chính xác thì ông muốn nói gì? B: Đó là kiểu xin lỗi ngấm ngầm đổ lỗi cho người kia vì đã bị tổn thương. Nó thường làm mối hận sâu thêm thay vì xua tan nó. A: Vậy sự hàn gắn thực sự có phổ biến không? B: Thực ra là phổ biến hơn ta tưởng. Nhiều người nhận ra rằng một người bạn từng cạch mặt lại trở thành bạn tâm giao khi cả hai đã điềm đạm hơn đôi chút. A: Vậy là ngay cả những người khó tính nhất trong chúng ta cũng còn hy vọng. B: Tôi muốn tin là vậy, miễn là chúng ta sẵn lòng gạt bỏ tự ái và chủ động làm lành trước.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/vɪnˈdɪktɪv/",
+    "m": "thù hằn, hay trả thù"
+   },
+   {
+    "p": "v",
+    "i": "/fɔrˈstɔl/",
+    "m": "ngăn chặn từ trước"
+   },
+   {
+    "p": "adj",
+    "i": "/ɡrɪˈɡɛriəs/",
+    "m": "thích giao du, hòa đồng"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌdɪsɪnˈdʒɛnjuəs/",
+    "m": "không thành thật"
+   },
+   {
+    "p": "n",
+    "i": "/ˈræŋkər/",
+    "m": "mối hận thù, sự cay đắng"
+   },
+   {
+    "p": "adj",
+    "i": "/ɪˈstreɪndʒd/",
+    "m": "đã xa cách, cạch mặt"
+   },
+   {
+    "p": "n",
+    "i": "/ˈkɑnfəˌdɑnt/",
+    "m": "bạn tâm giao"
+   },
+   {
+    "p": "adj",
+    "i": "/kænˈtæŋkərəs/",
+    "m": "khó tính, hay gắt gỏng"
+   },
+   {
+    "p": "n",
+    "i": "/ˈoʊvərtʃər/",
+    "m": "lời ngỏ ý làm lành"
+   }
+  ]
  }
 ]

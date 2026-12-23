@@ -478,5 +478,125 @@
   "m": "trưởng nhóm",
   "e": "Our team leader gives us tasks every Monday.",
   "t": "Trưởng nhóm giao việc cho chúng tôi vào mỗi thứ Hai."
+ },
+ {
+  "w": "operator",
+  "p": "n",
+  "i": "/ˈɑːpəreɪtər/",
+  "m": "nhân viên tổng đài",
+  "e": "I called the operator to get the phone number.",
+  "t": "Tôi gọi cho nhân viên tổng đài để lấy số điện thoại."
+ },
+ {
+  "w": "photocopy",
+  "p": "n",
+  "i": "/ˈfoʊtoʊkɑːpi/",
+  "m": "bản photo, bản sao chụp",
+  "e": "Can you make a photocopy of this page?",
+  "t": "Bạn có thể photo trang này giúp tôi không?"
+ },
+ {
+  "w": "postman",
+  "p": "n",
+  "i": "/ˈpoʊstmən/",
+  "m": "người đưa thư",
+  "e": "The postman brings our letters every morning.",
+  "t": "Người đưa thư mang thư đến cho chúng tôi mỗi sáng."
+ },
+ {
+  "w": "vet",
+  "p": "n",
+  "i": "/vet/",
+  "m": "bác sĩ thú y",
+  "e": "We took our sick cat to the vet.",
+  "t": "Chúng tôi đưa con mèo bị ốm đến bác sĩ thú y."
+ },
+ {
+  "w": "saleswoman",
+  "p": "n",
+  "i": "/ˈseɪlzwʊmən/",
+  "m": "nữ nhân viên bán hàng",
+  "e": "The saleswoman showed us several new cars.",
+  "t": "Cô nhân viên bán hàng cho chúng tôi xem vài chiếc xe mới."
+ },
+ {
+  "w": "slide",
+  "p": "n",
+  "i": "/slaɪd/",
+  "m": "trang chiếu (bài thuyết trình)",
+  "e": "Let's look at the next slide, please.",
+  "t": "Mời mọi người xem trang chiếu tiếp theo."
+ },
+ {
+  "w": "out of work",
+  "p": "phr",
+  "i": "/aʊt əv ˈwɜːrk/",
+  "m": "thất nghiệp",
+  "e": "My uncle has been out of work for months.",
+  "t": "Chú tôi đã thất nghiệp mấy tháng nay."
+ },
+ {
+  "w": "put off",
+  "p": "phr",
+  "i": "/pʊt ˈɔːf/",
+  "m": "hoãn lại",
+  "e": "We had to put off the meeting until Friday.",
+  "t": "Chúng tôi phải hoãn cuộc họp đến thứ Sáu."
+ },
+ {
+  "w": "put through",
+  "p": "phr",
+  "i": "/pʊt ˈθruː/",
+  "m": "nối máy (điện thoại)",
+  "e": "The receptionist put through my call to the manager.",
+  "t": "Lễ tân đã nối máy cuộc gọi của tôi tới quản lý."
+ },
+ {
+  "w": "ring back",
+  "p": "phr",
+  "i": "/rɪŋ ˈbæk/",
+  "m": "gọi lại (điện thoại)",
+  "e": "She's busy now, so please ring back later.",
+  "t": "Bây giờ cô ấy đang bận, vui lòng gọi lại sau."
+ },
+ {
+  "w": "turn down",
+  "p": "phr",
+  "i": "/tɜːrn ˈdaʊn/",
+  "m": "từ chối (lời mời, đề nghị)",
+  "e": "She decided to turn down the job offer.",
+  "t": "Cô ấy quyết định từ chối lời mời làm việc."
+ },
+ {
+  "w": "handle",
+  "p": "v",
+  "i": "/ˈhændəl/",
+  "m": "xử lý, giải quyết",
+  "e": "She knows how to handle difficult customers.",
+  "t": "Cô ấy biết cách xử lý những khách hàng khó tính."
+ },
+ {
+  "w": "lead",
+  "p": "v",
+  "i": "/liːd/",
+  "m": "dẫn dắt, lãnh đạo",
+  "e": "She was chosen to lead the new project.",
+  "t": "Cô ấy được chọn để dẫn dắt dự án mới."
+ },
+ {
+  "w": "get on with",
+  "p": "phr",
+  "i": "/ɡet ˈɑːn wɪð/",
+  "m": "hòa hợp với",
+  "e": "Do you get on with your boss?",
+  "t": "Bạn có hòa hợp với sếp của mình không?"
+ },
+ {
+  "w": "carry on",
+  "p": "phr",
+  "i": "/ˈkæri ɑːn/",
+  "m": "tiếp tục",
+  "e": "Please carry on with your work while I'm out.",
+  "t": "Hãy cứ tiếp tục làm việc trong lúc tôi ra ngoài."
  }
 ]

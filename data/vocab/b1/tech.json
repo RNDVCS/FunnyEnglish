@@ -478,5 +478,61 @@
   "m": "ổ USB",
   "e": "I copied all my homework onto a flash drive.",
   "t": "Tôi đã sao chép tất cả bài tập về nhà vào một chiếc USB."
+ },
+ {
+  "w": "drag",
+  "p": "v",
+  "i": "/dræɡ/",
+  "m": "kéo, rê (chuột)",
+  "e": "Drag the photo into the new folder.",
+  "t": "Hãy kéo bức ảnh vào thư mục mới."
+ },
+ {
+  "w": "hi-fi",
+  "p": "n",
+  "i": "/ˈhaɪ faɪ/",
+  "m": "dàn âm thanh",
+  "e": "My dad still plays old records on his hi-fi.",
+  "t": "Bố tôi vẫn bật đĩa nhạc cũ trên dàn âm thanh của ông."
+ },
+ {
+  "w": "hang up",
+  "p": "phr",
+  "i": "/hæŋ ˈʌp/",
+  "m": "cúp máy",
+  "e": "Please don't hang up, I need to talk to you.",
+  "t": "Đừng cúp máy, tôi cần nói chuyện với bạn."
+ },
+ {
+  "w": "call back",
+  "p": "phr",
+  "i": "/kɔːl ˈbæk/",
+  "m": "gọi lại",
+  "e": "I'm busy now, can I call back later?",
+  "t": "Giờ tôi đang bận, tôi gọi lại sau được không?"
+ },
+ {
+  "w": "mouse mat",
+  "p": "n",
+  "i": "/ˈmaʊs mæt/",
+  "m": "tấm lót chuột",
+  "e": "I bought a new mouse mat for my computer.",
+  "t": "Tôi đã mua một tấm lót chuột mới cho máy tính."
+ },
+ {
+  "w": "out of order",
+  "p": "phr",
+  "i": "/ˌaʊt əv ˈɔːrdər/",
+  "m": "bị hỏng (máy móc)",
+  "e": "Sorry, the ticket machine is out of order.",
+  "t": "Xin lỗi, máy bán vé đang bị hỏng."
+ },
+ {
+  "w": "system",
+  "p": "n",
+  "i": "/ˈsɪstəm/",
+  "m": "hệ thống",
+  "e": "The school installed a new computer system.",
+  "t": "Nhà trường đã lắp đặt một hệ thống máy tính mới."
  }
 ]

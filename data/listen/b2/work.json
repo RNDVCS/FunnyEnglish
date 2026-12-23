@@ -194,5 +194,64 @@
     "m": "bị sa thải"
    }
   ]
+ },
+ {
+  "title": "A Job Interview for a Designer",
+  "vi": "Buổi phỏng vấn xin việc thiết kế",
+  "type": "interview",
+  "sp": [
+   {
+    "n": "HR Manager",
+    "g": "f"
+   },
+   {
+    "n": "Khoa",
+    "g": "m"
+   }
+  ],
+  "text": "A: Thanks for coming in, Khoa. Why did you apply for this position? B: I've been working as a [freelance] designer for three years, and now I'd like to join a team. A: Freelancing gives you a lot of freedom, though. Won't you miss it? B: A little, but I really miss having [coworkers] to share ideas with. A: This role involves a heavy [workload], especially before a product launch. How do you handle pressure? B: I'm very organized. I break big projects into small tasks and set my own [deadlines]. A: Can you tell me about a time you dealt with a difficult [client]? B: One client kept changing his mind, so I suggested weekly calls. That solved the problem. A: Where do you see yourself in five years? B: Leading a small design team, ideally. I know a [promotion] has to be earned, but I'm ambitious. A: Good. Any questions for us? B: Yes. Is there any [flexibility] about working from home? A: Two days a week. We'll contact your [references] and let you know by Friday.",
+  "tr": "A: Cảm ơn anh đã đến, Khoa. Vì sao anh ứng tuyển vị trí này? B: Tôi đã làm nhà thiết kế tự do được ba năm, và giờ tôi muốn gia nhập một tập thể. A: Nhưng làm tự do cho anh rất nhiều sự tự do mà. Anh sẽ không thấy tiếc sao? B: Có một chút, nhưng tôi thực sự nhớ cảm giác có đồng nghiệp để cùng chia sẻ ý tưởng. A: Vị trí này có khối lượng công việc lớn, nhất là trước mỗi đợt ra mắt sản phẩm. Anh xử lý áp lực thế nào? B: Tôi là người rất ngăn nắp. Tôi chia dự án lớn thành những việc nhỏ và tự đặt hạn chót cho mình. A: Anh có thể kể về một lần anh làm việc với một khách hàng khó tính không? B: Có một khách hàng liên tục thay đổi ý kiến, nên tôi đề xuất gọi điện hằng tuần. Cách đó đã giải quyết được vấn đề. A: Anh thấy mình ở đâu trong năm năm tới? B: Lý tưởng nhất là dẫn dắt một nhóm thiết kế nhỏ. Tôi biết sự thăng chức phải do mình nỗ lực mà có, nhưng tôi là người có hoài bão. A: Tốt. Anh có câu hỏi nào cho chúng tôi không? B: Có ạ. Công ty có linh hoạt cho làm việc tại nhà không? A: Hai ngày mỗi tuần. Chúng tôi sẽ liên hệ với những người giới thiệu của anh và báo kết quả trước thứ Sáu.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˈfriˌlæns/",
+    "m": "tự do, không thuộc biên chế"
+   },
+   {
+    "p": "n",
+    "i": "/ˈkoʊˌwɝkɚz/",
+    "m": "đồng nghiệp"
+   },
+   {
+    "p": "n",
+    "i": "/ˈwɝkˌloʊd/",
+    "m": "khối lượng công việc"
+   },
+   {
+    "p": "n",
+    "i": "/ˈdɛdˌlaɪnz/",
+    "m": "hạn chót"
+   },
+   {
+    "p": "n",
+    "i": "/ˈklaɪənt/",
+    "m": "khách hàng"
+   },
+   {
+    "p": "n",
+    "i": "/prəˈmoʊʃən/",
+    "m": "sự thăng chức"
+   },
+   {
+    "p": "n",
+    "i": "/ˌflɛksəˈbɪləti/",
+    "m": "sự linh hoạt"
+   },
+   {
+    "p": "n",
+    "i": "/ˈrɛfrənsɪz/",
+    "m": "người giới thiệu"
+   }
+  ]
  }
 ]

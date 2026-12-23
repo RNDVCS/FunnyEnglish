@@ -179,5 +179,64 @@
     "m": "khoản thuế, phí"
    }
   ]
+ },
+ {
+  "title": "To Buy or Not to Buy",
+  "vi": "Mua hay không mua",
+  "type": "conversation",
+  "sp": [
+   {
+    "n": "Olivia",
+    "g": "f"
+   },
+   {
+    "n": "Hieu",
+    "g": "m"
+   }
+  ],
+  "text": "A: So, are you and Mai still planning to buy that apartment? B: In theory, yes. In practice, the bank seems intent on making us jump through every [hoop] imaginable. A: Can't say I blame them. Every forecast I read mentions economic [headwinds], and the housing market looks decidedly [overheated]. B: That's what worries me. If prices [nosedive] six months after we sign, we'll be paying off a mortgage worth far more than the apartment. A: Then again, economists have been predicting a crash for years, and some of them are [perennially] gloomy. B: True, though the fact that they've been wrong before isn't exactly a sound investment strategy. A: Fair point. What's the alternative, then? B: Keep renting, build up our savings and wait for a [correction]. Although if inflation stays this stubborn, it'll [erode] whatever we manage to save. A: So you're damned if you do and damned if you don't. B: Pretty much. Honestly, at this stage I'd settle for a little [solvency] and a landlord who fixes the heating.",
+  "tr": "A: Thế cậu với Mai vẫn định mua căn hộ đó à? B: Về lý thuyết thì vẫn định. Còn thực tế thì ngân hàng có vẻ quyết bắt tụi mình vượt qua đủ mọi thủ tục rườm rà có thể nghĩ ra. A: Mình cũng chẳng trách họ được. Bản dự báo nào mình đọc cũng nhắc đến những trở ngại kinh tế, và thị trường nhà đất trông rõ ràng là quá nóng. B: Đó chính là điều mình lo. Nếu giá lao dốc sáu tháng sau khi tụi mình ký hợp đồng, tụi mình sẽ phải trả một khoản vay lớn hơn nhiều so với giá trị căn hộ. A: Nhưng mặt khác, giới kinh tế học đã dự đoán sụp đổ suốt nhiều năm, và vài người trong số họ lúc nào cũng bi quan. B: Đúng, dù việc họ từng sai trước đây cũng đâu phải là một chiến lược đầu tư đáng tin cậy. A: Cũng phải. Vậy phương án khác là gì? B: Tiếp tục thuê nhà, tích lũy tiết kiệm và chờ một đợt điều chỉnh giá. Có điều nếu lạm phát cứ dai dẳng thế này thì nó sẽ bào mòn bất cứ khoản nào tụi mình để dành được. A: Vậy là làm cũng dở mà không làm cũng dở. B: Gần như vậy. Thật lòng mà nói, giờ mình chỉ mong còn đủ khả năng chi trả và một ông chủ nhà chịu sửa hệ thống sưởi.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/hup/",
+    "m": "thủ tục rườm rà (jump through hoops)"
+   },
+   {
+    "p": "n",
+    "i": "/ˈhɛdˌwɪndz/",
+    "m": "trở ngại, sức cản"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌoʊvərˈhitɪd/",
+    "m": "phát triển quá nóng"
+   },
+   {
+    "p": "v",
+    "i": "/ˈnoʊzˌdaɪv/",
+    "m": "lao dốc"
+   },
+   {
+    "p": "adv",
+    "i": "/pəˈrɛniəli/",
+    "m": "lúc nào cũng, kinh niên"
+   },
+   {
+    "p": "n",
+    "i": "/kəˈrɛkʃən/",
+    "m": "đợt điều chỉnh giảm giá"
+   },
+   {
+    "p": "v",
+    "i": "/ɪˈroʊd/",
+    "m": "bào mòn"
+   },
+   {
+    "p": "n",
+    "i": "/ˈsɑlvənsi/",
+    "m": "khả năng chi trả nợ"
+   }
+  ]
  }
 ]

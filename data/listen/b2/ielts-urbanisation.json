@@ -135,5 +135,64 @@
     "m": "khu dân cư"
    }
   ]
+ },
+ {
+  "title": "Signing Up for a Bike-Sharing Scheme",
+  "vi": "Đăng ký dịch vụ xe đạp công cộng",
+  "type": "enquiry",
+  "sp": [
+   {
+    "n": "Customer Advisor",
+    "g": "f"
+   },
+   {
+    "n": "Hoang",
+    "g": "m"
+   }
+  ],
+  "text": "A: CityCycle, Emma speaking. B: Hi. I've just moved to the city centre, and I'm thinking of [joining] your bike scheme instead of driving. The [congestion] here is terrible. A: It certainly is. An annual membership costs forty-five pounds, or you can pay as you go, at one pound per half hour. B: The annual one sounds better [value]. Where can I pick up a bike? A: We've got over two hundred docking [stations]. What's your address? B: Fifteen Albert Street. Sorry, I mean Albert Road. A: Then your nearest one is outside the railway station. B: Great. Is cycling in the centre safe? A: Much safer than before. The council has added [protected] lanes on most main roads. B: Actually, I've just realised I might move away in the summer. Is there a monthly option? A: Yes, eight pounds a month, and you can [cancel] at any time. B: That's more [flexible]. I'll take that instead. A: Fine. Your card will arrive within five working days, but you can [unlock] bikes with our app straight away.",
+  "tr": "A: CityCycle, Emma nghe đây. B: Chào chị. Tôi vừa chuyển đến trung tâm thành phố, và đang tính tham gia chương trình xe đạp của bên chị thay vì lái ô tô. Ở đây tắc đường khủng khiếp quá. A: Đúng thật. Gói thành viên một năm có giá bốn mươi lăm bảng, hoặc anh có thể trả theo lượt dùng, một bảng cho mỗi nửa giờ. B: Gói một năm nghe có vẻ đáng tiền hơn. Tôi có thể lấy xe ở đâu? A: Chúng tôi có hơn hai trăm trạm để xe. Địa chỉ của anh là gì? B: Số mười lăm phố Albert Street. Xin lỗi, ý tôi là Albert Road. A: Vậy trạm gần anh nhất là ở bên ngoài ga tàu hỏa. B: Tuyệt. Đạp xe ở trung tâm có an toàn không chị? A: An toàn hơn trước nhiều. Hội đồng thành phố đã làm thêm làn xe đạp có rào chắn trên hầu hết các tuyến đường chính. B: À, tôi vừa nhận ra có thể tôi sẽ chuyển đi vào mùa hè. Có gói theo tháng không chị? A: Có, tám bảng một tháng, và anh có thể hủy bất cứ lúc nào. B: Như vậy linh hoạt hơn. Tôi sẽ chọn gói đó. A: Được ạ. Thẻ của anh sẽ đến trong vòng năm ngày làm việc, nhưng anh có thể mở khóa xe bằng ứng dụng của chúng tôi ngay lập tức.",
+  "g": [
+   {
+    "p": "v",
+    "i": "/ˈdʒɔɪnɪŋ/",
+    "m": "tham gia"
+   },
+   {
+    "p": "n",
+    "i": "/kənˈdʒɛstʃən/",
+    "m": "sự tắc nghẽn giao thông"
+   },
+   {
+    "p": "n",
+    "i": "/ˈvælju/",
+    "m": "giá trị (đáng tiền)"
+   },
+   {
+    "p": "n",
+    "i": "/ˈsteɪʃənz/",
+    "m": "trạm"
+   },
+   {
+    "p": "adj",
+    "i": "/prəˈtɛktɪd/",
+    "m": "có rào chắn bảo vệ"
+   },
+   {
+    "p": "v",
+    "i": "/ˈkænsəl/",
+    "m": "hủy"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈflɛksəbəl/",
+    "m": "linh hoạt"
+   },
+   {
+    "p": "v",
+    "i": "/ʌnˈlɑk/",
+    "m": "mở khóa"
+   }
+  ]
  }
 ]

@@ -318,5 +318,85 @@
   "m": "cảm giác thành tựu",
   "e": "A good job gives workers a real sense of achievement.",
   "t": "Một công việc tốt mang lại cho người lao động cảm giác thành tựu thực sự."
+ },
+ {
+  "w": "low-skilled",
+  "p": "adj",
+  "i": "/ˌloʊ ˈskɪld/",
+  "m": "tay nghề thấp",
+  "e": "Automation threatens many low-skilled jobs in factories.",
+  "t": "Tự động hóa đe dọa nhiều công việc tay nghề thấp trong các nhà máy."
+ },
+ {
+  "w": "underemployed",
+  "p": "adj",
+  "i": "/ˌʌndərɪmˈplɔɪd/",
+  "m": "làm việc dưới khả năng",
+  "e": "Many graduates are underemployed in jobs that do not need a degree.",
+  "t": "Nhiều sinh viên tốt nghiệp làm việc dưới khả năng trong những công việc không cần bằng đại học."
+ },
+ {
+  "w": "flexitime",
+  "p": "n",
+  "i": "/ˈfleksitaɪm/",
+  "m": "giờ làm việc linh hoạt",
+  "e": "Flexitime allows parents to start work after taking their children to school.",
+  "t": "Giờ làm linh hoạt cho phép cha mẹ bắt đầu làm việc sau khi đưa con đến trường."
+ },
+ {
+  "w": "freelancing",
+  "p": "n",
+  "i": "/ˈfriːlænsɪŋ/",
+  "m": "nghề làm tự do",
+  "e": "Freelancing offers freedom but very little job security.",
+  "t": "Làm nghề tự do mang lại sự tự do nhưng rất ít sự ổn định công việc."
+ },
+ {
+  "w": "job-sharing",
+  "p": "n",
+  "i": "/ˈdʒɑːb ˌʃerɪŋ/",
+  "m": "hai người cùng chia một vị trí việc làm",
+  "e": "Job-sharing lets two people split one full-time position.",
+  "t": "Chia sẻ công việc cho phép hai người cùng đảm nhận một vị trí toàn thời gian."
+ },
+ {
+  "w": "career-minded",
+  "p": "adj",
+  "i": "/kəˈrɪr ˌmaɪndɪd/",
+  "m": "chú trọng sự nghiệp",
+  "e": "Career-minded young people often delay starting a family.",
+  "t": "Những người trẻ chú trọng sự nghiệp thường trì hoãn việc lập gia đình."
+ },
+ {
+  "w": "professionalism",
+  "p": "n",
+  "i": "/prəˈfeʃənəlɪzəm/",
+  "m": "tính chuyên nghiệp",
+  "e": "Employers value professionalism as much as technical skills.",
+  "t": "Nhà tuyển dụng coi trọng tính chuyên nghiệp ngang với kỹ năng chuyên môn."
+ },
+ {
+  "w": "job prospects",
+  "p": "n",
+  "i": "/ˈdʒɑːb ˌprɑːspekts/",
+  "m": "triển vọng việc làm",
+  "e": "A good degree can improve your job prospects considerably.",
+  "t": "Một tấm bằng tốt có thể cải thiện đáng kể triển vọng việc làm của bạn."
+ },
+ {
+  "w": "dead-end job",
+  "p": "n",
+  "i": "/ˌded end ˈdʒɑːb/",
+  "m": "công việc không có tương lai",
+  "e": "He felt trapped in a dead-end job with no chance of promotion.",
+  "t": "Anh ấy thấy bế tắc trong một công việc không có tương lai, không có cơ hội thăng tiến."
+ },
+ {
+  "w": "working environment",
+  "p": "n",
+  "i": "/ˈwɜːrkɪŋ ɪnˌvaɪrənmənt/",
+  "m": "môi trường làm việc",
+  "e": "A friendly working environment makes staff more productive.",
+  "t": "Một môi trường làm việc thân thiện giúp nhân viên làm việc hiệu quả hơn."
  }
 ]

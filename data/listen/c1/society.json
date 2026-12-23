@@ -184,5 +184,69 @@
     "m": "đoàn kết"
    }
   ]
+ },
+ {
+  "title": "A Shelter in Our Street",
+  "vi": "Nhà tạm trú trên phố nhà mình",
+  "type": "conversation",
+  "sp": [
+   {
+    "n": "Bich",
+    "g": "f"
+   },
+   {
+    "n": "Leo",
+    "g": "m"
+   }
+  ],
+  "text": "A: Did you see the [petition] going around about the new shelter on Hoa Binh Street? Half the building has already signed it. B: I saw it. I didn't sign, though. I'm not comfortable opposing a place for people who've got nowhere else to go. A: I'm not against the shelter itself. It's more that residents weren't [consulted] at all. The decision just appeared overnight. B: That's a fair criticism. More [transparency] would've helped. But some of the comments on that petition are pretty [prejudiced]. A: I know. Someone wrote that it would attract crime, with no evidence whatsoever. Honestly, it made me [cringe]. B: Exactly. Research suggests these places don't increase crime. If anything, they reduce rough sleeping nearby. A: Really? I didn't know that. So maybe the real issue is [communication], not the shelter. B: I think so. What if we asked the council to hold a public meeting? People could raise [legitimate] concerns without [stigmatizing] anyone. A: That's much more constructive. Would you help me draft a letter? B: Gladly. And maybe we could [volunteer] there once it opens. It's easier to fear people you've never met. A: True. Let's do it.",
+  "tr": "A: Cậu có thấy bản kiến nghị đang được chuyền tay về nhà tạm trú mới trên phố Hòa Bình không? Nửa tòa nhà đã ký rồi đấy. B: Tớ thấy rồi. Nhưng tớ không ký. Tớ không thoải mái khi phản đối một nơi dành cho những người không còn chỗ nào để đi. A: Tớ không phản đối bản thân nhà tạm trú. Mà là cư dân hoàn toàn không được hỏi ý kiến. Quyết định cứ thế xuất hiện chỉ sau một đêm. B: Lời phê bình đó có lý. Minh bạch hơn thì đã tốt hơn. Nhưng một số bình luận trong bản kiến nghị đó khá là định kiến. A: Tớ biết. Có người viết rằng nó sẽ kéo theo tội phạm, mà chẳng có bằng chứng gì cả. Thật lòng, đọc mà tớ thấy ngượng thay. B: Đúng vậy. Nghiên cứu cho thấy những nơi như thế không làm tăng tội phạm. Nếu có thì chúng còn làm giảm tình trạng người ngủ ngoài đường ở xung quanh. A: Thật à? Tớ không biết đấy. Vậy có lẽ vấn đề thực sự nằm ở cách truyền đạt, chứ không phải nhà tạm trú. B: Tớ nghĩ vậy. Hay mình đề nghị chính quyền tổ chức một buổi họp công khai? Mọi người có thể nêu những lo ngại chính đáng mà không kỳ thị ai. A: Như vậy mang tính xây dựng hơn nhiều. Cậu giúp tớ soạn một lá thư nhé? B: Sẵn lòng. Và có lẽ mình có thể làm tình nguyện ở đó khi nó mở cửa. Người ta dễ sợ những người mình chưa từng gặp. A: Đúng thế. Làm thôi.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/pəˈtɪʃən/",
+    "m": "bản kiến nghị"
+   },
+   {
+    "p": "v",
+    "i": "/kənˈsʌltɪd/",
+    "m": "được hỏi ý kiến"
+   },
+   {
+    "p": "n",
+    "i": "/trænsˈpɛrənsi/",
+    "m": "sự minh bạch"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈprɛdʒədɪst/",
+    "m": "đầy định kiến"
+   },
+   {
+    "p": "v",
+    "i": "/krɪndʒ/",
+    "m": "thấy ngượng thay, rùng mình"
+   },
+   {
+    "p": "n",
+    "i": "/kəˌmjunɪˈkeɪʃən/",
+    "m": "cách truyền đạt, giao tiếp"
+   },
+   {
+    "p": "adj",
+    "i": "/ləˈdʒɪtəmət/",
+    "m": "chính đáng"
+   },
+   {
+    "p": "v",
+    "i": "/ˈstɪɡməˌtaɪzɪŋ/",
+    "m": "kỳ thị, bêu xấu"
+   },
+   {
+    "p": "v",
+    "i": "/ˌvɑlənˈtɪr/",
+    "m": "làm tình nguyện"
+   }
+  ]
  }
 ]

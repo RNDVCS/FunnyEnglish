@@ -478,5 +478,29 @@
   "m": "gồm có, bao gồm",
   "e": "Water consists of hydrogen and oxygen.",
   "t": "Nước gồm có hiđrô và ôxy."
+ },
+ {
+  "w": "made of",
+  "p": "phr",
+  "i": "/ˈmeɪd əv/",
+  "m": "làm bằng (chất liệu)",
+  "e": "This ring is made of pure gold.",
+  "t": "Chiếc nhẫn này được làm bằng vàng nguyên chất."
+ },
+ {
+  "w": "turn into",
+  "p": "phr",
+  "i": "/tɜːrn ˈɪntuː/",
+  "m": "biến thành",
+  "e": "Water will turn into ice when it gets very cold.",
+  "t": "Nước sẽ biến thành băng khi trời rất lạnh."
+ },
+ {
+  "w": "inch",
+  "p": "n",
+  "i": "/ɪntʃ/",
+  "m": "in-sơ (đơn vị đo khoảng 2,5 cm)",
+  "e": "The screen of this tablet is ten inches wide.",
+  "t": "Màn hình của chiếc máy tính bảng này rộng mười in-sơ."
  }
 ]

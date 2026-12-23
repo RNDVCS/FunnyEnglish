@@ -318,5 +318,85 @@
   "m": "khiến trở nên lỗi thời",
   "e": "Rapid automation could render obsolete the skills that workers spent years acquiring.",
   "t": "Tự động hóa nhanh chóng có thể khiến những kỹ năng mà người lao động mất nhiều năm tích lũy trở nên lỗi thời."
+ },
+ {
+  "w": "superintelligence",
+  "p": "n",
+  "i": "/ˌsuːpɚɪnˈtelɪdʒəns/",
+  "m": "siêu trí tuệ vượt con người",
+  "e": "Some philosophers fear that superintelligence could escape human control entirely.",
+  "t": "Một số triết gia lo sợ siêu trí tuệ nhân tạo có thể hoàn toàn thoát khỏi sự kiểm soát của con người."
+ },
+ {
+  "w": "explainability",
+  "p": "n",
+  "i": "/ɪkˌspleɪnəˈbɪləti/",
+  "m": "khả năng giải thích (của thuật toán)",
+  "e": "Regulators demand greater explainability from algorithms that approve bank loans.",
+  "t": "Các nhà quản lý đòi hỏi thuật toán xét duyệt khoản vay ngân hàng phải dễ giải thích hơn."
+ },
+ {
+  "w": "disintermediation",
+  "p": "n",
+  "i": "/ˌdɪsɪntɚˌmiːdiˈeɪʃən/",
+  "m": "sự loại bỏ khâu trung gian",
+  "e": "Online platforms have caused the disintermediation of travel agents and brokers.",
+  "t": "Các nền tảng trực tuyến đã loại bỏ vai trò trung gian của các đại lý du lịch và môi giới."
+ },
+ {
+  "w": "leapfrog",
+  "p": "v",
+  "i": "/ˈliːpfrɔːɡ/",
+  "m": "đi tắt đón đầu, vượt qua giai đoạn",
+  "e": "Many developing countries leapfrog landlines and move straight to mobile networks.",
+  "t": "Nhiều nước đang phát triển đi tắt bỏ qua điện thoại cố định để chuyển thẳng sang mạng di động."
+ },
+ {
+  "w": "winner-take-all",
+  "p": "adj",
+  "i": "/ˌwɪnɚ teɪk ˈɔːl/",
+  "m": "kẻ thắng lấy tất cả",
+  "e": "Digital markets often have a winner-take-all dynamic that crushes smaller rivals.",
+  "t": "Thị trường số thường vận hành theo kiểu kẻ thắng lấy tất cả, đè bẹp các đối thủ nhỏ hơn."
+ },
+ {
+  "w": "anthropomorphize",
+  "p": "v",
+  "i": "/ˌænθrəpəˈmɔːrfaɪz/",
+  "m": "nhân cách hóa",
+  "e": "Users tend to anthropomorphize chatbots and trust them more than they should.",
+  "t": "Người dùng có xu hướng nhân cách hóa chatbot và tin chúng nhiều hơn mức nên tin."
+ },
+ {
+  "w": "omnipresent",
+  "p": "adj",
+  "i": "/ˌɑːmnɪˈprezənt/",
+  "m": "có mặt khắp nơi",
+  "e": "Smartphones have become omnipresent in classrooms, restaurants and even bedrooms.",
+  "t": "Điện thoại thông minh đã hiện diện khắp nơi, trong lớp học, nhà hàng và thậm chí cả phòng ngủ."
+ },
+ {
+  "w": "black box",
+  "p": "n",
+  "i": "/ˌblæk ˈbɑːks/",
+  "m": "hộp đen (hệ thống không rõ cơ chế)",
+  "e": "Deep learning systems are often a black box even to their designers.",
+  "t": "Các hệ thống học sâu thường là một hộp đen ngay cả với chính những người thiết kế ra chúng."
+ },
+ {
+  "w": "disruptive innovation",
+  "p": "n",
+  "i": "/dɪsˌrʌptɪv ˌɪnəˈveɪʃən/",
+  "m": "đổi mới đột phá",
+  "e": "Streaming was a disruptive innovation that destroyed the video rental business.",
+  "t": "Dịch vụ phát trực tuyến là một đổi mới đột phá đã xóa sổ ngành cho thuê băng đĩa."
+ },
+ {
+  "w": "cognitive offloading",
+  "p": "n",
+  "i": "/ˈkɑːɡnətɪv ˌɔːfˈloʊdɪŋ/",
+  "m": "việc phó thác trí nhớ cho thiết bị",
+  "e": "Relying on phones for every fact is a form of cognitive offloading.",
+  "t": "Phụ thuộc vào điện thoại cho mọi thông tin là một hình thức phó thác trí nhớ cho thiết bị."
  }
 ]

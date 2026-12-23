@@ -135,5 +135,64 @@
     "m": "ít phát thải các-bon"
    }
   ]
+ },
+ {
+  "title": "Joining a Beach Clean-up",
+  "vi": "Đăng ký tham gia dọn dẹp bãi biển",
+  "type": "enquiry",
+  "sp": [
+   {
+    "n": "Coordinator",
+    "g": "m"
+   },
+   {
+    "n": "Linh",
+    "g": "f"
+   }
+  ],
+  "text": "A: Green Coast Volunteers, Mark speaking. B: Hi, I'd like to [register] for the beach clean-up. Is it still on Saturday the twelfth? A: Actually, we've moved it to Sunday the thirteenth because of the [tide] times. We start at nine and finish around midday. B: Sunday's fine. Where do we meet? A: In the car park next to the Seaview Cafe on Harbour Road. B: Do I need any special [equipment]? A: No, we provide gloves and bags. Just bring a hat, sunscreen and a refillable bottle, please. We try to avoid [disposable] plastic. B: Of course. Is there a fee? A: It's free, but there's an optional T-shirt for eight pounds. The money goes to our [conservation] projects. B: I'll take one, medium. And what happens to all the [litter] you collect? A: We sort it on the beach, and anything that can be [recycled] goes to the local centre. B: Great. Can my younger brother come? He's fourteen. A: Yes, but under-sixteens need a [consent] form signed by a parent. B: OK. My name's Linh Tran, by the way.",
+  "tr": "A: Green Coast Volunteers, Mark nghe đây. B: Chào anh, tôi muốn đăng ký tham gia buổi dọn dẹp bãi biển. Vẫn là thứ Bảy ngày mười hai phải không anh? A: Thật ra chúng tôi đã dời sang Chủ nhật ngày mười ba vì giờ thủy triều. Chúng tôi bắt đầu lúc chín giờ và kết thúc khoảng giữa trưa. B: Chủ nhật cũng được. Chúng ta gặp nhau ở đâu ạ? A: Ở bãi đỗ xe cạnh quán Seaview Cafe trên đường Harbour. B: Tôi có cần dụng cụ gì đặc biệt không? A: Không, chúng tôi phát găng tay và túi đựng. Chị chỉ cần mang mũ, kem chống nắng và một chai nước dùng lại được thôi. Chúng tôi cố gắng tránh đồ nhựa dùng một lần. B: Tất nhiên rồi. Có mất phí không anh? A: Miễn phí, nhưng có áo phông không bắt buộc giá tám bảng. Số tiền đó dành cho các dự án bảo tồn của chúng tôi. B: Tôi lấy một chiếc cỡ vừa. Thế toàn bộ rác thu gom được sẽ xử lý thế nào? A: Chúng tôi phân loại ngay trên bãi biển, và thứ gì tái chế được sẽ được đưa đến trung tâm địa phương. B: Tuyệt. Em trai tôi đi cùng được không? Em ấy mười bốn tuổi. A: Được, nhưng người dưới mười sáu tuổi cần có giấy đồng ý do bố mẹ ký. B: Vâng. À, tôi tên là Linh Trần.",
+  "g": [
+   {
+    "p": "v",
+    "i": "/ˈrɛdʒɪstɚ/",
+    "m": "đăng ký"
+   },
+   {
+    "p": "n",
+    "i": "/taɪd/",
+    "m": "thủy triều"
+   },
+   {
+    "p": "n",
+    "i": "/ɪˈkwɪpmənt/",
+    "m": "dụng cụ, thiết bị"
+   },
+   {
+    "p": "adj",
+    "i": "/dɪˈspoʊzəbəl/",
+    "m": "dùng một lần"
+   },
+   {
+    "p": "n",
+    "i": "/ˌkɑnsɚˈveɪʃən/",
+    "m": "sự bảo tồn"
+   },
+   {
+    "p": "n",
+    "i": "/ˈlɪtɚ/",
+    "m": "rác thải"
+   },
+   {
+    "p": "v",
+    "i": "/riˈsaɪkəld/",
+    "m": "được tái chế"
+   },
+   {
+    "p": "n",
+    "i": "/kənˈsɛnt/",
+    "m": "sự đồng ý"
+   }
+  ]
  }
 ]

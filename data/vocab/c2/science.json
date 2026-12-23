@@ -478,5 +478,245 @@
   "m": "có tính ăn mòn",
   "e": "Wear gloves because this acid is highly corrosive to skin.",
   "t": "Hãy đeo găng tay vì axit này có tính ăn mòn da rất mạnh."
+ },
+ {
+  "w": "causal",
+  "p": "adj",
+  "i": "/ˈkɔzəl/",
+  "m": "(thuộc) nhân quả",
+  "e": "Researchers found no causal link between the two variables.",
+  "t": "Các nhà nghiên cứu không tìm thấy mối liên hệ nhân quả nào giữa hai biến số."
+ },
+ {
+  "w": "heterodox",
+  "p": "adj",
+  "i": "/ˈhɛtərəˌdɑks/",
+  "m": "phi chính thống, dị biệt",
+  "e": "His heterodox views on evolution were mocked by his peers.",
+  "t": "Quan điểm phi chính thống của ông về tiến hóa bị đồng nghiệp chế giễu."
+ },
+ {
+  "w": "pipette",
+  "p": "n",
+  "i": "/paɪˈpɛt/",
+  "m": "ống hút định lượng (thí nghiệm)",
+  "e": "She used a pipette to add exactly one drop of acid.",
+  "t": "Cô dùng ống hút định lượng để nhỏ đúng một giọt axit."
+ },
+ {
+  "w": "crucible",
+  "p": "n",
+  "i": "/ˈkrusəbəl/",
+  "m": "nồi nung chịu nhiệt",
+  "e": "The metal was melted in a crucible at extreme temperatures.",
+  "t": "Kim loại được nấu chảy trong nồi nung ở nhiệt độ cực cao."
+ },
+ {
+  "w": "amplitude",
+  "p": "n",
+  "i": "/ˈæmplɪˌtud/",
+  "m": "biên độ",
+  "e": "The amplitude of a sound wave determines its loudness.",
+  "t": "Biên độ của sóng âm quyết định độ to của âm thanh."
+ },
+ {
+  "w": "resonance",
+  "p": "n",
+  "i": "/ˈrɛzənəns/",
+  "m": "sự cộng hưởng",
+  "e": "A bridge can collapse if wind causes resonance in its structure.",
+  "t": "Một cây cầu có thể sập nếu gió gây cộng hưởng trong kết cấu của nó."
+ },
+ {
+  "w": "photon",
+  "p": "n",
+  "i": "/ˈfoʊˌtɑn/",
+  "m": "hạt phô-tôn (hạt ánh sáng)",
+  "e": "A photon travels from the sun to Earth in about eight minutes.",
+  "t": "Một hạt phô-tôn đi từ Mặt Trời đến Trái Đất mất khoảng tám phút."
+ },
+ {
+  "w": "polymer",
+  "p": "n",
+  "i": "/ˈpɑləmər/",
+  "m": "pô-li-me, hợp chất cao phân tử",
+  "e": "Plastic is a synthetic polymer made from long chains of molecules.",
+  "t": "Nhựa là một pô-li-me tổng hợp gồm những chuỗi phân tử dài."
+ },
+ {
+  "w": "lattice",
+  "p": "n",
+  "i": "/ˈlætɪs/",
+  "m": "mạng tinh thể, cấu trúc mắt lưới",
+  "e": "Atoms in a diamond form a rigid lattice.",
+  "t": "Các nguyên tử trong kim cương tạo thành một mạng tinh thể cứng chắc."
+ },
+ {
+  "w": "precipitate",
+  "p": "v",
+  "i": "/prɪˈsɪpəˌteɪt/",
+  "m": "làm kết tủa",
+  "e": "Adding salt will precipitate the protein out of the solution.",
+  "t": "Thêm muối sẽ làm protein kết tủa ra khỏi dung dịch."
+ },
+ {
+  "w": "distill",
+  "p": "v",
+  "i": "/dɪˈstɪl/",
+  "m": "chưng cất",
+  "e": "Chemists distill the mixture to separate its components.",
+  "t": "Các nhà hóa học chưng cất hỗn hợp để tách các thành phần của nó."
+ },
+ {
+  "w": "recessive",
+  "p": "adj",
+  "i": "/rɪˈsɛsɪv/",
+  "m": "lặn (gen)",
+  "e": "Blue eyes are often linked to a recessive gene.",
+  "t": "Mắt xanh thường gắn với một gen lặn."
+ },
+ {
+  "w": "genotype",
+  "p": "n",
+  "i": "/ˈdʒɛnəˌtaɪp/",
+  "m": "kiểu gen",
+  "e": "Two people with the same genotype may still look different.",
+  "t": "Hai người có cùng kiểu gen vẫn có thể trông khác nhau."
+ },
+ {
+  "w": "mitochondria",
+  "p": "n",
+  "i": "/ˌmaɪtəˈkɑndriə/",
+  "m": "ty thể",
+  "e": "The mitochondria supply most of the energy a cell needs.",
+  "t": "Ty thể cung cấp phần lớn năng lượng mà tế bào cần."
+ },
+ {
+  "w": "thermodynamics",
+  "p": "n",
+  "i": "/ˌθɜrmoʊdaɪˈnæmɪks/",
+  "m": "nhiệt động lực học",
+  "e": "The laws of thermodynamics rule out perpetual motion machines.",
+  "t": "Các định luật nhiệt động lực học loại trừ khả năng có máy chuyển động vĩnh cửu."
+ },
+ {
+  "w": "relativity",
+  "p": "n",
+  "i": "/ˌrɛləˈtɪvəti/",
+  "m": "thuyết tương đối",
+  "e": "Einstein's theory of relativity changed our view of time.",
+  "t": "Thuyết tương đối của Einstein đã thay đổi cách ta nhìn nhận thời gian."
+ },
+ {
+  "w": "wormhole",
+  "p": "n",
+  "i": "/ˈwɜrmˌhoʊl/",
+  "m": "lỗ sâu (đường tắt không-thời gian)",
+  "e": "In theory, a wormhole could link two distant regions of space.",
+  "t": "Về lý thuyết, một lỗ sâu có thể nối hai vùng xa xôi của không gian."
+ },
+ {
+  "w": "exponentially",
+  "p": "adv",
+  "i": "/ˌɛkspoʊˈnɛnʃəli/",
+  "m": "theo cấp số nhân",
+  "e": "The bacteria multiplied exponentially in the warm dish.",
+  "t": "Vi khuẩn sinh sôi theo cấp số nhân trong chiếc đĩa ấm."
+ },
+ {
+  "w": "stochastic",
+  "p": "adj",
+  "i": "/stəˈkæstɪk/",
+  "m": "ngẫu nhiên (theo xác suất)",
+  "e": "The model treats each mutation as a stochastic event.",
+  "t": "Mô hình coi mỗi đột biến là một sự kiện ngẫu nhiên."
+ },
+ {
+  "w": "deterministic",
+  "p": "adj",
+  "i": "/dɪˌtɜrməˈnɪstɪk/",
+  "m": "tất định",
+  "e": "Classical physics offered a deterministic view of the universe.",
+  "t": "Vật lý cổ điển đưa ra một cái nhìn tất định về vũ trụ."
+ },
+ {
+  "w": "fractal",
+  "p": "n",
+  "i": "/ˈfræktəl/",
+  "m": "hình phân dạng (fractal)",
+  "e": "A snowflake is a natural example of a fractal.",
+  "t": "Bông tuyết là một ví dụ tự nhiên về hình phân dạng."
+ },
+ {
+  "w": "rigor",
+  "p": "n",
+  "i": "/ˈrɪgər/",
+  "m": "sự chặt chẽ, nghiêm ngặt",
+  "e": "The study was praised for its scientific rigor.",
+  "t": "Nghiên cứu được khen ngợi vì tính chặt chẽ khoa học."
+ },
+ {
+  "w": "painstaking",
+  "p": "adj",
+  "i": "/ˈpeɪnzˌteɪkɪŋ/",
+  "m": "tỉ mỉ, công phu",
+  "e": "Years of painstaking research finally produced a vaccine.",
+  "t": "Nhiều năm nghiên cứu công phu cuối cùng đã cho ra một loại vắc-xin."
+ },
+ {
+  "w": "erroneous",
+  "p": "adj",
+  "i": "/ɪˈroʊniəs/",
+  "m": "sai lầm, không chính xác",
+  "e": "The whole conclusion was based on erroneous data.",
+  "t": "Toàn bộ kết luận dựa trên dữ liệu sai lệch."
+ },
+ {
+  "w": "inference",
+  "p": "n",
+  "i": "/ˈɪnfərəns/",
+  "m": "sự suy luận, điều suy ra",
+  "e": "Any inference drawn from such a small sample is unreliable.",
+  "t": "Mọi suy luận rút ra từ một mẫu nhỏ như vậy đều không đáng tin cậy."
+ },
+ {
+  "w": "null hypothesis",
+  "p": "phr",
+  "i": "/ˌnʌl haɪˈpɑθəsɪs/",
+  "m": "giả thuyết không (thống kê)",
+  "e": "The data did not allow us to reject the null hypothesis.",
+  "t": "Dữ liệu không cho phép chúng tôi bác bỏ giả thuyết không."
+ },
+ {
+  "w": "event horizon",
+  "p": "phr",
+  "i": "/ɪˈvɛnt həˌraɪzən/",
+  "m": "chân trời sự kiện (hố đen)",
+  "e": "Nothing, not even light, escapes once it crosses the event horizon.",
+  "t": "Không gì, kể cả ánh sáng, thoát ra được một khi đã vượt qua chân trời sự kiện."
+ },
+ {
+  "w": "in vitro",
+  "p": "phr",
+  "i": "/ɪn ˈvitroʊ/",
+  "m": "trong ống nghiệm",
+  "e": "The drug worked well in vitro but failed in patients.",
+  "t": "Thuốc có hiệu quả tốt trong ống nghiệm nhưng thất bại trên bệnh nhân."
+ },
+ {
+  "w": "ceteris paribus",
+  "p": "phr",
+  "i": "/ˌkeɪtərɪs ˈpærəbəs/",
+  "m": "với các yếu tố khác không đổi",
+  "e": "Higher temperatures, ceteris paribus, speed up the reaction.",
+  "t": "Với các yếu tố khác không đổi, nhiệt độ cao hơn sẽ làm phản ứng nhanh hơn."
+ },
+ {
+  "w": "blind alley",
+  "p": "phr",
+  "i": "/ˌblaɪnd ˈæli/",
+  "m": "hướng đi bế tắc",
+  "e": "The theory proved to be a blind alley after years of work.",
+  "t": "Sau nhiều năm nghiên cứu, lý thuyết đó hóa ra là một hướng đi bế tắc."
  }
 ]

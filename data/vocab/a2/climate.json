@@ -318,5 +318,29 @@
   "m": "lặng gió, không có gió",
   "e": "It was a hot and windless day.",
   "t": "Đó là một ngày nóng nực và lặng gió."
+ },
+ {
+  "w": "nighttime",
+  "p": "n",
+  "i": "/ˈnaɪtˌtaɪm/",
+  "m": "ban đêm",
+  "e": "It gets very cold at nighttime in the desert.",
+  "t": "Ở sa mạc, ban đêm trời rất lạnh."
+ },
+ {
+  "w": "showery",
+  "p": "adj",
+  "i": "/ˈʃaʊəri/",
+  "m": "có mưa rào",
+  "e": "Tomorrow will be cloudy and showery.",
+  "t": "Ngày mai trời nhiều mây và có mưa rào."
+ },
+ {
+  "w": "summery",
+  "p": "adj",
+  "i": "/ˈsʌməri/",
+  "m": "(ấm áp) như mùa hè",
+  "e": "It is a warm and summery day.",
+  "t": "Hôm nay là một ngày ấm áp như mùa hè."
  }
 ]

@@ -189,5 +189,69 @@
     "m": "thuộc chế độ ăn uống"
    }
   ]
+ },
+ {
+  "title": "Was the Tasting Menu Worth It?",
+  "vi": "Thực đơn nếm thử có đáng tiền không?",
+  "type": "conversation",
+  "sp": [
+   {
+    "n": "Chris",
+    "g": "m"
+   },
+   {
+    "n": "Ngoc",
+    "g": "f"
+   }
+  ],
+  "text": "A: So, what did you make of it? Be honest. B: Honestly? The presentation was stunning, but I'm not sure the flavors lived up to the [hype]. A: Really? I thought the duck was [superb]. That [tangy] plum sauce cut right through the richness. B: The duck was lovely, I'll give you that. But the dessert was far too [elaborate]. Seven components on one plate, and I couldn't taste any of them properly. A: Fair point. It did feel a bit [gimmicky], like the chef was showing off. B: And for that price, I'd expect the bread not to be stale. A: Oh, come on, it was slightly dry at most. You're being harsh. B: Maybe. I suppose I just prefer [hearty] home cooking to tiny portions with [garnish] everywhere. A: Each to their own. For me, a meal like that is an occasional [indulgence], not something you'd eat every week. B: True. Next time, though, let's try that little noodle place around the corner. It's cheaper, and there are no [pretentious] menu descriptions. A: Deal. But you're paying.",
+  "tr": "A: Thế cậu thấy sao? Nói thật đi. B: Thật à? Cách trình bày thì tuyệt đẹp, nhưng tớ không chắc hương vị có xứng với lời tung hô không. A: Thật sao? Tớ thấy món vịt xuất sắc. Nước sốt mận chua chua ấy làm dịu hẳn vị béo. B: Món vịt thì ngon, cái đó tớ công nhận. Nhưng món tráng miệng quá cầu kỳ. Bảy thành phần trên một đĩa mà tớ chẳng nếm rõ được thứ nào. A: Cũng có lý. Đúng là hơi màu mè, cứ như đầu bếp đang khoe tài. B: Mà với cái giá đó, tớ mong ít nhất bánh mì không bị cũ. A: Thôi nào, cùng lắm là hơi khô thôi. Cậu khắt khe quá đấy. B: Có thể. Chắc tại tớ thích những món nhà nấu đầy đặn hơn là mấy phần ăn bé tí với đồ trang trí khắp nơi. A: Mỗi người một sở thích. Với tớ, một bữa như thế là kiểu thỉnh thoảng mới tự thưởng, không phải thứ ăn hằng tuần. B: Đúng vậy. Nhưng lần sau mình thử quán mì nhỏ ở góc phố kia nhé. Rẻ hơn, mà cũng không có mấy lời mô tả thực đơn làm màu. A: Chốt. Nhưng cậu trả tiền đấy.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/haɪp/",
+    "m": "lời tung hô, quảng cáo thổi phồng"
+   },
+   {
+    "p": "adj",
+    "i": "/sʊˈpɝb/",
+    "m": "xuất sắc, tuyệt hảo"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈtæŋi/",
+    "m": "chua thanh, đậm vị"
+   },
+   {
+    "p": "adj",
+    "i": "/ɪˈlæbərət/",
+    "m": "cầu kỳ, công phu"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈɡɪmɪki/",
+    "m": "màu mè, mang tính chiêu trò"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈhɑrti/",
+    "m": "đầy đặn, thịnh soạn"
+   },
+   {
+    "p": "n",
+    "i": "/ˈɡɑrnɪʃ/",
+    "m": "đồ trang trí món ăn"
+   },
+   {
+    "p": "n",
+    "i": "/ɪnˈdʌldʒəns/",
+    "m": "sự tự thưởng cho bản thân"
+   },
+   {
+    "p": "adj",
+    "i": "/prɪˈtɛnʃəs/",
+    "m": "làm màu, khoe mẽ"
+   }
+  ]
  }
 ]

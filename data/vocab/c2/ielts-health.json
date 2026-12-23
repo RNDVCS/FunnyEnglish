@@ -318,5 +318,85 @@
   "m": "hiệu ứng giả dược",
   "e": "Much of the apparent benefit of alternative remedies is simply the placebo effect.",
   "t": "Phần lớn lợi ích bề ngoài của các phương thuốc thay thế chỉ đơn giản là hiệu ứng giả dược."
+ },
+ {
+  "w": "multimorbidity",
+  "p": "n",
+  "i": "/ˌmʌltimɔːrˈbɪdəti/",
+  "m": "tình trạng mắc nhiều bệnh mạn tính cùng lúc",
+  "e": "Aging populations bring rising rates of multimorbidity and longer hospital stays.",
+  "t": "Dân số già hóa kéo theo tỷ lệ mắc nhiều bệnh mạn tính cùng lúc ngày càng cao và thời gian nằm viện dài hơn."
+ },
+ {
+  "w": "iatrogenic",
+  "p": "adj",
+  "i": "/aɪˌætrəˈdʒenɪk/",
+  "m": "do chính việc điều trị y tế gây ra",
+  "e": "Overuse of antibiotics can lead to serious iatrogenic harm.",
+  "t": "Lạm dụng kháng sinh có thể dẫn tới những tổn hại nghiêm trọng do chính việc điều trị gây ra."
+ },
+ {
+  "w": "bed-blocking",
+  "p": "n",
+  "i": "/ˈbed ˌblɑːkɪŋ/",
+  "m": "chiếm giường viện vì thiếu nơi chăm sóc sau",
+  "e": "A shortage of care homes has made bed-blocking a chronic problem in hospitals.",
+  "t": "Tình trạng thiếu viện dưỡng lão khiến việc bệnh nhân chiếm giường bệnh viện trở thành vấn đề kinh niên."
+ },
+ {
+  "w": "ultra-processed",
+  "p": "adj",
+  "i": "/ˌʌltrə ˈprɑːsest/",
+  "m": "siêu chế biến (thực phẩm)",
+  "e": "Diets high in ultra-processed food are linked to obesity and heart disease.",
+  "t": "Chế độ ăn nhiều thực phẩm siêu chế biến có liên quan tới béo phì và bệnh tim."
+ },
+ {
+  "w": "immunocompromised",
+  "p": "adj",
+  "i": "/ˌɪmjənoʊˈkɑːmprəmaɪzd/",
+  "m": "bị suy giảm miễn dịch",
+  "e": "Vaccinating the healthy majority protects those who are immunocompromised.",
+  "t": "Tiêm vắc xin cho số đông khỏe mạnh giúp bảo vệ những người bị suy giảm miễn dịch."
+ },
+ {
+  "w": "stunting",
+  "p": "n",
+  "i": "/ˈstʌntɪŋ/",
+  "m": "tình trạng thấp còi, chậm lớn",
+  "e": "Chronic malnutrition causes stunting in millions of children worldwide.",
+  "t": "Suy dinh dưỡng kéo dài gây ra tình trạng thấp còi ở hàng triệu trẻ em trên thế giới."
+ },
+ {
+  "w": "healthspan",
+  "p": "n",
+  "i": "/ˈhelθspæn/",
+  "m": "số năm sống khỏe mạnh",
+  "e": "Researchers now focus on extending healthspan, not merely lifespan.",
+  "t": "Các nhà nghiên cứu hiện tập trung kéo dài số năm sống khỏe mạnh, chứ không chỉ tuổi thọ."
+ },
+ {
+  "w": "harm reduction",
+  "p": "n",
+  "i": "/ˈhɑːrm rɪˌdʌkʃən/",
+  "m": "giảm thiểu tác hại",
+  "e": "Needle exchange programs are a proven harm reduction strategy.",
+  "t": "Chương trình trao đổi bơm kim tiêm là một chiến lược giảm thiểu tác hại đã được chứng minh hiệu quả."
+ },
+ {
+  "w": "health literacy",
+  "p": "n",
+  "i": "/ˈhelθ ˌlɪtərəsi/",
+  "m": "hiểu biết về sức khỏe",
+  "e": "Low health literacy makes it harder for patients to follow treatment plans.",
+  "t": "Hiểu biết hạn chế về sức khỏe khiến bệnh nhân khó tuân thủ phác đồ điều trị hơn."
+ },
+ {
+  "w": "preventive medicine",
+  "p": "n",
+  "i": "/prɪˌventɪv ˈmedəsən/",
+  "m": "y học dự phòng",
+  "e": "Investing in preventive medicine saves money in the long run.",
+  "t": "Đầu tư vào y học dự phòng giúp tiết kiệm tiền về lâu dài."
  }
 ]

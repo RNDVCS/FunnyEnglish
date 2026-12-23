@@ -130,5 +130,69 @@
     "m": "gắn bó khăng khít"
    }
   ]
+ },
+ {
+  "title": "Weighing the Evidence on Restorative Justice",
+  "vi": "Cân nhắc bằng chứng về công lý phục hồi",
+  "type": "discussion",
+  "sp": [
+   {
+    "n": "Jack",
+    "g": "m"
+   },
+   {
+    "n": "Phuong",
+    "g": "f"
+   }
+  ],
+  "text": "A: I've been reading about restorative justice for our project, and I'm quite impressed. Offenders meet their victims and try to make [amends]. B: It sounds good in theory. But I'm a bit [skeptical] about the figures. Most of the studies claiming lower reoffending were run by the charities that deliver the programs. A: That's a fair criticism. The government data shows a similar trend, though. B: Does it compare like with like, though? If only low-risk offenders are [referred] to these schemes, of course they'll reoffend less. A: Hmm, good point. That's a [selection] bias. So we can't really say the program itself makes the difference. B: Exactly. I just think we should be careful about how [conclusive] the evidence is. A: Agreed. What about the victims' perspective? Some research suggests they feel more [satisfied] than after a court case. B: Interesting, and that's a different measure of success. Maybe our essay could [distinguish] between reducing crime and helping victims recover. A: I like that. It's more [balanced] than simply arguing for or against. B: Shall we split the reading? You take the [rehabilitation] studies, and I'll look at the victims' side. A: Perfect.",
+  "tr": "A: Tớ đã đọc về công lý phục hồi cho dự án của mình, và tớ khá ấn tượng. Người phạm tội gặp nạn nhân và cố gắng chuộc lỗi. B: Về lý thuyết thì nghe hay. Nhưng tớ hơi hoài nghi về các con số. Phần lớn nghiên cứu khẳng định tỷ lệ tái phạm thấp hơn đều do chính các tổ chức từ thiện triển khai chương trình thực hiện. A: Phê bình đó có lý. Dù vậy, dữ liệu của chính phủ cũng cho thấy xu hướng tương tự. B: Nhưng nó có so sánh tương đương không? Nếu chỉ những người phạm tội ít nguy cơ được chuyển đến các chương trình này, thì tất nhiên họ sẽ ít tái phạm hơn. A: Ừm, ý hay. Đó là thiên lệch do chọn mẫu. Vậy mình không thể thực sự nói rằng chính chương trình tạo nên khác biệt. B: Chính xác. Tớ chỉ nghĩ mình nên cẩn thận về mức độ thuyết phục của bằng chứng. A: Đồng ý. Còn góc nhìn của nạn nhân thì sao? Một số nghiên cứu cho thấy họ hài lòng hơn so với sau một phiên tòa. B: Thú vị đấy, và đó là một thước đo thành công khác. Có lẽ bài luận của mình có thể phân biệt giữa việc giảm tội phạm và việc giúp nạn nhân hồi phục. A: Tớ thích ý đó. Nó cân bằng hơn là chỉ lập luận ủng hộ hay phản đối. B: Mình chia nhau phần đọc nhé? Cậu đọc các nghiên cứu về cải tạo, còn tớ xem phía nạn nhân. A: Hoàn hảo.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/əˈmɛndz/",
+    "m": "sự chuộc lỗi, bù đắp"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈskɛptɪkəl/",
+    "m": "hoài nghi"
+   },
+   {
+    "p": "v",
+    "i": "/rɪˈfɝd/",
+    "m": "được chuyển đến"
+   },
+   {
+    "p": "n",
+    "i": "/sɪˈlɛkʃən/",
+    "m": "sự chọn lọc (mẫu)"
+   },
+   {
+    "p": "adj",
+    "i": "/kənˈklusɪv/",
+    "m": "có tính kết luận, thuyết phục"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈsætɪsˌfaɪd/",
+    "m": "hài lòng"
+   },
+   {
+    "p": "v",
+    "i": "/dɪˈstɪŋɡwɪʃ/",
+    "m": "phân biệt"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈbælənst/",
+    "m": "cân bằng, khách quan"
+   },
+   {
+    "p": "n",
+    "i": "/ˌrihəˌbɪlɪˈteɪʃən/",
+    "m": "sự cải tạo, phục hồi nhân cách"
+   }
+  ]
  }
 ]

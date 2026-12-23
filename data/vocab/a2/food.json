@@ -318,5 +318,205 @@
   "m": "sữa chua",
   "e": "She eats a cup of yogurt every day.",
   "t": "Cô ấy ăn một hộp sữa chua mỗi ngày."
+ },
+ {
+  "w": "barbecue",
+  "p": "n",
+  "i": "/ˈbɑːrbɪkjuː/",
+  "m": "tiệc nướng ngoài trời",
+  "e": "We had a barbecue in the garden on Sunday.",
+  "t": "Chúng tôi tổ chức tiệc nướng ngoài vườn vào Chủ nhật."
+ },
+ {
+  "w": "biscuit",
+  "p": "n",
+  "i": "/ˈbɪskɪt/",
+  "m": "bánh quy giòn (kiểu Anh)",
+  "e": "Would you like a biscuit with your tea?",
+  "t": "Bạn có muốn ăn bánh quy với trà không?"
+ },
+ {
+  "w": "boiled",
+  "p": "adj",
+  "i": "/bɔɪld/",
+  "m": "(được) luộc",
+  "e": "I eat two boiled eggs for breakfast.",
+  "t": "Tôi ăn hai quả trứng luộc vào bữa sáng."
+ },
+ {
+  "w": "cola",
+  "p": "n",
+  "i": "/ˈkoʊlə/",
+  "m": "nước cô-la",
+  "e": "Too much cola is bad for your teeth.",
+  "t": "Uống quá nhiều cô-la không tốt cho răng."
+ },
+ {
+  "w": "cooking",
+  "p": "n",
+  "i": "/ˈkʊkɪŋ/",
+  "m": "việc nấu ăn; món (ai đó) nấu",
+  "e": "My grandmother's cooking is the best.",
+  "t": "Món ăn bà tôi nấu là ngon nhất."
+ },
+ {
+  "w": "curry",
+  "p": "n",
+  "i": "/ˈkɝːi/",
+  "m": "món cà ri",
+  "e": "We had chicken curry and rice for dinner.",
+  "t": "Chúng tôi ăn cà ri gà với cơm vào bữa tối."
+ },
+ {
+  "w": "jam",
+  "p": "n",
+  "i": "/dʒæm/",
+  "m": "mứt",
+  "e": "I like bread with butter and jam.",
+  "t": "Tôi thích bánh mì phết bơ và mứt."
+ },
+ {
+  "w": "melon",
+  "p": "n",
+  "i": "/ˈmɛlən/",
+  "m": "quả dưa (dưa lưới, dưa vàng)",
+  "e": "This melon is very sweet.",
+  "t": "Quả dưa này rất ngọt."
+ },
+ {
+  "w": "omelette",
+  "p": "n",
+  "i": "/ˈɑːmlət/",
+  "m": "trứng tráng, trứng ốp lết",
+  "e": "Dad made a cheese omelette for lunch.",
+  "t": "Bố làm món trứng tráng phô mai cho bữa trưa."
+ },
+ {
+  "w": "steak",
+  "p": "n",
+  "i": "/steɪk/",
+  "m": "bít tết",
+  "e": "He ordered a steak with French fries.",
+  "t": "Anh ấy gọi món bít tết với khoai tây chiên."
+ },
+ {
+  "w": "toast",
+  "p": "n",
+  "i": "/toʊst/",
+  "m": "bánh mì nướng",
+  "e": "I usually have toast for breakfast.",
+  "t": "Tôi thường ăn bánh mì nướng vào bữa sáng."
+ },
+ {
+  "w": "main course",
+  "p": "n",
+  "i": "/ˈmeɪn ˌkɔːrs/",
+  "m": "món chính",
+  "e": "For the main course, I'd like fish.",
+  "t": "Món chính thì tôi muốn ăn cá."
+ },
+ {
+  "w": "mineral water",
+  "p": "n",
+  "i": "/ˈmɪnərəl ˌwɔːtɚ/",
+  "m": "nước khoáng",
+  "e": "A bottle of mineral water, please.",
+  "t": "Cho tôi một chai nước khoáng."
+ },
+ {
+  "w": "would prefer",
+  "p": "v",
+  "i": "/wʊd prɪˈfɝː/",
+  "m": "muốn (cái này) hơn",
+  "e": "I would prefer tea to coffee, please.",
+  "t": "Tôi muốn uống trà hơn cà phê."
+ },
+ {
+  "w": "cupcake",
+  "p": "n",
+  "i": "/ˈkʌpˌkeɪk/",
+  "m": "bánh nướng nhỏ (cupcake)",
+  "e": "I had a chocolate cupcake for dessert.",
+  "t": "Tôi ăn một chiếc bánh cupcake sô-cô-la để tráng miệng."
+ },
+ {
+  "w": "cheesecake",
+  "p": "n",
+  "i": "/ˈtʃiːzˌkeɪk/",
+  "m": "bánh phô mai",
+  "e": "This strawberry cheesecake is delicious.",
+  "t": "Chiếc bánh phô mai dâu này rất ngon."
+ },
+ {
+  "w": "eggplant",
+  "p": "n",
+  "i": "/ˈɛɡˌplænt/",
+  "m": "cà tím",
+  "e": "My mother cooks eggplant with garlic.",
+  "t": "Mẹ tôi nấu cà tím với tỏi."
+ },
+ {
+  "w": "grapefruit",
+  "p": "n",
+  "i": "/ˈɡreɪpˌfruːt/",
+  "m": "bưởi chùm",
+  "e": "I drink grapefruit juice every morning.",
+  "t": "Tôi uống nước bưởi chùm mỗi sáng."
+ },
+ {
+  "w": "fishcake",
+  "p": "n",
+  "i": "/ˈfɪʃˌkeɪk/",
+  "m": "chả cá",
+  "e": "We ate noodle soup with fishcake.",
+  "t": "Chúng tôi ăn bún với chả cá."
+ },
+ {
+  "w": "teacup",
+  "p": "n",
+  "i": "/ˈtiːˌkʌp/",
+  "m": "tách trà",
+  "e": "Grandma gave me a pretty teacup.",
+  "t": "Bà tặng tôi một chiếc tách trà xinh xắn."
+ },
+ {
+  "w": "teabag",
+  "p": "n",
+  "i": "/ˈtiːˌbæɡ/",
+  "m": "túi lọc trà",
+  "e": "Put a teabag in the cup of hot water.",
+  "t": "Bỏ một túi lọc trà vào cốc nước nóng."
+ },
+ {
+  "w": "fruity",
+  "p": "adj",
+  "i": "/ˈfruːti/",
+  "m": "có vị trái cây",
+  "e": "This drink has a sweet fruity taste.",
+  "t": "Đồ uống này có vị trái cây ngọt ngào."
+ },
+ {
+  "w": "milky",
+  "p": "adj",
+  "i": "/ˈmɪlki/",
+  "m": "có nhiều sữa",
+  "e": "I like milky coffee with lots of sugar.",
+  "t": "Tôi thích cà phê nhiều sữa và nhiều đường."
+ },
+ {
+  "w": "eggshell",
+  "p": "n",
+  "i": "/ˈɛɡˌʃɛl/",
+  "m": "vỏ trứng",
+  "e": "There is a piece of eggshell in my omelette.",
+  "t": "Có một mẩu vỏ trứng trong món trứng tráng của tôi."
+ },
+ {
+  "w": "cheeseburger",
+  "p": "n",
+  "i": "/ˈtʃiːzˌbɝːɡɚ/",
+  "m": "bánh mì kẹp thịt phô mai",
+  "e": "I ordered a cheeseburger and a cola.",
+  "t": "Tôi gọi một chiếc bánh mì kẹp thịt phô mai và một cốc cô-la."
  }
 ]

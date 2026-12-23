@@ -478,5 +478,245 @@
   "m": "công tắc đèn",
   "e": "I felt along the wall for the light switch.",
   "t": "Tôi lần dọc bức tường để tìm công tắc đèn."
+ },
+ {
+  "w": "utilities",
+  "p": "n",
+  "i": "/juˈtɪlətiz/",
+  "m": "các dịch vụ điện, nước, ga",
+  "e": "The rent includes utilities such as water and electricity.",
+  "t": "Tiền thuê nhà đã bao gồm các dịch vụ như nước và điện."
+ },
+ {
+  "w": "lampshade",
+  "p": "n",
+  "i": "/ˈlæmpʃeɪd/",
+  "m": "chụp đèn",
+  "e": "She bought a new lampshade for the living room.",
+  "t": "Cô ấy mua một chiếc chụp đèn mới cho phòng khách."
+ },
+ {
+  "w": "chandelier",
+  "p": "n",
+  "i": "/ˌʃændəˈlɪr/",
+  "m": "đèn chùm",
+  "e": "A huge crystal chandelier hung above the dining table.",
+  "t": "Một chiếc đèn chùm pha lê lớn treo phía trên bàn ăn."
+ },
+ {
+  "w": "nightstand",
+  "p": "n",
+  "i": "/ˈnaɪtstænd/",
+  "m": "tủ đầu giường",
+  "e": "I keep a glass of water on my nightstand.",
+  "t": "Tôi để một cốc nước trên tủ đầu giường."
+ },
+ {
+  "w": "terrace",
+  "p": "n",
+  "i": "/ˈtɛrəs/",
+  "m": "sân hiên, sân thượng",
+  "e": "We often have dinner on the terrace in summer.",
+  "t": "Mùa hè chúng tôi thường ăn tối ngoài sân hiên."
+ },
+ {
+  "w": "intercom",
+  "p": "n",
+  "i": "/ˈɪntərkɑːm/",
+  "m": "chuông cửa có loa, điện thoại nội bộ",
+  "e": "Press the intercom and I will open the gate.",
+  "t": "Hãy bấm chuông cửa có loa, tôi sẽ mở cổng."
+ },
+ {
+  "w": "padlock",
+  "p": "n",
+  "i": "/ˈpædlɑːk/",
+  "m": "ổ khóa móc",
+  "e": "He put a padlock on the garden shed.",
+  "t": "Anh ấy gắn một ổ khóa móc lên nhà kho trong vườn."
+ },
+ {
+  "w": "screwdriver",
+  "p": "n",
+  "i": "/ˈskruːdraɪvər/",
+  "m": "tua vít",
+  "e": "I need a screwdriver to fix this loose handle.",
+  "t": "Tôi cần một cái tua vít để sửa tay nắm bị lỏng này."
+ },
+ {
+  "w": "realtor",
+  "p": "n",
+  "i": "/ˈriːəltər/",
+  "m": "người môi giới nhà đất",
+  "e": "A realtor showed us three apartments today.",
+  "t": "Hôm nay một người môi giới nhà đất dẫn chúng tôi đi xem ba căn hộ."
+ },
+ {
+  "w": "flowerbed",
+  "p": "n",
+  "i": "/ˈflaʊərbɛd/",
+  "m": "luống hoa",
+  "e": "My grandmother planted roses in the flowerbed.",
+  "t": "Bà tôi trồng hoa hồng trong luống hoa."
+ },
+ {
+  "w": "hose",
+  "p": "n",
+  "i": "/hoʊz/",
+  "m": "vòi tưới, ống nước mềm",
+  "e": "He watered the lawn with a garden hose.",
+  "t": "Anh ấy tưới bãi cỏ bằng vòi tưới."
+ },
+ {
+  "w": "stepdaughter",
+  "p": "n",
+  "i": "/ˈstɛpdɔːtər/",
+  "m": "con gái riêng của vợ hoặc chồng",
+  "e": "He gets along well with his stepdaughter.",
+  "t": "Anh ấy rất hợp với con gái riêng của vợ."
+ },
+ {
+  "w": "diaper",
+  "p": "n",
+  "i": "/ˈdaɪpər/",
+  "m": "tã, bỉm",
+  "e": "The baby needs a clean diaper.",
+  "t": "Em bé cần thay một chiếc tã sạch."
+ },
+ {
+  "w": "stove",
+  "p": "n",
+  "i": "/stoʊv/",
+  "m": "bếp nấu",
+  "e": "Don't leave the soup on the stove too long.",
+  "t": "Đừng để nồi súp trên bếp quá lâu."
+ },
+ {
+  "w": "cockroach",
+  "p": "n",
+  "i": "/ˈkɑːkroʊtʃ/",
+  "m": "con gián",
+  "e": "I screamed when I saw a cockroach in the kitchen.",
+  "t": "Tôi hét lên khi thấy một con gián trong bếp."
+ },
+ {
+  "w": "rake",
+  "p": "n",
+  "i": "/reɪk/",
+  "m": "cái cào",
+  "e": "Use the rake to collect the fallen leaves.",
+  "t": "Hãy dùng cái cào để gom lá rụng."
+ },
+ {
+  "w": "mow",
+  "p": "v",
+  "i": "/moʊ/",
+  "m": "cắt (cỏ)",
+  "e": "It is my job to mow the lawn on Sundays.",
+  "t": "Việc của tôi là cắt cỏ vào các ngày Chủ nhật."
+ },
+ {
+  "w": "weed",
+  "p": "v",
+  "i": "/wiːd/",
+  "m": "nhổ cỏ dại",
+  "e": "Please help me weed the vegetable garden.",
+  "t": "Hãy giúp tôi nhổ cỏ vườn rau."
+ },
+ {
+  "w": "spring-clean",
+  "p": "v",
+  "i": "/ˌsprɪŋ ˈkliːn/",
+  "m": "tổng vệ sinh nhà cửa",
+  "e": "We spring-clean the whole house before the new year.",
+  "t": "Chúng tôi tổng vệ sinh cả nhà trước năm mới."
+ },
+ {
+  "w": "assemble",
+  "p": "v",
+  "i": "/əˈsɛmbəl/",
+  "m": "lắp ráp",
+  "e": "It took two hours to assemble the new wardrobe.",
+  "t": "Mất hai tiếng để lắp ráp chiếc tủ quần áo mới."
+ },
+ {
+  "w": "cuddle",
+  "p": "v",
+  "i": "/ˈkʌdəl/",
+  "m": "ôm ấp, âu yếm",
+  "e": "The little girl likes to cuddle her teddy bear.",
+  "t": "Cô bé thích ôm con gấu bông của mình."
+ },
+ {
+  "w": "scold",
+  "p": "v",
+  "i": "/skoʊld/",
+  "m": "la mắng",
+  "e": "My mother used to scold me for coming home late.",
+  "t": "Mẹ tôi từng la mắng tôi vì về nhà muộn."
+ },
+ {
+  "w": "homey",
+  "p": "adj",
+  "i": "/ˈhoʊmi/",
+  "m": "ấm cúng như ở nhà",
+  "e": "Their small apartment feels warm and homey.",
+  "t": "Căn hộ nhỏ của họ thật ấm áp và ấm cúng."
+ },
+ {
+  "w": "overgrown",
+  "p": "adj",
+  "i": "/ˌoʊvərˈɡroʊn/",
+  "m": "mọc um tùm",
+  "e": "The backyard became overgrown while we were away.",
+  "t": "Sân sau mọc um tùm trong lúc chúng tôi đi vắng."
+ },
+ {
+  "w": "childproof",
+  "p": "adj",
+  "i": "/ˈtʃaɪldpruːf/",
+  "m": "an toàn, chống trẻ em nghịch",
+  "e": "All the medicine bottles have childproof caps.",
+  "t": "Tất cả các lọ thuốc đều có nắp chống trẻ em mở."
+ },
+ {
+  "w": "paternal",
+  "p": "adj",
+  "i": "/pəˈtɝːnəl/",
+  "m": "bên nội, thuộc về cha",
+  "e": "My paternal grandparents live in the countryside.",
+  "t": "Ông bà nội tôi sống ở nông thôn."
+ },
+ {
+  "w": "next-door",
+  "p": "adj",
+  "i": "/ˌnɛkst ˈdɔːr/",
+  "m": "sát vách, ở nhà bên cạnh",
+  "e": "Our next-door neighbors are very friendly.",
+  "t": "Những người hàng xóm sát vách của chúng tôi rất thân thiện."
+ },
+ {
+  "w": "rent out",
+  "p": "phr",
+  "i": "/rɛnt aʊt/",
+  "m": "cho thuê",
+  "e": "They rent out the top floor to students.",
+  "t": "Họ cho sinh viên thuê tầng trên cùng."
+ },
+ {
+  "w": "tuck in",
+  "p": "phr",
+  "i": "/tʌk ɪn/",
+  "m": "đắp chăn cho (ai) đi ngủ",
+  "e": "Every night, Dad comes to tuck in the children.",
+  "t": "Tối nào bố cũng đến đắp chăn cho bọn trẻ đi ngủ."
+ },
+ {
+  "w": "light bulb",
+  "p": "n",
+  "i": "/ˈlaɪt bʌlb/",
+  "m": "bóng đèn",
+  "e": "Can you change the light bulb in the hallway?",
+  "t": "Bạn có thể thay bóng đèn ở hành lang được không?"
  }
 ]

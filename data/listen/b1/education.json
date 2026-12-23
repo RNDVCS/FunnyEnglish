@@ -174,5 +174,64 @@
     "m": "đạt được"
    }
   ]
+ },
+ {
+  "title": "A Late Essay",
+  "vi": "Bài luận nộp muộn",
+  "type": "conversation",
+  "sp": [
+   {
+    "n": "Teacher",
+    "g": "f"
+   },
+   {
+    "n": "Nam",
+    "g": "m"
+   }
+  ],
+  "text": "A: Nam, can I have a word? You haven't handed in your history [essay] yet. B: I know, I'm really sorry. I was [absent] all last week because I was ill. A: Oh, I didn't know that. Are you feeling better now? B: Yes, much better, thanks. But I missed four [lessons], so I'm a bit behind. A: I understand. I can give you an extra week. Can you [manage] that? B: Yes, I think so. But could you [explain] the topic again? I'm not sure what to write about. A: Of course. You need to compare life in the city and the countryside a hundred years ago. B: Where can I find [information] about that? A: Try the school library. The [librarian] can help you find some good books. B: Great. Should I write it by hand? A: No, please type it. And remember to [check] your spelling before you hand it in. B: I will. Thanks for being so understanding.",
+  "tr": "A: Nam, cô nói chuyện với em một chút được không? Em vẫn chưa nộp bài luận môn lịch sử. B: Em biết ạ, em thật sự xin lỗi. Cả tuần trước em nghỉ học vì bị ốm. A: Ồ, cô không biết chuyện đó. Giờ em thấy khỏe hơn chưa? B: Dạ, khỏe hơn nhiều rồi ạ, em cảm ơn cô. Nhưng em đã lỡ bốn buổi học nên hơi bị chậm so với các bạn. A: Cô hiểu. Cô có thể cho em thêm một tuần. Em có làm kịp không? B: Dạ, em nghĩ là được ạ. Nhưng cô có thể giải thích lại đề bài không ạ? Em chưa chắc nên viết về gì. A: Tất nhiên. Em cần so sánh cuộc sống ở thành phố và nông thôn cách đây một trăm năm. B: Em có thể tìm thông tin về chủ đề đó ở đâu ạ? A: Thử lên thư viện trường xem. Cô thủ thư có thể giúp em tìm vài cuốn sách hay. B: Tuyệt quá. Em có nên viết tay không ạ? A: Không, em đánh máy nhé. Và nhớ kiểm tra chính tả trước khi nộp. B: Vâng ạ. Em cảm ơn cô đã thông cảm.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈɛseɪ/",
+    "m": "bài luận"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈæbsənt/",
+    "m": "vắng mặt"
+   },
+   {
+    "p": "n",
+    "i": "/ˈlɛsənz/",
+    "m": "buổi học, tiết học"
+   },
+   {
+    "p": "v",
+    "i": "/ˈmænɪdʒ/",
+    "m": "xoay xở, làm kịp"
+   },
+   {
+    "p": "v",
+    "i": "/ɪkˈspleɪn/",
+    "m": "giải thích"
+   },
+   {
+    "p": "n",
+    "i": "/ˌɪnfərˈmeɪʃən/",
+    "m": "thông tin"
+   },
+   {
+    "p": "n",
+    "i": "/laɪˈbrɛriən/",
+    "m": "thủ thư"
+   },
+   {
+    "p": "v",
+    "i": "/tʃɛk/",
+    "m": "kiểm tra"
+   }
+  ]
  }
 ]

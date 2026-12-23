@@ -140,5 +140,64 @@
     "m": "người nhập cư"
    }
   ]
+ },
+ {
+  "title": "Becoming a Host Family",
+  "vi": "Trở thành gia đình bản xứ đón du học sinh",
+  "type": "enquiry",
+  "sp": [
+   {
+    "n": "Homestay Advisor",
+    "g": "m"
+   },
+   {
+    "n": "Sarah",
+    "g": "f"
+   }
+  ],
+  "text": "A: Global Homestay, Paul speaking. B: Hello. I'm interested in becoming a [host] family for an international student. I'd love my kids to learn about other [cultures]. A: Wonderful. Do you have a spare bedroom? Students need a [private] room with a desk. B: Yes. We're about thirty minutes from the city centre by bus. A: Perfect. Hosts provide breakfast and dinner, and we pay one hundred and sixty pounds a week. B: Where do the students come from? A: All over the world, but this term mostly Brazil and Japan. We ask families to speak English at home, even if they're [bilingual]. B: Of course. What if our student feels [homesick]? A: It's very common. We run [orientation] sessions for new students, and you can call us any time. The next step is a home visit. Is Friday at four [convenient]? B: I'm working then. Could we make it Saturday morning? A: Saturday at ten, then. And your name? B: Sarah Collins. Oh, I should mention we've got a dog. A: I'll note that, because some students have [allergies].",
+  "tr": "A: Global Homestay, Paul nghe đây. B: Chào anh. Tôi muốn trở thành gia đình bản xứ đón một du học sinh quốc tế. Tôi rất muốn các con tôi được tìm hiểu về những nền văn hóa khác. A: Tuyệt vời. Nhà chị có phòng ngủ trống không? Học sinh cần một phòng riêng có bàn học. B: Có. Chúng tôi ở cách trung tâm thành phố khoảng ba mươi phút đi xe buýt. A: Hoàn hảo. Gia đình bản xứ lo bữa sáng và bữa tối, và chúng tôi trả một trăm sáu mươi bảng mỗi tuần. B: Học sinh đến từ đâu vậy anh? A: Khắp nơi trên thế giới, nhưng học kỳ này chủ yếu là từ Brazil và Nhật Bản. Chúng tôi đề nghị các gia đình nói tiếng Anh ở nhà, kể cả khi họ nói được hai thứ tiếng. B: Tất nhiên rồi. Nếu học sinh của chúng tôi nhớ nhà thì sao? A: Chuyện đó rất phổ biến. Chúng tôi tổ chức các buổi định hướng cho học sinh mới, và chị có thể gọi cho chúng tôi bất cứ lúc nào. Bước tiếp theo là một buổi đến thăm nhà. Bốn giờ chiều thứ Sáu có thuận tiện cho chị không? B: Lúc đó tôi đi làm. Chúng ta hẹn sáng thứ Bảy được không? A: Vậy mười giờ sáng thứ Bảy nhé. Còn tên chị là gì? B: Sarah Collins. À, tôi nên nói trước là nhà tôi có nuôi một con chó. A: Tôi sẽ ghi chú lại, vì một số học sinh bị dị ứng.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/hoʊst/",
+    "m": "chủ nhà (đón khách)"
+   },
+   {
+    "p": "n",
+    "i": "/ˈkʌltʃɚz/",
+    "m": "các nền văn hóa"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈpraɪvət/",
+    "m": "riêng tư, riêng"
+   },
+   {
+    "p": "adj",
+    "i": "/baɪˈlɪŋɡwəl/",
+    "m": "nói được hai thứ tiếng"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈhoʊmˌsɪk/",
+    "m": "nhớ nhà"
+   },
+   {
+    "p": "n",
+    "i": "/ˌɔriənˈteɪʃən/",
+    "m": "sự định hướng"
+   },
+   {
+    "p": "adj",
+    "i": "/kənˈvinjənt/",
+    "m": "thuận tiện"
+   },
+   {
+    "p": "n",
+    "i": "/ˈælɚdʒiz/",
+    "m": "chứng dị ứng"
+   }
+  ]
  }
 ]

@@ -478,5 +478,101 @@
   "m": "hâm nóng",
   "e": "Can you heat up the soup for dinner?",
   "t": "Bạn có thể hâm nóng món súp cho bữa tối không?"
+ },
+ {
+  "w": "bar",
+  "p": "n",
+  "i": "/bɑːr/",
+  "m": "thanh, thỏi",
+  "e": "She ate a whole bar of chocolate.",
+  "t": "Cô ấy ăn hết cả một thanh sô-cô-la."
+ },
+ {
+  "w": "cod",
+  "p": "n",
+  "i": "/kɑːd/",
+  "m": "cá tuyết",
+  "e": "We had cod and chips for dinner.",
+  "t": "Chúng tôi ăn cá tuyết và khoai tây chiên cho bữa tối."
+ },
+ {
+  "w": "cookery",
+  "p": "n",
+  "i": "/ˈkʊkəri/",
+  "m": "việc nấu nướng, nghề nấu ăn",
+  "e": "My sister is taking a cookery course.",
+  "t": "Chị tôi đang theo học một khóa nấu ăn."
+ },
+ {
+  "w": "gum",
+  "p": "n",
+  "i": "/ɡʌm/",
+  "m": "kẹo cao su",
+  "e": "Please don't chew gum in class.",
+  "t": "Làm ơn đừng nhai kẹo cao su trong lớp."
+ },
+ {
+  "w": "in half",
+  "p": "phr",
+  "i": "/ɪn ˈhæf/",
+  "m": "làm đôi",
+  "e": "Cut the apple in half and share it.",
+  "t": "Hãy cắt quả táo làm đôi và chia nhau."
+ },
+ {
+  "w": "refreshments",
+  "p": "n",
+  "i": "/rɪˈfreʃmənts/",
+  "m": "đồ ăn nhẹ và nước uống",
+  "e": "Refreshments will be served after the show.",
+  "t": "Đồ ăn nhẹ và nước uống sẽ được phục vụ sau buổi diễn."
+ },
+ {
+  "w": "roll",
+  "p": "n",
+  "i": "/roʊl/",
+  "m": "ổ bánh mì nhỏ",
+  "e": "I had a cheese roll for lunch.",
+  "t": "Tôi ăn một ổ bánh mì kẹp phô mai cho bữa trưa."
+ },
+ {
+  "w": "turkey",
+  "p": "n",
+  "i": "/ˈtɜːrki/",
+  "m": "gà tây, thịt gà tây",
+  "e": "We always eat roast turkey at Christmas.",
+  "t": "Chúng tôi luôn ăn gà tây quay vào dịp Giáng sinh."
+ },
+ {
+  "w": "tin",
+  "p": "n",
+  "i": "/tɪn/",
+  "m": "hộp thiếc, đồ hộp",
+  "e": "Open a tin of tomatoes for the sauce.",
+  "t": "Hãy mở một hộp cà chua để làm nước sốt."
+ },
+ {
+  "w": "take away",
+  "p": "phr",
+  "i": "/teɪk əˈweɪ/",
+  "m": "mua mang đi (đồ ăn)",
+  "e": "Is this to eat here or to take away?",
+  "t": "Bạn ăn tại đây hay mang đi?"
+ },
+ {
+  "w": "on request",
+  "p": "phr",
+  "i": "/ɑːn rɪˈkwest/",
+  "m": "khi có yêu cầu",
+  "e": "Vegetarian meals are available on request.",
+  "t": "Có phục vụ món chay khi khách yêu cầu."
+ },
+ {
+  "w": "fill up",
+  "p": "phr",
+  "i": "/fɪl ˈʌp/",
+  "m": "ăn no, làm đầy",
+  "e": "Don't fill up on bread before the main course.",
+  "t": "Đừng ăn no bánh mì trước khi dùng món chính."
  }
 ]

@@ -478,5 +478,197 @@
   "m": "gạch bỏ",
   "e": "Cross out the wrong answer and write the correct one.",
   "t": "Hãy gạch bỏ đáp án sai và viết đáp án đúng."
+ },
+ {
+  "w": "accent",
+  "p": "n",
+  "i": "/ˈæksent/",
+  "m": "giọng, chất giọng",
+  "e": "She speaks English with a strong accent.",
+  "t": "Cô ấy nói tiếng Anh với chất giọng địa phương rất rõ."
+ },
+ {
+  "w": "blank",
+  "p": "adj",
+  "i": "/blæŋk/",
+  "m": "trống, để trắng",
+  "e": "Leave the last line of the form blank.",
+  "t": "Hãy để trống dòng cuối cùng của mẫu đơn."
+ },
+ {
+  "w": "canteen",
+  "p": "n",
+  "i": "/kænˈtiːn/",
+  "m": "căng tin",
+  "e": "We eat lunch in the school canteen.",
+  "t": "Chúng tôi ăn trưa ở căng tin trường."
+ },
+ {
+  "w": "contents",
+  "p": "n",
+  "i": "/ˈkɑːntents/",
+  "m": "mục lục, nội dung",
+  "e": "Look at the contents page to find the chapter.",
+  "t": "Hãy xem trang mục lục để tìm chương sách."
+ },
+ {
+  "w": "education",
+  "p": "n",
+  "i": "/ˌedʒəˈkeɪʃən/",
+  "m": "giáo dục, việc học hành",
+  "e": "Everyone has the right to a good education.",
+  "t": "Mọi người đều có quyền được hưởng một nền giáo dục tốt."
+ },
+ {
+  "w": "incorrect",
+  "p": "adj",
+  "i": "/ˌɪnkəˈrekt/",
+  "m": "sai, không đúng",
+  "e": "Two of your answers are incorrect.",
+  "t": "Hai câu trả lời của bạn bị sai."
+ },
+ {
+  "w": "initial",
+  "p": "n",
+  "i": "/ɪˈnɪʃəl/",
+  "m": "chữ cái đầu của tên",
+  "e": "Write your initials at the top of the page.",
+  "t": "Hãy viết các chữ cái đầu tên của bạn ở đầu trang."
+ },
+ {
+  "w": "ink",
+  "p": "n",
+  "i": "/ɪŋk/",
+  "m": "mực",
+  "e": "My pen has run out of ink.",
+  "t": "Bút của tôi hết mực rồi."
+ },
+ {
+  "w": "introduction",
+  "p": "n",
+  "i": "/ˌɪntrəˈdʌkʃən/",
+  "m": "phần mở đầu, lời giới thiệu",
+  "e": "Your essay needs a short introduction.",
+  "t": "Bài luận của bạn cần một phần mở đầu ngắn."
+ },
+ {
+  "w": "hopeless",
+  "p": "adj",
+  "i": "/ˈhoʊpləs/",
+  "m": "rất kém (về), vô vọng",
+  "e": "I'm hopeless at math, but good at art.",
+  "t": "Tôi rất kém toán nhưng giỏi mỹ thuật."
+ },
+ {
+  "w": "full stop",
+  "p": "n",
+  "i": "/ˌfʊl ˈstɑːp/",
+  "m": "dấu chấm câu",
+  "e": "Every sentence must end with a full stop.",
+  "t": "Mỗi câu phải kết thúc bằng dấu chấm."
+ },
+ {
+  "w": "give out",
+  "p": "phr",
+  "i": "/ɡɪv ˈaʊt/",
+  "m": "phát (cho mọi người)",
+  "e": "The teacher will give out the test papers now.",
+  "t": "Bây giờ cô giáo sẽ phát đề kiểm tra."
+ },
+ {
+  "w": "keep up",
+  "p": "phr",
+  "i": "/kiːp ˈʌp/",
+  "m": "theo kịp",
+  "e": "It is hard to keep up with the other students.",
+  "t": "Thật khó để theo kịp các bạn học khác."
+ },
+ {
+  "w": "in order",
+  "p": "phr",
+  "i": "/ɪn ˈɔːrdər/",
+  "m": "theo thứ tự",
+  "e": "Put the pictures in order from first to last.",
+  "t": "Hãy sắp xếp các bức tranh theo thứ tự từ đầu đến cuối."
+ },
+ {
+  "w": "focus on",
+  "p": "phr",
+  "i": "/ˈfoʊkəs ɑːn/",
+  "m": "tập trung vào",
+  "e": "Today we will focus on the past tense.",
+  "t": "Hôm nay chúng ta sẽ tập trung vào thì quá khứ."
+ },
+ {
+  "w": "by name",
+  "p": "phr",
+  "i": "/baɪ ˈneɪm/",
+  "m": "theo tên, biết tên",
+  "e": "Our teacher knows every student by name.",
+  "t": "Thầy giáo của chúng tôi biết tên từng học sinh."
+ },
+ {
+  "w": "meaning",
+  "p": "n",
+  "i": "/ˈmiːnɪŋ/",
+  "m": "nghĩa (của từ)",
+  "e": "What is the meaning of this word?",
+  "t": "Nghĩa của từ này là gì?"
+ },
+ {
+  "w": "notepaper",
+  "p": "n",
+  "i": "/ˈnoʊtpeɪpər/",
+  "m": "giấy viết, giấy ghi chép",
+  "e": "Please bring a pen and some notepaper to class.",
+  "t": "Các em hãy mang theo bút và ít giấy ghi chép đến lớp."
+ },
+ {
+  "w": "teaching",
+  "p": "n",
+  "i": "/ˈtiːtʃɪŋ/",
+  "m": "nghề dạy học, việc giảng dạy",
+  "e": "She chose teaching as her career.",
+  "t": "Cô ấy chọn nghề dạy học làm sự nghiệp."
+ },
+ {
+  "w": "preparation",
+  "p": "n",
+  "i": "/ˌprepəˈreɪʃən/",
+  "m": "sự chuẩn bị",
+  "e": "Good preparation is the key to passing exams.",
+  "t": "Chuẩn bị tốt là chìa khóa để vượt qua kỳ thi."
+ },
+ {
+  "w": "satisfactory",
+  "p": "adj",
+  "i": "/ˌsætɪsˈfæktəri/",
+  "m": "đạt yêu cầu",
+  "e": "His work this term has been satisfactory.",
+  "t": "Bài làm của em ấy học kỳ này đạt yêu cầu."
+ },
+ {
+  "w": "secondary",
+  "p": "adj",
+  "i": "/ˈsekənderi/",
+  "m": "(thuộc) trung học",
+  "e": "Secondary education is free in many countries.",
+  "t": "Giáo dục trung học được miễn phí ở nhiều nước."
+ },
+ {
+  "w": "nature studies",
+  "p": "n",
+  "i": "/ˈneɪtʃər ˌstʌdiz/",
+  "m": "môn tự nhiên (ở trường)",
+  "e": "We learned about insects in nature studies today.",
+  "t": "Hôm nay chúng tôi học về côn trùng trong giờ môn tự nhiên."
+ },
+ {
+  "w": "notice board",
+  "p": "n",
+  "i": "/ˈnoʊtɪs bɔːrd/",
+  "m": "bảng thông báo",
+  "e": "The exam results are on the notice board.",
+  "t": "Kết quả thi được dán trên bảng thông báo."
  }
 ]

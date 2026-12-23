@@ -140,5 +140,69 @@
     "m": "bền lâu"
    }
   ]
+ },
+ {
+  "title": "Discussion: Do Selective Schools Really Add Value?",
+  "vi": "Thảo luận: Trường chuyên có thực sự tạo thêm giá trị?",
+  "type": "discussion",
+  "sp": [
+   {
+    "n": "Leila",
+    "g": "f"
+   },
+   {
+    "n": "Kien",
+    "g": "m"
+   }
+  ],
+  "text": "A: Have you finished the report on selective schools? It claims their pupils outperform everyone else by a considerable margin. B: I have, and frankly I found the conclusions rather [specious]. Of course pupils who passed an entrance exam do well, since they were high-achieving to begin with. A: So you think it's a classic case of selection bias? B: Largely, yes. The authors fail to control for [confounding] variables like family income, so they can't separate the school's effect from the pupils' advantages. A: To be fair, they acknowledge that in a footnote, and their sample is enormous, which lends the data some [credibility]. B: A large sample doesn't fix a [flawed] design, though. Ten thousand biased observations are still biased. A: Fair enough. What about the education trust's [longitudinal] study? It tracked pupils for fifteen years. B: That one's far more [rigorous]. It compares children who narrowly missed the cut-off with those who just passed, and the [attainment] gap almost disappears. A: So the schools add relatively little, but they may [exacerbate] inequality by concentrating advantaged pupils. B: Exactly. That could be our central argument, provided we present the opposing evidence [scrupulously].",
+  "tr": "A: Cậu đọc xong báo cáo về các trường chuyên chưa? Nó khẳng định học sinh của các trường này vượt trội hơn tất cả những người khác với cách biệt đáng kể. B: Đọc rồi, và nói thật là tớ thấy các kết luận khá ngụy biện. Tất nhiên những học sinh đã vượt qua kỳ thi đầu vào thì học tốt, vì ngay từ đầu các em đã là học sinh giỏi rồi. A: Vậy cậu nghĩ đây là một trường hợp điển hình của thiên lệch chọn mẫu? B: Phần lớn là vậy. Các tác giả không kiểm soát những biến gây nhiễu như thu nhập gia đình, nên họ không thể tách tác động của nhà trường khỏi những lợi thế của học sinh. A: Công bằng mà nói, họ có thừa nhận điều đó trong một chú thích, và cỡ mẫu của họ rất lớn, điều đó cũng giúp dữ liệu có phần đáng tin cậy. B: Nhưng một cỡ mẫu lớn đâu có sửa được một thiết kế nghiên cứu có khiếm khuyết. Mười nghìn quan sát thiên lệch thì vẫn là thiên lệch. A: Cũng đúng. Thế còn nghiên cứu dài hạn của quỹ giáo dục thì sao? Nó theo dõi học sinh suốt mười lăm năm. B: Nghiên cứu đó chặt chẽ hơn nhiều. Nó so sánh những em suýt soát trượt điểm chuẩn với những em vừa đủ đỗ, và khoảng cách về thành tích học tập gần như biến mất. A: Vậy là bản thân các trường đóng góp tương đối ít, nhưng có thể làm trầm trọng thêm bất bình đẳng do tập trung những học sinh có lợi thế. B: Chính xác. Đó có thể là luận điểm trung tâm của chúng ta, miễn là ta trình bày các bằng chứng trái chiều một cách thật cẩn trọng.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˈspiʃəs/",
+    "m": "nghe có lý nhưng sai, ngụy biện"
+   },
+   {
+    "p": "adj",
+    "i": "/kənˈfaʊndɪŋ/",
+    "m": "gây nhiễu (biến số)"
+   },
+   {
+    "p": "n",
+    "i": "/ˌkrɛdəˈbɪləti/",
+    "m": "độ tin cậy"
+   },
+   {
+    "p": "adj",
+    "i": "/flɔd/",
+    "m": "có khiếm khuyết"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌlɑndʒəˈtudənəl/",
+    "m": "dài hạn, theo dõi theo thời gian"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈrɪɡərəs/",
+    "m": "chặt chẽ, nghiêm ngặt"
+   },
+   {
+    "p": "n",
+    "i": "/əˈteɪnmənt/",
+    "m": "thành tích học tập"
+   },
+   {
+    "p": "v",
+    "i": "/ɪɡˈzæsərˌbeɪt/",
+    "m": "làm trầm trọng thêm"
+   },
+   {
+    "p": "adv",
+    "i": "/ˈskrupjələsli/",
+    "m": "một cách cẩn trọng, tỉ mỉ"
+   }
+  ]
  }
 ]

@@ -478,5 +478,245 @@
   "m": "giá cắt cổ, trắng trợn chặt chém",
   "e": "Charging ten dollars for a bottle of water is daylight robbery!",
   "t": "Bán mười đô la một chai nước thì đúng là chặt chém trắng trợn!"
+ },
+ {
+  "w": "swindle",
+  "p": "v",
+  "i": "/ˈswɪndəl/",
+  "m": "lừa đảo (lấy tiền)",
+  "e": "A fake online store managed to swindle hundreds of shoppers.",
+  "t": "Một cửa hàng trực tuyến giả mạo đã lừa đảo hàng trăm người mua sắm."
+ },
+ {
+  "w": "shortchange",
+  "p": "v",
+  "i": "/ˌʃɔːrtˈtʃeɪndʒ/",
+  "m": "thối thiếu tiền",
+  "e": "Always count your change so the cashier cannot shortchange you.",
+  "t": "Luôn đếm lại tiền thối để thu ngân không thể thối thiếu cho bạn."
+ },
+ {
+  "w": "trawl",
+  "p": "v",
+  "i": "/trɔːl/",
+  "m": "lùng sục, sục sạo (tìm kiếm)",
+  "e": "We had to trawl through dozens of shops to find the right shoes.",
+  "t": "Chúng tôi phải lùng sục hàng chục cửa hàng mới tìm được đôi giày ưng ý."
+ },
+ {
+  "w": "bulk-buy",
+  "p": "v",
+  "i": "/ˌbʌlk ˈbaɪ/",
+  "m": "mua số lượng lớn, mua sỉ",
+  "e": "Large families often bulk-buy rice and cooking oil.",
+  "t": "Các gia đình đông người thường mua gạo và dầu ăn với số lượng lớn."
+ },
+ {
+  "w": "procure",
+  "p": "v",
+  "i": "/proʊˈkjʊr/",
+  "m": "kiếm được, mua được (vất vả)",
+  "e": "She managed to procure two tickets for the sold-out concert.",
+  "t": "Cô xoay xở mua được hai vé cho buổi hòa nhạc đã cháy vé."
+ },
+ {
+  "w": "defray",
+  "p": "v",
+  "i": "/dɪˈfreɪ/",
+  "m": "chi trả, gánh (chi phí)",
+  "e": "The company will defray the cost of your new uniform.",
+  "t": "Công ty sẽ chi trả chi phí cho bộ đồng phục mới của bạn."
+ },
+ {
+  "w": "auctioneer",
+  "p": "n",
+  "i": "/ˌɑːkʃəˈnɪr/",
+  "m": "người điều khiển cuộc đấu giá",
+  "e": "The auctioneer banged his hammer and declared the vase sold.",
+  "t": "Người điều khiển đấu giá gõ búa và tuyên bố chiếc bình đã được bán."
+ },
+ {
+  "w": "collectible",
+  "p": "n",
+  "i": "/kəˈlektəbəl/",
+  "m": "đồ sưu tầm có giá trị",
+  "e": "This rare comic book is now a valuable collectible.",
+  "t": "Cuốn truyện tranh hiếm này giờ là một món đồ sưu tầm có giá trị."
+ },
+ {
+  "w": "dud",
+  "p": "n",
+  "i": "/dʌd/",
+  "m": "đồ hỏng, đồ vô dụng",
+  "e": "The cheap phone charger I bought turned out to be a dud.",
+  "t": "Cái sạc điện thoại rẻ tiền tôi mua hóa ra là đồ hỏng."
+ },
+ {
+  "w": "kitty",
+  "p": "n",
+  "i": "/ˈkɪti/",
+  "m": "quỹ chung, tiền góp chung",
+  "e": "Each roommate puts money into a kitty for groceries.",
+  "t": "Mỗi bạn cùng phòng góp tiền vào quỹ chung để mua thực phẩm."
+ },
+ {
+  "w": "trappings",
+  "p": "n",
+  "i": "/ˈtræpɪŋz/",
+  "m": "những thứ phô trương sự giàu sang",
+  "e": "He enjoyed all the trappings of wealth, from yachts to sports cars.",
+  "t": "Anh ta tận hưởng mọi thứ phô trương sự giàu sang, từ du thuyền đến xe thể thao."
+ },
+ {
+  "w": "haul",
+  "p": "n",
+  "i": "/hɔːl/",
+  "m": "mẻ đồ mua được, chiến lợi phẩm",
+  "e": "She proudly showed off her haul from the weekend sales.",
+  "t": "Cô hãnh diện khoe chiến lợi phẩm từ đợt giảm giá cuối tuần."
+ },
+ {
+  "w": "profiteer",
+  "p": "n",
+  "i": "/ˌprɑːfɪˈtɪr/",
+  "m": "kẻ đầu cơ trục lợi",
+  "e": "One profiteer was selling bottled water at ten times the usual price.",
+  "t": "Một kẻ trục lợi bán nước đóng chai với giá gấp mười lần bình thường."
+ },
+ {
+  "w": "hallmark",
+  "p": "n",
+  "i": "/ˈhɑːlmɑːrk/",
+  "m": "dấu kiểm định (trên vàng bạc)",
+  "e": "Check the hallmark to make sure the ring is real silver.",
+  "t": "Hãy kiểm tra dấu kiểm định để chắc chắn chiếc nhẫn là bạc thật."
+ },
+ {
+  "w": "extravagance",
+  "p": "n",
+  "i": "/ɪkˈstrævəɡəns/",
+  "m": "sự phung phí, xa hoa",
+  "e": "Buying a new handbag every month is pure extravagance.",
+  "t": "Mua túi xách mới mỗi tháng là sự phung phí thuần túy."
+ },
+ {
+  "w": "snip",
+  "p": "n",
+  "i": "/snɪp/",
+  "m": "món hời, đồ rẻ bất ngờ",
+  "e": "At half the usual price, the coat was a snip.",
+  "t": "Với giá chỉ bằng nửa bình thường, chiếc áo khoác quả là một món hời."
+ },
+ {
+  "w": "haberdashery",
+  "p": "n",
+  "i": "/ˈhæbɚˌdæʃɚi/",
+  "m": "tiệm kim chỉ, đồ may vá",
+  "e": "She bought buttons and ribbon at the old haberdashery.",
+  "t": "Cô mua cúc áo và ruy băng ở tiệm kim chỉ cũ."
+ },
+ {
+  "w": "fishmonger",
+  "p": "n",
+  "i": "/ˈfɪʃˌmʌŋɡɚ/",
+  "m": "người bán cá",
+  "e": "The fishmonger cleaned and filleted the salmon for us.",
+  "t": "Người bán cá làm sạch và lọc phi lê cá hồi cho chúng tôi."
+ },
+ {
+  "w": "souk",
+  "p": "n",
+  "i": "/suːk/",
+  "m": "khu chợ (kiểu Ả Rập)",
+  "e": "Tourists haggle for spices and carpets in the busy souk.",
+  "t": "Du khách mặc cả mua gia vị và thảm trong khu chợ đông đúc."
+ },
+ {
+  "w": "consignment",
+  "p": "n",
+  "i": "/kənˈsaɪnmənt/",
+  "m": "lô hàng gửi đến, hàng ký gửi",
+  "e": "The new consignment of winter boots arrives on Friday.",
+  "t": "Lô bốt mùa đông mới sẽ về vào thứ Sáu."
+ },
+ {
+  "w": "overdrawn",
+  "p": "adj",
+  "i": "/ˌoʊvɚˈdrɔːn/",
+  "m": "bị thấu chi (tài khoản)",
+  "e": "After the shopping trip, my bank account was overdrawn.",
+  "t": "Sau chuyến mua sắm, tài khoản ngân hàng của tôi bị thấu chi."
+ },
+ {
+  "w": "plush",
+  "p": "adj",
+  "i": "/plʌʃ/",
+  "m": "sang trọng, xa hoa",
+  "e": "The plush department store has a doorman in a top hat.",
+  "t": "Cửa hàng bách hóa sang trọng có một người gác cửa đội mũ chóp cao."
+ },
+ {
+  "w": "downmarket",
+  "p": "adj",
+  "i": "/ˌdaʊnˈmɑːrkɪt/",
+  "m": "bình dân, hạng thấp (hàng hóa)",
+  "e": "The chain sells cheap, downmarket versions of designer clothes.",
+  "t": "Chuỗi cửa hàng bán những phiên bản bình dân, rẻ tiền của quần áo hàng hiệu."
+ },
+ {
+  "w": "brick-and-mortar",
+  "p": "adj",
+  "i": "/ˌbrɪk ən ˈmɔːrtɚ/",
+  "m": "(cửa hàng) truyền thống, có mặt bằng",
+  "e": "Many brick-and-mortar stores struggle to compete with online retailers.",
+  "t": "Nhiều cửa hàng truyền thống chật vật cạnh tranh với các nhà bán lẻ trực tuyến."
+ },
+ {
+  "w": "value-for-money",
+  "p": "adj",
+  "i": "/ˌvæljuː fɚ ˈmʌni/",
+  "m": "đáng đồng tiền",
+  "e": "This store is known for its value-for-money house brands.",
+  "t": "Cửa hàng này nổi tiếng với các nhãn hàng riêng đáng đồng tiền."
+ },
+ {
+  "w": "bargain hunter",
+  "p": "n",
+  "i": "/ˈbɑːrɡɪn ˌhʌntɚ/",
+  "m": "người săn hàng giảm giá",
+  "e": "Every bargain hunter in town lined up outside before dawn.",
+  "t": "Mọi tay săn hàng giảm giá trong thị trấn xếp hàng bên ngoài từ trước bình minh."
+ },
+ {
+  "w": "sticker shock",
+  "p": "n",
+  "i": "/ˈstɪkɚ ˌʃɑːk/",
+  "m": "cú sốc vì giá quá đắt",
+  "e": "Many first-time buyers experience sticker shock at the car dealership.",
+  "t": "Nhiều người lần đầu mua xe bị sốc giá ở đại lý ô tô."
+ },
+ {
+  "w": "on the house",
+  "p": "phr",
+  "i": "/ˌɑːn ðə ˈhaʊs/",
+  "m": "miễn phí (do chủ quán mời)",
+  "e": "The owner told us our desserts were on the house.",
+  "t": "Chủ quán bảo chúng tôi món tráng miệng là quán mời."
+ },
+ {
+  "w": "small print",
+  "p": "n",
+  "i": "/ˈsmɔːl ˌprɪnt/",
+  "m": "điều khoản in nhỏ (dễ bỏ sót)",
+  "e": "Always read the small print before signing a contract.",
+  "t": "Luôn đọc kỹ các điều khoản in nhỏ trước khi ký hợp đồng."
+ },
+ {
+  "w": "bait and switch",
+  "p": "n",
+  "i": "/ˌbeɪt ən ˈswɪtʃ/",
+  "m": "chiêu nhử giá rẻ rồi đánh tráo",
+  "e": "The cheap advertised laptop was just a bait and switch.",
+  "t": "Chiếc máy tính xách tay giá rẻ được quảng cáo chỉ là chiêu nhử rồi đánh tráo."
  }
 ]

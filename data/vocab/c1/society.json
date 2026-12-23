@@ -478,5 +478,245 @@
   "m": "gắn bó khăng khít",
   "e": "She grew up in a tight-knit community where everyone helped each other.",
   "t": "Cô lớn lên trong một cộng đồng gắn bó, nơi mọi người giúp đỡ lẫn nhau."
+ },
+ {
+  "w": "caste",
+  "p": "n",
+  "i": "/kæst/",
+  "m": "đẳng cấp xã hội",
+  "e": "In the past, a person's caste determined the work they could do.",
+  "t": "Trước đây, đẳng cấp của một người quyết định công việc họ được làm."
+ },
+ {
+  "w": "volunteerism",
+  "p": "n",
+  "i": "/ˌvɑːlənˈtɪrɪzəm/",
+  "m": "tinh thần tình nguyện",
+  "e": "The charity relies on a strong culture of volunteerism among students.",
+  "t": "Tổ chức từ thiện dựa vào văn hóa tình nguyện mạnh mẽ trong sinh viên."
+ },
+ {
+  "w": "citizenry",
+  "p": "n",
+  "i": "/ˈsɪtɪzənri/",
+  "m": "toàn thể công dân",
+  "e": "An informed citizenry is essential for a healthy democracy.",
+  "t": "Một cộng đồng công dân hiểu biết là điều thiết yếu cho một nền dân chủ lành mạnh."
+ },
+ {
+  "w": "individualism",
+  "p": "n",
+  "i": "/ˌɪndɪˈvɪdʒuəlɪzəm/",
+  "m": "chủ nghĩa cá nhân",
+  "e": "Western cultures are often said to value individualism over group loyalty.",
+  "t": "Các nền văn hóa phương Tây thường được cho là coi trọng chủ nghĩa cá nhân hơn lòng trung thành với tập thể."
+ },
+ {
+  "w": "collectivism",
+  "p": "n",
+  "i": "/kəˈlektɪvɪzəm/",
+  "m": "chủ nghĩa tập thể",
+  "e": "In societies shaped by collectivism, family needs often come first.",
+  "t": "Trong các xã hội chịu ảnh hưởng của chủ nghĩa tập thể, nhu cầu gia đình thường được đặt lên hàng đầu."
+ },
+ {
+  "w": "subculture",
+  "p": "n",
+  "i": "/ˈsʌbˌkʌltʃər/",
+  "m": "tiểu văn hóa, văn hóa nhóm",
+  "e": "The skateboarding subculture has its own music, fashion and slang.",
+  "t": "Tiểu văn hóa trượt ván có âm nhạc, thời trang và tiếng lóng riêng."
+ },
+ {
+  "w": "generational",
+  "p": "adj",
+  "i": "/ˌdʒenəˈreɪʃənəl/",
+  "m": "giữa các thế hệ",
+  "e": "There are clear generational differences in attitudes toward marriage.",
+  "t": "Có những khác biệt rõ rệt giữa các thế hệ trong thái độ đối với hôn nhân."
+ },
+ {
+  "w": "destitution",
+  "p": "n",
+  "i": "/ˌdestɪˈtuːʃən/",
+  "m": "cảnh nghèo khổ cùng cực",
+  "e": "Without welfare support, many families would fall into destitution.",
+  "t": "Nếu không có trợ cấp phúc lợi, nhiều gia đình sẽ rơi vào cảnh nghèo khổ cùng cực."
+ },
+ {
+  "w": "ghetto",
+  "p": "n",
+  "i": "/ˈɡetoʊ/",
+  "m": "khu ổ chuột, khu biệt lập",
+  "e": "Poor housing policies turned the district into an urban ghetto.",
+  "t": "Chính sách nhà ở yếu kém đã biến quận này thành một khu ổ chuột đô thị."
+ },
+ {
+  "w": "oppression",
+  "p": "n",
+  "i": "/əˈpreʃən/",
+  "m": "sự áp bức",
+  "e": "The novel describes the oppression of women in a rural village.",
+  "t": "Cuốn tiểu thuyết mô tả sự áp bức phụ nữ ở một ngôi làng nông thôn."
+ },
+ {
+  "w": "dispossessed",
+  "p": "adj",
+  "i": "/ˌdɪspəˈzest/",
+  "m": "bị tước đoạt đất đai, tài sản",
+  "e": "The dam project left thousands of farmers dispossessed of their land.",
+  "t": "Dự án đập thủy điện khiến hàng nghìn nông dân bị tước mất đất đai."
+ },
+ {
+  "w": "stateless",
+  "p": "adj",
+  "i": "/ˈsteɪtləs/",
+  "m": "không có quốc tịch",
+  "e": "Children born in the camp may remain stateless for years.",
+  "t": "Trẻ em sinh ra trong trại có thể không có quốc tịch trong nhiều năm."
+ },
+ {
+  "w": "protester",
+  "p": "n",
+  "i": "/prəˈtestər/",
+  "m": "người biểu tình",
+  "e": "Police arrested a protester who had chained himself to the gate.",
+  "t": "Cảnh sát bắt giữ một người biểu tình đã tự xích mình vào cổng."
+ },
+ {
+  "w": "radicalize",
+  "p": "v",
+  "i": "/ˈrædɪkəlaɪz/",
+  "m": "cực đoan hóa",
+  "e": "Extremist groups use social media to radicalize vulnerable teenagers.",
+  "t": "Các nhóm cực đoan sử dụng mạng xã hội để cực đoan hóa những thanh thiếu niên dễ bị tổn thương."
+ },
+ {
+  "w": "extremism",
+  "p": "n",
+  "i": "/ɪkˈstriːmɪzəm/",
+  "m": "chủ nghĩa cực đoan",
+  "e": "The government launched a program to fight violent extremism in schools.",
+  "t": "Chính phủ khởi động một chương trình chống chủ nghĩa cực đoan bạo lực trong trường học."
+ },
+ {
+  "w": "divisive",
+  "p": "adj",
+  "i": "/dɪˈvaɪsɪv/",
+  "m": "gây chia rẽ",
+  "e": "Immigration remains one of the most divisive issues in the country.",
+  "t": "Nhập cư vẫn là một trong những vấn đề gây chia rẽ nhất ở đất nước này."
+ },
+ {
+  "w": "coexist",
+  "p": "v",
+  "i": "/ˌkoʊɪɡˈzɪst/",
+  "m": "cùng tồn tại, chung sống",
+  "e": "People of many faiths coexist peacefully in this old city.",
+  "t": "Những người thuộc nhiều tôn giáo cùng chung sống hòa bình trong thành phố cổ này."
+ },
+ {
+  "w": "underrepresented",
+  "p": "adj",
+  "i": "/ˌʌndərˌreprɪˈzentɪd/",
+  "m": "ít được đại diện",
+  "e": "Women remain underrepresented in senior positions in public life.",
+  "t": "Phụ nữ vẫn ít được đại diện ở các vị trí cấp cao trong đời sống xã hội."
+ },
+ {
+  "w": "equitable",
+  "p": "adj",
+  "i": "/ˈekwɪtəbəl/",
+  "m": "công bằng, hợp lý",
+  "e": "Campaigners demand a more equitable distribution of public resources.",
+  "t": "Các nhà vận động yêu cầu phân bổ nguồn lực công một cách công bằng hơn."
+ },
+ {
+  "w": "backlash",
+  "p": "n",
+  "i": "/ˈbæklæʃ/",
+  "m": "phản ứng dữ dội",
+  "e": "The new law provoked a fierce backlash from religious groups.",
+  "t": "Luật mới gây ra phản ứng dữ dội từ các nhóm tôn giáo."
+ },
+ {
+  "w": "apathy",
+  "p": "n",
+  "i": "/ˈæpəθi/",
+  "m": "sự thờ ơ",
+  "e": "Political apathy among young people worries many community leaders.",
+  "t": "Sự thờ ơ chính trị trong giới trẻ khiến nhiều lãnh đạo cộng đồng lo ngại."
+ },
+ {
+  "w": "stereotyping",
+  "p": "n",
+  "i": "/ˈsteriəˌtaɪpɪŋ/",
+  "m": "sự rập khuôn định kiến",
+  "e": "Negative stereotyping of migrants can fuel discrimination in the workplace.",
+  "t": "Định kiến tiêu cực về người di cư có thể làm gia tăng phân biệt đối xử nơi làm việc."
+ },
+ {
+  "w": "social norm",
+  "p": "n",
+  "i": "/ˌsoʊʃəl ˈnɔːrm/",
+  "m": "chuẩn mực xã hội",
+  "e": "Queuing patiently is a strong social norm in many countries.",
+  "t": "Xếp hàng kiên nhẫn là một chuẩn mực xã hội mạnh mẽ ở nhiều quốc gia."
+ },
+ {
+  "w": "civic duty",
+  "p": "n",
+  "i": "/ˌsɪvɪk ˈduːti/",
+  "m": "nghĩa vụ công dân",
+  "e": "Many people see voting as a civic duty rather than a choice.",
+  "t": "Nhiều người coi việc bỏ phiếu là nghĩa vụ công dân chứ không phải một lựa chọn."
+ },
+ {
+  "w": "social cohesion",
+  "p": "n",
+  "i": "/ˌsoʊʃəl koʊˈhiːʒən/",
+  "m": "sự gắn kết xã hội",
+  "e": "Shared public spaces help to strengthen social cohesion in diverse neighborhoods.",
+  "t": "Các không gian công cộng chung giúp tăng cường sự gắn kết xã hội ở những khu dân cư đa dạng."
+ },
+ {
+  "w": "upward mobility",
+  "p": "n",
+  "i": "/ˌʌpwərd moʊˈbɪləti/",
+  "m": "sự thăng tiến xã hội",
+  "e": "Education has long been the main route to upward mobility.",
+  "t": "Giáo dục từ lâu là con đường chính để thăng tiến trong xã hội."
+ },
+ {
+  "w": "affirmative action",
+  "p": "n",
+  "i": "/əˌfɜːrmətɪv ˈækʃən/",
+  "m": "chính sách ưu đãi nhóm thiệt thòi",
+  "e": "The university uses affirmative action to admit more students from poor areas.",
+  "t": "Trường đại học áp dụng chính sách ưu đãi để tuyển thêm sinh viên từ các vùng nghèo."
+ },
+ {
+  "w": "social justice",
+  "p": "n",
+  "i": "/ˌsoʊʃəl ˈdʒʌstɪs/",
+  "m": "công bằng xã hội",
+  "e": "She has devoted her career to campaigning for social justice.",
+  "t": "Bà đã cống hiến sự nghiệp cho cuộc vận động vì công bằng xã hội."
+ },
+ {
+  "w": "civil unrest",
+  "p": "n",
+  "i": "/ˌsɪvəl ʌnˈrest/",
+  "m": "tình trạng bất ổn dân sự",
+  "e": "Rising food prices led to months of civil unrest.",
+  "t": "Giá lương thực tăng cao dẫn đến nhiều tháng bất ổn dân sự."
+ },
+ {
+  "w": "sense of belonging",
+  "p": "n",
+  "i": "/ˌsens əv bɪˈlɔːŋɪŋ/",
+  "m": "cảm giác được thuộc về",
+  "e": "Community festivals give newcomers a sense of belonging.",
+  "t": "Các lễ hội cộng đồng mang lại cho người mới đến cảm giác được thuộc về."
  }
 ]

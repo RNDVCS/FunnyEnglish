@@ -135,5 +135,73 @@
     "m": "làm chai sạn"
    }
   ]
+ },
+ {
+  "title": "Discussion: Does Restorative Justice Work?",
+  "vi": "Thảo luận: Công lý phục hồi có hiệu quả không?",
+  "type": "discussion",
+  "sp": [
+   {
+    "n": "Tutor",
+    "g": "m"
+   },
+   {
+    "n": "Amira",
+    "g": "f"
+   },
+   {
+    "n": "Hoang",
+    "g": "m"
+   }
+  ],
+  "text": "A: Right, let's hear how your project on restorative justice is shaping up. Amira, you were looking at the reconviction data? B: Yes. The headline figure is impressive, since offenders who met their victims were far less likely to be reconvicted. But I'm wary of taking it at face value. C: Because participation is voluntary, you mean? B: Exactly. Offenders who agree to face their victims may already be showing [contrition], so they were less likely to [reoffend] anyway. A: That's an [astute] observation. How might you account for that bias? C: One study randomly assigned eligible offenders, which makes it far more [robust]. It still found a drop in [recidivism], though a more modest one. B: It also measured victims' satisfaction, which tends to be [overlooked]. Many felt the process offered a sense of [redress] that a courtroom never could. A: Good. But don't neglect the critics, who argue it's far too lenient for [heinous] crimes. C: That's fair, and we're not suggesting it should replace sentencing. We'd frame it as a complement to [punitive] measures rather than an alternative. A: Sensible. Just make sure your conclusion is proportionate to the evidence.",
+  "tr": "A: Được rồi, hãy nghe xem dự án của các em về công lý phục hồi đang tiến triển thế nào. Amira, em đang xem xét dữ liệu tái kết án phải không? B: Vâng ạ. Con số nổi bật rất ấn tượng, vì những người phạm tội đã gặp nạn nhân của mình ít bị kết án lại hơn nhiều. Nhưng em thận trọng, không muốn tin ngay vào bề ngoài của nó. C: Ý cậu là vì việc tham gia là tự nguyện à? B: Chính xác. Những người phạm tội đồng ý đối mặt với nạn nhân có thể vốn đã thể hiện sự ăn năn, nên dù sao họ cũng ít có khả năng tái phạm hơn. A: Đó là một nhận xét sắc sảo. Các em có thể xử lý thiên lệch đó bằng cách nào? C: Có một nghiên cứu phân bổ ngẫu nhiên những người phạm tội đủ điều kiện, điều đó khiến nó vững chắc hơn nhiều. Nghiên cứu đó vẫn cho thấy tỷ lệ tái phạm giảm, dù mức giảm khiêm tốn hơn. B: Nó cũng đo lường mức độ hài lòng của nạn nhân, điều thường bị bỏ qua. Nhiều người cảm thấy quá trình này mang lại cho họ cảm giác được bù đắp mà phòng xử án không bao giờ làm được. A: Tốt. Nhưng đừng bỏ qua những người phản biện, họ cho rằng cách này quá khoan dung với những tội ác tàn bạo. C: Đúng vậy ạ, và bọn em không đề xuất nó thay thế việc tuyên án. Bọn em sẽ trình bày nó như một sự bổ sung cho các biện pháp trừng phạt chứ không phải một sự thay thế. A: Hợp lý. Chỉ cần đảm bảo kết luận của các em tương xứng với bằng chứng.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/kənˈtrɪʃən/",
+    "m": "sự ăn năn, hối lỗi"
+   },
+   {
+    "p": "v",
+    "i": "/ˌriəˈfɛnd/",
+    "m": "tái phạm"
+   },
+   {
+    "p": "adj",
+    "i": "/əˈstut/",
+    "m": "sắc sảo"
+   },
+   {
+    "p": "adj",
+    "i": "/roʊˈbʌst/",
+    "m": "vững chắc, đáng tin cậy"
+   },
+   {
+    "p": "n",
+    "i": "/rɪˈsɪdəˌvɪzəm/",
+    "m": "sự tái phạm"
+   },
+   {
+    "p": "v",
+    "i": "/ˌoʊvərˈlʊkt/",
+    "m": "bị bỏ qua"
+   },
+   {
+    "p": "n",
+    "i": "/rɪˈdrɛs/",
+    "m": "sự bù đắp, đền bù"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈheɪnəs/",
+    "m": "tàn bạo, ghê tởm"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈpjunətɪv/",
+    "m": "mang tính trừng phạt"
+   }
+  ]
  }
 ]

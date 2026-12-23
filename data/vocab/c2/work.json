@@ -478,5 +478,245 @@
   "m": "đùn đẩy trách nhiệm",
   "e": "When the project failed, everyone tried to pass the buck.",
   "t": "Khi dự án thất bại, ai cũng tìm cách đùn đẩy trách nhiệm."
+ },
+ {
+  "w": "secondment",
+  "p": "n",
+  "i": "/sɪˈkɑndmənt/",
+  "m": "sự biệt phái, điều chuyển tạm thời",
+  "e": "She spent a year on secondment to our office in Tokyo.",
+  "t": "Cô đã có một năm biệt phái sang văn phòng của chúng tôi ở Tokyo."
+ },
+ {
+  "w": "picket",
+  "p": "v",
+  "i": "/ˈpɪkɪt/",
+  "m": "đứng biểu tình (đình công) trước",
+  "e": "Striking nurses vowed to picket the hospital every morning.",
+  "t": "Các y tá đình công thề sẽ đứng biểu tình trước bệnh viện mỗi sáng."
+ },
+ {
+  "w": "whistle-blower",
+  "p": "n",
+  "i": "/ˈwɪsəlˌbloʊər/",
+  "m": "người tố giác sai phạm nội bộ",
+  "e": "The whistle-blower exposed years of fraud inside the firm.",
+  "t": "Người tố giác đã phơi bày nhiều năm gian lận trong công ty."
+ },
+ {
+  "w": "insubordination",
+  "p": "n",
+  "i": "/ˌɪnsəˌbɔrdəˈneɪʃən/",
+  "m": "sự bất tuân lệnh cấp trên",
+  "e": "He was dismissed for insubordination after refusing a direct order.",
+  "t": "Anh ta bị sa thải vì tội bất tuân sau khi từ chối một mệnh lệnh trực tiếp."
+ },
+ {
+  "w": "dereliction",
+  "p": "n",
+  "i": "/ˌdɛrəˈlɪkʃən/",
+  "m": "sự sao nhãng (bổn phận)",
+  "e": "The guard was accused of gross dereliction of duty.",
+  "t": "Người bảo vệ bị cáo buộc sao nhãng nhiệm vụ nghiêm trọng."
+ },
+ {
+  "w": "schmooze",
+  "p": "v",
+  "i": "/ʃmuz/",
+  "m": "tán chuyện lấy lòng, giao thiệp",
+  "e": "He loves to schmooze with clients at industry events.",
+  "t": "Anh ấy rất thích tán chuyện lấy lòng khách hàng tại các sự kiện trong ngành."
+ },
+ {
+  "w": "brownnose",
+  "p": "v",
+  "i": "/ˈbraʊnˌnoʊz/",
+  "m": "nịnh bợ (cấp trên)",
+  "e": "He would brownnose the boss at every opportunity.",
+  "t": "Hắn nịnh bợ sếp mỗi khi có dịp."
+ },
+ {
+  "w": "self-starter",
+  "p": "n",
+  "i": "/ˌsɛlfˈstɑrtər/",
+  "m": "người tự giác, chủ động",
+  "e": "We are looking for a self-starter who needs little supervision.",
+  "t": "Chúng tôi đang tìm một người chủ động, ít cần giám sát."
+ },
+ {
+  "w": "high-flier",
+  "p": "n",
+  "i": "/ˌhaɪˈflaɪər/",
+  "m": "người thành đạt sớm, ngôi sao đang lên",
+  "e": "She was a high-flier who became a director at thirty.",
+  "t": "Cô là một ngôi sao đang lên, trở thành giám đốc ở tuổi ba mươi."
+ },
+ {
+  "w": "greenhorn",
+  "p": "n",
+  "i": "/ˈgrinˌhɔrn/",
+  "m": "lính mới, người mới vào nghề",
+  "e": "As a greenhorn, I made every mistake in the book.",
+  "t": "Khi còn là lính mới, tôi đã mắc đủ mọi lỗi có thể."
+ },
+ {
+  "w": "hot-desking",
+  "p": "n",
+  "i": "/ˌhɑtˈdɛskɪŋ/",
+  "m": "việc dùng chung bàn làm việc luân phiên",
+  "e": "Many staff dislike hot-desking because they lose their personal space.",
+  "t": "Nhiều nhân viên không thích việc ngồi bàn luân phiên vì mất không gian riêng."
+ },
+ {
+  "w": "acumen",
+  "p": "n",
+  "i": "/əˈkjumən/",
+  "m": "sự nhạy bén (kinh doanh)",
+  "e": "Her business acumen turned a small shop into a chain.",
+  "t": "Sự nhạy bén kinh doanh của cô đã biến một cửa hàng nhỏ thành cả một chuỗi."
+ },
+ {
+  "w": "slipshod",
+  "p": "adj",
+  "i": "/ˈslɪpˌʃɑd/",
+  "m": "cẩu thả, ẩu",
+  "e": "The report was rejected because of its slipshod research.",
+  "t": "Bản báo cáo bị bác vì phần nghiên cứu cẩu thả."
+ },
+ {
+  "w": "remiss",
+  "p": "adj",
+  "i": "/rɪˈmɪs/",
+  "m": "lơ là, thiếu sót (bổn phận)",
+  "e": "It would be remiss of me not to thank my team.",
+  "t": "Tôi sẽ thật thiếu sót nếu không cảm ơn đội của mình."
+ },
+ {
+  "w": "taxing",
+  "p": "adj",
+  "i": "/ˈtæksɪŋ/",
+  "m": "nặng nhọc, hao tổn sức lực",
+  "e": "Night shifts can be physically and mentally taxing.",
+  "t": "Ca đêm có thể gây hao tổn cả về thể chất lẫn tinh thần."
+ },
+ {
+  "w": "fast-track",
+  "p": "v",
+  "i": "/ˈfæstˌtræk/",
+  "m": "đề bạt nhanh, đẩy nhanh",
+  "e": "The firm plans to fast-track its most promising graduates.",
+  "t": "Công ty dự định đề bạt nhanh những người mới tốt nghiệp triển vọng nhất."
+ },
+ {
+  "w": "latitude",
+  "p": "n",
+  "i": "/ˈlætəˌtud/",
+  "m": "quyền tự do hành động",
+  "e": "Managers give experienced staff considerable latitude in their work.",
+  "t": "Các quản lý cho nhân viên giàu kinh nghiệm khá nhiều quyền tự quyết trong công việc."
+ },
+ {
+  "w": "collegial",
+  "p": "adj",
+  "i": "/kəˈlidʒiəl/",
+  "m": "thân thiện, hợp tác (giữa đồng nghiệp)",
+  "e": "The office has a relaxed and collegial atmosphere.",
+  "t": "Văn phòng có bầu không khí thoải mái và đầy tinh thần đồng nghiệp."
+ },
+ {
+  "w": "backstabbing",
+  "p": "n",
+  "i": "/ˈbækˌstæbɪŋ/",
+  "m": "trò đâm sau lưng",
+  "e": "Constant backstabbing made the office a miserable place.",
+  "t": "Những trò đâm sau lưng liên tục khiến văn phòng trở thành nơi khốn khổ."
+ },
+ {
+  "w": "one-upmanship",
+  "p": "n",
+  "i": "/ˌwʌnˈʌpmənˌʃɪp/",
+  "m": "thói hơn thua, cố trội hơn người",
+  "e": "Their meetings were ruined by endless one-upmanship.",
+  "t": "Các cuộc họp của họ bị phá hỏng bởi thói hơn thua không dứt."
+ },
+ {
+  "w": "echelon",
+  "p": "n",
+  "i": "/ˈɛʃəˌlɑn/",
+  "m": "cấp bậc, tầng lớp (trong tổ chức)",
+  "e": "Few women have reached the top echelon of management.",
+  "t": "Rất ít phụ nữ lên được cấp cao nhất của bộ máy quản lý."
+ },
+ {
+  "w": "onboarding",
+  "p": "n",
+  "i": "/ˈɑnˌbɔrdɪŋ/",
+  "m": "quá trình hội nhập nhân viên mới",
+  "e": "A good onboarding program helps new hires settle in quickly.",
+  "t": "Một chương trình hội nhập tốt giúp nhân viên mới nhanh chóng ổn định."
+ },
+ {
+  "w": "retainer",
+  "p": "n",
+  "i": "/rɪˈteɪnər/",
+  "m": "phí giữ chân (trả định kỳ)",
+  "e": "The consultant is paid a monthly retainer by the firm.",
+  "t": "Chuyên gia tư vấn được công ty trả một khoản phí giữ chân hằng tháng."
+ },
+ {
+  "w": "deadwood",
+  "p": "n",
+  "i": "/ˈdɛdˌwʊd/",
+  "m": "người, thứ vô dụng (cần loại bỏ)",
+  "e": "The new director promised to cut out the deadwood.",
+  "t": "Vị giám đốc mới hứa sẽ loại bỏ những người vô dụng."
+ },
+ {
+  "w": "clock-watcher",
+  "p": "n",
+  "i": "/ˈklɑkˌwɑtʃər/",
+  "m": "người làm việc chỉ chờ hết giờ",
+  "e": "He was a clock-watcher who left at five on the dot.",
+  "t": "Anh ta là kẻ chỉ chờ hết giờ, đúng năm giờ là về."
+ },
+ {
+  "w": "esprit de corps",
+  "p": "phr",
+  "i": "/ɛˌspri də ˈkɔr/",
+  "m": "tinh thần đoàn kết tập thể",
+  "e": "The retreat was meant to build esprit de corps among staff.",
+  "t": "Chuyến dã ngoại nhằm xây dựng tinh thần đoàn kết giữa các nhân viên."
+ },
+ {
+  "w": "pull your weight",
+  "p": "phr",
+  "i": "/ˌpʊl jʊr ˈweɪt/",
+  "m": "làm tròn phần việc của mình",
+  "e": "If you want to stay, you must pull your weight.",
+  "t": "Nếu muốn ở lại, bạn phải làm tròn phần việc của mình."
+ },
+ {
+  "w": "drop the ball",
+  "p": "phr",
+  "i": "/ˌdrɑp ðə ˈbɔl/",
+  "m": "sơ suất, làm hỏng việc",
+  "e": "We cannot afford to drop the ball on this account.",
+  "t": "Chúng ta không thể để xảy ra sơ suất với khách hàng này."
+ },
+ {
+  "w": "graveyard shift",
+  "p": "phr",
+  "i": "/ˈgreɪvˌjɑrd ˌʃɪft/",
+  "m": "ca đêm khuya",
+  "e": "Nurses on the graveyard shift often struggle to sleep by day.",
+  "t": "Các y tá làm ca đêm khuya thường khó ngủ vào ban ngày."
+ },
+ {
+  "w": "turf war",
+  "p": "phr",
+  "i": "/ˈtɜrf ˌwɔr/",
+  "m": "cuộc tranh giành quyền lực, địa bàn",
+  "e": "A turf war between two departments delayed the project.",
+  "t": "Cuộc tranh giành quyền lực giữa hai phòng ban đã làm dự án bị chậm."
  }
 ]

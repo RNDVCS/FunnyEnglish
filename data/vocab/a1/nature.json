@@ -318,5 +318,117 @@
   "m": "con rắn",
   "e": "Be careful, there is a snake in the grass!",
   "t": "Cẩn thận, có một con rắn trong bãi cỏ!"
+ },
+ {
+  "w": "crocodile",
+  "p": "n",
+  "i": "/ˈkrɑːkədaɪl/",
+  "m": "con cá sấu",
+  "e": "The crocodile has big teeth.",
+  "t": "Con cá sấu có hàm răng to."
+ },
+ {
+  "w": "dolphin",
+  "p": "n",
+  "i": "/ˈdɑːlfɪn/",
+  "m": "con cá heo",
+  "e": "The dolphin swims fast in the sea.",
+  "t": "Chú cá heo bơi nhanh dưới biển."
+ },
+ {
+  "w": "donkey",
+  "p": "n",
+  "i": "/ˈdɑːŋki/",
+  "m": "con lừa",
+  "e": "The donkey carries bags to the village.",
+  "t": "Con lừa chở những chiếc túi về làng."
+ },
+ {
+  "w": "giraffe",
+  "p": "n",
+  "i": "/dʒəˈræf/",
+  "m": "con hươu cao cổ",
+  "e": "The giraffe has a very long neck.",
+  "t": "Con hươu cao cổ có cái cổ rất dài."
+ },
+ {
+  "w": "goat",
+  "p": "n",
+  "i": "/ɡoʊt/",
+  "m": "con dê",
+  "e": "The goat is eating grass on the hill.",
+  "t": "Con dê đang ăn cỏ trên đồi."
+ },
+ {
+  "w": "hippo",
+  "p": "n",
+  "i": "/ˈhɪpoʊ/",
+  "m": "con hà mã",
+  "e": "The hippo sleeps in the river all day.",
+  "t": "Con hà mã ngủ dưới sông cả ngày."
+ },
+ {
+  "w": "jellyfish",
+  "p": "n",
+  "i": "/ˈdʒelifɪʃ/",
+  "m": "con sứa",
+  "e": "Don't touch the jellyfish on the beach!",
+  "t": "Đừng chạm vào con sứa trên bãi biển!"
+ },
+ {
+  "w": "kangaroo",
+  "p": "n",
+  "i": "/ˌkæŋɡəˈruː/",
+  "m": "con chuột túi, con kangaroo",
+  "e": "A kangaroo can jump very high.",
+  "t": "Chuột túi có thể nhảy rất cao."
+ },
+ {
+  "w": "lizard",
+  "p": "n",
+  "i": "/ˈlɪzərd/",
+  "m": "con thằn lằn",
+  "e": "A small lizard is sitting on the wall.",
+  "t": "Một con thằn lằn nhỏ đang nằm trên tường."
+ },
+ {
+  "w": "mice",
+  "p": "n",
+  "i": "/maɪs/",
+  "m": "những con chuột (số nhiều của mouse)",
+  "e": "The cat is running after two mice.",
+  "t": "Con mèo đang đuổi theo hai con chuột."
+ },
+ {
+  "w": "panda",
+  "p": "n",
+  "i": "/ˈpændə/",
+  "m": "con gấu trúc",
+  "e": "The panda is eating green leaves.",
+  "t": "Con gấu trúc đang ăn lá xanh."
+ },
+ {
+  "w": "parrot",
+  "p": "n",
+  "i": "/ˈpærət/",
+  "m": "con vẹt",
+  "e": "Our parrot can say hello.",
+  "t": "Con vẹt nhà chúng tôi biết nói xin chào."
+ },
+ {
+  "w": "snail",
+  "p": "n",
+  "i": "/sneɪl/",
+  "m": "con ốc sên",
+  "e": "The snail moves very slowly.",
+  "t": "Con ốc sên di chuyển rất chậm."
+ },
+ {
+  "w": "zebra",
+  "p": "n",
+  "i": "/ˈziːbrə/",
+  "m": "con ngựa vằn",
+  "e": "A zebra has black and white stripes.",
+  "t": "Ngựa vằn có những sọc đen và trắng."
  }
 ]

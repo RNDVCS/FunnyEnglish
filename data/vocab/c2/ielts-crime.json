@@ -318,5 +318,85 @@
   "m": "kẻ bất lương, kẻ phạm tội",
   "e": "Publicly shaming petty miscreants rarely changes their behavior.",
   "t": "Việc bêu riếu công khai những kẻ phạm tội vặt hiếm khi thay đổi được hành vi của họ."
+ },
+ {
+  "w": "retributive",
+  "p": "adj",
+  "i": "/rɪˈtrɪbjətɪv/",
+  "m": "mang tính trừng phạt tương xứng",
+  "e": "Retributive justice holds that offenders deserve punishment that matches their crimes.",
+  "t": "Công lý trừng phạt cho rằng kẻ phạm tội đáng phải chịu hình phạt tương xứng với tội ác của mình."
+ },
+ {
+  "w": "desistance",
+  "p": "n",
+  "i": "/dɪˈsɪstəns/",
+  "m": "sự từ bỏ con đường phạm tội",
+  "e": "Stable employment is one of the strongest predictors of desistance from crime.",
+  "t": "Việc làm ổn định là một trong những yếu tố dự báo mạnh nhất cho việc từ bỏ con đường phạm tội."
+ },
+ {
+  "w": "reintegration",
+  "p": "n",
+  "i": "/ˌriːɪntəˈɡreɪʃən/",
+  "m": "sự tái hòa nhập cộng đồng",
+  "e": "Education in prison aids the reintegration of inmates into society.",
+  "t": "Giáo dục trong tù hỗ trợ phạm nhân tái hòa nhập cộng đồng."
+ },
+ {
+  "w": "proportionality",
+  "p": "n",
+  "i": "/prəˌpɔːrʃəˈnæləti/",
+  "m": "tính tương xứng (của hình phạt)",
+  "e": "Critics argue the sentence violated the principle of proportionality.",
+  "t": "Giới phê bình cho rằng bản án đã vi phạm nguyên tắc tương xứng."
+ },
+ {
+  "w": "underreporting",
+  "p": "n",
+  "i": "/ˌʌndɚrɪˈpɔːrtɪŋ/",
+  "m": "tình trạng không trình báo đầy đủ",
+  "e": "Widespread underreporting means official statistics understate the true level of crime.",
+  "t": "Tình trạng không trình báo phổ biến khiến số liệu chính thức thấp hơn mức tội phạm thực tế."
+ },
+ {
+  "w": "restitution",
+  "p": "n",
+  "i": "/ˌrestɪˈtuːʃən/",
+  "m": "sự bồi hoàn thiệt hại",
+  "e": "The court ordered the fraudster to make full restitution to his victims.",
+  "t": "Tòa án buộc kẻ lừa đảo phải bồi hoàn đầy đủ cho các nạn nhân."
+ },
+ {
+  "w": "expunge",
+  "p": "v",
+  "i": "/ɪkˈspʌndʒ/",
+  "m": "xóa bỏ (tiền án khỏi hồ sơ)",
+  "e": "Some states allow young offenders to expunge minor convictions from their records.",
+  "t": "Một số bang cho phép người phạm tội trẻ tuổi xóa các tiền án nhẹ khỏi hồ sơ."
+ },
+ {
+  "w": "mass incarceration",
+  "p": "n",
+  "i": "/ˌmæs ɪnˌkɑːrsəˈreɪʃən/",
+  "m": "việc giam giữ hàng loạt",
+  "e": "Mass incarceration has devastated poor communities without reducing crime significantly.",
+  "t": "Việc giam giữ hàng loạt đã tàn phá các cộng đồng nghèo mà không giảm đáng kể tội phạm."
+ },
+ {
+  "w": "plea bargain",
+  "p": "n",
+  "i": "/ˈpliː ˌbɑːrɡən/",
+  "m": "thỏa thuận nhận tội để được giảm án",
+  "e": "The defendant accepted a plea bargain in return for a lighter sentence.",
+  "t": "Bị cáo chấp nhận thỏa thuận nhận tội để đổi lấy mức án nhẹ hơn."
+ },
+ {
+  "w": "solitary confinement",
+  "p": "n",
+  "i": "/ˌsɑːləteri kənˈfaɪnmənt/",
+  "m": "chế độ biệt giam",
+  "e": "Long periods of solitary confinement can cause lasting psychological damage.",
+  "t": "Biệt giam trong thời gian dài có thể gây tổn hại tâm lý lâu dài."
  }
 ]

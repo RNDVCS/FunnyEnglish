@@ -478,5 +478,245 @@
   "m": "thấy khó ở, hơi mệt trong người",
   "e": "I am feeling a bit under the weather, so I will stay home.",
   "t": "Tôi thấy hơi mệt trong người nên sẽ ở nhà."
+ },
+ {
+  "w": "enervate",
+  "p": "v",
+  "i": "/ˈenɚveɪt/",
+  "m": "làm suy nhược, làm kiệt sức",
+  "e": "The oppressive heat seemed to enervate everyone in the ward.",
+  "t": "Cái nóng ngột ngạt dường như làm mọi người trong khu bệnh kiệt sức."
+ },
+ {
+  "w": "sickly",
+  "p": "adj",
+  "i": "/ˈsɪkli/",
+  "m": "ốm yếu, hay đau ốm",
+  "e": "She was a sickly child who missed months of school.",
+  "t": "Cô từng là một đứa trẻ ốm yếu, nghỉ học hàng tháng trời."
+ },
+ {
+  "w": "strapping",
+  "p": "adj",
+  "i": "/ˈstræpɪŋ/",
+  "m": "vạm vỡ, cường tráng",
+  "e": "Their son has grown into a strapping young man.",
+  "t": "Con trai họ đã lớn thành một chàng trai vạm vỡ."
+ },
+ {
+  "w": "delirious",
+  "p": "adj",
+  "i": "/dɪˈlɪriəs/",
+  "m": "mê sảng",
+  "e": "The high fever left him delirious for two days.",
+  "t": "Cơn sốt cao khiến anh ấy mê sảng suốt hai ngày."
+ },
+ {
+  "w": "comatose",
+  "p": "adj",
+  "i": "/ˈkoʊmətoʊs/",
+  "m": "hôn mê",
+  "e": "The accident victim remained comatose for several weeks.",
+  "t": "Nạn nhân vụ tai nạn vẫn hôn mê trong nhiều tuần."
+ },
+ {
+  "w": "convulsion",
+  "p": "n",
+  "i": "/kənˈvʌlʃən/",
+  "m": "cơn co giật",
+  "e": "The toddler suffered a convulsion brought on by high fever.",
+  "t": "Đứa bé bị một cơn co giật do sốt cao."
+ },
+ {
+  "w": "retch",
+  "p": "v",
+  "i": "/retʃ/",
+  "m": "nôn khan, ọe",
+  "e": "The smell of the medicine made her retch.",
+  "t": "Mùi thuốc khiến cô nôn khan."
+ },
+ {
+  "w": "swoon",
+  "p": "v",
+  "i": "/swuːn/",
+  "m": "ngất xỉu, xây xẩm",
+  "e": "Some fans began to swoon in the stifling heat of the concert.",
+  "t": "Một số người hâm mộ bắt đầu ngất xỉu trong cái nóng ngột ngạt của buổi hòa nhạc."
+ },
+ {
+  "w": "laceration",
+  "p": "n",
+  "i": "/ˌlæsəˈreɪʃən/",
+  "m": "vết rách (da thịt)",
+  "e": "The doctor stitched a deep laceration on his forearm.",
+  "t": "Bác sĩ khâu một vết rách sâu trên cẳng tay anh ấy."
+ },
+ {
+  "w": "lesion",
+  "p": "n",
+  "i": "/ˈliːʒən/",
+  "m": "tổn thương (trên da, mô)",
+  "e": "The dermatologist examined a suspicious lesion on her back.",
+  "t": "Bác sĩ da liễu kiểm tra một vùng tổn thương đáng ngờ trên lưng cô."
+ },
+ {
+  "w": "inflamed",
+  "p": "adj",
+  "i": "/ɪnˈfleɪmd/",
+  "m": "bị viêm, sưng tấy",
+  "e": "His throat was red and badly inflamed.",
+  "t": "Cổ họng anh ấy đỏ và sưng tấy nặng."
+ },
+ {
+  "w": "fester",
+  "p": "v",
+  "i": "/ˈfestɚ/",
+  "m": "mưng mủ, làm độc (vết thương)",
+  "e": "Without proper cleaning, a small cut can fester for weeks.",
+  "t": "Không được rửa sạch đúng cách, một vết cắt nhỏ có thể mưng mủ hàng tuần."
+ },
+ {
+  "w": "abscess",
+  "p": "n",
+  "i": "/ˈæbses/",
+  "m": "áp xe, ổ mủ",
+  "e": "A painful abscess under his tooth required urgent treatment.",
+  "t": "Một ổ áp xe đau nhức dưới răng khiến anh cần điều trị gấp."
+ },
+ {
+  "w": "metastasize",
+  "p": "v",
+  "i": "/məˈtæstəsaɪz/",
+  "m": "di căn",
+  "e": "Doctors feared the tumor might metastasize to the lungs.",
+  "t": "Các bác sĩ lo khối u có thể di căn lên phổi."
+ },
+ {
+  "w": "degenerative",
+  "p": "adj",
+  "i": "/dɪˈdʒenərətɪv/",
+  "m": "(bệnh) thoái hóa",
+  "e": "Arthritis is a degenerative disease of the joints.",
+  "t": "Viêm khớp là một bệnh thoái hóa của các khớp."
+ },
+ {
+  "w": "amputate",
+  "p": "v",
+  "i": "/ˈæmpjəteɪt/",
+  "m": "cắt cụt (chi)",
+  "e": "Surgeons had to amputate his leg below the knee.",
+  "t": "Các bác sĩ phẫu thuật buộc phải cắt cụt chân anh ấy dưới đầu gối."
+ },
+ {
+  "w": "resuscitate",
+  "p": "v",
+  "i": "/rɪˈsʌsəteɪt/",
+  "m": "hồi sức, cứu sống lại",
+  "e": "Paramedics worked for twenty minutes to resuscitate the swimmer.",
+  "t": "Nhân viên cấp cứu nỗ lực suốt hai mươi phút để hồi sức cho người bơi."
+ },
+ {
+  "w": "intravenous",
+  "p": "adj",
+  "i": "/ˌɪntrəˈviːnəs/",
+  "m": "(tiêm, truyền) tĩnh mạch",
+  "e": "The patient was given intravenous fluids to treat dehydration.",
+  "t": "Bệnh nhân được truyền dịch tĩnh mạch để điều trị mất nước."
+ },
+ {
+  "w": "antidote",
+  "p": "n",
+  "i": "/ˈæntidoʊt/",
+  "m": "thuốc giải độc",
+  "e": "There is no known antidote to this snake's venom.",
+  "t": "Chưa có thuốc giải nào cho nọc độc của loài rắn này."
+ },
+ {
+  "w": "misdiagnose",
+  "p": "v",
+  "i": "/ˌmɪsdaɪəɡˈnoʊs/",
+  "m": "chẩn đoán sai",
+  "e": "Doctors may misdiagnose rare illnesses as common flu.",
+  "t": "Bác sĩ có thể chẩn đoán nhầm các bệnh hiếm thành cúm thông thường."
+ },
+ {
+  "w": "communicable",
+  "p": "adj",
+  "i": "/kəˈmjuːnɪkəbəl/",
+  "m": "(bệnh) lây truyền được",
+  "e": "Measles is a highly communicable disease among children.",
+  "t": "Sởi là bệnh rất dễ lây truyền ở trẻ em."
+ },
+ {
+  "w": "paunch",
+  "p": "n",
+  "i": "/pɔːntʃ/",
+  "m": "bụng phệ",
+  "e": "Years of desk work had given him a noticeable paunch.",
+  "t": "Nhiều năm làm việc bàn giấy khiến anh có cái bụng phệ thấy rõ."
+ },
+ {
+  "w": "vitality",
+  "p": "n",
+  "i": "/vaɪˈtæləti/",
+  "m": "sức sống, sinh lực",
+  "e": "Regular exercise has restored her energy and vitality.",
+  "t": "Tập thể dục đều đặn đã giúp cô lấy lại năng lượng và sức sống."
+ },
+ {
+  "w": "carcinogen",
+  "p": "n",
+  "i": "/kɑːrˈsɪnədʒən/",
+  "m": "chất gây ung thư",
+  "e": "Scientists identified the chemical as a powerful carcinogen.",
+  "t": "Các nhà khoa học xác định hóa chất này là một chất gây ung thư mạnh."
+ },
+ {
+  "w": "excruciating",
+  "p": "adj",
+  "i": "/ɪkˈskruːʃieɪtɪŋ/",
+  "m": "đau đớn tột cùng",
+  "e": "She was in excruciating pain after breaking her ankle.",
+  "t": "Cô đau đớn tột cùng sau khi bị gãy mắt cá chân."
+ },
+ {
+  "w": "tourniquet",
+  "p": "n",
+  "i": "/ˈtɝːnɪkɪt/",
+  "m": "dây garô cầm máu",
+  "e": "He tied a tourniquet above the wound to stop the bleeding.",
+  "t": "Anh buộc garô phía trên vết thương để cầm máu."
+ },
+ {
+  "w": "pang",
+  "p": "n",
+  "i": "/pæŋ/",
+  "m": "cơn đau nhói, cơn cồn cào (đói)",
+  "e": "She felt a sharp pang of hunger before dinner.",
+  "t": "Cô thấy một cơn đói cồn cào trước bữa tối."
+ },
+ {
+  "w": "touch and go",
+  "p": "phr",
+  "i": "/ˌtʌtʃ ən ˈɡoʊ/",
+  "m": "nguy kịch, ngàn cân treo sợi tóc",
+  "e": "It was touch and go whether she would survive the surgery.",
+  "t": "Việc cô có qua khỏi ca phẫu thuật hay không thật như ngàn cân treo sợi tóc."
+ },
+ {
+  "w": "stave off",
+  "p": "phr",
+  "i": "/ˌsteɪv ˈɔːf/",
+  "m": "ngăn chặn, đẩy lùi (bệnh)",
+  "e": "A brisk walk every day helps stave off illness.",
+  "t": "Đi bộ nhanh mỗi ngày giúp đẩy lùi bệnh tật."
+ },
+ {
+  "w": "at death's door",
+  "p": "phr",
+  "i": "/æt ˌdeθs ˈdɔːr/",
+  "m": "thập tử nhất sinh, cận kề cái chết",
+  "e": "Grandpa was at death's door last winter but recovered.",
+  "t": "Mùa đông năm ngoái ông thập tử nhất sinh nhưng rồi đã hồi phục."
  }
 ]

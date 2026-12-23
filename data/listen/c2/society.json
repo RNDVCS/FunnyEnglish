@@ -194,5 +194,69 @@
     "m": "tinh thần thời đại"
    }
   ]
+ },
+ {
+  "title": "Interview: The Loneliness Epidemic",
+  "vi": "Phỏng vấn: Đại dịch cô đơn",
+  "type": "interview",
+  "sp": [
+   {
+    "n": "Host",
+    "g": "f"
+   },
+   {
+    "n": "Professor Kofi Mensah",
+    "g": "m"
+   }
+  ],
+  "text": "A: Professor Mensah, you argue that loneliness isn't a personal failing but a structural problem. What do you mean? B: Simply that we've built societies in which isolation is the default. People move for work, families scatter, and the institutions that once brought strangers together have quietly [withered]. A: You call this the [atomization] of society. Isn't that a little [melodramatic]? B: I'd say it's accurate. When the library, the union branch and the church hall all close, the social fabric doesn't tear overnight. It [frays] thread by thread. A: Some would argue that technology has [bridged] the gap, and we're more connected than ever. B: Connected, yes, but not necessarily [cohesive]. Scrolling through strangers' lives can actually deepen a sense of [disaffection]. A: Is this mainly a problem for the elderly? B: Not at all. Young adults report some of the highest levels of loneliness, and because it's [stigmatized], people rarely admit to it. A: So what's the remedy? B: Unglamorous things, mostly. Fund shared spaces, design streets for lingering, and stop treating [civility] between neighbors as a quaint relic.",
+  "tr": "A: Thưa giáo sư Mensah, ông cho rằng cô đơn không phải là khiếm khuyết cá nhân mà là một vấn đề mang tính cấu trúc. Ý ông là gì? B: Đơn giản là chúng ta đã xây dựng những xã hội mà trong đó sự cô lập là mặc định. Người ta chuyển đi vì công việc, gia đình phân tán, và những thiết chế từng gắn kết người lạ với nhau đã lặng lẽ tàn lụi. A: Ông gọi đây là sự phân mảnh của xã hội. Như vậy có hơi cường điệu không? B: Tôi cho là chính xác. Khi thư viện, chi hội công đoàn và hội trường nhà thờ đều đóng cửa, kết cấu xã hội không rách toạc chỉ sau một đêm. Nó sờn dần từng sợi một. A: Có người sẽ cho rằng công nghệ đã lấp đầy khoảng trống đó, và chúng ta đang kết nối hơn bao giờ hết. B: Kết nối thì có, nhưng chưa chắc đã gắn kết. Lướt xem cuộc sống của người lạ thực ra có thể làm cảm giác bất mãn, xa cách sâu sắc thêm. A: Đây có phải chủ yếu là vấn đề của người cao tuổi không? B: Hoàn toàn không. Người trẻ trưởng thành báo cáo mức độ cô đơn thuộc hàng cao nhất, và vì điều đó bị kỳ thị nên người ta hiếm khi thừa nhận. A: Vậy giải pháp là gì? B: Phần lớn là những việc chẳng hào nhoáng gì. Đầu tư cho không gian chung, thiết kế đường phố để người ta muốn nán lại, và thôi coi sự lịch sự giữa hàng xóm là một di vật lỗi thời.",
+  "g": [
+   {
+    "p": "v",
+    "i": "/ˈwɪðərd/",
+    "m": "tàn lụi"
+   },
+   {
+    "p": "n",
+    "i": "/ˌætəməˈzeɪʃən/",
+    "m": "sự phân mảnh (xã hội)"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌmɛlədrəˈmætɪk/",
+    "m": "cường điệu, bi lụy"
+   },
+   {
+    "p": "v",
+    "i": "/freɪz/",
+    "m": "sờn dần, rách dần"
+   },
+   {
+    "p": "v",
+    "i": "/brɪdʒd/",
+    "m": "lấp đầy (khoảng trống)"
+   },
+   {
+    "p": "adj",
+    "i": "/koʊˈhisɪv/",
+    "m": "gắn kết"
+   },
+   {
+    "p": "n",
+    "i": "/ˌdɪsəˈfɛkʃən/",
+    "m": "sự bất mãn, xa cách"
+   },
+   {
+    "p": "v",
+    "i": "/ˈstɪɡməˌtaɪzd/",
+    "m": "bị kỳ thị"
+   },
+   {
+    "p": "n",
+    "i": "/səˈvɪləti/",
+    "m": "sự lịch sự, phép tắc"
+   }
+  ]
  }
 ]

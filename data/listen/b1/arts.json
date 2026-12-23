@@ -174,5 +174,64 @@
     "m": "thưởng thức"
    }
   ]
+ },
+ {
+  "title": "A Young Painter's First Exhibition",
+  "vi": "Triển lãm đầu tiên của một họa sĩ trẻ",
+  "type": "interview",
+  "sp": [
+   {
+    "n": "Host",
+    "g": "m"
+   },
+   {
+    "n": "Phuong",
+    "g": "f"
+   }
+  ],
+  "text": "A: Today on Arts Corner, I'm with Phuong, a young painter whose first [exhibition] opens this weekend. Welcome, Phuong. B: Thank you for having me. A: What kind of pictures do you paint? B: Mostly [portraits] of ordinary people, like street sellers and fishermen. A: Why did you choose them? B: Their faces tell such interesting stories. They really [inspire] me. A: How long does each painting take? B: About a month. I usually start with a quick pencil [sketch] in the street, then I finish it in my studio. A: When did you realize you were [talented]? B: Ha, I'm not sure I am! But my art teacher always [encouraged] me to keep going. A: Where is the [gallery], and how much are tickets? B: It's on Trang Tien Street, and entry is [free]. Everyone's welcome!",
+  "tr": "A: Hôm nay trong chương trình Góc Nghệ thuật, tôi trò chuyện với Phương, một họa sĩ trẻ có triển lãm đầu tiên khai mạc vào cuối tuần này. Chào mừng Phương. B: Cảm ơn anh đã mời tôi. A: Bạn vẽ những loại tranh nào? B: Chủ yếu là tranh chân dung những người bình thường, như người bán hàng rong và ngư dân. A: Vì sao bạn chọn họ? B: Gương mặt họ kể những câu chuyện rất thú vị. Họ thực sự truyền cảm hứng cho tôi. A: Mỗi bức tranh mất bao lâu? B: Khoảng một tháng. Tôi thường bắt đầu bằng một bản phác thảo bút chì nhanh ngoài phố, rồi hoàn thiện nó trong xưởng vẽ. A: Khi nào bạn nhận ra mình có tài năng? B: Ha, tôi không chắc là mình có đâu! Nhưng cô giáo dạy vẽ luôn khuyến khích tôi tiếp tục. A: Phòng tranh ở đâu, và vé giá bao nhiêu? B: Ở phố Tràng Tiền, và vào cửa miễn phí. Mọi người đều được chào đón!",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˌɛksəˈbɪʃən/",
+    "m": "cuộc triển lãm"
+   },
+   {
+    "p": "n",
+    "i": "/ˈpɔrtrɪts/",
+    "m": "tranh chân dung"
+   },
+   {
+    "p": "v",
+    "i": "/ɪnˈspaɪər/",
+    "m": "truyền cảm hứng"
+   },
+   {
+    "p": "n",
+    "i": "/skɛtʃ/",
+    "m": "bản phác thảo"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈtæləntɪd/",
+    "m": "có tài năng"
+   },
+   {
+    "p": "v",
+    "i": "/ɪnˈkɝɪdʒd/",
+    "m": "khuyến khích"
+   },
+   {
+    "p": "n",
+    "i": "/ˈɡæləri/",
+    "m": "phòng tranh"
+   },
+   {
+    "p": "adj",
+    "i": "/fri/",
+    "m": "miễn phí"
+   }
+  ]
  }
 ]

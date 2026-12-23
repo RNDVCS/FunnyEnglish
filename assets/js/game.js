@@ -908,6 +908,7 @@
       return g && g.m ? { w: blanks[k].ans, p: g.p, i: g.i, m: g.m } : null;
     }
     var GENRE = P.type && CAT.genres && CAT.genres[P.type];
+    var CFMT = (CAT.clipFmts && CAT.clipFmts[P.fmt || P.kind]) || ['📻', 'Bản tin'];
 
     // ----- phát âm thanh: file ghi âm thật ("audio" + "times"), clip YouTube ("yt") hoặc giọng đọc máy (TTS)
     var playTok = 0, played = -1, chainTo = -1, chainOn = false, yt = null, ytStop = null;
@@ -992,7 +993,7 @@
     function srcLine() {
       var c = P.src;
       if (!c) return '';
-      return '<div class="l-src">' + (P.kind === 'conf' ? '🎤' : '📻') + ' Giọng thật · ' +
+      return '<div class="l-src">' + CFMT[0] + ' Giọng thật · ' + (P.fmt ? U.esc(CFMT[1]) + ' · ' : '') +
         (c.url ? '<a href="' + U.esc(c.url) + '" target="_blank" rel="noopener">' + U.esc(c.name) + '</a>' : U.esc(c.name)) +
         (c.date ? ' · ' + U.esc(c.date) : '') + (au && !auReady ? '<span id="lLoad"> · đang tải…</span>' : '') + '</div>';
     }
@@ -1212,7 +1213,7 @@
           return '<li class="ok"><button class="mini-say" data-say="' + U.esc(it.w) + '">🔊</button><b>' + U.esc(it.w) + '</b> <span class="ipa">' + U.esc(it.i) + '</span> ' +
             '<span class="pos" style="background:' + (POS_COLORS[it.p] || '#9fb4c8') + '">' + posName(it.p) + '</span> <span class="wm">' + U.esc(it.m) + '</span></li>';
         }).join('') + '</ul>' : '';
-        return '<h4>' + (P.kind === 'conf' ? '🎤 ' : GENRE ? GENRE[0] + ' ' : '📰 ') + U.esc(P.title) + '</h4>' +
+        return '<h4>' + (P.src ? CFMT[0] + ' ' : GENRE ? GENRE[0] + ' ' : '📰 ') + U.esc(P.title) + '</h4>' +
           (GENRE ? '<p class="sum-genre">' + U.esc(GENRE[1]) + ' · ' + U.esc(P.vi || '') + '</p>' : '') +
           '<p class="sum-passage">' + full + '</p>' +
           '<p><button class="btn small" id="oReplay">▶ Nghe lại cả bài</button></p>' + wl +

@@ -174,5 +174,64 @@
     "m": "(thuộc) tài chính"
    }
   ]
+ },
+ {
+  "title": "Should We Raise Our Prices?",
+  "vi": "Có nên tăng giá không?",
+  "type": "conversation",
+  "sp": [
+   {
+    "n": "Mum",
+    "g": "f"
+   },
+   {
+    "n": "Bao",
+    "g": "m"
+   }
+  ],
+  "text": "A: Bao, I think we'll have to [raise] our prices next month. B: Really, Mum? Won't our [customers] be upset? A: Maybe, but coffee beans are much more expensive this year. The price has gone up by almost a third. B: Why is that? A: There was a poor [harvest] because of the dry weather, and more coffee is being [exported] to other countries. B: I see. And our electricity [bill] is higher too. A: Exactly. Everything costs more because of [inflation]. B: What about the staff? Can we still afford their [wages]? A: Yes. I don't want to cut them. They work very hard. B: So how much more will a cup cost? A: Only five thousand dong. B: Maybe we could offer students a [discount] so they keep coming. A: That's a smart idea. You'll be a great businessman one day.",
+  "tr": "A: Bảo ơi, mẹ nghĩ tháng sau nhà mình sẽ phải tăng giá. B: Thật hả mẹ? Khách hàng có bực mình không ạ? A: Có thể, nhưng năm nay hạt cà phê đắt hơn nhiều. Giá đã tăng gần một phần ba. B: Sao lại thế ạ? A: Vụ thu hoạch kém vì thời tiết khô hạn, và nhiều cà phê được xuất khẩu sang nước khác hơn. B: Con hiểu rồi. Mà hóa đơn tiền điện nhà mình cũng cao hơn. A: Đúng thế. Mọi thứ đều đắt hơn vì lạm phát. B: Thế còn nhân viên thì sao ạ? Mình vẫn đủ tiền trả lương cho họ chứ? A: Ừ. Mẹ không muốn cắt lương họ. Họ làm việc rất chăm chỉ. B: Vậy một cốc sẽ đắt thêm bao nhiêu ạ? A: Chỉ năm nghìn đồng thôi. B: Có lẽ mình có thể giảm giá cho học sinh sinh viên để họ vẫn tiếp tục đến. A: Ý hay đấy. Sau này con sẽ là một doanh nhân giỏi.",
+  "g": [
+   {
+    "p": "v",
+    "i": "/reɪz/",
+    "m": "tăng (giá)"
+   },
+   {
+    "p": "n",
+    "i": "/ˈkʌstəmərz/",
+    "m": "khách hàng"
+   },
+   {
+    "p": "n",
+    "i": "/ˈhɑrvɪst/",
+    "m": "vụ thu hoạch"
+   },
+   {
+    "p": "v",
+    "i": "/ɪkˈspɔrtɪd/",
+    "m": "xuất khẩu"
+   },
+   {
+    "p": "n",
+    "i": "/bɪl/",
+    "m": "hóa đơn"
+   },
+   {
+    "p": "n",
+    "i": "/ɪnˈfleɪʃən/",
+    "m": "lạm phát"
+   },
+   {
+    "p": "n",
+    "i": "/ˈweɪdʒɪz/",
+    "m": "tiền lương"
+   },
+   {
+    "p": "n",
+    "i": "/ˈdɪsˌkaʊnt/",
+    "m": "sự giảm giá"
+   }
+  ]
  }
 ]

@@ -174,5 +174,64 @@
     "m": "ẩm ướt, oi ẩm"
    }
   ]
+ },
+ {
+  "title": "At the National Park Gate",
+  "vi": "Ở cổng vườn quốc gia",
+  "type": "conversation",
+  "sp": [
+   {
+    "n": "Park Ranger",
+    "g": "f"
+   },
+   {
+    "n": "Khanh",
+    "g": "m"
+   }
+  ],
+  "text": "A: Welcome to Cuc Phuong National Park. Can I help you? B: Yes, please. We'd like to go hiking. Which [trail] would you recommend? A: The forest path is very popular. It goes through the [valley] to a thousand-year-old tree. B: Is it very [steep]? My little brother is only eight. A: Not really. It's mostly flat, but it gets [muddy] after rain. B: OK. Will we see any [wildlife]? A: If you're lucky. There are lots of birds and butterflies, and some [rare] monkeys live here too. B: Wow. Can we feed them? A: No, please don't. They're a protected species. And please take your [litter] home with you. B: Of course. What time does the park close? A: At five. Try to be back before [sunset], because it gets dark quickly under the trees. B: Great, thanks for the tips.",
+  "tr": "A: Chào mừng đến Vườn quốc gia Cúc Phương. Tôi có thể giúp gì cho anh? B: Vâng, chúng tôi muốn đi bộ đường dài. Chị gợi ý đường mòn nào ạ? A: Con đường xuyên rừng rất được ưa chuộng. Nó đi qua thung lũng đến một cây cổ thụ nghìn năm tuổi. B: Đường có dốc lắm không ạ? Em trai tôi mới tám tuổi. A: Không hẳn. Phần lớn là đường bằng, nhưng sau mưa thì khá lầy lội. B: Vâng. Chúng tôi có thấy động vật hoang dã không ạ? A: Nếu may mắn. Ở đây có rất nhiều chim và bướm, và cũng có vài loài khỉ quý hiếm sống ở đây. B: Ồ. Chúng tôi có được cho chúng ăn không? A: Không, xin đừng làm vậy. Chúng là loài được bảo vệ. Và xin hãy mang rác của mình về. B: Tất nhiên rồi. Mấy giờ vườn đóng cửa ạ? A: Năm giờ. Cố gắng quay lại trước lúc hoàng hôn, vì dưới tán cây trời tối rất nhanh. B: Tuyệt, cảm ơn chị đã chỉ dẫn.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/treɪl/",
+    "m": "đường mòn"
+   },
+   {
+    "p": "n",
+    "i": "/ˈvæli/",
+    "m": "thung lũng"
+   },
+   {
+    "p": "adj",
+    "i": "/stip/",
+    "m": "dốc"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈmʌdi/",
+    "m": "lầy lội"
+   },
+   {
+    "p": "n",
+    "i": "/ˈwaɪldˌlaɪf/",
+    "m": "động vật hoang dã"
+   },
+   {
+    "p": "adj",
+    "i": "/rɛr/",
+    "m": "quý hiếm"
+   },
+   {
+    "p": "n",
+    "i": "/ˈlɪtər/",
+    "m": "rác"
+   },
+   {
+    "p": "n",
+    "i": "/ˈsʌnˌsɛt/",
+    "m": "hoàng hôn"
+   }
+  ]
  }
 ]

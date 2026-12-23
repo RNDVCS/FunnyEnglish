@@ -26,7 +26,7 @@ const TAG_RE = /(^|\s)([A-Z]):\s+/g;
 const PASSAGE_WORDS = { a1: [40, 100], a2: [50, 120], b1: [70, 150], b2: [90, 170], c1: [100, 190], c2: [110, 200] };
 // Số từ mỗi file chủ đề: tối thiểu (mục tiêu: A1 28, A2 32, B1–C2 44, IELTS 32)
 const MIN_WORDS = { a1: 16, a2: 24, b1: 32, b2: 32, c1: 32, c2: 32 };
-const MIN_WORDS_IELTS = 28, MAX_WORDS = 60;
+const MIN_WORDS_IELTS = 28, MAX_WORDS = 300;
 const MIN_PASSAGES = 4, MIN_PASSAGES_IELTS = 3;
 const GENRES = Object.keys(CATALOG.genres);
 
@@ -200,6 +200,7 @@ if (fs.existsSync(NEWS_FILE)) {
     if (!CATALOG.levels.some(l => l.id === c.level)) err(f, L + ': "level" không hợp lệ');
     if (!TOPICS.includes(c.topic)) err(f, L + ': "topic" không hợp lệ: ' + c.topic);
     if (!['news', 'conf'].includes(c.kind)) err(f, L + ': "kind" phải là news hoặc conf');
+    if (c.fmt !== undefined && !(CATALOG.clipFmts || {})[c.fmt]) err(f, L + ': "fmt" phải là một trong ' + Object.keys(CATALOG.clipFmts || {}).join(', '));
     for (const k of ['title', 'vi', 'tr', 'audio']) if (typeof c[k] !== 'string' || !c[k].trim()) err(f, L + ': thiếu "' + k + '"');
     if (!c.src || typeof c.src.name !== 'string' || typeof c.src.url !== 'string' || typeof c.src.license !== 'string') err(f, L + ': "src" cần name, url, license');
     if (typeof c.audio === 'string' && !fs.existsSync(path.join(ROOT, c.audio))) err(f, L + ': không thấy file ' + c.audio);

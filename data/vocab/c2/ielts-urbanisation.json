@@ -318,5 +318,85 @@
   "m": "đầu cơ bất động sản",
   "e": "Property speculation has pushed housing beyond the reach of ordinary workers.",
   "t": "Đầu cơ bất động sản đã đẩy giá nhà ở vượt quá khả năng của người lao động bình thường."
+ },
+ {
+  "w": "infill",
+  "p": "n",
+  "i": "/ˈɪnfɪl/",
+  "m": "việc xây chen trên đất trống trong đô thị",
+  "e": "Planners favor infill on vacant urban plots over building on farmland.",
+  "t": "Các nhà quy hoạch ưu tiên xây chen trên những lô đất trống trong đô thị hơn là xây trên đất nông nghiệp."
+ },
+ {
+  "w": "placemaking",
+  "p": "n",
+  "i": "/ˈpleɪsˌmeɪkɪŋ/",
+  "m": "việc kiến tạo không gian công cộng",
+  "e": "Successful placemaking turns neglected squares into lively community spaces.",
+  "t": "Việc kiến tạo không gian thành công biến những quảng trường bị bỏ quên thành nơi sinh hoạt cộng đồng sôi động."
+ },
+ {
+  "w": "urbanite",
+  "p": "n",
+  "i": "/ˈɝːbənaɪt/",
+  "m": "người sống ở đô thị",
+  "e": "The typical urbanite now spends hours each week stuck in traffic.",
+  "t": "Một người dân đô thị điển hình giờ đây mất hàng giờ mỗi tuần vì kẹt xe."
+ },
+ {
+  "w": "streetscape",
+  "p": "n",
+  "i": "/ˈstriːtskeɪp/",
+  "m": "cảnh quan đường phố",
+  "e": "Planting trees dramatically improved the streetscape of the old market district.",
+  "t": "Việc trồng cây đã cải thiện đáng kể cảnh quan đường phố của khu chợ cũ."
+ },
+ {
+  "w": "polycentric",
+  "p": "adj",
+  "i": "/ˌpɑːliˈsentrɪk/",
+  "m": "đa trung tâm",
+  "e": "A polycentric city spreads jobs across several hubs instead of one downtown.",
+  "t": "Một thành phố đa trung tâm phân bổ việc làm ra nhiều đầu mối thay vì dồn vào một khu trung tâm duy nhất."
+ },
+ {
+  "w": "transit-oriented",
+  "p": "adj",
+  "i": "/ˈtrænzɪt ˌɔːrientɪd/",
+  "m": "định hướng theo giao thông công cộng",
+  "e": "Transit-oriented development clusters new housing around railway stations.",
+  "t": "Phát triển đô thị theo định hướng giao thông công cộng tập trung nhà ở mới quanh các nhà ga đường sắt."
+ },
+ {
+  "w": "unaffordability",
+  "p": "n",
+  "i": "/ˌʌnəˌfɔːrdəˈbɪləti/",
+  "m": "tình trạng giá vượt khả năng chi trả",
+  "e": "The unaffordability of city apartments is driving young families to the suburbs.",
+  "t": "Việc căn hộ trong thành phố có giá vượt khả năng chi trả đang đẩy các gia đình trẻ ra vùng ngoại ô."
+ },
+ {
+  "w": "ribbon development",
+  "p": "n",
+  "i": "/ˈrɪbən dɪˌveləpmənt/",
+  "m": "kiểu xây nhà kéo dài dọc trục đường",
+  "e": "Ribbon development along the highway has blurred the line between town and countryside.",
+  "t": "Kiểu xây nhà kéo dài dọc quốc lộ đã xóa nhòa ranh giới giữa thị trấn và nông thôn."
+ },
+ {
+  "w": "greenfield site",
+  "p": "n",
+  "i": "/ˈɡriːnfiːld ˌsaɪt/",
+  "m": "khu đất chưa từng xây dựng",
+  "e": "The council rejected plans to build a supermarket on a greenfield site.",
+  "t": "Hội đồng thành phố bác bỏ kế hoạch xây siêu thị trên một khu đất chưa từng xây dựng."
+ },
+ {
+  "w": "traffic calming",
+  "p": "n",
+  "i": "/ˈtræfɪk ˌkɑːmɪŋ/",
+  "m": "biện pháp buộc xe giảm tốc độ",
+  "e": "Speed bumps and narrower lanes are common traffic calming measures.",
+  "t": "Gờ giảm tốc và làn đường hẹp hơn là những biện pháp buộc xe giảm tốc độ phổ biến."
  }
 ]

@@ -318,5 +318,85 @@
   "m": "không độc hại",
   "e": "Many shops now sell non-toxic cleaning products.",
   "t": "Nhiều cửa hàng hiện nay bán các sản phẩm tẩy rửa không độc hại."
+ },
+ {
+  "w": "littering",
+  "p": "n",
+  "i": "/ˈlɪtərɪŋ/",
+  "m": "hành vi xả rác bừa bãi",
+  "e": "Heavy fines should be introduced to discourage littering.",
+  "t": "Nên áp dụng mức phạt nặng để ngăn chặn hành vi xả rác bừa bãi."
+ },
+ {
+  "w": "human-induced",
+  "p": "adj",
+  "i": "/ˌhjuːmən ɪnˈduːst/",
+  "m": "do con người gây ra",
+  "e": "Most scientists agree that global warming is largely human-induced.",
+  "t": "Hầu hết các nhà khoa học đồng ý rằng sự nóng lên toàn cầu phần lớn do con người gây ra."
+ },
+ {
+  "w": "devastate",
+  "p": "v",
+  "i": "/ˈdevəsteɪt/",
+  "m": "tàn phá nặng nề",
+  "e": "Oil spills can devastate marine ecosystems for decades.",
+  "t": "Sự cố tràn dầu có thể tàn phá các hệ sinh thái biển trong hàng chục năm."
+ },
+ {
+  "w": "throwaway",
+  "p": "adj",
+  "i": "/ˈθroʊəweɪ/",
+  "m": "dùng rồi vứt",
+  "e": "We live in a throwaway society that produces too much waste.",
+  "t": "Chúng ta đang sống trong một xã hội dùng rồi vứt, tạo ra quá nhiều rác thải."
+ },
+ {
+  "w": "e-waste",
+  "p": "n",
+  "i": "/ˈiː weɪst/",
+  "m": "rác thải điện tử",
+  "e": "Old phones and laptops create huge amounts of e-waste.",
+  "t": "Điện thoại và máy tính xách tay cũ tạo ra lượng rác thải điện tử khổng lồ."
+ },
+ {
+  "w": "sustainably",
+  "p": "adv",
+  "i": "/səˈsteɪnəbli/",
+  "m": "một cách bền vững",
+  "e": "Farmers are encouraged to grow food more sustainably.",
+  "t": "Nông dân được khuyến khích sản xuất lương thực một cách bền vững hơn."
+ },
+ {
+  "w": "car-sharing",
+  "p": "n",
+  "i": "/ˈkɑːr ˌʃerɪŋ/",
+  "m": "việc đi chung xe",
+  "e": "Car-sharing schemes can reduce traffic and air pollution.",
+  "t": "Các chương trình đi chung xe có thể giảm ùn tắc và ô nhiễm không khí."
+ },
+ {
+  "w": "rising sea levels",
+  "p": "n",
+  "i": "/ˌraɪzɪŋ ˈsiː ˌlevəlz/",
+  "m": "mực nước biển dâng",
+  "e": "Rising sea levels threaten many coastal cities.",
+  "t": "Mực nước biển dâng đe dọa nhiều thành phố ven biển."
+ },
+ {
+  "w": "habitat destruction",
+  "p": "n",
+  "i": "/ˈhæbɪtæt dɪˌstrʌkʃən/",
+  "m": "sự phá hủy môi trường sống",
+  "e": "Habitat destruction is the main cause of species loss.",
+  "t": "Sự phá hủy môi trường sống là nguyên nhân chính khiến các loài biến mất."
+ },
+ {
+  "w": "environmental awareness",
+  "p": "n",
+  "i": "/ɪnˌvaɪrənˌmentəl əˈwernəs/",
+  "m": "ý thức bảo vệ môi trường",
+  "e": "Schools play a key role in raising environmental awareness.",
+  "t": "Trường học đóng vai trò then chốt trong việc nâng cao ý thức bảo vệ môi trường."
  }
 ]

@@ -204,5 +204,64 @@
     "m": "ảo"
    }
   ]
+ },
+ {
+  "title": "Dad's Account Has Been Hacked",
+  "vi": "Tài khoản của bố bị hack",
+  "type": "conversation",
+  "sp": [
+   {
+    "n": "Dad",
+    "g": "m"
+   },
+   {
+    "n": "Vy",
+    "g": "f"
+   }
+  ],
+  "text": "A: Vy, can you help me? I can't log in to my email, and my friends say they're getting strange messages from me. B: Oh no, Dad. It sounds like someone's [hacked] your account. Have you clicked on any odd links recently? A: Well, I got a [notification] from the bank yesterday asking me to confirm my password. B: That was a [scam]. Banks never ask for your password. A: I feel so stupid. What should I do now? B: First, we'll reset your password. Then I'll turn on two-step [verification], so you'll get a code on your phone every time you log in. A: Isn't that a bit of a [hassle]? B: A little, but it protects your [privacy]. You've got photos and bank details in there. A: Good point. Anything else? B: Never open [attachments] from people you don't know. And your laptop is badly [outdated]. You haven't installed an update for two years. A: Really? No wonder it's so slow. B: Don't worry. I'll sort it all out this weekend.",
+  "tr": "A: Vy ơi, con giúp bố với? Bố không đăng nhập được vào email, mà bạn bè bố bảo họ đang nhận được những tin nhắn lạ từ bố. B: Ôi không, bố ơi. Nghe như có người đã hack tài khoản của bố rồi. Gần đây bố có bấm vào đường link lạ nào không? A: À, hôm qua bố nhận được một thông báo từ ngân hàng yêu cầu xác nhận mật khẩu. B: Đó là trò lừa đảo đấy. Ngân hàng không bao giờ hỏi mật khẩu của mình. A: Bố thấy mình ngốc quá. Giờ bố phải làm gì? B: Trước tiên, mình sẽ đặt lại mật khẩu cho bố. Sau đó con sẽ bật xác minh hai bước, để mỗi lần đăng nhập bố sẽ nhận được một mã trên điện thoại. A: Như thế có hơi phiền phức không? B: Có một chút, nhưng nó bảo vệ sự riêng tư của bố. Trong đó có ảnh và thông tin ngân hàng của bố mà. A: Đúng thật. Còn gì nữa không con? B: Đừng bao giờ mở tệp đính kèm từ người lạ. Còn máy tính xách tay của bố thì lỗi thời lắm rồi. Hai năm nay bố chưa cài bản cập nhật nào. A: Thật à? Thảo nào nó chậm thế. B: Bố đừng lo. Cuối tuần này con sẽ xử lý hết cho.",
+  "g": [
+   {
+    "p": "v",
+    "i": "/hækt/",
+    "m": "xâm nhập trái phép, hack"
+   },
+   {
+    "p": "n",
+    "i": "/ˌnoʊtəfəˈkeɪʃən/",
+    "m": "thông báo"
+   },
+   {
+    "p": "n",
+    "i": "/skæm/",
+    "m": "trò lừa đảo"
+   },
+   {
+    "p": "n",
+    "i": "/ˌvɛrəfəˈkeɪʃən/",
+    "m": "sự xác minh"
+   },
+   {
+    "p": "n",
+    "i": "/ˈhæsəl/",
+    "m": "điều phiền phức"
+   },
+   {
+    "p": "n",
+    "i": "/ˈpraɪvəsi/",
+    "m": "sự riêng tư"
+   },
+   {
+    "p": "n",
+    "i": "/əˈtætʃmənts/",
+    "m": "tệp đính kèm"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌaʊtˈdeɪtɪd/",
+    "m": "lỗi thời"
+   }
+  ]
  }
 ]

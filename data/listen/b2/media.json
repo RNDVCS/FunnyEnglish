@@ -189,5 +189,64 @@
     "m": "việc đưa tin"
    }
   ]
+ },
+ {
+  "title": "How to Spot Fake News",
+  "vi": "Cách nhận biết tin giả",
+  "type": "interview",
+  "sp": [
+   {
+    "n": "Host",
+    "g": "m"
+   },
+   {
+    "n": "Claire Dang",
+    "g": "f"
+   }
+  ],
+  "text": "A: My guest today is Claire Dang, who checks viral stories for a living. Claire, how much of what we see online is actually [misleading]? B: More than you'd think. It's often a real photo with a false [caption], or a quote taken out of context. A: Why does false information spread so fast? B: Because it's emotional. A shocking [headline] makes people angry or scared, and they share it before they check. A: Are newspapers more reliable? B: Generally, yes. Serious papers have editors and correct their mistakes. But they can still be [biased], so it's good to compare several. A: What about [influencers]? Lots of young people get their news from them. B: Some are excellent, but others are paid by a [sponsor] and don't always say so. A: So how can listeners protect themselves? B: Slow down. Ask who wrote it and when. If a story appears on only one site, that's a [warning] sign. A: And if they've already shared something false? B: Delete it and tell your followers. Admitting a mistake actually builds [trust].",
+  "tr": "A: Khách mời hôm nay của tôi là Claire Đặng, người làm nghề kiểm chứng những câu chuyện lan truyền trên mạng. Claire, bao nhiêu phần những gì chúng ta thấy trên mạng thực sự gây hiểu lầm? B: Nhiều hơn bạn nghĩ. Thường đó là một bức ảnh thật với chú thích sai, hoặc một câu trích dẫn bị cắt khỏi ngữ cảnh. A: Vì sao thông tin sai lại lan nhanh như vậy? B: Vì nó đánh vào cảm xúc. Một tiêu đề gây sốc khiến người ta tức giận hoặc sợ hãi, và họ chia sẻ trước khi kiểm tra. A: Báo chí có đáng tin hơn không? B: Nhìn chung là có. Các tờ báo nghiêm túc có biên tập viên và đính chính sai sót của mình. Nhưng họ vẫn có thể thiên vị, nên tốt nhất là so sánh nhiều nguồn. A: Còn những người có ảnh hưởng trên mạng thì sao? Rất nhiều bạn trẻ đọc tin tức từ họ. B: Có người rất xuất sắc, nhưng có người được nhà tài trợ trả tiền mà không phải lúc nào cũng nói ra. A: Vậy thính giả có thể tự bảo vệ mình như thế nào? B: Hãy chậm lại. Hỏi xem ai viết và viết khi nào. Nếu một câu chuyện chỉ xuất hiện trên một trang, đó là dấu hiệu cảnh báo. A: Thế nếu họ lỡ chia sẻ điều gì sai rồi thì sao? B: Hãy xóa nó đi và nói với những người theo dõi mình. Thừa nhận sai lầm thực ra lại tạo dựng lòng tin.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/mɪsˈlidɪŋ/",
+    "m": "gây hiểu lầm"
+   },
+   {
+    "p": "n",
+    "i": "/ˈkæpʃən/",
+    "m": "chú thích ảnh"
+   },
+   {
+    "p": "n",
+    "i": "/ˈhɛdˌlaɪn/",
+    "m": "tiêu đề"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈbaɪəst/",
+    "m": "thiên vị"
+   },
+   {
+    "p": "n",
+    "i": "/ˈɪnfluənsɚz/",
+    "m": "người có ảnh hưởng"
+   },
+   {
+    "p": "n",
+    "i": "/ˈspɑnsɚ/",
+    "m": "nhà tài trợ"
+   },
+   {
+    "p": "n",
+    "i": "/ˈwɔrnɪŋ/",
+    "m": "cảnh báo"
+   },
+   {
+    "p": "n",
+    "i": "/trʌst/",
+    "m": "lòng tin"
+   }
+  ]
  }
 ]

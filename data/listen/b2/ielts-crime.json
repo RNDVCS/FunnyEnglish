@@ -145,5 +145,64 @@
     "m": "vụ trộm đột nhập"
    }
   ]
+ },
+ {
+  "title": "Joining Neighbourhood Watch",
+  "vi": "Tham gia nhóm Canh gác Khu phố",
+  "type": "enquiry",
+  "sp": [
+   {
+    "n": "Coordinator",
+    "g": "f"
+   },
+   {
+    "n": "Khanh",
+    "g": "m"
+   }
+  ],
+  "text": "A: Elmwood Neighbourhood Watch, Janet speaking. B: Hi. There have been several [burglaries] on my street recently, so I'd like to join the scheme. A: I'm sorry to hear that. Which street is it? B: Willow Crescent. A: Right, we've had reports from there. Membership is free, and you'll get a window [sticker] and a monthly newsletter. B: What do members actually do? A: We report anything [suspicious] to the police, and some members [patrol] the area in pairs on Friday evenings. B: I'd be happy to [volunteer] for that. Do you ever [confront] people? A: Never. We just watch and report. Our next meeting is on Wednesday at half past seven in the community hall. Oh, sorry, the hall's being repainted, so it'll be at the library on Park Road instead. B: Wednesday, half seven, at the library. Will anyone from the police be there? A: Yes, our local officer will give a short talk on crime [prevention]. B: Should I bring anything? A: Just some [identification], so we can register you. Can I take your name? B: It's Khanh Vo.",
+  "tr": "A: Nhóm Canh gác Khu phố Elmwood, Janet nghe đây. B: Chào chị. Gần đây có mấy vụ trộm đột nhập trên phố nhà tôi, nên tôi muốn tham gia chương trình. A: Tôi rất tiếc khi nghe điều đó. Phố nào vậy anh? B: Phố Willow Crescent. A: Vâng, chúng tôi đã nhận được báo cáo từ khu đó. Tham gia là miễn phí, và anh sẽ nhận được một miếng dán cửa sổ cùng bản tin hằng tháng. B: Các thành viên thực sự làm những gì ạ? A: Chúng tôi báo cho cảnh sát bất cứ điều gì đáng ngờ, và một số thành viên đi tuần quanh khu vực theo cặp vào các tối thứ Sáu. B: Tôi rất sẵn lòng tình nguyện làm việc đó. Các chị có bao giờ đối đầu trực tiếp với ai không? A: Không bao giờ. Chúng tôi chỉ quan sát và báo cáo. Cuộc họp tới của chúng tôi vào thứ Tư lúc bảy rưỡi tại hội trường cộng đồng. À, xin lỗi, hội trường đang được sơn lại, nên cuộc họp sẽ tổ chức ở thư viện trên đường Park thay vào đó. B: Thứ Tư, bảy rưỡi, ở thư viện. Có ai bên cảnh sát đến dự không chị? A: Có, cảnh sát khu vực sẽ có một bài nói ngắn về phòng chống tội phạm. B: Tôi có cần mang theo gì không? A: Chỉ cần giấy tờ tùy thân để chúng tôi đăng ký cho anh. Cho tôi xin tên anh? B: Tôi là Khánh Võ.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈbɝɡləriz/",
+    "m": "vụ trộm đột nhập"
+   },
+   {
+    "p": "n",
+    "i": "/ˈstɪkɚ/",
+    "m": "miếng dán"
+   },
+   {
+    "p": "adj",
+    "i": "/səˈspɪʃəs/",
+    "m": "đáng ngờ"
+   },
+   {
+    "p": "v",
+    "i": "/pəˈtroʊl/",
+    "m": "đi tuần tra"
+   },
+   {
+    "p": "v",
+    "i": "/ˌvɑlənˈtɪr/",
+    "m": "tình nguyện"
+   },
+   {
+    "p": "v",
+    "i": "/kənˈfrʌnt/",
+    "m": "đối đầu, chạm trán"
+   },
+   {
+    "p": "n",
+    "i": "/prɪˈvɛnʃən/",
+    "m": "sự phòng ngừa"
+   },
+   {
+    "p": "n",
+    "i": "/aɪˌdɛntəfəˈkeɪʃən/",
+    "m": "giấy tờ tùy thân"
+   }
+  ]
  }
 ]

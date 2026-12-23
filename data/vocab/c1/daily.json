@@ -478,5 +478,245 @@
   "m": "quản lý thời gian",
   "e": "Good time management makes busy days far less stressful.",
   "t": "Quản lý thời gian tốt giúp những ngày bận rộn bớt căng thẳng hơn nhiều."
+ },
+ {
+  "w": "rummage",
+  "p": "v",
+  "i": "/ˈrʌmɪdʒ/",
+  "m": "lục lọi, lục tìm",
+  "e": "She rummaged through her bag looking for her house keys.",
+  "t": "Cô ấy lục lọi túi xách để tìm chìa khóa nhà."
+ },
+ {
+  "w": "lethargic",
+  "p": "adj",
+  "i": "/ləˈθɑːrdʒɪk/",
+  "m": "uể oải, lờ đờ",
+  "e": "I always feel lethargic after a big lunch on Sundays.",
+  "t": "Tôi luôn cảm thấy uể oải sau bữa trưa thịnh soạn vào Chủ nhật."
+ },
+ {
+  "w": "inconvenience",
+  "p": "n",
+  "i": "/ˌɪnkənˈviːniəns/",
+  "m": "sự bất tiện",
+  "e": "The broken elevator caused great inconvenience for the residents.",
+  "t": "Thang máy hỏng gây ra nhiều bất tiện cho cư dân."
+ },
+ {
+  "w": "monotony",
+  "p": "n",
+  "i": "/məˈnɑːtəni/",
+  "m": "sự đơn điệu, nhàm chán",
+  "e": "A weekly dance class breaks the monotony of her routine.",
+  "t": "Một lớp học nhảy hằng tuần phá vỡ sự đơn điệu trong nếp sống của cô ấy."
+ },
+ {
+  "w": "twilight",
+  "p": "n",
+  "i": "/ˈtwaɪlaɪt/",
+  "m": "lúc chạng vạng",
+  "e": "We usually take the dog for a walk at twilight.",
+  "t": "Chúng tôi thường dắt chó đi dạo lúc chạng vạng."
+ },
+ {
+  "w": "whim",
+  "p": "n",
+  "i": "/wɪm/",
+  "m": "ý thích bất chợt",
+  "e": "On a whim, we skipped dinner and went to the beach.",
+  "t": "Chợt nảy ý, chúng tôi bỏ bữa tối và ra biển chơi."
+ },
+ {
+  "w": "weary",
+  "p": "adj",
+  "i": "/ˈwɪri/",
+  "m": "mệt mỏi, rã rời",
+  "e": "After a long day at the office, she felt weary and irritable.",
+  "t": "Sau một ngày dài ở văn phòng, cô ấy thấy mệt mỏi và dễ cáu."
+ },
+ {
+  "w": "slouch",
+  "p": "v",
+  "i": "/slaʊtʃ/",
+  "m": "ngồi khom lưng, ngồi gù",
+  "e": "Try not to slouch when you sit at your desk all day.",
+  "t": "Cố đừng ngồi gù lưng khi bạn ngồi bàn làm việc cả ngày."
+ },
+ {
+  "w": "grimy",
+  "p": "adj",
+  "i": "/ˈɡraɪmi/",
+  "m": "cáu bẩn, bám đầy bụi bẩn",
+  "e": "The kitchen windows were grimy after months without cleaning.",
+  "t": "Cửa sổ nhà bếp bám đầy bụi bẩn sau nhiều tháng không lau chùi."
+ },
+ {
+  "w": "smudge",
+  "p": "v",
+  "i": "/smʌdʒ/",
+  "m": "làm nhòe, làm lem",
+  "e": "The rain smudged the ink on my shopping list.",
+  "t": "Mưa làm nhòe mực trên danh sách mua sắm của tôi."
+ },
+ {
+  "w": "respite",
+  "p": "n",
+  "i": "/ˈrespɪt/",
+  "m": "khoảng nghỉ, sự tạm nghỉ",
+  "e": "A quiet coffee break offers a brief respite from the busy morning.",
+  "t": "Một lúc uống cà phê yên tĩnh mang lại khoảng nghỉ ngắn giữa buổi sáng bận rộn."
+ },
+ {
+  "w": "amble",
+  "p": "v",
+  "i": "/ˈæmbəl/",
+  "m": "đi thong thả, dạo bước",
+  "e": "We ambled along the river after breakfast, chatting about nothing.",
+  "t": "Chúng tôi thong thả dạo dọc bờ sông sau bữa sáng, trò chuyện vu vơ."
+ },
+ {
+  "w": "last-minute",
+  "p": "adj",
+  "i": "/ˌlæstˈmɪnɪt/",
+  "m": "vào phút chót",
+  "e": "She made a few last-minute changes to her morning schedule.",
+  "t": "Cô ấy thay đổi vài thứ vào phút chót trong lịch buổi sáng."
+ },
+ {
+  "w": "round-the-clock",
+  "p": "adj",
+  "i": "/ˌraʊnd ðə ˈklɑːk/",
+  "m": "suốt ngày đêm, 24/24",
+  "e": "The convenience store near our house provides round-the-clock service.",
+  "t": "Cửa hàng tiện lợi gần nhà chúng tôi phục vụ suốt ngày đêm."
+ },
+ {
+  "w": "orderly",
+  "p": "adj",
+  "i": "/ˈɔːrdərli/",
+  "m": "ngăn nắp, trật tự",
+  "e": "She keeps her desk neat and her daily life orderly.",
+  "t": "Cô ấy giữ bàn làm việc gọn gàng và cuộc sống hằng ngày ngăn nắp."
+ },
+ {
+  "w": "sloppy",
+  "p": "adj",
+  "i": "/ˈslɑːpi/",
+  "m": "cẩu thả, luộm thuộm",
+  "e": "When I rush, my handwriting becomes sloppy and hard to read.",
+  "t": "Khi tôi vội, chữ viết của tôi trở nên cẩu thả và khó đọc."
+ },
+ {
+  "w": "wring",
+  "p": "v",
+  "i": "/rɪŋ/",
+  "m": "vắt (cho ráo nước)",
+  "e": "Wring out the wet towels before you hang them up.",
+  "t": "Hãy vắt khô những chiếc khăn ướt trước khi phơi lên."
+ },
+ {
+  "w": "scour",
+  "p": "v",
+  "i": "/skaʊr/",
+  "m": "cọ rửa thật kỹ",
+  "e": "It took me an hour to scour the burnt pan clean.",
+  "t": "Tôi mất một tiếng để cọ sạch cái chảo bị cháy."
+ },
+ {
+  "w": "crumple",
+  "p": "v",
+  "i": "/ˈkrʌmpəl/",
+  "m": "vò nhàu",
+  "e": "He crumpled the receipt and threw it in the trash.",
+  "t": "Anh ấy vò nhàu tờ hóa đơn và ném vào thùng rác."
+ },
+ {
+  "w": "fumble",
+  "p": "v",
+  "i": "/ˈfʌmbəl/",
+  "m": "lóng ngóng lần tìm",
+  "e": "I fumbled for the light switch in the dark hallway.",
+  "t": "Tôi lóng ngóng lần tìm công tắc đèn trong hành lang tối."
+ },
+ {
+  "w": "restful",
+  "p": "adj",
+  "i": "/ˈrestfəl/",
+  "m": "thư thái, yên tĩnh",
+  "e": "We spent a restful weekend at home reading and gardening.",
+  "t": "Chúng tôi có một cuối tuần thư thái ở nhà, đọc sách và làm vườn."
+ },
+ {
+  "w": "jumble",
+  "p": "n",
+  "i": "/ˈdʒʌmbəl/",
+  "m": "mớ hỗn độn",
+  "e": "The drawer was a jumble of cables, pens and old batteries.",
+  "t": "Ngăn kéo là một mớ hỗn độn dây cáp, bút và pin cũ."
+ },
+ {
+  "w": "toss and turn",
+  "p": "phr",
+  "i": "/ˌtɑːs ən ˈtɝːn/",
+  "m": "trằn trọc (khó ngủ)",
+  "e": "Worries about work made me toss and turn all night.",
+  "t": "Những lo lắng về công việc khiến tôi trằn trọc cả đêm."
+ },
+ {
+  "w": "couch potato",
+  "p": "n",
+  "i": "/ˈkaʊtʃ pəˌteɪtoʊ/",
+  "m": "người lười, chỉ ngồi xem TV",
+  "e": "My brother turned into a couch potato during the long holidays.",
+  "t": "Em trai tôi thành kẻ lười biếng chỉ ngồi xem TV suốt kỳ nghỉ dài."
+ },
+ {
+  "w": "keep track of",
+  "p": "phr",
+  "i": "/ˌkiːp ˈtræk əv/",
+  "m": "theo dõi, nắm được",
+  "e": "I use a planner to keep track of my appointments.",
+  "t": "Tôi dùng sổ kế hoạch để theo dõi các cuộc hẹn của mình."
+ },
+ {
+  "w": "catch up on",
+  "p": "phr",
+  "i": "/ˌkætʃ ˈʌp ɑːn/",
+  "m": "bù lại (việc còn thiếu)",
+  "e": "I plan to catch up on sleep this weekend.",
+  "t": "Tôi định ngủ bù vào cuối tuần này."
+ },
+ {
+  "w": "zone out",
+  "p": "phr",
+  "i": "/ˌzoʊn ˈaʊt/",
+  "m": "lơ đãng, thả hồn đi đâu",
+  "e": "I tend to zone out when I wash the dishes.",
+  "t": "Tôi hay thả hồn đi đâu mất khi rửa bát."
+ },
+ {
+  "w": "turn in",
+  "p": "phr",
+  "i": "/ˌtɝːn ˈɪn/",
+  "m": "đi ngủ",
+  "e": "It is getting late, so I think I will turn in.",
+  "t": "Đã muộn rồi, nên tôi nghĩ mình sẽ đi ngủ đây."
+ },
+ {
+  "w": "power nap",
+  "p": "n",
+  "i": "/ˈpaʊər ˌnæp/",
+  "m": "giấc ngủ ngắn lấy sức",
+  "e": "A quick power nap after lunch helps me stay alert.",
+  "t": "Một giấc ngủ ngắn sau bữa trưa giúp tôi tỉnh táo."
+ },
+ {
+  "w": "nod off",
+  "p": "phr",
+  "i": "/ˌnɑːd ˈɔːf/",
+  "m": "ngủ gật",
+  "e": "Grandpa often nods off in his armchair after dinner.",
+  "t": "Ông thường ngủ gật trên ghế bành sau bữa tối."
  }
 ]

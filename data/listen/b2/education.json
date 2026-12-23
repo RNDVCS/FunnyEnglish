@@ -194,5 +194,64 @@
     "m": "kỷ luật"
    }
   ]
+ },
+ {
+  "title": "Asking for More Time",
+  "vi": "Xin thêm thời gian làm luận văn",
+  "type": "conversation",
+  "sp": [
+   {
+    "n": "Tutor",
+    "g": "m"
+   },
+   {
+    "n": "Ngoc",
+    "g": "f"
+   }
+  ],
+  "text": "A: Come in, Ngoc. You wanted to talk about your [thesis]? B: Yes. I'm afraid I've [fallen] behind. Collecting the data took much longer than I expected. A: I see. How much have you written so far? B: I've got a rough [draft] of the first two chapters, but the analysis isn't finished. A: The deadline is the end of May. Do you think you can [submit] it on time? B: Honestly, I'm not sure. I've been working part-time to pay my [tuition], so I don't have many free evenings. A: That's understandable. You could apply for an extension. The department usually gives up to four weeks. B: Really? That would make a huge difference. A: Just fill in the form and explain your situation. I'll add a note to support it. I'd also suggest joining the writing [workshop] on Thursdays. It's [optional], but students find it really useful. B: I'll sign up today. Could we meet again in two weeks? A: Of course. Send me an [outline] of the analysis chapter before then.",
+  "tr": "A: Mời em vào, Ngọc. Em muốn nói chuyện về luận văn phải không? B: Vâng ạ. Em e là em đã bị chậm tiến độ. Việc thu thập dữ liệu mất nhiều thời gian hơn em dự tính rất nhiều. A: Thầy hiểu rồi. Đến giờ em viết được bao nhiêu rồi? B: Em đã có bản nháp sơ bộ của hai chương đầu, nhưng phần phân tích thì chưa xong. A: Hạn nộp là cuối tháng Năm. Em nghĩ mình có nộp kịp không? B: Thật lòng thì em không chắc. Em đang đi làm thêm để trả học phí, nên không có nhiều buổi tối rảnh. A: Điều đó cũng dễ hiểu. Em có thể xin gia hạn. Khoa thường cho gia hạn tối đa bốn tuần. B: Thật ạ? Như thế sẽ giúp em rất nhiều. A: Em chỉ cần điền đơn và trình bày hoàn cảnh của mình. Thầy sẽ viết thêm một ghi chú để ủng hộ. Thầy cũng khuyên em tham gia buổi hội thảo kỹ năng viết vào các ngày thứ Năm. Buổi đó không bắt buộc, nhưng sinh viên thấy rất hữu ích. B: Em sẽ đăng ký ngay hôm nay. Hai tuần nữa chúng ta gặp lại được không ạ? A: Tất nhiên rồi. Trước đó em gửi thầy dàn ý của chương phân tích nhé.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈθisɪs/",
+    "m": "luận văn"
+   },
+   {
+    "p": "v",
+    "i": "/ˈfɔlən/",
+    "m": "(fall behind) bị chậm, tụt lại"
+   },
+   {
+    "p": "n",
+    "i": "/dræft/",
+    "m": "bản nháp"
+   },
+   {
+    "p": "v",
+    "i": "/səbˈmɪt/",
+    "m": "nộp"
+   },
+   {
+    "p": "n",
+    "i": "/tuˈɪʃən/",
+    "m": "học phí"
+   },
+   {
+    "p": "n",
+    "i": "/ˈwɝkˌʃɑp/",
+    "m": "buổi hội thảo thực hành"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈɑpʃənəl/",
+    "m": "không bắt buộc"
+   },
+   {
+    "p": "n",
+    "i": "/ˈaʊtˌlaɪn/",
+    "m": "dàn ý"
+   }
+  ]
  }
 ]

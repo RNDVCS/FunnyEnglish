@@ -318,5 +318,85 @@
   "m": "xét nghiệm di truyền",
   "e": "Genetic testing can reveal the risk of some diseases.",
   "t": "Xét nghiệm di truyền có thể cho biết nguy cơ mắc một số bệnh."
+ },
+ {
+  "w": "colonization",
+  "p": "n",
+  "i": "/ˌkɑːlənəˈzeɪʃən/",
+  "m": "sự khai phá định cư (hành tinh khác)",
+  "e": "Some scientists believe the colonization of Mars is possible this century.",
+  "t": "Một số nhà khoa học tin rằng việc định cư trên sao Hỏa là khả thi trong thế kỷ này."
+ },
+ {
+  "w": "far-fetched",
+  "p": "adj",
+  "i": "/ˌfɑːr ˈfetʃt/",
+  "m": "viển vông, khó tin",
+  "e": "Ideas that once seemed far-fetched, like video calls, are now normal.",
+  "t": "Những ý tưởng từng có vẻ viển vông, như gọi video, nay đã trở nên bình thường."
+ },
+ {
+  "w": "rational",
+  "p": "adj",
+  "i": "/ˈræʃənəl/",
+  "m": "hợp lý, lý trí",
+  "e": "Science teaches us to make rational decisions based on evidence.",
+  "t": "Khoa học dạy chúng ta đưa ra quyết định hợp lý dựa trên bằng chứng."
+ },
+ {
+  "w": "superstition",
+  "p": "n",
+  "i": "/ˌsuːpərˈstɪʃən/",
+  "m": "sự mê tín",
+  "e": "Education helps people replace superstition with scientific knowledge.",
+  "t": "Giáo dục giúp con người thay thế mê tín bằng kiến thức khoa học."
+ },
+ {
+  "w": "gene-edited",
+  "p": "adj",
+  "i": "/ˈdʒiːn ˌedɪtɪd/",
+  "m": "được chỉnh sửa gen",
+  "e": "Gene-edited crops could help feed a growing world population.",
+  "t": "Cây trồng được chỉnh sửa gen có thể giúp nuôi sống dân số thế giới ngày càng tăng."
+ },
+ {
+  "w": "scientific breakthrough",
+  "p": "n",
+  "i": "/ˌsaɪənˌtɪfɪk ˈbreɪkθruː/",
+  "m": "bước đột phá khoa học",
+  "e": "The vaccine was hailed as a major scientific breakthrough.",
+  "t": "Vắc-xin được ca ngợi là một bước đột phá khoa học lớn."
+ },
+ {
+  "w": "stem cell research",
+  "p": "n",
+  "i": "/ˈstem sel rɪˌsɜːrtʃ/",
+  "m": "nghiên cứu tế bào gốc",
+  "e": "Stem cell research may one day cure serious diseases.",
+  "t": "Nghiên cứu tế bào gốc một ngày nào đó có thể chữa được những căn bệnh nghiêm trọng."
+ },
+ {
+  "w": "lab-grown meat",
+  "p": "n",
+  "i": "/ˌlæb ɡroʊn ˈmiːt/",
+  "m": "thịt nuôi cấy trong phòng thí nghiệm",
+  "e": "Lab-grown meat could reduce the need for animal farming.",
+  "t": "Thịt nuôi cấy trong phòng thí nghiệm có thể giảm nhu cầu chăn nuôi."
+ },
+ {
+  "w": "research and development",
+  "p": "n",
+  "i": "/rɪˌsɜːrtʃ ənd dɪˈveləpmənt/",
+  "m": "nghiên cứu và phát triển",
+  "e": "Successful companies invest heavily in research and development.",
+  "t": "Các công ty thành công đầu tư mạnh vào nghiên cứu và phát triển."
+ },
+ {
+  "w": "pharmaceutical company",
+  "p": "n",
+  "i": "/ˌfɑːrməˈsuːtɪkəl ˌkʌmpəni/",
+  "m": "công ty dược phẩm",
+  "e": "A pharmaceutical company may charge high prices for new medicines.",
+  "t": "Một công ty dược phẩm có thể đặt giá cao cho các loại thuốc mới."
  }
 ]

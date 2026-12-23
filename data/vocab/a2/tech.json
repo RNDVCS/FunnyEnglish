@@ -310,5 +310,45 @@
   "m": "trò chơi máy tính",
   "e": "My brother plays computer games after school.",
   "t": "Em trai tôi chơi trò chơi máy tính sau giờ học."
+ },
+ {
+  "w": "surf",
+  "p": "v",
+  "i": "/sɝːf/",
+  "m": "lướt (mạng)",
+  "e": "I like to surf the internet after dinner.",
+  "t": "Tôi thích lướt mạng sau bữa tối."
+ },
+ {
+  "w": "earphone",
+  "p": "n",
+  "i": "/ˈɪrˌfoʊn/",
+  "m": "tai nghe (nhét tai)",
+  "e": "I lost one earphone on the bus.",
+  "t": "Tôi làm mất một bên tai nghe trên xe buýt."
+ },
+ {
+  "w": "landline",
+  "p": "n",
+  "i": "/ˈlændˌlaɪn/",
+  "m": "điện thoại bàn",
+  "e": "Call me on the landline at home.",
+  "t": "Hãy gọi cho tôi bằng điện thoại bàn ở nhà."
+ },
+ {
+  "w": "spellcheck",
+  "p": "n",
+  "i": "/ˈspɛlˌtʃɛk/",
+  "m": "công cụ kiểm tra chính tả",
+  "e": "Use the spellcheck before you send it.",
+  "t": "Hãy dùng công cụ kiểm tra chính tả trước khi gửi."
+ },
+ {
+  "w": "widescreen",
+  "p": "adj",
+  "i": "/ˈwaɪdˌskriːn/",
+  "m": "(có) màn hình rộng",
+  "e": "We watched the film on a widescreen television.",
+  "t": "Chúng tôi xem phim trên chiếc tivi màn hình rộng."
  }
 ]

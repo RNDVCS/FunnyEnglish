@@ -135,5 +135,69 @@
     "m": "truyền cảm hứng"
    }
   ]
+ },
+ {
+  "title": "Is Lab-Grown Meat Really Greener?",
+  "vi": "Thịt nuôi cấy có thực sự xanh hơn?",
+  "type": "discussion",
+  "sp": [
+   {
+    "n": "Duy",
+    "g": "m"
+   },
+   {
+    "n": "Isabel",
+    "g": "f"
+   }
+  ],
+  "text": "A: Isabel, I've found loads of articles for our presentation on lab-grown meat. Most of them say it's a total [game-changer] for the environment. B: Where are they from, though? A lot of the coverage I've seen is basically press releases from start-ups trying to attract [investors]. A: Hmm, true. A few are from tech magazines. Not exactly [peer-reviewed]. B: Exactly. I found a university study suggesting the energy needed to grow the cells could make it worse for the climate than some [conventional] farming. A: Really? That seems to [contradict] everything else I've read. B: It depends on the assumptions. If the labs run on renewable energy, the picture improves dramatically. A: So the honest answer is that it's still uncertain? B: I think so. The technology's promising, but scaling it up remains [unproven]. A: Then maybe our presentation should focus on that [uncertainty], rather than taking sides. B: Agreed. We could compare the optimistic and [cautious] predictions and explain why they differ. A: And we should definitely mention the ethical [dimension]. Some argue it's more humane because no animals are slaughtered. B: Good idea. Let's divide it up this evening.",
+  "tr": "A: Isabel, tớ tìm được cả đống bài báo cho bài thuyết trình về thịt nuôi cấy trong phòng thí nghiệm. Hầu hết đều nói nó là một bước ngoặt hoàn toàn cho môi trường. B: Nhưng chúng từ đâu ra? Nhiều bài tớ thấy về cơ bản là thông cáo báo chí của các công ty khởi nghiệp đang cố thu hút nhà đầu tư. A: Ừm, đúng thật. Vài bài là từ các tạp chí công nghệ. Không hẳn là đã được bình duyệt. B: Chính xác. Tớ tìm được một nghiên cứu của một trường đại học cho thấy năng lượng cần để nuôi tế bào có thể khiến nó hại cho khí hậu hơn cả một số kiểu chăn nuôi truyền thống. A: Thật sao? Điều đó có vẻ mâu thuẫn với mọi thứ tớ đã đọc. B: Nó phụ thuộc vào các giả định. Nếu phòng thí nghiệm chạy bằng năng lượng tái tạo, bức tranh sẽ tốt lên đáng kể. A: Vậy câu trả lời trung thực là vẫn chưa chắc chắn? B: Tớ nghĩ vậy. Công nghệ này đầy hứa hẹn, nhưng việc mở rộng quy mô vẫn chưa được chứng minh. A: Vậy có lẽ bài thuyết trình của mình nên tập trung vào sự không chắc chắn đó, thay vì chọn phe. B: Đồng ý. Mình có thể so sánh các dự đoán lạc quan và thận trọng, rồi giải thích vì sao chúng khác nhau. A: Và chắc chắn mình nên nhắc đến khía cạnh đạo đức. Một số người cho rằng nó nhân đạo hơn vì không có con vật nào bị giết mổ. B: Ý hay. Tối nay mình chia việc nhé.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈɡeɪmˌtʃeɪndʒər/",
+    "m": "bước ngoặt, nhân tố thay đổi cuộc chơi"
+   },
+   {
+    "p": "n",
+    "i": "/ɪnˈvɛstərz/",
+    "m": "nhà đầu tư"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌpɪrrɪˈvjud/",
+    "m": "đã được bình duyệt"
+   },
+   {
+    "p": "adj",
+    "i": "/kənˈvɛnʃənəl/",
+    "m": "truyền thống, thông thường"
+   },
+   {
+    "p": "v",
+    "i": "/ˌkɑntrəˈdɪkt/",
+    "m": "mâu thuẫn với"
+   },
+   {
+    "p": "adj",
+    "i": "/ʌnˈpruvən/",
+    "m": "chưa được chứng minh"
+   },
+   {
+    "p": "n",
+    "i": "/ʌnˈsɝtənti/",
+    "m": "sự không chắc chắn"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈkɔʃəs/",
+    "m": "thận trọng"
+   },
+   {
+    "p": "n",
+    "i": "/dɪˈmɛnʃən/",
+    "m": "khía cạnh"
+   }
+  ]
  }
 ]

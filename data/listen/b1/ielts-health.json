@@ -130,5 +130,59 @@
     "m": "dinh dưỡng"
    }
   ]
+ },
+ {
+  "title": "Registering at a Health Clinic",
+  "vi": "Đăng ký khám ở phòng khám",
+  "type": "enquiry",
+  "sp": [
+   {
+    "n": "Receptionist",
+    "g": "f"
+   },
+   {
+    "n": "Oliver",
+    "g": "m"
+   }
+  ],
+  "text": "A: Good morning, Parkside Health Clinic. How can I help? B: Hi, I've just moved to the area and I'd like to [register] with a doctor. A: No problem. Can I have your full name? B: Oliver Grant. A: And your new address? B: Fifteen Hill Street. A: Thanks. Do you have any allergies? B: Yes, I'm [allergic] to nuts. A: And are you taking any [medication] at the moment? B: No, nothing. A: All new patients have a free health [check] with our nurse. She'll measure your blood [pressure] and weight. Is Wednesday at ten OK? B: I'm afraid I work during the day. Is there anything in the [evening]? A: Yes, Thursday at half past five. B: Perfect. Do I need to bring anything? A: Just some photo ID, and please arrive ten minutes [early] to fill in a form. B: Great. Thanks very much.",
+  "tr": "A: Chào buổi sáng, Phòng khám Parkside xin nghe. Tôi có thể giúp gì ạ? B: Chào chị, tôi vừa chuyển đến khu này và muốn đăng ký khám với một bác sĩ. A: Không vấn đề gì. Cho tôi xin họ tên đầy đủ của anh? B: Oliver Grant. A: Còn địa chỉ mới của anh? B: Số mười lăm phố Hill. A: Cảm ơn anh. Anh có bị dị ứng gì không? B: Có, tôi bị dị ứng với các loại hạt. A: Hiện tại anh có đang dùng thuốc gì không? B: Không, không có gì. A: Tất cả bệnh nhân mới đều được khám sức khỏe miễn phí với y tá. Cô ấy sẽ đo huyết áp và cân nặng cho anh. Thứ Tư lúc mười giờ có được không ạ? B: Tiếc là ban ngày tôi đi làm. Có lịch nào vào buổi tối không chị? A: Có, thứ Năm lúc năm giờ rưỡi. B: Tuyệt. Tôi có cần mang gì không? A: Chỉ cần giấy tờ tùy thân có ảnh, và anh vui lòng đến sớm mười phút để điền vào mẫu đơn. B: Tốt quá. Cảm ơn chị nhiều.",
+  "g": [
+   {
+    "p": "v",
+    "i": "/ˈrɛdʒɪstər/",
+    "m": "đăng ký"
+   },
+   {
+    "p": "adj",
+    "i": "/əˈlɝdʒɪk/",
+    "m": "bị dị ứng"
+   },
+   {
+    "p": "n",
+    "i": "/ˌmɛdɪˈkeɪʃən/",
+    "m": "thuốc men"
+   },
+   {
+    "p": "n",
+    "i": "/tʃɛk/",
+    "m": "sự kiểm tra (health check)"
+   },
+   {
+    "p": "n",
+    "i": "/ˈprɛʃər/",
+    "m": "huyết áp (blood pressure)"
+   },
+   {
+    "p": "n",
+    "i": "/ˈivnɪŋ/",
+    "m": "buổi tối"
+   },
+   {
+    "p": "adv",
+    "i": "/ˈɝli/",
+    "m": "sớm"
+   }
+  ]
  }
 ]

@@ -318,5 +318,85 @@
   "m": "cha mẹ nuôi tạm thời",
   "e": "Foster parents give a safe home to children in need.",
   "t": "Cha mẹ nuôi tạm thời mang lại một mái ấm an toàn cho những đứa trẻ khó khăn."
+ },
+ {
+  "w": "indulgent",
+  "p": "adj",
+  "i": "/ɪnˈdʌldʒənt/",
+  "m": "nuông chiều",
+  "e": "Indulgent parents rarely say no to their children.",
+  "t": "Những cha mẹ nuông chiều hiếm khi nói không với con cái."
+ },
+ {
+  "w": "neglectful",
+  "p": "adj",
+  "i": "/nɪˈɡlektfəl/",
+  "m": "thờ ơ, bỏ bê",
+  "e": "Neglectful parents may not notice when their children are unhappy.",
+  "t": "Những cha mẹ thờ ơ có thể không nhận ra khi con mình không vui."
+ },
+ {
+  "w": "separated",
+  "p": "adj",
+  "i": "/ˈsepəreɪtɪd/",
+  "m": "ly thân",
+  "e": "Her parents are separated but still share the childcare.",
+  "t": "Bố mẹ cô ấy đã ly thân nhưng vẫn cùng nhau chăm sóc con."
+ },
+ {
+  "w": "disobedient",
+  "p": "adj",
+  "i": "/ˌdɪsəˈbiːdiənt/",
+  "m": "không vâng lời",
+  "e": "Disobedient children often need clear rules and consistent discipline.",
+  "t": "Trẻ không vâng lời thường cần những quy tắc rõ ràng và kỷ luật nhất quán."
+ },
+ {
+  "w": "family-friendly",
+  "p": "adj",
+  "i": "/ˌfæməli ˈfrendli/",
+  "m": "thân thiện với gia đình",
+  "e": "More companies are introducing family-friendly policies for working parents.",
+  "t": "Ngày càng nhiều công ty áp dụng chính sách thân thiện với gia đình cho cha mẹ đi làm."
+ },
+ {
+  "w": "family-run",
+  "p": "adj",
+  "i": "/ˌfæməli ˈrʌn/",
+  "m": "do gia đình điều hành",
+  "e": "The restaurant has been a family-run business for three generations.",
+  "t": "Nhà hàng là doanh nghiệp do gia đình điều hành qua ba thế hệ."
+ },
+ {
+  "w": "arranged marriage",
+  "p": "n",
+  "i": "/əˌreɪndʒd ˈmærɪdʒ/",
+  "m": "hôn nhân sắp đặt",
+  "e": "Arranged marriage is still common in some cultures.",
+  "t": "Hôn nhân sắp đặt vẫn còn phổ biến ở một số nền văn hóa."
+ },
+ {
+  "w": "single-parent family",
+  "p": "n",
+  "i": "/ˌsɪŋɡəl ˌperənt ˈfæməli/",
+  "m": "gia đình đơn thân",
+  "e": "Growing up in a single-parent family can be financially difficult.",
+  "t": "Lớn lên trong gia đình đơn thân có thể gặp khó khăn về tài chính."
+ },
+ {
+  "w": "parental supervision",
+  "p": "n",
+  "i": "/pəˌrentəl ˌsuːpərˈvɪʒən/",
+  "m": "sự giám sát của cha mẹ",
+  "e": "Young children should not use the internet without parental supervision.",
+  "t": "Trẻ nhỏ không nên dùng internet khi không có sự giám sát của cha mẹ."
+ },
+ {
+  "w": "emotional support",
+  "p": "n",
+  "i": "/ɪˌmoʊʃənəl səˈpɔːrt/",
+  "m": "sự hỗ trợ tinh thần",
+  "e": "Grandparents often provide emotional support to working families.",
+  "t": "Ông bà thường hỗ trợ tinh thần cho các gia đình có cha mẹ đi làm."
  }
 ]

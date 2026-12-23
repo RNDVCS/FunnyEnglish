@@ -135,5 +135,69 @@
     "m": "ý kiến"
    }
   ]
+ },
+ {
+  "title": "Signing Up for City Bike Share",
+  "vi": "Đăng ký xe đạp công cộng của thành phố",
+  "type": "enquiry",
+  "sp": [
+   {
+    "n": "Customer Service",
+    "g": "m"
+   },
+   {
+    "n": "Rachel",
+    "g": "f"
+   }
+  ],
+  "text": "A: Good morning, City Bike Share. How can I help? B: Hi, I'd like to join your scheme. I'm tired of sitting in [traffic] every morning. A: You're not alone. Lots of [commuters] are switching to bikes. Would you like a monthly or a yearly [membership]? B: What's the [difference] in price? A: Monthly is fifteen dollars, and yearly is a hundred and twenty, so it's much [cheaper]. B: I'll take the yearly one, then. Where can I [collect] a bike? A: There are about two hundred bike stations, mostly near bus stops and [subway] entrances. B: I live on Elm Avenue. Is there one nearby? A: Yes, opposite the public library. B: Perfect. Is a [helmet] required? A: Not by law, but we strongly recommend one. Can I have your name and email, please? B: Rachel Moore, rachel at fastmail dot com. A: Thanks, Rachel. Your [card] will arrive in about three days.",
+  "tr": "A: Chào buổi sáng, City Bike Share xin nghe. Tôi có thể giúp gì ạ? B: Chào anh, tôi muốn tham gia chương trình của các anh. Tôi chán cảnh ngồi kẹt xe mỗi sáng rồi. A: Chị không phải người duy nhất đâu. Rất nhiều người đi làm đang chuyển sang đi xe đạp. Chị muốn gói thành viên theo tháng hay theo năm? B: Giá khác nhau thế nào ạ? A: Gói tháng là mười lăm đô, gói năm là một trăm hai mươi đô, nên rẻ hơn nhiều. B: Vậy tôi lấy gói năm. Tôi lấy xe ở đâu ạ? A: Có khoảng hai trăm trạm xe đạp, phần lớn ở gần trạm xe buýt và lối vào tàu điện ngầm. B: Tôi sống ở đại lộ Elm. Gần đó có trạm nào không? A: Có, đối diện thư viện công cộng. B: Tuyệt quá. Có bắt buộc đội mũ bảo hiểm không ạ? A: Luật không bắt buộc, nhưng chúng tôi rất khuyến khích chị đội. Cho tôi xin tên và email của chị? B: Rachel Moore, rachel a còng fastmail chấm com. A: Cảm ơn chị Rachel. Thẻ của chị sẽ đến trong khoảng ba ngày.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈtræfɪk/",
+    "m": "dòng xe cộ, giao thông"
+   },
+   {
+    "p": "n",
+    "i": "/kəˈmjutərz/",
+    "m": "người đi làm hằng ngày"
+   },
+   {
+    "p": "n",
+    "i": "/ˈmɛmbərˌʃɪp/",
+    "m": "tư cách thành viên"
+   },
+   {
+    "p": "n",
+    "i": "/ˈdɪfərəns/",
+    "m": "sự khác biệt"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈtʃipər/",
+    "m": "rẻ hơn"
+   },
+   {
+    "p": "v",
+    "i": "/kəˈlɛkt/",
+    "m": "lấy, nhận"
+   },
+   {
+    "p": "n",
+    "i": "/ˈsʌbˌweɪ/",
+    "m": "tàu điện ngầm"
+   },
+   {
+    "p": "n",
+    "i": "/ˈhɛlmɪt/",
+    "m": "mũ bảo hiểm"
+   },
+   {
+    "p": "n",
+    "i": "/kɑrd/",
+    "m": "thẻ"
+   }
+  ]
  }
 ]

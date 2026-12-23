@@ -130,5 +130,73 @@
     "m": "hồi sinh, làm sống lại"
    }
   ]
+ },
+ {
+  "title": "Discussion: Who Benefits from Regeneration?",
+  "vi": "Thảo luận: Ai được lợi từ tái thiết đô thị?",
+  "type": "discussion",
+  "sp": [
+   {
+    "n": "Tutor",
+    "g": "f"
+   },
+   {
+    "n": "Marco",
+    "g": "m"
+   },
+   {
+    "n": "Linh",
+    "g": "f"
+   }
+  ],
+  "text": "A: So, your group chose the waterfront regeneration scheme. What have you found so far? B: On paper it's a success story. A [derelict] dockland turned into apartments, offices and a park, and the council's report is glowing. C: Which is precisely why we're treating it with caution. The report was commissioned by the developers, so it's hardly [disinterested]. A: Good instinct. Have you found any independent data? C: Some. Census figures suggest that many long-standing residents were [priced] out within five years, which the report barely mentions. B: Though to be fair, rents were rising across the whole city, so it's hard to [isolate] the scheme's effect. A: That's a [sophisticated] point, Marco. How might you address it? B: We could compare it with a similar district that wasn't [redeveloped], as a sort of natural control group. C: And we could supplement the numbers with interviews. Displacement statistics don't capture the loss of community, the sense of [anomie] people describe. A: Excellent. Just be careful that your interviewees aren't a self-selected group of the most [aggrieved] residents. B: Fair point. We'll try to recruit a [representative] sample through local schools and clinics.",
+  "tr": "A: Vậy là nhóm các em chọn dự án tái thiết khu bờ sông. Đến giờ các em đã tìm ra những gì? B: Trên giấy tờ thì đó là một câu chuyện thành công. Một khu bến cảng bỏ hoang được biến thành căn hộ, văn phòng và công viên, và báo cáo của chính quyền địa phương thì toàn lời khen. C: Đó chính là lý do bọn em xem xét nó một cách thận trọng. Báo cáo do chính các nhà phát triển đặt hàng, nên khó mà khách quan. A: Trực giác tốt đấy. Các em đã tìm được dữ liệu độc lập nào chưa? C: Có một ít ạ. Số liệu điều tra dân số cho thấy nhiều cư dân lâu năm đã bị giá cả đẩy ra khỏi khu vực trong vòng năm năm, điều mà báo cáo gần như không nhắc đến. B: Dù công bằng mà nói, giá thuê nhà đã tăng trên toàn thành phố, nên rất khó tách riêng tác động của dự án. A: Đó là một nhận xét sâu sắc, Marco. Em có thể giải quyết vấn đề đó thế nào? B: Bọn em có thể so sánh nó với một khu vực tương tự không được tái phát triển, giống như một nhóm đối chứng tự nhiên. C: Và bọn em có thể bổ sung số liệu bằng các cuộc phỏng vấn. Thống kê về việc di dời không phản ánh được sự mất mát cộng đồng, cái cảm giác mất gắn kết mà người dân mô tả. A: Rất tốt. Chỉ cần cẩn thận để những người được phỏng vấn không phải là một nhóm tự chọn gồm những cư dân bất bình nhất. B: Đúng ạ. Bọn em sẽ cố tuyển một mẫu mang tính đại diện thông qua các trường học và phòng khám địa phương.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˈdɛrəlɪkt/",
+    "m": "bỏ hoang, đổ nát"
+   },
+   {
+    "p": "adj",
+    "i": "/dɪsˈɪntrəstɪd/",
+    "m": "khách quan, không vụ lợi"
+   },
+   {
+    "p": "v",
+    "i": "/praɪst/",
+    "m": "bị giá cả đẩy đi (priced out)"
+   },
+   {
+    "p": "v",
+    "i": "/ˈaɪsəˌleɪt/",
+    "m": "tách riêng"
+   },
+   {
+    "p": "adj",
+    "i": "/səˈfɪstəˌkeɪtɪd/",
+    "m": "tinh tế, sâu sắc"
+   },
+   {
+    "p": "v",
+    "i": "/ˌridɪˈvɛləpt/",
+    "m": "được tái phát triển"
+   },
+   {
+    "p": "n",
+    "i": "/ˈænəmi/",
+    "m": "trạng thái mất gắn kết xã hội"
+   },
+   {
+    "p": "adj",
+    "i": "/əˈɡrivd/",
+    "m": "bất bình, thấy bị thiệt"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌrɛprɪˈzɛntətɪv/",
+    "m": "mang tính đại diện"
+   }
+  ]
  }
 ]

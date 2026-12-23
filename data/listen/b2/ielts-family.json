@@ -140,5 +140,64 @@
     "m": "đăng ký"
    }
   ]
+ },
+ {
+  "title": "Booking a Holiday Club",
+  "vi": "Đăng ký câu lạc bộ hè cho con",
+  "type": "enquiry",
+  "sp": [
+   {
+    "n": "Club Organiser",
+    "g": "f"
+   },
+   {
+    "n": "Hung",
+    "g": "m"
+   }
+  ],
+  "text": "A: Sunnyside Holiday Club, Rachel speaking. B: Hi. I'd like to book my two children in for the week starting the twenty-first of July. A: Lovely. How old are they? B: My daughter's seven and my son's ten. Sorry, he turned eleven last month. A: Then they'll be in different groups. The older group does sports and [outdoor] activities. B: Perfect. What are the hours? A: Half past eight until four. B: We're both working parents. Do you offer any [childcare] after four? A: Yes, until six, for an extra five pounds a day. The club itself is thirty pounds per child per day. B: Is there a [discount] for [siblings]? A: Yes, ten percent off for the second child. B: Great. Actually, could we book three days instead of five? Their grandparents are visiting. A: Monday to Wednesday, then. Do they have any [allergies]? B: My son can't eat nuts. A: I'll note that. Children bring a [packed] lunch, and we're completely nut-free. B: Good. My mother will [collect] them on Tuesday. A: Then she'll need a [password]. Please email it to us.",
+  "tr": "A: Câu lạc bộ hè Sunnyside, Rachel nghe đây. B: Chào chị. Tôi muốn đăng ký cho hai con tôi vào tuần bắt đầu từ ngày hai mươi mốt tháng Bảy. A: Tuyệt quá. Các cháu bao nhiêu tuổi ạ? B: Con gái tôi bảy tuổi và con trai tôi mười tuổi. Xin lỗi, cháu vừa tròn mười một tuổi tháng trước. A: Vậy hai cháu sẽ ở hai nhóm khác nhau. Nhóm lớn hơn chơi thể thao và các hoạt động ngoài trời. B: Hoàn hảo. Giờ sinh hoạt thế nào ạ? A: Từ tám rưỡi đến bốn giờ. B: Vợ chồng tôi đều đi làm. Bên chị có dịch vụ trông trẻ sau bốn giờ không? A: Có, đến sáu giờ, phụ thu năm bảng mỗi ngày. Phí câu lạc bộ là ba mươi bảng một cháu mỗi ngày. B: Anh chị em ruột có được giảm giá không? A: Có, giảm mười phần trăm cho cháu thứ hai. B: Tuyệt. À, chúng tôi chỉ đăng ký ba ngày thay vì năm ngày được không? Ông bà các cháu sẽ đến chơi. A: Vậy là từ thứ Hai đến thứ Tư nhé. Các cháu có bị dị ứng gì không? B: Con trai tôi không ăn được các loại hạt. A: Tôi sẽ ghi lại. Các cháu tự mang theo bữa trưa đóng hộp, và ở đây hoàn toàn không có đồ ăn chứa hạt. B: Tốt quá. Thứ Ba mẹ tôi sẽ đến đón các cháu. A: Vậy bà cần có một mật khẩu. Anh vui lòng gửi email mật khẩu đó cho chúng tôi.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˈaʊtˌdɔr/",
+    "m": "ngoài trời"
+   },
+   {
+    "p": "n",
+    "i": "/ˈtʃaɪldˌkɛr/",
+    "m": "dịch vụ trông trẻ"
+   },
+   {
+    "p": "n",
+    "i": "/ˈdɪskaʊnt/",
+    "m": "sự giảm giá"
+   },
+   {
+    "p": "n",
+    "i": "/ˈsɪblɪŋz/",
+    "m": "anh chị em ruột"
+   },
+   {
+    "p": "n",
+    "i": "/ˈælɚdʒiz/",
+    "m": "chứng dị ứng"
+   },
+   {
+    "p": "adj",
+    "i": "/pækt/",
+    "m": "(packed lunch) đóng hộp mang theo"
+   },
+   {
+    "p": "v",
+    "i": "/kəˈlɛkt/",
+    "m": "đón (trẻ)"
+   },
+   {
+    "p": "n",
+    "i": "/ˈpæsˌwɝd/",
+    "m": "mật khẩu"
+   }
+  ]
  }
 ]

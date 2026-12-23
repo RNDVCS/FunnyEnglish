@@ -174,5 +174,69 @@
     "m": "sự hướng dẫn"
    }
   ]
+ },
+ {
+  "title": "When Famous Experiments Fail",
+  "vi": "Khi những thí nghiệm nổi tiếng thất bại",
+  "type": "interview",
+  "sp": [
+   {
+    "n": "Host",
+    "g": "f"
+   },
+   {
+    "n": "Oliver Grant",
+    "g": "m"
+   }
+  ],
+  "text": "A: Welcome back to Curious Minds. My guest is psychologist Oliver Grant, who has spent years trying to [replicate] famous experiments. Oliver, how often do the results hold up? B: Less often than we'd like. In our project, nearly half the studies we repeated produced much weaker [effects], or none at all. A: That's [alarming]. Does it mean the original researchers were dishonest? B: Very rarely. It's usually subtler than that. Small samples, [flexible] analysis and constant pressure to publish striking findings. A: But surely [reviewers] should catch those problems? B: They rarely see the raw data, so they can only judge what's presented. It's far from [foolproof]. A: So what's changing? B: Quite a lot. Many journals now ask scientists to register their [hypothesis] before collecting data. That stops people moving the goalposts afterwards. A: Is there a risk the public will stop trusting science altogether? B: It's a fair concern, but I'd argue the opposite. Science is [self-correcting]. Checking each other's work is a strength, not a [flaw]. A: Oliver, thank you.",
+  "tr": "A: Chào mừng quý vị trở lại với Curious Minds. Khách mời của tôi là nhà tâm lý học Oliver Grant, người đã dành nhiều năm cố gắng lặp lại những thí nghiệm nổi tiếng. Oliver, các kết quả có thường đứng vững không? B: Ít hơn chúng tôi mong muốn. Trong dự án của chúng tôi, gần một nửa số nghiên cứu được làm lại cho ra hiệu ứng yếu hơn nhiều, hoặc hoàn toàn không có. A: Thật đáng báo động. Điều đó có nghĩa là các nhà nghiên cứu ban đầu đã gian dối sao? B: Rất hiếm khi. Thường thì vấn đề tinh vi hơn thế. Mẫu nhỏ, cách phân tích tùy tiện, và áp lực liên tục phải công bố những phát hiện gây chú ý. A: Nhưng chắc chắn những người phản biện phải phát hiện ra các vấn đề đó chứ? B: Họ hiếm khi được xem dữ liệu thô, nên chỉ có thể đánh giá những gì được trình bày. Hệ thống đó còn lâu mới hoàn hảo. A: Vậy điều gì đang thay đổi? B: Khá nhiều. Nhiều tạp chí giờ yêu cầu nhà khoa học đăng ký giả thuyết trước khi thu thập dữ liệu. Điều đó ngăn người ta thay đổi luật chơi về sau. A: Có nguy cơ công chúng sẽ thôi hẳn tin vào khoa học không? B: Đó là mối lo chính đáng, nhưng tôi lại cho rằng ngược lại. Khoa học có khả năng tự sửa sai. Kiểm tra công trình của nhau là một điểm mạnh, chứ không phải khiếm khuyết. A: Oliver, xin cảm ơn anh.",
+  "g": [
+   {
+    "p": "v",
+    "i": "/ˈrɛplɪˌkeɪt/",
+    "m": "lặp lại (thí nghiệm)"
+   },
+   {
+    "p": "n",
+    "i": "/ɪˈfɛkts/",
+    "m": "hiệu ứng, tác động"
+   },
+   {
+    "p": "adj",
+    "i": "/əˈlɑrmɪŋ/",
+    "m": "đáng báo động"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈflɛksəbəl/",
+    "m": "tùy tiện, linh hoạt"
+   },
+   {
+    "p": "n",
+    "i": "/rɪˈvjuərz/",
+    "m": "người phản biện"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈfulˌpruf/",
+    "m": "không thể sai sót"
+   },
+   {
+    "p": "n",
+    "i": "/haɪˈpɑθəsɪs/",
+    "m": "giả thuyết"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌsɛlfkəˈrɛktɪŋ/",
+    "m": "tự sửa sai"
+   },
+   {
+    "p": "n",
+    "i": "/flɔ/",
+    "m": "khiếm khuyết, thiếu sót"
+   }
+  ]
  }
 ]

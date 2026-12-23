@@ -174,5 +174,64 @@
     "m": "thay đổi hoàn toàn"
    }
   ]
+ },
+ {
+  "title": "Renovate or Move On",
+  "vi": "Cải tạo nhà cũ hay chuyển đi",
+  "type": "conversation",
+  "sp": [
+   {
+    "n": "Thu",
+    "g": "f"
+   },
+   {
+    "n": "Quang",
+    "g": "m"
+   }
+  ],
+  "text": "A: I had another look at the builder's quote last night. I'm starting to wonder whether this [renovation] is worth it. B: Really? I thought we'd agreed. The house has so much character, and it's been in my family for three generations. A: I know it means a lot to you. But the roof leaks, the windows are [drafty], and the wiring's ancient. B: Granted, it's a bit [dilapidated]. Still, a new place would cost a fortune, and we'd lose the garden. A: That's a fair point. I just worry we're being [sentimental] about it. B: Maybe I am, a little. What if we did it in stages? Sort out the [insulation] and the roof first, then tackle the kitchen later. A: That's more realistic. We'd also need somewhere to stay while they work on the roof. B: My parents have offered. It'd be cramped, but it's only a few weeks. A: Living with my [in-laws] for a few weeks? I suppose I'll survive. B: You'll be fine. And once it's finished, the place will be warm, [airy] and finally ours. A: All right, let's call the builder and ask about doing it in [phases].",
+  "tr": "A: Tối qua em xem lại bảng báo giá của bên thợ xây. Em bắt đầu băn khoăn không biết việc cải tạo này có đáng không. B: Thật à? Anh tưởng mình thống nhất rồi. Ngôi nhà có nét riêng như thế, mà nó đã thuộc về gia đình anh ba đời rồi. A: Em biết nó có ý nghĩa rất lớn với anh. Nhưng mái thì dột, cửa sổ thì lùa gió, còn hệ thống dây điện thì cũ kỹ lắm rồi. B: Phải thừa nhận là nó hơi xuống cấp. Nhưng mua một căn mới sẽ tốn cả gia tài, và mình sẽ mất khu vườn. A: Anh nói cũng có lý. Em chỉ sợ là mình đang quá nặng tình cảm với nó. B: Có lẽ anh hơi như vậy thật. Hay là mình làm từng bước? Xử lý lớp cách nhiệt và mái nhà trước, rồi sau mới tính đến nhà bếp. A: Như vậy thực tế hơn. Mình cũng cần chỗ ở trong lúc họ sửa mái. B: Bố mẹ anh đã ngỏ lời rồi. Sẽ hơi chật chội, nhưng chỉ vài tuần thôi. A: Sống với bố mẹ chồng vài tuần à? Chắc em sẽ chịu được. B: Em sẽ ổn thôi. Và khi xong xuôi, ngôi nhà sẽ ấm áp, thoáng đãng và cuối cùng thực sự là của mình. A: Được rồi, mình gọi cho bên thợ xây và hỏi về việc làm theo từng giai đoạn nhé.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˌrɛnəˈveɪʃən/",
+    "m": "việc cải tạo, sửa sang"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈdræfti/",
+    "m": "có gió lùa"
+   },
+   {
+    "p": "adj",
+    "i": "/dɪˈlæpɪˌdeɪtɪd/",
+    "m": "xuống cấp, đổ nát"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌsɛntəˈmɛntəl/",
+    "m": "nặng tình cảm, ủy mị"
+   },
+   {
+    "p": "n",
+    "i": "/ˌɪnsəˈleɪʃən/",
+    "m": "lớp cách nhiệt"
+   },
+   {
+    "p": "n",
+    "i": "/ˈɪnˌlɔz/",
+    "m": "bố mẹ chồng, họ hàng bên chồng"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈɛri/",
+    "m": "thoáng đãng"
+   },
+   {
+    "p": "n",
+    "i": "/ˈfeɪzɪz/",
+    "m": "giai đoạn"
+   }
+  ]
  }
 ]

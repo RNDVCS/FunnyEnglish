@@ -174,5 +174,64 @@
     "m": "tiền mặt"
    }
   ]
+ },
+ {
+  "title": "Taking Back Faulty Headphones",
+  "vi": "Mang trả tai nghe bị lỗi",
+  "type": "conversation",
+  "sp": [
+   {
+    "n": "Sales Assistant",
+    "g": "f"
+   },
+   {
+    "n": "Quang",
+    "g": "m"
+   }
+  ],
+  "text": "A: Good afternoon. How can I help you? B: Hi. I bought these headphones here last week, but the left side doesn't work. A: Oh, I'm sorry to hear that. Do you have the [receipt]? B: Yes, here it is. I'd like a [refund], please. A: I'm afraid we can't give refunds on electronics after seven days. But we can [exchange] them for a new pair. B: Oh, OK. Will they be the same [model]? A: Yes, exactly the same. Or you could choose a better pair and pay the [difference]. These ones are on [sale] this week. B: How much more are they? A: Thirty dollars, but the sound is much clearer. B: Hmm, I can't really [afford] that right now. I'll just take the same ones. A: No problem. Let me check that the new pair isn't [damaged] first.",
+  "tr": "A: Chào buổi chiều. Tôi có thể giúp gì cho anh? B: Chào chị. Tuần trước tôi mua cái tai nghe này ở đây, nhưng bên trái không nghe được. A: Ôi, tôi rất tiếc. Anh có hóa đơn không ạ? B: Có, đây ạ. Tôi muốn được hoàn tiền. A: Tôi e là cửa hàng không hoàn tiền cho đồ điện tử sau bảy ngày. Nhưng chúng tôi có thể đổi cho anh một cái mới. B: Ồ, được thôi. Có phải cùng mẫu không ạ? A: Vâng, giống hệt. Hoặc anh có thể chọn một cái tốt hơn và trả thêm tiền chênh lệch. Mấy cái này đang giảm giá trong tuần này. B: Đắt hơn bao nhiêu ạ? A: Ba mươi đô, nhưng âm thanh rõ hơn nhiều. B: Hừm, giờ tôi không đủ tiền mua cái đó. Tôi lấy cái giống cũ thôi. A: Không sao ạ. Để tôi kiểm tra xem cái mới có bị hỏng không trước đã.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/rɪˈsit/",
+    "m": "hóa đơn, biên lai"
+   },
+   {
+    "p": "n",
+    "i": "/ˈrifʌnd/",
+    "m": "sự hoàn tiền"
+   },
+   {
+    "p": "v",
+    "i": "/ɪksˈtʃeɪndʒ/",
+    "m": "đổi (hàng)"
+   },
+   {
+    "p": "n",
+    "i": "/ˈmɑdəl/",
+    "m": "mẫu, kiểu"
+   },
+   {
+    "p": "n",
+    "i": "/ˈdɪfərəns/",
+    "m": "tiền chênh lệch"
+   },
+   {
+    "p": "n",
+    "i": "/seɪl/",
+    "m": "đợt giảm giá (on sale)"
+   },
+   {
+    "p": "v",
+    "i": "/əˈfɔrd/",
+    "m": "đủ tiền mua"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈdæmɪdʒd/",
+    "m": "bị hỏng"
+   }
+  ]
  }
 ]

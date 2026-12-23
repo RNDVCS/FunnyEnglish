@@ -179,5 +179,64 @@
     "m": "làm cho dễ hiểu, bớt bí ẩn"
    }
   ]
+ },
+ {
+  "title": "A Meditation on Absence",
+  "vi": "Một sự chiêm nghiệm về sự trống vắng",
+  "type": "conversation",
+  "sp": [
+   {
+    "n": "Isabelle",
+    "g": "f"
+   },
+   {
+    "n": "Bao",
+    "g": "m"
+   }
+  ],
+  "text": "A: So this is the installation everyone's raving about. An empty room with a light that switches on and off. B: The catalog calls it a meditation on absence. Personally, I'd call it a meditation on how much they charged us to get in. A: Don't be such a [philistine]. The critics have been heaping [plaudits] on it for months. B: Critics are paid to find depth in a light bulb. I'm not saying it's worthless, merely that it's [derivative], since someone did almost exactly this in the sixties. A: Perhaps it's meant as an [homage], then, rather than an imitation. B: That's a generous reading. To me the whole thing feels terribly [contrived]. A: And yet you've been standing here for ten minutes. Something must be holding your attention. B: Well, I'll grant you there's something oddly [hypnotic] about the rhythm. The darkness makes you notice the silence. A: There you go. That's the [epiphany] the curators were promising. B: Let's not get carried away. I'd still rather see something [evocative] that took more than an afternoon to make.",
+  "tr": "A: Vậy đây là tác phẩm sắp đặt mà ai cũng khen nức nở. Một căn phòng trống với một bóng đèn bật lên rồi tắt đi. B: Cuốn danh mục gọi nó là một sự chiêm nghiệm về sự trống vắng. Riêng anh thì sẽ gọi nó là sự chiêm nghiệm về số tiền họ thu của mình để vào cửa. A: Đừng có thô thiển như thế. Giới phê bình đã tán dương nó suốt mấy tháng nay. B: Giới phê bình được trả tiền để tìm ra chiều sâu trong một bóng đèn. Anh không bảo nó vô giá trị, chỉ là nó thiếu sáng tạo, vì đã có người làm gần y hệt từ những năm sáu mươi. A: Vậy có lẽ nó nhằm tri ân chứ không phải bắt chước. B: Cách hiểu đó rộng lượng quá. Với anh, toàn bộ tác phẩm này có cảm giác gượng ép kinh khủng. A: Thế mà anh đã đứng đây mười phút rồi. Hẳn phải có gì đó đang níu giữ sự chú ý của anh. B: Thôi được, anh công nhận nhịp điệu của nó có gì đó lạ lùng như thôi miên. Bóng tối khiến mình để ý đến sự im lặng. A: Thấy chưa. Đó chính là khoảnh khắc giác ngộ mà những người giám tuyển đã hứa hẹn. B: Đừng quá đà thế. Anh vẫn thích xem thứ gì đó gợi cảm xúc mà phải mất hơn một buổi chiều mới làm xong.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈfɪləˌstin/",
+    "m": "kẻ thô thiển, không biết thưởng thức"
+   },
+   {
+    "p": "n",
+    "i": "/ˈplɔdɪts/",
+    "m": "lời tán dương"
+   },
+   {
+    "p": "adj",
+    "i": "/dɪˈrɪvətɪv/",
+    "m": "thiếu sáng tạo, bắt chước"
+   },
+   {
+    "p": "n",
+    "i": "/ˈɑmɪdʒ/",
+    "m": "sự tri ân, tôn vinh"
+   },
+   {
+    "p": "adj",
+    "i": "/kənˈtraɪvd/",
+    "m": "gượng ép, giả tạo"
+   },
+   {
+    "p": "adj",
+    "i": "/hɪpˈnɑtɪk/",
+    "m": "như thôi miên"
+   },
+   {
+    "p": "n",
+    "i": "/ɪˈpɪfəni/",
+    "m": "khoảnh khắc giác ngộ"
+   },
+   {
+    "p": "adj",
+    "i": "/ɪˈvɑkətɪv/",
+    "m": "gợi cảm xúc"
+   }
+  ]
  }
 ]

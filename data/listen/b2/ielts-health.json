@@ -145,5 +145,64 @@
     "m": "lịch hẹn (khám)"
    }
   ]
+ },
+ {
+  "title": "Registering at a Health Centre",
+  "vi": "Đăng ký khám tại trung tâm y tế",
+  "type": "enquiry",
+  "sp": [
+   {
+    "n": "Receptionist",
+    "g": "f"
+   },
+   {
+    "n": "Minh",
+    "g": "m"
+   }
+  ],
+  "text": "A: Parkside Health Centre. How can I help? B: Hi, I've just moved to the area, and I'd like to join as a new patient. A: Of course. What's your full name? B: Minh Nguyen. A: And your date of birth? B: The ninth of March, nineteen ninety-six. A: And your address? B: Flat three, Riverside Court, Elm Road. A: Thank you. Please bring your passport and [proof] of address, such as a bank statement. B: OK. Can I also book a general [check-up]? I haven't had one for ages. A: New patients see the nurse first for a health [assessment]. Is Monday morning any good? B: Not really, I start work at nine. Anything later in the week? A: Tuesday at half past five? B: Perfect. A: Do you have any [chronic] conditions, or take any regular [medication]? B: I've got mild [asthma], so I use an [inhaler] when I exercise. A: I'll make a note of that. Because of your asthma, you can also get a free flu [vaccine] in the autumn. B: That's good to know. Thanks very much.",
+  "tr": "A: Trung tâm y tế Parkside xin nghe. Tôi có thể giúp gì cho anh? B: Chào chị, tôi vừa chuyển đến khu này, và tôi muốn đăng ký làm bệnh nhân mới. A: Tất nhiên rồi. Họ tên đầy đủ của anh là gì? B: Minh Nguyễn. A: Còn ngày sinh của anh? B: Ngày chín tháng Ba, năm một nghìn chín trăm chín mươi sáu. A: Và địa chỉ của anh? B: Căn hộ số ba, khu Riverside Court, đường Elm. A: Cảm ơn anh. Anh vui lòng mang theo hộ chiếu và giấy tờ chứng minh địa chỉ, chẳng hạn như sao kê ngân hàng. B: Vâng. Tôi có thể đặt lịch khám sức khỏe tổng quát luôn không? Lâu lắm rồi tôi chưa đi khám. A: Bệnh nhân mới sẽ gặp y tá trước để đánh giá sức khỏe. Sáng thứ Hai có tiện cho anh không? B: Không tiện lắm, tôi bắt đầu làm việc lúc chín giờ. Cuối tuần có giờ nào muộn hơn không chị? A: Thứ Ba lúc năm rưỡi chiều được không? B: Tuyệt. A: Anh có mắc bệnh mãn tính nào hoặc đang dùng thuốc thường xuyên không? B: Tôi bị hen suyễn nhẹ, nên tôi dùng bình xịt khi tập thể dục. A: Tôi sẽ ghi chú lại. Vì anh bị hen suyễn, anh cũng có thể được tiêm vắc-xin cúm miễn phí vào mùa thu. B: Thật tốt khi biết điều đó. Cảm ơn chị rất nhiều.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/pruf/",
+    "m": "bằng chứng, giấy tờ chứng minh"
+   },
+   {
+    "p": "n",
+    "i": "/ˈtʃɛkˌʌp/",
+    "m": "buổi khám sức khỏe"
+   },
+   {
+    "p": "n",
+    "i": "/əˈsɛsmənt/",
+    "m": "sự đánh giá"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈkrɑnɪk/",
+    "m": "mãn tính"
+   },
+   {
+    "p": "n",
+    "i": "/ˌmɛdɪˈkeɪʃən/",
+    "m": "thuốc"
+   },
+   {
+    "p": "n",
+    "i": "/ˈæzmə/",
+    "m": "bệnh hen suyễn"
+   },
+   {
+    "p": "n",
+    "i": "/ɪnˈheɪlɚ/",
+    "m": "bình xịt hen"
+   },
+   {
+    "p": "n",
+    "i": "/vækˈsin/",
+    "m": "vắc-xin"
+   }
+  ]
  }
 ]

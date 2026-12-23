@@ -478,5 +478,245 @@
   "m": "sự sùng bái cá nhân",
   "e": "The dictator built a cult of personality around himself.",
   "t": "Nhà độc tài đã dựng nên sự sùng bái cá nhân xoay quanh bản thân."
+ },
+ {
+  "w": "doublespeak",
+  "p": "n",
+  "i": "/ˈdʌbəlspiːk/",
+  "m": "lối nói mập mờ để che giấu sự thật",
+  "e": "Calling layoffs a workforce adjustment is pure political doublespeak.",
+  "t": "Gọi việc sa thải là điều chỉnh lực lượng lao động là lối nói mập mờ điển hình của giới chính trị."
+ },
+ {
+  "w": "fearmongering",
+  "p": "n",
+  "i": "/ˈfɪrˌmʌŋɡərɪŋ/",
+  "m": "sự gieo rắc nỗi sợ hãi",
+  "e": "The opposition accused the government of fearmongering about immigration.",
+  "t": "Phe đối lập cáo buộc chính phủ gieo rắc nỗi sợ hãi về vấn đề nhập cư."
+ },
+ {
+  "w": "demagoguery",
+  "p": "n",
+  "i": "/ˌdeməˈɡɑːɡəri/",
+  "m": "thủ đoạn mị dân",
+  "e": "His speeches relied on demagoguery rather than reasoned argument.",
+  "t": "Các bài diễn văn của ông dựa vào thủ đoạn mị dân thay vì lập luận có lý lẽ."
+ },
+ {
+  "w": "obstructionism",
+  "p": "n",
+  "i": "/əbˈstrʌkʃənɪzəm/",
+  "m": "chủ trương cản trở (luật, chính sách)",
+  "e": "Months of obstructionism in the senate stalled the healthcare bill.",
+  "t": "Nhiều tháng bị cản trở tại thượng viện đã khiến dự luật y tế bị đình trệ."
+ },
+ {
+  "w": "hyperpartisan",
+  "p": "adj",
+  "i": "/ˌhaɪpɚˈpɑːrtɪzən/",
+  "m": "đảng phái cực đoan",
+  "e": "The hyperpartisan atmosphere in parliament makes compromise almost impossible.",
+  "t": "Bầu không khí đảng phái cực đoan trong quốc hội khiến việc thỏa hiệp gần như không thể."
+ },
+ {
+  "w": "factionalism",
+  "p": "n",
+  "i": "/ˈfækʃənəlɪzəm/",
+  "m": "tình trạng bè phái",
+  "e": "Bitter factionalism tore the ruling party apart before the election.",
+  "t": "Tình trạng bè phái gay gắt đã xé nát đảng cầm quyền trước cuộc bầu cử."
+ },
+ {
+  "w": "schism",
+  "p": "n",
+  "i": "/ˈskɪzəm/",
+  "m": "sự chia rẽ, phân liệt",
+  "e": "The debate over the treaty caused a lasting schism within the party.",
+  "t": "Cuộc tranh luận về hiệp ước đã gây ra sự chia rẽ lâu dài trong nội bộ đảng."
+ },
+ {
+  "w": "prorogue",
+  "p": "v",
+  "i": "/proʊˈroʊɡ/",
+  "m": "cho quốc hội tạm ngừng họp",
+  "e": "The prime minister asked the queen to prorogue parliament for five weeks.",
+  "t": "Thủ tướng đề nghị nữ hoàng cho quốc hội tạm ngừng họp trong năm tuần."
+ },
+ {
+  "w": "fiat",
+  "p": "n",
+  "i": "/ˈfiːæt/",
+  "m": "mệnh lệnh độc đoán",
+  "e": "The general ruled by fiat, ignoring both the courts and the legislature.",
+  "t": "Viên tướng cai trị bằng mệnh lệnh độc đoán, phớt lờ cả tòa án lẫn cơ quan lập pháp."
+ },
+ {
+  "w": "usurper",
+  "p": "n",
+  "i": "/juːˈsɝːpɚ/",
+  "m": "kẻ tiếm quyền",
+  "e": "Loyalists regarded the new ruler as a usurper with no legitimate claim.",
+  "t": "Những người trung thành coi nhà cai trị mới là kẻ tiếm quyền, không danh chính ngôn thuận."
+ },
+ {
+  "w": "putsch",
+  "p": "n",
+  "i": "/pʊtʃ/",
+  "m": "cuộc đảo chính (thường bất thành)",
+  "e": "The failed putsch left the capital under curfew for a week.",
+  "t": "Cuộc đảo chính thất bại khiến thủ đô phải giới nghiêm suốt một tuần."
+ },
+ {
+  "w": "clientelism",
+  "p": "n",
+  "i": "/ˈklaɪəntəlɪzəm/",
+  "m": "chủ nghĩa ban ơn đổi lấy lá phiếu",
+  "e": "Clientelism thrives where votes are traded for jobs and favors.",
+  "t": "Chủ nghĩa ban ơn đổi phiếu phát triển mạnh ở nơi lá phiếu được đổi lấy việc làm và ân huệ."
+ },
+ {
+  "w": "probity",
+  "p": "n",
+  "i": "/ˈproʊbəti/",
+  "m": "sự liêm chính",
+  "e": "Voters expect absolute probity from those who handle public money.",
+  "t": "Cử tri đòi hỏi sự liêm chính tuyệt đối từ những người quản lý tiền công."
+ },
+ {
+  "w": "stonewall",
+  "p": "v",
+  "i": "/ˈstoʊnwɔːl/",
+  "m": "cố tình cản trở, né tránh (điều tra)",
+  "e": "Officials continued to stonewall the inquiry by refusing to release documents.",
+  "t": "Các quan chức tiếp tục cản trở cuộc điều tra bằng cách từ chối công bố tài liệu."
+ },
+ {
+  "w": "ideologue",
+  "p": "n",
+  "i": "/ˈaɪdiəlɔːɡ/",
+  "m": "người theo ý thức hệ cứng nhắc",
+  "e": "The new adviser is a rigid ideologue who distrusts compromise.",
+  "t": "Cố vấn mới là một người cứng nhắc chỉ biết theo ý thức hệ và không tin vào thỏa hiệp."
+ },
+ {
+  "w": "plank",
+  "p": "n",
+  "i": "/plæŋk/",
+  "m": "điểm chính trong cương lĩnh",
+  "e": "Tax reform was the central plank of her election platform.",
+  "t": "Cải cách thuế là điểm cốt lõi trong cương lĩnh tranh cử của bà."
+ },
+ {
+  "w": "backbencher",
+  "p": "n",
+  "i": "/ˌbækˈbentʃɚ/",
+  "m": "nghị sĩ hàng ghế sau (không giữ chức)",
+  "e": "A rebellious backbencher voted against the government's budget.",
+  "t": "Một nghị sĩ hàng ghế sau nổi loạn đã bỏ phiếu chống lại ngân sách của chính phủ."
+ },
+ {
+  "w": "whip",
+  "p": "n",
+  "i": "/wɪp/",
+  "m": "người giữ kỷ luật đảng trong quốc hội",
+  "e": "The party whip warned members not to rebel in the crucial vote.",
+  "t": "Người giữ kỷ luật đảng cảnh báo các thành viên không được chống lệnh trong cuộc bỏ phiếu then chốt."
+ },
+ {
+  "w": "purge",
+  "p": "n",
+  "i": "/pɝːdʒ/",
+  "m": "cuộc thanh trừng",
+  "e": "The dictator launched a brutal purge of disloyal officers.",
+  "t": "Nhà độc tài phát động một cuộc thanh trừng tàn bạo nhắm vào các sĩ quan bất trung."
+ },
+ {
+  "w": "gadfly",
+  "p": "n",
+  "i": "/ˈɡædflaɪ/",
+  "m": "người hay chọc ngoáy, chỉ trích",
+  "e": "The veteran senator relished his role as the government's gadfly.",
+  "t": "Vị thượng nghị sĩ kỳ cựu thích thú với vai trò kẻ chuyên chọc ngoáy chính phủ."
+ },
+ {
+  "w": "hustings",
+  "p": "n",
+  "i": "/ˈhʌstɪŋz/",
+  "m": "diễn đàn vận động tranh cử",
+  "e": "The candidates clashed over healthcare on the hustings last night.",
+  "t": "Các ứng viên đụng độ nhau về y tế tại buổi vận động tranh cử tối qua."
+ },
+ {
+  "w": "unseat",
+  "p": "v",
+  "i": "/ʌnˈsiːt/",
+  "m": "đánh bật khỏi ghế, lật đổ",
+  "e": "The young challenger hopes to unseat the long-serving mayor.",
+  "t": "Ứng viên trẻ hy vọng đánh bật vị thị trưởng tại vị lâu năm khỏi ghế."
+ },
+ {
+  "w": "skulduggery",
+  "p": "n",
+  "i": "/skʌlˈdʌɡəri/",
+  "m": "trò mưu mô, gian lận",
+  "e": "Allegations of electoral skulduggery have cast doubt on the result.",
+  "t": "Những cáo buộc về trò gian lận bầu cử đã phủ bóng nghi ngờ lên kết quả."
+ },
+ {
+  "w": "cabal",
+  "p": "n",
+  "i": "/kəˈbɑːl/",
+  "m": "nhóm âm mưu bí mật",
+  "e": "A small cabal of advisers secretly controlled the ailing president.",
+  "t": "Một nhóm nhỏ cố vấn âm mưu ngầm điều khiển vị tổng thống đau yếu."
+ },
+ {
+  "w": "shoo-in",
+  "p": "n",
+  "i": "/ˈʃuː ɪn/",
+  "m": "người chắc chắn thắng cử",
+  "e": "The popular governor is a shoo-in for re-election next year.",
+  "t": "Vị thống đốc được lòng dân chắc chắn sẽ tái đắc cử vào năm tới."
+ },
+ {
+  "w": "dog whistle",
+  "p": "n",
+  "i": "/ˈdɔːɡ ˌwɪsəl/",
+  "m": "thông điệp ngầm nhắm vào một nhóm",
+  "e": "Critics called the slogan a dog whistle to extremist voters.",
+  "t": "Giới phê bình gọi khẩu hiệu ấy là thông điệp ngầm gửi tới cử tri cực đoan."
+ },
+ {
+  "w": "identity politics",
+  "p": "n",
+  "i": "/aɪˈdentəti ˌpɑːlətɪks/",
+  "m": "chính trị bản sắc",
+  "e": "Some argue that identity politics has deepened divisions among voters.",
+  "t": "Một số người cho rằng chính trị bản sắc đã làm sâu sắc thêm sự chia rẽ giữa các cử tri."
+ },
+ {
+  "w": "snap election",
+  "p": "n",
+  "i": "/ˌsnæp ɪˈlekʃən/",
+  "m": "cuộc bầu cử trước thời hạn",
+  "e": "The prime minister called a snap election to strengthen her majority.",
+  "t": "Thủ tướng kêu gọi bầu cử trước thời hạn để củng cố thế đa số."
+ },
+ {
+  "w": "power vacuum",
+  "p": "n",
+  "i": "/ˈpaʊɚ ˌvækjuːm/",
+  "m": "khoảng trống quyền lực",
+  "e": "The leader's sudden death created a dangerous power vacuum.",
+  "t": "Cái chết đột ngột của nhà lãnh đạo đã tạo ra một khoảng trống quyền lực nguy hiểm."
+ },
+ {
+  "w": "slush fund",
+  "p": "n",
+  "i": "/ˈslʌʃ ˌfʌnd/",
+  "m": "quỹ đen",
+  "e": "Investigators uncovered a secret slush fund used to bribe officials.",
+  "t": "Các điều tra viên phát hiện một quỹ đen bí mật dùng để hối lộ quan chức."
  }
 ]

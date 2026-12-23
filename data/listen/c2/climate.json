@@ -174,5 +174,69 @@
     "m": "(wreak havoc) gây tàn phá"
    }
   ]
+ },
+ {
+  "title": "Interview: Between Alarm and Complacency",
+  "vi": "Phỏng vấn: Giữa báo động và tự mãn",
+  "type": "interview",
+  "sp": [
+   {
+    "n": "Host",
+    "g": "m"
+   },
+   {
+    "n": "Professor Ana Lima",
+    "g": "f"
+   }
+  ],
+  "text": "A: Professor Lima, you've been called both [alarmist] and complacent, depending on who's listening. How do you navigate that? B: With some difficulty. The evidence is genuinely sobering, but I'm wary of [apocalyptic] language, because it tends to breed paralysis rather than action. A: Let's talk about the so-called tipping points. How [imminent] is the danger? B: That's the crux of the matter, and frankly we can't say with precision. Some systems, like the Greenland ice sheet, may already be close to a threshold beyond which melting becomes [irreversible]. A: Many listeners feel a kind of [eco-anxiety] when they hear that. B: Understandably so. But anxiety only becomes useful when it's channeled into [mitigation] rather than despair. A: Some politicians favor [geoengineering] as a quick fix. Is that realistic? B: It's a seductive idea, and research into it is legitimate. But treating it as a substitute for [decarbonizing] is rather like relying on painkillers instead of setting a broken leg. A: So there's no shortcut. B: I'm afraid not. The encouraging news is that every fraction of a degree of warming we [avert] makes a measurable difference.",
+  "tr": "A: Thưa giáo sư Lima, bà từng bị gọi là vừa gây hoang mang quá mức vừa tự mãn, tùy vào người nghe là ai. Bà xử lý chuyện đó thế nào? B: Khá vất vả. Bằng chứng thực sự đáng lo ngại, nhưng tôi thận trọng với ngôn từ mang màu sắc tận thế, vì nó thường gây tê liệt hơn là thúc đẩy hành động. A: Hãy nói về những cái gọi là điểm bùng phát. Mối nguy hiểm đã cận kề đến mức nào? B: Đó là mấu chốt của vấn đề, và nói thẳng là chúng tôi không thể khẳng định chính xác. Một số hệ thống, như dải băng Greenland, có thể đã gần chạm ngưỡng mà vượt qua đó thì quá trình tan chảy không thể đảo ngược. A: Nhiều thính giả cảm thấy một kiểu lo âu về môi trường khi nghe điều đó. B: Điều đó dễ hiểu. Nhưng nỗi lo âu chỉ hữu ích khi được chuyển hóa thành nỗ lực giảm thiểu thay vì tuyệt vọng. A: Một số chính trị gia ủng hộ địa kỹ thuật khí hậu như một giải pháp nhanh. Điều đó có thực tế không? B: Đó là một ý tưởng hấp dẫn, và nghiên cứu về nó là chính đáng. Nhưng coi nó là thứ thay thế cho việc khử các-bon thì cũng giống như dựa vào thuốc giảm đau thay vì nắn cái chân gãy. A: Vậy là không có lối tắt nào. B: E là không. Tin đáng mừng là mỗi phần nhỏ của một độ ấm lên mà chúng ta ngăn chặn được đều tạo ra khác biệt có thể đo lường.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/əˈlɑrmɪst/",
+    "m": "báo động thái quá"
+   },
+   {
+    "p": "adj",
+    "i": "/əˌpɑkəˈlɪptɪk/",
+    "m": "mang màu sắc tận thế"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈɪmənənt/",
+    "m": "cận kề, sắp xảy ra"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌɪrɪˈvɜrsəbəl/",
+    "m": "không thể đảo ngược"
+   },
+   {
+    "p": "n",
+    "i": "/ˌikoʊæŋˈzaɪəti/",
+    "m": "nỗi lo âu về môi trường"
+   },
+   {
+    "p": "n",
+    "i": "/ˌmɪtəˈɡeɪʃən/",
+    "m": "sự giảm thiểu (tác động)"
+   },
+   {
+    "p": "n",
+    "i": "/ˌdʒioʊˌɛndʒəˈnɪrɪŋ/",
+    "m": "địa kỹ thuật khí hậu"
+   },
+   {
+    "p": "v",
+    "i": "/diˈkɑrbəˌnaɪzɪŋ/",
+    "m": "khử các-bon"
+   },
+   {
+    "p": "v",
+    "i": "/əˈvɜrt/",
+    "m": "ngăn chặn, tránh được"
+   }
+  ]
  }
 ]

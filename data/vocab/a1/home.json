@@ -318,5 +318,69 @@
   "m": "đặt, để",
   "e": "Please put your shoes by the door.",
   "t": "Hãy để giày của bạn cạnh cửa."
+ },
+ {
+  "w": "kitten",
+  "p": "n",
+  "i": "/ˈkɪtən/",
+  "m": "mèo con",
+  "e": "Our kitten sleeps in a small basket.",
+  "t": "Chú mèo con của chúng tôi ngủ trong một cái giỏ nhỏ."
+ },
+ {
+  "w": "puppy",
+  "p": "n",
+  "i": "/ˈpʌpi/",
+  "m": "chó con, cún con",
+  "e": "My puppy likes to play with a ball.",
+  "t": "Chú cún con của tôi thích chơi với quả bóng."
+ },
+ {
+  "w": "cage",
+  "p": "n",
+  "i": "/keɪdʒ/",
+  "m": "cái lồng, cái chuồng",
+  "e": "The bird is singing in its cage.",
+  "t": "Con chim đang hót trong lồng của nó."
+ },
+ {
+  "w": "mat",
+  "p": "n",
+  "i": "/mæt/",
+  "m": "tấm thảm nhỏ, thảm chùi chân",
+  "e": "Please clean your shoes on the mat.",
+  "t": "Hãy chùi giày lên tấm thảm."
+ },
+ {
+  "w": "go to sleep",
+  "p": "v",
+  "i": "/ˌɡoʊ tə ˈsliːp/",
+  "m": "ngủ, chìm vào giấc ngủ",
+  "e": "Close your eyes and go to sleep.",
+  "t": "Nhắm mắt lại và ngủ đi nào."
+ },
+ {
+  "w": "in front of",
+  "p": "prep",
+  "i": "/ɪn ˈfrʌnt ʌv/",
+  "m": "ở phía trước",
+  "e": "There is a tree in front of our house.",
+  "t": "Có một cái cây ở phía trước nhà chúng tôi."
+ },
+ {
+  "w": "have got",
+  "p": "v",
+  "i": "/hæv ˈɡɑːt/",
+  "m": "có",
+  "e": "We have got a cat and a dog.",
+  "t": "Nhà chúng tôi có một con mèo và một con chó."
+ },
+ {
+  "w": "by yourself",
+  "p": "adv",
+  "i": "/baɪ jʊrˈself/",
+  "m": "một mình, tự bạn",
+  "e": "Can you clean your room by yourself?",
+  "t": "Con có thể tự dọn phòng một mình không?"
  }
 ]

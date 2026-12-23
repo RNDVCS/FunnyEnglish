@@ -135,5 +135,73 @@
     "m": "sự ngạo mạn"
    }
   ]
+ },
+ {
+  "title": "Discussion: Bringing Back the Mammoth?",
+  "vi": "Thảo luận: Hồi sinh voi ma mút?",
+  "type": "discussion",
+  "sp": [
+   {
+    "n": "Tutor",
+    "g": "f"
+   },
+   {
+    "n": "Daniel",
+    "g": "m"
+   },
+   {
+    "n": "Hien",
+    "g": "f"
+   }
+  ],
+  "text": "A: Your presentation is on de-extinction. Where have you got to? B: We've gathered plenty of material, but much of it is press coverage, with headlines about bringing back the mammoth within a decade. C: Which is rather [hyperbolic]. What the company actually proposes is an elephant engineered with a few mammoth traits, not a mammoth. A: Good, that distinction matters. Have you consulted the [peer-reviewed] literature? B: Yes, and it's far more cautious. Several papers doubt the animals would thrive without a herd to learn from, since much of their behavior is learned rather than [heritable]. C: There's also the ethical dimension. Critics argue it's an act of [hubris] that diverts funding from species that still exist. A: A compelling argument, but is it [empirically] supported? Do you have evidence that funding is actually being diverted? C: Not directly, I admit. It's more of a [speculative] concern. B: Though the company's investors [tout] it as a conservation project, which rather invites scrutiny. A: Then present both sides, and be explicit about which claims are evidence-based and which are [conjecture]. B: Understood. We'll flag the [uncertainties] clearly.",
+  "tr": "A: Bài thuyết trình của các em là về việc hồi sinh loài đã tuyệt chủng. Các em đã làm đến đâu rồi? B: Bọn em đã thu thập được nhiều tài liệu, nhưng phần lớn là tin báo chí, với những tít báo về việc hồi sinh voi ma mút trong vòng một thập kỷ. C: Điều đó khá cường điệu. Những gì công ty đó thực sự đề xuất là một con voi được biến đổi gen để mang vài đặc điểm của voi ma mút, chứ không phải một con voi ma mút. A: Tốt, sự phân biệt đó rất quan trọng. Các em đã tham khảo các tài liệu đã qua bình duyệt chưa? B: Rồi ạ, và chúng thận trọng hơn nhiều. Một số bài báo nghi ngờ rằng những con vật này có thể phát triển tốt khi không có đàn để học hỏi, vì phần lớn hành vi của chúng là do học được chứ không phải di truyền. C: Còn có khía cạnh đạo đức nữa. Những người phản đối cho rằng đó là một hành động ngạo mạn, làm chuyển hướng kinh phí khỏi những loài vẫn đang tồn tại. A: Một lập luận thuyết phục, nhưng nó có được chứng minh bằng thực nghiệm không? Các em có bằng chứng cho thấy kinh phí thực sự đang bị chuyển hướng không? C: Em thừa nhận là không có bằng chứng trực tiếp. Đó mang tính suy đoán nhiều hơn. B: Dù các nhà đầu tư của công ty quảng bá rùm beng nó như một dự án bảo tồn, điều đó khá đáng để soi xét. A: Vậy hãy trình bày cả hai phía, và nói rõ khẳng định nào dựa trên bằng chứng, khẳng định nào chỉ là phỏng đoán. B: Bọn em hiểu ạ. Bọn em sẽ nêu rõ những điều chưa chắc chắn.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˌhaɪpərˈbɑlɪk/",
+    "m": "cường điệu, phóng đại"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌpɪrrɪˈvjud/",
+    "m": "đã qua bình duyệt"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈhɛrɪtəbəl/",
+    "m": "di truyền được"
+   },
+   {
+    "p": "n",
+    "i": "/ˈhjubrɪs/",
+    "m": "sự ngạo mạn"
+   },
+   {
+    "p": "adv",
+    "i": "/ɛmˈpɪrɪkli/",
+    "m": "về mặt thực nghiệm"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈspɛkjələtɪv/",
+    "m": "mang tính suy đoán"
+   },
+   {
+    "p": "v",
+    "i": "/taʊt/",
+    "m": "quảng bá rùm beng"
+   },
+   {
+    "p": "n",
+    "i": "/kənˈdʒɛktʃər/",
+    "m": "sự phỏng đoán"
+   },
+   {
+    "p": "n",
+    "i": "/ʌnˈsɜrtəntiz/",
+    "m": "những điều chưa chắc chắn"
+   }
+  ]
  }
 ]

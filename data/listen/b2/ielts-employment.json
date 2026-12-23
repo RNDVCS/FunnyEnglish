@@ -135,5 +135,64 @@
     "m": "sự tuyển dụng"
    }
   ]
+ },
+ {
+  "title": "Registering With a Job Agency",
+  "vi": "Đăng ký với công ty giới thiệu việc làm",
+  "type": "enquiry",
+  "sp": [
+   {
+    "n": "Recruitment Consultant",
+    "g": "f"
+   },
+   {
+    "n": "Phong",
+    "g": "m"
+   }
+  ],
+  "text": "A: Brightway Recruitment, Lucy speaking. B: Hello. I'm looking for [temporary] work over the summer, and a friend recommended you. A: Great. What kind of work are you after? B: Mainly office work. I've done some data entry, and I'm good with [spreadsheets]. A: That's useful. Most of our [vacancies] at the moment are in admin and customer service. When are you available? B: From the first of July to the end of August, Monday to Thursday. Actually, Fridays are fine too, just not mornings. A: OK. The usual rate is eleven pounds fifty an hour, and you'd be paid [weekly]. The next step is a short [interview]. Can you do Tuesday at two? B: I'm afraid not. Is Wednesday possible? A: Wednesday at quarter to eleven? B: Perfect. Where are you exactly? A: Third floor, Carlton House, on King Street. Please bring your passport and the names of two [referees]. B: Can one of them be my university [tutor]? A: Yes, that's fine. And wear something [smart], because some clients like to meet candidates the same day.",
+  "tr": "A: Công ty tuyển dụng Brightway, Lucy nghe đây. B: Chào chị. Tôi đang tìm việc làm tạm thời trong mùa hè, và một người bạn đã giới thiệu bên chị. A: Tuyệt. Anh muốn tìm loại công việc nào? B: Chủ yếu là công việc văn phòng. Tôi từng làm nhập liệu, và tôi sử dụng bảng tính rất thành thạo. A: Như vậy rất hữu ích. Hiện tại phần lớn vị trí còn trống của chúng tôi là về hành chính và chăm sóc khách hàng. Khi nào anh có thể bắt đầu làm? B: Từ ngày một tháng Bảy đến cuối tháng Tám, từ thứ Hai đến thứ Năm. À, thứ Sáu cũng được, chỉ không làm buổi sáng thôi. A: Vâng. Mức lương thông thường là mười một bảng năm mươi một giờ, và anh sẽ được trả lương hằng tuần. Bước tiếp theo là một buổi phỏng vấn ngắn. Anh có thể đến vào hai giờ chiều thứ Ba không? B: Tôi e là không được. Thứ Tư có được không chị? A: Thứ Tư lúc mười một giờ kém mười lăm nhé? B: Hoàn hảo. Chính xác thì văn phòng ở đâu ạ? A: Tầng ba, tòa nhà Carlton House, trên phố King. Anh vui lòng mang theo hộ chiếu và tên của hai người giới thiệu. B: Một trong hai người có thể là giảng viên đại học của tôi được không? A: Được chứ. Và anh nhớ mặc trang phục lịch sự, vì một số khách hàng muốn gặp ứng viên ngay trong ngày.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˈtɛmpəˌrɛri/",
+    "m": "tạm thời"
+   },
+   {
+    "p": "n",
+    "i": "/ˈsprɛdˌʃits/",
+    "m": "bảng tính"
+   },
+   {
+    "p": "n",
+    "i": "/ˈveɪkənsiz/",
+    "m": "vị trí còn trống"
+   },
+   {
+    "p": "adv",
+    "i": "/ˈwikli/",
+    "m": "hằng tuần"
+   },
+   {
+    "p": "n",
+    "i": "/ˈɪntɚˌvju/",
+    "m": "buổi phỏng vấn"
+   },
+   {
+    "p": "n",
+    "i": "/ˌrɛfəˈriz/",
+    "m": "người giới thiệu"
+   },
+   {
+    "p": "n",
+    "i": "/ˈtutɚ/",
+    "m": "giảng viên hướng dẫn"
+   },
+   {
+    "p": "adj",
+    "i": "/smɑrt/",
+    "m": "lịch sự, chỉnh tề"
+   }
+  ]
  }
 ]

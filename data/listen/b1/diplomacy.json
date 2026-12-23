@@ -179,5 +179,64 @@
     "m": "toàn cầu"
    }
   ]
+ },
+ {
+  "title": "Getting Ready for Model UN",
+  "vi": "Chuẩn bị cho hội nghị Mô phỏng Liên Hợp Quốc",
+  "type": "conversation",
+  "sp": [
+   {
+    "n": "Minh Anh",
+    "g": "f"
+   },
+   {
+    "n": "Lucas",
+    "g": "m"
+   }
+  ],
+  "text": "A: Lucas, have you finished your notes for the Model United Nations tomorrow? B: Almost. I'm [representing] Japan, and you're Brazil, right? A: Yes. Our committee is talking about plastic in the oceans. B: So what's Brazil's [position] on that? A: We want every country to cut plastic waste, but we need help from richer [nations]. B: Japan could offer [support], like new recycling technology. A: Great, maybe we can work together. If enough countries [agree], we can write a shared plan. B: How do we speak in the meeting? A: You raise your card and wait for your turn. And remember to be [polite], even when you disagree. B: I'm a bit nervous about speaking in front of everyone. A: Just speak slowly and clearly. The aim is to find a [solution], not to win an argument. B: You're right. Let's meet early to [discuss] our ideas.",
+  "tr": "A: Lucas, cậu đã chuẩn bị xong ghi chú cho hội nghị Mô phỏng Liên Hợp Quốc ngày mai chưa? B: Gần xong rồi. Tớ đại diện cho Nhật Bản, còn cậu là Brazil, đúng không? A: Đúng. Ủy ban của bọn mình đang bàn về rác nhựa ở đại dương. B: Vậy lập trường của Brazil về vấn đề đó là gì? A: Bọn tớ muốn mọi quốc gia cắt giảm rác thải nhựa, nhưng cần sự giúp đỡ từ các quốc gia giàu hơn. B: Nhật Bản có thể hỗ trợ, ví dụ như công nghệ tái chế mới. A: Tuyệt, có lẽ mình có thể hợp tác. Nếu đủ nhiều nước đồng ý, mình có thể viết một kế hoạch chung. B: Phát biểu trong cuộc họp thế nào nhỉ? A: Cậu giơ thẻ lên và chờ đến lượt. Và nhớ phải lịch sự, kể cả khi không đồng ý. B: Tớ hơi lo khi phải nói trước mọi người. A: Cứ nói chậm và rõ ràng. Mục tiêu là tìm ra giải pháp, chứ không phải thắng một cuộc cãi vã. B: Cậu nói đúng. Mình gặp nhau sớm để bàn ý tưởng nhé.",
+  "g": [
+   {
+    "p": "v",
+    "i": "/ˌrɛprɪˈzɛntɪŋ/",
+    "m": "đại diện cho"
+   },
+   {
+    "p": "n",
+    "i": "/pəˈzɪʃən/",
+    "m": "lập trường, quan điểm"
+   },
+   {
+    "p": "n",
+    "i": "/ˈneɪʃənz/",
+    "m": "quốc gia"
+   },
+   {
+    "p": "n",
+    "i": "/səˈpɔrt/",
+    "m": "sự hỗ trợ"
+   },
+   {
+    "p": "v",
+    "i": "/əˈɡri/",
+    "m": "đồng ý"
+   },
+   {
+    "p": "adj",
+    "i": "/pəˈlaɪt/",
+    "m": "lịch sự"
+   },
+   {
+    "p": "n",
+    "i": "/səˈluʃən/",
+    "m": "giải pháp"
+   },
+   {
+    "p": "v",
+    "i": "/dɪˈskʌs/",
+    "m": "bàn bạc"
+   }
+  ]
  }
 ]

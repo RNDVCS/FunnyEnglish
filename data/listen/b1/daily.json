@@ -174,5 +174,59 @@
     "m": "ấm cúng"
    }
   ]
+ },
+ {
+  "title": "Sharing the Housework",
+  "vi": "Chia nhau việc nhà",
+  "type": "conversation",
+  "sp": [
+   {
+    "n": "Hoa",
+    "g": "f"
+   },
+   {
+    "n": "Tom",
+    "g": "m"
+   }
+  ],
+  "text": "A: Tom, have you seen the kitchen? It's a terrible [mess] again. B: Sorry, Hoa. I got home late last night and I was too [exhausted] to wash up. A: I understand, but it happens almost every night. Maybe we need a [schedule] for the housework. B: That's a good idea. I could do the [laundry] and take out the trash, if you like. A: Great. Then I'll do the cooking and the dusting. What about the bathroom? B: Let's take turns, one week each. By the way, could you [remind] me on Sunday evenings? I'm hopeless with dates. A: Sure, I'll put a note on the fridge. And please don't [leave] your shoes in the hall anymore. B: Fair enough. I'll [tidy] them up right now.",
+  "tr": "A: Tom, cậu thấy nhà bếp chưa? Lại bừa bộn khủng khiếp rồi. B: Xin lỗi Hoa. Tối qua tớ về muộn và mệt quá nên không rửa bát nổi. A: Tớ hiểu, nhưng chuyện này xảy ra gần như tối nào cũng vậy. Có lẽ chúng ta cần một lịch phân công việc nhà. B: Ý hay đấy. Tớ có thể lo giặt giũ và đổ rác, nếu cậu muốn. A: Tuyệt. Vậy tớ sẽ nấu ăn và lau bụi. Còn phòng tắm thì sao? B: Mình thay phiên nhau đi, mỗi người một tuần. À mà, cậu nhắc tớ vào mỗi tối Chủ nhật được không? Tớ nhớ ngày tháng kém lắm. A: Được, tớ sẽ dán giấy nhắc lên tủ lạnh. Và làm ơn đừng để giày ở hành lang nữa nhé. B: Công bằng thôi. Tớ sẽ dọn chúng ngay bây giờ.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/mɛs/",
+    "m": "sự bừa bộn"
+   },
+   {
+    "p": "adj",
+    "i": "/ɪɡˈzɔstɪd/",
+    "m": "kiệt sức"
+   },
+   {
+    "p": "n",
+    "i": "/ˈskɛdʒul/",
+    "m": "lịch phân công"
+   },
+   {
+    "p": "n",
+    "i": "/ˈlɔndri/",
+    "m": "việc giặt giũ"
+   },
+   {
+    "p": "v",
+    "i": "/rɪˈmaɪnd/",
+    "m": "nhắc nhở"
+   },
+   {
+    "p": "v",
+    "i": "/liv/",
+    "m": "để, bỏ lại"
+   },
+   {
+    "p": "v",
+    "i": "/ˈtaɪdi/",
+    "m": "dọn gọn"
+   }
+  ]
  }
 ]

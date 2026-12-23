@@ -169,5 +169,64 @@
     "m": "cơn ho"
    }
   ]
+ },
+ {
+  "title": "A Visit to the Doctor",
+  "vi": "Đi khám bác sĩ",
+  "type": "conversation",
+  "sp": [
+   {
+    "n": "Doctor",
+    "g": "f"
+   },
+   {
+    "n": "Hung",
+    "g": "m"
+   }
+  ],
+  "text": "A: Good morning, Hung. What seems to be the problem? B: I've had a terrible [cough] for about a week, and now I've got a [sore] throat too. A: I see. Have you had a [fever]? B: I did on Monday, but it's gone now. I just feel tired all the time. A: Let me listen to your chest. Breathe in deeply, and now out. Your [lungs] sound fine. It's probably just a bad cold. B: Do I need any [medicine]? A: Not antibiotics, but I'll give you a [prescription] for some cough syrup. Take it three times a day after meals. B: OK. Can I still go to work? A: I'd stay at home for two more days and get plenty of [rest]. And drink lots of warm water. B: When should I come back? A: If you don't feel better by Friday, just make another [appointment].",
+  "tr": "A: Chào buổi sáng, Hùng. Cậu bị làm sao thế? B: Cháu bị ho rất nặng khoảng một tuần rồi, giờ lại còn bị đau họng nữa. A: Tôi hiểu rồi. Cậu có bị sốt không? B: Thứ Hai thì có, nhưng giờ hết rồi ạ. Cháu chỉ thấy mệt suốt. A: Để tôi nghe ngực cậu. Hít sâu vào, giờ thở ra. Phổi của cậu nghe ổn. Chắc chỉ là cảm lạnh nặng thôi. B: Cháu có cần uống thuốc không ạ? A: Không cần kháng sinh, nhưng tôi sẽ kê đơn một ít siro ho. Uống ba lần một ngày sau bữa ăn. B: Vâng. Cháu vẫn đi làm được chứ ạ? A: Nếu là tôi thì tôi sẽ ở nhà thêm hai ngày và nghỉ ngơi thật nhiều. Và uống nhiều nước ấm. B: Khi nào cháu nên quay lại ạ? A: Nếu đến thứ Sáu mà không thấy đỡ thì cứ đặt lịch hẹn khám lại.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/kɔf/",
+    "m": "cơn ho"
+   },
+   {
+    "p": "adj",
+    "i": "/sɔr/",
+    "m": "đau, rát"
+   },
+   {
+    "p": "n",
+    "i": "/ˈfivər/",
+    "m": "cơn sốt"
+   },
+   {
+    "p": "n",
+    "i": "/lʌŋz/",
+    "m": "phổi"
+   },
+   {
+    "p": "n",
+    "i": "/ˈmɛdəsən/",
+    "m": "thuốc"
+   },
+   {
+    "p": "n",
+    "i": "/prɪˈskrɪpʃən/",
+    "m": "đơn thuốc"
+   },
+   {
+    "p": "n",
+    "i": "/rɛst/",
+    "m": "sự nghỉ ngơi"
+   },
+   {
+    "p": "n",
+    "i": "/əˈpɔɪntmənt/",
+    "m": "lịch hẹn (khám)"
+   }
+  ]
  }
 ]

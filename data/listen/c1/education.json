@@ -184,5 +184,69 @@
     "m": "đòi hỏi khắt khe"
    }
   ]
+ },
+ {
+  "title": "Does Homework Really Work?",
+  "vi": "Bài tập về nhà có thực sự hiệu quả?",
+  "type": "interview",
+  "sp": [
+   {
+    "n": "Host",
+    "g": "m"
+   },
+   {
+    "n": "Sarah Lim",
+    "g": "f"
+   }
+  ],
+  "text": "A: My guest today is Sarah Lim, an education researcher who has spent a decade studying homework. Sarah, does it actually [boost] learning? B: It depends enormously on age. For teenagers, there's a modest link with [attainment]. For young children, the benefits are [negligible]. A: That will surprise a lot of parents. Many assume more homework means more [rigorous] schooling. B: It's a common belief, but quantity isn't quality. Hours of [rote] exercises can actually put children off learning. A: So what does good homework look like? B: Short, purposeful tasks that build on the lesson. Reading, for example, or asking students to [elaborate] on an idea in their own words. A: Some schools have [scrapped] homework altogether. Is that wise? B: I'd be [wary] of going that far. Older students need to develop independent study habits before university. A: And what about the role of parents? B: Supportive, not controlling. If a parent ends up doing the project, the child learns very little, apart from how to [delegate]. A: That's a lovely point to end on. Sarah, thank you.",
+  "tr": "A: Khách mời hôm nay của tôi là Sarah Lim, một nhà nghiên cứu giáo dục đã dành mười năm nghiên cứu về bài tập về nhà. Sarah, bài tập về nhà có thực sự thúc đẩy việc học không? B: Điều đó phụ thuộc rất nhiều vào độ tuổi. Với thanh thiếu niên, có một mối liên hệ khiêm tốn với kết quả học tập. Với trẻ nhỏ, lợi ích gần như không đáng kể. A: Điều đó sẽ khiến nhiều phụ huynh ngạc nhiên. Nhiều người cho rằng càng nhiều bài tập về nhà thì việc học càng nghiêm túc, chặt chẽ. B: Đó là một niềm tin phổ biến, nhưng số lượng không phải là chất lượng. Hàng giờ làm bài tập kiểu học vẹt thực ra có thể khiến trẻ chán học. A: Vậy bài tập về nhà tốt trông như thế nào? B: Những nhiệm vụ ngắn, có mục đích, dựa trên bài học. Chẳng hạn như đọc sách, hoặc yêu cầu học sinh triển khai một ý tưởng bằng lời của chính mình. A: Một số trường đã bỏ hẳn bài tập về nhà. Như vậy có khôn ngoan không? B: Tôi sẽ dè dặt với việc đi xa đến thế. Học sinh lớn cần hình thành thói quen tự học trước khi vào đại học. A: Còn vai trò của phụ huynh thì sao? B: Hỗ trợ, chứ không kiểm soát. Nếu cuối cùng phụ huynh làm hộ dự án, đứa trẻ sẽ học được rất ít, ngoại trừ cách giao việc cho người khác. A: Một ý thật hay để kết thúc. Sarah, xin cảm ơn chị.",
+  "g": [
+   {
+    "p": "v",
+    "i": "/bust/",
+    "m": "thúc đẩy, nâng cao"
+   },
+   {
+    "p": "n",
+    "i": "/əˈteɪnmənt/",
+    "m": "kết quả học tập, thành tích"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈnɛɡlɪdʒəbəl/",
+    "m": "không đáng kể"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈrɪɡərəs/",
+    "m": "nghiêm túc, chặt chẽ"
+   },
+   {
+    "p": "adj",
+    "i": "/roʊt/",
+    "m": "kiểu học vẹt, máy móc"
+   },
+   {
+    "p": "v",
+    "i": "/ɪˈlæbəˌreɪt/",
+    "m": "triển khai, nói rõ thêm"
+   },
+   {
+    "p": "v",
+    "i": "/skræpt/",
+    "m": "bãi bỏ, loại bỏ"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈwɛri/",
+    "m": "dè dặt, thận trọng"
+   },
+   {
+    "p": "v",
+    "i": "/ˈdɛlɪˌɡeɪt/",
+    "m": "giao việc cho người khác"
+   }
+  ]
  }
 ]
