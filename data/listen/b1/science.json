@@ -233,5 +233,162 @@
     "m": "lặp lại"
    }
   ]
+ },
+ {
+  "title": "Inside the Planetarium",
+  "vi": "Bên trong nhà chiếu hình vũ trụ",
+  "type": "guide",
+  "text": "Welcome to the planetarium, everyone. Please take a seat and lean back, because the show takes place on the [ceiling] above you. In a moment, the lights will go down and you will see the night sky as it looks far away from city lights. First, we will travel around our [solar] system. You will see why Mars looks red and why Saturn has rings made of [ice] and rock. Then we will leave the Sun behind and fly towards the center of our [galaxy], the Milky Way. It [contains] more than a hundred billion stars. Along the way, I'll explain how [gravity] holds everything together. The show lasts about forty minutes. Please don't use your phones, because even a small screen is very [bright] in here. If you have any questions, you can ask me afterwards. Now, let's begin our [journey].",
+  "tr": "Chào mừng mọi người đến với nhà chiếu hình vũ trụ. Xin mời các bạn ngồi xuống và ngả lưng ra sau, vì buổi trình chiếu diễn ra trên trần nhà phía trên các bạn. Lát nữa đèn sẽ tắt dần và các bạn sẽ thấy bầu trời đêm như khi nhìn từ một nơi thật xa ánh đèn thành phố. Đầu tiên, chúng ta sẽ đi một vòng quanh hệ mặt trời. Các bạn sẽ thấy vì sao sao Hỏa có màu đỏ và vì sao sao Thổ có những vành đai làm bằng băng và đá. Sau đó chúng ta sẽ rời xa Mặt Trời và bay về phía trung tâm thiên hà của chúng ta, dải Ngân Hà. Nó chứa hơn một trăm tỷ ngôi sao. Trên đường đi, tôi sẽ giải thích lực hấp dẫn giữ mọi thứ lại với nhau như thế nào. Buổi trình chiếu kéo dài khoảng bốn mươi phút. Xin đừng sử dụng điện thoại, vì ở trong này ngay cả một màn hình nhỏ cũng rất sáng. Nếu có câu hỏi gì, các bạn có thể hỏi tôi sau buổi chiếu. Bây giờ, hãy bắt đầu cuộc hành trình của chúng ta nào.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈsilɪŋ/",
+    "m": "trần nhà"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈsoʊlər/",
+    "m": "thuộc mặt trời"
+   },
+   {
+    "p": "n",
+    "i": "/aɪs/",
+    "m": "băng, nước đá"
+   },
+   {
+    "p": "n",
+    "i": "/ˈɡæləksi/",
+    "m": "thiên hà"
+   },
+   {
+    "p": "v",
+    "i": "/kənˈteɪnz/",
+    "m": "chứa, bao gồm"
+   },
+   {
+    "p": "n",
+    "i": "/ˈɡrævəti/",
+    "m": "lực hấp dẫn"
+   },
+   {
+    "p": "adj",
+    "i": "/braɪt/",
+    "m": "sáng chói"
+   },
+   {
+    "p": "n",
+    "i": "/ˈdʒɜrni/",
+    "m": "cuộc hành trình"
+   }
+  ]
+ },
+ {
+  "title": "Science Corner: Why Do We Need Sleep?",
+  "vi": "Góc khoa học: Vì sao chúng ta cần ngủ?",
+  "type": "radio",
+  "text": "You're listening to Science Corner. Today's question comes from a listener in Da Nang: why do we need sleep? Scientists still don't fully understand it, but they have learned a lot. While we sleep, the brain [sorts] through everything we did during the day and [stores] important memories. That's why students who sleep well before an exam usually [remember] more. Sleep also gives the body time to [repair] muscles and fight [illness]. Most teenagers need eight to ten hours a night, but many get far less, often because of their phones. The blue light from screens tells the brain it's still daytime, so it becomes [harder] to fall asleep. Our [advice]? Put your phone away an hour before bed and keep your bedroom cool and dark. Your brain will [thank] you.",
+  "tr": "Bạn đang nghe chương trình Góc khoa học. Câu hỏi hôm nay đến từ một thính giả ở Đà Nẵng: vì sao chúng ta cần ngủ? Các nhà khoa học vẫn chưa hiểu hết điều này, nhưng họ đã tìm hiểu được rất nhiều. Khi chúng ta ngủ, não bộ sắp xếp lại mọi việc chúng ta đã làm trong ngày và lưu giữ những ký ức quan trọng. Đó là lý do vì sao những học sinh ngủ đủ giấc trước kỳ thi thường nhớ được nhiều hơn. Giấc ngủ cũng cho cơ thể thời gian để phục hồi cơ bắp và chống lại bệnh tật. Phần lớn thanh thiếu niên cần ngủ từ tám đến mười tiếng mỗi đêm, nhưng nhiều bạn ngủ ít hơn thế rất nhiều, thường là do điện thoại. Ánh sáng xanh từ màn hình báo cho não rằng trời vẫn còn sáng, nên ta sẽ khó ngủ hơn. Lời khuyên của chúng tôi ư? Hãy cất điện thoại đi một tiếng trước khi ngủ và giữ cho phòng ngủ mát mẻ, tối. Bộ não của bạn sẽ cảm ơn bạn đấy.",
+  "g": [
+   {
+    "p": "v",
+    "i": "/sɔrts/",
+    "m": "sắp xếp, phân loại"
+   },
+   {
+    "p": "v",
+    "i": "/stɔrz/",
+    "m": "lưu giữ"
+   },
+   {
+    "p": "v",
+    "i": "/rɪˈmɛmbər/",
+    "m": "nhớ"
+   },
+   {
+    "p": "v",
+    "i": "/rɪˈpɛr/",
+    "m": "sửa chữa, phục hồi"
+   },
+   {
+    "p": "n",
+    "i": "/ˈɪlnəs/",
+    "m": "bệnh tật"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈhɑrdər/",
+    "m": "khó hơn"
+   },
+   {
+    "p": "n",
+    "i": "/ədˈvaɪs/",
+    "m": "lời khuyên"
+   },
+   {
+    "p": "v",
+    "i": "/θæŋk/",
+    "m": "cảm ơn"
+   }
+  ]
+ },
+ {
+  "title": "Interview: Fighting Dengue with Mosquitoes",
+  "vi": "Phỏng vấn: Dùng muỗi để chống sốt xuất huyết",
+  "type": "interview",
+  "sp": [
+   {
+    "n": "Host",
+    "g": "m"
+   },
+   {
+    "n": "Hoa",
+    "g": "f"
+   }
+  ],
+  "text": "A: Today on Science Talk I'm speaking to Hoa, a biologist who studies mosquitoes. Hoa, why mosquitoes? B: Because they spread dengue fever, which makes thousands of people ill in Vietnam every year. By the way, only the females [bite]. A: Really? I didn't know that. So what's your research about? B: We work with mosquitoes that carry tiny natural [bacteria]. These bacteria [stop] the dengue virus from growing inside the mosquito. A: And then what happens? B: We [release] these mosquitoes in a neighborhood. They breed with the local ones, and after a few months most mosquitoes there carry the bacteria too. A: Doesn't that worry people, adding more mosquitoes? B: At first, yes. So we [explain] everything to residents before we start. And our [results] are very encouraging. In some areas, dengue cases have [dropped] sharply. A: That's fantastic. What's next? B: We'd like to [test] the method in much larger cities.",
+  "tr": "A: Hôm nay trong chương trình Trò chuyện khoa học, tôi nói chuyện với chị Hoa, một nhà sinh học chuyên nghiên cứu về muỗi. Chị Hoa, sao lại là muỗi? B: Vì chúng lây truyền bệnh sốt xuất huyết, căn bệnh khiến hàng nghìn người ở Việt Nam mắc bệnh mỗi năm. Nhân tiện, chỉ có muỗi cái mới đốt người thôi. A: Thật sao? Tôi không hề biết đấy. Vậy nghiên cứu của chị là về điều gì? B: Chúng tôi làm việc với những con muỗi mang một loại vi khuẩn tự nhiên rất nhỏ. Loại vi khuẩn này ngăn vi-rút sốt xuất huyết phát triển bên trong con muỗi. A: Rồi sau đó thì sao? B: Chúng tôi thả những con muỗi này ra ở một khu dân cư. Chúng giao phối với muỗi địa phương, và sau vài tháng, hầu hết muỗi ở đó cũng mang loại vi khuẩn này. A: Việc thả thêm muỗi không khiến người dân lo lắng sao? B: Lúc đầu thì có. Vì vậy chúng tôi giải thích mọi thứ cho người dân trước khi bắt đầu. Và kết quả của chúng tôi rất đáng khích lệ. Ở một số khu vực, số ca sốt xuất huyết đã giảm mạnh. A: Thật tuyệt vời. Bước tiếp theo là gì? B: Chúng tôi muốn thử nghiệm phương pháp này ở những thành phố lớn hơn nhiều.",
+  "g": [
+   {
+    "p": "v",
+    "i": "/baɪt/",
+    "m": "cắn, đốt"
+   },
+   {
+    "p": "n",
+    "i": "/bækˈtɪriə/",
+    "m": "vi khuẩn"
+   },
+   {
+    "p": "v",
+    "i": "/stɑp/",
+    "m": "ngăn chặn"
+   },
+   {
+    "p": "v",
+    "i": "/rɪˈlis/",
+    "m": "thả ra"
+   },
+   {
+    "p": "v",
+    "i": "/ɪkˈspleɪn/",
+    "m": "giải thích"
+   },
+   {
+    "p": "n",
+    "i": "/rɪˈzʌlts/",
+    "m": "kết quả"
+   },
+   {
+    "p": "v",
+    "i": "/drɑpt/",
+    "m": "giảm xuống"
+   },
+   {
+    "p": "v",
+    "i": "/tɛst/",
+    "m": "thử nghiệm"
+   }
+  ]
  }
 ]

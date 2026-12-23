@@ -179,5 +179,59 @@
     "m": "nhất"
    }
   ]
+ },
+ {
+  "title": "A Walk in Old Hoi An",
+  "vi": "Dạo quanh phố cổ Hội An",
+  "type": "guide",
+  "text": "Hello, everyone, and welcome to Hoi An. My name is Vy, and I am your guide today. Please stay [close] to me and walk [slowly]. The streets are very busy. First, we go [through] the old market. Then we walk [across] the Japanese Bridge. It is very old. Look at the river [below] the bridge. There are [many] small boats on it. In [front] of the yellow house, we stop for a [moment] and take photos. We walk [until] twelve o'clock. Then we have lunch together. Any questions? No? OK, let's go!",
+  "tr": "Xin chào mọi người, chào mừng các bạn đến Hội An. Tôi tên là Vy, và hôm nay tôi là hướng dẫn viên của các bạn. Xin hãy đi sát tôi và đi chậm thôi. Đường phố rất đông đúc. Đầu tiên, chúng ta đi xuyên qua khu chợ cũ. Sau đó chúng ta đi qua Chùa Cầu. Cây cầu này rất cổ. Hãy nhìn dòng sông bên dưới cây cầu. Có nhiều chiếc thuyền nhỏ trên sông. Trước ngôi nhà màu vàng, chúng ta dừng lại một lát để chụp ảnh. Chúng ta đi bộ đến mười hai giờ. Sau đó chúng ta cùng nhau ăn trưa. Có ai muốn hỏi gì không? Không à? Được rồi, đi thôi!",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/kloʊs/",
+    "m": "gần, sát"
+   },
+   {
+    "p": "adv",
+    "i": "/ˈsloʊli/",
+    "m": "chậm rãi"
+   },
+   {
+    "p": "prep",
+    "i": "/θruː/",
+    "m": "xuyên qua"
+   },
+   {
+    "p": "prep",
+    "i": "/əˈkrɔːs/",
+    "m": "băng qua, đi qua"
+   },
+   {
+    "p": "prep",
+    "i": "/bɪˈloʊ/",
+    "m": "bên dưới"
+   },
+   {
+    "p": "det",
+    "i": "/ˈmeni/",
+    "m": "nhiều"
+   },
+   {
+    "p": "n",
+    "i": "/frʌnt/",
+    "m": "phía trước (in front of)"
+   },
+   {
+    "p": "n",
+    "i": "/ˈmoʊmənt/",
+    "m": "một lát, chốc lát"
+   },
+   {
+    "p": "prep",
+    "i": "/ənˈtɪl/",
+    "m": "cho đến (khi)"
+   }
+  ]
  }
 ]

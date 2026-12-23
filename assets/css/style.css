@@ -65,7 +65,7 @@ mark { background: rgba(255, 213, 74, 0.25); color: var(--gold); border-radius: 
 body.game-page { overflow: hidden; position: fixed; inset: 0; user-select: none; -webkit-user-select: none; }
 #ui { position: fixed; inset: 0; pointer-events: none; z-index: 2; }
 #ui > * { pointer-events: auto; }
-#ui > .hud, #ui > .combo, #ui > .toast, #ui > .cards { pointer-events: none; }
+#ui > .hud, #ui > .combo, #ui > .toast, #ui > .cards, #ui > .fishcards { pointer-events: none; }
 .hud > *, .cards > * { pointer-events: auto; }
 
 .hud {
@@ -176,6 +176,7 @@ body.game-page { overflow: hidden; position: fixed; inset: 0; user-select: none;
 .c-top { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
 .c-w { font-size: 20px; color: var(--gold); }
 .c-ipa { color: var(--muted); font-size: 14px; }
+.c-lv { font-size: 11px; font-weight: 800; padding: 1px 7px; border-radius: 8px; background: rgba(255, 213, 74, 0.18); color: var(--gold); }
 .c-say, .mini-say { margin-left: auto; border: 0; background: rgba(255, 255, 255, 0.1); color: #fff; border-radius: 50%; width: 30px; height: 30px; cursor: pointer; font-size: 14px; flex: none; }
 .c-mid { margin-top: 4px; font-size: 15.5px; font-weight: 700; }
 .c-ex { margin-top: 5px; font-size: 13.5px; line-height: 1.45; color: #d6ecff; }
@@ -193,6 +194,13 @@ body.game-page { overflow: hidden; position: fixed; inset: 0; user-select: none;
 .card.ok .c-w::before { content: '✓ '; font-size: .85em; }
 .card.ok .c-m { color: var(--green); }
 .l-genre { display: inline-block; margin-right: 7px; padding: 0 7px; border-radius: 999px; background: rgba(90, 240, 255, 0.14); color: var(--cyan); font-weight: 700; font-size: 12px; }
+.fishcards { position: absolute; inset: 0; pointer-events: none; overflow: hidden; }
+/* thẻ xanh nổi ngay chỗ con cá: không chặn chuột (vẫn bấm chọn cá được), chỉ nút 🔊 bấm được */
+.fishcards > .card.fc { position: absolute; display: block; opacity: 1; transform: none; pointer-events: none;
+  animation: fcin .34s cubic-bezier(.2, 1.35, .45, 1); transition: opacity .45s, transform .45s; }
+.fishcards > .card.fc .c-say, .fishcards > .card.fc .c-sent { pointer-events: auto; }
+.fishcards > .card.fc.out { opacity: 0; transform: translateY(-16px) scale(.96); }
+@keyframes fcin { from { opacity: 0; transform: scale(.3); } to { opacity: 1; transform: none; } }
 @keyframes cardin { from { opacity: 0; transform: translateY(16px) scale(.96); } to { opacity: 1; transform: none; } }
 
 .toast {

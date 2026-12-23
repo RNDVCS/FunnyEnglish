@@ -228,5 +228,147 @@
     "m": "lịch hẹn (khám)"
    }
   ]
+ },
+ {
+  "title": "Health Minute: Staying Safe in the Heat",
+  "vi": "Một phút sức khỏe: An toàn trong nắng nóng",
+  "type": "radio",
+  "text": "You're listening to City Radio, and this is Health Minute. Temperatures will reach thirty-nine degrees this week, so here's some advice on staying safe in the heat. Drink plenty of water, even if you don't feel [thirsty]. Try to stay indoors between eleven and three, when the sun is strongest. If you have to go out, wear a hat and use [sunscreen]. Watch out for the warning signs of heatstroke, such as a [headache] or feeling [dizzy]. Very hot, dry skin is another sign. If someone shows these signs, move them into the [shade] and give them cool water. Call an ambulance if they don't [recover] quickly. Please check on old neighbors and young children, who [suffer] most in hot weather. Stay cool, everyone, and see you tomorrow.",
+  "tr": "Bạn đang nghe Đài Thành phố, và đây là chương trình Một phút sức khỏe. Tuần này nhiệt độ sẽ lên tới ba mươi chín độ, vì vậy sau đây là vài lời khuyên để giữ an toàn trong nắng nóng. Hãy uống nhiều nước, kể cả khi bạn không thấy khát. Cố gắng ở trong nhà từ mười một giờ đến ba giờ chiều, khi nắng gắt nhất. Nếu phải ra ngoài, hãy đội mũ và dùng kem chống nắng. Hãy để ý các dấu hiệu cảnh báo say nắng, như đau đầu hoặc cảm thấy chóng mặt. Da rất nóng và khô cũng là một dấu hiệu khác. Nếu ai đó có những dấu hiệu này, hãy đưa họ vào chỗ râm mát và cho họ uống nước mát. Gọi xe cấp cứu nếu họ không hồi phục nhanh. Hãy để mắt đến những người hàng xóm lớn tuổi và trẻ nhỏ, những người chịu ảnh hưởng nhiều nhất khi trời nóng. Mọi người hãy giữ mát nhé, và hẹn gặp lại ngày mai.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˈθɜrsti/",
+    "m": "khát nước"
+   },
+   {
+    "p": "n",
+    "i": "/ˈsʌnˌskrin/",
+    "m": "kem chống nắng"
+   },
+   {
+    "p": "n",
+    "i": "/ˈhɛdˌeɪk/",
+    "m": "cơn đau đầu"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈdɪzi/",
+    "m": "chóng mặt"
+   },
+   {
+    "p": "n",
+    "i": "/ʃeɪd/",
+    "m": "bóng râm"
+   },
+   {
+    "p": "v",
+    "i": "/rɪˈkʌvər/",
+    "m": "hồi phục"
+   },
+   {
+    "p": "v",
+    "i": "/ˈsʌfər/",
+    "m": "chịu đựng, bị ảnh hưởng"
+   }
+  ]
+ },
+ {
+  "title": "The Day I Broke My Ankle",
+  "vi": "Ngày tôi bị gãy mắt cá chân",
+  "type": "story",
+  "text": "Last March, I was hurrying down the stairs at work with a coffee in one hand and my phone in the other. Of course, I missed a step. I fell badly and heard a horrible crack. The pain in my [ankle] was so bad that I couldn't stand. A colleague put some ice on it and drove me to the hospital. An X-ray showed that the [bone] was broken in two places, so I needed an [operation]. The [surgeon] put a metal plate in my leg, and I spent the next six weeks on crutches. Simple things like having a shower became slow and [painful]. But my family took good [care] of me, and a physiotherapist helped me walk again. It took four months to [heal] completely. Now I always hold the handrail, and my phone stays in my pocket.",
+  "tr": "Tháng Ba năm ngoái, tôi đang vội vã xuống cầu thang ở chỗ làm, một tay cầm cà phê, tay kia cầm điện thoại. Dĩ nhiên là tôi bước hụt một bậc. Tôi ngã rất mạnh và nghe thấy một tiếng rắc khủng khiếp. Mắt cá chân đau đến mức tôi không thể đứng dậy. Một đồng nghiệp chườm đá lên đó và chở tôi đến bệnh viện. Phim chụp X-quang cho thấy xương bị gãy ở hai chỗ, nên tôi cần phải phẫu thuật. Bác sĩ phẫu thuật đặt một tấm kim loại vào chân tôi, và tôi phải chống nạng suốt sáu tuần sau đó. Những việc đơn giản như tắm cũng trở nên chậm chạp và đau đớn. Nhưng gia đình đã chăm sóc tôi rất chu đáo, và một nhà vật lý trị liệu đã giúp tôi đi lại được. Phải mất bốn tháng chân mới lành hẳn. Giờ đây tôi luôn vịn tay vịn cầu thang, còn điện thoại thì nằm yên trong túi.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈæŋkəl/",
+    "m": "mắt cá chân"
+   },
+   {
+    "p": "n",
+    "i": "/boʊn/",
+    "m": "xương"
+   },
+   {
+    "p": "n",
+    "i": "/ˌɑpəˈreɪʃən/",
+    "m": "ca phẫu thuật"
+   },
+   {
+    "p": "n",
+    "i": "/ˈsɜrdʒən/",
+    "m": "bác sĩ phẫu thuật"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈpeɪnfəl/",
+    "m": "đau đớn"
+   },
+   {
+    "p": "n",
+    "i": "/kɛr/",
+    "m": "sự chăm sóc"
+   },
+   {
+    "p": "v",
+    "i": "/hil/",
+    "m": "lành lại"
+   }
+  ]
+ },
+ {
+  "title": "At the Pharmacy",
+  "vi": "Ở hiệu thuốc",
+  "type": "conversation",
+  "sp": [
+   {
+    "n": "Pharmacist",
+    "g": "f"
+   },
+   {
+    "n": "Duc",
+    "g": "m"
+   }
+  ],
+  "text": "A: Good morning. What can I do for you? B: Hi. I think I've caught a cold. My nose is [blocked] and I keep [sneezing]. A: Do you have a temperature? B: No, but my whole body [aches] a bit. A: Okay, it sounds like a normal cold. These [tablets] should help. Take two every six hours, after meals. B: Will they make me [sleepy]? I have to drive later. A: Good question. These ones won't, but don't take them on an empty [stomach]. If you don't feel better in three days, you should see a doctor. B: Thanks. Do I need a prescription? A: No, you can buy these over the [counter]. That's forty-five thousand dong, please. B: Here you are. Thanks for your help.",
+  "tr": "A: Chào anh. Tôi có thể giúp gì cho anh? B: Chào chị. Tôi nghĩ mình bị cảm rồi. Mũi tôi bị nghẹt và tôi cứ hắt hơi suốt. A: Anh có bị sốt không? B: Không, nhưng toàn thân tôi hơi đau nhức. A: Được rồi, nghe giống cảm thông thường. Những viên thuốc này sẽ giúp anh. Uống hai viên mỗi sáu tiếng, sau bữa ăn. B: Thuốc có làm tôi buồn ngủ không? Lát nữa tôi phải lái xe. A: Câu hỏi hay đấy. Loại này thì không, nhưng đừng uống khi bụng đói nhé. Nếu sau ba ngày không thấy đỡ, anh nên đi khám bác sĩ. B: Cảm ơn chị. Tôi có cần đơn thuốc không? A: Không, loại này mua tự do không cần đơn. Của anh hết bốn mươi lăm nghìn đồng. B: Gửi chị. Cảm ơn chị đã giúp.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/blɑkt/",
+    "m": "bị nghẹt, tắc"
+   },
+   {
+    "p": "v",
+    "i": "/ˈsnizɪŋ/",
+    "m": "hắt hơi"
+   },
+   {
+    "p": "v",
+    "i": "/eɪks/",
+    "m": "đau nhức"
+   },
+   {
+    "p": "n",
+    "i": "/ˈtæbləts/",
+    "m": "viên thuốc"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈslipi/",
+    "m": "buồn ngủ"
+   },
+   {
+    "p": "n",
+    "i": "/ˈstʌmək/",
+    "m": "dạ dày, bụng"
+   },
+   {
+    "p": "n",
+    "i": "/ˈkaʊntər/",
+    "m": "quầy, mua tự do không cần đơn"
+   }
+  ]
  }
 ]

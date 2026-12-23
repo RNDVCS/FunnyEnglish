@@ -228,5 +228,147 @@
     "m": "dọn gọn"
    }
   ]
+ },
+ {
+  "title": "Weekend Weather and Your Washing",
+  "vi": "Thời tiết cuối tuần và chuyện giặt phơi",
+  "type": "weather",
+  "text": "Good morning, and here is the weekend [forecast] for Hanoi. After a week of gray skies, the sun is finally coming back. Saturday will be warm and dry with a light breeze, so it's a perfect day to do your [washing] and [hang] it outside. If you've been waiting to wash your heavy [blankets], now is your chance. Things will change on Sunday, though. Clouds will [gradually] build up in the morning, and heavy showers are expected after lunch. Remember to bring your clothes in before you go out, and don't forget your [umbrella]. Some low streets may [flood] in the evening, so allow extra time for your journey home. Temperatures will range from twenty-four to thirty degrees. Have a lovely weekend, and stay dry.",
+  "tr": "Chào buổi sáng, sau đây là dự báo thời tiết cuối tuần ở Hà Nội. Sau một tuần trời xám xịt, mặt trời cuối cùng cũng đã trở lại. Thứ Bảy trời sẽ ấm và khô ráo, có gió nhẹ, vì vậy đây là ngày hoàn hảo để giặt quần áo và phơi ra ngoài. Nếu bạn vẫn đang chờ để giặt những chiếc chăn dày, thì giờ là cơ hội của bạn. Tuy nhiên, mọi thứ sẽ thay đổi vào Chủ nhật. Mây sẽ dần kéo đến vào buổi sáng, và dự kiến có mưa rào lớn sau bữa trưa. Hãy nhớ mang quần áo vào trước khi ra ngoài, và đừng quên ô của bạn. Một số tuyến phố thấp có thể bị ngập vào buổi tối, vì vậy hãy dành thêm thời gian cho chuyến đi về nhà. Nhiệt độ sẽ dao động từ hai mươi tư đến ba mươi độ. Chúc bạn một cuối tuần vui vẻ và giữ cho mình khô ráo nhé.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈfɔrˌkæst/",
+    "m": "bản dự báo"
+   },
+   {
+    "p": "n",
+    "i": "/ˈwɑʃɪŋ/",
+    "m": "quần áo cần giặt"
+   },
+   {
+    "p": "v",
+    "i": "/hæŋ/",
+    "m": "phơi, treo"
+   },
+   {
+    "p": "n",
+    "i": "/ˈblæŋkəts/",
+    "m": "chăn"
+   },
+   {
+    "p": "adv",
+    "i": "/ˈɡrædʒuəli/",
+    "m": "dần dần"
+   },
+   {
+    "p": "n",
+    "i": "/ʌmˈbrɛlə/",
+    "m": "cái ô, dù"
+   },
+   {
+    "p": "v",
+    "i": "/flʌd/",
+    "m": "bị ngập"
+   }
+  ]
+ },
+ {
+  "title": "The Morning Everything Went Wrong",
+  "vi": "Buổi sáng mọi thứ đều hỏng bét",
+  "type": "story",
+  "text": "Last Monday started badly. My [alarm] didn't go off because I'd forgotten to charge my phone, so I woke up forty minutes late. I [rushed] into the kitchen, made a coffee and immediately [spilled] half of it on my white shirt. There was no time to [iron] another one, so I put on a sweater even though it was hot outside. Then, as I closed the front door, I realized my keys were still on the table. I had [locked] myself out! I had to [knock] on my neighbor's door and ask to use her phone. She was still in her pajamas, which was a bit [embarrassing] for both of us. I finally arrived at work at nine, hot, tired and smelling of coffee. Since then, I've kept a spare key at her apartment.",
+  "tr": "Thứ Hai tuần trước bắt đầu thật tệ. Chuông báo thức của tôi không kêu vì tôi quên sạc điện thoại, nên tôi dậy muộn bốn mươi phút. Tôi lao vào bếp, pha một cốc cà phê và ngay lập tức làm đổ một nửa lên chiếc áo sơ mi trắng. Không còn thời gian để là chiếc khác, nên tôi mặc một chiếc áo len dù bên ngoài trời nóng. Rồi khi đóng cửa trước, tôi nhận ra chìa khóa vẫn còn trên bàn. Tôi đã tự khóa mình ở ngoài! Tôi phải gõ cửa nhà hàng xóm và xin mượn điện thoại của cô ấy. Cô ấy vẫn còn mặc đồ ngủ, điều đó hơi ngượng cho cả hai chúng tôi. Cuối cùng tôi đến chỗ làm lúc chín giờ, nóng nực, mệt mỏi và người nồng mùi cà phê. Từ đó, tôi luôn gửi một chìa khóa dự phòng ở căn hộ của cô ấy.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/əˈlɑrm/",
+    "m": "chuông báo thức"
+   },
+   {
+    "p": "v",
+    "i": "/rʌʃt/",
+    "m": "lao vội, vội vã"
+   },
+   {
+    "p": "v",
+    "i": "/spɪld/",
+    "m": "làm đổ"
+   },
+   {
+    "p": "v",
+    "i": "/ˈaɪərn/",
+    "m": "là, ủi quần áo"
+   },
+   {
+    "p": "v",
+    "i": "/lɑkt/",
+    "m": "khóa"
+   },
+   {
+    "p": "v",
+    "i": "/nɑk/",
+    "m": "gõ cửa"
+   },
+   {
+    "p": "adj",
+    "i": "/ɪmˈbærəsɪŋ/",
+    "m": "ngượng ngùng, xấu hổ"
+   }
+  ]
+ },
+ {
+  "title": "Life as an Early Bird",
+  "vi": "Cuộc sống của người dậy sớm",
+  "type": "interview",
+  "sp": [
+   {
+    "n": "Host",
+    "g": "m"
+   },
+   {
+    "n": "Lan",
+    "g": "f"
+   }
+  ],
+  "text": "A: Today on City Mornings, I'm talking to Lan, who runs a small bakery in Hue. Lan, what time do you get up? B: At half past three, every day except Sunday. I set two alarms, just in case. A: That's incredibly early! Don't you feel [sleepy] in the afternoon? B: A little, but I [normally] have a short [nap] after lunch. Twenty minutes is enough. A: What about your social life? Do you ever stay up late with friends? B: Only [occasionally], at weekends. My friends know not to call me after nine. A: Doesn't your early start [annoy] your family? B: Not really. I try hard not to [disturb] anyone. I get ready in the dark and move very quietly. A: So what do you enjoy most about it? B: Walking to work through the empty streets. The city feels so calm and [peaceful] at that hour.",
+  "tr": "A: Hôm nay trong chương trình Buổi sáng Thành phố, tôi trò chuyện với Lan, chủ một tiệm bánh nhỏ ở Huế. Lan ơi, chị thức dậy lúc mấy giờ? B: Ba giờ rưỡi, ngày nào cũng vậy trừ Chủ nhật. Tôi đặt hai cái báo thức, phòng khi cần. A: Sớm quá! Chị không thấy buồn ngủ vào buổi chiều sao? B: Có một chút, nhưng tôi thường ngủ một giấc ngắn sau bữa trưa. Hai mươi phút là đủ. A: Còn đời sống xã hội thì sao? Chị có bao giờ thức khuya với bạn bè không? B: Chỉ thỉnh thoảng thôi, vào cuối tuần. Bạn bè tôi biết là không gọi cho tôi sau chín giờ tối. A: Việc chị dậy sớm có làm gia đình khó chịu không? B: Không hẳn. Tôi cố hết sức để không làm phiền ai. Tôi chuẩn bị trong bóng tối và đi lại rất nhẹ nhàng. A: Vậy chị thích điều gì nhất ở việc này? B: Đi bộ đến chỗ làm qua những con phố vắng tanh. Vào giờ đó thành phố thật yên ả và thanh bình.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˈslipi/",
+    "m": "buồn ngủ"
+   },
+   {
+    "p": "adv",
+    "i": "/ˈnɔrməli/",
+    "m": "thường thường"
+   },
+   {
+    "p": "n",
+    "i": "/næp/",
+    "m": "giấc ngủ ngắn"
+   },
+   {
+    "p": "adv",
+    "i": "/əˈkeɪʒənəli/",
+    "m": "thỉnh thoảng"
+   },
+   {
+    "p": "v",
+    "i": "/əˈnɔɪ/",
+    "m": "làm khó chịu"
+   },
+   {
+    "p": "v",
+    "i": "/dɪˈstɜrb/",
+    "m": "làm phiền"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈpisfəl/",
+    "m": "thanh bình, yên ả"
+   }
+  ]
  }
 ]

@@ -1,6 +1,7 @@
 /* Cấu hình dùng chung cho trình duyệt và cho script build (Node). */
 (function (root) {
   var IELTS_LV = ['b1', 'b2', 'c1', 'c2'];
+  var AI_LV = ['b2', 'c1', 'c2'];
   var CATALOG = {
     modes: [
       {
@@ -69,16 +70,25 @@
       { id: 'ielts-government', name: 'Chính phủ & Chi tiêu công', icon: '🏛️', group: 'ielts', levels: IELTS_LV },
       { id: 'ielts-media', name: 'Truyền thông & Quảng cáo', icon: '📺', group: 'ielts', levels: IELTS_LV },
       { id: 'ielts-family', name: 'Gia đình & Thế hệ', icon: '👪', group: 'ielts', levels: IELTS_LV },
-      { id: 'ielts-science', name: 'Khoa học & Nghiên cứu', icon: '🧪', group: 'ielts', levels: IELTS_LV }
+      { id: 'ielts-science', name: 'Khoa học & Nghiên cứu', icon: '🧪', group: 'ielts', levels: IELTS_LV },
+      // ----- Chuyên sâu Công nghệ & AI (chỉ có ở B2–C2) -----
+      { id: 'ai-ml', name: 'Học máy & Mạng nơ-ron', icon: '🧠', group: 'ai', levels: AI_LV },
+      { id: 'ai-llm', name: 'Mô hình ngôn ngữ & AI tạo sinh', icon: '💬', group: 'ai', levels: AI_LV },
+      { id: 'ai-research', name: 'Nghiên cứu AI tiên phong', icon: '🔬', group: 'ai', levels: AI_LV },
+      { id: 'ai-infra', name: 'Dữ liệu, chip & hạ tầng', icon: '🖥️', group: 'ai', levels: AI_LV },
+      { id: 'ai-software', name: 'Kỹ thuật phần mềm', icon: '⚙️', group: 'ai', levels: AI_LV },
+      { id: 'ai-safety', name: 'An toàn & đạo đức AI', icon: '⚖️', group: 'ai', levels: AI_LV }
     ],
     mixed: { id: 'mixed', name: 'Hỗn hợp', icon: '🎲' },
-    // Các "chủ đề gộp": mixed = mọi chủ đề của cấp đó; ielts = mọi chủ đề IELTS
+    // Các "chủ đề gộp": mixed = mọi chủ đề của cấp đó; ielts / ai = mọi chủ đề của nhóm đó
     mixes: [
       { id: 'mixed', name: 'Hỗn hợp', icon: '🎲' },
-      { id: 'ielts', name: 'IELTS tổng hợp', icon: '🎓', group: 'ielts', levels: IELTS_LV }
+      { id: 'ielts', name: 'IELTS tổng hợp', icon: '🎓', group: 'ielts', levels: IELTS_LV },
+      { id: 'ai', name: 'Công nghệ & AI tổng hợp', icon: '🤖', group: 'ai', levels: AI_LV }
     ],
     groups: {
-      ielts: { name: 'Chuyên sâu IELTS', icon: '🎓', note: 'Từ vựng học thuật, collocation; bài nghe kiểu bài giảng (Listening 4), giới thiệu địa điểm (Listening 2), bài luận mẫu (Writing 2) và bài nói mẫu (Speaking 2). Có ở B1–C2: B1 = band 4.0–5.0 · B2 = 5.5–6.5 · C1 = 7.0–8.0 · C2 = 8.5–9.0.' }
+      ielts: { name: 'Chuyên sâu IELTS', icon: '🎓', note: 'Từ vựng học thuật, collocation; bài nghe kiểu bài giảng (Listening 4), giới thiệu địa điểm (Listening 2), bài luận mẫu (Writing 2) và bài nói mẫu (Speaking 2). Có ở B1–C2: B1 = band 4.0–5.0 · B2 = 5.5–6.5 · C1 = 7.0–8.0 · C2 = 8.5–9.0.' },
+      ai: { name: 'Chuyên sâu Công nghệ & AI', icon: '🤖', note: 'Thuật ngữ chuyên ngành AI và công nghệ, tham khảo từ các bài nói, bài báo và tài liệu công khai của Yann LeCun, Meta AI và Google (trò chơi không liên kết với các bên này). Bài nghe kiểu bài giảng, podcast, phỏng vấn và thảo luận nhóm. Có ở B2–C2: B2 = thuật ngữ nền tảng · C1 = kỹ thuật cốt lõi · C2 = nghiên cứu chuyên sâu.' }
     },
     // Dạng bài nghe (trường "type" của bài) — mô phỏng các phần thi Listening của Cambridge/IELTS
     genres: {
@@ -111,7 +121,7 @@
   CATALOG.hasLevel = function (t, lv) { return !t.levels || t.levels.indexOf(lv) >= 0; };
   CATALOG.members = function (id, lv) {
     return CATALOG.topics.filter(function (t) {
-      return CATALOG.hasLevel(t, lv) && (id === 'mixed' || (id === 'ielts' ? t.group === 'ielts' : t.id === id));
+      return CATALOG.hasLevel(t, lv) && (id === 'mixed' || (CATALOG.groups[id] ? t.group === id : t.id === id));
     });
   };
   if (typeof module === 'object' && module.exports) module.exports = CATALOG;

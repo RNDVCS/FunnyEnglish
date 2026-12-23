@@ -1,0 +1,402 @@
+[
+ {
+  "w": "configurator",
+  "p": "n",
+  "i": "/kənˈfɪɡjəˌreɪtɚ/",
+  "m": "bộ cấu hình (điều phối các mô-đun khác)",
+  "e": "The configurator tunes the other modules for the task at hand.",
+  "t": "Bộ cấu hình điều chỉnh các mô-đun khác cho phù hợp với nhiệm vụ trước mắt."
+ },
+ {
+  "w": "marginalization",
+  "p": "n",
+  "i": "/ˌmɑrdʒənələˈzeɪʃən/",
+  "m": "phép lấy biên (lấy tổng trên biến ẩn)",
+  "e": "Exact marginalization over every possible latent value is rarely feasible.",
+  "t": "Phép lấy biên chính xác trên mọi giá trị ẩn khả dĩ hiếm khi khả thi."
+ },
+ {
+  "w": "intractable",
+  "p": "adj",
+  "i": "/ɪnˈtræktəbəl/",
+  "m": "bất khả tính (không tính được hiệu quả)",
+  "e": "Computing the normalizing constant becomes intractable in high dimensions.",
+  "t": "Việc tính hằng số chuẩn hóa trở nên bất khả tính trong không gian nhiều chiều."
+ },
+ {
+  "w": "variational",
+  "p": "adj",
+  "i": "/ˌvɛriˈeɪʃənəl/",
+  "m": "biến phân",
+  "e": "A variational method replaces the true posterior with a simpler distribution.",
+  "t": "Phương pháp biến phân thay hậu nghiệm thực bằng một phân phối đơn giản hơn."
+ },
+ {
+  "w": "equivariance",
+  "p": "n",
+  "i": "/ˌikwɪˈvɛriəns/",
+  "m": "tính đẳng biến",
+  "e": "Equivariance means the features shift whenever the input image shifts.",
+  "t": "Tính đẳng biến nghĩa là đặc trưng dịch chuyển mỗi khi ảnh đầu vào dịch chuyển."
+ },
+ {
+  "w": "aleatoric",
+  "p": "adj",
+  "i": "/ˌeɪliəˈtɔrɪk/",
+  "m": "ngẫu nhiên vốn có (loại bất định)",
+  "e": "Aleatoric uncertainty comes from noise that no amount of data can remove.",
+  "t": "Bất định ngẫu nhiên đến từ nhiễu mà dù có thêm bao nhiêu dữ liệu cũng không loại bỏ được."
+ },
+ {
+  "w": "neurosymbolic",
+  "p": "adj",
+  "i": "/ˌnʊroʊsɪmˈbɑlɪk/",
+  "m": "nơ-ron biểu tượng (lai mạng nơ-ron và logic)",
+  "e": "Neurosymbolic systems combine learned perception with explicit logical rules.",
+  "t": "Hệ thống nơ-ron biểu tượng kết hợp tri giác học được với quy tắc logic tường minh."
+ },
+ {
+  "w": "affordance",
+  "p": "n",
+  "i": "/əˈfɔrdəns/",
+  "m": "khả năng tương tác mà vật gợi ra",
+  "e": "A door handle offers an affordance for pulling that robots must learn.",
+  "t": "Tay nắm cửa gợi ra khả năng kéo, điều mà robot phải học được."
+ },
+ {
+  "w": "sensorimotor",
+  "p": "adj",
+  "i": "/ˌsɛnsərɪˈmoʊtɚ/",
+  "m": "cảm giác vận động",
+  "e": "Infants build sensorimotor skills by endlessly playing with objects.",
+  "t": "Trẻ sơ sinh xây dựng kỹ năng cảm giác vận động bằng cách chơi với đồ vật không ngừng."
+ },
+ {
+  "w": "proprioception",
+  "p": "n",
+  "i": "/ˌproʊpriəˈsɛpʃən/",
+  "m": "cảm nhận bản thể (vị trí các khớp)",
+  "e": "Proprioception tells the robot where its joints are without any camera.",
+  "t": "Cảm nhận bản thể cho robot biết vị trí các khớp mà không cần camera."
+ },
+ {
+  "w": "non-contrastive",
+  "p": "adj",
+  "i": "/ˌnɑn kənˈtræstɪv/",
+  "m": "phi tương phản (không dùng mẫu âm)",
+  "e": "Non-contrastive methods avoid the need for negative pairs entirely.",
+  "t": "Các phương pháp phi tương phản hoàn toàn không cần cặp mẫu âm."
+ },
+ {
+  "w": "non-generative",
+  "p": "adj",
+  "i": "/ˌnɑn ˈdʒɛnərətɪv/",
+  "m": "phi tạo sinh (không tái tạo đầu vào)",
+  "e": "The architecture is non-generative because it never reconstructs pixels.",
+  "t": "Kiến trúc này là phi tạo sinh vì nó không bao giờ tái tạo điểm ảnh."
+ },
+ {
+  "w": "disentanglement",
+  "p": "n",
+  "i": "/ˌdɪsɪnˈtæŋɡəlmənt/",
+  "m": "sự tách rời các yếu tố biểu diễn",
+  "e": "Good disentanglement separates the shape of an object from its color.",
+  "t": "Tách rời tốt giúp tách hình dạng của vật thể khỏi màu sắc của nó."
+ },
+ {
+  "w": "self-distillation",
+  "p": "n",
+  "i": "/ˌsɛlf ˌdɪstəˈleɪʃən/",
+  "m": "tự chưng cất (mạng học từ bản sao chính nó)",
+  "e": "Self-distillation trains a student network to match a slowly updated teacher.",
+  "t": "Tự chưng cất huấn luyện mạng học sinh khớp với mạng giáo viên được cập nhật chậm."
+ },
+ {
+  "w": "counterfactual",
+  "p": "adj",
+  "i": "/ˌkaʊntɚˈfæktʃuəl/",
+  "m": "phản thực tế (giả định trái thực tế)",
+  "e": "Counterfactual reasoning asks what would have happened under another action.",
+  "t": "Suy luận phản thực tế đặt câu hỏi điều gì đã xảy ra nếu chọn hành động khác."
+ },
+ {
+  "w": "embodiment",
+  "p": "n",
+  "i": "/ɪmˈbɑdimənt/",
+  "m": "sự hiện thân (có cơ thể vật lý)",
+  "e": "Some researchers argue that embodiment is essential for genuine understanding.",
+  "t": "Một số nhà nghiên cứu cho rằng sự hiện thân là điều thiết yếu để thực sự hiểu."
+ },
+ {
+  "w": "compositionality",
+  "p": "n",
+  "i": "/ˌkɑmpəzɪʃəˈnæləti/",
+  "m": "tính kết hợp (ghép nghĩa thành phần)",
+  "e": "Compositionality lets a system understand new combinations of familiar concepts.",
+  "t": "Tính kết hợp giúp hệ thống hiểu được tổ hợp mới của những khái niệm quen thuộc."
+ },
+ {
+  "w": "stochasticity",
+  "p": "n",
+  "i": "/stəˌkæsˈtɪsəti/",
+  "m": "tính ngẫu nhiên",
+  "e": "Real environments contain stochasticity that any planner must tolerate.",
+  "t": "Môi trường thực chứa yếu tố ngẫu nhiên mà bộ lập kế hoạch nào cũng phải chấp nhận."
+ },
+ {
+  "w": "lookahead",
+  "p": "n",
+  "i": "/ˈlʊkəˌhɛd/",
+  "m": "nhìn trước (số bước tìm kiếm phía trước)",
+  "e": "Deeper lookahead improves decisions but costs far more computation.",
+  "t": "Nhìn trước sâu hơn giúp quyết định tốt hơn nhưng tốn nhiều tính toán hơn hẳn."
+ },
+ {
+  "w": "combinatorial",
+  "p": "adj",
+  "i": "/ˌkɑmbənəˈtɔriəl/",
+  "m": "tổ hợp",
+  "e": "Long plans suffer from a combinatorial explosion of possible choices.",
+  "t": "Các kế hoạch dài gặp phải sự bùng nổ tổ hợp của các lựa chọn khả dĩ."
+ },
+ {
+  "w": "decorrelation",
+  "p": "n",
+  "i": "/diˌkɔrəˈleɪʃən/",
+  "m": "sự khử tương quan",
+  "e": "Decorrelation stops every dimension from carrying the same information.",
+  "t": "Khử tương quan ngăn mọi chiều mang cùng một thông tin."
+ },
+ {
+  "w": "hypernetwork",
+  "p": "n",
+  "i": "/ˈhaɪpɚˌnɛtˌwɝk/",
+  "m": "siêu mạng (mạng sinh trọng số cho mạng khác)",
+  "e": "A hypernetwork generates the weights of another network on demand.",
+  "t": "Siêu mạng sinh ra trọng số của một mạng khác khi cần."
+ },
+ {
+  "w": "posterior",
+  "p": "n",
+  "i": "/pɑˈstɪriɚ/",
+  "m": "phân phối hậu nghiệm",
+  "e": "The encoder approximates the posterior over the hidden causes of the data.",
+  "t": "Bộ mã hóa xấp xỉ phân phối hậu nghiệm trên các nguyên nhân ẩn của dữ liệu."
+ },
+ {
+  "w": "amortized",
+  "p": "adj",
+  "i": "/ˈæmɚˌtaɪzd/",
+  "m": "khấu hao (suy luận nhanh nhờ mạng học sẵn)",
+  "e": "An amortized encoder predicts the latent instantly instead of searching for it.",
+  "t": "Bộ mã hóa khấu hao dự đoán ngay biến ẩn thay vì phải tìm kiếm nó."
+ },
+ {
+  "w": "regularizer",
+  "p": "n",
+  "i": "/ˈrɛɡjələˌraɪzɚ/",
+  "m": "số hạng chính quy hóa",
+  "e": "A variance regularizer keeps each embedding dimension from shrinking to zero.",
+  "t": "Số hạng chính quy hóa phương sai giữ cho mỗi chiều nhúng không co về không."
+ },
+ {
+  "w": "abductive",
+  "p": "adj",
+  "i": "/æbˈdʌktɪv/",
+  "m": "hồi suy (suy ra lời giải thích hợp lý nhất)",
+  "e": "Abductive reasoning picks the most plausible explanation for a strange observation.",
+  "t": "Suy luận hồi suy chọn lời giải thích hợp lý nhất cho một quan sát lạ."
+ },
+ {
+  "w": "attractor",
+  "p": "n",
+  "i": "/əˈtræktɚ/",
+  "m": "điểm hút (trạng thái ổn định)",
+  "e": "The network settles into an attractor that stores a single memory.",
+  "t": "Mạng ổn định tại một điểm hút lưu trữ một ký ức duy nhất."
+ },
+ {
+  "w": "energy-based model",
+  "p": "n",
+  "i": "/ˈɛnɚdʒi ˌbeɪst ˈmɑdəl/",
+  "m": "mô hình dựa trên năng lượng",
+  "e": "An energy-based model gives low energy to compatible pairs of inputs and outputs.",
+  "t": "Mô hình dựa trên năng lượng gán năng lượng thấp cho các cặp đầu vào và đầu ra tương thích."
+ },
+ {
+  "w": "energy function",
+  "p": "n",
+  "i": "/ˈɛnɚdʒi ˌfʌŋkʃən/",
+  "m": "hàm năng lượng",
+  "e": "The energy function measures how well a prediction fits the observation.",
+  "t": "Hàm năng lượng đo mức độ khớp giữa dự đoán và quan sát."
+ },
+ {
+  "w": "energy landscape",
+  "p": "n",
+  "i": "/ˈɛnɚdʒi ˌlændˌskeɪp/",
+  "m": "cảnh quan năng lượng",
+  "e": "Training reshapes the energy landscape so that real data sits in deep valleys.",
+  "t": "Huấn luyện định hình lại cảnh quan năng lượng để dữ liệu thật nằm trong các thung lũng sâu."
+ },
+ {
+  "w": "free energy",
+  "p": "n",
+  "i": "/ˌfri ˈɛnɚdʒi/",
+  "m": "năng lượng tự do",
+  "e": "The free energy summarizes all latent values in a single number.",
+  "t": "Năng lượng tự do tóm gọn mọi giá trị ẩn thành một con số duy nhất."
+ },
+ {
+  "w": "partition function",
+  "p": "n",
+  "i": "/pɑrˈtɪʃən ˌfʌŋkʃən/",
+  "m": "hàm phân hoạch",
+  "e": "Probabilistic training requires the partition function, which is often impossible to compute.",
+  "t": "Huấn luyện theo xác suất cần hàm phân hoạch, vốn thường không thể tính được."
+ },
+ {
+  "w": "contrastive divergence",
+  "p": "n",
+  "i": "/kənˈtræstɪv dɪˈvɝdʒəns/",
+  "m": "phân kỳ tương phản",
+  "e": "Contrastive divergence pushes up the energy of samples the network invents.",
+  "t": "Phân kỳ tương phản đẩy năng lượng của các mẫu do mạng tự tạo lên cao."
+ },
+ {
+  "w": "negative sample",
+  "p": "n",
+  "i": "/ˈnɛɡətɪv ˈsæmpəl/",
+  "m": "mẫu âm (mẫu đối chứng)",
+  "e": "Each negative sample must be pushed away from the anchor in embedding space.",
+  "t": "Mỗi mẫu âm phải bị đẩy ra xa điểm neo trong không gian nhúng."
+ },
+ {
+  "w": "maximum likelihood",
+  "p": "n",
+  "i": "/ˈmæksəməm ˈlaɪkliˌhʊd/",
+  "m": "hợp lý cực đại",
+  "e": "Maximum likelihood training raises the probability of the observed data.",
+  "t": "Huấn luyện theo hợp lý cực đại làm tăng xác suất của dữ liệu quan sát được."
+ },
+ {
+  "w": "predictive architecture",
+  "p": "n",
+  "i": "/prɪˈdɪktɪv ˈɑrkəˌtɛktʃɚ/",
+  "m": "kiến trúc dự đoán",
+  "e": "A joint embedding predictive architecture forecasts representations rather than raw pixels.",
+  "t": "Kiến trúc dự đoán nhúng chung dự báo biểu diễn chứ không dự báo điểm ảnh thô."
+ },
+ {
+  "w": "representation collapse",
+  "p": "n",
+  "i": "/ˌrɛprɪzɛnˈteɪʃən kəˈlæps/",
+  "m": "sụp đổ biểu diễn",
+  "e": "Representation collapse occurs when every input maps to the same vector.",
+  "t": "Sụp đổ biểu diễn xảy ra khi mọi đầu vào đều được ánh xạ tới cùng một vectơ."
+ },
+ {
+  "w": "model predictive control",
+  "p": "n",
+  "i": "/ˈmɑdəl prɪˈdɪktɪv kənˈtroʊl/",
+  "m": "điều khiển dự báo theo mô hình",
+  "e": "Model predictive control replans the next few moves after every new observation.",
+  "t": "Điều khiển dự báo theo mô hình lập lại kế hoạch vài bước tiếp theo sau mỗi quan sát mới."
+ },
+ {
+  "w": "latent variable",
+  "p": "n",
+  "i": "/ˈleɪtənt ˈvɛriəbəl/",
+  "m": "biến ẩn",
+  "e": "A latent variable captures the parts of the future that cannot be predicted.",
+  "t": "Biến ẩn nắm bắt những phần của tương lai không thể dự đoán được."
+ },
+ {
+  "w": "latent space",
+  "p": "n",
+  "i": "/ˈleɪtənt ˈspeɪs/",
+  "m": "không gian ẩn",
+  "e": "Nearby points in latent space describe similar scenes.",
+  "t": "Các điểm gần nhau trong không gian ẩn mô tả những cảnh tương tự nhau."
+ },
+ {
+  "w": "intrinsic cost",
+  "p": "n",
+  "i": "/ɪnˈtrɪnsɪk ˈkɔst/",
+  "m": "chi phí nội tại (hàm chi phí cố định)",
+  "e": "The intrinsic cost acts like discomfort that the agent always tries to reduce.",
+  "t": "Chi phí nội tại giống như cảm giác khó chịu mà tác tử luôn cố giảm bớt."
+ },
+ {
+  "w": "epistemic uncertainty",
+  "p": "n",
+  "i": "/ˌɛpɪˈstimɪk ʌnˈsɝtənti/",
+  "m": "bất định nhận thức (do thiếu dữ liệu)",
+  "e": "Epistemic uncertainty shrinks as the agent gathers more experience.",
+  "t": "Bất định nhận thức giảm dần khi tác tử tích lũy thêm kinh nghiệm."
+ },
+ {
+  "w": "predictive coding",
+  "p": "n",
+  "i": "/prɪˈdɪktɪv ˈkoʊdɪŋ/",
+  "m": "mã hóa dự đoán",
+  "e": "Predictive coding suggests the brain constantly compares expectations with input.",
+  "t": "Mã hóa dự đoán cho rằng bộ não liên tục so sánh kỳ vọng với tín hiệu đầu vào."
+ },
+ {
+  "w": "symbol grounding",
+  "p": "n",
+  "i": "/ˈsɪmbəl ˈɡraʊndɪŋ/",
+  "m": "gắn kết biểu tượng (nối từ với thực tại)",
+  "e": "Symbol grounding asks how words acquire meaning beyond other words.",
+  "t": "Bài toán gắn kết biểu tượng hỏi từ ngữ có được ý nghĩa vượt ra ngoài các từ khác bằng cách nào."
+ },
+ {
+  "w": "partial observability",
+  "p": "n",
+  "i": "/ˈpɑrʃəl əbˌzɝvəˈbɪləti/",
+  "m": "quan sát không đầy đủ",
+  "e": "Under partial observability, the agent must remember what it saw earlier.",
+  "t": "Khi quan sát không đầy đủ, tác tử phải nhớ những gì đã thấy trước đó."
+ },
+ {
+  "w": "information bottleneck",
+  "p": "n",
+  "i": "/ˌɪnfɚˈmeɪʃən ˈbɑtəlˌnɛk/",
+  "m": "nút thắt thông tin",
+  "e": "An information bottleneck forces the encoder to keep only relevant details.",
+  "t": "Nút thắt thông tin buộc bộ mã hóa chỉ giữ lại những chi tiết liên quan."
+ },
+ {
+  "w": "exponential moving average",
+  "p": "n",
+  "i": "/ˌɛkspoʊˈnɛnʃəl ˈmuvɪŋ ˈævərɪdʒ/",
+  "m": "trung bình trượt hàm mũ",
+  "e": "The teacher weights follow an exponential moving average of the student weights.",
+  "t": "Trọng số của mạng giáo viên đi theo trung bình trượt hàm mũ của trọng số mạng học sinh."
+ },
+ {
+  "w": "optimality",
+  "p": "n",
+  "i": "/ˌɑptəˈmæləti/",
+  "m": "tính tối ưu",
+  "e": "The planner trades guaranteed optimality for much faster answers.",
+  "t": "Bộ lập kế hoạch đánh đổi tính tối ưu được đảm bảo để có câu trả lời nhanh hơn nhiều."
+ },
+ {
+  "w": "whitening",
+  "p": "n",
+  "i": "/ˈwaɪtənɪŋ/",
+  "m": "làm trắng (chuẩn hóa, khử tương quan)",
+  "e": "Whitening rescales the embeddings so that no direction dominates the others.",
+  "t": "Phép làm trắng chuẩn hóa lại các vectơ nhúng để không hướng nào lấn át các hướng khác."
+ },
+ {
+  "w": "dimensional collapse",
+  "p": "n",
+  "i": "/dɪˈmɛnʃənəl kəˈlæps/",
+  "m": "sụp đổ chiều (biểu diễn chỉ dùng ít chiều)",
+  "e": "Dimensional collapse leaves most embedding directions unused and wasted.",
+  "t": "Sụp đổ chiều khiến phần lớn các hướng của vectơ nhúng bị bỏ phí, không được dùng đến."
+ }
+]

@@ -1,0 +1,402 @@
+[
+ {
+  "w": "parallelism",
+  "p": "n",
+  "i": "/ˈpærəlɛˌlɪzəm/",
+  "m": "tính song song (xử lý song song)",
+  "e": "Parallelism lets thousands of chips work on one training job together.",
+  "t": "Tính song song cho phép hàng nghìn con chip cùng xử lý một tác vụ huấn luyện."
+ },
+ {
+  "w": "interconnect",
+  "p": "n",
+  "i": "/ˈɪntɚkəˌnɛkt/",
+  "m": "kết nối liên chip (đường truyền tốc độ cao)",
+  "e": "A fast interconnect lets chips exchange gradients without long delays.",
+  "t": "Kết nối liên chip tốc độ cao giúp các chip trao đổi gradient mà không bị trễ lâu."
+ },
+ {
+  "w": "checkpointing",
+  "p": "n",
+  "i": "/ˈtʃɛkˌpɔɪntɪŋ/",
+  "m": "lưu điểm kiểm tra (lưu trạng thái định kỳ)",
+  "e": "Regular checkpointing means a crash costs minutes instead of days.",
+  "t": "Lưu điểm kiểm tra thường xuyên giúp một sự cố chỉ mất vài phút thay vì vài ngày."
+ },
+ {
+  "w": "scheduler",
+  "p": "n",
+  "i": "/ˈskɛdʒulɚ/",
+  "m": "bộ lập lịch (phân phối tác vụ)",
+  "e": "The scheduler gives priority to urgent training jobs at night.",
+  "t": "Bộ lập lịch ưu tiên các tác vụ huấn luyện khẩn cấp vào ban đêm."
+ },
+ {
+  "w": "batching",
+  "p": "n",
+  "i": "/ˈbætʃɪŋ/",
+  "m": "gộp lô (gộp nhiều yêu cầu xử lý cùng lúc)",
+  "e": "Batching several user requests together keeps the chips busy.",
+  "t": "Gộp lô nhiều yêu cầu của người dùng giúp các con chip luôn bận rộn."
+ },
+ {
+  "w": "quantization",
+  "p": "n",
+  "i": "/ˌkwɑntəˈzeɪʃən/",
+  "m": "lượng tử hóa (giảm số bit của trọng số)",
+  "e": "Quantization shrinks the network so it fits on a single phone.",
+  "t": "Lượng tử hóa thu nhỏ mạng để nó vừa với một chiếc điện thoại."
+ },
+ {
+  "w": "utilization",
+  "p": "n",
+  "i": "/ˌjutələˈzeɪʃən/",
+  "m": "mức sử dụng (tài nguyên)",
+  "e": "Low chip utilization means expensive hardware is sitting idle.",
+  "t": "Mức sử dụng chip thấp nghĩa là phần cứng đắt tiền đang nằm không."
+ },
+ {
+  "w": "heterogeneous",
+  "p": "adj",
+  "i": "/ˌhɛtərəˈdʒiniəs/",
+  "m": "không đồng nhất (gồm nhiều loại phần cứng)",
+  "e": "The cluster is heterogeneous, mixing older chips with newer ones.",
+  "t": "Cụm máy này không đồng nhất, kết hợp chip cũ với chip mới hơn."
+ },
+ {
+  "w": "topology",
+  "p": "n",
+  "i": "/təˈpɑlədʒi/",
+  "m": "cấu trúc liên kết mạng (topology)",
+  "e": "The network topology decides how quickly any two chips can talk.",
+  "t": "Cấu trúc liên kết mạng quyết định hai chip bất kỳ trao đổi với nhau nhanh đến đâu."
+ },
+ {
+  "w": "asynchronous",
+  "p": "adj",
+  "i": "/eɪˈsɪŋkrənəs/",
+  "m": "bất đồng bộ",
+  "e": "Asynchronous updates let fast workers continue without waiting for slow ones.",
+  "t": "Cập nhật bất đồng bộ cho phép các máy nhanh tiếp tục mà không cần chờ máy chậm."
+ },
+ {
+  "w": "on-premises",
+  "p": "adj",
+  "i": "/ˌɑn ˈprɛmɪsɪz/",
+  "m": "tại chỗ (máy chủ đặt ở cơ sở riêng)",
+  "e": "The bank runs its assistant on on-premises servers for privacy reasons.",
+  "t": "Ngân hàng chạy trợ lý của mình trên máy chủ tại chỗ vì lý do quyền riêng tư."
+ },
+ {
+  "w": "provisioning",
+  "p": "n",
+  "i": "/prəˈvɪʒənɪŋ/",
+  "m": "cấp phát tài nguyên",
+  "e": "Provisioning a new cluster used to take the team several weeks.",
+  "t": "Việc cấp phát một cụm máy mới từng khiến nhóm mất vài tuần."
+ },
+ {
+  "w": "preprocessing",
+  "p": "n",
+  "i": "/priˈprɑsɛsɪŋ/",
+  "m": "tiền xử lý (dữ liệu)",
+  "e": "Preprocessing converts raw audio into a format the network can read.",
+  "t": "Tiền xử lý chuyển âm thanh thô sang định dạng mà mạng có thể đọc."
+ },
+ {
+  "w": "lithography",
+  "p": "n",
+  "i": "/lɪˈθɑɡrəfi/",
+  "m": "quang khắc (in mạch lên chip)",
+  "e": "Advanced lithography prints circuit patterns thinner than a virus.",
+  "t": "Kỹ thuật quang khắc tiên tiến in các mẫu mạch mảnh hơn cả virus."
+ },
+ {
+  "w": "transceiver",
+  "p": "n",
+  "i": "/trænˈsivɚ/",
+  "m": "bộ thu phát (quang)",
+  "e": "Each optical transceiver converts electrical signals into pulses of light.",
+  "t": "Mỗi bộ thu phát quang chuyển tín hiệu điện thành các xung ánh sáng."
+ },
+ {
+  "w": "kernel",
+  "p": "n",
+  "i": "/ˈkɝnəl/",
+  "m": "nhân tính toán (hàm chạy trên GPU)",
+  "e": "Our engineers rewrote the attention kernel to run twice as fast.",
+  "t": "Các kỹ sư của chúng tôi viết lại nhân tính toán attention để chạy nhanh gấp đôi."
+ },
+ {
+  "w": "precision",
+  "p": "n",
+  "i": "/prɪˈsɪʒən/",
+  "m": "độ chính xác số (số bit biểu diễn)",
+  "e": "Lower numerical precision saves memory but can make training unstable.",
+  "t": "Độ chính xác số thấp hơn tiết kiệm bộ nhớ nhưng có thể khiến huấn luyện thiếu ổn định."
+ },
+ {
+  "w": "quantize",
+  "p": "v",
+  "i": "/ˈkwɑnˌtaɪz/",
+  "m": "lượng tử hóa (đổi sang số ít bit)",
+  "e": "We quantize the weights to eight bits before deploying the assistant.",
+  "t": "Chúng tôi lượng tử hóa trọng số xuống tám bit trước khi triển khai trợ lý."
+ },
+ {
+  "w": "exabyte",
+  "p": "n",
+  "i": "/ˈɛksəˌbaɪt/",
+  "m": "exabyte (một tỷ gigabyte)",
+  "e": "The storage system can hold more than an exabyte of training files.",
+  "t": "Hệ thống lưu trữ có thể chứa hơn một exabyte tệp huấn luyện."
+ },
+ {
+  "w": "gigawatt",
+  "p": "n",
+  "i": "/ˈɡɪɡəˌwɑt/",
+  "m": "gigawatt (một tỷ oát)",
+  "e": "The planned campus would need about a gigawatt of electricity.",
+  "t": "Khu tổ hợp dự kiến sẽ cần khoảng một gigawatt điện."
+ },
+ {
+  "w": "chiller",
+  "p": "n",
+  "i": "/ˈtʃɪlɚ/",
+  "m": "máy làm lạnh nước (chiller)",
+  "e": "A chiller on the roof cools the water before it reaches the racks.",
+  "t": "Máy làm lạnh nước trên mái làm mát nước trước khi nó tới các tủ rack."
+ },
+ {
+  "w": "petaflop",
+  "p": "n",
+  "i": "/ˈpɛtəˌflɑp/",
+  "m": "petaflop (triệu tỷ phép tính mỗi giây)",
+  "e": "A single modern rack now delivers many petaflops of computing power.",
+  "t": "Một tủ rack hiện đại giờ đây cung cấp nhiều petaflop sức mạnh tính toán."
+ },
+ {
+  "w": "data parallelism",
+  "p": "n",
+  "i": "/ˈdeɪtə ˈpærəlɛˌlɪzəm/",
+  "m": "song song dữ liệu",
+  "e": "With data parallelism, every chip trains on a different slice of the batch.",
+  "t": "Với song song dữ liệu, mỗi chip huấn luyện trên một phần khác nhau của lô dữ liệu."
+ },
+ {
+  "w": "model parallelism",
+  "p": "n",
+  "i": "/ˈmɑdəl ˈpærəlɛˌlɪzəm/",
+  "m": "song song mô hình",
+  "e": "Model parallelism splits a network that is too big for one chip.",
+  "t": "Song song mô hình chia nhỏ một mạng quá lớn so với một con chip."
+ },
+ {
+  "w": "memory bandwidth",
+  "p": "n",
+  "i": "/ˈmɛməri ˈbændˌwɪdθ/",
+  "m": "băng thông bộ nhớ",
+  "e": "Memory bandwidth, not raw speed, often limits how fast answers appear.",
+  "t": "Băng thông bộ nhớ, chứ không phải tốc độ thô, thường giới hạn tốc độ trả lời."
+ },
+ {
+  "w": "high-bandwidth memory",
+  "p": "n",
+  "i": "/ˌhaɪ ˈbændˌwɪdθ ˈmɛməri/",
+  "m": "bộ nhớ băng thông cao (HBM)",
+  "e": "High-bandwidth memory is stacked right beside the processor to save time.",
+  "t": "Bộ nhớ băng thông cao được xếp chồng ngay cạnh bộ xử lý để tiết kiệm thời gian."
+ },
+ {
+  "w": "tensor processing unit",
+  "p": "n",
+  "i": "/ˈtɛnsɚ ˈprɑsɛsɪŋ ˌjunɪt/",
+  "m": "bộ xử lý tensor (TPU)",
+  "e": "A tensor processing unit is built mainly for large matrix calculations.",
+  "t": "Bộ xử lý tensor được chế tạo chủ yếu cho các phép tính ma trận lớn."
+ },
+ {
+  "w": "model serving",
+  "p": "n",
+  "i": "/ˈmɑdəl ˌsɝvɪŋ/",
+  "m": "phục vụ mô hình (chạy mô hình cho người dùng)",
+  "e": "Model serving must answer millions of users with very short delays.",
+  "t": "Hệ thống phục vụ mô hình phải trả lời hàng triệu người dùng với độ trễ rất ngắn."
+ },
+ {
+  "w": "mixed precision",
+  "p": "n",
+  "i": "/ˌmɪkst prɪˈsɪʒən/",
+  "m": "độ chính xác hỗn hợp",
+  "e": "Mixed precision keeps sensitive values in full detail and the rest in fewer bits.",
+  "t": "Độ chính xác hỗn hợp giữ các giá trị nhạy cảm ở độ chi tiết đầy đủ và phần còn lại ở ít bit hơn."
+ },
+ {
+  "w": "model compression",
+  "p": "n",
+  "i": "/ˈmɑdəl kəmˌprɛʃən/",
+  "m": "nén mô hình",
+  "e": "Model compression made the assistant small enough for a smartwatch.",
+  "t": "Nén mô hình giúp trợ lý đủ nhỏ để chạy trên đồng hồ thông minh."
+ },
+ {
+  "w": "matrix multiplication",
+  "p": "n",
+  "i": "/ˈmeɪtrɪks ˌmʌltəpləˈkeɪʃən/",
+  "m": "phép nhân ma trận",
+  "e": "Most of the work inside a neural network is matrix multiplication.",
+  "t": "Phần lớn khối lượng tính toán trong mạng nơ-ron là phép nhân ma trận."
+ },
+ {
+  "w": "data loader",
+  "p": "n",
+  "i": "/ˈdeɪtə ˌloʊdɚ/",
+  "m": "bộ nạp dữ liệu",
+  "e": "A slow data loader can leave expensive chips waiting for input.",
+  "t": "Bộ nạp dữ liệu chậm có thể khiến những con chip đắt tiền phải chờ đầu vào."
+ },
+ {
+  "w": "data curation",
+  "p": "n",
+  "i": "/ˈdeɪtə kjʊˈreɪʃən/",
+  "m": "tuyển chọn dữ liệu",
+  "e": "Careful data curation improved accuracy more than adding extra layers.",
+  "t": "Việc tuyển chọn dữ liệu cẩn thận cải thiện độ chính xác nhiều hơn cả việc thêm tầng."
+ },
+ {
+  "w": "labeled data",
+  "p": "n",
+  "i": "/ˈleɪbəld ˈdeɪtə/",
+  "m": "dữ liệu đã gán nhãn",
+  "e": "Labeled data is expensive because experts must check every example.",
+  "t": "Dữ liệu đã gán nhãn rất đắt vì chuyên gia phải kiểm tra từng ví dụ."
+ },
+ {
+  "w": "compute budget",
+  "p": "n",
+  "i": "/kəmˈpjut ˌbʌdʒɪt/",
+  "m": "ngân sách tính toán",
+  "e": "With a fixed compute budget, the team chose a smaller network and more data.",
+  "t": "Với ngân sách tính toán cố định, nhóm chọn một mạng nhỏ hơn và nhiều dữ liệu hơn."
+ },
+ {
+  "w": "scaling law",
+  "p": "n",
+  "i": "/ˈskeɪlɪŋ ˌlɔ/",
+  "m": "định luật co giãn (quy luật mở rộng)",
+  "e": "A scaling law predicts how the error falls as compute grows.",
+  "t": "Định luật co giãn dự đoán sai số giảm thế nào khi tài nguyên tính toán tăng."
+ },
+ {
+  "w": "distributed training",
+  "p": "n",
+  "i": "/dɪˈstrɪbjətɪd ˈtreɪnɪŋ/",
+  "m": "huấn luyện phân tán",
+  "e": "Distributed training spreads one job across thousands of machines.",
+  "t": "Huấn luyện phân tán dàn trải một tác vụ ra hàng nghìn máy."
+ },
+ {
+  "w": "inference server",
+  "p": "n",
+  "i": "/ˈɪnfərəns ˌsɝvɚ/",
+  "m": "máy chủ suy luận",
+  "e": "The inference server answers each question in under a second.",
+  "t": "Máy chủ suy luận trả lời mỗi câu hỏi trong chưa đầy một giây."
+ },
+ {
+  "w": "memory footprint",
+  "p": "n",
+  "i": "/ˈmɛməri ˈfʊtˌprɪnt/",
+  "m": "dung lượng bộ nhớ chiếm dụng",
+  "e": "Quantization cut the memory footprint of the network in half.",
+  "t": "Lượng tử hóa đã giảm một nửa dung lượng bộ nhớ mà mạng chiếm dụng."
+ },
+ {
+  "w": "heat dissipation",
+  "p": "n",
+  "i": "/ˈhit ˌdɪsəˈpeɪʃən/",
+  "m": "tản nhiệt",
+  "e": "Heat dissipation limits how tightly chips can be packed together.",
+  "t": "Khả năng tản nhiệt giới hạn mức độ xếp sát nhau của các con chip."
+ },
+ {
+  "w": "data filtering",
+  "p": "n",
+  "i": "/ˈdeɪtə ˌfɪltərɪŋ/",
+  "m": "lọc dữ liệu",
+  "e": "Data filtering removes spam, hate speech and broken text.",
+  "t": "Lọc dữ liệu loại bỏ thư rác, ngôn từ thù ghét và văn bản lỗi."
+ },
+ {
+  "w": "parameter count",
+  "p": "n",
+  "i": "/pəˈræmətɚ ˌkaʊnt/",
+  "m": "số lượng tham số",
+  "e": "A larger parameter count does not always mean better answers.",
+  "t": "Số lượng tham số lớn hơn không phải lúc nào cũng có nghĩa là câu trả lời tốt hơn."
+ },
+ {
+  "w": "crowdsourcing",
+  "p": "n",
+  "i": "/ˈkraʊdˌsɔrsɪŋ/",
+  "m": "huy động cộng đồng (thuê đông người làm)",
+  "e": "Crowdsourcing made it possible to label a million images in a month.",
+  "t": "Huy động cộng đồng giúp gán nhãn một triệu bức ảnh chỉ trong một tháng."
+ },
+ {
+  "w": "teraflop",
+  "p": "n",
+  "i": "/ˈtɛrəˌflɑp/",
+  "m": "teraflop (nghìn tỷ phép tính mỗi giây)",
+  "e": "The new chip offers hundreds of teraflops at low precision.",
+  "t": "Con chip mới cung cấp hàng trăm teraflop ở độ chính xác thấp."
+ },
+ {
+  "w": "replica",
+  "p": "n",
+  "i": "/ˈrɛplɪkə/",
+  "m": "bản sao (của mô hình trên máy khác)",
+  "e": "Each replica of the network processes a different group of requests.",
+  "t": "Mỗi bản sao của mạng xử lý một nhóm yêu cầu khác nhau."
+ },
+ {
+  "w": "edge device",
+  "p": "n",
+  "i": "/ˈɛdʒ dɪˌvaɪs/",
+  "m": "thiết bị biên",
+  "e": "A security camera is an edge device that can run small networks locally.",
+  "t": "Camera an ninh là một thiết bị biên có thể chạy các mạng nhỏ tại chỗ."
+ },
+ {
+  "w": "data mixture",
+  "p": "n",
+  "i": "/ˈdeɪtə ˌmɪkstʃɚ/",
+  "m": "tỷ lệ phối trộn dữ liệu",
+  "e": "The team tuned the data mixture to include more code and science.",
+  "t": "Nhóm điều chỉnh tỷ lệ phối trộn dữ liệu để có thêm mã nguồn và nội dung khoa học."
+ },
+ {
+  "w": "inference cost",
+  "p": "n",
+  "i": "/ˈɪnfərəns ˌkɔst/",
+  "m": "chi phí suy luận",
+  "e": "Inference cost grows with every user who asks a question.",
+  "t": "Chi phí suy luận tăng lên theo mỗi người dùng đặt câu hỏi."
+ },
+ {
+  "w": "thermal throttling",
+  "p": "n",
+  "i": "/ˈθɝməl ˈθrɑtəlɪŋ/",
+  "m": "giảm xung do quá nhiệt",
+  "e": "Thermal throttling slowed the chips when the cooling pumps failed.",
+  "t": "Hiện tượng giảm xung do quá nhiệt làm chậm các con chip khi bơm làm mát hỏng."
+ },
+ {
+  "w": "synchronous",
+  "p": "adj",
+  "i": "/ˈsɪŋkrənəs/",
+  "m": "đồng bộ",
+  "e": "Synchronous training waits for every worker before updating the weights.",
+  "t": "Huấn luyện đồng bộ chờ tất cả các máy xong việc rồi mới cập nhật trọng số."
+ }
+]

@@ -21,6 +21,19 @@ const inlineJSON = v => JSON.stringify(v).replace(/</g, '\\u003c').replace(/\u20
 
 fs.rmSync(OUT, { recursive: true, force: true });
 
+// ±1 cấp: trang của một chủ đề đơn (không phải chủ đề gộp) nhúng thêm từ cùng chủ đề của cấp liền dưới và liền trên,
+// đánh dấu "lv" để game biết đó là từ của cấp khác (người chơi có thể chọn "Đúng cấp" trong Cài đặt để bỏ chúng).
+const LV_IDS = CATALOG.levels.map(l => l.id);
+function neighbourWords(lv, tp) {
+  const i = LV_IDS.indexOf(lv), out = [];
+  for (const nl of [LV_IDS[i - 1], LV_IDS[i + 1]]) {
+    if (!nl || !CATALOG.hasLevel(tp, nl)) continue;
+    const f = path.join(ROOT, 'data', 'vocab', nl, tp.id + '.json');
+    if (fs.existsSync(f)) for (const x of readJSON(f)) out.push(Object.assign({}, x, { lv: nl }));
+  }
+  return out;
+}
+
 const counts = { vocab: {}, listen: {}, news: {} };
 // Bản ghi âm thật (giọng thật): data/news/clips.json — mỗi phần tử có level + topic riêng
 const NEWS_FILE = path.join(ROOT, 'data', 'news', 'clips.json');
@@ -47,7 +60,7 @@ for (const lv of CATALOG.levels) {
     const n = news.filter(c => c.level === lv.id && c.topic === tp.id).length;
     if (n) counts.news[lv.id][tp.id] = n;
   }
-  // chủ đề gộp: "mixed" (mọi chủ đề của cấp) và "ielts" (mọi chủ đề IELTS, chỉ B1–C2)
+  // chủ đề gộp: "mixed" (mọi chủ đề của cấp), "ielts" (mọi chủ đề IELTS, B1–C2), "ai" (Công nghệ & AI, B2–C2)
   const mixes = CATALOG.mixes.filter(m => CATALOG.hasLevel(m, lv.id));
   for (const m of mixes) {
     const mem = CATALOG.members(m.id, lv.id).filter(tp => vocab[tp.id]);
@@ -59,7 +72,7 @@ for (const lv of CATALOG.levels) {
     for (const tp of here.concat(mixes)) {
       let items, extra;
       if (mode.source === 'news') {
-        const ids = tp.id === 'mixed' || tp.id === 'ielts' ? CATALOG.members(tp.id, lv.id).map(t => t.id) : [tp.id];
+        const ids = tp.id === 'mixed' || CATALOG.groups[tp.id] ? CATALOG.members(tp.id, lv.id).map(t => t.id) : [tp.id];
         items = news.filter(c => c.level === lv.id && ids.includes(c.topic))
           .map(c => { const o = Object.assign({}, c); delete o.level; delete o.dur; return o; });
         if (!items.length) continue; // chỉ sinh trang cho tổ hợp có bài
@@ -70,6 +83,7 @@ for (const lv of CATALOG.levels) {
         extra = [...new Set(vocab[tp.id].map(x => x.w).filter(w => !w.includes(' ')))];
       } else {
         items = vocab[tp.id];
+        if (CATALOG.topics.includes(tp)) items = items.concat(neighbourWords(lv.id, tp));
       }
       const game = { mode: mode.id, level: lv.id, topic: tp.id, base: BASE, items };
       if (extra) game.extra = extra;

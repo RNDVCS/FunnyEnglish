@@ -1,0 +1,418 @@
+[
+ {
+  "w": "deep learning",
+  "p": "n",
+  "i": "/ˌdip ˈlɝnɪŋ/",
+  "m": "học sâu",
+  "e": "Deep learning helps phones understand spoken commands.",
+  "t": "Học sâu giúp điện thoại hiểu các lệnh nói."
+ },
+ {
+  "w": "training data",
+  "p": "n",
+  "i": "/ˈtreɪnɪŋ ˌdeɪtə/",
+  "m": "dữ liệu huấn luyện",
+  "e": "The quality of the training data shapes every prediction.",
+  "t": "Chất lượng của dữ liệu huấn luyện định hình mọi dự đoán."
+ },
+ {
+  "w": "pattern recognition",
+  "p": "n",
+  "i": "/ˈpætɚn ˌrɛkəɡˈnɪʃən/",
+  "m": "nhận dạng mẫu",
+  "e": "Pattern recognition lets the software spot unusual bank transactions.",
+  "t": "Nhận dạng mẫu giúp phần mềm phát hiện các giao dịch ngân hàng bất thường."
+ },
+ {
+  "w": "image recognition",
+  "p": "n",
+  "i": "/ˈɪmɪdʒ ˌrɛkəɡˈnɪʃən/",
+  "m": "nhận dạng hình ảnh",
+  "e": "Image recognition can identify thousands of plant species from photos.",
+  "t": "Nhận dạng hình ảnh có thể xác định hàng nghìn loài thực vật từ ảnh chụp."
+ },
+ {
+  "w": "supervised learning",
+  "p": "n",
+  "i": "/ˈsupɚˌvaɪzd ˈlɝnɪŋ/",
+  "m": "học có giám sát",
+  "e": "In supervised learning, every example comes with the correct answer.",
+  "t": "Trong học có giám sát, mỗi ví dụ đều đi kèm đáp án đúng."
+ },
+ {
+  "w": "unsupervised learning",
+  "p": "n",
+  "i": "/ʌnˈsupɚˌvaɪzd ˈlɝnɪŋ/",
+  "m": "học không giám sát",
+  "e": "Unsupervised learning finds hidden groups without any labels.",
+  "t": "Học không giám sát tìm ra các nhóm ẩn mà không cần nhãn nào."
+ },
+ {
+  "w": "reinforcement learning",
+  "p": "n",
+  "i": "/ˌriɪnˈfɔrsmənt ˈlɝnɪŋ/",
+  "m": "học tăng cường",
+  "e": "Reinforcement learning teaches a robot through rewards and penalties.",
+  "t": "Học tăng cường dạy robot thông qua phần thưởng và hình phạt."
+ },
+ {
+  "w": "training set",
+  "p": "n",
+  "i": "/ˈtreɪnɪŋ ˌsɛt/",
+  "m": "tập huấn luyện",
+  "e": "We removed duplicate images from the training set.",
+  "t": "Chúng tôi đã loại bỏ các ảnh trùng lặp khỏi tập huấn luyện."
+ },
+ {
+  "w": "test set",
+  "p": "n",
+  "i": "/ˈtɛst ˌsɛt/",
+  "m": "tập kiểm tra",
+  "e": "The model never sees the test set during training.",
+  "t": "Mô hình không bao giờ nhìn thấy tập kiểm tra trong quá trình huấn luyện."
+ },
+ {
+  "w": "error rate",
+  "p": "n",
+  "i": "/ˈɛrɚ ˌreɪt/",
+  "m": "tỉ lệ lỗi",
+  "e": "The new version cut the error rate by half.",
+  "t": "Phiên bản mới đã giảm một nửa tỉ lệ lỗi."
+ },
+ {
+  "w": "data scientist",
+  "p": "n",
+  "i": "/ˈdeɪtə ˌsaɪəntɪst/",
+  "m": "nhà khoa học dữ liệu",
+  "e": "A data scientist cleaned the records before training began.",
+  "t": "Một nhà khoa học dữ liệu đã làm sạch các bản ghi trước khi bắt đầu huấn luyện."
+ },
+ {
+  "w": "learning algorithm",
+  "p": "n",
+  "i": "/ˈlɝnɪŋ ˌælɡəˌrɪðəm/",
+  "m": "thuật toán học",
+  "e": "The learning algorithm adjusts itself after every mistake.",
+  "t": "Thuật toán học tự điều chỉnh sau mỗi lần mắc lỗi."
+ },
+ {
+  "w": "data point",
+  "p": "n",
+  "i": "/ˈdeɪtə ˌpɔɪnt/",
+  "m": "điểm dữ liệu",
+  "e": "Each data point represents one customer's shopping history.",
+  "t": "Mỗi điểm dữ liệu đại diện cho lịch sử mua sắm của một khách hàng."
+ },
+ {
+  "w": "classifier",
+  "p": "n",
+  "i": "/ˈklæsəˌfaɪɚ/",
+  "m": "bộ phân loại",
+  "e": "The classifier sorts emails into work and personal folders.",
+  "t": "Bộ phân loại sắp xếp email vào thư mục công việc và cá nhân."
+ },
+ {
+  "w": "annotation",
+  "p": "n",
+  "i": "/ˌænəˈteɪʃən/",
+  "m": "chú thích, gán nhãn dữ liệu",
+  "e": "Careful annotation of medical scans takes doctors many hours.",
+  "t": "Việc gán nhãn cẩn thận ảnh chụp y khoa tốn của bác sĩ nhiều giờ."
+ },
+ {
+  "w": "annotator",
+  "p": "n",
+  "i": "/ˈænəˌteɪtɚ/",
+  "m": "người gán nhãn dữ liệu",
+  "e": "Each annotator labeled about a thousand photos per day.",
+  "t": "Mỗi người gán nhãn đã gắn nhãn khoảng một nghìn bức ảnh mỗi ngày."
+ },
+ {
+  "w": "leaderboard",
+  "p": "n",
+  "i": "/ˈlidɚˌbɔrd/",
+  "m": "bảng xếp hạng (kết quả mô hình)",
+  "e": "Our system reached the top of the public leaderboard.",
+  "t": "Hệ thống của chúng tôi đã lên đầu bảng xếp hạng công khai."
+ },
+ {
+  "w": "clustering",
+  "p": "n",
+  "i": "/ˈklʌstɚɪŋ/",
+  "m": "phân cụm",
+  "e": "Clustering grouped the customers by their buying habits.",
+  "t": "Phân cụm đã nhóm các khách hàng theo thói quen mua sắm."
+ },
+ {
+  "w": "predictive",
+  "p": "adj",
+  "i": "/prɪˈdɪktɪv/",
+  "m": "(mang tính) dự đoán",
+  "e": "Predictive tools warn farmers about disease before it spreads.",
+  "t": "Các công cụ dự đoán cảnh báo nông dân về dịch bệnh trước khi nó lây lan."
+ },
+ {
+  "w": "self-learning",
+  "p": "adj",
+  "i": "/ˌsɛlf ˈlɝnɪŋ/",
+  "m": "tự học",
+  "e": "The self-learning system improves as more people use it.",
+  "t": "Hệ thống tự học cải thiện khi có thêm nhiều người sử dụng."
+ },
+ {
+  "w": "human-labeled",
+  "p": "adj",
+  "i": "/ˈhjumən ˌleɪbəld/",
+  "m": "do con người gán nhãn",
+  "e": "Human-labeled examples are expensive but very reliable.",
+  "t": "Các ví dụ do con người gán nhãn tốn kém nhưng rất đáng tin cậy."
+ },
+ {
+  "w": "machine-generated",
+  "p": "adj",
+  "i": "/məˈʃin ˌdʒɛnəˌreɪtɪd/",
+  "m": "do máy tạo ra",
+  "e": "Teachers struggle to spot machine-generated homework.",
+  "t": "Giáo viên chật vật để phát hiện bài tập về nhà do máy tạo ra."
+ },
+ {
+  "w": "iterative",
+  "p": "adj",
+  "i": "/ˈɪtəˌreɪtɪv/",
+  "m": "lặp, theo vòng lặp",
+  "e": "Training is an iterative process of guessing and correcting.",
+  "t": "Huấn luyện là một quá trình lặp đi lặp lại giữa đoán và sửa."
+ },
+ {
+  "w": "optimization",
+  "p": "n",
+  "i": "/ˌɑptəməˈzeɪʃən/",
+  "m": "tối ưu hóa",
+  "e": "Optimization slowly pushes the error toward its lowest point.",
+  "t": "Tối ưu hóa từ từ đẩy sai số về điểm thấp nhất."
+ },
+ {
+  "w": "optimize",
+  "p": "v",
+  "i": "/ˈɑptəˌmaɪz/",
+  "m": "tối ưu hóa",
+  "e": "Engineers optimize the system to run on cheap phones.",
+  "t": "Các kỹ sư tối ưu hóa hệ thống để chạy được trên điện thoại giá rẻ."
+ },
+ {
+  "w": "decision tree",
+  "p": "n",
+  "i": "/dɪˈsɪʒən ˌtri/",
+  "m": "cây quyết định",
+  "e": "A decision tree asks a series of yes or no questions.",
+  "t": "Cây quyết định đặt ra một chuỗi câu hỏi có hoặc không."
+ },
+ {
+  "w": "computer vision",
+  "p": "n",
+  "i": "/kəmˈpjutɚ ˌvɪʒən/",
+  "m": "thị giác máy tính",
+  "e": "Computer vision lets the car read road signs in real time.",
+  "t": "Thị giác máy tính giúp xe đọc biển báo giao thông theo thời gian thực."
+ },
+ {
+  "w": "object detection",
+  "p": "n",
+  "i": "/ˈɑbdʒɛkt dɪˌtɛkʃən/",
+  "m": "phát hiện đối tượng",
+  "e": "Object detection draws a box around every person in the video.",
+  "t": "Phát hiện đối tượng vẽ một khung quanh mỗi người trong video."
+ },
+ {
+  "w": "artificial neuron",
+  "p": "n",
+  "i": "/ˌɑrtəˈfɪʃəl ˈnʊrɑn/",
+  "m": "nơ-ron nhân tạo",
+  "e": "An artificial neuron adds up its inputs and passes on a signal.",
+  "t": "Một nơ-ron nhân tạo cộng các đầu vào lại rồi truyền tín hiệu đi."
+ },
+ {
+  "w": "fraud detection",
+  "p": "n",
+  "i": "/ˈfrɔd dɪˌtɛkʃən/",
+  "m": "phát hiện gian lận",
+  "e": "Fraud detection blocked the strange payment within a second.",
+  "t": "Hệ thống phát hiện gian lận đã chặn khoản thanh toán lạ trong vòng một giây."
+ },
+ {
+  "w": "spam filter",
+  "p": "n",
+  "i": "/ˈspæm ˌfɪltɚ/",
+  "m": "bộ lọc thư rác",
+  "e": "The spam filter learns from every message you report.",
+  "t": "Bộ lọc thư rác học hỏi từ mỗi tin nhắn bạn báo cáo."
+ },
+ {
+  "w": "neural net",
+  "p": "n",
+  "i": "/ˈnʊrəl ˌnɛt/",
+  "m": "mạng nơ-ron (cách nói ngắn)",
+  "e": "Our neural net learned to recognize birds by their songs.",
+  "t": "Mạng nơ-ron của chúng tôi đã học cách nhận ra các loài chim qua tiếng hót."
+ },
+ {
+  "w": "statistical model",
+  "p": "n",
+  "i": "/stəˈtɪstɪkəl ˌmɑdəl/",
+  "m": "mô hình thống kê",
+  "e": "A simple statistical model sometimes beats a complex network.",
+  "t": "Một mô hình thống kê đơn giản đôi khi đánh bại cả một mạng phức tạp."
+ },
+ {
+  "w": "face detection",
+  "p": "n",
+  "i": "/ˈfeɪs dɪˌtɛkʃən/",
+  "m": "phát hiện khuôn mặt",
+  "e": "Face detection finds where faces are but not who they belong to.",
+  "t": "Phát hiện khuôn mặt tìm ra vị trí khuôn mặt chứ không nhận biết đó là ai."
+ },
+ {
+  "w": "handwriting recognition",
+  "p": "n",
+  "i": "/ˈhændˌraɪtɪŋ ˌrɛkəɡˈnɪʃən/",
+  "m": "nhận dạng chữ viết tay",
+  "e": "Handwriting recognition turns notes on a tablet into typed text.",
+  "t": "Nhận dạng chữ viết tay biến ghi chú trên máy tính bảng thành văn bản đánh máy."
+ },
+ {
+  "w": "untrained",
+  "p": "adj",
+  "i": "/ʌnˈtreɪnd/",
+  "m": "chưa được huấn luyện",
+  "e": "An untrained network gives completely random answers.",
+  "t": "Một mạng chưa được huấn luyện đưa ra những câu trả lời hoàn toàn ngẫu nhiên."
+ },
+ {
+  "w": "number-crunching",
+  "p": "n",
+  "i": "/ˈnʌmbɚ ˌkrʌntʃɪŋ/",
+  "m": "tính toán số liệu khối lượng lớn",
+  "e": "Training involves enormous number-crunching on specialized chips.",
+  "t": "Việc huấn luyện đòi hỏi khối lượng tính toán khổng lồ trên các chip chuyên dụng."
+ },
+ {
+  "w": "brute-force",
+  "p": "adj",
+  "i": "/ˈbrut ˌfɔrs/",
+  "m": "vét cạn (thử mọi khả năng)",
+  "e": "A brute-force search tries every possible move one by one.",
+  "t": "Tìm kiếm vét cạn thử lần lượt từng nước đi có thể."
+ },
+ {
+  "w": "randomness",
+  "p": "n",
+  "i": "/ˈrændəmnəs/",
+  "m": "tính ngẫu nhiên",
+  "e": "A little randomness helps the system explore new solutions.",
+  "t": "Một chút ngẫu nhiên giúp hệ thống khám phá những lời giải mới."
+ },
+ {
+  "w": "self-improving",
+  "p": "adj",
+  "i": "/ˌsɛlf ɪmˈpruvɪŋ/",
+  "m": "tự cải thiện",
+  "e": "Some experts doubt that truly self-improving software is close.",
+  "t": "Một số chuyên gia nghi ngờ rằng phần mềm tự cải thiện thực sự đã đến gần."
+ },
+ {
+  "w": "neural",
+  "p": "adj",
+  "i": "/ˈnʊrəl/",
+  "m": "(thuộc) nơ-ron, thần kinh",
+  "e": "Neural methods now power most translation apps.",
+  "t": "Các phương pháp nơ-ron hiện vận hành hầu hết ứng dụng dịch thuật."
+ },
+ {
+  "w": "classification",
+  "p": "n",
+  "i": "/ˌklæsəfəˈkeɪʃən/",
+  "m": "phân loại",
+  "e": "Email classification decides what goes to spam.",
+  "t": "Phân loại email quyết định thư nào bị đưa vào mục thư rác."
+ },
+ {
+  "w": "probability",
+  "p": "n",
+  "i": "/ˌprɑbəˈbɪləti/",
+  "m": "xác suất",
+  "e": "The classifier gives a probability for each possible label.",
+  "t": "Bộ phân loại đưa ra một xác suất cho mỗi nhãn có thể."
+ },
+ {
+  "w": "visualization",
+  "p": "n",
+  "i": "/ˌvɪʒuələˈzeɪʃən/",
+  "m": "trực quan hóa (dữ liệu)",
+  "e": "A clear visualization showed how the error fell during training.",
+  "t": "Một biểu đồ trực quan rõ ràng cho thấy sai số giảm thế nào trong quá trình huấn luyện."
+ },
+ {
+  "w": "metric",
+  "p": "n",
+  "i": "/ˈmɛtrɪk/",
+  "m": "thước đo, chỉ số đánh giá",
+  "e": "Accuracy is not always the best metric for rare diseases.",
+  "t": "Độ chính xác không phải lúc nào cũng là thước đo tốt nhất cho các bệnh hiếm."
+ },
+ {
+  "w": "rule-based",
+  "p": "adj",
+  "i": "/ˈrul ˌbeɪst/",
+  "m": "dựa trên luật (quy tắc)",
+  "e": "Old rule-based translators followed thousands of grammar instructions.",
+  "t": "Các trình dịch dựa trên luật thời trước tuân theo hàng nghìn chỉ dẫn ngữ pháp."
+ },
+ {
+  "w": "mislabeled",
+  "p": "adj",
+  "i": "/mɪsˈleɪbəld/",
+  "m": "bị gán nhãn sai",
+  "e": "A few mislabeled photos confused the whole classifier.",
+  "t": "Một vài bức ảnh bị gán nhãn sai đã làm rối cả bộ phân loại."
+ },
+ {
+  "w": "categorize",
+  "p": "v",
+  "i": "/ˈkætəɡəˌraɪz/",
+  "m": "phân loại, xếp vào nhóm",
+  "e": "The app can categorize your expenses automatically.",
+  "t": "Ứng dụng có thể tự động phân loại các khoản chi tiêu của bạn."
+ },
+ {
+  "w": "randomize",
+  "p": "v",
+  "i": "/ˈrændəˌmaɪz/",
+  "m": "xáo trộn ngẫu nhiên",
+  "e": "We randomize the order of examples before each round of training.",
+  "t": "Chúng tôi xáo trộn ngẫu nhiên thứ tự các ví dụ trước mỗi vòng huấn luyện."
+ },
+ {
+  "w": "machine-learned",
+  "p": "adj",
+  "i": "/məˈʃin ˌlɝnd/",
+  "m": "do máy học mà có",
+  "e": "Machine-learned rankings decide which posts appear first in your feed.",
+  "t": "Thứ hạng do máy học quyết định bài đăng nào xuất hiện đầu tiên trên bảng tin của bạn."
+ },
+ {
+  "w": "error-prone",
+  "p": "adj",
+  "i": "/ˈɛrɚ ˌproʊn/",
+  "m": "dễ mắc lỗi",
+  "e": "Manual labeling is slow and error-prone.",
+  "t": "Việc gán nhãn thủ công chậm và dễ mắc lỗi."
+ },
+ {
+  "w": "forecasting",
+  "p": "n",
+  "i": "/ˈfɔrˌkæstɪŋ/",
+  "m": "dự báo",
+  "e": "Sales forecasting improved after the shop added weather data.",
+  "t": "Dự báo doanh số đã cải thiện sau khi cửa hàng bổ sung dữ liệu thời tiết."
+ }
+]

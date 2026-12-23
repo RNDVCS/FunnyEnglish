@@ -1,0 +1,402 @@
+[
+ {
+  "w": "vanishing gradient",
+  "p": "n",
+  "i": "/ˈvænɪʃɪŋ ˈɡreɪdiənt/",
+  "m": "tiêu biến gradient",
+  "e": "A vanishing gradient stops the early layers of a deep network from learning.",
+  "t": "Tiêu biến gradient khiến các lớp đầu của mạng sâu không học được."
+ },
+ {
+  "w": "exploding gradient",
+  "p": "n",
+  "i": "/ɪkˈsploʊdɪŋ ˈɡreɪdiənt/",
+  "m": "bùng nổ gradient",
+  "e": "An exploding gradient sent the loss to infinity after a few steps.",
+  "t": "Bùng nổ gradient đã đẩy hàm mất mát lên vô cực chỉ sau vài bước."
+ },
+ {
+  "w": "saddle point",
+  "p": "n",
+  "i": "/ˈsædəl ˌpɔɪnt/",
+  "m": "điểm yên ngựa",
+  "e": "Near a saddle point, the gradient almost vanishes in every direction.",
+  "t": "Gần điểm yên ngựa, gradient gần như biến mất theo mọi hướng."
+ },
+ {
+  "w": "local minimum",
+  "p": "n",
+  "i": "/ˈloʊkəl ˈmɪnəməm/",
+  "m": "cực tiểu địa phương",
+  "e": "The optimizer got trapped in a shallow local minimum.",
+  "t": "Bộ tối ưu bị mắc kẹt trong một cực tiểu địa phương nông."
+ },
+ {
+  "w": "loss landscape",
+  "p": "n",
+  "i": "/ˈlɔs ˈlændˌskeɪp/",
+  "m": "bề mặt hàm mất mát",
+  "e": "Researchers visualized the loss landscape to see why wider networks train easily.",
+  "t": "Các nhà nghiên cứu trực quan hóa bề mặt hàm mất mát để hiểu vì sao mạng rộng hơn dễ huấn luyện."
+ },
+ {
+  "w": "automatic differentiation",
+  "p": "n",
+  "i": "/ˌɔtəˈmætɪk ˌdɪfəˌrɛnʃiˈeɪʃən/",
+  "m": "vi phân tự động",
+  "e": "Automatic differentiation computes exact gradients without any manual calculus.",
+  "t": "Vi phân tự động tính gradient chính xác mà không cần giải tích thủ công."
+ },
+ {
+  "w": "chain rule",
+  "p": "n",
+  "i": "/ˈtʃeɪn ˌrul/",
+  "m": "quy tắc chuỗi (đạo hàm)",
+  "e": "Backpropagation is simply the chain rule applied layer by layer.",
+  "t": "Lan truyền ngược đơn giản là quy tắc chuỗi được áp dụng qua từng lớp."
+ },
+ {
+  "w": "batch normalization",
+  "p": "n",
+  "i": "/ˈbætʃ ˌnɔrməlɪˈzeɪʃən/",
+  "m": "chuẩn hóa theo lô",
+  "e": "Batch normalization rescales activations so deep networks train more steadily.",
+  "t": "Chuẩn hóa theo lô điều chỉnh lại thang giá trị kích hoạt để mạng sâu huấn luyện ổn định hơn."
+ },
+ {
+  "w": "layer normalization",
+  "p": "n",
+  "i": "/ˈleɪɚ ˌnɔrməlɪˈzeɪʃən/",
+  "m": "chuẩn hóa theo lớp",
+  "e": "Layer normalization works well even when each batch is very small.",
+  "t": "Chuẩn hóa theo lớp hoạt động tốt ngay cả khi mỗi lô rất nhỏ."
+ },
+ {
+  "w": "residual connection",
+  "p": "n",
+  "i": "/rɪˈzɪdʒuəl kəˈnɛkʃən/",
+  "m": "kết nối phần dư",
+  "e": "A residual connection adds the input of a block back to its output.",
+  "t": "Kết nối phần dư cộng đầu vào của một khối trở lại vào đầu ra của nó."
+ },
+ {
+  "w": "skip connection",
+  "p": "n",
+  "i": "/ˈskɪp kəˌnɛkʃən/",
+  "m": "kết nối tắt",
+  "e": "A skip connection lets the signal bypass several layers at once.",
+  "t": "Kết nối tắt cho phép tín hiệu đi vòng qua nhiều lớp cùng lúc."
+ },
+ {
+  "w": "inductive bias",
+  "p": "n",
+  "i": "/ɪnˈdʌktɪv ˈbaɪəs/",
+  "m": "thiên kiến quy nạp",
+  "e": "Convolution carries a strong inductive bias toward local patterns in images.",
+  "t": "Phép tích chập mang thiên kiến quy nạp mạnh hướng tới các mẫu cục bộ trong ảnh."
+ },
+ {
+  "w": "bias-variance tradeoff",
+  "p": "n",
+  "i": "/ˈbaɪəs ˈvɛriəns ˈtreɪdˌɔf/",
+  "m": "đánh đổi độ chệch và phương sai",
+  "e": "The bias-variance tradeoff explains why overly simple and overly flexible estimators fail.",
+  "t": "Sự đánh đổi giữa độ chệch và phương sai giải thích vì sao bộ ước lượng quá đơn giản hoặc quá linh hoạt đều thất bại."
+ },
+ {
+  "w": "backpropagation",
+  "p": "n",
+  "i": "/ˌbækˌprɑpəˈɡeɪʃən/",
+  "m": "lan truyền ngược",
+  "e": "Backpropagation sends the error signal backward to update every weight.",
+  "t": "Lan truyền ngược gửi tín hiệu sai số ngược lại để cập nhật mọi trọng số."
+ },
+ {
+  "w": "cross-entropy",
+  "p": "n",
+  "i": "/ˌkrɔs ˈɛntrəpi/",
+  "m": "entropy chéo",
+  "e": "Cross-entropy punishes confident wrong answers much more than hesitant ones.",
+  "t": "Entropy chéo phạt các câu trả lời sai đầy tự tin nặng hơn nhiều so với các câu trả lời do dự."
+ },
+ {
+  "w": "divergence",
+  "p": "n",
+  "i": "/daɪˈvɝdʒəns/",
+  "m": "độ phân kỳ (giữa hai phân phối)",
+  "e": "The divergence between the two distributions shrank as training continued.",
+  "t": "Độ phân kỳ giữa hai phân phối thu hẹp dần khi quá trình huấn luyện tiếp tục."
+ },
+ {
+  "w": "non-convex",
+  "p": "adj",
+  "i": "/ˌnɑnˈkɑnvɛks/",
+  "m": "không lồi",
+  "e": "Neural network losses are non-convex, so no global optimum is guaranteed.",
+  "t": "Hàm mất mát của mạng nơ-ron là không lồi, nên không có gì đảm bảo đạt được tối ưu toàn cục."
+ },
+ {
+  "w": "differentiable",
+  "p": "adj",
+  "i": "/ˌdɪfəˈrɛnʃəbəl/",
+  "m": "khả vi",
+  "e": "Every operation must be differentiable so gradients can flow through it.",
+  "t": "Mọi phép toán phải khả vi để gradient có thể truyền qua."
+ },
+ {
+  "w": "grokking",
+  "p": "n",
+  "i": "/ˈɡrɑkɪŋ/",
+  "m": "hiện tượng hiểu muộn (grokking)",
+  "e": "Grokking describes a network that suddenly generalizes long after memorizing its data.",
+  "t": "Grokking mô tả một mạng bỗng nhiên khái quát hóa rất lâu sau khi đã ghi nhớ dữ liệu."
+ },
+ {
+  "w": "overparameterized",
+  "p": "adj",
+  "i": "/ˌoʊvɚpəˈræmətəˌraɪzd/",
+  "m": "thừa tham số",
+  "e": "Overparameterized networks have more weights than training examples yet still generalize.",
+  "t": "Các mạng thừa tham số có nhiều trọng số hơn số ví dụ huấn luyện nhưng vẫn khái quát hóa tốt."
+ },
+ {
+  "w": "sparsity",
+  "p": "n",
+  "i": "/ˈspɑrsəti/",
+  "m": "tính thưa",
+  "e": "Enforcing sparsity leaves most weights at exactly zero.",
+  "t": "Áp đặt tính thưa khiến phần lớn trọng số bằng đúng không."
+ },
+ {
+  "w": "pruning",
+  "p": "n",
+  "i": "/ˈprunɪŋ/",
+  "m": "cắt tỉa (mạng nơ-ron)",
+  "e": "Pruning removed half the connections with almost no loss in accuracy.",
+  "t": "Việc cắt tỉa đã loại bỏ một nửa số kết nối mà độ chính xác gần như không giảm."
+ },
+ {
+  "w": "manifold",
+  "p": "n",
+  "i": "/ˈmænəˌfoʊld/",
+  "m": "đa tạp",
+  "e": "Natural images are thought to lie near a low-dimensional manifold.",
+  "t": "Ảnh tự nhiên được cho là nằm gần một đa tạp có số chiều thấp."
+ },
+ {
+  "w": "eigenvector",
+  "p": "n",
+  "i": "/ˈaɪɡənˌvɛktɚ/",
+  "m": "vectơ riêng",
+  "e": "The top eigenvector of the covariance matrix points along the widest spread.",
+  "t": "Vectơ riêng lớn nhất của ma trận hiệp phương sai chỉ theo hướng dữ liệu trải rộng nhất."
+ },
+ {
+  "w": "hyperplane",
+  "p": "n",
+  "i": "/ˈhaɪpɚˌpleɪn/",
+  "m": "siêu phẳng",
+  "e": "A linear classifier separates the two classes with a hyperplane.",
+  "t": "Một bộ phân loại tuyến tính tách hai lớp bằng một siêu phẳng."
+ },
+ {
+  "w": "double descent",
+  "p": "n",
+  "i": "/ˈdʌbəl dɪˈsɛnt/",
+  "m": "hiện tượng giảm kép (double descent)",
+  "e": "Double descent shows test error falling again as the network grows larger.",
+  "t": "Hiện tượng giảm kép cho thấy sai số kiểm tra lại giảm khi mạng tiếp tục lớn hơn."
+ },
+ {
+  "w": "lottery ticket hypothesis",
+  "p": "n",
+  "i": "/ˈlɑtəri ˈtɪkɪt haɪˈpɑθəsɪs/",
+  "m": "giả thuyết vé số (mạng con)",
+  "e": "The lottery ticket hypothesis claims a tiny subnetwork can match the full network.",
+  "t": "Giả thuyết vé số cho rằng một mạng con rất nhỏ có thể sánh ngang toàn bộ mạng."
+ },
+ {
+  "w": "knowledge distillation",
+  "p": "n",
+  "i": "/ˈnɑlɪdʒ ˌdɪstəˈleɪʃən/",
+  "m": "chưng cất tri thức",
+  "e": "Knowledge distillation trains a small student to imitate a large teacher.",
+  "t": "Chưng cất tri thức huấn luyện một mô hình học trò nhỏ để bắt chước mô hình thầy lớn."
+ },
+ {
+  "w": "dimensionality reduction",
+  "p": "n",
+  "i": "/dɪˌmɛnʃəˈnæləti rɪˈdʌkʃən/",
+  "m": "giảm chiều dữ liệu",
+  "e": "Dimensionality reduction compressed thousands of features into a few informative axes.",
+  "t": "Giảm chiều dữ liệu đã nén hàng nghìn đặc trưng thành vài trục giàu thông tin."
+ },
+ {
+  "w": "variational autoencoder",
+  "p": "n",
+  "i": "/ˌvɛriˈeɪʃənəl ˌɔtoʊɪnˈkoʊdɚ/",
+  "m": "bộ tự mã hóa biến phân (VAE)",
+  "e": "A variational autoencoder learns a smooth space from which new faces can be sampled.",
+  "t": "Bộ tự mã hóa biến phân học một không gian trơn để từ đó lấy mẫu ra những khuôn mặt mới."
+ },
+ {
+  "w": "multilayer perceptron",
+  "p": "n",
+  "i": "/ˈmʌltiˌleɪɚ pɚˈsɛptrɑn/",
+  "m": "perceptron nhiều lớp (MLP)",
+  "e": "A multilayer perceptron can approximate surprisingly complex functions.",
+  "t": "Perceptron nhiều lớp có thể xấp xỉ những hàm phức tạp đến bất ngờ."
+ },
+ {
+  "w": "curse of dimensionality",
+  "p": "n",
+  "i": "/ˈkɝs əv dɪˌmɛnʃəˈnæləti/",
+  "m": "lời nguyền số chiều",
+  "e": "The curse of dimensionality makes distances almost meaningless in very high dimensions.",
+  "t": "Lời nguyền số chiều khiến khoảng cách gần như vô nghĩa trong không gian có số chiều rất cao."
+ },
+ {
+  "w": "catastrophic forgetting",
+  "p": "n",
+  "i": "/ˌkætəˈstrɑfɪk fɚˈɡɛtɪŋ/",
+  "m": "quên thảm khốc",
+  "e": "Catastrophic forgetting erased the old skill once the network learned a new task.",
+  "t": "Hiện tượng quên thảm khốc đã xóa kỹ năng cũ ngay khi mạng học một nhiệm vụ mới."
+ },
+ {
+  "w": "covariate shift",
+  "p": "n",
+  "i": "/koʊˈvɛriət ˌʃɪft/",
+  "m": "dịch chuyển hiệp biến",
+  "e": "Covariate shift appeared when the factory replaced its inspection camera.",
+  "t": "Dịch chuyển hiệp biến xuất hiện khi nhà máy thay camera kiểm tra."
+ },
+ {
+  "w": "receptive field",
+  "p": "n",
+  "i": "/rɪˈsɛptɪv ˌfild/",
+  "m": "trường tiếp nhận",
+  "e": "Deeper layers have a wider receptive field and see more of the image.",
+  "t": "Các lớp sâu hơn có trường tiếp nhận rộng hơn và nhìn thấy nhiều phần của ảnh hơn."
+ },
+ {
+  "w": "gradient clipping",
+  "p": "n",
+  "i": "/ˈɡreɪdiənt ˌklɪpɪŋ/",
+  "m": "cắt ngưỡng gradient",
+  "e": "Gradient clipping caps the update size to keep training stable.",
+  "t": "Cắt ngưỡng gradient giới hạn độ lớn mỗi lần cập nhật để giữ quá trình huấn luyện ổn định."
+ },
+ {
+  "w": "label smoothing",
+  "p": "n",
+  "i": "/ˈleɪbəl ˌsmuðɪŋ/",
+  "m": "làm mượt nhãn",
+  "e": "Label smoothing stops the classifier from becoming absurdly overconfident.",
+  "t": "Làm mượt nhãn ngăn bộ phân loại trở nên tự tin thái quá một cách vô lý."
+ },
+ {
+  "w": "bayesian",
+  "p": "adj",
+  "i": "/ˈbeɪʒən/",
+  "m": "(theo phương pháp) Bayes",
+  "e": "Bayesian methods keep a distribution over weights rather than one value.",
+  "t": "Các phương pháp Bayes duy trì một phân phối trên trọng số thay vì một giá trị duy nhất."
+ },
+ {
+  "w": "logit",
+  "p": "n",
+  "i": "/ˈloʊdʒɪt/",
+  "m": "logit (điểm thô trước softmax)",
+  "e": "Each logit is a raw score before softmax converts it into probability.",
+  "t": "Mỗi logit là một điểm số thô trước khi softmax chuyển nó thành xác suất."
+ },
+ {
+  "w": "warmup",
+  "p": "n",
+  "i": "/ˈwɔrmˌʌp/",
+  "m": "giai đoạn khởi động (tốc độ học)",
+  "e": "A short warmup raises the learning rate gradually during the first steps.",
+  "t": "Một giai đoạn khởi động ngắn tăng dần tốc độ học trong những bước đầu tiên."
+ },
+ {
+  "w": "annealing",
+  "p": "n",
+  "i": "/əˈnilɪŋ/",
+  "m": "giảm dần tốc độ học, ủ nhiệt",
+  "e": "Cosine annealing lowers the learning rate smoothly toward zero.",
+  "t": "Kỹ thuật giảm dần theo hàm cosin hạ tốc độ học một cách mượt mà về không."
+ },
+ {
+  "w": "nonstationary",
+  "p": "adj",
+  "i": "/nɑnˈsteɪʃəˌnɛri/",
+  "m": "không dừng (phân phối đổi theo thời gian)",
+  "e": "Stock prices are nonstationary, so yesterday's patterns may not hold tomorrow.",
+  "t": "Giá cổ phiếu là chuỗi không dừng, nên quy luật hôm qua có thể không còn đúng ngày mai."
+ },
+ {
+  "w": "bootstrapping",
+  "p": "n",
+  "i": "/ˈbutˌstræpɪŋ/",
+  "m": "lấy mẫu lặp có hoàn lại (bootstrap)",
+  "e": "Bootstrapping estimates uncertainty by resampling the dataset many times.",
+  "t": "Bootstrap ước lượng độ bất định bằng cách lấy mẫu lại tập dữ liệu nhiều lần."
+ },
+ {
+  "w": "gating",
+  "p": "n",
+  "i": "/ˈɡeɪtɪŋ/",
+  "m": "cơ chế cổng (gating)",
+  "e": "Gating lets the memory cell decide what to keep and what to forget.",
+  "t": "Cơ chế cổng cho phép ô nhớ quyết định cái gì cần giữ và cái gì cần quên."
+ },
+ {
+  "w": "ill-conditioned",
+  "p": "adj",
+  "i": "/ˌɪl kənˈdɪʃənd/",
+  "m": "có điều kiện xấu (bài toán tối ưu)",
+  "e": "An ill-conditioned problem makes gradient steps zigzag across a narrow valley.",
+  "t": "Bài toán có điều kiện xấu khiến các bước gradient đi zíc zắc qua một thung lũng hẹp."
+ },
+ {
+  "w": "convex",
+  "p": "adj",
+  "i": "/ˈkɑnvɛks/",
+  "m": "lồi (hàm lồi)",
+  "e": "A convex objective has one bowl-shaped valley and no misleading traps.",
+  "t": "Một hàm mục tiêu lồi chỉ có một thung lũng hình bát và không có bẫy đánh lừa."
+ },
+ {
+  "w": "jacobian",
+  "p": "n",
+  "i": "/dʒəˈkoʊbiən/",
+  "m": "ma trận Jacobian (đạo hàm riêng)",
+  "e": "The Jacobian collects how every output changes with every input.",
+  "t": "Ma trận Jacobian tập hợp cách mỗi đầu ra thay đổi theo từng đầu vào."
+ },
+ {
+  "w": "eigenvalue",
+  "p": "n",
+  "i": "/ˈaɪɡənˌvælju/",
+  "m": "giá trị riêng (trị riêng)",
+  "e": "A large eigenvalue signals a direction where the loss curves steeply.",
+  "t": "Một giá trị riêng lớn báo hiệu một hướng mà hàm mất mát cong rất gắt."
+ },
+ {
+  "w": "subgradient",
+  "p": "n",
+  "i": "/ˈsʌbˌɡreɪdiənt/",
+  "m": "dưới gradient (subgradient)",
+  "e": "A subgradient lets us optimize functions with sharp corners.",
+  "t": "Dưới gradient cho phép tối ưu những hàm có góc nhọn."
+ },
+ {
+  "w": "heavy-tailed",
+  "p": "adj",
+  "i": "/ˈhɛvi ˌteɪld/",
+  "m": "có phân phối đuôi nặng",
+  "e": "Gradient noise in deep networks is often heavy-tailed rather than Gaussian.",
+  "t": "Nhiễu gradient trong mạng sâu thường có phân phối đuôi nặng thay vì phân phối Gauss."
+ }
+]

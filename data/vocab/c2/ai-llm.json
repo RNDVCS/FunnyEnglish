@@ -1,0 +1,402 @@
+[
+ {
+  "w": "multi-head attention",
+  "p": "n",
+  "i": "/ˈmʌlti ˌhɛd əˈtɛnʃən/",
+  "m": "chú ý đa đầu (multi-head attention)",
+  "e": "Multi-head attention lets the network track syntax and meaning in parallel.",
+  "t": "Chú ý đa đầu cho phép mạng theo dõi cú pháp và ngữ nghĩa song song."
+ },
+ {
+  "w": "attention head",
+  "p": "n",
+  "i": "/əˈtɛnʃən ˌhɛd/",
+  "m": "đầu chú ý",
+  "e": "One attention head seemed to specialize in matching opening and closing brackets.",
+  "t": "Một đầu chú ý dường như chuyên khớp các dấu ngoặc mở và đóng."
+ },
+ {
+  "w": "positional encoding",
+  "p": "n",
+  "i": "/pəˈzɪʃənəl ɛnˈkoʊdɪŋ/",
+  "m": "mã hóa vị trí",
+  "e": "Positional encoding tells the transformer where each token sits in the sequence.",
+  "t": "Mã hóa vị trí cho Transformer biết mỗi token nằm ở đâu trong chuỗi."
+ },
+ {
+  "w": "masked language model",
+  "p": "n",
+  "i": "/ˈmæskt ˈlæŋɡwɪdʒ ˈmɑdəl/",
+  "m": "mô hình ngôn ngữ che từ (masked)",
+  "e": "A masked language model learns by filling in hidden words from both sides.",
+  "t": "Mô hình ngôn ngữ che từ học bằng cách điền các từ bị ẩn dựa vào ngữ cảnh hai phía."
+ },
+ {
+  "w": "byte-pair encoding",
+  "p": "n",
+  "i": "/ˈbaɪt ˌpɛr ɛnˈkoʊdɪŋ/",
+  "m": "mã hóa cặp byte (BPE)",
+  "e": "Byte-pair encoding builds its vocabulary by merging the most frequent symbol pairs.",
+  "t": "Mã hóa cặp byte xây dựng bộ từ vựng bằng cách gộp các cặp ký hiệu xuất hiện nhiều nhất."
+ },
+ {
+  "w": "beam search",
+  "p": "n",
+  "i": "/ˈbim ˌsɝtʃ/",
+  "m": "tìm kiếm chùm (beam search)",
+  "e": "Beam search keeps several candidate sentences alive before choosing the best one.",
+  "t": "Tìm kiếm chùm giữ lại nhiều câu ứng viên trước khi chọn câu tốt nhất."
+ },
+ {
+  "w": "nucleus sampling",
+  "p": "n",
+  "i": "/ˈnukliəs ˈsæmplɪŋ/",
+  "m": "lấy mẫu hạt nhân (top-p)",
+  "e": "Nucleus sampling draws only from the smallest set of tokens covering most probability.",
+  "t": "Lấy mẫu hạt nhân chỉ chọn từ tập token nhỏ nhất chiếm phần lớn xác suất."
+ },
+ {
+  "w": "speculative decoding",
+  "p": "n",
+  "i": "/ˈspɛkjələtɪv diˈkoʊdɪŋ/",
+  "m": "giải mã suy đoán",
+  "e": "Speculative decoding lets a small draft network propose tokens that the large one verifies.",
+  "t": "Giải mã suy đoán để một mạng nháp nhỏ đề xuất token rồi mạng lớn kiểm chứng."
+ },
+ {
+  "w": "classifier-free guidance",
+  "p": "n",
+  "i": "/ˈklæsəˌfaɪɚ ˌfri ˈɡaɪdəns/",
+  "m": "dẫn hướng không cần bộ phân loại",
+  "e": "Classifier-free guidance strengthens how closely the generated image follows the prompt.",
+  "t": "Dẫn hướng không cần bộ phân loại tăng mức độ bám sát câu lệnh của ảnh được tạo."
+ },
+ {
+  "w": "latent diffusion",
+  "p": "n",
+  "i": "/ˈleɪtənt dɪˈfjuʒən/",
+  "m": "khuếch tán trong không gian ẩn",
+  "e": "Latent diffusion denoises a compressed representation instead of raw pixels.",
+  "t": "Khuếch tán trong không gian ẩn khử nhiễu một biểu diễn nén thay vì điểm ảnh thô."
+ },
+ {
+  "w": "noise schedule",
+  "p": "n",
+  "i": "/ˈnɔɪz ˌskɛdʒul/",
+  "m": "lịch thêm nhiễu (mô hình khuếch tán)",
+  "e": "The noise schedule controls how quickly the image dissolves into static.",
+  "t": "Lịch thêm nhiễu điều khiển tốc độ bức ảnh tan dần thành nhiễu hạt."
+ },
+ {
+  "w": "reward model",
+  "p": "n",
+  "i": "/rɪˈwɔrd ˌmɑdəl/",
+  "m": "mô hình phần thưởng",
+  "e": "A reward model scores each response according to learned human preferences.",
+  "t": "Mô hình phần thưởng chấm điểm từng câu trả lời theo sở thích của con người mà nó đã học."
+ },
+ {
+  "w": "preference optimization",
+  "p": "n",
+  "i": "/ˈprɛfərəns ˌɑptəməˈzeɪʃən/",
+  "m": "tối ưu theo ưu tiên của con người",
+  "e": "Preference optimization nudges the policy toward answers that raters favored.",
+  "t": "Tối ưu theo ưu tiên đẩy chính sách của mô hình về phía những câu trả lời người chấm ưa thích."
+ },
+ {
+  "w": "autoregressive",
+  "p": "adj",
+  "i": "/ˌɔtoʊrɪˈɡrɛsɪv/",
+  "m": "tự hồi quy",
+  "e": "An autoregressive generator conditions every new token on all previous ones.",
+  "t": "Một bộ sinh tự hồi quy tạo mỗi token mới dựa trên tất cả các token trước đó."
+ },
+ {
+  "w": "sequence-to-sequence",
+  "p": "adj",
+  "i": "/ˈsikwəns tə ˈsikwəns/",
+  "m": "chuỗi sang chuỗi (seq2seq)",
+  "e": "Translation is the classic sequence-to-sequence problem.",
+  "t": "Dịch thuật là bài toán chuỗi sang chuỗi kinh điển."
+ },
+ {
+  "w": "subword",
+  "p": "n",
+  "i": "/ˈsʌbˌwɝd/",
+  "m": "đơn vị dưới từ (subword)",
+  "e": "Rare names are broken into subword units the network already knows.",
+  "t": "Những cái tên hiếm được tách thành các đơn vị dưới từ mà mạng đã biết."
+ },
+ {
+  "w": "cross-attention",
+  "p": "n",
+  "i": "/ˌkrɔs əˈtɛnʃən/",
+  "m": "chú ý chéo",
+  "e": "Cross-attention lets the image generator consult the text prompt at every step.",
+  "t": "Chú ý chéo cho phép bộ tạo ảnh tham chiếu câu lệnh văn bản ở mọi bước."
+ },
+ {
+  "w": "score-based",
+  "p": "adj",
+  "i": "/ˈskɔr ˌbeɪst/",
+  "m": "dựa trên hàm điểm (score)",
+  "e": "Score-based generators learn the gradient of the data density.",
+  "t": "Các bộ sinh dựa trên hàm điểm học gradient của mật độ dữ liệu."
+ },
+ {
+  "w": "vision-language",
+  "p": "adj",
+  "i": "/ˈvɪʒən ˌlæŋɡwɪdʒ/",
+  "m": "thị giác và ngôn ngữ (kết hợp)",
+  "e": "A vision-language system can answer questions about a chart.",
+  "t": "Một hệ thống thị giác và ngôn ngữ có thể trả lời câu hỏi về một biểu đồ."
+ },
+ {
+  "w": "perplexity",
+  "p": "n",
+  "i": "/pɚˈplɛksəti/",
+  "m": "độ hỗn loạn (perplexity)",
+  "e": "Lower perplexity means the network is less surprised by real text.",
+  "t": "Độ hỗn loạn thấp hơn nghĩa là mạng ít bị bất ngờ hơn trước văn bản thật."
+ },
+ {
+  "w": "confabulation",
+  "p": "n",
+  "i": "/kənˌfæbjəˈleɪʃən/",
+  "m": "sự bịa chuyện (tạo thông tin sai)",
+  "e": "Confabulation is a more precise label for invented citations than hallucination.",
+  "t": "Bịa chuyện là cách gọi chính xác hơn ảo giác đối với các trích dẫn bị bịa ra."
+ },
+ {
+  "w": "long-context",
+  "p": "adj",
+  "i": "/ˌlɔŋ ˈkɑntɛkst/",
+  "m": "ngữ cảnh dài",
+  "e": "Long-context retrieval tests hide a single fact inside a huge document.",
+  "t": "Các bài kiểm tra truy xuất ngữ cảnh dài giấu một chi tiết duy nhất trong một tài liệu khổng lồ."
+ },
+ {
+  "w": "cross-modal",
+  "p": "adj",
+  "i": "/ˌkrɔs ˈmoʊdəl/",
+  "m": "xuyên phương thức",
+  "e": "Cross-modal search finds photos that match a spoken description.",
+  "t": "Tìm kiếm xuyên phương thức tìm ra những bức ảnh khớp với một lời mô tả bằng giọng nói."
+ },
+ {
+  "w": "unimodal",
+  "p": "adj",
+  "i": "/ˌjuniˈmoʊdəl/",
+  "m": "đơn phương thức",
+  "e": "A unimodal text system cannot describe what is in a photograph.",
+  "t": "Một hệ thống đơn phương thức chỉ xử lý văn bản không thể mô tả nội dung bức ảnh."
+ },
+ {
+  "w": "superposition",
+  "p": "n",
+  "i": "/ˌsupɚpəˈzɪʃən/",
+  "m": "sự chồng chập (đặc trưng)",
+  "e": "Superposition lets a layer store more features than it has neurons.",
+  "t": "Sự chồng chập cho phép một lớp lưu nhiều đặc trưng hơn số nơ-ron mà nó có."
+ },
+ {
+  "w": "mixture of experts",
+  "p": "n",
+  "i": "/ˈmɪkstʃɚ əv ˈɛkspɝts/",
+  "m": "hỗn hợp chuyên gia (MoE)",
+  "e": "A mixture of experts activates only a few subnetworks for each token.",
+  "t": "Hỗn hợp chuyên gia chỉ kích hoạt một vài mạng con cho mỗi token."
+ },
+ {
+  "w": "stochastic parrot",
+  "p": "n",
+  "i": "/stəˈkæstɪk ˈpærət/",
+  "m": "con vẹt ngẫu nhiên (lời phê phán LLM)",
+  "e": "Skeptics describe the chatbot as a stochastic parrot that mimics language without understanding.",
+  "t": "Những người hoài nghi mô tả chatbot như một con vẹt ngẫu nhiên bắt chước ngôn ngữ mà không hiểu."
+ },
+ {
+  "w": "emergent ability",
+  "p": "n",
+  "i": "/ɪˈmɝdʒənt əˈbɪləti/",
+  "m": "năng lực trỗi dậy (khi mô hình lớn lên)",
+  "e": "Multistep arithmetic looked like an emergent ability of larger systems.",
+  "t": "Khả năng tính toán nhiều bước trông như một năng lực trỗi dậy ở các hệ thống lớn hơn."
+ },
+ {
+  "w": "residual stream",
+  "p": "n",
+  "i": "/rɪˈzɪdʒuəl ˌstrim/",
+  "m": "dòng phần dư (trong Transformer)",
+  "e": "Every layer reads from and writes back to the residual stream.",
+  "t": "Mỗi lớp đều đọc từ và ghi trở lại vào dòng phần dư."
+ },
+ {
+  "w": "rotary embedding",
+  "p": "n",
+  "i": "/ˈroʊtəri ɪmˈbɛdɪŋ/",
+  "m": "nhúng vị trí xoay (RoPE)",
+  "e": "A rotary embedding encodes position by rotating query and key vectors.",
+  "t": "Nhúng vị trí xoay mã hóa vị trí bằng cách xoay các vectơ truy vấn và khóa."
+ },
+ {
+  "w": "teacher forcing",
+  "p": "n",
+  "i": "/ˈtitʃɚ ˈfɔrsɪŋ/",
+  "m": "ép dùng đáp án đúng (teacher forcing)",
+  "e": "Teacher forcing feeds the true previous token during training instead of the guess.",
+  "t": "Kỹ thuật teacher forcing đưa token đúng trước đó vào khi huấn luyện thay vì token đoán."
+ },
+ {
+  "w": "exposure bias",
+  "p": "n",
+  "i": "/ɪkˈspoʊʒɚ ˈbaɪəs/",
+  "m": "thiên lệch phơi nhiễm",
+  "e": "Exposure bias arises because training never shows the network its own mistakes.",
+  "t": "Thiên lệch phơi nhiễm nảy sinh vì quá trình huấn luyện không bao giờ cho mạng thấy lỗi của chính nó."
+ },
+ {
+  "w": "induction head",
+  "p": "n",
+  "i": "/ɪnˈdʌkʃən ˌhɛd/",
+  "m": "đầu cảm ứng (cơ chế sao chép mẫu)",
+  "e": "An induction head copies a pattern that appeared earlier in the context.",
+  "t": "Đầu cảm ứng sao chép một mẫu đã xuất hiện trước đó trong ngữ cảnh."
+ },
+ {
+  "w": "low-rank adaptation",
+  "p": "n",
+  "i": "/ˈloʊ ˌræŋk ˌædæpˈteɪʃən/",
+  "m": "thích ứng hạng thấp (LoRA)",
+  "e": "Low-rank adaptation updates a tiny fraction of the weights during fine-tuning.",
+  "t": "Thích ứng hạng thấp chỉ cập nhật một phần rất nhỏ trọng số khi tinh chỉnh."
+ },
+ {
+  "w": "soft prompt",
+  "p": "n",
+  "i": "/ˈsɔft ˌprɑmpt/",
+  "m": "câu lệnh mềm (vectơ học được)",
+  "e": "A soft prompt is a learned vector rather than readable text.",
+  "t": "Câu lệnh mềm là một vectơ được học chứ không phải văn bản đọc được."
+ },
+ {
+  "w": "reasoning trace",
+  "p": "n",
+  "i": "/ˈrizənɪŋ ˌtreɪs/",
+  "m": "vết suy luận (các bước trung gian)",
+  "e": "The reasoning trace revealed where the solver made its first arithmetic slip.",
+  "t": "Vết suy luận cho thấy bộ giải đã mắc lỗi số học đầu tiên ở đâu."
+ },
+ {
+  "w": "test-time compute",
+  "p": "n",
+  "i": "/ˈtɛst ˌtaɪm kəmˈpjut/",
+  "m": "tài nguyên tính toán lúc suy luận",
+  "e": "Spending more test-time compute lets the system check several solution paths.",
+  "t": "Dành thêm tài nguyên tính toán lúc suy luận cho phép hệ thống kiểm tra nhiều hướng giải."
+ },
+ {
+  "w": "denoiser",
+  "p": "n",
+  "i": "/diˈnɔɪzɚ/",
+  "m": "bộ khử nhiễu",
+  "e": "The denoiser predicts which part of each pixel value is noise.",
+  "t": "Bộ khử nhiễu dự đoán phần nào trong giá trị mỗi điểm ảnh là nhiễu."
+ },
+ {
+  "w": "outpainting",
+  "p": "n",
+  "i": "/ˈaʊtˌpeɪntɪŋ/",
+  "m": "vẽ mở rộng khung ảnh (outpainting)",
+  "e": "Outpainting extended the portrait beyond its original borders.",
+  "t": "Vẽ mở rộng đã kéo dài bức chân dung ra ngoài khung gốc."
+ },
+ {
+  "w": "sampler",
+  "p": "n",
+  "i": "/ˈsæmplɚ/",
+  "m": "bộ lấy mẫu (mô hình khuếch tán)",
+  "e": "A faster sampler produced sharp images in far fewer steps.",
+  "t": "Một bộ lấy mẫu nhanh hơn đã tạo ra ảnh sắc nét với ít bước hơn nhiều."
+ },
+ {
+  "w": "scratchpad",
+  "p": "n",
+  "i": "/ˈskrætʃˌpæd/",
+  "m": "vùng nháp (cho suy luận trung gian)",
+  "e": "The system writes intermediate steps on a hidden scratchpad before answering.",
+  "t": "Hệ thống viết các bước trung gian lên một vùng nháp ẩn trước khi trả lời."
+ },
+ {
+  "w": "self-consistency",
+  "p": "n",
+  "i": "/ˌsɛlf kənˈsɪstənsi/",
+  "m": "tự nhất quán (bỏ phiếu đa số)",
+  "e": "Self-consistency samples many reasoning paths and keeps the majority answer.",
+  "t": "Tự nhất quán lấy mẫu nhiều hướng suy luận và giữ lại đáp án chiếm đa số."
+ },
+ {
+  "w": "self-reflection",
+  "p": "n",
+  "i": "/ˌsɛlf rɪˈflɛkʃən/",
+  "m": "tự phản tư (tự đánh giá kết quả)",
+  "e": "Self-reflection prompts the agent to critique its own draft before revising.",
+  "t": "Tự phản tư thúc tác tử phê bình bản nháp của chính mình trước khi chỉnh sửa."
+ },
+ {
+  "w": "bidirectional",
+  "p": "adj",
+  "i": "/ˌbaɪdəˈrɛkʃənəl/",
+  "m": "hai chiều",
+  "e": "A bidirectional encoder reads each sentence from both directions at once.",
+  "t": "Bộ mã hóa hai chiều đọc mỗi câu theo cả hai hướng cùng lúc."
+ },
+ {
+  "w": "denoising",
+  "p": "n",
+  "i": "/diˈnɔɪzɪŋ/",
+  "m": "khử nhiễu",
+  "e": "Each denoising step removes a little more static from the picture.",
+  "t": "Mỗi bước khử nhiễu loại bỏ thêm một chút nhiễu hạt khỏi bức ảnh."
+ },
+ {
+  "w": "parameter-efficient",
+  "p": "adj",
+  "i": "/pəˈræmətɚ ɪˌfɪʃənt/",
+  "m": "hiệu quả về tham số (PEFT)",
+  "e": "Parameter-efficient methods adapt huge networks on a single graphics card.",
+  "t": "Các phương pháp hiệu quả tham số điều chỉnh những mạng khổng lồ chỉ trên một card đồ họa."
+ },
+ {
+  "w": "conditioning",
+  "p": "n",
+  "i": "/kənˈdɪʃənɪŋ/",
+  "m": "điều kiện hóa (đầu vào dẫn hướng)",
+  "e": "Text conditioning steers the diffusion process toward the described scene.",
+  "t": "Điều kiện hóa bằng văn bản lái quá trình khuếch tán hướng tới khung cảnh được mô tả."
+ },
+ {
+  "w": "multimodality",
+  "p": "n",
+  "i": "/ˌmʌltimoʊˈdæləti/",
+  "m": "tính đa phương thức",
+  "e": "True multimodality requires aligning sound, vision and text in one space.",
+  "t": "Tính đa phương thức thực sự đòi hỏi căn chỉnh âm thanh, hình ảnh và văn bản trong cùng một không gian."
+ },
+ {
+  "w": "detokenization",
+  "p": "n",
+  "i": "/diˌtoʊkənəˈzeɪʃən/",
+  "m": "ghép token thành văn bản",
+  "e": "Detokenization stitches the generated pieces back into readable words.",
+  "t": "Ghép token nối các mảnh được sinh ra trở lại thành từ đọc được."
+ },
+ {
+  "w": "upsampler",
+  "p": "n",
+  "i": "/ˈʌpˌsæmplɚ/",
+  "m": "bộ tăng độ phân giải (upsampler)",
+  "e": "A second upsampler raises the image to a much higher resolution.",
+  "t": "Một bộ tăng độ phân giải thứ hai nâng ảnh lên độ phân giải cao hơn nhiều."
+ }
+]

@@ -228,5 +228,167 @@
     "m": "mật khẩu"
    }
   ]
+ },
+ {
+  "title": "Advert: The Swift Go Electric Motorbike",
+  "vi": "Quảng cáo: Xe máy điện Swift Go",
+  "type": "ad",
+  "text": "Tired of paying for gas and breathing in fumes? Meet the Swift Go, the electric motorbike made for city life. It's quiet, light and easy to [ride], even in heavy traffic. One full [charge] takes just three hours and lets you travel up to ninety kilometers. You can [plug] it into any normal socket at home or at work. The Swift Go [connects] to your smartphone, so you can check the battery, [track] your bike in a crowded parking lot and lock it with one touch. And if someone tries to move it, the [alarm] goes off and you get a [warning] on your phone. Visit any Swift Go shop this month for a free test ride and a two-year [guarantee]. Swift Go. Clean, smart and ready when you are.",
+  "tr": "Bạn mệt mỏi vì phải trả tiền xăng và hít khói xe? Hãy làm quen với Swift Go, chiếc xe máy điện dành cho cuộc sống đô thị. Xe êm, nhẹ và dễ lái, ngay cả khi giao thông đông đúc. Một lần sạc đầy chỉ mất ba tiếng và giúp bạn đi được tới chín mươi cây số. Bạn có thể cắm sạc xe vào bất kỳ ổ điện thông thường nào ở nhà hay ở nơi làm việc. Swift Go kết nối với điện thoại thông minh của bạn, nhờ vậy bạn có thể kiểm tra pin, định vị xe trong bãi đỗ đông đúc và khóa xe chỉ bằng một lần chạm. Và nếu có ai đó định dắt xe đi, chuông báo động sẽ kêu và bạn sẽ nhận được cảnh báo trên điện thoại. Hãy ghé bất kỳ cửa hàng Swift Go nào trong tháng này để được lái thử miễn phí và nhận bảo hành hai năm. Swift Go. Sạch, thông minh và luôn sẵn sàng cùng bạn.",
+  "g": [
+   {
+    "p": "v",
+    "i": "/raɪd/",
+    "m": "lái, đi (xe)"
+   },
+   {
+    "p": "n",
+    "i": "/tʃɑrdʒ/",
+    "m": "lần sạc"
+   },
+   {
+    "p": "v",
+    "i": "/plʌɡ/",
+    "m": "cắm (điện)"
+   },
+   {
+    "p": "v",
+    "i": "/kəˈnɛkts/",
+    "m": "kết nối"
+   },
+   {
+    "p": "v",
+    "i": "/træk/",
+    "m": "định vị, theo dõi"
+   },
+   {
+    "p": "n",
+    "i": "/əˈlɑrm/",
+    "m": "chuông báo động"
+   },
+   {
+    "p": "n",
+    "i": "/ˈwɔrnɪŋ/",
+    "m": "cảnh báo"
+   },
+   {
+    "p": "n",
+    "i": "/ˌɡɛrənˈti/",
+    "m": "sự bảo hành"
+   }
+  ]
+ },
+ {
+  "title": "Tech Talk: Is AI Doing Your Homework?",
+  "vi": "Tech Talk: Trí tuệ nhân tạo có đang làm bài tập hộ bạn?",
+  "type": "podcast",
+  "text": "Hi, and welcome back to Tech Talk, the podcast for students who love gadgets. I'm Vy. Today's topic is one that every teacher is talking about: AI chatbots. These programs can write an essay, [solve] a math problem or [translate] a text in seconds. So, is using them cheating? In my opinion, it depends on how you use them. If you simply copy the [answer], you won't learn anything, and teachers can often tell. But a chatbot can also be a really useful [tool]. You can ask it to explain a difficult idea in simpler words, or to [check] your grammar after you've finished writing. Just remember that AI sometimes makes [mistakes] and invents facts that sound [convincing]. So always [compare] what it says with your textbook or a reliable website. See you next week!",
+  "tr": "Xin chào và chào mừng các bạn quay lại với Tech Talk, podcast dành cho những bạn học sinh mê đồ công nghệ. Mình là Vy. Chủ đề hôm nay là điều mà thầy cô nào cũng đang bàn tán: các chatbot trí tuệ nhân tạo. Những chương trình này có thể viết một bài luận, giải một bài toán hay dịch một văn bản chỉ trong vài giây. Vậy dùng chúng có phải là gian lận không? Theo mình, điều đó còn tùy vào cách bạn sử dụng. Nếu bạn chỉ chép lại câu trả lời, bạn sẽ chẳng học được gì, và thầy cô thường nhận ra ngay. Nhưng chatbot cũng có thể là một công cụ thực sự hữu ích. Bạn có thể nhờ nó giải thích một ý khó bằng những từ đơn giản hơn, hoặc kiểm tra ngữ pháp sau khi bạn đã viết xong. Chỉ cần nhớ rằng trí tuệ nhân tạo đôi khi cũng mắc lỗi và bịa ra những thông tin nghe rất thuyết phục. Vì vậy hãy luôn so sánh những gì nó nói với sách giáo khoa hoặc một trang web đáng tin cậy. Hẹn gặp lại các bạn tuần sau!",
+  "g": [
+   {
+    "p": "v",
+    "i": "/sɑlv/",
+    "m": "giải (bài toán)"
+   },
+   {
+    "p": "v",
+    "i": "/trænzˈleɪt/",
+    "m": "dịch"
+   },
+   {
+    "p": "n",
+    "i": "/ˈænsər/",
+    "m": "câu trả lời"
+   },
+   {
+    "p": "n",
+    "i": "/tul/",
+    "m": "công cụ"
+   },
+   {
+    "p": "v",
+    "i": "/tʃɛk/",
+    "m": "kiểm tra"
+   },
+   {
+    "p": "n",
+    "i": "/mɪˈsteɪks/",
+    "m": "lỗi, sai sót"
+   },
+   {
+    "p": "adj",
+    "i": "/kənˈvɪnsɪŋ/",
+    "m": "có sức thuyết phục"
+   },
+   {
+    "p": "v",
+    "i": "/kəmˈpɛr/",
+    "m": "so sánh"
+   }
+  ]
+ },
+ {
+  "title": "Choosing a Laptop for University",
+  "vi": "Chọn máy tính xách tay để vào đại học",
+  "type": "conversation",
+  "sp": [
+   {
+    "n": "Shop Assistant",
+    "g": "m"
+   },
+   {
+    "n": "Ngoc",
+    "g": "f"
+   }
+  ],
+  "text": "A: Hi there. Are you looking for anything in particular? B: Yes, I need a laptop for university. I'm starting a design course in September. A: Great. Design software needs quite a powerful [machine]. How much do you want to spend? B: About twenty million dong, if possible. A: OK. This one is very popular with students. It has a fast [processor] and lots of memory, so programs won't [freeze]. B: It looks a bit heavy, though. I'll be carrying it around all day. A: Fair point. This model is much [lighter], and the screen is excellent for graphics. B: How long does the [battery] last? A: About ten hours, so you won't need your [charger] during lectures. B: Perfect. Does it come with any [software]? A: Yes, the operating system is already [installed], and you get a year of free [storage] online. B: Brilliant. I'll take it.",
+  "tr": "A: Chào em. Em đang tìm món gì đặc biệt à? B: Vâng, em cần một chiếc máy tính xách tay để học đại học. Tháng Chín này em bắt đầu học ngành thiết kế. A: Tuyệt. Phần mềm thiết kế cần một chiếc máy khá mạnh. Em định chi khoảng bao nhiêu? B: Khoảng hai mươi triệu đồng, nếu được ạ. A: Được. Chiếc này rất được sinh viên ưa chuộng. Nó có bộ xử lý nhanh và bộ nhớ lớn, nên các chương trình sẽ không bị treo. B: Nhưng trông nó hơi nặng. Em sẽ phải mang nó theo cả ngày. A: Em nói đúng. Mẫu này nhẹ hơn nhiều, và màn hình rất tuyệt cho đồ họa. B: Pin dùng được bao lâu ạ? A: Khoảng mười tiếng, nên em sẽ không cần đến bộ sạc trong giờ học. B: Hoàn hảo. Máy có kèm phần mềm nào không ạ? A: Có, hệ điều hành đã được cài sẵn, và em còn được dùng miễn phí bộ nhớ trực tuyến trong một năm. B: Tuyệt quá. Em lấy chiếc này ạ.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/məˈʃin/",
+    "m": "cỗ máy, chiếc máy"
+   },
+   {
+    "p": "n",
+    "i": "/ˈprɑsɛsər/",
+    "m": "bộ xử lý"
+   },
+   {
+    "p": "v",
+    "i": "/friz/",
+    "m": "bị treo, đứng máy"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈlaɪtər/",
+    "m": "nhẹ hơn"
+   },
+   {
+    "p": "n",
+    "i": "/ˈbætəri/",
+    "m": "pin"
+   },
+   {
+    "p": "n",
+    "i": "/ˈtʃɑrdʒər/",
+    "m": "bộ sạc"
+   },
+   {
+    "p": "n",
+    "i": "/ˈsɔftˌwɛr/",
+    "m": "phần mềm"
+   },
+   {
+    "p": "adj",
+    "i": "/ɪnˈstɔld/",
+    "m": "đã được cài đặt"
+   },
+   {
+    "p": "n",
+    "i": "/ˈstɔrɪdʒ/",
+    "m": "bộ nhớ lưu trữ"
+   }
+  ]
  }
 ]

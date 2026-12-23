@@ -18,10 +18,18 @@
     var lv = (src && src[level]) || {};
     var t = CAT.topicById(topic);
     if (!t || !CAT.hasLevel(t, level)) return 0;
-    if (topic === 'mixed' || topic === 'ielts') {
+    if (topic === 'mixed' || CAT.groups[topic]) {
       return CAT.members(topic, level).reduce(function (n, x) { return n + (lv[x.id] || 0); }, 0);
     }
-    return lv[topic] || 0;
+    var n = lv[topic] || 0;
+    // ±1 cấp: chủ đề đơn ở chế độ từ vựng có thêm từ của cấp liền dưới và liền trên
+    if (!s || s === 'vocab') {
+      if (Settings.range !== 'exact') {
+        var ids = CAT.levels.map(function (l) { return l.id; }), i = ids.indexOf(level);
+        [ids[i - 1], ids[i + 1]].forEach(function (nl) { if (nl && CAT.hasLevel(t, nl)) n += ((src && src[nl]) || {})[topic] || 0; });
+      }
+    }
+    return n;
   }
   function unit() {
     var m = modeObj();
@@ -31,7 +39,7 @@
   function fixSel(clicked) {
     var t = CAT.topicById(sel.topic) || CAT.mixed;
     if (!CAT.hasLevel(t, sel.level)) {
-      if (clicked === 'topic') sel.level = t.levels[0];   // bấm chủ đề IELTS khi đang ở A1/A2 -> lên B1
+      if (clicked === 'topic') sel.level = t.levels[0];   // bấm chủ đề IELTS/AI khi cấp quá thấp -> lên cấp thấp nhất của nhóm
       else sel.topic = 'mixed';
     }
     if (modeObj().source !== 'news') return;
@@ -65,10 +73,13 @@
     var ielts = CAT.mixes.filter(function (t) { return t.group === 'ielts'; }).concat(CAT.topics.filter(function (t) { return t.group === 'ielts'; }));
     $('#topics').innerHTML = general.map(topicBtn).join('');
     $('#topicsIelts').innerHTML = ielts.map(topicBtn).join('');
+    var ai = CAT.mixes.filter(function (t) { return t.group === 'ai'; }).concat(CAT.topics.filter(function (t) { return t.group === 'ai'; }));
+    $('#topicsAi').innerHTML = ai.map(topicBtn).join('');
     var lvAll = count(sel.level, 'mixed');   // "Hỗn hợp" = mọi chủ đề của cấp, gồm cả IELTS
     $('#topicSum').innerHTML = lvAll ? '(' + sel.level.toUpperCase() + ': ' + U.fmtNum(lvAll) + ' ' + unit() + ' trong kho)' : '';
     $('#ieltsNote').textContent = CAT.groups.ielts.note;
-    var topics = general.concat(ielts);
+    $('#aiNote').textContent = CAT.groups.ai.note;
+    var topics = general.concat(ielts, ai);
 
     var m = modeObj(), l = CAT.levels.find(function (x) { return x.id === sel.level; });
     var t = topics.find(function (x) { return x.id === sel.topic; }) || CAT.mixed;
@@ -127,6 +138,7 @@
   }
   function renderSettings() {
     seg('#setCount', [10, 15, 20, 30, 50, 999], ['10', '15', '20', '30', '50', 'Tất cả'], 'count');
+    seg('#setRange', ['wide', 'exact'], ['±1 cấp (thêm từ cấp liền dưới & liền trên)', 'Đúng cấp'], 'range', render);
     seg('#setSpeed', [0.75, 1, 1.3], ['🐢 Chậm', 'Vừa', '🐬 Nhanh'], 'speed');
     seg('#setAccent', ['en-US', 'en-GB'], ['🇺🇸 Anh-Mỹ', '🇬🇧 Anh-Anh'], 'accent', function () { Speech.voice = Speech.pick(Settings.accent); });
     seg('#setRate', [0.7, 0.85, 0.9, 1], ['0,7×', '0,85×', '0,9×', '1×'], 'rate');

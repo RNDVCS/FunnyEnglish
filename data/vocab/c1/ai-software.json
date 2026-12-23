@@ -1,0 +1,402 @@
+[
+ {
+  "w": "refactor",
+  "p": "v",
+  "i": "/riˈfæktər/",
+  "m": "tái cấu trúc mã (không đổi chức năng)",
+  "e": "We refactor old modules so that new features are easier to add.",
+  "t": "Chúng tôi tái cấu trúc các mô-đun cũ để việc thêm tính năng mới dễ dàng hơn."
+ },
+ {
+  "w": "dependency",
+  "p": "n",
+  "i": "/dɪˈpɛndənsi/",
+  "m": "thư viện phụ thuộc (dependency)",
+  "e": "Every new dependency adds code that someone else controls.",
+  "t": "Mỗi thư viện phụ thuộc mới lại thêm vào phần mã do người khác kiểm soát."
+ },
+ {
+  "w": "microservice",
+  "p": "n",
+  "i": "/ˈmaɪkroʊˌsɝːvɪs/",
+  "m": "vi dịch vụ (microservice)",
+  "e": "Each microservice handles one job, such as payments or search.",
+  "t": "Mỗi vi dịch vụ đảm nhận một việc, chẳng hạn thanh toán hoặc tìm kiếm."
+ },
+ {
+  "w": "containerization",
+  "p": "n",
+  "i": "/kənˌteɪnərəˈzeɪʃən/",
+  "m": "đóng gói ứng dụng vào container",
+  "e": "Containerization lets the same service run identically on any server.",
+  "t": "Việc đóng gói vào container giúp cùng một dịch vụ chạy y hệt nhau trên mọi máy chủ."
+ },
+ {
+  "w": "orchestration",
+  "p": "n",
+  "i": "/ˌɔːrkɪˈstreɪʃən/",
+  "m": "điều phối (container, dịch vụ)",
+  "e": "The orchestration layer restarts any container that stops responding.",
+  "t": "Lớp điều phối khởi động lại mọi container ngừng phản hồi."
+ },
+ {
+  "w": "monorepo",
+  "p": "n",
+  "i": "/ˈmɑːnoʊˌriːpoʊ/",
+  "m": "kho mã hợp nhất (monorepo)",
+  "e": "In a monorepo, thousands of projects share a single history.",
+  "t": "Trong một kho mã hợp nhất, hàng nghìn dự án dùng chung một lịch sử thay đổi."
+ },
+ {
+  "w": "deprecation",
+  "p": "n",
+  "i": "/ˌdɛprəˈkeɪʃən/",
+  "m": "ngừng hỗ trợ dần (deprecation)",
+  "e": "The deprecation notice gives teams a year to move away.",
+  "t": "Thông báo ngừng hỗ trợ cho các nhóm một năm để chuyển đổi."
+ },
+ {
+  "w": "linter",
+  "p": "n",
+  "i": "/ˈlɪntər/",
+  "m": "công cụ kiểm tra lỗi và phong cách mã",
+  "e": "The linter flagged an unused variable before the review started.",
+  "t": "Công cụ kiểm tra mã đã đánh dấu một biến không dùng đến trước khi buổi rà soát bắt đầu."
+ },
+ {
+  "w": "stub",
+  "p": "n",
+  "i": "/stʌb/",
+  "m": "hàm giả lập trả về giá trị cố định (stub)",
+  "e": "The test uses a stub instead of calling the real payment service.",
+  "t": "Bài kiểm thử dùng một hàm giả lập thay vì gọi dịch vụ thanh toán thật."
+ },
+ {
+  "w": "flaky",
+  "p": "adj",
+  "i": "/ˈfleɪki/",
+  "m": "chập chờn, lúc đạt lúc trượt (kiểm thử)",
+  "e": "A flaky check fails randomly and wastes everyone's time.",
+  "t": "Một bài kiểm tra chập chờn thất bại ngẫu nhiên và làm mất thời gian của mọi người."
+ },
+ {
+  "w": "postmortem",
+  "p": "n",
+  "i": "/ˌpoʊstˈmɔːrtəm/",
+  "m": "báo cáo phân tích sau sự cố",
+  "e": "The postmortem explained what failed and how to prevent it.",
+  "t": "Bản phân tích sau sự cố giải thích điều gì đã hỏng và cách ngăn nó tái diễn."
+ },
+ {
+  "w": "on-call",
+  "p": "adj",
+  "i": "/ˈɑːn ˌkɔːl/",
+  "m": "trực sự cố, sẵn sàng xử lý khi có báo động",
+  "e": "The on-call engineer was woken up by an alert at night.",
+  "t": "Kỹ sư trực sự cố bị một cảnh báo đánh thức lúc nửa đêm."
+ },
+ {
+  "w": "observability",
+  "p": "n",
+  "i": "/əbˌzɝːvəˈbɪləti/",
+  "m": "khả năng quan sát hệ thống",
+  "e": "Better observability helped us find the slow database call.",
+  "t": "Khả năng quan sát tốt hơn giúp chúng tôi tìm ra lệnh gọi cơ sở dữ liệu bị chậm."
+ },
+ {
+  "w": "alerting",
+  "p": "n",
+  "i": "/əˈlɝːtɪŋ/",
+  "m": "hệ thống cảnh báo tự động",
+  "e": "Good alerting wakes people only when users are actually affected.",
+  "t": "Hệ thống cảnh báo tốt chỉ đánh thức mọi người khi người dùng thực sự bị ảnh hưởng."
+ },
+ {
+  "w": "runtime",
+  "p": "n",
+  "i": "/ˈrʌnˌtaɪm/",
+  "m": "thời gian chạy, môi trường thực thi",
+  "e": "This error only appears at runtime, never during compilation.",
+  "t": "Lỗi này chỉ xuất hiện khi chương trình chạy, không bao giờ khi biên dịch."
+ },
+ {
+  "w": "schema",
+  "p": "n",
+  "i": "/ˈskiːmə/",
+  "m": "lược đồ dữ liệu (schema)",
+  "e": "Changing the database schema requires a careful migration plan.",
+  "t": "Thay đổi lược đồ cơ sở dữ liệu cần một kế hoạch chuyển đổi cẩn thận."
+ },
+ {
+  "w": "indexing",
+  "p": "n",
+  "i": "/ˈɪnˌdɛksɪŋ/",
+  "m": "lập chỉ mục",
+  "e": "Indexing makes billions of web pages searchable within seconds.",
+  "t": "Việc lập chỉ mục giúp hàng tỷ trang web có thể tìm kiếm được trong vài giây."
+ },
+ {
+  "w": "caching",
+  "p": "n",
+  "i": "/ˈkæʃɪŋ/",
+  "m": "lưu đệm (caching)",
+  "e": "Caching popular results cut the response time in half.",
+  "t": "Lưu đệm các kết quả phổ biến đã giảm một nửa thời gian phản hồi."
+ },
+ {
+  "w": "sharding",
+  "p": "n",
+  "i": "/ˈʃɑːrdɪŋ/",
+  "m": "phân mảnh cơ sở dữ liệu (sharding)",
+  "e": "Sharding splits the user table across many machines.",
+  "t": "Phân mảnh chia bảng người dùng ra nhiều máy chủ."
+ },
+ {
+  "w": "failover",
+  "p": "n",
+  "i": "/ˈfeɪlˌoʊvər/",
+  "m": "chuyển đổi dự phòng khi gặp sự cố",
+  "e": "Automatic failover moved traffic to a healthy data center.",
+  "t": "Cơ chế chuyển đổi dự phòng tự động đã chuyển lưu lượng sang một trung tâm dữ liệu còn hoạt động tốt."
+ },
+ {
+  "w": "fault-tolerant",
+  "p": "adj",
+  "i": "/ˈfɔːlt ˌtɑːlərənt/",
+  "m": "có khả năng chịu lỗi",
+  "e": "A fault-tolerant design keeps working when one server dies.",
+  "t": "Một thiết kế chịu lỗi vẫn hoạt động khi một máy chủ ngừng chạy."
+ },
+ {
+  "w": "concurrency",
+  "p": "n",
+  "i": "/kənˈkɝːənsi/",
+  "m": "xử lý đồng thời",
+  "e": "Concurrency bugs appear only when many requests arrive together.",
+  "t": "Lỗi xử lý đồng thời chỉ xuất hiện khi nhiều yêu cầu đến cùng lúc."
+ },
+ {
+  "w": "endpoint",
+  "p": "n",
+  "i": "/ˈɛndˌpɔɪnt/",
+  "m": "điểm cuối giao diện lập trình (endpoint)",
+  "e": "The mobile app sends each photo to a separate upload endpoint.",
+  "t": "Ứng dụng di động gửi mỗi bức ảnh tới một điểm cuối tải lên riêng."
+ },
+ {
+  "w": "authorization",
+  "p": "n",
+  "i": "/ˌɔːθərəˈzeɪʃən/",
+  "m": "phân quyền truy cập",
+  "e": "Authorization decides what a logged-in user is allowed to do.",
+  "t": "Cơ chế phân quyền quyết định người dùng đã đăng nhập được phép làm gì."
+ },
+ {
+  "w": "middleware",
+  "p": "n",
+  "i": "/ˈmɪdəlˌwɛr/",
+  "m": "phần mềm trung gian (middleware)",
+  "e": "The middleware checks every request before it reaches the application.",
+  "t": "Phần mềm trung gian kiểm tra mọi yêu cầu trước khi chúng đến ứng dụng."
+ },
+ {
+  "w": "serialization",
+  "p": "n",
+  "i": "/ˌsɪriələˈzeɪʃən/",
+  "m": "tuần tự hóa dữ liệu",
+  "e": "Serialization converts objects into bytes that can travel over the network.",
+  "t": "Tuần tự hóa chuyển các đối tượng thành chuỗi byte có thể truyền qua mạng."
+ },
+ {
+  "w": "staging",
+  "p": "n",
+  "i": "/ˈsteɪdʒɪŋ/",
+  "m": "môi trường thử nghiệm trước phát hành",
+  "e": "We test every release in staging before real users see it.",
+  "t": "Chúng tôi thử mọi bản phát hành trên môi trường thử nghiệm trước khi người dùng thật thấy nó."
+ },
+ {
+  "w": "readability",
+  "p": "n",
+  "i": "/ˌriːdəˈbɪləti/",
+  "m": "tính dễ đọc của mã",
+  "e": "Reviewers care about readability as much as about correctness.",
+  "t": "Người rà soát quan tâm tới tính dễ đọc của mã không kém tính đúng đắn."
+ },
+ {
+  "w": "end-to-end",
+  "p": "adj",
+  "i": "/ˌɛnd tə ˈɛnd/",
+  "m": "đầu cuối, toàn trình (end-to-end)",
+  "e": "An end-to-end test clicks through the app like a real customer.",
+  "t": "Một bài kiểm thử đầu cuối thao tác qua ứng dụng như một khách hàng thật."
+ },
+ {
+  "w": "devops",
+  "p": "n",
+  "i": "/ˈdɛvˌɑːps/",
+  "m": "phát triển kết hợp vận hành (DevOps)",
+  "e": "With devops, the people who write code also run it in production.",
+  "t": "Với DevOps, những người viết mã cũng là người vận hành nó trên hệ thống thật."
+ },
+ {
+  "w": "unit test",
+  "p": "n",
+  "i": "/ˈjuːnɪt ˌtɛst/",
+  "m": "kiểm thử đơn vị",
+  "e": "Each unit test checks one small function in isolation.",
+  "t": "Mỗi bài kiểm thử đơn vị kiểm tra một hàm nhỏ một cách độc lập."
+ },
+ {
+  "w": "integration test",
+  "p": "n",
+  "i": "/ˌɪntəˈɡreɪʃən ˌtɛst/",
+  "m": "kiểm thử tích hợp",
+  "e": "The integration test confirms that the database and server cooperate.",
+  "t": "Bài kiểm thử tích hợp xác nhận cơ sở dữ liệu và máy chủ phối hợp đúng."
+ },
+ {
+  "w": "regression testing",
+  "p": "n",
+  "i": "/rɪˈɡrɛʃən ˌtɛstɪŋ/",
+  "m": "kiểm thử hồi quy",
+  "e": "Regression testing caught an old bug that had quietly returned.",
+  "t": "Kiểm thử hồi quy đã phát hiện một lỗi cũ âm thầm quay trở lại."
+ },
+ {
+  "w": "technical debt",
+  "p": "n",
+  "i": "/ˈtɛknɪkəl ˈdɛt/",
+  "m": "nợ kỹ thuật",
+  "e": "Quick shortcuts today become technical debt that slows us down later.",
+  "t": "Những lối tắt vội vàng hôm nay sẽ thành nợ kỹ thuật làm chúng ta chậm lại về sau."
+ },
+ {
+  "w": "merge conflict",
+  "p": "n",
+  "i": "/ˈmɝːdʒ ˌkɑːnflɪkt/",
+  "m": "xung đột khi hợp nhất mã",
+  "e": "Two engineers edited the same line and caused a merge conflict.",
+  "t": "Hai kỹ sư cùng sửa một dòng và gây ra xung đột khi hợp nhất mã."
+ },
+ {
+  "w": "continuous integration",
+  "p": "n",
+  "i": "/kənˈtɪnjuəs ˌɪntəˈɡreɪʃən/",
+  "m": "tích hợp liên tục (CI)",
+  "e": "Continuous integration runs all the tests whenever someone submits code.",
+  "t": "Tích hợp liên tục chạy toàn bộ bài kiểm thử mỗi khi có người gửi mã."
+ },
+ {
+  "w": "continuous delivery",
+  "p": "n",
+  "i": "/kənˈtɪnjuəs dɪˈlɪvəri/",
+  "m": "chuyển giao liên tục (CD)",
+  "e": "Continuous delivery keeps the main branch ready to ship at any moment.",
+  "t": "Chuyển giao liên tục giữ cho nhánh chính luôn sẵn sàng phát hành bất cứ lúc nào."
+ },
+ {
+  "w": "load balancer",
+  "p": "n",
+  "i": "/ˈloʊd ˌbælənsər/",
+  "m": "bộ cân bằng tải",
+  "e": "The load balancer spreads incoming requests across healthy servers.",
+  "t": "Bộ cân bằng tải phân phối các yêu cầu đến cho những máy chủ còn hoạt động tốt."
+ },
+ {
+  "w": "static analysis",
+  "p": "n",
+  "i": "/ˈstætɪk əˈnæləsɪs/",
+  "m": "phân tích mã tĩnh",
+  "e": "Static analysis finds risky patterns without running the program.",
+  "t": "Phân tích tĩnh tìm ra các mẫu mã rủi ro mà không cần chạy chương trình."
+ },
+ {
+  "w": "code coverage",
+  "p": "n",
+  "i": "/ˈkoʊd ˌkʌvərɪdʒ/",
+  "m": "độ bao phủ mã (của kiểm thử)",
+  "e": "High code coverage does not guarantee that the tests are meaningful.",
+  "t": "Độ bao phủ mã cao không đảm bảo các bài kiểm thử có ý nghĩa."
+ },
+ {
+  "w": "test double",
+  "p": "n",
+  "i": "/ˈtɛst ˌdʌbəl/",
+  "m": "đối tượng thay thế khi kiểm thử",
+  "e": "A test double replaces the slow external service during testing.",
+  "t": "Một đối tượng thay thế được dùng thay cho dịch vụ bên ngoài chậm chạp khi kiểm thử."
+ },
+ {
+  "w": "canary release",
+  "p": "n",
+  "i": "/kəˈnɛri rɪˌliːs/",
+  "m": "phát hành thử cho một nhóm nhỏ (canary)",
+  "e": "The canary release reached only a small share of users first.",
+  "t": "Bản phát hành thử ban đầu chỉ đến với một phần nhỏ người dùng."
+ },
+ {
+  "w": "feature flag",
+  "p": "n",
+  "i": "/ˈfiːtʃər ˌflæɡ/",
+  "m": "cờ bật tắt tính năng (feature flag)",
+  "e": "A feature flag lets us switch the new design off instantly.",
+  "t": "Cờ tính năng cho phép chúng tôi tắt thiết kế mới ngay lập tức."
+ },
+ {
+  "w": "service-level objective",
+  "p": "n",
+  "i": "/ˈsɝːvɪs ˌlɛvəl əbˈdʒɛktɪv/",
+  "m": "mục tiêu mức dịch vụ (SLO)",
+  "e": "Our service-level objective allows only a few minutes of downtime monthly.",
+  "t": "Mục tiêu mức dịch vụ của chúng tôi chỉ cho phép vài phút gián đoạn mỗi tháng."
+ },
+ {
+  "w": "error budget",
+  "p": "n",
+  "i": "/ˈɛrər ˌbʌdʒɪt/",
+  "m": "ngân sách lỗi (mức lỗi cho phép)",
+  "e": "Once the error budget runs out, new launches are paused.",
+  "t": "Khi ngân sách lỗi cạn, các đợt ra mắt mới sẽ bị tạm dừng."
+ },
+ {
+  "w": "race condition",
+  "p": "n",
+  "i": "/ˈreɪs kənˌdɪʃən/",
+  "m": "điều kiện tranh chấp (race condition)",
+  "e": "A race condition let two buyers purchase the same last ticket.",
+  "t": "Một lỗi tranh chấp đã cho phép hai người cùng mua chiếc vé cuối cùng."
+ },
+ {
+  "w": "collaborative filtering",
+  "p": "n",
+  "i": "/kəˈlæbərətɪv ˈfɪltərɪŋ/",
+  "m": "lọc cộng tác (trong hệ gợi ý)",
+  "e": "Collaborative filtering recommends songs that similar listeners enjoyed.",
+  "t": "Lọc cộng tác gợi ý những bài hát mà những người nghe có gu tương tự đã thích."
+ },
+ {
+  "w": "click-through rate",
+  "p": "n",
+  "i": "/ˈklɪk θruː ˌreɪt/",
+  "m": "tỷ lệ nhấp chuột (CTR)",
+  "e": "The new ranking raised the click-through rate on search results.",
+  "t": "Cách xếp hạng mới đã làm tăng tỷ lệ nhấp chuột vào kết quả tìm kiếm."
+ },
+ {
+  "w": "cold start",
+  "p": "n",
+  "i": "/ˈkoʊld ˌstɑːrt/",
+  "m": "khởi đầu lạnh (thiếu dữ liệu người dùng mới)",
+  "e": "The cold start problem makes it hard to recommend anything to newcomers.",
+  "t": "Vấn đề khởi đầu lạnh khiến việc gợi ý cho người dùng mới trở nên khó khăn."
+ },
+ {
+  "w": "distributed system",
+  "p": "n",
+  "i": "/dɪˈstrɪbjətɪd ˌsɪstəm/",
+  "m": "hệ thống phân tán",
+  "e": "In a distributed system, any machine can fail at any time.",
+  "t": "Trong một hệ thống phân tán, máy nào cũng có thể hỏng vào bất cứ lúc nào."
+ }
+]

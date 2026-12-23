@@ -1,0 +1,402 @@
+[
+ {
+  "w": "self-supervised",
+  "p": "adj",
+  "i": "/ˌsɛlf səˈpɝˌvaɪzd/",
+  "m": "tự giám sát (học không cần nhãn)",
+  "e": "Self-supervised systems learn useful patterns without human labels.",
+  "t": "Các hệ thống tự giám sát học được những mẫu hữu ích mà không cần nhãn do con người gán."
+ },
+ {
+  "w": "embodied",
+  "p": "adj",
+  "i": "/ɪmˈbɑdid/",
+  "m": "hiện thân (AI có thân thể vật lý)",
+  "e": "Embodied robots learn by touching and moving real objects.",
+  "t": "Robot hiện thân học bằng cách chạm vào và di chuyển đồ vật thật."
+ },
+ {
+  "w": "simulator",
+  "p": "n",
+  "i": "/ˈsɪmjəˌleɪtɚ/",
+  "m": "trình mô phỏng",
+  "e": "The robot practiced walking in a simulator for weeks.",
+  "t": "Con robot đã tập đi trong trình mô phỏng suốt nhiều tuần."
+ },
+ {
+  "w": "perception",
+  "p": "n",
+  "i": "/pɚˈsɛpʃən/",
+  "m": "tri giác (khả năng cảm nhận môi trường)",
+  "e": "Good perception helps the robot recognize obstacles in its path.",
+  "t": "Khả năng tri giác tốt giúp robot nhận ra chướng ngại vật trên đường đi."
+ },
+ {
+  "w": "agentic",
+  "p": "adj",
+  "i": "/eɪˈdʒɛntɪk/",
+  "m": "dạng tác tử (AI tự lập kế hoạch, hành động)",
+  "e": "Agentic assistants can book flights and answer emails by themselves.",
+  "t": "Các trợ lý AI dạng tác tử có thể tự đặt vé máy bay và trả lời email."
+ },
+ {
+  "w": "preprint",
+  "p": "n",
+  "i": "/ˈpriˌprɪnt/",
+  "m": "bản tiền ấn phẩm (bài báo chưa bình duyệt)",
+  "e": "The team shared a preprint online before the conference.",
+  "t": "Nhóm đã chia sẻ bản tiền ấn phẩm trên mạng trước hội nghị."
+ },
+ {
+  "w": "abstraction",
+  "p": "n",
+  "i": "/æbˈstrækʃən/",
+  "m": "sự trừu tượng hóa",
+  "e": "Abstraction lets the system ignore small, unimportant details.",
+  "t": "Trừu tượng hóa giúp hệ thống bỏ qua những chi tiết nhỏ, không quan trọng."
+ },
+ {
+  "w": "representation",
+  "p": "n",
+  "i": "/ˌrɛprɪzɛnˈteɪʃən/",
+  "m": "biểu diễn (dạng mã hóa dữ liệu bên trong)",
+  "e": "The network builds a compact representation of each image.",
+  "t": "Mạng nơ-ron xây dựng một biểu diễn gọn nhẹ cho mỗi bức ảnh."
+ },
+ {
+  "w": "generalize",
+  "p": "v",
+  "i": "/ˈdʒɛnərəˌlaɪz/",
+  "m": "tổng quát hóa",
+  "e": "A good system should generalize to situations it has never seen.",
+  "t": "Một hệ thống tốt phải tổng quát hóa được sang những tình huống chưa từng gặp."
+ },
+ {
+  "w": "uncertainty",
+  "p": "n",
+  "i": "/ʌnˈsɝtənti/",
+  "m": "độ bất định",
+  "e": "The robot slows down when its uncertainty about the road grows.",
+  "t": "Robot chạy chậm lại khi độ bất định về con đường tăng lên."
+ },
+ {
+  "w": "baseline",
+  "p": "n",
+  "i": "/ˈbeɪsˌlaɪn/",
+  "m": "mốc so sánh (mô hình cơ sở)",
+  "e": "Our new method beat the baseline on every test.",
+  "t": "Phương pháp mới của chúng tôi vượt mốc so sánh ở mọi bài kiểm tra."
+ },
+ {
+  "w": "emergence",
+  "p": "n",
+  "i": "/ɪˈmɝdʒəns/",
+  "m": "sự trồi lên (khả năng tự xuất hiện)",
+  "e": "Researchers study the emergence of new skills in larger systems.",
+  "t": "Các nhà nghiên cứu tìm hiểu sự trồi lên của kỹ năng mới ở các hệ thống lớn hơn."
+ },
+ {
+  "w": "testbed",
+  "p": "n",
+  "i": "/ˈtɛstˌbɛd/",
+  "m": "môi trường thử nghiệm",
+  "e": "Video games are a popular testbed for planning methods.",
+  "t": "Trò chơi điện tử là môi trường thử nghiệm phổ biến cho các phương pháp lập kế hoạch."
+ },
+ {
+  "w": "superhuman",
+  "p": "adj",
+  "i": "/ˌsupɚˈhjumən/",
+  "m": "vượt trội con người",
+  "e": "The program reached superhuman skill at the board game.",
+  "t": "Chương trình đạt trình độ vượt trội con người ở trò chơi cờ đó."
+ },
+ {
+  "w": "locomotion",
+  "p": "n",
+  "i": "/ˌloʊkəˈmoʊʃən/",
+  "m": "khả năng di chuyển (của robot)",
+  "e": "Four-legged robots have made big progress in locomotion.",
+  "t": "Robot bốn chân đã tiến bộ lớn về khả năng di chuyển."
+ },
+ {
+  "w": "grasping",
+  "p": "n",
+  "i": "/ˈɡræspɪŋ/",
+  "m": "(kỹ năng) cầm nắm của robot",
+  "e": "Grasping soft objects is still hard for robot hands.",
+  "t": "Cầm nắm đồ vật mềm vẫn còn khó đối với bàn tay robot."
+ },
+ {
+  "w": "intuition",
+  "p": "n",
+  "i": "/ˌɪntuˈɪʃən/",
+  "m": "trực giác",
+  "e": "Babies develop an intuition for gravity very early.",
+  "t": "Trẻ sơ sinh phát triển trực giác về trọng lực từ rất sớm."
+ },
+ {
+  "w": "human-level",
+  "p": "adj",
+  "i": "/ˌhjumən ˈlɛvəl/",
+  "m": "ngang tầm con người",
+  "e": "Human-level intelligence is still a distant research goal.",
+  "t": "Trí tuệ ngang tầm con người vẫn là mục tiêu nghiên cứu còn xa."
+ },
+ {
+  "w": "brain-inspired",
+  "p": "adj",
+  "i": "/ˈbreɪn ɪnˌspaɪɚd/",
+  "m": "lấy cảm hứng từ bộ não",
+  "e": "Brain-inspired designs try to copy how neurons share signals.",
+  "t": "Các thiết kế lấy cảm hứng từ bộ não cố mô phỏng cách nơ-ron truyền tín hiệu."
+ },
+ {
+  "w": "unlabeled",
+  "p": "adj",
+  "i": "/ʌnˈleɪbəld/",
+  "m": "chưa gán nhãn",
+  "e": "The system learned from millions of unlabeled video clips.",
+  "t": "Hệ thống đã học từ hàng triệu đoạn video chưa gán nhãn."
+ },
+ {
+  "w": "agent",
+  "p": "n",
+  "i": "/ˈeɪdʒənt/",
+  "m": "tác tử (hệ AI tự hành động)",
+  "e": "The agent learns which actions lead to a reward.",
+  "t": "Tác tử học xem hành động nào dẫn đến phần thưởng."
+ },
+ {
+  "w": "exploration",
+  "p": "n",
+  "i": "/ˌɛkspləˈreɪʃən/",
+  "m": "sự khám phá (thử hành động mới)",
+  "e": "Exploration helps a robot discover new ways to solve tasks.",
+  "t": "Sự khám phá giúp robot tìm ra cách mới để giải quyết nhiệm vụ."
+ },
+ {
+  "w": "data-hungry",
+  "p": "adj",
+  "i": "/ˈdeɪtə ˌhʌŋɡri/",
+  "m": "cần rất nhiều dữ liệu",
+  "e": "Today's chatbots are extremely data-hungry compared with children.",
+  "t": "Chatbot ngày nay cần rất nhiều dữ liệu so với trẻ em."
+ },
+ {
+  "w": "real-world",
+  "p": "adj",
+  "i": "/ˈril ˌwɝld/",
+  "m": "(trong) thế giới thực",
+  "e": "The robot failed when it faced real-world clutter.",
+  "t": "Robot thất bại khi gặp sự bừa bộn của thế giới thực."
+ },
+ {
+  "w": "general-purpose",
+  "p": "adj",
+  "i": "/ˌdʒɛnərəl ˈpɝpəs/",
+  "m": "đa năng (dùng cho nhiều việc)",
+  "e": "A general-purpose robot could cook, clean and fold laundry.",
+  "t": "Một robot đa năng có thể nấu ăn, dọn dẹp và gấp quần áo."
+ },
+ {
+  "w": "autonomously",
+  "p": "adv",
+  "i": "/ɔˈtɑnəməsli/",
+  "m": "một cách tự hành",
+  "e": "The drone mapped the forest autonomously, without a pilot.",
+  "t": "Chiếc drone tự lập bản đồ khu rừng mà không cần người điều khiển."
+ },
+ {
+  "w": "imitation",
+  "p": "n",
+  "i": "/ˌɪməˈteɪʃən/",
+  "m": "sự bắt chước (học từ trình diễn)",
+  "e": "The robot learned to pour water through imitation of a person.",
+  "t": "Robot học cách rót nước bằng cách bắt chước một người."
+ },
+ {
+  "w": "gripper",
+  "p": "n",
+  "i": "/ˈɡrɪpɚ/",
+  "m": "bộ kẹp (tay gắp của robot)",
+  "e": "The gripper closed gently around the ripe tomato.",
+  "t": "Bộ kẹp khép lại nhẹ nhàng quanh quả cà chua chín."
+ },
+ {
+  "w": "roboticist",
+  "p": "n",
+  "i": "/roʊˈbɑtəsɪst/",
+  "m": "nhà nghiên cứu robot",
+  "e": "The roboticist tested the new hand on fragile eggs.",
+  "t": "Nhà nghiên cứu robot thử bàn tay mới với những quả trứng dễ vỡ."
+ },
+ {
+  "w": "humanlike",
+  "p": "adj",
+  "i": "/ˈhjumənˌlaɪk/",
+  "m": "giống con người",
+  "e": "The assistant answers in a surprisingly humanlike way.",
+  "t": "Trợ lý trả lời theo cách giống con người đến bất ngờ."
+ },
+ {
+  "w": "world model",
+  "p": "n",
+  "i": "/ˈwɝld ˌmɑdəl/",
+  "m": "mô hình thế giới",
+  "e": "A world model helps a robot imagine what happens next.",
+  "t": "Mô hình thế giới giúp robot hình dung điều gì sẽ xảy ra tiếp theo."
+ },
+ {
+  "w": "common sense",
+  "p": "n",
+  "i": "/ˌkɑmən ˈsɛns/",
+  "m": "hiểu biết thông thường (lẽ thường)",
+  "e": "Machines still lack the common sense of a small child.",
+  "t": "Máy móc vẫn thiếu hiểu biết thông thường của một đứa trẻ nhỏ."
+ },
+ {
+  "w": "artificial general intelligence",
+  "p": "n",
+  "i": "/ˌɑrtəˈfɪʃəl ˈdʒɛnərəl ɪnˈtɛlədʒəns/",
+  "m": "trí tuệ nhân tạo tổng quát (AGI)",
+  "e": "Some experts doubt that artificial general intelligence will arrive soon.",
+  "t": "Một số chuyên gia nghi ngờ rằng trí tuệ nhân tạo tổng quát sẽ sớm xuất hiện."
+ },
+ {
+  "w": "cognitive science",
+  "p": "n",
+  "i": "/ˈkɑɡnətɪv ˈsaɪəns/",
+  "m": "khoa học nhận thức",
+  "e": "Cognitive science studies how people think, learn and remember.",
+  "t": "Khoa học nhận thức nghiên cứu cách con người suy nghĩ, học và ghi nhớ."
+ },
+ {
+  "w": "sensory input",
+  "p": "n",
+  "i": "/ˈsɛnsəri ˈɪnˌpʊt/",
+  "m": "đầu vào cảm giác",
+  "e": "Children learn mostly from sensory input, not from text.",
+  "t": "Trẻ em học chủ yếu từ đầu vào cảm giác, không phải từ văn bản."
+ },
+ {
+  "w": "household robot",
+  "p": "n",
+  "i": "/ˈhaʊsˌhoʊld ˈroʊˌbɑt/",
+  "m": "robot gia dụng",
+  "e": "A household robot must learn to load a dishwasher safely.",
+  "t": "Robot gia dụng phải học cách xếp bát đĩa vào máy rửa bát an toàn."
+ },
+ {
+  "w": "autonomous agent",
+  "p": "n",
+  "i": "/ɔˈtɑnəməs ˈeɪdʒənt/",
+  "m": "tác tử tự hành",
+  "e": "An autonomous agent chooses its own actions to reach a goal.",
+  "t": "Tác tử tự hành tự chọn hành động để đạt được mục tiêu."
+ },
+ {
+  "w": "physical world",
+  "p": "n",
+  "i": "/ˈfɪzɪkəl ˈwɝld/",
+  "m": "thế giới vật lý",
+  "e": "Language alone cannot teach a machine about the physical world.",
+  "t": "Chỉ riêng ngôn ngữ thì không thể dạy máy về thế giới vật lý."
+ },
+ {
+  "w": "short-term memory",
+  "p": "n",
+  "i": "/ˌʃɔrt ˌtɝm ˈmɛməri/",
+  "m": "bộ nhớ ngắn hạn",
+  "e": "The agent keeps recent observations in its short-term memory.",
+  "t": "Tác tử lưu những quan sát gần đây trong bộ nhớ ngắn hạn."
+ },
+ {
+  "w": "research agenda",
+  "p": "n",
+  "i": "/ˈrisɝtʃ əˌdʒɛndə/",
+  "m": "định hướng nghiên cứu",
+  "e": "The lab published its research agenda for the next decade.",
+  "t": "Phòng thí nghiệm đã công bố định hướng nghiên cứu cho thập kỷ tới."
+ },
+ {
+  "w": "open problem",
+  "p": "n",
+  "i": "/ˌoʊpən ˈprɑbləm/",
+  "m": "bài toán mở (chưa có lời giải)",
+  "e": "Learning from very few examples remains an open problem.",
+  "t": "Học từ rất ít ví dụ vẫn là một bài toán mở."
+ },
+ {
+  "w": "robotic arm",
+  "p": "n",
+  "i": "/roʊˈbɑtɪk ˈɑrm/",
+  "m": "cánh tay robot",
+  "e": "The robotic arm learned to stack blocks by practicing.",
+  "t": "Cánh tay robot học cách xếp chồng các khối bằng cách luyện tập."
+ },
+ {
+  "w": "robot learning",
+  "p": "n",
+  "i": "/ˈroʊˌbɑt ˈlɝnɪŋ/",
+  "m": "học máy cho robot",
+  "e": "Robot learning needs huge amounts of real practice data.",
+  "t": "Học máy cho robot cần lượng rất lớn dữ liệu luyện tập thực tế."
+ },
+ {
+  "w": "proof of concept",
+  "p": "n",
+  "i": "/ˌpruf əv ˈkɑnsɛpt/",
+  "m": "bản chứng minh khái niệm",
+  "e": "The small demo was only a proof of concept.",
+  "t": "Bản demo nhỏ đó chỉ là bản chứng minh khái niệm."
+ },
+ {
+  "w": "toy problem",
+  "p": "n",
+  "i": "/ˈtɔɪ ˌprɑbləm/",
+  "m": "bài toán thu nhỏ (để thử ý tưởng)",
+  "e": "Researchers often test new ideas on a toy problem first.",
+  "t": "Các nhà nghiên cứu thường thử ý tưởng mới trên một bài toán thu nhỏ trước."
+ },
+ {
+  "w": "mental model",
+  "p": "n",
+  "i": "/ˈmɛntəl ˈmɑdəl/",
+  "m": "mô hình tư duy (hình dung trong đầu)",
+  "e": "People form a mental model of how objects usually move.",
+  "t": "Con người hình thành mô hình tư duy về cách đồ vật thường chuyển động."
+ },
+ {
+  "w": "world knowledge",
+  "p": "n",
+  "i": "/ˈwɝld ˌnɑlɪdʒ/",
+  "m": "tri thức về thế giới",
+  "e": "Answering this question requires basic world knowledge about cooking.",
+  "t": "Trả lời câu hỏi này cần tri thức thực tế cơ bản về việc nấu ăn."
+ },
+ {
+  "w": "spatial reasoning",
+  "p": "n",
+  "i": "/ˈspeɪʃəl ˈrizənɪŋ/",
+  "m": "suy luận không gian",
+  "e": "Spatial reasoning helps the robot fit boxes onto a shelf.",
+  "t": "Suy luận không gian giúp robot xếp vừa các hộp lên kệ."
+ },
+ {
+  "w": "predictive model",
+  "p": "n",
+  "i": "/prɪˈdɪktɪv ˈmɑdəl/",
+  "m": "mô hình dự đoán",
+  "e": "The predictive model guessed where the ball would land.",
+  "t": "Mô hình dự đoán đã đoán được quả bóng sẽ rơi ở đâu."
+ },
+ {
+  "w": "unsolved",
+  "p": "adj",
+  "i": "/ʌnˈsɑlvd/",
+  "m": "chưa được giải quyết",
+  "e": "Teaching robots to tie shoelaces is still unsolved.",
+  "t": "Việc dạy robot buộc dây giày vẫn chưa được giải quyết."
+ }
+]

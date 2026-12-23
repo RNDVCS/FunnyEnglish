@@ -8,10 +8,10 @@ Game bắn cá để học tiếng Anh. Chạy hoàn toàn trên trình duyệt 
 
 | Chế độ | Cách chơi |
 |---|---|
-| ⌨️ **Gõ theo từ** | Chữ hiện dưới con cá. Gõ đúng chữ thì súng bắn từng phát. Gõ hết từ thì bắt được cá: **thẻ xanh bên phải** hiện **nghĩa, phiên âm IPA, loại từ, câu ví dụ** và đọc to từ đó. Cá bơi mất thì **thẻ đỏ bên trái** nhắc lại từ bị lỡ. |
-| 🔍 **Đoán từ ẩn** | Dưới cá chỉ có **chữ cái đầu + loại từ (danh từ / động từ / tính từ…) + nghĩa tiếng Việt**. Nhớ ra từ thì gõ rồi nhấn Enter. Phím `Tab` hoặc 💡 hiện thêm một chữ cái (điểm của từ đó bị giảm). |
+| ⌨️ **Gõ theo từ** | Chữ hiện dưới con cá. Gõ đúng chữ thì súng bắn từng phát. Gõ hết từ thì bắt được cá: **thẻ xanh hiện ngay chỗ con cá** với **nghĩa, phiên âm IPA, loại từ, câu ví dụ** và đọc to từ đó. Cá bơi mất thì **thẻ đỏ bên trái** nhắc lại từ bị lỡ. |
+| 🔍 **Đoán từ ẩn** | Dưới cá chỉ có **chữ cái đầu + loại từ (danh từ / động từ / tính từ…) + nghĩa tiếng Việt**. Nhớ ra từ thì gõ rồi nhấn Enter; bắt được cá thì **thẻ xanh hiện ngay chỗ con cá** với nghĩa, phiên âm và câu ví dụ. Phím `Tab` hoặc 💡 hiện thêm một chữ cái (điểm của từ đó bị giảm). |
 | 🧩 **Ghép câu** | Cho câu tiếng Việt. Bắn các con cá theo đúng thứ tự từ để ghép thành câu tiếng Anh: bấm vào cá, hoặc gõ từ rồi **Dấu cách / Enter**. Gõ **liền cả câu** cũng được: từng từ đúng được bắn ngay, **dừng ở từ sai** (từ sai được bôi đen để sửa), từ đúng mà chưa có cá thì **tự bắn khi cá bơi ra**. Có nút 🔊 nghe câu mẫu và 💡 chỉ ra con cá đúng. |
-| 🎧 **Nghe điền từ** | Máy đọc bài nghe theo **dạng bài của đề Cambridge/IELTS**: bản tin, thông báo, tin nhắn thoại, bài nói, radio, podcast, câu chuyện, hướng dẫn viên, quảng cáo, dự báo thời tiết, bài nhận xét, bài phát biểu; riêng IELTS có bài giảng, giới thiệu địa điểm, bài luận mẫu và bài nói mẫu. Có cả **hội thoại 2–3 người** (hội thoại, phỏng vấn; IELTS có hỏi thông tin kiểu Listening Section 1 và thảo luận kiểu Section 3): mỗi người đọc bằng một giọng nam/nữ riêng, tên người nói hiện trước từng lượt lời. Bắn con cá mang từ đúng để điền vào ô trống đang sáng; điền đúng thì **thẻ xanh** hiện nghĩa của từ. Có nút nghe lại câu, nghe cả bài, đổi tốc độ. |
+| 🎧 **Nghe điền từ** | Máy đọc bài nghe theo **dạng bài của đề Cambridge/IELTS**: bản tin, thông báo, tin nhắn thoại, bài nói, radio, podcast, câu chuyện, hướng dẫn viên, quảng cáo, dự báo thời tiết, bài nhận xét, bài phát biểu; riêng IELTS có bài giảng, giới thiệu địa điểm, bài luận mẫu và bài nói mẫu. Có cả **hội thoại 2–3 người** (hội thoại, phỏng vấn; IELTS có hỏi thông tin kiểu Listening Section 1 và thảo luận kiểu Section 3): mỗi người đọc bằng một giọng nam/nữ riêng, tên người nói hiện trước từng lượt lời. Bắn con cá mang từ đúng để điền vào ô trống đang sáng; điền đúng thì **thẻ xanh hiện ngay chỗ con cá** với nghĩa của từ. Có nút nghe lại câu, nghe cả bài, đổi tốc độ. |
 | 🎙️ **Giọng thật** | Như Nghe điền từ, nhưng là **bản ghi âm thật**: bản tin VOA, podcast và phỏng vấn của NASA và NOAA, truyện đọc LibriVox (truyện cổ tích, ngụ ngôn Aesop), diễn văn lịch sử của các Tổng thống Kennedy, Eisenhower và Reagan, phát biểu tại Hội nghị Thượng đỉnh về Khí hậu 2021 và Đại hội đồng Liên Hợp Quốc 2015. Mỗi bài có nhãn dạng bài (📻 bản tin, 🎧 podcast, 🎙️ phỏng vấn, 📖 truyện đọc, 🏛️ diễn văn lịch sử…). Chữ đang được nói sẽ sáng lên theo giọng đọc. Có ghi nguồn và giấy phép của từng bài. |
 
 **Tự phát bài nghe:** vào bài nghe, game đếm ngược 3 giây rồi tự bắt đầu và đọc bài; bấm *Bài tiếp theo* thì cũng đếm 3 giây rồi tự phát. Trình duyệt chỉ cho phát tiếng khi bạn đã bấm vào trang, nên nếu mở thẳng đường dẫn (không qua trang chủ) game sẽ chờ bạn bấm **Bắt đầu** một lần.
@@ -35,23 +35,26 @@ Giao diện **dùng tốt trên điện thoại**: trang chủ gọn (mỗi ch�
 * **Chủ đề:**
   * 23 chủ đề chung, có ở mọi cấp: 🔤 **Từ cốt lõi** (từ quan trọng của cấp đó nhưng không thuộc riêng chủ đề nào: mạo từ, đại từ, giới từ, liên từ, từ chỉ thời gian, động từ và tính từ chung; từ B2 trở lên là từ nối và từ học thuật chung), Đời sống hằng ngày, Nhà cửa & Gia đình, Con người & Cảm xúc, Ẩm thực, Mua sắm & Tiền bạc, Thời trang & Ngoại hình, Sức khỏe, Thể thao & Sở thích, Giáo dục, Công việc & Kinh doanh, Du lịch & Giao thông, Thiên nhiên & Môi trường, Khí hậu & Thiên tai, Khoa học & Vũ trụ, Công nghệ, Nghệ thuật & Giải trí, Lịch sử & Văn hóa, Báo chí & Truyền thông, Xã hội & Thời sự, Kinh tế & Tài chính, Chính trị & Pháp luật, Hội nghị & Ngoại giao.
   * 🎓 **Chuyên sâu IELTS**, 12 chủ đề hay gặp trong đề thi, chỉ có từ **B1 đến C2**: Môi trường & Năng lượng, Giáo dục & Học thuật, Công nghệ & Đời sống số, Sức khỏe cộng đồng, Tội phạm & Hình phạt, Toàn cầu hóa & Văn hóa, Đô thị hóa & Nhà ở, Việc làm & Kinh tế, Chính phủ & Chi tiêu công, Truyền thông & Quảng cáo, Gia đình & Thế hệ, Khoa học & Nghiên cứu. Từ vựng là từ học thuật và collocation. Bài nghe gồm bài giảng (Listening Section 4), bài luận mẫu (Writing Task 2), và giới thiệu địa điểm (Listening Section 2, ở B1–B2) hoặc bài nói mẫu (Speaking Part 2, ở C1–C2).
-  * Hoặc chơi trộn: 🎲 **Hỗn hợp** (mọi chủ đề có ở cấp đó) hay 🎓 **IELTS tổng hợp** (12 chủ đề IELTS).
+  * 🤖 **Chuyên sâu Công nghệ & AI**, 6 chủ đề, chỉ có từ **B2 đến C2**: Học máy & Mạng nơ-ron, Mô hình ngôn ngữ & AI tạo sinh, Nghiên cứu AI tiên phong (học tự giám sát, mô hình thế giới, kiến trúc dự đoán nhúng chung…), Dữ liệu, chip & hạ tầng, Kỹ thuật phần mềm, An toàn & đạo đức AI. B2 là thuật ngữ nền tảng, C1 là kỹ thuật cốt lõi, C2 là thuật ngữ nghiên cứu. Danh sách thuật ngữ tham khảo từ bài nói, bài báo và tài liệu công khai của Yann LeCun, Meta AI và Google (như *Machine Learning Glossary* của Google). Nghĩa, câu ví dụ và bài nghe đều tự viết, nhân vật trong bài nghe là hư cấu. Trò chơi không liên kết với các bên này.
+  * Hoặc chơi trộn: 🎲 **Hỗn hợp** (mọi chủ đề có ở cấp đó), 🎓 **IELTS tổng hợp** (12 chủ đề IELTS) hay 🤖 **Công nghệ & AI tổng hợp** (6 chủ đề AI, từ B2).
 * **Điểm:** điểm theo cấp độ, nhân thêm theo combo (tối đa ×3). Cá vàng 🟡 được ×2. Bắn sai bị trừ điểm.
   * **Tổng điểm**, kỷ lục của từng tổ hợp, số từ đã bắn được và lịch sử chơi được lưu trong trình duyệt (localStorage), không cần tài khoản.
   * Từ nào bạn hay bắn trượt sẽ được ưu tiên xuất hiện lại ở lượt sau.
 * **Số từ mỗi lượt** (Cài đặt ở trang chủ): 10, 15, 20, 30, 50 hoặc **Tất cả** (chơi hết kho của chủ đề). Màn *Bắt đầu* ghi rõ lượt này lấy bao nhiêu từ trong tổng số từ của chủ đề. Trang chủ hiện tổng số từ/bài trong kho và số từ của từng cấp.
+* **Phạm vi từ của mỗi cấp** (Cài đặt): mặc định **±1 cấp**. Trang của một chủ đề có thêm từ cùng chủ đề của cấp liền dưới và liền trên, ví dụ B1 · Ẩm thực có 72 từ B1 cộng thêm từ A2 và B2, thành 227 từ. Mỗi lượt lấy khoảng một nửa là từ đúng cấp, nửa còn lại chia đều cho hai cấp bên cạnh. Thẻ của từ cấp khác có nhãn cấp nhỏ (ví dụ `A2`). Chọn **Đúng cấp** nếu chỉ muốn học từ của cấp đó. Trang Hỗn hợp và các trang tổng hợp (IELTS, Công nghệ & AI) không áp dụng vì đã có hàng nghìn từ.
 
 ## Nội dung có sẵn
 
-* **12.276 từ vựng**, không trùng giữa các cấp và các chủ đề:
+* **13.184 từ vựng**, không trùng giữa các cấp và các chủ đề:
   * 9.974 từ chung (23 chủ đề ở mỗi cấp, kể cả Từ cốt lõi): A1 1.082, A2 1.051, B1 1.722, B2 2.039, C1 2.040, C2 2.040;
-  * 2.302 từ IELTS: B1 502, B2/C1/C2 mỗi cấp 600 (12 chủ đề × 50 từ).
+  * 2.302 từ IELTS (12 chủ đề): B1 502, B2 600, C1 600, C2 600;
+  * 908 từ Công nghệ & AI (6 chủ đề, mỗi chủ đề khoảng 50 từ ở mỗi cấp): B2 304, C1 304, C2 300.
 
   Mỗi từ có phiên âm IPA (Anh-Mỹ), loại từ, nghĩa tiếng Việt, câu ví dụ và bản dịch. Câu ví dụ cũng là đề của chế độ Ghép câu. Mỗi lượt chơi bốc ngẫu nhiên từ kho của tổ hợp đó, ưu tiên từ bạn hay bắn trượt.
-* **876 bài nghe đọc bằng giọng máy**, 6.432 chỗ trống, chỗ trống nào cũng có nghĩa tiếng Việt:
-  * mỗi chủ đề chung có 5 bài ở mỗi cấp (4 bài một giọng và 1 hội thoại), Từ cốt lõi có 4 bài, mỗi chủ đề IELTS có 4 bài (3 bài một giọng và 1 hội thoại);
-  * bài một giọng: bản tin 233, thông báo 23, tin nhắn thoại 26, bài nói 43, chương trình radio 39, podcast 37, câu chuyện 19, hướng dẫn viên 17, quảng cáo 16, dự báo thời tiết 3, bài nhận xét 31, bài phát biểu 46, bài giảng 67, bài luận mẫu 48, bài nói mẫu 24, giới thiệu địa điểm 24;
-  * **180 bài hội thoại 2–3 giọng**: hội thoại 96, phỏng vấn 36, hỏi thông tin (IELTS Listening 1) 24, thảo luận (IELTS Listening 3) 24.
+* **1.092 bài nghe đọc bằng giọng máy**, 8.032 chỗ trống, chỗ trống nào cũng có nghĩa tiếng Việt:
+  * theo nhóm: chủ đề chung 846 bài (A1 181, A2 172, B1 151, B2 114, C1 114, C2 114), IELTS 192 bài (B1 48, B2 48, C1 48, C2 48), Công nghệ & AI 54 bài (B2 18, C1 18, C2 18);
+  * bài một giọng: bản tin 233, thông báo 29, tin nhắn thoại 32, bài nói 61, chương trình radio 54, podcast 59, câu chuyện 46, hướng dẫn viên 30, quảng cáo 23, dự báo thời tiết 8, bài nhận xét 39, bài phát biểu 51, bài giảng 80, bài luận mẫu 48, bài nói mẫu 24, giới thiệu địa điểm 24;
+  * **251 bài hội thoại 2–3 giọng**: hội thoại 143, phỏng vấn 50, hỏi thông tin 24, thảo luận 34.
 * **93 bài Giọng thật** từ 46 đoạn ghi âm (khoảng 18 MB). Cùng một đoạn ghi âm được dùng ở 2–3 cấp, mỗi cấp có bộ chỗ trống riêng theo độ khó. Số bài theo cấp: A1 10, A2 16, B1 18, B2 21, C1 19, C2 9. Theo dạng: bản tin 38, phát biểu 19, truyện đọc 18, diễn văn lịch sử 6, phỏng vấn 6, podcast 4, phóng sự 2.
 
 > Các bài nghe bằng giọng máy là **bài mới viết theo dạng bài của đề thi**, không chép lời của kênh nào. Bài Giọng thật chỉ dùng nguồn được phép phát lại (xem [Nguồn ghi âm thật](#nguồn-ghi-âm-thật-và-bản-quyền)).
@@ -90,18 +93,20 @@ Không có `levels.json` thì `validate.js` bỏ qua phần kiểm tra Cambridge
            ielts-environment | ielts-education | ielts-technology | ielts-health | ielts-crime
            ielts-globalisation | ielts-urbanisation | ielts-employment | ielts-government
            ielts-media | ielts-family | ielts-science | ielts      (chỉ ở b1 → c2)
+           ai-ml | ai-llm | ai-research | ai-infra | ai-software | ai-safety | ai   (chỉ ở b2 → c2)
 ```
 
 Ví dụ:
 * `/play/type/b1/travel/` là Gõ theo từ, cấp B1, chủ đề Du lịch.
 * `/play/listen/c1/ielts/` là Nghe điền từ, cấp C1, IELTS tổng hợp.
 * `/play/news/b2/climate/` là Giọng thật, cấp B2, chủ đề Khí hậu.
+* `/play/type/c2/ai-research/` là Gõ theo từ, cấp C2, Nghiên cứu AI tiên phong.
 
-Có tổng cộng **861 trang**:
-* 4 chế độ chơi × 196 tổ hợp cấp–chủ đề = 784 trang;
+Có tổng cộng **945 trang**:
+* 4 chế độ chơi × 217 tổ hợp cấp–chủ đề = 868 trang;
 * 77 trang Giọng thật, chỉ tạo cho những tổ hợp có bài ghi âm.
 
-Mỗi trang đã **nhúng sẵn đúng phần dữ liệu nó cần** (trung bình khoảng 29 KB; trang Hỗn hợp của C1 lớn nhất, khoảng 650 KB), không phải tải thêm file JSON. Phần JS/CSS dùng chung chỉ tải một lần rồi được trình duyệt cache, nên mở trang rất nhanh. Trang chủ làm mờ các tổ hợp chưa có dữ liệu, ví dụ IELTS ở A1 hoặc Giọng thật ở chủ đề chưa có bài.
+Mỗi trang đã **nhúng sẵn đúng phần dữ liệu nó cần** (trang chủ đề đơn của chế độ từ vựng nhúng cả từ của cấp liền dưới và liền trên) (trung bình khoảng 45 KB; trang Hỗn hợp của C2 lớn nhất, khoảng 760 KB), không phải tải thêm file JSON. Phần JS/CSS dùng chung chỉ tải một lần rồi được trình duyệt cache, nên mở trang rất nhanh. Trang chủ làm mờ các tổ hợp chưa có dữ liệu, ví dụ IELTS ở A1 hoặc Giọng thật ở chủ đề chưa có bài.
 
 ## Đưa lên GitHub Pages (miễn phí)
 
@@ -141,7 +146,7 @@ Dữ liệu gốc nằm trong `data/`. Các trang trong `play/` là **file sinh 
    "e": "We arrived at the airport early.", "t": "Chúng tôi đến sân bay sớm."}
 ]
 ```
-* `w`: từ, viết thường. Có thể là cụm từ (collocation) tối đa 3 chữ. Số cụm nhiều chữ nên ≤ 15% số từ của file chủ đề chung (ít nhất 4) và ≤ 30% của file IELTS (ít nhất 8).
+* `w`: từ, viết thường. Có thể là cụm từ (collocation) tối đa 3 chữ. Số cụm nhiều chữ nên ≤ 15% số từ của file chủ đề chung (ít nhất 4), ≤ 30% của file IELTS (ít nhất 8) và ≤ 50% của file Công nghệ & AI (ít nhất 10), vì thuật ngữ chuyên ngành phần lớn là cụm ghép.
 * `p`: loại từ. Dùng một trong `n v adj adv prep pron conj det num int phr`.
 * `i`: phiên âm IPA.
 * `m`: nghĩa tiếng Việt.
@@ -202,7 +207,7 @@ node tools/build.js      # sinh lại các trang trong play/ và assets/js/count
 ```
 Sau đó commit và push cả thư mục `play/`. Bạn chỉ cần Node.js trên máy mình. GitHub Pages không cần build gì thêm.
 
-Muốn **thêm chủ đề mới**: thêm một dòng vào `topics` trong `assets/js/catalog.js`, tạo file dữ liệu cho các cấp, rồi chạy lại hai lệnh trên. Nếu chủ đề chỉ dành cho một số cấp, thêm `levels: ['b1', 'b2', …]`, như cách các chủ đề IELTS đang làm.
+Muốn **thêm chủ đề mới**: thêm một dòng vào `topics` trong `assets/js/catalog.js`, tạo file dữ liệu cho các cấp, rồi chạy lại hai lệnh trên. Nếu chủ đề chỉ dành cho một số cấp, thêm `levels: ['b1', 'b2', …]`, như cách các chủ đề IELTS đang làm. Muốn thêm cả một nhóm chủ đề (như IELTS hay Công nghệ & AI), thêm `group: '<tên nhóm>'` cho các chủ đề, một mục trong `groups`, một chủ đề gộp cùng tên trong `mixes`, và một khu vực hiển thị nhóm trên trang chủ (`index.html`, `assets/js/home.js`).
 
 ## Nguồn ghi âm thật và bản quyền
 

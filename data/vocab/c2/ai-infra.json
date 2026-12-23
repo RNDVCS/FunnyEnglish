@@ -1,0 +1,402 @@
+[
+ {
+  "w": "straggler",
+  "p": "n",
+  "i": "/ˈstræɡlɚ/",
+  "m": "máy chậm trễ (làm chậm cả nhóm)",
+  "e": "A single straggler can hold back thousands of chips waiting to synchronize.",
+  "t": "Chỉ một máy chậm trễ cũng có thể kìm chân hàng nghìn con chip đang chờ đồng bộ."
+ },
+ {
+  "w": "all-reduce",
+  "p": "n",
+  "i": "/ˈɔl rɪˌdus/",
+  "m": "phép all-reduce (cộng gộp và phân phát lại)",
+  "e": "After each step, an all-reduce sums the gradients from every worker.",
+  "t": "Sau mỗi bước, phép all-reduce cộng gộp gradient từ tất cả các máy."
+ },
+ {
+  "w": "all-gather",
+  "p": "n",
+  "i": "/ˈɔl ˌɡæðɚ/",
+  "m": "phép all-gather (thu gom dữ liệu từ mọi máy)",
+  "e": "An all-gather rebuilds the full weight matrix from its scattered shards.",
+  "t": "Phép all-gather dựng lại toàn bộ ma trận trọng số từ các mảnh rải rác."
+ },
+ {
+  "w": "torus",
+  "p": "n",
+  "i": "/ˈtɔrəs/",
+  "m": "mạng hình xuyến (kết nối vòng nhiều chiều)",
+  "e": "In a torus, chips on one edge link directly to the opposite edge.",
+  "t": "Trong mạng hình xuyến, các chip ở một rìa nối thẳng tới rìa đối diện."
+ },
+ {
+  "w": "chiplet",
+  "p": "n",
+  "i": "/ˈtʃɪplət/",
+  "m": "chiplet (khối chip nhỏ ghép thành chip lớn)",
+  "e": "Each chiplet handles one function and is joined to its neighbors in a package.",
+  "t": "Mỗi chiplet đảm nhận một chức năng và được ghép với các khối lân cận trong cùng một gói."
+ },
+ {
+  "w": "exascale",
+  "p": "adj",
+  "i": "/ˈɛksəˌskeɪl/",
+  "m": "cấp exa (tỷ tỷ phép tính mỗi giây)",
+  "e": "Exascale machines perform a billion billion calculations every second.",
+  "t": "Các máy cấp exa thực hiện một tỷ tỷ phép tính mỗi giây."
+ },
+ {
+  "w": "memory-bound",
+  "p": "adj",
+  "i": "/ˈmɛməri ˌbaʊnd/",
+  "m": "bị giới hạn bởi bộ nhớ",
+  "e": "Generating text one token at a time is usually memory-bound, not compute-limited.",
+  "t": "Việc sinh văn bản từng token một thường bị giới hạn bởi bộ nhớ chứ không phải sức tính."
+ },
+ {
+  "w": "compute-bound",
+  "p": "adj",
+  "i": "/kəmˈpjut ˌbaʊnd/",
+  "m": "bị giới hạn bởi năng lực tính toán",
+  "e": "Large matrix multiplications are compute-bound when the batch is big enough.",
+  "t": "Các phép nhân ma trận lớn bị giới hạn bởi năng lực tính toán khi lô đủ lớn."
+ },
+ {
+  "w": "preemption",
+  "p": "n",
+  "i": "/priˈɛmpʃən/",
+  "m": "sự chiếm quyền (tác vụ bị dừng nhường chỗ)",
+  "e": "Cheap cloud capacity comes with the risk of sudden preemption.",
+  "t": "Tài nguyên đám mây giá rẻ đi kèm nguy cơ bị chiếm quyền đột ngột."
+ },
+ {
+  "w": "rematerialization",
+  "p": "n",
+  "i": "/ˌriməˌtɪriələˈzeɪʃən/",
+  "m": "tính lại (thay vì lưu kết quả trung gian)",
+  "e": "Rematerialization recomputes activations instead of storing them in scarce memory.",
+  "t": "Kỹ thuật tính lại tính toán lại các giá trị kích hoạt thay vì lưu chúng trong bộ nhớ khan hiếm."
+ },
+ {
+  "w": "offloading",
+  "p": "n",
+  "i": "/ˌɔfˈloʊdɪŋ/",
+  "m": "chuyển tải (đẩy dữ liệu sang bộ nhớ khác)",
+  "e": "Offloading moves optimizer states to host memory when the accelerator runs out.",
+  "t": "Chuyển tải đẩy trạng thái bộ tối ưu sang bộ nhớ máy chủ khi bộ tăng tốc hết chỗ."
+ },
+ {
+  "w": "multi-tenant",
+  "p": "adj",
+  "i": "/ˌmʌlti ˈtɛnənt/",
+  "m": "đa người thuê (nhiều khách dùng chung)",
+  "e": "A multi-tenant cluster must isolate each customer from the others.",
+  "t": "Một cụm đa người thuê phải cách ly từng khách hàng với những khách hàng khác."
+ },
+ {
+  "w": "on-chip",
+  "p": "adj",
+  "i": "/ˌɑn ˈtʃɪp/",
+  "m": "trên chip (nằm ngay trong chip)",
+  "e": "On-chip memory is tiny but far faster than external memory.",
+  "t": "Bộ nhớ trên chip rất nhỏ nhưng nhanh hơn nhiều so với bộ nhớ ngoài."
+ },
+ {
+  "w": "colocation",
+  "p": "n",
+  "i": "/ˌkoʊloʊˈkeɪʃən/",
+  "m": "cho thuê chỗ đặt máy chủ (colocation)",
+  "e": "The startup rents colocation space instead of building its own facility.",
+  "t": "Công ty khởi nghiệp thuê chỗ đặt máy chủ thay vì tự xây cơ sở riêng."
+ },
+ {
+  "w": "prefetching",
+  "p": "n",
+  "i": "/priˈfɛtʃɪŋ/",
+  "m": "nạp trước (dữ liệu trước khi cần)",
+  "e": "Prefetching loads the next batch while the current one is still training.",
+  "t": "Nạp trước tải lô tiếp theo trong khi lô hiện tại vẫn đang được huấn luyện."
+ },
+ {
+  "w": "near-duplicate",
+  "p": "n",
+  "i": "/ˌnɪr ˈdupləkət/",
+  "m": "bản gần trùng lặp",
+  "e": "Each near-duplicate differs from the original only by a date or a signature.",
+  "t": "Mỗi bản gần trùng lặp chỉ khác bản gốc ở ngày tháng hoặc chữ ký."
+ },
+ {
+  "w": "low-precision",
+  "p": "adj",
+  "i": "/ˌloʊ prɪˈsɪʒən/",
+  "m": "độ chính xác thấp (ít bit)",
+  "e": "Low-precision arithmetic doubles throughput but needs careful scaling of values.",
+  "t": "Phép tính độ chính xác thấp tăng gấp đôi thông lượng nhưng cần co giãn giá trị cẩn thận."
+ },
+ {
+  "w": "floating-point",
+  "p": "adj",
+  "i": "/ˌfloʊtɪŋ ˈpɔɪnt/",
+  "m": "dấu phẩy động",
+  "e": "Floating-point numbers trade exactness for an enormous range of values.",
+  "t": "Số dấu phẩy động đánh đổi độ chính xác tuyệt đối lấy dải giá trị cực rộng."
+ },
+ {
+  "w": "quantized",
+  "p": "adj",
+  "i": "/ˈkwɑnˌtaɪzd/",
+  "m": "đã lượng tử hóa",
+  "e": "The quantized network lost almost no accuracy on our benchmarks.",
+  "t": "Mạng đã lượng tử hóa gần như không mất độ chính xác trên các bài đánh giá của chúng tôi."
+ },
+ {
+  "w": "compute-optimal",
+  "p": "adj",
+  "i": "/kəmˈpjut ˌɑptəməl/",
+  "m": "tối ưu theo tài nguyên tính toán",
+  "e": "A compute-optimal recipe balances network size against the number of training tokens.",
+  "t": "Công thức tối ưu theo tài nguyên tính toán cân bằng kích thước mạng với số token huấn luyện."
+ },
+ {
+  "w": "liquid-cooled",
+  "p": "adj",
+  "i": "/ˈlɪkwɪd ˌkuld/",
+  "m": "được làm mát bằng chất lỏng",
+  "e": "Liquid-cooled racks can safely host far denser chip layouts.",
+  "t": "Các tủ rack làm mát bằng chất lỏng có thể chứa an toàn cách bố trí chip dày đặc hơn nhiều."
+ },
+ {
+  "w": "heatsink",
+  "p": "n",
+  "i": "/ˈhitˌsɪŋk/",
+  "m": "tấm tản nhiệt",
+  "e": "A copper heatsink spreads the heat away from the processor die.",
+  "t": "Tấm tản nhiệt bằng đồng phân tán nhiệt ra khỏi lõi bộ xử lý."
+ },
+ {
+  "w": "virtualization",
+  "p": "n",
+  "i": "/ˌvɝtʃuələˈzeɪʃən/",
+  "m": "ảo hóa",
+  "e": "Virtualization lets several customers share one physical accelerator safely.",
+  "t": "Ảo hóa cho phép nhiều khách hàng dùng chung một bộ tăng tốc vật lý một cách an toàn."
+ },
+ {
+  "w": "disaggregation",
+  "p": "n",
+  "i": "/dɪsˌæɡrəˈɡeɪʃən/",
+  "m": "tách rời (chia các giai đoạn ra máy riêng)",
+  "e": "Disaggregation runs prompt processing and text generation on separate machines.",
+  "t": "Kỹ thuật tách rời chạy khâu xử lý câu lệnh và khâu sinh văn bản trên các máy riêng biệt."
+ },
+ {
+  "w": "microarchitecture",
+  "p": "n",
+  "i": "/ˌmaɪkroʊˈɑrkəˌtɛktʃɚ/",
+  "m": "vi kiến trúc (thiết kế bên trong chip)",
+  "e": "The new microarchitecture adds dedicated units for low-precision matrix math.",
+  "t": "Vi kiến trúc mới bổ sung các khối chuyên dụng cho phép toán ma trận độ chính xác thấp."
+ },
+ {
+  "w": "photonics",
+  "p": "n",
+  "i": "/foʊˈtɑnɪks/",
+  "m": "quang tử học (truyền dữ liệu bằng ánh sáng)",
+  "e": "Silicon photonics could replace copper links between racks within a decade.",
+  "t": "Quang tử học silic có thể thay thế đường dây đồng giữa các tủ rack trong vòng một thập kỷ."
+ },
+ {
+  "w": "co-design",
+  "p": "n",
+  "i": "/ˈkoʊ dɪˌzaɪn/",
+  "m": "đồng thiết kế (phần cứng và phần mềm)",
+  "e": "Hardware and software co-design squeezed more speed out of the same silicon.",
+  "t": "Đồng thiết kế phần cứng và phần mềm vắt thêm tốc độ từ cùng một lượng silic."
+ },
+ {
+  "w": "interposer",
+  "p": "n",
+  "i": "/ˌɪntɚˈpoʊzɚ/",
+  "m": "lớp đệm trung gian (nối chip với bộ nhớ)",
+  "e": "A silicon interposer connects the processor to its stacks of memory.",
+  "t": "Lớp đệm trung gian bằng silic nối bộ xử lý với các chồng bộ nhớ của nó."
+ },
+ {
+  "w": "goodput",
+  "p": "n",
+  "i": "/ˈɡʊdˌpʊt/",
+  "m": "thông lượng hữu ích (phần việc có ích thật)",
+  "e": "Frequent restarts lowered our goodput even though the chips stayed busy.",
+  "t": "Việc khởi động lại liên tục làm giảm thông lượng hữu ích dù các con chip vẫn bận."
+ },
+ {
+  "w": "tensor parallelism",
+  "p": "n",
+  "i": "/ˈtɛnsɚ ˈpærəlɛˌlɪzəm/",
+  "m": "song song tensor (chia nhỏ từng ma trận)",
+  "e": "Tensor parallelism splits every large matrix across the chips of one server.",
+  "t": "Song song tensor chia từng ma trận lớn ra các con chip trong một máy chủ."
+ },
+ {
+  "w": "pipeline parallelism",
+  "p": "n",
+  "i": "/ˈpaɪpˌlaɪn ˈpærəlɛˌlɪzəm/",
+  "m": "song song đường ống (chia các tầng)",
+  "e": "Pipeline parallelism assigns consecutive layers to different groups of devices.",
+  "t": "Song song đường ống giao các tầng liên tiếp cho những nhóm thiết bị khác nhau."
+ },
+ {
+  "w": "expert parallelism",
+  "p": "n",
+  "i": "/ˈɛkspɚt ˈpærəlɛˌlɪzəm/",
+  "m": "song song chuyên gia (chia các expert)",
+  "e": "Expert parallelism places each expert of a sparse network on its own chip.",
+  "t": "Song song chuyên gia đặt mỗi chuyên gia của mạng thưa lên một con chip riêng."
+ },
+ {
+  "w": "systolic array",
+  "p": "n",
+  "i": "/sɪˈstɑlɪk əˈreɪ/",
+  "m": "mảng tâm thu (lưới khối nhân cộng)",
+  "e": "A systolic array passes numbers rhythmically between neighboring multiply units.",
+  "t": "Mảng tâm thu truyền các con số nhịp nhàng giữa những khối nhân kề nhau."
+ },
+ {
+  "w": "memory hierarchy",
+  "p": "n",
+  "i": "/ˈmɛməri ˈhaɪəˌrɑrki/",
+  "m": "phân cấp bộ nhớ",
+  "e": "Fast kernels keep data in the top levels of the memory hierarchy.",
+  "t": "Các nhân tính toán nhanh giữ dữ liệu ở các tầng cao nhất của phân cấp bộ nhớ."
+ },
+ {
+  "w": "tail latency",
+  "p": "n",
+  "i": "/ˈteɪl ˌleɪtənsi/",
+  "m": "độ trễ đuôi (độ trễ của yêu cầu chậm nhất)",
+  "e": "Tail latency matters because users remember the slowest replies.",
+  "t": "Độ trễ đuôi quan trọng vì người dùng nhớ những lần phản hồi chậm nhất."
+ },
+ {
+  "w": "continuous batching",
+  "p": "n",
+  "i": "/kənˈtɪnjuəs ˈbætʃɪŋ/",
+  "m": "gộp lô liên tục",
+  "e": "Continuous batching inserts new requests as soon as old ones finish.",
+  "t": "Gộp lô liên tục chèn yêu cầu mới vào ngay khi yêu cầu cũ kết thúc."
+ },
+ {
+  "w": "collective communication",
+  "p": "n",
+  "i": "/kəˈlɛktɪv kəˌmjunəˈkeɪʃən/",
+  "m": "truyền thông tập thể (giữa nhiều chip)",
+  "e": "Collective communication libraries hide the complexity of moving tensors between chips.",
+  "t": "Các thư viện truyền thông tập thể che giấu sự phức tạp của việc di chuyển tensor giữa các chip."
+ },
+ {
+  "w": "gradient synchronization",
+  "p": "n",
+  "i": "/ˈɡreɪdiənt ˌsɪŋkrənəˈzeɪʃən/",
+  "m": "đồng bộ gradient",
+  "e": "Gradient synchronization overlaps with the backward pass to hide network delays.",
+  "t": "Việc đồng bộ gradient chạy chồng lên lượt lan truyền ngược để che độ trễ mạng."
+ },
+ {
+  "w": "arithmetic intensity",
+  "p": "n",
+  "i": "/əˈrɪθmətɪk ɪnˈtɛnsəti/",
+  "m": "cường độ số học (phép tính trên mỗi byte)",
+  "e": "Kernels with low arithmetic intensity waste most of the chip on waiting.",
+  "t": "Các nhân có cường độ số học thấp khiến con chip phần lớn thời gian phải chờ."
+ },
+ {
+  "w": "kernel fusion",
+  "p": "n",
+  "i": "/ˈkɝnəl ˌfjuʒən/",
+  "m": "hợp nhất nhân tính toán",
+  "e": "Kernel fusion combines several small operations to avoid extra memory trips.",
+  "t": "Hợp nhất nhân tính toán gộp nhiều phép toán nhỏ để tránh truy cập bộ nhớ thừa."
+ },
+ {
+  "w": "activation checkpointing",
+  "p": "n",
+  "i": "/ˌæktəˈveɪʃən ˈtʃɛkˌpɔɪntɪŋ/",
+  "m": "lưu điểm kích hoạt (tiết kiệm bộ nhớ)",
+  "e": "Activation checkpointing trades extra computation for a much smaller memory budget.",
+  "t": "Lưu điểm kích hoạt đánh đổi thêm tính toán để lấy ngân sách bộ nhớ nhỏ hơn nhiều."
+ },
+ {
+  "w": "gradient accumulation",
+  "p": "n",
+  "i": "/ˈɡreɪdiənt əˌkjumjəˈleɪʃən/",
+  "m": "tích lũy gradient",
+  "e": "Gradient accumulation simulates a huge batch on hardware with limited memory.",
+  "t": "Tích lũy gradient mô phỏng một lô rất lớn trên phần cứng có bộ nhớ hạn chế."
+ },
+ {
+  "w": "elastic training",
+  "p": "n",
+  "i": "/ɪˈlæstɪk ˈtreɪnɪŋ/",
+  "m": "huấn luyện co giãn (số máy thay đổi được)",
+  "e": "Elastic training keeps going when machines join or leave the job.",
+  "t": "Huấn luyện co giãn vẫn tiếp tục khi có máy tham gia hoặc rời khỏi tác vụ."
+ },
+ {
+  "w": "power usage effectiveness",
+  "p": "n",
+  "i": "/ˈpaʊɚ ˈjusɪdʒ ɪˈfɛktɪvnəs/",
+  "m": "hiệu suất sử dụng điện năng (PUE)",
+  "e": "Power usage effectiveness compares total facility energy with the energy used by servers.",
+  "t": "Hiệu suất sử dụng điện năng so sánh tổng điện năng của cơ sở với điện năng máy chủ dùng."
+ },
+ {
+  "w": "network fabric",
+  "p": "n",
+  "i": "/ˈnɛtˌwɝk ˈfæbrɪk/",
+  "m": "mạng kết nối nền (fabric)",
+  "e": "A congested network fabric can stall an entire training run.",
+  "t": "Mạng kết nối nền bị tắc nghẽn có thể làm đình trệ cả lượt huấn luyện."
+ },
+ {
+  "w": "immersion cooling",
+  "p": "n",
+  "i": "/ɪˈmɝʒən ˈkulɪŋ/",
+  "m": "làm mát ngâm (nhúng máy vào chất lỏng)",
+  "e": "Immersion cooling submerges entire servers in a special nonconductive fluid.",
+  "t": "Làm mát ngâm nhúng toàn bộ máy chủ vào một chất lỏng đặc biệt không dẫn điện."
+ },
+ {
+  "w": "silent data corruption",
+  "p": "n",
+  "i": "/ˈsaɪlənt ˈdeɪtə kəˈrʌpʃən/",
+  "m": "hỏng dữ liệu âm thầm (lỗi không báo)",
+  "e": "Silent data corruption produced wrong gradients without triggering any alarm.",
+  "t": "Lỗi hỏng dữ liệu âm thầm tạo ra gradient sai mà không kích hoạt cảnh báo nào."
+ },
+ {
+  "w": "memory wall",
+  "p": "n",
+  "i": "/ˈmɛməri ˌwɔl/",
+  "m": "bức tường bộ nhớ (tốc độ nhớ tụt hậu)",
+  "e": "The memory wall means processors outpace the memory that feeds them.",
+  "t": "Bức tường bộ nhớ nghĩa là bộ xử lý chạy nhanh hơn bộ nhớ cung cấp dữ liệu cho nó."
+ },
+ {
+  "w": "extreme ultraviolet",
+  "p": "n",
+  "i": "/ɪkˈstrim ˌʌltrəˈvaɪəlɪt/",
+  "m": "tia cực tím cực ngắn (EUV, quang khắc)",
+  "e": "Extreme ultraviolet light prints the finest features on modern chips.",
+  "t": "Ánh sáng tia cực tím cực ngắn in những chi tiết nhỏ nhất trên chip hiện đại."
+ },
+ {
+  "w": "data provenance",
+  "p": "n",
+  "i": "/ˈdeɪtə ˈprɑvənəns/",
+  "m": "nguồn gốc dữ liệu (truy xuất xuất xứ)",
+  "e": "Data provenance records where every document in the corpus came from.",
+  "t": "Hồ sơ nguồn gốc dữ liệu ghi lại xuất xứ của từng tài liệu trong kho ngữ liệu."
+ }
+]

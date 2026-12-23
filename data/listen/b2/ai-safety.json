@@ -1,0 +1,154 @@
+[
+ {
+  "title": "When AI Learns Our Prejudices",
+  "vi": "Khi AI học theo định kiến của chúng ta",
+  "type": "talk",
+  "text": "Thank you all for coming. Let me start with a story. Imagine a company that builds a tool to sort job applications automatically. It learns from ten years of past hiring decisions, and most of the people hired were men. So the system quietly learns to give lower scores to women. Nobody programmed it to [discriminate]. It simply copied a pattern in its training data. This is what we call algorithmic [bias]. It can appear in face recognition that works worse on darker skin, or in loan systems that treat some neighborhoods unfairly. Why does it happen? Usually because the data is [skewed], and doesn't represent everyone the system will affect. So what can we do? First, an independent [auditor] should test the system, checking results separately for different groups. Second, decisions should be [explainable], so people can understand and challenge them. And finally, humans must stay [accountable]. A machine can't take responsibility, but the people who use it can. Building [fairness] into AI isn't automatic. It's a choice.",
+  "tr": "Cảm ơn tất cả các bạn đã đến. Tôi xin bắt đầu bằng một câu chuyện. Hãy tưởng tượng một công ty xây dựng công cụ tự động sàng lọc hồ sơ xin việc. Nó học từ mười năm quyết định tuyển dụng trước đây, và phần lớn những người được tuyển là nam giới. Thế là hệ thống lặng lẽ học cách chấm điểm thấp hơn cho phụ nữ. Không ai lập trình để nó phân biệt đối xử. Nó chỉ đơn giản sao chép một khuôn mẫu trong dữ liệu huấn luyện. Đó là điều chúng ta gọi là thiên kiến thuật toán. Nó có thể xuất hiện trong hệ thống nhận diện khuôn mặt hoạt động kém hơn với người da sẫm màu, hay trong hệ thống xét duyệt khoản vay đối xử bất công với một số khu dân cư. Vì sao điều này xảy ra? Thường là vì dữ liệu bị lệch, không đại diện cho tất cả những người mà hệ thống sẽ tác động. Vậy chúng ta có thể làm gì? Thứ nhất, một bên kiểm định độc lập nên thử nghiệm hệ thống, kiểm tra kết quả riêng cho từng nhóm người. Thứ hai, các quyết định phải giải thích được, để mọi người có thể hiểu và phản đối chúng. Và cuối cùng, con người phải chịu trách nhiệm giải trình. Máy móc không thể chịu trách nhiệm, nhưng những người sử dụng nó thì có thể. Đưa sự công bằng vào AI không tự nhiên mà có. Đó là một lựa chọn.",
+  "g": [
+   {
+    "p": "v",
+    "i": "/dɪˈskrɪməˌneɪt/",
+    "m": "phân biệt đối xử"
+   },
+   {
+    "p": "n",
+    "i": "/ˈbaɪəs/",
+    "m": "thiên kiến, thiên lệch"
+   },
+   {
+    "p": "adj",
+    "i": "/skjud/",
+    "m": "bị lệch, thiên lệch"
+   },
+   {
+    "p": "n",
+    "i": "/ˈɔdɪtər/",
+    "m": "người, bên kiểm định"
+   },
+   {
+    "p": "adj",
+    "i": "/ɪkˈspleɪnəbəl/",
+    "m": "có thể giải thích được"
+   },
+   {
+    "p": "adj",
+    "i": "/əˈkaʊntəbəl/",
+    "m": "chịu trách nhiệm giải trình"
+   },
+   {
+    "p": "n",
+    "i": "/ˈfɛrnəs/",
+    "m": "sự công bằng"
+   }
+  ]
+ },
+ {
+  "title": "Can You Trust What You See?",
+  "vi": "Bạn có tin được những gì mình thấy?",
+  "type": "podcast",
+  "text": "Welcome to Signal and Noise, the podcast about life online. This week we're talking about [deepfakes]. These are videos, photos or voice recordings created or changed by AI to show people doing or saying things they never did. A few years ago, they were easy to spot. Today, the best ones can [fool] almost anyone. That's a serious problem during elections, when a fake clip can spread [misinformation] to millions of people in hours. Criminals also use cloned voices to [impersonate] relatives in phone [scams]. So how can we protect ourselves? Some AI companies now add an invisible [watermark] to the content their tools create, and some cameras record where and when a photo was taken. Researchers are also training a [detector] to spot fakes, but they're always racing to keep up. But the most important defense is you. Before you share something shocking, check whether trusted news sources are reporting it. If they aren't, be [skeptical]. A few seconds of doubt can stop a lie from going [viral].",
+  "tr": "Chào mừng đến với Signal and Noise, podcast về cuộc sống trên mạng. Tuần này chúng ta nói về deepfake. Đó là những video, bức ảnh hay bản ghi âm được AI tạo ra hoặc chỉnh sửa để cho thấy ai đó làm hay nói những điều họ chưa từng làm. Vài năm trước, chúng còn dễ nhận ra. Ngày nay, những cái tinh vi nhất có thể đánh lừa gần như bất kỳ ai. Đó là một vấn đề nghiêm trọng trong các kỳ bầu cử, khi một đoạn clip giả có thể lan truyền thông tin sai lệch đến hàng triệu người chỉ trong vài giờ. Tội phạm còn dùng giọng nói nhân bản để mạo danh người thân trong các vụ lừa đảo qua điện thoại. Vậy làm sao để tự bảo vệ mình? Một số công ty AI hiện gắn hình mờ vô hình vào nội dung mà công cụ của họ tạo ra, và một số máy ảnh ghi lại nơi và thời điểm bức ảnh được chụp. Các nhà nghiên cứu cũng đang huấn luyện bộ phát hiện để nhận ra đồ giả, nhưng họ luôn phải chạy đua để theo kịp. Nhưng tuyến phòng thủ quan trọng nhất chính là bạn. Trước khi chia sẻ điều gì gây sốc, hãy kiểm tra xem các nguồn tin đáng tin cậy có đưa tin không. Nếu không, hãy hoài nghi. Vài giây nghi ngờ có thể ngăn một lời dối trá lan truyền chóng mặt.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈdipˌfeɪks/",
+    "m": "deepfake, nội dung giả bằng AI"
+   },
+   {
+    "p": "v",
+    "i": "/ful/",
+    "m": "đánh lừa"
+   },
+   {
+    "p": "n",
+    "i": "/ˌmɪsɪnfərˈmeɪʃən/",
+    "m": "thông tin sai lệch"
+   },
+   {
+    "p": "v",
+    "i": "/ɪmˈpɜrsəˌneɪt/",
+    "m": "mạo danh, giả danh"
+   },
+   {
+    "p": "n",
+    "i": "/skæmz/",
+    "m": "vụ lừa đảo"
+   },
+   {
+    "p": "n",
+    "i": "/ˈwɔtərˌmɑrk/",
+    "m": "hình mờ, dấu thủy vân"
+   },
+   {
+    "p": "n",
+    "i": "/dɪˈtɛktər/",
+    "m": "bộ phát hiện, công cụ dò tìm"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈskɛptɪkəl/",
+    "m": "hoài nghi"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈvaɪrəl/",
+    "m": "lan truyền chóng mặt"
+   }
+  ]
+ },
+ {
+  "title": "Whose Data Is It Anyway?",
+  "vi": "Rốt cuộc dữ liệu là của ai?",
+  "type": "discussion",
+  "sp": [
+   {
+    "n": "Lan",
+    "g": "f"
+   },
+   {
+    "n": "Tom",
+    "g": "m"
+   }
+  ],
+  "text": "A: So, for our presentation on AI and privacy, where should we start? B: With [consent], I think. Most people never really agree to have their posts used to train AI. They just click accept on terms nobody reads. A: True. Some apps let you opt out, but the setting is usually hidden. Honestly, it should be [opt-in] by default. B: And even when companies [anonymize] data, it isn't always safe. A: What do you mean? B: If you remove names but keep someone's age, zip code and job, it's often possible to [re-identify] them. A: Wow, that's worrying. What about chatbots? B: That's another risk. If users type private details into a chatbot, those details might be stored, or even leak in a data [breach]. A: So should we recommend stricter [regulation]? B: Partly. Laws in some regions already give people the right to see and delete their data. But companies should also collect less in the first place. A: Good point. Let's call that data [minimization] and make it our final slide. B: Perfect.",
+  "tr": "A: Vậy với bài thuyết trình về AI và quyền riêng tư, chúng ta nên bắt đầu từ đâu? B: Từ sự đồng ý, mình nghĩ thế. Hầu hết mọi người chưa bao giờ thực sự đồng ý cho bài đăng của mình được dùng để huấn luyện AI. Họ chỉ bấm chấp nhận những điều khoản chẳng ai đọc. A: Đúng thật. Một số ứng dụng cho phép bạn chọn không tham gia, nhưng tùy chọn đó thường bị giấu kỹ. Thật ra lẽ ra mặc định phải là người dùng tự chọn tham gia mới đúng. B: Mà ngay cả khi các công ty ẩn danh hóa dữ liệu, nó cũng không phải lúc nào cũng an toàn. A: Ý cậu là sao? B: Nếu bỏ tên nhưng giữ tuổi, mã bưu chính và nghề nghiệp của một người, thì thường vẫn có thể nhận diện lại họ. A: Trời, đáng lo thật. Còn chatbot thì sao? B: Đó lại là một rủi ro khác. Nếu người dùng gõ thông tin riêng tư vào chatbot, những thông tin đó có thể bị lưu lại, thậm chí bị lộ trong một vụ rò rỉ dữ liệu. A: Vậy chúng ta có nên đề xuất quy định chặt chẽ hơn không? B: Một phần thôi. Luật ở một số khu vực đã cho mọi người quyền xem và xóa dữ liệu của mình. Nhưng các công ty cũng nên thu thập ít hơn ngay từ đầu. A: Ý hay đấy. Gọi đó là nguyên tắc tối thiểu hóa dữ liệu và đưa vào trang chiếu cuối nhé. B: Tuyệt.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/kənˈsɛnt/",
+    "m": "sự đồng ý, chấp thuận"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈɑptˌɪn/",
+    "m": "chỉ áp dụng khi người dùng đồng ý"
+   },
+   {
+    "p": "v",
+    "i": "/əˈnɑnəˌmaɪz/",
+    "m": "ẩn danh hóa"
+   },
+   {
+    "p": "v",
+    "i": "/ˌriaɪˈdɛntəˌfaɪ/",
+    "m": "nhận diện lại danh tính"
+   },
+   {
+    "p": "n",
+    "i": "/britʃ/",
+    "m": "vụ rò rỉ, xâm phạm (dữ liệu)"
+   },
+   {
+    "p": "n",
+    "i": "/ˌrɛɡjəˈleɪʃən/",
+    "m": "quy định, sự quản lý"
+   },
+   {
+    "p": "n",
+    "i": "/ˌmɪnəməˈzeɪʃən/",
+    "m": "sự tối thiểu hóa"
+   }
+  ]
+ }
+]

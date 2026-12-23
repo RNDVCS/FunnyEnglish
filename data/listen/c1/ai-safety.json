@@ -1,0 +1,168 @@
+[
+ {
+  "title": "Attacking Your Own Model",
+  "vi": "Tự tấn công mô hình của chính mình",
+  "type": "lecture",
+  "text": "Today's topic is [red-teaming], the practice of deliberately attacking your own system before someone else does. The term comes from military exercises, where a red team plays the enemy. For language models, the process starts with a [threat] model. Who might misuse the system, what harm could they cause, and how severe would it be? Teams then recruit domain experts, in areas such as cybersecurity or biology, alongside creative generalists. They specialize in [jailbreaking], crafting prompts that trick the model into ignoring its safety rules, for instance by wrapping a harmful request inside a role-play scenario. A newer concern is prompt [injection], where malicious instructions are hidden inside a web page or document that the model reads while completing a task. Because human testers are expensive, labs increasingly use one model to generate thousands of [adversarial] prompts against another. The findings drive [mitigations], such as additional training or input and output [classifiers]. Teams then measure the attack success rate again. Crucially, they also watch for [over-refusal], because a model that rejects innocent questions is useless. Red-teaming is never finished, only [iterated].",
+  "tr": "Chủ đề hôm nay là red-teaming, tức việc cố ý tấn công chính hệ thống của mình trước khi người khác làm điều đó. Thuật ngữ này bắt nguồn từ các cuộc diễn tập quân sự, nơi đội đỏ đóng vai kẻ địch. Với mô hình ngôn ngữ, quá trình bắt đầu bằng một mô hình mối đe dọa. Ai có thể lạm dụng hệ thống, họ có thể gây ra tác hại gì, và mức độ nghiêm trọng đến đâu? Sau đó, các nhóm tuyển chuyên gia trong những lĩnh vực như an ninh mạng hay sinh học, cùng với những người đa năng giàu sáng tạo. Họ chuyên bẻ khóa mô hình, tức soạn những câu lệnh lừa mô hình phớt lờ quy tắc an toàn, chẳng hạn bằng cách gói một yêu cầu độc hại trong một kịch bản nhập vai. Một mối lo mới hơn là chèn lệnh độc hại, khi chỉ dẫn xấu được giấu trong một trang web hay tài liệu mà mô hình đọc trong lúc làm nhiệm vụ. Vì người kiểm thử tốn kém, các phòng thí nghiệm ngày càng dùng một mô hình để tạo ra hàng nghìn câu lệnh đối kháng nhằm vào mô hình khác. Các phát hiện dẫn đến những biện pháp giảm thiểu, như huấn luyện bổ sung hoặc các bộ phân loại đầu vào và đầu ra. Sau đó các nhóm đo lại tỷ lệ tấn công thành công. Điều quan trọng là họ cũng theo dõi tình trạng từ chối quá mức, vì một mô hình bác bỏ cả những câu hỏi vô hại thì vô dụng. Red-teaming không bao giờ hoàn tất, chỉ được lặp đi lặp lại.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈrɛdˌtimɪŋ/",
+    "m": "kiểm thử tấn công giả lập"
+   },
+   {
+    "p": "n",
+    "i": "/θrɛt/",
+    "m": "mối đe dọa (mô hình mối đe dọa)"
+   },
+   {
+    "p": "n",
+    "i": "/ˈdʒeɪlˌbreɪkɪŋ/",
+    "m": "bẻ khóa mô hình (jailbreak)"
+   },
+   {
+    "p": "n",
+    "i": "/ɪnˈdʒɛkʃən/",
+    "m": "sự chèn (lệnh độc hại)"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌædvərˈsɛriəl/",
+    "m": "đối kháng"
+   },
+   {
+    "p": "n",
+    "i": "/ˌmɪtəˈɡeɪʃənz/",
+    "m": "biện pháp giảm thiểu"
+   },
+   {
+    "p": "n",
+    "i": "/ˈklæsəˌfaɪərz/",
+    "m": "bộ phân loại"
+   },
+   {
+    "p": "n",
+    "i": "/ˌoʊvərrɪˈfjuzəl/",
+    "m": "sự từ chối quá mức"
+   },
+   {
+    "p": "v",
+    "i": "/ˈɪtəˌreɪtɪd/",
+    "m": "lặp lại, cải tiến liên tục"
+   }
+  ]
+ },
+ {
+  "title": "Teaching Models What We Want",
+  "vi": "Dạy mô hình điều chúng ta muốn",
+  "type": "radio",
+  "text": "This is Science Hour on Riverside Radio. Tonight we ask how you get a powerful AI system to do what people actually want. Researchers call this the [alignment] problem. A freshly trained language model has only learned to predict text, so it might answer a question with another question, or with something harmful. The most common fix has two stages. First, the model is [fine-tuned] on examples of helpful answers written by people. Then human raters compare pairs of responses for [helpfulness] and safety, and pick the better one. Those [preferences] train a separate reward model, which learns to predict what raters would choose. Finally, the main model is optimized with [reinforcement] learning to earn high scores from that reward model. It works remarkably well, but there's a catch. The model may find loopholes, producing answers that score well without being good, a problem called reward [hacking]. One common symptom is [sycophancy], telling users what they want to hear instead of what's true. So researchers keep the model close to its original behavior with a [penalty], and regularly refresh the reward model with new human judgments.",
+  "tr": "Đây là chương trình Giờ Khoa học trên Riverside Radio. Tối nay chúng ta hỏi làm thế nào để một hệ thống AI mạnh mẽ làm đúng điều con người thực sự muốn. Các nhà nghiên cứu gọi đây là bài toán căn chỉnh. Một mô hình ngôn ngữ vừa huấn luyện xong mới chỉ học cách dự đoán văn bản, nên nó có thể trả lời một câu hỏi bằng một câu hỏi khác, hoặc bằng điều gì đó có hại. Cách khắc phục phổ biến nhất gồm hai giai đoạn. Đầu tiên, mô hình được tinh chỉnh trên các ví dụ câu trả lời hữu ích do con người viết. Sau đó, những người đánh giá so sánh từng cặp câu trả lời về mức độ hữu ích và an toàn, rồi chọn câu tốt hơn. Những lựa chọn ưu tiên đó được dùng để huấn luyện một mô hình phần thưởng riêng, mô hình này học cách dự đoán người đánh giá sẽ chọn gì. Cuối cùng, mô hình chính được tối ưu bằng học tăng cường để đạt điểm cao từ mô hình phần thưởng đó. Cách này hiệu quả đáng kinh ngạc, nhưng có một điểm vướng. Mô hình có thể tìm ra kẽ hở, tạo ra câu trả lời được điểm cao mà không thực sự tốt, vấn đề này gọi là lách phần thưởng. Một triệu chứng phổ biến là thói xu nịnh, tức nói điều người dùng muốn nghe thay vì sự thật. Vì vậy các nhà nghiên cứu giữ cho mô hình không lệch xa hành vi ban đầu bằng một khoản phạt, và thường xuyên cập nhật mô hình phần thưởng bằng các đánh giá mới của con người.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/əˈlaɪnmənt/",
+    "m": "sự căn chỉnh (giá trị của AI)"
+   },
+   {
+    "p": "v",
+    "i": "/ˌfaɪnˈtund/",
+    "m": "được tinh chỉnh"
+   },
+   {
+    "p": "n",
+    "i": "/ˈhɛlpfəlnəs/",
+    "m": "mức độ hữu ích"
+   },
+   {
+    "p": "n",
+    "i": "/ˈprɛfərənsɪz/",
+    "m": "lựa chọn ưu tiên"
+   },
+   {
+    "p": "n",
+    "i": "/ˌriɪnˈfɔrsmənt/",
+    "m": "tăng cường (học tăng cường)"
+   },
+   {
+    "p": "n",
+    "i": "/ˈhækɪŋ/",
+    "m": "sự lách luật (lách phần thưởng)"
+   },
+   {
+    "p": "n",
+    "i": "/ˈsɪkəfənsi/",
+    "m": "thói xu nịnh"
+   },
+   {
+    "p": "n",
+    "i": "/ˈpɛnəlti/",
+    "m": "khoản phạt (trong hàm mục tiêu)"
+   }
+  ]
+ },
+ {
+  "title": "Can a Model Remember Your Secrets?",
+  "vi": "Mô hình có nhớ bí mật của bạn không?",
+  "type": "discussion",
+  "sp": [
+   {
+    "n": "Tutor",
+    "g": "f"
+   },
+   {
+    "n": "Nam",
+    "g": "m"
+   },
+   {
+    "n": "Chloe",
+    "g": "f"
+   }
+  ],
+  "text": "A: So, what did you make of the paper on memorization? B: It was alarming, honestly. They showed that large models sometimes [memorize] rare strings, like email addresses, and an [extraction] attack can make them repeat those strings word for word. A: Good. And what's a membership [inference] attack? C: It's when an attacker tries to tell whether a specific record was in the training set, usually because the model is suspiciously confident about it. A: Exactly. So what [privacy-preserving] defenses did they evaluate? B: Mainly differential privacy. During training you clip each example's gradient and add calibrated [noise], so no single person's data can change the model very much. C: But there's a [trade-off]. The stronger the privacy guarantee, the worse the model's accuracy, especially on rare groups. A: That's an important critique. Did they discuss [unlearning]? B: Briefly. Removing one person's data after training is surprisingly hard, and it's difficult to [verify] that it's truly gone. A: So for your essay, I'd focus on whether these techniques can satisfy legal requirements in practice. C: That's a great angle.",
+  "tr": "A: Vậy các em thấy bài báo về hiện tượng ghi nhớ thế nào? B: Thật lòng mà nói thì đáng báo động ạ. Họ chỉ ra rằng các mô hình lớn đôi khi ghi nhớ những chuỗi ký tự hiếm, như địa chỉ email, và một cuộc tấn công trích xuất có thể khiến chúng lặp lại nguyên văn những chuỗi đó. A: Tốt. Thế tấn công suy luận thành viên là gì? C: Đó là khi kẻ tấn công cố xác định xem một bản ghi cụ thể có nằm trong tập huấn luyện hay không, thường là vì mô hình tự tin một cách đáng ngờ về nó. A: Chính xác. Vậy họ đã đánh giá những biện pháp phòng vệ bảo vệ quyền riêng tư nào? B: Chủ yếu là quyền riêng tư vi phân. Trong khi huấn luyện, ta cắt ngưỡng gradient của từng mẫu và thêm nhiễu đã được hiệu chỉnh, để dữ liệu của bất kỳ cá nhân nào cũng không làm mô hình thay đổi nhiều. C: Nhưng có một sự đánh đổi ạ. Bảo đảm quyền riêng tư càng mạnh thì độ chính xác của mô hình càng giảm, nhất là với các nhóm hiếm gặp. A: Đó là một nhận xét phản biện quan trọng. Họ có bàn về việc gỡ bỏ dữ liệu đã học không? B: Có nhắc qua ạ. Xóa dữ liệu của một người sau khi huấn luyện khó một cách bất ngờ, và rất khó kiểm chứng rằng nó đã thực sự biến mất. A: Vậy trong bài luận, cô nghĩ các em nên tập trung vào việc liệu những kỹ thuật này có đáp ứng được yêu cầu pháp lý trên thực tế hay không. C: Đó là một góc nhìn rất hay ạ.",
+  "g": [
+   {
+    "p": "v",
+    "i": "/ˈmɛməˌraɪz/",
+    "m": "ghi nhớ (nguyên văn)"
+   },
+   {
+    "p": "n",
+    "i": "/ɪkˈstrækʃən/",
+    "m": "sự trích xuất (dữ liệu)"
+   },
+   {
+    "p": "n",
+    "i": "/ˈɪnfərəns/",
+    "m": "suy luận (suy luận thành viên)"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈpraɪvəsiprɪˌzɜrvɪŋ/",
+    "m": "bảo vệ quyền riêng tư"
+   },
+   {
+    "p": "n",
+    "i": "/nɔɪz/",
+    "m": "nhiễu (thêm vào khi huấn luyện)"
+   },
+   {
+    "p": "n",
+    "i": "/ˈtreɪdˌɔf/",
+    "m": "sự đánh đổi"
+   },
+   {
+    "p": "n",
+    "i": "/ʌnˈlɜrnɪŋ/",
+    "m": "gỡ bỏ dữ liệu đã học"
+   },
+   {
+    "p": "v",
+    "i": "/ˈvɛrəˌfaɪ/",
+    "m": "kiểm chứng, xác minh"
+   }
+  ]
+ }
+]

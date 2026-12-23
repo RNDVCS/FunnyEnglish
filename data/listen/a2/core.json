@@ -159,5 +159,54 @@
     "m": "cuối cùng là"
    }
   ]
+ },
+ {
+  "title": "Your Stories: The Night the Lights Went Out",
+  "vi": "Câu chuyện của bạn: Đêm đèn tắt phụt",
+  "type": "radio",
+  "text": "Good evening, and welcome to Your Stories on City Radio. Tonight, a listener called Lan tells us about a [frightening] night. Last week, she was at home alone when [suddenly] all the lights went out. Then she heard somebody [whisper] her name outside the door. Lan was very scared, but she walked [bravely] to the door and opened it. It was her little brother Bao. He was holding a [piece] of birthday cake with a candle on it. He wanted to give her a [surprise], so he turned off the lights by the door. [Luckily], Lan wasn't angry. She says it was a horrible start but an [excellent] evening, and she hopes her brother is listening tonight.",
+  "tr": "Chào buổi tối, chào mừng các bạn đến với chương trình Câu chuyện của bạn trên Đài phát thanh Thành phố. Tối nay, một thính giả tên Lan kể cho chúng ta nghe về một đêm đáng sợ. Tuần trước, cô ấy đang ở nhà một mình thì đột nhiên tất cả đèn tắt phụt. Rồi cô nghe thấy ai đó thì thầm gọi tên mình ở ngoài cửa. Lan rất sợ, nhưng cô vẫn dũng cảm bước tới và mở cửa. Đó là cậu em trai Bảo. Cậu đang cầm một miếng bánh sinh nhật có cắm một cây nến. Cậu muốn tạo bất ngờ cho chị nên đã tắt đèn ở cạnh cửa. May mắn là Lan không giận. Cô nói đó là một khởi đầu kinh khủng nhưng là một buổi tối tuyệt vời, và cô mong tối nay em trai cũng đang nghe đài.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˈfraɪtənɪŋ/",
+    "m": "đáng sợ"
+   },
+   {
+    "p": "adv",
+    "i": "/ˈsʌdənli/",
+    "m": "đột nhiên"
+   },
+   {
+    "p": "v",
+    "i": "/ˈwɪspər/",
+    "m": "thì thầm"
+   },
+   {
+    "p": "adv",
+    "i": "/ˈbreɪvli/",
+    "m": "một cách dũng cảm"
+   },
+   {
+    "p": "n",
+    "i": "/pis/",
+    "m": "miếng (bánh)"
+   },
+   {
+    "p": "n",
+    "i": "/sərˈpraɪz/",
+    "m": "sự bất ngờ"
+   },
+   {
+    "p": "adv",
+    "i": "/ˈlʌkəli/",
+    "m": "may mắn thay"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈɛksələnt/",
+    "m": "tuyệt vời, xuất sắc"
+   }
+  ]
  }
 ]

@@ -78,7 +78,7 @@ for (const lv of levels) {
   allWordsByLevel[lv] = seen;
   for (const tp of CATALOG.topics) {
     if (!CATALOG.hasLevel(tp, lv)) continue;
-    const ielts = tp.group === 'ielts';
+    const ielts = tp.group === 'ielts', grp = !!tp.group;
     // ---------- Từ vựng ----------
     const vf = path.join(ROOT, 'data', 'vocab', lv, tp.id + '.json');
     const vocab = readJSON(vf);
@@ -86,10 +86,11 @@ for (const lv of levels) {
       const f = rel(vf);
       if (!Array.isArray(vocab)) err(f, 'phải là một mảng');
       else {
-        const minW = ielts ? MIN_WORDS_IELTS : MIN_WORDS[lv];
+        const minW = grp ? MIN_WORDS_IELTS : MIN_WORDS[lv];
         if (vocab.length < minW) err(f, 'cần ít nhất ' + minW + ' từ, hiện có ' + vocab.length);
         if (vocab.length > MAX_WORDS) err(f, 'tối đa ' + MAX_WORDS + ' từ, hiện có ' + vocab.length);
-        const maxPhr = ielts ? Math.max(8, Math.ceil(vocab.length * 0.3)) : Math.max(4, Math.ceil(vocab.length * 0.15));
+        // thuật ngữ chuyên ngành (nhóm AI) phần lớn là cụm từ ghép nên được phép nhiều cụm hơn
+        const maxPhr = tp.group === 'ai' ? Math.max(10, Math.ceil(vocab.length * 0.5)) : ielts ? Math.max(8, Math.ceil(vocab.length * 0.3)) : Math.max(4, Math.ceil(vocab.length * 0.15));
         let phrCount = 0;
         vocab.forEach((it, idx) => {
           const L = '#' + idx + ' ' + (it && it.w);
@@ -131,7 +132,7 @@ for (const lv of levels) {
       const f = rel(lf);
       if (!Array.isArray(listen)) err(f, 'phải là một mảng');
       else {
-        const minP = ielts ? MIN_PASSAGES_IELTS : MIN_PASSAGES;
+        const minP = grp ? MIN_PASSAGES_IELTS : MIN_PASSAGES;
         if (listen.length < minP) err(f, 'cần ít nhất ' + minP + ' bài nghe, hiện có ' + listen.length);
         const titles = new Set();
         listen.forEach((p, idx) => {

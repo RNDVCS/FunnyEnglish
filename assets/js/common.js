@@ -15,7 +15,7 @@
   };
 
   /* ---------- Cài đặt ---------- */
-  var DEFAULTS = { count: 20, speed: 1, rate: 0.9, accent: 'en-US', sound: true };
+  var DEFAULTS = { count: 20, speed: 1, rate: 0.9, accent: 'en-US', sound: true, range: 'wide' };
   var saved = Store.get('settings', {});
   var Settings = {};
   Object.keys(DEFAULTS).forEach(function (k) { Settings[k] = saved[k] != null ? saved[k] : DEFAULTS[k]; });

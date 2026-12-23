@@ -1,0 +1,418 @@
+[
+ {
+  "w": "large language model",
+  "p": "n",
+  "i": "/ˈlɑrdʒ ˈlæŋɡwɪdʒ ˈmɑdəl/",
+  "m": "mô hình ngôn ngữ lớn (LLM)",
+  "e": "A large language model can draft an email in seconds.",
+  "t": "Một mô hình ngôn ngữ lớn có thể soạn nháp một email chỉ trong vài giây."
+ },
+ {
+  "w": "language model",
+  "p": "n",
+  "i": "/ˈlæŋɡwɪdʒ ˌmɑdəl/",
+  "m": "mô hình ngôn ngữ",
+  "e": "The language model guesses which word should come next.",
+  "t": "Mô hình ngôn ngữ đoán xem từ nào nên xuất hiện tiếp theo."
+ },
+ {
+  "w": "natural language processing",
+  "p": "n",
+  "i": "/ˈnætʃərəl ˈlæŋɡwɪdʒ ˈprɑsɛsɪŋ/",
+  "m": "xử lý ngôn ngữ tự nhiên (NLP)",
+  "e": "Natural language processing helps computers understand everyday human speech.",
+  "t": "Xử lý ngôn ngữ tự nhiên giúp máy tính hiểu lời nói hằng ngày của con người."
+ },
+ {
+  "w": "machine translation",
+  "p": "n",
+  "i": "/məˈʃin trænsˈleɪʃən/",
+  "m": "dịch máy",
+  "e": "Machine translation has made foreign news websites easy to read.",
+  "t": "Dịch máy đã giúp các trang tin nước ngoài trở nên dễ đọc."
+ },
+ {
+  "w": "predictive text",
+  "p": "n",
+  "i": "/prɪˈdɪktɪv ˈtɛkst/",
+  "m": "gợi ý từ khi gõ (văn bản dự đoán)",
+  "e": "Predictive text suggests the next word while you type.",
+  "t": "Tính năng gợi ý từ đề xuất từ tiếp theo khi bạn đang gõ."
+ },
+ {
+  "w": "speech recognition",
+  "p": "n",
+  "i": "/ˈspitʃ ˌrɛkəɡˈnɪʃən/",
+  "m": "nhận dạng giọng nói",
+  "e": "Speech recognition struggles in noisy rooms full of people.",
+  "t": "Nhận dạng giọng nói gặp khó khăn trong những căn phòng ồn ào đông người."
+ },
+ {
+  "w": "knowledge cutoff",
+  "p": "n",
+  "i": "/ˈnɑlɪdʒ ˈkʌtˌɔf/",
+  "m": "mốc giới hạn kiến thức (của mô hình)",
+  "e": "The chatbot missed the news because of its knowledge cutoff.",
+  "t": "Chatbot không biết tin tức đó vì mốc giới hạn kiến thức của nó."
+ },
+ {
+  "w": "text prompt",
+  "p": "n",
+  "i": "/ˈtɛkst ˌprɑmpt/",
+  "m": "câu lệnh dạng văn bản",
+  "e": "A short text prompt was enough to create a whole poster.",
+  "t": "Chỉ một câu lệnh văn bản ngắn là đủ để tạo ra cả một tấm áp phích."
+ },
+ {
+  "w": "virtual assistant",
+  "p": "n",
+  "i": "/ˈvɝtʃuəl əˈsɪstənt/",
+  "m": "trợ lý ảo",
+  "e": "The virtual assistant booked a table for four people.",
+  "t": "Trợ lý ảo đã đặt một bàn cho bốn người."
+ },
+ {
+  "w": "image generator",
+  "p": "n",
+  "i": "/ˈɪmɪdʒ ˈdʒɛnəˌreɪtɚ/",
+  "m": "công cụ tạo ảnh",
+  "e": "The image generator painted a cat in the style of old posters.",
+  "t": "Công cụ tạo ảnh đã vẽ một chú mèo theo phong cách áp phích cũ."
+ },
+ {
+  "w": "text generation",
+  "p": "n",
+  "i": "/ˈtɛkst ˌdʒɛnəˈreɪʃən/",
+  "m": "sinh văn bản",
+  "e": "Text generation tools can write a short story on request.",
+  "t": "Các công cụ sinh văn bản có thể viết một truyện ngắn theo yêu cầu."
+ },
+ {
+  "w": "synthetic voice",
+  "p": "n",
+  "i": "/sɪnˈθɛtɪk ˈvɔɪs/",
+  "m": "giọng nói tổng hợp",
+  "e": "The audiobook was read by a synthetic voice that sounded almost human.",
+  "t": "Cuốn sách nói được đọc bằng một giọng nói tổng hợp nghe gần giống người thật."
+ },
+ {
+  "w": "real-time translation",
+  "p": "n",
+  "i": "/ˈril ˌtaɪm trænsˈleɪʃən/",
+  "m": "dịch theo thời gian thực",
+  "e": "Real-time translation let the two travelers talk without a shared language.",
+  "t": "Dịch theo thời gian thực giúp hai du khách trò chuyện dù không chung ngôn ngữ."
+ },
+ {
+  "w": "generative",
+  "p": "adj",
+  "i": "/ˈdʒɛnərətɪv/",
+  "m": "tạo sinh",
+  "e": "Generative tools can produce music, pictures and essays.",
+  "t": "Các công cụ tạo sinh có thể tạo ra âm nhạc, hình ảnh và bài luận."
+ },
+ {
+  "w": "prompt",
+  "p": "n",
+  "i": "/prɑmpt/",
+  "m": "câu lệnh (prompt) cho AI",
+  "e": "Write a clear prompt if you want a useful answer.",
+  "t": "Hãy viết một câu lệnh rõ ràng nếu bạn muốn có câu trả lời hữu ích."
+ },
+ {
+  "w": "hallucinate",
+  "p": "v",
+  "i": "/həˈlusəˌneɪt/",
+  "m": "bịa ra thông tin sai (ảo giác AI)",
+  "e": "Chatbots sometimes hallucinate facts that sound true but are invented.",
+  "t": "Chatbot đôi khi bịa ra những sự thật nghe có vẻ đúng nhưng thực ra là bịa đặt."
+ },
+ {
+  "w": "pre-trained",
+  "p": "adj",
+  "i": "/ˌpriˈtreɪnd/",
+  "m": "đã được huấn luyện trước",
+  "e": "We downloaded a pre-trained system instead of building one from scratch.",
+  "t": "Chúng tôi tải về một hệ thống đã huấn luyện sẵn thay vì tự xây dựng từ đầu."
+ },
+ {
+  "w": "fine-tune",
+  "p": "v",
+  "i": "/ˌfaɪnˈtun/",
+  "m": "tinh chỉnh (mô hình)",
+  "e": "The bank will fine-tune the assistant on its own documents.",
+  "t": "Ngân hàng sẽ tinh chỉnh trợ lý trên chính các tài liệu của mình."
+ },
+ {
+  "w": "text-to-image",
+  "p": "adj",
+  "i": "/ˌtɛkst tə ˈɪmɪdʒ/",
+  "m": "chuyển văn bản thành ảnh",
+  "e": "Text-to-image apps turn a written description into a picture.",
+  "t": "Các ứng dụng chuyển văn bản thành ảnh biến một đoạn mô tả thành bức tranh."
+ },
+ {
+  "w": "text-to-speech",
+  "p": "n",
+  "i": "/ˌtɛkst tə ˈspitʃ/",
+  "m": "chuyển văn bản thành giọng nói",
+  "e": "Text-to-speech reads web pages aloud for blind users.",
+  "t": "Công nghệ chuyển văn bản thành giọng nói đọc to trang web cho người khiếm thị."
+ },
+ {
+  "w": "speech-to-text",
+  "p": "n",
+  "i": "/ˌspitʃ tə ˈtɛkst/",
+  "m": "chuyển giọng nói thành văn bản",
+  "e": "Speech-to-text saves journalists hours of typing after interviews.",
+  "t": "Công nghệ chuyển giọng nói thành văn bản giúp nhà báo tiết kiệm hàng giờ gõ phím sau phỏng vấn."
+ },
+ {
+  "w": "summarization",
+  "p": "n",
+  "i": "/ˌsʌmərəˈzeɪʃən/",
+  "m": "tóm tắt (văn bản tự động)",
+  "e": "Automatic summarization turns a long report into five key points.",
+  "t": "Tóm tắt tự động biến một báo cáo dài thành năm ý chính."
+ },
+ {
+  "w": "token",
+  "p": "n",
+  "i": "/ˈtoʊkən/",
+  "m": "token, đơn vị văn bản nhỏ",
+  "e": "Each token is a word or a small piece of a word.",
+  "t": "Mỗi token là một từ hoặc một mảnh nhỏ của từ."
+ },
+ {
+  "w": "photorealistic",
+  "p": "adj",
+  "i": "/ˌfoʊtoʊˌriəˈlɪstɪk/",
+  "m": "chân thực như ảnh chụp",
+  "e": "The tool creates photorealistic images of places that do not exist.",
+  "t": "Công cụ này tạo ra hình ảnh chân thực như ảnh chụp về những nơi không có thật."
+ },
+ {
+  "w": "chat history",
+  "p": "n",
+  "i": "/ˈtʃæt ˌhɪstəri/",
+  "m": "lịch sử trò chuyện",
+  "e": "You can delete your chat history from the settings page.",
+  "t": "Bạn có thể xóa lịch sử trò chuyện trong trang cài đặt."
+ },
+ {
+  "w": "grammar checker",
+  "p": "n",
+  "i": "/ˈɡræmɚ ˌtʃɛkɚ/",
+  "m": "công cụ kiểm tra ngữ pháp",
+  "e": "The grammar checker underlined every missing article in my essay.",
+  "t": "Công cụ kiểm tra ngữ pháp đã gạch chân mọi mạo từ bị thiếu trong bài luận của tôi."
+ },
+ {
+  "w": "writing assistant",
+  "p": "n",
+  "i": "/ˈraɪtɪŋ əˌsɪstənt/",
+  "m": "trợ lý viết",
+  "e": "A writing assistant suggested a friendlier tone for the letter.",
+  "t": "Một trợ lý viết đã gợi ý giọng điệu thân thiện hơn cho lá thư."
+ },
+ {
+  "w": "wake word",
+  "p": "n",
+  "i": "/ˈweɪk ˌwɝd/",
+  "m": "từ đánh thức (thiết bị)",
+  "e": "The speaker only starts listening after it hears the wake word.",
+  "t": "Chiếc loa chỉ bắt đầu nghe sau khi nghe thấy từ đánh thức."
+ },
+ {
+  "w": "content generation",
+  "p": "n",
+  "i": "/ˈkɑntɛnt ˌdʒɛnəˈreɪʃən/",
+  "m": "tạo nội dung (tự động)",
+  "e": "Many small shops now use automatic content generation for adverts.",
+  "t": "Nhiều cửa hàng nhỏ giờ dùng công cụ tạo nội dung tự động cho quảng cáo."
+ },
+ {
+  "w": "voice command",
+  "p": "n",
+  "i": "/ˈvɔɪs kəˌmænd/",
+  "m": "lệnh giọng nói",
+  "e": "You can switch off the lights with a simple voice command.",
+  "t": "Bạn có thể tắt đèn bằng một lệnh giọng nói đơn giản."
+ },
+ {
+  "w": "follow-up question",
+  "p": "n",
+  "i": "/ˈfɑloʊˌʌp ˈkwɛstʃən/",
+  "m": "câu hỏi tiếp nối",
+  "e": "You can ask a follow-up question without repeating the details.",
+  "t": "Bạn có thể hỏi một câu hỏi tiếp nối mà không cần nhắc lại chi tiết."
+ },
+ {
+  "w": "search query",
+  "p": "n",
+  "i": "/ˈsɝtʃ ˌkwɪri/",
+  "m": "truy vấn tìm kiếm",
+  "e": "The assistant rewrote my vague search query into a clearer one.",
+  "t": "Trợ lý đã viết lại truy vấn tìm kiếm mơ hồ của tôi cho rõ ràng hơn."
+ },
+ {
+  "w": "answer engine",
+  "p": "n",
+  "i": "/ˈænsɚ ˌɛndʒən/",
+  "m": "công cụ trả lời trực tiếp",
+  "e": "An answer engine gives a summary instead of a list of links.",
+  "t": "Công cụ trả lời trực tiếp đưa ra một bản tóm tắt thay vì danh sách đường dẫn."
+ },
+ {
+  "w": "smart reply",
+  "p": "n",
+  "i": "/ˈsmɑrt rɪˌplaɪ/",
+  "m": "gợi ý trả lời thông minh",
+  "e": "Smart reply offered three short answers to my friend's message.",
+  "t": "Tính năng trả lời thông minh gợi ý ba câu trả lời ngắn cho tin nhắn của bạn tôi."
+ },
+ {
+  "w": "chat interface",
+  "p": "n",
+  "i": "/ˈtʃæt ˌɪntɚˌfeɪs/",
+  "m": "giao diện trò chuyện",
+  "e": "The chat interface makes the database easy for anyone to search.",
+  "t": "Giao diện trò chuyện giúp ai cũng có thể dễ dàng tra cứu cơ sở dữ liệu."
+ },
+ {
+  "w": "generated text",
+  "p": "n",
+  "i": "/ˈdʒɛnəˌreɪtɪd ˈtɛkst/",
+  "m": "văn bản do máy tạo ra",
+  "e": "Generated text should always be checked by a human editor.",
+  "t": "Văn bản do máy tạo ra luôn cần được một biên tập viên con người kiểm tra."
+ },
+ {
+  "w": "rephrase",
+  "p": "v",
+  "i": "/riˈfreɪz/",
+  "m": "diễn đạt lại",
+  "e": "Ask the assistant to rephrase the paragraph in simpler words.",
+  "t": "Hãy yêu cầu trợ lý diễn đạt lại đoạn văn bằng từ ngữ đơn giản hơn."
+ },
+ {
+  "w": "conversational",
+  "p": "adj",
+  "i": "/ˌkɑnvɚˈseɪʃənəl/",
+  "m": "(mang tính) hội thoại",
+  "e": "The new search tool feels more conversational than older ones.",
+  "t": "Công cụ tìm kiếm mới mang tính hội thoại hơn các công cụ cũ."
+ },
+ {
+  "w": "human-like",
+  "p": "adj",
+  "i": "/ˈhjumən ˌlaɪk/",
+  "m": "giống con người",
+  "e": "Its human-like replies made some users forget it was software.",
+  "t": "Những câu trả lời giống người của nó khiến một số người dùng quên rằng đó là phần mềm."
+ },
+ {
+  "w": "auto-generated",
+  "p": "adj",
+  "i": "/ˌɔtoʊ ˈdʒɛnəˌreɪtɪd/",
+  "m": "được tạo tự động",
+  "e": "The video had auto-generated captions full of small mistakes.",
+  "t": "Video có phụ đề được tạo tự động đầy những lỗi nhỏ."
+ },
+ {
+  "w": "machine-written",
+  "p": "adj",
+  "i": "/məˈʃin ˌrɪtən/",
+  "m": "do máy viết",
+  "e": "Readers could not tell machine-written reviews from real ones.",
+  "t": "Người đọc không phân biệt được các bài đánh giá do máy viết với bài thật."
+ },
+ {
+  "w": "human-written",
+  "p": "adj",
+  "i": "/ˈhjumən ˌrɪtən/",
+  "m": "do con người viết",
+  "e": "The study compared human-written poems with generated ones.",
+  "t": "Nghiên cứu so sánh những bài thơ do người viết với những bài do máy tạo ra."
+ },
+ {
+  "w": "natural-sounding",
+  "p": "adj",
+  "i": "/ˈnætʃərəl ˌsaʊndɪŋ/",
+  "m": "nghe tự nhiên",
+  "e": "The app produces natural-sounding voices in many languages.",
+  "t": "Ứng dụng tạo ra giọng nói nghe tự nhiên bằng nhiều ngôn ngữ."
+ },
+ {
+  "w": "transcribe",
+  "p": "v",
+  "i": "/trænˈskraɪb/",
+  "m": "chép lời nói thành văn bản",
+  "e": "The app can transcribe a one-hour lecture in minutes.",
+  "t": "Ứng dụng có thể chép lời một bài giảng dài một giờ chỉ trong vài phút."
+ },
+ {
+  "w": "captioning",
+  "p": "n",
+  "i": "/ˈkæpʃənɪŋ/",
+  "m": "tạo phụ đề (tự động)",
+  "e": "Automatic captioning helps deaf viewers follow live broadcasts.",
+  "t": "Tạo phụ đề tự động giúp khán giả khiếm thính theo dõi các chương trình trực tiếp."
+ },
+ {
+  "w": "copywriting",
+  "p": "n",
+  "i": "/ˈkɑpiˌraɪtɪŋ/",
+  "m": "viết nội dung quảng cáo",
+  "e": "Small firms now use chatbots for basic copywriting tasks.",
+  "t": "Các công ty nhỏ giờ dùng chatbot cho những việc viết nội dung quảng cáo cơ bản."
+ },
+ {
+  "w": "text-to-video",
+  "p": "adj",
+  "i": "/ˌtɛkst tə ˈvɪdioʊ/",
+  "m": "chuyển văn bản thành video",
+  "e": "Text-to-video tools can turn a script into a short clip.",
+  "t": "Các công cụ chuyển văn bản thành video có thể biến một kịch bản thành đoạn phim ngắn."
+ },
+ {
+  "w": "auto-reply",
+  "p": "n",
+  "i": "/ˈɔtoʊ rɪˌplaɪ/",
+  "m": "tin trả lời tự động",
+  "e": "An auto-reply told customers their question had been received.",
+  "t": "Một tin trả lời tự động báo cho khách hàng rằng câu hỏi của họ đã được tiếp nhận."
+ },
+ {
+  "w": "lifelike",
+  "p": "adj",
+  "i": "/ˈlaɪfˌlaɪk/",
+  "m": "sống động như thật",
+  "e": "The avatar's lifelike face moves in time with its speech.",
+  "t": "Khuôn mặt sống động như thật của nhân vật ảo cử động khớp với lời nói."
+ },
+ {
+  "w": "summarizer",
+  "p": "n",
+  "i": "/ˈsʌməˌraɪzɚ/",
+  "m": "công cụ tóm tắt",
+  "e": "The summarizer cut a long article down to a few lines.",
+  "t": "Công cụ tóm tắt đã rút một bài báo dài xuống còn vài dòng."
+ },
+ {
+  "w": "dubbing",
+  "p": "n",
+  "i": "/ˈdʌbɪŋ/",
+  "m": "lồng tiếng (tự động)",
+  "e": "Automatic dubbing lets films speak many languages in the original voice.",
+  "t": "Lồng tiếng tự động giúp phim nói được nhiều ngôn ngữ bằng chính giọng gốc."
+ },
+ {
+  "w": "voice-activated",
+  "p": "adj",
+  "i": "/ˈvɔɪs ˌæktəˌveɪtɪd/",
+  "m": "kích hoạt bằng giọng nói",
+  "e": "Voice-activated assistants can set timers and answer simple questions.",
+  "t": "Các trợ lý kích hoạt bằng giọng nói có thể hẹn giờ và trả lời câu hỏi đơn giản."
+ }
+]

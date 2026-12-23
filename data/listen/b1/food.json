@@ -233,5 +233,142 @@
     "m": "nước chấm"
    }
   ]
+ },
+ {
+  "title": "Kitchen Talk: Cooking Without Waste",
+  "vi": "Chuyện bếp núc: Nấu ăn không lãng phí",
+  "type": "podcast",
+  "text": "Hi, everyone, and welcome to Kitchen Talk. Today's topic is food waste. Did you know that the average family throws away about a third of the food it buys? That's like leaving one bag of [groceries] at the shop every week! So here are three simple tips. First, plan your meals before you go shopping, and [stick] to your list. Second, store food properly. Keep cooked rice in a sealed [container] in the fridge, and wrap fresh [lettuce] in a paper towel so it stays crisp. Third, be creative with [leftovers]. Yesterday's vegetables make a great soup, and old bread can become a [crunchy] snack. Even fruit skins can go into your garden. If you have your own tips, leave a message on our page. See you next week, and happy cooking!",
+  "tr": "Chào mọi người, chào mừng đến với Chuyện bếp núc. Chủ đề hôm nay là lãng phí thực phẩm. Bạn có biết rằng trung bình một gia đình vứt đi khoảng một phần ba lượng thực phẩm mình mua không? Giống như mỗi tuần bỏ lại một túi đồ ăn ở cửa hàng vậy! Vì thế, đây là ba mẹo đơn giản. Thứ nhất, hãy lên kế hoạch bữa ăn trước khi đi chợ, và làm đúng theo danh sách. Thứ hai, bảo quản thực phẩm đúng cách. Cất cơm đã nấu trong hộp đậy kín trong tủ lạnh, và bọc rau xà lách tươi trong khăn giấy để rau luôn giòn. Thứ ba, hãy sáng tạo với đồ ăn thừa. Rau hôm qua có thể nấu thành món súp tuyệt vời, còn bánh mì cũ có thể thành món ăn vặt giòn rụm. Ngay cả vỏ trái cây cũng có thể dùng cho khu vườn của bạn. Nếu bạn có mẹo riêng, hãy để lại lời nhắn trên trang của chúng tôi. Hẹn gặp lại tuần sau, và chúc bạn nấu ăn vui vẻ!",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈɡroʊsəriz/",
+    "m": "thực phẩm, đồ đi chợ"
+   },
+   {
+    "p": "v",
+    "i": "/stɪk/",
+    "m": "bám sát, làm đúng theo"
+   },
+   {
+    "p": "n",
+    "i": "/kənˈteɪnər/",
+    "m": "hộp đựng"
+   },
+   {
+    "p": "n",
+    "i": "/ˈlɛtəs/",
+    "m": "rau xà lách"
+   },
+   {
+    "p": "n",
+    "i": "/ˈlɛfˌtoʊvərz/",
+    "m": "đồ ăn thừa"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈkrʌntʃi/",
+    "m": "giòn rụm"
+   }
+  ]
+ },
+ {
+  "title": "Welcome to the Street Food Festival",
+  "vi": "Thông báo lễ hội ẩm thực đường phố",
+  "type": "announce",
+  "text": "Attention, please. This is an announcement from the organizers of the Hanoi Street Food Festival. The festival opens tomorrow morning at nine in Thong Nhat Park and runs until Sunday evening. More than eighty [stalls] will be serving dishes from every part of the country, from Hue beef noodles to sweet [desserts] from the Mekong Delta. Visitors can try free [samples] at the information tent near the main gate. On Saturday afternoon, there will be a cooking [competition] for young chefs, and the winner will receive a set of professional [knives]. Please remember that the park is a no-plastic area. Bring your own bottle, and you can [fill] it up for free at our water stations. Tickets cost thirty thousand dong and are [available] at the entrance. Enjoy the festival!",
+  "tr": "Xin mọi người chú ý. Đây là thông báo từ ban tổ chức Lễ hội Ẩm thực Đường phố Hà Nội. Lễ hội khai mạc lúc chín giờ sáng mai tại công viên Thống Nhất và kéo dài đến tối Chủ nhật. Hơn tám mươi gian hàng sẽ phục vụ các món ăn từ mọi miền đất nước, từ bún bò Huế đến các món tráng miệng ngọt ngào của đồng bằng sông Cửu Long. Du khách có thể nếm thử miễn phí tại lều thông tin gần cổng chính. Chiều thứ Bảy sẽ có một cuộc thi nấu ăn dành cho các đầu bếp trẻ, và người thắng cuộc sẽ nhận được một bộ dao chuyên nghiệp. Xin lưu ý công viên là khu vực không đồ nhựa. Hãy mang theo chai nước riêng, và bạn có thể đổ đầy miễn phí tại các trạm nước của chúng tôi. Vé có giá ba mươi nghìn đồng và được bán tại lối vào. Chúc mọi người vui vẻ tại lễ hội!",
+  "g": [
+   {
+    "p": "n",
+    "i": "/stɔlz/",
+    "m": "gian hàng, quầy"
+   },
+   {
+    "p": "n",
+    "i": "/dɪˈzɜrts/",
+    "m": "món tráng miệng"
+   },
+   {
+    "p": "n",
+    "i": "/ˈsæmpəlz/",
+    "m": "phần nếm thử"
+   },
+   {
+    "p": "n",
+    "i": "/ˌkɑmpəˈtɪʃən/",
+    "m": "cuộc thi"
+   },
+   {
+    "p": "n",
+    "i": "/naɪvz/",
+    "m": "những con dao"
+   },
+   {
+    "p": "v",
+    "i": "/fɪl/",
+    "m": "đổ đầy"
+   },
+   {
+    "p": "adj",
+    "i": "/əˈveɪləbəl/",
+    "m": "có sẵn, được bán"
+   }
+  ]
+ },
+ {
+  "title": "Planning a Dinner Party",
+  "vi": "Lên thực đơn cho bữa tiệc tối",
+  "type": "conversation",
+  "sp": [
+   {
+    "n": "Sarah",
+    "g": "f"
+   },
+   {
+    "n": "Minh",
+    "g": "m"
+   }
+  ],
+  "text": "A: Minh, our guests arrive at seven. Have we decided on the menu yet? B: Almost. I thought we could start with a fresh salad with [cucumber] and herbs. A: Lovely. But remember, Tuan is [allergic] to peanuts, so no peanut sauce. B: Good point. I'll make a lime [dressing] instead. For the main course, how about [steamed] fish with ginger? A: Perfect. It's healthy and not too [oily]. Should we cook some rice as well? B: Definitely. And let's buy a [bunch] of flowers for the table. A: Nice idea. What about dessert? B: I'll make a mango [pudding] this afternoon. It needs four hours in the fridge. A: Great. I'll go to the market now and get everything on the list.",
+  "tr": "A: Minh ơi, khách đến lúc bảy giờ đấy. Chúng mình đã chốt thực đơn chưa? B: Gần xong rồi. Tớ nghĩ mình có thể bắt đầu bằng món salad tươi với dưa chuột và rau thơm. A: Tuyệt. Nhưng nhớ là Tuấn bị dị ứng lạc, nên không dùng nước sốt lạc nhé. B: Đúng rồi. Thay vào đó tớ sẽ làm nước trộn chanh. Món chính thì cá hấp gừng được không? A: Hoàn hảo. Vừa tốt cho sức khỏe vừa không quá nhiều dầu mỡ. Mình có nên nấu thêm cơm không? B: Chắc chắn rồi. Và mình mua một bó hoa để bàn nhé. A: Ý hay đấy. Còn món tráng miệng thì sao? B: Chiều nay tớ sẽ làm bánh pudding xoài. Nó cần để trong tủ lạnh bốn tiếng. A: Tuyệt. Tớ sẽ đi chợ ngay bây giờ và mua mọi thứ trong danh sách.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈkjuˌkʌmbər/",
+    "m": "dưa chuột"
+   },
+   {
+    "p": "adj",
+    "i": "/əˈlɜrdʒɪk/",
+    "m": "bị dị ứng"
+   },
+   {
+    "p": "n",
+    "i": "/ˈdrɛsɪŋ/",
+    "m": "nước sốt trộn salad"
+   },
+   {
+    "p": "adj",
+    "i": "/stimd/",
+    "m": "được hấp"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈɔɪli/",
+    "m": "nhiều dầu mỡ"
+   },
+   {
+    "p": "n",
+    "i": "/bʌntʃ/",
+    "m": "bó, chùm"
+   },
+   {
+    "p": "n",
+    "i": "/ˈpʊdɪŋ/",
+    "m": "bánh pudding"
+   }
+  ]
  }
 ]

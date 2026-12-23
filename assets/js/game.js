@@ -38,6 +38,7 @@
     '<section id="panel" class="panel hidden"></section>' +
     '<div id="cards" class="cards"></div>' +
     '<div id="cardsOk" class="cards ok"></div>' +
+    '<div id="fishCards" class="fishcards"></div>' +
     '<div id="dock" class="dock">' +
       '<button class="dbtn" id="bHint" title="Gợi ý (Tab)" aria-label="Gợi ý">💡</button>' +
       '<input id="typer" type="text" autocomplete="off" autocorrect="off" autocapitalize="none" spellcheck="false" enterkeyhint="send" aria-label="Ô gõ chữ">' +
@@ -49,6 +50,7 @@
   var $ = function (s) { return document.querySelector(s); };
   var elScore = $('#score'), elTotal = $('#total'), elProg = $('#prog'), elTimer = $('#timer'), elCombo = $('#combo');
   var elPanel = $('#panel'), elCards = $('#cards'), elCardsOk = $('#cardsOk'), elDock = $('#dock'), typer = $('#typer');
+  var elFishCards = $('#fishCards');
   var elOverlay = $('#overlay'), elToast = $('#toast'), bSound = $('#bSound'), bPause = $('#bPause'), bHint = $('#bHint'), bFire = $('#bFire');
 
   /* =====================================================================
@@ -346,12 +348,13 @@
   function cardHTML(it, opts) {
     opts = opts || {};
     return '<div class="c-top"><b class="c-w">' + U.esc(it.w) + '</b><span class="c-ipa">' + U.esc(it.i || '') + '</span>' +
+      (it.lv ? '<span class="c-lv" title="Từ của cấp ' + it.lv.toUpperCase() + '">' + it.lv.toUpperCase() + '</span>' : '') +
       '<button class="c-say" data-say="' + U.esc(it.w) + '" title="Nghe phát âm">🔊</button></div>' +
       '<div class="c-mid"><span class="pos" style="background:' + (POS_COLORS[it.p] || '#9fb4c8') + '">' + posName(it.p) + '</span> <span class="c-m">' + U.esc(it.m) + '</span></div>' +
       (it.e ? '<div class="c-ex"><span data-say="' + U.esc(it.e) + '" class="c-sent">' + hiWord(it.e, it.w) + ' <small>🔊</small></span><i>' + U.esc(it.t || '') + '</i></div>' : '') +
       (opts.note ? '<div class="c-note">' + opts.note + '</div>' : '');
   }
-  /* Thẻ từ: bắn trúng -> thẻ xanh bên phải; lỡ mất -> thẻ đỏ bên trái; câu ghép xong -> thẻ vàng bên trái.
+  /* Thẻ từ: bắn trúng -> thẻ xanh ngay chỗ con cá (showFishCard); lỡ mất -> thẻ đỏ bên trái; câu ghép xong -> thẻ vàng bên trái.
      Màn hình hẹp chỉ có chỗ cho một chồng thẻ nên thẻ mới sẽ dọn chồng bên kia. */
   function showCard(it, opts) {
     opts = opts || {};
@@ -364,6 +367,29 @@
     var ttl = opts.ttl || (opts.missed ? 6500 : 5200);
     setTimeout(function () { c.classList.add('out'); setTimeout(function () { if (c.parentNode) c.parentNode.removeChild(c); }, 450); }, ttl);
   }
+  /* Thẻ xanh hiện ngay chỗ con cá vừa bắn trúng (không che lẫn nhau, không lấn xuống ô gõ) — dùng cho Gõ theo từ, Đoán từ ẩn và các bài nghe */
+  function showFishCard(it, f) {
+    var c = U.el('div', 'card ok fc', cardHTML(it));
+    var cw = Math.min(W < 760 ? 280 : 320, W - 16);
+    c.style.width = cw + 'px'; c.style.visibility = 'hidden';
+    elFishCards.appendChild(c);
+    while (elFishCards.children.length > 3) elFishCards.removeChild(elFishCards.firstChild);
+    var ch = c.offsetHeight;
+    var minY = S.top, maxY = Math.max(minY, elDock.getBoundingClientRect().top - 8 - ch);
+    var x = U.clamp(f.x - cw / 2, 8, W - cw - 8);
+    var y0 = U.clamp(f.y - ch / 2, minY, maxY);
+    var others = Array.prototype.filter.call(elFishCards.children, function (o) { return o !== c && !o.classList.contains('out'); })
+      .map(function (o) { return { x: o.offsetLeft, y: o.offsetTop, w: o.offsetWidth, h: o.offsetHeight }; });
+    function free(y) {
+      return !others.some(function (o) { return x < o.x + o.w + 6 && o.x < x + cw + 6 && y < o.y + o.h + 6 && o.y < y + ch + 6; });
+    }
+    var y = y0, tries = [y0, y0 - ch - 10, y0 + ch + 10, minY, maxY];
+    for (var i = 0; i < tries.length; i++) { var t = U.clamp(tries[i], minY, maxY); if (free(t)) { y = t; break; } }
+    c.style.left = x + 'px'; c.style.top = y + 'px';
+    c.style.transformOrigin = U.clamp(f.x - x, 0, cw) + 'px ' + U.clamp(f.y - y, 0, ch) + 'px';
+    c.style.visibility = '';
+    setTimeout(function () { c.classList.add('out'); setTimeout(function () { if (c.parentNode) c.parentNode.removeChild(c); }, 450); }, 4300);
+  }
   function toast(msg, ms) {
     elToast.innerHTML = msg;
     elToast.classList.add('show');
@@ -375,18 +401,39 @@
      Các chế độ chơi
      ===================================================================== */
   function pickItems(items, n) {
-    var arr = U.shuffle(items.slice());
-    arr.sort(function (a, b) { return Progress.known(a.w) - Progress.known(b.w); });
-    return arr.slice(0, n);
+    var take = function (list, k) {
+      var arr = U.shuffle(list.slice());
+      arr.sort(function (a, b) { return Progress.known(a.w) - Progress.known(b.w); });
+      return arr.slice(0, k);
+    };
+    // ±1 cấp: chia lượt theo trọng số — cấp của trang 2 phần, mỗi cấp bên cạnh 1 phần
+    var groups = {};
+    items.forEach(function (it) { (groups[it.lv || ''] = groups[it.lv || ''] || []).push(it); });
+    var keys = Object.keys(groups);
+    if (keys.length < 2 || n >= items.length) return take(items, n);
+    var wt = function (k) { return k === '' ? 2 : 1; }, tot = 0, quota = {}, left = n;
+    keys.forEach(function (k) { tot += wt(k); });
+    keys.forEach(function (k) { quota[k] = Math.min(groups[k].length, Math.round(n * wt(k) / tot)); left -= quota[k]; });
+    var byW = keys.slice().sort(function (a, b) { return wt(b) - wt(a); });
+    for (var ki = 0; left > 0 && ki < n * 4; ki++) { var kk = byW[ki % byW.length]; if (quota[kk] < groups[kk].length) { quota[kk]++; left--; } } // chia đều phần còn thiếu
+    while (left < 0) { var dn = byW.slice().reverse().filter(function (k) { return quota[k] > 0; })[0]; quota[dn]--; left++; }
+    var out = [];
+    keys.forEach(function (k) { out = out.concat(take(groups[k], quota[k])); });
+    return U.shuffle(out);
   }
+  /* ±1 cấp: trang chủ đề đơn có thêm từ của cấp liền dưới/liền trên (trường "lv"); Cài đặt "Đúng cấp" thì bỏ chúng */
+  var POOL = Settings.range === 'exact' ? G.items.filter(function (it) { return !it.lv; }) : G.items;
+  var NB_LV = POOL.reduce(function (o, it) { if (it.lv && o.indexOf(it.lv) < 0) o.push(it.lv); return o; }, []).sort();
+  var RANGE = NB_LV.length ? ' <small>(' + LEVEL.name + ' ±1: có thêm từ ' + NB_LV.map(function (l) { return l.toUpperCase(); }).join(' và ') +
+    ' cùng chủ đề — chọn <b>Đúng cấp</b> ở Cài đặt nếu chỉ muốn từ ' + LEVEL.name + ')</small>' : '';
 
   // "của chủ đề" / "của cấp B1" / "của IELTS tổng hợp" — dùng ở màn Bắt đầu
-  var SCOPE = G.topic === 'mixed' ? 'cấp ' + LEVEL.name : G.topic === 'ielts' ? 'IELTS tổng hợp' : 'chủ đề';
+  var SCOPE = G.topic === 'mixed' ? 'cấp ' + LEVEL.name : CAT.groups[G.topic] ? CAT.topicById(G.topic).name : 'chủ đề';
 
   /* ---------- 1 & 2. Gõ theo từ / Đoán từ ẩn ---------- */
   function VocabMode(recall) {
-    var N = Math.min(Settings.count, G.items.length);
-    var queue = pickItems(G.items, N).map(function (it) { return { it: it, tries: 0 }; });
+    var N = Math.min(Settings.count, POOL.length);
+    var queue = pickItems(POOL, N).map(function (it) { return { it: it, tries: 0 }; });
     var caught = [], missed = [];
     var prefix = '';
     function applyPrefix() {
@@ -402,8 +449,8 @@
       crossTime: function (f) { return recall ? 25 + f.word.length * 0.45 : 13 + f.word.length * 0.55; },
       placeholder: recall ? 'Gõ từ tiếng Anh rồi Enter…' : 'Gõ chữ dưới con cá…',
       roundInfo: function () {
-        return '🎲 Lượt này: <b>' + N + '</b> từ ngẫu nhiên trong <b>' + G.items.length + '</b> từ của ' + SCOPE +
-          (N < G.items.length ? ' <small>(đổi số từ mỗi lượt ở <b>Cài đặt</b> trang chủ — có mục <b>Tất cả</b>)</small>' : '');
+        return '🎲 Lượt này: <b>' + N + '</b> từ ngẫu nhiên trong <b>' + POOL.length + '</b> từ của ' + SCOPE + RANGE +
+          (N < POOL.length ? ' <small>(đổi số từ mỗi lượt ở <b>Cài đặt</b> trang chủ — có mục <b>Tất cả</b>)</small>' : '');
       },
       tips: recall ? [
         'Đọc <b>chữ cái đầu + loại từ + nghĩa</b>, gõ cả từ rồi nhấn <kbd>Enter</kbd>.',
@@ -411,7 +458,7 @@
         'Cá bơi mất thì từ sẽ hiện ra và quay lại sau để bạn ôn.'
       ] : [
         'Gõ chữ cái đầu để <b>khóa mục tiêu</b>, gõ tiếp để bắn từng phát.',
-        'Bắn trúng: hiện <b style="color:var(--green)">nghĩa + phiên âm</b> (thẻ xanh) và đọc to từ. Combo càng dài điểm càng cao.',
+        'Bắn trúng: <b style="color:var(--green)">thẻ xanh</b> hiện nghĩa + phiên âm ngay chỗ con cá và đọc to từ. Combo càng dài điểm càng cao.',
         '<kbd>Esc</kbd>: bỏ mục tiêu · bấm vào cá để chọn mục tiêu khác.'
       ],
       progressText: function () { return caught.length + '/' + N; },
@@ -537,7 +584,7 @@
         catchFish(f, base);
         Progress.word(it.w, true);
         caught.push(it);
-        showCard(it);
+        showFishCard(it, f);
         Speech.speak(it.w);
       },
       onEscape: function (f) {
@@ -580,13 +627,13 @@
   }
 
   function SentenceMode() {
-    var withE = G.items.filter(function (it) { return it.e; });
+    var withE = POOL.filter(function (it) { return it.e; });
     var nS = Settings.count >= 999 ? withE.length : U.clamp(Math.round(Settings.count / 3), 4, 12);
     var list = pickItems(withE, nS).map(function (it) {
       return { it: it, tokens: tokenize(it.e), idx: 0, got: {}, q: {}, mistakes: 0, hinted: false };
     });
     var extra = {};
-    G.items.forEach(function (it) { if (it.e) tokenize(it.e).forEach(function (t) { if (t.clean.length > 1) extra[t.clean.toLowerCase()] = t.clean; }); });
+    POOL.forEach(function (it) { if (it.e) tokenize(it.e).forEach(function (t) { if (t.clean.length > 1) extra[t.clean.toLowerCase()] = t.clean; }); });
     var extraWords = Object.keys(extra).map(function (k) { return extra[k]; });
     var si = 0, between = false, done = [];
 
@@ -725,7 +772,7 @@
       ],
       progressText: function () { return Math.min(si + 1, list.length) + '/' + list.length + ' câu'; },
       roundInfo: function () {
-        return '🎲 Lượt này: <b>' + list.length + '</b> câu ngẫu nhiên trong <b>' + withE.length + '</b> câu của ' + SCOPE +
+        return '🎲 Lượt này: <b>' + list.length + '</b> câu ngẫu nhiên trong <b>' + withE.length + '</b> câu của ' + SCOPE + RANGE +
           (list.length < withE.length ? ' <small>(chọn <b>Tất cả</b> ở Cài đặt để ghép hết)</small>' : '');
       },
       update: runQueue,
@@ -1075,7 +1122,7 @@
         au ? 'Nghe <b>bản ghi âm thật</b> (' + U.esc((P.src && P.src.name) || '') + ') và <b>bắn con cá mang từ của ô trống đang sáng</b>.'
           : 'Nghe ' + (GENRE ? '<b>' + U.esc(GENRE[1].charAt(0).toLowerCase() + GENRE[1].slice(1)) + '</b>' : 'bài') + ' và <b>bắn con cá mang từ của ô trống đang sáng</b>.',
         '🔁 nghe lại câu hiện tại · ▶ nghe cả bài · ' + (au ? 'nghe chậm lại ở nút <b>1×</b> (0,7× – 1×).' : 'đổi tốc độ đọc ở nút <b>1×</b>.'),
-        'Điền đúng sẽ hiện <b style="color:var(--green)">nghĩa của từ</b> (thẻ xanh). Hết bài có danh sách từ kèm nghĩa và bản dịch.',
+        'Điền đúng sẽ hiện <b style="color:var(--green)">nghĩa của từ</b> (thẻ xanh) ngay chỗ con cá. Hết bài có danh sách từ kèm nghĩa và bản dịch.',
         IS_TOUCH ? 'Chạm vào cá để bắn — hoặc gõ từ rồi bấm 🎯.' : 'Có thể gõ từ rồi <kbd>Enter</kbd> thay cho bấm chuột.'
       ],
       progressText: function () { return Math.min(bi, blanks.length) + '/' + blanks.length + ' ô'; },
@@ -1169,7 +1216,7 @@
           if (el) { el.textContent = b.ans; el.classList.add('filled'); el.classList.remove('cur'); }
           var gl = gloss(bi);
           if (gl) {
-            showCard(gl, { ttl: 4800 });
+            showFishCard(gl, f);
             if (el) el.title = gl.m;
           }
           bi++;
@@ -1434,7 +1481,7 @@
     Speech.stop();
     S.fish = []; S.bullets = []; S.parts = []; S.timers = []; S.target = null;
     S.score = 0; S.combo = 0; S.maxCombo = 0; S.right = 0; S.wrong = 0; S.time = 0; S.spawnCD = 0.3; S.finishing = false;
-    elCards.innerHTML = ''; elCardsOk.innerHTML = '';
+    elCards.innerHTML = ''; elCardsOk.innerHTML = ''; elFishCards.innerHTML = '';
     elPanel.className = 'panel hidden'; elPanel.innerHTML = '';
     clearTyper();
     mode = createMode();

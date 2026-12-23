@@ -1,0 +1,129 @@
+[
+ {
+  "title": "Talk: What Babies Can Teach Machines",
+  "vi": "Bài nói: Trẻ sơ sinh có thể dạy gì cho máy móc",
+  "type": "talk",
+  "text": "Think about a baby. Nobody gives her labeled examples or a list of rules, yet before her first birthday she seems to expect that unsupported objects fall. She learns this mostly through [observation], watching the world and noticing what happens next. Most machine learning systems are very different. They need huge numbers of examples that people have [annotated] by hand, which is slow and expensive. That's why many researchers are excited about [self-supervised] learning. Instead of relying on human labels, the system creates its own exercises from raw data. For example, it hides part of an image or a video clip and tries to [predict] the missing piece. To do that well, it has to build an internal [representation] of how the world works. The hope is that machines could one day gain a kind of common sense, the [intuitive] grasp of gravity, objects and cause and effect that every toddler has. We aren't there yet, but the idea has already changed how machines learn.",
+  "tr": "Hãy nghĩ về một em bé. Không ai đưa cho bé những ví dụ đã gán nhãn hay một danh sách quy tắc, vậy mà trước sinh nhật đầu tiên, bé dường như đã biết rằng đồ vật không có gì đỡ thì sẽ rơi. Bé học điều này chủ yếu qua quan sát, ngắm nhìn thế giới và để ý điều gì xảy ra tiếp theo. Phần lớn các hệ thống học máy thì rất khác. Chúng cần một số lượng khổng lồ các ví dụ mà con người đã chú thích bằng tay, vừa chậm vừa tốn kém. Đó là lý do nhiều nhà nghiên cứu hào hứng với học tự giám sát. Thay vì dựa vào nhãn do con người gán, hệ thống tự tạo ra bài tập cho mình từ dữ liệu thô. Ví dụ, nó che đi một phần bức ảnh hay đoạn video rồi cố dự đoán phần bị thiếu. Để làm tốt việc đó, nó phải xây dựng một biểu diễn bên trong về cách thế giới vận hành. Người ta hy vọng một ngày nào đó máy móc có thể có được một dạng hiểu biết thông thường, tức sự nắm bắt trực giác về trọng lực, đồ vật và quan hệ nhân quả mà đứa trẻ mới biết đi nào cũng có. Chúng ta chưa đến được đó, nhưng ý tưởng này đã thay đổi cách máy móc học.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˌɑbzərˈveɪʃən/",
+    "m": "sự quan sát"
+   },
+   {
+    "p": "v",
+    "i": "/ˈænəˌteɪtɪd/",
+    "m": "chú thích, gán nhãn"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌsɛlfˈsupərˌvaɪzd/",
+    "m": "tự giám sát"
+   },
+   {
+    "p": "v",
+    "i": "/prɪˈdɪkt/",
+    "m": "dự đoán"
+   },
+   {
+    "p": "n",
+    "i": "/ˌrɛprəzɛnˈteɪʃən/",
+    "m": "biểu diễn (dữ liệu)"
+   },
+   {
+    "p": "adj",
+    "i": "/ɪnˈtuətɪv/",
+    "m": "trực giác"
+   }
+  ]
+ },
+ {
+  "title": "Podcast: Does AI Need a Model of the World?",
+  "vi": "Podcast: AI có cần một mô hình về thế giới không?",
+  "type": "podcast",
+  "text": "Hi, and welcome to Future Minds. Today's question sounds simple. Does an AI system need to understand the world, or is it enough to be good with words? Chatbots can write poems and pass exams, yet no robot can clear a dinner table as easily as a ten-year-old. One explanation is that language is a fairly [compact] way of describing things, while the physical world is messy, continuous and full of [uncertainty]. A growing group of researchers believes that machines need a world model, an internal [simulation] that lets a system imagine what will happen if it takes a certain action. With one, a robot could [anticipate] that pushing a glass near the edge might make it fall, and choose a safer move. In other words, it could [plan] ahead instead of just reacting. Others argue that bigger language models will eventually pick up this knowledge on their own. It's one of the liveliest [debates] in AI right now, and we'll hear both sides after the break.",
+  "tr": "Xin chào và chào mừng các bạn đến với Future Minds. Câu hỏi hôm nay nghe có vẻ đơn giản. Một hệ thống AI có cần hiểu thế giới không, hay chỉ cần giỏi ngôn từ là đủ? Chatbot có thể làm thơ và vượt qua các kỳ thi, vậy mà chưa robot nào dọn bàn ăn dễ dàng như một đứa trẻ mười tuổi. Một cách giải thích là ngôn ngữ là cách mô tả sự vật khá cô đọng, trong khi thế giới vật chất thì lộn xộn, liên tục và đầy sự bất định. Ngày càng nhiều nhà nghiên cứu tin rằng máy móc cần một mô hình thế giới, tức một sự mô phỏng bên trong cho phép hệ thống hình dung điều gì sẽ xảy ra nếu nó thực hiện một hành động nhất định. Có mô hình ấy, robot có thể lường trước rằng đẩy một chiếc cốc sát mép bàn có thể khiến nó rơi, và chọn một động tác an toàn hơn. Nói cách khác, nó có thể lên kế hoạch trước thay vì chỉ phản ứng. Những người khác lại cho rằng các mô hình ngôn ngữ lớn hơn rồi sẽ tự học được kiến thức này. Đây là một trong những cuộc tranh luận sôi nổi nhất về AI hiện nay, và chúng ta sẽ nghe cả hai phía sau giờ nghỉ.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/kəmˈpækt/",
+    "m": "cô đọng, gọn"
+   },
+   {
+    "p": "n",
+    "i": "/ʌnˈsɜrtənti/",
+    "m": "sự bất định"
+   },
+   {
+    "p": "n",
+    "i": "/ˌsɪmjəˈleɪʃən/",
+    "m": "sự mô phỏng"
+   },
+   {
+    "p": "v",
+    "i": "/ænˈtɪsəˌpeɪt/",
+    "m": "lường trước"
+   },
+   {
+    "p": "v",
+    "i": "/plæn/",
+    "m": "lên kế hoạch"
+   },
+   {
+    "p": "n",
+    "i": "/dəˈbeɪts/",
+    "m": "cuộc tranh luận"
+   }
+  ]
+ },
+ {
+  "title": "Teaching Robots to Learn by Watching",
+  "vi": "Dạy robot học bằng cách quan sát",
+  "type": "interview",
+  "sp": [
+   {
+    "n": "Host",
+    "g": "m"
+   },
+   {
+    "n": "Sofia",
+    "g": "f"
+   }
+  ],
+  "text": "A: My guest today is Sofia, who builds robots that learn household tasks. Sofia, why is this so hard? B: The real world is far less predictable than a game. Things slip, the light changes, and every kitchen is different. A: Can't you just program every movement? B: People tried that for decades. It works on a factory line, but it breaks the moment something [unexpected] happens. So now we let robots learn through [interaction] with the world. A: By trial and error? B: Partly, but real trial and error is slow. So we train in a [simulator] first, a virtual kitchen where mistakes cost nothing. A: Does that transfer to a real kitchen? B: Not perfectly. We also let robots watch thousands of hours of video of people cooking and tidying. From that they pick up [physical] common sense, like how a cup is usually held. A: So the robot builds its own picture of the world? B: Exactly, an internal model it can use to [predict] what its actions will do. Researchers call this [embodied] intelligence.",
+  "tr": "A: Khách mời hôm nay của tôi là Sofia, người chế tạo robot biết học các việc nhà. Sofia, tại sao việc này lại khó đến vậy? B: Thế giới thực khó đoán hơn nhiều so với một trò chơi. Đồ vật trơn trượt, ánh sáng thay đổi, và mỗi căn bếp lại khác nhau. A: Chị không thể lập trình sẵn mọi cử động sao? B: Người ta đã thử cách đó hàng chục năm. Nó hiệu quả trên dây chuyền nhà máy, nhưng hỏng ngay khi có điều gì bất ngờ xảy ra. Vì vậy giờ đây chúng tôi để robot học qua tương tác với thế giới. A: Bằng cách thử và sai à? B: Một phần, nhưng thử và sai ngoài đời thật thì chậm lắm. Nên chúng tôi huấn luyện trong một trình mô phỏng trước, một căn bếp ảo nơi sai lầm chẳng tốn kém gì. A: Điều đó có áp dụng được vào căn bếp thật không? B: Không hoàn hảo. Chúng tôi còn cho robot xem hàng nghìn giờ video người ta nấu ăn và dọn dẹp. Từ đó chúng học được hiểu biết thông thường về vật lý, như cách người ta thường cầm một chiếc cốc. A: Vậy robot tự xây dựng bức tranh riêng về thế giới? B: Chính xác, một mô hình bên trong mà nó có thể dùng để dự đoán hành động của mình sẽ dẫn đến điều gì. Các nhà nghiên cứu gọi đây là trí tuệ hiện thân.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˌʌnɪkˈspɛktɪd/",
+    "m": "bất ngờ"
+   },
+   {
+    "p": "n",
+    "i": "/ˌɪntərˈækʃən/",
+    "m": "sự tương tác"
+   },
+   {
+    "p": "n",
+    "i": "/ˈsɪmjəˌleɪtər/",
+    "m": "trình mô phỏng"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈfɪzɪkəl/",
+    "m": "thuộc về vật lý"
+   },
+   {
+    "p": "v",
+    "i": "/prɪˈdɪkt/",
+    "m": "dự đoán"
+   },
+   {
+    "p": "adj",
+    "i": "/ɛmˈbɑdid/",
+    "m": "hiện thân (có cơ thể vật lý)"
+   }
+  ]
+ }
+]

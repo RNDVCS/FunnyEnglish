@@ -228,5 +228,152 @@
     "m": "bàn bạc"
    }
   ]
+ },
+ {
+  "title": "Quick Fix Home Services",
+  "vi": "Quảng cáo dịch vụ sửa chữa nhà cửa",
+  "type": "ad",
+  "text": "Is your kitchen [tap] dripping all night? Has a light [bulb] gone out somewhere you can't reach? Don't climb up a shaky [ladder] and risk an accident. Call Quick Fix Home Services! Our friendly team can repair leaking [pipes], put up shelves, mend broken fences and check your [electrical] equipment safely. We also clean and service air conditioners and water heaters before the hot season begins. We work seven days a week, and we always leave your home clean and [tidy]. [Elderly] customers get fifteen percent off every job. Book online today or call us on zero nine one two, three four five, six seven eight. Quick Fix. We fix it, so you don't have to.",
+  "tr": "Vòi nước trong bếp nhà bạn nhỏ giọt suốt đêm? Một bóng đèn đã cháy ở chỗ bạn không với tới? Đừng trèo lên một chiếc thang lung lay và liều gặp tai nạn. Hãy gọi Dịch vụ Sửa nhà Quick Fix! Đội ngũ thân thiện của chúng tôi có thể sửa đường ống bị rò rỉ, lắp kệ, sửa hàng rào bị hỏng và kiểm tra thiết bị điện của bạn một cách an toàn. Chúng tôi còn vệ sinh và bảo dưỡng máy lạnh và bình nóng lạnh trước khi mùa nóng bắt đầu. Chúng tôi làm việc bảy ngày một tuần và luôn để lại ngôi nhà của bạn sạch sẽ, gọn gàng. Khách hàng cao tuổi được giảm mười lăm phần trăm cho mọi công việc. Hãy đặt lịch trực tuyến ngay hôm nay hoặc gọi cho chúng tôi theo số không chín một hai, ba bốn năm, sáu bảy tám. Quick Fix. Chúng tôi sửa, để bạn không phải bận tâm.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/tæp/",
+    "m": "vòi nước"
+   },
+   {
+    "p": "n",
+    "i": "/bʌlb/",
+    "m": "bóng đèn"
+   },
+   {
+    "p": "n",
+    "i": "/ˈlædər/",
+    "m": "cái thang"
+   },
+   {
+    "p": "n",
+    "i": "/paɪps/",
+    "m": "đường ống"
+   },
+   {
+    "p": "adj",
+    "i": "/ɪˈlɛktrɪkəl/",
+    "m": "thuộc về điện"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈtaɪdi/",
+    "m": "gọn gàng"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈɛldərli/",
+    "m": "cao tuổi"
+   }
+  ]
+ },
+ {
+  "title": "Goodbye to Our Old House",
+  "vi": "Tạm biệt ngôi nhà cũ",
+  "type": "story",
+  "text": "After twenty-two years, my parents finally decided to sell our old house in Nam Dinh and move into a small apartment near my sister. Last month, I went home to help them [pack]. We filled more than sixty [cardboard] boxes in a single week. The hardest part was the [cellar], which nobody had cleaned since I was a child. Down there, under a [pile] of old newspapers, I found my first bicycle and a box of my school drawings. We couldn't take everything, so we gave most of the [furniture] to our neighbors. On the last evening, we sat on the floor of the empty living room and ate noodles together. It felt strange, but also warm. My father looked around and said that a house is only [bricks] and walls. The [memories], he said, would come with us.",
+  "tr": "Sau hai mươi hai năm, bố mẹ tôi cuối cùng đã quyết định bán ngôi nhà cũ ở Nam Định và chuyển đến một căn hộ nhỏ gần nhà chị gái tôi. Tháng trước, tôi về nhà để giúp bố mẹ đóng gói đồ đạc. Chỉ trong một tuần, chúng tôi đã đóng đầy hơn sáu mươi thùng các-tông. Khó nhất là căn hầm, nơi chưa ai dọn dẹp từ khi tôi còn nhỏ. Dưới đó, bên dưới một chồng báo cũ, tôi tìm thấy chiếc xe đạp đầu tiên của mình và một hộp tranh tôi vẽ hồi đi học. Chúng tôi không thể mang theo mọi thứ, nên đã tặng phần lớn đồ đạc cho hàng xóm. Vào buổi tối cuối cùng, chúng tôi ngồi trên sàn phòng khách trống trơn và cùng nhau ăn mì. Cảm giác thật lạ, nhưng cũng thật ấm áp. Bố tôi nhìn quanh và nói rằng một ngôi nhà chỉ là gạch và tường. Còn những kỷ niệm, bố nói, sẽ đi cùng chúng tôi.",
+  "g": [
+   {
+    "p": "v",
+    "i": "/pæk/",
+    "m": "đóng gói đồ đạc"
+   },
+   {
+    "p": "n",
+    "i": "/ˈkɑrdˌbɔrd/",
+    "m": "bìa các-tông"
+   },
+   {
+    "p": "n",
+    "i": "/ˈsɛlər/",
+    "m": "tầng hầm"
+   },
+   {
+    "p": "n",
+    "i": "/paɪl/",
+    "m": "chồng, đống"
+   },
+   {
+    "p": "n",
+    "i": "/ˈfɜrnɪtʃər/",
+    "m": "đồ đạc trong nhà"
+   },
+   {
+    "p": "n",
+    "i": "/brɪks/",
+    "m": "gạch"
+   },
+   {
+    "p": "n",
+    "i": "/ˈmɛməriz/",
+    "m": "kỷ niệm"
+   }
+  ]
+ },
+ {
+  "title": "Instructions for the Babysitter",
+  "vi": "Dặn dò người trông trẻ",
+  "type": "conversation",
+  "sp": [
+   {
+    "n": "Hanh",
+    "g": "f"
+   },
+   {
+    "n": "Ben",
+    "g": "m"
+   }
+  ],
+  "text": "A: Thanks for coming, Ben. The kids are watching cartoons in the living room. Let me quickly show you around. B: Sure. Is there anything special I should know? A: Their dinner is in the fridge. Just heat it in the [microwave] for two minutes. And there's ice cream in the [freezer] if they finish their vegetables. B: Great. What time do they go to bed? A: Eight o'clock. Don't let them [persuade] you to let them stay up later! B: I'll try. My little [niece] is exactly the same. She always wants five more minutes. A: Ha, I know the feeling. Oh, the [heater] in their bedroom makes a strange noise, but it's perfectly [safe]. B: Okay. Should I [lock] the back door? A: Yes, please. We'll be back around eleven. My number is next to the [kettle] if you need anything.",
+  "tr": "A: Cảm ơn em đã đến, Ben. Bọn trẻ đang xem phim hoạt hình trong phòng khách. Để chị dẫn em đi xem qua nhà nhé. B: Vâng. Có điều gì đặc biệt em cần biết không ạ? A: Bữa tối của chúng ở trong tủ lạnh. Em chỉ cần hâm trong lò vi sóng hai phút. Còn có kem trong ngăn đá nếu chúng ăn hết rau. B: Tuyệt ạ. Mấy giờ thì các bé đi ngủ ạ? A: Tám giờ. Đừng để chúng thuyết phục em cho thức khuya hơn đấy! B: Em sẽ cố ạ. Cháu gái nhỏ của em cũng y hệt vậy. Lúc nào cũng đòi thêm năm phút nữa. A: Ha, chị hiểu cảm giác đó mà. À, cái máy sưởi trong phòng ngủ của chúng kêu hơi lạ, nhưng hoàn toàn an toàn. B: Vâng. Em có nên khóa cửa sau không ạ? A: Có, em khóa giúp chị. Khoảng mười một giờ bọn chị sẽ về. Số điện thoại của chị để cạnh ấm đun nước nếu em cần gì nhé.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈmaɪkroʊˌweɪv/",
+    "m": "lò vi sóng"
+   },
+   {
+    "p": "n",
+    "i": "/ˈfrizər/",
+    "m": "ngăn đá, tủ đông"
+   },
+   {
+    "p": "v",
+    "i": "/pərˈsweɪd/",
+    "m": "thuyết phục"
+   },
+   {
+    "p": "n",
+    "i": "/nis/",
+    "m": "cháu gái"
+   },
+   {
+    "p": "n",
+    "i": "/ˈhitər/",
+    "m": "máy sưởi"
+   },
+   {
+    "p": "adj",
+    "i": "/seɪf/",
+    "m": "an toàn"
+   },
+   {
+    "p": "v",
+    "i": "/lɑk/",
+    "m": "khóa"
+   },
+   {
+    "p": "n",
+    "i": "/ˈkɛtəl/",
+    "m": "ấm đun nước"
+   }
+  ]
  }
 ]

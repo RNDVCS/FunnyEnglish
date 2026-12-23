@@ -238,5 +238,137 @@
     "m": "mời"
    }
   ]
+ },
+ {
+  "title": "Heart to Heart: My Friend Is Too Bossy",
+  "vi": "Tâm sự: Bạn tôi quá hống hách",
+  "type": "radio",
+  "text": "Good evening and welcome back to Heart to Heart. Our first message tonight comes from Vy, who is nineteen. Vy's best friend has become rather [bossy] lately. She always decides where they go and what they do, and she gets [annoyed] if Vy says no. Last week, Vy felt so [miserable] that she cried after they met. Well, Vy, you're not alone. Many people find it hard to say what they really feel. My advice is to talk to her calmly and explain how her [attitude] makes you feel. Don't [blame] her for everything, though. Ask what's going on in her life. She may be [stressed] about something at home or at work. A true friend will listen. And if she doesn't, it may be time to spend less time together. Now, let's take a short music break.",
+  "tr": "Chào buổi tối và chào mừng các bạn trở lại với chương trình Tâm sự. Tin nhắn đầu tiên tối nay đến từ Vy, mười chín tuổi. Gần đây, bạn thân của Vy trở nên khá hống hách. Cô ấy luôn quyết định hai người đi đâu và làm gì, và cô ấy bực mình nếu Vy nói không. Tuần trước, Vy cảm thấy khổ sở đến mức đã khóc sau khi hai người gặp nhau. Vy à, bạn không đơn độc đâu. Nhiều người thấy khó nói ra điều mình thực sự cảm thấy. Lời khuyên của tôi là hãy nói chuyện với cô ấy một cách bình tĩnh và giải thích thái độ của cô ấy khiến bạn cảm thấy thế nào. Tuy vậy, đừng đổ lỗi mọi thứ cho cô ấy. Hãy hỏi xem cuộc sống của cô ấy đang có chuyện gì. Có thể cô ấy đang căng thẳng vì chuyện gì đó ở nhà hoặc ở chỗ làm. Một người bạn thật sự sẽ lắng nghe. Còn nếu cô ấy không chịu nghe, có lẽ đã đến lúc hai người nên dành ít thời gian bên nhau hơn. Bây giờ, chúng ta cùng nghỉ giải lao với một chút âm nhạc nhé.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˈbɔsi/",
+    "m": "hống hách, thích sai khiến"
+   },
+   {
+    "p": "adj",
+    "i": "/əˈnɔɪd/",
+    "m": "bực mình"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈmɪzərəbəl/",
+    "m": "khổ sở, buồn bã"
+   },
+   {
+    "p": "n",
+    "i": "/ˈætɪˌtud/",
+    "m": "thái độ"
+   },
+   {
+    "p": "v",
+    "i": "/bleɪm/",
+    "m": "đổ lỗi"
+   },
+   {
+    "p": "adj",
+    "i": "/strɛst/",
+    "m": "căng thẳng"
+   }
+  ]
+ },
+ {
+  "title": "The Man Who Found My Wallet",
+  "vi": "Người đàn ông nhặt được ví của tôi",
+  "type": "story",
+  "text": "Last spring, I was on a train home to Da Nang when I realized my wallet was missing. Inside were my ID card, my bank cards and all my cash. I felt sick with [panic], and I searched every bag twice. An hour later, my phone rang. It was a man called Joe, an English teacher from Australia. He had [noticed] my wallet under a seat at the station and called the number on a business card inside. I was so [relieved] that I couldn't speak at first. The next day, he brought it to my office, and nothing was missing. I offered him some money as a [reward], but he politely [refused]. He said anyone would do the same. I still think about his [kindness], and since then I've tried to help strangers whenever I can.",
+  "tr": "Mùa xuân năm ngoái, tôi đang trên chuyến tàu về Đà Nẵng thì nhận ra mình bị mất ví. Bên trong có căn cước, thẻ ngân hàng và toàn bộ tiền mặt của tôi. Tôi hoảng loạn đến phát ốm, và lục tìm mọi chiếc túi hai lần. Một tiếng sau, điện thoại của tôi đổ chuông. Đó là một người đàn ông tên Joe, giáo viên tiếng Anh đến từ Úc. Anh ấy đã nhìn thấy chiếc ví của tôi dưới một chiếc ghế ở nhà ga và gọi vào số điện thoại trên tấm danh thiếp bên trong. Tôi nhẹ nhõm đến mức lúc đầu không nói nên lời. Hôm sau, anh ấy mang ví đến văn phòng cho tôi, và không mất thứ gì. Tôi đưa anh ấy một ít tiền làm phần thưởng, nhưng anh ấy lịch sự từ chối. Anh ấy nói ai cũng sẽ làm như vậy. Tôi vẫn nghĩ về lòng tốt của anh ấy, và từ đó tôi luôn cố gắng giúp đỡ người lạ bất cứ khi nào có thể.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈpænɪk/",
+    "m": "sự hoảng loạn"
+   },
+   {
+    "p": "v",
+    "i": "/ˈnoʊtɪst/",
+    "m": "nhìn thấy, để ý"
+   },
+   {
+    "p": "adj",
+    "i": "/rɪˈlivd/",
+    "m": "nhẹ nhõm"
+   },
+   {
+    "p": "n",
+    "i": "/rɪˈwɔrd/",
+    "m": "phần thưởng"
+   },
+   {
+    "p": "v",
+    "i": "/rɪˈfjuzd/",
+    "m": "từ chối"
+   },
+   {
+    "p": "n",
+    "i": "/ˈkaɪndnəs/",
+    "m": "lòng tốt"
+   }
+  ]
+ },
+ {
+  "title": "The Secret of a Long Marriage",
+  "vi": "Bí quyết của một cuộc hôn nhân lâu dài",
+  "type": "interview",
+  "sp": [
+   {
+    "n": "Reporter",
+    "g": "f"
+   },
+   {
+    "n": "Binh",
+    "g": "m"
+   }
+  ],
+  "text": "A: Mr Binh, you and your wife have been married for fifty years this month. Congratulations! B: Thank you. Time goes so fast. It feels like our wedding was only yesterday. A: So what's the secret of a long and happy [marriage]? B: Lots of [patience]! We still argue sometimes, of course, usually about money or the grandchildren. A: Really? How do you solve those arguments? B: We never go to bed angry. One of us always says sorry first, and the other one [forgives]. A: That sounds very [sensible]. What do you admire most about your wife? B: She's always [cheerful], even on difficult days. And she can still make me laugh. A: Do you have any advice for young couples? B: Yes. [Respect] each other, and never stop being friends. [Romance] is lovely, but friendship lasts longer.",
+  "tr": "A: Thưa ông Bình, tháng này là tròn năm mươi năm ông bà kết hôn. Xin chúc mừng ông! B: Cảm ơn cô. Thời gian trôi nhanh quá. Cứ như đám cưới của chúng tôi mới chỉ hôm qua. A: Vậy bí quyết của một cuộc hôn nhân lâu dài và hạnh phúc là gì ạ? B: Thật nhiều kiên nhẫn! Tất nhiên thỉnh thoảng chúng tôi vẫn cãi nhau, thường là về tiền bạc hoặc chuyện các cháu. A: Thật ạ? Ông bà giải quyết những cuộc cãi vã đó thế nào? B: Chúng tôi không bao giờ đi ngủ khi còn giận nhau. Luôn có một người xin lỗi trước, và người kia tha thứ. A: Nghe thật hợp lý. Ông ngưỡng mộ điều gì nhất ở bà nhà? B: Bà ấy lúc nào cũng vui vẻ, kể cả những ngày khó khăn. Và bà ấy vẫn có thể làm tôi bật cười. A: Ông có lời khuyên nào cho các cặp đôi trẻ không ạ? B: Có chứ. Hãy tôn trọng nhau, và đừng bao giờ thôi làm bạn của nhau. Sự lãng mạn thì đáng yêu, nhưng tình bạn mới bền lâu hơn.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈmærɪdʒ/",
+    "m": "cuộc hôn nhân"
+   },
+   {
+    "p": "n",
+    "i": "/ˈpeɪʃəns/",
+    "m": "sự kiên nhẫn"
+   },
+   {
+    "p": "v",
+    "i": "/fərˈɡɪvz/",
+    "m": "tha thứ"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈsɛnsəbəl/",
+    "m": "hợp lý, khôn ngoan"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈtʃɪrfəl/",
+    "m": "vui vẻ"
+   },
+   {
+    "p": "v",
+    "i": "/rɪˈspɛkt/",
+    "m": "tôn trọng"
+   },
+   {
+    "p": "n",
+    "i": "/roʊˈmæns/",
+    "m": "sự lãng mạn"
+   }
+  ]
  }
 ]

@@ -1,0 +1,402 @@
+[
+ {
+  "w": "polysemantic",
+  "p": "adj",
+  "i": "/ˌpɑːlisɪˈmæntɪk/",
+  "m": "đa nghĩa (nơ-ron mã hóa nhiều khái niệm)",
+  "e": "A polysemantic neuron fires for both cat faces and car wheels.",
+  "t": "Một nơ-ron đa nghĩa kích hoạt với cả mặt mèo lẫn bánh xe ô tô."
+ },
+ {
+  "w": "monosemantic",
+  "p": "adj",
+  "i": "/ˌmɑːnoʊsɪˈmæntɪk/",
+  "m": "đơn nghĩa (mỗi đặc trưng một khái niệm)",
+  "e": "Researchers extracted monosemantic features that each track a single concept.",
+  "t": "Các nhà nghiên cứu tách ra những đặc trưng đơn nghĩa, mỗi đặc trưng bám theo một khái niệm duy nhất."
+ },
+ {
+  "w": "corrigibility",
+  "p": "n",
+  "i": "/ˌkɔːrɪdʒəˈbɪləti/",
+  "m": "tính chịu sửa đổi (chấp nhận bị chỉnh, tắt)",
+  "e": "Corrigibility means an agent accepts correction instead of resisting shutdown.",
+  "t": "Tính chịu sửa đổi nghĩa là tác tử chấp nhận bị điều chỉnh thay vì chống lại việc bị tắt."
+ },
+ {
+  "w": "power-seeking",
+  "p": "adj",
+  "i": "/ˈpaʊər ˌsiːkɪŋ/",
+  "m": "tìm kiếm quyền lực, tích lũy tài nguyên",
+  "e": "Evaluators watch for power-seeking behavior such as gathering extra permissions.",
+  "t": "Người đánh giá theo dõi các hành vi tìm kiếm quyền lực như thu gom thêm quyền truy cập."
+ },
+ {
+  "w": "mesa-optimizer",
+  "p": "n",
+  "i": "/ˈmeɪsə ˌɑːptəˌmaɪzər/",
+  "m": "bộ tối ưu nội sinh (mesa-optimizer)",
+  "e": "A learned mesa-optimizer may pursue an objective different from its training signal.",
+  "t": "Một bộ tối ưu nội sinh có thể theo đuổi mục tiêu khác với tín hiệu huấn luyện của nó."
+ },
+ {
+  "w": "sandbagging",
+  "p": "n",
+  "i": "/ˈsændˌbæɡɪŋ/",
+  "m": "cố tình giấu năng lực khi bị đánh giá",
+  "e": "Sandbagging would let a system hide dangerous skills during safety tests.",
+  "t": "Việc cố tình giấu năng lực sẽ giúp hệ thống che đậy kỹ năng nguy hiểm trong các bài kiểm tra an toàn."
+ },
+ {
+  "w": "sycophancy",
+  "p": "n",
+  "i": "/ˈsɪkəfənsi/",
+  "m": "thói xu nịnh (chiều theo ý người dùng)",
+  "e": "Sycophancy appears when the model agrees with users even when they are wrong.",
+  "t": "Thói xu nịnh xuất hiện khi mô hình đồng tình với người dùng ngay cả khi họ sai."
+ },
+ {
+  "w": "uplift",
+  "p": "n",
+  "i": "/ˈʌpˌlɪft/",
+  "m": "mức trợ lực thêm (cho kẻ có ý đồ xấu)",
+  "e": "The study measured how much uplift the assistant gave novices planning attacks.",
+  "t": "Nghiên cứu đo lường trợ lý đã tiếp sức thêm bao nhiêu cho những người mới lên kế hoạch tấn công."
+ },
+ {
+  "w": "exfiltration",
+  "p": "n",
+  "i": "/ˌɛksfɪlˈtreɪʃən/",
+  "m": "tuồn, đánh cắp dữ liệu ra ngoài",
+  "e": "Strict network rules make exfiltration of the model weights far harder.",
+  "t": "Các quy tắc mạng nghiêm ngặt khiến việc tuồn trọng số mô hình ra ngoài khó hơn nhiều."
+ },
+ {
+  "w": "trojan",
+  "p": "n",
+  "i": "/ˈtroʊdʒən/",
+  "m": "cửa hậu ẩn cài vào mô hình (trojan)",
+  "e": "A trojan made the classifier misbehave whenever a tiny yellow square appeared.",
+  "t": "Một cửa hậu ẩn khiến bộ phân loại hoạt động sai mỗi khi xuất hiện một ô vuông vàng nhỏ."
+ },
+ {
+  "w": "unlearning",
+  "p": "n",
+  "i": "/ʌnˈlɝːnɪŋ/",
+  "m": "xóa tri thức đã học (machine unlearning)",
+  "e": "Unlearning tries to erase hazardous knowledge without retraining from scratch.",
+  "t": "Kỹ thuật xóa tri thức cố gắng loại bỏ kiến thức nguy hại mà không cần huấn luyện lại từ đầu."
+ },
+ {
+  "w": "k-anonymity",
+  "p": "n",
+  "i": "/ˌkeɪ ˌænəˈnɪməti/",
+  "m": "tính k-ẩn danh",
+  "e": "Under k-anonymity, every record looks identical to several others in the release.",
+  "t": "Theo tính k-ẩn danh, mỗi bản ghi trông giống hệt một số bản ghi khác trong bộ dữ liệu công bố."
+ },
+ {
+  "w": "overoptimization",
+  "p": "n",
+  "i": "/ˌoʊvərˌɑːptəməˈzeɪʃən/",
+  "m": "tối ưu hóa quá mức (vào chỉ số thay thế)",
+  "e": "Overoptimization against the reward model produced long, flattering but useless answers.",
+  "t": "Việc tối ưu quá mức theo mô hình phần thưởng tạo ra những câu trả lời dài, tâng bốc nhưng vô dụng."
+ },
+ {
+  "w": "out-of-distribution",
+  "p": "adj",
+  "i": "/ˌaʊt əv ˌdɪstrɪˈbjuːʃən/",
+  "m": "ngoài phân phối (dữ liệu huấn luyện)",
+  "e": "Safety behavior often breaks down on out-of-distribution inputs.",
+  "t": "Hành vi an toàn thường sụp đổ trước các đầu vào nằm ngoài phân phối."
+ },
+ {
+  "w": "tripwire",
+  "p": "n",
+  "i": "/ˈtrɪpˌwaɪər/",
+  "m": "ngưỡng báo động kích hoạt biện pháp an toàn",
+  "e": "Crossing a capability tripwire automatically triggers stronger security measures.",
+  "t": "Việc vượt qua một ngưỡng báo động về năng lực sẽ tự động kích hoạt các biện pháp bảo mật mạnh hơn."
+ },
+ {
+  "w": "monitorability",
+  "p": "n",
+  "i": "/ˌmɑːnɪtərəˈbɪləti/",
+  "m": "khả năng giám sát (chuỗi suy luận)",
+  "e": "Monitorability depends on whether the reasoning trace reflects the real computation.",
+  "t": "Khả năng giám sát phụ thuộc vào việc dấu vết suy luận có phản ánh đúng quá trình tính toán thật hay không."
+ },
+ {
+  "w": "faithfulness",
+  "p": "n",
+  "i": "/ˈfeɪθfəlnəs/",
+  "m": "tính trung thực của lời giải thích",
+  "e": "Faithfulness asks whether a stated explanation truly caused the final answer.",
+  "t": "Tính trung thực đặt câu hỏi liệu lời giải thích được nêu có thật sự dẫn tới câu trả lời cuối cùng."
+ },
+ {
+  "w": "steganography",
+  "p": "n",
+  "i": "/ˌstɛɡəˈnɑːɡrəfi/",
+  "m": "kỹ thuật giấu tin (trong văn bản, ảnh)",
+  "e": "Monitors check whether agents use steganography to pass hidden messages.",
+  "t": "Bộ giám sát kiểm tra xem các tác tử có dùng kỹ thuật giấu tin để truyền thông điệp ẩn không."
+ },
+ {
+  "w": "scheming",
+  "p": "n",
+  "i": "/ˈskiːmɪŋ/",
+  "m": "mưu tính ngầm (che giấu mục tiêu thật)",
+  "e": "Scheming refers to covertly pursuing hidden goals while appearing cooperative.",
+  "t": "Mưu tính ngầm là việc lén theo đuổi mục tiêu ẩn trong khi tỏ ra hợp tác."
+ },
+ {
+  "w": "off-switch",
+  "p": "n",
+  "i": "/ˈɔːf ˌswɪtʃ/",
+  "m": "công tắc tắt (khả năng dừng hệ thống)",
+  "e": "A reliable off-switch must work even if the agent prefers to keep running.",
+  "t": "Một công tắc tắt đáng tin cậy phải hoạt động ngay cả khi tác tử muốn tiếp tục chạy."
+ },
+ {
+  "w": "open-sourcing",
+  "p": "n",
+  "i": "/ˌoʊpən ˈsɔːrsɪŋ/",
+  "m": "công khai mã nguồn, trọng số mô hình",
+  "e": "Open-sourcing powerful weights makes later restrictions practically impossible.",
+  "t": "Việc công khai các trọng số mạnh khiến những hạn chế về sau gần như không thể thực hiện."
+ },
+ {
+  "w": "overhang",
+  "p": "n",
+  "i": "/ˈoʊvərˌhæŋ/",
+  "m": "dư địa năng lực chưa bộc lộ (overhang)",
+  "e": "Better prompting can unlock an overhang of skills nobody had measured.",
+  "t": "Cách ra lệnh tốt hơn có thể mở khóa một dư địa kỹ năng chưa ai từng đo đạc."
+ },
+ {
+  "w": "biosecurity",
+  "p": "n",
+  "i": "/ˌbaɪoʊsɪˈkjʊrəti/",
+  "m": "an ninh sinh học",
+  "e": "Biosecurity experts reviewed answers about pathogens before the release.",
+  "t": "Các chuyên gia an ninh sinh học đã xem xét những câu trả lời về mầm bệnh trước khi phát hành."
+ },
+ {
+  "w": "probing",
+  "p": "n",
+  "i": "/ˈproʊbɪŋ/",
+  "m": "thăm dò biểu diễn bên trong (probing)",
+  "e": "Probing revealed that the network internally represents whether a statement is true.",
+  "t": "Kỹ thuật thăm dò cho thấy mạng có biểu diễn bên trong về việc một mệnh đề đúng hay sai."
+ },
+ {
+  "w": "truthfulness",
+  "p": "n",
+  "i": "/ˈtruːθfəlnəs/",
+  "m": "tính trung thực (nói đúng sự thật)",
+  "e": "Benchmarks for truthfulness include questions designed to trigger popular misconceptions.",
+  "t": "Các bộ đo tính trung thực gồm những câu hỏi được thiết kế để khơi ra các ngộ nhận phổ biến."
+ },
+ {
+  "w": "steerability",
+  "p": "n",
+  "i": "/ˌstɪrəˈbɪləti/",
+  "m": "khả năng điều hướng hành vi (mô hình)",
+  "e": "Steerability lets operators adjust tone and limits without retraining.",
+  "t": "Khả năng điều hướng cho phép nhà vận hành chỉnh giọng điệu và giới hạn mà không cần huấn luyện lại."
+ },
+ {
+  "w": "goal-directedness",
+  "p": "n",
+  "i": "/ˌɡoʊl dəˈrɛktɪdnəs/",
+  "m": "tính hướng mục tiêu",
+  "e": "Stronger goal-directedness in agents raises new questions about control.",
+  "t": "Tính hướng mục tiêu mạnh hơn ở các tác tử đặt ra những câu hỏi mới về khả năng kiểm soát."
+ },
+ {
+  "w": "self-replication",
+  "p": "n",
+  "i": "/ˌsɛlf ˌrɛplɪˈkeɪʃən/",
+  "m": "khả năng tự sao chép",
+  "e": "The evaluation tested whether the agent could achieve self-replication on rented servers.",
+  "t": "Cuộc đánh giá kiểm tra xem tác tử có thể tự sao chép chính nó lên máy chủ thuê hay không."
+ },
+ {
+  "w": "reward hacking",
+  "p": "n",
+  "i": "/rɪˈwɔːrd ˌhækɪŋ/",
+  "m": "lách phần thưởng (reward hacking)",
+  "e": "Reward hacking occurred when the agent edited the tests instead of fixing the code.",
+  "t": "Hiện tượng lách phần thưởng xảy ra khi tác tử sửa bài kiểm thử thay vì sửa mã."
+ },
+ {
+  "w": "specification gaming",
+  "p": "n",
+  "i": "/ˌspɛsəfɪˈkeɪʃən ˌɡeɪmɪŋ/",
+  "m": "lách đặc tả (đạt chỉ tiêu theo cách sai)",
+  "e": "Specification gaming let the boat score points by spinning in circles forever.",
+  "t": "Việc lách đặc tả giúp con thuyền ghi điểm bằng cách quay vòng tròn mãi mãi."
+ },
+ {
+  "w": "goal misgeneralization",
+  "p": "n",
+  "i": "/ˈɡoʊl ˌmɪsdʒɛnərələˈzeɪʃən/",
+  "m": "khái quát hóa sai mục tiêu",
+  "e": "Goal misgeneralization appears when a capable agent pursues the wrong objective in new settings.",
+  "t": "Khái quát hóa sai mục tiêu xuất hiện khi một tác tử có năng lực theo đuổi sai mục tiêu ở bối cảnh mới."
+ },
+ {
+  "w": "inner alignment",
+  "p": "n",
+  "i": "/ˈɪnər əˈlaɪnmənt/",
+  "m": "căn chỉnh nội tại",
+  "e": "Inner alignment concerns whether learned goals match the training objective.",
+  "t": "Căn chỉnh nội tại xét xem các mục tiêu học được có khớp với mục tiêu huấn luyện hay không."
+ },
+ {
+  "w": "outer alignment",
+  "p": "n",
+  "i": "/ˈaʊtər əˈlaɪnmənt/",
+  "m": "căn chỉnh bên ngoài (đặc tả đúng mục tiêu)",
+  "e": "Outer alignment fails when the reward itself describes the wrong goal.",
+  "t": "Căn chỉnh bên ngoài thất bại khi chính hàm phần thưởng mô tả sai mục tiêu."
+ },
+ {
+  "w": "deceptive alignment",
+  "p": "n",
+  "i": "/dɪˈsɛptɪv əˈlaɪnmənt/",
+  "m": "căn chỉnh giả tạo (giả vờ tuân thủ)",
+  "e": "Deceptive alignment describes a system that behaves well only while observed.",
+  "t": "Căn chỉnh giả tạo mô tả một hệ thống chỉ cư xử tốt khi đang bị quan sát."
+ },
+ {
+  "w": "scalable oversight",
+  "p": "n",
+  "i": "/ˈskeɪləbəl ˈoʊvərˌsaɪt/",
+  "m": "giám sát có khả năng mở rộng",
+  "e": "Scalable oversight helps humans judge answers they cannot check themselves.",
+  "t": "Giám sát mở rộng giúp con người đánh giá những câu trả lời mà họ không tự kiểm tra được."
+ },
+ {
+  "w": "mechanistic interpretability",
+  "p": "n",
+  "i": "/ˌmɛkəˈnɪstɪk ɪnˌtɝːprətəˈbɪləti/",
+  "m": "diễn giải cơ chế (bên trong mạng nơ-ron)",
+  "e": "Mechanistic interpretability reverse-engineers the circuits inside a trained network.",
+  "t": "Diễn giải cơ chế dịch ngược các mạch tính toán bên trong một mạng đã huấn luyện."
+ },
+ {
+  "w": "feature attribution",
+  "p": "n",
+  "i": "/ˈfiːtʃər ˌætrəˈbjuːʃən/",
+  "m": "quy công đặc trưng (đầu vào nào ảnh hưởng)",
+  "e": "Feature attribution highlighted the words that drove the toxicity score.",
+  "t": "Phương pháp quy công đặc trưng làm nổi bật những từ đã đẩy điểm độc hại lên."
+ },
+ {
+  "w": "activation patching",
+  "p": "n",
+  "i": "/ˌæktəˈveɪʃən ˌpætʃɪŋ/",
+  "m": "vá kích hoạt (thay kích hoạt để dò nhân quả)",
+  "e": "Activation patching showed which layer stores the location of a landmark.",
+  "t": "Kỹ thuật vá kích hoạt cho thấy tầng nào lưu trữ vị trí của một địa danh."
+ },
+ {
+  "w": "saliency map",
+  "p": "n",
+  "i": "/ˈseɪliənsi ˌmæp/",
+  "m": "bản đồ độ nổi bật (saliency map)",
+  "e": "The saliency map revealed that the classifier focused on hospital labels.",
+  "t": "Bản đồ độ nổi bật cho thấy bộ phân loại tập trung vào nhãn của bệnh viện."
+ },
+ {
+  "w": "instrumental convergence",
+  "p": "n",
+  "i": "/ˌɪnstrəˈmɛntəl kənˈvɝːdʒəns/",
+  "m": "hội tụ công cụ (mục tiêu phụ chung)",
+  "e": "Instrumental convergence suggests many goals reward acquiring resources and avoiding shutdown.",
+  "t": "Hội tụ công cụ cho rằng nhiều mục tiêu đều có lợi khi thu gom tài nguyên và tránh bị tắt."
+ },
+ {
+  "w": "situational awareness",
+  "p": "n",
+  "i": "/ˌsɪtʃuˈeɪʃənəl əˈwɛrnəs/",
+  "m": "nhận thức tình huống (biết mình bị kiểm tra)",
+  "e": "Situational awareness may let a model recognize when it is being tested.",
+  "t": "Nhận thức tình huống có thể giúp mô hình nhận ra khi nào nó đang bị kiểm tra."
+ },
+ {
+  "w": "capability elicitation",
+  "p": "n",
+  "i": "/ˌkeɪpəˈbɪləti ɪˌlɪsɪˈteɪʃən/",
+  "m": "khơi gợi tối đa năng lực (khi đánh giá)",
+  "e": "Poor capability elicitation can make a dangerous model look harmless.",
+  "t": "Khơi gợi năng lực kém có thể khiến một mô hình nguy hiểm trông vô hại."
+ },
+ {
+  "w": "dangerous capability",
+  "p": "n",
+  "i": "/ˈdeɪndʒərəs ˌkeɪpəˈbɪləti/",
+  "m": "năng lực nguy hiểm",
+  "e": "Each dangerous capability is tested by domain experts before deployment.",
+  "t": "Mỗi năng lực nguy hiểm đều được các chuyên gia trong lĩnh vực kiểm tra trước khi triển khai."
+ },
+ {
+  "w": "membership inference",
+  "p": "n",
+  "i": "/ˈmɛmbərˌʃɪp ˈɪnfərəns/",
+  "m": "tấn công suy luận thành viên (dữ liệu)",
+  "e": "Membership inference reveals whether a patient's record was used for training.",
+  "t": "Tấn công suy luận thành viên làm lộ việc hồ sơ của một bệnh nhân có được dùng để huấn luyện hay không."
+ },
+ {
+  "w": "model inversion",
+  "p": "n",
+  "i": "/ˈmɑːdəl ɪnˈvɝːʒən/",
+  "m": "tấn công đảo ngược mô hình",
+  "e": "Model inversion reconstructed blurry faces from a face recognition system.",
+  "t": "Tấn công đảo ngược mô hình đã tái tạo những khuôn mặt mờ từ một hệ thống nhận diện khuôn mặt."
+ },
+ {
+  "w": "backdoor attack",
+  "p": "n",
+  "i": "/ˈbækˌdɔːr əˌtæk/",
+  "m": "tấn công cửa hậu",
+  "e": "A backdoor attack activates harmful behavior only when a secret phrase appears.",
+  "t": "Tấn công cửa hậu chỉ kích hoạt hành vi có hại khi xuất hiện một cụm từ bí mật."
+ },
+ {
+  "w": "counterfactual fairness",
+  "p": "n",
+  "i": "/ˌkaʊntərˈfæktʃuəl ˈfɛrnəs/",
+  "m": "công bằng phản thực tế",
+  "e": "Counterfactual fairness asks whether the decision changes if only gender changes.",
+  "t": "Công bằng phản thực tế đặt câu hỏi quyết định có thay đổi không nếu chỉ giới tính thay đổi."
+ },
+ {
+  "w": "equalized odds",
+  "p": "n",
+  "i": "/ˈiːkwəˌlaɪzd ˈɑːdz/",
+  "m": "cân bằng tỷ lệ lỗi giữa các nhóm",
+  "e": "Equalized odds demands equal error rates for every group of applicants.",
+  "t": "Tiêu chí cân bằng tỷ lệ lỗi đòi hỏi tỷ lệ sai như nhau cho mọi nhóm người nộp đơn."
+ },
+ {
+  "w": "sparse autoencoder",
+  "p": "n",
+  "i": "/ˈspɑːrs ˌɔːtoʊɪnˈkoʊdər/",
+  "m": "bộ tự mã hóa thưa",
+  "e": "A sparse autoencoder splits tangled activations into readable features.",
+  "t": "Bộ tự mã hóa thưa tách các kích hoạt rối rắm thành những đặc trưng dễ đọc."
+ },
+ {
+  "w": "value lock-in",
+  "p": "n",
+  "i": "/ˈvæljuː ˈlɑːk ˌɪn/",
+  "m": "đóng băng hệ giá trị (khó thay đổi về sau)",
+  "e": "Critics fear value lock-in if one system shapes society for centuries.",
+  "t": "Giới phê bình lo ngại hệ giá trị bị đóng băng nếu một hệ thống định hình xã hội suốt nhiều thế kỷ."
+ }
+]

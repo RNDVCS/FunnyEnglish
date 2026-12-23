@@ -1,0 +1,402 @@
+[
+ {
+  "w": "guardrail",
+  "p": "n",
+  "i": "/ˈɡɑːrdˌreɪl/",
+  "m": "rào chắn an toàn (giới hạn hành vi của AI)",
+  "e": "The chatbot has a guardrail that blocks dangerous instructions.",
+  "t": "Chatbot có một rào chắn an toàn chặn các chỉ dẫn nguy hiểm."
+ },
+ {
+  "w": "impersonate",
+  "p": "v",
+  "i": "/ɪmˈpɝːsəˌneɪt/",
+  "m": "mạo danh, giả làm người khác",
+  "e": "Scammers used fake voices to impersonate company bosses.",
+  "t": "Kẻ lừa đảo dùng giọng nói giả để mạo danh lãnh đạo công ty."
+ },
+ {
+  "w": "watermark",
+  "p": "n",
+  "i": "/ˈwɔːtərˌmɑːrk/",
+  "m": "thủy vân, dấu ẩn đánh dấu nội dung",
+  "e": "An invisible watermark shows that the picture was made by a machine.",
+  "t": "Một dấu thủy vân vô hình cho biết bức ảnh do máy tạo ra."
+ },
+ {
+  "w": "explainable",
+  "p": "adj",
+  "i": "/ɪkˈspleɪnəbəl/",
+  "m": "có thể giải thích được (AI khả giải)",
+  "e": "Banks want explainable systems that can justify each loan decision.",
+  "t": "Ngân hàng muốn các hệ thống có thể giải thích được lý do của từng quyết định cho vay."
+ },
+ {
+  "w": "open-weight",
+  "p": "adj",
+  "i": "/ˌoʊpən ˈweɪt/",
+  "m": "công khai trọng số (mô hình)",
+  "e": "Anyone can download an open-weight model and run it at home.",
+  "t": "Ai cũng có thể tải một mô hình công khai trọng số về và chạy tại nhà."
+ },
+ {
+  "w": "closed-source",
+  "p": "adj",
+  "i": "/ˌkloʊzd ˈsɔːrs/",
+  "m": "mã nguồn đóng",
+  "e": "Closed-source tools keep their inner workings secret from users.",
+  "t": "Các công cụ mã nguồn đóng giữ bí mật cách vận hành bên trong với người dùng."
+ },
+ {
+  "w": "opt-in",
+  "p": "adj",
+  "i": "/ˈɑːpt ˌɪn/",
+  "m": "chỉ áp dụng khi người dùng đồng ý tham gia",
+  "e": "Sharing your chats for training should be an opt-in choice.",
+  "t": "Việc chia sẻ đoạn chat để huấn luyện nên là lựa chọn chỉ áp dụng khi bạn đồng ý."
+ },
+ {
+  "w": "regulator",
+  "p": "n",
+  "i": "/ˈrɛɡjəˌleɪtər/",
+  "m": "cơ quan quản lý",
+  "e": "The regulator asked the company to explain how its app collects data.",
+  "t": "Cơ quan quản lý yêu cầu công ty giải thích cách ứng dụng thu thập dữ liệu."
+ },
+ {
+  "w": "verification",
+  "p": "n",
+  "i": "/ˌvɛrəfɪˈkeɪʃən/",
+  "m": "xác minh",
+  "e": "Verification of the video showed that it had been edited.",
+  "t": "Việc xác minh đoạn video cho thấy nó đã bị chỉnh sửa."
+ },
+ {
+  "w": "trustworthiness",
+  "p": "n",
+  "i": "/ˈtrʌstˌwɝːðinəs/",
+  "m": "mức độ đáng tin cậy",
+  "e": "People judge the trustworthiness of an assistant by its mistakes.",
+  "t": "Mọi người đánh giá mức độ đáng tin cậy của một trợ lý qua những lỗi của nó."
+ },
+ {
+  "w": "deception",
+  "p": "n",
+  "i": "/dɪˈsɛpʃən/",
+  "m": "sự lừa dối",
+  "e": "Researchers test whether a system uses deception to reach its goal.",
+  "t": "Các nhà nghiên cứu kiểm tra xem hệ thống có dùng sự lừa dối để đạt mục tiêu không."
+ },
+ {
+  "w": "fabrication",
+  "p": "n",
+  "i": "/ˌfæbrɪˈkeɪʃən/",
+  "m": "sự bịa đặt (thông tin, nguồn trích dẫn)",
+  "e": "The answer contained a fabrication about a court case that never happened.",
+  "t": "Câu trả lời chứa một chi tiết bịa đặt về một vụ kiện chưa từng xảy ra."
+ },
+ {
+  "w": "traceable",
+  "p": "adj",
+  "i": "/ˈtreɪsəbəl/",
+  "m": "có thể truy vết nguồn gốc",
+  "e": "Every decision in the system should be traceable to its data.",
+  "t": "Mọi quyết định trong hệ thống đều phải truy vết được về dữ liệu gốc."
+ },
+ {
+  "w": "auditor",
+  "p": "n",
+  "i": "/ˈɔːdɪtər/",
+  "m": "kiểm toán viên, người đánh giá độc lập",
+  "e": "An outside auditor checked the hiring tool for unfair results.",
+  "t": "Một kiểm toán viên độc lập đã kiểm tra công cụ tuyển dụng xem có kết quả bất công không."
+ },
+ {
+  "w": "tracking",
+  "p": "n",
+  "i": "/ˈtrækɪŋ/",
+  "m": "theo dõi (hành vi trực tuyến)",
+  "e": "Many users turn off tracking in their phone settings.",
+  "t": "Nhiều người dùng tắt chức năng theo dõi trong phần cài đặt điện thoại."
+ },
+ {
+  "w": "geolocation",
+  "p": "n",
+  "i": "/ˌdʒiːoʊloʊˈkeɪʃən/",
+  "m": "định vị địa lý",
+  "e": "The app asked for geolocation even though it did not need it.",
+  "t": "Ứng dụng xin quyền định vị dù nó không cần đến."
+ },
+ {
+  "w": "profiling",
+  "p": "n",
+  "i": "/ˈproʊˌfaɪlɪŋ/",
+  "m": "lập hồ sơ người dùng (từ dữ liệu)",
+  "e": "Profiling can reveal private details from simple shopping habits.",
+  "t": "Việc lập hồ sơ có thể làm lộ thông tin riêng tư chỉ từ thói quen mua sắm đơn giản."
+ },
+ {
+  "w": "blocklist",
+  "p": "n",
+  "i": "/ˈblɑːkˌlɪst/",
+  "m": "danh sách chặn",
+  "e": "The filter keeps a blocklist of known scam websites.",
+  "t": "Bộ lọc giữ một danh sách chặn các trang web lừa đảo đã biết."
+ },
+ {
+  "w": "takedown",
+  "p": "n",
+  "i": "/ˈteɪkˌdaʊn/",
+  "m": "gỡ bỏ nội dung (theo yêu cầu)",
+  "e": "The singer requested a takedown of the fake song.",
+  "t": "Ca sĩ đã yêu cầu gỡ bỏ bài hát giả mạo."
+ },
+ {
+  "w": "anonymize",
+  "p": "v",
+  "i": "/əˈnɑːnəˌmaɪz/",
+  "m": "ẩn danh hóa (dữ liệu)",
+  "e": "Hospitals anonymize records before sharing them with researchers.",
+  "t": "Bệnh viện ẩn danh hóa hồ sơ trước khi chia sẻ cho các nhà nghiên cứu."
+ },
+ {
+  "w": "copyrighted",
+  "p": "adj",
+  "i": "/ˈkɑːpiˌraɪtɪd/",
+  "m": "có bản quyền",
+  "e": "Some training data included copyrighted books without permission.",
+  "t": "Một phần dữ liệu huấn luyện có chứa sách có bản quyền mà không được phép."
+ },
+ {
+  "w": "tampering",
+  "p": "n",
+  "i": "/ˈtæmpərɪŋ/",
+  "m": "sự can thiệp trái phép, xuyên tạc",
+  "e": "Digital signatures help detect tampering with official photos.",
+  "t": "Chữ ký số giúp phát hiện việc can thiệp trái phép vào ảnh chính thức."
+ },
+ {
+  "w": "human-centered",
+  "p": "adj",
+  "i": "/ˌhjuːmən ˈsɛntərd/",
+  "m": "lấy con người làm trung tâm",
+  "e": "A human-centered design puts the needs of real users first.",
+  "t": "Thiết kế lấy con người làm trung tâm đặt nhu cầu của người dùng thật lên hàng đầu."
+ },
+ {
+  "w": "safeguarding",
+  "p": "n",
+  "i": "/ˈseɪfˌɡɑːrdɪŋ/",
+  "m": "biện pháp bảo vệ (người dùng dễ tổn thương)",
+  "e": "Safeguarding young users is a priority for the platform.",
+  "t": "Bảo vệ người dùng nhỏ tuổi là ưu tiên của nền tảng."
+ },
+ {
+  "w": "skewed",
+  "p": "adj",
+  "i": "/skjuːd/",
+  "m": "bị lệch, thiên lệch (dữ liệu)",
+  "e": "The results were skewed because most photos showed young men.",
+  "t": "Kết quả bị lệch vì phần lớn ảnh là của nam giới trẻ tuổi."
+ },
+ {
+  "w": "disclosure",
+  "p": "n",
+  "i": "/dɪsˈkloʊʒər/",
+  "m": "công bố, tiết lộ thông tin",
+  "e": "Clear disclosure tells viewers when an ad uses a digital actor.",
+  "t": "Việc công bố rõ ràng cho người xem biết khi một quảng cáo dùng diễn viên kỹ thuật số."
+ },
+ {
+  "w": "detector",
+  "p": "n",
+  "i": "/dɪˈtɛktər/",
+  "m": "công cụ phát hiện (nội dung do AI tạo)",
+  "e": "No detector can identify fake text with perfect accuracy.",
+  "t": "Không có công cụ phát hiện nào nhận diện văn bản giả với độ chính xác tuyệt đối."
+ },
+ {
+  "w": "online harm",
+  "p": "n",
+  "i": "/ˌɑːnˈlaɪn ˈhɑːrm/",
+  "m": "tác hại trên mạng",
+  "e": "New laws aim to reduce online harm to children.",
+  "t": "Các luật mới nhằm giảm tác hại trên mạng đối với trẻ em."
+ },
+ {
+  "w": "harmful content",
+  "p": "n",
+  "i": "/ˈhɑːrmfəl ˈkɑːntɛnt/",
+  "m": "nội dung độc hại",
+  "e": "The system removes harmful content before anyone sees it.",
+  "t": "Hệ thống gỡ nội dung độc hại trước khi có ai nhìn thấy."
+ },
+ {
+  "w": "content moderation",
+  "p": "n",
+  "i": "/ˈkɑːntɛnt ˌmɑːdəˈreɪʃən/",
+  "m": "kiểm duyệt nội dung",
+  "e": "Content moderation combines automatic tools with human reviewers.",
+  "t": "Việc kiểm duyệt nội dung kết hợp công cụ tự động với người duyệt."
+ },
+ {
+  "w": "voice cloning",
+  "p": "n",
+  "i": "/ˈvɔɪs ˌkloʊnɪŋ/",
+  "m": "nhân bản giọng nói",
+  "e": "Voice cloning needs only a few seconds of recorded speech.",
+  "t": "Nhân bản giọng nói chỉ cần vài giây giọng nói đã được ghi âm."
+ },
+ {
+  "w": "synthetic media",
+  "p": "n",
+  "i": "/sɪnˈθɛtɪk ˈmiːdiə/",
+  "m": "nội dung đa phương tiện tổng hợp",
+  "e": "Synthetic media can make a politician appear to say anything.",
+  "t": "Nội dung tổng hợp có thể khiến một chính trị gia như đang nói bất cứ điều gì."
+ },
+ {
+  "w": "human oversight",
+  "p": "n",
+  "i": "/ˈhjuːmən ˈoʊvərˌsaɪt/",
+  "m": "sự giám sát của con người",
+  "e": "Medical tools still require human oversight for every diagnosis.",
+  "t": "Các công cụ y tế vẫn cần con người giám sát cho từng chẩn đoán."
+ },
+ {
+  "w": "ethical guidelines",
+  "p": "n",
+  "i": "/ˈɛθɪkəl ˈɡaɪdˌlaɪnz/",
+  "m": "bộ nguyên tắc đạo đức",
+  "e": "The lab published ethical guidelines for using faces in research.",
+  "t": "Phòng thí nghiệm công bố bộ nguyên tắc đạo đức về việc dùng khuôn mặt trong nghiên cứu."
+ },
+ {
+  "w": "code of conduct",
+  "p": "n",
+  "i": "/ˌkoʊd əv ˈkɑːndʌkt/",
+  "m": "bộ quy tắc ứng xử",
+  "e": "Every volunteer must follow the project's code of conduct.",
+  "t": "Mọi tình nguyện viên phải tuân theo bộ quy tắc ứng xử của dự án."
+ },
+ {
+  "w": "terms of service",
+  "p": "n",
+  "i": "/ˌtɝːmz əv ˈsɝːvɪs/",
+  "m": "điều khoản dịch vụ",
+  "e": "Few people read the terms of service before clicking agree.",
+  "t": "Ít ai đọc điều khoản dịch vụ trước khi bấm đồng ý."
+ },
+ {
+  "w": "copyright infringement",
+  "p": "n",
+  "i": "/ˈkɑːpiˌraɪt ɪnˈfrɪndʒmənt/",
+  "m": "vi phạm bản quyền",
+  "e": "Artists accused the image tool of copyright infringement.",
+  "t": "Các họa sĩ cáo buộc công cụ tạo ảnh vi phạm bản quyền."
+ },
+ {
+  "w": "existential risk",
+  "p": "n",
+  "i": "/ˌɛɡzɪˈstɛnʃəl ˈrɪsk/",
+  "m": "rủi ro hiện sinh (đe dọa sự tồn vong)",
+  "e": "Some experts worry about existential risk from very powerful systems.",
+  "t": "Một số chuyên gia lo ngại về rủi ro đe dọa sự tồn vong từ các hệ thống cực mạnh."
+ },
+ {
+  "w": "autonomous weapon",
+  "p": "n",
+  "i": "/ɔːˈtɑːnəməs ˈwɛpən/",
+  "m": "vũ khí tự hành",
+  "e": "Many countries want a ban on any autonomous weapon that chooses targets.",
+  "t": "Nhiều quốc gia muốn cấm mọi vũ khí tự hành có thể tự chọn mục tiêu."
+ },
+ {
+  "w": "data leak",
+  "p": "n",
+  "i": "/ˈdeɪtə ˌliːk/",
+  "m": "rò rỉ dữ liệu",
+  "e": "A data leak exposed the private chats of thousands of users.",
+  "t": "Một vụ rò rỉ dữ liệu đã làm lộ các cuộc trò chuyện riêng tư của hàng nghìn người dùng."
+ },
+ {
+  "w": "privacy policy",
+  "p": "n",
+  "i": "/ˈpraɪvəsi ˌpɑːləsi/",
+  "m": "chính sách quyền riêng tư",
+  "e": "The privacy policy explains what happens to your voice recordings.",
+  "t": "Chính sách quyền riêng tư giải thích điều gì xảy ra với bản ghi giọng nói của bạn."
+ },
+ {
+  "w": "user consent",
+  "p": "n",
+  "i": "/ˈjuːzər kənˈsɛnt/",
+  "m": "sự đồng ý của người dùng",
+  "e": "Photos should never be used for training without user consent.",
+  "t": "Không bao giờ được dùng ảnh để huấn luyện khi chưa có sự đồng ý của người dùng."
+ },
+ {
+  "w": "safety filter",
+  "p": "n",
+  "i": "/ˈseɪfti ˌfɪltər/",
+  "m": "bộ lọc an toàn",
+  "e": "The safety filter refused to draw violent pictures.",
+  "t": "Bộ lọc an toàn đã từ chối vẽ những hình ảnh bạo lực."
+ },
+ {
+  "w": "trust and safety",
+  "p": "n",
+  "i": "/ˌtrʌst ən ˈseɪfti/",
+  "m": "bộ phận tin cậy và an toàn (nền tảng)",
+  "e": "She joined the trust and safety team to fight online scams.",
+  "t": "Cô ấy gia nhập nhóm tin cậy và an toàn để chống lừa đảo trực tuyến."
+ },
+ {
+  "w": "risk assessment",
+  "p": "n",
+  "i": "/ˈrɪsk əˌsɛsmənt/",
+  "m": "đánh giá rủi ro",
+  "e": "A risk assessment is required before the tool goes public.",
+  "t": "Cần đánh giá rủi ro trước khi công cụ được công bố rộng rãi."
+ },
+ {
+  "w": "fake account",
+  "p": "n",
+  "i": "/ˈfeɪk əˌkaʊnt/",
+  "m": "tài khoản giả",
+  "e": "Bots created a fake account every few seconds.",
+  "t": "Các bot tạo ra một tài khoản giả sau mỗi vài giây."
+ },
+ {
+  "w": "content label",
+  "p": "n",
+  "i": "/ˈkɑːntɛnt ˌleɪbəl/",
+  "m": "nhãn gắn cho nội dung (do AI tạo)",
+  "e": "A content label warns viewers that the video was generated.",
+  "t": "Một nhãn nội dung cảnh báo người xem rằng video là do máy tạo ra."
+ },
+ {
+  "w": "digital rights",
+  "p": "n",
+  "i": "/ˈdɪdʒɪtəl ˈraɪts/",
+  "m": "quyền kỹ thuật số",
+  "e": "Digital rights groups criticized the new face-scanning law.",
+  "t": "Các nhóm bảo vệ quyền kỹ thuật số chỉ trích luật quét khuôn mặt mới."
+ },
+ {
+  "w": "bug bounty",
+  "p": "n",
+  "i": "/ˈbʌɡ ˌbaʊnti/",
+  "m": "chương trình thưởng tìm lỗi bảo mật",
+  "e": "A student earned a bug bounty for finding a serious flaw.",
+  "t": "Một sinh viên đã nhận tiền thưởng tìm lỗi vì phát hiện một lỗ hổng nghiêm trọng."
+ },
+ {
+  "w": "stalkerware",
+  "p": "n",
+  "i": "/ˈstɔːkərˌwɛr/",
+  "m": "phần mềm theo dõi lén (stalkerware)",
+  "e": "Stalkerware secretly sends a person's messages to someone else.",
+  "t": "Phần mềm theo dõi lén bí mật gửi tin nhắn của một người cho kẻ khác."
+ }
+]

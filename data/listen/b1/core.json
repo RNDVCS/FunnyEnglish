@@ -184,5 +184,49 @@
     "m": "sự mô tả"
    }
   ]
+ },
+ {
+  "title": "A Farewell Speech for Our Teacher",
+  "vi": "Bài phát biểu chia tay cô giáo",
+  "type": "speech",
+  "text": "Good afternoon, everyone. On behalf of our class, I'd like to say a few words to Ms Thu, who is leaving our school after thirty years of teaching. When I first joined her class, I found English [extremely] difficult, and I almost gave up. Ms Thu never [refused] to help. She stayed behind after lessons and explained things again and again until they finally made [sense]. Honestly, I didn't [realize] how much she had helped me until I passed my exam last spring. Her lessons were never [dull], because she was always [prepared] with a funny story or a game. Ms Thu, we will [definitely] miss you. We hope you enjoy every moment of your retirement, and please come back to visit us whenever you like. Thank you for everything.",
+  "tr": "Xin chào tất cả mọi người. Thay mặt cả lớp, em xin được nói đôi lời với cô Thu, người sắp rời trường sau ba mươi năm dạy học. Khi em mới vào lớp cô, em thấy tiếng Anh cực kỳ khó và đã suýt bỏ cuộc. Cô Thu chưa bao giờ từ chối giúp đỡ. Cô ở lại sau giờ học và giải thích đi giải thích lại cho đến khi chúng em cuối cùng cũng hiểu ra. Thật lòng mà nói, em đã không nhận ra cô giúp em nhiều đến thế nào cho đến khi em thi đỗ vào mùa xuân năm ngoái. Giờ học của cô chưa bao giờ nhàm chán, vì cô luôn chuẩn bị sẵn một câu chuyện vui hay một trò chơi. Cô Thu ơi, chúng em chắc chắn sẽ nhớ cô lắm. Chúng em mong cô tận hưởng từng khoảnh khắc khi nghỉ hưu, và cô hãy quay lại thăm chúng em bất cứ khi nào cô muốn nhé. Cảm ơn cô vì tất cả.",
+  "g": [
+   {
+    "p": "adv",
+    "i": "/ɪkˈstrimli/",
+    "m": "cực kỳ"
+   },
+   {
+    "p": "v",
+    "i": "/rɪˈfjuzd/",
+    "m": "từ chối"
+   },
+   {
+    "p": "n",
+    "i": "/sɛns/",
+    "m": "sự hợp lý, dễ hiểu"
+   },
+   {
+    "p": "v",
+    "i": "/ˈriəˌlaɪz/",
+    "m": "nhận ra"
+   },
+   {
+    "p": "adj",
+    "i": "/dʌl/",
+    "m": "nhàm chán, buồn tẻ"
+   },
+   {
+    "p": "adj",
+    "i": "/prɪˈpɛrd/",
+    "m": "chuẩn bị sẵn"
+   },
+   {
+    "p": "adv",
+    "i": "/ˈdɛfənətli/",
+    "m": "chắc chắn"
+   }
+  ]
  }
 ]

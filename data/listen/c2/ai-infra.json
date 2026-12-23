@@ -1,0 +1,173 @@
+[
+ {
+  "title": "Scaling Laws and the Compute-Optimal Frontier",
+  "vi": "Định luật co giãn và biên tối ưu tính toán",
+  "type": "lecture",
+  "text": "Empirical scaling laws are among the most consequential findings of the past decade. Across many orders of magnitude, a model's loss falls as a smooth [power-law] function of three quantities, namely parameters, training tokens and compute. Crucially, these curves are [predictable], which lets a lab fit them on small pilot runs and [extrapolate] to a budget hundreds of times larger before committing to it. Early analyses suggested spending most additional compute on bigger models. Later work revised this, showing that for a fixed budget, parameters and data should grow roughly in proportion, and that many celebrated models had been badly [undertrained]. Yet [compute-optimal] is not the same as cost-optimal. Because a deployed model may answer billions of queries, it often pays to [overtrain] a smaller network far beyond that point, accepting a costlier training run in exchange for cheaper inference. Two caveats deserve emphasis. First, lower loss does not translate [linearly] into useful capabilities, some of which seem to [emerge] abruptly, though that may partly reflect how we measure them. Second, the supply of high-quality text is [finite], which is why synthetic data and repeated epochs are now under intense scrutiny.",
+  "tr": "Các định luật co giãn thực nghiệm là một trong những phát hiện có hệ quả lớn nhất của thập kỷ qua. Trên nhiều bậc độ lớn, hàm mất mát của một mô hình giảm theo một hàm lũy thừa trơn của ba đại lượng, cụ thể là số tham số, số token huấn luyện và lượng tính toán. Điều cốt yếu là các đường cong này có thể dự đoán được, cho phép một phòng thí nghiệm khớp chúng trên các lượt chạy thử nhỏ rồi ngoại suy lên một ngân sách lớn hơn hàng trăm lần trước khi cam kết. Những phân tích ban đầu gợi ý dồn phần lớn lượng tính toán bổ sung vào mô hình lớn hơn. Các nghiên cứu sau đó đã điều chỉnh lại, cho thấy với một ngân sách cố định, số tham số và lượng dữ liệu nên tăng gần như tương ứng, và nhiều mô hình nổi tiếng đã bị huấn luyện thiếu nghiêm trọng. Tuy vậy, tối ưu về tính toán không đồng nghĩa với tối ưu về chi phí. Vì một mô hình đã triển khai có thể trả lời hàng tỷ truy vấn, việc huấn luyện một mạng nhỏ hơn vượt xa điểm đó thường có lợi, chấp nhận một lượt huấn luyện tốn kém hơn để đổi lấy suy luận rẻ hơn. Có hai lưu ý đáng nhấn mạnh. Thứ nhất, mất mát thấp hơn không chuyển hóa tuyến tính thành năng lực hữu ích, một số năng lực dường như xuất hiện đột ngột, dù điều đó có thể phần nào phản ánh cách chúng ta đo lường. Thứ hai, nguồn văn bản chất lượng cao là hữu hạn, đó là lý do dữ liệu tổng hợp và việc lặp lại nhiều epoch hiện đang được xem xét hết sức kỹ lưỡng.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/ˈpaʊərˌlɔ/",
+    "m": "(theo) luật lũy thừa"
+   },
+   {
+    "p": "adj",
+    "i": "/prɪˈdɪktəbəl/",
+    "m": "có thể dự đoán được"
+   },
+   {
+    "p": "v",
+    "i": "/ɪkˈstræpəˌleɪt/",
+    "m": "ngoại suy"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌʌndərˈtreɪnd/",
+    "m": "bị huấn luyện thiếu"
+   },
+   {
+    "p": "adj",
+    "i": "/kəmˌpjutˈɑptəməl/",
+    "m": "tối ưu về tính toán"
+   },
+   {
+    "p": "v",
+    "i": "/ˌoʊvərˈtreɪn/",
+    "m": "huấn luyện vượt mức tối ưu"
+   },
+   {
+    "p": "adv",
+    "i": "/ˈlɪniərli/",
+    "m": "theo tuyến tính"
+   },
+   {
+    "p": "v",
+    "i": "/ɪˈmɜrdʒ/",
+    "m": "xuất hiện, nổi lên"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈfaɪˌnaɪt/",
+    "m": "hữu hạn"
+   }
+  ]
+ },
+ {
+  "title": "Up Against the Memory Wall",
+  "vi": "Va vào bức tường bộ nhớ",
+  "type": "podcast",
+  "text": "Welcome back to Stack Trace. Today we're unpacking a phrase you'll hear in every hardware meeting, the memory wall. For two decades, the raw arithmetic throughput of chips has grown far faster than the [bandwidth] of the memory that feeds them. So the question is no longer how many operations a chip can perform, but whether it can be kept busy. Engineers reason about this with [arithmetic] intensity, the number of operations performed per byte moved. Plot it on a so-called [roofline] chart and every workload falls into one of two regimes, compute-bound or [memory-bound]. Large matrix multiplications during training are comfortably compute-bound. Generating text one token at a time is the opposite, and memory becomes the [bottleneck], because at small batch sizes each step must stream essentially every weight to produce one token. Hence the obsession with [high-bandwidth] memory stacked beside the processor, with kernel [fusion], which avoids writing intermediate results back to memory, and with attention algorithms that tile the computation to stay in fast on-chip storage. Using [low-precision] formats helps too, since fewer bytes means less traffic. And sparse [mixture-of-experts] models cut computation per token, yet every expert still has to live somewhere in memory.",
+  "tr": "Chào mừng trở lại với Stack Trace. Hôm nay chúng ta mổ xẻ một cụm từ bạn sẽ nghe trong mọi cuộc họp về phần cứng, đó là bức tường bộ nhớ. Suốt hai thập kỷ, năng lực tính toán thô của chip tăng nhanh hơn nhiều so với băng thông của bộ nhớ cấp dữ liệu cho chúng. Vì vậy câu hỏi không còn là một con chip thực hiện được bao nhiêu phép tính, mà là liệu có giữ được cho nó luôn bận rộn hay không. Các kỹ sư lập luận về điều này bằng cường độ số học, tức số phép tính thực hiện trên mỗi byte được di chuyển. Biểu diễn nó trên cái gọi là biểu đồ roofline, mọi khối lượng công việc đều rơi vào một trong hai chế độ, bị giới hạn bởi tính toán hoặc bị giới hạn bởi bộ nhớ. Các phép nhân ma trận lớn trong huấn luyện thoải mái nằm ở chế độ giới hạn bởi tính toán. Sinh văn bản từng token một thì ngược lại, và bộ nhớ trở thành nút thắt cổ chai, vì với lô nhỏ, mỗi bước phải truyền gần như toàn bộ trọng số chỉ để tạo ra một token. Do đó mới có nỗi ám ảnh với bộ nhớ băng thông cao xếp chồng cạnh bộ xử lý, với việc hợp nhất kernel, giúp tránh ghi kết quả trung gian ngược về bộ nhớ, và với các thuật toán attention chia khối phép tính để dữ liệu nằm lại trong bộ nhớ nhanh trên chip. Dùng các định dạng số có độ chính xác thấp cũng có ích, vì ít byte hơn nghĩa là ít lưu lượng hơn. Còn các mô hình hỗn hợp chuyên gia thưa thì giảm lượng tính toán cho mỗi token, nhưng mọi chuyên gia vẫn phải nằm ở đâu đó trong bộ nhớ.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈbændˌwɪdθ/",
+    "m": "băng thông"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌærɪθˈmɛtɪk/",
+    "m": "số học (cường độ số học)"
+   },
+   {
+    "p": "n",
+    "i": "/ˈrufˌlaɪn/",
+    "m": "mô hình giới hạn hiệu năng roofline"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈmɛməriˌbaʊnd/",
+    "m": "bị giới hạn bởi bộ nhớ"
+   },
+   {
+    "p": "n",
+    "i": "/ˈbɑtəlˌnɛk/",
+    "m": "nút thắt cổ chai"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌhaɪˈbændˌwɪdθ/",
+    "m": "băng thông cao"
+   },
+   {
+    "p": "n",
+    "i": "/ˈfjuʒən/",
+    "m": "sự hợp nhất (kernel)"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌloʊprɪˈsɪʒən/",
+    "m": "độ chính xác thấp"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌmɪkstʃərəvˈɛkspɜrts/",
+    "m": "hỗn hợp chuyên gia (MoE)"
+   }
+  ]
+ },
+ {
+  "title": "Is Efficiency Enough?",
+  "vi": "Hiệu quả liệu đã đủ?",
+  "type": "discussion",
+  "sp": [
+   {
+    "n": "Mei",
+    "g": "f"
+   },
+   {
+    "n": "Rafael",
+    "g": "m"
+   },
+   {
+    "n": "Hieu",
+    "g": "m"
+   }
+  ],
+  "text": "A: The proposal is to replace our dense model with a sparse mixture of experts. Rafael, you're skeptical? B: Cautiously. On paper we'd match quality with a third of the compute per token. In practice, the [router] tends to collapse onto a few favorite experts unless we add an auxiliary [load-balancing] loss, and that loss can quietly hurt quality. C: There's also the [all-to-all] communication. Tokens have to be shuffled to whichever chips host their experts, and on our current network, waiting for the slowest [straggler] could eat most of the savings. A: Fair, but dense scaling isn't free either. Our last run was limited less by chips than by power. B: Which raises an uncomfortable question. Every time we make inference cheaper, usage explodes, so total energy rises anyway. It's a classic [rebound] effect. C: That's not an argument against efficiency, though. It's an argument for measuring absolute [consumption] rather than cost per query. A: Agreed. So here's a plan. We run a [pilot] at a tenth of the scale, profile the communication overhead, and report energy alongside accuracy. B: I can live with that, provided we also check whether the experts actually [specialize] or just duplicate each other.",
+  "tr": "A: Đề xuất là thay mô hình dày đặc của chúng ta bằng một mô hình hỗn hợp chuyên gia thưa. Rafael, anh có vẻ hoài nghi? B: Thận trọng thì đúng hơn. Trên lý thuyết, chúng ta sẽ đạt cùng chất lượng với một phần ba lượng tính toán cho mỗi token. Trên thực tế, bộ định tuyến có xu hướng dồn hết vào vài chuyên gia ưa thích, trừ khi ta thêm một hàm mất mát phụ để cân bằng tải, mà hàm đó lại có thể âm thầm làm giảm chất lượng. C: Còn chuyện truyền thông toàn phần nữa. Các token phải được chuyển đến đúng những con chip chứa chuyên gia của chúng, và với hệ thống mạng hiện tại, việc chờ con chip chậm nhất có thể nuốt gần hết phần tiết kiệm được. A: Cũng đúng, nhưng mở rộng mô hình dày đặc đâu có miễn phí. Lượt chạy trước của chúng ta bị giới hạn bởi điện năng nhiều hơn là bởi chip. B: Điều đó dẫn đến một câu hỏi khó chịu. Mỗi lần chúng ta làm suy luận rẻ hơn, lượng sử dụng lại bùng nổ, nên tổng năng lượng vẫn tăng. Đó là hiệu ứng dội ngược kinh điển. C: Nhưng đó đâu phải lý lẽ chống lại hiệu quả. Đó là lý lẽ để đo mức tiêu thụ tuyệt đối thay vì chi phí trên mỗi truy vấn. A: Đồng ý. Vậy kế hoạch thế này. Chúng ta chạy thử nghiệm ở quy mô một phần mười, đo chi phí truyền thông, và báo cáo năng lượng song song với độ chính xác. B: Tôi chấp nhận được, miễn là chúng ta cũng kiểm tra xem các chuyên gia có thực sự chuyên môn hóa hay chỉ lặp lại nhau.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈraʊtər/",
+    "m": "bộ định tuyến (token)"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈloʊdˌbælənsɪŋ/",
+    "m": "cân bằng tải"
+   },
+   {
+    "p": "adj",
+    "i": "/ˌɔltəˈɔl/",
+    "m": "toàn phần, mọi nút tới mọi nút"
+   },
+   {
+    "p": "n",
+    "i": "/ˈstræɡlər/",
+    "m": "nút chậm, máy tụt lại phía sau"
+   },
+   {
+    "p": "n",
+    "i": "/ˈriˌbaʊnd/",
+    "m": "dội ngược (hiệu ứng dội ngược)"
+   },
+   {
+    "p": "n",
+    "i": "/kənˈsʌmpʃən/",
+    "m": "mức tiêu thụ"
+   },
+   {
+    "p": "n",
+    "i": "/ˈpaɪlət/",
+    "m": "đợt chạy thử nghiệm"
+   },
+   {
+    "p": "v",
+    "i": "/ˈspɛʃəˌlaɪz/",
+    "m": "chuyên môn hóa"
+   }
+  ]
+ }
+]

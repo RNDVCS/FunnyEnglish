@@ -1,0 +1,402 @@
+[
+ {
+  "w": "idempotent",
+  "p": "adj",
+  "i": "/ˌaɪdəmˈpoʊtənt/",
+  "m": "lũy đẳng (gọi nhiều lần vẫn cùng kết quả)",
+  "e": "Payment requests must be idempotent so that retries never charge twice.",
+  "t": "Yêu cầu thanh toán phải có tính lũy đẳng để việc thử lại không bao giờ trừ tiền hai lần."
+ },
+ {
+  "w": "hermetic",
+  "p": "adj",
+  "i": "/hɝːˈmɛtɪk/",
+  "m": "khép kín, tách biệt môi trường (bản dựng)",
+  "e": "A hermetic build ignores whatever happens to be installed on the machine.",
+  "t": "Một bản dựng khép kín không phụ thuộc vào bất cứ thứ gì tình cờ được cài trên máy."
+ },
+ {
+  "w": "linearizability",
+  "p": "n",
+  "i": "/ˌlɪniəˌraɪzəˈbɪləti/",
+  "m": "tính khả tuyến tính (nhất quán mạnh)",
+  "e": "Linearizability makes a replicated store behave like a single copy.",
+  "t": "Tính khả tuyến tính khiến một kho dữ liệu nhân bản hoạt động như thể chỉ có một bản."
+ },
+ {
+  "w": "learning-to-rank",
+  "p": "n",
+  "i": "/ˌlɝːnɪŋ tə ˈræŋk/",
+  "m": "học xếp hạng (learning to rank)",
+  "e": "Learning-to-rank trains a scorer directly on which results users preferred.",
+  "t": "Học xếp hạng huấn luyện bộ chấm điểm trực tiếp trên những kết quả người dùng ưa thích."
+ },
+ {
+  "w": "heisenbug",
+  "p": "n",
+  "i": "/ˈhaɪzənˌbʌɡ/",
+  "m": "lỗi biến mất khi bị quan sát (heisenbug)",
+  "e": "The heisenbug vanished whenever we attached a debugger to the process.",
+  "t": "Lỗi ma đó biến mất mỗi khi chúng tôi gắn trình gỡ lỗi vào tiến trình."
+ },
+ {
+  "w": "backpressure",
+  "p": "n",
+  "i": "/ˈbækˌprɛʃər/",
+  "m": "áp lực ngược (điều tiết tốc độ luồng dữ liệu)",
+  "e": "Backpressure tells fast producers to slow down before queues overflow.",
+  "t": "Cơ chế áp lực ngược báo cho bên gửi nhanh chậm lại trước khi hàng đợi bị tràn."
+ },
+ {
+  "w": "blameless",
+  "p": "adj",
+  "i": "/ˈbleɪmləs/",
+  "m": "không đổ lỗi (văn hóa phân tích sự cố)",
+  "e": "A blameless review asks what failed rather than who failed.",
+  "t": "Một buổi rà soát không đổ lỗi hỏi điều gì đã hỏng thay vì ai đã sai."
+ },
+ {
+  "w": "shift-left",
+  "p": "adj",
+  "i": "/ˌʃɪft ˈlɛft/",
+  "m": "dịch trái (kiểm tra sớm trong quy trình)",
+  "e": "A shift-left strategy catches security flaws while the code is still being written.",
+  "t": "Chiến lược dịch trái phát hiện lỗ hổng bảo mật ngay khi mã vẫn đang được viết."
+ },
+ {
+  "w": "fuzzing",
+  "p": "n",
+  "i": "/ˈfʌzɪŋ/",
+  "m": "kiểm thử bằng đầu vào ngẫu nhiên (fuzzing)",
+  "e": "Fuzzing fed millions of malformed files into the parser overnight.",
+  "t": "Kỹ thuật fuzzing đã đưa hàng triệu tệp sai định dạng vào bộ phân tích cú pháp chỉ trong một đêm."
+ },
+ {
+  "w": "dogfooding",
+  "p": "n",
+  "i": "/ˈdɔːɡˌfuːdɪŋ/",
+  "m": "dùng thử nội bộ sản phẩm của chính mình",
+  "e": "Weeks of dogfooding exposed usability problems before the public launch.",
+  "t": "Nhiều tuần dùng thử nội bộ đã làm lộ các vấn đề trải nghiệm trước khi ra mắt công chúng."
+ },
+ {
+  "w": "monolith",
+  "p": "n",
+  "i": "/ˈmɑːnəlɪθ/",
+  "m": "ứng dụng nguyên khối (monolith)",
+  "e": "Splitting the monolith into services took the team almost two years.",
+  "t": "Việc tách ứng dụng nguyên khối thành các dịch vụ đã mất của nhóm gần hai năm."
+ },
+ {
+  "w": "serverless",
+  "p": "adj",
+  "i": "/ˈsɝːvərləs/",
+  "m": "phi máy chủ (serverless)",
+  "e": "A serverless function runs only when an event triggers it.",
+  "t": "Một hàm phi máy chủ chỉ chạy khi có sự kiện kích hoạt nó."
+ },
+ {
+  "w": "multitenancy",
+  "p": "n",
+  "i": "/ˌmʌltiˈtɛnənsi/",
+  "m": "kiến trúc đa thuê bao (multi-tenancy)",
+  "e": "Multitenancy lets many customers share hardware without seeing each other's data.",
+  "t": "Kiến trúc đa thuê bao cho phép nhiều khách hàng dùng chung phần cứng mà không thấy dữ liệu của nhau."
+ },
+ {
+  "w": "autoscaling",
+  "p": "n",
+  "i": "/ˈɔːtoʊˌskeɪlɪŋ/",
+  "m": "tự động co giãn tài nguyên",
+  "e": "Autoscaling added hundreds of instances when the traffic spike arrived.",
+  "t": "Cơ chế tự động co giãn đã thêm hàng trăm máy ảo khi lưu lượng tăng vọt."
+ },
+ {
+  "w": "zero-downtime",
+  "p": "adj",
+  "i": "/ˌzɪroʊ ˈdaʊnˌtaɪm/",
+  "m": "không gián đoạn dịch vụ",
+  "e": "The migration was planned as a zero-downtime switch between databases.",
+  "t": "Đợt chuyển đổi được lên kế hoạch như một lần chuyển cơ sở dữ liệu không gián đoạn dịch vụ."
+ },
+ {
+  "w": "split-brain",
+  "p": "n",
+  "i": "/ˈsplɪt ˌbreɪn/",
+  "m": "tình trạng chia não (hai nút cùng làm chủ)",
+  "e": "A network partition caused split-brain, with two nodes both acting as leader.",
+  "t": "Một sự cố chia cắt mạng gây ra tình trạng chia não, khi hai nút cùng đóng vai trò dẫn đầu."
+ },
+ {
+  "w": "interleaving",
+  "p": "n",
+  "i": "/ˌɪntərˈliːvɪŋ/",
+  "m": "đan xen kết quả để so sánh hai bộ xếp hạng",
+  "e": "Interleaving mixes results from two rankers to compare them with fewer users.",
+  "t": "Phương pháp đan xen trộn kết quả của hai bộ xếp hạng để so sánh chúng với ít người dùng hơn."
+ },
+ {
+  "w": "re-ranking",
+  "p": "n",
+  "i": "/ˌriːˈræŋkɪŋ/",
+  "m": "xếp hạng lại (giai đoạn cuối)",
+  "e": "A heavier model performs re-ranking on the few hundred best candidates.",
+  "t": "Một mô hình nặng hơn thực hiện xếp hạng lại trên vài trăm ứng viên tốt nhất."
+ },
+ {
+  "w": "prober",
+  "p": "n",
+  "i": "/ˈproʊbər/",
+  "m": "chương trình thăm dò dịch vụ từ bên ngoài",
+  "e": "The prober sends a fake search every minute to confirm the service responds.",
+  "t": "Chương trình thăm dò gửi một tìm kiếm giả mỗi phút để xác nhận dịch vụ còn phản hồi."
+ },
+ {
+  "w": "memoization",
+  "p": "n",
+  "i": "/ˌmɛmoʊəˈzeɪʃən/",
+  "m": "ghi nhớ kết quả hàm (memoization)",
+  "e": "Memoization stores earlier answers so repeated calls return immediately.",
+  "t": "Kỹ thuật ghi nhớ lưu các kết quả trước đó để những lần gọi lặp lại trả về ngay."
+ },
+ {
+  "w": "nondeterministic",
+  "p": "adj",
+  "i": "/ˌnɑːndɪˌtɝːmɪˈnɪstɪk/",
+  "m": "không tất định",
+  "e": "Nondeterministic tests often depend on timing or unordered collections.",
+  "t": "Các bài kiểm thử không tất định thường phụ thuộc vào thời điểm hoặc tập hợp không có thứ tự."
+ },
+ {
+  "w": "bisect",
+  "p": "v",
+  "i": "/baɪˈsɛkt/",
+  "m": "chia đôi lịch sử thay đổi để khoanh vùng lỗi",
+  "e": "We had to bisect thousands of commits to find the faulty change.",
+  "t": "Chúng tôi phải chia đôi hàng nghìn lần cam kết mã để tìm ra thay đổi gây lỗi."
+ },
+ {
+  "w": "tombstone",
+  "p": "n",
+  "i": "/ˈtuːmˌstoʊn/",
+  "m": "bản ghi đánh dấu đã xóa (tombstone)",
+  "e": "A tombstone marks the record as deleted until every replica agrees.",
+  "t": "Một bản ghi đánh dấu xóa giữ trạng thái đã xóa cho đến khi mọi bản sao đều đồng thuận."
+ },
+ {
+  "w": "deduplication",
+  "p": "n",
+  "i": "/diˌduːplɪˈkeɪʃən/",
+  "m": "loại bỏ dữ liệu trùng lặp",
+  "e": "Deduplication removed near-identical pages from the search index.",
+  "t": "Việc loại bỏ trùng lặp đã gỡ các trang gần giống hệt nhau khỏi chỉ mục tìm kiếm."
+ },
+ {
+  "w": "mutex",
+  "p": "n",
+  "i": "/ˈmjuːtɛks/",
+  "m": "khóa loại trừ tương hỗ (mutex)",
+  "e": "A mutex ensures that only one thread updates the counter at once.",
+  "t": "Khóa mutex đảm bảo chỉ một luồng được cập nhật bộ đếm tại một thời điểm."
+ },
+ {
+  "w": "livelock",
+  "p": "n",
+  "i": "/ˈlaɪvˌlɑːk/",
+  "m": "khóa sống (bận mà không tiến triển)",
+  "e": "In a livelock, threads stay busy yet nothing ever completes.",
+  "t": "Trong tình trạng khóa sống, các luồng vẫn bận rộn nhưng không việc gì hoàn thành."
+ },
+ {
+  "w": "sidecar",
+  "p": "n",
+  "i": "/ˈsaɪdˌkɑːr/",
+  "m": "tiến trình chạy kèm dịch vụ chính (sidecar)",
+  "e": "A sidecar container handles encryption so the application code stays simple.",
+  "t": "Một container chạy kèm đảm nhận việc mã hóa để mã ứng dụng được giữ đơn giản."
+ },
+ {
+  "w": "presubmit",
+  "p": "n",
+  "i": "/ˌpriːsəbˈmɪt/",
+  "m": "bước kiểm tra tự động trước khi gửi mã",
+  "e": "The presubmit blocked the change because a required test failed.",
+  "t": "Bước kiểm tra trước khi gửi đã chặn thay đổi vì một bài kiểm thử bắt buộc bị lỗi."
+ },
+ {
+  "w": "runbook",
+  "p": "n",
+  "i": "/ˈrʌnˌbʊk/",
+  "m": "sổ tay vận hành, quy trình xử lý sự cố",
+  "e": "The runbook lists every step for restoring the service after an outage.",
+  "t": "Sổ tay vận hành liệt kê từng bước để khôi phục dịch vụ sau một sự cố mất kết nối."
+ },
+ {
+  "w": "canonicalization",
+  "p": "n",
+  "i": "/kəˌnɑːnɪkələˈzeɪʃən/",
+  "m": "chuẩn hóa về dạng chính tắc (URL, dữ liệu)",
+  "e": "Canonicalization treats different web addresses for the same page as one document.",
+  "t": "Việc chuẩn hóa coi các địa chỉ web khác nhau của cùng một trang là một tài liệu."
+ },
+ {
+  "w": "eventual consistency",
+  "p": "n",
+  "i": "/ɪˈvɛntʃuəl kənˈsɪstənsi/",
+  "m": "nhất quán cuối cùng",
+  "e": "With eventual consistency, a new comment may appear late on other devices.",
+  "t": "Với nhất quán cuối cùng, một bình luận mới có thể hiện trễ trên các thiết bị khác."
+ },
+ {
+  "w": "distributed consensus",
+  "p": "n",
+  "i": "/dɪˈstrɪbjətɪd kənˈsɛnsəs/",
+  "m": "đồng thuận phân tán",
+  "e": "Distributed consensus lets replicas agree on one value despite crashes.",
+  "t": "Đồng thuận phân tán giúp các bản sao thống nhất một giá trị dù có máy bị sập."
+ },
+ {
+  "w": "two-tower model",
+  "p": "n",
+  "i": "/ˌtuː ˈtaʊər ˈmɑːdəl/",
+  "m": "mô hình hai tháp (truy xuất cho hệ gợi ý)",
+  "e": "A two-tower model encodes users and items separately for fast retrieval.",
+  "t": "Mô hình hai tháp mã hóa người dùng và sản phẩm riêng biệt để truy xuất nhanh."
+ },
+ {
+  "w": "inverted index",
+  "p": "n",
+  "i": "/ɪnˈvɝːtɪd ˈɪnˌdɛks/",
+  "m": "chỉ mục đảo ngược",
+  "e": "An inverted index maps each word to every page that contains it.",
+  "t": "Chỉ mục đảo ngược ánh xạ mỗi từ tới mọi trang có chứa nó."
+ },
+ {
+  "w": "multi-armed bandit",
+  "p": "n",
+  "i": "/ˌmʌlti ˈɑːrmd ˈbændɪt/",
+  "m": "bài toán máy đánh bạc nhiều tay",
+  "e": "A multi-armed bandit shifts traffic toward the headline that performs best.",
+  "t": "Thuật toán máy đánh bạc nhiều tay dồn lưu lượng về tiêu đề hoạt động hiệu quả nhất."
+ },
+ {
+  "w": "position bias",
+  "p": "n",
+  "i": "/pəˈzɪʃən ˌbaɪəs/",
+  "m": "thiên lệch vị trí (hay bấm kết quả đầu)",
+  "e": "Position bias means top results get clicks even when they are worse.",
+  "t": "Thiên lệch vị trí nghĩa là kết quả ở trên cùng vẫn được bấm dù chúng kém hơn."
+ },
+ {
+  "w": "diamond dependency",
+  "p": "n",
+  "i": "/ˈdaɪmənd dɪˈpɛndənsi/",
+  "m": "phụ thuộc hình thoi (xung đột phiên bản)",
+  "e": "A diamond dependency forced two libraries to agree on one shared version.",
+  "t": "Một phụ thuộc hình thoi buộc hai thư viện phải thống nhất một phiên bản dùng chung."
+ },
+ {
+  "w": "semantic versioning",
+  "p": "n",
+  "i": "/səˈmæntɪk ˈvɝːʒənɪŋ/",
+  "m": "đánh số phiên bản theo ngữ nghĩa (SemVer)",
+  "e": "Under semantic versioning, a major release signals breaking changes.",
+  "t": "Theo cách đánh số phiên bản ngữ nghĩa, một bản phát hành lớn báo hiệu thay đổi không tương thích."
+ },
+ {
+  "w": "cascading failure",
+  "p": "n",
+  "i": "/kæˈskeɪdɪŋ ˈfeɪljər/",
+  "m": "sự cố dây chuyền",
+  "e": "One overloaded cache triggered a cascading failure across the whole region.",
+  "t": "Một bộ đệm quá tải đã gây ra sự cố dây chuyền trên toàn bộ khu vực."
+ },
+ {
+  "w": "thundering herd",
+  "p": "n",
+  "i": "/ˈθʌndərɪŋ ˈhɝːd/",
+  "m": "hiệu ứng đàn bò (ồ ạt truy cập cùng lúc)",
+  "e": "When the cache expired, a thundering herd of requests hit the database.",
+  "t": "Khi bộ đệm hết hạn, một làn sóng yêu cầu ồ ạt đổ dồn vào cơ sở dữ liệu."
+ },
+ {
+  "w": "circuit breaker",
+  "p": "n",
+  "i": "/ˈsɝːkɪt ˌbreɪkər/",
+  "m": "cầu dao ngắt (chặn gọi tới dịch vụ đang lỗi)",
+  "e": "The circuit breaker stopped calls to the failing service for thirty seconds.",
+  "t": "Cầu dao ngắt đã chặn các lệnh gọi tới dịch vụ đang lỗi trong ba mươi giây."
+ },
+ {
+  "w": "graceful degradation",
+  "p": "n",
+  "i": "/ˈɡreɪsfəl ˌdɛɡrəˈdeɪʃən/",
+  "m": "suy giảm có kiểm soát",
+  "e": "Thanks to graceful degradation, search still worked without personalized results.",
+  "t": "Nhờ cơ chế suy giảm có kiểm soát, tìm kiếm vẫn hoạt động dù không có kết quả cá nhân hóa."
+ },
+ {
+  "w": "exponential backoff",
+  "p": "n",
+  "i": "/ˌɛkspəˈnɛnʃəl ˈbækˌɔːf/",
+  "m": "thử lại với độ trễ tăng theo cấp số nhân",
+  "e": "Clients use exponential backoff so retries do not overwhelm a recovering server.",
+  "t": "Các máy khách dùng độ trễ tăng theo cấp số nhân để việc thử lại không đè bẹp máy chủ đang hồi phục."
+ },
+ {
+  "w": "load shedding",
+  "p": "n",
+  "i": "/ˈloʊd ˌʃɛdɪŋ/",
+  "m": "cắt bớt tải (từ chối bớt yêu cầu khi quá tải)",
+  "e": "Load shedding rejected low-priority requests to protect checkout traffic.",
+  "t": "Cơ chế cắt bớt tải đã từ chối các yêu cầu ưu tiên thấp để bảo vệ lưu lượng thanh toán."
+ },
+ {
+  "w": "consistent hashing",
+  "p": "n",
+  "i": "/kənˈsɪstənt ˈhæʃɪŋ/",
+  "m": "băm nhất quán",
+  "e": "Consistent hashing moves only a few keys when a server joins.",
+  "t": "Băm nhất quán chỉ phải di chuyển một ít khóa khi có máy chủ mới tham gia."
+ },
+ {
+  "w": "write-ahead log",
+  "p": "n",
+  "i": "/ˌraɪt əˈhɛd ˈlɔːɡ/",
+  "m": "nhật ký ghi trước (WAL)",
+  "e": "The database replays its write-ahead log to recover after a crash.",
+  "t": "Cơ sở dữ liệu chạy lại nhật ký ghi trước để khôi phục sau sự cố."
+ },
+ {
+  "w": "chaos engineering",
+  "p": "n",
+  "i": "/ˈkeɪɑːs ˌɛndʒəˈnɪrɪŋ/",
+  "m": "kỹ thuật hỗn loạn (cố ý gây lỗi để kiểm tra)",
+  "e": "Chaos engineering deliberately kills servers to prove the system can survive.",
+  "t": "Kỹ thuật hỗn loạn cố ý tắt máy chủ để chứng minh hệ thống có thể trụ vững."
+ },
+ {
+  "w": "trunk-based development",
+  "p": "n",
+  "i": "/ˈtrʌŋk ˌbeɪst dɪˈvɛləpmənt/",
+  "m": "phát triển trực tiếp trên nhánh chính",
+  "e": "Trunk-based development avoids long branches that are painful to merge.",
+  "t": "Phát triển trên nhánh chính tránh được những nhánh dài khó hợp nhất."
+ },
+ {
+  "w": "blast radius",
+  "p": "n",
+  "i": "/ˈblæst ˌreɪdiəs/",
+  "m": "phạm vi ảnh hưởng của sự cố",
+  "e": "Gradual rollouts limit the blast radius of a bad configuration.",
+  "t": "Triển khai dần dần giúp hạn chế phạm vi ảnh hưởng của một cấu hình sai."
+ },
+ {
+  "w": "off-policy evaluation",
+  "p": "n",
+  "i": "/ˌɔːf ˈpɑːləsi ɪˌvæljuˈeɪʃən/",
+  "m": "đánh giá ngoài chính sách (dùng log cũ)",
+  "e": "Off-policy evaluation estimates a new ranker using logs from the old one.",
+  "t": "Đánh giá ngoài chính sách ước lượng một bộ xếp hạng mới bằng nhật ký của bộ cũ."
+ }
+]

@@ -238,5 +238,167 @@
     "m": "ấn tượng"
    }
   ]
+ },
+ {
+  "title": "Grandma's Old Ration Book",
+  "vi": "Cuốn sổ tem phiếu cũ của bà",
+  "type": "story",
+  "text": "My grandmother often tells me about life in Hanoi in the early nineteen-eighties. In those days, families couldn't simply buy whatever they wanted. Each household had a ration book with [coupons] for rice, meat, sugar and cloth. Grandma remembers waiting in long [lines] before sunrise, only to find that the shop had run out of meat. To save time, people put a brick in the line to [hold] their place. Food was carefully [shared] and nothing was wasted. Old clothes were [repaired] again and again, and children wore their older brothers' shoes. When the economic [reforms] began in nineteen eighty-six, life slowly changed. Today Grandma shops at a supermarket, but she still keeps her ration book in a drawer. She says it [reminds] her how far the country has come. For me, it's a piece of living [history].",
+  "tr": "Bà tôi thường kể cho tôi nghe về cuộc sống ở Hà Nội vào đầu những năm tám mươi. Thời đó, các gia đình không thể cứ thế mua bất cứ thứ gì mình muốn. Mỗi hộ có một cuốn sổ với tem phiếu để mua gạo, thịt, đường và vải. Bà vẫn nhớ cảnh xếp hàng dài từ trước lúc mặt trời mọc, để rồi phát hiện cửa hàng đã hết thịt. Để đỡ mất thời gian, người ta đặt một viên gạch vào hàng để giữ chỗ. Thức ăn được chia sẻ cẩn thận và không có gì bị lãng phí. Quần áo cũ được vá đi vá lại, và trẻ con thì đi giày cũ của anh trai. Khi công cuộc đổi mới kinh tế bắt đầu vào năm một nghìn chín trăm tám mươi sáu, cuộc sống dần thay đổi. Ngày nay bà đi mua sắm ở siêu thị, nhưng bà vẫn giữ cuốn sổ tem phiếu trong ngăn kéo. Bà bảo nó nhắc bà nhớ đất nước đã đi được một chặng đường dài thế nào. Với tôi, đó là một mảnh lịch sử sống động.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈkuˌpɑnz/",
+    "m": "tem phiếu"
+   },
+   {
+    "p": "n",
+    "i": "/laɪnz/",
+    "m": "hàng người xếp hàng"
+   },
+   {
+    "p": "v",
+    "i": "/hoʊld/",
+    "m": "giữ (chỗ)"
+   },
+   {
+    "p": "v",
+    "i": "/ʃɛrd/",
+    "m": "được chia sẻ"
+   },
+   {
+    "p": "v",
+    "i": "/rɪˈpɛrd/",
+    "m": "được sửa, vá lại"
+   },
+   {
+    "p": "n",
+    "i": "/rɪˈfɔrmz/",
+    "m": "cuộc cải cách"
+   },
+   {
+    "p": "v",
+    "i": "/rɪˈmaɪndz/",
+    "m": "nhắc nhớ"
+   },
+   {
+    "p": "n",
+    "i": "/ˈhɪstəri/",
+    "m": "lịch sử"
+   }
+  ]
+ },
+ {
+  "title": "History in Ten Minutes: Hoi An, the Old Trading Port",
+  "vi": "Lịch sử trong mười phút: Hội An, thương cảng xưa",
+  "type": "podcast",
+  "text": "Welcome to History in Ten Minutes. Today we're traveling back four hundred years to Hoi An. In the sixteenth and seventeenth centuries, this small town on the Thu Bon River was one of the busiest [ports] in Southeast Asia. Every year, [merchants] from China, Japan, Portugal and the Netherlands sailed here. They arrived with the winter winds and [waited] months for the winds to change before sailing home. Meanwhile, they bought silk, pepper, sugar and [ceramics]. Some of them stayed, married local women and built houses and [temples]. That's why the old town has such a [mix] of styles. The famous Japanese Covered Bridge was built by the Japanese [community]. Later, the river slowly filled with sand, big ships couldn't reach the town, and trade [moved] to Da Nang. But that was lucky for us. Because Hoi An stopped growing, its old streets have survived.",
+  "tr": "Chào mừng các bạn đến với Lịch sử trong mười phút. Hôm nay chúng ta sẽ ngược dòng thời gian bốn trăm năm để đến Hội An. Vào thế kỷ mười sáu và mười bảy, thị trấn nhỏ bên dòng sông Thu Bồn này là một trong những thương cảng sầm uất nhất Đông Nam Á. Mỗi năm, thương nhân từ Trung Quốc, Nhật Bản, Bồ Đào Nha và Hà Lan đều đi thuyền đến đây. Họ đến theo những cơn gió mùa đông và chờ hàng tháng trời để gió đổi chiều rồi mới giương buồm về nước. Trong thời gian đó, họ mua lụa, hồ tiêu, đường và đồ gốm. Một số người ở lại, lấy vợ người địa phương và xây nhà cửa, đền chùa. Đó là lý do vì sao khu phố cổ có sự pha trộn nhiều phong cách đến vậy. Chùa Cầu nổi tiếng do cộng đồng người Nhật xây dựng. Về sau, dòng sông dần bị bồi lấp cát, tàu lớn không thể vào đến thị trấn, và việc buôn bán chuyển sang Đà Nẵng. Nhưng đó lại là điều may mắn cho chúng ta. Vì Hội An ngừng phát triển nên những con phố cổ của nó mới còn tồn tại đến ngày nay.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/pɔrts/",
+    "m": "hải cảng"
+   },
+   {
+    "p": "n",
+    "i": "/ˈmɜrtʃənts/",
+    "m": "thương nhân"
+   },
+   {
+    "p": "v",
+    "i": "/ˈweɪtɪd/",
+    "m": "chờ đợi"
+   },
+   {
+    "p": "n",
+    "i": "/səˈræmɪks/",
+    "m": "đồ gốm"
+   },
+   {
+    "p": "n",
+    "i": "/ˈtɛmpəlz/",
+    "m": "đền chùa"
+   },
+   {
+    "p": "n",
+    "i": "/mɪks/",
+    "m": "sự pha trộn"
+   },
+   {
+    "p": "n",
+    "i": "/kəˈmjunəti/",
+    "m": "cộng đồng"
+   },
+   {
+    "p": "v",
+    "i": "/muvd/",
+    "m": "chuyển đi"
+   }
+  ]
+ },
+ {
+  "title": "Interview: Treasures from an Old Shipwreck",
+  "vi": "Phỏng vấn: Kho báu từ con tàu đắm cổ",
+  "type": "interview",
+  "sp": [
+   {
+    "n": "Host",
+    "g": "f"
+   },
+   {
+    "n": "Long",
+    "g": "m"
+   }
+  ],
+  "text": "A: Today I'm at the history museum with Long, who looks after its collection of [treasures] from the sea. Long, what's this beautiful blue and white plate? B: It comes from a ship that [sank] near Cu Lao Cham island more than five hundred years ago. Fishermen found the wreck in the nineteen-nineties. A: What was the ship carrying? B: Mainly pottery from Chu Dau village in the north. Divers brought up over two hundred thousand objects, including bowls, plates, vases and jars. A: Wow. Were they all in good [condition]? B: Many were broken, but thousands were [perfect]. The mud on the seabed had [protected] them. A: What do they tell us about the past? B: They show that Vietnamese potters were very [skilled] and that their work was [exported] across Asia, even as far as the Middle East. A: That's [amazing]. Can visitors see the pieces? B: Yes, some are here, and our [exhibition] opens next month.",
+  "tr": "A: Hôm nay tôi đang ở bảo tàng lịch sử cùng anh Long, người phụ trách bộ sưu tập những báu vật từ biển cả của bảo tàng. Anh Long, chiếc đĩa men lam trắng tuyệt đẹp này là gì vậy? B: Nó đến từ một con tàu bị chìm gần Cù Lao Chàm cách đây hơn năm trăm năm. Ngư dân đã tìm thấy xác tàu vào những năm chín mươi. A: Con tàu chở những gì? B: Chủ yếu là đồ gốm của làng Chu Đậu ở miền Bắc. Thợ lặn đã đưa lên hơn hai trăm nghìn hiện vật, gồm bát, đĩa, bình hoa và chum lọ. A: Chà. Tất cả đều còn nguyên vẹn chứ? B: Nhiều chiếc đã vỡ, nhưng hàng nghìn chiếc vẫn hoàn hảo. Lớp bùn dưới đáy biển đã bảo vệ chúng. A: Chúng cho chúng ta biết điều gì về quá khứ? B: Chúng cho thấy những người thợ gốm Việt Nam rất lành nghề và sản phẩm của họ đã được xuất khẩu khắp châu Á, thậm chí đến tận Trung Đông. A: Thật đáng kinh ngạc. Khách tham quan có thể xem những hiện vật này không? B: Có, một số đang được trưng bày ở đây, và cuộc triển lãm của chúng tôi sẽ khai mạc vào tháng sau.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/ˈtrɛʒərz/",
+    "m": "báu vật, kho báu"
+   },
+   {
+    "p": "v",
+    "i": "/sæŋk/",
+    "m": "chìm"
+   },
+   {
+    "p": "n",
+    "i": "/kənˈdɪʃən/",
+    "m": "tình trạng"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈpɜrfɪkt/",
+    "m": "hoàn hảo, nguyên vẹn"
+   },
+   {
+    "p": "v",
+    "i": "/prəˈtɛktɪd/",
+    "m": "bảo vệ"
+   },
+   {
+    "p": "adj",
+    "i": "/skɪld/",
+    "m": "lành nghề"
+   },
+   {
+    "p": "v",
+    "i": "/ɪkˈspɔrtɪd/",
+    "m": "được xuất khẩu"
+   },
+   {
+    "p": "adj",
+    "i": "/əˈmeɪzɪŋ/",
+    "m": "đáng kinh ngạc"
+   },
+   {
+    "p": "n",
+    "i": "/ˌɛksəˈbɪʃən/",
+    "m": "cuộc triển lãm"
+   }
+  ]
  }
 ]

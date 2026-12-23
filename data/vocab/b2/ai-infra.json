@@ -1,0 +1,402 @@
+[
+ {
+  "w": "chipmaker",
+  "p": "n",
+  "i": "/ˈtʃɪpˌmeɪkɚ/",
+  "m": "hãng sản xuất chip",
+  "e": "The chipmaker cannot build new processors fast enough for demand.",
+  "t": "Hãng sản xuất chip không thể chế tạo bộ xử lý mới đủ nhanh để đáp ứng nhu cầu."
+ },
+ {
+  "w": "accelerator",
+  "p": "n",
+  "i": "/əkˈsɛləˌreɪtɚ/",
+  "m": "bộ tăng tốc (chip chuyên dụng cho AI)",
+  "e": "Each accelerator in the server is designed for neural network math.",
+  "t": "Mỗi bộ tăng tốc trong máy chủ được thiết kế cho phép toán của mạng nơ-ron."
+ },
+ {
+  "w": "rack",
+  "p": "n",
+  "i": "/ræk/",
+  "m": "tủ rack (giá đặt máy chủ)",
+  "e": "Each rack in the hall holds dozens of powerful servers.",
+  "t": "Mỗi tủ rack trong gian máy chứa hàng chục máy chủ mạnh."
+ },
+ {
+  "w": "cluster",
+  "p": "n",
+  "i": "/ˈklʌstɚ/",
+  "m": "cụm máy tính",
+  "e": "The company trained its system on a cluster of thousands of chips.",
+  "t": "Công ty huấn luyện hệ thống trên một cụm gồm hàng nghìn con chip."
+ },
+ {
+  "w": "hyperscaler",
+  "p": "n",
+  "i": "/ˈhaɪpɚˌskeɪlɚ/",
+  "m": "nhà cung cấp đám mây siêu quy mô",
+  "e": "Every hyperscaler is spending billions on new AI facilities.",
+  "t": "Mọi nhà cung cấp đám mây siêu quy mô đều đang chi hàng tỷ đô cho cơ sở AI mới."
+ },
+ {
+  "w": "compute",
+  "p": "n",
+  "i": "/kəmˈpjut/",
+  "m": "tài nguyên tính toán (compute)",
+  "e": "Training the largest systems requires enormous amounts of compute.",
+  "t": "Huấn luyện các hệ thống lớn nhất đòi hỏi lượng tài nguyên tính toán khổng lồ."
+ },
+ {
+  "w": "petabyte",
+  "p": "n",
+  "i": "/ˈpɛtəˌbaɪt/",
+  "m": "petabyte (một triệu gigabyte)",
+  "e": "The training collection filled more than a petabyte of storage.",
+  "t": "Bộ dữ liệu huấn luyện chiếm hơn một petabyte dung lượng lưu trữ."
+ },
+ {
+  "w": "foundry",
+  "p": "n",
+  "i": "/ˈfaʊndri/",
+  "m": "xưởng đúc chip (foundry)",
+  "e": "Most AI chips are manufactured by a single foundry overseas.",
+  "t": "Phần lớn chip AI được sản xuất bởi một xưởng đúc chip duy nhất ở nước ngoài."
+ },
+ {
+  "w": "wafer",
+  "p": "n",
+  "i": "/ˈweɪfɚ/",
+  "m": "tấm wafer silic (đế làm chip)",
+  "e": "Hundreds of chips are cut from a single silicon wafer.",
+  "t": "Hàng trăm con chip được cắt ra từ một tấm wafer silic duy nhất."
+ },
+ {
+  "w": "nanometer",
+  "p": "n",
+  "i": "/ˈnænəˌmitɚ/",
+  "m": "nanomet (đơn vị đo linh kiện chip)",
+  "e": "Each transistor gate is only a few nanometers wide.",
+  "t": "Mỗi cổng bóng bán dẫn chỉ rộng vài nanomet."
+ },
+ {
+  "w": "silicon",
+  "p": "n",
+  "i": "/ˈsɪlɪkən/",
+  "m": "silic (vật liệu làm chip)",
+  "e": "Engineers etch billions of tiny switches into silicon.",
+  "t": "Các kỹ sư khắc hàng tỷ công tắc tí hon lên silic."
+ },
+ {
+  "w": "megawatt",
+  "p": "n",
+  "i": "/ˈmɛɡəˌwɑt/",
+  "m": "megawatt (một triệu oát)",
+  "e": "The new facility will draw hundreds of megawatts from the grid.",
+  "t": "Cơ sở mới sẽ tiêu thụ hàng trăm megawatt từ lưới điện."
+ },
+ {
+  "w": "corpus",
+  "p": "n",
+  "i": "/ˈkɔrpəs/",
+  "m": "kho ngữ liệu",
+  "e": "The text corpus contains books, articles and web pages.",
+  "t": "Kho ngữ liệu văn bản gồm sách, bài báo và trang web."
+ },
+ {
+  "w": "node",
+  "p": "n",
+  "i": "/noʊd/",
+  "m": "nút (máy tính trong một cụm)",
+  "e": "If one node fails, the job restarts on another machine.",
+  "t": "Nếu một nút bị lỗi, tác vụ sẽ chạy lại trên máy khác."
+ },
+ {
+  "w": "on-device",
+  "p": "adj",
+  "i": "/ˌɑn dɪˈvaɪs/",
+  "m": "chạy ngay trên thiết bị",
+  "e": "On-device assistants keep personal data on your phone.",
+  "t": "Trợ lý chạy trên thiết bị giữ dữ liệu cá nhân ngay trong điện thoại của bạn."
+ },
+ {
+  "w": "web-scale",
+  "p": "adj",
+  "i": "/ˈwɛb ˌskeɪl/",
+  "m": "quy mô toàn web",
+  "e": "Web-scale collections are too large for humans to check carefully.",
+  "t": "Các bộ dữ liệu quy mô toàn web quá lớn để con người kiểm tra kỹ."
+ },
+ {
+  "w": "scraper",
+  "p": "n",
+  "i": "/ˈskreɪpɚ/",
+  "m": "công cụ cào dữ liệu web",
+  "e": "The scraper collected public web pages for the project.",
+  "t": "Công cụ cào dữ liệu đã thu thập các trang web công khai cho dự án."
+ },
+ {
+  "w": "opt-out",
+  "p": "n",
+  "i": "/ˈɑpt ˌaʊt/",
+  "m": "quyền từ chối (không cho thu thập)",
+  "e": "Website owners can request an opt-out from data collection.",
+  "t": "Chủ trang web có thể yêu cầu từ chối việc thu thập dữ liệu."
+ },
+ {
+  "w": "substation",
+  "p": "n",
+  "i": "/ˈsʌbˌsteɪʃən/",
+  "m": "trạm biến áp",
+  "e": "A new substation was built to power the data center.",
+  "t": "Một trạm biến áp mới được xây để cấp điện cho trung tâm dữ liệu."
+ },
+ {
+  "w": "power-hungry",
+  "p": "adj",
+  "i": "/ˈpaʊɚ ˌhʌŋɡri/",
+  "m": "ngốn điện",
+  "e": "Power-hungry chips push electricity bills to record levels.",
+  "t": "Những con chip ngốn điện đẩy hóa đơn tiền điện lên mức kỷ lục."
+ },
+ {
+  "w": "microprocessor",
+  "p": "n",
+  "i": "/ˌmaɪkroʊˈprɑsɛsɚ/",
+  "m": "bộ vi xử lý",
+  "e": "A microprocessor runs the instructions inside every laptop.",
+  "t": "Bộ vi xử lý thực thi các lệnh bên trong mọi máy tính xách tay."
+ },
+ {
+  "w": "crowdworker",
+  "p": "n",
+  "i": "/ˈkraʊdˌwɝkɚ/",
+  "m": "người làm việc cộng đồng trực tuyến",
+  "e": "Each crowdworker rated chatbot answers for a small fee.",
+  "t": "Mỗi người làm việc cộng đồng chấm điểm câu trả lời của chatbot để nhận một khoản phí nhỏ."
+ },
+ {
+  "w": "overheating",
+  "p": "n",
+  "i": "/ˌoʊvɚˈhitɪŋ/",
+  "m": "sự quá nhiệt",
+  "e": "Overheating forced the servers to slow down during the heat wave.",
+  "t": "Tình trạng quá nhiệt buộc các máy chủ phải chạy chậm lại trong đợt nắng nóng."
+ },
+ {
+  "w": "coolant",
+  "p": "n",
+  "i": "/ˈkulənt/",
+  "m": "chất làm mát",
+  "e": "Coolant flows through pipes that touch the hot chips.",
+  "t": "Chất làm mát chảy qua những ống tiếp xúc với các con chip nóng."
+ },
+ {
+  "w": "server farm",
+  "p": "n",
+  "i": "/ˈsɝvɚ ˌfɑrm/",
+  "m": "trang trại máy chủ",
+  "e": "The server farm sits next to a river for cooling water.",
+  "t": "Trang trại máy chủ nằm cạnh một con sông để lấy nước làm mát."
+ },
+ {
+  "w": "cooling system",
+  "p": "n",
+  "i": "/ˈkulɪŋ ˌsɪstəm/",
+  "m": "hệ thống làm mát",
+  "e": "The cooling system uses as much power as a small town.",
+  "t": "Hệ thống làm mát dùng lượng điện bằng cả một thị trấn nhỏ."
+ },
+ {
+  "w": "power consumption",
+  "p": "n",
+  "i": "/ˈpaʊɚ kənˌsʌmpʃən/",
+  "m": "mức tiêu thụ điện",
+  "e": "The power consumption of AI hardware keeps rising each year.",
+  "t": "Mức tiêu thụ điện của phần cứng AI tiếp tục tăng mỗi năm."
+ },
+ {
+  "w": "web crawler",
+  "p": "n",
+  "i": "/ˈwɛb ˌkrɔlɚ/",
+  "m": "trình thu thập web (bot quét trang)",
+  "e": "A web crawler visits billions of pages and saves their text.",
+  "t": "Trình thu thập web truy cập hàng tỷ trang và lưu lại nội dung văn bản."
+ },
+ {
+  "w": "graphics card",
+  "p": "n",
+  "i": "/ˈɡræfɪks ˌkɑrd/",
+  "m": "card đồ họa",
+  "e": "Gamers and researchers compete to buy the same graphics card.",
+  "t": "Game thủ và nhà nghiên cứu tranh nhau mua cùng một loại card đồ họa."
+ },
+ {
+  "w": "graphics processing unit",
+  "p": "n",
+  "i": "/ˈɡræfɪks ˈprɑsɛsɪŋ ˌjunɪt/",
+  "m": "bộ xử lý đồ họa (GPU)",
+  "e": "A graphics processing unit performs thousands of calculations at once.",
+  "t": "Bộ xử lý đồ họa thực hiện hàng nghìn phép tính cùng lúc."
+ },
+ {
+  "w": "central processing unit",
+  "p": "n",
+  "i": "/ˈsɛntrəl ˈprɑsɛsɪŋ ˌjunɪt/",
+  "m": "bộ xử lý trung tâm (CPU)",
+  "e": "The central processing unit prepares data for the faster chips.",
+  "t": "Bộ xử lý trung tâm chuẩn bị dữ liệu cho các con chip nhanh hơn."
+ },
+ {
+  "w": "power grid",
+  "p": "n",
+  "i": "/ˈpaʊɚ ˌɡrɪd/",
+  "m": "lưới điện",
+  "e": "New data centers are putting pressure on the local power grid.",
+  "t": "Các trung tâm dữ liệu mới đang gây áp lực lên lưới điện địa phương."
+ },
+ {
+  "w": "liquid cooling",
+  "p": "n",
+  "i": "/ˈlɪkwɪd ˈkulɪŋ/",
+  "m": "làm mát bằng chất lỏng",
+  "e": "Liquid cooling removes heat much faster than fans do.",
+  "t": "Làm mát bằng chất lỏng tản nhiệt nhanh hơn nhiều so với quạt."
+ },
+ {
+  "w": "edge computing",
+  "p": "n",
+  "i": "/ˈɛdʒ kəmˌpjutɪŋ/",
+  "m": "điện toán biên",
+  "e": "Edge computing processes camera images close to where they are taken.",
+  "t": "Điện toán biên xử lý ảnh từ camera ngay gần nơi chúng được chụp."
+ },
+ {
+  "w": "synthetic data",
+  "p": "n",
+  "i": "/sɪnˈθɛtɪk ˈdeɪtə/",
+  "m": "dữ liệu tổng hợp (do máy tạo ra)",
+  "e": "Engineers used synthetic data when real examples were too rare.",
+  "t": "Các kỹ sư dùng dữ liệu tổng hợp khi ví dụ thực tế quá hiếm."
+ },
+ {
+  "w": "data pipeline",
+  "p": "n",
+  "i": "/ˈdeɪtə ˌpaɪpˌlaɪn/",
+  "m": "đường ống dữ liệu",
+  "e": "The data pipeline cleans and sorts new files every night.",
+  "t": "Đường ống dữ liệu làm sạch và sắp xếp các tệp mới mỗi đêm."
+ },
+ {
+  "w": "data cleaning",
+  "p": "n",
+  "i": "/ˈdeɪtə ˌklinɪŋ/",
+  "m": "làm sạch dữ liệu",
+  "e": "Data cleaning removes broken pages and repeated text.",
+  "t": "Làm sạch dữ liệu loại bỏ các trang lỗi và văn bản lặp lại."
+ },
+ {
+  "w": "training run",
+  "p": "n",
+  "i": "/ˈtreɪnɪŋ ˌrʌn/",
+  "m": "lượt huấn luyện (một lần chạy huấn luyện)",
+  "e": "The final training run lasted almost three months.",
+  "t": "Lượt huấn luyện cuối cùng kéo dài gần ba tháng."
+ },
+ {
+  "w": "clean room",
+  "p": "n",
+  "i": "/ˈklin ˌrum/",
+  "m": "phòng sạch (sản xuất chip)",
+  "e": "Workers in the clean room wear suits that cover everything.",
+  "t": "Công nhân trong phòng sạch mặc bộ đồ che kín toàn thân."
+ },
+ {
+  "w": "solid-state drive",
+  "p": "n",
+  "i": "/ˌsɑlɪd ˌsteɪt ˈdraɪv/",
+  "m": "ổ cứng thể rắn (SSD)",
+  "e": "A solid-state drive loads training files much faster than a disk.",
+  "t": "Ổ cứng thể rắn tải các tệp huấn luyện nhanh hơn nhiều so với ổ đĩa thường."
+ },
+ {
+  "w": "clock speed",
+  "p": "n",
+  "i": "/ˈklɑk ˌspid/",
+  "m": "tốc độ xung nhịp",
+  "e": "Higher clock speed means more operations every second.",
+  "t": "Tốc độ xung nhịp cao hơn nghĩa là nhiều phép tính hơn mỗi giây."
+ },
+ {
+  "w": "chip shortage",
+  "p": "n",
+  "i": "/ˈtʃɪp ˌʃɔrtɪdʒ/",
+  "m": "tình trạng thiếu chip",
+  "e": "The chip shortage delayed many AI projects last year.",
+  "t": "Tình trạng thiếu chip đã làm chậm nhiều dự án AI năm ngoái."
+ },
+ {
+  "w": "chip design",
+  "p": "n",
+  "i": "/ˈtʃɪp dɪˌzaɪn/",
+  "m": "thiết kế chip",
+  "e": "Good chip design balances speed, heat and cost.",
+  "t": "Thiết kế chip tốt cân bằng giữa tốc độ, nhiệt độ và chi phí."
+ },
+ {
+  "w": "cloud provider",
+  "p": "n",
+  "i": "/ˈklaʊd prəˌvaɪdɚ/",
+  "m": "nhà cung cấp dịch vụ đám mây",
+  "e": "Our startup rents chips from a cloud provider by the hour.",
+  "t": "Công ty khởi nghiệp của chúng tôi thuê chip theo giờ từ nhà cung cấp dịch vụ đám mây."
+ },
+ {
+  "w": "energy demand",
+  "p": "n",
+  "i": "/ˈɛnɚdʒi dɪˌmænd/",
+  "m": "nhu cầu năng lượng",
+  "e": "The energy demand of AI is changing national power plans.",
+  "t": "Nhu cầu năng lượng của AI đang làm thay đổi kế hoạch điện quốc gia."
+ },
+ {
+  "w": "terabyte",
+  "p": "n",
+  "i": "/ˈtɛrəˌbaɪt/",
+  "m": "terabyte (một nghìn gigabyte)",
+  "e": "A single terabyte can hold about a million photos.",
+  "t": "Một terabyte có thể chứa khoảng một triệu bức ảnh."
+ },
+ {
+  "w": "chipset",
+  "p": "n",
+  "i": "/ˈtʃɪpˌsɛt/",
+  "m": "chipset (bộ chip điều khiển)",
+  "e": "The new phone uses a chipset with a small AI engine.",
+  "t": "Chiếc điện thoại mới dùng chipset có một bộ máy AI nhỏ."
+ },
+ {
+  "w": "kilowatt-hour",
+  "p": "n",
+  "i": "/ˌkɪləwɑt ˈaʊɚ/",
+  "m": "kilowatt giờ (đơn vị điện năng)",
+  "e": "The operator pays for every kilowatt-hour its servers use.",
+  "t": "Đơn vị vận hành trả tiền cho từng kilowatt giờ mà máy chủ tiêu thụ."
+ },
+ {
+  "w": "air-cooled",
+  "p": "adj",
+  "i": "/ˈɛr ˌkuld/",
+  "m": "làm mát bằng không khí",
+  "e": "Older air-cooled halls cannot handle the newest hot chips.",
+  "t": "Các gian máy làm mát bằng không khí đời cũ không chịu nổi những con chip mới tỏa nhiều nhiệt."
+ },
+ {
+  "w": "cooling tower",
+  "p": "n",
+  "i": "/ˈkulɪŋ ˌtaʊɚ/",
+  "m": "tháp giải nhiệt",
+  "e": "Steam rises from the cooling tower behind the server buildings.",
+  "t": "Hơi nước bốc lên từ tháp giải nhiệt phía sau các tòa nhà máy chủ."
+ }
+]

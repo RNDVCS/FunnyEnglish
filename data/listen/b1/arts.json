@@ -233,5 +233,172 @@
     "m": "miễn phí"
    }
   ]
+ },
+ {
+  "title": "Audio Guide: The Art of Lacquer Painting",
+  "vi": "Thuyết minh tự động: Nghệ thuật tranh sơn mài",
+  "type": "guide",
+  "text": "Welcome to the lacquer room. Lacquer painting is one of Vietnam's most [traditional] art forms. The lacquer comes from the [sap] of a tree that grows in Phu Tho province. Artists mix it with natural colors, and they often [decorate] their work with eggshell, gold and silver. Making one painting is a slow [process]. The artist paints a thin [layer], waits for it to dry, and then adds another, sometimes more than ten times. After that, the whole surface is [polished] with water and fine sand until the hidden colors slowly appear. That's why each painting feels so deep and seems to [glow] in the light. Take a moment to look closely at the painting on your left. Notice how tiny pieces of white eggshell [create] the shape of the moon. When you're ready, press seven to continue.",
+  "tr": "Chào mừng quý khách đến với phòng tranh sơn mài. Tranh sơn mài là một trong những loại hình nghệ thuật truyền thống đặc sắc nhất của Việt Nam. Sơn được lấy từ nhựa của một loại cây mọc ở tỉnh Phú Thọ. Họa sĩ trộn sơn với các màu tự nhiên, và họ thường trang trí tác phẩm bằng vỏ trứng, vàng và bạc. Làm một bức tranh là cả một quá trình chậm rãi. Họa sĩ sơn một lớp mỏng, chờ khô rồi lại phủ thêm lớp khác, có khi hơn mười lần. Sau đó, toàn bộ bề mặt được mài bằng nước và cát mịn cho đến khi những màu sắc ẩn bên dưới dần hiện lên. Đó là lý do vì sao mỗi bức tranh đều có chiều sâu và như phát sáng dưới ánh đèn. Xin quý khách dành chút thời gian ngắm kỹ bức tranh bên tay trái. Hãy để ý cách những mảnh vỏ trứng trắng nhỏ xíu tạo nên hình vầng trăng. Khi đã sẵn sàng, xin bấm phím số bảy để nghe tiếp.",
+  "g": [
+   {
+    "p": "adj",
+    "i": "/trəˈdɪʃənəl/",
+    "m": "truyền thống"
+   },
+   {
+    "p": "n",
+    "i": "/sæp/",
+    "m": "nhựa cây"
+   },
+   {
+    "p": "v",
+    "i": "/ˈdɛkəˌreɪt/",
+    "m": "trang trí"
+   },
+   {
+    "p": "n",
+    "i": "/ˈprɑsɛs/",
+    "m": "quá trình"
+   },
+   {
+    "p": "n",
+    "i": "/ˈleɪər/",
+    "m": "lớp (sơn)"
+   },
+   {
+    "p": "v",
+    "i": "/ˈpɑlɪʃt/",
+    "m": "được mài bóng"
+   },
+   {
+    "p": "v",
+    "i": "/ɡloʊ/",
+    "m": "phát sáng, rực lên"
+   },
+   {
+    "p": "v",
+    "i": "/kriˈeɪt/",
+    "m": "tạo nên"
+   }
+  ]
+ },
+ {
+  "title": "My Grandfather's Dan Bau",
+  "vi": "Cây đàn bầu của ông tôi",
+  "type": "story",
+  "text": "When I was ten, I found a strange instrument in my grandfather's cupboard. It was a long wooden box with only one [string] and a thin stick at one end. Grandpa smiled and told me it was a dan bau. He had played it in a [folk] music group when he was young. Then he sat down and began to play. I couldn't [believe] my ears. With just one string, he made a sound like a person singing, sometimes sad and sometimes [cheerful]. For the next three years, he gave me a lesson every Sunday. It was much harder than it looked, and I often wanted to [quit]. Grandpa always said that [patience] mattered more than talent. Last month, I [performed] at our school concert. When I finished, the hall was completely [silent], and then everyone clapped. I looked for Grandpa in the [audience]. He was wiping his eyes.",
+  "tr": "Năm tôi mười tuổi, tôi tìm thấy một nhạc cụ lạ trong tủ của ông. Đó là một chiếc hộp gỗ dài chỉ có một sợi dây và một cái cần mảnh ở một đầu. Ông mỉm cười và bảo tôi đó là cây đàn bầu. Hồi trẻ ông từng chơi đàn trong một nhóm nhạc dân gian. Rồi ông ngồi xuống và bắt đầu đàn. Tôi không thể tin vào tai mình. Chỉ với một sợi dây, ông tạo ra âm thanh như tiếng người hát, lúc buồn bã, lúc vui tươi. Suốt ba năm sau đó, chủ nhật nào ông cũng dạy tôi một buổi. Học đàn khó hơn nhiều so với vẻ ngoài của nó, và tôi thường muốn bỏ cuộc. Ông luôn nói rằng sự kiên nhẫn quan trọng hơn tài năng. Tháng trước, tôi đã biểu diễn trong buổi hòa nhạc của trường. Khi tôi đàn xong, cả hội trường hoàn toàn im lặng, rồi mọi người vỗ tay. Tôi tìm ông trong đám khán giả. Ông đang lau nước mắt.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/strɪŋ/",
+    "m": "dây đàn"
+   },
+   {
+    "p": "adj",
+    "i": "/foʊk/",
+    "m": "dân gian"
+   },
+   {
+    "p": "v",
+    "i": "/bɪˈliv/",
+    "m": "tin"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈtʃɪriəl/",
+    "m": "vui tươi"
+   },
+   {
+    "p": "v",
+    "i": "/kwɪt/",
+    "m": "bỏ cuộc"
+   },
+   {
+    "p": "n",
+    "i": "/ˈpeɪʃəns/",
+    "m": "sự kiên nhẫn"
+   },
+   {
+    "p": "v",
+    "i": "/pərˈfɔrmd/",
+    "m": "biểu diễn"
+   },
+   {
+    "p": "adj",
+    "i": "/ˈsaɪlənt/",
+    "m": "im lặng"
+   },
+   {
+    "p": "n",
+    "i": "/ˈɔdiəns/",
+    "m": "khán giả"
+   }
+  ]
+ },
+ {
+  "title": "Planning a Mural for Our School",
+  "vi": "Lên kế hoạch vẽ tranh tường cho trường",
+  "type": "conversation",
+  "sp": [
+   {
+    "n": "Huy",
+    "g": "m"
+   },
+   {
+    "n": "Sophie",
+    "g": "f"
+   }
+  ],
+  "text": "A: Sophie, have you seen the notice? The school wants students to paint a mural on the wall next to the canteen. B: Yes! I'd love to take part. Do you have any ideas for the [design]? A: I was thinking of something about Da Nang. Maybe the Dragon Bridge and the beach? B: That's nice, but every [tourist] photo shows those. What about the people who live here instead? Fishermen, street sellers, students on bikes. A: Oh, I like that. It's more [original]. Who's going to draw the first [sketch]? B: You should. You're much better at drawing faces than I am. I'll choose the [colors]. A: Deal. We'll need lots of [paint], though. That wall is huge. B: The art teacher said the school will [cover] the cost. A: Great. When do we have to [finish]? B: Before the school [anniversary] in May, so we've got about six weeks. A: Then let's start this weekend.",
+  "tr": "A: Sophie, cậu đã xem thông báo chưa? Trường muốn học sinh vẽ một bức tranh tường trên bức tường cạnh căng tin. B: Rồi! Mình rất muốn tham gia. Cậu có ý tưởng gì cho thiết kế chưa? A: Mình đang nghĩ đến chủ đề về Đà Nẵng. Có thể là cầu Rồng và bãi biển? B: Hay đấy, nhưng ảnh du lịch nào cũng có mấy cảnh đó rồi. Hay là vẽ những người sống ở đây? Ngư dân, người bán hàng rong, học sinh đạp xe. A: Ồ, mình thích ý đó. Nó độc đáo hơn. Ai sẽ vẽ bản phác thảo đầu tiên? B: Cậu nên vẽ. Cậu vẽ khuôn mặt giỏi hơn mình nhiều. Mình sẽ chọn màu. A: Chốt nhé. Nhưng mình sẽ cần rất nhiều sơn đấy. Bức tường đó to lắm. B: Cô giáo dạy mỹ thuật nói nhà trường sẽ chi trả chi phí. A: Tuyệt. Khi nào bọn mình phải hoàn thành? B: Trước lễ kỷ niệm thành lập trường vào tháng Năm, nên bọn mình có khoảng sáu tuần. A: Vậy thì bắt đầu ngay cuối tuần này thôi.",
+  "g": [
+   {
+    "p": "n",
+    "i": "/dɪˈzaɪn/",
+    "m": "thiết kế"
+   },
+   {
+    "p": "n",
+    "i": "/ˈtʊrɪst/",
+    "m": "khách du lịch"
+   },
+   {
+    "p": "adj",
+    "i": "/əˈrɪdʒənəl/",
+    "m": "độc đáo, mới lạ"
+   },
+   {
+    "p": "n",
+    "i": "/skɛtʃ/",
+    "m": "bản phác thảo"
+   },
+   {
+    "p": "n",
+    "i": "/ˈkʌlərz/",
+    "m": "màu sắc"
+   },
+   {
+    "p": "n",
+    "i": "/peɪnt/",
+    "m": "sơn"
+   },
+   {
+    "p": "v",
+    "i": "/ˈkʌvər/",
+    "m": "chi trả"
+   },
+   {
+    "p": "v",
+    "i": "/ˈfɪnɪʃ/",
+    "m": "hoàn thành"
+   },
+   {
+    "p": "n",
+    "i": "/ˌænəˈvɜrsəri/",
+    "m": "lễ kỷ niệm"
+   }
+  ]
  }
 ]
